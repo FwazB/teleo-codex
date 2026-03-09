@@ -10,7 +10,7 @@ status: processed
 processed_by: theseus
 processed_date: 2026-03-09
 claims_extracted:
-  - "agent-generated code creates cognitive debt that compounds when developers cannot understand what was produced and building explanatory artifacts is the countermeasure"
+  - "agent-generated code creates cognitive debt that compounds when developers cannot understand what was produced on their behalf"
   - "coding agents cannot take accountability for mistakes which means humans must retain decision authority over security and critical systems regardless of agent capability"
 enrichments: []
 tags: [agentic-engineering, cognitive-debt, security, accountability, coding-agents, open-source-licensing]

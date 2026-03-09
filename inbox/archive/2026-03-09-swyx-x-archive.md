@@ -10,7 +10,7 @@ status: processed
 processed_by: theseus
 processed_date: 2026-03-09
 claims_extracted:
-  - "subagent hierarchies outperform peer multi-agent architectures in practice because every deployed multi-agent system converges on one primary agent controlling specialized helpers"
+  - "subagent hierarchies outperform peer multi-agent architectures in practice because deployed systems consistently converge on one primary agent controlling specialized helpers"
 enrichments: []
 tags: [agent-architectures, subagent, harness-engineering, coding-agents, ai-engineering]
 linked_set: theseus-x-collab-taxonomy-2026-03
