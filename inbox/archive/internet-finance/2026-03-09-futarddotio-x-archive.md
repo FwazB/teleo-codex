@@ -6,7 +6,13 @@ url: https://x.com/futarddotio
 date: 2026-03-09
 domain: internet-finance
 format: tweet
-status: enrichment
+status: processed
+processed_by: rio
+processed_date: 2026-03-09
+claims_extracted:
+  - "permissionless launchpads scale futarchy-governed capital formation by separating protocol infrastructure from brand curation because protocols serve unlimited launches while curated brands create bottlenecks"
+enrichments:
+  - "futarchy-governed permissionless launches require brand separation to manage reputational liability because failed projects on a curated platform damage the platforms credibility"
 tags: [futardio, permissionless-launchpad, ownership-coins, capital-formation, metadao]
 linked_set: metadao-x-landscape-2026-03
 curator_notes: |
@@ -24,10 +30,6 @@ extraction_hints:
   - "Which projects are launching on Futardio vs MetaDAO curated ICOs — market segmentation data"
   - "Low tweet volume means near-100% signal — almost every tweet is substantive"
 priority: medium
-processed_by: rio
-processed_date: 2026-03-16
-enrichments_applied: ["pro-rata-ico-allocation-creates-capital-inefficiency-through-massive-oversubscription-refunds.md", "MetaDAO is the futarchy launchpad on Solana where projects raise capital through unruggable ICOs governed by conditional markets creating the first platform for ownership coins at scale.md"]
-extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 # @futarddotio X Archive (March 2026)
@@ -54,12 +56,3 @@ extraction_model: "anthropic/claude-sonnet-4.5"
 ## Noise Filtered Out
 - Very little noise — 70 total tweets, most are substantive announcements or mechanism explanations
 - No casual engagement pattern — this is a pure project account
-
-
-## Key Facts
-- Futardio's first raise was 220x oversubscribed: $11M committed against $50K minimum goal
-- Futardio uses automated time-based preference curves for capital allocation
-- Futardio operates as a separate brand from MetaDAO
-- Futardio's tagline is 'Where dreams meet USDC'
-- @futarddotio has only 70 total tweets as of March 2026
-- Futardio oversubscription triggers pro-rata allocation with automated refunds
