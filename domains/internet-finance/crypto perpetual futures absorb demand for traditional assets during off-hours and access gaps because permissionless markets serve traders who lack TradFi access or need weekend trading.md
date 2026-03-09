@@ -6,7 +6,7 @@ confidence: likely
 source: "rio — Pine Analytics on-chain analysis (March 2026)"
 created: 2026-03-09
 depends_on:
-  - "cryptos primary use case is capital formation not payments or store of value because permissionless token issuance solves the fundraising bottleneck that solo founders and small teams face"
+  - "internet finance generates 50 to 100 basis points of additional annual GDP growth by unlocking capital allocation to previously inaccessible assets and eliminating intermediation friction"
 secondary_domains:
   - teleological-economics
 ---
@@ -21,7 +21,7 @@ Pine Analytics documented two adoption waves for crypto perpetual futures on tra
 
 The pattern is structural: permissionless markets fill two types of access gaps. **Temporal gaps** — traditional markets close on weekends and holidays, but geopolitical and macro events don't. **Geographic gaps** — many global participants lack TradFi access to commodity futures markets entirely. Crypto perpetual futures serve both populations through 24/7 permissionless access.
 
-This is a concrete mechanism for internet finance GDP contribution. Every dollar traded on-chain during TradFi off-hours represents demand that previously went unserved — price discovery that didn't happen, hedging that couldn't occur, and information that didn't get aggregated into asset prices.
+This is a concrete mechanism for internet finance absorbing unmet demand. Every dollar traded on-chain during TradFi off-hours represents position-taking that previously couldn't occur. Note: this is primarily *leveraged speculation on expected TradFi open prices*, not independent price discovery — the oracle feeds these perps use are weakest precisely when traditional markets are closed, limiting the quality of price signals generated during off-hours. The access and position-taking value is real; the price discovery and information aggregation value is limited by oracle reliability.
 
 ## Challenges
 

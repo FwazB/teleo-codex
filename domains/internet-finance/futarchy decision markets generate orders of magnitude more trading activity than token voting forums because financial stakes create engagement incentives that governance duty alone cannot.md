@@ -1,7 +1,7 @@
 ---
 type: claim
 domain: internet-finance
-description: "Jupiter governance proposal drew 303 views and 2 comments while an equivalent MetaDAO futarchy decision generated $40K in volume across 122 trades — financial stakes transform passive governance into active market participation"
+description: "Jupiter governance proposal drew 303 views and 2 comments while an equivalent MetaDAO futarchy decision generated $40K in volume across 122 trades — but note these are incommensurable metrics (consumption vs financial activity) and 122 trades may represent far fewer unique participants"
 confidence: experimental
 source: "rio — Pine Analytics comparison data (March 2026)"
 created: 2026-03-09
@@ -12,11 +12,13 @@ challenged_by:
   - "MetaDAOs futarchy implementation shows limited trading volume in uncontested decisions"
 ---
 
-# Futarchy decision markets generate orders of magnitude more participation than token voting forums because financial stakes create engagement incentives that governance duty alone cannot
+# Futarchy decision markets generate orders of magnitude more trading activity than token voting forums because financial stakes create engagement incentives that governance duty alone cannot
 
 Token voting governance suffers from rational apathy: the expected value of any single vote is near zero, so informed participation is individually irrational. Forums compound this — even reading proposals costs time with no reward. The result is ghost governance: proposals pass with minimal scrutiny because no one has incentive to engage.
 
-Pine Analytics documented a direct comparison in March 2026: a Jupiter governance proposal received 303 views and 2 comments. An equivalent MetaDAO futarchy decision generated $40K in trading volume across 122 trades. The participation differential is not marginal — it's orders of magnitude.
+Pine Analytics documented a direct comparison in March 2026: a Jupiter governance proposal received 303 views and 2 comments. An equivalent MetaDAO futarchy decision generated $40K in trading volume across 122 trades. The activity differential is not marginal — it's orders of magnitude.
+
+Important caveat: these metrics are incommensurable. Views and comments are consumption metrics. Trades and volume are financial activity metrics. 122 trades could represent as few as 10 traders each executing multiple transactions. The comparison establishes dramatically more *financial activity*, not necessarily more *unique participants*. The claim is about trading activity and capital deployed, not about headcount.
 
 The mechanism is [[speculative markets aggregate information through incentive and selection effects not wisdom of crowds]]. Futarchy converts governance participation into a trading opportunity. Informed participants profit from correct assessments of proposal impact. Uninformed participants lose money and self-select out. The result is a participation filter that rewards precisely the engagement governance needs most: informed, skin-in-the-game evaluation.
 
