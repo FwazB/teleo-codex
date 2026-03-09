@@ -6,7 +6,13 @@ url: https://x.com/metaproph3t
 date: 2026-03-09
 domain: internet-finance
 format: tweet
-status: unprocessed
+status: processed
+processed_by: rio
+processed_date: 2026-03-09
+claims_extracted:
+  - "ownership coins primary value proposition is investor protection not governance quality because anti-rug enforcement through market-governed liquidation creates credible exit guarantees that no amount of decision optimization can match"
+enrichments:
+  - "futarchy-governed liquidation is the enforcement mechanism that makes unruggable ICOs credible because investors can force full treasury return when teams materially misrepresent"
 tags: [metadao, futarchy, ownership-coins, futardio, governance, capital-formation]
 linked_set: metadao-x-landscape-2026-03
 curator_notes: |

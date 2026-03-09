@@ -6,7 +6,11 @@ url: https://x.com/oxranga
 date: 2026-03-09
 domain: internet-finance
 format: tweet
-status: unprocessed
+status: processed
+processed_by: rio
+processed_date: 2026-03-09
+claims_extracted:
+  - "stablecoin flow velocity is a better predictor of DeFi protocol health than static TVL because flows measure capital utilization while TVL only measures capital parked"
 tags: [solomon, yaas, yield-as-a-service, stablecoins, defi, metadao-ecosystem]
 linked_set: metadao-x-landscape-2026-03
 curator_notes: |

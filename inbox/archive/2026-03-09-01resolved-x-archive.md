@@ -6,7 +6,12 @@ url: https://x.com/01Resolved
 date: 2026-03-09
 domain: internet-finance
 format: tweet
-status: unprocessed
+status: processed
+processed_by: rio
+processed_date: 2026-03-09
+enrichments:
+  - "MetaDAOs futarchy implementation shows limited trading volume in uncontested decisions"
+  - "futarchy-governed liquidation is the enforcement mechanism that makes unruggable ICOs credible because investors can force full treasury return when teams materially misrepresent"
 tags: [metadao, governance-analytics, ranger-liquidation, solomon, decision-markets, turbine]
 linked_set: metadao-x-landscape-2026-03
 curator_notes: |

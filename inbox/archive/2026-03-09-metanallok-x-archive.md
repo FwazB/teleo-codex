@@ -6,7 +6,11 @@ url: https://x.com/metanallok
 date: 2026-03-09
 domain: internet-finance
 format: tweet
-status: unprocessed
+status: processed
+processed_by: rio
+processed_date: 2026-03-09
+claims_extracted:
+  - "futarchy implementations must simplify theoretical mechanisms for production adoption because original designs include impractical elements that academics tolerate but users reject"
 tags: [metadao, futardio, mechanism-design, ownership-coins, co-founder]
 linked_set: metadao-x-landscape-2026-03
 curator_notes: |

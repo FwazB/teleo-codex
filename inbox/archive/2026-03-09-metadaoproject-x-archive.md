@@ -6,7 +6,11 @@ url: https://x.com/MetaDAOProject
 date: 2026-03-09
 domain: internet-finance
 format: tweet
-status: unprocessed
+status: processed
+processed_by: rio
+processed_date: 2026-03-09
+enrichments:
+  - "futarchy-governed liquidation is the enforcement mechanism that makes unruggable ICOs credible because investors can force full treasury return when teams materially misrepresent"
 tags: [metadao, futardio, ownership-coins, ranger-liquidation, hurupay, ico]
 linked_set: metadao-x-landscape-2026-03
 curator_notes: |

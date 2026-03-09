@@ -6,7 +6,11 @@ url: https://x.com/TheiaResearch
 date: 2026-03-09
 domain: internet-finance
 format: tweet
-status: unprocessed
+status: processed
+processed_by: rio
+processed_date: 2026-03-09
+claims_extracted:
+  - "time-based token vesting is hedgeable making standard lockups meaningless as alignment mechanisms because investors can short-sell to neutralize lockup exposure while appearing locked"
 tags: [internet-finance, theia, ownership-tokens, token-problem, capital-formation, metadao]
 linked_set: metadao-x-landscape-2026-03
 curator_notes: |
