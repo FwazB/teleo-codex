@@ -8,8 +8,11 @@ domain: internet-finance
 status: processed
 processed_by: rio
 processed_date: 2026-03-09
-claims_extracted: 0
-enrichments: 0
+claims_extracted:
+  - "ownership token designs split on a governance spectrum from full futarchy to zero governance because the market has not resolved whether decision rights increase or decrease token value"
+  - "governance-free ownership tokens may be more securities-like than governance tokens because stripping decision rights concentrates the efforts of others prong that Howey requires"
+enrichments:
+  - "comparative analysis across four Solana ownership token platforms"
 curator_notes: |
   Seedplex takes the most traditional approach of the MetaDAO competitors: actual equity distribution through tokenized venture vehicles. Launched January 2026 on Solana. Founder: Treggs.
 

@@ -8,8 +8,13 @@ domain: internet-finance
 status: processed
 processed_by: rio
 processed_date: 2026-03-09
-claims_extracted: 0
-enrichments: 0
+claims_extracted:
+  - "ownership token designs split on a governance spectrum from full futarchy to zero governance because the market has not resolved whether decision rights increase or decrease token value"
+  - "governance-free ownership tokens may be more securities-like than governance tokens because stripping decision rights concentrates the efforts of others prong that Howey requires"
+enrichments:
+  - "DRP mechanism details and competitive positioning vs futarchy"
+data_caveats:
+  - "5,400 launches figure is self-reported and unverified — needs independent confirmation before citing in claims"
 curator_notes: |
   SOAR represents the anti-governance pole of ownership tokens. Their DRP (Digital Revenue Participation) standard links token circulation percentage to company debt percentage — a senior debt agreement, not equity. No voting rights, no governance participation. The value proposition is transparency + exit rights instead of decision-making power.
 
@@ -52,7 +57,7 @@ Web research conducted 2026-03-09 on SOAR's DRP (Digital Revenue Participation) 
 ### Scale
 - 17 companies in portfolio as of March 2026
 - $36M cumulative enterprise value
-- 5,400 launches since November 2025 launch
+- 5,400 launches since November 2025 launch (self-reported, unverified)
 - All on Solana
 
 ### Thesis
@@ -63,7 +68,7 @@ SOAR's implicit argument: governance is overhead, not value. Token holders want:
 4. NOT the responsibility of making decisions
 
 ### Competitive Implications
-The existence of SOAR's governance-free model creates a natural experiment: does the market prefer ownership-with-governance (MetaDAO) or ownership-without-governance (SOAR)? Early data (5,400 launches vs MetaDAO's smaller ecosystem) suggests high demand for the simpler model — but quality vs quantity needs investigation.
+The existence of SOAR's governance-free model creates a natural experiment: does the market prefer ownership-with-governance (MetaDAO) or ownership-without-governance (SOAR)? Early data (5,400 self-reported launches vs MetaDAO's smaller ecosystem) suggests high demand for the simpler model — but this figure is unverified, and quality vs quantity needs investigation.
 
 ## Gaps
 - No detailed DRP whitepaper found in initial search
