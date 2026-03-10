@@ -6,9 +6,15 @@ url: https://www.americanscientist.org/article/the-superorganism-revolution
 date: 2022-01-01
 domain: ai-alignment
 format: essay
-status: unprocessed
+status: processed
 tags: [superorganism, collective-intelligence, biology, emergence, evolution]
 linked_set: superorganism-sources-mar2026
+processed_by: theseus
+processed_date: 2026-03-10
+claims_extracted: ["microbiome-functional-roles-over-species-identity-enables-personalized-microbial-communities.md", "human-microbiome-represents-deep-time-evolution-within-single-lifetime.md", "horizontal-gene-transfer-enables-microbiome-adaptive-capacity-without-de-novo-evolution.md", "human-superorganism-comprises-37-trillion-eukaryotic-cells-with-300-trillion-bacterial-cells.md", "microbiome-disruption-enables-pathogen-invasion-through-competitive-displacement.md"]
+enrichments_applied: ["human-civilization-passes-falsifiable-superorganism-criteria.md", "superorganism-organization-extends-effective-lifespan.md", "subagent-hierarchies-outperform-peer-multi-agent-architectures.md", "tools-and-artifacts-transfer-between-ai-agents.md"]
+extraction_model: "minimax/minimax-m2.5"
+extraction_notes: "Extracted 5 new claims and 4 enrichments from the American Scientist article on the microbiome revolution. The article provides strong evidence for superorganism concepts that parallel AI collective intelligence: functional role organization over specific agent identity, rapid adaptation through horizontal information transfer, deep time evolution within single lifetimes, and community-level vulnerability to disruption. Key quantitative facts preserved as source data include the 100 trillion bacteria, 300 trillion bacterial cells per person, 2 million bacterial genes vs 20,000 human genes, and 30,000+ bacterial strains in the lower gut."
 ---
 
 # The Superorganism Revolution
