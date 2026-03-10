@@ -6,7 +6,7 @@ url: https://x.com/SolanaFloor
 date: 2026-03-09
 domain: internet-finance
 format: tweet
-status: unprocessed
+status: processed
 tags: [media, solana-news, ecosystem, governance]
 linked_set: metadao-x-landscape-2026-03
 curator_notes: |
@@ -21,6 +21,11 @@ extraction_hints:
   - "Jupiter DAO vote data (75% support) — comparative governance data vs MetaDAO futarchy"
   - "Null-result for MetaDAO claims — peripheral ecosystem coverage"
 priority: low
+processed_by: rio
+processed_date: 2026-03-10
+claims_extracted: ["solanafloor-shutdown-signals-ecosystem-media-consolidation.md", "jupiter-dao-net-zero-vote-75-percent-support.md", "metadao-peripheral-to-mainstream-solana-coverage.md"]
+extraction_model: "minimax/minimax-m2.5"
+extraction_notes: "Extracted 3 claims from SolanaFloor X archive. (1) Media consolidation signal from major outlet shutdown - relevant to ecosystem health. (2) Jupiter DAO governance data - 75% support provides comparative data for futarchy vs token voting analysis. (3) Null result for MetaDAO coverage - indicates peripheral status. No duplicates found against existing claims. All claims cite verifiable evidence from source."
 ---
 
 # @SolanaFloor X Archive (March 2026)
