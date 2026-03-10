@@ -7,9 +7,14 @@ date: 2026-02-01
 domain: entertainment
 secondary_domains: []
 format: report
-status: unprocessed
+status: processed
 priority: medium
 tags: [ai-video-generation, seedance, production-costs, quality-threshold, capability]
+processed_by: clay
+processed_date: 2026-03-10
+claims_extracted: ["ai-video-adoption-is-demand-constrained.md", "hand-anatomy-capability-threshold-crossed.md", "ai-video-benchmarks-2026-capability-milestone.md"]
+extraction_model: "minimax/minimax-m2.5"
+extraction_notes: "Extracted three claims from the AI video benchmark source. Primary insight is the Sora retention data (<8% D30 despite 12M downloads) demonstrating demand-side constraint, which directly supports the existing claim about GenAI adoption being gated by consumer acceptance. Also extracted claims about hand anatomy capability threshold crossing (quality moat erosion) and the broader 2026 capability milestone showing convergence with traditional production. All claims cite specific benchmark data from the source. Checked against existing claims - no duplicates, though these claims enrich several existing claims about production costs, quality definition, and adoption constraints."
 ---
 
 ## Content

@@ -1,0 +1,40 @@
+---
+type: claim
+domain: entertainment
+description: "2026 AI video benchmarks show Seedance 2.0 leading in creative control while Kling 3.0 leads in ease of use, with capability gaps to traditional video narrowing across resolution, duration, and realism dimensions"
+confidence: likely
+source: "AI Journal / Evolink AI / Lantaai benchmark review, 2026-02-01"
+created: 2026-03-10
+---
+
+# 2026 AI video benchmarks show capability convergence with traditional production across key quality dimensions
+
+The 2026 benchmark data reveals a maturing competitive landscape in AI video generation where leading models have cleared multiple capability thresholds simultaneously. Seedance 2.0 (ByteDance) ranks #1 globally on the Artificial Analysis benchmark, achieving native 2K resolution (2048x1080 landscape / 1080x2048 portrait), dynamic duration from 4 to 15 seconds, and 30% faster throughput than its predecessor. Kling 3.0 edges ahead for straightforward video generation on ease-of-use metrics, while Seedance 2.0 wins for precise creative control. Google Veo 3 adds audio generation capability, representing multimodal integration.
+
+The competitive differentiation has shifted from raw capability (all flagship models now clear the quality threshold) to use-case fit: ease of use versus creative control versus multimodal integration. This mirrors patterns in other technology categories where capability commoditization precedes market consolidation.
+
+## Evidence
+- Seedance 2.0 ranked #1 globally on Artificial Analysis benchmark
+- Native 2K resolution (2048x1080 landscape / 1080x2048 portrait), up from 1080p max in Seedance 1.5 Pro
+- Dynamic duration: 4s to 15s per generation (longest in flagship category)
+- 30% faster throughput than Seedance 1.5 Pro at equivalent complexity
+- Kling 3.0 edges ahead for straightforward video generation (ease of use)
+- Seedance 2.0 wins for precise creative control
+- Google Veo 3 combines visual and audio generation
+- Benchmark methodology: 50+ generations per model, identical prompt set of 15 categories, 4 seconds at 720p/24fps, rated on 6 dimensions by 2 independent reviewers, normalized to 0-100
+
+## Challenges
+- Synthetic benchmark prompts may not reflect real production complexity
+- The benchmark-to-production gap remains unquantified
+
+---
+
+Relevant Notes:
+- [[non ATL production costs will converge with the cost of compute as AI replaces labor across the production chain]] — capability improvements support cost convergence
+- [[media disruption follows two sequential phases as distribution moats fall first and creation moats fall second]] — creation moat erosion accelerating
+
+Topics:
+- [[entertainment]]
+- [[ai-video-generation]]
+- [[benchmarking]]
+- [[competitive-landscape]]
