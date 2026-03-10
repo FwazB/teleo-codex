@@ -7,9 +7,15 @@ date: 2025-03-01
 domain: entertainment
 secondary_domains: []
 format: report
-status: unprocessed
+status: processed
 priority: medium
 tags: [ai-studios, independent-film, production-costs, narrative-craft, democratization]
+processed_by: clay
+processed_date: 2026-03-10
+claims_extracted: ["ai-studio-founders-identify-narrative-craft-as-differentiating-moat-over-technical-capability.md", "ai-has-enabled-65-independent-ai-centric-film-studios-globally-since-2022-with-70-percent-operating-with-five-or-fewer-staff.md"]
+enrichments_applied: ["non-ATL production costs will converge with the cost of compute as AI replaces labor across the production chain.md", "five factors determine the speed and extent of disruption including quality definition change and ease of incumbent replication.md", "GenAI is simultaneously sustaining and disruptive depending on whether users pursue progressive syntheticization or progressive control.md", "the TV industry needs diversified small bets like venture capital not concentrated large bets because power law returns dominate.md", "media disruption follows two sequential phases as distribution moats fall first and creation moats fall second.md"]
+extraction_model: "minimax/minimax-m2.5"
+extraction_notes: "Extracted two new claims: (1) narrative craft as differentiating moat — a novel insight from founder surveys that contradicts tech-bottleneck assumptions, and (2) 65+ AI studios with 70% 5-or-fewer staffing as evidence of production democratization. Five enrichments identified that extend existing claims. Key factual data preserved: cost ratios, studio counts, staffing percentages. Important note: report contains NO audience reception or commercial outcome data — the demand-side question remains open."
 ---
 
 ## Content

@@ -23,6 +23,12 @@ Shapiro proposes a five-factor framework for assessing disruption speed and exte
 
 Applied to Hollywood's current situation, the framework suggests moderately fast, extensive disruption: quality definitions are changing (Factor 1), technology is improving rapidly (Factor 2), regulation provides friction but not barriers (Factor 3), incumbents face significant organizational barriers to replication (Factor 4), and the disruptor business model is proven at scale (Factor 5).
 
+
+### Additional Evidence (extend)
+*Source: [[2025-03-01-mediacsuite-ai-film-studios-2025]] | Added: 2026-03-10 | Extractor: minimax/minimax-m2.5*
+
+FBRC report shows quality definition IS changing in practice: founders unanimously identify storytelling capability (not technical prowess) as the primary differentiator. This validates the 'quality definition change' factor — the market is shifting from valuing technical capability to valuing narrative craft. This shift in what the market rewards is itself evidence of disruption acceleration.
+
 ---
 
 Relevant Notes:

@@ -19,6 +19,12 @@ The disruptive path is the dangerous one for incumbents. Progressive syntheticiz
 
 Evidence from Shapiro's framework: non-ATL production costs (80% of a $200M blockbuster budget) will converge with the cost of compute over time. Studios see this as cost savings; independents see it as the elimination of the primary barrier to entry.
 
+
+### Additional Evidence (extend)
+*Source: [[2025-03-01-mediacsuite-ai-film-studios-2025]] | Added: 2026-03-10 | Extractor: minimax/minimax-m2.5*
+
+The 65+ AI-centric studios launched since 2022 represent direct evidence of the 'progressive control' path (independent, AI-first production) emerging and scaling. The storytelling-as-moat finding adds nuance: this path succeeds not through tech advantage but through narrative advantage, suggesting that progressive control creates differentiation through creative capability rather than technical capability.
+
 ---
 
 Relevant Notes:

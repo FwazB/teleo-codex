@@ -23,6 +23,12 @@ If non-ATL costs fall to thousands or millions rather than hundreds of millions,
 
 A concrete early signal: a 9-person team reportedly produced an animated film for ~$700K. The trajectory is from $200M to potentially $1M or less for competitive content, with the timeline gated by consumer acceptance rather than technology capability.
 
+
+### Additional Evidence (extend)
+*Source: [[2025-03-01-mediacsuite-ai-film-studios-2025]] | Added: 2026-03-10 | Extractor: minimax/minimax-m2.5*
+
+FBRC March 2025 report provides direct supporting evidence: 70% of AI studios operate with 5 or fewer staff (vs. traditional 50+ person crews), cost reductions of 20-30% are reported across the sector, and post-production timelines compress from months to weeks. Secret Level achieves 3:1 efficiency ($10M budgets yielding $30M production values), Staircase Studios produces near-studio-quality for under $500K. This demonstrates production costs are converging toward compute costs as AI replaces labor across the production chain.
+
 ---
 
 Relevant Notes:

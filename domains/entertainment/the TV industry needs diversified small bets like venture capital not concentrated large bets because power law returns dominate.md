@@ -17,6 +17,12 @@ This framework validates the community-first IP incubation model. Instead of spe
 
 Shapiro also distinguishes franchise fatigue from franchise commoditization. The problem with superhero movies is not that audiences are tired of franchises -- it is that overexploitation dilutes IP value. Franchise commoditization is a supply-side problem (too many sequels degrading brand), not a demand-side problem (audiences losing interest in franchise entertainment). This matters because it means franchise models work, but only when IP is cultivated rather than strip-mined. Since [[value flows to whichever resources are scarce and disruption shifts which resources are scarce making resource-scarcity analysis the core strategic framework]], premium IP remains one of the scarce resources -- but only if managed as a platform rather than a commodity.
 
+
+### Additional Evidence (extend)
+*Source: [[2025-03-01-mediacsuite-ai-film-studios-2025]] | Added: 2026-03-10 | Extractor: minimax/minimax-m2.5*
+
+The 65+ AI studios launched since 2022 (30+ in 2024-2025 alone) represents exactly the 'diversified small bets' portfolio model emerging — multiple independent studios each pursuing different narratives and production approaches, with the market selecting winners. This validates the VC portfolio model as the emerging structure for entertainment production.
+
 ---
 
 Relevant Notes:

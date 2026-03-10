@@ -17,6 +17,12 @@ This two-phase structure is a powerful application of [[when profits disappear a
 
 The two-moat framework has cross-domain implications. In healthcare, distribution (insurance networks, hospital systems) was the first moat to face pressure, while creation (clinical expertise, care delivery) has remained protected. In knowledge work, [[collective intelligence disrupts the knowledge industry not frontier AI labs because the unserved job is collective synthesis with attribution and frontier models are the substrate not the competitor]] describes a similar two-phase dynamic: first distribution of knowledge was democratized (internet/search), now creation of knowledge is being disrupted (AI), and value migrates to synthesis and validation.
 
+
+### Additional Evidence (extend)
+*Source: [[2025-03-01-mediacsuite-ai-film-studios-2025]] | Added: 2026-03-10 | Extractor: minimax/minimax-m2.5*
+
+The 65+ AI studios demonstrate creation moats are falling — production capability has democratized to the point where 5-person teams can produce competitive content (achieving 20-30% cost reductions and near-studio-quality output). This validates the second phase of the disruption model where creation moats erode after distribution moats have already fallen.
+
 ---
 
 Relevant Notes:
