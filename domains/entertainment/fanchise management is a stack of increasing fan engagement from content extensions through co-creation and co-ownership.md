@@ -17,6 +17,12 @@ This framework maps directly onto the web3 entertainment model. NFTs and digital
 
 The fanchise management stack also explains why since [[value flows to whichever resources are scarce and disruption shifts which resources are scarce making resource-scarcity analysis the core strategic framework]], superfans are the scarce resource. Superfans represent fans who have progressed to levels 4-6 -- they spend disproportionately more, evangelize more effectively, and create more content. Cultivating superfans is not a marketing tactic but a strategic imperative because they are the scarcity that filters infinite content into discoverable signal.
 
+
+### Additional Evidence (extend)
+*Source: [[2025-08-01-pudgypenguins-record-revenue-ipo-target]] | Added: 2026-03-10 | Extractor: minimax/minimax-m2.5*
+
+Pudgy Penguins (2025) demonstrates the upper tiers of fanchise management stack: (1) physical products layer: 2M+ units sold, $13M phygital retail sales across 10,000 locations; (2) content extensions: 200B total views, 300M daily community-generated views, Vibes TCG with 4M cards moved; (3) co-creation: 300M daily community-generated content views; (4) co-ownership: PENGU token airdropped to 6M+ wallets with IPO trajectory by 2027 suggesting formalized community economics participation. The franchise spans toys, retail, mobile gaming (Pudgy Party 500K+ downloads in 2 weeks), TCG, and traditional entertainment partnership (DreamWorks Animation October 2025). This represents the most commercially scaled example of fanchise stack reaching mainstream retail and traditional studio validation.
+
 ---
 
 Relevant Notes:

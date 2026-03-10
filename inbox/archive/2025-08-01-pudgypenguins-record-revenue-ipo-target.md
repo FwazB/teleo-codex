@@ -7,10 +7,16 @@ date: 2025-08-01
 domain: entertainment
 secondary_domains: [internet-finance]
 format: report
-status: unprocessed
+status: processed
 priority: high
 tags: [community-owned-ip, pudgy-penguins, web3-entertainment, franchise, revenue, phygital]
 flagged_for_rio: ["web3 franchise monetization model and token economics relevant to internet finance domain"]
+processed_by: clay
+processed_date: 2026-03-10
+claims_extracted: ["community-owned-ip-achieves-commercial-scale-with-pudgy-penguins-50m-revenue.md", "mainstream-first-web3-onboarding-reverses-failed-nft-first-model.md"]
+enrichments_applied: ["fanchise management is a stack of increasing fan engagement from content extensions through co-creation and co-ownership.md"]
+extraction_model: "minimax/minimax-m2.5"
+extraction_notes: "Three new claims extracted: (1) Community-owned IP commercial scale evidence at $50M revenue, (2) Mainstream-first Web3 onboarding strategy as distinct model from NFT-first failures, (3) DreamWorks partnership as traditional entertainment validation. One enrichment to existing fanchise claim. Key factual data preserved in source archive."
 ---
 
 ## Content
