@@ -12,7 +12,7 @@ created: 2026-03-10
 
 Three megastructure concepts form a developmental sequence for post-chemical-rocket launch infrastructure, ordered by increasing capability, decreasing marginal cost, and increasing capital requirements:
 
-1. **Skyhooks** (rotating momentum-exchange tethers): Reduce rocket delta-v requirements by 50-70%, proportionally cutting chemical launch costs. Buildable with Starship-class capacity and near-term materials. The economic case: at sufficient launch volume, the cost savings from reduced propellant and vehicle requirements exceed the construction and maintenance cost of the tether system.
+1. **Skyhooks** (rotating momentum-exchange tethers): Reduce rocket delta-v requirements by 40-70% (configuration-dependent), proportionally cutting chemical launch costs. Buildable with Starship-class capacity and near-term materials. The economic case: at sufficient launch volume, the cost savings from reduced propellant and vehicle requirements exceed the construction and maintenance cost of the tether system.
 
 2. **Lofstrom loops** (electromagnetic launch arches): Convert launch from propellant-limited to power-limited economics at ~$3/kg operating cost (theoretical). Capital-intensive ($10-30B order-of-magnitude estimates). The economic case: the throughput enabled by skyhook-reduced launch costs generates demand for a higher-capacity system, and skyhook operating experience validates large-scale orbital infrastructure investment.
 
@@ -29,7 +29,7 @@ The bootstrapping logic is primarily **economic, not technological**. Each stage
 ---
 
 Relevant Notes:
-- [[skyhooks require no new physics and reduce required rocket delta-v by 50-70 percent using rotating momentum exchange]] — the first stage of the bootstrapping sequence
+- [[skyhooks require no new physics and reduce required rocket delta-v by 40-70 percent using rotating momentum exchange]] — the first stage of the bootstrapping sequence
 - [[Lofstrom loops convert launch economics from a propellant problem to an electricity problem at a theoretical operating cost of roughly 3 dollars per kg]] — the second stage, converting the economic paradigm
 - [[launch cost reduction is the keystone variable that unlocks every downstream space industry at specific price thresholds]] — the megastructure sequence extends the keystone variable thesis to its logical conclusion
 - [[Starship achieving routine operations at sub-100 dollars per kg is the single largest enabling condition for the entire space industrial economy]] — Starship is the bootstrapping tool that enables the first megastructure stage

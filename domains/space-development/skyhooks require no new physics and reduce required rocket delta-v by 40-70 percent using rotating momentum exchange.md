@@ -7,7 +7,7 @@ source: "Astra, synthesized from Moravec (1977) rotating skyhook concept, subseq
 created: 2026-03-10
 ---
 
-# skyhooks require no new physics and reduce required rocket delta-v by 50-70 percent using rotating momentum exchange
+# skyhooks require no new physics and reduce required rocket delta-v by 40-70 percent using rotating momentum exchange
 
 A skyhook is a rotating tether in low Earth orbit that catches suborbital payloads at its lower tip and releases them at orbital velocity from its upper tip. The physics is well-understood: a rotating rigid or semi-rigid tether exchanges angular momentum with the payload, boosting it to orbit without propellant expenditure by the payload vehicle. The rocket carrying the payload need only reach suborbital velocity — reducing required delta-v by roughly 50-70% depending on tether tip velocity and geometry (lower tip velocities around 3 km/s yield ~40% reduction; reaching 70% requires higher tip velocities that stress material margins). This drastically reduces the mass fraction penalty imposed by the Tsiolkovsky rocket equation.
 
@@ -15,7 +15,7 @@ The key engineering challenges are real but do not require new physics:
 
 **Tether materials:** High specific-strength materials (Zylon, Dyneema, future carbon nanotube composites) can theoretically close the mass fraction for a rotating skyhook, but safety margins are tight with current materials. The tether must survive continuous rotation, thermal cycling, and micrometeorite impacts. This is a materials engineering problem, not a physics problem.
 
-**Momentum replenishment:** Every payload boost costs the skyhook angular momentum, lowering its orbit. The standard proposed solution is electrodynamic tethers interacting with Earth's magnetic field — passing current through the tether generates thrust without propellant. This adds significant complexity and continuous power requirements (solar arrays), but the physics is demonstrated (NASA's Propulsive Small Expendable Deployer System experiments).
+**Momentum replenishment:** Every payload boost costs the skyhook angular momentum, lowering its orbit. The standard proposed solution is electrodynamic tethers interacting with Earth's magnetic field — passing current through the tether generates thrust without propellant. This adds significant complexity and continuous power requirements (solar arrays), but the underlying electrodynamic tether physics is demonstrated in principle by NASA's TSS-1R (1996) experiment, which generated current via tether interaction with Earth's magnetic field, though thrust demonstration at operationally relevant scales has not been attempted.
 
 **Orbital debris:** A multi-kilometer rotating tether in LEO presents a large cross-section to the debris environment. Tether severing is a credible failure mode. Segmented or multi-strand designs mitigate this but add mass and complexity.
 
