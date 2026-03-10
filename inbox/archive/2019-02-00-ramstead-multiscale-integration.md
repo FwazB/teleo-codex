@@ -7,9 +7,14 @@ date: 2019-02-00
 domain: critical-systems
 secondary_domains: [collective-intelligence, ai-alignment]
 format: paper
-status: unprocessed
+status: processed
 priority: low
 tags: [active-inference, multi-scale, markov-blankets, cognitive-boundaries, free-energy-principle, internalism-externalism]
+processed_by: theseus
+processed_date: 2026-03-10
+claims_extracted: ["free-energy-is-additive-across-scales-enabling-collective-uncertainty-measurement.md", "eusocial-insect-colony-analogy-models-nested-cybernetic-architectures-for-collective-intelligence.md"]
+extraction_model: "minimax/minimax-m2.5"
+extraction_notes: "Extracted two claims: (1) The additive free energy property across scales enables formal measurement of collective uncertainty, building on existing Markov blanket work. (2) The eusocial insect colony analogy provides a biological model for nested cybernetic architectures in collective intelligence. Both claims are specific enough to disagree with and cite direct evidence from the source. The internalism/externalism resolution was considered but classified as interpretation rather than a novel claim suitable for extraction."
 ---
 
 ## Content
@@ -48,3 +53,11 @@ Published in Synthese, 2019 (epub). Also via PMC: https://pmc.ncbi.nlm.nih.gov/a
 PRIMARY CONNECTION: "Markov blankets enable complex systems to maintain identity while interacting with environment through nested statistical boundaries"
 WHY ARCHIVED: Provides the additive free energy property across scales — gives formal justification for why both within-domain AND cross-domain research contribute to collective intelligence
 EXTRACTION HINT: Focus on the additive free energy property — it's the formal basis for measuring collective uncertainty
+
+
+## Key Facts
+- Paper published in Synthese, 2019 (epub)
+- Available via PMC: https://pmc.ncbi.nlm.nih.gov/articles/PMC7873008/
+- Authors: Maxwell J. D. Ramstead, Michael D. Kirchhoff, Axel Constant, Karl J. Friston
+- Uses Markov blanket formalism from the variational free energy principle
+- Active inference operates across all scales simultaneously
