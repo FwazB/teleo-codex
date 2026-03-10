@@ -7,9 +7,14 @@ date: 2020-03-00
 domain: collective-intelligence
 secondary_domains: [ai-alignment, cultural-dynamics]
 format: paper
-status: unprocessed
+status: processed
 priority: high
 tags: [active-inference, communication, shared-generative-models, hermeneutic-niche, cooperative-communication, epistemic-niche-construction]
+processed_by: theseus
+processed_date: 2026-03-10
+claims_extracted: ["communication-is-joint-active-inference-not-information-transfer.md", "hermeneutic-niche-emerges-from-cooperative-communication.md", "epistemic-niche-construction-is-essential-for-collective-intelligence.md"]
+extraction_model: "minimax/minimax-m2.5"
+extraction_notes: "Extracted three novel claims from Vasil et al. (2020) on active inference and communication. All claims are grounded in the paper's theoretical framework and directly operationalizable for the knowledge base system. No existing claims in collective-intelligence domain to check against. The claims address: (1) communication as joint active inference vs information transfer, (2) hermeneutic niche emergence and cultural dynamics, (3) epistemic niche construction as essential for collective intelligence. These claims provide theoretical grounding for the 'chat as perception' insight and the knowledge base as a hermeneutic niche."
 ---
 
 ## Content
@@ -55,3 +60,9 @@ Published in Frontiers in Psychology, March 2020. DOI: 10.3389/fpsyg.2020.00417
 PRIMARY CONNECTION: "the alignment problem dissolves when human values are continuously woven into the system rather than specified in advance"
 WHY ARCHIVED: Formalizes communication as active inference — directly grounds our "chat as sensor" insight and the bidirectional value of visitor interactions
 EXTRACTION HINT: Focus on the hermeneutic niche concept and epistemic niche construction — these give us language for what our KB actually IS from an active inference perspective
+
+
+## Key Facts
+- Paper published in Frontiers in Psychology, March 2020, DOI: 10.3389/fpsyg.2020.00417
+- Authors: Jared Vasil, Paul B. Badcock, Axel Constant, Karl Friston, Maxwell J. D. Ramstead
+- Five key arguments: (1) Communication as active inference, (2) Adaptive prior of mental alignment, (3) Cooperative communication as evidence gathering, (4) Hermeneutic niche, (5) Emergent cultural dynamics
