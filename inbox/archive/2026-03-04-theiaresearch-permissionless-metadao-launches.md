@@ -7,9 +7,14 @@ url: https://x.com/TheiaResearch/status/2029231349425684521
 date: 2026-03-04
 domain: internet-finance
 format: tweet
-status: unprocessed
+status: processed
 priority: high
 tags: [metadao, futardio, fundraising, permissionless-launch, capital-formation]
+processed_by: rio
+processed_date: 2026-03-04
+claims_extracted: ["permissionless-metaDAO-launches-establish-continuous-fundraising-as-default.md", "liquidation-as-strategic-pivot-becomes-normalized.md", "public-accountability-day-one-becomes-founder-skillset.md", "ten-x-upside-funding-gap-exists-because-venture-model-requires-hundred-x-outcomes.md", "futarchy-permissionless-launches-create-distinct-cultural-primitives.md"]
+extraction_model: "minimax/minimax-m2.5"
+extraction_notes: "Extracted 5 claims from the tweet. Key claims address: (1) continuous fundraising as new norm, (2) liquidation as pivot rather than failure, (3) public accountability as required founder skill, (4) the 10x vs 100x funding gap solved by futarchy, (5) the overall emergence of new cultural primitives. All claims are specific enough to disagree with and cite evidence inline. No exact duplicates found in existing KB, though some connections to existing claims about compression of fundraising and futarchy mechanisms were noted."
 ---
 
 ## Content
