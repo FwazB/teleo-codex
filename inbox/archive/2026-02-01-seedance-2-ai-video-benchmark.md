@@ -6,7 +6,7 @@ url: https://aijourn.com/seedance-2-0-vs-kling-3-0-vs-veo-3-1-ai-video-benchmark
 date: 2026-02-01
 domain: entertainment
 secondary_domains: []
-format: article
+format: report
 status: unprocessed
 priority: medium
 tags: [ai-video-generation, seedance, production-costs, quality-threshold, capability]

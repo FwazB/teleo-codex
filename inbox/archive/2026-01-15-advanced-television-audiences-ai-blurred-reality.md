@@ -6,7 +6,7 @@ url: https://www.advanced-television.com/2026/01/15/survey-audiences-top-ai-conc
 date: 2026-01-15
 domain: entertainment
 secondary_domains: []
-format: article
+format: report
 status: unprocessed
 priority: medium
 tags: [consumer-acceptance, ai-disclosure, authenticity, trust, regulation, uk-audience]

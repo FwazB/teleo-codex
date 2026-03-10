@@ -6,7 +6,7 @@ url: https://theankler.com/p/a-5m-film-ai-studios-bet-on-a-cheap
 date: 2025-09-01
 domain: entertainment
 secondary_domains: []
-format: article
+format: report
 status: unprocessed
 priority: high
 tags: [ai-studios, market-skepticism, distribution, hollywood-resistance, ip-copyright]

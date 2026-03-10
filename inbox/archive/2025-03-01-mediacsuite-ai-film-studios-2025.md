@@ -6,7 +6,7 @@ url: https://mediacsuite.com/ai-film-studios-reshape-storytelling-in-2025/
 date: 2025-03-01
 domain: entertainment
 secondary_domains: []
-format: article
+format: report
 status: unprocessed
 priority: medium
 tags: [ai-studios, independent-film, production-costs, narrative-craft, democratization]

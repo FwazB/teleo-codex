@@ -6,7 +6,7 @@ url: https://www.binance.com/en/square/post/08-25-2025-pudgy-penguins-projects-r
 date: 2025-08-01
 domain: entertainment
 secondary_domains: [internet-finance]
-format: article
+format: report
 status: unprocessed
 priority: high
 tags: [community-owned-ip, pudgy-penguins, web3-entertainment, franchise, revenue, phygital]

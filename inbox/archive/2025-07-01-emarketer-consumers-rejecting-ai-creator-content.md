@@ -6,7 +6,7 @@ url: https://www.emarketer.com/content/consumers-rejecting-ai-generated-creator-
 date: 2025-07-01
 domain: entertainment
 secondary_domains: []
-format: article
+format: report
 status: unprocessed
 priority: high
 tags: [consumer-acceptance, ai-content, creator-economy, authenticity, gen-z, ai-slop]
