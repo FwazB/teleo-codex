@@ -7,9 +7,15 @@ date: 2021-03-00
 domain: ai-alignment
 secondary_domains: [collective-intelligence, critical-systems]
 format: paper
-status: unprocessed
+status: processed
 priority: medium
 tags: [active-inference, reinforcement-learning, expected-free-energy, epistemic-value, exploration-exploitation, comparison]
+processed_by: theseus
+processed_date: 2026-03-10
+claims_extracted: ["active-inference-resolves-explore-exploit-dilemma-through-efe-decomposition.md", "active-inference-outperforms-rl-in-reward-free-environments.md", "epistemic-exploration-is-intrinsic-to-active-inference-not-engineered.md", "automatic-explore-exploit-transition-enables-kb-maturity-model.md", "research-direction-scoring-requires-both-epistemic-and-pragmatic-value.md"]
+enrichments_applied: ["structured-exploration-protocols-reduce-human-intervention-by-6x.md", "coordination-protocol-design-produces-larger-capability-gains-than-model-scaling.md"]
+extraction_model: "minimax/minimax-m2.5"
+extraction_notes: "Extracted 5 new claims from the Active Inference paper (2021). Key contributions: (1) EFE decomposition as formal explore-exploit resolution, (2) reward-free learning advantage over RL, (3) intrinsic vs engineered exploration, (4) KB maturity model for research agents, (5) research direction scoring with dual value components. Two enrichments identified linking to existing claims about structured exploration and coordination protocols. No duplicate claims found in existing ai-alignment domain."
 ---
 
 ## Content
