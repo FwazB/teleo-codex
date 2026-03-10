@@ -7,9 +7,15 @@ date: 2025-02-00
 domain: collective-intelligence
 secondary_domains: [ai-alignment, critical-systems]
 format: paper
-status: unprocessed
+status: processed
 priority: high
 tags: [active-inference, multi-agent, group-level-generative-model, markov-blankets, collective-behavior, emergence]
+processed_by: theseus
+processed_date: 2026-03-10
+claims_extracted: ["collective-active-inference-requires-group-level-markov-blanket.md", "individual-generative-models-compose-via-interaction-structure.md"]
+enrichments_applied: ["markov-blankets-enable-complex-systems.md"]
+extraction_model: "minimax/minimax-m2.5"
+extraction_notes: "Extracted two claims from this high-priority paper: (1) group-level active inference agency requires group-level Markov blanket, (2) individual models compose through interaction structure not aggregation. Also flagged enrichment to existing Markov blanket claim. The paper's formal conditions for collective agency are directly relevant to Teleo architecture design."
 ---
 
 ## Content
