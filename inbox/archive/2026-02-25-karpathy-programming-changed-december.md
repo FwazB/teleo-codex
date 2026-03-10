@@ -8,9 +8,14 @@ date: 2026-02-25
 domain: ai-alignment
 secondary_domains: [teleological-economics]
 format: tweet
-status: unprocessed
+status: processed
 priority: medium
 tags: [coding-agents, ai-capability, phase-transition, software-development, disruption]
+processed_by: theseus
+processed_date: 2026-03-10
+claims_extracted: ["coding-agents-crossed-usability-threshold-in-december-2025.md"]
+extraction_model: "minimax/minimax-m2.5"
+extraction_notes: "Extracted one new claim from Karpathy's tweet about December 2025 as the coding agent phase transition inflection point. The claim is specific (dates, mechanism), arguable (could be disputed whether this was truly a phase transition vs gradual), and cites verifiable evidence from a single authoritative source. Tagged experimental confidence due to single-source evidence. No existing claims specifically address this December 2025 threshold claim, though related claims about agent capability and disruption exist."
 ---
 
 ## Content
