@@ -21,6 +21,12 @@ The implication is that disruption won't arrive as a single moment when AI "matc
 
 Shapiro's 2030 scenario paints a plausible picture: three of the top 10 most popular shows in the U.S. are distributed on YouTube and TikTok for free; YouTube exceeds 20% share of viewing; the distinction between "professionally-produced" and "creator" content becomes even less meaningful to consumers. This doesn't require crossing the uncanny valley — it requires consumer acceptance of synthetic content in enough contexts to shift the market.
 
+
+### Additional Evidence (confirm)
+*Source: [[2026-03-10-iab-ai-ad-gap-widens]] | Added: 2026-03-10 | Extractor: minimax/minimax-m2.5*
+
+The IAB AI Ad Gap Widens report (2026) provides the strongest quantitative evidence supporting this claim: 82% of ad executives believe Gen Z/Millennials feel positive about AI ads while only 45% actually do—a 37-point gap that widened from 32 points in 2024. Critically, negative sentiment increased by 12 percentage points from 2024-2026 even as AI quality improved dramatically, directly contradicting the hypothesis that consumer acceptance would naturally grow with technology improvement. The neutral category dropped from 34% to 25%, showing consumers are forming stronger negative opinions rather than habituating to AI content. This demonstrates that consumer acceptance is the binding constraint on adoption, not technology capability.
+
 ---
 
 Relevant Notes:

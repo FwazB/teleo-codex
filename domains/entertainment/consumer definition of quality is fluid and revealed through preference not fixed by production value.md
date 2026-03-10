@@ -19,6 +19,12 @@ Mr. Beast's average video (~100M views in the first week, 20 minutes long) would
 
 This is more dangerous for incumbents than simple cost competition because they cannot defend on their own terms. When quality is redefined, the incumbent's accumulated advantages in the old quality attributes become less relevant, and defending the old definition becomes a losing strategy.
 
+
+### Additional Evidence (confirm)
+*Source: [[2026-03-10-iab-ai-ad-gap-widens]] | Added: 2026-03-10 | Extractor: minimax/minimax-m2.5*
+
+The IAB report shows consumer perception of 'innovative' for AI-using brands dropped from 30% to 23% from 2024-2026, while advertiser belief increased from 41% to 49%. This directly demonstrates that consumer quality definitions are not fixed by production value (AI quality improved substantially in this period) but are revealed through preference patterns that diverge from advertiser assumptions. As AI production value objectively improved, consumer perception of innovation declined, proving quality definitions are fluid and revealed through actual preference rather than determined by production metrics.
+
 ---
 
 Relevant Notes:

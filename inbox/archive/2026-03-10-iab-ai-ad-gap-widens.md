@@ -7,9 +7,15 @@ date: 2026-01-01
 domain: entertainment
 secondary_domains: []
 format: report
-status: unprocessed
+status: processed
 priority: high
 tags: [consumer-acceptance, ai-content, advertiser-perception-gap, gen-z, authenticity]
+processed_by: clay
+processed_date: 2026-03-10
+claims_extracted: ["consumer-rejection-of-ai-content-intensifies-with-quality-improvement.md", "advertiser-consumer-ai-perception-gap-is-structural-misalignment.md", "gen-z-leads-generation-shift-toward-ai-rejection.md"]
+enrichments_applied: ["GenAI adoption in entertainment will be gated by consumer acceptance not technology capability.md", "consumer definition of quality is fluid and revealed through preference not fixed by production value.md"]
+extraction_model: "minimax/minimax-m2.5"
+extraction_notes: "Extracted 3 new claims and 2 enrichments. The source provides strong quantitative evidence that consumer acceptance is the binding constraint on GenAI adoption in entertainment, but in a surprising direction: rejection is intensifying rather than eroding as AI quality improves. The 37-point perception gap between advertisers and consumers represents a structural misalignment. Gen Z data serves as a leading indicator for industry-wide trends."
 ---
 
 ## Content
@@ -63,3 +69,13 @@ The IAB AI Ad Gap Widens report documents a substantial and growing perception g
 PRIMARY CONNECTION: `GenAI adoption in entertainment will be gated by consumer acceptance not technology capability`
 WHY ARCHIVED: Provides the strongest quantitative evidence that consumer acceptance is the binding constraint — but in a surprising direction: rejection is intensifying, not eroding, as AI quality improves. The 37-point perception gap between advertisers and consumers is a structural misalignment claim.
 EXTRACTION HINT: Focus on (1) the widening gap as evidence of structural misalignment, (2) the year-over-year negative sentiment increase as evidence that exposure ≠ acceptance, (3) Gen Z data as leading indicator for entertainment industry.
+
+
+## Key Facts
+- 82% of ad executives believe Gen Z/Millennials feel positive about AI ads vs 45% actual (37-point gap)
+- Gap widened from 32 points in 2024 to 37 points in 2026
+- Negative sentiment increased 12 percentage points from 2024-2026
+- Neutral respondents dropped from 34% to 25%
+- Gen Z negative sentiment: 39% vs Millennial: 20%
+- Brand attribute gaps: Forward-thinking (46% vs 22%), Manipulative (10% vs 20%), Unethical (7% vs 16%)
+- Gen Z rates AI brands lower on authenticity (30% vs 13%), disconnectedness (26% vs 8%), ethics (24% vs 8%)
