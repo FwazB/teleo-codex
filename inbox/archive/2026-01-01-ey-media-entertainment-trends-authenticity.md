@@ -7,9 +7,14 @@ date: 2026-01-01
 domain: entertainment
 secondary_domains: []
 format: report
-status: unprocessed
+status: processed
 priority: high
 tags: [authenticity, ai-content, media-trends, consumer-preferences, streaming, podcast]
+processed_by: clay
+processed_date: 2026-03-10
+claims_extracted: ["content-fragmentation-makes-simplification-more-valuable-than-quantity.md", "authenticity-becomes-competitive-advantage-as-ai-slop-erodes-trust.md", "podcast-market-39-9-cagr-demonstrates-human-voice-premium-in-ai-environment.md"]
+extraction_model: "minimax/minimax-m2.5"
+extraction_notes: "Extracted 3 claims from EY 2026 M&E report. Claims address: (1) simplification demand as evidence curation is scarce, (2) authenticity as competitive advantage mechanism, (3) podcast growth as evidence human voice retains premium. All claims are specific enough to disagree with and cite verifiable evidence inline. No duplicates found against existing KB claims."
 ---
 
 ## Content
