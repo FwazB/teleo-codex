@@ -3,11 +3,12 @@ type: claim
 domain: space-development
 description: "The developmental sequence of post-chemical-rocket launch infrastructure follows an economic bootstrapping logic where each stage's cost reduction generates the demand and capital to justify the next stage's construction, though this self-funding assumption is unproven"
 confidence: speculative
-source: "Astra, synthesized from the megastructure literature (Pearson 1975, Lofstrom 1985, Birch 1982) and bootstrapping analysis of infrastructure economics"
+source: "Astra, synthesized from the megastructure literature (Moravec 1977, Lofstrom 1985, Birch 1982) and bootstrapping analysis of infrastructure economics"
+challenged_by: "No megastructure infrastructure project has ever self-funded through the economic bootstrapping mechanism described. Almost no private infrastructure megaproject of comparable scale ($10B+) has self-funded without government anchor customers. The self-funding sequence is a theoretical economic argument, not an observed pattern."
 created: 2026-03-10
 ---
 
-# the megastructure launch sequence from skyhooks to Lofstrom loops to orbital rings is economically self-bootstrapping where each stage funds the next
+# the megastructure launch sequence from skyhooks to Lofstrom loops to orbital rings may be economically self-bootstrapping if each stage generates sufficient returns to fund the next
 
 Three megastructure concepts form a developmental sequence for post-chemical-rocket launch infrastructure, ordered by increasing capability, decreasing marginal cost, and increasing capital requirements:
 
@@ -29,11 +30,12 @@ The bootstrapping logic is primarily **economic, not technological**. Each stage
 
 Relevant Notes:
 - [[skyhooks require no new physics and reduce required rocket delta-v by 50-70 percent using rotating momentum exchange]] — the first stage of the bootstrapping sequence
-- [[Lofstrom loops convert launch economics from a propellant problem to an electricity problem at roughly 3 dollars per kg operating cost]] — the second stage, converting the economic paradigm
+- [[Lofstrom loops convert launch economics from a propellant problem to an electricity problem at a theoretical operating cost of roughly 3 dollars per kg]] — the second stage, converting the economic paradigm
 - [[launch cost reduction is the keystone variable that unlocks every downstream space industry at specific price thresholds]] — the megastructure sequence extends the keystone variable thesis to its logical conclusion
 - [[Starship achieving routine operations at sub-100 dollars per kg is the single largest enabling condition for the entire space industrial economy]] — Starship is the bootstrapping tool that enables the first megastructure stage
 - [[orbital propellant depots are the enabling infrastructure for all deep-space operations because they break the tyranny of the rocket equation]] — complementary approach for in-space operations; transitional for Earth-to-orbit if megastructures are built
 - [[power is the binding constraint on all space operations because every capability from ISRU to manufacturing to life support is power-limited]] — megastructures transfer the launch constraint from propellant to power
+- [[the space launch cost trajectory is a phase transition not a gradual decline analogous to sail-to-steam in maritime transport]] — the megastructure sequence represents further phase transitions beyond reusable rockets
 
 Topics:
 - [[space exploration and development]]
