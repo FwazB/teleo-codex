@@ -6,7 +6,7 @@ url: https://x.com/ranger_finance
 date: 2026-03-09
 domain: internet-finance
 format: tweet
-status: unprocessed
+status: processed
 tags: [ranger, metadao-ecosystem, vaults, yield, liquidation, governance]
 linked_set: metadao-x-landscape-2026-03
 curator_notes: |
@@ -24,6 +24,12 @@ extraction_hints:
   - "Enrichment target: 'futarchy-governed liquidation is the enforcement mechanism' — Ranger is THE case study"
   - "Potential new claim: futarchy governance forces strategic focus by making underperformance visible and actionable"
 priority: medium
+processed_by: rio
+processed_date: 2026-03-10
+claims_extracted: ["futarchy-governance-creates-pressure-for-strategic-refocusing-when-market-signals-reveal-underperformance.md"]
+enrichments_applied: ["futarchy-governed-liquidation-is-the-enforcement-mechanism-that-makes-unruggable-icos-credible-because-investors-can-force-full-treasury-return-when-teams-materially-misrepresent.md", "metaDAOs-futarchy-implementation-shows-limited-trading-volume-in-uncontested-decisions.md"]
+extraction_model: "minimax/minimax-m2.5"
+extraction_notes: "Extracted one new claim about futarchy forcing strategic pivots (experimental confidence due to single case study). Two enrichments confirmed/extended existing claims about futarchy enforcement mechanism and trading volume. Key facts preserved: $1.13M+ all-time payouts, $17.7K weekly across 9 vaults, $5M USDC liquidation distribution, $1M Build-A-Bear hackathon prizes."
 ---
 
 # @ranger_finance X Archive (March 2026)
@@ -48,3 +54,10 @@ priority: medium
 ## Noise Filtered Out
 - 32% noise — promotional content, community engagement, event reminders
 - Lowest substantive ratio among builder tier accounts
+
+
+## Key Facts
+- Ranger Earn: 9 active vaults, $17.7K weekly depositor payouts, $1.13M+ all-time paid to depositors
+- Ranger faced first futarchy-governed liquidation in MetaDAO — $5M USDC distributed to token holders
+- Build-A-Bear hackathon offered $1M seed funding in prizes
+- Ranger pivoted from perps/spot trading to vault-only yield strategy under futarchy governance
