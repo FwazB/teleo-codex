@@ -1,0 +1,26 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "lst-based-privacy-mixers-solve-opportunity-cost-paradox-by-converting-anonymity-waiting-periods-into-yield-generating-staking-positions.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 1,
+    "kept": 0,
+    "fixed": 3,
+    "rejected": 1,
+    "fixes_applied": [
+      "lst-based-privacy-mixers-solve-opportunity-cost-paradox-by-converting-anonymity-waiting-periods-into-yield-generating-staking-positions.md:set_created:2026-03-15",
+      "lst-based-privacy-mixers-solve-opportunity-cost-paradox-by-converting-anonymity-waiting-periods-into-yield-generating-staking-positions.md:stripped_wiki_link:internet-capital-markets-compress-fundraising-from-months-to",
+      "lst-based-privacy-mixers-solve-opportunity-cost-paradox-by-converting-anonymity-waiting-periods-into-yield-generating-staking-positions.md:stripped_wiki_link:MetaDAO-is-the-futarchy-launchpad-on-Solana-where-projects-r"
+    ],
+    "rejections": [
+      "lst-based-privacy-mixers-solve-opportunity-cost-paradox-by-converting-anonymity-waiting-periods-into-yield-generating-staking-positions.md:missing_attribution_extractor"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-15"
+}
