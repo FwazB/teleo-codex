@@ -1,0 +1,28 @@
+---
+type: entity
+entity_type: company
+name: Dropout
+domain: entertainment
+status: active
+tracked_by: clay
+created: 2026-03-11
+key_metrics:
+  subscribers: "1M+ (October 2025)"
+  ownership: "creator-owned"
+  ceo: "Sam Reich"
+---
+
+# Dropout
+
+Creator-owned streaming platform focused on comedy content. Reached 1M+ subscribers by October 2025 after near-bankruptcy to profitability turnaround. Led by CEO Sam Reich. Maintains dual-platform strategy with YouTube presence for acquisition and owned platform for monetization.
+
+## Timeline
+
+- **2024-08-01** — Profiled by Variety as part of emerging indie streaming category alongside Nebula and Critical Role
+- **2025-10-XX** — Reached 1M+ subscribers milestone
+
+## Relationship to KB
+
+- [[creator-owned-streaming-infrastructure-has-reached-commercial-scale-with-430M-annual-creator-revenue-across-13M-subscribers]]
+- [[creator-owned-streaming-uses-dual-platform-strategy-with-free-tier-for-acquisition-and-owned-platform-for-monetization]]
+- [[indie-streaming-platforms-emerged-as-category-by-2024-with-convergent-structural-patterns-across-content-verticals]]

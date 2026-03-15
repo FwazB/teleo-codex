@@ -7,9 +7,15 @@ date: 2024-08-01
 domain: entertainment
 secondary_domains: []
 format: article
-status: unprocessed
+status: processed
 priority: medium
 tags: [indie-streaming, owned-distribution, dropout, nebula, critical-role, beacon, creator-platforms]
+processed_by: clay
+processed_date: 2026-03-11
+claims_extracted: ["creator-owned-streaming-uses-dual-platform-strategy-with-free-tier-for-acquisition-and-owned-platform-for-monetization.md", "indie-streaming-platforms-emerged-as-category-by-2024-with-convergent-structural-patterns-across-content-verticals.md"]
+enrichments_applied: ["creator-owned-streaming-infrastructure-has-reached-commercial-scale-with-430M-annual-creator-revenue-across-13M-subscribers.md", "fanchise management is a stack of increasing fan engagement from content extensions through co-creation and co-ownership.md", "creator-owned-direct-subscription-platforms-produce-qualitatively-different-audience-relationships-than-algorithmic-social-platforms-because-subscribers-choose-deliberately.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
+extraction_notes: "Extracted two claims about dual-platform strategy and category emergence. Primary insight is the structural pattern (free tier for acquisition, owned for monetization) converging across different content verticals. Enriched three existing claims with new evidence about subscriber counts, revenue growth, and engagement patterns. Created three new entity files for Dropout, Nebula, and Critical Role Beacon. This is first major trade press recognition of indie streaming as a category rather than isolated cases."
 ---
 
 ## Content
@@ -51,3 +57,12 @@ Variety deep-dive on independent creator-owned streaming platforms as a new cate
 PRIMARY CONNECTION: fanchise management is a stack of increasing fan engagement from content extensions through co-creation and co-ownership
 WHY ARCHIVED: Evidences owned-distribution as an emerging CATEGORY, not just individual outliers. The dual-platform pattern (YouTube for acquisition, owned for monetization) is a specific structural innovation.
 EXTRACTION HINT: The extractable insight is the dual-platform pattern and the category emergence. Individual company data is secondary to the structural pattern.
+
+
+## Key Facts
+- Dropout reached 1M+ subscribers by October 2025
+- Nebula revenue more than doubled year-over-year as of August 2024
+- Nebula has ~2/3 of subscribers on annual memberships
+- Critical Role Beacon launched May 2024 at $5.99/month
+- Critical Role hired General Manager for Beacon in January 2026
+- Sam Reich is CEO of Dropout

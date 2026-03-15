@@ -22,6 +22,12 @@ This claim connects to the deeper structural argument in [[streaming churn may b
 
 The "night and day" characterization is a single practitioner's account and may reflect Dropout's unusually strong brand rather than a universal pattern. The confidence is experimental because the qualitative relationship difference is asserted but not systematically measured across multiple creators.
 
+
+### Additional Evidence (confirm)
+*Source: [[2024-08-01-variety-indie-streaming-dropout-nebula-critical-role]] | Added: 2026-03-15 | Extractor: anthropic/claude-sonnet-4.5*
+
+Nebula reports approximately 2/3 of subscribers on annual memberships, indicating high-commitment deliberate choice rather than casual trial. All three platforms (Dropout, Nebula, Critical Role) emphasize community-driven discovery over algorithm-driven discovery, with fandom-backed growth models. The dual-platform strategy—maintaining YouTube for algorithmic reach while monetizing through owned platforms—demonstrates that owned-platform subscribers are making deliberate choices to pay for content available (in some form) for free elsewhere.
+
 ---
 
 Relevant Notes:
