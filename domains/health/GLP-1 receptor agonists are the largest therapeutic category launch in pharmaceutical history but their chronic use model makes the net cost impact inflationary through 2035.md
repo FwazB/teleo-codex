@@ -23,6 +23,12 @@ The competitive dynamics (Lilly vs. Novo vs. generics post-2031) will drive pric
 
 Real-world persistence data from 125,474 commercially insured patients shows the chronic use model fails not because patients choose indefinite use, but because most cannot sustain it: only 32.3% of non-diabetic obesity patients remain on GLP-1s at one year, dropping to approximately 15% at two years. This creates a paradox for payer economics—the "inflationary chronic use" concern assumes sustained adherence, but the actual problem is insufficient persistence. Under capitation, payers pay for 12 months of therapy ($2,940 at $245/month) for patients who discontinue and regain weight, capturing net cost with no downstream savings from avoided complications. The economics only work if adherence is sustained AND the payer captures downstream benefits—with 85% discontinuing by two years, the downstream cardiovascular and metabolic savings that justify the cost never materialize for most patients.
 
+
+### Additional Evidence (extend)
+*Source: [[2025-06-01-cell-med-glp1-societal-implications-obesity]] | Added: 2026-03-15*
+
+The Cell Press review characterizes GLP-1s as marking a 'system-level redefinition' of cardiometabolic management with 'ripple effects across healthcare costs, insurance models, food systems, long-term population health.' Obesity costs the US $400B+ annually, providing context for the scale of potential cost impact. The WHO issued conditional recommendations within 2 years of widespread adoption (December 2025), unusually fast for a major therapeutic category.
+
 ---
 
 Relevant Notes:

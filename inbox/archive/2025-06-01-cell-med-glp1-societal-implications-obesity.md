@@ -7,9 +7,13 @@ date: 2025-06-01
 domain: health
 secondary_domains: [entertainment, internet-finance]
 format: paper
-status: unprocessed
+status: enrichment
 priority: medium
 tags: [glp-1, obesity, societal-impact, equity, food-systems, population-health, sustainability]
+processed_by: vida
+processed_date: 2026-03-15
+enrichments_applied: ["GLP-1 receptor agonists are the largest therapeutic category launch in pharmaceutical history but their chronic use model makes the net cost impact inflationary through 2035.md", "Big Food companies engineer addictive products by hacking evolutionary reward pathways creating a noncommunicable disease epidemic more deadly than the famines specialization eliminated.md", "the epidemiological transition marks the shift from material scarcity to social disadvantage as the primary driver of health outcomes in developed nations.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -52,3 +56,11 @@ EXTRACTION HINT: Focus on both the population-level effect AND the equity concer
 
 flagged_for_clay: ["GLP-1 adoption is reshaping cultural narratives around obesity, body image, and pharmaceutical solutions to behavioral problems — connects to health narrative infrastructure"]
 flagged_for_rio: ["GLP-1 equity gap creates investment opportunity in access-focused models that serve underserved populations — potential Living Capital thesis"]
+
+
+## Key Facts
+- October 2025 Gallup poll: 12.4% of US adults taking GLP-1 for weight loss (30M+ people)
+- US obesity prevalence: 39.9% (2022) → 37.0% (2025), representing 7.6M fewer obese Americans
+- WHO issued conditional recommendations for GLP-1s in December 2025
+- Obesity costs US $400B+ annually
+- WHO three-pillar approach: healthier environments (population policy), protect high-risk individuals, person-centered care

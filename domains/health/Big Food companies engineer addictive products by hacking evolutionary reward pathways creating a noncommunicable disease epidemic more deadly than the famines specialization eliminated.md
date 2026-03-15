@@ -27,6 +27,12 @@ This is not an American problem alone. The American diet and lifestyle are sprea
 
 The four major risk factors behind the highest burden of noncommunicable disease -- tobacco use, harmful use of alcohol, unhealthy diets, and physical inactivity -- are all lifestyle factors that simple interventions could address. The gap between what science knows works (lifestyle modification) and what the system delivers (pharmaceutical symptom management) represents one of the largest misalignments in the modern economy.
 
+
+### Additional Evidence (extend)
+*Source: [[2025-06-01-cell-med-glp1-societal-implications-obesity]] | Added: 2026-03-15*
+
+GLP-1s may function as a pharmacological counter to engineered food addiction. The population-level obesity decline (39.9% to 37.0%) coinciding with 12.4% adult GLP-1 adoption suggests pharmaceutical intervention can partially offset the metabolic consequences of engineered hyperpalatable foods, though this addresses symptoms rather than root causes of the food environment.
+
 ---
 
 Relevant Notes:
