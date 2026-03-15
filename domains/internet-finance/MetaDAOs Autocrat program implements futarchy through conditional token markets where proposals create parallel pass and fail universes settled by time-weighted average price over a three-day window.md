@@ -77,6 +77,12 @@ Autocrat v0.1 made the three-day window configurable rather than hardcoded, with
 
 Proposal #3 on MetaDAO (account EXehk1u3qUJZSxJ4X3nHsiTocRhzwq3eQAa6WKxeJ8Xs) ran on Autocrat version 0.3, created 2024-07-04, and completed/ended 2024-07-08 - confirming the four-day operational window (proposal creation plus three-day settlement period) specified in the mechanism design.
 
+
+### Additional Evidence (confirm)
+*Source: [[2025-03-05-futardio-proposal-proposal-1]] | Added: 2026-03-15*
+
+Production deployment data from futard.io shows Proposal #1 on DAO account De8YzDKudqgeJXqq6i7q82AgxxrQ1JXXfMgouQuPyhY using Autocrat version 0.3, with proposal created, ended, and completed all on 2025-03-05. This confirms operational use of the Autocrat v0.3 implementation in live governance.
+
 ---
 
 Relevant Notes:
