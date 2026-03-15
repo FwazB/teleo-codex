@@ -7,9 +7,13 @@ date: 2025-06-02
 domain: entertainment
 secondary_domains: []
 format: article
-status: unprocessed
+status: enrichment
 priority: medium
 tags: [claynosaurz, mediawan, animated-series, youtube-distribution, community-ip, co-production]
+processed_by: clay
+processed_date: 2026-03-15
+enrichments_applied: ["youtube-first-distribution-for-major-studio-coproductions-signals-platform-primacy-over-traditional-broadcast-windowing.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -48,3 +52,11 @@ tags: [claynosaurz, mediawan, animated-series, youtube-distribution, community-i
 PRIMARY CONNECTION: traditional media buyers now seek content with pre-existing community engagement data as risk mitigation
 WHY ARCHIVED: The co-production structure (not licensing) represents a new relationship between community IP and traditional production infrastructure that preserves community control
 EXTRACTION HINT: Two distinct claims: (1) co-production vs licensing as structural innovation for community IP, (2) YouTube-first launch as risk-reduction through audience proof before traditional distribution commitment
+
+
+## Key Facts
+- Claynosaurz-Mediawan deal is for 39 episodes of 7 minutes each
+- Claynosaurz community has generated ~1 billion views across social platforms
+- Deal was presented at Annecy International Animation Festival in June 2025
+- Paw Patrol creator visited to understand the community-first production model
+- Mediawan and Gameloft CEOs engaged directly with Claynosaurz community token holders
