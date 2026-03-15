@@ -1,0 +1,25 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "raydium-liquidity-farming-follows-standard-pattern-of-1-percent-token-allocation-7-to-90-day-duration-and-clmm-pool-architecture.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 1,
+    "kept": 0,
+    "fixed": 2,
+    "rejected": 1,
+    "fixes_applied": [
+      "raydium-liquidity-farming-follows-standard-pattern-of-1-percent-token-allocation-7-to-90-day-duration-and-clmm-pool-architecture.md:set_created:2026-03-15",
+      "raydium-liquidity-farming-follows-standard-pattern-of-1-percent-token-allocation-7-to-90-day-duration-and-clmm-pool-architecture.md:stripped_wiki_link:futarchy-governed-DAOs-converge-on-traditional-corporate-gov"
+    ],
+    "rejections": [
+      "raydium-liquidity-farming-follows-standard-pattern-of-1-percent-token-allocation-7-to-90-day-duration-and-clmm-pool-architecture.md:missing_attribution_extractor"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-15"
+}
