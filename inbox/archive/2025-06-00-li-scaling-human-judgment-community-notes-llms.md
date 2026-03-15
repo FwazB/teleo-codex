@@ -7,9 +7,13 @@ date: 2025-06-30
 domain: ai-alignment
 secondary_domains: [collective-intelligence]
 format: paper
-status: unprocessed
+status: enrichment
 priority: high
 tags: [RLCF, community-notes, bridging-algorithm, pluralistic-alignment, human-AI-collaboration, LLM-alignment]
+processed_by: theseus
+processed_date: 2026-03-15
+enrichments_applied: ["rlhf-is-implicit-social-choice-without-normative-scrutiny.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -51,3 +55,11 @@ Proposes a hybrid model for Community Notes where both humans and LLMs write not
 PRIMARY CONNECTION: democratic alignment assemblies produce constitutions as effective as expert-designed ones while better representing diverse populations
 WHY ARCHIVED: First concrete specification of RLCF — transitions from design principle to implementable mechanism
 EXTRACTION HINT: Focus on the architecture (who generates, who rates, what selects) and the homogenization risk — the "optimally inoffensive" failure mode is a key tension with our bridging-based alignment thesis
+
+
+## Key Facts
+- Community Notes uses a hybrid model where both humans and LLMs write notes, but humans alone rate them
+- The bridging algorithm uses matrix factorization: y_ij = w_i * x_j + b_i + c_j where c_j is the bridging score
+- Notes must receive support from raters with diverse viewpoints to surface
+- The paper was published in the Journal of Online Trust and Safety in June 2025
+- Key risks identified: helpfulness hacking, declining human engagement, homogenization, rater capacity overwhelm
