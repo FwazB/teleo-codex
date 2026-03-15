@@ -7,9 +7,15 @@ date: 2024-08-01
 domain: health
 secondary_domains: []
 format: paper
-status: unprocessed
+status: processed
 priority: high
 tags: [glp-1, adherence, persistence, discontinuation, real-world-evidence, obesity]
+processed_by: vida
+processed_date: 2026-03-11
+claims_extracted: ["glp-1-persistence-drops-to-15-percent-at-two-years-for-non-diabetic-obesity-patients-undermining-chronic-use-economics.md", "semaglutide-achieves-47-percent-one-year-persistence-versus-19-percent-for-liraglutide-showing-drug-specific-adherence-variation-of-2-5x.md", "lower-income-patients-show-higher-glp-1-discontinuation-rates-suggesting-affordability-not-just-clinical-factors-drive-persistence.md"]
+enrichments_applied: ["GLP-1 receptor agonists are the largest therapeutic category launch in pharmaceutical history but their chronic use model makes the net cost impact inflationary through 2035.md", "value-based care transitions stall at the payment boundary because 60 percent of payments touch value metrics but only 14 percent bear full risk.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
+extraction_notes: "Three new claims extracted focusing on the persistence paradox (chronic use economics fail because of insufficient adherence, not excessive adherence), drug-specific variation (semaglutide 2.5x better than liraglutide), and income-driven discontinuation (affordability barrier even in commercially insured populations). Two enrichments applied to existing GLP-1 and value-based care claims, adding the critical 2-year persistence data (15%) that reframes the economic argument. The curator note was correct: this source reframes the 'chronic use inflation' concern—the actual problem is that most patients don't stay on long enough for downstream benefits to materialize."
 ---
 
 ## Content
@@ -49,3 +55,11 @@ Real-world claims study of 125,474 patients initiating GLP-1 RAs for obesity (wi
 PRIMARY CONNECTION: [[GLP-1 receptor agonists are the largest therapeutic category launch in pharmaceutical history but their chronic use model makes the net cost impact inflationary through 2035]]
 WHY ARCHIVED: The persistence data reframes the economic argument — the "chronic use" problem may actually be an "insufficient persistence" problem. Most patients don't stay on long enough for downstream benefits to materialize.
 EXTRACTION HINT: Focus on the paradox: chronic use makes GLP-1s expensive, but discontinuation eliminates the downstream savings that justify the cost. The economics only work if adherence is sustained AND the payer captures downstream savings.
+
+
+## Key Facts
+- Study analyzed 125,474 commercially insured patients initiating GLP-1 RAs for obesity without type 2 diabetes
+- Overall GLP-1 persistence: 46.3% at 180 days, 32.3% at 1 year, ~15% at 2 years
+- Diabetic patients show better persistence: 53.5% at 1 year vs. 32.3% for non-diabetic
+- Danish registry comparison: 21.2% of T2D patients discontinue within 12 months; ~70% discontinue within 2 years
+- Key discontinuation factors: insufficient weight loss, income level, adverse events (GI), insurance coverage changes
