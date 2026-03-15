@@ -71,6 +71,12 @@ Dean's List DAO proposal (DgXa6gy7nAFFWe8VDkiReQYhqe1JSYQCJWUBV8Mm6aM) used Auto
 
 Autocrat v0.1 made the three-day window configurable rather than hardcoded, with the proposer stating it was 'most importantly' designed to 'allow for quicker feedback loops.' The proposal passed with 990K META migrated, demonstrating community acceptance of parameterized proposal duration.
 
+
+### Additional Evidence (confirm)
+*Source: [[2024-07-04-futardio-proposal-proposal-3]] | Added: 2026-03-15*
+
+Proposal #3 on MetaDAO (account EXehk1u3qUJZSxJ4X3nHsiTocRhzwq3eQAa6WKxeJ8Xs) ran on Autocrat version 0.3, created 2024-07-04, and completed/ended 2024-07-08 - confirming the four-day operational window (proposal creation plus three-day settlement period) specified in the mechanism design.
+
 ---
 
 Relevant Notes:
