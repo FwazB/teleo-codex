@@ -6,9 +6,13 @@ url: "https://www.futard.io/proposal/4ztwWkz9TD5Ni9Ze6XEEj6qrPBhzdTQMfpXzZ6A8bGz
 date: 2024-06-14
 domain: internet-finance
 format: data
-status: unprocessed
+status: enrichment
 tags: [futardio, metadao, futarchy, solana, governance]
 event_type: proposal
+processed_by: rio
+processed_date: 2026-03-11
+extraction_model: "anthropic/claude-sonnet-4.5"
+extraction_notes: "Governance proposal for product development funding. No novel mechanism claims - standard futarchy decision on budget allocation. Entity extraction only: created decision_market entity for the proposal and updated parent Futardio timeline. Key facts preserved for reference on budget structure and success metrics."
 ---
 
 ## Proposal Details
@@ -180,3 +184,10 @@ For more detailed information, you can visit the FutureDAO [Gitbook](https://fu
 - Autocrat version: 0.3
 - Completed: 2024-06-19
 - Ended: 2024-06-17
+
+
+## Key Facts
+- FutureDAO Rug Bounty Program proposal requested $5,000 USDC budget (2024-06-14)
+- Proposal defined successful migration as raising >60% of presale target in SOL
+- Platform development cost breakdown: $3K platform, $1K website, $1K QA, $1K+ operational
+- Proposal passed futarchy governance 2024-06-19 after 3-day market period

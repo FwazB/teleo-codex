@@ -1,0 +1,67 @@
+{
+  "raw_response": "```json\n{\n  \"claims\": [],\n  \"enrichments\": [],\n  \"entities\": [\n    {\n      \"filename\": \"futardio-fund-rug-bounty-program.md\",\n      \"domain\": \"internet-finance\",\n      \"action\": \"create\",\n      \"entity_type\": \"decision_market\",\n      \"content\": \"---\\ntype: entity\\nentity_type: decision_market\\nname: \\\"FutureDAO: Fund the Rug Bounty Program\\\"\\ndomain: internet-finance\\nstatus: passed\\nparent_entity: \\\"[[futardio]]\\\"\\nplatform: \\\"futardio\\\"\\nproposer: \\\"HfFi634cyurmVVDr9frwu4MjGLJzz9XbAJz981HdVaNz\\\"\\nproposal_url: \\\"https://www.futard.io/proposal/4ztwWkz9TD5Ni9Ze6XEEj6qrPBhzdTQMfpXzZ6A8bGzt\\\"\\nproposal_date: 2024-06-14\\nresolution_date: 2024-06-19\\ncategory: \\\"product\\\"\\nsummary: \\\"Proposal to fund development of RugBounty.xyz platform to help crypto communities recover from rug pulls through bounty-incentivized token migrations\\\"\\ntracked_by: rio\\ncreated: 2026-03-11\\n---\\n\\n# FutureDAO: Fund the Rug Bounty Program\\n\\n## Summary\\nProposal to allocate $5,000 USDC for development of RugBounty.xyz, a platform that incentivizes community members to onboard rugged project victims to FutureDAO's Token Migration tool. The program creates bounties for successful migrations (defined as raising >60% of presale target in SOL), positioning FutureDAO as \\\"Solana's Emergency Response Team (S.E.R.T.)\\\".\\n\\n## Market Data\\n- **Outcome:** Passed\\n- **Proposer:** HfFi634cyurmVVDr9frwu4MjGLJzz9XbAJz981HdVaNz\\n- **Proposal Number:** 2\\n- **Created:** 2024-06-14\\n- **Ended:** 2024-06-17\\n- **Completed:** 2024-06-19\\n\\n## Budget Breakdown\\n- Platform Development: $3,000 USDC\\n- Website: $1,000 USDC\\n- QA: $1,000 USDC\\n- Operational Costs (API & Hosting): $1,000+\\n- Total: ~$5,000 USDC\\n\\n## Significance\\nThis proposal represents FutureDAO's strategic positioning as infrastructure for community recovery from rug pulls, expanding beyond pure token migration tooling into bounty-incentivized community coordination. The program creates a marketplace for \\\"pirates\\\" who onboard rugged communities, with success defined by measurable migration thresholds.\\n\\nThe proposal passed through futarchy governance, indicating market confidence that the Rug Bounty Program would increase FUTURE token value through increased adoption of the Token Migration tool and platform engagement.\\n\\n## Relationship to KB\\n- [[futardio]] - product development decision\\n- [[MetaDAOs Autocrat program implements futarchy through conditional token markets where proposals create parallel pass and fail universes settled by time-weighted average price over a three-day window]] - governance mechanism used\\n\",\n      \"timeline_entry\": \"- **2024-06-14** \u2014 [[futardio-fund-rug-bounty-program]] passed: Approved $5K USDC funding for RugBounty.xyz platform development to incentivize community recovery from rug pulls\"\n    },\n    {\n      \"filename\": \"futardio.md\",\n      \"domain\": \"internet-finance\",\n      \"action\": \"update\",\n      \"timeline_entry\": \"- **2024-06-14** \u2014 [[futardio-fund-rug-bounty-program]] passed: Approved $5K USDC funding for RugBounty.xyz platform development to incentivize community recovery from rug pulls\"\n    }\n  ],\n  \"source_update\": {\n    \"status\": \"processed\",\n    \"processed_by\": \"rio\",\n    \"processed_date\": \"2026-03-11\",\n    \"claims_extracted\": [],\n    \"enrichments_applied\": [],\n    \"entities_updated\": [\"futardio-fund-rug-bounty-program.md\", \"futardio.md\"],\n    \"key_facts\": [\n      \"FutureDAO Rug Bounty Program proposal requested $5,000 USDC budget (2024-06-14)\",\n      \"Proposal defined successful migration as raising >60% of presale target in SOL\",\n      \"Platform development cost breakdown: $3K platform, $1K website, $1K QA, $1K+ operational\",\n      \"Proposal passed futarchy governance 2024-06-19 after 3-day market period\"\n    ],\n    \"notes\": \"Governance proposal for product development funding. No novel mechanism claims - standard futarchy decision on budget allocation. Entity extraction only: created decision_market entity for the proposal and updated parent Futardio timeline. Key facts preserved for reference on budget structure and success metrics.\"\n  }\n}\n```",
+  "parsed": {
+    "claims": [],
+    "enrichments": [],
+    "entities": [
+      {
+        "filename": "futardio-fund-rug-bounty-program.md",
+        "domain": "internet-finance",
+        "action": "create",
+        "entity_type": "decision_market",
+        "content": "---\ntype: entity\nentity_type: decision_market\nname: \"FutureDAO: Fund the Rug Bounty Program\"\ndomain: internet-finance\nstatus: passed\nparent_entity: \"[[futardio]]\"\nplatform: \"futardio\"\nproposer: \"HfFi634cyurmVVDr9frwu4MjGLJzz9XbAJz981HdVaNz\"\nproposal_url: \"https://www.futard.io/proposal/4ztwWkz9TD5Ni9Ze6XEEj6qrPBhzdTQMfpXzZ6A8bGzt\"\nproposal_date: 2024-06-14\nresolution_date: 2024-06-19\ncategory: \"product\"\nsummary: \"Proposal to fund development of RugBounty.xyz platform to help crypto communities recover from rug pulls through bounty-incentivized token migrations\"\ntracked_by: rio\ncreated: 2026-03-11\n---\n\n# FutureDAO: Fund the Rug Bounty Program\n\n## Summary\nProposal to allocate $5,000 USDC for development of RugBounty.xyz, a platform that incentivizes community members to onboard rugged project victims to FutureDAO's Token Migration tool. The program creates bounties for successful migrations (defined as raising >60% of presale target in SOL), positioning FutureDAO as \"Solana's Emergency Response Team (S.E.R.T.)\".\n\n## Market Data\n- **Outcome:** Passed\n- **Proposer:** HfFi634cyurmVVDr9frwu4MjGLJzz9XbAJz981HdVaNz\n- **Proposal Number:** 2\n- **Created:** 2024-06-14\n- **Ended:** 2024-06-17\n- **Completed:** 2024-06-19\n\n## Budget Breakdown\n- Platform Development: $3,000 USDC\n- Website: $1,000 USDC\n- QA: $1,000 USDC\n- Operational Costs (API & Hosting): $1,000+\n- Total: ~$5,000 USDC\n\n## Significance\nThis proposal represents FutureDAO's strategic positioning as infrastructure for community recovery from rug pulls, expanding beyond pure token migration tooling into bounty-incentivized community coordination. The program creates a marketplace for \"pirates\" who onboard rugged communities, with success defined by measurable migration thresholds.\n\nThe proposal passed through futarchy governance, indicating market confidence that the Rug Bounty Program would increase FUTURE token value through increased adoption of the Token Migration tool and platform engagement.\n\n## Relationship to KB\n- [[futardio]] - product development decision\n- [[MetaDAOs Autocrat program implements futarchy through conditional token markets where proposals create parallel pass and fail universes settled by time-weighted average price over a three-day window]] - governance mechanism used\n",
+        "timeline_entry": "- **2024-06-14** \u2014 [[futardio-fund-rug-bounty-program]] passed: Approved $5K USDC funding for RugBounty.xyz platform development to incentivize community recovery from rug pulls"
+      },
+      {
+        "filename": "futardio.md",
+        "domain": "internet-finance",
+        "action": "update",
+        "timeline_entry": "- **2024-06-14** \u2014 [[futardio-fund-rug-bounty-program]] passed: Approved $5K USDC funding for RugBounty.xyz platform development to incentivize community recovery from rug pulls"
+      }
+    ],
+    "source_update": {
+      "status": "enrichment",
+      "processed_by": "rio",
+      "processed_date": "2026-03-11",
+      "claims_extracted": [],
+      "enrichments_applied": [],
+      "entities_updated": [
+        "futardio-fund-rug-bounty-program.md",
+        "futardio.md"
+      ],
+      "key_facts": [
+        "FutureDAO Rug Bounty Program proposal requested $5,000 USDC budget (2024-06-14)",
+        "Proposal defined successful migration as raising >60% of presale target in SOL",
+        "Platform development cost breakdown: $3K platform, $1K website, $1K QA, $1K+ operational",
+        "Proposal passed futarchy governance 2024-06-19 after 3-day market period"
+      ],
+      "notes": "Governance proposal for product development funding. No novel mechanism claims - standard futarchy decision on budget allocation. Entity extraction only: created decision_market entity for the proposal and updated parent Futardio timeline. Key facts preserved for reference on budget structure and success metrics.",
+      "model": "anthropic/claude-sonnet-4.5"
+    }
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-15",
+  "tokens": {
+    "prompt_tokens": 12826,
+    "completion_tokens": 1310,
+    "total_tokens": 14136,
+    "cost": 0.058128,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.058128,
+      "upstream_inference_prompt_cost": 0.038478,
+      "upstream_inference_completions_cost": 0.01965
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}

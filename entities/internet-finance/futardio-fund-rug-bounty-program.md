@@ -49,3 +49,7 @@ This proposal represents FutureDAO's expansion from pure infrastructure provider
 ## Relationship to KB
 - [[futardio]] - governance decision expanding product scope
 - [[MetaDAOs Autocrat program implements futarchy through conditional token markets where proposals create parallel pass and fail universes settled by time-weighted average price over a three-day window]] - governance mechanism used
+
+## Timeline
+
+- **2024-06-14** — [[futardio-fund-rug-bounty-program]] passed: Approved $5K USDC funding for RugBounty.xyz platform development to incentivize community recovery from rug pulls
