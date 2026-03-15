@@ -41,6 +41,12 @@ Dean's List ThailandDAO proposal (DgXa6gy7nAFFWe8VDkiReQYhqe1JSYQCJWUBV8Mm6aM) f
 
 Proposal #3 failed with no indication of trading activity or market participation in the on-chain data, consistent with the pattern of minimal engagement in proposals without controversy or competitive dynamics.
 
+
+### Additional Evidence (extend)
+*Source: [[2024-10-30-futardio-proposal-swap-150000-into-isc]] | Added: 2026-03-15*
+
+The ISC treasury swap proposal (Gp3ANMRTdGLPNeMGFUrzVFaodouwJSEXHbg5rFUi9roJ) was a contested decision that failed, showing futarchy markets can reject proposals with clear economic rationale when risk factors dominate. The proposal offered inflation hedge benefits but markets priced early-stage counterparty risk higher, demonstrating active price discovery in treasury decisions.
+
 ---
 
 Relevant Notes:
