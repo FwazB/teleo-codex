@@ -6,9 +6,14 @@ url: "https://www.futard.io/proposal/AkLsnieYpCU2UsSqUNrbMrQNi9bvdnjxx75mZbJns9z
 date: 2023-12-03
 domain: internet-finance
 format: data
-status: unprocessed
+status: processed
 tags: [futardio, metadao, futarchy, solana, governance]
 event_type: proposal
+processed_by: rio
+processed_date: 2026-03-15
+claims_extracted: ["metadao-autocrat-v01-reduces-proposal-duration-to-three-days-enabling-faster-governance-iteration.md", "metadao-autocrat-migration-accepted-counterparty-risk-from-unverifiable-builds-prioritizing-iteration-speed-over-security-guarantees.md"]
+enrichments_applied: ["MetaDAOs Autocrat program implements futarchy through conditional token markets where proposals create parallel pass and fail universes settled by time-weighted average price over a three-day window.md", "futarchy implementations must simplify theoretical mechanisms for production adoption because original designs include impractical elements that academics tolerate but users reject.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Proposal Details
@@ -63,3 +68,12 @@ For future versions, I should always be able to use verifiable builds.
 - Autocrat version: 0
 - Completed: 2023-12-13
 - Ended: 2023-12-13
+
+
+## Key Facts
+- MetaDAO Autocrat v0.1 proposal created 2023-12-03, completed 2023-12-13
+- Proposal migrated 990,000 META, 10,025 USDC, and 5.5 SOL from first to second Autocrat program
+- Autocrat v0.1 default proposal duration is 3 days
+- Proposal account: AkLsnieYpCU2UsSqUNrbMrQNi9bvdnjxx75mZbJns9zi
+- DAO account: 3wDJ5g73ABaDsL1qofF5jJqEJU4RnRQrvzRLkSnFc5di
+- Autocrat v0.1 could not use solana-verifiable-build for undisclosed reasons
