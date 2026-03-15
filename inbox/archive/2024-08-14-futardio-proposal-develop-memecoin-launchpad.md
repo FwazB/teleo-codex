@@ -6,9 +6,13 @@ url: "https://www.futard.io/proposal/J57DcV2yQGiDpSetQHui6Piwjwsbet2ozXVPG77kTvT
 date: 2024-08-14
 domain: internet-finance
 format: data
-status: unprocessed
+status: enrichment
 tags: [futardio, metadao, futarchy, solana, governance]
 event_type: proposal
+processed_by: rio
+processed_date: 2026-03-15
+enrichments_applied: ["memecoin-governance-is-ideal-futarchy-use-case-because-single-objective-function-eliminates-long-term-tradeoff-ambiguity.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Proposal Details
@@ -124,3 +128,15 @@ This would all be left to the discretion of the team building it, but they would
 - Autocrat version: 0.3
 - Completed: 2024-08-18
 - Ended: 2024-08-18
+
+
+## Key Facts
+- MetaDAO Futardio proposal was created on 2024-08-14 and completed on 2024-08-18 with Failed status
+- Proposal account: J57DcV2yQGiDpSetQHui6Piwjwsbet2ozXVPG77kTvTd
+- Proposal number: 5
+- Proposer: 65U66fcYuNfqN12vzateJhZ4bgDuxFWN9gMwraeQKByg
+- Futardio would have offered $100k grant paid over 6 months to development team
+- Target launch window was Q3 2024
+- Points-to-token conversion capped at 180 days maximum
+- FUTA token distribution limited to points owners and MetaDAO only
+- Nallok and Proph3t would support but not be core team

@@ -28,6 +28,12 @@ From the proposal:
 
 This claim complements [[coin price is the fairest objective function for asset futarchy]] by identifying the specific context where coin price is unambiguously correct: assets with no purpose beyond speculation. It also relates to [[redistribution proposals are futarchys hardest unsolved problem because they can increase measured welfare while reducing productive value creation]]—memecoins avoid this problem by having no productive value to begin with.
 
+
+### Additional Evidence (confirm)
+*Source: [[2024-08-14-futardio-proposal-develop-memecoin-launchpad]] | Added: 2026-03-15*
+
+MetaDAO's Futardio proposal explicitly states: 'One of the ideal use-cases for futarchy is memecoin governance. This is because memecoin holders only want the price of the token to increase. There's no question of "maybe the market knows what's the best short-term action, but not the best long-term action."' This provides direct confirmation from MetaDAO itself that memecoins eliminate the temporal tradeoff problem that complicates futarchy in other contexts.
+
 ---
 
 Relevant Notes:
