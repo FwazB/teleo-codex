@@ -6,9 +6,12 @@ url: "https://www.futard.io/proposal/53EDms4zPkp4khbwBT3eXWhMALiMwssg7f5zckq22tH
 date: 2024-08-31
 domain: internet-finance
 format: data
-status: unprocessed
+status: enrichment
 tags: [futardio, metadao, futarchy, solana, governance]
 event_type: proposal
+processed_by: rio
+processed_date: 2026-03-15
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Proposal Details
@@ -78,3 +81,13 @@ If any significant material expense is to be assessed or significant changes to 
 - Autocrat version: 0.3
 - Completed: 2024-09-03
 - Ended: 2024-09-03
+
+
+## Key Facts
+- MetaDAO Proposal 6 passed on 2024-09-03
+- Organization Technology LLC expected annualized burn is $1.378M
+- Services agreement can be canceled with 30-day notice or immediately for material breach
+- First disbursement from MetaDAO LLC to Organization Technology LLC occurred September 1, 2024 or when passed, whichever later
+- Proposal created 2024-08-31 by Nallok and Proph3t
+- Proposal account: 53EDms4zPkp4khbwBT3eXWhMALiMwssg7f5zckq22tH5
+- MetaDAO completed strategic partnership via Proposal 19 four weeks prior
