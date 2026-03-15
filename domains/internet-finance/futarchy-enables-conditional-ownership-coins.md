@@ -49,6 +49,6 @@ Conditional ownership coins on Futardio:
 
 ## Related Claims
 
-- [[futarchy-governance-mechanisms]]
+- futarchy-governance-mechanisms
 - [[internet-capital-markets-compress-fundraising-timelines]]
 - [[futarchy-governed-meme-coins-attract-speculative-capital-at-scale]]
