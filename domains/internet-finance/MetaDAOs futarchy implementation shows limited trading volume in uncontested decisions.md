@@ -35,6 +35,12 @@ FitByte ICO attracted only $23 in total commitments against a $500,000 target be
 
 Dean's List ThailandDAO proposal (DgXa6gy7nAFFWe8VDkiReQYhqe1JSYQCJWUBV8Mm6aM) failed on 2024-06-25 despite projecting 16x FDV increase with only 3% TWAP threshold required. The proposal explicitly calculated that $73.95 per-participant value creation across 50 participants would meet the threshold, yet failed to attract sufficient trading volume. This extends the 'limited trading volume' pattern from uncontested decisions to contested-but-favorable proposals, suggesting the participation problem is broader than initial observations indicated.
 
+
+### Additional Evidence (confirm)
+*Source: [[2024-07-04-futardio-proposal-proposal-3]] | Added: 2026-03-15*
+
+Proposal #3 failed with no indication of trading activity or market participation in the on-chain data, consistent with the pattern of minimal engagement in proposals without controversy or competitive dynamics.
+
 ---
 
 Relevant Notes:
