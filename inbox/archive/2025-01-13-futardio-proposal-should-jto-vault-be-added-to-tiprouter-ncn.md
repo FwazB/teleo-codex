@@ -6,9 +6,12 @@ url: "https://www.futard.io/proposal/CJW4iZPT14sVNzoc4Yibx1LbnY12sA75gZCP9HZk11U
 date: 2025-01-13
 domain: internet-finance
 format: data
-status: unprocessed
+status: enrichment
 tags: [futardio, metadao, futarchy, solana, governance]
 event_type: proposal
+processed_by: rio
+processed_date: 2026-03-15
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Proposal Details
@@ -53,3 +56,13 @@ If approved, this proposal would sanction the addition of a JTO Vault to the Tip
 - Autocrat version: 0.3
 - Completed: 2025-01-18
 - Ended: 2025-01-18
+
+
+## Key Facts
+- Jito DAO proposal CJW4iZPT14sVNzoc4Yibx1LbnY12sA75gZCP9HZk11UA was proposal number 1 for the DAO
+- The proposal used Autocrat version 0.3
+- DAO account: B3PDBD7NCsJyxSdSDFEK38oNKZMBrgkg46TuqqkgAwPp
+- Proposer account: proPaC9tVZEsmgDtNhx15e7nSpoojtPD3H9h4GqSqB2
+- Proposal created 2025-01-13, completed and ended 2025-01-18
+- Discussion occurred on Discord at discord.gg/QtGpxC52Kw
+- JIP-10 forum discussion: https://forum.jito.network/t/jip-10-decision-market-on-whether-to-adopt-jto-in-the-tiprouter-ncn-protocol-development/463
