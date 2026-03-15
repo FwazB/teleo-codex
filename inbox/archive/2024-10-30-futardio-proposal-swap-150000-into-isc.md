@@ -6,9 +6,13 @@ url: "https://www.futard.io/proposal/Gp3ANMRTdGLPNeMGFUrzVFaodouwJSEXHbg5rFUi9ro
 date: 2024-10-30
 domain: internet-finance
 format: data
-status: unprocessed
+status: enrichment
 tags: [futardio, metadao, futarchy, solana, governance]
 event_type: proposal
+processed_by: rio
+processed_date: 2026-03-15
+enrichments_applied: ["MetaDAOs futarchy implementation shows limited trading volume in uncontested decisions.md", "futarchy-governed DAOs converge on traditional corporate governance scaffolding for treasury operations because market mechanisms alone cannot provide operational security and legal compliance.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Proposal Details
@@ -92,3 +96,12 @@ Potential pitfalls:
 - Autocrat version: 0.3
 - Completed: 2024-11-03
 - Ended: 2024-11-03
+
+
+## Key Facts
+- MetaDAO treasury held approximately $2.2M USDC as of 2024-10-30
+- ISC launched at $1.545 on 2023-03-17 and traded at $1.81 on 2024-10-30
+- USD lost 17.8% of value since 2020 according to proposal
+- Proposal parameters: 150,000 USDC DCA over 10 orders, 1 hour intervals, price range $1.70-$1.90
+- Proposal account: Gp3ANMRTdGLPNeMGFUrzVFaodouwJSEXHbg5rFUi9roJ
+- Proposal status: Failed, completed 2024-11-03

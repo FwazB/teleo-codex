@@ -1,0 +1,34 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "isc-stablecoin-uses-multi-asset-basket-collateralization-to-resist-dollar-inflation.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    },
+    {
+      "filename": "metadao-treasury-diversification-proposal-failed-due-to-isc-risk-profile.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 2,
+    "kept": 0,
+    "fixed": 4,
+    "rejected": 2,
+    "fixes_applied": [
+      "isc-stablecoin-uses-multi-asset-basket-collateralization-to-resist-dollar-inflation.md:set_created:2026-03-15",
+      "metadao-treasury-diversification-proposal-failed-due-to-isc-risk-profile.md:set_created:2026-03-15",
+      "metadao-treasury-diversification-proposal-failed-due-to-isc-risk-profile.md:stripped_wiki_link:futarchy-governed DAOs converge on traditional corporate gov",
+      "metadao-treasury-diversification-proposal-failed-due-to-isc-risk-profile.md:stripped_wiki_link:MetaDAOs futarchy implementation shows limited trading volum"
+    ],
+    "rejections": [
+      "isc-stablecoin-uses-multi-asset-basket-collateralization-to-resist-dollar-inflation.md:missing_attribution_extractor",
+      "metadao-treasury-diversification-proposal-failed-due-to-isc-risk-profile.md:missing_attribution_extractor"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-15"
+}
