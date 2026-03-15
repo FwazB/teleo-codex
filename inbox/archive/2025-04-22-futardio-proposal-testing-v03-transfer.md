@@ -6,9 +6,12 @@ url: "https://www.futard.io/proposal/2dvNKyxKzVuUMcd89wzfuYjX2RKbJps2Srqu4mJ7LEg
 date: 2025-04-22
 domain: internet-finance
 format: data
-status: unprocessed
+status: enrichment
 tags: [futardio, metadao, futarchy, solana, governance]
 event_type: proposal
+processed_by: rio
+processed_date: 2026-03-15
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Proposal Details
@@ -48,3 +51,14 @@ This would be the test example for transferring the MetaDAO treasury of USDC to 
 - Autocrat version: 0.3
 - Completed: 2025-04-22
 - Ended: 2025-04-22
+
+
+## Key Facts
+- Test DAO proposal 'Testing v0.3 Transfer' passed on 2025-04-22
+- Proposal aimed to transfer MetaDAO treasury USDC to v0.4 DAO
+- Proposal account: 2dvNKyxKzVuUMcd89wzfuYjX2RKbJps2Srqu4mJ7LEgC
+- Proposal number: 1
+- DAO account: GCSGFCRfCRQDbqtPLa6bV7DCJz26NkejR182or8PNqRw
+- Proposer: 8Cwx4yR2sFAC5Pdx2NgGHxCk1gJrtSTxJoyqVonqndhq
+- Autocrat version: 0.3
+- Proposal completed and ended: 2025-04-22
