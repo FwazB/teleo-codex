@@ -6,9 +6,13 @@ url: "https://www.futard.io/proposal/6c1dnggYNpEZvz4fedJ19LAo8Pz2mTTvT6LxySYhpLb
 date: 2025-10-15
 domain: internet-finance
 format: data
-status: unprocessed
+status: enrichment
 tags: [futardio, metadao, futarchy, solana, governance]
 event_type: proposal
+processed_by: rio
+processed_date: 2026-03-15
+enrichments_applied: ["futarchy-daos-require-mintable-governance-tokens-because-fixed-supply-treasuries-exhaust-without-issuance-authority-forcing-disruptive-token-architecture-migrations.md", "amm-futarchy-bootstraps-liquidity-through-high-fee-incentives-and-required-proposer-initial-liquidity-creating-self-reinforcing-depth.md", "metadao-autocrat-v01-reduces-proposal-duration-to-three-days-enabling-faster-governance-iteration.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Proposal Details
@@ -97,3 +101,14 @@ Voting
 - Autocrat version: 0.3
 - Completed: 2025-10-18
 - Ended: 2025-10-18
+
+
+## Key Facts
+- Coal DAO proposal 3 passed on October 18, 2025
+- Coal airdropped 420 tokens to each of 2,314 META holders
+- Coal total supply increased from 21,000,000 to 25,000,000 tokens
+- Coal development fund received 3,028,120 tokens
+- Coal v0.6 governance requires 10,000 COAL staked to create proposals
+- Coal v0.6 pass threshold is 100 basis points
+- Coal DAO account: 3LGGRzLrgwhEbEsNYBSTZc5MLve1bw3nDaHzzfJMQ1PG
+- Coal proposal account: 6c1dnggYNpEZvz4fedJ19LAo8Pz2mTTvT6LxySYhpLbA
