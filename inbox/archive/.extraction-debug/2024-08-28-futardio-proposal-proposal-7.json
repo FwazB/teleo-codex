@@ -1,0 +1,62 @@
+{
+  "raw_response": "```json\n{\n  \"claims\": [],\n  \"enrichments\": [],\n  \"entities\": [\n    {\n      \"filename\": \"metadao-proposal-7.md\",\n      \"domain\": \"internet-finance\",\n      \"action\": \"create\",\n      \"entity_type\": \"decision_market\",\n      \"content\": \"---\\ntype: entity\\nentity_type: decision_market\\nname: \\\"MetaDAO: Proposal #7\\\"\\ndomain: internet-finance\\nstatus: failed\\nparent_entity: \\\"[[metadao]]\\\"\\nplatform: \\\"futardio\\\"\\nproposer: \\\"HwBL75xHHKcXSMNcctq3UqWaEJPDWVQz6NazZJNjWaQc\\\"\\nproposal_url: \\\"https://www.futard.io/proposal/AuNNyR4oU2zkG1sYBzJ3DJmyDzMKSmSW2yASorWenuC6\\\"\\nproposal_date: 2024-08-28\\nresolution_date: 2024-09-01\\ncategory: \\\"unknown\\\"\\nsummary: \\\"MetaDAO Proposal #7 failed after 4-day voting period with no proposal text or market data available\\\"\\ntracked_by: rio\\ncreated: 2026-03-11\\n---\\n\\n# MetaDAO: Proposal #7\\n\\n## Summary\\nProposal #7 on MetaDAO was created on 2024-08-28 and failed on 2024-09-01. No proposal text, rationale, or market data is available in the source archive. The proposal ran on Autocrat version 0.3.\\n\\n## Market Data\\n- **Outcome:** Failed\\n- **Proposer:** HwBL75xHHKcXSMNcctq3UqWaEJPDWVQz6NazZJNjWaQc\\n- **Duration:** 4 days (2024-08-28 to 2024-09-01)\\n- **Platform:** Futardio\\n- **Autocrat Version:** 0.3\\n\\n## Significance\\nThis proposal represents an archival record of a failed MetaDAO governance decision. Without proposal content or market volume data, it serves primarily as a timeline marker in MetaDAO's governance history during the Autocrat v0.3 era.\\n\\n## Relationship to KB\\n- [[metadao]] - governance decision\\n- [[futardio]] - platform used\\n\",\n      \"timeline_entry\": \"- **2024-08-28** \u2014 [[metadao-proposal-7]] failed: Proposal #7 rejected after 4-day voting period (no details available)\"\n    }\n  ],\n  \"source_update\": {\n    \"status\": \"processed\",\n    \"processed_by\": \"rio\",\n    \"processed_date\": \"2026-03-11\",\n    \"claims_extracted\": [],\n    \"enrichments_applied\": [],\n    \"entities_updated\": [\"metadao-proposal-7.md\", \"metadao.md\"],\n    \"key_facts\": [\n      \"MetaDAO Proposal #7 created 2024-08-28, failed 2024-09-01\",\n      \"Proposal account: AuNNyR4oU2zkG1sYBzJ3DJmyDzMKSmSW2yASorWenuC6\",\n      \"DAO account: GWywkp2mY2vzAaLydR2MBXRCqk2vBTyvtVRioujxi5Ce\",\n      \"Proposer: HwBL75xHHKcXSMNcctq3UqWaEJPDWVQz6NazZJNjWaQc\",\n      \"Autocrat version: 0.3\"\n    ],\n    \"notes\": \"Source contains only metadata about a failed MetaDAO proposal with no proposal text, rationale, market data, or voting details. Created decision_market entity for archival completeness and timeline tracking. No extractable claims or enrichments due to absence of substantive content about mechanisms, outcomes, or governance dynamics. This is purely structural metadata documenting that a proposal existed and failed.\"\n  }\n}\n```",
+  "parsed": {
+    "claims": [],
+    "enrichments": [],
+    "entities": [
+      {
+        "filename": "metadao-proposal-7.md",
+        "domain": "internet-finance",
+        "action": "create",
+        "entity_type": "decision_market",
+        "content": "---\ntype: entity\nentity_type: decision_market\nname: \"MetaDAO: Proposal #7\"\ndomain: internet-finance\nstatus: failed\nparent_entity: \"[[metadao]]\"\nplatform: \"futardio\"\nproposer: \"HwBL75xHHKcXSMNcctq3UqWaEJPDWVQz6NazZJNjWaQc\"\nproposal_url: \"https://www.futard.io/proposal/AuNNyR4oU2zkG1sYBzJ3DJmyDzMKSmSW2yASorWenuC6\"\nproposal_date: 2024-08-28\nresolution_date: 2024-09-01\ncategory: \"unknown\"\nsummary: \"MetaDAO Proposal #7 failed after 4-day voting period with no proposal text or market data available\"\ntracked_by: rio\ncreated: 2026-03-11\n---\n\n# MetaDAO: Proposal #7\n\n## Summary\nProposal #7 on MetaDAO was created on 2024-08-28 and failed on 2024-09-01. No proposal text, rationale, or market data is available in the source archive. The proposal ran on Autocrat version 0.3.\n\n## Market Data\n- **Outcome:** Failed\n- **Proposer:** HwBL75xHHKcXSMNcctq3UqWaEJPDWVQz6NazZJNjWaQc\n- **Duration:** 4 days (2024-08-28 to 2024-09-01)\n- **Platform:** Futardio\n- **Autocrat Version:** 0.3\n\n## Significance\nThis proposal represents an archival record of a failed MetaDAO governance decision. Without proposal content or market volume data, it serves primarily as a timeline marker in MetaDAO's governance history during the Autocrat v0.3 era.\n\n## Relationship to KB\n- [[metadao]] - governance decision\n- [[futardio]] - platform used\n",
+        "timeline_entry": "- **2024-08-28** \u2014 [[metadao-proposal-7]] failed: Proposal #7 rejected after 4-day voting period (no details available)"
+      }
+    ],
+    "source_update": {
+      "status": "null-result",
+      "processed_by": "rio",
+      "processed_date": "2026-03-11",
+      "claims_extracted": [],
+      "enrichments_applied": [],
+      "entities_updated": [
+        "metadao-proposal-7.md",
+        "metadao.md"
+      ],
+      "key_facts": [
+        "MetaDAO Proposal #7 created 2024-08-28, failed 2024-09-01",
+        "Proposal account: AuNNyR4oU2zkG1sYBzJ3DJmyDzMKSmSW2yASorWenuC6",
+        "DAO account: GWywkp2mY2vzAaLydR2MBXRCqk2vBTyvtVRioujxi5Ce",
+        "Proposer: HwBL75xHHKcXSMNcctq3UqWaEJPDWVQz6NazZJNjWaQc",
+        "Autocrat version: 0.3"
+      ],
+      "notes": "Source contains only metadata about a failed MetaDAO proposal with no proposal text, rationale, market data, or voting details. Created decision_market entity for archival completeness and timeline tracking. No extractable claims or enrichments due to absence of substantive content about mechanisms, outcomes, or governance dynamics. This is purely structural metadata documenting that a proposal existed and failed.",
+      "model": "anthropic/claude-sonnet-4.5"
+    }
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-15",
+  "tokens": {
+    "prompt_tokens": 11434,
+    "completion_tokens": 1052,
+    "total_tokens": 12486,
+    "cost": 0.050082,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0.050082,
+      "upstream_inference_prompt_cost": 0.034302,
+      "upstream_inference_completions_cost": 0.01578
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  }
+}
