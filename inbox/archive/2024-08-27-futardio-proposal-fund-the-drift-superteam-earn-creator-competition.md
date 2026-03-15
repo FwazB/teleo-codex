@@ -6,9 +6,13 @@ url: "https://www.futard.io/proposal/AKMnVnSC8DzoZJktErtzR2QNt1ESoN8i2DdHPYuQTMG
 date: 2024-08-27
 domain: internet-finance
 format: data
-status: unprocessed
+status: enrichment
 tags: [futardio, metadao, futarchy, solana, governance]
 event_type: proposal
+processed_by: rio
+processed_date: 2026-03-15
+enrichments_applied: ["futarchy-proposals-with-favorable-economics-can-fail-due-to-participation-friction-not-market-disagreement.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Proposal Details
@@ -75,3 +79,14 @@ Link to campaign details and evaluation criteria: [Link](https://docs.google.com
 - Autocrat version: 0.3
 - Completed: 2024-08-31
 - Ended: 2024-08-31
+
+
+## Key Facts
+- Drift Protocol is the largest open-sourced perpetual futures exchange built on Solana
+- Drift launched B.E.T, described as Solana's first capital efficient prediction market
+- The Drift Superteam Earn Creator Competition proposal (AKMnVnSC8DzoZJktErtzR2QNt1ESoN8i2DdHPYuQTMGY) was proposal #4 on MetaDAO
+- The proposal requested $8,250 total prize pool split across: Grand prize ($3,000), Video track ($1,750), Twitter thread track ($1,750), Trade ideas track ($1,750)
+- Each individual contest had prize structure: 1st place $1,000, 2nd place $500, 3rd place $250
+- Funding would have come from Drift Foundation Grants Program in DRIFT tokens
+- Competition would have been run through Superteam Earn platform
+- Proposal was created 2024-08-27, completed and ended 2024-08-31, status: Failed
