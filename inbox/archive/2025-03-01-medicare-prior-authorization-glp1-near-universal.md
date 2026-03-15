@@ -7,9 +7,13 @@ date: 2025-03-01
 domain: health
 secondary_domains: []
 format: article
-status: unprocessed
+status: enrichment
 priority: medium
 tags: [glp-1, prior-authorization, medicare-advantage, formulary, access-barriers]
+processed_by: vida
+processed_date: 2026-03-15
+enrichments_applied: ["value-based care transitions stall at the payment boundary because 60 percent of payments touch value metrics but only 14 percent bear full risk.md", "GLP-1 receptor agonists are the largest therapeutic category launch in pharmaceutical history but their chronic use model makes the net cost impact inflationary through 2035.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -44,3 +48,12 @@ Analysis of GLP-1 coverage and prior authorization requirements under Medicare A
 PRIMARY CONNECTION: [[value-based care transitions stall at the payment boundary because 60 percent of payments touch value metrics but only 14 percent bear full risk]]
 WHY ARCHIVED: Near-universal PA for GLP-1s under MA demonstrates that capitation alone doesn't align incentives for prevention — MA plans still manage to short-term cost metrics
 EXTRACTION HINT: Focus on the tension between theoretical capitation incentives (cover prevention → save money) and actual MA behavior (restrict access → minimize short-term spend)
+
+
+## Key Facts
+- Injectable semaglutide (Ozempic) covered by 98.0% of MA plans in 2025
+- Tirzepatide (Mounjaro) covered by 96.2% of MA plans in 2025
+- Oral semaglutide covered by 84.8% of MA plans in 2025
+- Dulaglutide covered by 87.5% of MA plans in 2025
+- Only 13 state Medicaid programs covered GLP-1s for obesity as of January 2026
+- GLP-1s for weight loss/obesity remain excluded under Medicare Part D until BALANCE model demonstration begins July 2026
