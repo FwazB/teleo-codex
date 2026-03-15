@@ -7,9 +7,13 @@ date: 2025-02-01
 domain: ai-alignment
 secondary_domains: [collective-intelligence]
 format: paper
-status: unprocessed
+status: null-result
 priority: high
 tags: [impossibility-result, agreement-complexity, reward-hacking, multi-objective, safety-critical-slices]
+processed_by: theseus
+processed_date: 2026-03-15
+extraction_model: "anthropic/claude-sonnet-4.5"
+extraction_notes: "LLM returned 3 claims, 3 rejected by validator"
 ---
 
 ## Content
@@ -48,3 +52,9 @@ Formalizes AI alignment as a multi-objective optimization problem where N agents
 PRIMARY CONNECTION: [[universal alignment is mathematically impossible because Arrows impossibility theorem applies to aggregating diverse human preferences into a single coherent objective]]
 WHY ARCHIVED: Third independent impossibility result from multi-objective optimization — convergent evidence from three mathematical traditions strengthens our core impossibility claim
 EXTRACTION HINT: The convergence of three impossibility traditions AND the "consensus-driven reduction" pathway are both extractable
+
+
+## Key Facts
+- Paper presented as oral presentation at AAAI 2026 Special Track on AI Alignment
+- Formalizes AI alignment as multi-objective optimization problem with N agents and M objectives
+- Paper identifies 'No-Free-Lunch principle' for alignment: irreducible computational costs regardless of method sophistication
