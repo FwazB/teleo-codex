@@ -6,9 +6,13 @@ url: "https://www.futard.io/proposal/xU6tQoDh3Py4MfAY3YPwKnNLt7zYDiNHv8nA1qKnxVM
 date: 2024-07-09
 domain: internet-finance
 format: data
-status: unprocessed
+status: processed
 tags: [futardio, metadao, futarchy, solana, governance]
 event_type: proposal
+processed_by: rio
+processed_date: 2026-03-11
+extraction_model: "anthropic/claude-sonnet-4.5"
+extraction_notes: "Proposal is primarily operational/governance structure with no novel mechanism claims. The hybrid governance approach (Council for small, futarchy for large) is already captured in existing claims about mixing mechanisms. Entity extraction focuses on the decision_market record and timeline update for Drift parent entity."
 ---
 
 ## Proposal Details
@@ -139,3 +143,10 @@ In both scenarios the team would be responsible for fulfilling the grant commitm
 - Autocrat version: 0.3
 - Completed: 2024-07-13
 - Ended: 2024-07-13
+
+
+## Key Facts
+- Drift Foundation Grant Program allocated 100,000 DRIFT (~$40,000) for July-August 2024
+- Decision Council members: Spidey, Maskara, James (unpaid for pilot)
+- Grant threshold: <10,000 DRIFT = Council approval, >10,000 DRIFT = futarchy markets
+- Proposal passed 2024-07-13, four days after submission
