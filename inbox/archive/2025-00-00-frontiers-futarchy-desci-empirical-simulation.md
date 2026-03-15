@@ -7,10 +7,14 @@ date: 2025-00-00
 domain: internet-finance
 secondary_domains: [collective-intelligence, ai-alignment]
 format: paper
-status: unprocessed
+status: null-result
 priority: high
 tags: [futarchy, DeSci, DAOs, empirical-evidence, VitaDAO, simulation, governance-cadence]
 flagged_for_theseus: ["DeSci governance patterns relevant to AI alignment coordination mechanisms"]
+processed_by: rio
+processed_date: 2026-03-15
+extraction_model: "anthropic/claude-sonnet-4.5"
+extraction_notes: "LLM returned 3 claims, 3 rejected by validator"
 ---
 
 ## Content
@@ -43,3 +47,10 @@ Academic paper examining futarchy adoption in DeSci (Decentralized Science) DAOs
 PRIMARY CONNECTION: [[speculative markets aggregate information through incentive and selection effects not wisdom of crowds]]
 WHY ARCHIVED: Peer-reviewed evidence that futarchy converges with voting in low-information-asymmetry environments — defines the boundary condition where markets DON'T beat votes
 EXTRACTION HINT: Focus on the boundary condition claim — when does futarchy add value vs when does it converge with voting? The information asymmetry dimension is the key variable
+
+
+## Key Facts
+- VitaDAO retrospective simulation covered proposals up to April 2025
+- 13 DeSci DAOs analyzed: AthenaDAO, BiohackerDAO, CerebrumDAO, CryoDAO, GenomesDAO, HairDAO, HippocratDAO, MoonDAO, PsyDAO, VitaDAO, and others
+- Most DeSci DAOs operate below 1 proposal/month governance frequency
+- Paper published in Frontiers in Blockchain, peer-reviewed academic journal
