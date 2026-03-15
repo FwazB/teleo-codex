@@ -1,0 +1,36 @@
+---
+type: claim
+domain: internet-finance
+description: "Estimating token value under pass versus fail conditions involves wide uncertainty ranges that discourage limit orders near midpoint"
+confidence: likely
+source: "MetaDAO AMM proposal CF9QUBS251FnNGZHLJ4WbB2CVRi5BtqJbCqMi47NX1PG, 2024-01-24"
+created: 2026-03-11
+---
+
+# Futarchy CLOB liquidity fragmentation creates wide spreads because pricing counterfactual governance outcomes has inherent uncertainty
+
+The MetaDAO proposal identifies "lack of liquidity" as the primary driver for switching from CLOBs to AMMs in futarchy markets. The core mechanism: "Estimating a fair price for the future value of MetaDao under pass/fail conditions is difficult, and most reasonable estimates will have a wide range."
+
+This uncertainty "discourages people from risking their funds with limit orders near the midpoint price, and has the effect of reducing liquidity (and trading)." The problem is structural to futarchy, not specific to MetaDAO—pricing counterfactual organizational futures requires speculation on complex causal chains.
+
+CLOBs require traders to commit to specific price points, which is costly under high uncertainty. AMMs allow passive liquidity provision across a price curve, reducing the commitment required from individual LPs. The proposal notes that "liquidity would start low when the proposal is launched" but expects it to "increase over the duration of the proposal" as price discovery occurs and LPs converge on ranges.
+
+This connects to [[MetaDAOs futarchy implementation shows limited trading volume in uncontested decisions]]—low liquidity is both cause and effect of limited trading.
+
+## Evidence
+- Proposal cites "lack of liquidity" as main reason for AMM switch
+- Mechanism: wide uncertainty ranges discourage limit orders
+- Expected pattern: liquidity increases as proposal duration progresses
+- CLOB minimum order size (1 META) acts as spam filter but fragments liquidity further
+
+---
+
+Relevant Notes:
+- [[MetaDAOs futarchy implementation shows limited trading volume in uncontested decisions]]
+- [[MetaDAOs Autocrat program implements futarchy through conditional token markets where proposals create parallel pass and fail universes settled by time-weighted average price over a three-day window]]
+- [[futarchy adoption faces friction from token price psychology proposal complexity and liquidity requirements]]
+- metadao.md
+
+Topics:
+- domains/internet-finance/_map
+- core/mechanisms/_map
