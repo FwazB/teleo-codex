@@ -38,6 +38,12 @@ The new DAO parameters formalize the lesson: 120k USDC monthly spending limit (w
 - Mintable tokens introduce dilution risk that fixed-supply tokens avoid: if mint authority is misused, token holders face value extraction without recourse
 - Since [[futarchy is manipulation-resistant because attack attempts create profitable opportunities for defenders]], minting decisions are themselves governable through futarchy — but this only works if the DAO has not already become inoperable from treasury exhaustion
 
+
+### Additional Evidence (confirm)
+*Source: [[2025-10-15-futardio-proposal-lets-get-futarded]] | Added: 2026-03-15*
+
+Coal DAO executed a one-time supply increase from 21M to 25M tokens (19% increase) to fund development and liquidity, demonstrating the practical necessity of mint authority for treasury operations. The proposal explicitly structured this as a one-time increase rather than ongoing emissions, suggesting DAOs try to preserve fixed-supply narratives while pragmatically requiring mint capability.
+
 ---
 
 Relevant Notes:

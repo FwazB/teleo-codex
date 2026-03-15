@@ -28,6 +28,12 @@ The mechanism addresses the "lack of liquidity" problem identified with CLOBs, w
 
 Rated experimental because this is a proposed design not yet deployed. The liquidity bootstrapping logic is sound but requires real-world validation.
 
+
+### Additional Evidence (extend)
+*Source: [[2025-10-15-futardio-proposal-lets-get-futarded]] | Added: 2026-03-15*
+
+Coal's v0.6 migration sets minimum liquidity requirements of 1500 USDC and 2000 coal for proposals, with OTC buyer lined up to purchase dev fund tokens and seed the futarchy AMM. This shows the liquidity bootstrapping pattern extends beyond initial launch to governance upgrades, where projects must arrange capital to meet minimum depth requirements before migration.
+
 ---
 
 Relevant Notes:

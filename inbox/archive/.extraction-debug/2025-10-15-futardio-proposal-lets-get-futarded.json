@@ -1,0 +1,47 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "coal-futarchy-dao-demonstrates-proof-of-work-memecoin-governance-transition-from-autocrat-v03-to-v06.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    },
+    {
+      "filename": "futarchy-development-fund-disbursement-caps-with-escalating-thresholds-create-operational-flexibility-with-manipulation-resistance.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    },
+    {
+      "filename": "meta-holder-airdrops-to-futarchy-governed-projects-create-cross-dao-network-effects-through-stakeholder-overlap.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 3,
+    "kept": 0,
+    "fixed": 10,
+    "rejected": 3,
+    "fixes_applied": [
+      "coal-futarchy-dao-demonstrates-proof-of-work-memecoin-governance-transition-from-autocrat-v03-to-v06.md:set_created:2026-03-15",
+      "coal-futarchy-dao-demonstrates-proof-of-work-memecoin-governance-transition-from-autocrat-v03-to-v06.md:stripped_wiki_link:metadao-autocrat-v01-reduces-proposal-duration-to-three-days",
+      "coal-futarchy-dao-demonstrates-proof-of-work-memecoin-governance-transition-from-autocrat-v03-to-v06.md:stripped_wiki_link:amm-futarchy-bootstraps-liquidity-through-high-fee-incentive",
+      "coal-futarchy-dao-demonstrates-proof-of-work-memecoin-governance-transition-from-autocrat-v03-to-v06.md:stripped_wiki_link:futarchy-daos-require-mintable-governance-tokens-because-fix",
+      "futarchy-development-fund-disbursement-caps-with-escalating-thresholds-create-operational-flexibility-with-manipulation-resistance.md:set_created:2026-03-15",
+      "futarchy-development-fund-disbursement-caps-with-escalating-thresholds-create-operational-flexibility-with-manipulation-resistance.md:stripped_wiki_link:futarchy-governed DAOs converge on traditional corporate gov",
+      "futarchy-development-fund-disbursement-caps-with-escalating-thresholds-create-operational-flexibility-with-manipulation-resistance.md:stripped_wiki_link:futarchy-incentive-programs-use-multisig-execution-groups-as",
+      "meta-holder-airdrops-to-futarchy-governed-projects-create-cross-dao-network-effects-through-stakeholder-overlap.md:set_created:2026-03-15",
+      "meta-holder-airdrops-to-futarchy-governed-projects-create-cross-dao-network-effects-through-stakeholder-overlap.md:stripped_wiki_link:MetaDAO is the futarchy launchpad on Solana where projects r",
+      "meta-holder-airdrops-to-futarchy-governed-projects-create-cross-dao-network-effects-through-stakeholder-overlap.md:stripped_wiki_link:futarchy-governed-meme-coins-attract-speculative-capital-at-"
+    ],
+    "rejections": [
+      "coal-futarchy-dao-demonstrates-proof-of-work-memecoin-governance-transition-from-autocrat-v03-to-v06.md:missing_attribution_extractor",
+      "futarchy-development-fund-disbursement-caps-with-escalating-thresholds-create-operational-flexibility-with-manipulation-resistance.md:missing_attribution_extractor",
+      "meta-holder-airdrops-to-futarchy-governed-projects-create-cross-dao-network-effects-through-stakeholder-overlap.md:missing_attribution_extractor"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-15"
+}
