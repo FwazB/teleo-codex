@@ -7,10 +7,16 @@ date: 2024-04-01
 domain: ai-alignment
 secondary_domains: [mechanisms, collective-intelligence]
 format: paper
-status: unprocessed
+status: processed
 priority: high
 tags: [social-choice, rlhf, rlchf, evaluator-selection, mechanism-design, pluralism, arrow-workaround]
 flagged_for_rio: ["Social welfare functions as governance mechanisms — direct parallel to futarchy/prediction market design"]
+processed_by: theseus
+processed_date: 2026-03-11
+claims_extracted: ["rlhf-is-implicit-social-choice-without-normative-scrutiny.md", "post-arrow-social-choice-mechanisms-work-by-weakening-independence-of-irrelevant-alternatives.md", "pluralistic-ai-alignment-through-multiple-systems-preserves-value-diversity-better-than-forced-consensus.md", "rlchf-aggregated-rankings-variant-combines-evaluator-rankings-via-social-welfare-function-before-reward-model-training.md", "rlchf-features-based-variant-models-individual-preferences-with-evaluator-characteristics-enabling-aggregation-across-diverse-groups.md", "representative-sampling-and-deliberative-mechanisms-should-replace-convenience-platforms-for-ai-alignment-feedback.md"]
+enrichments_applied: ["pluralistic-alignment-must-accommodate-irreducibly-diverse-values-simultaneously-rather-than-converging-on-a-single-aligned-state.md", "RLHF-and-DPO-both-fail-at-preference-diversity-because-they-assume-a-single-reward-function-can-capture-context-dependent-human-values.md", "collective-intelligence-requires-diversity-as-a-structural-precondition-not-a-moral-preference.md", "AI-alignment-is-a-coordination-problem-not-a-technical-problem.md", "safe-AI-development-requires-building-alignment-mechanisms-before-scaling-capability.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
+extraction_notes: "Definitive position paper connecting social choice theory to AI alignment. Six new claims extracted covering RLHF as implicit social choice, post-Arrow mechanisms, pluralism option, and RLCHF variants. Five enrichments to existing claims on preference diversity, collective intelligence, and coordination. No entity data. Key insight: mainstream AI alignment is converging toward collective superintelligence thesis through the 'pluralism option' without using that terminology. Stuart Russell co-authorship signals this is now a serious position within AI safety establishment."
 ---
 
 ## Content
