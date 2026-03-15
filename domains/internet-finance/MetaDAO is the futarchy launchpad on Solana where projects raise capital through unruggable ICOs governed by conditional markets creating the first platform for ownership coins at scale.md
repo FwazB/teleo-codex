@@ -97,6 +97,12 @@ MetaDAO ICO platform processed 8 projects from April 2025 to January 2026, raisi
 
 MetaDAO Q3 2024 roadmap prioritized launching a market-based grants product as the primary objective, with specific targets to launch 5 organizations and process 8 proposals through the product. This represents an expansion from pure ICO functionality to grants decision-making, demonstrating futarchy's application to capital allocation beyond fundraising.
 
+
+### Additional Evidence (extend)
+*Source: [[2025-04-09-blockworks-ranger-ico-metadao-reset]] | Added: 2026-03-15*
+
+Ranger Finance ICO completed in April 2025, adding ~$9.1M to total Assets Under Futarchy, bringing the total to $57.3M across 10 launched projects. This represents continued momentum in futarchy-governed capital formation, with Ranger being a leveraged trading platform on Solana. The article also notes MetaDAO was 'considering strategic changes to its platform model' around this time, though details were not specified.
+
 ---
 
 Relevant Notes:

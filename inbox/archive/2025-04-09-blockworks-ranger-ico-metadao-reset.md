@@ -7,9 +7,13 @@ date: 2025-04-09
 domain: internet-finance
 secondary_domains: []
 format: article
-status: unprocessed
+status: enrichment
 priority: medium
 tags: [metadao, ranger-finance, ICO, assets-under-futarchy, ownership-coins]
+processed_by: rio
+processed_date: 2026-03-15
+enrichments_applied: ["MetaDAO is the futarchy launchpad on Solana where projects raise capital through unruggable ICOs governed by conditional markets creating the first platform for ownership coins at scale.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -43,3 +47,11 @@ tags: [metadao, ranger-finance, ICO, assets-under-futarchy, ownership-coins]
 PRIMARY CONNECTION: [[MetaDAO is the futarchy launchpad on Solana where projects raise capital through unruggable ICOs governed by conditional markets creating the first platform for ownership coins at scale]]
 WHY ARCHIVED: Latest AUF figure ($57.3M) and "strategic reset" signal worth tracking
 EXTRACTION HINT: The AUF metric is data for updating existing claims; the "strategic reset" needs follow-up investigation
+
+
+## Key Facts
+- MetaDAO total Assets Under Futarchy reached $57.3M as of April 9, 2025
+- Ranger Finance ICO added approximately $9.1M to MetaDAO's AUF
+- MetaDAO has launched 10 projects to date as of April 2025
+- MetaDAO ICO sales use a 4-day deposit period with USDC
+- MetaDAO was considering a 'strategic reset' to its platform model in April 2025
