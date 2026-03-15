@@ -1,0 +1,35 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "working-group-model-creates-self-sustaining-community-engagement-through-independent-operation-with-initial-core-team-collaboration.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    },
+    {
+      "filename": "futarchy-governed-community-working-groups-use-trial-periods-with-performance-metrics-to-validate-experimental-initiatives.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 2,
+    "kept": 0,
+    "fixed": 5,
+    "rejected": 2,
+    "fixes_applied": [
+      "working-group-model-creates-self-sustaining-community-engagement-through-independent-operation-with-initial-core-team-collaboration.md:set_created:2026-03-15",
+      "working-group-model-creates-self-sustaining-community-engagement-through-independent-operation-with-initial-core-team-collaboration.md:stripped_wiki_link:dao-event-perks-as-governance-incentives-create-plutocratic-",
+      "futarchy-governed-community-working-groups-use-trial-periods-with-performance-metrics-to-validate-experimental-initiatives.md:set_created:2026-03-15",
+      "futarchy-governed-community-working-groups-use-trial-periods-with-performance-metrics-to-validate-experimental-initiatives.md:stripped_wiki_link:futarchy-proposals-with-favorable-economics-can-fail-due-to-",
+      "futarchy-governed-community-working-groups-use-trial-periods-with-performance-metrics-to-validate-experimental-initiatives.md:stripped_wiki_link:metadao-autocrat-v01-reduces-proposal-duration-to-three-days"
+    ],
+    "rejections": [
+      "working-group-model-creates-self-sustaining-community-engagement-through-independent-operation-with-initial-core-team-collaboration.md:missing_attribution_extractor",
+      "futarchy-governed-community-working-groups-use-trial-periods-with-performance-metrics-to-validate-experimental-initiatives.md:missing_attribution_extractor"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-15"
+}
