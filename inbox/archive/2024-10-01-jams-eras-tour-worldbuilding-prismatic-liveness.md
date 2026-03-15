@@ -7,9 +7,15 @@ date: 2024-10-01
 domain: entertainment
 secondary_domains: [cultural-dynamics]
 format: academic-article
-status: unprocessed
+status: processed
 priority: high
 tags: [taylor-swift, eras-tour, worldbuilding, narrative-infrastructure, meaning-creation, cultural-phenomenon]
+processed_by: clay
+processed_date: 2026-03-11
+claims_extracted: ["content-serving-commercial-functions-can-simultaneously-serve-meaning-functions-when-revenue-model-rewards-relationship-depth.md", "worldbuilding-as-narrative-infrastructure-creates-communal-meaning-through-transmedia-coordination-of-audience-experience.md"]
+enrichments_applied: ["creator-world-building-converts-viewers-into-returning-communities-by-creating-belonging-audiences-can-recognize-participate-in-and-return-to.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
+extraction_notes: "Strong evidence for content-as-loss-leader model and worldbuilding-as-infrastructure claims. Academic framing from top-tier musicology journal validates narrative infrastructure analysis. Two new claims extracted focusing on commercial/meaning function alignment and worldbuilding as infrastructure. Two enrichments applied to existing media attractor state and creator worldbuilding claims. Source demonstrates that commercial optimization and meaning creation can reinforce rather than compete when revenue model rewards relationship depth."
 ---
 
 ## Content
@@ -45,3 +51,12 @@ Additional data from related sources:
 PRIMARY CONNECTION: [[narratives are infrastructure not just communication because they coordinate action at civilizational scale]]
 WHY ARCHIVED: Academic evidence that content serving commercial/loss-leader functions can SIMULTANEOUSLY serve meaning/narrative-infrastructure functions — the two are not in tension when the revenue model rewards relationship depth
 EXTRACTION HINT: The key insight is REINFORCEMENT, not tension. Commercial function (tour revenue) and meaning function (communal narrative experience) reinforce each other because the same mechanism (deep audience relationship) drives both.
+
+
+## Key Facts
+- $4.1B+ total Eras Tour revenue
+- Tour revenue 7x recorded music revenue
+- 400+ trademarks across 16 jurisdictions
+- AMC concert film distributed with 57/43 split bypassing traditional studios
+- 3-hour concert duration
+- Published in Journal of the American Musicological Society (top-tier academic journal)
