@@ -7,10 +7,16 @@ date: 2024-11-01
 domain: ai-alignment
 secondary_domains: [collective-intelligence]
 format: paper
-status: unprocessed
+status: processed
 priority: medium
 tags: [collective-intelligence, national-scale, AI-infrastructure, federated-learning, diversity, trust]
 flagged_for_vida: ["healthcare applications of AI-enhanced collective intelligence"]
+processed_by: theseus
+processed_date: 2026-03-11
+claims_extracted: ["machine-learning-pattern-extraction-systematically-erases-dataset-outliers-where-vulnerable-populations-concentrate.md", "national-scale-collective-intelligence-infrastructure-requires-seven-trust-properties-to-achieve-legitimacy.md", "ai-enhanced-collective-intelligence-requires-federated-learning-architectures-to-preserve-data-sovereignty-at-scale.md"]
+enrichments_applied: ["no research group is building alignment through collective intelligence infrastructure despite the field converging on problems that require it.md", "AI alignment is a coordination problem not a technical problem.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
+extraction_notes: "Three new claims extracted focusing on ML's structural bias against outliers, trust properties for national-scale CI, and federated learning requirements. Primary enrichment challenges the 'no CI infrastructure' claim with evidence of UK national program. Source is prospective (research strategy) rather than empirical, so confidence capped at experimental. No entity extraction—this is a research network/strategy document rather than a company or market."
 ---
 
 ## Content
@@ -46,3 +52,11 @@ UK national research strategy for AI-enhanced collective intelligence. Proposes 
 PRIMARY CONNECTION: no research group is building alignment through collective intelligence infrastructure despite the field converging on problems that require it
 WHY ARCHIVED: Evidence of national-scale CI infrastructure being built, partially challenging our institutional gap claim
 EXTRACTION HINT: Focus on the tension between ML's pattern-extraction (homogenizing) and CI's diversity requirement
+
+
+## Key Facts
+- UK AI4CI Research Network funded by UKRI/EPSRC (2024)
+- AI4CI Loop framework: Gathering Intelligence → Informing Behaviour
+- Seven trust properties: human agency, security, privacy, transparency, fairness, value alignment, accountability
+- Technical infrastructure requirements: secure data repositories, federated learning, real-time integration, foundation models
+- Governance requirements: FAIR principles, trustworthiness assessment, regulatory sandboxes, trans-national governance
