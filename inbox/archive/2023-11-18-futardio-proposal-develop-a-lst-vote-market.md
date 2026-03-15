@@ -6,9 +6,14 @@ url: "https://www.futard.io/proposal/9RisXkQCFLt7NA29vt5aWatcnU8SkyBgS95HxXhwXhW
 date: 2023-11-18
 domain: internet-finance
 format: data
-status: unprocessed
+status: enrichment
 tags: [futardio, metadao, futarchy, solana, governance]
 event_type: proposal
+processed_by: rio
+processed_date: 2026-03-11
+enrichments_applied: ["MetaDAOs-futarchy-implementation-shows-limited-trading-volume-in-uncontested-decisions.md", "futarchy-adoption-faces-friction-from-token-price-psychology-proposal-complexity-and-liquidity-requirements.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
+extraction_notes: "Primary extraction: decision_market entity for LST Vote Market proposal. No novel claims—the proposal illustrates existing claims about futarchy complexity and speculative financial modeling. Enriched two existing claims with concrete evidence from this proposal's structure and financial projections. Key factual data about Marinade TVL and market sizing preserved in source archive."
 ---
 
 ## Proposal Details
@@ -140,3 +145,11 @@ The Meta-DAO is still figuring out how to properly incentivize performance, so w
 - Autocrat version: 0
 - Completed: 2023-11-29
 - Ended: 2023-11-29
+
+
+## Key Facts
+- Marinade Finance had $532M TVL with 40% ($213M) directed by votes (2023-11-18)
+- Estimated validator bribe market size: $1.7M annually (8% staking rate × 10% validator commission × $213M directed stake)
+- Votium-style non-custodial architecture eliminates user fund risk in case of exploit
+- Proposal requested 3,000 META split: 1,000 upfront, 2,000 on completion
+- Three contributors: Proph3t (contracts), marie (UI), nicovrg (Marinade BD)
