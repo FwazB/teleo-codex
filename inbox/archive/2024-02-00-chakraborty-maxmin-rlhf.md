@@ -7,9 +7,15 @@ date: 2024-02-01
 domain: ai-alignment
 secondary_domains: [collective-intelligence]
 format: paper
-status: unprocessed
+status: processed
 priority: high
 tags: [maxmin-rlhf, egalitarian-alignment, diverse-preferences, social-choice, reward-mixture, impossibility-result]
+processed_by: theseus
+processed_date: 2026-03-11
+claims_extracted: ["single-reward-rlhf-cannot-align-diverse-preferences-because-alignment-gap-grows-proportional-to-minority-distinctiveness.md", "maxmin-rlhf-applies-egalitarian-social-choice-to-alignment-by-maximizing-minimum-utility-across-preference-groups.md", "minority-preference-alignment-improves-33-percent-without-majority-compromise-suggesting-single-reward-leaves-value-on-table.md"]
+enrichments_applied: ["pluralistic alignment must accommodate irreducibly diverse values simultaneously rather than converging on a single aligned state.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
+extraction_notes: "Three novel claims extracted: (1) formal impossibility result for single-reward RLHF, (2) MaxMin as egalitarian social choice mechanism, (3) minority improvement without majority compromise. Two enrichments to existing claims on RLHF diversity failure and pluralistic alignment. No entities—this is a research paper, not organizational/market data. Key contribution is the first constructive mechanism addressing single-reward impossibility with empirical validation."
 ---
 
 ## Content
@@ -51,3 +57,12 @@ Published at ICML 2024. Addresses the problem that standard RLHF employs a singu
 PRIMARY CONNECTION: [[RLHF and DPO both fail at preference diversity because they assume a single reward function can capture context-dependent human values]]
 WHY ARCHIVED: First constructive mechanism that formally addresses single-reward impossibility while demonstrating empirical improvement — especially for minority groups
 EXTRACTION HINT: The impossibility result + MaxMin mechanism + 33% minority improvement are three extractable claims
+
+
+## Key Facts
+- MaxMin-RLHF published at ICML 2024 (top-tier ML venue)
+- Authors: Chakraborty, Qiu, Yuan, Koppel, Manocha, Huang, Bedi, Wang (multi-institutional)
+- GPT-2 experiment: sentiment (majority) vs conciseness (minority) preferences
+- Tulu2-7B experiment: 10:1 preference ratio tested
+- EM algorithm iteratively clusters humans and updates subpopulation reward functions
+- MaxMin objective adapted from Sen's Egalitarian principle in social choice theory
