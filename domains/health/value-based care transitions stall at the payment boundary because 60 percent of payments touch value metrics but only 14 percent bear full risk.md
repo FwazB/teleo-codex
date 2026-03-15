@@ -29,6 +29,12 @@ PACE represents the extreme end of value-based care alignment—100% capitation 
 
 GLP-1 persistence data illustrates why value-based care requires risk alignment: with only 32.3% of non-diabetic obesity patients remaining on GLP-1s at one year (15% at two years), the downstream savings that justify the upfront drug cost never materialize for 85% of patients. Under fee-for-service, the pharmacy benefit pays the cost but doesn't capture the avoided hospitalizations. Under partial risk (upside-only), providers have no incentive to invest in adherence support because they don't bear the cost of discontinuation. Only under full risk (capitation) does the entity paying for the drug also capture the downstream savings—but only if adherence is sustained. This makes GLP-1 economics a test case for whether value-based care can solve the "who pays vs. who benefits" misalignment.
 
+
+### Additional Evidence (confirm)
+*Source: [[2025-03-01-medicare-prior-authorization-glp1-near-universal]] | Added: 2026-03-15*
+
+Medicare Advantage plans bearing full capitated risk increased GLP-1 prior authorization from <5% to nearly 100% within two years (2023-2025), demonstrating that even full-risk capitation does not automatically align incentives toward prevention when short-term cost pressures dominate. Both BCBS and UnitedHealthcare implemented universal PA despite theoretical alignment under capitation.
+
 ---
 
 Relevant Notes:

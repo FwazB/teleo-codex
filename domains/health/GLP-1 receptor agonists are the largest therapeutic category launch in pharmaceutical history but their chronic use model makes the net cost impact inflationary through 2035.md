@@ -29,6 +29,12 @@ Real-world persistence data from 125,474 commercially insured patients shows the
 
 The Cell Press review characterizes GLP-1s as marking a 'system-level redefinition' of cardiometabolic management with 'ripple effects across healthcare costs, insurance models, food systems, long-term population health.' Obesity costs the US $400B+ annually, providing context for the scale of potential cost impact. The WHO issued conditional recommendations within 2 years of widespread adoption (December 2025), unusually fast for a major therapeutic category.
 
+
+### Additional Evidence (extend)
+*Source: [[2025-03-01-medicare-prior-authorization-glp1-near-universal]] | Added: 2026-03-15*
+
+MA plans' near-universal prior authorization creates administrative friction that may worsen the already-poor adherence rates for GLP-1s. PA requirements ensure only T2D-diagnosed patients can access, effectively blocking obesity-only coverage despite FDA approval. This access restriction compounds the chronic-use economics challenge by adding administrative barriers on top of existing adherence problems.
+
 ---
 
 Relevant Notes:
