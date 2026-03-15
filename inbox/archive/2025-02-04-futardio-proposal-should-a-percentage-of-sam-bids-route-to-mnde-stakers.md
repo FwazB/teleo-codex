@@ -6,9 +6,12 @@ url: "https://www.futard.io/proposal/DnDiyjAcmS3BNmNEJa2ydEbd6DgnddpkyVXJfngdRTz
 date: 2025-02-04
 domain: internet-finance
 format: data
-status: unprocessed
+status: enrichment
 tags: [futardio, metadao, futarchy, solana, governance]
 event_type: proposal
+processed_by: rio
+processed_date: 2026-03-15
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Proposal Details
@@ -53,3 +56,12 @@ If approved, this proposal would sanction the development and implementation of 
 - Autocrat version: 0.3
 - Completed: 2025-02-07
 - Ended: 2025-02-07
+
+
+## Key Facts
+- Marinade MIP.5 proposal account: DnDiyjAcmS3BNmNEJa2ydEbd6DgnddpkyVXJfngdRTzF
+- Marinade DAO account: 9RNQx6cnheD4tzvRCW5Mo1sTo72Vm6PbPj6SFC5aK4fy
+- Proposal used Autocrat version 0.3
+- Proposal completed and ended on 2025-02-07
+- Proposal discussion hosted on Discord: https://discord.gg/Bkc2EMEF6n
+- Forum discussion at: https://forum.marinade.finance/t/mip-5-sam-bid-routing-to-mnde-stakers/1700
