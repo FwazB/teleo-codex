@@ -7,9 +7,15 @@ date: 2021-02-01
 domain: health
 secondary_domains: []
 format: paper
-status: unprocessed
+status: processed
 priority: high
 tags: [japan, long-term-care, ltci, aging, demographics, international-comparison, caregiver]
+processed_by: vida
+processed_date: 2026-03-11
+claims_extracted: ["japan-ltci-proves-mandatory-universal-long-term-care-insurance-is-viable-at-national-scale.md", "us-long-term-care-financing-gap-is-largest-unaddressed-structural-problem-in-american-healthcare.md", "japan-demographic-trajectory-provides-20-year-preview-of-us-long-term-care-challenge.md"]
+enrichments_applied: ["modernization dismantles family and community structures replacing them with market and state relationships that increase individual freedom but erode psychosocial foundations of wellbeing.md", "social isolation costs Medicare 7 billion annually and carries mortality risk equivalent to smoking 15 cigarettes per day making loneliness a clinical condition not a personal problem.md", "pace-demonstrates-integrated-care-averts-institutionalization-through-community-based-delivery-not-cost-reduction.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
+extraction_notes: "Extracted three claims establishing Japan's LTCI as existence proof of mandatory universal long-term care insurance, the US financing gap as largest structural healthcare problem, and Japan's demographic trajectory as 20-year preview for US. Enriched three existing claims with Japan LTCI data on family-to-state care transition, social isolation infrastructure, and integrated care at national scale. Source provides strongest international comparison for US long-term care policy gap."
 ---
 
 ## Content
@@ -69,3 +75,14 @@ tags: [japan, long-term-care, ltci, aging, demographics, international-compariso
 PRIMARY CONNECTION: [[social isolation costs Medicare 7 billion annually and carries mortality risk equivalent to smoking 15 cigarettes per day making loneliness a clinical condition not a personal problem]]
 WHY ARCHIVED: Japan's LTCI directly addresses the care infrastructure gap the US relies on unpaid family labor to fill.
 EXTRACTION HINT: The US vs. Japan structural comparison — mandatory universal LTCI vs. $870B in unpaid family labor — is the most powerful extraction frame.
+
+
+## Key Facts
+- Japan LTCI implemented April 1, 2000 — mandatory public insurance
+- Financing: 50% premiums (mandatory for all 40+) + 50% taxes (25% national, 12.5% prefecture, 12.5% municipality)
+- 7 care level tiers from 'support required' to 'long-term care level 5'
+- 5+ million beneficiaries aged 65+ as of 2015 (~17% of elderly population)
+- Japan: 28.4% of population 65+ (2019), expected plateau at ~40% (2040-2050)
+- Japan: 6 million aged 85+ currently, projected 10 million by 2040
+- US demographic trajectory lags Japan by approximately 20 years
+- US equivalent coverage at 17% rate would be ~11.4 million people vs. PACE 90K current enrollment

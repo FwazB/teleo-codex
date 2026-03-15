@@ -32,6 +32,12 @@ Some evidence indicates lower mortality rates among PACE enrollees, suggesting q
 - Study covered 8 states, 250+ enrollees during 2006-2008
 - Matched comparison groups: nursing home entrants AND HCBS waiver enrollees
 
+
+### Additional Evidence (extend)
+*Source: [[2021-02-00-pmc-japan-ltci-past-present-future]] | Added: 2026-03-15 | Extractor: anthropic/claude-sonnet-4.5*
+
+Japan's LTCI provides a national-scale comparison point for PACE's integrated care model. LTCI offers both facility-based and home-based care chosen by beneficiaries, integrating medical care with welfare services across 7 care level tiers. As of 2015, the system served 5+ million beneficiaries (17% of 65+ population) — compared to PACE's 90,000 enrollees in the US. If the US had equivalent coverage, that would represent ~11.4 million people. Japan's experience demonstrates that integrated care delivery can operate at national scale through mandatory insurance, though financial sustainability under extreme aging demographics (28.4% elderly, rising to 40%) remains an ongoing challenge requiring premium and copayment adjustments.
+
 ---
 
 Relevant Notes:

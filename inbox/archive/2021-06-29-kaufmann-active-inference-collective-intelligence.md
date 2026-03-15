@@ -7,9 +7,15 @@ date: 2021-06-29
 domain: collective-intelligence
 secondary_domains: [ai-alignment, critical-systems]
 format: paper
-status: unprocessed
+status: processed
 priority: high
 tags: [active-inference, collective-intelligence, agent-based-model, theory-of-mind, goal-alignment, emergence]
+processed_by: theseus
+processed_date: 2026-03-11
+claims_extracted: ["collective-intelligence-emerges-endogenously-from-active-inference-agents-with-theory-of-mind-and-goal-alignment.md", "theory-of-mind-is-measurable-cognitive-capability-producing-collective-intelligence-gains.md", "local-global-alignment-in-active-inference-collectives-occurs-bottom-up-through-self-organization.md"]
+enrichments_applied: ["shared-anticipatory-structures-enable-decentralized-coordination.md", "shared-generative-models-underwrite-collective-goal-directed-behavior.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
+extraction_notes: "Extracted three claims from Kaufmann et al. (2021) active inference collective intelligence paper. Primary contribution is empirical agent-based validation of endogenous coordination emergence from simple cognitive capabilities (Theory of Mind, Goal Alignment). Two enrichments added to existing coordination claims with specific evidence from agent-based modeling. All claims rated experimental (single paper, agent-based simulation evidence). Direct validation of simplicity-first architecture thesis and operationalizable implementation guidance for Theory of Mind in multi-agent systems."
 ---
 
 ## Content
