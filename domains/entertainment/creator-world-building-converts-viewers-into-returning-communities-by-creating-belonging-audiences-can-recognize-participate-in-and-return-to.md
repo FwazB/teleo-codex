@@ -32,6 +32,12 @@ The craft pillar of ExchangeWire's 2026 framework describes the underlying produ
 
 Rated experimental because: the evidence is industry analysis and qualitative characterization. No systematic data on whether world-building creators show higher retention rates than non-world-building creators at equivalent reach levels. The claim describes an observed pattern and practitioner framework, not a controlled causal finding.
 
+
+### Additional Evidence (extend)
+*Source: [[2024-10-01-jams-eras-tour-worldbuilding-prismatic-liveness]] | Added: 2026-03-15 | Extractor: anthropic/claude-sonnet-4.5*
+
+Academic musicologists are now analyzing major concert tours using worldbuilding frameworks, treating live performance as narrative infrastructure. The Eras Tour demonstrates specific worldbuilding mechanisms: 'intricate and expansive worldbuilding employs tools ranging from costume changes to transitions in scenery, while lighting effects contrast with song- and era-specific video projections.' The tour's structure around distinct 'eras' creates persistent narrative scaffolding that audiences use to organize their own life experiences—'audiences see themselves reflected in Swift's evolution.' This produces what participants describe as 'church-like' communal experiences where 'it's all about community and being part of a movement,' filling the gap of 'society craving communal experiences amid increasing isolation.' The 3-hour concert functions as 'the soundtrack of millions of lives' by providing narrative architecture that coordinates shared meaning at scale.
+
 ---
 
 Relevant Notes:
