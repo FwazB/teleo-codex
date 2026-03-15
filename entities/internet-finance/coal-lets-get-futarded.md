@@ -80,6 +80,6 @@ This proposal represents a comprehensive transition from experimental memecoin t
 ## Relationship to KB
 - [[coal]] — parent entity
 - [[futardio]] — governance platform
-- [[MetaDAO]] — source of airdrop recipients
+- MetaDAO — source of airdrop recipients
 - [[futarchy-governed-meme-coins-attract-speculative-capital-at-scale]] — exemplifies governance model
 - [[futarchy-daos-require-mintable-governance-tokens-because-fixed-supply-treasuries-exhaust-without-issuance-authority-forcing-disruptive-token-architecture-migrations]] — demonstrates supply expansion mechanism
