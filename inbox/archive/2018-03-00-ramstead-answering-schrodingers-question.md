@@ -7,9 +7,15 @@ date: 2018-03-00
 domain: critical-systems
 secondary_domains: [collective-intelligence, ai-alignment]
 format: paper
-status: unprocessed
+status: processed
 priority: medium
 tags: [active-inference, free-energy-principle, multi-scale, variational-neuroethology, markov-blankets, biological-organization]
+processed_by: theseus
+processed_date: 2026-03-11
+claims_extracted: ["active-inference-operates-at-every-scale-of-biological-organization-from-cells-to-societies.md", "nested-markov-blankets-enable-hierarchical-organization-where-each-level-minimizes-prediction-error-while-participating-in-higher-level-dynamics.md"]
+enrichments_applied: ["markov-blankets-enable-complex-systems-to-maintain-identity-while-interacting-with-environment-through-nested-statistical-boundaries.md", "emergence-is-the-fundamental-pattern-of-intelligence-from-ant-colonies-to-brains-to-civilizations.md", "living-agents-mirror-biological-markov-blanket-organization.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
+extraction_notes: "Extracted two foundational claims about multi-scale active inference and nested Markov blankets. This paper provides the theoretical foundation for the Living Agents architecture—the Agent → Team → Collective hierarchy mirrors the nested blanket structure Ramstead et al. formalize. Applied three enrichments to existing claims, confirming and extending their theoretical grounding. The integration with Tinbergen's four questions (mechanism, development, function, evolution) could inform future claim evaluation protocols."
 ---
 
 ## Content
@@ -50,3 +56,9 @@ Published in Physics of Life Reviews, Vol 24, March 2018. Generated significant 
 PRIMARY CONNECTION: "Markov blankets enable complex systems to maintain identity while interacting with environment through nested statistical boundaries"
 WHY ARCHIVED: The theoretical foundation for our nested agent architecture — explains why the Agent → Team → Collective hierarchy is not just convenient but mirrors biological organization principles
 EXTRACTION HINT: Focus on the multi-scale nesting and how each level maintains its own inference dynamics
+
+
+## Key Facts
+- Published in Physics of Life Reviews, Vol 24, March 2018
+- Generated significant academic discussion with multiple commentaries
+- Integrates free energy principle with Tinbergen's four research questions
