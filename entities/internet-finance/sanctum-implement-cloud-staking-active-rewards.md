@@ -57,5 +57,5 @@ The 30M CLOUD allocation (3% of supply) is substantial, indicating Sanctum's com
 - [[sanctum]] — first governance decision
 - [[MetaDAOs Autocrat program implements futarchy through conditional token markets where proposals create parallel pass and fail universes settled by time-weighted average price over a three-day window]] — uses Autocrat v0.3
 - [[futarchy adoption faces friction from token price psychology proposal complexity and liquidity requirements]] — explicitly acknowledges and manages adoption friction
-- [[staking-lockups-mitigate-keynesian-beauty-contest-in-futarchy-by-forcing-long-term-holder-participation]] — mechanism rationale
-- [[active-staking-rewards-incentivize-futarchy-participation-by-compensating-governance-effort-with-token-distributions]] — mechanism rationale
+- staking-lockups-mitigate-keynesian-beauty-contest-in-futarchy-by-forcing-long-term-holder-participation — mechanism rationale
+- active-staking-rewards-incentivize-futarchy-participation-by-compensating-governance-effort-with-token-distributions — mechanism rationale
