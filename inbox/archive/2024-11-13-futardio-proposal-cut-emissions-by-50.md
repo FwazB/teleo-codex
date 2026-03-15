@@ -6,9 +6,13 @@ url: "https://www.futard.io/proposal/6LcxhHS3JvDtbS1GoQS18EgH5Pzf7AnqQpR7D4HxmWp
 date: 2024-11-13
 domain: internet-finance
 format: data
-status: unprocessed
+status: null-result
 tags: [futardio, metadao, futarchy, solana, governance]
 event_type: proposal
+processed_by: rio
+processed_date: 2026-03-11
+extraction_model: "anthropic/claude-sonnet-4.5"
+extraction_notes: "Source is a futarchy governance proposal for Coal token emission schedule. Extracted as decision_market entity (the proposal itself) and created parent entity for Coal project. No novel claims about futarchy mechanisms - this is a straightforward application of existing governance patterns. The shift from algorithmic to market-driven emission control is notable but represents implementation of known futarchy principles rather than new mechanism insight."
 ---
 
 ## Proposal Details
@@ -66,3 +70,10 @@ A follow-up decision market will be held in early January, approximately two mon
 - Autocrat version: 0.3
 - Completed: 2024-11-17
 - Ended: 2024-11-17
+
+
+## Key Facts
+- Coal token emission rate reduced from 15.625 to 7.8125 per minute (2024-11-17)
+- Coal annual inflation reduced from ~110% to ~56% (2024-11-17)
+- Coal completed 6 halvings before governance transition
+- Coal proposal 6LcxhHS3JvDtbS1GoQS18EgH5Pzf7AnqQpR7D4HxmWpy passed (2024-11-17)
