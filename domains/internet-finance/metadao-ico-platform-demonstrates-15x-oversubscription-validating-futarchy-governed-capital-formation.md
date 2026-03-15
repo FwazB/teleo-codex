@@ -30,6 +30,12 @@ The convergence toward lower volatility in recent launches (Ranger, Solomon, Pay
 ## Limitations
 The source presents no failure cases despite eight ICOs, which suggests either selection bias in reporting or insufficient time for failures to materialize. The convergence toward lower volatility could indicate efficient pricing or could reflect declining speculative interest—longer observation periods needed to distinguish these hypotheses.
 
+
+### Additional Evidence (extend)
+*Source: [[2025-10-14-futardio-launch-avici]] | Added: 2026-03-15*
+
+Avici achieved 17x oversubscription ($34.2M committed vs $2M target), exceeding the previously documented 15x benchmark and demonstrating continued strong market demand for futarchy-governed raises.
+
 ---
 
 Relevant Notes:

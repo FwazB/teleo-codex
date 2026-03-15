@@ -6,9 +6,13 @@ url: "https://www.futard.io/launch/2rYvdtK8ovuSziJuy5gTTPtviY5CfTnW6Pps4pk7ehEq"
 date: 2025-10-14
 domain: internet-finance
 format: data
-status: unprocessed
+status: enrichment
 tags: [futardio, metadao, futarchy, solana]
 event_type: launch
+processed_by: rio
+processed_date: 2026-03-15
+enrichments_applied: ["metadao-ico-platform-demonstrates-15x-oversubscription-validating-futarchy-governed-capital-formation.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Launch Details
@@ -53,3 +57,11 @@ Token CA: [`BANKJmvhT8tiJRsBSS1n2HryMBPvT5Ze4HU95DUAmeta`](https://jup.ag/tokens
 - Version: v0.6
 - Final raise: $3,500,000.00
 - Closed: 2025-10-18
+
+
+## Key Facts
+- Avici DAO raised $34,230,976 committed against $2M target on futardio (Oct 14-18, 2025)
+- Avici final raise amount was $3,500,000
+- Avici token mint address: BANKJmvhT8tiJRsBSS1n2HryMBPvT5Ze4HU95DUAmeta
+- Avici launch address: 2rYvdtK8ovuSziJuy5gTTPtviY5CfTnW6Pps4pk7ehEq
+- Avici uses futardio platform version v0.6
