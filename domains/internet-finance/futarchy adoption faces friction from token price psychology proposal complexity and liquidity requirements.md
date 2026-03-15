@@ -40,6 +40,12 @@ Optimism futarchy achieved 430 active forecasters and 88.6% first-time governanc
 
 Sanctum's Wonder proposal failure reveals a new friction: team conviction vs. market verdict on strategic pivots. The team had strong conviction ('I want to build the right introduction to crypto: the app we all deserve, but no one is building') backed by market comparables (Phantom $3B, Jupiter $1.7B, MetaMask $320M fees) and team track record (safeguarding $1B+, making futarchy fun). Yet futarchy rejected the proposal. The team reserved 'the right to change details of the prospective features or go-to-market if we deem it better for the product' but submitted the core decision to futarchy, suggesting uncertainty about whether futarchy should govern strategic direction or just treasury/operations. This creates a new adoption friction: uncertainty about futarchy's appropriate scope (operational vs. strategic decisions) and whether token markets can accurately price founder conviction and domain expertise on product strategy.
 
+
+### Additional Evidence (confirm)
+*Source: [[2024-06-22-futardio-proposal-thailanddao-event-promotion-to-boost-deans-list-dao-engageme]] | Added: 2026-03-15 | Extractor: anthropic/claude-sonnet-4.5*
+
+Dean's List ThailandDAO proposal included complex mechanics (token lockup multipliers, governance power calculations, leaderboard dynamics, multi-phase rollout with feedback sessions, payment-in-DEAN options at 10% discount) that increased evaluation friction. Despite favorable economics (16x projected FDV increase, $15K cost, 3% threshold), the proposal failed to attract trading volume. The proposal's own analysis noted the 3% requirement was 'small compared to the projected FDV increase' and 'achievable,' yet market participants did not engage, confirming that proposal complexity creates adoption barriers even when valuations are attractive.
+
 ---
 
 Relevant Notes:
