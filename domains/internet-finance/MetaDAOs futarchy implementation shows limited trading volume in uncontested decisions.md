@@ -29,6 +29,12 @@ Optimism's futarchy experiment achieved 5,898 total trades from 430 active forec
 
 FitByte ICO attracted only $23 in total commitments against a $500,000 target before entering refund status. This represents an extreme case of limited participation in a futarchy-governed decision. The conditional markets had essentially zero liquidity, making price discovery impossible and demonstrating that futarchy mechanisms require minimum participation thresholds to function. When a proposal is clearly weak (no technical details, no partnerships, ambitious claims without evidence), the market doesn't trade—it simply doesn't participate, leading to immediate refund rather than price-based rejection.
 
+
+### Additional Evidence (extend)
+*Source: [[2024-06-22-futardio-proposal-thailanddao-event-promotion-to-boost-deans-list-dao-engageme]] | Added: 2026-03-15 | Extractor: anthropic/claude-sonnet-4.5*
+
+Dean's List ThailandDAO proposal (DgXa6gy7nAFFWe8VDkiReQYhqe1JSYQCJWUBV8Mm6aM) failed on 2024-06-25 despite projecting 16x FDV increase with only 3% TWAP threshold required. The proposal explicitly calculated that $73.95 per-participant value creation across 50 participants would meet the threshold, yet failed to attract sufficient trading volume. This extends the 'limited trading volume' pattern from uncontested decisions to contested-but-favorable proposals, suggesting the participation problem is broader than initial observations indicated.
+
 ---
 
 Relevant Notes:
