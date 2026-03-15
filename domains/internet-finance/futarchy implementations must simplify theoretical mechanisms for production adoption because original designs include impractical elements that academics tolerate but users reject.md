@@ -41,6 +41,12 @@ This pattern is general. Since [[futarchy adoption faces friction from token pri
 
 MetaDAO's Autocrat v0.1 simplified by making proposal slots configurable and reducing default duration to 3 days. The proposer explicitly framed this as enabling 'quicker feedback loops,' suggesting the original implementation's fixed duration was a practical barrier to adoption.
 
+
+### Additional Evidence (confirm)
+*Source: [[2024-08-03-futardio-proposal-approve-q3-roadmap]] | Added: 2026-03-15*
+
+MetaDAO's roadmap included 'cardboard cutout' design phase for grants product, explicitly gathering requirements from both prospective DAO users and decision market traders before implementation. This user-centered design approach demonstrates practical adaptation of futarchy theory to real user needs.
+
 ---
 
 Relevant Notes:

@@ -46,6 +46,12 @@ Sanctum's Wonder proposal failure reveals a new friction: team conviction vs. ma
 
 Dean's List ThailandDAO proposal included complex mechanics (token lockup multipliers, governance power calculations, leaderboard dynamics, multi-phase rollout with feedback sessions, payment-in-DEAN options at 10% discount) that increased evaluation friction. Despite favorable economics (16x projected FDV increase, $15K cost, 3% threshold), the proposal failed to attract trading volume. The proposal's own analysis noted the 3% requirement was 'small compared to the projected FDV increase' and 'achievable,' yet market participants did not engage, confirming that proposal complexity creates adoption barriers even when valuations are attractive.
 
+
+### Additional Evidence (confirm)
+*Source: [[2024-08-03-futardio-proposal-approve-q3-roadmap]] | Added: 2026-03-15*
+
+MetaDAO's Q3 roadmap explicitly prioritized UI performance improvements, targeting reduction of page load times from 14.6 seconds to 1 second. This 93% reduction target indicates that user experience friction was severe enough to warrant top-level roadmap inclusion alongside product launches and team building.
+
 ---
 
 Relevant Notes:

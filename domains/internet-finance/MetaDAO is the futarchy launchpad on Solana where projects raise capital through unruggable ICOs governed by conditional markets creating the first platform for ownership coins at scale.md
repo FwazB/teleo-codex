@@ -91,6 +91,12 @@ FutureDAO's token migrator extends the unruggable ICO concept to community takeo
 
 MetaDAO ICO platform processed 8 projects from April 2025 to January 2026, raising $25.6M against $390M in committed demand (15x oversubscription). Platform generated $57.3M in Assets Under Futarchy and $1.5M in fees from $300M trading volume. Individual project performance: Avici 21x peak/7x current, Omnipair 16x peak/5x current, Umbra 8x peak/3x current with $154M committed for $3M raise (51x oversubscription). Recent launches (Ranger, Solomon, Paystream, ZKLSOL, Loyal) show convergence toward lower volatility with maximum 30% drawdown from launch.
 
+
+### Additional Evidence (extend)
+*Source: [[2024-08-03-futardio-proposal-approve-q3-roadmap]] | Added: 2026-03-15*
+
+MetaDAO Q3 2024 roadmap prioritized launching a market-based grants product as the primary objective, with specific targets to launch 5 organizations and process 8 proposals through the product. This represents an expansion from pure ICO functionality to grants decision-making, demonstrating futarchy's application to capital allocation beyond fundraising.
+
 ---
 
 Relevant Notes:
