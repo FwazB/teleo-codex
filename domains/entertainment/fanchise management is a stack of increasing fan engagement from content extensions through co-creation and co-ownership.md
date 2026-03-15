@@ -29,6 +29,12 @@ Claynosaurz-Mediawan production implements the co-creation layer through three s
 
 Claynosaurz-Mediawan partnership provides concrete implementation of the co-creation layer: (1) sharing storyboards with community during development, (2) sharing portions of scripts for community input, and (3) featuring community-owned digital collectibles within series episodes. This moves beyond abstract 'co-creation' to specific mechanisms. The partnership was secured after the community demonstrated 450M+ views and 530K+ subscribers, showing how proven co-ownership (collectible holders) and content consumption metrics enable progression to co-creation with major studios (Mediawan Kids & Family). The 39-episode series targets kids 6-12 with YouTube-first distribution, suggesting co-creation models are viable at commercial scale with traditional media partners.
 
+
+### Additional Evidence (confirm)
+*Source: [[2024-08-01-variety-indie-streaming-dropout-nebula-critical-role]] | Added: 2026-03-15 | Extractor: anthropic/claude-sonnet-4.5*
+
+Dropout, Nebula, and Critical Role all serve niche audiences with high willingness-to-pay through community-driven (not algorithm-driven) discovery. Critical Role's Beacon explicitly segments content by engagement level: some YouTube/Twitch-first (broad reach), some Beacon-exclusive (high engagement), some early access on Beacon (intermediate engagement). This tiered access structure maps directly to the fanchise stack concept, with free content as entry point and owned-platform subscriptions as higher engagement tier. Nebula's ~2/3 annual membership rate indicates subscribers making deliberate, high-commitment choices rather than casual consumption.
+
 ---
 
 Relevant Notes:
