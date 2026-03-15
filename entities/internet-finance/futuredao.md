@@ -23,5 +23,6 @@ FutureDAO is a market-governed decentralized organization building the Future Pr
 - **2024-06-05** — futuredao-token-migrator proposal passed: Approved $12,000 USDC development budget for token migration tool with 60% presale success threshold and tiered fee structure (2% for <$1M FDMC, 1.5% for <$5M, 1% for <$20M) distributed to Champions NFT stakers
 - **2024-06-08** — Token Migrator proposal completed and ended
 
+- **2024-08-30** — Proposed $25,000 budget for Pre-Governance Mandates tool development and entry into Solana Radar Hackathon (September 1 - October 8, 2024). Tool combines multi-criteria decision-making engine with customizable surveys and Web3 integration to facilitate pre-governance community engagement. Proposal passed 2024-09-02.
 ## Relationship to KB
 FutureDAO extends [[MetaDAO is the futarchy launchpad on Solana where projects raise capital through unruggable ICOs governed by conditional markets creating the first platform for ownership coins at scale]] by applying conditional market logic to community takeovers of existing projects rather than just initial launches. The token migrator uses [[SPL-404-enables-fungible-NFT-swap-revenue-for-DAOs-by-bridging-governance-tokens-and-NFT-liquidity-on-Solana]] to distribute migration fees to staked NFT holders.
