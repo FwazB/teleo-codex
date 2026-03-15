@@ -7,9 +7,13 @@ date: 2025-08-07
 domain: ai-alignment
 secondary_domains: [critical-systems]
 format: paper
-status: unprocessed
+status: null-result
 priority: high
 tags: [arrows-theorem, machine-intelligence, impossibility, Legg-Hutter, Chollet-ARC, formal-proof]
+processed_by: theseus
+processed_date: 2026-03-15
+extraction_model: "anthropic/claude-sonnet-4.5"
+extraction_notes: "LLM returned 2 claims, 2 rejected by validator"
 ---
 
 ## Content
@@ -41,3 +45,10 @@ No agent-environment-based MIM simultaneously satisfies analogs of Arrow's fairn
 PRIMARY CONNECTION: universal alignment is mathematically impossible because Arrows impossibility theorem applies to aggregating diverse human preferences into a single coherent objective
 WHY ARCHIVED: Fourth independent impossibility tradition — extends Arrow's theorem from alignment to intelligence measurement itself
 EXTRACTION HINT: Focus on the extension from preference aggregation to intelligence measurement and what this means for alignment targets
+
+
+## Key Facts
+- Oswald, Ferguson & Bringsjord published formal proof at AGI 2025 (Conference on Artificial General Intelligence)
+- Paper appears in Springer LNCS vol. 16058
+- Proof covers Legg-Hutter Intelligence and Chollet's Intelligence Measure (ARC)
+- Full paper is paywalled at Springer
