@@ -29,6 +29,12 @@ For multi-agent knowledge base systems: when all agents share an anticipation of
 
 This suggests creating explicit "collective objectives" files that all agents read to reinforce shared protentions and strengthen coordination.
 
+
+### Additional Evidence (extend)
+*Source: [[2021-06-29-kaufmann-active-inference-collective-intelligence]] | Added: 2026-03-15 | Extractor: anthropic/claude-sonnet-4.5*
+
+Kaufmann et al. (2021) provide agent-based modeling evidence that Theory of Mind — the ability to model other agents' internal states — creates shared anticipatory structures that enable coordination. Their simulations show that agents with Theory of Mind coordinate more effectively than baseline active inference agents, and that this capability provides complementary coordination mechanisms to Goal Alignment. The paper demonstrates that 'stepwise cognitive transitions increase system performance by providing complementary mechanisms' for coordination, with Theory of Mind being one such transition. This operationalizes the abstract concept of 'shared anticipatory structures' as a concrete agent capability: modeling other agents' beliefs and uncertainty.
+
 ---
 
 Relevant Notes:
