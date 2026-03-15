@@ -28,6 +28,12 @@ The mechanism is structural: the healthcare system's inability or unwillingness 
 
 The causal direction could be questioned — do financially struggling individuals become caregivers, or does caregiving cause financial struggle? However, the AARP data shows these impacts occurring *during* caregiving, and the mechanism (lost work hours, stopped savings, added expenses) is direct and observable.
 
+
+### Additional Evidence (confirm)
+*Source: [[2025-07-24-aarp-caregiving-crisis-63-million]] | Added: 2026-03-15*
+
+AARP 2025 documents that nearly half of caregivers experienced at least one major financial impact: taking on debt, stopping savings, or being unable to afford food. With 63 million Americans in caregiving roles averaging 18 hours/week, this represents a massive wealth transfer from working-age families to cover elder care that the formal system doesn't provide.
+
 ---
 
 Relevant Notes:

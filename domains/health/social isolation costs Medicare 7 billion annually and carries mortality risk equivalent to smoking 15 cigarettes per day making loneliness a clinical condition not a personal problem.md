@@ -23,6 +23,12 @@ Loneliness exists at the intersection of clinical medicine and social infrastruc
 
 Japan's LTCI system addresses the care infrastructure gap that the US relies on unpaid family labor ($870B annually) to fill. The system provides both facility-based and home-based care chosen by beneficiaries, integrating medical care with welfare services. This infrastructure directly addresses the social isolation problem by providing professional care delivery rather than relying on family members who may be geographically distant or unable to provide adequate care. Japan's solution demonstrates that treating long-term care as a social insurance problem rather than a family responsibility creates the infrastructure needed to address isolation at scale.
 
+
+### Additional Evidence (extend)
+*Source: [[2025-07-24-aarp-caregiving-crisis-63-million]] | Added: 2026-03-15*
+
+Caregivers themselves become socially isolated as a direct consequence of caregiving responsibilities. With 63 million Americans providing an average 18 hours/week of unpaid care, and more than 13 million struggling to care for their own health, the caregiving role creates a structural pathway to social isolation. This compounds the $7B Medicare cost: not only are isolated elderly people costly, but the caregiving system creates new isolated individuals from the working-age population.
+
 ---
 
 Relevant Notes:
