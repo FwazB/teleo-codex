@@ -25,6 +25,12 @@ The most troubling signal is that the largest increase in suicide rates has occu
 
 Progress should mean happier, healthier populations, not merely more material possessions. Since [[Americas declining life expectancy is driven by deaths of despair concentrated in populations and regions most damaged by economic restructuring since the 1980s]], the US reversal in life expectancy is the empirical confirmation that modernization without psychosocial infrastructure produces net harm past a critical threshold.
 
+
+### Additional Evidence (extend)
+*Source: [[2021-02-00-pmc-japan-ltci-past-present-future]] | Added: 2026-03-15 | Extractor: anthropic/claude-sonnet-4.5*
+
+Japan's LTCI system explicitly shifted the burden of long-term care from family caregiving to social solidarity through mandatory insurance. Implemented in 2000, the system covers 5+ million elderly (17% of 65+ population) and integrates medical care with welfare services. This represents a deliberate policy choice to replace family-based care obligations with state-organized insurance, improving access and reducing financial burden on families while operating under extreme demographic pressure (28.4% of population 65+, rising to 40% by 2040-2050). The system's 25-year track record demonstrates that this transition from family to state/market structures is both viable and durable at national scale.
+
 ---
 
 Relevant Notes:
