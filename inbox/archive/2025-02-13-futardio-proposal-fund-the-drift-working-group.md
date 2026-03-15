@@ -6,9 +6,12 @@ url: "https://www.futard.io/proposal/6TkkCy26HCqxWGt1QgfhFHc6ASikRjk74Gkk4Wfyd7w
 date: 2025-02-13
 domain: internet-finance
 format: data
-status: unprocessed
+status: enrichment
 tags: [futardio, metadao, futarchy, solana, governance]
 event_type: proposal
+processed_by: rio
+processed_date: 2026-03-15
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Proposal Details
@@ -94,3 +97,13 @@ The DWG will be led by Socrates, bringing 3+ years of crypto marketing expertise
 - Autocrat version: 0.3
 - Completed: 2025-02-16
 - Ended: 2025-02-16
+
+
+## Key Facts
+- Drift Working Group proposal account: 6TkkCy26HCqxWGt1QgfhFHc6ASikRjk74Gkk4Wfyd7wR
+- Drift Working Group proposal number: 2 on futard.io
+- Drift Working Group budget: 50,000 DRIFT total (15,400 per month for 3 months, 3,800 for initiatives)
+- Drift Working Group team structure: 1 lead (5,000 DRIFT/month) + 4 members (2,600 DRIFT/month each)
+- Drift Working Group lead: Socrates, 3+ years crypto marketing experience
+- Drift Working Group fund management: 2/3 multisig (lead + two Drift team members)
+- Drift Working Group proposal completed: 2025-02-16
