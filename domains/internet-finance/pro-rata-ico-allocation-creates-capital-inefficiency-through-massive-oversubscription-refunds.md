@@ -34,6 +34,12 @@ The lower volatility in recent launches could reflect declining speculative inte
 
 Solomon's 51x oversubscription ($102.9M committed vs $8M accepted) required returning $94.9M to participants, demonstrating the capital inefficiency of oversubscribed raises even when the platform caps final acceptance.
 
+
+### Additional Evidence (confirm)
+*Source: [[2026-03-09-futarddotio-x-archive]] | Added: 2026-03-16*
+
+The 220x oversubscription on Futardio's first raise means ~$10.95M had to be refunded through automated pro-rata allocation, demonstrating the capital inefficiency at extreme scale. The automated refund mechanism handled this cleanly but the capital was temporarily locked.
+
 ---
 
 Relevant Notes:

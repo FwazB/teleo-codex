@@ -115,6 +115,12 @@ Umbra raised $3M through MetaDAO's futard.io platform (Oct 6-10, 2025) with $154
 
 Q4 2025 achieved 6 ICO launches raising $18.7M with several exceeds exceeding minimums by tens of millions in deposits. Total futarchy marketcap reached $219M with $69M in non-META tokens showing ecosystem diversification beyond the platform token. First profitable quarter validates the business model at scale.
 
+
+### Additional Evidence (extend)
+*Source: [[2026-03-09-futarddotio-x-archive]] | Added: 2026-03-16*
+
+Futardio extends MetaDAO's infrastructure to permissionless launches, demonstrating that the Autocrat program can scale beyond curated ICOs. The architecture separates the protocol layer (MetaDAO/Autocrat) from the application layer (Futardio), with Futardio handling anyone-can-launch while MetaDAO maintains curated quality.
+
 ---
 
 Relevant Notes:
