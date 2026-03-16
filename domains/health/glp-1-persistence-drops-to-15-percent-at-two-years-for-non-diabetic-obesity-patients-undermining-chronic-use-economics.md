@@ -49,7 +49,7 @@ No data yet on whether payment model affects persistence—does being in an MA p
 
 
 ### Additional Evidence (extend)
-*Source: [[2025-11-06-trump-novo-lilly-glp1-price-deals-medicare]] | Added: 2026-03-16*
+*Source: 2025-11-06-trump-novo-lilly-glp1-price-deals-medicare | Added: 2026-03-16*
 
 The $50/month out-of-pocket maximum for Medicare beneficiaries (starting April 2026 for tirzepatide) removes most financial barriers to persistence for the eligible population. Lower-income patients show higher discontinuation rates, suggesting affordability drives persistence. The OOP cap may improve persistence rates specifically in Medicare, though this remains untested.
 
