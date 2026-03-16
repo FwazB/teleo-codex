@@ -57,15 +57,21 @@ Dean's List treasury proposal passed despite requiring active market participati
 
 
 ### Additional Evidence (extend)
-*Source: [[2025-01-14-futardio-proposal-should-deans-list-dao-update-the-liquidity-fee-structure]] | Added: 2026-03-15*
+*Source: 2025-01-14-futardio-proposal-should-deans-list-dao-update-the-liquidity-fee-structure | Added: 2026-03-15*
 
 Dean's List DAO fee structure proposal passed despite requiring traders to actively migrate to new pools and accept 20x higher fees (0.25% to 5%). The proposal explicitly acknowledged potential 20-30% volume decrease but passed anyway, suggesting the market priced the net treasury benefit (~$19k-25k annual growth) as worth the migration friction. This demonstrates that futarchy can approve proposals with significant user friction when the economic benefit is clear.
 
 
 ### Additional Evidence (extend)
-*Source: [[2025-01-14-futardio-proposal-should-deans-list-dao-update-the-liquidity-fee-structure]] | Added: 2026-03-16*
+*Source: 2025-01-14-futardio-proposal-should-deans-list-dao-update-the-liquidity-fee-structure | Added: 2026-03-16*
 
 Dean's List DAO proposal passed with TWAP threshold requiring only 3% MCAP increase ($307,855 vs $298,889 baseline), suggesting the market viewed the fee increase as marginally positive but not strongly so. The conservative 3% threshold indicates either low participation or weak conviction despite clear revenue projections showing 20x fee increase.
+
+
+### Additional Evidence (confirm)
+*Source: [[2024-07-18-futardio-proposal-enhancing-the-deans-list-dao-economic-model]] | Added: 2026-03-16*
+
+The Dean's List proposal passed futarchy governance despite requiring complex multi-step economic modeling (FDV projections, TWAP calculations, sell pressure estimates) that most token holders would not independently verify. The 5.33% projected FDV increase exceeded the 3% TWAP requirement, suggesting the proposal's passage reflected trust in the model rather than independent market validation of the buyback mechanics.
 
 ---
 
