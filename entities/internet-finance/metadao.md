@@ -65,6 +65,7 @@ The futarchy governance protocol on Solana. Implements decision markets through 
 - **2024-01-24** — Proposed AMM program to replace CLOB markets, addressing liquidity fragmentation and state rent costs (Proposal CF9QUBS251FnNGZHLJ4WbB2CVRi5BtqJbCqMi47NX1PG)
 - **2024-01-29** — AMM proposal passed with 400 META on approval and 800 META on completion budget
 - **2024-08-31** — Passed proposal to enter services agreement with Organization Technology LLC, creating US entity vehicle for paying contributors with $1.378M annualized burn rate. Entity owns no IP (all owned by MetaDAO LLC) and cannot encumber MetaDAO LLC. Agreement cancellable with 30-day notice or immediately for material breach.
+- **2024-03-19** — Colosseum proposes $250,000 OTC acquisition of META with TWAP-based pricing (market price up to $850, voided above $1,200), 20% immediate unlock and 80% 12-month linear vest. Proposal passed 2024-03-24. Includes commitment to sponsor DAO track ($50-80K prize pool) in next Solana hackathon after Renaissance at no cost to MetaDAO.
 ## Key Decisions
 | Date | Proposal | Proposer | Category | Outcome |
 |------|----------|----------|----------|---------|
