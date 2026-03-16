@@ -31,3 +31,21 @@
 
 **Sources archived:** 12 across five tracks (multi-organ protection, adherence, MA behavior, policy, counter-evidence)
 **Extraction candidates:** 8-10 claims including scope qualification of existing GLP-1 claim, VBC adherence paradox, MA prevention resistance, BALANCE model design, multi-organ protection thesis
+
+## Session 2026-03-16 — GLP-1 Adherence Interventions and AI-Healthcare Adoption
+
+**Question:** Can GLP-1 adherence interventions (digital behavioral support, lifestyle integration) close the adherence gap that makes capitated economics work — or does the math require price compression? Secondary: does Epic AI Charting's entry change the ambient scribe "beachhead" thesis?
+
+**Key finding:** Two findings from this session are the most significant in three sessions of GLP-1 research: (1) GLP-1 + digital behavioral support achieves equivalent weight loss at HALF the drug dose (Danish study) — changing the economics under capitation without waiting for generics; (2) GLP-1 alone is NO BETTER than placebo for preventing weight regain — only the medication + exercise combination produces durable change. These together reframe GLP-1s as behavioral catalysts, not standalone treatments. On the AI scribe side: Epic AI Charting (February 2026 launch) is the innovator's dilemma in reverse — the incumbent commoditizing the beachhead before standalone AI companies convert trust into higher-value revenue.
+
+**Pattern update:** Three sessions now converge on the same observation about the gap between VBC theory and practice. But this session adds a partial resolution: the CMS BALANCE model's dual payment mechanism (capitation adjustment + reinsurance) directly addresses the structural barriers identified in March 12. The attractor state may be closer to deliberate policy design than the organic market alignment I'd assumed. The policy architecture is being built explicitly. The question is no longer "will payment alignment create prevention incentives?" but "will BALANCE model implementation be substantive enough?"
+
+On clinical AI: a two-track story is emerging. Documentation AI (Abridge territory) is being commoditized by Epic's platform entry. Clinical reasoning AI (OpenEvidence) is scaling unimpeded to 20M monthly consultations. These are different competitive dynamics in the same clinical AI category.
+
+**Confidence shift:**
+- Belief 3 (structural misalignment): **partially resolved** — the BALANCE model's payment mechanism is explicitly designed to address the misalignment. Still needs implementation validation.
+- Belief 4 (atoms-to-bits): **reinforced for physical data, complicated for software** — digital behavioral support is the "bits" making GLP-1 "atoms" work (supports thesis). But Epic entry shows pure-software documentation AI is NOT defensible against platform incumbents (complicates thesis).
+- Existing GLP-1 claim: **needs further scope qualification** — the half-dose finding changes the economics under capitation if behavioral combination becomes implementation standard, independent of price compression.
+
+**Sources archived:** 9 across four tracks (GLP-1 digital adherence, BALANCE design, Epic AI Charting disruption, Abridge/OpenEvidence growth)
+**Extraction candidates:** 5-6 claims: GLP-1 as behavioral catalyst (not standalone), BALANCE dual-payment mechanism, Epic platform commoditization of documentation AI, Abridge platform pivot under pressure, OpenEvidence scale without outcomes data, ambient AI burnout mechanism (cognitive load, not just time)
