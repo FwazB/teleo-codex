@@ -7,9 +7,12 @@ date: 2026-03-00
 domain: internet-finance
 secondary_domains: []
 format: market-analysis
-status: unprocessed
+status: enrichment
 priority: medium
 tags: [solana, launchpads, pump-fun, metadao, capital-formation, token-launches, competitive-landscape]
+processed_by: rio
+processed_date: 2026-03-16
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -52,3 +55,15 @@ MetaDAO and Solanium are positioned as solutions — MetaDAO through futarchy pr
 PRIMARY CONNECTION: [[futarchy-governed permissionless launches require brand separation to manage reputational liability]]
 WHY ARCHIVED: Competitive landscape data positions MetaDAO's futarchy model against permissionless alternatives — survival rate data is the strongest argument for curation
 EXTRACTION HINT: Focus on the curation vs permissionless spectrum as a market structure claim — what does the 9M tokens / <0.5% survival rate tell us about where value accrues in capital formation?
+
+
+## Key Facts
+- Pump.fun generated $700M+ revenue since January 2024
+- Pump.fun launched 11M+ tokens
+- Pump.fun represented 70% of all Solana token launches at peak
+- Pump.fun bonding curve model: 1B tokens per launch, 800M to bonding curve
+- <0.5% of Pump.fun tokens survive 30 days
+- MetaDAO conducted 8 ICOs raising $25.6M with 15x oversubscription
+- Over 9 million tokens were launched on Solana in 2025
+- Bags.fm offers 1% perpetual revenue share on trading volume
+- Magic Eden operates NFT-focused launchpad with high selectivity
