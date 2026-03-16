@@ -7,10 +7,14 @@ date: 2026-02-01
 domain: entertainment
 secondary_domains: [internet-finance]
 format: report
-status: unprocessed
+status: null-result
 priority: high
 tags: [pudgy-penguins, community-owned-IP, tokenized-culture, mainstream-first, Web3-entertainment, IPO]
 flagged_for_rio: ["Token economics of community-owned IP at public market scale — PENGU tokenomics, Pengu ETF, IPO pathway"]
+processed_by: clay
+processed_date: 2026-03-16
+extraction_model: "anthropic/claude-sonnet-4.5"
+extraction_notes: "LLM returned 2 claims, 2 rejected by validator"
 ---
 
 ## Content
@@ -49,3 +53,20 @@ CoinDesk Research deep-dive on Pudgy Penguins as a blueprint for tokenized cultu
 PRIMARY CONNECTION: [[community ownership accelerates growth through aligned evangelism not passive holding]]
 WHY ARCHIVED: Most comprehensive data set on community-owned IP at scale; the mainstream-first strategy is a specific innovation worth capturing as a claim
 EXTRACTION HINT: Focus on the STRATEGY (mainstream-first funnel) and the TENSION (IPO vs community ownership). The numbers validate existing claims but the strategy and tension are novel.
+
+
+## Key Facts
+- Pudgy Penguins generated $13M+ in physical retail revenue through Walmart, Target, and Walgreens
+- Pudgy Penguins sold 1M+ physical units
+- Pudgy Penguins achieved 123% CAGR through 2025
+- Pudgy Penguins has 28.5K GIPHY uploads generating 65.1B views
+- PENGU token was airdropped to 6M+ wallets in December 2024
+- PENGU has 7%+ of meme token CEX volume share
+- 710M PENGU tokens unlock monthly for 36 months starting December 2025
+- Pudgy Penguins FDV is ~$1.1B at ~22x revenue
+- Pudgy Penguins distributed ~$1M in royalties to NFT holders
+- Pudgy Party achieved 500K+ downloads in 2 weeks
+- Pudgy World has 160K users
+- SEC acknowledged Pengu ETF structure in July 2025
+- Pudgy Penguins targets 2027 IPO
+- Pudgy Penguins is in 2000 Walmart stores and 2000 Walgreens locations

@@ -1,0 +1,35 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "mainstream-first-acquisition-funnels-outperform-crypto-first-funnels-for-community-owned-IP.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    },
+    {
+      "filename": "cultural-penetration-metrics-can-exceed-revenue-by-orders-of-magnitude-when-virality-precedes-monetization.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 2,
+    "kept": 0,
+    "fixed": 5,
+    "rejected": 2,
+    "fixes_applied": [
+      "mainstream-first-acquisition-funnels-outperform-crypto-first-funnels-for-community-owned-IP.md:set_created:2026-03-16",
+      "mainstream-first-acquisition-funnels-outperform-crypto-first-funnels-for-community-owned-IP.md:stripped_wiki_link:progressive-validation-through-community-building-reduces-de",
+      "mainstream-first-acquisition-funnels-outperform-crypto-first-funnels-for-community-owned-IP.md:stripped_wiki_link:community-ownership-accelerates-growth-through-aligned-evang",
+      "cultural-penetration-metrics-can-exceed-revenue-by-orders-of-magnitude-when-virality-precedes-monetization.md:set_created:2026-03-16",
+      "cultural-penetration-metrics-can-exceed-revenue-by-orders-of-magnitude-when-virality-precedes-monetization.md:stripped_wiki_link:information-cascades-create-power-law-distributions-in-cultu"
+    ],
+    "rejections": [
+      "mainstream-first-acquisition-funnels-outperform-crypto-first-funnels-for-community-owned-IP.md:missing_attribution_extractor",
+      "cultural-penetration-metrics-can-exceed-revenue-by-orders-of-magnitude-when-virality-precedes-monetization.md:missing_attribution_extractor"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-16"
+}
