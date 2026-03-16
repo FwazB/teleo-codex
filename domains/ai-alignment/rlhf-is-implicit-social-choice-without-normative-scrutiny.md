@@ -33,6 +33,12 @@ The paper's proposed solution—RLCHF with explicit social welfare functions—c
 
 RLCF makes the social choice mechanism explicit through the bridging algorithm (matrix factorization with intercept scores). Unlike standard RLHF which aggregates preferences opaquely through reward model training, RLCF's use of intercepts as the training signal is a deliberate choice to optimize for cross-partisan agreement—a specific social welfare function.
 
+
+### Additional Evidence (confirm)
+*Source: [[2026-02-00-an-differentiable-social-choice]] | Added: 2026-03-16*
+
+Comprehensive February 2026 survey by An & Du documents that contemporary ML systems implement social choice mechanisms implicitly across RLHF, participatory budgeting, and liquid democracy applications, with 18 identified open problems spanning incentive guarantees and pluralistic preference aggregation.
+
 ---
 
 Relevant Notes:
