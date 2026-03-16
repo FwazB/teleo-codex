@@ -42,6 +42,12 @@ SELECT trial exploratory analysis (N=17,604, median 41.8 months) shows semagluti
 
 Phase 3 trial shows semaglutide 2.4mg achieves 62.9% resolution of steatohepatitis without worsening fibrosis vs 34.3% placebo. Meta-analysis confirms GLP-1 RAs significantly increase histologic resolution of MASH, decrease liver fat deposition, improve hepatocellular ballooning, and reduce lobular inflammation. Some hepatoprotective benefits appear at least partly independent of weight loss, suggesting direct liver effects beyond metabolic improvement. This adds hepatic protection as a third major organ system (alongside cardiovascular and renal) where GLP-1s demonstrate protective effects.
 
+
+### Additional Evidence (confirm)
+*Source: [[2024-05-29-nejm-flow-trial-semaglutide-kidney-outcomes]] | Added: 2026-03-16*
+
+FLOW trial demonstrated 29% reduction in cardiovascular death (HR 0.71, 95% CI 0.56-0.89) and 18% lower risk of major cardiovascular events in a kidney-focused trial. The cardiovascular benefits emerged as secondary endpoints in a study designed for kidney outcomes, supporting the multi-organ protection thesis. Separate analysis in Nature Medicine showed additive benefits when combined with SGLT2 inhibitors.
+
 ---
 
 Relevant Notes:

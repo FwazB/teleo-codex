@@ -7,9 +7,13 @@ date: 2024-05-29
 domain: health
 secondary_domains: []
 format: paper
-status: unprocessed
+status: enrichment
 priority: high
 tags: [glp-1, semaglutide, CKD, kidney-disease, FLOW-trial, organ-protection]
+processed_by: vida
+processed_date: 2026-03-16
+enrichments_applied: ["semaglutide-reduces-kidney-disease-progression-24-percent-and-delays-dialysis-creating-largest-per-patient-cost-savings.md", "glp-1-multi-organ-protection-creates-compounding-value-across-kidney-cardiovascular-and-metabolic-endpoints.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -38,3 +42,11 @@ Additive benefits when used with SGLT2 inhibitors (separate analysis in Nature M
 PRIMARY CONNECTION: [[GLP-1 receptor agonists are the largest therapeutic category launch in pharmaceutical history but their chronic use model makes the net cost impact inflationary through 2035]]
 WHY ARCHIVED: Kidney protection is where GLP-1 downstream savings are largest per-patient — dialysis prevention is the economic mechanism most favorable to the VBC cost-saving thesis
 EXTRACTION HINT: Focus on the economic implications of slowed kidney decline for capitated payers, not just the clinical endpoint
+
+
+## Key Facts
+- FLOW trial had N=3,533 patients with type 2 diabetes and chronic kidney disease
+- Median follow-up was 3.4 years before early stopping
+- Trial was stopped at prespecified interim analysis due to efficacy
+- Dialysis costs approximately $90K+/year per patient in the US
+- Separate analysis in Nature Medicine showed additive benefits with SGLT2 inhibitors
