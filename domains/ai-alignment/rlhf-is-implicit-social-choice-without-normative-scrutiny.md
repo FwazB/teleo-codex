@@ -39,6 +39,12 @@ RLCF makes the social choice mechanism explicit through the bridging algorithm (
 
 Comprehensive February 2026 survey by An & Du documents that contemporary ML systems implement social choice mechanisms implicitly across RLHF, participatory budgeting, and liquid democracy applications, with 18 identified open problems spanning incentive guarantees and pluralistic preference aggregation.
 
+
+### Additional Evidence (confirm)
+*Source: [[2026-02-00-an-differentiable-social-choice]] | Added: 2026-03-16*
+
+An & Du's February 2026 comprehensive survey explicitly positions 'AI Alignment as Social Choice' as one of six core domains in differentiable social choice, with RLHF as the central example. The survey identifies 18 open problems spanning incentive guarantees, robustness, certification, and pluralistic preference aggregation—confirming that treating RLHF as social choice is now an established research paradigm, not a fringe claim.
+
 ---
 
 Relevant Notes:

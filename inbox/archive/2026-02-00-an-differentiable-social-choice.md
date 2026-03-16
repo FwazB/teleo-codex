@@ -15,6 +15,10 @@ processed_by: theseus
 processed_date: 2026-03-16
 enrichments_applied: ["rlhf-is-implicit-social-choice-without-normative-scrutiny.md", "single-reward-rlhf-cannot-align-diverse-preferences-because-alignment-gap-grows-proportional-to-minority-distinctiveness.md"]
 extraction_model: "anthropic/claude-sonnet-4.5"
+processed_by: theseus
+processed_date: 2026-03-16
+enrichments_applied: ["rlhf-is-implicit-social-choice-without-normative-scrutiny.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -62,3 +66,10 @@ EXTRACTION HINT: Focus on "RLHF is implicit social choice" and "impossibility as
 - Survey identifies 18 open problems in the field
 - Six interconnected domains surveyed: differentiable economics, neural social choice, AI alignment as social choice, participatory budgeting, liquid democracy, inverse mechanism learning
 - Field of differentiable social choice emerged within last 5 years
+
+
+## Key Facts
+- An & Du published 'Methods and Open Problems in Differentiable Social Choice' in February 2026
+- Survey identifies 18 open problems in differentiable social choice
+- Six domains surveyed: differentiable economics, neural social choice, AI alignment as social choice, participatory budgeting, liquid democracy, inverse mechanism learning
+- Field of differentiable social choice emerged within last 5 years according to survey authors
