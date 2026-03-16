@@ -41,6 +41,12 @@ ORE's HNT-ORE boost proposal demonstrates futarchy's strength in relative select
 
 ORE's three-tier boost multiplier system (vanilla stake, critical pairs, extended pairs) demonstrates futarchy's strength at relative ranking. The proposal doesn't require markets to predict absolute HNT-ORE liquidity outcomes, only to rank this boost against alternatives. Future proposals apply to tiers as wholes, further simplifying the ordinal comparison task.
 
+
+### Additional Evidence (extend)
+*Source: [[2026-03-05-futardio-launch-blockrock]] | Added: 2026-03-16*
+
+BlockRock explicitly argues futarchy works better for liquid asset allocation than illiquid VC: 'Futarchy governance works by letting markets price competing outcomes, but private VC deals are difficult to price with asymmetric information, long timelines, and binary outcomes. Liquid asset allocation for risk-adjusted returns gives futarchy the pricing efficiency it requires.' This identifies information asymmetry and timeline as the boundary conditions where futarchy pricing breaks down.
+
 ---
 
 Relevant Notes:
