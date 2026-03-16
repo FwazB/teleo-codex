@@ -65,6 +65,12 @@ The discontinuation problem is worse than just lost metabolic benefits - it crea
 
 Digital behavioral support may partially solve the persistence problem: UK study showed 11.53% weight loss with engagement vs 8% without at 5 months, suggesting the adherence paradox has a behavioral solution component. However, high withdrawal rates in non-engaged groups suggest this requires active participation, not passive app access.
 
+
+### Additional Evidence (extend)
+*Source: [[2026-02-01-cms-balance-model-details-rfa-design]] | Added: 2026-03-16*
+
+BALANCE Model's manufacturer-funded lifestyle support requirement directly addresses the persistence problem by mandating evidence-based programs for GI side effects, nutrition, and physical activity—the factors most associated with discontinuation. This shifts the cost of adherence support from payers to manufacturers.
+
 ---
 
 Relevant Notes:

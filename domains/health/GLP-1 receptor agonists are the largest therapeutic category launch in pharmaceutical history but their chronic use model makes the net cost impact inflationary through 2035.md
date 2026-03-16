@@ -77,6 +77,12 @@ WHO issued conditional recommendations (not full endorsements) for GLP-1s in obe
 
 Danish cohort achieved same weight loss outcomes (16.7% at 64 weeks) using HALF the typical semaglutide dose when paired with digital behavioral support, matching clinical trial results at 50% drug cost. If this half-dose protocol proves generalizable, it could fundamentally alter the inflationary cost trajectory by reducing per-patient drug spending while maintaining efficacy.
 
+
+### Additional Evidence (extend)
+*Source: [[2026-02-01-cms-balance-model-details-rfa-design]] | Added: 2026-03-16*
+
+BALANCE Model's dual payment mechanism (capitation adjustment + reinsurance) plus manufacturer-funded lifestyle support represents the first major policy attempt to address the chronic-use cost structure. The Medicare GLP-1 Bridge (July 2026) provides immediate price relief while full model architecture is built, indicating urgency around cost containment.
+
 ---
 
 Relevant Notes:

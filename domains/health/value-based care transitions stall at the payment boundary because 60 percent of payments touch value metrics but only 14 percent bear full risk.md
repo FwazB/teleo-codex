@@ -47,6 +47,12 @@ PACE represents the 100% risk endpoint—full capitation for all medical, social
 
 The BALANCE Model moves payment toward genuine risk by adjusting capitated rates for obesity and increasing government reinsurance for participating MA plans. This creates a direct financial incentive mechanism where plans profit from preventing obesity-related complications rather than just managing them. The model explicitly tests whether combining medication access with lifestyle supports under risk-bearing arrangements can shift the payment boundary.
 
+
+### Additional Evidence (extend)
+*Source: [[2026-02-01-cms-balance-model-details-rfa-design]] | Added: 2026-03-16*
+
+CMS BALANCE Model demonstrates policy recognition of the VBC misalignment by implementing capitation adjustment (paying plans MORE for obesity coverage) plus reinsurance (removing tail risk) rather than expecting prevention incentives to emerge from capitation alone. This is explicit structural redesign around the identified barriers.
+
 ---
 
 Relevant Notes:
