@@ -28,6 +28,12 @@ Post-election vindication translated into sustained product-market fit: monthly 
 
 Polymarket's 2024 election success triggered both state regulatory pushback (36 states filing amicus briefs) and aggressive CFTC defense through Chairman Selig's WSJ op-ed defending exclusive jurisdiction, demonstrating how market validation creates regulatory battlegrounds
 
+
+### Additional Evidence (extend)
+*Source: [[2026-02-00-prediction-market-jurisdiction-multi-state]] | Added: 2026-03-16*
+
+Polymarket's 2024 election success has created a regulatory backlash that threatens the entire prediction market industry. As of February 2026, a circuit split has emerged with Tennessee federal court ruling for federal preemption while Nevada, Massachusetts, and Maryland courts uphold state gaming authority. 36 states filed amicus briefs opposing federal preemption, signaling coordinated resistance to prediction market expansion. The vindication of prediction markets as forecasting tools has paradoxically accelerated regulatory crackdown.
+
 ---
 
 Relevant Notes:
