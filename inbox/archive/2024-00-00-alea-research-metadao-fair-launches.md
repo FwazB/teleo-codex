@@ -4,7 +4,7 @@ title: "Alea Research: MetaDAO's Fair Launch Model Analysis"
 url: https://alearesearch.substack.com/p/metadaos-fair-launches
 archived_date: 2024-00-00
 format: article
-status: processing
+status: unprocessed
 processed_date: 2024-03-11
 extraction_model: claude-3-7-sonnet-20250219
 enrichments:

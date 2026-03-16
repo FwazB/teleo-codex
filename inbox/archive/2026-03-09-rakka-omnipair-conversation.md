@@ -6,7 +6,7 @@ title: "OmniPair deep dive — mechanism design, competitive position, ecosystem
 date: 2026-03-09
 ingested: 2026-03-11
 ingested_by: rio
-status: processing
+status: unprocessed
 domain: internet-finance
 transcript_path: "~/.pentagon/voicenotes/transcripts/rakka.md"
 claims_extracted: []

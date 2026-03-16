@@ -6,7 +6,7 @@ date: 2026-02-21
 archived_by: rio
 tags: [omnipair, rate-controller, interest-rates, capital-fragmentation]
 domain: internet-finance
-status: unprocessed
+status: processed
 claims_extracted: []
 ---
 
