@@ -6,9 +6,13 @@ url: "https://www.futard.io/proposal/5qEyKCVyJZMFZSb3yxh6rQjqDYxASiLW7vFuuUTCYnb
 date: 2024-03-19
 domain: internet-finance
 format: data
-status: unprocessed
+status: enrichment
 tags: [futardio, metadao, futarchy, solana, governance]
 event_type: proposal
+processed_by: rio
+processed_date: 2026-03-16
+enrichments_applied: ["metadao-ico-platform-demonstrates-15x-oversubscription-validating-futarchy-governed-capital-formation.md", "vesting-with-immediate-partial-unlock-plus-linear-release-creates-alignment-while-enabling-liquidity-by-giving-investors-tradeable-tokens-upfront-and-time-locked-exposure.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Proposal Details
@@ -90,3 +94,11 @@ We won’t speculate on what the exact ROI will be to META in the short to mediu
 - Autocrat version: 0.1
 - Completed: 2024-03-24
 - Ended: 2024-03-24
+
+
+## Key Facts
+- META spot price on 2024-03-18 was $468.09
+- META circulating supply on 2024-03-18 was 17,421 tokens
+- Proposal 13 was created 2024-03-19 and completed 2024-03-24
+- The multisig address was FhJHnsCGm9JDAe2JuEvqr67WE8mD2PiJMUsmCTD1fDPZ with 5/7 threshold
+- 2,060 META was transferred to the multisig to accommodate price fluctuations, with excess returned to treasury
