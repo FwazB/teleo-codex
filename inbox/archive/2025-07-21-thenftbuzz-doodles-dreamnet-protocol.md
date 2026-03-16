@@ -7,11 +7,15 @@ date: 2025-07-21
 domain: entertainment
 secondary_domains: [internet-finance, ai-alignment]
 format: article
-status: unprocessed
+status: enrichment
 priority: high
 tags: [doodles, dreamnet, ai-narrative, community-governance, collaborative-storytelling, dood-token, web3-entertainment]
 flagged_for_theseus: ["AI-mediated narrative governance raises alignment questions: who benefits when AI selects which human contributions get amplified?"]
 flagged_for_rio: ["WorldState ledger as tokenized narrative infrastructure — revenue mechanics for collaborative creative work"]
+processed_by: clay
+processed_date: 2026-03-16
+enrichments_applied: ["community-co-creation-in-animation-production-includes-storyboard-sharing-script-collaboration-and-collectible-integration-as-specific-mechanisms.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -74,3 +78,13 @@ PRIMARY CONNECTION: [[community ownership accelerates growth through aligned eva
 WHY ARCHIVED: Most advanced community narrative governance model found — AI-mediated, market-reception-driven, token-incentivized. Represents the frontier of what community IP governance might become. The architectural critique (does market reception produce coherent narrative?) is itself a claim candidate.
 
 EXTRACTION HINT: Focus on the GOVERNANCE ARCHITECTURE — not just what DreamNet is, but what it ASSUMES about the relationship between market reception and narrative quality. The system assumes audience reception is a good filter for narrative worth. This assumption should be scrutinized against the KB's understanding of algorithmic content and meaning crisis.
+
+
+## Key Facts
+- Doodles is one of the top 10 Ethereum NFT collections by historical volume
+- $DOOD token launched May 2025 on Solana
+- $DOOD listed on Coinbase February 2026
+- DreamNet is in closed beta for Doodles NFT holders as of March 2026
+- 30% of $DOOD supply reserved for Doodles NFT holders
+- 13% of $DOOD supply allocated to AnimeDAO
+- Burnt Toast (Doodles artist) became CEO in 2025
