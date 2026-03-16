@@ -29,6 +29,12 @@ The timing is significant: this acceptance collapse occurred while major brands 
 ## Challenges
 The data is specific to creator content and may not generalize to all entertainment formats. Interactive AI experiences or AI-assisted (rather than AI-generated) content may face different acceptance dynamics. The surveys capture stated preferences, which may differ from revealed preferences in actual consumption behavior. The source material does not provide independent verification of the 60%→26% figure beyond eMarketer's citation of Billion Dollar Boy.
 
+
+### Additional Evidence (confirm)
+*Source: [[2026-01-01-koinsights-authenticity-premium-ai-rejection]] | Added: 2026-03-16*
+
+Deloitte 2024 Connected Consumer Survey found nearly 70% of respondents are concerned AI-generated content will be used to deceive them. Approximately half of consumers now believe they can recognize AI-written content, with many disengaging when brands appear to rely heavily on it in emotionally meaningful contexts.
+
 ---
 
 Relevant Notes:

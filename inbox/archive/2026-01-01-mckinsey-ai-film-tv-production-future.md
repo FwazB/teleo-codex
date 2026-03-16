@@ -7,9 +7,13 @@ date: 2026-01-01
 domain: entertainment
 secondary_domains: [teleological-economics]
 format: report
-status: unprocessed
+status: enrichment
 priority: high
 tags: [AI-production, value-redistribution, cost-collapse, disruption-economics, film-industry]
+processed_by: clay
+processed_date: 2026-03-16
+enrichments_applied: ["non-ATL production costs will converge with the cost of compute as AI replaces labor across the production chain.md", "media disruption follows two sequential phases as distribution moats fall first and creation moats fall second.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -52,3 +56,11 @@ Three major technology shifts each resulted in ~35% revenue contraction for incu
 PRIMARY CONNECTION: [[non-ATL production costs will converge with the cost of compute as AI replaces labor across the production chain]]
 WHY ARCHIVED: Authoritative financial projections ($60B redistribution, 35% contraction pattern) and the COUNTER-FINDING that distributors, not producers, capture most AI value
 EXTRACTION HINT: The distributor value capture finding is the most important — it complicates the "AI democratizes creation" narrative. Also: the 35% contraction pattern is a strong historical regularity worth claiming.
+
+
+## Key Facts
+- $60B annual revenue redistribution projected within five years of mass AI adoption in entertainment
+- $13.2B projected decline in US TV/film distribution revenues if open platforms capture additional 5% of viewing hours
+- $7.5B partial offset from increased open-platform revenues in same scenario
+- B5 Studios' Sean Bailey quoted: 'every single piece' of workflow from ideation to distribution will be significantly disrupted
+- McKinsey interviewed 20+ studio executives, producers, AI innovators, and academics for the report
