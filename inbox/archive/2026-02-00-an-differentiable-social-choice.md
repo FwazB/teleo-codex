@@ -7,10 +7,14 @@ date: 2026-02-01
 domain: ai-alignment
 secondary_domains: [mechanisms, collective-intelligence]
 format: paper
-status: unprocessed
+status: enrichment
 priority: medium
 tags: [differentiable-social-choice, learned-mechanisms, voting-rules, rlhf-as-voting, impossibility-as-tradeoff, open-problems]
 flagged_for_rio: ["Differentiable auctions and economic mechanisms — direct overlap with mechanism design territory"]
+processed_by: theseus
+processed_date: 2026-03-16
+enrichments_applied: ["rlhf-is-implicit-social-choice-without-normative-scrutiny.md", "single-reward-rlhf-cannot-align-diverse-preferences-because-alignment-gap-grows-proportional-to-minority-distinctiveness.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -40,8 +44,8 @@ Published February 2026. Comprehensive survey of differentiable social choice �
 **What I expected but didn't find:** No specific engagement with RLCF or bridging-based approaches. The paper is a survey, not a solution proposal.
 
 **KB connections:**
-- [[designing coordination rules is categorically different from designing coordination outcomes]] — differentiable social choice designs rules that learn outcomes
-- [[universal alignment is mathematically impossible because Arrows impossibility theorem applies]] — impossibility results become optimization constraints
+- designing coordination rules is categorically different from designing coordination outcomes — differentiable social choice designs rules that learn outcomes
+- universal alignment is mathematically impossible because Arrows impossibility theorem applies — impossibility results become optimization constraints
 
 **Extraction hints:** Claims about (1) RLHF as implicit social choice without normative scrutiny, (2) impossibility results as optimization trade-offs not brick walls, (3) differentiable mechanisms as learnable alternatives to designed ones.
 
@@ -51,3 +55,10 @@ Published February 2026. Comprehensive survey of differentiable social choice �
 PRIMARY CONNECTION: [[designing coordination rules is categorically different from designing coordination outcomes as nine intellectual traditions independently confirm]]
 WHY ARCHIVED: RLHF-as-social-choice framing + impossibility-as-optimization-tradeoff = new lens on our coordination thesis
 EXTRACTION HINT: Focus on "RLHF is implicit social choice" and "impossibility as optimization trade-off" — these are the novel framing claims
+
+
+## Key Facts
+- An & Du published comprehensive survey of differentiable social choice in February 2026
+- Survey identifies 18 open problems in the field
+- Six interconnected domains surveyed: differentiable economics, neural social choice, AI alignment as social choice, participatory budgeting, liquid democracy, inverse mechanism learning
+- Field of differentiable social choice emerged within last 5 years

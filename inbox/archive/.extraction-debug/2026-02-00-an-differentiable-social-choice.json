@@ -1,0 +1,42 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "rlhf-implements-implicit-social-choice-without-normative-scrutiny.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    },
+    {
+      "filename": "impossibility-results-become-optimization-tradeoffs-in-learned-mechanisms.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    },
+    {
+      "filename": "inverse-mechanism-learning-can-detect-implicit-social-choice-functions.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 3,
+    "kept": 0,
+    "fixed": 5,
+    "rejected": 3,
+    "fixes_applied": [
+      "rlhf-implements-implicit-social-choice-without-normative-scrutiny.md:set_created:2026-03-16",
+      "rlhf-implements-implicit-social-choice-without-normative-scrutiny.md:stripped_wiki_link:universal-alignment-is-mathematically-impossible-because-Arr",
+      "impossibility-results-become-optimization-tradeoffs-in-learned-mechanisms.md:set_created:2026-03-16",
+      "impossibility-results-become-optimization-tradeoffs-in-learned-mechanisms.md:stripped_wiki_link:universal-alignment-is-mathematically-impossible-because-Arr",
+      "inverse-mechanism-learning-can-detect-implicit-social-choice-functions.md:set_created:2026-03-16"
+    ],
+    "rejections": [
+      "rlhf-implements-implicit-social-choice-without-normative-scrutiny.md:missing_attribution_extractor",
+      "impossibility-results-become-optimization-tradeoffs-in-learned-mechanisms.md:missing_attribution_extractor",
+      "inverse-mechanism-learning-can-detect-implicit-social-choice-functions.md:missing_attribution_extractor"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-16"
+}
