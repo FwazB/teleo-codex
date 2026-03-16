@@ -6,7 +6,7 @@ url: https://x.com/PineAnalytics
 date: 2026-03-09
 domain: internet-finance
 format: tweet
-status: unprocessed
+status: enrichment
 tags: [metadao, analytics, futardio, decision-markets, governance-data, jupiter]
 linked_set: metadao-x-landscape-2026-03
 curator_notes: |
@@ -24,6 +24,10 @@ extraction_hints:
   - "Futardio launch metrics already partially archived — check for new data not in existing archive"
   - "Cross-reference with existing archives to avoid duplication"
 priority: medium
+processed_by: rio
+processed_date: 2026-03-16
+enrichments_applied: ["metadao-ico-platform-demonstrates-15x-oversubscription-validating-futarchy-governed-capital-formation.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 # @PineAnalytics X Archive (March 2026)
@@ -56,3 +60,13 @@ priority: medium
 ## Noise Filtered Out
 - Mostly retweets and community engagement
 - Original content is almost exclusively data-driven — very little opinion
+
+
+## Key Facts
+- Jupiter governance proposal: 303 views, 2 comments
+- MetaDAO futarchy equivalent: $40K volume, 122 trades
+- bankme token dropped 55% in 45 minutes
+- No MetaDAO ICO has gone below launch price as of Q4 2025
+- MetaDAO Q4 2025: 8 ICOs, $25.6M raised, $390M committed
+- MetaDAO Q4 2025: $300M AMM volume, $1.5M in fees
+- MetaDAO Q4 2025: 95% refund rate from oversubscription

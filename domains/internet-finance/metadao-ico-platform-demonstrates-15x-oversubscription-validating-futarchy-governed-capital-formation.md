@@ -62,21 +62,27 @@ Cloak raised only $1,455 against a $300,000 target (0.5% of target), entering re
 
 
 ### Additional Evidence (challenge)
-*Source: [[2026-03-05-futardio-launch-phonon-studio-ai]] | Added: 2026-03-16*
+*Source: 2026-03-05-futardio-launch-phonon-studio-ai | Added: 2026-03-16*
 
 Phonon Studio AI launch failed to reach its $88,888 target and entered refunding status, demonstrating that not all futarchy-governed raises succeed. The project had demonstrable traction (live product, 1000+ songs generated, functional token mechanics) but still failed to attract sufficient capital, suggesting futarchy capital formation success is not uniform across project types or market conditions.
 
 
 ### Additional Evidence (extend)
-*Source: [[2026-03-14-futardio-launch-nfaspace]] | Added: 2026-03-16*
+*Source: 2026-03-14-futardio-launch-nfaspace | Added: 2026-03-16*
 
 NFA.space launched on futard.io with $125,000 target, demonstrating futarchy-governed fundraising for physical art RWA marketplace. Project has pre-existing traction: 1,895 artists from 79 countries, 2,000+ artworks sold, $150,000 historical revenue, $5,000 MRR, 12.5% repeat purchase rate. This shows futarchy ICO platform attracting projects with demonstrated product-market fit, not just speculative launches.
 
 
 ### Additional Evidence (extend)
-*Source: [[2024-03-19-futardio-proposal-engage-in-250000-otc-trade-with-colosseum]] | Added: 2026-03-16*
+*Source: 2024-03-19-futardio-proposal-engage-in-250000-otc-trade-with-colosseum | Added: 2026-03-16*
 
 Colosseum's $250,000 OTC acquisition of META at market-determined pricing (TWAP if below $850, capped at $850 if below $1,200, void if above $1,200) with 20% immediate unlock and 80% vested over 12 months demonstrates institutional demand for futarchy-governed tokens. The proposal passed and included strategic partnership terms where Colosseum commits to sponsor MetaDAO in the next Solana hackathon DAO track ($50,000-$80,000 prize pool) at no cost, showing how futarchy-governed capital raises can bundle financial and strategic value.
+
+
+### Additional Evidence (confirm)
+*Source: [[2026-03-09-pineanalytics-x-archive]] | Added: 2026-03-16*
+
+Q4 2025 data: 8 ICOs raised $25.6M with $390M committed (15.2x oversubscription), 95% refund rate from oversubscription. $300M AMM volume generated $1.5M in fees. These metrics validate both the capital formation efficiency and the market depth supporting futarchy governance.
 
 ---
 

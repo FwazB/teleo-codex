@@ -64,6 +64,12 @@ The Investment Company Act adds a separate challenge: if the entity is "primaril
 
 Since [[Ooki DAO proved that DAOs without legal wrappers face general partnership liability making entity structure a prerequisite for any futarchy-governed vehicle]], entity wrapping is non-negotiable regardless of the securities analysis. The Ooki precedent also creates a useful tension: if governance participation creates liability (Ooki), it should also constitute active management (defeating Howey prong 4).
 
+
+### Additional Evidence (challenge)
+*Source: [[2026-02-00-prediction-market-jurisdiction-multi-state]] | Added: 2026-03-16*
+
+The securities law question may be superseded by state gaming law enforcement. Even if futarchy-governed entities pass the Howey test, they may still face state gaming commission enforcement if courts uphold state authority over prediction markets. The Tennessee ruling's broad interpretation—that any 'occurrence of events' qualifies under CEA—would encompass futarchy governance proposals, but Nevada and Massachusetts courts rejected this interpretation. The regulatory viability of futarchy may depend on Supreme Court resolution of the circuit split, not just securities law analysis.
+
 ---
 
 Relevant Notes:

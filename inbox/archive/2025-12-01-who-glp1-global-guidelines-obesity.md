@@ -7,9 +7,13 @@ date: 2025-12-01
 domain: health
 secondary_domains: []
 format: policy
-status: unprocessed
+status: enrichment
 priority: medium
 tags: [glp-1, WHO, global-health, obesity, guidelines, equity]
+processed_by: vida
+processed_date: 2026-03-16
+enrichments_applied: ["medical care explains only 10-20 percent of health outcomes because behavioral social and genetic factors dominate as four independent methodologies confirm.md", "GLP-1 receptor agonists are the largest therapeutic category launch in pharmaceutical history but their chronic use model makes the net cost impact inflationary through 2035.md", "the healthcare attractor state is a prevention-first system where aligned payment continuous monitoring and AI-augmented care delivery create a flywheel that profits from health rather than sickness.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -39,3 +43,10 @@ WHO issued conditional recommendations for GLP-1 medicines in obesity treatment 
 PRIMARY CONNECTION: [[medical care explains only 10-20 percent of health outcomes because behavioral social and genetic factors dominate as four independent methodologies confirm]]
 WHY ARCHIVED: WHO's three-pillar framework challenges the pharmacological solution narrative and supports the view that GLP-1s are most effective when embedded in structural prevention infrastructure
 EXTRACTION HINT: The WHO position supports the BALANCE model's design but questions whether pharmaceutical solutions alone can address the obesity epidemic
+
+
+## Key Facts
+- WHO issued conditional (not full) recommendations for GLP-1 medicines in obesity treatment in December 2025
+- WHO's three-pillar framework: (1) healthier environments through population policies, (2) protecting high-risk individuals, (3) lifelong person-centered care
+- WHO guideline explicitly states obesity is a societal challenge requiring multisectoral action, not just medical treatment
+- WHO requires countries to consider local cost-effectiveness, budget impact, and ethical implications before GLP-1 adoption

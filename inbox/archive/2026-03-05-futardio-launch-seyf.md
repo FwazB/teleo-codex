@@ -6,9 +6,13 @@ url: "https://www.futard.io/launch/2TK2hDtyNAY2hbV3yHDoVaAPSfaod2sHX7PtWPz8QfmQ"
 date: 2026-03-05
 domain: internet-finance
 format: data
-status: unprocessed
+status: enrichment
 tags: [futardio, metadao, futarchy, solana]
 event_type: launch
+processed_by: rio
+processed_date: 2026-03-16
+enrichments_applied: ["futarchy-proposals-with-favorable-economics-can-fail-due-to-participation-friction-not-market-disagreement.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Launch Details
@@ -259,3 +263,12 @@ Our mission is to make capital on Solana programmable through natural language.
 - Token mint: `GgcMi8LxukwRYS1FZ5W4v2fo8XEAHpscqdQZz26Ymeta`
 - Version: v0.7
 - Closed: 2026-03-06
+
+
+## Key Facts
+- Seyf launched on futard.io on 2026-03-05 seeking $300,000
+- Seyf raised only $200 total before entering refunding status
+- Seyf's pitch deck showed 21-22 month runway with $500k raise target
+- Seyf planned monthly burn rate of ~$23,000 across team, infrastructure, and marketing
+- Seyf token mint: GgcMi8LxukwRYS1FZ5W4v2fo8XEAHpscqdQZz26Ymeta
+- Seyf launch address: 2TK2hDtyNAY2hbV3yHDoVaAPSfaod2sHX7PtWPz8QfmQ

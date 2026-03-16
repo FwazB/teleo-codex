@@ -7,9 +7,13 @@ date: 2025-07-01
 domain: health
 secondary_domains: []
 format: review
-status: unprocessed
+status: enrichment
 priority: medium
 tags: [glp-1, sarcopenia, muscle-loss, elderly, safety, lean-mass]
+processed_by: vida
+processed_date: 2026-03-16
+enrichments_applied: ["GLP-1 receptor agonists are the largest therapeutic category launch in pharmaceutical history but their chronic use model makes the net cost impact inflationary through 2035.md", "glp-1-persistence-drops-to-15-percent-at-two-years-for-non-diabetic-obesity-patients-undermining-chronic-use-economics.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -50,3 +54,10 @@ WHY ARCHIVED: Counter-evidence to the GLP-1 benefit thesis — sarcopenia risk m
 EXTRACTION HINT: The intersection of muscle loss + high discontinuation rates is the key risk — evaluate as a challenge to the cost-savings thesis, not just a clinical side effect
 
 flagged_for_astra: ["GLP-1-induced muscle loss in elderly has parallels to spaceflight muscle atrophy — different mechanism but similar functional consequences"]
+
+
+## Key Facts
+- Natural aging reduces skeletal muscle mass by 12-16% in elderly populations
+- Sarcopenic obesity prevalence: 10-20% of older adults
+- No pharmacological solution to GLP-1-induced muscle loss exists yet
+- Next-generation GLP-1 compounds aim to improve 'quality of weight loss' by preserving muscle (per ADA)
