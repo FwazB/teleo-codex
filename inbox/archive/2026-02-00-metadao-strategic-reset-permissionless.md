@@ -7,9 +7,13 @@ date: 2026-02-00
 domain: internet-finance
 secondary_domains: []
 format: article
-status: unprocessed
+status: null-result
 priority: high
 tags: [metadao, permissionless, curation, launchpad, strategic-reset, mechanism-design]
+processed_by: rio
+processed_date: 2026-03-16
+extraction_model: "anthropic/claude-sonnet-4.5"
+extraction_notes: "LLM returned 2 claims, 2 rejected by validator"
 ---
 
 ## Content
@@ -53,3 +57,11 @@ MetaDAO has publicly debated whether to preserve curated launches or move to per
 PRIMARY CONNECTION: [[Teleocap makes capital formation permissionless by letting anyone propose investment terms while AI agents evaluate debate and futarchy determines funding]]
 WHY ARCHIVED: The curated → permissionless transition with verified trust layer is a novel mechanism design. Revenue cadence problem validates why permissionless is necessary. The "DAO of DAOs" vision directly relates to MetaDAO's platform thesis.
 EXTRACTION HINT: Focus on (1) verified launch as mechanism design (reputation trust + permissionless infrastructure), (2) revenue cadence as evidence for permissionless necessity, (3) "DAO of DAOs" vision as attractor state.
+
+
+## Key Facts
+- MetaDAO generated ~$2.4M total revenue since Futarchy AMM went live (Oct 10, 2025)
+- 60% of MetaDAO revenue from Futarchy AMM, 40% from Meteora LP position
+- MetaDAO revenue declined sharply since mid-December 2025 as ICO activity slowed
+- MetaDAO's verified launch system proposed as 'like blue tick on X'
+- Two key catalysts for MetaDAO: permissionless launches + Colosseum's STAMP
