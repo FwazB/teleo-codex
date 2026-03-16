@@ -94,3 +94,31 @@ The converging meta-pattern across all four sessions: **the community-owned IP m
 - Attractor state model: NEEDS REFINEMENT. "Content becomes a loss leader" is too monolithic. The attractor state should specify that the complement type determines narrative quality, and the configurations favored by community-owned models (subscription, experience, community) incentivize depth over shallowness.
 - NEW CROSS-SESSION PATTERN CANDIDATE: "Revenue model determines creative output quality" may be a foundational cross-domain claim. Flagged for Leo — applies to health (patient info quality), finance (research quality), journalism (editorial quality). The mechanism: whoever pays determines what gets optimized.
 - UNRESOLVED TENSION: Community governance over narrative quality. Claynosaurz says "co-conspirators" but mechanism is vague. Pudgy Penguins partnered with TheSoul (algorithmic mass content). Whether community IP's storytelling ambitions survive production optimization pressure is the next critical question.
+
+---
+
+## Session 2026-03-16 (Session 5)
+**Question:** How does community governance actually work in practice for community-owned IP production — and does it preserve narrative quality, or does production partner optimization override it?
+
+**Key finding:** Community IP governance exists on a four-tier spectrum: (1) Production partnership delegation (Pudgy Penguins — no community input into narrative, TheSoul's reach optimization model), (2) Informal engagement-signal co-creation (Claynosaurz — social media as test kitchen, team retains editorial authority), (3) Formal on-chain character governance (Azuki/Bobu — 19 proposals, real outputs, but bounded to secondary character), (4) Protocol-level distributed authorship (Doodles/DreamNet — AI-mediated, pre-launch). CRITICAL GAP: None of the four tiers has demonstrated that the mechanism reliably produces MEANINGFUL narrative at scale. Commercial viability is proven; narrative quality from community governance is not yet established.
+
+**Pattern update:** FIVE-SESSION PATTERN now complete:
+- Session 1: Consumer rejection is epistemic → authenticity premium is durable
+- Session 2: Community provenance is a legible authenticity signal → "human-made" as market category
+- Session 3: Community distribution bypasses value capture → three bypass mechanisms
+- Session 4: Content-as-loss-leader ENABLES depth when complement rewards relationships
+- Session 5: Community governance mechanisms exist (four tiers) but narrative quality output is unproven
+
+The META-PATTERN across all five sessions: **Community-owned IP has structural advantages (authenticity premium, provenance legibility, distribution bypass, narrative quality incentives) and emerging governance infrastructure (four-tier spectrum). But the critical gap remains: no community-owned IP has yet demonstrated that these structural advantages produce qualitatively DIFFERENT (more meaningful) STORIES than studio gatekeeping.** This is the empirical test the KB is waiting for — and Claynosaurz's animated series premiere will be the first data point.
+
+Secondary finding: Dropout's superfan tier reveals community economics operating WITHOUT blockchain infrastructure. Fans voluntarily over-pay because they want the platform to survive. This is functionally equivalent to token ownership economics — aligned incentive expressed through voluntary payment. Community economics may not require Web3.
+
+Third finding: Formal governance scope constraint — the most rigorous governance (Azuki/Bobu on-chain voting) applies to the smallest narrative scope (secondary character). Full universe narrative governance remains untested. Editorial authority preservation may be a FEATURE, not a limitation, of community IP that produces coherent narrative.
+
+**Pattern update:** NEW CROSS-SESSION PATTERN CANDIDATE — "editorial authority preservation as narrative quality mechanism." Sessions 3-5 suggest that community-owned IP that retains editorial authority (Claynosaurz's informal model) may produce better narrative than community-owned IP that delegates to production partners (Pudgy Penguins × TheSoul). This would mean "community-owned" requires founding team's editorial commitment, not just ownership structure.
+
+**Confidence shift:**
+- Belief 5 (ownership alignment → active narrative architects): WEAKLY CHALLENGED but not abandoned. The governance mechanisms exist (Tiers 1-4). The OUTCOME — community governance producing qualitatively different stories — is not yet empirically established. Downgrading from "directionally validated" to "experimentally promising but unproven at narrative scale." The "active narrative architects" claim should be scoped to: "in the presence of both governance mechanisms AND editorial commitment from founding team."
+- Belief 4 (meaning crisis design window): NEUTRAL — the governance gap doesn't close the window; it just reveals that the infrastructure for deploying the window is still maturing. The window remains open; the mechanisms to exploit it are developing.
+- Belief 3 (production cost collapse → community = new scarcity): UNCHANGED — strong evidence from Sessions 1-4, not directly tested in Session 5.
+- NEW: Community economics hypothesis — voluntary premium subscription (Dropout superfan tier) and token ownership (Doodles DOOD) may be functionally equivalent mechanisms for aligning fan incentive with creator success. This would mean Web3 infrastructure is NOT the unique enabler of community economics.
