@@ -7,9 +7,13 @@ date: 2026-03-01
 domain: entertainment
 secondary_domains: [internet-finance]
 format: article
-status: unprocessed
+status: enrichment
 priority: high
 tags: [creator-economy, owned-distribution, dropout, platform-economics, value-capture]
+processed_by: clay
+processed_date: 2026-03-16
+enrichments_applied: ["creator-owned-streaming-infrastructure-has-reached-commercial-scale-with-430M-annual-creator-revenue-across-13M-subscribers.md", "the media attractor state is community-filtered IP with AI-collapsed production costs where content becomes a loss leader for the scarce complements of fandom community and ownership.md", "established-creators-generate-more-revenue-from-owned-streaming-subscriptions-than-from-equivalent-social-platform-ad-revenue.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -50,3 +54,15 @@ Analysis of creator-owned streaming platforms vs platform-dependent distribution
 PRIMARY CONNECTION: the media attractor state is community-filtered IP with AI-collapsed production costs where content becomes a loss leader for the scarce complements of fandom community and ownership
 WHY ARCHIVED: Strongest quantitative evidence that owned-platform distribution fundamentally changes value capture dynamics — not just marginal improvement but 20-40x ARPU premium
 EXTRACTION HINT: Focus on the structural economics comparison (revenue per employee, EBITDA margins, ARPU differential) rather than the Dropout-specific narrative. The TAM ceiling finding is equally important — it suggests owned distribution works at niche scale but may not generalize.
+
+
+## Key Facts
+- Dropout has over 1 million subscribers as of 2026
+- Dropout revenue estimated at $80-90 million annually
+- Dropout operates with 40 full-time employees
+- Dropout EBITDA margins: 40-45%
+- Dropout revenue per employee: $3.0-3.3 million
+- Traditional production revenue per employee: $200-500K
+- Dropout maintained identical subscription pricing for 3+ years
+- Dropout grandfathers existing subscribers into legacy rates after price increases
+- Dropout explicitly encourages password sharing
