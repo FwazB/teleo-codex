@@ -44,10 +44,10 @@ ORE's three-tier boost multiplier system (vanilla stake, critical pairs, extende
 ---
 
 Relevant Notes:
-- [[MetaDAOs futarchy implementation shows limited trading volume in uncontested decisions.md]]
-- [[speculative markets aggregate information through incentive and selection effects not wisdom of crowds.md]]
-- [[optimal governance requires mixing mechanisms because different decisions have different manipulation risk profiles.md]]
+- MetaDAOs futarchy implementation shows limited trading volume in uncontested decisions.md
+- speculative markets aggregate information through incentive and selection effects not wisdom of crowds.md
+- optimal governance requires mixing mechanisms because different decisions have different manipulation risk profiles.md
 
 Topics:
-- [[domains/internet-finance/_map]]
-- [[foundations/collective-intelligence/_map]]
+- domains/internet-finance/_map
+- foundations/collective-intelligence/_map
