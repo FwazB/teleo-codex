@@ -28,6 +28,12 @@ The convergence toward lower volatility in recent launches (maximum 30% drawdown
 ## Limitations
 The lower volatility in recent launches could reflect declining speculative interest rather than superior price discovery. The capital efficiency problem may be solvable through secondary markets for subscription rights or through hybrid mechanisms that combine pro-rata allocation with price discovery. This analysis is based on a single source and limited to 8 data points, warranting experimental confidence.
 
+
+### Additional Evidence (confirm)
+*Source: [[2025-11-14-futardio-launch-solomon]] | Added: 2026-03-16*
+
+Solomon's 51x oversubscription ($102.9M committed vs $8M accepted) required returning $94.9M to participants, demonstrating the capital inefficiency of oversubscribed raises even when the platform caps final acceptance.
+
 ---
 
 Relevant Notes:
