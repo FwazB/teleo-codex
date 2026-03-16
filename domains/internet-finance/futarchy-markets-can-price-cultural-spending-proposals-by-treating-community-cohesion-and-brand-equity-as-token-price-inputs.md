@@ -34,19 +34,19 @@ Dean's List DAO's fee increase proposal included switching quote token from mSOL
 
 
 ### Additional Evidence (extend)
-*Source: [[2024-11-25-futardio-proposal-launch-a-boost-for-hnt-ore]] | Added: 2026-03-16*
+*Source: 2024-11-25-futardio-proposal-launch-a-boost-for-hnt-ore | Added: 2026-03-16*
 
 The HNT-ORE boost proposal frames strategic partnership value through liquidity network effects and brand positioning ('flagship DePIN project', 'competitive unit of account for real world assets'). Markets must price whether Helium association increases ORE's perceived legitimacy and network depth, demonstrating futarchy's ability to evaluate partnership proposals with significant intangible components.
 
 
 ### Additional Evidence (confirm)
-*Source: [[2024-12-02-futardio-proposal-approve-deans-list-treasury-management]] | Added: 2026-03-16*
+*Source: 2024-12-02-futardio-proposal-approve-deans-list-treasury-management | Added: 2026-03-16*
 
 Dean's List DAO treasury de-risking proposal passed with market pricing showing 5-20% FDV increase ($500k to $525k-$600k) based on financial stability perception. The proposal explicitly modeled how converting volatile assets to stablecoins would impact market confidence and token valuation, demonstrating futarchy markets can price operational stability as a token price input.
 
 
 ### Additional Evidence (extend)
-*Source: [[2026-03-14-futardio-launch-nfaspace]] | Added: 2026-03-16*
+*Source: 2026-03-14-futardio-launch-nfaspace | Added: 2026-03-16*
 
 NFA.space explicitly frames art curation and artist residency decisions as futarchy-governed choices where community 'bets on culture' through market mechanisms. Proposal states: 'If our community believes an artist residency in Nairobi, or a collaboration with a digital sculptor, will boost the ecosystem's impact and resonance, they can bet on it.' This demonstrates futarchy application to subjective cultural value judgments beyond pure financial metrics.
 
