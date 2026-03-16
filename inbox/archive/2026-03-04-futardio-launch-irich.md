@@ -6,9 +6,13 @@ url: "https://www.futard.io/launch/87ZWGbregxaa7TMD3TgYg6n2ADdTN1vqXpVCtSvKjEjw"
 date: 2026-03-04
 domain: internet-finance
 format: data
-status: unprocessed
+status: null-result
 tags: [futardio, metadao, futarchy, solana]
 event_type: launch
+processed_by: rio
+processed_date: 2026-03-16
+extraction_model: "anthropic/claude-sonnet-4.5"
+extraction_notes: "LLM returned 0 claims, 0 rejected by validator"
 ---
 
 ## Launch Details
@@ -135,3 +139,11 @@ Richnames NFT usernames generate immediate revenue from Day 1. Pricing follows a
 - Token mint: `852igHkfJvy8XVDxBVCnunDxCudTtiYVT7LErBxymeta`
 - Version: v0.7
 - Closed: 2026-03-05
+
+
+## Key Facts
+- i.rich raised $255 against $100,000 target on futard.io (0.26% of target)
+- i.rich planned $10k/month burn rate: $5k team, $2k infrastructure, $3k marketing
+- i.rich Richnames pricing: 1 char = 500 SOL, 2 char = 100 SOL, 3 char = 50 SOL, 4 char = 10 SOL, 5 char = 1 SOL, 6 char = 0.5 SOL, 7 char = 0.1 SOL, 8 char = 0.05 SOL, 9 char = 0.02 SOL, 10+ char = 0.01 SOL
+- i.rich Q1 2026 deliverables: Jupiter/Raydium Swap Integration, Richnames Smart Contract (Devnet), SNS Domain Support, Dynamic Link Parsing Engine
+- i.rich Q2 2026 roadmap: Richnames Mainnet (April), Titan Exchange Integration (April), Analytics Dashboard (May), Donations/Tips System (May), Mobile App MVP (June)
