@@ -7,9 +7,13 @@ date: 2026-02-01
 domain: health
 secondary_domains: []
 format: report
-status: unprocessed
+status: enrichment
 priority: high
 tags: [cms, medicare-advantage, 2027-rates, chart-review-exclusion, star-ratings, V28, risk-adjustment]
+processed_by: vida
+processed_date: 2026-03-16
+enrichments_applied: ["CMS 2027 chart review exclusion targets vertical integration profit arbitrage by removing upcoded diagnoses from MA risk scoring.md", "Devoted is the fastest-growing MA plan at 121 percent growth because purpose-built technology outperforms acquisition-based vertical integration during CMS tightening.md", "medicare-fiscal-pressure-forces-ma-reform-by-2030s-through-arithmetic-not-ideology.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -55,3 +59,13 @@ tags: [cms, medicare-advantage, 2027-rates, chart-review-exclusion, star-ratings
 PRIMARY CONNECTION: [[CMS 2027 chart review exclusion targets vertical integration profit arbitrage by removing upcoded diagnoses from MA risk scoring]]
 WHY ARCHIVED: Updates and deepens the existing KB claim with the full 2027 reform package context.
 EXTRACTION HINT: The parallel to BBA 1997 is the key analytical frame — will 2027 trigger plan exits or differentiation?
+
+
+## Key Facts
+- CMS 2027 chart review exclusion projects >$7 billion in savings
+- 2026 is the final year of V28 phase-in
+- 2027 V28 recalibration uses 2023 diagnoses and 2024 expenditures
+- CKD Stage 3B and 3 now have separate coefficients in V28 (previously constrained)
+- New depression screening and follow-up measure for 2027 measurement year, 2029 ratings
+- CMS exploring AI-based risk adjustment and alternative data sources for Star Ratings
+- CMS exploring timeline compression to reduce 2-year lag between measurement and payment

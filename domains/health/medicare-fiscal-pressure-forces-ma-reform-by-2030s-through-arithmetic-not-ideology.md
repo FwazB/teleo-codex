@@ -35,6 +35,12 @@ The political economy strongly favors Option A. The fiscal pressure builds conti
 
 The spending gap grew from $18B (2015) to $84B (2025), a 4.7x increase while enrollment only doubled. At 64% penetration by 2034 (CBO projection) with 20% per-person premium, annual overpayment will exceed $150B. The arithmetic forces reform regardless of political preferences.
 
+
+### Additional Evidence (confirm)
+*Source: [[2026-02-01-cms-2027-advance-notice-ma-rates]] | Added: 2026-03-16*
+
+The 2027 reform package represents CMS executing sustained compression through regulatory tightening rather than waiting for fiscal crisis. The >$7 billion projected savings from chart review exclusion alone demonstrates arithmetic-driven reform acceleration.
+
 ---
 
 Relevant Notes:

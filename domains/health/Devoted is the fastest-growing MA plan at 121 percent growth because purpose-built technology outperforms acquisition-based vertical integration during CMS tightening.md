@@ -29,6 +29,12 @@ Since [[proxy inertia is the most reliable predictor of incumbent failure becaus
 
 Market concentration data shows UHG gained 505K members while Humana lost 297K in 2025, suggesting the oligopoly is consolidating further toward the largest player. This creates the competitive environment where purpose-built entrants like Devoted can differentiate through technology rather than scale.
 
+
+### Additional Evidence (confirm)
+*Source: [[2026-02-01-cms-2027-advance-notice-ma-rates]] | Added: 2026-03-16*
+
+Industry analysis explicitly notes that 'purpose-built MA plans (lower coding intensity, genuine care delivery) are better positioned than acquisition-based plans' in response to the 2027 reform package. Insurers warn that flat rates plus chart review exclusion could drive benefit cuts and market exits, suggesting acquisition-based models face existential pressure.
+
 ---
 
 Relevant Notes:
