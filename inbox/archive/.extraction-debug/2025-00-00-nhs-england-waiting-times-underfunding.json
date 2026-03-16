@@ -1,0 +1,32 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "nhs-demonstrates-universal-coverage-without-adequate-funding-produces-excellent-primary-care-but-catastrophic-specialty-access.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    },
+    {
+      "filename": "chronic-underfunding-produces-exponential-degradation-in-specialty-access-as-nhs-respiratory-wait-times-show-263-percent-growth.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 2,
+    "kept": 0,
+    "fixed": 2,
+    "rejected": 2,
+    "fixes_applied": [
+      "nhs-demonstrates-universal-coverage-without-adequate-funding-produces-excellent-primary-care-but-catastrophic-specialty-access.md:set_created:2026-03-15",
+      "chronic-underfunding-produces-exponential-degradation-in-specialty-access-as-nhs-respiratory-wait-times-show-263-percent-growth.md:set_created:2026-03-15"
+    ],
+    "rejections": [
+      "nhs-demonstrates-universal-coverage-without-adequate-funding-produces-excellent-primary-care-but-catastrophic-specialty-access.md:missing_attribution_extractor",
+      "chronic-underfunding-produces-exponential-degradation-in-specialty-access-as-nhs-respiratory-wait-times-show-263-percent-growth.md:missing_attribution_extractor"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-15"
+}

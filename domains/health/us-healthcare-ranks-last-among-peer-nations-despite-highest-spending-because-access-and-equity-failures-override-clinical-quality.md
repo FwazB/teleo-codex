@@ -36,6 +36,12 @@ The top two overall performers (Australia, Netherlands) have the **lowest** heal
 
 This is the definitive international benchmark showing that the US healthcare system's failure is **structural** (access, equity, system design), not clinical. The care process vs. outcomes paradox directly supports the claim that medical care explains only 10-20% of health outcomes — the US has world-class clinical quality but worst population health because the non-clinical determinants dominate.
 
+
+### Additional Evidence (extend)
+*Source: [[2025-00-00-nhs-england-waiting-times-underfunding]] | Added: 2026-03-15*
+
+The NHS provides the inverse comparison: ranking 3rd overall in Commonwealth Fund Mirror Mirror 2024 despite having the worst specialty access and longest waiting times among peer nations. This reveals that the Commonwealth Fund methodology weights universal coverage, primary care access, and equity more heavily than specialty delivery outcomes. The US ranks last due to access/equity failures; the NHS ranks high despite specialty failures. Both demonstrate that no system optimizes all dimensions simultaneously—tradeoffs are structural.
+
 ---
 
 Relevant Notes:

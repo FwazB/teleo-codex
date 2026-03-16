@@ -57,6 +57,12 @@ Gatekeeping is not inherently good or bad — it's a design choice with predicta
 
 The NHS demonstrates that you cannot have universal gatekeeping, excellent primary care, AND fast specialty access without funding specialty capacity to match primary care demand generation.
 
+
+### Additional Evidence (confirm)
+*Source: [[2025-00-00-nhs-england-waiting-times-underfunding]] | Added: 2026-03-15*
+
+NHS data shows that while the system ranks 3rd overall in Commonwealth Fund rankings due to strong primary care and GP gatekeeping, only 58.9% of specialty patients are seen within 18 weeks versus a 92% target, with 22% waiting over 6 weeks for diagnostic tests. The GP referral requirement that strengthens primary care creates a structural bottleneck where specialty demand exceeds capacity by a factor requiring the waiting list to be halved just to reach minimum standards.
+
 ---
 
 Relevant Notes:

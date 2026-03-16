@@ -35,6 +35,12 @@ This has structural implications for how healthcare should be organized. Since [
 
 The Commonwealth Fund's 2024 Mirror Mirror international comparison provides the strongest real-world proof of this claim. The US ranks **second in care process quality** (clinical excellence when care is accessed) but **last in health outcomes** (life expectancy, avoidable deaths) among 10 peer nations. This paradox proves that clinical quality alone cannot produce population health — the US has near-best clinical care AND worst outcomes, demonstrating that non-clinical factors (access, equity, social determinants) dominate outcome determination. The care process vs. outcomes decoupling across 70 measures and nearly 75% patient/physician-reported data is the international benchmark showing medical care's limited contribution to population health outcomes.
 
+
+### Additional Evidence (extend)
+*Source: [[2025-00-00-nhs-england-waiting-times-underfunding]] | Added: 2026-03-15*
+
+The NHS paradox—ranking 3rd overall while having catastrophic specialty access—provides supporting evidence that medical care's contribution to health outcomes is limited. A system can have multi-year waits for specialty procedures yet still rank highly in overall health system performance because primary care, equity, and universal coverage (which address behavioral and social factors) matter more than specialty delivery speed for population health outcomes.
+
 ---
 
 Relevant Notes:

@@ -7,9 +7,13 @@ date: 2025-01-01
 domain: health
 secondary_domains: []
 format: report
-status: unprocessed
+status: enrichment
 priority: medium
 tags: [nhs, universal-coverage, waiting-times, underfunding, international-comparison, uk-healthcare]
+processed_by: vida
+processed_date: 2026-03-15
+enrichments_applied: ["gatekeeping-systems-optimize-primary-care-at-the-expense-of-specialty-access-creating-structural-bottlenecks.md", "us-healthcare-ranks-last-among-peer-nations-despite-highest-spending-because-access-and-equity-failures-override-clinical-quality.md", "medical care explains only 10-20 percent of health outcomes because behavioral social and genetic factors dominate as four independent methodologies confirm.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -60,3 +64,16 @@ tags: [nhs, universal-coverage, waiting-times, underfunding, international-compa
 PRIMARY CONNECTION: [[medical care explains only 10-20 percent of health outcomes because behavioral social and genetic factors dominate as four independent methodologies confirm]]
 WHY ARCHIVED: Cautionary international comparison — shows what universal coverage does and doesn't solve.
 EXTRACTION HINT: The paradox of ranking 3rd overall while having worst specialty access is the extractable insight. Different metrics tell different stories about the same system.
+
+
+## Key Facts
+- NHS has 7.5 million patients on waiting lists as of 2024-2025
+- Only 58.9% of NHS waiting patients seen within 18-week target (standard: 92%)
+- 22% of NHS patients wait over 6 weeks for diagnostic tests (standard: 1%)
+- NHS waiting list must be halved to 3.4 million to reach 92% standard
+- NHS target of 65% within 18 weeks by March 2026 unlikely to be met
+- NHS respiratory medicine waiting lists increased 263% over past decade
+- NHS gynaecology waiting lists increased 223% over past decade
+- NHS has shortfall of 3.6 million diagnostic tests
+- NHS ranks 3rd overall in Commonwealth Fund Mirror Mirror 2024
+- Trauma/orthopaedics and ENT have largest NHS waiting times
