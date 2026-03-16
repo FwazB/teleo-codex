@@ -29,9 +29,15 @@ The emergence of 'human-made' as a premium label in 2026 provides concrete evide
 
 
 ### Additional Evidence (confirm)
-*Source: [[2025-07-01-emarketer-consumers-rejecting-ai-creator-content]] | Added: 2026-03-12 | Extractor: anthropic/claude-sonnet-4.5*
+*Source: 2025-07-01-emarketer-consumers-rejecting-ai-creator-content | Added: 2026-03-12 | Extractor: anthropic/claude-sonnet-4.5*
 
 The 60%→26% collapse in consumer enthusiasm for AI-generated creator content between 2023-2025 (Billion Dollar Boy survey, July 2025, 4,000 consumers) provides the clearest longitudinal evidence that consumer acceptance is the binding constraint. This decline occurred during a period of significant AI quality improvement, definitively proving that capability advancement does not automatically translate to consumer acceptance. The emergence of 'AI slop' as mainstream consumer terminology indicates organized rejection is forming. Additionally, 32% of consumers now say AI negatively disrupts the creator economy (up from 18% in 2023), and 31% say AI in ads makes them less likely to pick a brand (CivicScience, July 2025).
+
+
+### Additional Evidence (extend)
+*Source: [[2026-01-01-koinsights-authenticity-premium-ai-rejection]] | Added: 2026-03-16*
+
+The binding constraint is specifically a moral disgust response in emotionally meaningful contexts, not just general acceptance issues. Journal of Business Research found that AI authorship triggers moral disgust even when content is identical to human-written versions. This suggests the gate is values-based rejection, not quality assessment.
 
 ---
 

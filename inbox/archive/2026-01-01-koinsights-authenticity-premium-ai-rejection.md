@@ -7,9 +7,13 @@ date: 2026-01-01
 domain: entertainment
 secondary_domains: [cultural-dynamics]
 format: report
-status: unprocessed
+status: enrichment
 priority: high
 tags: [authenticity-premium, consumer-rejection, AI-content, trust-penalty, epistemic-anxiety]
+processed_by: clay
+processed_date: 2026-03-16
+enrichments_applied: ["GenAI adoption in entertainment will be gated by consumer acceptance not technology capability.md", "consumer-acceptance-of-ai-creative-content-declining-despite-quality-improvements-because-authenticity-signal-becomes-more-valuable.md", "consumer-ai-acceptance-diverges-by-use-case-with-creative-work-facing-4x-higher-rejection-than-functional-applications.md", "human-made-is-becoming-a-premium-label-analogous-to-organic-as-AI-generated-content-becomes-dominant.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -40,3 +44,9 @@ O'Neill identifies contexts where authenticity premiums emerge most strongly: hi
 PRIMARY CONNECTION: [[GenAI adoption in entertainment will be gated by consumer acceptance not technology capability]]
 WHY ARCHIVED: Provides mechanism update for existing binding constraint claim — rejection is epistemic/moral, not aesthetic
 EXTRACTION HINT: Focus on the VALUES-BASED dimension of rejection and the "moral disgust" finding. This is a different mechanism than "consumers can't tell the difference."
+
+
+## Key Facts
+- Deloitte 2024 Connected Consumer Survey found nearly 70% of respondents are concerned AI-generated content will be used to deceive them
+- Approximately half of consumers believe they can recognize AI-written content
+- McDonald's Netherlands Christmas ad production involved 10 people working full-time for five weeks before being pulled due to backlash

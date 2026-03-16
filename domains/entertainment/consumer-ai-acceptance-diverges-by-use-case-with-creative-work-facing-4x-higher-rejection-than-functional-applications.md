@@ -27,6 +27,12 @@ The creative-versus-functional distinction also explains why the 60%→26% colla
 ## Implications
 This use-case divergence suggests that entertainment companies should pursue AI adoption asymmetrically: aggressive investment in backend production efficiency and infrastructure, but cautious deployment in consumer-facing creative applications where the "AI-made" signal itself may damage value. The strategy is to use AI where consumers don't see it, not where they do.
 
+
+### Additional Evidence (extend)
+*Source: [[2026-01-01-koinsights-authenticity-premium-ai-rejection]] | Added: 2026-03-16*
+
+The divergence is strongest in contexts with high emotional stakes, cultural significance, visible human craft, and trust requirements. The McDonald's Christmas ad case demonstrates that even high-production-value AI content (10 people, 5 weeks) faces rejection in emotionally meaningful contexts.
+
 ---
 
 Relevant Notes:
