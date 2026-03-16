@@ -42,6 +42,16 @@ This is the first implementation — no track record exists for futarchy-governe
 
 MycoRealms implements performance-based team token unlocking with 5 tranches at 2x, 4x, 8x, 16x, and 32x ICO price via 3-month TWAP with 18-month minimum cliff, meaning team receives zero tokens at launch and nothing if price never reaches 2x. This creates alignment without initial dilution in physical infrastructure context.
 
+
+### Auto-enrichment (near-duplicate conversion, similarity=1.00)
+*Source: PR #1166 — "myco realms demonstrates futarchy governed physical infrastructure through 125k mushroom farm raise with market controlled capex deployment"*
+*Auto-converted by substantive fixer. Review: revert if this evidence doesn't belong here.*
+
+### Additional Evidence (extend)
+*Source: [[2026-03-11-futardio-launch-mycorealms]] | Added: 2026-03-16*
+
+MycoRealms implements performance-based team token vesting with 5 tranches unlocking at 2x, 4x, 8x, 16x, and 32x ICO price, evaluated via 3-month TWAP with 18-month minimum cliff. At launch, 0 team tokens circulate. This creates stronger alignment than standard time-based vesting because team receives nothing if token never reaches 2x, directly tying compensation to market-validated performance.
+
 ---
 
 Relevant Notes:

@@ -50,6 +50,16 @@ Dean's List DAO treasury de-risking proposal passed with market pricing showing 
 
 NFA.space explicitly frames art curation and artist residency decisions as futarchy-governed choices where community 'bets on culture' through market mechanisms. Proposal states: 'If our community believes an artist residency in Nairobi, or a collaboration with a digital sculptor, will boost the ecosystem's impact and resonance, they can bet on it.' This demonstrates futarchy application to subjective cultural value judgments beyond pure financial metrics.
 
+
+### Auto-enrichment (near-duplicate conversion, similarity=1.00)
+*Source: PR #1144 — "futarchy markets can price cultural spending proposals by treating community cohesion and brand equity as token price inputs"*
+*Auto-converted by substantive fixer. Review: revert if this evidence doesn't belong here.*
+
+### Additional Evidence (extend)
+*Source: [[2026-01-01-futardio-launch-nfaspace]] | Added: 2026-03-16*
+
+NFA.space explicitly frames art curation decisions as futarchy-governed: 'Vote on strategic decisions such as residency locations, partner galleries, or which artists to onboard.' They position this as 'art futarchy' where 'the community doesn't only make decisions about NFA.space itself but also shapes decisions that can transform the art world.' This demonstrates futarchy application to taste-based cultural decisions beyond pure financial optimization.
+
 ---
 
 Relevant Notes:
