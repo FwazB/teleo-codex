@@ -10,10 +10,10 @@ tracked_by: rio
 created: 2026-03-16
 founded: 2026
 founders: ["Francesco Mosterts"]
-category: "Futarchy governance platform + fundraising via Quantum Markets (Ethereum)"
+category: "Futarchy governance platform + fundraising via Quantum Markets (Base)"
 stage: pre-launch
-built_on: ["Ethereum"]
-partnerships: ["[[chainbound]]"]
+built_on: ["Base"]
+partnerships: ["[[chainbound]]", "Ethereum Foundation (deep connections)"]
 tags: ["futarchy", "decision-markets", "quantum-markets", "governance", "fundraising", "qORG"]
 ---
 
@@ -21,7 +21,7 @@ tags: ["futarchy", "decision-markets", "quantum-markets", "governance", "fundrai
 
 ## Overview
 
-Futarchy-governed launch, fundraising, and governance platform on Ethereum. First implementation of Paradigm's Quantum Markets mechanism (June 2025). Enables creation and governance of qORGs (Quantum Organisations) — market-governed organizations backed by immutable onchain protocol and legal framework.
+Futarchy-governed launch, fundraising, and governance platform on Base (Ethereum L2). First implementation of Paradigm's Quantum Markets mechanism (June 2025). Enables creation and governance of qORGs (Quantum Organisations) — market-governed organizations backed by immutable onchain protocol and legal framework. Team has deep connections to the Ethereum Foundation.
 
 ## Product Components
 
@@ -42,11 +42,11 @@ Futarchy-governed launch, fundraising, and governance platform on Ethereum. Firs
 - App: "Coming Soon" (pre-launch as of March 2026)
 - First qORG will govern Umia protocol itself using its own decision markets
 - Docs and blog active (Jan-Feb 2026 posts)
-- Launching on Ethereum
+- Launching on Base (Ethereum L2)
 
 ## Competitive Position
 
-Direct competitor to MetaDAO on Solana. Key differentiation: quantum market mechanism (shared liquidity vs per-proposal bootstrapping). Key disadvantage: no production data vs MetaDAO's 2+ years of live operation.
+Worthy rival to MetaDAO on Solana — the first serious cross-chain futarchy implementation. Key differentiation: quantum market mechanism (shared liquidity vs per-proposal bootstrapping) and deep EF connections giving institutional credibility in the Ethereum ecosystem. Key disadvantage: no production data vs MetaDAO's 2+ years of live operation. Net positive for the futarchy thesis: two serious teams on two ecosystems validates the space.
 
 ## Relationship to KB
 

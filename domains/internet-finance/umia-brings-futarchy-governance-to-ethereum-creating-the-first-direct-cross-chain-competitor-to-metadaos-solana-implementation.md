@@ -1,7 +1,7 @@
 ---
 type: claim
 domain: internet-finance
-description: "Umia Finance launches futarchy-governed organisations (qORGs) on Ethereum with quantum market mechanism design, CCA fundraising, and legal wrapper — the first serious cross-chain competitor to MetaDAO's 2-year head start on Solana"
+description: "Umia Finance launches futarchy-governed organisations (qORGs) on Base with quantum market mechanism design, CCA fundraising, deep EF connections, and Chainbound infrastructure — a worthy rival to MetaDAO that validates futarchy as a cross-chain category"
 confidence: speculative
 source: "Rio via m3taversal directed intake; umia.finance; Paradigm Quantum Markets paper (June 2025); Chainbound team"
 created: 2026-03-16
@@ -12,23 +12,23 @@ depends_on:
   - "quantum-markets-solve-futarchy-capital-inefficiency-by-sharing-liquidity-across-all-proposals-instead-of-bootstrapping-new-markets-per-decision"
 challenged_by:
   - "Umia has not launched. Pre-launch claims about mechanism superiority are untestable. MetaDAO has 2+ years of production data."
-  - "Ethereum gas costs may make frequent decision market trading impractical for small proposals, limiting participation to high-value governance decisions."
+  - "Base L2 gas costs are lower than mainnet but still higher than Solana — unclear if the gap matters for high-frequency governance actions."
   - "MetaDAO's Solana ecosystem has 45+ launches, established liquidity, and community. Network effects may matter more than mechanism design."
 ---
 
 # Umia brings futarchy governance to Ethereum creating the first direct cross-chain competitor to MetaDAO's Solana implementation
 
-Until Umia, futarchy governance existed only on Solana through MetaDAO. Umia Finance is the first implementation on Ethereum, bringing three innovations:
+Until Umia, futarchy governance existed only on Solana through MetaDAO. Umia Finance is the first implementation on Base (Ethereum L2), bringing three innovations:
 
 **1. Quantum Markets for governance** — shared liquidity across all proposals rather than MetaDAO's per-proposal bootstrapping. Based on Paradigm research (June 2025). Traders deposit once and receive credits on all active proposals. Non-winning markets fully revert.
 
 **2. CCA (Continuous Crowdsale Auction) for fundraising** — rug-resistant mechanism with zkTLS and zkPassport for community verification. Rewards early auction participants while maintaining fair price discovery.
 
-**3. qORGs (Quantum Organisations) as legal primitive** — market-governed organizations backed by Umia Governance SPC legal framework. Teams can "ship quickly while remaining credibly decentralized from day one."
+**3. Deep Ethereum Foundation connections** — institutional credibility in the Ethereum ecosystem that MetaDAO doesn't have in the Solana ecosystem. Both platforms ship legal wrappers from day one (MetaDAO via Organization Technology LLC, Umia via Umia Governance SPC), but Umia's EF ties give it access to the Ethereum governance research community.
 
-**Why Ethereum matters:**
+**Why Base matters:**
 
-MetaDAO's Solana-only presence limits futarchy's addressable market. Ethereum hosts the majority of DeFi TVL ($100B+), the largest developer community, and the deepest institutional liquidity. If futarchy works on Ethereum, the ecosystem size advantage is substantial. However, Ethereum's gas costs create a structural disadvantage for frequent small-value governance decisions — the exact use case where MetaDAO's Solana implementation excels.
+MetaDAO's Solana-only presence limits futarchy's addressable market. Base gives Umia access to the Ethereum ecosystem's DeFi TVL, developer community, and institutional liquidity — with L2 gas costs low enough for frequent governance actions. The EF connections give Umia credibility with the Ethereum governance research community that an outsider team couldn't easily replicate.
 
 **Competitive analysis:**
 
@@ -41,7 +41,7 @@ The most likely outcome is coexistence: MetaDAO for Solana-native projects and h
 **What to watch:**
 - Launch date and first qORG performance
 - Liquidity depth in quantum markets vs MetaDAO's AMM
-- Gas cost per governance action — does Ethereum pricing limit participation?
+- Base L2 gas costs vs Solana — does Base close the cost gap enough for high-frequency governance?
 - Whether Ethereum DeFi projects adopt futarchy governance (strongest validation signal)
 - How CCA auction mechanism compares to Futardio's fundraise model empirically
 
