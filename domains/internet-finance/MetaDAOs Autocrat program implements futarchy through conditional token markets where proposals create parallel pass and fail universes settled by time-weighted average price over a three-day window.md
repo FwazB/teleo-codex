@@ -89,6 +89,12 @@ Production deployment data from futard.io shows Proposal #1 on DAO account De8Yz
 
 Dean's List DAO treasury proposal required TWAP > 3% for passage, with the proposal arguing potential 5-20% FDV increase from de-risking would exceed this threshold. Proposal completed December 5, 2024 after 3-day duration.
 
+
+### Additional Evidence (extend)
+*Source: [[2025-02-10-futardio-proposal-addy-dao-proposal]] | Added: 2026-03-16*
+
+Addy DAO proposal 16 explicitly instructs 'Do NOT TRADE' during testing phase, revealing that futarchy implementations require operational testing modes where the market mechanism is deliberately disabled. This suggests production futarchy systems need dual-track proposal types: live governance proposals with active markets and testing proposals with frozen markets.
+
 ---
 
 Relevant Notes:

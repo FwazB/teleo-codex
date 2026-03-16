@@ -52,6 +52,12 @@ Dean's List ThailandDAO proposal included complex mechanics (token lockup multip
 
 MetaDAO's Q3 roadmap explicitly prioritized UI performance improvements, targeting reduction of page load times from 14.6 seconds to 1 second. This 93% reduction target indicates that user experience friction was severe enough to warrant top-level roadmap inclusion alongside product launches and team building.
 
+
+### Additional Evidence (confirm)
+*Source: [[2025-02-10-futardio-proposal-addy-dao-proposal]] | Added: 2026-03-16*
+
+The 'Do NOT TRADE' instruction on a testing proposal demonstrates operational complexity friction in futarchy systems. Users must distinguish between proposals that should be traded (governance decisions) and proposals that should not be traded (system tests), adding cognitive load to an already complex mechanism.
+
 ---
 
 Relevant Notes:
