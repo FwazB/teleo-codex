@@ -25,6 +25,12 @@ Investors are explicitly pricing the integrated system (content → audience →
 - Feastables in 30,000+ retail locations with zero marginal cost customer acquisition vs traditional CPG 10-15% ad spend
 - Five verticals: software (Viewstats), CPG (Feastables, Lunchly), health/wellness, media, video games
 
+
+### Additional Evidence (extend)
+*Source: [[2025-03-10-bloomberg-mrbeast-feastables-more-money-than-youtube]] | Added: 2026-03-15*
+
+2024 actual financials confirm the model: media lost $80M, Feastables generated $250M revenue with $20M+ profit. 2025-2029 projections show revenue growing from $899M to $4.78B, with media becoming only 1/5 of total sales by 2026. The $5B valuation is pricing a proven model, not a speculative one.
+
 ---
 
 Relevant Notes:
