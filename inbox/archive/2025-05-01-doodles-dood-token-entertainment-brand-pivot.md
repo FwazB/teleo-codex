@@ -7,10 +7,14 @@ date: 2025-05-01
 domain: entertainment
 secondary_domains: [internet-finance]
 format: report
-status: unprocessed
+status: null-result
 priority: medium
 tags: [doodles, dood-token, entertainment-pivot, community-governance, web3-entertainment, narrative-platform]
 flagged_for_rio: ["DOOD token economics: 30% to holders, 13% to AnimeDAO — structure for tokenized creative economy"]
+processed_by: clay
+processed_date: 2026-03-16
+extraction_model: "anthropic/claude-sonnet-4.5"
+extraction_notes: "LLM returned 0 claims, 0 rejected by validator"
 ---
 
 ## Content
@@ -70,3 +74,14 @@ PRIMARY CONNECTION: [[community ownership accelerates growth through aligned eva
 WHY ARCHIVED: Documents the full brand pivot and provides context for DreamNet governance model. The Burnt Toast leadership change is significant as evidence that creative primacy matters for community IP survival.
 
 EXTRACTION HINT: Extractor should pair this with the DreamNet protocol archive (`2025-07-21-thenftbuzz-doodles-dreamnet-protocol.md`). Together they document the DOOD governance architecture. Key extraction: "the BAYC failure mode (speculation overwhelming creative mission) appears to be the primary risk for community IP, and leadership/governance design is the primary mitigation."
+
+
+## Key Facts
+- DOOD token launched on Solana May 7-9, 2025
+- DOOD listed on Coinbase February 5, 2026
+- DOOD added to Coinbase roadmap January 2026
+- 30% of DOOD supply allocated to Doodles NFT holders
+- 13% of DOOD supply allocated to AnimeDAO governance
+- Burnt Toast became CEO in early 2025
+- DreamNet announced Summer 2025
+- Doodles has partnerships with Pharrell and other artists
