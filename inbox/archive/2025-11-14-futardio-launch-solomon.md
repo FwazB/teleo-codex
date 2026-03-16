@@ -6,9 +6,13 @@ url: "https://www.futard.io/launch/634r63NH2qbTrSVyLieC3Ab3YKaEfoGnCLM8idZMEycE"
 date: 2025-11-14
 domain: internet-finance
 format: data
-status: unprocessed
+status: enrichment
 tags: [futardio, metadao, futarchy, solana]
 event_type: launch
+processed_by: rio
+processed_date: 2026-03-16
+enrichments_applied: ["metadao-ico-platform-demonstrates-15x-oversubscription-validating-futarchy-governed-capital-formation.md", "pro-rata-ico-allocation-creates-capital-inefficiency-through-massive-oversubscription-refunds.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Launch Details
@@ -69,3 +73,14 @@ Solomon is the first stablecoin system that can sit everywhere money sits. Walle
 - Version: v0.6
 - Final raise: $8,000,000.00
 - Closed: 2025-11-18
+
+
+## Key Facts
+- Solomon raised $102,932,673.08 committed against $2M target on futard.io
+- Solomon closed at $8M final raise on 2025-11-18
+- Solomon's raise structure: 20% of gross to MetaDAO for token liquidity, 80% nets to Solomon DAO treasury
+- Solomon ran closed beta for one year with seven-figure TVL before public launch
+- Solomon custody is segregated with Ceffu and carries insurance coverage
+- Solomon Solana programs are audited with admin operations via Squads multisig
+- Solomon survived October 10, 2024 Binance price dislocation with zero incidents
+- Solomon's basis trade strategy targets ~16% APR on treasury capital

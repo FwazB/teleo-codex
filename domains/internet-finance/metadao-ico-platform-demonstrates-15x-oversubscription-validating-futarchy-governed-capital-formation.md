@@ -42,6 +42,12 @@ Avici achieved 17x oversubscription ($34.2M committed vs $2M target), exceeding 
 
 Loyal's fundraise achieved 151x oversubscription ($75.9M committed vs $500K target), far exceeding the previously documented 15x pattern. The final raise settled at $2.5M, suggesting the platform's conditional market mechanisms successfully filtered commitment from actual capital deployment.
 
+
+### Additional Evidence (confirm)
+*Source: [[2025-11-14-futardio-launch-solomon]] | Added: 2026-03-16*
+
+Solomon raised $102.9M committed against $2M target (51x oversubscription), closing at $8M final raise. This adds to the pattern of massive oversubscription on futarchy-governed launches, following earlier examples like Cult's $11.4M single-day raise.
+
 ---
 
 Relevant Notes:
