@@ -36,6 +36,12 @@ The model assumes consistent service demand (6 dApp reviews per month) and stabl
 
 The proposal passed MetaDAO governance but represents a single implementation without long-term performance data. The 80% sell-off assumption is stated as "assumption" in the proposal itself, not empirically validated. No mechanism prevents citizens from selling more than 80% if they face liquidity pressure.
 
+
+### Additional Evidence (extend)
+*Source: [[2024-07-18-futardio-proposal-enhancing-the-deans-list-dao-economic-model]] | Added: 2026-03-16*
+
+The Dean's List DAO proposal demonstrates buyback mechanics with specific numbers: charging clients 2500 USDC per review, taking 20% DAO tax in USDC (500), using remaining 2000 USDC to purchase $DEAN tokens, then distributing purchased tokens to DAO citizens as payment. With 80% of recipients selling, the model claims net positive price action because buys exceed sells by 20%. Example shows 400 USDC daily purchases creating 80% increase in trading volume relative to baseline 500 USDC/day, with estimated 5.33% FDV increase from $337,074 to $355,028 monthly.
+
 ---
 
 Relevant Notes:

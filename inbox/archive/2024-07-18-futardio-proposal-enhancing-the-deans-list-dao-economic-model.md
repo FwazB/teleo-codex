@@ -6,9 +6,13 @@ url: "https://www.futard.io/proposal/5c2XSWQ9rVPge2Umoz1yenZcAwRaQS5bC4i4w87B1WU
 date: 2024-07-18
 domain: internet-finance
 format: data
-status: unprocessed
+status: enrichment
 tags: [futardio, metadao, futarchy, solana, governance]
 event_type: proposal
+processed_by: rio
+processed_date: 2026-03-16
+enrichments_applied: ["treasury-buyback-model-creates-constant-buy-pressure-by-converting-revenue-to-governance-token-purchases.md", "futarchy-proposals-with-favorable-economics-can-fail-due-to-participation-friction-not-market-disagreement.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Proposal Details
@@ -146,3 +150,13 @@ This way we create volume (3600 \$USDC volume) and the price action is always po
 - Autocrat version: 0.3
 - Completed: 2024-07-22
 - Ended: 2024-07-22
+
+
+## Key Facts
+- The Dean's List DAO had FDV of $337,074 and daily trading volume of $500 as of July 2024
+- The Dean's List DAO charges 2500 USDC per dApp review
+- The Dean's List DAO proposal assumed 6 dApp reviews per month (15,000 USDC monthly revenue)
+- The Dean's List DAO circulating supply: 100,000,000 $DEAN tokens
+- The Dean's List DAO $DEAN price was $0.00337 at proposal time
+- The Dean's List DAO proposal set 20% DAO tax rate with remainder used for token buybacks
+- The Dean's List DAO proposal estimated 80% of paid DAO citizens would sell their $DEAN tokens
