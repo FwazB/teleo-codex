@@ -7,10 +7,14 @@ date: 2025-01-01
 domain: entertainment
 secondary_domains: [ai-alignment]
 format: academic-article
-status: unprocessed
+status: enrichment
 priority: medium
 tags: [algorithmic-pressure, content-creation, creative-freedom, platform-dependency, storytelling-quality]
 flagged_for_theseus: ["Algorithmic shaping of creative expression — parallels with AI alignment concerns about optimization pressure distorting human values"]
+processed_by: clay
+processed_date: 2026-03-16
+enrichments_applied: ["content-serving-commercial-functions-can-simultaneously-serve-meaning-functions-when-revenue-model-rewards-relationship-depth.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -42,3 +46,11 @@ Counterpoint evidence:
 PRIMARY CONNECTION: [[meme propagation selects for simplicity novelty and conformity pressure rather than truth or utility]]
 WHY ARCHIVED: Academic evidence that algorithmic pressure degrades creative expression, BUT the pressure is mediated by revenue model — creators who escape ad-supported dependency escape the pressure
 EXTRACTION HINT: The key variable is REVENUE MODEL, not ALGORITHM. Algorithms are the mechanism, but the revenue model determines whether the algorithm controls creative decisions. Content-as-loss-leader, subscription, and owned-platform models all insulate creators from algorithmic creative pressure.
+
+
+## Key Facts
+- Systematic review published in Work, Employment and Society (SAGE Journals), January 2025
+- Authors: Yin Liang, Jiaming Li, Jeremy Aroles, Edward Granter
+- Review covers full academic literature on algorithmic impacts on creative work
+- LinkedIn algorithm now emphasizes authentic professional storytelling over promotional content
+- LinkedIn algorithm actively demotes content with excessive hashtags, external links in post text, and engagement baiting
