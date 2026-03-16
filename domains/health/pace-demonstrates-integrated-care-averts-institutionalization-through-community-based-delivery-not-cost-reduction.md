@@ -34,9 +34,15 @@ Some evidence indicates lower mortality rates among PACE enrollees, suggesting q
 
 
 ### Additional Evidence (extend)
-*Source: [[2021-02-00-pmc-japan-ltci-past-present-future]] | Added: 2026-03-15 | Extractor: anthropic/claude-sonnet-4.5*
+*Source: 2021-02-00-pmc-japan-ltci-past-present-future | Added: 2026-03-15 | Extractor: anthropic/claude-sonnet-4.5*
 
 Japan's LTCI provides a national-scale comparison point for PACE's integrated care model. LTCI offers both facility-based and home-based care chosen by beneficiaries, integrating medical care with welfare services across 7 care level tiers. As of 2015, the system served 5+ million beneficiaries (17% of 65+ population) — compared to PACE's 90,000 enrollees in the US. If the US had equivalent coverage, that would represent ~11.4 million people. Japan's experience demonstrates that integrated care delivery can operate at national scale through mandatory insurance, though financial sustainability under extreme aging demographics (28.4% elderly, rising to 40%) remains an ongoing challenge requiring premium and copayment adjustments.
+
+
+### Additional Evidence (confirm)
+*Source: [[2025-03-17-norc-pace-market-assessment-for-profit-expansion]] | Added: 2026-03-16*
+
+2025 data shows PACE serves 80,815 enrollees across 198 programs in 33 states, with most fully integrated capitated model taking 100% responsibility for nursing-home-eligible patients. The report confirms PACE's value proposition is community-based care delivery for complex patients, not cost reduction. However, it adds critical context: nearly half of enrollees are served by just 10 parent organizations, and over half are concentrated in 3 states (CA, NY, PA), indicating the model works but faces severe scaling constraints that prevent national replication.
 
 ---
 
@@ -46,4 +52,4 @@ Relevant Notes:
 - [[social isolation costs Medicare 7 billion annually and carries mortality risk equivalent to smoking 15 cigarettes per day making loneliness a clinical condition not a personal problem]]
 
 Topics:
-- [[health/_map]]
+- health/_map

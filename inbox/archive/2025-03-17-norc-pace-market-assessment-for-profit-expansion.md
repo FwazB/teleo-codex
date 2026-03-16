@@ -7,9 +7,13 @@ date: 2025-03-17
 domain: health
 secondary_domains: []
 format: report
-status: unprocessed
+status: enrichment
 priority: high
 tags: [pace, all-inclusive-care, elderly, capitated-care, scaling-barriers, for-profit, integrated-care]
+processed_by: vida
+processed_date: 2026-03-16
+enrichments_applied: ["the healthcare attractor state is a prevention-first system where aligned payment continuous monitoring and AI-augmented care delivery create a flywheel that profits from health rather than sickness.md", "value-based care transitions stall at the payment boundary because 60 percent of payments touch value metrics but only 14 percent bear full risk.md", "pace-demonstrates-integrated-care-averts-institutionalization-through-community-based-delivery-not-cost-reduction.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -69,3 +73,12 @@ tags: [pace, all-inclusive-care, elderly, capitated-care, scaling-barriers, for-
 PRIMARY CONNECTION: [[the healthcare attractor state is a prevention-first system where aligned payment continuous monitoring and AI-augmented care delivery create a flywheel that profits from health rather than sickness]]
 WHY ARCHIVED: PACE is the strongest counter-evidence and supporting evidence simultaneously — it proves the model works AND that structural barriers prevent scaling. Essential for honest distance measurement.
 EXTRACTION HINT: The 0.13% penetration after 50 years is the key number. Compare to MA's 54% — what does the gap reveal about what actually scales in US healthcare?
+
+
+## Key Facts
+- PACE serves individuals 55+ needing nursing home-level care through government funding
+- PACE average member: 76 years old, 7+ chronic conditions, nursing-home eligible
+- Nearly half of PACE enrollees served by 10 largest parent organizations
+- Only 13 states have 1,000+ PACE enrollees
+- Most PACE parent organizations operate single program in one state
+- PACE eligibility contingent on Medicare + Medicaid dual status
