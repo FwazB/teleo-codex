@@ -73,6 +73,12 @@ Dean's List DAO proposal passed with TWAP threshold requiring only 3% MCAP incre
 
 The Dean's List proposal passed futarchy governance despite requiring complex multi-step economic modeling (FDV projections, TWAP calculations, sell pressure estimates) that most token holders would not independently verify. The 5.33% projected FDV increase exceeded the 3% TWAP requirement, suggesting the proposal's passage reflected trust in the model rather than independent market validation of the buyback mechanics.
 
+
+### Additional Evidence (extend)
+*Source: [[2026-03-06-futardio-launch-lobsterfutarchy]] | Added: 2026-03-16*
+
+LobsterFutarchy's failure ($1,183 of $500,000 target) occurred despite proposing infrastructure for a stated market need (agent financial sandboxing) and reasonable economics ($45k/month burn for 12 months). The 99.8% funding shortfall suggests participation friction or credibility gaps rather than market rejection of the concept itself.
+
 ---
 
 Relevant Notes:

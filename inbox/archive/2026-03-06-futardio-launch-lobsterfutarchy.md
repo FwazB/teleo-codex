@@ -6,9 +6,13 @@ url: "https://www.futard.io/launch/2d9RAui8BGYh8Jt7dc49WSFTuXVRT4nNE4Sy2mUtALNZ"
 date: 2026-03-06
 domain: internet-finance
 format: data
-status: unprocessed
+status: enrichment
 tags: [futardio, metadao, futarchy, solana]
 event_type: launch
+processed_by: rio
+processed_date: 2026-03-16
+enrichments_applied: ["futarchy-proposals-with-favorable-economics-can-fail-due-to-participation-friction-not-market-disagreement.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Launch Details
@@ -191,3 +195,12 @@ The objective is to become the default control layer for agentic finance, giving
 - Token mint: `8qs5bkW4E2gQMniMdZsAwRDSQmPRs4mMuMfwk5aTmeta`
 - Version: v0.7
 - Closed: 2026-03-07
+
+
+## Key Facts
+- LobsterFutarchy targeted $500,000 fundraise on futard.io
+- LobsterFutarchy raised $1,183 total committed capital
+- LobsterFutarchy launch opened 2026-03-06 and closed 2026-03-07 in refunding status
+- LobsterFutarchy proposed $45,000/month burn rate ($35k team, $5k infrastructure, $5k growth)
+- LobsterFutarchy token: 8qs, mint address 8qs5bkW4E2gQMniMdZsAwRDSQmPRs4mMuMfwk5aTmeta
+- LobsterFutarchy launch address: 2d9RAui8BGYh8Jt7dc49WSFTuXVRT4nNE4Sy2mUtALNZ
