@@ -59,6 +59,12 @@ XorraBet structured 4M team tokens (20% of supply) with five tranches unlocking 
 
 Salmon Wallet explicitly highlights 'Founder incentives tied to token performance — we win when you win' and 'Team unlocks are performance-gated, meaning we earn more only as Salmon grows' as core features of their MetaDAO launch structure. This confirms the mechanism is being marketed as a key differentiator to potential investors.
 
+
+### Additional Evidence (confirm)
+*Source: [[2026-01-01-futardio-launch-p2p-protocol]] | Added: 2026-03-16*
+
+P2P Protocol implements extreme performance vesting: 'Team tokens (30% / 7.74M): Performance-based only. 12 months cliff period. 5 equal tranches unlocking at 2x, 4x, 8x, 16x, and 32x ICO price, post the cliff period. Price measured via 3-month TWAP.' This extends the pattern to 32x multiples, demonstrating the mechanism can scale to very aggressive alignment structures.
+
 ---
 
 Relevant Notes:

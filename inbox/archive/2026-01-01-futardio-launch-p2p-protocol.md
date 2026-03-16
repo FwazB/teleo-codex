@@ -6,9 +6,13 @@ url: "https://www.futard.io/launch/H5ng9t1tPRvGx8QoLFjjuXKdkUjicNXiADFdqB6t8ifJ"
 date: 2026-01-01
 domain: internet-finance
 format: data
-status: unprocessed
+status: enrichment
 tags: [futardio, metadao, futarchy, solana]
 event_type: launch
+processed_by: rio
+processed_date: 2026-03-16
+enrichments_applied: ["performance-unlocked-team-tokens-with-price-multiple-triggers-and-twap-settlement-create-long-term-alignment-without-initial-dilution.md", "vesting-with-immediate-partial-unlock-plus-linear-release-creates-alignment-while-enabling-liquidity-by-giving-investors-tradeable-tokens-upfront-and-time-locked-exposure.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Launch Details
@@ -152,3 +156,16 @@ Infrastructure as critical as this should not remain under the control of a sing
 - Token: P2P (P2P)
 - Token mint: `P2PXup1ZvMpCDkJn3PQxtBYgxeCSfH39SFeurGSmeta`
 - Version: v0.7
+
+
+## Key Facts
+- P2P Protocol processes $4M monthly volume as of Feb 2026
+- P2P Protocol has $578K annual revenue run rate
+- P2P Protocol has sustained 27% average month-on-month growth over 16 months
+- P2P Protocol operates in India, Brazil, Argentina, and Indonesia
+- P2P Protocol has NPS of 80
+- P2P Protocol fraud rate is fewer than 1 in 1,000 transactions
+- P2P Protocol has 25 staff members
+- P2P Protocol monthly operating budget is $175,000
+- Nearly one in three participants on Binance P2P report experiencing scams according to community surveys in emerging markets
+- Over 1.5 billion people have mobile phones but lack reliable access to stablecoins in emerging economies

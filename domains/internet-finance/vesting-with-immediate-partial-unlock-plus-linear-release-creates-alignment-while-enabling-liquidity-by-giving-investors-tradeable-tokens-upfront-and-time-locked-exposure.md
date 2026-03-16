@@ -47,6 +47,12 @@ The structure itself—20% immediate, 80% linear over 12 months—represents a d
 
 Colosseum's META acquisition uses 20% immediate unlock with 80% linear vest over 12 months via Streamflow, executed through a 5/7 multisig with members from both Colosseum and MetaDAO. The structure was explicitly designed to show 'commitment towards future collaborations' while providing immediate liquidity.
 
+
+### Additional Evidence (extend)
+*Source: [[2026-01-01-futardio-launch-p2p-protocol]] | Added: 2026-03-16*
+
+P2P Protocol uses full lockup with staged unlocks instead of partial immediate release: 'Investor tokens (20% / 5.16M): Fully locked for 12 months. 5 equal unlocks of 20% each: first at month 12, then at months 15, 18, 21, and 24.' This represents a more restrictive variant where NO tokens unlock at TGE, trading immediate liquidity for stronger long-term commitment signal.
+
 ---
 
 Relevant Notes:
