@@ -21,6 +21,12 @@ This cost differential becomes material at scale: a DAO running 50 proposals ann
 - AMM state requirements described as "almost nothing"
 - State rent recovery requires autocrat program migration (feedback section)
 
+
+### Additional Evidence (confirm)
+*Source: [[2024-01-24-futardio-proposal-develop-amm-program-for-futarchy]] | Added: 2026-03-16*
+
+MetaDAO proposal CF9QUBS251FnNGZHLJ4WbB2CVRi5BtqJbCqMi47NX1PG quantifies the cost reduction: CLOB market pairs cost 3.75 SOL in state rent per proposal (135-225 SOL annually at 3-5 proposals/month), while AMMs cost 'almost nothing' in state rent. At January 2024 SOL prices ($85), this represents $11,475-$19,125 annual savings.
+
 ---
 
 Relevant Notes:

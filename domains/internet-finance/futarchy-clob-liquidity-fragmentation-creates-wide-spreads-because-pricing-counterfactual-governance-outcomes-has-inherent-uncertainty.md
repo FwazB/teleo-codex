@@ -23,6 +23,12 @@ This connects to [[MetaDAOs futarchy implementation shows limited trading volume
 - Expected pattern: liquidity increases as proposal duration progresses
 - CLOB minimum order size (1 META) acts as spam filter but fragments liquidity further
 
+
+### Additional Evidence (confirm)
+*Source: [[2024-01-24-futardio-proposal-develop-amm-program-for-futarchy]] | Added: 2026-03-16*
+
+The proposal identifies that 'estimating a fair price for the future value of MetaDao under pass/fail conditions is difficult, and most reasonable estimates will have a wide range. This uncertainty discourages people from risking their funds with limit orders near the midpoint price, and has the effect of reducing liquidity (and trading).' This is cited as 'the main reason for switching to AMMs.'
+
 ---
 
 Relevant Notes:

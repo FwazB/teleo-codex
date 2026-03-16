@@ -30,6 +30,12 @@ The proposal acknowledges CLOB manipulation is "a 1/n problem" addressable by de
 - No empirical data on manipulation resistance
 - High fees may reduce legitimate trading volume
 
+
+### Additional Evidence (extend)
+*Source: [[2024-01-24-futardio-proposal-develop-amm-program-for-futarchy]] | Added: 2026-03-16*
+
+The proposal specifies the implementation: 'liquidity-weighted price over time. The more liquidity that is on the books, the more weight the current price of the pass or fail market is given. Every time there is a swap, these metrics are updated/aggregated.' This creates a continuous aggregation mechanism rather than point-in-time measurement.
+
 ---
 
 Relevant Notes:

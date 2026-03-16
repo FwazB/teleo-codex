@@ -34,6 +34,12 @@ Rated experimental because this is a proposed design not yet deployed. The liqui
 
 Coal's v0.6 migration sets minimum liquidity requirements of 1500 USDC and 2000 coal for proposals, with OTC buyer lined up to purchase dev fund tokens and seed the futarchy AMM. This shows the liquidity bootstrapping pattern extends beyond initial launch to governance upgrades, where projects must arrange capital to meet minimum depth requirements before migration.
 
+
+### Additional Evidence (confirm)
+*Source: [[2024-01-24-futardio-proposal-develop-amm-program-for-futarchy]] | Added: 2026-03-16*
+
+The proposal describes the bootstrapping mechanism: 'These types of proposals would also require that the proposer lock-up some initial liquidity, and set the starting price for the pass/fail markets. With this setup, liquidity would start low when the proposal is launched, someone would swap and move the AMM price to their preferred price, and then provide liquidity at that price since the fee incentives are high. Liquidity would increase over the duration of the proposal.'
+
 ---
 
 Relevant Notes:
