@@ -6,9 +6,13 @@ url: "https://www.futard.io/launch/x1yqPH8mutuiqkrz66DPwFw1ykQqT4v5KyUUtUzBgPA"
 date: 2026-03-05
 domain: internet-finance
 format: data
-status: unprocessed
+status: enrichment
 tags: [futardio, metadao, futarchy, solana]
 event_type: launch
+processed_by: rio
+processed_date: 2026-03-16
+enrichments_applied: ["futarchy-governed-memecoin-launchpads-face-reputational-risk-tradeoff-between-adoption-and-credibility.md", "metadao-ico-platform-demonstrates-15x-oversubscription-validating-futarchy-governed-capital-formation.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Launch Details
@@ -173,3 +177,13 @@ Phonon is already live which means there is real product market validation, meas
 - Token mint: `J697wnGGP8yWhYSrrMNsfH7cpKqp8up4uteigCHZmeta`
 - Version: v0.7
 - Closed: 2026-03-06
+
+
+## Key Facts
+- Phonon Studio AI launched on Futardio 2026-03-05 with $88,888 USDC target
+- Phonon Studio AI fundraise entered refunding status by 2026-03-06
+- Phonon generated 1000+ AI songs in first week of operation
+- Phonon uses Meteora Dynamic Bonding Pool protocol for artist token trading
+- Phonon proposed $11,777 monthly operational allowance
+- Phonon token: J69, mint address J697wnGGP8yWhYSrrMNsfH7cpKqp8up4uteigCHZmeta
+- Phonon launch address: x1yqPH8mutuiqkrz66DPwFw1ykQqT4v5KyUUtUzBgPA
