@@ -7,9 +7,13 @@ date: 2025-01-01
 domain: health
 secondary_domains: []
 format: study
-status: unprocessed
+status: enrichment
 priority: high
 tags: [glp-1, adherence, digital-health, weight-loss, tirzepatide, behavioral-support, obesity]
+processed_by: vida
+processed_date: 2026-03-16
+enrichments_applied: ["glp-1-persistence-drops-to-15-percent-at-two-years-for-non-diabetic-obesity-patients-undermining-chronic-use-economics.md", "GLP-1 receptor agonists are the largest therapeutic category launch in pharmaceutical history but their chronic use model makes the net cost impact inflationary through 2035.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -60,3 +64,12 @@ A retrospective cohort service evaluation study published in the Journal of Medi
 PRIMARY CONNECTION: GLP-1 cost-effectiveness under capitation requires solving the adherence paradox (March 12 claim candidate)
 WHY ARCHIVED: Convergent evidence that digital behavioral support partially solves the GLP-1 adherence problem — changes the economic model under capitation if sustained
 EXTRACTION HINT: Focus on the half-dose finding (cost efficiency) and the convergence with WHO guidelines (behavioral combination is now international standard). Scope carefully — observational, not RCT.
+
+
+## Key Facts
+- Voy platform components include live group video coaching, text-based support, educational content, weight monitoring, and adherence tracking
+- UK Voy study showed high withdrawal rate in non-engaged group limiting generalizability
+- Tirzepatide users outperformed semaglutide users: 13.9% vs 9.5% at 5 months in Voy cohort
+- WHO December 2025 guidelines recommend combining GLP-1 with intensive behavioral therapy
+- Danish study was 64 weeks duration, UK Voy study was 5 months
+- All three studies (UK, Danish, Wiley) were retrospective/observational, not RCTs

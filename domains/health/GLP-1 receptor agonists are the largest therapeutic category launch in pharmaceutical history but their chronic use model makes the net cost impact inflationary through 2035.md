@@ -71,6 +71,12 @@ The sarcopenic obesity mechanism creates a pathway where GLP-1s may INCREASE hea
 
 WHO issued conditional recommendations (not full endorsements) for GLP-1s in obesity treatment, explicitly acknowledging 'limited long-term evidence.' The conditional framing signals institutional uncertainty about durability of outcomes and cost-effectiveness at population scale. WHO requires countries to 'consider local cost-effectiveness, budget impact, and ethical implications' before adoption, suggesting the chronic use economics remain unproven for resource-constrained health systems.
 
+
+### Additional Evidence (challenge)
+*Source: [[2025-01-01-jmir-digital-engagement-glp1-weight-loss-outcomes]] | Added: 2026-03-16*
+
+Danish cohort achieved same weight loss outcomes (16.7% at 64 weeks) using HALF the typical semaglutide dose when paired with digital behavioral support, matching clinical trial results at 50% drug cost. If this half-dose protocol proves generalizable, it could fundamentally alter the inflationary cost trajectory by reducing per-patient drug spending while maintaining efficacy.
+
 ---
 
 Relevant Notes:
