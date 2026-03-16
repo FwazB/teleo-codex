@@ -1,0 +1,32 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "glp-1-cost-effectiveness-depends-entirely-on-net-price-with-rebates-shifting-icer-from-136k-to-32k-per-qaly.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    },
+    {
+      "filename": "glp-1-diabetes-prevention-savings-exceed-cardiovascular-savings-by-10x-making-metabolic-disease-prevention-the-primary-economic-lever.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 2,
+    "kept": 0,
+    "fixed": 2,
+    "rejected": 2,
+    "fixes_applied": [
+      "glp-1-cost-effectiveness-depends-entirely-on-net-price-with-rebates-shifting-icer-from-136k-to-32k-per-qaly.md:set_created:2026-03-16",
+      "glp-1-diabetes-prevention-savings-exceed-cardiovascular-savings-by-10x-making-metabolic-disease-prevention-the-primary-economic-lever.md:set_created:2026-03-16"
+    ],
+    "rejections": [
+      "glp-1-cost-effectiveness-depends-entirely-on-net-price-with-rebates-shifting-icer-from-136k-to-32k-per-qaly.md:missing_attribution_extractor",
+      "glp-1-diabetes-prevention-savings-exceed-cardiovascular-savings-by-10x-making-metabolic-disease-prevention-the-primary-economic-lever.md:missing_attribution_extractor"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-16"
+}
