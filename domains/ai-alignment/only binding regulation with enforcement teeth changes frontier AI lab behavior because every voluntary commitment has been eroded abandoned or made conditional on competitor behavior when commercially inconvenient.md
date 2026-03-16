@@ -1,0 +1,48 @@
+---
+type: claim
+domain: ai-alignment
+description: "Comprehensive review of AI governance mechanisms (2023-2026) shows only the EU AI Act, China's AI regulations, and US export controls produced verified behavioral change at frontier labs — all voluntary mechanisms failed"
+confidence: likely
+source: "Stanford FMTI (Dec 2025), EU enforcement actions (2025), TIME/CNN on Anthropic RSP (Feb 2026), TechCrunch on OpenAI Preparedness Framework (Apr 2025), Fortune on Seoul violations (Aug 2025), Brookings analysis, OECD reports; theseus AI coordination research (Mar 2026)"
+created: 2026-03-16
+---
+
+# only binding regulation with enforcement teeth changes frontier AI lab behavior because every voluntary commitment has been eroded abandoned or made conditional on competitor behavior when commercially inconvenient
+
+A comprehensive review of every major AI governance mechanism from 2023-2026 reveals a clear empirical pattern: only binding regulation with enforcement authority has produced verified behavioral change at frontier AI labs.
+
+**What changed behavior (Tier 1):**
+
+The EU AI Act caused Apple to pause Apple Intelligence rollout in the EU, Meta to change advertising settings for EU users, and multiple companies to preemptively modify products for compliance. EUR 500M+ in fines have been levied under related digital regulation. This is the only Western governance mechanism with verified behavioral change at frontier labs.
+
+China's AI regulations — mandatory algorithm filing, content labeling, criminal enforcement for AI-generated misinformation — produced compliance from every company operating in the Chinese market. China was the first country with binding generative AI regulation (August 2023).
+
+US export controls on AI chips are the most consequential AI governance mechanism operating today, constraining which actors can access frontier compute. Nvidia designed compliance-specific chips in response. But these controls are geopolitically motivated, not safety-motivated.
+
+**What did NOT change behavior (Tier 4):**
+
+Every international declaration — Bletchley (29 countries, Nov 2023), Seoul (16 companies, May 2024), Hiroshima (G7), Paris (Feb 2025), OECD principles (46 countries) — produced zero documented cases of a lab changing behavior. The Bletchley Declaration catalyzed safety institute creation (real institutional infrastructure), but no lab delayed, modified, or cancelled a model release because of any declaration.
+
+The White House voluntary commitments (15 companies, July 2023) were partially implemented (watermarking at 38% of generators) but transparency actively declined: Stanford's Foundation Model Transparency Index mean score dropped 17 points from 2024 to 2025. Meta fell 29 points, Mistral fell 37 points, OpenAI fell 14 points.
+
+**The erosion lifecycle:**
+
+Voluntary safety commitments follow a predictable trajectory: announced with fanfare → partially implemented → eroded under competitive pressure → made conditional on competitors → abandoned. The documented cases:
+
+1. Anthropic's RSP (2023→2026): binding commitment → abandoned, replaced with nonbinding framework. Anthropic's own explanation: "very hard to meet without industry-wide coordination."
+2. OpenAI's Preparedness Framework v2 (Apr 2025): explicitly states OpenAI "may adjust its safety requirements if a rival lab releases a high-risk system without similar protections." Safety is now contractually conditional on competitor behavior.
+3. OpenAI's safety infrastructure: Superalignment team dissolved (May 2024), Mission Alignment team dissolved (Feb 2026), "safely" removed from mission statement (Nov 2025).
+4. Google's Seoul commitment: 60 UK lawmakers accused Google DeepMind of violating its Seoul safety reporting commitment when Gemini 2.5 Pro was released without promised external evaluation (Apr 2025).
+
+This pattern confirms [[voluntary safety pledges cannot survive competitive pressure because unilateral commitments are structurally punished when competitors advance without equivalent constraints]] with far more evidence than previously available. It also implies that [[AI alignment is a coordination problem not a technical problem]] is correct in diagnosis but insufficient as a solution — coordination through voluntary mechanisms has empirically failed. The question becomes: what coordination mechanisms have enforcement authority without requiring state coercion?
+
+---
+
+Relevant Notes:
+- [[voluntary safety pledges cannot survive competitive pressure because unilateral commitments are structurally punished when competitors advance without equivalent constraints]] — confirmed with extensive evidence across multiple labs and governance mechanisms
+- [[AI alignment is a coordination problem not a technical problem]] — correct diagnosis, but voluntary coordination has failed; enforcement-backed coordination is the only kind that works
+- [[the alignment tax creates a structural race to the bottom because safety training costs capability and rational competitors skip it]] — the erosion lifecycle is the alignment tax in action
+- [[nation-states will inevitably assert control over frontier AI development because the monopoly on force is the foundational state function and weapons-grade AI capability in private hands is structurally intolerable to governments]] — export controls and the EU AI Act confirm state power is the binding governance mechanism
+
+Topics:
+- [[_map]]
