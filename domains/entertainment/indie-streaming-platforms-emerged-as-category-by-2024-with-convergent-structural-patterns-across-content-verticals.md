@@ -30,6 +30,12 @@ The timing matters: this is the first major entertainment trade publication to a
 - Shared characteristics: creator ownership, niche audiences, community-driven growth, dual-platform strategy
 - Trade press category recognition typically lags market formation by 12-24 months
 
+
+### Additional Evidence (extend)
+*Source: [[2025-10-01-variety-dropout-superfan-tier-1m-subscribers]] | Added: 2026-03-16*
+
+Critical Role's Beacon launched May 2024 at $5.99/month and experienced ~20% Twitch subscriber migration post-launch, showing owned platform adoption even for established creators with large platform audiences. Beacon and Dropout now collaborating on talent (Brennan Lee Mulligan) rather than competing.
+
 ---
 
 Relevant Notes:

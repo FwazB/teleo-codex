@@ -23,6 +23,12 @@ This dual-platform architecture solves the discovery problem that pure owned-pla
 - All three platforms serve niche audiences with high willingness-to-pay
 - Community-driven discovery model supplements (not replaces) algorithmic discovery
 
+
+### Additional Evidence (confirm)
+*Source: [[2025-10-01-variety-dropout-superfan-tier-1m-subscribers]] | Added: 2026-03-16*
+
+Dropout maintains YouTube presence (15M+ subscribers from CollegeHumor era) for discovery while Dropout.tv serves as monetization platform. Game Changer Season 7 premiere reached 1M views in 2 weeks, showing continued YouTube distribution alongside owned platform growth to 1M paid subscribers.
+
 ---
 
 Relevant Notes:
