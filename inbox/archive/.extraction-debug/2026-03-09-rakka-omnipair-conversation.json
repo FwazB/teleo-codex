@@ -1,0 +1,46 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "combined-amm-lending-protocols-solve-leverage-cold-start-through-unified-liquidity-pools.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    },
+    {
+      "filename": "rate-controller-mechanisms-enable-dynamic-interest-rates-without-utilization-curve-discontinuities.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    },
+    {
+      "filename": "ecosystem-leverage-platforms-face-existential-competition-threshold-at-host-protocol-market-cap-milestones.md",
+      "issues": [
+        "missing_attribution_extractor",
+        "opsec_internal_deal_terms"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 3,
+    "kept": 0,
+    "fixed": 7,
+    "rejected": 3,
+    "fixes_applied": [
+      "combined-amm-lending-protocols-solve-leverage-cold-start-through-unified-liquidity-pools.md:set_created:2026-03-16",
+      "combined-amm-lending-protocols-solve-leverage-cold-start-through-unified-liquidity-pools.md:stripped_wiki_link:futarchy-adoption-faces-friction-from-token-price-psychology",
+      "combined-amm-lending-protocols-solve-leverage-cold-start-through-unified-liquidity-pools.md:stripped_wiki_link:amm-futarchy-bootstraps-liquidity-through-high-fee-incentive",
+      "rate-controller-mechanisms-enable-dynamic-interest-rates-without-utilization-curve-discontinuities.md:set_created:2026-03-16",
+      "rate-controller-mechanisms-enable-dynamic-interest-rates-without-utilization-curve-discontinuities.md:stripped_wiki_link:aimd-congestion-control-generalizes-to-distributed-resource-",
+      "ecosystem-leverage-platforms-face-existential-competition-threshold-at-host-protocol-market-cap-milestones.md:set_created:2026-03-16",
+      "ecosystem-leverage-platforms-face-existential-competition-threshold-at-host-protocol-market-cap-milestones.md:stripped_wiki_link:purpose-built-full-stack-systems-outcompete-acquisition-base"
+    ],
+    "rejections": [
+      "combined-amm-lending-protocols-solve-leverage-cold-start-through-unified-liquidity-pools.md:missing_attribution_extractor",
+      "rate-controller-mechanisms-enable-dynamic-interest-rates-without-utilization-curve-discontinuities.md:missing_attribution_extractor",
+      "ecosystem-leverage-platforms-face-existential-competition-threshold-at-host-protocol-market-cap-milestones.md:missing_attribution_extractor",
+      "ecosystem-leverage-platforms-face-existential-competition-threshold-at-host-protocol-market-cap-milestones.md:opsec_internal_deal_terms"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-16"
+}
