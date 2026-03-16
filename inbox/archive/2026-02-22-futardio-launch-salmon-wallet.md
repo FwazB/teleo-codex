@@ -6,9 +6,13 @@ url: "https://www.futard.io/launch/4WnHCy8swMZ67B1DBDdx9WUag5RP4EYUvsvqi68VoyQR"
 date: 2026-02-22
 domain: internet-finance
 format: data
-status: unprocessed
+status: enrichment
 tags: [futardio, metadao, futarchy, solana]
 event_type: launch
+processed_by: rio
+processed_date: 2026-03-16
+enrichments_applied: ["performance-unlocked-team-tokens-with-price-multiple-triggers-and-twap-settlement-create-long-term-alignment-without-initial-dilution.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Launch Details
@@ -77,3 +81,12 @@ This ICO is the ownership layer. Token holders become co-governors of Salmon's t
 - Token mint: `2LR1NTuTT4X9EX5sEQ34QfnBBxdFzsgQomL1FZXumeta`
 - Version: v0.7
 - Closed: 2026-02-23
+
+
+## Key Facts
+- Salmon Wallet launched futardio fundraise on 2026-02-22 with $350,000 target
+- Salmon Wallet fundraise closed 2026-02-23 with status 'Refunding'
+- Salmon Wallet has been building in public since 2022
+- Salmon Wallet token: 2LR, mint address: 2LR1NTuTT4X9EX5sEQ34QfnBBxdFzsgQomL1FZXumeta
+- Launch address: 4WnHCy8swMZ67B1DBDdx9WUag5RP4EYUvsvqi68VoyQR
+- Futardio platform version: v0.7
