@@ -7,9 +7,13 @@ date: 2025-11-06
 domain: health
 secondary_domains: [internet-finance]
 format: news
-status: unprocessed
+status: enrichment
 priority: high
 tags: [glp-1, drug-pricing, medicare, policy, trump-administration, market-structure]
+processed_by: vida
+processed_date: 2026-03-16
+enrichments_applied: ["GLP-1 receptor agonists are the largest therapeutic category launch in pharmaceutical history but their chronic use model makes the net cost impact inflationary through 2035.md", "glp-1-persistence-drops-to-15-percent-at-two-years-for-non-diabetic-obesity-patients-undermining-chronic-use-economics.md", "lower-income-patients-show-higher-glp-1-discontinuation-rates-suggesting-affordability-not-just-clinical-factors-drive-persistence.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -45,3 +49,12 @@ On November 6, 2025, President Trump announced agreements with Eli Lilly and Nov
 PRIMARY CONNECTION: [[GLP-1 receptor agonists are the largest therapeutic category launch in pharmaceutical history but their chronic use model makes the net cost impact inflationary through 2035]]
 WHY ARCHIVED: The price reduction + coverage expansion + narrow eligibility criteria fundamentally change the economics analyzed in the existing claim — the "inflationary through 2035" conclusion assumed higher prices and broader population
 EXTRACTION HINT: Focus on how narrow eligibility (comorbid patients only) changes the cost-effectiveness calculus vs. broad population coverage
+
+
+## Key Facts
+- Medicare GLP-1 payment demonstration begins July 2026
+- BALANCE Model in Medicaid begins May 2026
+- BALANCE Model in Medicare Part D begins January 2027
+- Oral Wegovy launches January 2026 at $149-$299/month
+- Medicare beneficiary out-of-pocket maximum for tirzepatide is $50/month starting April 2026
+- Approximately 10% of Medicare beneficiaries expected to be eligible under comorbidity criteria

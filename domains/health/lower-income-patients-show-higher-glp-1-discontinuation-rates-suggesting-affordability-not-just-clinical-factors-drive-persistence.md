@@ -37,6 +37,12 @@ At $245/month list price, even modest copays ($50-100/month) create a sustained 
 
 The source does not provide granular income-stratified discontinuation rates, so the magnitude of the effect is unclear. It's possible income is a proxy for other factors (health literacy, access to care coordination, baseline health status) rather than affordability per se.
 
+
+### Additional Evidence (confirm)
+*Source: [[2025-11-06-trump-novo-lilly-glp1-price-deals-medicare]] | Added: 2026-03-16*
+
+The Trump Administration deal establishes a $50/month out-of-pocket maximum for Medicare beneficiaries, explicitly targeting affordability as a persistence barrier. The $245/month Medicare price (down from ~$1,350) combined with the OOP cap is designed to address the affordability-driven discontinuation pattern observed in lower-income populations.
+
 ---
 
 Relevant Notes:
