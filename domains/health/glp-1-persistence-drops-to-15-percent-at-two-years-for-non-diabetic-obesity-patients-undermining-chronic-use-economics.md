@@ -59,6 +59,12 @@ The $50/month out-of-pocket maximum for Medicare beneficiaries (starting April 2
 
 The discontinuation problem is worse than just lost metabolic benefits - it creates a body composition trap. Patients who discontinue lose 15-40% of weight as lean mass during treatment, then regain weight preferentially as fat without muscle recovery. This means the most common outcome (discontinuation) leaves patients with WORSE body composition than baseline: same or higher fat, less muscle, higher disability risk. Weight cycling on GLP-1s is not neutral - it's actively harmful.
 
+
+### Additional Evidence (extend)
+*Source: [[2025-01-01-jmir-digital-engagement-glp1-weight-loss-outcomes]] | Added: 2026-03-16*
+
+Digital behavioral support may partially solve the persistence problem: UK study showed 11.53% weight loss with engagement vs 8% without at 5 months, suggesting the adherence paradox has a behavioral solution component. However, high withdrawal rates in non-engaged groups suggest this requires active participation, not passive app access.
+
 ---
 
 Relevant Notes:
