@@ -28,9 +28,15 @@ The single data point is limited. One passed proposal doesn't establish a reliab
 
 
 ### Additional Evidence (extend)
-*Source: [[2025-01-14-futardio-proposal-should-deans-list-dao-update-the-liquidity-fee-structure]] | Added: 2026-03-15*
+*Source: 2025-01-14-futardio-proposal-should-deans-list-dao-update-the-liquidity-fee-structure | Added: 2026-03-15*
 
 Dean's List DAO's fee increase proposal included switching quote token from mSOL back to SOL, a decision with no direct revenue impact but potential effects on user experience and composability. The futarchy market approved this alongside the fee changes, suggesting it priced the operational simplification and ecosystem alignment as net positive for token value despite being a 'cultural' rather than purely financial decision.
+
+
+### Additional Evidence (extend)
+*Source: [[2024-11-25-futardio-proposal-launch-a-boost-for-hnt-ore]] | Added: 2026-03-16*
+
+The HNT-ORE boost proposal frames strategic partnership value through liquidity network effects and brand positioning ('flagship DePIN project', 'competitive unit of account for real world assets'). Markets must price whether Helium association increases ORE's perceived legitimacy and network depth, demonstrating futarchy's ability to evaluate partnership proposals with significant intangible components.
 
 ---
 

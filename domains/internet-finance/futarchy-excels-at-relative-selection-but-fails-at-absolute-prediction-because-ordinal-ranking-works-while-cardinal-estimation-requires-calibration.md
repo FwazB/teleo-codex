@@ -35,13 +35,19 @@ This was a play-money experiment, which is the primary confound. Real-money futa
 
 ORE's HNT-ORE boost proposal demonstrates futarchy's strength in relative selection: the market validated HNT as the next liquidity pair to boost relative to other candidates (ISC already had a boost at equivalent multiplier), but the proposal does not require absolute prediction of HNT's future price or utility—only that HNT is a better strategic choice than alternatives. The proposal passed by market consensus on relative positioning (HNT as flagship DePIN project post-HIP-138), not by predicting absolute HNT performance metrics.
 
+
+### Additional Evidence (confirm)
+*Source: [[2024-11-25-futardio-proposal-launch-a-boost-for-hnt-ore]] | Added: 2026-03-16*
+
+ORE's three-tier boost multiplier system (vanilla stake, critical pairs, extended pairs) demonstrates futarchy's strength at relative ranking. The proposal doesn't require markets to predict absolute HNT-ORE liquidity outcomes, only to rank this boost against alternatives. Future proposals apply to tiers as wholes, further simplifying the ordinal comparison task.
+
 ---
 
 Relevant Notes:
-- [[MetaDAOs futarchy implementation shows limited trading volume in uncontested decisions.md]]
-- [[speculative markets aggregate information through incentive and selection effects not wisdom of crowds.md]]
-- [[optimal governance requires mixing mechanisms because different decisions have different manipulation risk profiles.md]]
+- MetaDAOs futarchy implementation shows limited trading volume in uncontested decisions.md
+- speculative markets aggregate information through incentive and selection effects not wisdom of crowds.md
+- optimal governance requires mixing mechanisms because different decisions have different manipulation risk profiles.md
 
 Topics:
-- [[domains/internet-finance/_map]]
-- [[foundations/collective-intelligence/_map]]
+- domains/internet-finance/_map
+- foundations/collective-intelligence/_map
