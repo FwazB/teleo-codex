@@ -7,9 +7,12 @@ date: 2025-11-01
 domain: health
 secondary_domains: [ai-alignment]
 format: study
-status: unprocessed
+status: enrichment
 priority: medium
 tags: [ai-scribe, burnout, physician-wellbeing, clinical-ai, ambient-documentation, randomized-trial, documentation-burden]
+processed_by: vida
+processed_date: 2026-03-16
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -57,3 +60,17 @@ Two studies published in late 2025 examining ambient AI scribe effects on physic
 PRIMARY CONNECTION: [[ambient AI documentation reduces physician documentation burden by 73 percent but the relationship between automation and burnout is more complex than time savings alone]]
 WHY ARCHIVED: This source updates the existing claim with burnout evidence — the "relationship is more complex than time savings alone" is now empirically supported. The mechanism (cognitive load + patient connection) is the key insight.
 EXTRACTION HINT: The extractor should update the existing KB claim rather than creating a new one — add the burnout finding, the mechanism (cognitive load not just time), and note the RCT evidence
+
+
+## Key Facts
+- Multi-site observational study included 263 physicians across 6 US health systems (mix of academic and community)
+- Burnout rate dropped from 51.9% to 38.8% among ambient AI scribe users
+- 74% lower odds of experiencing burnout with ambient AI scribes
+- 8.5% reduction in total EHR time among users vs matched controls
+- 15%+ decrease in time spent composing notes
+- 78% increase in undivided patient attention (one health system survey, 200+ clinicians)
+- 61% reduction in cognitive load
+- 77% increase in work satisfaction
+- 35% decrease in after-hours documentation
+- Advisory.com analysis (Feb 2026): roughly one-third of providers currently have access to ambient AI scribes
+- WVU Medicine expansion occurred March 2026 across 25 hospitals
