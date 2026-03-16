@@ -85,6 +85,12 @@ LobsterFutarchy's failure ($1,183 of $500,000 target) occurred despite proposing
 
 Dean's List treasury proposal required TWAP > 3% to pass and projected 5-20% FDV increase, well above the threshold. The proposal passed, suggesting that when economic benefits substantially exceed participation thresholds, friction becomes less determinative of outcomes.
 
+
+### Additional Evidence (extend)
+*Source: [[2026-03-05-futardio-launch-seyf]] | Added: 2026-03-16*
+
+Seyf's near-zero traction ($200 raised) suggests participation friction extends beyond proposal complexity to include market skepticism about team credibility and product-market fit. The AI-native wallet concept attracted essentially no capital commitment despite detailed roadmap and burn rate projections.
+
 ---
 
 Relevant Notes:
