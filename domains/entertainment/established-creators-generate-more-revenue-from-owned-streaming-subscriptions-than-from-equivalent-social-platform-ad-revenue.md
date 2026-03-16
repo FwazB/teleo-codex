@@ -27,6 +27,12 @@ The counter-argument is that Dropout is an unusually strong brand with exception
 
 Owned-revenue creators earn 189% more than platform-dependent creators, with 88% using their own websites and 75% operating membership communities. This aggregate data confirms the revenue advantage of owned distribution at population scale, not just for individual case studies.
 
+
+### Additional Evidence (extend)
+*Source: [[2026-03-01-cvleconomics-creator-owned-platforms-future-media-work]] | Added: 2026-03-16*
+
+Dropout's $80-90 ARPU (annual revenue per user) provides quantitative comparison point. At 1M subscribers generating $80-90M, this represents 20-40x premium over typical YouTube ad revenue for equivalent audience size (YouTube ARPU typically $2-4 for creator share).
+
 ---
 
 Relevant Notes:

@@ -38,6 +38,12 @@ Dropout reached 1M+ subscribers by October 2025. Nebula revenue more than double
 
 88% of high-earning creators now leverage their own websites and 75% have membership communities, showing that owned infrastructure has become standard practice for successful creators, not an experimental edge case.
 
+
+### Additional Evidence (extend)
+*Source: [[2026-03-01-cvleconomics-creator-owned-platforms-future-media-work]] | Added: 2026-03-16*
+
+Dropout specifically generates $80-90M annual revenue with 1M+ subscribers, representing 18-21% of the total $430M creator-owned streaming market. This single-platform data point confirms the category-level aggregates and provides unit economics: $80-90 ARPU, 40-45% EBITDA margins, $3.0-3.3M revenue per employee.
+
 ---
 
 Relevant Notes:
