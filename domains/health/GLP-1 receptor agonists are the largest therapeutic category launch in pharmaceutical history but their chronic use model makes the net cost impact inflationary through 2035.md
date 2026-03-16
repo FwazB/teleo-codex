@@ -19,21 +19,27 @@ The competitive dynamics (Lilly vs. Novo vs. generics post-2031) will drive pric
 
 
 ### Additional Evidence (extend)
-*Source: [[2024-08-01-jmcp-glp1-persistence-adherence-commercial-populations]] | Added: 2026-03-15 | Extractor: anthropic/claude-sonnet-4.5*
+*Source: 2024-08-01-jmcp-glp1-persistence-adherence-commercial-populations | Added: 2026-03-15 | Extractor: anthropic/claude-sonnet-4.5*
 
 Real-world persistence data from 125,474 commercially insured patients shows the chronic use model fails not because patients choose indefinite use, but because most cannot sustain it: only 32.3% of non-diabetic obesity patients remain on GLP-1s at one year, dropping to approximately 15% at two years. This creates a paradox for payer economics—the "inflationary chronic use" concern assumes sustained adherence, but the actual problem is insufficient persistence. Under capitation, payers pay for 12 months of therapy ($2,940 at $245/month) for patients who discontinue and regain weight, capturing net cost with no downstream savings from avoided complications. The economics only work if adherence is sustained AND the payer captures downstream benefits—with 85% discontinuing by two years, the downstream cardiovascular and metabolic savings that justify the cost never materialize for most patients.
 
 
 ### Additional Evidence (extend)
-*Source: [[2025-06-01-cell-med-glp1-societal-implications-obesity]] | Added: 2026-03-15*
+*Source: 2025-06-01-cell-med-glp1-societal-implications-obesity | Added: 2026-03-15*
 
 The Cell Press review characterizes GLP-1s as marking a 'system-level redefinition' of cardiometabolic management with 'ripple effects across healthcare costs, insurance models, food systems, long-term population health.' Obesity costs the US $400B+ annually, providing context for the scale of potential cost impact. The WHO issued conditional recommendations within 2 years of widespread adoption (December 2025), unusually fast for a major therapeutic category.
 
 
 ### Additional Evidence (extend)
-*Source: [[2025-03-01-medicare-prior-authorization-glp1-near-universal]] | Added: 2026-03-15*
+*Source: 2025-03-01-medicare-prior-authorization-glp1-near-universal | Added: 2026-03-15*
 
 MA plans' near-universal prior authorization creates administrative friction that may worsen the already-poor adherence rates for GLP-1s. PA requirements ensure only T2D-diagnosed patients can access, effectively blocking obesity-only coverage despite FDA approval. This access restriction compounds the chronic-use economics challenge by adding administrative barriers on top of existing adherence problems.
+
+
+### Additional Evidence (extend)
+*Source: [[2025-05-01-nejm-semaglutide-mash-phase3-liver]] | Added: 2026-03-16*
+
+MASH/NASH is projected to become the leading cause of liver transplantation. GLP-1s now demonstrate efficacy across three major organ systems (cardiovascular, renal, hepatic), which strengthens the multi-indication economic case for chronic use. The 62.9% MASH resolution rate suggests GLP-1s could prevent progression to late-stage liver disease and transplantation, though the Value in Health Medicare study showed only $28M MASH savings—surprisingly small given clinical magnitude, likely because MASH progression to transplant takes decades and falls outside typical budget scoring windows.
 
 ---
 

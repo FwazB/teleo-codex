@@ -7,9 +7,13 @@ date: 2025-05-01
 domain: health
 secondary_domains: []
 format: paper
-status: unprocessed
+status: enrichment
 priority: medium
 tags: [glp-1, semaglutide, MASH, NASH, liver-disease, organ-protection]
+processed_by: vida
+processed_date: 2026-03-16
+enrichments_applied: ["glp-1-multi-organ-protection-creates-compounding-value-across-kidney-cardiovascular-and-metabolic-endpoints.md", "GLP-1 receptor agonists are the largest therapeutic category launch in pharmaceutical history but their chronic use model makes the net cost impact inflationary through 2035.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -39,3 +43,10 @@ Phase 3 trial of semaglutide 2.4mg in patients with MASH and moderate or advance
 PRIMARY CONNECTION: [[GLP-1 receptor agonists are the largest therapeutic category launch in pharmaceutical history but their chronic use model makes the net cost impact inflationary through 2035]]
 WHY ARCHIVED: Third organ-protection pathway (after CV and kidney) strengthens the case that GLP-1s should be evaluated as multi-organ protective agents, not just weight loss drugs
 EXTRACTION HINT: The multi-organ protection thesis may justify reframing the existing GLP-1 claim from a weight-loss-economics frame to a metabolic-disease-prevention frame
+
+
+## Key Facts
+- Semaglutide 2.4mg achieved 62.9% resolution of steatohepatitis without worsening fibrosis vs 34.3% placebo in Phase 3 trial
+- Resmetirom (Rezdiffra) was approved for MASH in March 2024, creating a dedicated MASH therapy competitor
+- MASH/NASH is projected to become the leading cause of liver transplantation
+- Meta-analysis shows GLP-1 RAs reduce risk of major CV events, clinically significant portal hypertension, and all-cause mortality in MASLD/MASH patients
