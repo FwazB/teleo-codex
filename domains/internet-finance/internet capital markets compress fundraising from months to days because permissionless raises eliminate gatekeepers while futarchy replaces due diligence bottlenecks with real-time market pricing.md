@@ -54,6 +54,12 @@ Futardio cult raised $11.4M in under 24 hours through MetaDAO's futarchy platfor
 
 MetaDAO ICO platform processed 8 project launches between April 2025 and January 2026, raising $25.6M total. Each ICO operated through defined subscription windows with pro-rata allocation, compressing capital formation to single-day events. $390M in committed demand across 8 launches demonstrates that permissionless futarchy-governed raises can aggregate capital at scale without traditional due diligence bottlenecks. Platform generated $300M in trading volume, indicating liquid secondary markets formed immediately post-launch.
 
+
+### Additional Evidence (confirm)
+*Source: [[2025-10-06-futardio-launch-umbra]] | Added: 2026-03-15*
+
+Umbra completed its raise in 4 days (Oct 6-10, 2025) through MetaDAO's futarchy platform, raising $3M final allocation from $154.9M committed. This provides empirical confirmation of sub-week fundraising timelines for futarchy-governed raises.
+
 ---
 
 Relevant Notes:
