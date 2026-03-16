@@ -309,6 +309,12 @@ PACE is the strongest counter-evidence to attractor state inevitability. Operati
 
 The BALANCE Model is the first federal policy explicitly designed to test the prevention-first attractor state thesis. By combining GLP-1 access with lifestyle supports and adjusting capitated payment rates, CMS is creating the aligned payment structure that the attractor state requires. The model's success or failure will provide the strongest empirical test yet of whether prevention-first systems can be profitable under risk-bearing arrangements.
 
+
+### Additional Evidence (confirm)
+*Source: [[2025-12-01-who-glp1-global-guidelines-obesity]] | Added: 2026-03-16*
+
+WHO's three-pillar framework mirrors the attractor state architecture: (1) creating healthier environments through population-level policies = prevention infrastructure, (2) protecting individuals at high risk = targeted intervention, (3) ensuring access to lifelong person-centered care = continuous monitoring and aligned incentives. The WHO explicitly positions GLP-1s within this comprehensive system rather than as standalone pharmacotherapy, confirming that medication effectiveness depends on embedding within structural prevention infrastructure.
+
 ---
 
 Relevant Notes:

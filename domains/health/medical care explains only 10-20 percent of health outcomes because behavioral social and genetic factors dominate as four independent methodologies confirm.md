@@ -41,6 +41,12 @@ The Commonwealth Fund's 2024 Mirror Mirror international comparison provides the
 
 The NHS paradox—ranking 3rd overall while having catastrophic specialty access—provides supporting evidence that medical care's contribution to health outcomes is limited. A system can have multi-year waits for specialty procedures yet still rank highly in overall health system performance because primary care, equity, and universal coverage (which address behavioral and social factors) matter more than specialty delivery speed for population health outcomes.
 
+
+### Additional Evidence (confirm)
+*Source: [[2025-12-01-who-glp1-global-guidelines-obesity]] | Added: 2026-03-16*
+
+WHO's three-pillar framework for GLP-1 obesity treatment explicitly positions medication as one component within a comprehensive approach requiring healthy diets, physical activity, professional support, and population-level policies. WHO states obesity is a 'societal challenge requiring multisectoral action — not just individual medical treatment.' This institutional positioning from the global health authority confirms that pharmaceutical intervention alone cannot address health outcomes driven by behavioral and social factors.
+
 ---
 
 Relevant Notes:
