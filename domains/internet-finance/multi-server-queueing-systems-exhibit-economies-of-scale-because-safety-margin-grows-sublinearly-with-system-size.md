@@ -27,6 +27,12 @@ Ward Whitt presents this as a fundamental result from multi-server queueing anal
 
 This is observable in practice across industries: Amazon's fulfillment centers, telecom networks, and financial trading systems all exhibit this scaling behavior.
 
+
+### Additional Evidence (confirm)
+*Source: [[2025-04-25-bournassenko-queueing-theory-cicd-pipelines]] | Added: 2026-03-16*
+
+M/M/c queue analysis demonstrates that the marginal improvement of worker N+1 decreases as N grows, providing mathematical proof that safety margins scale sublinearly. This is a fundamental property of multi-server queues, not just an empirical observation.
+
 ---
 
 Relevant Notes:
