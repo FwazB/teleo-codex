@@ -15,6 +15,12 @@ The mixed-mechanism approach deploys three complementary tools. Meritocratic vot
 
 The interaction between mechanisms creates its own value. Each mechanism generates different data: voting reveals community preferences, prediction markets surface distributed knowledge, futarchy stress-tests decisions through market forces. Organizations can compare outcomes across mechanisms and continuously refine which tool to deploy when. This creates a positive feedback loop of governance learning. Since [[recursive improvement is the engine of human progress because we get better at getting better]], mixed-mechanism governance enables recursive improvement of decision-making itself.
 
+
+### Additional Evidence (extend)
+*Source: [[2025-02-10-futardio-proposal-addy-dao-proposal]] | Added: 2026-03-16*
+
+Testing proposals that explicitly disable trading represent a third category beyond high-stakes and low-stakes decisions: operational maintenance decisions where market mechanisms provide no value and may create confusion. This suggests optimal governance architectures need non-market pathways for system administration.
+
 ---
 
 Relevant Notes:
