@@ -7,9 +7,13 @@ date: 2025-07-24
 domain: health
 secondary_domains: []
 format: data
-status: unprocessed
+status: enrichment
 priority: high
 tags: [medicare-advantage, enrollment, market-concentration, market-share, kff]
+processed_by: vida
+processed_date: 2026-03-15
+enrichments_applied: ["medicare-fiscal-pressure-forces-ma-reform-by-2030s-through-arithmetic-not-ideology.md", "Devoted is the fastest-growing MA plan at 121 percent growth because purpose-built technology outperforms acquisition-based vertical integration during CMS tightening.md", "the healthcare attractor state is a prevention-first system where aligned payment continuous monitoring and AI-augmented care delivery create a flywheel that profits from health rather than sickness.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -79,3 +83,18 @@ tags: [medicare-advantage, enrollment, market-concentration, market-share, kff]
 PRIMARY CONNECTION: [[the healthcare attractor state is a prevention-first system where aligned payment continuous monitoring and AI-augmented care delivery create a flywheel that profits from health rather than sickness]]
 WHY ARCHIVED: Essential market structure data — the enrollment trajectory and concentration metrics ground claims about where the US healthcare system is actually heading vs. where theory says it should go.
 EXTRACTION HINT: The spending gap growing 4.7x while enrollment only doubled is the key structural insight — scale is making the overpayment problem worse, not better.
+
+
+## Key Facts
+- MA enrollment: 7.6M (19%) in 2007, 10.8M (25%) in 2010, 16.2M (32%) in 2015, 23.8M (42%) in 2020, 30.8M (51%) in 2023, 32.8M (54%) in 2024, 34.1M (54%) in 2025
+- CBO projects MA penetration will reach 64% by 2034
+- MA growth rate 2024-2025: 4% (1.3M additional enrollees)
+- 2025 MA market share: UnitedHealth 29%, Humana 17%, CVS/Aetna 12%, Elevance 7%, Kaiser 6%, all others 30%
+- 815 counties (26% of all US counties) have 75%+ enrollment concentration in UHG and Humana
+- Average beneficiary has 9 parent organization options; 36% have 10+ plan options
+- MA plan type distribution 2025: Individual 62%, SNPs 21%, Employer/union 17%
+- SNP breakdown 2025: D-SNPs 83%, C-SNPs 16%, I-SNPs 2%
+- C-SNP enrollment: 1.2M in 2025, 71% growth year-over-year
+- Total SNP enrollment: 7.3M (21% of MA) in 2025, up from 14% in 2020
+- Federal MA spending premium: $84B in 2025 (20% per-person), $18B in 2015
+- Employer/union group MA plans: first year of flat growth in ~10 years
