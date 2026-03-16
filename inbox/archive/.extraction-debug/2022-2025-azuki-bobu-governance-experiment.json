@@ -1,0 +1,36 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "formal-on-chain-character-governance-produces-real-outputs-but-works-best-for-bounded-secondary-characters.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    },
+    {
+      "filename": "community-narrative-governance-evolves-from-team-proposes-community-ratifies-to-community-originates-proposals.md",
+      "issues": [
+        "no_frontmatter"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 2,
+    "kept": 0,
+    "fixed": 6,
+    "rejected": 2,
+    "fixes_applied": [
+      "formal-on-chain-character-governance-produces-real-outputs-but-works-best-for-bounded-secondary-characters.md:set_created:2026-03-16",
+      "formal-on-chain-character-governance-produces-real-outputs-but-works-best-for-bounded-secondary-characters.md:stripped_wiki_link:fanchise-management-is-a-stack-of-increasing-fan-engagement-",
+      "formal-on-chain-character-governance-produces-real-outputs-but-works-best-for-bounded-secondary-characters.md:stripped_wiki_link:entertainment-IP-should-be-treated-as-a-multi-sided-platform",
+      "community-narrative-governance-evolves-from-team-proposes-community-ratifies-to-community-originates-proposals.md:set_created:2026-03-16",
+      "community-narrative-governance-evolves-from-team-proposes-community-ratifies-to-community-originates-proposals.md:stripped_wiki_link:fanchise-management-is-a-stack-of-increasing-fan-engagement-",
+      "community-narrative-governance-evolves-from-team-proposes-community-ratifies-to-community-originates-proposals.md:stripped_wiki_link:progressive-validation-through-community-building-reduces-de"
+    ],
+    "rejections": [
+      "formal-on-chain-character-governance-produces-real-outputs-but-works-best-for-bounded-secondary-characters.md:missing_attribution_extractor",
+      "community-narrative-governance-evolves-from-team-proposes-community-ratifies-to-community-originates-proposals.md:no_frontmatter"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-16"
+}
