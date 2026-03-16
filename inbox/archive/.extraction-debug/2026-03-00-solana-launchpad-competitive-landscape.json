@@ -1,0 +1,27 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "curated-launchpads-capture-disproportionate-capital-despite-lower-volume-because-quality-filtering-concentrates-investor-demand.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 1,
+    "kept": 0,
+    "fixed": 4,
+    "rejected": 1,
+    "fixes_applied": [
+      "curated-launchpads-capture-disproportionate-capital-despite-lower-volume-because-quality-filtering-concentrates-investor-demand.md:set_created:2026-03-16",
+      "curated-launchpads-capture-disproportionate-capital-despite-lower-volume-because-quality-filtering-concentrates-investor-demand.md:stripped_wiki_link:futarchy-governed permissionless launches require brand sepa",
+      "curated-launchpads-capture-disproportionate-capital-despite-lower-volume-because-quality-filtering-concentrates-investor-demand.md:stripped_wiki_link:ownership coins primary value proposition is investor protec",
+      "curated-launchpads-capture-disproportionate-capital-despite-lower-volume-because-quality-filtering-concentrates-investor-demand.md:stripped_wiki_link:cryptos primary use case is capital formation not payments o"
+    ],
+    "rejections": [
+      "curated-launchpads-capture-disproportionate-capital-despite-lower-volume-because-quality-filtering-concentrates-investor-demand.md:missing_attribution_extractor"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-16"
+}
