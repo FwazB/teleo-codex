@@ -23,6 +23,12 @@ The two-moat framework has cross-domain implications. In healthcare, distributio
 
 Swift's strategy confirms the two-phase disruption model. Phase 1 (distribution): Direct AMC theater deal and streaming control bypass traditional film and music distributors. Phase 2 (creation): Re-recordings demonstrate creator control over production and IP ownership, not just distribution access. The $4.1B tour revenue (7x recorded music revenue) shows distribution disruption is further advanced than creation disruption—live performance and direct distribution capture more value than recorded music creation. This supports the claim that distribution moats fall first (Swift captured studio margins through direct exhibition), while creation moats remain partially intact (she still relies on compositions written during label era).
 
+
+### Additional Evidence (extend)
+*Source: [[2026-01-01-mckinsey-ai-film-tv-production-future]] | Added: 2026-03-16*
+
+McKinsey's finding that distributors capture most value from AI production efficiency adds a third phase insight: even as creation costs fall (phase 2), value doesn't automatically flow to creators—it flows to whoever controls distribution. This suggests the two-phase model needs refinement: phase 2 (creation moat collapse) benefits creators only if phase 1 (distribution alternatives) has already occurred.
+
 ---
 
 Relevant Notes:
