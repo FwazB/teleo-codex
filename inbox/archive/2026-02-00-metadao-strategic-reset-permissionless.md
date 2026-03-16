@@ -6,7 +6,7 @@ url: https://blockworks.co/news/rangers-ico-metadao
 date: 2026-02-00
 domain: internet-finance
 secondary_domains: []
-format: article
+format: report
 status: null-result
 priority: high
 tags: [metadao, permissionless, curation, launchpad, strategic-reset, mechanism-design]
