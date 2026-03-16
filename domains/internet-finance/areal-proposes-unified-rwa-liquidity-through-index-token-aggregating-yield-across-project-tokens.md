@@ -36,4 +36,4 @@ Areal Finance launched on Futardio with $50k target, raising only $1,350 before 
 ---
 
 Topics:
-- [[domains/internet-finance/_map]]
+- domains/internet-finance/_map
