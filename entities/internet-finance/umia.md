@@ -35,6 +35,7 @@ Futarchy-governed launch, fundraising, and governance platform on Ethereum. Firs
 - **Chainbound** partnership — blockchain infrastructure R&D ($4.6M seed, August 2024)
 - **Francesco Mosterts** — co-founder of both Chainbound and Umia
 - **Jonas Bostoen** — Chainbound CTO
+- **@Nftboi_** — ambassador
 
 ## Current State
 
