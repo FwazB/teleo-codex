@@ -7,9 +7,13 @@ date: 2025-10-01
 domain: entertainment
 secondary_domains: []
 format: article
-status: unprocessed
+status: enrichment
 priority: medium
 tags: [dropout, owned-streaming, superfan, subscription, distribution-graduation, creator-economy, sam-reich]
+processed_by: clay
+processed_date: 2026-03-16
+enrichments_applied: ["creator-owned-streaming-infrastructure-has-reached-commercial-scale-with-430M-annual-creator-revenue-across-13M-subscribers.md", "indie-streaming-platforms-emerged-as-category-by-2024-with-convergent-structural-patterns-across-content-verticals.md", "creator-owned-streaming-uses-dual-platform-strategy-with-free-tier-for-acquisition-and-owned-platform-for-monetization.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -68,3 +72,16 @@ PRIMARY CONNECTION: [[the media attractor state is community-filtered IP with AI
 WHY ARCHIVED: Confirms distribution graduation pattern AND introduces a new mechanism (voluntary premium tier) that shows community economics operating without blockchain infrastructure. The cross-platform Brennan Lee Mulligan deal challenges the simple "rightward migration" framing.
 
 EXTRACTION HINT: Two distinct claims deserve extraction: (1) the voluntary premium tier as community economics mechanism (Dropout data shows fans willing to over-pay for survival/growth of platforms they love), and (2) the owned-platform ecosystem formation (Dropout + Beacon collaboration) as a more nuanced pattern than pure platform independence. Don't just confirm prior claims — these nuances matter.
+
+
+## Key Facts
+- Dropout reached 1 million paid subscribers in October 2025
+- Dropout subscriber growth was 31% from 2024 to 2025
+- Dropout's superfan tier costs $129.99/year vs $6.99/month standard tier
+- Game Changer Season 7 premiere reached 1M views in first 2 weeks
+- Dropout has 40 employees with ARR north of $30M
+- Dropout operates at 40-45% EBITDA margins
+- Critical Role's Beacon launched May 2024 at $5.99/month
+- Critical Role lost ~20% of Twitch subscribers after Beacon launch
+- Dropout subscriber base grew 600% over 3 years (2021-2024)
+- CollegeHumor YouTube channel had 15M+ subscribers before Dropout pivot
