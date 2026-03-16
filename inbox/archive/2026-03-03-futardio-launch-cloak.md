@@ -6,9 +6,13 @@ url: "https://www.futard.io/launch/9MqyiXXJUAXQ1Uy5j2EV8hq21UeR3ruukWkZ1XGNhg3R"
 date: 2026-03-03
 domain: internet-finance
 format: data
-status: unprocessed
+status: enrichment
 tags: [futardio, metadao, futarchy, solana]
 event_type: launch
+processed_by: rio
+processed_date: 2026-03-16
+enrichments_applied: ["metadao-ico-platform-demonstrates-15x-oversubscription-validating-futarchy-governed-capital-formation.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Launch Details
@@ -217,3 +221,15 @@ Worst case: the first and only private DCA product on Solana, used by whales who
 - Token mint: `8RSpKqJFeF6ipThWDXP284mE2ufmfeHwjdEjduQ2meta`
 - Version: v0.7
 - Closed: 2026-03-04
+
+
+## Key Facts
+- Cloak raised $1,455 against $300,000 target on Futardio (0.5% of target)
+- Cloak is live on Solana mainnet in private beta
+- Cloak integrated Oro (tokenized gold) as first RWA DCA option
+- Cloak supports private DCA into SOL, cbBTC, and ZEC
+- Cloak team: Vaibhav and Prasad, both repeat founders and Superteam contributors
+- Cloak uses Privacy.cash ZK-proof privacy pools on Solana
+- MEV extraction on Solana estimated at $370M-$500M over 16 months (mid-2025)
+- Cloak's proposed team allocation: 3M tokens locked with performance unlocks at 2x, 4x, 8x, 16x, 32x ICO price, 18-month cliff
+- Cloak's proposed monthly burn: $11,500 ($10K team + $1,500 infrastructure)
