@@ -59,6 +59,12 @@ At net prices with 48% rebates, semaglutide achieves $32,219/QALY ICER, making i
 
 The Trump Administration's Medicare GLP-1 deal establishes $245/month pricing (82% below list) with narrow eligibility criteria requiring comorbidities (BMI ≥27 with prediabetes/CVD or BMI >30 with heart failure/hypertension/CKD). This targets ~10% of Medicare beneficiaries—specifically the high-risk population where downstream savings (24% kidney disease progression reduction, cardiovascular protection) offset drug costs under capitation. The narrow eligibility is the mechanism that changes the cost-effectiveness calculus: inflationary impact depends on population breadth, not just drug price.
 
+
+### Additional Evidence (challenge)
+*Source: [[2025-07-01-sarcopenia-glp1-muscle-loss-elderly-risk]] | Added: 2026-03-16*
+
+The sarcopenic obesity mechanism creates a pathway where GLP-1s may INCREASE healthcare costs in elderly populations: muscle loss during treatment + high discontinuation (64.8% at 1 year) + preferential fat regain = sarcopenic obesity → increased fall risk, fractures, disability, and long-term care needs. This directly challenges the Medicare cost-savings thesis by creating NEW healthcare costs (disability, falls, fractures) that may offset cardiovascular and metabolic savings.
+
 ---
 
 Relevant Notes:

@@ -53,6 +53,12 @@ No data yet on whether payment model affects persistence—does being in an MA p
 
 The $50/month out-of-pocket maximum for Medicare beneficiaries (starting April 2026 for tirzepatide) removes most financial barriers to persistence for the eligible population. Lower-income patients show higher discontinuation rates, suggesting affordability drives persistence. The OOP cap may improve persistence rates specifically in Medicare, though this remains untested.
 
+
+### Additional Evidence (extend)
+*Source: [[2025-07-01-sarcopenia-glp1-muscle-loss-elderly-risk]] | Added: 2026-03-16*
+
+The discontinuation problem is worse than just lost metabolic benefits - it creates a body composition trap. Patients who discontinue lose 15-40% of weight as lean mass during treatment, then regain weight preferentially as fat without muscle recovery. This means the most common outcome (discontinuation) leaves patients with WORSE body composition than baseline: same or higher fat, less muscle, higher disability risk. Weight cycling on GLP-1s is not neutral - it's actively harmful.
+
 ---
 
 Relevant Notes:
