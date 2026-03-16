@@ -33,6 +33,12 @@ This claim extends futarchy-governed-permissionless-launches-require-brand-separ
 
 Phonon Studio AI raised $88,888 target but ended in 'Refunding' status within one day (launched 2026-03-05, closed 2026-03-06). The project had live product traction (1000+ songs generated in first week, functional tokenized AI artist logic) but still failed to attract capital, suggesting futarchy-governed launches face quality perception issues even when projects demonstrate real product-market validation.
 
+
+### Additional Evidence (confirm)
+*Source: [[2024-08-28-futardio-proposal-test-proposal-based-on-metadao-content]] | Added: 2026-03-16*
+
+Futardio proposal explicitly acknowledges reputational risk: 'Makes futarchy look less serious' and 'May make it harder to sell DeFi DAOs / non-crypto organizations' listed as potential pitfalls. MetaDAO used futarchy itself to decide whether to proceed, demonstrating awareness of the credibility cost.
+
 ---
 
 Relevant Notes:

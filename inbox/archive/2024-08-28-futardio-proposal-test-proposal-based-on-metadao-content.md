@@ -6,9 +6,13 @@ url: "https://www.futard.io/proposal/EmPUGgv2Utzuu2vgSu6GcTRAtJMox5vJeZKi95cBgfJ
 date: 2024-08-28
 domain: internet-finance
 format: data
-status: unprocessed
+status: enrichment
 tags: [futardio, metadao, futarchy, solana, governance]
 event_type: proposal
+processed_by: rio
+processed_date: 2026-03-16
+enrichments_applied: ["memecoin-governance-is-ideal-futarchy-use-case-because-single-objective-function-eliminates-long-term-tradeoff-ambiguity.md", "futarchy-governed-memecoin-launchpads-face-reputational-risk-tradeoff-between-adoption-and-credibility.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Proposal Details
@@ -352,3 +356,14 @@ This would all be left to the discretion of the team building it, but they would
 - Autocrat version: 0.3
 - Completed: 2024-09-01
 - Ended: 2024-09-01
+
+
+## Key Facts
+- Futardio proposal on MetaDAO failed on 2024-09-01
+- Proposed $100k grant over 6 months for development team
+- Planned Q3 launch timeline
+- Proposed token ticker: $FUTA
+- Revenue distribution model: all platform revenue to vault claimable by FUTA holders
+- Token distribution: points owners and MetaDAO only
+- Points conversion period: maximum 180 days
+- Proposal number: 8 on MetaDAO
