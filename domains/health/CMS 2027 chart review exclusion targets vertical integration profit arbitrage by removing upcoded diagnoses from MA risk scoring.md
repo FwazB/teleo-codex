@@ -36,9 +36,15 @@ This is a proxy inertia story. Since [[proxy inertia is the most reliable predic
 
 
 ### Additional Evidence (extend)
-*Source: [[2026-02-23-cbo-medicare-trust-fund-2040-insolvency]] | Added: 2026-03-12 | Extractor: anthropic/claude-sonnet-4.5*
+*Source: 2026-02-23-cbo-medicare-trust-fund-2040-insolvency | Added: 2026-03-12 | Extractor: anthropic/claude-sonnet-4.5*
 
 (extend) The trust fund insolvency timeline creates intensifying pressure for MA payment reform through the 2030s. With exhaustion now projected for 2040 (12 years earlier than 2025 estimates), MA overpayments of $84B/year become increasingly unsustainable from a fiscal perspective. Reducing MA benchmarks could save $489B over the decade, significantly extending solvency. The chart review exclusion is one mechanism in a broader reform trajectory: either restructure MA payments or accept automatic 8-10% benefit cuts for all Medicare beneficiaries starting 2040. The political economy strongly favors MA reform over across-the-board cuts, meaning chart review exclusions will likely be part of a suite of MA payment reforms driven by fiscal necessity rather than ideological preference.
+
+
+### Additional Evidence (extend)
+*Source: [[2026-02-01-cms-2027-advance-notice-ma-rates]] | Added: 2026-03-16*
+
+The 2027 chart review exclusion is explicitly described as 'the most targeted reform to date against retrospective code-mining' and projects >$7 billion in savings. The rule excludes ALL diagnoses from unlinked chart review records (not tied to documented service), allowing chart review diagnoses only if tied to actual medical encounters. This is more comprehensive than previous incremental reforms.
 
 ---
 
