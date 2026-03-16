@@ -7,9 +7,13 @@ date: 2026-02-01
 domain: entertainment
 secondary_domains: [cultural-dynamics]
 format: report
-status: unprocessed
+status: null-result
 priority: medium
 tags: [creator-economy, trust, content-discovery, fan-engagement, media-2026]
+processed_by: clay
+processed_date: 2026-03-16
+extraction_model: "anthropic/claude-sonnet-4.5"
+extraction_notes: "LLM returned 1 claims, 1 rejected by validator"
 ---
 
 ## Content
@@ -38,3 +42,9 @@ CTAM analysis of how creators and community content are reshaping media trust dy
 PRIMARY CONNECTION: [[social video is already 25 percent of all video consumption and growing because dopamine-optimized formats match generational attention patterns]]
 WHY ARCHIVED: The 66% discovery statistic extends the social video claim from consumption to DISCOVERY — community/creator channels now control how audiences find content
 EXTRACTION HINT: The discovery-as-distribution mechanism is the key claim. If community controls discovery, community controls distribution.
+
+
+## Key Facts
+- CTAM is the Cable & Telecommunications Association for Marketing, representing the cable/telecommunications industry
+- AMC Networks and BritBox are cited as examples of traditional media using fan-first activation strategies
+- CTAM frames successful media strategies as requiring 'testing, learning, and adapting' rather than top-down commissioning
