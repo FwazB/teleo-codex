@@ -7,10 +7,14 @@ date: 2026-02-11
 domain: space-development
 secondary_domains: []
 format: article
-status: unprocessed
+status: enrichment
 priority: high
 tags: [china, long-march-10, reusability, sea-landing, competition, state-directed]
 flagged_for_leo: ["State-directed acceleration compressing technology timelines faster than KB predicted — governance/coordination implications"]
+processed_by: astra
+processed_date: 2026-03-16
+enrichments_applied: ["reusable-launch-convergence-creates-us-china-duopoly-in-heavy-lift.md", "reusable-launch-convergence-creates-us-china-duopoly-in-heavy-lift.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -38,3 +42,9 @@ China is also building a 25,000-ton, 472-foot rocket-catching ship "Ling Hang Zh
 PRIMARY CONNECTION: [[China is the only credible peer competitor in space with comprehensive capabilities and state-directed acceleration closing the reusability gap in 5-8 years]]
 WHY ARCHIVED: Directly challenges the "5-8 year" timeline — China achieved first stage recovery in early 2026, with reusable variant launching April 2026
 EXTRACTION HINT: The claim needs timeline revision. Also extract the cable-net recovery approach as evidence of independent innovation trajectory.
+
+
+## Key Facts
+- Long March 10B payload capacity: 11,000 kg to 900km altitude at 50° inclination
+- China's recovery system uses 'tethered landing devices' - hooks deployed by stage caught by tensioned wire
+- Ling Hang Zhe specifications: 25,000 tons, 472 feet, cable-net recovery gantry
