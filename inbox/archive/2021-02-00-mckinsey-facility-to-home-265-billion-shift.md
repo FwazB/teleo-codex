@@ -7,9 +7,13 @@ date: 2021-02-01
 domain: health
 secondary_domains: []
 format: report
-status: unprocessed
+status: enrichment
 priority: medium
 tags: [home-health, hospital-at-home, care-delivery, facility-shift, mckinsey, senior-care]
+processed_by: vida
+processed_date: 2026-03-16
+enrichments_applied: ["home-based-care-could-capture-265-billion-in-medicare-spending-by-2025-through-hospital-at-home-remote-monitoring-and-post-acute-shift.md", "rpm-technology-stack-enables-facility-to-home-care-migration-through-ai-middleware-that-converts-continuous-data-into-clinical-utility.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -54,3 +58,16 @@ tags: [home-health, hospital-at-home, care-delivery, facility-shift, mckinsey, s
 PRIMARY CONNECTION: [[continuous health monitoring is converging on a multi-layer sensor stack of ambient wearables periodic patches and environmental sensors processed through AI middleware]]
 WHY ARCHIVED: Connects the care delivery transition to the technology layer the KB already describes. Grounds the atoms-to-bits thesis in senior care economics.
 EXTRACTION HINT: The technology-enabling-care-site-shift narrative is more extractable than the dollar figure alone.
+
+
+## Key Facts
+- Up to $265 billion in Medicare care services (25% of total cost of care) could shift from facilities to home by 2025
+- Current home-based care serves approximately $65B, requiring 3-4x capacity increase
+- Johns Hopkins hospital-at-home program achieves 19-30% cost savings vs. in-hospital care
+- Home care for heart failure patients shows 52% lower costs in systematic review
+- 16% of 65+ respondents more likely to receive home health post-pandemic (McKinsey Consumer Health Insights, June 2021)
+- 94% of Medicare beneficiaries prefer home-based post-acute care
+- RPM market projected to grow from $29B to $138B (2024-2033) at 19% CAGR
+- AI in RPM market projected to grow from $2B to $8.4B (2024-2030) at 27.5% CAGR
+- Home healthcare is fastest-growing RPM end-use segment at 25.3% CAGR
+- 71M Americans expected to use RPM by 2025
