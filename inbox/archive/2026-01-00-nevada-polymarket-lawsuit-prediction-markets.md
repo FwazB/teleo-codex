@@ -7,10 +7,14 @@ date: 2026-01-00
 domain: internet-finance
 secondary_domains: []
 format: article
-status: unprocessed
+status: enrichment
 priority: high
 tags: [polymarket, prediction-markets, regulation, nevada, gaming, cftc, jurisdiction, futarchy]
 flagged_for_leo: ["Cross-domain regulatory implications — prediction market classification affects futarchy governance viability"]
+processed_by: rio
+processed_date: 2026-03-16
+enrichments_applied: ["polymarket-achieved-us-regulatory-legitimacy-through-qcx-acquisition-establishing-prediction-markets-as-cftc-regulated-derivatives.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -54,3 +58,11 @@ flagged_for_leo: ["Cross-domain regulatory implications — prediction market cl
 PRIMARY CONNECTION: [[Futarchy is manipulation-resistant because attack attempts create profitable opportunities for defenders]]
 WHY ARCHIVED: State-federal jurisdiction crisis is the highest-stakes regulatory question for futarchy. If states win, futarchy governance becomes impractical. The KB has no claim covering this risk. Also important: the sports vs governance market distinction — futarchy markets may be classified differently than sports betting markets.
 EXTRACTION HINT: Focus on (1) existential risk to futarchy from state gaming classification, (2) distinction between sports prediction and governance prediction markets, (3) CFTC rulemaking as potential resolution path.
+
+
+## Key Facts
+- 36 states filed amicus briefs opposing federal preemption of prediction market regulation
+- CFTC Chairman Selig published WSJ op-ed stating CFTC will assert enforcement authority
+- CFTC filed amicus brief in federal court asserting jurisdiction over prediction markets
+- Holland & Knight assessment: Supreme Court review may be necessary to resolve jurisdictional boundary
+- Circuit split emerging: Tennessee federal court sided with Kalshi, Nevada and Massachusetts courts sided with states

@@ -28,6 +28,12 @@ The acquisition strategy itself is notable as "regulation via acquisition" — b
 
 The federal-state jurisdictional conflict is unresolved. If states successfully assert gambling jurisdiction over prediction markets, the CFTC licensing may prove insufficient for nationwide operations. This could force prediction markets into the same fragmented regulatory landscape that online poker faced.
 
+
+### Additional Evidence (challenge)
+*Source: [[2026-01-00-nevada-polymarket-lawsuit-prediction-markets]] | Added: 2026-03-16*
+
+Nevada Gaming Control Board's January 2026 lawsuit against Polymarket directly challenges the CFTC regulatory legitimacy established through QCX acquisition. Nevada court found NGCB 'reasonably likely to prevail on the merits' and rejected Polymarket's exclusive federal jurisdiction argument, indicating state courts do not accept CFTC authority as dispositive. Massachusetts issued similar preliminary injunction against Kalshi. This represents coordinated state pushback against federal preemption.
+
 ---
 
 Relevant Notes:
