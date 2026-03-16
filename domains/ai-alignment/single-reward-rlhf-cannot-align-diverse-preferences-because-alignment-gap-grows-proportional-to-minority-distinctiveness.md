@@ -35,7 +35,7 @@ Study demonstrates that models trained on different demographic populations show
 
 
 ### Additional Evidence (extend)
-*Source: [[2026-02-00-an-differentiable-social-choice]] | Added: 2026-03-16*
+*Source: 2026-02-00-an-differentiable-social-choice | Added: 2026-03-16*
 
 An & Du's survey reveals the mechanism behind single-reward failure: RLHF is doing social choice (preference aggregation) but treating it as an engineering detail rather than a normative design choice, which means the aggregation function is chosen implicitly and without examination of which fairness criteria it satisfies.
 
