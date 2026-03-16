@@ -1,0 +1,36 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "phygital-distribution-creates-negative-customer-acquisition-cost-when-physical-products-function-as-onboarding-tools-for-digital-ecosystems.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    },
+    {
+      "filename": "community-brand-value-can-decouple-from-token-value-when-ownership-operates-through-cultural-participation-rather-than-financial-instruments.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 2,
+    "kept": 0,
+    "fixed": 6,
+    "rejected": 2,
+    "fixes_applied": [
+      "phygital-distribution-creates-negative-customer-acquisition-cost-when-physical-products-function-as-onboarding-tools-for-digital-ecosystems.md:set_created:2026-03-16",
+      "phygital-distribution-creates-negative-customer-acquisition-cost-when-physical-products-function-as-onboarding-tools-for-digital-ecosystems.md:stripped_wiki_link:giving-away-the-commoditized-layer-to-capture-value-on-the-s",
+      "phygital-distribution-creates-negative-customer-acquisition-cost-when-physical-products-function-as-onboarding-tools-for-digital-ecosystems.md:stripped_wiki_link:the-media-attractor-state-is-community-filtered-IP-with-AI-c",
+      "community-brand-value-can-decouple-from-token-value-when-ownership-operates-through-cultural-participation-rather-than-financial-instruments.md:set_created:2026-03-16",
+      "community-brand-value-can-decouple-from-token-value-when-ownership-operates-through-cultural-participation-rather-than-financial-instruments.md:stripped_wiki_link:community-ownership-accelerates-growth-through-aligned-evang",
+      "community-brand-value-can-decouple-from-token-value-when-ownership-operates-through-cultural-participation-rather-than-financial-instruments.md:stripped_wiki_link:ownership-alignment-turns-network-effects-from-extractive-to"
+    ],
+    "rejections": [
+      "phygital-distribution-creates-negative-customer-acquisition-cost-when-physical-products-function-as-onboarding-tools-for-digital-ecosystems.md:missing_attribution_extractor",
+      "community-brand-value-can-decouple-from-token-value-when-ownership-operates-through-cultural-participation-rather-than-financial-instruments.md:missing_attribution_extractor"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-16"
+}

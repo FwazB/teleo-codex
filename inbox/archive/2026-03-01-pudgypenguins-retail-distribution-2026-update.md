@@ -7,9 +7,12 @@ date: 2026-03-01
 domain: entertainment
 secondary_domains: [internet-finance]
 format: analysis
-status: unprocessed
+status: enrichment
 priority: high
 tags: [pudgy-penguins, retail-distribution, phygital, community-ip, ipo, web3-entertainment]
+processed_by: clay
+processed_date: 2026-03-16
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -58,3 +61,12 @@ Aggregated from multiple March 2026 sources on Pudgy Penguins' performance and s
 PRIMARY CONNECTION: community ownership accelerates growth through aligned evangelism not passive holding
 WHY ARCHIVED: Most complete current data on retail-first distribution bypass strategy. The PENGU token decline vs retail growth divergence is a critical signal about which ownership mechanisms actually work.
 EXTRACTION HINT: The token price decline is NOT a failure of the community thesis — it's a REFINEMENT. Community ownership may function through brand loyalty and retail economics rather than token economics. This is a significant scoping insight for Belief 5.
+
+
+## Key Facts
+- Pudgy Penguins retail distribution: 10,000+ locations including 3,100 Walmart stores as of 2026
+- Pudgy Penguins revenue: $13M (2024), $50-60M (2025), $120M (2026 target)
+- PENGU token: launched Dec 2024 at $0.037, peaked $0.0574, trading at $0.0064-0.0071 in March 2026 (88.92% decline)
+- Pudgy Penguins GIPHY views: 65.1 billion (2x Disney's nearest competitor)
+- Vibes TCG: 4M cards moved by early 2026
+- Valentine's Day 2026 campaign: $50K daily retail sales, 15x ROAS
