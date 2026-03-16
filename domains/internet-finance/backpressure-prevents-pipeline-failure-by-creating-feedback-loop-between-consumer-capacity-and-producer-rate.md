@@ -32,6 +32,12 @@ The Teleo pipeline currently has zero backpressure. The extract-cron.sh dispatch
 
 Simple implementation: extraction dispatcher should check open PR count before dispatching. If open PRs exceed threshold, reduce extraction parallelism or skip the cycle entirely. This creates the feedback loop that prevents eval queue overload.
 
+
+### Additional Evidence (extend)
+*Source: [[2025-12-00-javacodegeeks-reactive-programming-backpressure-stream-processing]] | Added: 2026-03-16*
+
+Reactive Streams specification implements backpressure through Publisher/Subscriber/Subscription interfaces where Subscriber requests N items and Publisher delivers at most N, creating demand-based flow control. Four standard strategies exist: Buffer (accumulate with threshold triggers, risk unbounded memory), Drop (discard excess), Latest (keep only most recent), and Error (signal failure on overflow). Key architectural insight: backpressure must be designed into systems from the start—retrofitting it is much harder.
+
 ---
 
 Relevant Notes:
