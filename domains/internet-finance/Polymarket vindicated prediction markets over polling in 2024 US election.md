@@ -22,6 +22,12 @@ This empirical proof connects to [[MetaDAOs futarchy implementation shows limite
 
 Post-election vindication translated into sustained product-market fit: monthly volume hit $2.6B by late 2024, recently surpassed $1B in weekly trading volume (January 2026), and the platform is targeting a $20B valuation. Polymarket achieved US regulatory compliance through a $112M acquisition of QCX (a CFTC-regulated DCM and DCO) in January 2026, establishing prediction markets as federally-regulated derivatives rather than state-regulated gambling. However, Nevada Gaming Control Board sued Polymarket in late January 2026 over sports prediction contracts, creating a federal-vs-state jurisdictional conflict that remains unresolved. To address manipulation concerns, Polymarket partnered with Palantir and TWG AI to build surveillance systems detecting suspicious trading patterns, screening participants, and generating compliance reports shareable with regulators and sports leagues. The Block reports the prediction market space 'exploded in 2025,' with both Polymarket and Kalshi (the two dominant platforms) targeting $20B valuations.
 
+
+### Additional Evidence (extend)
+*Source: [[2026-02-00-cftc-prediction-market-rulemaking]] | Added: 2026-03-16*
+
+Polymarket's 2024 election success triggered both state regulatory pushback (36 states filing amicus briefs) and aggressive CFTC defense through Chairman Selig's WSJ op-ed defending exclusive jurisdiction, demonstrating how market validation creates regulatory battlegrounds
+
 ---
 
 Relevant Notes:

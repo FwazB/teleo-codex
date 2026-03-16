@@ -7,9 +7,13 @@ date: 2026-02-00
 domain: internet-finance
 secondary_domains: []
 format: article
-status: unprocessed
+status: enrichment
 priority: high
 tags: [cftc, prediction-markets, rulemaking, regulation, event-contracts, jurisdiction]
+processed_by: rio
+processed_date: 2026-03-16
+enrichments_applied: ["Polymarket vindicated prediction markets over polling in 2024 US election.md", "polymarket-achieved-us-regulatory-legitimacy-through-qcx-acquisition-establishing-prediction-markets-as-cftc-regulated-derivatives.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -46,3 +50,10 @@ Sidley Austin analysis (February 2026):
 PRIMARY CONNECTION: [[Polymarket vindicated prediction markets over polling in 2024 US election]]
 WHY ARCHIVED: CFTC rulemaking signal could determine futarchy's regulatory viability. If governance prediction markets are explicitly covered, this resolves the existential regulatory risk.
 EXTRACTION HINT: Focus on CFTC rulemaking as potential resolution of state-federal jurisdiction crisis for futarchy governance markets.
+
+
+## Key Facts
+- CFTC Chairman Selig published WSJ op-ed defending exclusive jurisdiction over prediction markets in February 2026
+- 36 states filed amicus briefs opposing federal jurisdiction in prediction market cases
+- CFTC rulemaking process typically takes 12-18 months from proposal to final rule
+- Sidley Austin is a major law firm with strong CFTC practice
