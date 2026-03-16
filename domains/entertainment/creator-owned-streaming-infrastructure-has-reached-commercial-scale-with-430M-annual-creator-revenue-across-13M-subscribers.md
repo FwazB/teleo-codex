@@ -32,6 +32,12 @@ Taylor Swift's direct theater distribution (AMC concert film, 57/43 revenue spli
 
 Dropout reached 1M+ subscribers by October 2025. Nebula revenue more than doubled in past year with approximately 2/3 of subscribers on annual memberships (high commitment signal indicating sustainable revenue). Critical Role launched Beacon at $5.99/month in May 2024 and invested in growth by hiring a General Manager for Beacon in January 2026. All three platforms maintain parallel YouTube presence for acquisition while monetizing through owned platforms, demonstrating the dual-platform strategy as a structural pattern across the category.
 
+
+### Additional Evidence (confirm)
+*Source: [[2026-03-01-multiple-creator-economy-owned-revenue-statistics]] | Added: 2026-03-16*
+
+88% of high-earning creators now leverage their own websites and 75% have membership communities, showing that owned infrastructure has become standard practice for successful creators, not an experimental edge case.
+
 ---
 
 Relevant Notes:

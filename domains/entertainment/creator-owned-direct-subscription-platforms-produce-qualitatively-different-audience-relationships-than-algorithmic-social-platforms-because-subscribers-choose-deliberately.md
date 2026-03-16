@@ -28,6 +28,12 @@ The "night and day" characterization is a single practitioner's account and may 
 
 Nebula reports approximately 2/3 of subscribers on annual memberships, indicating high-commitment deliberate choice rather than casual trial. All three platforms (Dropout, Nebula, Critical Role) emphasize community-driven discovery over algorithm-driven discovery, with fandom-backed growth models. The dual-platform strategy—maintaining YouTube for algorithmic reach while monetizing through owned platforms—demonstrates that owned-platform subscribers are making deliberate choices to pay for content available (in some form) for free elsewhere.
 
+
+### Additional Evidence (confirm)
+*Source: [[2026-03-01-multiple-creator-economy-owned-revenue-statistics]] | Added: 2026-03-16*
+
+88% of high-earning 'Entrepreneurial Creators' leverage their own websites and 75% have membership communities, compared to 'Social-First' creators who earn 189% less. The income differential provides economic evidence that owned platforms create different (and more valuable) audience relationships.
+
 ---
 
 Relevant Notes:

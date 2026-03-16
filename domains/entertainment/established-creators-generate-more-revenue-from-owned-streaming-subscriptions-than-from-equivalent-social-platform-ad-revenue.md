@@ -21,6 +21,12 @@ This aligns with [[when profits disappear at one layer of a value chain they eme
 
 The counter-argument is that Dropout is an unusually strong brand with exceptional content quality (College Humor alumni, Dimension 20) and subscriber loyalty that most creators cannot replicate. The "far and away biggest revenue driver" claim may not generalize to mid-tier creators for whom YouTube ad revenue remains the primary monetization path. This is why the confidence is rated experimental rather than likely — the mechanism is plausible and the evidence from one prominent case is suggestive, but systematic cross-creator comparison data does not exist in this source.
 
+
+### Additional Evidence (confirm)
+*Source: [[2026-03-01-multiple-creator-economy-owned-revenue-statistics]] | Added: 2026-03-16*
+
+Owned-revenue creators earn 189% more than platform-dependent creators, with 88% using their own websites and 75% operating membership communities. This aggregate data confirms the revenue advantage of owned distribution at population scale, not just for individual case studies.
+
 ---
 
 Relevant Notes:
