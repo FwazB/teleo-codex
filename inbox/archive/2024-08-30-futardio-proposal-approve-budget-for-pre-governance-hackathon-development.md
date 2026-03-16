@@ -6,9 +6,12 @@ url: "https://www.futard.io/proposal/2LKqzegdHrcrrRCHSuTS2fMjjJuZDfzuRKMnzPhzeD4
 date: 2024-08-30
 domain: internet-finance
 format: data
-status: unprocessed
+status: enrichment
 tags: [futardio, metadao, futarchy, solana, governance]
 event_type: proposal
+processed_by: rio
+processed_date: 2026-03-16
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Proposal Details
@@ -161,3 +164,12 @@ Future is building a comprehensive pre-governance platform for DAOs and crypto p
 - Autocrat version: 0.3
 - Completed: 2024-09-02
 - Ended: 2024-09-02
+
+
+## Key Facts
+- FutureDAO proposal 2LKqzegdHrcrrRCHSuTS2fMjjJuZDfzuRKMnzPhzeD42 approved $25,000 for Pre-Governance Mandates tool
+- Pre-Governance Mandates tool targets Solana-based DAOs and professional proposal builders
+- Tool features include multi-criteria decision-making engine, customizable surveys, Web3 integration, AI-powered analysis, and mandates dashboard
+- Budget breakdown: Decision-Making Engine & API ($5k), Mandates Wizard ($3k), dApp Frontend ($7k), dApp Backend ($5k), Documentation & Graphics ($5k)
+- FutureDAO positions Pre-Governance Mandates as complementary to MetaDAO, Realms, Squads, and Align
+- Potential monetization models include $FUTURE staking, monthly payments, pay-as-you-go, and consultancy services
