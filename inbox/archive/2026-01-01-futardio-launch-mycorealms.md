@@ -6,9 +6,13 @@ url: "https://www.futard.io/launch/zwVfLheTvbXN5Vn2tZxTc8KaaVnLoBFgbZzskdFnPUb"
 date: 2026-01-01
 domain: internet-finance
 format: data
-status: unprocessed
+status: enrichment
 tags: [futardio, metadao, futarchy, solana]
 event_type: launch
+processed_by: rio
+processed_date: 2026-03-16
+enrichments_applied: ["myco-realms-demonstrates-futarchy-governed-physical-infrastructure-through-125k-mushroom-farm-raise-with-market-controlled-capex-deployment.md", "performance-unlocked-team-tokens-with-price-multiple-triggers-and-twap-settlement-create-long-term-alignment-without-initial-dilution.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Launch Details
@@ -204,3 +208,17 @@ _Note: MycoRealms is not a financial product. $MYCO tokens represent governance 
 - Production target: button mushrooms initially, scaling to 12 rooms, then medicinal mushrooms and export
 - Transparency: all invoices, expenses, harvest records, photos published to Arweave
 - Team unlock structure: 5 tranches at 2x/4x/8x/16x/32x ICO price via 3-month TWAP, 18-month minimum cliff
+
+
+## Key Facts
+- MycoRealms raising $125,000 USDC on Futardio with 72-hour window starting 2026-01-01
+- Token supply: 15.9M max (12.9M circulating at launch) — 10M ICO (62.9%), 2.9M liquidity (18.2%), 3M team (18.9%)
+- Liquidity provision: 2M tokens on Futarchy AMM, 900K tokens on Meteora pool, 20% of funds raised ($25K) paired with LP tokens
+- Monthly treasury allowance: $10,000 for operations
+- First CAPEX proposal: $50,000 for accommodation, 3 growing rooms, DG set, base construction
+- Team: crypticmeta (Solana/Bitcoin dev since 2018, OrdinalNovus $30M volume) + Ram (5+ years mushroom production)
+- Production plan: button mushrooms initially, scaling to 12 rooms, then medicinal mushrooms and export
+- Team spent 2025 interning at ICAR-DMR Solan, working in commercial farms, conducting market research, securing verbal commitments from 15+ wholesalers
+- All invoices, expenses, harvest records, photos published to Arweave
+- Full refunds if raise does not reach $125K within 72 hours
+- Token mint: 6hkcSr3fDdaxjDHSrEJjxK54wz8uvbSheTEYnMEmmeta

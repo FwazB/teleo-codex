@@ -36,6 +36,12 @@ This is the first implementation — no track record exists for futarchy-governe
 - Team performance unlocks tied to 2x/4x/8x/16x/32x token price with 18-month cliff — unproven alignment mechanism for physical operations with high operational burn
 - Tension between real-world operational requirements (fixed deadlines, vendor deposits) and futarchy's market-based approval process
 
+
+### Additional Evidence (extend)
+*Source: [[2026-01-01-futardio-launch-mycorealms]] | Added: 2026-03-16*
+
+MycoRealms implements performance-based team token unlocking with 5 tranches at 2x, 4x, 8x, 16x, and 32x ICO price via 3-month TWAP with 18-month minimum cliff, meaning team receives zero tokens at launch and nothing if price never reaches 2x. This creates alignment without initial dilution in physical infrastructure context.
+
 ---
 
 Relevant Notes:
