@@ -6,9 +6,13 @@ url: "https://www.futard.io/proposal/ApywwMrE9vkWiatZwQVU6wdvNsHrYZkhegNCV5XDZ8y
 date: 2024-11-21
 domain: internet-finance
 format: data
-status: unprocessed
+status: null-result
 tags: [futardio, metadao, futarchy, solana, governance]
 event_type: proposal
+processed_by: rio
+processed_date: 2026-03-16
+extraction_model: "anthropic/claude-sonnet-4.5"
+extraction_notes: "LLM returned 0 claims, 0 rejected by validator"
 ---
 
 ## Proposal Details
@@ -27,3 +31,10 @@ event_type: proposal
 - Autocrat version: 0.3
 - Completed: 2024-11-25
 - Ended: 2024-11-25
+
+
+## Key Facts
+- MetaDAO Proposal #13 was created on 2024-11-21 and failed on 2024-11-25
+- Proposal used Autocrat version 0.3
+- Proposal duration was 4 days
+- Proposal account: ApywwMrE9vkWiatZwQVU6wdvNsHrYZkhegNCV5XDZ8yV
