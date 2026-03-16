@@ -65,6 +65,12 @@ The Trump Administration's Medicare GLP-1 deal establishes $245/month pricing (8
 
 The sarcopenic obesity mechanism creates a pathway where GLP-1s may INCREASE healthcare costs in elderly populations: muscle loss during treatment + high discontinuation (64.8% at 1 year) + preferential fat regain = sarcopenic obesity → increased fall risk, fractures, disability, and long-term care needs. This directly challenges the Medicare cost-savings thesis by creating NEW healthcare costs (disability, falls, fractures) that may offset cardiovascular and metabolic savings.
 
+
+### Additional Evidence (extend)
+*Source: [[2025-12-01-who-glp1-global-guidelines-obesity]] | Added: 2026-03-16*
+
+WHO issued conditional recommendations (not full endorsements) for GLP-1s in obesity treatment, explicitly acknowledging 'limited long-term evidence.' The conditional framing signals institutional uncertainty about durability of outcomes and cost-effectiveness at population scale. WHO requires countries to 'consider local cost-effectiveness, budget impact, and ethical implications' before adoption, suggesting the chronic use economics remain unproven for resource-constrained health systems.
+
 ---
 
 Relevant Notes:
