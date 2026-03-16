@@ -37,6 +37,12 @@ Abridge's clinical outcomes data shows 73% reduction in after-hours documentatio
 
 Epic launched AI Charting in February 2026, creating an immediate commoditization threat to standalone ambient AI platforms. Abridge's response - pivoting to 'more than a scribe' positioning with coding, prior auth automation, and clinical decision support - suggests leadership recognized the documentation beachhead may not be defensible against EHR-native solutions. The timing of this strategic pivot (2025-2026) indicates the scribe adoption success may have a shorter durability window than the 92% adoption figure suggests.
 
+
+### Additional Evidence (challenge)
+*Source: [[2026-01-01-bvp-state-of-health-ai-2026]] | Added: 2026-03-16*
+
+The 92% figure applies to 'deploying, implementing, or piloting' ambient AI as of March 2025, not active deployment. This includes very early-stage pilots. The scope distinction between pilot programs and daily clinical workflow integration is significant — the claim may overstate actual adoption if interpreted as active use rather than organizational commitment to explore the technology.
+
 ---
 
 Relevant Notes:

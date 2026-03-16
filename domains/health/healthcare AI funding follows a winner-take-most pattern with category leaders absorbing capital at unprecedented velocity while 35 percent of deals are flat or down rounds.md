@@ -19,6 +19,12 @@ The emerging consensus: healthcare AI is a platform shift, not a bubble, but the
 
 **Bessemer corroboration (January 2026):** 527 VC deals in 2025 totaling an estimated $14B deployed. Average deal size increased 42% year-over-year (from $20.7M to $29.3M). Series D+ valuations jumped 63%. AI companies captured 55% of health tech funding (up from 37% in 2024). For every $1 invested in AI broadly, $0.22 goes to healthcare AI — exceeding healthcare's 18% GDP share. The Health Tech 2.0 IPO wave produced 6 companies with $36.6B combined market cap, averaging 67% annualized revenue growth. Health tech M&A hit 400 deals in 2025 (up from 350 in 2024), with strategic acquirers consolidating AI capabilities.
 
+
+### Additional Evidence (confirm)
+*Source: [[2026-01-01-bvp-state-of-health-ai-2026]] | Added: 2026-03-16*
+
+Abridge raised $300M Series E at $5B valuation and Ambiance raised $243M Series C at $1.04B valuation by early 2026, demonstrating the capital concentration in category leaders. Function Health's $300M Series C at $2.2B valuation further confirms winner-take-most dynamics in health AI.
+
 ---
 
 Relevant Notes:

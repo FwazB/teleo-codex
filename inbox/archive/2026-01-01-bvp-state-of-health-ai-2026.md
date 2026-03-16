@@ -7,9 +7,13 @@ date: 2026-01-01
 domain: health
 secondary_domains: []
 format: industry-report
-status: unprocessed
+status: enrichment
 priority: high
 tags: [health-ai, ai-native, revenue-productivity, ambient-scribes, clinical-ai, market-analysis, venture-capital]
+processed_by: vida
+processed_date: 2026-03-16
+enrichments_applied: ["AI-native health companies achieve 3-5x the revenue productivity of traditional health services because AI eliminates the linear scaling constraint between headcount and output.md", "AI scribes reached 92 percent provider adoption in under 3 years because documentation is the rare healthcare workflow where AI value is immediate unambiguous and low-risk.md", "healthcare AI funding follows a winner-take-most pattern with category leaders absorbing capital at unprecedented velocity while 35 percent of deals are flat or down rounds.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -63,3 +67,13 @@ Comprehensive annual landscape analysis of AI in healthcare from Bessemer Ventur
 PRIMARY CONNECTION: [[AI-native health companies achieve 3-5x the revenue productivity of traditional health services because AI eliminates the linear scaling constraint between headcount and output]]
 WHY ARCHIVED: Primary source for the existing KB productivity claim, plus the scope qualification issue on the 92% adoption figure
 EXTRACTION HINT: Note the scope qualification needed — 92% "deploying/implementing/piloting" vs. active deployment is a meaningful distinction. The extractor should flag this when reviewing the existing KB claim.
+
+
+## Key Facts
+- Traditional healthcare services: $100-200K ARR per FTE
+- Healthcare SaaS (pre-AI): $200-400K ARR per FTE
+- AI-native healthcare: $500K-$1M+ ARR per FTE
+- AI-native healthcare companies achieve 70-80%+ software-like margins
+- As of March 2025: 92% of provider health systems deploying, implementing, or piloting ambient AI
+- Early ambient AI adopters report 10-15% revenue capture improvements through better coding and documentation in year 1
+- Health tech companies hitting $100M+ ARR in under 5 years represents compression of time-to-scale
