@@ -7,10 +7,14 @@ date: 2026-03-01
 domain: entertainment
 secondary_domains: [ai-alignment]
 format: report
-status: unprocessed
+status: enrichment
 priority: high
 tags: [EU-AI-Act, content-labeling, regulation, creative-exemption, entertainment-impact, transparency]
 flagged_for_theseus: ["AI transparency regulation as alignment mechanism — mandatory labeling may structurally advantage human-created content"]
+processed_by: clay
+processed_date: 2026-03-16
+enrichments_applied: ["GenAI adoption in entertainment will be gated by consumer acceptance not technology capability.md", "human-made-is-becoming-a-premium-label-analogous-to-organic-as-AI-generated-content-becomes-dominant.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -41,3 +45,10 @@ Synthesis of multiple sources on EU AI Act Article 50 transparency requirements 
 PRIMARY CONNECTION: [[GenAI adoption in entertainment will be gated by consumer acceptance not technology capability]]
 WHY ARCHIVED: The creative content carve-out is a SURPRISE — it means entertainment's authenticity premium is market-driven not regulation-driven, unlike other sectors
 EXTRACTION HINT: Focus on the ASYMMETRY between entertainment (lighter requirements) and other sectors (stricter). The creative exemption complicates a simple "regulation drives human-made premium" story.
+
+
+## Key Facts
+- EU AI Act Article 50 takes effect August 2, 2026
+- California AI Transparency Act (SB 942, AB 853) effective date delayed from January 1, 2026 to August 2, 2026
+- EU AI Act penalties reach EUR 15M or 3% of worldwide annual turnover
+- Code of Practice on Transparency of AI-Generated Content to be finalized May-June 2026
