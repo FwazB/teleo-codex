@@ -297,6 +297,12 @@ The Commonwealth Fund's 2024 international comparison provides evidence that the
 
 C-SNP growth of 71% in one year shows MA plans are rapidly building chronic disease management infrastructure. With 21% of MA enrollment now in SNPs (up from 14% in 2020), the market is structurally shifting toward continuous care management models that align with prevention-first economics.
 
+
+### Additional Evidence (challenge)
+*Source: [[2025-03-17-norc-pace-market-assessment-for-profit-expansion]] | Added: 2026-03-16*
+
+PACE is the strongest counter-evidence to attractor state inevitability. Operating since the 1970s with full capitation for the most complex Medicare/Medicaid patients (avg 76 years, 7+ chronic conditions, nursing-home eligible), PACE has achieved only 0.13% Medicare penetration (80,815 enrollees out of 67M eligible) as of 2025. Seven structural barriers prevent scaling despite clinical success: capital requirements, awareness deficits, insufficient enrollee concentration, geographic concentration in 3 states, dual-eligibility requirements, state-by-state regulatory complexity, and single-state operator structures. The 50-year timeline proves that model superiority does not guarantee market adoption—structural barriers can indefinitely prevent the attractor state even when the model demonstrably works.
+
 ---
 
 Relevant Notes:

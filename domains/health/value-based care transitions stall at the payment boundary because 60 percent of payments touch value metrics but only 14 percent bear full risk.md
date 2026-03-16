@@ -35,6 +35,12 @@ GLP-1 persistence data illustrates why value-based care requires risk alignment:
 
 Medicare Advantage plans bearing full capitated risk increased GLP-1 prior authorization from <5% to nearly 100% within two years (2023-2025), demonstrating that even full-risk capitation does not automatically align incentives toward prevention when short-term cost pressures dominate. Both BCBS and UnitedHealthcare implemented universal PA despite theoretical alignment under capitation.
 
+
+### Additional Evidence (extend)
+*Source: [[2025-03-17-norc-pace-market-assessment-for-profit-expansion]] | Added: 2026-03-16*
+
+PACE represents the 100% risk endpoint—full capitation for all medical, social, and psychiatric needs, entirely replacing Medicare and Medicaid cards. Yet even at full risk with proven outcomes for the highest-cost patients, PACE serves only 0.13% of Medicare eligibles after 50 years. This suggests the stall point is not just at the payment boundary (partial vs full risk) but at the scaling boundary—capital, awareness, regulatory, and operational barriers prevent even successful full-risk models from achieving market penetration. The gap between 14% bearing full risk and PACE's 0.13% penetration indicates that moving from partial to full risk is necessary but insufficient for VBC transformation.
+
 ---
 
 Relevant Notes:
