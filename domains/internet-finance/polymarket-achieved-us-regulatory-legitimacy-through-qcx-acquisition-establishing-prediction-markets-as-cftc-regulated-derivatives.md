@@ -34,6 +34,12 @@ The federal-state jurisdictional conflict is unresolved. If states successfully 
 
 Nevada Gaming Control Board's January 2026 lawsuit against Polymarket directly challenges the CFTC regulatory legitimacy established through QCX acquisition. Nevada court found NGCB 'reasonably likely to prevail on the merits' and rejected Polymarket's exclusive federal jurisdiction argument, indicating state courts do not accept CFTC authority as dispositive. Massachusetts issued similar preliminary injunction against Kalshi. This represents coordinated state pushback against federal preemption.
 
+
+### Additional Evidence (extend)
+*Source: [[2026-02-00-cftc-prediction-market-rulemaking]] | Added: 2026-03-16*
+
+CFTC's imminent rulemaking signal in February 2026 represents the agency moving from case-by-case enforcement to comprehensive regulatory framework, attempting to establish federal primacy before courts resolve jurisdiction questions
+
 ---
 
 Relevant Notes:

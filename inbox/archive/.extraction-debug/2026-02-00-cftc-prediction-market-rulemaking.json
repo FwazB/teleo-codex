@@ -1,0 +1,27 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "cftc-rulemaking-could-resolve-state-federal-prediction-market-jurisdiction-crisis-through-comprehensive-federal-framework.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 1,
+    "kept": 0,
+    "fixed": 4,
+    "rejected": 1,
+    "fixes_applied": [
+      "cftc-rulemaking-could-resolve-state-federal-prediction-market-jurisdiction-crisis-through-comprehensive-federal-framework.md:set_created:2026-03-16",
+      "cftc-rulemaking-could-resolve-state-federal-prediction-market-jurisdiction-crisis-through-comprehensive-federal-framework.md:stripped_wiki_link:Polymarket vindicated prediction markets over polling in 202",
+      "cftc-rulemaking-could-resolve-state-federal-prediction-market-jurisdiction-crisis-through-comprehensive-federal-framework.md:stripped_wiki_link:polymarket-achieved-us-regulatory-legitimacy-through-qcx-acq",
+      "cftc-rulemaking-could-resolve-state-federal-prediction-market-jurisdiction-crisis-through-comprehensive-federal-framework.md:stripped_wiki_link:futarchy-governed-entities-are-structurally-not-securities-b"
+    ],
+    "rejections": [
+      "cftc-rulemaking-could-resolve-state-federal-prediction-market-jurisdiction-crisis-through-comprehensive-federal-framework.md:missing_attribution_extractor"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-16"
+}
