@@ -6,9 +6,13 @@ url: "https://www.futard.io/launch/9diK9jWj4vEbCw6mKaSekdn2vw2R62jFDhCgYerCo8jK"
 date: 2026-03-07
 domain: internet-finance
 format: data
-status: unprocessed
+status: null-result
 tags: [futardio, metadao, futarchy, solana]
 event_type: launch
+processed_by: rio
+processed_date: 2026-03-16
+extraction_model: "anthropic/claude-sonnet-4.5"
+extraction_notes: "LLM returned 0 claims, 0 rejected by validator"
 ---
 
 ## Launch Details
@@ -412,3 +416,15 @@ And hopefully make Web3 onboarding **a little smarter and a lot less spammy**.
 - Token mint: `FbA6HqFFw1crzuPReoaUuT6XESU3fz52FCUhL4B7meta`
 - Version: v0.7
 - Closed: 2026-03-08
+
+
+## Key Facts
+- NexID fundraise on Futardio targeted $50,000 at $75,000 implied valuation
+- NexID fundraise status: Refunding (failed)
+- NexID monthly burn: $5,000 ($2,000 team, $2,000 infrastructure, $1,000 marketing)
+- NexID projected runway: 6-8 months with $50,000 raise
+- NexID has been fully self-funded to date
+- NexID founder previously educated 5,000+ students through TinyTap and Open Campus partnerships
+- Synthesia (AI video company used by NexID) valued at $4B
+- NexID offers 25% referral rewards for domain holders
+- NexID allows up to 1,000 domains (5+ characters) distributed per partner campaign
