@@ -7,9 +7,13 @@ date: 2025-12-23
 domain: health
 secondary_domains: [internet-finance]
 format: policy
-status: unprocessed
+status: enrichment
 priority: high
 tags: [glp-1, cms, balance-model, medicare, medicaid, value-based-care, payment-model]
+processed_by: vida
+processed_date: 2026-03-16
+enrichments_applied: ["value-based care transitions stall at the payment boundary because 60 percent of payments touch value metrics but only 14 percent bear full risk.md", "GLP-1 receptor agonists are the largest therapeutic category launch in pharmaceutical history but their chronic use model makes the net cost impact inflationary through 2035.md", "the healthcare attractor state is a prevention-first system where aligned payment continuous monitoring and AI-augmented care delivery create a flywheel that profits from health rather than sickness.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -50,3 +54,15 @@ CMS announced the Better Approaches to Lifestyle and Nutrition for Comprehensive
 PRIMARY CONNECTION: [[the healthcare attractor state is a prevention-first system where aligned payment continuous monitoring and AI-augmented care delivery create a flywheel that profits from health rather than sickness]]
 WHY ARCHIVED: First explicit federal test of the GLP-1 + VBC thesis — if it demonstrates net savings under risk-bearing, it validates the prevention-first attractor state; if it fails, it complicates it
 EXTRACTION HINT: Focus on the structural design (medication + lifestyle + payment adjustment) as a test of the attractor state thesis, not just as drug coverage policy
+
+
+## Key Facts
+- CMS announced the BALANCE Model on December 23, 2025
+- Manufacturer RFA due January 8, 2026
+- Medicaid participation begins May 2026
+- Medicare Part D bridge demonstration begins July 2026
+- Full Medicare Part D participation begins January 2027
+- Model testing concludes December 2031
+- CMS negotiates pricing centrally on behalf of participating plans
+- Model includes adjustment of capitated payment rates for obesity
+- Model includes increased government reinsurance for participating plans

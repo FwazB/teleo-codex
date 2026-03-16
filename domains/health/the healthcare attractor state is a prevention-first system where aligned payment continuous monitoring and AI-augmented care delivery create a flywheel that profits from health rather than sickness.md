@@ -303,6 +303,12 @@ C-SNP growth of 71% in one year shows MA plans are rapidly building chronic dise
 
 PACE is the strongest counter-evidence to attractor state inevitability. Operating since the 1970s with full capitation for the most complex Medicare/Medicaid patients (avg 76 years, 7+ chronic conditions, nursing-home eligible), PACE has achieved only 0.13% Medicare penetration (80,815 enrollees out of 67M eligible) as of 2025. Seven structural barriers prevent scaling despite clinical success: capital requirements, awareness deficits, insufficient enrollee concentration, geographic concentration in 3 states, dual-eligibility requirements, state-by-state regulatory complexity, and single-state operator structures. The 50-year timeline proves that model superiority does not guarantee market adoption—structural barriers can indefinitely prevent the attractor state even when the model demonstrably works.
 
+
+### Additional Evidence (confirm)
+*Source: [[2025-12-23-cms-balance-model-glp1-obesity-coverage]] | Added: 2026-03-16*
+
+The BALANCE Model is the first federal policy explicitly designed to test the prevention-first attractor state thesis. By combining GLP-1 access with lifestyle supports and adjusting capitated payment rates, CMS is creating the aligned payment structure that the attractor state requires. The model's success or failure will provide the strongest empirical test yet of whether prevention-first systems can be profitable under risk-bearing arrangements.
+
 ---
 
 Relevant Notes:
