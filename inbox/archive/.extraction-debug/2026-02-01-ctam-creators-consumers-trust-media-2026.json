@@ -1,0 +1,26 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "short-form-creator-content-is-primary-discovery-mechanism-with-66-percent-of-users-finding-new-content-through-clips-not-traditional-marketing.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 1,
+    "kept": 0,
+    "fixed": 3,
+    "rejected": 1,
+    "fixes_applied": [
+      "short-form-creator-content-is-primary-discovery-mechanism-with-66-percent-of-users-finding-new-content-through-clips-not-traditional-marketing.md:set_created:2026-03-16",
+      "short-form-creator-content-is-primary-discovery-mechanism-with-66-percent-of-users-finding-new-content-through-clips-not-traditional-marketing.md:stripped_wiki_link:social-video-is-already-25-percent-of-all-video-consumption-",
+      "short-form-creator-content-is-primary-discovery-mechanism-with-66-percent-of-users-finding-new-content-through-clips-not-traditional-marketing.md:stripped_wiki_link:creator-and-corporate-media-economies-are-zero-sum-because-t"
+    ],
+    "rejections": [
+      "short-form-creator-content-is-primary-discovery-mechanism-with-66-percent-of-users-finding-new-content-through-clips-not-traditional-marketing.md:missing_attribution_extractor"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-16"
+}
