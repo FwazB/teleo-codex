@@ -32,13 +32,13 @@ The source presents no failure cases despite eight ICOs, which suggests either s
 
 
 ### Additional Evidence (extend)
-*Source: [[2025-10-14-futardio-launch-avici]] | Added: 2026-03-15*
+*Source: 2025-10-14-futardio-launch-avici | Added: 2026-03-15*
 
 Avici achieved 17x oversubscription ($34.2M committed vs $2M target), exceeding the previously documented 15x benchmark and demonstrating continued strong market demand for futarchy-governed raises.
 
 
 ### Additional Evidence (confirm)
-*Source: [[2025-10-18-futardio-launch-loyal]] | Added: 2026-03-15*
+*Source: 2025-10-18-futardio-launch-loyal | Added: 2026-03-15*
 
 Loyal's fundraise achieved 151x oversubscription ($75.9M committed vs $500K target), far exceeding the previously documented 15x pattern. The final raise settled at $2.5M, suggesting the platform's conditional market mechanisms successfully filtered commitment from actual capital deployment.
 
