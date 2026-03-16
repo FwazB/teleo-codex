@@ -35,6 +35,12 @@ The Cell Press review characterizes GLP-1s as marking a 'system-level redefiniti
 
 MA plans' near-universal prior authorization creates administrative friction that may worsen the already-poor adherence rates for GLP-1s. PA requirements ensure only T2D-diagnosed patients can access, effectively blocking obesity-only coverage despite FDA approval. This access restriction compounds the chronic-use economics challenge by adding administrative barriers on top of existing adherence problems.
 
+
+### Additional Evidence (extend)
+*Source: [[2025-05-01-nejm-semaglutide-mash-phase3-liver]] | Added: 2026-03-16*
+
+MASH/NASH is projected to become the leading cause of liver transplantation. GLP-1s now demonstrate efficacy across three major organ systems (cardiovascular, renal, hepatic), which strengthens the multi-indication economic case for chronic use. The 62.9% MASH resolution rate suggests GLP-1s could prevent progression to late-stage liver disease and transplantation, though the Value in Health Medicare study showed only $28M MASH savings—surprisingly small given clinical magnitude, likely because MASH progression to transplant takes decades and falls outside typical budget scoring windows.
+
 ---
 
 Relevant Notes:

@@ -36,6 +36,12 @@ For value-based care models and capitated payers, this multi-organ protection cr
 
 SELECT trial exploratory analysis (N=17,604, median 41.8 months) shows semaglutide reduces ALL-CAUSE hospitalizations by 10% (18.3 vs 20.4 per 100 patient-years, P<.001) and total hospital days by 11% (157.2 vs 176.2 days per 100 patient-years, P=.01). Critically, benefits extended beyond cardiovascular causes to total hospitalization burden, suggesting systemic effects across multiple organ systems.
 
+
+### Additional Evidence (extend)
+*Source: [[2025-05-01-nejm-semaglutide-mash-phase3-liver]] | Added: 2026-03-16*
+
+Phase 3 trial shows semaglutide 2.4mg achieves 62.9% resolution of steatohepatitis without worsening fibrosis vs 34.3% placebo. Meta-analysis confirms GLP-1 RAs significantly increase histologic resolution of MASH, decrease liver fat deposition, improve hepatocellular ballooning, and reduce lobular inflammation. Some hepatoprotective benefits appear at least partly independent of weight loss, suggesting direct liver effects beyond metabolic improvement. This adds hepatic protection as a third major organ system (alongside cardiovascular and renal) where GLP-1s demonstrate protective effects.
+
 ---
 
 Relevant Notes:
