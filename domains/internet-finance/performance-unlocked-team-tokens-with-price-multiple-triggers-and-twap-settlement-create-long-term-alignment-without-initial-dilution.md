@@ -41,11 +41,17 @@ This structure is untested in practice. Key risks:
 - 18-month cliff may be too long for early-stage projects with high burn rates, creating team retention risk
 - No precedent for whether TWAP-based triggers actually prevent manipulation in low-liquidity token markets
 
+
+### Additional Evidence (confirm)
+*Source: [[2026-01-01-futardio-launch-mycorealms]] | Added: 2026-03-16*
+
+MycoRealms allocates 3M tokens (18.9% of supply) to team with zero circulating at launch, unlocking only at 2x/4x/8x/16x/32x ICO price via 3-month TWAP after 18-month cliff. Physical infrastructure project demonstrates mechanism applies beyond pure digital contexts.
+
 ---
 
 Relevant Notes:
-- [[time-based token vesting is hedgeable making standard lockups meaningless as alignment mechanisms because investors can short-sell to neutralize lockup exposure while appearing locked.md]]
-- [[dynamic performance-based token minting replaces fixed emission schedules by tying new token creation to measurable outcomes creating algorithmic meritocracy in token distribution.md]]
+- time-based token vesting is hedgeable making standard lockups meaningless as alignment mechanisms because investors can short-sell to neutralize lockup exposure while appearing locked.md
+- dynamic performance-based token minting replaces fixed emission schedules by tying new token creation to measurable outcomes creating algorithmic meritocracy in token distribution.md
 
 Topics:
-- [[internet-finance/_map]]
+- internet-finance/_map
