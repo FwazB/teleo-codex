@@ -62,13 +62,13 @@ Cloak raised only $1,455 against a $300,000 target (0.5% of target), entering re
 
 
 ### Additional Evidence (challenge)
-*Source: [[2026-03-05-futardio-launch-phonon-studio-ai]] | Added: 2026-03-16*
+*Source: 2026-03-05-futardio-launch-phonon-studio-ai | Added: 2026-03-16*
 
 Phonon Studio AI launch failed to reach its $88,888 target and entered refunding status, demonstrating that not all futarchy-governed raises succeed. The project had demonstrable traction (live product, 1000+ songs generated, functional token mechanics) but still failed to attract sufficient capital, suggesting futarchy capital formation success is not uniform across project types or market conditions.
 
 
 ### Additional Evidence (extend)
-*Source: [[2026-03-14-futardio-launch-nfaspace]] | Added: 2026-03-16*
+*Source: 2026-03-14-futardio-launch-nfaspace | Added: 2026-03-16*
 
 NFA.space launched on futard.io with $125,000 target, demonstrating futarchy-governed fundraising for physical art RWA marketplace. Project has pre-existing traction: 1,895 artists from 79 countries, 2,000+ artworks sold, $150,000 historical revenue, $5,000 MRR, 12.5% repeat purchase rate. This shows futarchy ICO platform attracting projects with demonstrated product-market fit, not just speculative launches.
 
