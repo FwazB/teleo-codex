@@ -43,6 +43,12 @@ Epic launched AI Charting in February 2026, creating an immediate commoditizatio
 
 The 92% figure applies to 'deploying, implementing, or piloting' ambient AI as of March 2025, not active deployment. This includes very early-stage pilots. The scope distinction between pilot programs and daily clinical workflow integration is significant — the claim may overstate actual adoption if interpreted as active use rather than organizational commitment to explore the technology.
 
+
+### Additional Evidence (extend)
+*Source: [[2026-03-11-wvu-abridge-rural-health-systems-expansion]] | Added: 2026-03-16*
+
+WVU Medicine expanded Abridge ambient AI across 25 hospitals including rural facilities in March 2026, one month after Epic AI Charting launch. This rural expansion suggests ambient AI has passed from pilot phase to broad deployment phase, as enterprise technology typically enters academic medical centers first, then regional health systems, then rural/critical access hospitals last. The fact that a state academic health system serving one of the most rural and medically underserved states chose to expand Abridge post-Epic launch provides implicit market validation of Abridge's competitive position.
+
 ---
 
 Relevant Notes:
