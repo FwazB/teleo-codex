@@ -52,6 +52,8 @@ MetaDAO's token launch platform. Implements "unruggable ICOs" — permissionless
 - **2024-08-28** — MetaDAO proposal to develop futardio as memecoin launchpad with futarchy governance failed. Proposal would have allocated $100k grant over 6 months to development team. Key features: percentage of each new token supply allocated to futarchy DAO, points-to-token conversion within 180 days, revenue distribution to $FUTA holders, immutable deployment on IPFS/Arweave. Proposal rejected by market, suggesting reputational risks outweighed adoption benefits.
 - **2025-11-14** — Solomon launch: $8M raised (12.9x oversubscribed, $102.9M committed) for composable yield-bearing stablecoin
 - **2026-02-03** — Hurupay fundraise launched targeting $3M, closed Feb 7 at $2M (67% of target) in refunding status
+- **2026-03-05** — Seyf AI-native wallet launch: raised $200 against $300,000 target, refunded (99.93% shortfall)
+- **2026-03-06** — LobsterFutarchy launch raised $1,183 against $500,000 target, closed in refunding status after one day
 ## Competitive Position
 - **Unique mechanism**: Only launch platform with futarchy-governed accountability and treasury return guarantees
 - **vs pump.fun**: pump.fun is memecoin launch (zero accountability, pure speculation). Futardio is ownership coin launch (futarchy governance, treasury enforcement). Different categories despite both being "launch platforms."

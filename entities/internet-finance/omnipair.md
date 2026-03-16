@@ -53,6 +53,7 @@ Combined AMM + lending protocol on Solana — swapping and borrowing in the same
 - **Pending** — LP experience improvements, combined APY display (swap + interest), off-chain watchers for bad debt monitoring
 
 - **2026-01-00** — Performance update: reached 16x peak return, currently trading at ~5x from ICO price
+- **2026-03-09** — Jupiter SDK integration ready and imminent; identified as highest-impact near-term catalyst. Team of 6, $2-3M market cap, $250-300K TVL. Core challenge: chicken-and-egg liquidity bootstrapping between LPs (need borrow demand) and borrowers (need LP depth). Rate controller mechanism adjusts borrow costs dynamically based on utilization. 1% withdrawal fee implemented for security. Positioned as 'only game in town' for metaDAO ecosystem leverage until Drift enters (if META hits $1B).
 ## Competitive Position
 - **"Only game in town"** for leverage on MetaDAO ecosystem tokens currently
 - Rakka argues mathematically: same AMM + aggregator integration + borrow rate surplus = must yield more than Raydium for equivalent pools
