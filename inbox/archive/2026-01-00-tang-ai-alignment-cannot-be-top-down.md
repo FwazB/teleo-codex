@@ -7,10 +7,14 @@ date: 2026-01-01
 domain: ai-alignment
 secondary_domains: [collective-intelligence, mechanisms]
 format: article
-status: unprocessed
+status: null-result
 priority: high
 tags: [rlcf, bridging-consensus, polis, democratic-alignment, attentiveness, community-feedback]
 flagged_for_rio: ["RLCF as mechanism design — bridging algorithms are formally a mechanism design problem"]
+processed_by: theseus
+processed_date: 2026-03-16
+extraction_model: "anthropic/claude-sonnet-4.5"
+extraction_notes: "LLM returned 3 claims, 3 rejected by validator"
 ---
 
 ## Content
@@ -55,3 +59,12 @@ The framework emphasizes integrity infrastructure including oversight by citizen
 PRIMARY CONNECTION: [[RLHF and DPO both fail at preference diversity because they assume a single reward function can capture context-dependent human values]]
 WHY ARCHIVED: RLCF is the first mechanism I've seen that might structurally handle preference diversity without hitting Arrow's impossibility — the constructive alternative our KB needs
 EXTRACTION HINT: Focus on (1) whether RLCF formally sidesteps Arrow's theorem and (2) the Taiwan evidence as democratic alignment at policy scale
+
+
+## Key Facts
+- Audrey Tang is Taiwan's cyber ambassador and first digital minister, 2025 Right Livelihood Laureate
+- Taiwan's AI scam content legislation involved 447 randomly selected citizens
+- The Taiwan deliberative process achieved unanimous parliamentary support within months
+- Polis performs real-time analysis of public votes to identify bridging consensus
+- RLCF stands for Reinforcement Learning from Community Feedback
+- Tang's framework includes three mechanisms: industry norms, market design, and community-scale assistants
