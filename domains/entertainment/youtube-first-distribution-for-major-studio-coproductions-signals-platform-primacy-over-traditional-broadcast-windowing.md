@@ -29,6 +29,12 @@ This decision follows Claynosaurz's demonstrated 450M+ views, 200M+ impressions,
 
 This is one data point from one studio. The claim is experimental because it's based on a single co-production decision. Broader pattern confirmation would require multiple independent studios making similar choices. Also unclear whether YouTube-first is driven by community validation specifically or by other factors (budget, Mediawan's strategic positioning, YouTube's kids content strategy).
 
+
+### Additional Evidence (extend)
+*Source: [[2025-06-02-kidscreen-mediawan-claynosaurz-animated-series]] | Added: 2026-03-15*
+
+The Claynosaurz-Mediawan co-production will launch on YouTube first, then sell to TV and streaming buyers. This inverts the traditional risk model: YouTube launch proves audience metrics before traditional buyers commit, using the community's existing social reach (~1B views) as a guaranteed launch audience. Mediawan brings professional production quality while the community provides distribution validation, creating a new risk-sharing structure where platform distribution precedes rather than follows traditional media deals.
+
 ---
 
 Relevant Notes:
