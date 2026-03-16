@@ -21,10 +21,16 @@ This aligns with [[when profits disappear at one layer of a value chain they eme
 
 The counter-argument is that Dropout is an unusually strong brand with exceptional content quality (College Humor alumni, Dimension 20) and subscriber loyalty that most creators cannot replicate. The "far and away biggest revenue driver" claim may not generalize to mid-tier creators for whom YouTube ad revenue remains the primary monetization path. This is why the confidence is rated experimental rather than likely — the mechanism is plausible and the evidence from one prominent case is suggestive, but systematic cross-creator comparison data does not exist in this source.
 
+
+### Additional Evidence (confirm)
+*Source: [[2026-03-01-multiple-creator-economy-owned-revenue-statistics]] | Added: 2026-03-16*
+
+Owned-revenue creators earn 189% more than platform-dependent creators, with 88% using their own websites and 75% operating membership communities. This aggregate data confirms the revenue advantage of owned distribution at population scale, not just for individual case studies.
+
 ---
 
 Relevant Notes:
-- [[creator-owned streaming infrastructure has reached commercial scale with $430M annual creator revenue across 13M subscribers]] — context for the revenue model: owned infrastructure is now accessible to creators at Dropout's scale
+- creator-owned streaming infrastructure has reached commercial scale with $430M annual creator revenue across 13M subscribers — context for the revenue model: owned infrastructure is now accessible to creators at Dropout's scale
 - [[streaming churn may be permanently uneconomic because maintenance marketing consumes up to half of average revenue per user]] — the subscription model at Dropout appears to avoid the churn trap that afflicts corporate streaming, suggesting a structural difference in subscriber motivation
 - [[creator and corporate media economies are zero-sum because total media time is stagnant and every marginal hour shifts between them]] — Dropout's revenue mix evidences the economic reallocation from platform-mediated to creator-owned distribution
 - [[when profits disappear at one layer of a value chain they emerge at an adjacent layer through the conservation of attractive profits]] — value migrated from ad-supported platform distribution to direct subscription relationships
