@@ -6,9 +6,13 @@ url: "https://www.futard.io/launch/zwVfLheTvbXN5Vn2tZxTc8KaaVnLoBFgbZzskdFnPUb"
 date: 2026-03-11
 domain: internet-finance
 format: data
-status: unprocessed
+status: enrichment
 tags: [futardio, metadao, futarchy, solana]
 event_type: launch
+processed_by: rio
+processed_date: 2026-03-16
+enrichments_applied: ["myco-realms-demonstrates-futarchy-governed-physical-infrastructure-through-125k-mushroom-farm-raise-with-market-controlled-capex-deployment.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Launch Details
@@ -193,3 +197,16 @@ _Note: MycoRealms is not a financial product. $MYCO tokens represent governance 
 - Token: 6hk (6hk)
 - Token mint: `6hkcSr3fDdaxjDHSrEJjxK54wz8uvbSheTEYnMEmmeta`
 - Version: v0.7
+
+
+## Key Facts
+- MycoRealms fundraise target: $125,000 USDC
+- MycoRealms total committed as of 2026-03-11: $8,413
+- MycoRealms token supply: 15.9M max, 12.9M circulating at launch
+- MycoRealms monthly allowance: $10,000
+- MycoRealms raise window: 72 hours
+- MycoRealms Phase 1 CAPEX: $50K for accommodation, 3 growing rooms, DG set, working capital
+- MycoRealms liquidity provision: 2M tokens on Futarchy AMM, 900K on Meteora, $25K (20% of raise) paired with LP tokens
+- MycoRealms team interned at ICAR-DMR Solan (India's national mushroom research institute) in 2025
+- MycoRealms has verbal commitments from 15+ wholesalers
+- crypticmeta previously built OrdinalNovus exchange reaching $30M trading volume
