@@ -6,9 +6,13 @@ url: "https://www.futard.io/launch/rFdgjcZYHgcsGy44iyvN95JRjB3Yr8APps437cd2HEL"
 date: 2026-03-05
 domain: internet-finance
 format: data
-status: unprocessed
+status: null-result
 tags: [futardio, metadao, futarchy, solana]
 event_type: launch
+processed_by: rio
+processed_date: 2026-03-16
+extraction_model: "anthropic/claude-sonnet-4.5"
+extraction_notes: "LLM returned 0 claims, 0 rejected by validator"
 ---
 
 ## Launch Details
@@ -202,3 +206,11 @@ Campaign live on futard.io — support the FUTARDIO Boat.
 - Token mint: `6AuEKXSe1yesLW4zFU8hqaevutQ87ow7meftr8Pbmeta`
 - Version: v0.7
 - Closed: 2026-03-06
+
+
+## Key Facts
+- FUTARDIO Boat targeted €150,000 raise for 24-month canal boat operations
+- Proposed monthly burn rate of €5,000 for lease, crew, and maintenance
+- Amsterdam canals require electric vessels for central canal access
+- Campaign closed March 6, 2026 in refunding status
+- Project planned May 2026 public launch if funded
