@@ -1,0 +1,28 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "cms-balance-model-tests-glp-1-plus-lifestyle-intervention-under-risk-bearing-payment.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 1,
+    "kept": 0,
+    "fixed": 5,
+    "rejected": 1,
+    "fixes_applied": [
+      "cms-balance-model-tests-glp-1-plus-lifestyle-intervention-under-risk-bearing-payment.md:set_created:2026-03-16",
+      "cms-balance-model-tests-glp-1-plus-lifestyle-intervention-under-risk-bearing-payment.md:stripped_wiki_link:the healthcare attractor state is a prevention-first system ",
+      "cms-balance-model-tests-glp-1-plus-lifestyle-intervention-under-risk-bearing-payment.md:stripped_wiki_link:GLP-1 receptor agonists are the largest therapeutic category",
+      "cms-balance-model-tests-glp-1-plus-lifestyle-intervention-under-risk-bearing-payment.md:stripped_wiki_link:glp-1-persistence-drops-to-15-percent-at-two-years-for-non-d",
+      "cms-balance-model-tests-glp-1-plus-lifestyle-intervention-under-risk-bearing-payment.md:stripped_wiki_link:value-based care transitions stall at the payment boundary b"
+    ],
+    "rejections": [
+      "cms-balance-model-tests-glp-1-plus-lifestyle-intervention-under-risk-bearing-payment.md:missing_attribution_extractor"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-16"
+}
