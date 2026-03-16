@@ -60,6 +60,12 @@ Hurupay raised $2,003,593 against a $3,000,000 target (67% of goal) and entered 
 
 Cloak raised only $1,455 against a $300,000 target (0.5% of target), entering refunding status. This represents a near-total failure of market validation, contrasting sharply with the 15x oversubscription pattern. The project had shipped product (live mainnet beta with Oro integration), had credible team (repeat builders, Superteam contributors), and addressed a real problem (MEV extraction on DCA orders). Despite these fundamentals, the futarchy-governed raise failed to attract capital, suggesting that product-market fit and team credibility are insufficient without pre-existing community or distribution.
 
+
+### Additional Evidence (challenge)
+*Source: [[2026-03-05-futardio-launch-phonon-studio-ai]] | Added: 2026-03-16*
+
+Phonon Studio AI launch failed to reach its $88,888 target and entered refunding status, demonstrating that not all futarchy-governed raises succeed. The project had demonstrable traction (live product, 1000+ songs generated, functional token mechanics) but still failed to attract sufficient capital, suggesting futarchy capital formation success is not uniform across project types or market conditions.
+
 ---
 
 Relevant Notes:
