@@ -33,6 +33,12 @@ The multiplicative decrease (halving workers on congestion) provides rapid respo
 
 This is an application of proven AIMD theory to a specific system architecture, but the actual performance in the Teleo pipeline context is untested. The claim that AIMD is "perfect for" this setting is theoretical—empirical validation would strengthen confidence from experimental to likely.
 
+
+### Additional Evidence (extend)
+*Source: [[2026-02-09-oneuptime-hpa-object-metrics-queue-scaling]] | Added: 2026-03-16*
+
+KEDA's two-phase scaling (0→1 via event trigger, 1→N via HPA metrics) implements a form of threshold-based scaling without requiring load prediction. The system observes queue state and responds with simple rules: any messages present triggers minimum capacity, then HPA scales linearly with queue depth. This validates that simple observation-based policies work in production without sophisticated prediction models.
+
 ---
 
 Relevant Notes:
