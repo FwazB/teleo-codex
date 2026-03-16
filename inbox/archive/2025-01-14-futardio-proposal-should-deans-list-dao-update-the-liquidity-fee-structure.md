@@ -6,9 +6,13 @@ url: "https://www.futard.io/proposal/B8WLuXqoBb3hRD9XBCNuSqxDqCXCixqRdKR4pVFGzNP
 date: 2025-01-14
 domain: internet-finance
 format: data
-status: unprocessed
+status: enrichment
 tags: [futardio, metadao, futarchy, solana, governance]
 event_type: proposal
+processed_by: rio
+processed_date: 2026-03-16
+enrichments_applied: ["high-fee-amms-create-lp-incentive-and-manipulation-deterrent-simultaneously-by-making-passive-provision-profitable-and-active-trading-expensive.md", "futarchy-proposals-with-favorable-economics-can-fail-due-to-participation-friction-not-market-disagreement.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Proposal Details
@@ -165,3 +169,13 @@ Current MCAP will be -5% of the MCAP at the time of the proposal to account for 
 - Autocrat version: 0.3
 - Completed: 2025-01-17
 - Ended: 2025-01-17
+
+
+## Key Facts
+- Dean's List DAO had ~$80,000 treasury and $298,889 MCAP as of January 11, 2025
+- Dean's List DAO monthly trading volume was 46,228 USDC (Dec 6 - Jan 6)
+- Current 0.25% fee generated ~3.85 USDC daily revenue
+- Proposed 5% fee would generate ~77 USDC daily at current volume
+- Proposal used -5% MCAP buffer to account for volatility: $314,620 - $15,731 = $298,889
+- Pass threshold set at current MCAP + 3% = $307,855
+- Proposal also changed quote token from mSOL back to SOL

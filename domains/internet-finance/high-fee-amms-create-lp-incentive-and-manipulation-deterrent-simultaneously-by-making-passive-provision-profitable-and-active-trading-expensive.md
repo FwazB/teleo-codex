@@ -42,6 +42,12 @@ The mechanism depends on futarchy-specific conditions (short duration, governanc
 
 MetaDAO's AMM proposal sets fees at 3-5% explicitly to 'both: encourage LPs, and aggressively discourage wash-trading and manipulation.' The mechanism works because high fees make price manipulation through wash trading expensive while creating strong incentives for liquidity provision.
 
+
+### Additional Evidence (confirm)
+*Source: [[2025-01-14-futardio-proposal-should-deans-list-dao-update-the-liquidity-fee-structure]] | Added: 2026-03-16*
+
+Dean's List DAO increased swap fees from 0.25% to 5% base (up to 10%) specifically to create a tiered market structure where large trades accept higher fees for deep liquidity while small trades use individual LP pools with lower fees. The proposal explicitly states this creates 'earning opportunities for DAO contributors' through the fee differential, with projected annual treasury growth of $19,416-$24,960 despite expected 20-30% volume decrease.
+
 ---
 
 Relevant Notes:
