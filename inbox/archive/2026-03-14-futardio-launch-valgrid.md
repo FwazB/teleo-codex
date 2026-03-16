@@ -6,9 +6,13 @@ url: "https://www.futard.io/launch/BY1uzGNg8Yb5kPEhXrXA9VA4geHSpEdzBcTvPt7qWnpY"
 date: 2026-03-14
 domain: internet-finance
 format: data
-status: unprocessed
+status: null-result
 tags: [futardio, metadao, futarchy, solana]
 event_type: launch
+processed_by: rio
+processed_date: 2026-03-16
+extraction_model: "anthropic/claude-sonnet-4.5"
+extraction_notes: "LLM returned 0 claims, 0 rejected by validator"
 ---
 
 ## Launch Details
@@ -154,3 +158,12 @@ Support (Discord): https://discord.gg/kYpryzFF
 - Token: CUJ (CUJ)
 - Token mint: `CUJFz6v2hPgvvgEJ3YUxX4Mkt31d56JXRuyNMajLmeta`
 - Version: v0.7
+
+
+## Key Facts
+- Valgrid launched beta grid trading bot at valgrid.co
+- Valgrid fundraise on Futardio: $150,000 target, $1,505 committed as of 2026-03-14
+- Valgrid token: CUJ (mint: CUJFz6v2hPgvvgEJ3YUxX4Mkt31d56JXRuyNMajLmeta)
+- Valgrid launch address: BY1uzGNg8Yb5kPEhXrXA9VA4geHSpEdzBcTvPt7qWnpY
+- Valgrid team size: 4 core members
+- Valgrid monthly budget: $20,000 ($15k team, $5k operations)
