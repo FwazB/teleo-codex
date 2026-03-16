@@ -39,6 +39,12 @@ The GLP-1 case is particularly stark because the clinical evidence is robust (ca
 
 The claim that budget scoring "systematically" undervalues prevention requires evidence beyond a single case. However, the GLP-1 divergence is consistent with known CBO methodology (10-year window, conservative assumptions) and parallels similar scoring challenges for other preventive interventions (vaccines, screening programs). The structural bias is well-documented in health policy literature, though this source provides the most dramatic single-case illustration.
 
+
+### Additional Evidence (confirm)
+*Source: [[2024-11-01-aspe-medicare-anti-obesity-medication-coverage]] | Added: 2026-03-16*
+
+The CBO vs. ASPE divergence on Medicare GLP-1 coverage provides concrete evidence: CBO projects $35B in additional spending (2026-2034) using budget scoring methodology, while ASPE projects net savings of $715M over 10 years using clinical economics methodology that includes downstream event avoidance. The $35.7B gap between these estimates demonstrates how budget scoring rules structurally disadvantage preventive interventions. CBO uses conservative uptake assumptions and doesn't fully count avoided hospitalizations and disease progression within the 10-year window, while ASPE includes 38,950 CV events avoided and 6,180 deaths avoided. Both are technically correct but answer different questions—budget impact vs. clinical economics.
+
 ---
 
 Relevant Notes:
