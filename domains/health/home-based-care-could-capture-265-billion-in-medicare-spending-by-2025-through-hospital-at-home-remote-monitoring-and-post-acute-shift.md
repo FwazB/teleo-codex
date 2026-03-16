@@ -28,6 +28,12 @@ The services ready to shift include primary care, outpatient specialist consults
 
 This facility-to-home migration is the physical infrastructure layer of [[the healthcare attractor state is a prevention-first system where aligned payment continuous monitoring and AI-augmented care delivery create a flywheel that profits from health rather than sickness]]. If value-based care provides the payment alignment and continuous monitoring provides the data layer, the home is where these capabilities converge into actual care delivery. The 3-4x scaling requirement ($65B → $265B) matches the magnitude of the VBC payment transition tracked in [[value-based care transitions stall at the payment boundary because 60 percent of payments touch value metrics but only 14 percent bear full risk]].
 
+
+### Additional Evidence (extend)
+*Source: [[2021-02-00-mckinsey-facility-to-home-265-billion-shift]] | Added: 2026-03-16*
+
+McKinsey projects the $265B shift requires a 3-4x increase in home care capacity from current $65B baseline. Johns Hopkins hospital-at-home demonstrates 19-30% cost savings vs. in-hospital care, while home-based heart failure management shows 52% lower costs. The enabling technology stack includes RPM market growing from $29B to $138B (2024-2033) at 19% CAGR, with AI in RPM growing 27.5% CAGR ($2B to $8.4B, 2024-2030). 71M Americans expected to use RPM by 2025. Demand signal: 94% of Medicare beneficiaries prefer home-based post-acute care, with 16% of 65+ respondents more likely to receive home health post-pandemic.
+
 ---
 
 Relevant Notes:
