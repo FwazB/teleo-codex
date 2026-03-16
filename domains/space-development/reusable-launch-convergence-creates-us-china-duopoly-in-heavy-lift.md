@@ -29,6 +29,18 @@ If this pattern holds, it would support [[the space launch cost trajectory is a 
 
 This is a snapshot of March 2026 program status, not a permanent structural condition. Europe could accelerate development, form partnerships with US or Chinese programs, or pursue alternative strategies (e.g., focus on specific niches rather than competing in heavy lift). The claim that reusability "creates" a duopoly is speculative—it may instead reveal pre-existing structural advantages (capital, talent, manufacturing base) that the US and China already possessed. The evidence shows a gap exists, not that reusability necessarily creates one.
 
+
+### Additional Evidence (challenge)
+*Source: [[2026-02-11-china-long-march-10-sea-landing]] | Added: 2026-03-16*
+
+China demonstrated controlled first-stage sea landing on February 11, 2026, with Long March 10B reusable variant launching April 5, 2026. The reusability gap closed in ~2 years, not the 5-8 years previously estimated. This suggests state-directed industrial policy accelerates technology development faster than market-driven timelines predicted.
+
+
+### Additional Evidence (extend)
+*Source: [[2026-02-11-china-long-march-10-sea-landing]] | Added: 2026-03-16*
+
+China's recovery approach uses tethered wire/cable-net systems fundamentally different from SpaceX's tower catch or ship landing, demonstrating independent innovation trajectory rather than pure technology copying. The 25,000-ton 'Ling Hang Zhe' recovery ship with specialized cable gantry represents a distinct engineering solution optimized for sea-based operations.
+
 ---
 
 Relevant Notes:
