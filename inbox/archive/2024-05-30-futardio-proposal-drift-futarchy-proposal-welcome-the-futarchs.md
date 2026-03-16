@@ -6,9 +6,13 @@ url: "https://www.futard.io/proposal/9jAnAupCdPQCFvuAMr5ZkmxDdEKqsneurgvUnx7Az9z
 date: 2024-05-30
 domain: internet-finance
 format: data
-status: unprocessed
+status: enrichment
 tags: [futardio, metadao, futarchy, solana, governance]
 event_type: proposal
+processed_by: rio
+processed_date: 2026-03-16
+enrichments_applied: ["futarchy-retroactive-rewards-bootstrap-participation-through-endowment-effect.md", "futarchy-proposer-incentives-require-delayed-vesting-to-prevent-gaming.md", "futarchy-incentive-programs-use-multisig-execution-groups-as-discretionary-override.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Proposal Details
@@ -107,3 +111,11 @@ In the event of uncertainty or excess budget, funds shall be returned to origina
 - Autocrat version: 0.3
 - Completed: 2024-06-02
 - Ended: 2024-06-02
+
+
+## Key Facts
+- Drift Futarchy proposal 9jAnAupCdPQCFvuAMr5ZkmxDdEKqsneurgvUnx7Az9zS passed on 2024-06-02
+- 32 MetaDAO participants qualified for retroactive rewards based on 5+ interactions over 30+ days before May 19, 2024
+- Retroactive reward tiers: <1 META = 100 DRIFT, >=1 META = 200 DRIFT, >=10 META = 400 DRIFT
+- Total budget: 50,000 DRIFT split as 9,600 retroactive to qualified participants, 2,400 to AMM swappers, 10,000 for future proposers, 25,000 activity pool, 3,000 execution group
+- Execution group: metaprophet, Sumatt, Lmvdzande operating as 2/3 multisig

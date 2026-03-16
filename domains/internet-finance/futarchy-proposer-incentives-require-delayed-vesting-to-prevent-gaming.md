@@ -11,6 +11,12 @@ created: 2026-03-15
 
 The Drift proposal structures proposer rewards with a three-month delay between proposal passage and token claim. Passing proposals earn up to 5,000 DRIFT each, but tokens are only claimable after three months. This delay creates a quality filter: proposers must believe their proposals will create sustained value that survives the vesting period. Without this delay, rational actors could spam low-quality proposals to extract rewards, knowing they can exit before negative effects manifest. The proposal also includes an executor group discretion clause - if successful proposals exceed expectations, the group can decide which top N proposals split the allocation. This combines time-based filtering with human judgment to prevent gaming. The 20,000 DRIFT activity pool uses the same three-month delay, with criteria finalized by the execution group to 'filter for non organic activity.'
 
+
+### Additional Evidence (confirm)
+*Source: [[2024-05-30-futardio-proposal-drift-futarchy-proposal-welcome-the-futarchs]] | Added: 2026-03-16*
+
+Drift proposal implements 3-month vesting for proposer rewards (up to 5,000 DRIFT per passing proposal) and activity pool rewards (20,000 DRIFT split), explicitly stating rewards are 'claimable after 3 months.' This prevents immediate extraction and forces alignment with longer-term outcomes.
+
 ---
 
 Relevant Notes:
