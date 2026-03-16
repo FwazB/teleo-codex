@@ -34,6 +34,12 @@ This claim complements [[coin price is the fairest objective function for asset 
 
 MetaDAO's Futardio proposal explicitly states: 'One of the ideal use-cases for futarchy is memecoin governance. This is because memecoin holders only want the price of the token to increase. There's no question of "maybe the market knows what's the best short-term action, but not the best long-term action."' This provides direct confirmation from MetaDAO itself that memecoins eliminate the temporal tradeoff problem that complicates futarchy in other contexts.
 
+
+### Additional Evidence (confirm)
+*Source: [[2024-08-28-futardio-proposal-a-very-unique-title-some-say-its-really-unique]] | Added: 2026-03-16*
+
+MetaDAO's futardio proposal explicitly identifies memecoins as ideal futarchy use-case because 'memecoin holders only want the price of the token to increase. There's no question of maybe the market knows what's the best short-term action, but not the best long-term action.' This confirms the single-objective-function advantage.
+
 ---
 
 Relevant Notes:
