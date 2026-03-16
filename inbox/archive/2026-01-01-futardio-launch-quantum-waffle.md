@@ -6,9 +6,13 @@ url: "https://www.futard.io/launch/4Wm4NFVy9MKgSJe3ZT8aKwbL3dc5XxvnWdPhvC4Sinow"
 date: 2026-01-01
 domain: internet-finance
 format: data
-status: unprocessed
+status: null-result
 tags: [futardio, metadao, futarchy, solana]
 event_type: launch
+processed_by: rio
+processed_date: 2026-03-16
+extraction_model: "anthropic/claude-sonnet-4.5"
+extraction_notes: "LLM returned 0 claims, 0 rejected by validator"
 ---
 
 ## Launch Details
@@ -54,3 +58,11 @@ Replace every quantum crypto whitepaper with a picture of a waffle
 - Token: Ase (Ase)
 - Token mint: `Asea2u9y3iwm8nNJ9uRtyeHoLYUHNWR48NJNKGCpmeta`
 - Version: v0.7
+
+
+## Key Facts
+- Quantum Waffle launched on Futardio 2026-01-01 seeking $50,000
+- Launch address: 4Wm4NFVy9MKgSJe3ZT8aKwbL3dc5XxvnWdPhvC4Sinow
+- Token mint: Asea2u9y3iwm8nNJ9uRtyeHoLYUHNWR48NJNKGCpmeta
+- Project describes itself as flappy bird clone with quantum branding
+- Futardio platform version: v0.7
