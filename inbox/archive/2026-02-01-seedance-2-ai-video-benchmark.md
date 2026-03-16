@@ -7,9 +7,13 @@ date: 2026-02-01
 domain: entertainment
 secondary_domains: []
 format: report
-status: unprocessed
+status: enrichment
 priority: medium
 tags: [ai-video-generation, seedance, production-costs, quality-threshold, capability]
+processed_by: clay
+processed_date: 2026-03-16
+enrichments_applied: ["non-ATL production costs will converge with the cost of compute as AI replaces labor across the production chain.md", "GenAI adoption in entertainment will be gated by consumer acceptance not technology capability.md", "consumer definition of quality is fluid and revealed through preference not fixed by production value.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -59,3 +63,10 @@ Aggregated benchmark data on the leading AI video generation models in 2026 (See
 PRIMARY CONNECTION: `non-ATL production costs will converge with the cost of compute as AI replaces labor across the production chain`
 WHY ARCHIVED: The hand anatomy benchmark crossing signals that the quality threshold for realistic video has been substantially cleared — which shifts the remaining barrier to consumer acceptance (demand-side) and creative direction (human judgment), not raw capability.
 EXTRACTION HINT: The Sora retention data (supply without demand) is the most extractable insight. A claim about AI video tool adoption being demand-constrained despite supply capability would be new to the KB.
+
+
+## Key Facts
+- Seedance 2.0 technical specs: 2048x1080 landscape / 1080x2048 portrait native resolution, 4-15 second dynamic duration, 30% faster than 1.5 Pro
+- Benchmark methodology: 50+ generations per model, identical 15-category prompt set, 4 seconds at 720p/24fps, rated 0-10 on 6 dimensions by 2 independent reviewers
+- Kling 3.0 rated best for ease of use in straightforward video generation
+- Seedance 2.0 rated best for precise creative control

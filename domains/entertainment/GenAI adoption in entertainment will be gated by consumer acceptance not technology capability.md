@@ -39,6 +39,12 @@ The 60%→26% collapse in consumer enthusiasm for AI-generated creator content b
 
 The binding constraint is specifically a moral disgust response in emotionally meaningful contexts, not just general acceptance issues. Journal of Business Research found that AI authorship triggers moral disgust even when content is identical to human-written versions. This suggests the gate is values-based rejection, not quality assessment.
 
+
+### Additional Evidence (confirm)
+*Source: [[2026-02-01-seedance-2-ai-video-benchmark]] | Added: 2026-03-16*
+
+Sora standalone app achieved 12 million downloads but retention below 8% at day 30 (vs 30%+ benchmark for successful apps), demonstrating that even among early adopters who actively sought AI video tools, usage hasn't created a compelling habit. This empirically confirms that capability has outpaced demand-side acceptance.
+
 ---
 
 Relevant Notes:
