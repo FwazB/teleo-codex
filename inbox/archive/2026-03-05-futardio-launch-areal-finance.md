@@ -6,9 +6,13 @@ url: "https://www.futard.io/launch/H6xSaDsnq9yUKpoLi3svozYGkRKbfKm4peX98CzDtmqp"
 date: 2026-03-05
 domain: internet-finance
 format: data
-status: unprocessed
+status: enrichment
 tags: [futardio, metadao, futarchy, solana]
 event_type: launch
+processed_by: rio
+processed_date: 2026-03-16
+enrichments_applied: ["areal-proposes-unified-rwa-liquidity-through-index-token-aggregating-yield-across-project-tokens.md", "futarchy-proposals-with-favorable-economics-can-fail-due-to-participation-friction-not-market-disagreement.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Launch Details
@@ -149,3 +153,11 @@ This capitalization is sufficient to reach the next milestone. After delivering 
 - Token mint: `6JARfNXrJ6oCUtX9e8CJFMU5iAj4twXuRJ5pYqmDmeta`
 - Version: v0.7
 - Closed: 2026-03-06
+
+
+## Key Facts
+- Areal Finance raised $1,350 against $50,000 target on Futardio (2.7% success rate)
+- Areal Finance launch closed in refunding status on 2026-03-06, one day after launch
+- Areal completed vehicle tokenization pilot in Dubai prior to Futardio launch
+- Areal proposed 80/20 allocation split between DAO treasury and protocol liquidity
+- Launch token: 6JA, mint address: 6JARfNXrJ6oCUtX9e8CJFMU5iAj4twXuRJ5pYqmDmeta

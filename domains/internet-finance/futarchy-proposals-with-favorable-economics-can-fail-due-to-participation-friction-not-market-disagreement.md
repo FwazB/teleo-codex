@@ -85,6 +85,12 @@ LobsterFutarchy's failure ($1,183 of $500,000 target) occurred despite proposing
 
 Dean's List treasury proposal required TWAP > 3% to pass and projected 5-20% FDV increase, well above the threshold. The proposal passed, suggesting that when economic benefits substantially exceed participation thresholds, friction becomes less determinative of outcomes.
 
+
+### Additional Evidence (extend)
+*Source: [[2026-03-05-futardio-launch-areal-finance]] | Added: 2026-03-16*
+
+Areal's failure mode may not be pure market rejection—the project had completed a vehicle tokenization pilot in Dubai with claimed 26% APY, documented architecture, and a clear product roadmap. The 97.3% funding shortfall suggests either: (1) genuine market skepticism of RWA aggregation thesis, (2) insufficient marketing/distribution to reach potential backers, or (3) participation friction in the Futardio platform itself preventing interested parties from committing capital.
+
 ---
 
 Relevant Notes:

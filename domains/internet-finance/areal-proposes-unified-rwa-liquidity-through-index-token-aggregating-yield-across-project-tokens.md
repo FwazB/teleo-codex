@@ -27,6 +27,12 @@ The architecture aims to solve what Areal identifies as the core problem in RWA 
 
 This is an unproven mechanism with no live implementation. The claim that index tokens solve RWA liquidity fragmentation assumes sufficient project adoption and that yield aggregation creates meaningful liquidity depth. The 5% yield cut may create adverse selection if high-quality RWA projects avoid the platform in favor of competitors. Treasury sustainability projections are theoretical and based on team assumptions about adoption rates and yield generation. The mechanism has not been tested under market conditions.
 
+
+### Additional Evidence (confirm)
+*Source: [[2026-03-05-futardio-launch-areal-finance]] | Added: 2026-03-16*
+
+Areal Finance launched on Futardio with $50k target, raising only $1,350 before refunding. The proposal explicitly positions RWT (Real World Token) as solving 'fragmented liquidity' where 'every RWA protocol issues separate tokens per asset, creating dozens of isolated micro-liquidity pools.' This is a live test of the unified RWA liquidity thesis under futarchy governance.
+
 ---
 
 Topics:
