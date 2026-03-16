@@ -7,9 +7,13 @@ date: 2026-03-00
 domain: space-development
 secondary_domains: []
 format: article
-status: unprocessed
+status: enrichment
 priority: high
 tags: [artemis, nasa, sls, lunar-landing, isru, timeline-slip, governance-gap]
+processed_by: astra
+processed_date: 2026-03-16
+enrichments_applied: ["the 30-year space economy attractor state is a cislunar industrial system with propellant networks lunar ISRU orbital manufacturing and partial life support closure.md", "space governance gaps are widening not narrowing because technology advances exponentially while institutional design advances linearly.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -39,3 +43,11 @@ This represents a significant restructuring from earlier plans where Artemis III
 PRIMARY CONNECTION: [[the 30-year space economy attractor state is a cislunar industrial system with propellant networks lunar ISRU orbital manufacturing and partial life support closure]]
 WHY ARCHIVED: Artemis restructuring pushes lunar landing to 2028 and reveals ISRU resource knowledge gap — both affect attractor state timeline
 EXTRACTION HINT: Extract the ISRU resource knowledge gap as a NEW constraint not currently in KB (technology readiness ≠ deployment readiness when you don't know where the resource is)
+
+
+## Key Facts
+- Artemis II crew: Wiseman, Glover, Koch (NASA) + Hansen (CSA)
+- Artemis II is a 10-day crewed lunar flyby mission
+- Artemis II rolled back to VAB on February 25, 2026 due to helium flow issue
+- Multiple ISRU prototypes at TRL 5-6: Carbothermal reactor, IPEx excavator, PVEx volatile extractor
+- Artemis V planned for late 2028 as second lunar landing
