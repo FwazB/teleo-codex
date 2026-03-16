@@ -6,9 +6,13 @@ url: "https://www.futard.io/proposal/4gaJ8bi1gpNEx6xSSsepjVBM6GXqTDfLbiUbzXbARHW
 date: 2024-12-02
 domain: internet-finance
 format: data
-status: unprocessed
+status: enrichment
 tags: [futardio, metadao, futarchy, solana, governance]
 event_type: proposal
+processed_by: rio
+processed_date: 2026-03-16
+enrichments_applied: ["futarchy-markets-can-price-cultural-spending-proposals-by-treating-community-cohesion-and-brand-equity-as-token-price-inputs.md", "futarchy-proposals-with-favorable-economics-can-fail-due-to-participation-friction-not-market-disagreement.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Proposal Details
@@ -122,3 +126,11 @@ This strategy ensures financial stability while signaling prudence to investors,
 - Autocrat version: 0.3
 - Completed: 2024-12-05
 - Ended: 2024-12-05
+
+
+## Key Facts
+- Dean's List DAO treasury valued at $75,000-$87,000 at $350 SOL (excluding DEAN token)
+- Proposal required TWAP > 3% for passage, with conservative FDV baseline of $500,000
+- De-risking projected to increase survival probability from 50% to 90%
+- Market modeled 5% confidence boost scenario ($525k FDV) and 20% confidence boost scenario ($600k FDV)
+- Proposal created 2024-12-02, completed 2024-12-05

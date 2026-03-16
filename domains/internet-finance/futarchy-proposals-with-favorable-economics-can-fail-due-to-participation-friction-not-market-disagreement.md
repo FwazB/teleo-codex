@@ -79,6 +79,12 @@ The Dean's List proposal passed futarchy governance despite requiring complex mu
 
 LobsterFutarchy's failure ($1,183 of $500,000 target) occurred despite proposing infrastructure for a stated market need (agent financial sandboxing) and reasonable economics ($45k/month burn for 12 months). The 99.8% funding shortfall suggests participation friction or credibility gaps rather than market rejection of the concept itself.
 
+
+### Additional Evidence (extend)
+*Source: [[2024-12-02-futardio-proposal-approve-deans-list-treasury-management]] | Added: 2026-03-16*
+
+Dean's List treasury proposal required TWAP > 3% to pass and projected 5-20% FDV increase, well above the threshold. The proposal passed, suggesting that when economic benefits substantially exceed participation thresholds, friction becomes less determinative of outcomes.
+
 ---
 
 Relevant Notes:
