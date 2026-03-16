@@ -6,9 +6,13 @@ url: "https://www.futard.io/launch/13YpYe4k5GPaD2vZvvY7v7if31S1Wu8yWShkQs8MzLNh"
 date: 2025-10-23
 domain: internet-finance
 format: data
-status: unprocessed
+status: enrichment
 tags: [futardio, metadao, futarchy, solana]
 event_type: launch
+processed_by: rio
+processed_date: 2026-03-16
+enrichments_applied: ["metadao-ico-platform-demonstrates-15x-oversubscription-validating-futarchy-governed-capital-formation.md", "internet-capital-markets-compress-fundraising-timelines.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Launch Details
@@ -48,3 +52,11 @@ To advance this mission, **Paystream is raising through MetaDAO**, creating a co
 - Version: v0.6
 - Final raise: $750,000.00
 - Closed: 2025-10-27
+
+
+## Key Facts
+- Paystream raised $750,000 through MetaDAO futardio platform
+- Paystream received $6,149,247 in total commitments (11.2x oversubscription)
+- Paystream fundraise ran from October 23-27, 2025 (4 days)
+- Paystream integrates with Raydium CLMM, Meteora DLMM, and DAMM v2
+- Paystream token ticker is PAYS with mint address PAYZP1W3UmdEsNLJwmH61TNqACYJTvhXy8SCN4Tmeta

@@ -78,6 +78,12 @@ NFA.space launched on futard.io with $125,000 target, demonstrating futarchy-gov
 
 Colosseum's $250,000 OTC acquisition of META at market-determined pricing (TWAP if below $850, capped at $850 if below $1,200, void if above $1,200) with 20% immediate unlock and 80% vested over 12 months demonstrates institutional demand for futarchy-governed tokens. The proposal passed and included strategic partnership terms where Colosseum commits to sponsor MetaDAO in the next Solana hackathon DAO track ($50,000-$80,000 prize pool) at no cost, showing how futarchy-governed capital raises can bundle financial and strategic value.
 
+
+### Additional Evidence (confirm)
+*Source: [[2025-10-23-futardio-launch-paystream]] | Added: 2026-03-16*
+
+Paystream raised $6,149,247 against a $550,000 target (11.2x oversubscription), completing its futarchy-governed fundraise on MetaDAO's platform in 4 days (Oct 23-27, 2025). This adds to the pattern of significant oversubscription on the platform.
+
 ---
 
 Relevant Notes:

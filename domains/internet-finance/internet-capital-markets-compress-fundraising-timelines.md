@@ -12,6 +12,12 @@ created: 2026-02-20
 
 Loyal completed a $2.5M raise in 4 days (October 18-22, 2025) through Futardio's futarchy-governed ICO platform, demonstrating the compression of fundraising from traditional months-long processes to sub-week execution.
 
+
+### Additional Evidence (confirm)
+*Source: [[2025-10-23-futardio-launch-paystream]] | Added: 2026-03-16*
+
+Paystream completed a $750,000 raise in 4 days (Oct 23-27, 2025) through MetaDAO's futarchy platform, demonstrating sub-week capital formation for DeFi infrastructure projects.
+
 ---
 
 # Internet capital markets compress fundraising timelines to hours
