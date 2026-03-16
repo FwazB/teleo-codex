@@ -6,9 +6,13 @@ url: "https://www.futard.io/proposal/CF9QUBS251FnNGZHLJ4WbB2CVRi5BtqJbCqMi47NX1P
 date: 2024-01-24
 domain: internet-finance
 format: data
-status: unprocessed
+status: enrichment
 tags: [futardio, metadao, futarchy, solana, governance]
 event_type: proposal
+processed_by: rio
+processed_date: 2026-03-16
+enrichments_applied: ["amm-futarchy-reduces-state-rent-costs-by-99-percent-versus-clob-by-eliminating-orderbook-storage-requirements.md", "futarchy-clob-liquidity-fragmentation-creates-wide-spreads-because-pricing-counterfactual-governance-outcomes-has-inherent-uncertainty.md", "high-fee-amms-create-lp-incentive-and-manipulation-deterrent-simultaneously-by-making-passive-provision-profitable-and-active-trading-expensive.md", "liquidity-weighted-price-over-time-solves-futarchy-manipulation-through-capital-commitment-not-vote-counting.md", "amm-futarchy-bootstraps-liquidity-through-high-fee-incentives-and-required-proposer-initial-liquidity-creating-self-reinforcing-depth.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Proposal Details
@@ -128,3 +132,14 @@ Any important changes or feedback brought up during the proposal vote will be re
 - Autocrat version: 0.1
 - Completed: 2024-01-29
 - Ended: 2024-01-29
+
+
+## Key Facts
+- MetaDAO Proposal #4 (CF9QUBS251FnNGZHLJ4WbB2CVRi5BtqJbCqMi47NX1PG) passed on 2024-01-24
+- Proposal completed on 2024-01-29
+- Budget: 400 META on passing + 800 META on completion
+- CLOB minimum order size was 1 META as spam filter
+- AMM implementation timeline: 3 weeks development + 1 week review
+- Proposer: XXXvLz1B89UtcTsg2hT3cL9qUJi5PqEEBTHg57MfNkZ
+- DAO account: 7J5yieabpMoiN3LrdfJnRjQiXHgi7f47UuMnyMyR78yy
+- Autocrat version: 0.1

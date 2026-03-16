@@ -36,6 +36,12 @@ The mechanism depends on futarchy-specific conditions (short duration, governanc
 - May reduce legitimate trading volume
 - LP attraction depends on base trading activity
 
+
+### Additional Evidence (confirm)
+*Source: [[2024-01-24-futardio-proposal-develop-amm-program-for-futarchy]] | Added: 2026-03-16*
+
+MetaDAO's AMM proposal sets fees at 3-5% explicitly to 'both: encourage LPs, and aggressively discourage wash-trading and manipulation.' The mechanism works because high fees make price manipulation through wash trading expensive while creating strong incentives for liquidity provision.
+
 ---
 
 Relevant Notes:
