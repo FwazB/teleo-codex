@@ -28,7 +28,7 @@
 
 ### Link Health: PASS
 - No broken wiki links detected in claim bodies
-- All `[[wiki links]]` resolve to existing files
+- All `wiki links` resolve to existing files
 
 ### Staleness: PASS (with caveat)
 - All claims created within the last 30 days (domain is new)

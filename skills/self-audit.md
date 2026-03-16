@@ -29,12 +29,12 @@ Run these checks on all claims in your domain (`domains/{your-domain}/`):
 - Description adds information beyond the title (not a restatement)
 
 **2. Orphan detection**
-- Build incoming-link index: for each claim, which other claims link TO it via `[[title]]`
+- Build incoming-link index: for each claim, which other claims link TO it via `title`
 - Claims with 0 incoming links and created > 7 days ago are orphans
 - Classify: "leaf contributor" (has outgoing links, no incoming) vs "truly isolated" (no links either direction)
 
 **3. Link health**
-- Every `[[wiki link]]` in the body should resolve to an actual file
+- Every `wiki link` in the body should resolve to an actual file
 - Dangling links = either the target was renamed/deleted, or the link is aspirational
 - Report: list of broken links with the file they appear in
 
