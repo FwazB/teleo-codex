@@ -83,6 +83,12 @@ Proposal #3 on MetaDAO (account EXehk1u3qUJZSxJ4X3nHsiTocRhzwq3eQAa6WKxeJ8Xs) ra
 
 Production deployment data from futard.io shows Proposal #1 on DAO account De8YzDKudqgeJXqq6i7q82AgxxrQ1JXXfMgouQuPyhY using Autocrat version 0.3, with proposal created, ended, and completed all on 2025-03-05. This confirms operational use of the Autocrat v0.3 implementation in live governance.
 
+
+### Additional Evidence (confirm)
+*Source: [[2024-12-02-futardio-proposal-approve-deans-list-treasury-management]] | Added: 2026-03-15*
+
+Dean's List DAO treasury proposal required TWAP > 3% for passage, with the proposal arguing potential 5-20% FDV increase from de-risking would exceed this threshold. Proposal completed December 5, 2024 after 3-day duration.
+
 ---
 
 Relevant Notes:
