@@ -45,10 +45,10 @@ MycoRealms implements performance-based team token unlocking with 5 tranches at 
 ---
 
 Relevant Notes:
-- [[MetaDAO is the futarchy launchpad on Solana where projects raise capital through unruggable ICOs governed by conditional markets creating the first platform for ownership coins at scale.md]]
-- [[futarchy-governed DAOs converge on traditional corporate governance scaffolding for treasury operations because market mechanisms alone cannot provide operational security and legal compliance.md]]
-- [[futarchy adoption faces friction from token price psychology proposal complexity and liquidity requirements.md]]
+- MetaDAO is the futarchy launchpad on Solana where projects raise capital through unruggable ICOs governed by conditional markets creating the first platform for ownership coins at scale.md
+- futarchy-governed DAOs converge on traditional corporate governance scaffolding for treasury operations because market mechanisms alone cannot provide operational security and legal compliance.md
+- futarchy adoption faces friction from token price psychology proposal complexity and liquidity requirements.md
 
 Topics:
-- [[internet-finance/_map]]
-- [[mechanisms/_map]]
+- internet-finance/_map
+- mechanisms/_map

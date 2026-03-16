@@ -50,8 +50,8 @@ MycoRealms allocates 3M tokens (18.9% of supply) to team with zero circulating a
 ---
 
 Relevant Notes:
-- [[time-based token vesting is hedgeable making standard lockups meaningless as alignment mechanisms because investors can short-sell to neutralize lockup exposure while appearing locked.md]]
-- [[dynamic performance-based token minting replaces fixed emission schedules by tying new token creation to measurable outcomes creating algorithmic meritocracy in token distribution.md]]
+- time-based token vesting is hedgeable making standard lockups meaningless as alignment mechanisms because investors can short-sell to neutralize lockup exposure while appearing locked.md
+- dynamic performance-based token minting replaces fixed emission schedules by tying new token creation to measurable outcomes creating algorithmic meritocracy in token distribution.md
 
 Topics:
-- [[internet-finance/_map]]
+- internet-finance/_map
