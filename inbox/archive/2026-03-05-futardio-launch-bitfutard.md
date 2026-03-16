@@ -6,9 +6,13 @@ url: "https://www.futard.io/launch/3jDrz2B6aDgjKSArkJPkqQPnYXqtihjAtGHf7tRohjj2"
 date: 2026-03-05
 domain: internet-finance
 format: data
-status: unprocessed
+status: null-result
 tags: [futardio, metadao, futarchy, solana]
 event_type: launch
+processed_by: rio
+processed_date: 2026-03-16
+extraction_model: "anthropic/claude-sonnet-4.5"
+extraction_notes: "LLM returned 0 claims, 0 rejected by validator"
 ---
 
 ## Launch Details
@@ -42,3 +46,10 @@ Let's build generational wealth with a plan.
 - Token mint: `6DDex5uLd1Swj28fMnCFctXWCT2XAyzyQSMDxDh9meta`
 - Version: v0.7
 - Closed: 2026-03-06
+
+
+## Key Facts
+- BitFuTard raised $100 against $100,000 target (0.1% success rate)
+- Launch closed on 2026-03-06, one day after opening
+- Project used Futardio v0.7 platform
+- Token symbol was 6DD
