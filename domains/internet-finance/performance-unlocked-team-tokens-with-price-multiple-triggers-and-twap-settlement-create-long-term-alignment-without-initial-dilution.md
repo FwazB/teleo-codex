@@ -47,6 +47,12 @@ This structure is untested in practice. Key risks:
 
 MycoRealms allocates 3M tokens (18.9% of supply) to team with zero circulating at launch, unlocking only at 2x/4x/8x/16x/32x ICO price via 3-month TWAP after 18-month cliff. Physical infrastructure project demonstrates mechanism applies beyond pure digital contexts.
 
+
+### Additional Evidence (confirm)
+*Source: [[2026-03-04-futardio-launch-xorrabet]] | Added: 2026-03-16*
+
+XorraBet structured 4M team tokens (20% of supply) with five tranches unlocking at 2x, 4x, 8x, 16x, and 32x price multiples, with an 18-month cliff and 3-month TWAP evaluation. At launch, 0 team tokens circulate, and if the token never reaches 2x, the team receives nothing.
+
 ---
 
 Relevant Notes:
