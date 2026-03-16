@@ -6,9 +6,13 @@ url: "https://www.futard.io/launch/HT3ScC7gyo3zTn95s9jR7J3ez5u8HrRfFwD33YjMHLy3"
 date: 2026-02-03
 domain: internet-finance
 format: data
-status: unprocessed
+status: enrichment
 tags: [futardio, metadao, futarchy, solana]
 event_type: launch
+processed_by: rio
+processed_date: 2026-03-16
+enrichments_applied: ["metadao-ico-platform-demonstrates-15x-oversubscription-validating-futarchy-governed-capital-formation.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Launch Details
@@ -237,3 +241,15 @@ Cayman SPC Agreement: [Formation Summary](https://cybercorps.metalex.tech/metada
 - Token mint: `HURUsdbnMfQSi6khLigf5As8wh2CGNnS2fxHDDXCmeta`
 - Version: v0.7
 - Closed: 2026-02-07
+
+
+## Key Facts
+- Hurupay processed $36M+ in total transaction volume over 12 months
+- Hurupay grew from $1.8M/month to $7.2M/month in 6 months (32% MoM growth)
+- Hurupay has 30,000+ users across Asia, Africa, Europe, and the U.S.
+- Hurupay generated $500K+ in revenue
+- Hurupay raised $2,003,593 against $3,000,000 target on Futardio (Feb 2026)
+- Hurupay token allocation: 39.02% ICO, 11.31% liquidity, 42.66% team (3-year lockup), 7% previous investors (2-year vest)
+- Hurupay monthly spending allowance: $250K
+- Hurupay DAO configuration: 300bps pass threshold, 1.5M HURU stake requirement, 3-day proposal duration
+- Foreign exchange is a $6.5T/day market
