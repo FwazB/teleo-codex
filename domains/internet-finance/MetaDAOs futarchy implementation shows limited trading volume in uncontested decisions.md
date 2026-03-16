@@ -47,6 +47,12 @@ Proposal #3 failed with no indication of trading activity or market participatio
 
 The ISC treasury swap proposal (Gp3ANMRTdGLPNeMGFUrzVFaodouwJSEXHbg5rFUi9roJ) was a contested decision that failed, showing futarchy markets can reject proposals with clear economic rationale when risk factors dominate. The proposal offered inflation hedge benefits but markets priced early-stage counterparty risk higher, demonstrating active price discovery in treasury decisions.
 
+
+### Additional Evidence (challenge)
+*Source: [[2025-12-00-pine-analytics-metadao-q4-2025-report]] | Added: 2026-03-16*
+
+Q4 2025 data shows governance proposal volume increased 17.5x from $205K to $3.6M as ecosystem expanded from 2 to 8 protocols, suggesting engagement scales with ecosystem size rather than being structurally limited. The original claim may have been measuring early-stage adoption rather than inherent mechanism limitations.
+
 ---
 
 Relevant Notes:
