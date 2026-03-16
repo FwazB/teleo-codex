@@ -17,6 +17,12 @@ The Drift proposal establishes a 2/3 multisig execution group (metaprophet, Suma
 
 The Drift proposal explicitly states 'All grant decisions are at the discretion of the decision council and any such decisions made by the decision council are final.' This creates a hybrid structure where futarchy approves the program budget but a committee controls individual allocations, demonstrating the pattern of discretionary override for operational decisions.
 
+
+### Additional Evidence (confirm)
+*Source: [[2024-05-30-futardio-proposal-drift-futarchy-proposal-welcome-the-futarchs]] | Added: 2026-03-16*
+
+Drift proposal uses 2/3 multisig execution group (metaprophet, Sumatt, Lmvdzande) with explicit discretion: 'exact criteria for this shall be finalized by the execution group' for activity filtering, and 'if successful proposals exceed two, executor group can decide top N proposals to split.' Multisig receives 3,000 DRIFT allocation and has authority to 'distribute their allocation as they see fit' or return excess funds.
+
 ---
 
 Relevant Notes:
