@@ -30,6 +30,12 @@ For value-based care models and capitated payers, this multi-organ protection cr
 - Nature Medicine: additive benefits with SGLT2 inhibitors
 - First GLP-1 to receive FDA indication for CKD in T2D patients
 
+
+### Additional Evidence (extend)
+*Source: [[2025-12-23-jama-cardiology-select-hospitalization-analysis]] | Added: 2026-03-16*
+
+SELECT trial exploratory analysis (N=17,604, median 41.8 months) shows semaglutide reduces ALL-CAUSE hospitalizations by 10% (18.3 vs 20.4 per 100 patient-years, P<.001) and total hospital days by 11% (157.2 vs 176.2 days per 100 patient-years, P=.01). Critically, benefits extended beyond cardiovascular causes to total hospitalization burden, suggesting systemic effects across multiple organ systems.
+
 ---
 
 Relevant Notes:
