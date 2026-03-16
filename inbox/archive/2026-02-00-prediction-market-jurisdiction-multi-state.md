@@ -7,9 +7,13 @@ date: 2026-02-00
 domain: internet-finance
 secondary_domains: []
 format: article
-status: unprocessed
+status: enrichment
 priority: high
 tags: [prediction-markets, regulation, kalshi, jurisdiction, supreme-court, cftc, state-gaming]
+processed_by: rio
+processed_date: 2026-03-16
+enrichments_applied: ["Polymarket vindicated prediction markets over polling in 2024 US election.md", "futarchy-governed entities are structurally not securities because prediction market participation replaces the concentrated promoter effort that the Howey test requires.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -52,3 +56,13 @@ tags: [prediction-markets, regulation, kalshi, jurisdiction, supreme-court, cftc
 PRIMARY CONNECTION: [[Polymarket vindicated prediction markets over polling in 2024 US election]]
 WHY ARCHIVED: Circuit split virtually guarantees SCOTUS involvement. The outcome determines futarchy's regulatory viability. Multiple independent legal analyses converge on this assessment.
 EXTRACTION HINT: Focus on circuit split as signal for SCOTUS, and the gap between sports prediction market litigation and governance prediction market implications.
+
+
+## Key Facts
+- Tennessee federal court ruled pro-Kalshi on February 19, 2026
+- Nevada state court ruled pro-state, rejecting federal court removal
+- Massachusetts state court issued preliminary injunction in January 2026
+- Maryland federal court ruled that CEA preemption doesn't encompass state gambling laws
+- 36 states filed amicus briefs opposing federal preemption in Fourth Circuit
+- CFTC Chairman Selig published WSJ op-ed signaling aggressive pro-jurisdiction stance
+- Sidley Austin reported CFTC signals imminent rulemaking on prediction markets (Feb 2026)
