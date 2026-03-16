@@ -1,0 +1,40 @@
+---
+type: claim
+domain: ai-alignment
+description: "Quantitative evidence from Stanford's Foundation Model Transparency Index shows frontier AI transparency actively worsening from 2024-2025, contradicting the narrative that governance pressure increases disclosure"
+confidence: likely
+source: "Stanford CRFM Foundation Model Transparency Index (Dec 2025), FLI AI Safety Index (Summer 2025), OpenAI mission statement change (Fortune, Nov 2025), OpenAI team dissolutions (May 2024, Feb 2026)"
+created: 2026-03-16
+---
+
+# AI transparency is declining not improving because Stanford FMTI scores dropped 17 points in one year while frontier labs dissolved safety teams and removed safety language from mission statements
+
+Stanford's Foundation Model Transparency Index (FMTI), the most rigorous quantitative measure of AI lab disclosure practices, documented a decline in transparency from 2024 to 2025:
+
+- **Mean score dropped 17 points** across all tracked labs
+- **Meta**: -29 points (largest decline, coinciding with pivot from open-source to closed)
+- **Mistral**: -37 points
+- **OpenAI**: -14 points
+- No company scored above C+ on FLI's AI Safety Index
+
+This decline occurred despite: the Seoul AI Safety Commitments (May 2024) in which 16 companies promised to publish safety frameworks, the White House voluntary commitments (Jul 2023) which included transparency pledges, and multiple international declarations calling for AI transparency.
+
+The organizational signals are consistent with the quantitative decline:
+- OpenAI dissolved its Superalignment team (May 2024) and Mission Alignment team (Feb 2026)
+- OpenAI removed the word "safely" from its mission statement in its November 2025 IRS filing
+- OpenAI's Preparedness Framework v2 dropped manipulation and mass disinformation as risk categories worth testing before model release
+- Google DeepMind released Gemini 2.5 Pro without the external evaluation and detailed safety report promised under Seoul commitments
+
+This evidence directly challenges the theory that governance pressure (declarations, voluntary commitments, safety institute creation) increases transparency over time. The opposite is occurring: as models become more capable and commercially valuable, labs are becoming less transparent about their safety practices, not more.
+
+The alignment implication: transparency is a prerequisite for external oversight. If [[pre-deployment-AI-evaluations-do-not-predict-real-world-risk-creating-institutional-governance-built-on-unreliable-foundations]], declining transparency makes even the unreliable evaluations harder to conduct. The governance mechanisms that could provide oversight (safety institutes, third-party auditors) depend on lab cooperation that is actively eroding.
+
+---
+
+Relevant Notes:
+- [[pre-deployment-AI-evaluations-do-not-predict-real-world-risk-creating-institutional-governance-built-on-unreliable-foundations]] — declining transparency compounds the evaluation problem
+- [[voluntary safety pledges cannot survive competitive pressure because unilateral commitments are structurally punished when competitors advance without equivalent constraints]] — transparency commitments follow the same erosion lifecycle
+- [[the alignment tax creates a structural race to the bottom because safety training costs capability and rational competitors skip it]] — transparency has a cost; labs are cutting it
+
+Topics:
+- [[_map]]
