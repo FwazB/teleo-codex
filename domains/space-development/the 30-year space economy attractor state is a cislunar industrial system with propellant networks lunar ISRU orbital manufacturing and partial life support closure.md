@@ -26,6 +26,12 @@ The five layers form a chain-link system: propellant depots without ISRU are une
 
 The investment framework this implies: position along the dependency chain that builds toward this attractor state. [[power is the binding constraint on all space operations because every capability from ISRU to manufacturing to life support is power-limited]], making power infrastructure foundational. Water extraction is enabling. Propellant depots are connective. Manufacturing platforms are the value-capture layer.
 
+
+### Additional Evidence (challenge)
+*Source: [[2026-03-00-artemis-program-restructuring]] | Added: 2026-03-16*
+
+Artemis restructuring pushes first lunar landing to 2028 and reveals that lunar ISRU deployment is blocked by insufficient resource knowledge despite technology being at TRL 5-6. NASA states 'a resilient resource exploration campaign is needed to understand and map lunar water before commercial extraction.' This adds a critical path dependency (resource prospecting) that precedes ISRU infrastructure deployment.
+
 ---
 
 Relevant Notes:

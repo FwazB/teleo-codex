@@ -25,6 +25,12 @@ This pattern — technological capability outpacing institutional design — rec
 
 The governance gap framing assumes governance must precede activity, but historically many governance regimes emerged from practice rather than design — maritime law, internet governance, and aviation regulation all evolved alongside the activities they governed. Counter: the speed differential is qualitatively different for space. Maritime law had centuries to evolve; internet governance emerged over decades but still lags (no global data governance framework exists). Space combines the speed of technology advancement with the lethality of the environment — governance failure in space doesn't produce market inefficiency, it produces Kessler syndrome or lethal infrastructure conflicts. The design window is compressed by the exponential pace of capability development.
 
+
+### Additional Evidence (confirm)
+*Source: [[2026-03-00-artemis-program-restructuring]] | Added: 2026-03-16*
+
+Artemis III descoped from lunar landing to LEO-only test, pushing human lunar landing to 2028 (56 years after Apollo 17). This represents compounding institutional delays while commercial capabilities (SpaceX Starship/HLS) advance on faster timelines, providing concrete evidence of the widening execution gap.
+
 ---
 
 Relevant Notes:
