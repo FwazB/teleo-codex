@@ -6,9 +6,13 @@ url: "https://www.futard.io/launch/24fzAzy51sUFSnRf4qpTqSrrugiKcJ8uVh2TSnQrDdoY"
 date: 2026-03-04
 domain: internet-finance
 format: data
-status: unprocessed
+status: enrichment
 tags: [futardio, metadao, futarchy, solana]
 event_type: launch
+processed_by: rio
+processed_date: 2026-03-16
+enrichments_applied: ["futarchy-governed-meme-coins-attract-speculative-capital-at-scale.md", "performance-unlocked-team-tokens-with-price-multiple-triggers-and-twap-settlement-create-long-term-alignment-without-initial-dilution.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Launch Details
@@ -414,3 +418,13 @@ This aligns **protocol decisions with token holder incentives**.
 - Token mint: `FomAXpkLuZRXg4RHf8Rzedr4LjaeNTNhrDphChuQmeta`
 - Version: v0.7
 - Closed: 2026-03-05
+
+
+## Key Facts
+- XorraBet targeted $410,000 USDC fundraise on Futardio
+- Global online gambling projected to exceed $166B by 2030
+- XorraBet planned $29,000 monthly burn rate over 12 months
+- 20% of raised funds ($82K) allocated to liquidity provision
+- First post-raise proposal planned for $60K development spending
+- Token: Fom (FomAXpkLuZRXg4RHf8Rzedr4LjaeNTNhrDphChuQmeta)
+- Launch address: 24fzAzy51sUFSnRf4qpTqSrrugiKcJ8uVh2TSnQrDdoY
