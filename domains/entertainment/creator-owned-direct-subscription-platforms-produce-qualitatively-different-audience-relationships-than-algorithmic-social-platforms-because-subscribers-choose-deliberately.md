@@ -24,7 +24,7 @@ The "night and day" characterization is a single practitioner's account and may 
 
 
 ### Additional Evidence (confirm)
-*Source: [[2024-08-01-variety-indie-streaming-dropout-nebula-critical-role]] | Added: 2026-03-15 | Extractor: anthropic/claude-sonnet-4.5*
+*Source: 2024-08-01-variety-indie-streaming-dropout-nebula-critical-role | Added: 2026-03-15 | Extractor: anthropic/claude-sonnet-4.5*
 
 Nebula reports approximately 2/3 of subscribers on annual memberships, indicating high-commitment deliberate choice rather than casual trial. All three platforms (Dropout, Nebula, Critical Role) emphasize community-driven discovery over algorithm-driven discovery, with fandom-backed growth models. The dual-platform strategy—maintaining YouTube for algorithmic reach while monetizing through owned platforms—demonstrates that owned-platform subscribers are making deliberate choices to pay for content available (in some form) for free elsewhere.
 
@@ -39,8 +39,8 @@ Nebula reports approximately 2/3 of subscribers on annual memberships, indicatin
 Relevant Notes:
 - [[streaming churn may be permanently uneconomic because maintenance marketing consumes up to half of average revenue per user]] — creator-owned subscription avoids the churn trap because subscriber motivation is identity-based not passive discovery
 - [[fanchise management is a stack of increasing fan engagement from content extensions through co-creation and co-ownership]] — the deliberate subscription act represents fans at level 3+ of the engagement stack, not passive viewers at level 1
-- [[creator-owned streaming infrastructure has reached commercial scale with $430M annual creator revenue across 13M subscribers]] — the infrastructure enabling this relationship model is now commercially proven
-- [[established creators generate more revenue from owned streaming subscriptions than from equivalent social platform ad revenue]] — the revenue premium is explained by the deliberate subscriber relationship this claim describes
+- creator-owned streaming infrastructure has reached commercial scale with $430M annual creator revenue across 13M subscribers — the infrastructure enabling this relationship model is now commercially proven
+- established creators generate more revenue from owned streaming subscriptions than from equivalent social platform ad revenue — the revenue premium is explained by the deliberate subscriber relationship this claim describes
 - [[social video is already 25 percent of all video consumption and growing because dopamine-optimized formats match generational attention patterns]] — the contrast case: social video optimizes for passive algorithmic consumption while owned streaming optimizes for deliberate subscriber engagement
 
 Topics:

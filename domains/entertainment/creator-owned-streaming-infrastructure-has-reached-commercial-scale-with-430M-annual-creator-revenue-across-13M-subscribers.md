@@ -22,13 +22,13 @@ The $430M figure is particularly significant because it represents revenue flowi
 
 
 ### Additional Evidence (extend)
-*Source: [[2025-05-01-ainvest-taylor-swift-catalog-buyback-ip-ownership]] | Added: 2026-03-12 | Extractor: anthropic/claude-sonnet-4.5*
+*Source: 2025-05-01-ainvest-taylor-swift-catalog-buyback-ip-ownership | Added: 2026-03-12 | Extractor: anthropic/claude-sonnet-4.5*
 
 Taylor Swift's direct theater distribution (AMC concert film, 57/43 revenue split) extends the creator-owned infrastructure thesis beyond digital streaming to physical exhibition venues. The deal demonstrates that creator-owned distribution infrastructure now spans digital streaming AND physical exhibition, suggesting the $430M creator streaming revenue figure understates total creator-owned distribution economics by excluding direct physical distribution deals. This indicates creator-owned infrastructure is broader than streaming-only and may represent a larger total addressable market than current estimates capture.
 
 
 ### Additional Evidence (extend)
-*Source: [[2024-08-01-variety-indie-streaming-dropout-nebula-critical-role]] | Added: 2026-03-15 | Extractor: anthropic/claude-sonnet-4.5*
+*Source: 2024-08-01-variety-indie-streaming-dropout-nebula-critical-role | Added: 2026-03-15 | Extractor: anthropic/claude-sonnet-4.5*
 
 Dropout reached 1M+ subscribers by October 2025. Nebula revenue more than doubled in past year with approximately 2/3 of subscribers on annual memberships (high commitment signal indicating sustainable revenue). Critical Role launched Beacon at $5.99/month in May 2024 and invested in growth by hiring a General Manager for Beacon in January 2026. All three platforms maintain parallel YouTube presence for acquisition while monetizing through owned platforms, demonstrating the dual-platform strategy as a structural pattern across the category.
 
