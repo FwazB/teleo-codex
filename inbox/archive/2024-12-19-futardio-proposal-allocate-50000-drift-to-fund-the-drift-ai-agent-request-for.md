@@ -6,9 +6,13 @@ url: "https://www.futard.io/proposal/A74H61YqwsbwRczuErbUyh9kqG1A7ZbiE1W5hWZmT9f
 date: 2024-12-19
 domain: internet-finance
 format: data
-status: unprocessed
+status: enrichment
 tags: [futardio, metadao, futarchy, solana, governance]
 event_type: proposal
+processed_by: rio
+processed_date: 2026-03-16
+enrichments_applied: ["futarchy-incentive-programs-use-multisig-execution-groups-as-discretionary-override.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Proposal Details
@@ -133,3 +137,13 @@ This comes at a cost of 50k DRIFT tokens to the foundation.
 - Autocrat version: 0.3
 - Completed: 2024-12-22
 - Ended: 2024-12-22
+
+
+## Key Facts
+- Drift AI Agents RFG allocated 50,000 DRIFT total for grants
+- Individual grant amounts range from 10,000-20,000 DRIFT
+- Application deadline set for March 1st, 2025
+- Unused grants returned to foundation after deadline
+- Proposal passed on December 22, 2024
+- Grant deployment requires KYC for regulatory compliance
+- Target areas include trading agents, yield agents, information agents, and social agents
