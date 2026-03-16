@@ -46,9 +46,15 @@ The 60%→26% enthusiasm collapse for AI-generated creator content (2023-2025) w
 
 
 ### Additional Evidence (confirm)
-*Source: [[2026-01-01-koinsights-authenticity-premium-ai-rejection]] | Added: 2026-03-16*
+*Source: 2026-01-01-koinsights-authenticity-premium-ai-rejection | Added: 2026-03-16*
 
 The 'authenticity premium' is now measurable across multiple studies. Nuremberg Institute (2025) found that simply labeling an ad as AI-generated lowers ad attitudes and willingness to purchase, creating a quantifiable trust penalty for AI authorship.
+
+
+### Additional Evidence (extend)
+*Source: [[2026-08-02-eu-ai-act-creative-content-labeling]] | Added: 2026-03-16*
+
+EU AI Act Article 50 creates sector-specific regulatory pressure: strict labeling requirements for AI-generated news/marketing (creating structural advantage for human-made content in those sectors) but exempts 'evidently creative' entertainment content from the strongest requirements. This means the 'human-made premium' will be regulation-enforced in journalism/advertising but market-driven in entertainment, creating divergent dynamics across sectors.
 
 ---
 

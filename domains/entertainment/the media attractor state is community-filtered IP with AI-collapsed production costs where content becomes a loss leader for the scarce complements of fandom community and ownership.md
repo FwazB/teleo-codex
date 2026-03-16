@@ -296,6 +296,12 @@ The crystallization of 'human-made' as a premium label adds a new dimension to t
 
 Beast Industries' $5B valuation and revenue trajectory ($899M → $1.6B → $4.78B by 2029) with media projected at only 1/5 of revenue by 2026 provides enterprise-scale validation of content-as-loss-leader. The media business operates at ~$80M loss while Feastables generates $250M revenue with $20M+ profit, demonstrating that content functions as customer acquisition infrastructure rather than primary revenue source. The $5B valuation prices the integrated system (content → audience → products) rather than content alone, representing market validation that this attractor state is real and scalable. Feastables' presence in 30,000+ retail locations (Walmart, Target, 7-Eleven) shows the model translates to physical retail distribution, not just direct-to-consumer. This is the first enterprise-scale validation of the loss-leader model where media revenue is subordinate to product revenue.
 
+
+### Additional Evidence (confirm)
+*Source: [[2026-03-01-cvleconomics-creator-owned-platforms-future-media-work]] | Added: 2026-03-16*
+
+Dropout's behavior confirms the loss-leader prediction: they maintain identical pricing for 3+ years, grandfather legacy subscribers, and explicitly encourage password sharing — all behaviors that treat content as customer acquisition rather than direct monetization. The 40-45% margins come from eliminating distributor costs, not from maximizing per-user extraction.
+
 ---
 
 Relevant Notes:
