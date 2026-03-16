@@ -6,6 +6,12 @@ description: MetaDAO's Futardio platform demonstrates that futarchy governance c
 confidence: likely
 tags: [futarchy, token-design, governance, ownership, liquidation-rights]
 created: 2026-02-15
+
+### Additional Evidence (extend)
+*Source: [[2025-11-07-futardio-proposal-meta-pow-the-ore-treasury-protocol]] | Added: 2026-03-15*
+
+COAL's Meta-PoW demonstrates ownership coin mechanics applied to in-game economies: the proposal passed futarchy governance (proposal G33HJH2J2zRqqcHZKMggkQurvqe1cmaDtfBz3hgmuuAg, completed 2025-11-10) and establishes a treasury accumulation mechanism where ORE flows are proportional to active player engagement, creating a direct link between usage and treasury value.
+
 ---
 
 # Futarchy enables conditional ownership coins with liquidation rights

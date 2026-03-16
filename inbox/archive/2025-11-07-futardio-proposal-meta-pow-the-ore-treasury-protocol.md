@@ -6,9 +6,13 @@ url: "https://www.futard.io/proposal/G33HJH2J2zRqqcHZKMggkQurvqe1cmaDtfBz3hgmuuA
 date: 2025-11-07
 domain: internet-finance
 format: data
-status: unprocessed
+status: enrichment
 tags: [futardio, metadao, futarchy, solana, governance]
 event_type: proposal
+processed_by: rio
+processed_date: 2026-03-15
+enrichments_applied: ["futarchy-enables-conditional-ownership-coins.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Proposal Details
@@ -265,3 +269,19 @@ Vote NO – keep the current model unchanged.
 - Autocrat version: 0.3
 - Completed: 2025-11-10
 - Ended: 2025-11-10
+
+
+## Key Facts
+- COAL Meta-PoW proposal account: G33HJH2J2zRqqcHZKMggkQurvqe1cmaDtfBz3hgmuuAg
+- COAL proposal number: 4
+- COAL DAO account: 3LGGRzLrgwhEbEsNYBSTZc5MLve1bw3nDaHzzfJMQ1PG
+- Meta-PoW proposal created 2025-11-07, completed 2025-11-10
+- COAL max supply: 25,000,000 tokens
+- COAL initial daily emissions: 11,250 tokens/day
+- COAL halving band size: 1,250,000 tokens (5% of max supply)
+- INGOT smelting cost: 100 COAL + ~12.10 ORE
+- Pickaxe crafting cost: 1 INGOT + 8 WOOD + c(y) COAL license
+- Pickaxe daily repair cost: ~0.082643 INGOT + 0.3 WOOD
+- Tool power decay rate: 4% per day if not repaired
+- License cost formula: c(y) = c0 * (y / y_ref)^p, with c0=200, y_ref=50, p=3, c_min=1, c_max=300
+- GUI planned for minechain.gg
