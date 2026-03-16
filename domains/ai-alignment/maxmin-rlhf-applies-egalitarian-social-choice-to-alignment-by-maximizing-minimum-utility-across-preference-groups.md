@@ -37,6 +37,12 @@ Chakraborty et al., "MaxMin-RLHF: Alignment with Diverse Human Preferences," ICM
 - Tulu2-7B: 56.67% win rate across both groups vs 42% minority/70.4% majority for single reward
 - 33% improvement for minority groups without majority compromise
 
+
+### Additional Evidence (extend)
+*Source: [[2025-00-00-em-dpo-heterogeneous-preferences]] | Added: 2026-03-16*
+
+MMRA extends maxmin RLHF to the deployment phase by minimizing maximum regret across preference groups when user type is unknown at inference, showing how egalitarian principles can govern both training and inference in pluralistic systems.
+
 ---
 
 Relevant Notes:

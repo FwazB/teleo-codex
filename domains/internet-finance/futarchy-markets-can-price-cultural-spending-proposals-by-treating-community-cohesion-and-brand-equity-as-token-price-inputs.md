@@ -44,6 +44,12 @@ The HNT-ORE boost proposal frames strategic partnership value through liquidity 
 
 Dean's List DAO treasury de-risking proposal passed with market pricing showing 5-20% FDV increase ($500k to $525k-$600k) based on financial stability perception. The proposal explicitly modeled how converting volatile assets to stablecoins would impact market confidence and token valuation, demonstrating futarchy markets can price operational stability as a token price input.
 
+
+### Additional Evidence (extend)
+*Source: [[2026-03-14-futardio-launch-nfaspace]] | Added: 2026-03-16*
+
+NFA.space explicitly frames art curation and artist residency decisions as futarchy-governed choices where community 'bets on culture' through market mechanisms. Proposal states: 'If our community believes an artist residency in Nairobi, or a collaboration with a digital sculptor, will boost the ecosystem's impact and resonance, they can bet on it.' This demonstrates futarchy application to subjective cultural value judgments beyond pure financial metrics.
+
 ---
 
 Relevant Notes:
