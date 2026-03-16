@@ -29,6 +29,12 @@ This challenges the assumption that commercial optimization necessarily degrades
 - Academic framing of tour as "cultural touchstone" where "audiences see themselves reflected in Swift's evolution"
 - 3-hour concert functioning as "the soundtrack of millions of lives" (simultaneous coordination at scale)
 
+
+### Additional Evidence (confirm)
+*Source: [[2025-01-01-sage-algorithmic-content-creation-systematic-review]] | Added: 2026-03-16*
+
+LinkedIn's algorithm redesign to 'emphasize authentic professional storytelling over promotional content' and actively demote 'engagement baiting tactics' demonstrates that platform-level intervention can realign commercial incentives with meaning functions. This confirms that revenue model architecture determines whether commercial and meaning functions align or conflict.
+
 ---
 
 Relevant Notes:
