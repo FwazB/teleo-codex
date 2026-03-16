@@ -1,0 +1,26 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "m-m-c-queue-worker-scaling-exhibits-diminishing-returns-because-marginal-wait-time-reduction-decreases-as-server-count-increases.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 1,
+    "kept": 0,
+    "fixed": 3,
+    "rejected": 1,
+    "fixes_applied": [
+      "m-m-c-queue-worker-scaling-exhibits-diminishing-returns-because-marginal-wait-time-reduction-decreases-as-server-count-increases.md:set_created:2026-03-16",
+      "m-m-c-queue-worker-scaling-exhibits-diminishing-returns-because-marginal-wait-time-reduction-decreases-as-server-count-increases.md:stripped_wiki_link:multi-server-queueing-systems-exhibit-economies-of-scale-bec",
+      "m-m-c-queue-worker-scaling-exhibits-diminishing-returns-because-marginal-wait-time-reduction-decreases-as-server-count-increases.md:stripped_wiki_link:square-root-staffing-principle-achieves-economies-of-scale-i"
+    ],
+    "rejections": [
+      "m-m-c-queue-worker-scaling-exhibits-diminishing-returns-because-marginal-wait-time-reduction-decreases-as-server-count-increases.md:missing_attribution_extractor"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-16"
+}

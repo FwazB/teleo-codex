@@ -31,6 +31,12 @@ For the Teleo pipeline specifically: when extract produces claims faster than ev
 
 The tradeoff: AIMD is reactive rather than predictive, so it responds to load changes rather than anticipating them. For bursty workloads with predictable patterns, ML-based prediction might provision capacity faster. But for unpredictable workloads or systems where prediction accuracy is low, AIMD's simplicity and guaranteed stability are compelling.
 
+
+### Additional Evidence (extend)
+*Source: [[2025-04-25-bournassenko-queueing-theory-cicd-pipelines]] | Added: 2026-03-16*
+
+M/M/c queueing models provide theoretical foundation for why queue-state-based scaling works: closed-form solutions exist for wait times given arrival rates and server counts, meaning optimal worker allocation can be computed from observable queue depth without predicting future load.
+
 ---
 
 Relevant Notes:

@@ -28,6 +28,12 @@ For Teleo pipeline: if processing ~8 sources per extraction cycle (every 5 min) 
 
 More generally: λ = average sources per second, W = average extraction time. Total workers needed ≥ λ × W gives the minimum worker floor. Additional capacity rules (like square-root staffing) provide the safety margin above that floor.
 
+
+### Additional Evidence (extend)
+*Source: [[2025-04-25-bournassenko-queueing-theory-cicd-pipelines]] | Added: 2026-03-16*
+
+M/M/c queueing theory provides closed-form solutions for expected wait times given worker counts, enabling precise capacity planning beyond Little's Law's minimum floor. The framework connects arrival rate modeling to worker count optimization through explicit formulas that account for variance.
+
 ---
 
 Relevant Notes:
