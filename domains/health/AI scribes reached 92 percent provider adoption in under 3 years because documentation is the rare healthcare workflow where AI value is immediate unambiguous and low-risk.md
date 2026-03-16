@@ -25,6 +25,18 @@ This adoption velocity matters beyond documentation itself. AI scribes are the b
 
 The contrast is instructive: since [[medical LLM benchmark performance does not translate to clinical impact because physicians with and without AI access achieve similar diagnostic accuracy in randomized trials]], clinical AI faces a trust and integration gap that documentation AI has already crossed. The lesson is that healthcare AI adoption follows the path of least institutional resistance, not the path of greatest clinical potential.
 
+
+### Additional Evidence (extend)
+*Source: [[2025-06-01-abridge-valuation-growth-ai-scribe-metrics]] | Added: 2026-03-16*
+
+Abridge's clinical outcomes data shows 73% reduction in after-hours documentation time, 61% reduction in cognitive burden, and 81% improvement in workflow satisfaction. The company won top ambient AI slot in 2025 KLAS annual report and deployed across 150+ health systems including Kaiser (24,600 physicians), Mayo Clinic (2,000+ physicians enterprise-wide), Johns Hopkins, Duke, UPMC, and Yale New Haven. This represents the transition from pilot adoption to enterprise-wide deployment at scale.
+
+
+### Additional Evidence (challenge)
+*Source: [[2025-06-01-abridge-valuation-growth-ai-scribe-metrics]] | Added: 2026-03-16*
+
+Epic launched AI Charting in February 2026, creating an immediate commoditization threat to standalone ambient AI platforms. Abridge's response - pivoting to 'more than a scribe' positioning with coding, prior auth automation, and clinical decision support - suggests leadership recognized the documentation beachhead may not be defensible against EHR-native solutions. The timing of this strategic pivot (2025-2026) indicates the scribe adoption success may have a shorter durability window than the 92% adoption figure suggests.
+
 ---
 
 Relevant Notes:

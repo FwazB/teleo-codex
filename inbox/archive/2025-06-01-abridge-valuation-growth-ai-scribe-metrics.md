@@ -7,9 +7,13 @@ date: 2025-06-01
 domain: health
 secondary_domains: []
 format: company-analysis
-status: unprocessed
+status: enrichment
 priority: high
 tags: [abridge, ai-scribe, ambient-documentation, clinical-ai, health-tech, valuation, epic, health-systems]
+processed_by: vida
+processed_date: 2026-03-16
+enrichments_applied: ["AI-native health companies achieve 3-5x the revenue productivity of traditional health services because AI eliminates the linear scaling constraint between headcount and output.md", "AI scribes reached 92 percent provider adoption in under 3 years because documentation is the rare healthcare workflow where AI value is immediate unambiguous and low-risk.md", "AI scribes reached 92 percent provider adoption in under 3 years because documentation is the rare healthcare workflow where AI value is immediate unambiguous and low-risk.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -69,3 +73,18 @@ As of mid-2025, Abridge has become the dominant standalone ambient AI documentat
 PRIMARY CONNECTION: [[AI-native health companies achieve 3-5x the revenue productivity of traditional health services because AI eliminates the linear scaling constraint between headcount and output]]
 WHY ARCHIVED: Validates AI-native productivity thesis with real metrics, but the Epic AI Charting threat (February 2026) creates a stress test of whether documentation-first positioning is durable
 EXTRACTION HINT: The Abridge metrics validate the productivity claim; archive this alongside the Epic AI Charting source and let the extractor decide whether they confirm or complicate the "beachhead" thesis together
+
+
+## Key Facts
+- Abridge reached $60M ARR at end of 2024
+- Abridge reached $100M ARR by May 2025
+- Abridge contracted ARR was $117M in Q1 2025
+- Abridge raised $550M total in 2025 including a $300M Series E
+- Abridge valuation reached $5.3B in mid-2025, doubling in 4 months
+- Abridge has 150+ publicly disclosed health system customers as of mid-2025
+- Kaiser Permanente deployed Abridge to 24,600 physicians across 40 hospitals and 600 clinics
+- Mayo Clinic deployed Abridge to 2,000+ physicians enterprise-wide
+- Abridge won top ambient AI slot in 2025 KLAS annual report
+- Epic launched AI Charting in February 2026
+- BVP State of Health AI 2026 reports 92% of provider health systems deploying/implementing/piloting ambient AI as of March 2025
+- Early adopters report 10-15% revenue capture improvements through better coding and documentation
