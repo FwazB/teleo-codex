@@ -61,15 +61,27 @@ The Trump Administration's Medicare GLP-1 deal establishes $245/month pricing (8
 
 
 ### Additional Evidence (challenge)
-*Source: [[2025-07-01-sarcopenia-glp1-muscle-loss-elderly-risk]] | Added: 2026-03-16*
+*Source: 2025-07-01-sarcopenia-glp1-muscle-loss-elderly-risk | Added: 2026-03-16*
 
 The sarcopenic obesity mechanism creates a pathway where GLP-1s may INCREASE healthcare costs in elderly populations: muscle loss during treatment + high discontinuation (64.8% at 1 year) + preferential fat regain = sarcopenic obesity → increased fall risk, fractures, disability, and long-term care needs. This directly challenges the Medicare cost-savings thesis by creating NEW healthcare costs (disability, falls, fractures) that may offset cardiovascular and metabolic savings.
 
 
 ### Additional Evidence (extend)
-*Source: [[2025-12-01-who-glp1-global-guidelines-obesity]] | Added: 2026-03-16*
+*Source: 2025-12-01-who-glp1-global-guidelines-obesity | Added: 2026-03-16*
 
 WHO issued conditional recommendations (not full endorsements) for GLP-1s in obesity treatment, explicitly acknowledging 'limited long-term evidence.' The conditional framing signals institutional uncertainty about durability of outcomes and cost-effectiveness at population scale. WHO requires countries to 'consider local cost-effectiveness, budget impact, and ethical implications' before adoption, suggesting the chronic use economics remain unproven for resource-constrained health systems.
+
+
+### Additional Evidence (challenge)
+*Source: 2025-01-01-jmir-digital-engagement-glp1-weight-loss-outcomes | Added: 2026-03-16*
+
+Danish cohort achieved same weight loss outcomes (16.7% at 64 weeks) using HALF the typical semaglutide dose when paired with digital behavioral support, matching clinical trial results at 50% drug cost. If this half-dose protocol proves generalizable, it could fundamentally alter the inflationary cost trajectory by reducing per-patient drug spending while maintaining efficacy.
+
+
+### Additional Evidence (extend)
+*Source: [[2026-02-01-cms-balance-model-details-rfa-design]] | Added: 2026-03-16*
+
+BALANCE Model's dual payment mechanism (capitation adjustment + reinsurance) plus manufacturer-funded lifestyle support represents the first major policy attempt to address the chronic-use cost structure. The Medicare GLP-1 Bridge (July 2026) provides immediate price relief while full model architecture is built, indicating urgency around cost containment.
 
 ---
 

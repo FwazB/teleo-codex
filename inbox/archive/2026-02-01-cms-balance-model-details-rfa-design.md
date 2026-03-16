@@ -7,9 +7,13 @@ date: 2026-01-08
 domain: health
 secondary_domains: [internet-finance]
 format: policy-document
-status: unprocessed
+status: enrichment
 priority: high
 tags: [balance-model, cms, glp-1, capitation, medicaid, medicare, value-based-care, lifestyle-support, manufacturer, adherence]
+processed_by: vida
+processed_date: 2026-03-16
+enrichments_applied: ["value-based care transitions stall at the payment boundary because 60 percent of payments touch value metrics but only 14 percent bear full risk.md", "GLP-1 receptor agonists are the largest therapeutic category launch in pharmaceutical history but their chronic use model makes the net cost impact inflationary through 2035.md", "glp-1-persistence-drops-to-15-percent-at-two-years-for-non-diabetic-obesity-patients-undermining-chronic-use-economics.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -68,3 +72,13 @@ This is CMS explicitly designing around the misalignment I identified in March 1
 PRIMARY CONNECTION: [[value-based care transitions stall at the payment boundary because 60 percent of payments touch value metrics but only 14 percent bear full risk]]
 WHY ARCHIVED: The BALANCE model's specific payment mechanism (capitation adjustment + reinsurance) is a direct policy response to the identified VBC misalignment — this design detail changes the analysis from "BALANCE is just drug coverage" to "BALANCE is structural incentive redesign"
 EXTRACTION HINT: Focus on the dual payment mechanism as the structural innovation, not the drug access expansion (which is the headline but not the analytically important insight)
+
+
+## Key Facts
+- BALANCE Model eligibility requires BMI thresholds per FDA labeling plus evidence of metabolic dysfunction (heart failure, uncontrolled hypertension, pre-diabetes)
+- Prior authorization requirements are negotiated with manufacturers, not blanket coverage
+- Manufacturers must reach 'Key Terms' agreement with CMS to become model participants
+- Medicare GLP-1 Bridge launches July 2026, earlier than full BALANCE rollout
+- Bridge provides access to manufacturer-negotiated prices before full model launches
+- State and plan participation is voluntary, creating potential adverse selection risk
+- 9.5% average body weight reduction is the manufacturer eligibility threshold

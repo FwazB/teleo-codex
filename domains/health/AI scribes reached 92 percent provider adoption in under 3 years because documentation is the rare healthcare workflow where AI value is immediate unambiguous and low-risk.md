@@ -25,6 +25,30 @@ This adoption velocity matters beyond documentation itself. AI scribes are the b
 
 The contrast is instructive: since [[medical LLM benchmark performance does not translate to clinical impact because physicians with and without AI access achieve similar diagnostic accuracy in randomized trials]], clinical AI faces a trust and integration gap that documentation AI has already crossed. The lesson is that healthcare AI adoption follows the path of least institutional resistance, not the path of greatest clinical potential.
 
+
+### Additional Evidence (extend)
+*Source: [[2025-06-01-abridge-valuation-growth-ai-scribe-metrics]] | Added: 2026-03-16*
+
+Abridge's clinical outcomes data shows 73% reduction in after-hours documentation time, 61% reduction in cognitive burden, and 81% improvement in workflow satisfaction. The company won top ambient AI slot in 2025 KLAS annual report and deployed across 150+ health systems including Kaiser (24,600 physicians), Mayo Clinic (2,000+ physicians enterprise-wide), Johns Hopkins, Duke, UPMC, and Yale New Haven. This represents the transition from pilot adoption to enterprise-wide deployment at scale.
+
+
+### Additional Evidence (challenge)
+*Source: [[2025-06-01-abridge-valuation-growth-ai-scribe-metrics]] | Added: 2026-03-16*
+
+Epic launched AI Charting in February 2026, creating an immediate commoditization threat to standalone ambient AI platforms. Abridge's response - pivoting to 'more than a scribe' positioning with coding, prior auth automation, and clinical decision support - suggests leadership recognized the documentation beachhead may not be defensible against EHR-native solutions. The timing of this strategic pivot (2025-2026) indicates the scribe adoption success may have a shorter durability window than the 92% adoption figure suggests.
+
+
+### Additional Evidence (challenge)
+*Source: [[2026-01-01-bvp-state-of-health-ai-2026]] | Added: 2026-03-16*
+
+The 92% figure applies to 'deploying, implementing, or piloting' ambient AI as of March 2025, not active deployment. This includes very early-stage pilots. The scope distinction between pilot programs and daily clinical workflow integration is significant — the claim may overstate actual adoption if interpreted as active use rather than organizational commitment to explore the technology.
+
+
+### Additional Evidence (extend)
+*Source: [[2026-03-11-wvu-abridge-rural-health-systems-expansion]] | Added: 2026-03-16*
+
+WVU Medicine expanded Abridge ambient AI across 25 hospitals including rural facilities in March 2026, one month after Epic AI Charting launch. This rural expansion suggests ambient AI has passed from pilot phase to broad deployment phase, as enterprise technology typically enters academic medical centers first, then regional health systems, then rural/critical access hospitals last. The fact that a state academic health system serving one of the most rural and medically underserved states chose to expand Abridge post-Epic launch provides implicit market validation of Abridge's competitive position.
+
 ---
 
 Relevant Notes:

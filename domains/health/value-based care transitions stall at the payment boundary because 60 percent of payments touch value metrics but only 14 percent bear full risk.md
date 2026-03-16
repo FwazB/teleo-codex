@@ -37,15 +37,21 @@ Medicare Advantage plans bearing full capitated risk increased GLP-1 prior autho
 
 
 ### Additional Evidence (extend)
-*Source: [[2025-03-17-norc-pace-market-assessment-for-profit-expansion]] | Added: 2026-03-16*
+*Source: 2025-03-17-norc-pace-market-assessment-for-profit-expansion | Added: 2026-03-16*
 
 PACE represents the 100% risk endpoint—full capitation for all medical, social, and psychiatric needs, entirely replacing Medicare and Medicaid cards. Yet even at full risk with proven outcomes for the highest-cost patients, PACE serves only 0.13% of Medicare eligibles after 50 years. This suggests the stall point is not just at the payment boundary (partial vs full risk) but at the scaling boundary—capital, awareness, regulatory, and operational barriers prevent even successful full-risk models from achieving market penetration. The gap between 14% bearing full risk and PACE's 0.13% penetration indicates that moving from partial to full risk is necessary but insufficient for VBC transformation.
 
 
 ### Additional Evidence (extend)
-*Source: [[2025-12-23-cms-balance-model-glp1-obesity-coverage]] | Added: 2026-03-16*
+*Source: 2025-12-23-cms-balance-model-glp1-obesity-coverage | Added: 2026-03-16*
 
 The BALANCE Model moves payment toward genuine risk by adjusting capitated rates for obesity and increasing government reinsurance for participating MA plans. This creates a direct financial incentive mechanism where plans profit from preventing obesity-related complications rather than just managing them. The model explicitly tests whether combining medication access with lifestyle supports under risk-bearing arrangements can shift the payment boundary.
+
+
+### Additional Evidence (extend)
+*Source: [[2026-02-01-cms-balance-model-details-rfa-design]] | Added: 2026-03-16*
+
+CMS BALANCE Model demonstrates policy recognition of the VBC misalignment by implementing capitation adjustment (paying plans MORE for obesity coverage) plus reinsurance (removing tail risk) rather than expecting prevention incentives to emerge from capitation alone. This is explicit structural redesign around the identified barriers.
 
 ---
 

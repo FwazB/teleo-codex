@@ -7,9 +7,13 @@ date: 2026-03-11
 domain: health
 secondary_domains: []
 format: news
-status: unprocessed
+status: enrichment
 priority: medium
 tags: [abridge, ambient-scribe, rural-health, clinical-ai, health-systems, access, workforce]
+processed_by: vida
+processed_date: 2026-03-16
+enrichments_applied: ["AI scribes reached 92 percent provider adoption in under 3 years because documentation is the rare healthcare workflow where AI value is immediate unambiguous and low-risk.md", "ambient AI documentation reduces physician documentation burden by 73 percent but the relationship between automation and burnout is more complex than time savings alone.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -48,3 +52,9 @@ West Virginia University Medicine (WVU Medicine) announced the expansion of the 
 PRIMARY CONNECTION: [[AI scribes reached 92 percent provider adoption in under 3 years because documentation is the rare healthcare workflow where AI value is immediate unambiguous and low-risk]]
 WHY ARCHIVED: Rural expansion suggests ambient AI is beyond early-adopter phase; also implicit validation that Abridge maintained competitive position despite Epic entry
 EXTRACTION HINT: Supporting evidence for adoption trajectory and competitive position — not a standalone claim source
+
+
+## Key Facts
+- WVU Medicine serves West Virginia, one of the most rural and medically underserved states in the US
+- WVU Medicine announced expansion on March 11, 2026, one month after Epic AI Charting launch in February 2026
+- The expansion covers 25 hospitals including rural facilities
