@@ -46,7 +46,7 @@ The 60%→26% enthusiasm collapse for AI-generated creator content (2023-2025) w
 
 
 ### Additional Evidence (confirm)
-*Source: [[2026-01-01-koinsights-authenticity-premium-ai-rejection]] | Added: 2026-03-16*
+*Source: 2026-01-01-koinsights-authenticity-premium-ai-rejection | Added: 2026-03-16*
 
 The 'authenticity premium' is now measurable across multiple studies. Nuremberg Institute (2025) found that simply labeling an ad as AI-generated lowers ad attitudes and willingness to purchase, creating a quantifiable trust penalty for AI authorship.
 
