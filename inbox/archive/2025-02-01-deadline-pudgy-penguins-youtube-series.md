@@ -7,9 +7,13 @@ date: 2025-02-01
 domain: entertainment
 secondary_domains: [internet-finance]
 format: article
-status: unprocessed
+status: enrichment
 priority: medium
 tags: [pudgy-penguins, lil-pudgys, youtube, animated-series, thesoul-publishing, community-ip-distribution]
+processed_by: clay
+processed_date: 2026-03-16
+enrichments_applied: ["youtube-first-distribution-for-major-studio-coproductions-signals-platform-primacy-over-traditional-broadcast-windowing.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -49,3 +53,12 @@ PRIMARY CONNECTION: [[entertainment IP should be treated as a multi-sided platfo
 WHY ARCHIVED: Secondary source confirming Lil Pudgys launch details; the 13K→millions trajectory data point.
 
 EXTRACTION HINT: Use as supplementary evidence. The primary archive for the Lil Pudgys quality tension is `2025-02-01-animation-magazine-lil-pudgys-launch-thesoul.md`.
+
+
+## Key Facts
+- Pudgy Penguins YouTube channel had 13,000 subscribers at Lil Pudgys series launch (Spring 2025)
+- Lil Pudgys series: 1,000+ minutes of animation, 5-minute episodes, 2/week release cadence
+- TheSoul Publishing: 2B+ social media followers, known for 5-Minute Crafts
+- Pudgy Penguins retail metrics at announcement: $10M+ toy sales, 2M+ units, 3,100+ Walmart stores, 7,000+ retail locations
+- Pudgy Penguins GIPHY views surpassing Hello Kitty and Pokémon (50B+ by announcement date)
+- By 2026, Lil Pudgys episodes garnering millions of views per episode (per DappRadar)
