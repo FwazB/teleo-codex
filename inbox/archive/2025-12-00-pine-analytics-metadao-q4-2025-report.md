@@ -7,9 +7,13 @@ date: 2025-12-00
 domain: internet-finance
 secondary_domains: []
 format: article
-status: unprocessed
+status: enrichment
 priority: high
 tags: [metadao, futarchy, ownership-coins, revenue, ICO, quarterly-report]
+processed_by: rio
+processed_date: 2026-03-16
+enrichments_applied: ["MetaDAOs futarchy implementation shows limited trading volume in uncontested decisions.md", "MetaDAO is the futarchy launchpad on Solana where projects raise capital through unruggable ICOs governed by conditional markets creating the first platform for ownership coins at scale.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -63,3 +67,18 @@ Pine Analytics Q4 2025 quarterly report for MetaDAO. Key metrics:
 PRIMARY CONNECTION: [[MetaDAOs futarchy implementation shows limited trading volume in uncontested decisions]]
 WHY ARCHIVED: Q4 2025 data shows 17.5x proposal volume increase, contradicting the "limited engagement" claim. Counter-cyclical growth pattern is strong evidence for ownership coin thesis.
 EXTRACTION HINT: Focus on (1) proposal volume scaling as evidence against limited engagement, (2) counter-cyclical growth as product-market fit evidence, (3) revenue model validation (first profitable quarter).
+
+
+## Key Facts
+- MetaDAO Q4 2025 total protocol fees: $2.51M
+- MetaDAO Q4 2025 operating expenses: ~$783K
+- MetaDAO Q4 2025 ICO launches: 6 projects
+- MetaDAO Q4 2025 ICO volume: $18.7M raised
+- MetaDAO total futarchy marketcap Q4 2025: $219M
+- MetaDAO non-META futarchy marketcap Q4 2025: $69M
+- MetaDAO governance proposal volume Q4 2025: $3.6M (up from $205K in Q3)
+- Crypto marketcap Q4 2025: fell 25% from $4T to $2.98T
+- Metaplex Genesis Q4 2025: 3 launches raising $5.4M (down from 5/$7.53M in Q3)
+- MetaDAO ecosystem protocols Q4 2025: expanded from 2 to 8 active futarchy protocols
+- MetaDAO balance sheet equity Q4 end: $16.5M (up from $4M in Q3)
+- MetaDAO runway: 15+ quarters at current burn rate
