@@ -34,6 +34,12 @@ This is the first dedicated kidney outcomes trial with a GLP-1 receptor agonist,
 
 FLOW trial (N=3,533, median 3.4 years follow-up) showed 24% reduction in major kidney disease events (HR 0.76, P=0.0003), with annual eGFR decline slowed by 1.16 mL/min/1.73m2 (P<0.001). Trial stopped early at prespecified interim analysis due to efficacy. FDA subsequently expanded semaglutide indications to include T2D patients with CKD. This is the first dedicated kidney outcomes trial with a GLP-1 receptor agonist, published in NEJM.
 
+
+### Additional Evidence (confirm)
+*Source: [[2025-01-01-select-cost-effectiveness-analysis-obesity-cvd]] | Added: 2026-03-16*
+
+SELECT trial economic model shows $2,074 per-subject lifetime savings from avoided CKD, supporting the claim that kidney protection generates substantial cost savings. However, diabetes prevention ($14,431) generates even larger savings.
+
 ---
 
 Relevant Notes:

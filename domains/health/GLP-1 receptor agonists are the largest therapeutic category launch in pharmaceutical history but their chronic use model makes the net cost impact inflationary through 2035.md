@@ -47,6 +47,12 @@ MASH/NASH is projected to become the leading cause of liver transplantation. GLP
 
 The BALANCE Model directly addresses the chronic use inflation problem by requiring lifestyle interventions alongside medication. If lifestyle supports can sustain metabolic benefits after medication discontinuation, the model could demonstrate a pathway to positive net cost impact. The 6-year test window (through 2031) will provide empirical data on whether combined intervention changes the chronic use economics.
 
+
+### Additional Evidence (challenge)
+*Source: [[2025-01-01-select-cost-effectiveness-analysis-obesity-cvd]] | Added: 2026-03-16*
+
+At net prices with 48% rebates, semaglutide achieves $32,219/QALY ICER, making it highly cost-effective. The Trump Medicare deal at $245/month (82% discount) would push ICER below $30K/QALY. The inflationary claim may need scope qualification: GLP-1s are inflationary at list prices but potentially cost-saving at negotiated net prices, and the price trajectory is declining faster than the 2035 projection anticipated.
+
 ---
 
 Relevant Notes:

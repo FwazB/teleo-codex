@@ -48,6 +48,12 @@ Phase 3 trial shows semaglutide 2.4mg achieves 62.9% resolution of steatohepatit
 
 FLOW trial demonstrated 29% reduction in cardiovascular death (HR 0.71, 95% CI 0.56-0.89) and 18% lower risk of major cardiovascular events in a kidney-focused trial. The cardiovascular benefits emerged as secondary endpoints in a study designed for kidney outcomes, supporting the multi-organ protection thesis. Separate analysis in Nature Medicine showed additive benefits when combined with SGLT2 inhibitors.
 
+
+### Additional Evidence (extend)
+*Source: [[2025-01-01-select-cost-effectiveness-analysis-obesity-cvd]] | Added: 2026-03-16*
+
+Quantified lifetime savings per subject: $14,431 from avoided T2D, $2,074 from avoided CKD, $1,512 from avoided CV events. Diabetes prevention is the dominant economic driver, not cardiovascular protection, suggesting targeting should prioritize metabolic risk over CV risk.
+
 ---
 
 Relevant Notes:

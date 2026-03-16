@@ -7,9 +7,13 @@ date: 2025-01-01
 domain: health
 secondary_domains: [internet-finance]
 format: paper
-status: unprocessed
+status: enrichment
 priority: medium
 tags: [glp-1, semaglutide, cost-effectiveness, cardiovascular, SELECT-trial, QALY]
+processed_by: vida
+processed_date: 2026-03-16
+enrichments_applied: ["GLP-1 receptor agonists are the largest therapeutic category launch in pharmaceutical history but their chronic use model makes the net cost impact inflationary through 2035.md", "glp-1-multi-organ-protection-creates-compounding-value-across-kidney-cardiovascular-and-metabolic-endpoints.md", "semaglutide-reduces-kidney-disease-progression-24-percent-and-delays-dialysis-creating-largest-per-patient-cost-savings.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -43,3 +47,12 @@ Cost-effectiveness analysis of semaglutide 2.4mg based on SELECT trial data, mod
 PRIMARY CONNECTION: [[GLP-1 receptor agonists are the largest therapeutic category launch in pharmaceutical history but their chronic use model makes the net cost impact inflationary through 2035]]
 WHY ARCHIVED: Cost-effectiveness is price-dependent — the declining price trajectory may flip GLP-1s from inflationary to cost-effective faster than the existing claim anticipates
 EXTRACTION HINT: Focus on the price sensitivity of the cost-effectiveness conclusion and how recent price deals change the math
+
+
+## Key Facts
+- SELECT trial modeled lifetime outcomes for obese/overweight patients with established CVD but without diabetes
+- Per 100,000 subjects treated (lifetime horizon): 2,791 non-fatal MIs avoided, 3,000 revascularizations avoided, 487 strokes avoided, 115 CV deaths avoided
+- Average per-subject lifetime treatment cost: $47,353
+- Australian analysis at A$4,175/year yields ICER of A$96,055/QALY, not cost-effective at A$50,000 threshold
+- ICER 2025 assessment: semaglutide would need 80% price reduction to meet standard threshold at list price
+- Study was industry-funded by Novo Nordisk
