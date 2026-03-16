@@ -6,9 +6,12 @@ url: "https://www.futard.io/launch/6JSEvdUfQuo8rh3M18Wex5xmSacUuBozz9uQEgFC81pX"
 date: 2026-01-01
 domain: internet-finance
 format: data
-status: unprocessed
+status: enrichment
 tags: [futardio, metadao, futarchy, solana]
 event_type: launch
+processed_by: rio
+processed_date: 2026-03-16
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Launch Details
@@ -339,3 +342,13 @@ Website: https://git3.io
 - Token: 3xU (3xU)
 - Token mint: `3xUJRRsEQLiEjTJNnRBy56AAVB2bh9ba9s3DYeVAmeta`
 - Version: v0.7
+
+
+## Key Facts
+- Git3 MVP is live at https://git3.io with terminal interface and GitHub integration
+- Git3 targets $50,000 funding for 5-month runway at $8,000/month burn rate
+- Git3 monthly burn breakdown: $5k team, $2k infrastructure, $1k marketing/ecosystem
+- Git3 uses Irys blockchain for permanent storage with 100K+ TPS performance
+- Git3 token: 3xU (mint: 3xUJRRsEQLiEjTJNnRBy56AAVB2bh9ba9s3DYeVAmeta)
+- Git3 roadmap: Phase 1 (MVP complete), Phase 2 (Q2-Q3 2025 NFT marketplace), Phase 3 (Q4 2025 $GIT3 token)
+- Git3 contact: hi@git3.io, Twitter @TryGit3
