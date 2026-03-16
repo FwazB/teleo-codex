@@ -6,9 +6,13 @@ url: "https://www.futard.io/launch/6qtygHxrFzF3tucXcy6EzbwZJBRbiuZAZrsXapXZLxE3"
 date: 2026-03-12
 domain: internet-finance
 format: data
-status: unprocessed
+status: null-result
 tags: [futardio, metadao, futarchy, solana]
 event_type: launch
+processed_by: rio
+processed_date: 2026-03-16
+extraction_model: "anthropic/claude-sonnet-4.5"
+extraction_notes: "LLM returned 0 claims, 0 rejected by validator"
 ---
 
 ## Launch Details
@@ -190,3 +194,14 @@ Commerce is going agentic. ShopsBuilder is the infrastructure that makes it work
 - Token: 8fX (8fX)
 - Token mint: `8fXTttGGAKeZZ9DhLhE7Peh3hQCcqCJdHhpmZwdEmeta`
 - Version: v0.7
+
+
+## Key Facts
+- ShopsBuilder AI launched on futard.io on 2026-03-12
+- Funding target: $420,000
+- Token: 8fX
+- Token mint: 8fXTttGGAKeZZ9DhLhE7Peh3hQCcqCJdHhpmZwdEmeta
+- Launch address: 6qtygHxrFzF3tucXcy6EzbwZJBRbiuZAZrsXapXZLxE3
+- 100,000+ customers have transacted through ShopsBuilder
+- Monthly burn rate: ~$28k
+- Projected runway: ~12 months
