@@ -7,9 +7,13 @@ date: 2025-06-01
 domain: entertainment
 secondary_domains: []
 format: article
-status: unprocessed
+status: enrichment
 priority: high
 tags: [claynosaurz, mediawan, animated-series, community-ip, web3-entertainment, narrative-ambition]
+processed_by: clay
+processed_date: 2026-03-15
+enrichments_applied: ["community-co-creation-in-animation-production-includes-storyboard-sharing-script-collaboration-and-collectible-integration-as-specific-mechanisms.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -39,3 +43,14 @@ Key details:
 PRIMARY CONNECTION: [[progressive validation through community building reduces development risk by proving audience demand before production investment]]
 WHY ARCHIVED: First community-owned IP animated series in production — test case for whether community IP produces meaningful storytelling or brand content
 EXTRACTION HINT: The quality signal is the creative team caliber and Mediawan partnership. Community IP attracting studio-quality talent suggests the model doesn't sacrifice narrative ambition.
+
+
+## Key Facts
+- Claynosaurz animated series: 39 episodes x 7 minutes each
+- Production by Method Animation
+- Distribution strategy: YouTube first, then TV and streaming sales
+- Creative team includes artists from Illumination, DreamWorks, Sony, Disney, and Ubisoft
+- Claynosaurz has nearly 1B social views pre-production
+- IMDB listing created: tt37155700
+- Story follows four dinosaur friends on a mysterious island
+- Described as 'first time a digital collectible brand is expanded into a TV series'

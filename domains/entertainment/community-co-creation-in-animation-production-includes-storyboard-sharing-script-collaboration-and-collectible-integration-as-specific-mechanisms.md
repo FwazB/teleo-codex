@@ -33,6 +33,12 @@ The production team explicitly frames this as "involving community at every stag
 
 No data yet on whether community involvement actually changes creative decisions versus cosmetic inclusion of collectibles. The source describes the mechanisms but not their impact on final content. Also unclear what percentage of community participates versus passive observation. Confidence is experimental because this is a single implementation example.
 
+
+### Additional Evidence (extend)
+*Source: [[2025-06-01-variety-mediawan-claynosaurz-animated-series]] | Added: 2026-03-15*
+
+Claynosaurz describes community as 'co-conspirators who have a real impact on Claynosaurz's future' and states community input helps shape narrative and content direction. However, the source does not specify the mechanisms (storyboard sharing, script collaboration, etc.) — only that community influence exists. This extends the claim by adding another case but doesn't confirm the specific mechanisms.
+
 ---
 
 Relevant Notes:
