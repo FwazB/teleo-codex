@@ -25,6 +25,12 @@ This is more dangerous for incumbents than simple cost competition because they 
 
 The 2026 emergence of 'human-made' as a premium market label provides concrete evidence that quality definition now explicitly includes provenance and human creation as consumer-valued attributes distinct from production value. WordStream reports that 'the human-made label will be a selling point that content marketers use to signal the quality of their creation.' EY notes consumers want 'human-led storytelling, emotional connection, and credible reporting,' indicating quality now encompasses verifiable human authorship. PrismHaus reports brands using 'Human-Made' labels see higher conversion rates, demonstrating consumer preference reveals this new quality dimension through revealed preference (higher engagement/purchase). This extends the original claim by showing that quality definition has shifted to include verifiable human provenance as a distinct dimension orthogonal to traditional production metrics (cinematography, sound design, editing, etc.).
 
+
+### Additional Evidence (extend)
+*Source: [[2026-02-01-seedance-2-ai-video-benchmark]] | Added: 2026-03-16*
+
+The 2026 benchmark shows AI video quality (hand anatomy, lip-sync) has crossed the threshold where technical tells are no longer visible, yet consumer adoption remains low (Sora <8% D30 retention). This suggests that once quality becomes indistinguishable, the preference signal shifts to factors other than production value — likely authenticity, provenance, or use case fit rather than visual fidelity.
+
 ---
 
 Relevant Notes:
