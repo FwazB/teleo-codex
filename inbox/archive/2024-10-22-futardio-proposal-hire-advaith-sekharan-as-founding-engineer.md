@@ -6,9 +6,12 @@ url: "https://www.futard.io/proposal/B82Dw1W6cfngH7BRukAyKXvXzP4T2cDsxwKYfxCftoC
 date: 2024-10-22
 domain: internet-finance
 format: data
-status: unprocessed
+status: enrichment
 tags: [futardio, metadao, futarchy, solana, governance]
 event_type: proposal
+processed_by: rio
+processed_date: 2026-03-16
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Proposal Details
@@ -71,3 +74,13 @@ The terms of its release would be the same as Nallok and Proph3t, except that th
 - Autocrat version: 0.3
 - Completed: 2024-10-26
 - Ended: 2024-10-26
+
+
+## Key Facts
+- MetaDAO founding engineer compensation: $180,000 annual salary plus 237 META tokens
+- META supply excluding DAO holdings: 19,755.7 tokens
+- META supply including co-founder allocations: 23,705.7 tokens
+- Founding engineer token allocation represents 1% of diluted supply
+- Token unlocks are linear from $500M to $5B market cap ($42,198 per META = $1B market cap)
+- 4-year vesting cliff with 8-month clawback period
+- Proposal created 2024-10-22, completed 2024-10-26
