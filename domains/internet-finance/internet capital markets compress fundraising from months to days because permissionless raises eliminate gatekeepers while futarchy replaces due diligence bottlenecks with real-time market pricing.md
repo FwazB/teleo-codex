@@ -60,6 +60,12 @@ MetaDAO ICO platform processed 8 project launches between April 2025 and January
 
 Umbra completed its raise in 4 days (Oct 6-10, 2025) through MetaDAO's futarchy platform, raising $3M final allocation from $154.9M committed. This provides empirical confirmation of sub-week fundraising timelines for futarchy-governed raises.
 
+
+### Additional Evidence (confirm)
+*Source: [[2025-10-06-futardio-launch-umbra]] | Added: 2026-03-16*
+
+Umbra completed a $3M raise in 4 days (2025-10-06 to 2025-10-10) through MetaDAO's futarchy platform, with 206x oversubscription ($154.9M committed vs $750K target), providing concrete evidence of multi-day fundraising compression for infrastructure projects.
+
 ---
 
 Relevant Notes:

@@ -109,6 +109,12 @@ Ranger Finance ICO completed in April 2025, adding ~$9.1M to total Assets Under 
 
 Umbra raised $3M through MetaDAO's futard.io platform (Oct 6-10, 2025) with $154.9M total committed against $750K target, demonstrating 206x oversubscription. This is concrete evidence of MetaDAO's operational capacity to facilitate large-scale futarchy-governed capital raises.
 
+
+### Additional Evidence (confirm)
+*Source: [[2025-10-06-futardio-launch-umbra]] | Added: 2026-03-16*
+
+Umbra raised $3M final raise with $154.9M total committed against $750K target (206x oversubscription) completing in 4 days (2025-10-06 to 2025-10-10), demonstrating MetaDAO's operational capacity at scale for privacy-focused infrastructure projects.
+
 ---
 
 Relevant Notes:

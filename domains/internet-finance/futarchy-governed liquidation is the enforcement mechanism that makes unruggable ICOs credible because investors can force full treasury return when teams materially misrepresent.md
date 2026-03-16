@@ -52,6 +52,12 @@ Critically, the proposal nullifies a prior 90-day restriction on buybacks/liquid
 
 MycoRealms implements unruggable ICO structure with automatic refund mechanism: if $125,000 target not reached within 72 hours, full refunds execute automatically. Post-raise, team has zero direct treasury access — operates on $10,000 monthly allowance with all other expenditures requiring futarchy approval. This creates credible commitment: team cannot rug because they cannot access treasury directly, and investors can force liquidation through futarchy proposals if team materially misrepresents (e.g., fails to publish operational data to Arweave as promised, diverts funds from stated use). Transparency requirement (all invoices, expenses, harvest records, photos published to Arweave) creates verifiable baseline for detecting misrepresentation.
 
+
+### Additional Evidence (confirm)
+*Source: [[2025-10-06-futardio-launch-umbra]] | Added: 2026-03-16*
+
+Umbra's $3M raise with 206x oversubscription demonstrates investor confidence in the unruggable ICO structure, with $154.9M in commitments against a $750K target suggesting the liquidation enforcement mechanism credibly protects capital at scale.
+
 ---
 
 Relevant Notes:
