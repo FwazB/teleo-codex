@@ -7,9 +7,13 @@ url: https://x.com/TheiaResearch/status/2029231349425684521
 date: 2026-03-04
 domain: internet-finance
 format: tweet
-status: unprocessed
+status: null-result
 priority: high
 tags: [metadao, futardio, fundraising, permissionless-launch, capital-formation]
+processed_by: rio
+processed_date: 2026-03-16
+extraction_model: "anthropic/claude-sonnet-4.5"
+extraction_notes: "LLM returned 3 claims, 3 rejected by validator"
 ---
 
 ## Content
@@ -37,3 +41,9 @@ Futardio is a paradigm shift for capital markets. We will fund you - quickly and
 **Extraction hints:** At least 2-3 claims here: (1) permissionless launches create new fundraising cultural norms, (2) the 10x upside gap in traditional VC is a market failure that futarchy-governed launches solve, (3) public accountability from day 1 is a feature not a bug.
 
 **Context:** Felipe Montealegre runs Theia Research, a crypto-native investment firm focused on MetaDAO ecosystem. He's been one of the most articulate proponents of the futarchy-governed capital formation thesis. This tweet got 118 likes — high engagement for crypto-finance X.
+
+
+## Key Facts
+- Felipe Montealegre runs Theia Research, a crypto-native investment firm focused on MetaDAO ecosystem
+- This tweet received 118 likes, indicating high engagement for crypto-finance content on X
+- Montealegre identifies 'Public on Day 1' as a core founder skillset in futarchy-governed launches: 'Communicating with markets and liquid investors is a core founder skillset'
