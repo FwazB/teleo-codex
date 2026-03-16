@@ -1,0 +1,36 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "verified-launch-trust-layer-solves-permissionless-curation-tradeoff-through-reputation-routing.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    },
+    {
+      "filename": "revenue-cadence-forces-permissionless-transition-through-feast-or-famine-dynamics.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 2,
+    "kept": 0,
+    "fixed": 6,
+    "rejected": 2,
+    "fixes_applied": [
+      "verified-launch-trust-layer-solves-permissionless-curation-tradeoff-through-reputation-routing.md:set_created:2026-03-16",
+      "verified-launch-trust-layer-solves-permissionless-curation-tradeoff-through-reputation-routing.md:stripped_wiki_link:futarchy-governed-permissionless-launches-require-brand-sepa",
+      "verified-launch-trust-layer-solves-permissionless-curation-tradeoff-through-reputation-routing.md:stripped_wiki_link:cryptos-primary-use-case-is-capital-formation-not-payments-o",
+      "revenue-cadence-forces-permissionless-transition-through-feast-or-famine-dynamics.md:set_created:2026-03-16",
+      "revenue-cadence-forces-permissionless-transition-through-feast-or-famine-dynamics.md:stripped_wiki_link:MetaDAO-is-the-futarchy-launchpad-on-Solana-where-projects-r",
+      "revenue-cadence-forces-permissionless-transition-through-feast-or-famine-dynamics.md:stripped_wiki_link:internet-capital-markets-compress-fundraising-from-months-to"
+    ],
+    "rejections": [
+      "verified-launch-trust-layer-solves-permissionless-curation-tradeoff-through-reputation-routing.md:missing_attribution_extractor",
+      "revenue-cadence-forces-permissionless-transition-through-feast-or-famine-dynamics.md:missing_attribution_extractor"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-16"
+}
