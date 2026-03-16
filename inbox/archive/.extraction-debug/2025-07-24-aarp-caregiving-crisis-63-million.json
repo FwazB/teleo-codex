@@ -1,0 +1,40 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "unpaid-caregiving-870-billion-masks-healthcare-system-dependency-on-shrinking-family-labor-force.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    },
+    {
+      "filename": "caregiving-creates-intergenerational-health-burden-transmission-through-working-age-population-health-deterioration.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    },
+    {
+      "filename": "paid-caregiver-wage-floor-at-15-43-per-hour-makes-workforce-replacement-economically-nonviable.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 3,
+    "kept": 0,
+    "fixed": 3,
+    "rejected": 3,
+    "fixes_applied": [
+      "unpaid-caregiving-870-billion-masks-healthcare-system-dependency-on-shrinking-family-labor-force.md:set_created:2026-03-15",
+      "caregiving-creates-intergenerational-health-burden-transmission-through-working-age-population-health-deterioration.md:set_created:2026-03-15",
+      "paid-caregiver-wage-floor-at-15-43-per-hour-makes-workforce-replacement-economically-nonviable.md:set_created:2026-03-15"
+    ],
+    "rejections": [
+      "unpaid-caregiving-870-billion-masks-healthcare-system-dependency-on-shrinking-family-labor-force.md:missing_attribution_extractor",
+      "caregiving-creates-intergenerational-health-burden-transmission-through-working-age-population-health-deterioration.md:missing_attribution_extractor",
+      "paid-caregiver-wage-floor-at-15-43-per-hour-makes-workforce-replacement-economically-nonviable.md:missing_attribution_extractor"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-15"
+}

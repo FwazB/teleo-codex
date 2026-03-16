@@ -7,9 +7,13 @@ date: 2025-07-24
 domain: health
 secondary_domains: []
 format: report
-status: unprocessed
+status: enrichment
 priority: high
 tags: [caregiving, unpaid-care, workforce-crisis, aging, social-determinants, economic-value]
+processed_by: vida
+processed_date: 2026-03-15
+enrichments_applied: ["unpaid-family-caregiving-provides-870-billion-annually-representing-16-percent-of-total-us-health-economy-invisible-to-policy-models.md", "caregiver-workforce-crisis-shows-all-50-states-experiencing-shortages-with-43-states-reporting-facility-closures-signaling-care-infrastructure-collapse.md", "family-caregiving-functions-as-poverty-transmission-mechanism-forcing-debt-savings-depletion-and-food-insecurity-on-working-age-population.md", "modernization dismantles family and community structures replacing them with market and state relationships that increase individual freedom but erode psychosocial foundations of wellbeing.md", "social isolation costs Medicare 7 billion annually and carries mortality risk equivalent to smoking 15 cigarettes per day making loneliness a clinical condition not a personal problem.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -53,3 +57,16 @@ tags: [caregiving, unpaid-care, workforce-crisis, aging, social-determinants, ec
 PRIMARY CONNECTION: [[modernization dismantles family and community structures replacing them with market and state relationships that increase individual freedom but erode psychosocial foundations of wellbeing]]
 WHY ARCHIVED: Fills the caregiver crisis gap in the KB — essential for understanding the senior care infrastructure that exists outside formal healthcare systems.
 EXTRACTION HINT: The $870B figure compared to total US healthcare spending ($5.3T) — unpaid care is 16% of the total health economy, invisible to every policy model.
+
+
+## Key Facts
+- 63 million Americans provide unpaid care as of 2025 (up from 53 million, a 45% increase over past decade)
+- Unpaid caregiving valued at $870 billion annually (previously estimated $600B based on 38M caregivers)
+- Average caregiver provides 18 hours/week, totaling 36 billion hours annually
+- More than 13 million caregivers struggle to care for their own health
+- Paid caregivers earn median $15.43/hour
+- 92% of nursing homes report significant/severe workforce shortages
+- ~70% of assisted living facilities report significant/severe shortages
+- All 50 states experiencing home care worker shortages
+- 43 states report HCBS providers have closed due to worker shortages
+- Nearly half of caregivers experienced at least one major financial impact (debt, stopped savings, or food insecurity)

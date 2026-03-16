@@ -26,6 +26,12 @@ This unpaid labor masks the true cost of elder care in the United States. If eve
 
 None identified. This is a measurement claim based on AARP's comprehensive national survey data.
 
+
+### Additional Evidence (extend)
+*Source: [[2025-07-24-aarp-caregiving-crisis-63-million]] | Added: 2026-03-15*
+
+The 45% increase in family caregivers over a decade (from 53M to 63M) demonstrates this isn't a stable hidden subsidy—it's a growing one. The caregiver count is rising faster than demographics alone would predict, indicating the formal care system's capacity gap is widening. With caregiver-to-elderly ratios declining and all 50 states experiencing paid workforce shortages, the invisible subsidy is becoming structurally unsustainable.
+
 ---
 
 Relevant Notes:

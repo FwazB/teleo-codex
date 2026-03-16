@@ -27,6 +27,12 @@ The facility closures in 43 states indicate the crisis has moved beyond "shortag
 
 None identified. This is a descriptive claim about measured workforce conditions across all 50 states.
 
+
+### Additional Evidence (confirm)
+*Source: [[2025-07-24-aarp-caregiving-crisis-63-million]] | Added: 2026-03-15*
+
+AARP 2025 data confirms: 92% of nursing homes report significant/severe shortages, ~70% of assisted living facilities report similar shortages, all 50 states face home care worker shortages, and 43 states have seen HCBS provider closures due to worker shortages. Median paid caregiver wage is only $15.43/hour, yet facilities still cannot attract workers.
+
 ---
 
 Relevant Notes:
