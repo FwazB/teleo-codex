@@ -7,9 +7,13 @@ date: 2024-11-01
 domain: health
 secondary_domains: [internet-finance]
 format: policy
-status: unprocessed
+status: enrichment
 priority: medium
 tags: [glp-1, medicare, obesity, budget-impact, CBO, federal-spending]
+processed_by: vida
+processed_date: 2026-03-16
+enrichments_applied: ["federal-budget-scoring-methodology-systematically-undervalues-preventive-interventions-because-10-year-window-excludes-long-term-savings.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -45,3 +49,12 @@ WHY ARCHIVED: The CBO vs. ASPE divergence reveals a systematic bias in how preve
 EXTRACTION HINT: Focus on the methodological divergence as evidence of structural misalignment in policy evaluation, not just the GLP-1 budget numbers
 
 flagged_for_leo: ["Budget scoring methodology systematically disadvantages prevention — this is a cross-domain structural problem affecting all preventive health investments"]
+
+
+## Key Facts
+- CBO estimates Medicare coverage of anti-obesity medications would increase federal spending by $35 billion over 2026-2034
+- ASPE estimates net savings of $715 million over 10 years from Medicare GLP-1 coverage (range: $412M to $1.04B)
+- Broad semaglutide access projected to avoid 38,950 CV events and 6,180 deaths over 10 years
+- Annual Part D cost increase from Medicare GLP-1 coverage: $3.1-6.1 billion
+- Approximately 10% of Medicare beneficiaries would be eligible under proposed criteria requiring comorbidities
+- Proposed eligibility criteria require CVD history, heart failure, CKD, or prediabetes—not just BMI threshold
