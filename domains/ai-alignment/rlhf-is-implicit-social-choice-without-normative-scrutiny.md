@@ -29,7 +29,7 @@ The paper's proposed solution—RLCHF with explicit social welfare functions—c
 
 
 ### Additional Evidence (extend)
-*Source: [[2025-06-00-li-scaling-human-judgment-community-notes-llms]] | Added: 2026-03-15*
+*Source: 2025-06-00-li-scaling-human-judgment-community-notes-llms | Added: 2026-03-15*
 
 RLCF makes the social choice mechanism explicit through the bridging algorithm (matrix factorization with intercept scores). Unlike standard RLHF which aggregates preferences opaquely through reward model training, RLCF's use of intercepts as the training signal is a deliberate choice to optimize for cross-partisan agreement—a specific social welfare function.
 

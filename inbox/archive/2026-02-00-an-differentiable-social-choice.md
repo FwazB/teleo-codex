@@ -44,8 +44,8 @@ Published February 2026. Comprehensive survey of differentiable social choice �
 **What I expected but didn't find:** No specific engagement with RLCF or bridging-based approaches. The paper is a survey, not a solution proposal.
 
 **KB connections:**
-- [[designing coordination rules is categorically different from designing coordination outcomes]] — differentiable social choice designs rules that learn outcomes
-- [[universal alignment is mathematically impossible because Arrows impossibility theorem applies]] — impossibility results become optimization constraints
+- designing coordination rules is categorically different from designing coordination outcomes — differentiable social choice designs rules that learn outcomes
+- universal alignment is mathematically impossible because Arrows impossibility theorem applies — impossibility results become optimization constraints
 
 **Extraction hints:** Claims about (1) RLHF as implicit social choice without normative scrutiny, (2) impossibility results as optimization trade-offs not brick walls, (3) differentiable mechanisms as learnable alternatives to designed ones.
 
