@@ -37,6 +37,7 @@ The team includes crypticmeta (Solana/Bitcoin developer, previously built Ordina
 - **2026-03-03** — Futardio fundraise launched: $200K target, 24-hour window, raised $158,067 before refunding
 - **2026-03-04** — Fundraise closed in refunding status (did not reach $200K minimum)
 
+- **2026-01-01** — Launched $125,000 USDC raise on Futardio with 72-hour window. Token supply: 15.9M max (10M ICO, 2.9M liquidity, 3M team). Monthly allowance: $10,000. First CAPEX proposal: $50K for 3 growing rooms, accommodation, DG set. Team: crypticmeta (Solana/Bitcoin dev, OrdinalNovus $30M volume) + Ram (5+ years mushroom production). Performance-based team vesting: 5 tranches at 2x/4x/8x/16x/32x ICO price via 3-month TWAP, 18-month minimum cliff. All operations published to Arweave for transparency.
 ## Governance Structure
 
 Treasury control enforced through:
