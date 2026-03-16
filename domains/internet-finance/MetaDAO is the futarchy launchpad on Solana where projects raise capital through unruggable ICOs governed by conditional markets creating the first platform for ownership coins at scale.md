@@ -103,6 +103,12 @@ MetaDAO Q3 2024 roadmap prioritized launching a market-based grants product as t
 
 Ranger Finance ICO completed in April 2025, adding ~$9.1M to total Assets Under Futarchy, bringing the total to $57.3M across 10 launched projects. This represents continued momentum in futarchy-governed capital formation, with Ranger being a leveraged trading platform on Solana. The article also notes MetaDAO was 'considering strategic changes to its platform model' around this time, though details were not specified.
 
+
+### Additional Evidence (confirm)
+*Source: [[2025-10-06-futardio-launch-umbra]] | Added: 2026-03-15*
+
+Umbra raised $3M through MetaDAO's futard.io platform (Oct 6-10, 2025) with $154.9M total committed against $750K target, demonstrating 206x oversubscription. This is concrete evidence of MetaDAO's operational capacity to facilitate large-scale futarchy-governed capital raises.
+
 ---
 
 Relevant Notes:
