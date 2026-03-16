@@ -6,9 +6,13 @@ url: "https://www.futard.io/launch/E7kXdSdZrjVFDkLb6V7S8VihKookPviRJ7tXVik9qbdu"
 date: 2025-10-18
 domain: internet-finance
 format: data
-status: unprocessed
+status: enrichment
 tags: [futardio, metadao, futarchy, solana]
 event_type: launch
+processed_by: rio
+processed_date: 2026-03-16
+enrichments_applied: ["metadao-ico-platform-demonstrates-15x-oversubscription-validating-futarchy-governed-capital-formation.md", "futarchy-governed-meme-coins-attract-speculative-capital-at-scale.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Launch Details
@@ -58,3 +62,11 @@ Token CA: [`LYLikzBQtpa9ZgVrJsqYGQpR3cC1WMJrBHaXGrQmeta`](https://jup.ag/tokens/
 - Version: v0.6
 - Final raise: $2,500,000.00
 - Closed: 2025-10-22
+
+
+## Key Facts
+- Loyal ICO launched on Futardio 2025-10-18
+- Loyal raised $75,898,233 in total commitments against $500,000 target
+- Loyal ICO closed 2025-10-22 with $2,500,000 final raise
+- Loyal token mint address: LYLikzBQtpa9ZgVrJsqYGQpR3cC1WMJrBHaXGrQmeta
+- Loyal uses MagicBlock and Arcium for confidential computing infrastructure

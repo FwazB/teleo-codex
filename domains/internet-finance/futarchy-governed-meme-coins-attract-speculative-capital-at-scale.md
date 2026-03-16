@@ -18,6 +18,12 @@ Rock Game raised $272 against a $10 target (27.2x oversubscription) on futardio,
 
 XorraBet raised N/A (effectively $0) against a $410K target despite positioning as a futarchy-governed betting platform with a $166B addressable market narrative. This suggests futarchy governance alone does not guarantee capital attraction when the underlying product lacks market validation or credibility.
 
+
+### Additional Evidence (extend)
+*Source: [[2025-10-18-futardio-launch-loyal]] | Added: 2026-03-16*
+
+Loyal's privacy-focused AI protocol raised $75.9M through futarchy ICO despite being a technical infrastructure project rather than a memecoin, suggesting futarchy-governed capital formation works beyond pure speculation and can attract capital to mission-driven technical projects.
+
 ---
 
 # Futarchy-governed meme coins attract speculative capital at scale
