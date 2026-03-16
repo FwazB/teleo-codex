@@ -31,7 +31,7 @@ The political economy strongly favors Option A. The fiscal pressure builds conti
 
 
 ### Additional Evidence (confirm)
-*Source: [[2025-07-24-kff-medicare-advantage-2025-enrollment-update]] | Added: 2026-03-15*
+*Source: 2025-07-24-kff-medicare-advantage-2025-enrollment-update | Added: 2026-03-15*
 
 The spending gap grew from $18B (2015) to $84B (2025), a 4.7x increase while enrollment only doubled. At 64% penetration by 2034 (CBO projection) with 20% per-person premium, annual overpayment will exceed $150B. The arithmetic forces reform regardless of political preferences.
 

@@ -25,7 +25,7 @@ Since [[proxy inertia is the most reliable predictor of incumbent failure becaus
 
 
 ### Additional Evidence (extend)
-*Source: [[2025-07-24-kff-medicare-advantage-2025-enrollment-update]] | Added: 2026-03-15*
+*Source: 2025-07-24-kff-medicare-advantage-2025-enrollment-update | Added: 2026-03-15*
 
 Market concentration data shows UHG gained 505K members while Humana lost 297K in 2025, suggesting the oligopoly is consolidating further toward the largest player. This creates the competitive environment where purpose-built entrants like Devoted can differentiate through technology rather than scale.
 
