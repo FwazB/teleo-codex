@@ -6,6 +6,12 @@ description: Platforms like Futardio demonstrate that internet-native capital ma
 confidence: likely
 tags: [capital-markets, fundraising, speed, internet-finance]
 created: 2026-02-20
+
+### Additional Evidence (confirm)
+*Source: [[2025-10-18-futardio-launch-loyal]] | Added: 2026-03-15*
+
+Loyal completed a $2.5M raise in 4 days (October 18-22, 2025) through Futardio's futarchy-governed ICO platform, demonstrating the compression of fundraising from traditional months-long processes to sub-week execution.
+
 ---
 
 # Internet capital markets compress fundraising timelines to hours
