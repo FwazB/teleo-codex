@@ -41,6 +41,12 @@ The structure itself—20% immediate, 80% linear over 12 months—represents a d
 - Proposal failure suggests market rejected either the structure or the specific terms
 - No evidence this structure outperforms alternatives in practice
 
+
+### Additional Evidence (confirm)
+*Source: [[2024-03-19-futardio-proposal-engage-in-250000-otc-trade-with-colosseum]] | Added: 2026-03-16*
+
+Colosseum's META acquisition uses 20% immediate unlock with 80% linear vest over 12 months via Streamflow, executed through a 5/7 multisig with members from both Colosseum and MetaDAO. The structure was explicitly designed to show 'commitment towards future collaborations' while providing immediate liquidity.
+
 ---
 
 Relevant Notes:

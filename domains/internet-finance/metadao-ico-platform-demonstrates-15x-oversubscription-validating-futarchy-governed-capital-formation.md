@@ -72,6 +72,12 @@ Phonon Studio AI launch failed to reach its $88,888 target and entered refunding
 
 NFA.space launched on futard.io with $125,000 target, demonstrating futarchy-governed fundraising for physical art RWA marketplace. Project has pre-existing traction: 1,895 artists from 79 countries, 2,000+ artworks sold, $150,000 historical revenue, $5,000 MRR, 12.5% repeat purchase rate. This shows futarchy ICO platform attracting projects with demonstrated product-market fit, not just speculative launches.
 
+
+### Additional Evidence (extend)
+*Source: [[2024-03-19-futardio-proposal-engage-in-250000-otc-trade-with-colosseum]] | Added: 2026-03-16*
+
+Colosseum's $250,000 OTC acquisition of META at market-determined pricing (TWAP if below $850, capped at $850 if below $1,200, void if above $1,200) with 20% immediate unlock and 80% vested over 12 months demonstrates institutional demand for futarchy-governed tokens. The proposal passed and included strategic partnership terms where Colosseum commits to sponsor MetaDAO in the next Solana hackathon DAO track ($50,000-$80,000 prize pool) at no cost, showing how futarchy-governed capital raises can bundle financial and strategic value.
+
 ---
 
 Relevant Notes:
