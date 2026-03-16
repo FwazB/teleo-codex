@@ -18,6 +18,12 @@ Rock Game raised $272 against a $10 target (27.2x oversubscription) on futardio,
 
 XorraBet raised N/A (effectively $0) against a $410K target despite positioning as a futarchy-governed betting platform with a $166B addressable market narrative. This suggests futarchy governance alone does not guarantee capital attraction when the underlying product lacks market validation or credibility.
 
+
+### Additional Evidence (extend)
+*Source: [[2026-03-05-futardio-launch-phonon-studio-ai]] | Added: 2026-03-16*
+
+Phonon positions as 'The First Futarchy-Governed AI Music Network' but failed to attract capital despite live product and revenue model, suggesting futarchy governance alone is insufficient to attract speculative capital. The mechanism requires either memetic appeal or demonstrated traction, not just novel governance structure.
+
 ---
 
 # Futarchy-governed meme coins attract speculative capital at scale

@@ -33,6 +33,12 @@ This claim extends futarchy-governed-permissionless-launches-require-brand-separ
 
 Phonon Studio AI raised $88,888 target but ended in 'Refunding' status within one day (launched 2026-03-05, closed 2026-03-06). The project had live product traction (1000+ songs generated in first week, functional tokenized AI artist logic) but still failed to attract capital, suggesting futarchy-governed launches face quality perception issues even when projects demonstrate real product-market validation.
 
+
+### Additional Evidence (confirm)
+*Source: [[2026-03-05-futardio-launch-phonon-studio-ai]] | Added: 2026-03-16*
+
+Phonon Studio AI launched on Futardio 2026-03-05 with $88,888 target and entered refunding status by 2026-03-06, demonstrating the reputational risk materialization. Despite having live product (1000+ AI songs generated, functional tokenized artist mechanics), the project failed to attract capital, suggesting market skepticism of AI music agent concept or execution credibility.
+
 ---
 
 Relevant Notes:

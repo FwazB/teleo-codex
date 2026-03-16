@@ -66,6 +66,12 @@ Cloak raised only $1,455 against a $300,000 target (0.5% of target), entering re
 
 Phonon Studio AI launch failed to reach its $88,888 target and entered refunding status, demonstrating that not all futarchy-governed raises succeed. The project had demonstrable traction (live product, 1000+ songs generated, functional token mechanics) but still failed to attract sufficient capital, suggesting futarchy capital formation success is not uniform across project types or market conditions.
 
+
+### Additional Evidence (challenge)
+*Source: [[2026-03-05-futardio-launch-phonon-studio-ai]] | Added: 2026-03-16*
+
+Phonon Studio AI failed to reach funding target and entered refunding status within one day of launch, contrasting with the 15x oversubscription pattern. This suggests futarchy-governed capital formation validation is not uniform across project types, with AI music agents facing significantly higher skepticism than other categories.
+
 ---
 
 Relevant Notes:
