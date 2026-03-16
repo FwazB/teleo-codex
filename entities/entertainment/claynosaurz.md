@@ -23,6 +23,7 @@ Community-driven animated IP founded by former VFX artists from Sony Pictures, A
 - **2025-06-02** — Announced 39-episode × 7-minute CG-animated series co-production with Mediawan Kids & Family, targeting kids 6-12. Distribution strategy: YouTube premiere followed by traditional TV licensing. Community involvement includes sharing storyboards, scripts, and featuring holders' collectibles in episodes. 450M+ views, 200M+ impressions, 530K+ subscribers at announcement.
 
 - **2025-10-01** — Announced 39-episode animated series (7 min each) launching YouTube-first with Method Animation (Mediawan) co-production, followed by TV/streaming sales. Gameloft mobile game in co-development. Community has generated nearly 1B social views. Nic Cabana presented creator-led transmedia strategy at VIEW Conference.
+- **2025-10-01** — Nic Cabana presented at VIEW Conference on creator-led transmedia strategy. Announced 39 x 7-minute animated series co-produced with Method Animation (Mediawan), launching YouTube-first before traditional distribution. Community has generated nearly 1B social views. Gameloft mobile game in co-development. Shared achievement system planned across gaming, social media, collectibles, and community.
 ## Relationship to KB
 
 - Implements [[fanchise management is a stack of increasing fan engagement from content extensions through co-creation and co-ownership]] through specific co-creation mechanisms
