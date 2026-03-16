@@ -40,6 +40,12 @@ Solomon's 51x oversubscription ($102.9M committed vs $8M accepted) required retu
 
 The 220x oversubscription on Futardio's first raise means ~$10.95M had to be refunded through automated pro-rata allocation, demonstrating the capital inefficiency at extreme scale. The automated refund mechanism handled this cleanly but the capital was temporarily locked.
 
+
+### Additional Evidence (extend)
+*Source: [[2026-01-06-futardio-launch-ranger]] | Added: 2026-03-16*
+
+Ranger ICO used preference allocation for points holders followed by pro-rata for excess commitments, creating a hybrid model that still resulted in $80.4M in refunds (93% of committed capital) but prioritized early community members.
+
 ---
 
 Relevant Notes:

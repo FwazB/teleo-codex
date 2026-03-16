@@ -59,6 +59,12 @@ XorraBet structured 4M team tokens (20% of supply) with five tranches unlocking 
 
 Salmon Wallet explicitly highlights 'Founder incentives tied to token performance — we win when you win' and 'Team unlocks are performance-gated, meaning we earn more only as Salmon grows' as core features of their MetaDAO launch structure. This confirms the mechanism is being marketed as a key differentiator to potential investors.
 
+
+### Additional Evidence (confirm)
+*Source: [[2026-01-06-futardio-launch-ranger]] | Added: 2026-03-16*
+
+Ranger team performance package uses 18-month cliff with price-based unlocks at 2x, 4x, 8x, 16x, and 32x ICO price using 3-month TWAP, demonstrating continued adoption of this alignment mechanism in MetaDAO launches.
+
 ---
 
 Relevant Notes:

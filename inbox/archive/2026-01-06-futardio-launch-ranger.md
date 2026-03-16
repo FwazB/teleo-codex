@@ -6,9 +6,13 @@ url: "https://www.futard.io/launch/8Nmd13rpULJjY7h6oxCfuTWy8WkZxcuDrDWiSdnViVuo"
 date: 2026-01-06
 domain: internet-finance
 format: data
-status: unprocessed
+status: enrichment
 tags: [futardio, metadao, futarchy, solana]
 event_type: launch
+processed_by: rio
+processed_date: 2026-03-16
+enrichments_applied: ["metadao-ico-platform-demonstrates-15x-oversubscription-validating-futarchy-governed-capital-formation.md", "pro-rata-ico-allocation-creates-capital-inefficiency-through-massive-oversubscription-refunds.md", "performance-unlocked-team-tokens-with-price-multiple-triggers-and-twap-settlement-create-long-term-alignment-without-initial-dilution.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Launch Details
@@ -81,3 +85,13 @@ This ICO is to expand the team's capacity and increase velocity as we build towa
 - Total approved: $8,000,000.00
 - Closed: 2026-01-10
 - Completed: 2026-01-10
+
+
+## Key Facts
+- Ranger ICO raised $6M with $86.4M total committed (14.4x oversubscription)
+- Ranger ICO closed on 2026-01-10
+- Ranger is the first MetaDAO raise with existing investors and obligations
+- Approximately $50B in daily derivatives volume trades across Solana, Arbitrum, and Hyperliquid
+- Ranger ICO structure includes $250k monthly spending limit
+- 90-day bid program accepts tokens at ICO price minus any spend
+- 20% of funds raised placed in liquidity with 2M tokens in FutarchyAMM and 900k in Meteora
