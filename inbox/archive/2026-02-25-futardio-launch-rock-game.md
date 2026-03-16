@@ -6,9 +6,13 @@ url: "https://www.futard.io/launch/48z3txCwsHekZ7b43mPfoB3bMcZv3GpwX7B27x2PdmTA"
 date: 2026-02-25
 domain: internet-finance
 format: data
-status: unprocessed
+status: enrichment
 tags: [futardio, metadao, futarchy, solana]
 event_type: launch
+processed_by: rio
+processed_date: 2026-03-16
+enrichments_applied: ["futarchy-governed-meme-coins-attract-speculative-capital-at-scale.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Launch Details
@@ -85,3 +89,10 @@ MetaDAO changes that. Raise proceeds are locked in an on-chain treasury governed
 - Total approved: $10.00
 - Closed: 2026-02-26
 - Completed: 2026-02-26
+
+
+## Key Facts
+- Rock Game raised $272 against a $10 target on futard.io (2026-02-25)
+- Rock Game uses MetaDAO's Autocrat v0.7 for governance
+- Rock Game token symbol is 3n6 with mint address 3n6X4XRJHrkckqX21a5yJdSiGXXZo4MtEvVVsgSAmeta
+- Rock Game fundraise closed and completed 2026-02-26

@@ -6,6 +6,12 @@ description: The first futarchy-governed meme coin launch raised $11.4M in under
 confidence: experimental
 tags: [futarchy, meme-coins, capital-formation, governance, speculation]
 created: 2026-03-04
+
+### Additional Evidence (confirm)
+*Source: [[2026-02-25-futardio-launch-rock-game]] | Added: 2026-03-16*
+
+Rock Game raised $272 against a $10 target (27.2x oversubscription) on futardio, demonstrating continued ability of futarchy-governed launches to attract speculative capital even for trivial projects with minimal substance.
+
 ---
 
 # Futarchy-governed meme coins attract speculative capital at scale
