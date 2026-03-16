@@ -43,6 +43,12 @@ Single-case evidence limits generalizability. The failure could be specific to:
 
 However, this case provides concrete evidence that [[futarchy adoption faces friction from token price psychology proposal complexity and liquidity requirements]] operates even when the economics appear favorable.
 
+
+### Additional Evidence (confirm)
+*Source: [[2024-08-27-futardio-proposal-fund-the-drift-superteam-earn-creator-competition]] | Added: 2026-03-15*
+
+Drift's $8,250 creator competition proposal failed despite having clear upside potential (community engagement, content generation, B.E.T awareness) and minimal downside risk. The proposal offered a structured prize pool across multiple tracks (video, Twitter threads, trade ideas) with established evaluation criteria, yet still failed to generate sufficient market participation. This is a canonical example of participation friction killing an economically sensible proposal.
+
 ---
 
 Relevant Notes:
