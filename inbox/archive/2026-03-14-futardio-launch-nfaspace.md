@@ -6,9 +6,13 @@ url: "https://www.futard.io/launch/FfPgTna1xXJJ43S7YkwgspJJMMnvTphMjotnczgegUgV"
 date: 2026-03-14
 domain: internet-finance
 format: data
-status: unprocessed
+status: enrichment
 tags: [futardio, metadao, futarchy, solana]
 event_type: launch
+processed_by: rio
+processed_date: 2026-03-16
+enrichments_applied: ["metadao-ico-platform-demonstrates-15x-oversubscription-validating-futarchy-governed-capital-formation.md", "futarchy-markets-can-price-cultural-spending-proposals-by-treating-community-cohesion-and-brand-equity-as-token-price-inputs.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Launch Details
@@ -265,3 +269,14 @@ We aren't just building a product; we are creating a solution that makes the pow
 - Token: 9GR (9GR)
 - Token mint: `9GRxwRhLodGqrSp9USedY6qGU1JE2HnpLcjBFLpUmeta`
 - Version: v0.7
+
+
+## Key Facts
+- NFA.space has onboarded 1,895 artists from 79 countries as of March 2026
+- NFA.space has sold over 2,000 artworks through its MVP
+- NFA.space has generated $150,000 in total revenue with $5,000 MRR
+- NFA.space average artwork price is $1,235
+- NFA.space has 12.5% repeat purchase rate among collectors
+- NFA.space launched futard.io fundraise on March 14, 2026 with $125,000 target
+- NFA.space token is $NFA with mint address 9GRxwRhLodGqrSp9USedY6qGU1JE2HnpLcjBFLpUmeta
+- NFA.space plans $15,625 monthly budget for 8 months post-ICO
