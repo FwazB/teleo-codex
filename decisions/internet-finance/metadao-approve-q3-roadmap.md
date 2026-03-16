@@ -1,0 +1,38 @@
+---
+type: decision
+entity_type: decision_market
+name: "MetaDAO: Approve Q3 Roadmap?"
+domain: internet-finance
+status: passed
+parent_entity: "[[metadao]]"
+platform: "futardio"
+proposer: "65U66fcYuNfqN12vzateJhZ4bgDuxFWN9gMwraeQKByg"
+proposal_url: "https://www.futard.io/proposal/7AbivixQZTrgnqpmyxW2j1dd4Jyy15K3T2T7MEgfg8DZ"
+proposal_date: 2024-08-03
+resolution_date: 2024-08-07
+category: "strategy"
+summary: "MetaDAO Q3 roadmap focusing on market-based grants product launch, SF team building, and UI performance improvements"
+tracked_by: rio
+created: 2026-03-11
+---
+
+# MetaDAO: Approve Q3 Roadmap?
+
+## Summary
+MetaDAO's Q3 2024 roadmap proposal outlined three strategic objectives: launching a market-based grants product with 5 organizations and 8 proposals, building a full-time team in San Francisco through 40 engineering interviews and hiring a Twitter intern, and reducing UI page load times from 14.6 seconds to 1 second.
+
+## Market Data
+- **Outcome:** Passed
+- **Proposer:** 65U66fcYuNfqN12vzateJhZ4bgDuxFWN9gMwraeQKByg
+- **Proposal Number:** 4
+- **Created:** 2024-08-03
+- **Completed:** 2024-08-07
+- **Autocrat Version:** 0.3
+
+## Significance
+This roadmap represents MetaDAO's strategic pivot toward productizing futarchy governance for external DAOs through a grants product, while simultaneously addressing critical infrastructure needs (team building, UI performance). The specific targets (5 organizations, 8 proposals, 40 interviews, 14.6s→1s load time) provide measurable milestones for evaluating execution.
+
+## Relationship to KB
+- [[metadao]] - quarterly strategic planning decision
+- [[futardio]] - platform where this proposal was decided
+- Related to [[MetaDAO is the futarchy launchpad on Solana where projects raise capital through unruggable ICOs governed by conditional markets creating the first platform for ownership coins at scale]]
