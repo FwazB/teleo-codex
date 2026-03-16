@@ -7,9 +7,12 @@ date: 2025-12-00
 domain: internet-finance
 secondary_domains: []
 format: article
-status: unprocessed
+status: enrichment
 priority: medium
 tags: [ownership-coins, messari, governance-tokens, market-thesis, AVICI]
+processed_by: rio
+processed_date: 2026-03-16
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -44,3 +47,10 @@ tags: [ownership-coins, messari, governance-tokens, market-thesis, AVICI]
 PRIMARY CONNECTION: [[ownership coins primary value proposition is investor protection not governance quality]]
 WHY ARCHIVED: Mainstream institutional recognition (Messari + Galaxy Digital) of ownership coins as investment thesis, plus AVICI retention data as empirical evidence
 EXTRACTION HINT: Focus on AVICI holder retention as empirical evidence for ownership coin stickiness — this is the data point that distinguishes ownership coins from governance tokens empirically, not just theoretically
+
+
+## Key Facts
+- AVICI had 12,752 holders as of mid-December 2025
+- AVICI gained 9,300 new holders in its first 45 days
+- No ownership coin project has exceeded $1B FDV as of December 2025
+- Messari and Galaxy Digital co-published 2026 thesis positioning ownership coins as major investment opportunity
