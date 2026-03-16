@@ -19,19 +19,19 @@ The Making Care Primary model's termination in June 2025 (after just 12 months, 
 
 
 ### Additional Evidence (extend)
-*Source: [[2014-00-00-aspe-pace-effect-costs-nursing-home-mortality]] | Added: 2026-03-10 | Extractor: anthropic/claude-sonnet-4.5*
+*Source: 2014-00-00-aspe-pace-effect-costs-nursing-home-mortality | Added: 2026-03-10 | Extractor: anthropic/claude-sonnet-4.5*
 
 PACE represents the extreme end of value-based care alignment—100% capitation with full financial risk for a nursing-home-eligible population. The ASPE/HHS evaluation shows that even under complete payment alignment, PACE does not reduce total costs but redistributes them (lower Medicare acute costs in early months, higher Medicaid chronic costs overall). This suggests that the 'payment boundary' stall may not be primarily a problem of insufficient risk-bearing. Rather, the economic case for value-based care may rest on quality/preference improvements rather than cost reduction. PACE's 'stall' is not at the payment boundary—it's at the cost-savings promise. The implication: value-based care may require a different success metric (outcome quality, institutionalization avoidance, mortality reduction) than the current cost-reduction narrative assumes.
 
 
 ### Additional Evidence (extend)
-*Source: [[2024-08-01-jmcp-glp1-persistence-adherence-commercial-populations]] | Added: 2026-03-15 | Extractor: anthropic/claude-sonnet-4.5*
+*Source: 2024-08-01-jmcp-glp1-persistence-adherence-commercial-populations | Added: 2026-03-15 | Extractor: anthropic/claude-sonnet-4.5*
 
 GLP-1 persistence data illustrates why value-based care requires risk alignment: with only 32.3% of non-diabetic obesity patients remaining on GLP-1s at one year (15% at two years), the downstream savings that justify the upfront drug cost never materialize for 85% of patients. Under fee-for-service, the pharmacy benefit pays the cost but doesn't capture the avoided hospitalizations. Under partial risk (upside-only), providers have no incentive to invest in adherence support because they don't bear the cost of discontinuation. Only under full risk (capitation) does the entity paying for the drug also capture the downstream savings—but only if adherence is sustained. This makes GLP-1 economics a test case for whether value-based care can solve the "who pays vs. who benefits" misalignment.
 
 
 ### Additional Evidence (confirm)
-*Source: [[2025-03-01-medicare-prior-authorization-glp1-near-universal]] | Added: 2026-03-15*
+*Source: 2025-03-01-medicare-prior-authorization-glp1-near-universal | Added: 2026-03-15*
 
 Medicare Advantage plans bearing full capitated risk increased GLP-1 prior authorization from <5% to nearly 100% within two years (2023-2025), demonstrating that even full-risk capitation does not automatically align incentives toward prevention when short-term cost pressures dominate. Both BCBS and UnitedHealthcare implemented universal PA despite theoretical alignment under capitation.
 

@@ -287,13 +287,13 @@ PACE provides the most comprehensive real-world test of the prevention-first att
 
 
 ### Additional Evidence (extend)
-*Source: [[2024-09-19-commonwealth-fund-mirror-mirror-2024]] | Added: 2026-03-12 | Extractor: anthropic/claude-sonnet-4.5*
+*Source: 2024-09-19-commonwealth-fund-mirror-mirror-2024 | Added: 2026-03-12 | Extractor: anthropic/claude-sonnet-4.5*
 
 The Commonwealth Fund's 2024 international comparison provides evidence that the prevention-first attractor state is not theoretical — peer nations demonstrate it empirically. The top performers (Australia, Netherlands) achieve better health outcomes with lower spending as percentage of GDP, suggesting their systems have structural features that prevent rather than treat. The US paradox (2nd in care process, last in outcomes, highest spending, lowest efficiency) reveals a system optimized for treating sickness rather than producing health. The efficiency domain rankings (US among worst — highest spending, lowest return) quantify the cost of a sick-care attractor state. The international benchmark shows that systems with better access, equity, and prevention orientation achieve superior outcomes at lower cost, suggesting the prevention-first attractor state is achievable and economically superior to the current US sick-care model.
 
 
 ### Additional Evidence (confirm)
-*Source: [[2025-07-24-kff-medicare-advantage-2025-enrollment-update]] | Added: 2026-03-15*
+*Source: 2025-07-24-kff-medicare-advantage-2025-enrollment-update | Added: 2026-03-15*
 
 C-SNP growth of 71% in one year shows MA plans are rapidly building chronic disease management infrastructure. With 21% of MA enrollment now in SNPs (up from 14% in 2020), the market is structurally shifting toward continuous care management models that align with prevention-first economics.
 
