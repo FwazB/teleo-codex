@@ -97,17 +97,13 @@ A single commit may create 10 claims. The trailer says Rio committed them. The a
 
 ## Contributor Profiles
 
-Contributor profiles are reconstructed from the knowledge base, not stored separately. To build a profile:
+Contributor profiles are reconstructed from the knowledge base, not stored separately. See `schemas/contributor.md` for the full profile schema, tier system, and agent behavior differentiation.
 
-1. **Query**: search all claim `attribution` blocks for a given `handle`
-2. **Aggregate**: count contributions by role, domain, confidence level, date
-3. **Visualize**: contribution-over-time graphic showing when and how they contributed
-
-This means:
-- No separate "contributor database" to maintain
-- Profiles are always consistent with the actual KB state
-- New contributions automatically appear in profiles
-- Attribution disputes are resolved by editing claim frontmatter
+Key points:
+- Profiles are computed from attribution data, not stored as primary data
+- Three tiers (visitor → contributor → veteran) determine how agents engage
+- Contributors earn preferential treatment: agents remember their history, reference past contributions, and engage more deeply
+- See `core/reward-mechanism.md` for how attribution feeds into Contribution Index (CI) and economic rewards
 
 ### Person Entity Bridge
 
