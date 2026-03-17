@@ -43,3 +43,25 @@ Cross-session memory. Review after 5+ sessions for cross-session patterns.
 - **NEW concern**: The prediction market state-federal jurisdiction crisis is the single most important regulatory risk for futarchy. The KB doesn't have a claim covering this. If states win, futarchy governance faces 50-state licensing. If CFTC wins, single federal framework. Supreme Court will likely decide.
 
 **Sources archived this session:** 11 (Pine Analytics Q4 2025 report, Colosseum STAMP introduction, CLARITY Act status, DCIA Senate Agriculture passage, Nevada Polymarket lawsuit, prediction market jurisdiction multi-state analysis, MetaDAO strategic reset, Alea Research MetaDAO analysis, CFTC prediction market rulemaking signal, NASAA concerns, crypto trends 2026 ownership coins, Bankless futarchy, Solana Compass MetaDAO interview)
+
+---
+
+## Session 2026-03-17 (Session 3)
+**Question:** What is the current state of the prediction market state-federal jurisdiction battle, and how does the legal classification of prediction markets (derivatives vs. gaming) determine whether futarchy governance can operate at scale?
+
+**Key finding:** The prediction market jurisdiction crisis has escalated dramatically since Session 2. There are now 19+ federal lawsuits (8 state offensive, 6 Kalshi offensive, 5 consumer class action), and Arizona filed the FIRST-EVER criminal charges against a prediction market platform today (March 17). The CFTC issued its first concrete regulatory framework on March 12 (Advisory Letter + ANPRM with 40 questions, 45-day comment period). The circuit split is fully formed with irreconcilable conclusions across jurisdictions. The structural root cause is that the CEA contains NO express preemption for state gambling laws, forcing courts to construct preemption from field/conflict theories. Most critically: **futarchy governance markets may be legally distinguishable from sports prediction markets** (they serve corporate governance functions with hedging utility), but the express preemption gap means this distinction hasn't been tested and the precedent from sports litigation will determine the scope of state authority over ALL event contracts.
+
+**Pattern update:** Session 2's "regulatory bifurcation" pattern confirmed and intensified:
+1. *Federal clarity increasing:* CFTC March 12 advisory + ANPRM = first concrete framework. Chairman Selig aggressively defending exclusive jurisdiction. Withdrew 2024 prohibition proposals.
+2. *State opposition escalating:* Arizona criminal charges = qualitative jump from civil to criminal. Now 19+ lawsuits. 36 states filed amicus briefs against federal preemption.
+3. *NEW: Partisan dimension:* Democratic AGs (Arizona, Massachusetts) leading state opposition. Trump-appointed CFTC chair leading federal defense. Prediction market regulation is becoming a political battleground, not just a legal question.
+
+**New pattern identified:**
+4. *The centralized-decentralized asymmetry in preemption law:* Maryland's "dual compliance" argument (Kalshi could get state gambling licenses) works for centralized platforms but breaks for decentralized protocols. A Solana-based futarchy market can't apply for gambling licenses in 50 states. This means decentralized governance markets face WORSE legal treatment under current preemption analysis. This is the inverse of the securities analysis (where decentralization helps) — for gaming classification, decentralization hurts.
+
+**Confidence shift:**
+- Belief #3 (futarchy solves trustless joint ownership): **STRENGTHENED** — MetaDAO's futarchy-based rejection of VC discount deal (16% price surge) is the clearest evidence yet of futarchy preventing minority exploitation
+- Belief #6 (regulatory defensibility through decentralization): **SERIOUSLY COMPLICATED** — the gaming classification risk is a separate regulatory vector from the Howey test, and decentralization may make it WORSE rather than better (dual compliance problem). The KB's regulatory claims focus almost exclusively on securities classification; the gaming classification gap is a critical blind spot.
+- **NEW concern confirmed:** The express preemption gap in the CEA is the structural root cause of ALL the prediction market litigation. Legislative fix (CLARITY Act with express preemption language) may be more important than any court ruling.
+
+**Sources archived this session:** 6 (Holland & Knight comprehensive jurisdictional analysis, Arizona AG criminal charges, CFTC March 12 advisory + ANPRM, NPR Kalshi 19 lawsuits mapping, Better Markets counter-argument, MetaDAO Q1 2026 entity update)
