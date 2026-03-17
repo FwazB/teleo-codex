@@ -51,5 +51,5 @@ Worthy rival to MetaDAO on Solana — the first serious cross-chain futarchy imp
 ## Relationship to KB
 
 - [[MetaDAO is the futarchy launchpad on Solana where projects raise capital through unruggable ICOs governed by conditional markets creating the first platform for ownership coins at scale]] — Ethereum competitor
-- [[quantum-markets-solve-futarchy-capital-inefficiency-by-sharing-liquidity-across-all-proposals-instead-of-bootstrapping-new-markets-per-decision]] — core mechanism
+- [[quantum-markets-could-address-futarchy-capital-inefficiency-by-sharing-liquidity-across-all-proposals-instead-of-bootstrapping-new-markets-per-decision]] — core mechanism
 - [[futarchy-clob-liquidity-fragmentation-creates-wide-spreads-because-pricing-counterfactual-governance-outcomes-has-inherent-uncertainty]] — the problem Umia's quantum markets address

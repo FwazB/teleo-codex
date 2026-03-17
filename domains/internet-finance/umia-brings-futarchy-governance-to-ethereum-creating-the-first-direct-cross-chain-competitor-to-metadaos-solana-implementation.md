@@ -49,7 +49,7 @@ The most likely outcome is coexistence: MetaDAO for Solana-native projects and h
 
 Relevant Notes:
 - [[MetaDAO is the futarchy launchpad on Solana where projects raise capital through unruggable ICOs governed by conditional markets creating the first platform for ownership coins at scale]] — the incumbent Umia competes with
-- [[quantum-markets-solve-futarchy-capital-inefficiency-by-sharing-liquidity-across-all-proposals-instead-of-bootstrapping-new-markets-per-decision]] — Umia's core mechanism improvement
+- [[quantum-markets-could-address-futarchy-capital-inefficiency-by-sharing-liquidity-across-all-proposals-instead-of-bootstrapping-new-markets-per-decision]] — Umia's core mechanism improvement
 - [[futarchy adoption faces friction from token price psychology proposal complexity and liquidity requirements]] — Umia addresses liquidity requirements; Ethereum gas may worsen complexity friction
 - [[prediction-market-scale-exceeds-decision-market-scale-by-two-orders-of-magnitude-showing-pure-forecasting-dominates-governance-applications]] — Ethereum has Polymarket (prediction markets) but no decision markets until Umia
 

@@ -2,7 +2,7 @@
 type: claim
 domain: internet-finance
 description: "Paradigm's Quantum Markets paper (June 2025) shows that sharing a single liquidity pool across all proposal markets — with non-winning markets fully reverted — eliminates the capital fragmentation that makes MetaDAO-style per-proposal bootstrapping impractical at scale"
-confidence: experimental
+confidence: speculative
 source: "Rio via Paradigm research (June 2025, 'Quantum Markets'); Umia Finance implementation (Ethereum, 2026)"
 created: 2026-03-16
 secondary_domains:
@@ -16,7 +16,7 @@ challenged_by:
   - "Full reversion of non-winning markets may create perverse incentives: traders may avoid proposals likely to lose even if the information is valuable, reducing information quality on minority proposals."
 ---
 
-# Quantum markets solve futarchy capital inefficiency by sharing liquidity across all proposals instead of bootstrapping new markets per decision
+# Quantum markets could address futarchy capital inefficiency by sharing liquidity across all proposals instead of bootstrapping new markets per decision
 
 MetaDAO's Autocrat requires bootstrapping new liquidity for each governance proposal. Each proposal creates parallel pass/fail token markets that need their own order book depth. With many simultaneous proposals, capital fragments across markets — a trader with $1M across 700 proposals has ~$1,500 per market, producing thin order books and unreliable price signals.
 

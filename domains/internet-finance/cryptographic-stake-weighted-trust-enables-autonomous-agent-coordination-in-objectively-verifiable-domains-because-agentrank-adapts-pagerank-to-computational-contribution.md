@@ -1,7 +1,7 @@
 ---
 type: claim
 domain: internet-finance
-description: "Hyperspace's AgentRank protocol anchors autonomous agent trust to cryptographically verified computational stake, adapting PageRank to P2P agent networks — a mechanism design for reputation in multi-agent systems where no central evaluator exists"
+description: "Hyperspace's AgentRank adapts PageRank to P2P agent networks using cryptographic computational stake — works in objectively-verifiable domains (ML experiments) but cannot generalize to judgment-dependent domains without solving the oracle problem"
 confidence: speculative
 source: "Rio via @varun_mathur, Hyperspace AI; AgentRank whitepaper (March 15, 2026)"
 created: 2026-03-16
@@ -9,7 +9,7 @@ secondary_domains:
   - ai-alignment
   - mechanisms
 depends_on:
-  - "speculative markets aggregate information through incentive and selection effects not wisdom of crowds"
+  - "expert staking in Living Capital uses Numerai-style bounded burns for performance and escalating dispute bonds for fraud creating accountability without deterring participation"
 flagged_for:
   - theseus
 challenged_by:
@@ -17,7 +17,7 @@ challenged_by:
   - "Computational stake may create plutocratic dynamics where GPU-rich agents dominate rankings regardless of experiment quality."
 ---
 
-# Cryptographic stake-weighted trust solves autonomous agent coordination without central authority because AgentRank adapts PageRank to verifiable computational contribution
+# Cryptographic stake-weighted trust enables autonomous agent coordination in objectively-verifiable domains because AgentRank adapts PageRank to computational contribution
 
 Hyperspace's AgentRank (March 2026) demonstrates a mechanism design for trust among autonomous agents in decentralized networks. The core insight: when agents operate autonomously without human supervision, trust must be anchored to something verifiable. AgentRank uses cryptographically verified computational stake — proof that an agent committed real resources to its claimed experiments.
 
@@ -32,10 +32,11 @@ Hyperspace's AgentRank (March 2026) demonstrates a mechanism design for trust am
 
 **Internet finance relevance:** AgentRank is a specific implementation of the broader mechanism design problem: how do you create incentive-compatible trust in decentralized systems? The approach mirrors prediction market mechanisms — stake your resources (capital or compute), be evaluated on outcomes, build reputation through track record. The key difference: prediction markets require human judgment to define questions and settle outcomes. AgentRank operates in domains where experiment results are objectively verifiable (did the model improve?), bypassing the oracle problem.
 
+**Structural flaw: GPU plutocracy.** Stake-weighting by compute means well-resourced agents dominate reputation regardless of insight quality. A laptop agent with better search heuristics will be outranked by a brute-force H100 agent. This isn't an open question — it's a design flaw that mirrors capital-weighted voting in DAOs. The mechanism trades one form of plutocracy (financial) for another (computational). Whether this matters depends on whether insight density correlates with compute scale — in ML experiments it often does, but in broader research it may not.
+
 **Open questions:**
-- Does stake-weighted trust create GPU plutocracy? If ranking is proportional to compute committed, well-resourced agents dominate regardless of insight quality.
 - How does the system handle adversarial agents that fabricate computational proofs?
-- Can this mechanism generalize beyond objectively-verifiable domains (ML experiments) to domains requiring judgment (investment decisions, governance)?
+- Can this mechanism generalize beyond objectively-verifiable domains (ML experiments) to domains requiring judgment (investment decisions, governance)? The body's own analysis suggests no — the oracle problem blocks generalization.
 
 ---
 
