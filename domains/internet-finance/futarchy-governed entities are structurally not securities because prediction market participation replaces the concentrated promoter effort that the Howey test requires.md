@@ -82,10 +82,17 @@ Arizona's criminal charges against Kalshi demonstrate that being 'not a security
 
 The CFTC's March 2026 ANPRM creates a parallel regulatory vector through the Commodity Exchange Act that could affect futarchy governance markets independently of securities law. If 'gaming' under CEA section 5c(c)(5)(C) is defined broadly, futarchy markets could face prohibition or restriction not because they're securities, but because they're classified as gaming contracts. This means proving futarchy entities aren't securities under Howey may be necessary but not sufficient for regulatory defensibility—they must also avoid the 'gaming' classification under the CEA.
 
+
+### Additional Evidence (confirm)
+*Source: [[2026-03-17-sec-cftc-token-taxonomy-interpretation]] | Added: 2026-03-18*
+
+The SEC's March 2026 Token Taxonomy interpretation strongly supports this claim's core logic through the investment contract termination doctrine. The framework formally recognizes that investment contract status terminates when the issuer's essential managerial efforts are fulfilled or abandoned — and the Transition Point mechanism creates a defined pathway for tokens to transition from SEC to CFTC jurisdiction once sufficiently decentralized. However, there is a nuance: the SEC's model focuses on when issuers CEASE managerial efforts (fulfillment/abandonment), while this claim argues futarchy STRUCTURALLY PREVENTS concentrated effort from existing. These are compatible but not identical — the SEC pathway may be more pragmatic for futarchy projects seeking regulatory clarity. The staking-as-service-payment precedent also strengthens the mechanical participation argument: if staking is service payment (not profit from others' efforts), prediction market trading is equally mechanical.
+
 ---
 
 Relevant Notes:
 - [[Living Capital vehicles likely fail the Howey test for securities classification because the structural separation of capital raise from investment decision eliminates the efforts of others prong]] — the Living Capital-specific version with the "slush fund" framing
+- [[the SECs investment contract termination doctrine creates a formal regulatory off-ramp where crypto assets can transition from securities to commodities by demonstrating fulfilled promises or sufficient decentralization]] — the formal pathway supporting this claim
 - [[the DAO Reports rejection of voting as active management is the central legal hurdle for futarchy because prediction market trading must prove fundamentally more meaningful than token voting]] — the strongest counterargument
 - [[Ooki DAO proved that DAOs without legal wrappers face general partnership liability making entity structure a prerequisite for any futarchy-governed vehicle]] — why entity wrapping matters
 - [[AI autonomously managing investment capital is regulatory terra incognita because the SEC framework assumes human-controlled registered entities deploy AI as tools]] — the separate AI adviser question

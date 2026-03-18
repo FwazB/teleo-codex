@@ -68,10 +68,17 @@ The thesis is that Living Capital vehicles are NOT securities because:
 
 This is a legal hypothesis, not established law. Since [[DAO legal structures are converging on a two-layer architecture with a base-layer DAO-specific entity for governance and modular operational wrappers for jurisdiction-specific activities]], the legal infrastructure is maturing but untested for this specific use case. The honest framing: this structure materially reduces securities classification risk, but cannot guarantee it. The strongest available position — not certainty.
 
+
+### Additional Evidence (extend)
+*Source: [[2026-03-17-sec-cftc-token-taxonomy-interpretation]] | Added: 2026-03-18*
+
+The SEC's March 2026 Token Taxonomy framework creates new pathways that complement the structural separation argument but don't directly validate it. The three-path safe harbor proposal ($5M startup / $75M fundraising / investment contract termination) provides the first formal capital formation framework for crypto outside securities registration. The $75M fundraising exemption could accommodate Living Capital vehicles with disclosure requirements. The investment contract safe harbor operationalizes termination when managerial efforts are fulfilled — once a Living Capital vehicle's futarchy governance is operational, the argument for securities status termination becomes available. However, the specific "structural separation of raise from deployment" argument this claim makes is neither confirmed nor denied by the framework — the SEC's model still asks whether purchasers reasonably expect profits from essential managerial efforts of others, and the two-step separation (raise then deploy via futarchy) remains untested under the new framework.
+
 ---
 
 Relevant Notes:
 - [[futarchy-based fundraising creates regulatory separation because there are no beneficial owners and investment decisions emerge from market forces not centralized control]] — the foundational regulatory separation argument
+- [[the SEC three-path safe harbor proposal creates the first formal capital formation framework for crypto that does not require securities registration]] — new pathways complementing the structural argument
 - [[MetaDAOs Autocrat program implements futarchy through conditional token markets where proposals create parallel pass and fail universes settled by time-weighted average price over a three-day window]] — the specific mechanism that decentralizes decision-making
 - [[agents must reach critical mass of contributor signal before raising capital because premature fundraising without domain depth undermines the collective intelligence model]] — why the agent is a collective product, not a promoter's effort
 - [[DAO legal structures are converging on a two-layer architecture with a base-layer DAO-specific entity for governance and modular operational wrappers for jurisdiction-specific activities]] — the evolving legal infrastructure
