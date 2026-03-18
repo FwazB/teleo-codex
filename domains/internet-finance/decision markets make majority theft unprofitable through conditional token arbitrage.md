@@ -18,6 +18,12 @@ This mechanism proof connects to [[optimal governance requires mixing mechanisms
 
 **Bidirectional protection (Mar 2026 evidence).** The Ranger Finance liquidation demonstrates that the mechanism works not only to protect minorities from majority theft, but also to protect investors from team extraction. Tokenholders alleged material misrepresentation ($5B volume/$2M revenue claimed vs $2B/$500K actual), and the conditional market priced liquidation at 97% pass with $581K in volume. The team had no viable path to prevent liquidation through market manipulation — the same arbitrage dynamics that protect against majority raids also prevent teams from blocking investor-initiated liquidation. Since [[futarchy-governed liquidation is the enforcement mechanism that makes unruggable ICOs credible because investors can force full treasury return when teams materially misrepresent]], the conditional token arbitrage mechanism is the enforcement layer for the entire "unruggable ICO" thesis.
 
+
+### Additional Evidence (confirm)
+*Source: [[2026-03-17-metadao-q1-2026-update]] | Added: 2026-03-18*
+
+The VC discount rejection case shows the mechanism working in practice: the market literally priced in 'we rejected the extractive deal' as positive (16% price surge), proving that conditional markets make minority exploitation unprofitable. The community rejected a deal that would have diluted their position, and the token price rewarded that decision.
+
 ---
 
 Relevant Notes:

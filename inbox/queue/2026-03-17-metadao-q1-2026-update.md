@@ -7,10 +7,14 @@ date: 2026-03-17
 domain: internet-finance
 secondary_domains: []
 format: article
-status: unprocessed
+status: processed
 priority: medium
 triage_tag: entity
 tags: [metadao, ICO, hurupay, p2p, futarchy, ownership-coins, revenue, governance]
+processed_by: rio
+processed_date: 2026-03-18
+enrichments_applied: ["decision markets make majority theft unprofitable through conditional token arbitrage.md", "MetaDAO is the futarchy launchpad on Solana where projects raise capital through unruggable ICOs governed by conditional markets creating the first platform for ownership coins at scale.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -63,3 +67,17 @@ tags: [metadao, ICO, hurupay, p2p, futarchy, ownership-coins, revenue, governanc
 ## Curator Notes
 PRIMARY CONNECTION: [[MetaDAO empirical results show smaller participants gaining influence through futarchy]]
 WHY ARCHIVED: Q1 2026 MetaDAO ecosystem update — first ICO failure + futarchy-based VC discount rejection provide new evidence on both sides
+
+
+## Key Facts
+- Hurupay launched ICO on MetaDAO February 3, 2026
+- Hurupay ICO failed February 7, 2026 - did not reach $3M minimum
+- Hurupay had $7.2M monthly transaction volume and $500K+ revenue
+- P2P.me ICO scheduled for March 26, 2026 targeting $6M raise
+- P2P.me has 23,000+ registered users across India, Brazil, Argentina, Indonesia
+- P2P.me peaked at $1.97M monthly volume in February 2026
+- P2P.me cumulative revenue: $327.4K through mid-March 2026
+- MetaDAO revenue declined sharply since mid-December 2025
+- MetaDAO generated ~$2.4M revenue since Futarchy AMM launch (Oct 10, 2025)
+- MetaDAO Futarchy AMM processed $300M+ volume, $1.5M in fees
+- MetaDAO total raised: $25.6M with $390M committed (15x oversubscription) across 8+ ICOs
