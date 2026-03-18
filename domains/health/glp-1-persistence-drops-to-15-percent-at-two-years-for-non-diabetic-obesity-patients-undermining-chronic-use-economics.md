@@ -79,7 +79,7 @@ WHO's conditional recommendation requiring behavioral therapy combination provid
 
 
 ### Additional Evidence (extend)
-*Source: [[2026-03-01-glp1-lifestyle-modification-efficacy-combined-approach]] | Added: 2026-03-18*
+*Source: 2026-03-01-glp1-lifestyle-modification-efficacy-combined-approach | Added: 2026-03-18*
 
 Weight regain data shows that even among patients who complete treatment, GLP-1 alone produces 8.7 kg regain (vs 7.6 kg placebo) while GLP-1 + exercise produces only 3.5 kg regain. This means low persistence may be economically rational for patients if the medication alone doesn't create lasting value—the 15% two-year persistence rate may reflect patients discovering that medication without lifestyle change produces temporary results.
 

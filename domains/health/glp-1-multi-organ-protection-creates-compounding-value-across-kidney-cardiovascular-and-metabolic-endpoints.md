@@ -56,7 +56,7 @@ Quantified lifetime savings per subject: $14,431 from avoided T2D, $2,074 from a
 
 
 ### Additional Evidence (confirm)
-*Source: [[2025-06-01-value-in-health-comprehensive-semaglutide-medicare-economics]] | Added: 2026-03-18*
+*Source: 2025-06-01-value-in-health-comprehensive-semaglutide-medicare-economics | Added: 2026-03-18*
 
 Medicare modeling quantifies the compound value: 38,950 CV events avoided, 6,180 deaths prevented over 10 years. Per 100,000 subjects: 2,791 MIs, 3,000 revascularizations, 487 strokes, 115 CV deaths avoided. Savings per subject: $14,431 from avoided T2D, $2,074 from avoided CKD, $1,512 from avoided CV events. The multi-organ protection creates sufficient offset to produce net savings when a single payer captures all benefits.
 
