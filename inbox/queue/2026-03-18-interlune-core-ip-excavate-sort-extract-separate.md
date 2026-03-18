@@ -48,8 +48,8 @@ Interlune's technical description of their proprietary four-step helium-3 harves
 **What I expected but didn't find:** Specific power consumption in kW or MW for the full four-step system. The centrifugal sorting choice (gravity-independent) is clever engineering — but I couldn't find the total system power budget.
 
 **KB connections:**
-- [[power is the binding constraint on all space operations]] — Interlune's Step 3 claims to address this constraint specifically
-- [[microgravity eliminates convection sedimentation and container effects producing measurably superior materials]] — analogous uniqueness argument: lunar solar-wind exposure creates He-3 concentrations impossible on Earth
+- power is the binding constraint on all space operations — Interlune's Step 3 claims to address this constraint specifically
+- microgravity eliminates convection sedimentation and container effects producing measurably superior materials — analogous uniqueness argument: lunar solar-wind exposure creates He-3 concentrations impossible on Earth
 
 **Extraction hints:**
 - Claim: "Interlune's non-thermal He-3 extraction process claims 10x power reduction over heat-based methods, potentially resolving the power-mobility dilemma identified in prior feasibility analyses — though flight validation is required"

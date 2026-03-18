@@ -48,7 +48,7 @@ Astrobotic announced in August 2025 that LunaGrid-Lite completed Critical Design
 
 **KB connections:**
 - [[power is the binding constraint on all space operations because every capability from ISRU to manufacturing to life support is power-limited]] — LunaGrid is the direct engineering attempt to address this constraint at the surface level
-- [[the self-sustaining space operations threshold requires closing three interdependent loops simultaneously -- power water and manufacturing]] — power loop closing is the first prerequisite; LunaGrid addresses power for surface operations
+- the self-sustaining space operations threshold requires closing three interdependent loops simultaneously -- power water and manufacturing — power loop closing is the first prerequisite; LunaGrid addresses power for surface operations
 
 **Extraction hints:**
 - Update claim on power constraint to reflect LunaGrid-Lite's CDR completion and flight model status — commercial power infrastructure for the Moon is 12+ months from demonstration

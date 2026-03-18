@@ -42,7 +42,7 @@ Interlune received a $1.25M AFWERX (Air Force small business innovation) contrac
 **What I expected but didn't find:** Whether the AFWERX contract is a distraction or a genuine pathway. $1.25M is small (vs. their total funding), but government engagement builds credibility and revenue.
 
 **KB connections:**
-- [[self-sufficient colony technologies are inherently dual-use because closed-loop systems required for space habitation directly reduce terrestrial environmental impact]] — Interlune is the inverse: terrestrial technology (cryogenic distillation) being built for space application, with terrestrial version as the hedge
+- self-sufficient colony technologies are inherently dual-use because closed-loop systems required for space habitation directly reduce terrestrial environmental impact — Interlune is the inverse: terrestrial technology (cryogenic distillation) being built for space application, with terrestrial version as the hedge
 - Interlune AFWERX represents a supply-side risk to the "no scalable terrestrial He-3 production" claim
 
 **Extraction hints:**

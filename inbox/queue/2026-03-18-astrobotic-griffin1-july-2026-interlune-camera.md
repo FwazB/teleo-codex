@@ -48,7 +48,7 @@ Astrobotic delayed its Griffin Mission One (GM1/Griffin-1) lunar lander to no ea
 
 **KB connections:**
 - CLPS landing reliability finding from prior session: 1 clean success in 5 attempts (20%). Griffin-1 is the next data point.
-- [[commercial space stations are the next infrastructure bet as ISS retirement creates a void]] — analogous infrastructure dependency; each capability layer depends on the previous landing successfully
+- commercial space stations are the next infrastructure bet as ISS retirement creates a void — analogous infrastructure dependency; each capability layer depends on the previous landing successfully
 
 **Extraction hints:**
 - Update to existing claim about CLPS landing reliability: Griffin-1 result in July 2026 will be the sixth CLPS data point

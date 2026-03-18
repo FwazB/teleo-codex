@@ -47,7 +47,7 @@ Bluefors (Finland, world's leading cryogenic cooling systems manufacturer) and I
 
 **KB connections:**
 - [[water is the strategic keystone resource of the cislunar economy because it simultaneously serves as propellant life support radiation shielding and thermal management]] — this claim needs a scope qualifier: water is the keystone for in-space operations; He-3 is the first commercially motivated lunar surface extraction product
-- [[governments are transitioning from space system builders to space service buyers]] — DOE first purchase of a space-extracted resource is a milestone in this transition
+- governments are transitioning from space system builders to space service buyers — DOE first purchase of a space-extracted resource is a milestone in this transition
 
 **Extraction hints:**
 - Claim: "Helium-3 for quantum computing is the first commercially contracted lunar resource product, with confirmed terrestrial buyers (Bluefors, DOE, Maybell Quantum) paying premium prices before extraction infrastructure exists"

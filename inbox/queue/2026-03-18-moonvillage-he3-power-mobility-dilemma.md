@@ -39,7 +39,7 @@ Two approaches both fail:
 
 **KB connections:**
 - [[power is the binding constraint on all space operations because every capability from ISRU to manufacturing to life support is power-limited]] — this paper makes the power constraint quantitative for He-3 specifically
-- [[falling launch costs paradoxically both enable and threaten in-space resource utilization]] — the mobility-centralization dilemma is a regolith logistics problem, not directly a launch cost problem
+- falling launch costs paradoxically both enable and threaten in-space resource utilization — the mobility-centralization dilemma is a regolith logistics problem, not directly a launch cost problem
 
 **Extraction hints:**
 - Claim: "Heat-based helium-3 extraction on the lunar surface faces a fundamental power-mobility dilemma that makes large-scale extraction impractical with current technology" (confidence: likely — based on solid physics)

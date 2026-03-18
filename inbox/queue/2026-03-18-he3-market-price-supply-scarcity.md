@@ -53,13 +53,13 @@ Market data on helium-3 supply, pricing, and demand trajectory:
 **What I expected but didn't find:** Any analysis of what tritium production expansion would cost. This is the key competitive risk and nobody seems to be pricing it.
 
 **KB connections:**
-- [[falling launch costs paradoxically both enable and threaten in-space resource utilization]] — He-3 price risk comes from tritium breeding, not competing launch options
+- falling launch costs paradoxically both enable and threaten in-space resource utilization — He-3 price risk comes from tritium breeding, not competing launch options
 
 **Extraction hints:**
 - Factual claim about He-3 supply structure: global production in tens of kg/year from tritium decay
 - Market sizing note: current projections model constrained supply; lunar He-3 would create new supply that expands the market rather than fitting into existing market size
 
 ## Curator Notes
-PRIMARY CONNECTION: [[water is the strategic keystone resource of the cislunar economy]] — He-3 supply constraints suggest it may be the keystone early commercial resource even if water is the keystone in-space resource
+PRIMARY CONNECTION: water is the strategic keystone resource of the cislunar economy — He-3 supply constraints suggest it may be the keystone early commercial resource even if water is the keystone in-space resource
 WHY ARCHIVED: Market data needed to calibrate He-3 extraction economics; the tritium production risk is underanalyzed and worth flagging
 EXTRACTION HINT: Focus on the structural supply facts (tritium decay = primary source, no scalable alternative) and the competitive risk from tritium breeding programs. Don't just repeat price numbers — the structural analysis is more durable.

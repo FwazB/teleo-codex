@@ -41,13 +41,13 @@ Interlune, in partnership with Vermeer Corporation (global industrial equipment 
 
 **KB connections:**
 - [[power is the binding constraint on all space operations because every capability from ISRU to manufacturing to life support is power-limited]] — LunaGrid's 1kW demo vs. actual power needs is the critical gap
-- [[the space manufacturing killer app sequence is pharmaceuticals now ZBLAN fiber in 3-5 years and bioprinted organs in 15-25 years]] — He-3 may be a fourth track that doesn't fit the existing sequence
+- the space manufacturing killer app sequence is pharmaceuticals now ZBLAN fiber in 3-5 years and bioprinted organs in 15-25 years — He-3 may be a fourth track that doesn't fit the existing sequence
 
 **Extraction hints:**
 - New claim: Commercial lunar resource extraction has achieved full-scale hardware prototype stage for helium-3 excavation (Interlune + Vermeer, 2026), crossing from concept to engineered prototype
 - Update existing claims about ISRU status to reflect hardware progress
 
 ## Curator Notes
-PRIMARY CONNECTION: [[the self-sustaining space operations threshold requires closing three interdependent loops simultaneously -- power water and manufacturing]] — He-3 extraction doesn't fit the water/power/manufacturing loop, but it's the first commercial resource extraction at full-scale hardware stage
+PRIMARY CONNECTION: the self-sustaining space operations threshold requires closing three interdependent loops simultaneously -- power water and manufacturing — He-3 extraction doesn't fit the water/power/manufacturing loop, but it's the first commercial resource extraction at full-scale hardware stage
 WHY ARCHIVED: Evidence that commercial He-3 extraction is hardware-credible, not just conceptual; key input for assessing the "He-3 as first viable lunar resource" claim
 EXTRACTION HINT: Focus on the throughput rate (100 tonnes/hour), the Vermeer partnership credibility signal, and the mid-2026 funding gate. Don't conflate hardware prototype with flight-ready hardware.
