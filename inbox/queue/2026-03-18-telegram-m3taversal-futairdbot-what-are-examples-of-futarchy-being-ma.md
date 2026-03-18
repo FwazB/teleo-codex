@@ -7,13 +7,17 @@ url: ""
 date: 2026-03-18
 domain: internet-finance
 format: conversation
-status: unprocessed
+status: enrichment
 priority: high
 intake_tier: directed
 rationale: "what are examples of futarchy being manipulation resistant?"
 proposed_by: "@m3taversal"
 tags: [telegram, ownership-community]
 created: 2026-03-18
+processed_by: rio
+processed_date: 2026-03-18
+enrichments_applied: ["liquidity-weighted-price-over-time-solves-futarchy-manipulation-through-capital-commitment-not-vote-counting.md", "play-money-futarchy-attracts-participation-but-produces-uncalibrated-predictions-because-absence-of-downside-risk-removes-selection-pressure.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Conversation
@@ -35,3 +39,9 @@ Built on: liquidity weighted price over time solves futarchy manipulation (exper
 **Rationale from contributor:** what are examples of futarchy being manipulation resistant?
 **Intake tier:** directed — fast-tracked, contributor provided reasoning
 **Triage:** Conversation may contain [CLAIM], [ENTITY], or [EVIDENCE] for extraction.
+
+
+## Key Facts
+- The KB currently tags futarchy manipulation resistance claims at experimental confidence
+- There are no documented case studies of attempted manipulation in real futarchy deployments captured in the KB
+- The theoretical logic for manipulation resistance is sound but empirical validation at scale is thin

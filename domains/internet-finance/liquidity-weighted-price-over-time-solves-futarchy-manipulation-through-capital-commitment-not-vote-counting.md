@@ -32,9 +32,15 @@ The proposal acknowledges CLOB manipulation is "a 1/n problem" addressable by de
 
 
 ### Additional Evidence (extend)
-*Source: [[2024-01-24-futardio-proposal-develop-amm-program-for-futarchy]] | Added: 2026-03-16*
+*Source: 2024-01-24-futardio-proposal-develop-amm-program-for-futarchy | Added: 2026-03-16*
 
 The proposal specifies the implementation: 'liquidity-weighted price over time. The more liquidity that is on the books, the more weight the current price of the pass or fail market is given. Every time there is a swap, these metrics are updated/aggregated.' This creates a continuous aggregation mechanism rather than point-in-time measurement.
+
+
+### Additional Evidence (extend)
+*Source: [[2026-03-18-telegram-m3taversal-futairdbot-what-are-examples-of-futarchy-being-ma]] | Added: 2026-03-18*
+
+The mechanism requires actual capital commitment sustained over time rather than vote counting. Manipulators cannot simply stuff a ballot box - they must put real money at stake and maintain that position over the duration needed to move time-weighted prices. However, this remains at experimental confidence as there are no documented case studies of attempted manipulation in real futarchy deployments and how the system responded.
 
 ---
 
