@@ -62,7 +62,7 @@ Current confidence is "likely." This finding should move it closer to "experimen
 
 **Extraction hints:**
 - This is primarily an enrichment/challenge source, not a new claim source
-- Enrich: [[no designed master narrative has achieved organic adoption at civilizational scale]] with this case — the communicator DESIGN spread organically, but as myth not pipeline
+- Enrich: no designed master narrative has achieved organic adoption at civilizational scale with this case — the communicator DESIGN spread organically, but as myth not pipeline
 - Challenge: The belief in beliefs.md that "Star Trek didn't just inspire the communicator; the communicator got built BECAUSE the desire was commissioned first" — this needs revision or the Star Trek example needs to be dropped in favor of better-supported examples
 - Do NOT extract as a claim — this is evidence that should flow into an existing claim update
 
@@ -72,4 +72,4 @@ Current confidence is "likely." This finding should move it closer to "experimen
 
 PRIMARY CONNECTION: [[narratives are infrastructure not just communication because they coordinate action at civilizational scale]]
 WHY ARCHIVED: Direct challenge to the most-cited evidence for the fiction-to-reality pipeline. Martin Cooper himself says the Star Trek story is not true. This is the survivorship bias problem instantiated in the canonical example.
-EXTRACTION HINT: This source should NOT generate a new claim — it should generate an update to the confidence level on [[narratives are infrastructure]] or the removal of Star Trek as the primary example in the beliefs.md grounding. Flag for Clay to review beliefs.md Belief 2 grounding.
+EXTRACTION HINT: This source should NOT generate a new claim — it should generate an update to the confidence level on narratives are infrastructure or the removal of Star Trek as the primary example in the beliefs.md grounding. Flag for Clay to review beliefs.md Belief 2 grounding.

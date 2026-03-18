@@ -42,7 +42,7 @@ Governance model: "Fan-run, donor-supported organization staffed by volunteers."
 
 **Extraction hints:**
 - Claim candidate: "No-curation collaborative archives can achieve massive scale through folksonomy tagging and community self-selection without quality gatekeeping"
-- Enrichment for: [[the media attractor state is community-filtered IP with AI-collapsed production costs]] — AO3 is evidence that community filtering (social signals: kudos, bookmarks, comments) does the work that editorial curation does in traditional publishing
+- Enrichment for: the media attractor state is community-filtered IP with AI-collapsed production costs — AO3 is evidence that community filtering (social signals: kudos, bookmarks, comments) does the work that editorial curation does in traditional publishing
 - Contrast with SCP Foundation: AO3's no-curation model produces parallel narratives; SCP's light-curation model produces coherent worldbuilding
 
 **Context:** AO3 was founded in 2008 by the Organization for Transformative Works as a fan-run alternative to commercial platforms that were shutting down fan archives. Its governance model (no editorial authority, pure community) is intentional and constitutes a values statement about transformative works.
