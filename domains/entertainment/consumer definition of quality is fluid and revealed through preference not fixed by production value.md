@@ -31,6 +31,12 @@ The 2026 emergence of 'human-made' as a premium market label provides concrete e
 
 The 2026 benchmark shows AI video quality (hand anatomy, lip-sync) has crossed the threshold where technical tells are no longer visible, yet consumer adoption remains low (Sora <8% D30 retention). This suggests that once quality becomes indistinguishable, the preference signal shifts to factors other than production value — likely authenticity, provenance, or use case fit rather than visual fidelity.
 
+
+### Additional Evidence (extend)
+*Source: [[2025-06-18-arxiv-fanfiction-age-of-ai]] | Added: 2026-03-18*
+
+Fanfiction communities reveal that quality is not just fluid but RELATIONAL: embedded in community values and social context. Members evaluate through emotional depth, character consistency, and evidence of author engagement—criteria that are inherently social. A technically competent AI story may be deemed 'low quality' if it lacks authentic voice. This means quality definitions can be structurally incompatible with AI-generated content regardless of technical capability.
+
 ---
 
 Relevant Notes:

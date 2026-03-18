@@ -7,11 +7,15 @@ date: 2026-01-01
 domain: ai-alignment
 secondary_domains: [health, collective-intelligence]
 format: paper
-status: unprocessed
+status: null-result
 priority: high
 triage_tag: claim
 tags: [deskilling, skill-atrophy, automation-complacency, self-reinforcing-loop, cognitive-offloading, expertise-erosion]
 flagged_for_vida: ["Endoscopists deskilled by AI — detection rate dropped from 28.4% to 22.4% when AI removed"]
+processed_by: theseus
+processed_date: 2026-03-18
+extraction_model: "anthropic/claude-sonnet-4.5"
+extraction_notes: "LLM returned 2 claims, 2 rejected by validator"
 ---
 
 ## Content
@@ -65,3 +69,10 @@ Reduced human capability → increased AI dependence → further reduced capabil
 ## Curator Notes
 PRIMARY CONNECTION: delegating critical infrastructure development to AI creates civilizational fragility because humans lose the ability to understand maintain and fix the systems civilization depends on
 WHY ARCHIVED: Provides the MECHANISM for how civilizational fragility develops — not just through infrastructure delegation but through measurable skill atrophy that makes humans unable to resume control. The feedback loop structure means the process is self-accelerating.
+
+
+## Key Facts
+- Endoscopists using AI for colonoscopy assistance showed detection rate drop from 28.4% to 22.4% when AI access was removed (Lancet Gastroenterology & Hepatology, 2025)
+- Springer AI & Society 2025 identified four deskilling dimensions: individual skill atrophy, structural erosion of expertise development systems, systemic organizational vulnerability, and fundamental redefinition of cognitive requirements
+- Illinois Law School faculty found law students using chatbots more prone to critical errors with potential widespread deskilling among younger attorneys
+- Design research (arxiv 2503.03924) identified three 'ironies of AI-assisted design': deskilling, cognitive offloading, and misplaced responsibilities

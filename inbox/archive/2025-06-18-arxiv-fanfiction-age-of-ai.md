@@ -7,11 +7,15 @@ date: 2025-06-18
 domain: entertainment
 secondary_domains: [ai-alignment, cultural-dynamics]
 format: paper
-status: unprocessed
+status: enrichment
 priority: high
 triage_tag: claim
 flagged_for_theseus: ["Community norms around AI authorship parallel alignment concerns — communities independently developing governance for AI content"]
 tags: [fanfiction, ai-content, authenticity, community-governance, human-creativity, consumer-acceptance]
+processed_by: clay
+processed_date: 2026-03-18
+enrichments_applied: ["GenAI adoption in entertainment will be gated by consumer acceptance not technology capability.md", "consumer-acceptance-of-ai-creative-content-declining-despite-quality-improvements-because-authenticity-signal-becomes-more-valuable.md", "community-owned-IP-has-structural-advantage-in-human-made-premium-because-provenance-is-inherent-and-legible.md", "consumer definition of quality is fluid and revealed through preference not fixed by production value.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -65,3 +69,17 @@ Academic study on fanfiction communities' perspectives on AI-generated content. 
 ## Curator Notes
 PRIMARY CONNECTION: [[GenAI adoption in entertainment will be gated by consumer acceptance not technology capability]]
 WHY ARCHIVED: Academic evidence with quantitative data that directly strengthens Session 1 epistemic rejection findings and extends them to community fiction contexts specifically. The "relational quality" concept is novel to the KB.
+
+
+## Key Facts
+- 84.7% of fanfiction community members believe AI cannot replicate emotional nuances of human-authored stories
+- 77.5% doubt AI can maintain narrative authenticity while offering innovation
+- 66% said knowing a story was AI-generated would decrease interest in reading it
+- 43% actively oppose AI integration (vs 26% cautiously accepting, 24% context-dependent)
+- 92% agree 'fanfiction is a space for human creativity'
+- 86% insist authors disclose AI involvement
+- 72% report negative reaction to discovering undisclosed AI usage; 58% feel 'deceived'
+- 83.6% of those opposing AI are themselves writers
+- 68.6% expressed ethical concerns about unauthorized scraping of fan works for AI training
+- 73.7% worried about platforms being 'inundated' with low-quality AI content
+- Older, experienced writers (10+ years) resist AI most strongly

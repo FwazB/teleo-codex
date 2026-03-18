@@ -70,6 +70,12 @@ Since [[Ooki DAO proved that DAOs without legal wrappers face general partnershi
 
 The securities law question may be superseded by state gaming law enforcement. Even if futarchy-governed entities pass the Howey test, they may still face state gaming commission enforcement if courts uphold state authority over prediction markets. The Tennessee ruling's broad interpretation—that any 'occurrence of events' qualifies under CEA—would encompass futarchy governance proposals, but Nevada and Massachusetts courts rejected this interpretation. The regulatory viability of futarchy may depend on Supreme Court resolution of the circuit split, not just securities law analysis.
 
+
+### Additional Evidence (challenge)
+*Source: [[2026-03-17-arizona-ag-criminal-charges-kalshi]] | Added: 2026-03-18*
+
+Arizona's criminal charges against Kalshi demonstrate that being 'not a security' does not protect prediction market operators from criminal gambling prosecution. The structural separation that defeats Howey test classification is irrelevant to state gaming laws and election betting prohibitions. Criminal charges create personal liability for executives that persists regardless of securities law analysis.
+
 ---
 
 Relevant Notes:

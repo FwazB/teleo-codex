@@ -7,11 +7,15 @@ date: 2026-03-17
 domain: internet-finance
 secondary_domains: []
 format: article
-status: unprocessed
+status: enrichment
 priority: high
 triage_tag: claim
 tags: [prediction-markets, regulation, criminal-charges, arizona, kalshi, gaming, election-betting, futarchy]
 flagged_for_leo: ["Escalation from civil to criminal enforcement — this changes the risk calculus for all prediction market operators and by extension futarchy governance"]
+processed_by: rio
+processed_date: 2026-03-18
+enrichments_applied: ["futarchy-governed entities are structurally not securities because prediction market participation replaces the concentrated promoter effort that the Howey test requires.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -70,3 +74,14 @@ The election wagering charges introduce a new vector. The CFTC's withdrawal of i
 ## Curator Notes
 PRIMARY CONNECTION: [[futarchy-governed entities are structurally not securities because prediction market participation replaces the concentrated promoter effort that the Howey test requires]] — but being "not a security" doesn't help if the mechanism is classified as criminal gambling
 WHY ARCHIVED: First criminal charges against a prediction market — qualitative escalation in regulatory risk with direct implications for futarchy governance viability
+
+
+## Key Facts
+- Arizona filed 20 criminal counts against KalshiEx LLC and Kalshi Trading LLC on March 17, 2026
+- The charges include multiple counts of operating an unlicensed gambling business and 4 counts of election wagering
+- Specific contracts cited: 2028 presidential race, 2026 Arizona gubernatorial race, 2026 Arizona Republican gubernatorial primary, 2026 Arizona Secretary of State race
+- Arizona AG Kris Mayes is a Democrat
+- Kalshi has 19 federal lawsuits total: 8 state offensive, 6 Kalshi offensive, 5 consumer class action
+- Previous state actions (Nevada, Massachusetts, Maryland) were civil enforcement, not criminal
+- Arizona filed criminal charges days after Kalshi preemptively sued Arizona in federal court
+- This came 5 days after CFTC issued advisory + ANPRM asserting exclusive jurisdiction

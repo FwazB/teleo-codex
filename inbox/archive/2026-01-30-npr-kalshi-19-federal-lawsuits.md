@@ -7,10 +7,14 @@ date: 2026-01-30
 domain: internet-finance
 secondary_domains: []
 format: article
-status: unprocessed
+status: enrichment
 priority: high
 triage_tag: entity
 tags: [kalshi, prediction-markets, litigation, regulation, gaming, CFTC, state-federal]
+processed_by: rio
+processed_date: 2026-03-18
+enrichments_applied: ["Polymarket vindicated prediction markets over polling in 2024 US election.md", "polymarket-achieved-us-regulatory-legitimacy-through-qcx-acquisition-establishing-prediction-markets-as-cftc-regulated-derivatives.md", "polymarket-kalshi-duopoly-emerging-as-dominant-us-prediction-market-structure-with-complementary-regulatory-models.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -59,3 +63,17 @@ A Kalshi loss could affect competitors Robinhood, Coinbase, FanDuel, and DraftKi
 ## Curator Notes
 PRIMARY CONNECTION: [[Polymarket vindicated prediction markets over polling in 2024 US election]]
 WHY ARCHIVED: Most comprehensive mapping of the Kalshi litigation landscape — the three-category taxonomy reveals different risk vectors
+
+
+## Key Facts
+- As of January 30, 2026, Kalshi faces 19 federal lawsuits in three categories
+- 8 lawsuits are state gambling commissions and Indian tribes accusing Kalshi of unlicensed sports gambling
+- 6 lawsuits are Kalshi suing state regulators claiming federal preemption
+- 5 lawsuits are consumer class actions alleging illegal gambling service (4 seeking class-action status)
+- D.C. federal court ruled election betting doesn't constitute 'gaming'
+- Maryland court ruled Kalshi wagers constitute games
+- Massachusetts determined Kalshi cannot operate sports prediction markets
+- Neal Katyal represents Kalshi as attorney
+- Koleman Strumpf (economics professor) predicts Supreme Court and possibly Congressional intervention
+- Arizona filed criminal charges against Kalshi on March 17, 2026
+- CFTC issued advisory and ANPRM on March 12, 2026

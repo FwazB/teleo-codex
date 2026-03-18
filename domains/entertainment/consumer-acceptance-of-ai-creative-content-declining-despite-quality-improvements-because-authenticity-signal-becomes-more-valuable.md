@@ -35,6 +35,12 @@ The data is specific to creator content and may not generalize to all entertainm
 
 Deloitte 2024 Connected Consumer Survey found nearly 70% of respondents are concerned AI-generated content will be used to deceive them. Approximately half of consumers now believe they can recognize AI-written content, with many disengaging when brands appear to rely heavily on it in emotionally meaningful contexts.
 
+
+### Additional Evidence (confirm)
+*Source: [[2025-06-18-arxiv-fanfiction-age-of-ai]] | Added: 2026-03-18*
+
+Fanfiction community data shows rejection is VALUES-based not quality-based: 92% agree 'fanfiction is a space for human creativity' and 86% insist on AI disclosure. 58% feel 'deceived' by undisclosed AI usage. The authenticity signal (human authorship) is the primary quality criterion, making technical improvements irrelevant to acceptance.
+
 ---
 
 Relevant Notes:

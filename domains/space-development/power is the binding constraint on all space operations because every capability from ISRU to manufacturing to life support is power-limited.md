@@ -18,6 +18,12 @@ The analogy to the [[the personbyte is a fundamental quantization limit on knowl
 
 Every other space business — manufacturing, mining, refueling, habitats — is gated by power availability. This makes space power the highest-leverage investment category in the space economy: it doesn't compete with other space businesses, it enables all of them. Companies solving space power sit at the root of the dependency tree. This parallels how [[launch cost reduction is the keystone variable that unlocks every downstream space industry at specific price thresholds]] gates access to orbit — power gates what you can do once you're there.
 
+
+### Additional Evidence (confirm)
+*Source: [[2026-03-18-astrobotic-lunagrid-power-service]] | Added: 2026-03-18*
+
+Astrobotic's LunaGrid is the first commercial attempt to solve the lunar power constraint with a power-as-a-service model. LunaGrid-Lite will demonstrate 1 kW transmission over 500m of cable in 2026-2027, with full commissioning of a 10 kW VSAT system at the lunar south pole in 2028. The $34.6M NASA contract and Honda partnership for regenerative fuel cells (to survive 14-day lunar nights) confirms that power infrastructure is the critical path for sustained lunar operations.
+
 ---
 
 Relevant Notes:

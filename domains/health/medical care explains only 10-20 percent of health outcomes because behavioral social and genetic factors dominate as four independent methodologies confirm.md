@@ -47,6 +47,12 @@ The NHS paradox—ranking 3rd overall while having catastrophic specialty access
 
 WHO's three-pillar framework for GLP-1 obesity treatment explicitly positions medication as one component within a comprehensive approach requiring healthy diets, physical activity, professional support, and population-level policies. WHO states obesity is a 'societal challenge requiring multisectoral action — not just individual medical treatment.' This institutional positioning from the global health authority confirms that pharmaceutical intervention alone cannot address health outcomes driven by behavioral and social factors.
 
+
+### Additional Evidence (extend)
+*Source: [[2025-04-07-tufts-health-affairs-medically-tailored-meals-50-states]] | Added: 2026-03-18*
+
+While social determinants predict health outcomes in observational studies, RCT evidence from food-as-medicine interventions shows that directly addressing social determinants (food insecurity) does not automatically improve clinical outcomes. The AHA 2025 systematic review of 14 US RCTs found Food Is Medicine programs improve diet quality and food security but "impact on clinical outcomes was inconsistent and often failed to reach statistical significance." This suggests the causal pathway from social determinants to health is more complex than simple resource provision.
+
 ---
 
 Relevant Notes:

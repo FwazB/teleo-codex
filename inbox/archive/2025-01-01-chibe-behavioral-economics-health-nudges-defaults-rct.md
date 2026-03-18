@@ -7,11 +7,15 @@ date: 2025-01-01
 domain: health
 secondary_domains: []
 format: report
-status: unprocessed
+status: null-result
 priority: medium
 triage_tag: claim
 tags: [behavioral-economics, nudges, default-effects, medication-adherence, health-disparities, EHR]
 flagged_for_rio: ["Behavioral economics mechanisms (commitment devices, default effects) are directly relevant to mechanism design in health contexts"]
+processed_by: vida
+processed_date: 2026-03-18
+extraction_model: "anthropic/claude-sonnet-4.5"
+extraction_notes: "LLM returned 2 claims, 2 rejected by validator"
 ---
 
 ## Content
@@ -58,3 +62,11 @@ Additional context:
 ## Curator Notes
 PRIMARY CONNECTION: healthcare is a complex adaptive system requiring simple enabling rules not complicated management because standardized processes erode the clinical autonomy needed for value creation
 WHY ARCHIVED: Default effects are the "simple enabling rules" the complex adaptive system claim describes. The CHIBE evidence makes this concrete: change the EHR default → change prescribing behavior → reduce disparities. This is the behavioral economics bridge between the KB's structural claims and operational interventions.
+
+
+## Key Facts
+- CHIBE had $49M in total grant activity in FY2025
+- Penn Medicine Healthy Heart trial enrolled 2,000 patients in West/Southwest Philadelphia and Lancaster County (2024-2025)
+- Opioid prescribing guidelines adherence increased from 57.2% to 71.8% with peer comparison + patient-reported outcomes feedback
+- Game-based physical activity intervention increased step counts by 1,700 steps/day (equivalent to 70+ miles over intervention period)
+- Penn Medicine is now funding scaled implementation of automated pharmacy referral program that increased statin prescribing

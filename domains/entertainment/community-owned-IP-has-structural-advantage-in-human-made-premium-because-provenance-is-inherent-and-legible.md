@@ -37,6 +37,12 @@ This advantage compounds with the scarcity economics documented in the media att
 - **Human-made premium unquantified**: The underlying premium itself is still emerging and not yet measured
 - **Selection bias risk**: Communities may form preferentially around human-created content for reasons other than provenance (quality, cultural resonance), confounding causality
 
+
+### Additional Evidence (extend)
+*Source: [[2025-06-18-arxiv-fanfiction-age-of-ai]] | Added: 2026-03-18*
+
+Fanfiction communities demonstrate that provenance verification is not just about authenticity but about community participation: members evaluate through 'evidence of author engagement with source material' and value the craft-development journey. 68.6% expressed ethical concerns about unauthorized scraping of fan works for AI training, viewing it as appropriation of unpaid creative labor within gift-economy communities. This extends the provenance advantage: community-owned IP has both inherent provenance AND community investment in protecting that provenance.
+
 ---
 
 Relevant Notes:

@@ -29,6 +29,12 @@ Japan's LTCI system addresses the care infrastructure gap that the US relies on 
 
 Caregivers themselves become socially isolated as a direct consequence of caregiving responsibilities. With 63 million Americans providing an average 18 hours/week of unpaid care, and more than 13 million struggling to care for their own health, the caregiving role creates a structural pathway to social isolation. This compounds the $7B Medicare cost: not only are isolated elderly people costly, but the caregiving system creates new isolated individuals from the working-age population.
 
+
+### Additional Evidence (confirm)
+*Source: [[2025-09-01-lancet-public-health-social-prescribing-england-national-rollout]] | Added: 2026-03-18*
+
+England's social prescribing explicitly targets social isolation through link workers connecting patients to community resources. 60% of patients were female, 23% ethnic minorities, with deprived area representation increasing from 23% to 42% (2017-2023). Service refusal declined from 22% to 12%, suggesting acceptability. However, researchers note rollout 'has NOT been sufficiently targeted at areas with highest need' despite equity gains.
+
 ---
 
 Relevant Notes:
