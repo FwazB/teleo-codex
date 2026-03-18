@@ -91,9 +91,15 @@ WHO's conditional recommendation structure and behavioral therapy requirement su
 
 
 ### Additional Evidence (challenge)
-*Source: [[2026-03-01-glp1-lifestyle-modification-efficacy-combined-approach]] | Added: 2026-03-18*
+*Source: 2026-03-01-glp1-lifestyle-modification-efficacy-combined-approach | Added: 2026-03-18*
 
 If GLP-1 + exercise produces durable weight maintenance (3.5 kg regain vs 8.7 kg for medication alone), then the chronic use assumption may be wrong. Patients who establish exercise habits during a 1-2 year medication window may not need indefinite treatment, fundamentally changing the cost trajectory. The inflationary projection assumes continuous medication; the combination data suggests a time-limited intervention model may be viable.
+
+
+### Additional Evidence (challenge)
+*Source: [[2025-06-01-value-in-health-comprehensive-semaglutide-medicare-economics]] | Added: 2026-03-18*
+
+Value in Health modeling study shows Medicare saves $715M over 10 years with comprehensive semaglutide access across all indications, challenging the universal inflationary framing. The distinction is payment structure: risk-bearing integrated payers can be net positive while fragmented systems remain inflationary. T2D savings ($892M) exceed obesity costs ($205M) when multi-indication benefits compound.
 
 ---
 

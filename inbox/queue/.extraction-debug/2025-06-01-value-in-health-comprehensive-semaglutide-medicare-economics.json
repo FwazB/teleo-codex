@@ -1,0 +1,24 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "comprehensive-semaglutide-access-saves-medicare-715m-over-10-years-because-multi-indication-benefits-offset-drug-costs-when-single-payer-bears-both.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 1,
+    "kept": 0,
+    "fixed": 1,
+    "rejected": 1,
+    "fixes_applied": [
+      "comprehensive-semaglutide-access-saves-medicare-715m-over-10-years-because-multi-indication-benefits-offset-drug-costs-when-single-payer-bears-both.md:set_created:2026-03-18"
+    ],
+    "rejections": [
+      "comprehensive-semaglutide-access-saves-medicare-715m-over-10-years-because-multi-indication-benefits-offset-drug-costs-when-single-payer-bears-both.md:missing_attribution_extractor"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-18"
+}

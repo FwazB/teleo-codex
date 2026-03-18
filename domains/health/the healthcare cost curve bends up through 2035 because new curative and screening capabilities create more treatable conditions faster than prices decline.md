@@ -33,9 +33,15 @@ The composition of spending shifts dramatically: less on chronic disease managem
 
 
 ### Additional Evidence (extend)
-*Source: [[2026-02-23-cbo-medicare-trust-fund-2040-insolvency]] | Added: 2026-03-12 | Extractor: anthropic/claude-sonnet-4.5*
+*Source: 2026-02-23-cbo-medicare-trust-fund-2040-insolvency | Added: 2026-03-12 | Extractor: anthropic/claude-sonnet-4.5*
 
 (extend) The Medicare trust fund fiscal pressure adds a constraint layer to the cost curve dynamics. While new capabilities create upward cost pressure through expanded treatment populations, the trust fund exhaustion timeline (now 2040, accelerated from 2055 by tax policy changes) creates a hard fiscal boundary. The convergence of demographic pressure (working-age to 65+ ratio declining to 2.2:1 by 2055), MA overpayments ($1.2T/decade), and reduced tax revenues means automatic 8-10% benefit cuts starting 2040 unless structural reforms occur. This fiscal ceiling will force coverage and payment decisions in the 2030s independent of technology trajectories, potentially constraining the cost curve expansion that new capabilities would otherwise enable.
+
+
+### Additional Evidence (extend)
+*Source: [[2025-06-01-value-in-health-comprehensive-semaglutide-medicare-economics]] | Added: 2026-03-18*
+
+The Medicare semaglutide analysis provides a boundary condition: when payment is integrated and multi-indication benefits compound, prevention CAN bend the cost curve down for specific payers. However, this requires: (1) single entity bearing costs and capturing savings, (2) multi-indication efficacy across high-cost conditions, (3) sufficient persistence to realize benefits. The system-level curve may still bend up while risk-bearing integrated payers see net savings—a payment structure divergence.
 
 ---
 
