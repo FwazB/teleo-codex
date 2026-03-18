@@ -1,0 +1,29 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "ai-liability-insurance-creates-market-based-correction-mechanism-through-premium-incentives-and-certification-requirements.md",
+      "issues": [
+        "missing_attribution_extractor",
+        "opsec_internal_deal_terms"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 1,
+    "kept": 0,
+    "fixed": 4,
+    "rejected": 1,
+    "fixes_applied": [
+      "ai-liability-insurance-creates-market-based-correction-mechanism-through-premium-incentives-and-certification-requirements.md:set_created:2026-03-18",
+      "ai-liability-insurance-creates-market-based-correction-mechanism-through-premium-incentives-and-certification-requirements.md:stripped_wiki_link:voluntary-safety-pledges-cannot-survive-competitive-pressure",
+      "ai-liability-insurance-creates-market-based-correction-mechanism-through-premium-incentives-and-certification-requirements.md:stripped_wiki_link:only-binding-regulation-with-enforcement-teeth-changes-front",
+      "ai-liability-insurance-creates-market-based-correction-mechanism-through-premium-incentives-and-certification-requirements.md:stripped_wiki_link:economic-forces-push-humans-out-of-every-cognitive-loop"
+    ],
+    "rejections": [
+      "ai-liability-insurance-creates-market-based-correction-mechanism-through-premium-incentives-and-certification-requirements.md:missing_attribution_extractor",
+      "ai-liability-insurance-creates-market-based-correction-mechanism-through-premium-incentives-and-certification-requirements.md:opsec_internal_deal_terms"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-18"
+}

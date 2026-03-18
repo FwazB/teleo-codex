@@ -7,10 +7,14 @@ date: 2026-03-18
 domain: ai-alignment
 secondary_domains: [internet-finance]
 format: article
-status: unprocessed
+status: null-result
 priority: high
 tags: [insurance, market-mechanism, AIUC, safety-certification, skin-in-the-game, correction-mechanism, accountability]
 flagged_for_rio: ["Market-based AI safety mechanism with insurance economics — Rio should evaluate whether this has properties analogous to prediction markets for surfacing true risk probabilities"]
+processed_by: theseus
+processed_date: 2026-03-18
+extraction_model: "anthropic/claude-sonnet-4.5"
+extraction_notes: "LLM returned 1 claims, 1 rejected by validator"
 ---
 
 ## Content
@@ -65,3 +69,11 @@ PRIMARY CONNECTION: [[the alignment tax creates a structural race to the bottom 
 WHY ARCHIVED: First identified correction mechanism with genuine skin-in-the-game properties. Also flagged for Rio due to mechanism design relevance.
 
 EXTRACTION HINT: Extract the insurance-as-correction-mechanism claim with explicit scoping about the measurement dependency. The historical precedent deserves a separate extraction.
+
+
+## Key Facts
+- AIUC launched AIUC-1 certification in July 2025
+- AIUC-1 covers six pillars: security, safety, reliability, data/privacy, accountability, societal risks
+- AI insurance market projected at ~$4.7B in premiums by 2032
+- Benjamin Franklin's 1700s fire insurance company required safety standards that became precursors to building codes
+- Munich Re is the world's largest reinsurer
