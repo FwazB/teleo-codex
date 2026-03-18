@@ -49,3 +49,20 @@ On clinical AI: a two-track story is emerging. Documentation AI (Abridge territo
 
 **Sources archived:** 9 across four tracks (GLP-1 digital adherence, BALANCE design, Epic AI Charting disruption, Abridge/OpenEvidence growth)
 **Extraction candidates:** 5-6 claims: GLP-1 as behavioral catalyst (not standalone), BALANCE dual-payment mechanism, Epic platform commoditization of documentation AI, Abridge platform pivot under pressure, OpenEvidence scale without outcomes data, ambient AI burnout mechanism (cognitive load, not just time)
+
+## Session 2026-03-18 — Behavioral Health Infrastructure: What Actually Works at Scale?
+
+**Question:** What community-based and behavioral health interventions have the strongest evidence for scalable, cost-effective impact on non-clinical health determinants — and what implementation mechanisms distinguish programs that scale from those that stall?
+
+**Key finding:** Non-clinical health interventions are NOT a homogeneous category. They fail for three distinct reasons: (1) CHW programs have strong RCT evidence (39 US trials, $2.47 Medicaid ROI) but can't scale because only 20 states have reimbursement infrastructure; (2) UK social prescribing scaled to 1.3M referrals/year but has weak evidence (15/17 studies uncontrolled, financial ROI only 0.11-0.43 per £1); (3) food-as-medicine has massive simulation projections ($111B savings) but the JAMA Internal Medicine RCT showed NO significant glycemic improvement vs. control. The exception: EHR default effects (CHIBE) produce large effects (71%→92% statin compliance), reduce disparities, and scale at near-zero marginal cost by modifying the SYSTEM rather than the PATIENT.
+
+**Pattern update:** Four sessions now reveal a consistent meta-pattern: the gap between what SHOULD work in theory and what DOES work in practice. Sessions 1-3 showed this for VBC (payment alignment doesn't automatically create prevention incentives). Session 4 shows the same gap for SDOH interventions (identifying non-clinical determinants doesn't automatically mean fixing them improves outcomes). The food-as-medicine RCT null result is particularly important: observational association (food insecurity → disease) ≠ causal mechanism (providing food → health improvement). The confounding factor may be poverty itself, not any single determinant.
+
+**Cross-session pattern deepening:** The interventions that WORK (CHW programs, EHR defaults) modify the system or provide human connection. The interventions that DON'T reliably work in RCTs (food provision, social activities) provide resources without addressing underlying mechanisms. This suggests that the 80-90% non-clinical determinant claim is about the DIAGNOSIS (what predicts poor health) not the PRESCRIPTION (what fixes it). The prescription may require fundamentally different approaches — system architecture changes (defaults, workflow integration) and human relational models (CHWs, care coordination) — rather than resource provision (food, social activities).
+
+**Confidence shift:**
+- Belief 2 (non-clinical determinants): **COMPLICATED** — the 80-90% figure stands as diagnosis but the intervenability of those determinants is much weaker than assumed. Food-as-medicine RCTs show null clinical results. The "challenges considered" section needs updating.
+- Existing SDOH claim: **needs scope qualification** — "strong ROI" applies to CHW programs but NOT to food-as-medicine or social prescribing (financial ROI). Should distinguish intervention types.
+
+**Sources archived:** 6 across four tracks (CHW RCT review, NASHP state policy, Lancet social prescribing, Tufts/JAMA food-as-medicine, CHIBE behavioral economics, Frontiers social prescribing economics)
+**Extraction candidates:** 6-8 claims: CHW programs as most RCT-validated non-clinical intervention, CHW reimbursement boundary parallels VBC payment stall, social prescribing scale-without-evidence paradox, food-as-medicine simulation-vs-RCT causal inference gap, EHR defaults as highest-leverage behavioral intervention, non-clinical interventions taxonomy (system modification vs. resource provision)
