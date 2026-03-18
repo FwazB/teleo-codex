@@ -7,9 +7,12 @@ date: 2026-03-15
 domain: internet-finance
 secondary_domains: []
 format: article
-status: unprocessed
+status: enrichment
 priority: medium
 tags: [metadao, ICO, p2p, ownership-coins, futarchy, valuation, governance, filter-mechanism]
+processed_by: rio
+processed_date: 2026-03-18
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -80,3 +83,17 @@ PRIMARY CONNECTION: [[MetaDAO empirical results show smaller participants gainin
 WHY ARCHIVED: Pre-ICO analysis of P2P.me provides quantitative baseline for evaluating whether MetaDAO's futarchy filter correctly prices stretched valuations. The 182x gross profit multiple is a concrete test of market quality. The 50% liquid at launch creates FairScale-style below-NAV vulnerability to monitor.
 
 EXTRACTION HINT: Hold for March 26 ICO result before extracting claims. The value here is as a pre-registered baseline — document Pine's concerns NOW so the outcome can be compared against the prediction. If the market ignores Pine's 182x concern and the token launches at or above target, that tests whether futarchy community is performing quality due diligence.
+
+
+## Key Facts
+- P2P.me ICO scheduled for March 26, 2026 on MetaDAO
+- P2P.me targeting $6M raise at ~$15.5M FDV ($0.60/token, 10M tokens sold)
+- P2P.me has 23,000+ registered users as of March 2026
+- P2P.me peaked at $3.95M monthly volume in February 2026
+- P2P.me generates ~$500K annualized revenue, ~$82K gross profit
+- P2P.me has 25 staff with $175K monthly burn rate
+- P2P.me user base is 78% India, 15% Brazil
+- P2P.me token supply is 25.8M total with 50% liquid at launch
+- P2P.me team unlock is performance-based with no benefit below 2x ICO price
+- Pine Analytics identified 182x multiple on current gross profit for P2P.me
+- P2P.me would need ~$875K monthly revenue to cover operating costs from treasury contributions
