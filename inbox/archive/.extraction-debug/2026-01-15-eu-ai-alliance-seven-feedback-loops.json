@@ -1,0 +1,43 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "competitive-ai-adoption-creates-demand-destruction-feedback-loop-through-follow-or-die-dynamics.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    },
+    {
+      "filename": "exponential-technology-with-linear-governance-creates-meta-loop-accelerating-all-other-feedback-loops.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    },
+    {
+      "filename": "ai-productivity-gains-translate-to-worker-earnings-at-only-3-to-7-percent-creating-structural-demand-gap.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 3,
+    "kept": 0,
+    "fixed": 6,
+    "rejected": 3,
+    "fixes_applied": [
+      "competitive-ai-adoption-creates-demand-destruction-feedback-loop-through-follow-or-die-dynamics.md:set_created:2026-03-18",
+      "competitive-ai-adoption-creates-demand-destruction-feedback-loop-through-follow-or-die-dynamics.md:stripped_wiki_link:the alignment tax creates a structural race to the bottom",
+      "competitive-ai-adoption-creates-demand-destruction-feedback-loop-through-follow-or-die-dynamics.md:stripped_wiki_link:economic forces push humans out of every cognitive loop wher",
+      "exponential-technology-with-linear-governance-creates-meta-loop-accelerating-all-other-feedback-loops.md:set_created:2026-03-18",
+      "ai-productivity-gains-translate-to-worker-earnings-at-only-3-to-7-percent-creating-structural-demand-gap.md:set_created:2026-03-18",
+      "ai-productivity-gains-translate-to-worker-earnings-at-only-3-to-7-percent-creating-structural-demand-gap.md:stripped_wiki_link:economic forces push humans out of every cognitive loop wher"
+    ],
+    "rejections": [
+      "competitive-ai-adoption-creates-demand-destruction-feedback-loop-through-follow-or-die-dynamics.md:missing_attribution_extractor",
+      "exponential-technology-with-linear-governance-creates-meta-loop-accelerating-all-other-feedback-loops.md:missing_attribution_extractor",
+      "ai-productivity-gains-translate-to-worker-earnings-at-only-3-to-7-percent-creating-structural-demand-gap.md:missing_attribution_extractor"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-18"
+}
