@@ -51,6 +51,12 @@ The CBO vs. ASPE divergence on Medicare GLP-1 coverage provides concrete evidenc
 
 IMPaCT's $2.47 Medicaid ROI within the same fiscal year demonstrates that at least one category of preventive intervention (CHW programs) generates returns fast enough to be captured within annual budget cycles, not just 10-year windows. This suggests the scoring methodology problem may be less severe for interventions with rapid return profiles.
 
+
+### Additional Evidence (confirm)
+*Source: [[2024-10-31-cms-vbid-model-termination-food-medicine]] | Added: 2026-03-18*
+
+VBID termination was driven by $2.3B excess costs in CY2021-2022, measured within a short window that could not capture long-term savings from food-as-medicine interventions. CMS cited 'unprecedented' excess costs as justification, demonstrating how short-term cost accounting drives policy decisions even for preventive interventions with strong theoretical long-term ROI.
+
 ---
 
 Relevant Notes:

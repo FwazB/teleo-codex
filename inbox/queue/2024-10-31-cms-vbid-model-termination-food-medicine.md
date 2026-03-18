@@ -7,10 +7,14 @@ date: 2024-10-31
 domain: health
 secondary_domains: [internet-finance]
 format: announcement
-status: unprocessed
+status: enrichment
 priority: high
 tags: [vbid, cms, medicare-advantage, food-as-medicine, payment-policy, supplemental-benefits, ssbci]
 flagged_for_rio: ["CMS VBID termination is a major payment model policy shift — intersects with Rio's VBC and MA economics analysis"]
+processed_by: vida
+processed_date: 2026-03-18
+enrichments_applied: ["federal-budget-scoring-methodology-systematically-undervalues-preventive-interventions-because-10-year-window-excludes-long-term-savings.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -68,3 +72,13 @@ CMS announced termination of the Medicare Advantage Value-Based Insurance Design
 PRIMARY CONNECTION: The structural misalignment claim in VBC (payment boundary stalls) — this is a new instance where the payment infrastructure for non-clinical intervention is contracting
 WHY ARCHIVED: Policy event that changes the funding landscape for food-as-medicine — essential context for any claim about FIM scalability or the attractor state toward prevention
 EXTRACTION HINT: Extract the payment mechanism claim (VBID ends, SSBCI excludes low-income) as a concrete policy-state change. Also flag the MAHA rhetoric vs. funding reality as a cross-domain political economy observation.
+
+
+## Key Facts
+- VBID excess costs: $2.3 billion in CY2021, $2.2 billion in CY2022
+- ~2,000 MA plans participated in VBID at peak
+- Food/nutrition assistance was the most common VBID supplemental benefit in 2024
+- 6 of 8 states with active 1115 waivers for food-as-medicine programs were placed under CMS review
+- VBID termination announced by Biden administration October/November 2024
+- VBID ends December 31, 2025
+- SSBCI (replacement pathway) does not allow eligibility based on low income or socioeconomic disadvantage
