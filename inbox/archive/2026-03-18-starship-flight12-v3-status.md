@@ -7,10 +7,14 @@ date: 2026-03-18
 domain: space-development
 secondary_domains: []
 format: report
-status: unprocessed
+status: enrichment
 priority: medium
 triage_tag: entity
 tags: [Starship, SpaceX, V3, Raptor-3, launch-cost, reusability]
+processed_by: astra
+processed_date: 2026-03-18
+enrichments_applied: ["Starship achieving routine operations at sub-100 dollars per kg is the single largest enabling condition for the entire space industrial economy.md", "the space launch cost trajectory is a phase transition not a gradual decline analogous to sail-to-steam in maritime transport.md", "reusable-launch-convergence-creates-us-china-duopoly-in-heavy-lift.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -47,3 +51,16 @@ tags: [Starship, SpaceX, V3, Raptor-3, launch-cost, reusability]
 ## Curator Notes
 PRIMARY CONNECTION: Starship achieving routine operations at sub-100 dollars per kg is the single largest enabling condition for the entire space industrial economy
 WHY ARCHIVED: V3 hardware milestone tracking — 3x payload increase is a phase transition within the phase transition
+
+
+## Key Facts
+- Starship Flight 12 originally planned for March 2026, slipped to April 2026
+- First V3 flight will use Booster 19 and Ship 39
+- Raptor 3 produces 280 tonnes thrust, 22% increase over Raptor 2
+- Raptor 3 is ~2,425 lbs lighter per engine than Raptor 2
+- V3 payload capacity: 100+ tonnes to LEO vs V2's ~35 tonnes
+- 40,000+ seconds of Raptor 3 test time accumulated as of March 2026
+- B19 propellant loading completed in ~30 minutes
+- B18 anomaly occurred during gas system pressure tests with no engines or propellant
+- In-orbit refueling demonstration planned for 2026
+- Full reusability (ship catch) targeted for 2026

@@ -41,6 +41,12 @@ China demonstrated controlled first-stage sea landing on February 11, 2026, with
 
 China's recovery approach uses tethered wire/cable-net systems fundamentally different from SpaceX's tower catch or ship landing, demonstrating independent innovation trajectory rather than pure technology copying. The 25,000-ton 'Ling Hang Zhe' recovery ship with specialized cable gantry represents a distinct engineering solution optimized for sea-based operations.
 
+
+### Additional Evidence (extend)
+*Source: [[2026-03-18-starship-flight12-v3-status]] | Added: 2026-03-18*
+
+While competitors close the reusability gap (per 2026-03-11 findings), V3 widens the capability gap through 3x payload increase. This creates a two-dimensional competition space where reusability becomes table stakes but payload capacity determines strategic positioning. V3 at 100+ tonnes LEO moves Starship into a capability tier no competitor has announced plans to reach.
+
 ---
 
 Relevant Notes:

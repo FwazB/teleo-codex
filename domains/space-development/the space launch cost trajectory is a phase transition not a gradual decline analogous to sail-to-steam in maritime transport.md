@@ -31,6 +31,12 @@ Phase transition framing implies inevitability, but the transition requires sust
 
 Europe's institutional response to the reusability revolution demonstrates the phase-transition nature of the shift. The German Aerospace Center's assessment that "Europe is toast without a Starship clone" frames this as a binary strategic divide, not a gradual improvement curve. Europe has three separate reusable launch concepts under development (RLV C5, SUSIE, ESA/Avio), yet all remain in early design phase with no operational timelines as of March 2026. Meanwhile, Ariane 6—which first flew in 2024 as an expendable vehicle—is already assessed as strategically obsolete by Europe's own institutions. This is not a case of Europe being slightly behind on a continuous improvement trajectory; it's a recognition that the competitive structure has fundamentally changed and incremental improvements won't close the gap. The fact that SUSIE is explicitly characterized as "catching up with current US capabilities, not competing with next-gen" reinforces that this is a discrete phase transition where being in the wrong era creates strategic irrelevance.
 
+
+### Additional Evidence (confirm)
+*Source: [[2026-03-18-starship-flight12-v3-status]] | Added: 2026-03-18*
+
+V3's 3x payload jump from V2 (35t to 100+ tonnes) within a single vehicle generation exemplifies discontinuous capability improvement characteristic of phase transitions. The 30-minute propellant loading time for B19 and accumulated 40,000+ seconds of Raptor 3 testing show operational maturation accelerating alongside performance gains, compressing the transition timeline.
+
 ---
 
 Relevant Notes:
