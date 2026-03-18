@@ -34,6 +34,12 @@ Polymarket's 2024 election success triggered both state regulatory pushback (36 
 
 Polymarket's 2024 election success has created a regulatory backlash that threatens the entire prediction market industry. As of February 2026, a circuit split has emerged with Tennessee federal court ruling for federal preemption while Nevada, Massachusetts, and Maryland courts uphold state gaming authority. 36 states filed amicus briefs opposing federal preemption, signaling coordinated resistance to prediction market expansion. The vindication of prediction markets as forecasting tools has paradoxically accelerated regulatory crackdown.
 
+
+### Additional Evidence (extend)
+*Source: [[2026-01-30-npr-kalshi-19-federal-lawsuits]] | Added: 2026-03-18*
+
+Kalshi faces 19 federal lawsuits across three categories (8 state/tribal offensive, 6 Kalshi offensive, 5 consumer class action), revealing that prediction market regulatory risk extends beyond CFTC approval to include state gambling law preemption and consumer protection litigation. Court split shows D.C. ruled election betting isn't 'gaming' while Maryland ruled Kalshi wagers constitute games, creating circuit split on federal preemption.
+
 ---
 
 Relevant Notes:
