@@ -17,6 +17,12 @@ The Shuttle's failure mode is a general pattern applicable beyond space: any tec
 
 SpaceX's Falcon 9 demonstrated the correct approach with booster recovery requiring minimal refurbishment, achieving 167 launches in 2025 alone — a cadence the Shuttle never approached. The Shuttle's design locked NASA into a cost structure for 30 years, demonstrating how early architectural choices compound — a direct illustration of path dependence where [[launch cost reduction is the keystone variable that unlocks every downstream space industry at specific price thresholds]] was delayed by decades because the wrong reusability architecture was chosen.
 
+
+### Additional Evidence (extend)
+*Source: [[2026-03-18-blue-origin-ng3-booster-reuse]] | Added: 2026-03-18*
+
+Blue Origin's New Glenn booster achieved ~3 month turnaround for first reuse attempt (NG-2 Nov 2025 to NG-3 late Feb 2026), with booster designed for 25+ flights. This represents a significantly faster turnaround than Space Shuttle's multi-month refurbishment cycles, suggesting Blue Origin learned from Shuttle's operational failures.
+
 ---
 
 Relevant Notes:
