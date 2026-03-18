@@ -88,6 +88,12 @@ The CFTC's March 2026 ANPRM creates a parallel regulatory vector through the Com
 
 The SEC's March 2026 Token Taxonomy interpretation strongly supports this claim's core logic through the investment contract termination doctrine. The framework formally recognizes that investment contract status terminates when the issuer's essential managerial efforts are fulfilled or abandoned — and the Transition Point mechanism creates a defined pathway for tokens to transition from SEC to CFTC jurisdiction once sufficiently decentralized. However, there is a nuance: the SEC's model focuses on when issuers CEASE managerial efforts (fulfillment/abandonment), while this claim argues futarchy STRUCTURALLY PREVENTS concentrated effort from existing. These are compatible but not identical — the SEC pathway may be more pragmatic for futarchy projects seeking regulatory clarity. The staking-as-service-payment precedent also strengthens the mechanical participation argument: if staking is service payment (not profit from others' efforts), prediction market trading is equally mechanical.
 
+
+### Additional Evidence (extend)
+*Source: [[2026-02-00-better-markets-prediction-markets-gambling]] | Added: 2026-03-18*
+
+Better Markets' analysis of the CEA's gaming prohibition reveals that the 'legitimate commercial purpose' and 'independent financial significance' tests may be the parallel framework in derivatives law to the Howey test in securities law. Just as futarchy governance may avoid securities classification by eliminating concentrated promoter effort, it may avoid gaming classification by demonstrating genuine corporate governance function. The legal strategy is structurally similar: show that the mechanism serves a legitimate business purpose beyond speculation.
+
 ---
 
 Relevant Notes:
