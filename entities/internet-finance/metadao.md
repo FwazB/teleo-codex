@@ -71,6 +71,8 @@ The futarchy governance protocol on Solana. Implements decision markets through 
 - **2026-02** — Community rejected via futarchy a $6M OTC deal offering VCs 30% discount on META tokens; rejection triggered 16% price surge
 - **2026-03-26** — P2P.me ICO scheduled, targeting $6M raise
 - **2026-02-07** — [[metadao-hurupay-ico-failure]] Failed: First ICO failure, Hurupay did not reach $3M minimum despite $7.2M monthly volume
+- **2026-03-18** — [[metadao-ban-hawkins-proposals]] Failed: Community rejected Ban Hawkins' governance proposals through futarchy markets
+- **2026-03-18** — [[metadao-first-launchpad-proposal]] Failed: Initial launchpad proposal rejected through futarchy markets
 ## Key Decisions
 | Date | Proposal | Proposer | Category | Outcome |
 |------|----------|----------|----------|---------|
