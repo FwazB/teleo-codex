@@ -25,6 +25,12 @@ Starship is simultaneously the greatest enabler of and the greatest competitive 
 
 Starship has not yet achieved full reusability or routine operations. The projected $10-100/kg cost is a target based on engineering projections, not demonstrated performance. SpaceX has achieved partial reusability with Falcon 9 (booster recovery) but not the rapid turnaround and full-stack reuse Starship requires. The Space Shuttle demonstrated that "reusable" without rapid turnaround and minimal refurbishment does not reduce costs — it averaged $54,500/kg over 30 years. However, Starship's architecture (stainless steel construction, methane/LOX propellant, designed-for-reuse from inception) addresses the specific failure modes of Shuttle reusability, and SpaceX's demonstrated learning curve on Falcon 9 (170 launches in 2025) provides evidence for operational cadence claims.
 
+
+### Additional Evidence (extend)
+*Source: [[2026-03-18-starship-flight12-v3-status]] | Added: 2026-03-18*
+
+Starship V3 demonstrates 3x payload capacity jump (35t to 100+ tonnes LEO) with Raptor 3 engines delivering 280 tonnes thrust (22% increase) and 2,425 lbs lighter per engine. First V3 flight (B19/S39) slipped from March to April 2026 after B18 anomaly during pressure tests. 40,000+ seconds of Raptor 3 test time accumulated. B19 completed full propellant loading in ~30 minutes, operationally significant for launch cadence. This represents hardware maturation toward the sub-$100/kg threshold through capability scaling rather than incremental improvement.
+
 ---
 
 Relevant Notes:
