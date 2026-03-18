@@ -53,6 +53,12 @@ The BALANCE Model moves payment toward genuine risk by adjusting capitated rates
 
 CMS BALANCE Model demonstrates policy recognition of the VBC misalignment by implementing capitation adjustment (paying plans MORE for obesity coverage) plus reinsurance (removing tail risk) rather than expecting prevention incentives to emerge from capitation alone. This is explicit structural redesign around the identified barriers.
 
+
+### Additional Evidence (extend)
+*Source: [[2025-01-01-nashp-chw-state-policies-2024-2025]] | Added: 2026-03-18*
+
+CHW reimbursement infrastructure demonstrates the same payment boundary stall in the SDOH domain: 20 states with approved SPAs after 17 years, with billing code uptake remaining slow even where reimbursement is technically available. The bottleneck is not policy approval but operational infrastructure — CBOs cannot contract with healthcare entities, transportation costs are not covered, and 'community care hubs' are emerging as coordination infrastructure. This parallels VBC's 60% touch / 14% risk gap: technical capability exists but the operational infrastructure to execute at scale does not.
+
 ---
 
 Relevant Notes:

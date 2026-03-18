@@ -35,6 +35,12 @@ The JAMA Internal Medicine 2024 RCT testing intensive food-as-medicine intervent
 
 England's social prescribing provides international counterpoint: 1.3M annual referrals with 3,300 link workers represents the operational infrastructure that US SDOH interventions lack. However, UK achieved scale without evidence quality - 15 of 17 economic studies were uncontrolled, 38% attrition, SROI ratios of £1.17-£7.08 but ROI only 0.11-0.43. This suggests infrastructure alone is insufficient without measurement systems.
 
+
+### Additional Evidence (extend)
+*Source: [[2025-01-01-nashp-chw-state-policies-2024-2025]] | Added: 2026-03-18*
+
+Community health worker programs demonstrate the same payment boundary stall: only 20 states have Medicaid State Plan Amendments for CHW reimbursement 17 years after Minnesota's 2008 approval, despite 39 RCTs showing $2.47 ROI. The billing infrastructure bottleneck is identical to Z-code documentation failure — SPAs typically use 9896x CPT codes but uptake remains slow because community-based organizations lack contracting infrastructure and Medicaid does not cover provider travel costs (the largest CHW overhead expense). 7 states have established dedicated CHW offices and 6 enacted new reimbursement legislation in 2024-2025, but the gap between evidence (strong) and operational infrastructure (absent) mirrors the SDOH screening-to-action gap.
+
 ---
 
 Relevant Notes:
