@@ -36,10 +36,10 @@ Play-money futarchy fails because there's no downside risk - people participate 
 ---
 
 Relevant Notes:
-- [[futarchy adoption faces friction from token price psychology proposal complexity and liquidity requirements.md]]
-- [[speculative markets aggregate information through incentive and selection effects not wisdom of crowds.md]]
-- [[MetaDAOs futarchy implementation shows limited trading volume in uncontested decisions.md]]
+- futarchy adoption faces friction from token price psychology proposal complexity and liquidity requirements.md
+- speculative markets aggregate information through incentive and selection effects not wisdom of crowds.md
+- MetaDAOs futarchy implementation shows limited trading volume in uncontested decisions.md
 
 Topics:
-- [[domains/internet-finance/_map]]
-- [[core/mechanisms/_map]]
+- domains/internet-finance/_map
+- core/mechanisms/_map
