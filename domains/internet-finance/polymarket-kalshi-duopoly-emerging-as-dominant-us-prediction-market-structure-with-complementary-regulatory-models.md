@@ -32,6 +32,12 @@ The Block's observation that the prediction market space "exploded in 2025" sugg
 
 The duopoly thesis assumes regulatory barriers remain high. If CFTC streamlines prediction market licensing or if state-level gambling classification fragments the market, new entrants could disrupt the two-player structure. Additionally, if either platform faces enforcement action (Polymarket's state gambling lawsuit, for example), the duopoly could collapse to monopoly.
 
+
+### Additional Evidence (extend)
+*Source: [[2026-01-30-npr-kalshi-19-federal-lawsuits]] | Added: 2026-03-18*
+
+Kalshi litigation outcome affects competitors Robinhood, Coinbase, FanDuel, and DraftKings, all of which recently announced rival prediction market services. A Kalshi loss could shut down the entire US prediction market industry beyond Polymarket's offshore model, while a Kalshi victory establishes federal preemption precedent reshaping sports betting regulation nationally.
+
 ---
 
 Relevant Notes:
