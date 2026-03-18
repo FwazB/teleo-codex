@@ -33,6 +33,18 @@ Helium-3 extraction avoids the launch cost competition problem that threatens wa
 
 The helium-3 quantum computing demand creates a case where lunar resources have Earth-side markets that launch cost reductions cannot compete with, because the resource literally doesn't exist on Earth in sufficient quantities. This represents a boundary condition where the paradox doesn't apply: when the resource is unavailable terrestrially, launch costs only affect the extraction economics, not the market viability.
 
+
+### Additional Evidence (extend)
+*Source: [[2026-03-18-interlune-afwerx-terrestrial-he3-extraction]] | Added: 2026-03-18*
+
+Interlune is developing terrestrial helium-3 extraction via cryogenic distillation from natural helium gas streams under a $1.25M AFWERX contract. This represents a direct terrestrial supply alternative to lunar He-3, not just cheaper launch competing with space resources. The He-3 concentration in natural helium (~0.0001% He-3/He-4 ratio) limits terrestrial scale, but proves the extraction technology works and creates a dual-use hedge for Interlune's lunar thesis.
+
+
+### Additional Evidence (challenge)
+*Source: [[2026-03-18-interlune-afwerx-terrestrial-he3-extraction]] | Added: 2026-03-18*
+
+Interlune's terrestrial He-3 extraction program suggests the threat to lunar resource economics may come from improved terrestrial extraction technology rather than just cheaper launch. If cryogenic distillation becomes economical at scale, the scarcity premium driving lunar He-3 prices could collapse before lunar infrastructure is built. This is a supply-side substitution risk, not a launch cost arbitrage.
+
 ---
 
 Relevant Notes:

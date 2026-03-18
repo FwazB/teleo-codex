@@ -32,6 +32,12 @@ Each tier depends on unproven assumptions. Pharma depends on some polymorphs bei
 
 **Temporal overlap evidence (2026-01-29):** Varda opened a 10,000 sq ft biologics lab in El Segundo in 2026 specifically for monoclonal antibody processing, which is a complex biologics capability that straddles the pharmaceutical and bioprinting tiers. This suggests the tier boundaries may be more overlapping in execution than strictly sequential—companies may develop capabilities across multiple tiers simultaneously rather than waiting for one to mature before starting the next. The economic logic (each tier funds the next through revenue) may still hold, but the temporal execution appears to be overlapping development rather than strict succession. Varda's AFRL Prometheus contract provides government revenue to fund biologics R&D without waiting for pharmaceutical revenue to scale first, enabling parallel tier development via alternative bootstrap mechanisms (government demand floors rather than commercial revenue). However, this is based on announced intent and lab opening, not demonstrated orbital biologics processing, so the claim remains speculative. This enrichment suggests the three-tier sequence is robust as an economic model but may execute with more temporal overlap than the original thesis implied, especially when government contracts provide alternative funding mechanisms.
 
+
+### Additional Evidence (extend)
+*Source: [[2026-03-18-interlune-excavator-full-scale-prototype]] | Added: 2026-03-18*
+
+Helium-3 extraction represents a fourth commercial track that doesn't fit the existing pharmaceutical→fiber→organs sequence. Interlune's timeline (2027 resource validation, 2029 pilot plant, early 2030s commercial operation at 10kg He-3/year) runs parallel to but independent of the microgravity manufacturing sequence. This suggests multiple distinct value chains may develop simultaneously rather than a single sequential progression.
+
 ---
 
 Relevant Notes:

@@ -7,9 +7,12 @@ date: 2026-03-18
 domain: space-development
 secondary_domains: []
 format: blog-post
-status: unprocessed
+status: enrichment
 priority: high
 tags: [helium-3, interlune, lunar-isru, extraction-technology, power-requirements]
+processed_by: astra
+processed_date: 2026-03-18
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -59,3 +62,12 @@ Interlune's technical description of their proprietary four-step helium-3 harves
 PRIMARY CONNECTION: [[power is the binding constraint on all space operations because every capability from ISRU to manufacturing to life support is power-limited]]
 WHY ARCHIVED: Primary technical evidence for the viability case; the 10x power reduction is the central claim that determines whether the MVA critique applies to Interlune's approach
 EXTRACTION HINT: Extract a claim specifically scoped to non-thermal methods. The confidence should be experimental (Earth-tested, not flight-validated). Note that the mechanism (how it achieves 10x) is proprietary and unverified externally.
+
+
+## Key Facts
+- Interlune's excavation system targets up to 100 tonnes/hour throughput per Harvester
+- Interlune's sorting system concentrates particles <100 μm where ~90% of He-3 is trapped, validated by Apollo 11 sample 10084
+- Interlune received NSF SBIR Phase I award for prototype development
+- Interlune tested extraction process in parabolic flight experiments with vacuum-processed regolith simulants
+- Interlune uses centrifugal sorting that is gravity-independent, enabling Earth testing without lunar gravity simulation
+- Interlune estimates delivery cost at $1M/kg, making weight optimization critical
