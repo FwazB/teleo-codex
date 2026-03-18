@@ -51,6 +51,12 @@ Sora standalone app achieved 12 million downloads but retention below 8% at day 
 
 EU AI Act Article 50 (effective August 2026) creates a creative content exemption that means entertainment's authenticity premium will be market-driven rather than regulation-driven. While AI-generated news/marketing must be labeled, 'evidently artistic, creative, satirical, or fictional' content requires only minimal disclosure. This regulatory asymmetry confirms that consumer preference, not regulatory mandate, remains the binding constraint for AI adoption in entertainment.
 
+
+### Additional Evidence (confirm)
+*Source: [[2025-06-18-arxiv-fanfiction-age-of-ai]] | Added: 2026-03-18*
+
+Academic survey of fanfiction communities shows 66% would decrease interest in reading AI-generated stories, 43% actively oppose AI integration, and 72% report negative reaction to discovering undisclosed AI usage. 84.7% believe AI cannot replicate emotional nuances. These are overwhelming rejection rates that persist despite AI quality improvements.
+
 ---
 
 Relevant Notes:
