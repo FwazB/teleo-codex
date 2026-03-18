@@ -1,0 +1,34 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "helium-3-supply-structure-creates-tritium-breeding-competitive-risk.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    },
+    {
+      "filename": "constrained-supply-market-projections-underestimate-addressable-market-when-new-supply-unlocks-latent-demand.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 2,
+    "kept": 0,
+    "fixed": 4,
+    "rejected": 2,
+    "fixes_applied": [
+      "helium-3-supply-structure-creates-tritium-breeding-competitive-risk.md:set_created:2026-03-18",
+      "helium-3-supply-structure-creates-tritium-breeding-competitive-risk.md:stripped_wiki_link:falling-launch-costs-paradoxically-both-enable-and-threaten-",
+      "constrained-supply-market-projections-underestimate-addressable-market-when-new-supply-unlocks-latent-demand.md:set_created:2026-03-18",
+      "constrained-supply-market-projections-underestimate-addressable-market-when-new-supply-unlocks-latent-demand.md:stripped_wiki_link:launch-cost-reduction-is-the-keystone-variable-that-unlocks-"
+    ],
+    "rejections": [
+      "helium-3-supply-structure-creates-tritium-breeding-competitive-risk.md:missing_attribution_extractor",
+      "constrained-supply-market-projections-underestimate-addressable-market-when-new-supply-unlocks-latent-demand.md:missing_attribution_extractor"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-18"
+}
