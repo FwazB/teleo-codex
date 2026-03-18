@@ -54,7 +54,7 @@ Polymarket's CFTC regulatory status is now under direct challenge in 50+ state e
 
 
 ### Additional Evidence (extend)
-*Source: [[2026-03-00-ebg-kalshi-litigation-preemption-analysis]] | Added: 2026-03-18*
+*Source: 2026-03-00-ebg-kalshi-litigation-preemption-analysis | Added: 2026-03-18*
 
 The Kalshi litigation reveals that CFTC regulation alone does not resolve state gambling law conflicts. Despite operating as CFTC-regulated DCMs, Kalshi faces state enforcement actions in Maryland, Tennessee, California, and New York. Maryland courts found that federal DCM status does not preempt state gambling authority because the CEA lacks express preemption language. This means Polymarket's QCX acquisition, while establishing CFTC legitimacy, may not shield it from state-level gambling enforcement.
 
