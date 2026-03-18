@@ -32,6 +32,12 @@ The investment framework this implies: position along the dependency chain that 
 
 Artemis restructuring pushes first lunar landing to 2028 and reveals that lunar ISRU deployment is blocked by insufficient resource knowledge despite technology being at TRL 5-6. NASA states 'a resilient resource exploration campaign is needed to understand and map lunar water before commercial extraction.' This adds a critical path dependency (resource prospecting) that precedes ISRU infrastructure deployment.
 
+
+### Additional Evidence (challenge)
+*Source: [[2026-03-18-viper-cancellation-commercial-isru-shift]] | Added: 2026-03-18*
+
+The pathway to lunar ISRU is now delayed and uncertain. VIPER cancelled July 2024, PRIME-1 drill barely operated before IM-2 tipped, no government resource characterization missions before 2028. Commercial replacements (Interlune camera, Blue Origin Oasis) are mapping missions, not the drilling and volatiles analysis VIPER was designed to provide. NASA's Artemis review states lunar resource knowledge is 'insufficient to proceed without significant risk.' The 30-year attractor state assumes ISRU as a foundational layer, but the characterization data required to de-risk ISRU investment is now 4+ years delayed.
+
 ---
 
 Relevant Notes:

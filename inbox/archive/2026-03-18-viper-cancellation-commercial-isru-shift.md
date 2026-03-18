@@ -7,10 +7,14 @@ date: 2024-07-17
 domain: space-development
 secondary_domains: []
 format: report
-status: unprocessed
+status: enrichment
 priority: high
 triage_tag: claim
 tags: [VIPER, ISRU, lunar-resources, NASA, commercial-space, Griffin-1]
+processed_by: astra
+processed_date: 2026-03-18
+enrichments_applied: ["the 30-year space economy attractor state is a cislunar industrial system with propellant networks lunar ISRU orbital manufacturing and partial life support closure.md", "governments are transitioning from space system builders to space service buyers which structurally advantages nimble commercial providers.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -44,3 +48,13 @@ NASA announced July 17, 2024 discontinuation of the VIPER (Volatiles Investigati
 ## Curator Notes
 PRIMARY CONNECTION: the 30-year space economy attractor state is a cislunar industrial system with propellant networks lunar ISRU orbital manufacturing and partial life support closure
 WHY ARCHIVED: Structural shift in who leads lunar ISRU — changes the pathway component of the 30-year attractor state
+
+
+## Key Facts
+- NASA cancelled VIPER mission on July 17, 2024
+- VIPER was planned for November 2025 launch on Griffin-1 lander
+- PRIME-1 drill on IM-2 (March 2025) operated only briefly before lander tipped
+- Artemis III descoped to LEO rendezvous tests
+- Artemis IV (first Artemis landing) pushed to early 2028
+- Griffin-1 mission NET July 2026, Falcon Heavy launch, Nobile Crater region
+- Griffin-1 carries FLIP rover, Interlune camera, and 4 NASA CLPS science payloads

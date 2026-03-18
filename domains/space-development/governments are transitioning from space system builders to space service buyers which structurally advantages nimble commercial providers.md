@@ -24,6 +24,12 @@ This transition pattern matters beyond space: it demonstrates how critical infra
 
 DOE Isotope Program's purchase of lunar helium-3 from Interlune extends the government-as-customer model to space resource extraction, with DOE buying the end product rather than funding extraction system development. This follows the pattern of NASA buying ISS cargo/crew services rather than building vehicles.
 
+
+### Additional Evidence (challenge)
+*Source: [[2026-03-18-viper-cancellation-commercial-isru-shift]] | Added: 2026-03-18*
+
+VIPER cancellation shows the transition is not strategic but reactive. Government didn't choose to buy commercial ISRU characterization services—it cancelled its own mission due to cost/schedule failure, and commercial operators filled the gap with different objectives (Interlune mapping helium-3 for commercial purposes, not comprehensive volatiles characterization). The commercial replacements are not service providers fulfilling government requirements; they're independent operators pursuing their own resource interests while government capability is absent.
+
 ---
 
 Relevant Notes:
