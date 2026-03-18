@@ -40,6 +40,12 @@ Nevada Gaming Control Board's January 2026 lawsuit against Polymarket directly c
 
 CFTC's imminent rulemaking signal in February 2026 represents the agency moving from case-by-case enforcement to comprehensive regulatory framework, attempting to establish federal primacy before courts resolve jurisdiction questions
 
+
+### Additional Evidence (challenge)
+*Source: [[2026-01-30-npr-kalshi-19-federal-lawsuits]] | Added: 2026-03-18*
+
+Consumer class action lawsuits alleging prediction markets worsen gambling addiction create political risk independent of legal outcomes. Four class-action suits seeking certification demonstrate that even if prediction markets win federal preemption arguments, the gambling addiction narrative generates political pressure that could constrain operations or invite Congressional intervention. Daniel Wallach (gaming attorney): 'They're engaging in gambling, no matter what they're trying to call it.'
+
 ---
 
 Relevant Notes:
