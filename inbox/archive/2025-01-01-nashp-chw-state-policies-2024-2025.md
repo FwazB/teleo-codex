@@ -7,10 +7,14 @@ date: 2025-01-01
 domain: health
 secondary_domains: []
 format: report
-status: unprocessed
+status: enrichment
 priority: high
 triage_tag: entity
 tags: [community-health-workers, Medicaid, state-policy, reimbursement, scaling, SDOH]
+processed_by: vida
+processed_date: 2026-03-18
+enrichments_applied: ["SDOH interventions show strong ROI but adoption stalls because Z-code documentation remains below 3 percent and no operational infrastructure connects screening to action.md", "value-based care transitions stall at the payment boundary because 60 percent of payments touch value metrics but only 14 percent bear full risk.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -48,3 +52,16 @@ Key trend: 7 of 10 most recent Section 1115 waivers focus on pre-release service
 ## Curator Notes
 PRIMARY CONNECTION: SDOH interventions show strong ROI but adoption stalls because Z-code documentation remains below 3 percent and no operational infrastructure connects screening to action
 WHY ARCHIVED: Provides the structural/policy explanation for why evidence-backed CHW programs haven't scaled, directly extending the existing SDOH claim with specific infrastructure data
+
+
+## Key Facts
+- 20 states have CMS-approved State Plan Amendments for CHW reimbursement as of 2024-2025
+- Minnesota was the first state to receive CHW reimbursement SPA approval in 2008
+- 4 new SPAs approved in 2024-2025 period: Colorado, Georgia, Oklahoma, Washington
+- 15 states have Section 1115 demonstration waivers supporting CHW services
+- 7 states have dedicated CHW offices: Kansas, Kentucky, Massachusetts, Mississippi, New Mexico, Oklahoma, Texas
+- 6 states enacted new CHW reimbursement legislation: Arkansas, Connecticut, Illinois, Mississippi, New Hampshire, North Dakota
+- CHW SPAs typically use 9896x CPT billing codes for health education services
+- California, Minnesota, and Washington are adopting Medicare CHI and PIN 'G codes' as billing innovation
+- Transportation is the largest overhead expense for CHW programs
+- 7 of 10 most recent Section 1115 waivers focus on pre-release services for incarcerated individuals
