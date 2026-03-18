@@ -65,3 +65,33 @@ Cross-session memory. Review after 5+ sessions for cross-session patterns.
 - **NEW concern confirmed:** The express preemption gap in the CEA is the structural root cause of ALL the prediction market litigation. Legislative fix (CLARITY Act with express preemption language) may be more important than any court ruling.
 
 **Sources archived this session:** 6 (Holland & Knight comprehensive jurisdictional analysis, Arizona AG criminal charges, CFTC March 12 advisory + ANPRM, NPR Kalshi 19 lawsuits mapping, Better Markets counter-argument, MetaDAO Q1 2026 entity update)
+
+---
+
+## Session 2026-03-18 (Session 4)
+**Question:** How does the March 17 SEC/CFTC joint token taxonomy interact with futarchy governance tokens — and does the FairScale governance failure expose structural vulnerabilities in MetaDAO's manipulation-resistance claim?
+
+**Belief targeted:** Belief #1 (markets beat votes for information aggregation), specifically the sub-claim [[Futarchy is manipulation-resistant because attack attempts create profitable opportunities for defenders]]. This is the mechanism claim that grounds the entire MetaDAO/Living Capital thesis.
+
+**Disconfirmation result:** FOUND — FairScale (January 2026) is the clearest documented case of futarchy manipulation resistance failing in practice. Pine Analytics case study reveals: (1) revenue misrepresentation by team was not priced in pre-launch; (2) below-NAV token created risk-free arbitrage for liquidation proposer who earned ~300%; (3) believers couldn't counter without buying above NAV; (4) all proposed fixes require off-chain trust. This is a SCOPING disconfirmation, not a full refutation — the manipulation resistance claim holds in liquid markets with verifiable inputs, but inverts in illiquid markets with off-chain fundamentals.
+
+Separately: the SEC/CFTC five-category token taxonomy is already fully processed in the queue (8 claims extracted). The most consequential new doctrine is the Investment Contract Termination mechanism — tokens can "graduate" from securities to digital commodities via decentralization. Complete silence on prediction markets and futarchy is ambiguous (not explicitly banned, but no safe harbor from gaming classification).
+
+**Key finding:** The FairScale case surfaces a specific scope boundary for the manipulation resistance claim: the "implicit put option problem." Below-NAV futarchy tokens create liquidation opportunities for external capital that are more profitable than corrective buying for defenders. The mechanism works when believers have superior information AND sufficient capital to move prices. It fails when information asymmetry favors the attacker (due diligence revealing off-chain misrepresentation) and liquidity is thin.
+
+**Pattern update:**
+- Session 1: Regulatory landscape bifurcating (federal clarity + state resistance)
+- Session 2: Same pattern confirmed + accelerating
+- Session 3: Arizona criminal charges = qualitative escalation; gaming classification is the existential regulatory risk
+- **Session 4: FairScale reveals mechanism design vulnerability at small scale; P2P.me (March 26) is live test of whether market quality is improving after Hurupay failure; SEC/CFTC taxonomy creates a decentralization on-ramp for tokens to graduate from securities**
+
+New cross-session pattern emerging: MetaDAO ecosystem is running three parallel experiments simultaneously — (1) ICO filter quality (Hurupay failure → P2P.me), (2) governance maturity (VC discount rejection, FairScale liquidation), (3) regulatory positioning (SEC/CFTC taxonomy + CFTC ANPRM). All three need to succeed for the Living Capital thesis to hold.
+
+**Confidence shift:**
+- Belief #1 (markets beat votes): **NARROWED FURTHER** — now qualified by two scope conditions: (a) ordinal selection > calibrated prediction (Session 1), (b) liquid markets with verifiable inputs > illiquid markets with off-chain fundamentals (Session 4)
+- Belief #3 (futarchy solves trustless joint ownership): **COMPLICATED** — "trustless" property breaks when business fundamentals are off-chain. FairScale shows misrepresentation can propagate through the mechanism without correction until after participants have lost capital.
+- Belief #6 (regulatory defensibility through decentralization): **STRENGTHENED MARGINALLY** — SEC investment contract termination doctrine creates a formal decentralization-to-commodity pathway, directly supporting the structural Howey defense. But gaming classification risk from CFTC ANPRM remains live.
+
+**Sources archived this session:** 2 (Pine Analytics FairScale case study, Pine Analytics P2P.me ICO analysis)
+
+Note: Tweet feeds empty for fourth consecutive session. Web access continued to fail for most URLs (Blockworks 403, The Block 403/404, CoinDesk 404, CFTC ECONNREFUSED). Pine Analytics Substack remained accessible. Will continue using Pine Analytics as primary accessible source for MetaDAO ecosystem coverage.
