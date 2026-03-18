@@ -23,6 +23,12 @@ SpaceX's Falcon 9 demonstrated the correct approach with booster recovery requir
 
 Blue Origin's New Glenn booster achieved ~3 month turnaround for first reuse attempt (NG-2 Nov 2025 to NG-3 late Feb 2026), with booster designed for 25+ flights. This represents a significantly faster turnaround than Space Shuttle's multi-month refurbishment cycles, suggesting Blue Origin learned from Shuttle's operational failures.
 
+
+### Additional Evidence (extend)
+*Source: [[2026-03-18-new-glenn-ng3-booster-reuse-pending]] | Added: 2026-03-18*
+
+Blue Origin's New Glenn NG-3 mission demonstrates a ~3-month booster turnaround time (Nov 2025 landing to March 2026 relaunch). This is slower than SpaceX's best (<30 days) but faster than early Falcon 9 reuse cycles, providing a new data point on the turnaround spectrum between Space Shuttle (months of refurbishment) and mature SpaceX operations.
+
 ---
 
 Relevant Notes:
