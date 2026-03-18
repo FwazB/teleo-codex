@@ -1,6 +1,38 @@
 # Vida Research Journal
 
-## Session 2026-03-10 — Medicare Advantage, Senior Care & International Benchmarks
+## Session 2026-03-18 (Continuation) — Food-as-Medicine Intervention Taxonomy and Political Economy
+
+**Question:** Does the intervention TYPE within food-as-medicine (produce prescription vs. food pharmacy vs. medically tailored meals) explain the divergent clinical outcomes — and what does the CMS VBID termination mean for the field's funding infrastructure?
+
+**Belief targeted:** Belief 2 (non-clinical determinants are intervenable) — specifically testing whether "better" FIM intervention types rescue the food-as-medicine clinical outcomes thesis that Session 1 challenged.
+
+**Disconfirmation result:** The intervention-type hypothesis FAILS. Medically tailored meals — the most intensive FIM intervention, with pre-prepared food delivered to patients' homes PLUS dietitian counseling — also show null HbA1c improvement in a controlled trial (Maryland pilot, JGIM 2024: -0.7% vs. -0.6%, not significant). The simulation-vs-RCT gap is not resolved by increasing intervention intensity. Two controlled trials, two intervention types, same null glycemic finding.
+
+However: a new complicating factor emerged. The control group in the Maryland MTM pilot received MORE medication optimization than the treatment group — suggesting medical management may be more glycemically impactful than food delivery in the short term. The MTM may be producing real benefit but the comparison arm is also improving through a different pathway.
+
+**Key finding:** The food-as-medicine field has a fundamental taxonomy problem. "Food is medicine" simultaneously means:
+1. Diet quality is causally important for health outcomes (strong evidence)
+2. Produce voucher programs improve clinical outcomes (weak-to-null RCT evidence)
+3. Medically tailored meals reduce hospitalizations in complex patients (strong observational, weak RCT for glycemic outcomes)
+4. Food-as-medicine programs advance health equity by reducing food insecurity (consistent evidence)
+
+These four claims have DIFFERENT evidence standards and DIFFERENT target outcomes. The KB has been treating them as one claim. They need to be disaggregated.
+
+**Critical policy event:** CMS VBID model terminated end of 2025. VBID was the primary payment vehicle for food benefits in Medicare Advantage for low-income enrollees. The SSBCI replacement pathway excludes socioeconomic eligibility criteria — effectively removing food-as-medicine access for the core target population. The Trump administration announced the most rhetorically food-forward dietary guidelines in history (January 2026) ONE WEEK after VBID ended. Peak rhetoric, contracting infrastructure.
+
+**Pattern update:** FIVE sessions (including both March 18 sessions) now confirm the same meta-pattern: the gap between VBC/FIM/non-clinical intervention THEORY and PRACTICE. Session 1-3: VBC payment alignment doesn't automatically create prevention incentives. Session 4 (March 18 Session 1): identifying non-clinical determinants doesn't mean intervening on them improves outcomes. Session 5 (March 18 Session 2): even the most intensive food intervention type (MTM) fails to show glycemic improvement in controlled settings. The pattern is not convergence — it's accumulation of disconfirmatory evidence.
+
+**New pattern: Selection bias as the unifying explanation across FIM evidence.** Programs showing dramatic results (Geisinger n=37, Recipe4Health) are self-selected populations. RCTs enroll everyone. The control groups also improve significantly. This suggests: food interventions may work for the motivated subset, but population-level impact is smaller than pilot programs suggest. This parallels the clinical AI story: adoption metrics (80% of physicians have access) vs. active daily use (much lower). Access ≠ engagement ≠ outcomes.
+
+**Confidence shift:**
+- Belief 2 (non-clinical determinants): **FURTHER COMPLICATED** — two controlled FIM trials (JAMA Doyle RCT + Maryland MTM pilot) both show null glycemic improvement. The 80-90% non-clinical determinant claim stands as a correlational diagnosis. The intervenability is weaker than assumed even for the most intensive single-factor intervention. The KB claim needs scope qualification distinguishing: (a) observational correlation between food insecurity and outcomes [strong], (b) clinical effect of resolving food insecurity on outcomes [weak in RCTs], (c) population-level health equity improvement from FIM [moderate, better evidence for diet quality than clinical outcomes].
+- Belief 3 (structural misalignment): **Extended** — VBID termination is the clearest example yet of payment infrastructure contracting while rhetorical support peaks. The structural misalignment pattern applies not just to VBC/GLP-1s but to food-as-medicine funding. MAHA is using "food not drugs" rhetoric while the payment mechanism for food benefits disappears.
+
+**Sources archived:** 7 (HHS FIM landscape summary, CMS VBID termination, Trump dietary guidelines reset, AHA FIM systematic review, Health Affairs MTM modeling pair, Maryland MTM pilot RCT, Diabetes Care produce prescription critique, APHA FIM equity report, NASHP CHW policy update)
+
+**Extraction candidates:** 4 claims: (1) FIM intervention taxonomy with stratified evidence, (2) null MTM glycemic result pattern across two controlled trials, (3) VBID termination removes low-income MA food benefit access, (4) equity-vs-clinical outcome distinction for FIM policy justification
+
+## Session 2026-03-18 — Behavioral Health Infrastructure: What Actually Works at Scale?
 
 **Question:** How did Medicare Advantage become the dominant US healthcare payment structure, what are its actual economics (efficiency vs. gaming), and how does the US senior care system compare to international alternatives?
 
