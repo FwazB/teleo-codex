@@ -27,6 +27,12 @@ The investment implication is that ISRU businesses should be evaluated not again
 
 Helium-3 extraction avoids the launch cost competition problem that threatens water-for-propellant economics because helium-3's terrestrial scarcity and quantum computing demand create a market where lunar extraction competes against constrained Earth supply rather than against launch services. This suggests resources with high Earth-side value and limited terrestrial supply may be more economically viable than resources primarily valuable for in-space use.
 
+
+### Additional Evidence (extend)
+*Source: [[2026-03-18-spacenews-lunar-economy-resources-reactors]] | Added: 2026-03-18*
+
+The helium-3 quantum computing demand creates a case where lunar resources have Earth-side markets that launch cost reductions cannot compete with, because the resource literally doesn't exist on Earth in sufficient quantities. This represents a boundary condition where the paradox doesn't apply: when the resource is unavailable terrestrially, launch costs only affect the extraction economics, not the market viability.
+
 ---
 
 Relevant Notes:
