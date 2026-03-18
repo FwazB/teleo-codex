@@ -73,7 +73,7 @@ BALANCE Model's manufacturer-funded lifestyle support requirement directly addre
 
 
 ### Additional Evidence (extend)
-*Source: [[2025-12-01-who-glp1-guidelines-behavioral-therapy-combination]] | Added: 2026-03-18*
+*Source: 2025-12-01-who-glp1-guidelines-behavioral-therapy-combination | Added: 2026-03-18*
 
 WHO's conditional recommendation requiring behavioral therapy combination provides international regulatory support for adherence interventions. The guideline explicitly states GLP-1s should be 'combined with intensive behavioral therapy to maximize and sustain benefits'—directly addressing the persistence problem by making behavioral support the standard of care rather than an optional add-on.
 
