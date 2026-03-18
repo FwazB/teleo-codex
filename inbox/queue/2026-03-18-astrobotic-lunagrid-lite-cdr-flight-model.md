@@ -7,9 +7,13 @@ date: 2025-08-20
 domain: space-development
 secondary_domains: []
 format: press-release
-status: unprocessed
+status: enrichment
 priority: high
 tags: [lunar-power, lunagrid, astrobotic, infrastructure, isru-enabler, power-constraint]
+processed_by: astra
+processed_date: 2026-03-18
+enrichments_applied: ["power is the binding constraint on all space operations because every capability from ISRU to manufacturing to life support is power-limited.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -58,3 +62,15 @@ Astrobotic announced in August 2025 that LunaGrid-Lite completed Critical Design
 PRIMARY CONNECTION: [[power is the binding constraint on all space operations because every capability from ISRU to manufacturing to life support is power-limited]]
 WHY ARCHIVED: Direct evidence of commercial lunar power infrastructure progress; critical prerequisite for He-3 extraction and other surface ISRU; the 1kW→50kW scaling timeline is a key constraint on commercial lunar operations
 EXTRACTION HINT: The key insight is the scaling gap — 1kW demo (2026) vs. extraction-scale requirements (~1 MW+). This creates a timeline tension: Interlune's 2029 pilot plant would need more power than LunaGrid can deliver by then unless nuclear power (fission surface power) supplements the solar system.
+
+
+## Key Facts
+- LunaGrid-Lite CDR completed August 2025
+- LunaGrid-Lite will transmit 1 kW over 500m of cable
+- LunaGrid-Lite deployment target: mid-2026
+- NASA contract value for LunaGrid-Lite: $34.6M
+- LunaGrid VSAT planned for 2028 with 10 kW capacity at lunar south pole
+- LunaGrid VSAT-XL planned for 50 kW capacity (timeline unspecified)
+- Honda partnership for regenerative fuel cells to survive 14-day lunar night
+- System Integration Review (SIR) planned for Q4 2025
+- Flight-ready target: Q2 2026
