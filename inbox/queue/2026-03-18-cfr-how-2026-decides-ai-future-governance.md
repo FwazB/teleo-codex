@@ -7,9 +7,13 @@ date: 2026-03-18
 domain: ai-alignment
 secondary_domains: []
 format: article
-status: unprocessed
+status: enrichment
 priority: medium
 tags: [governance, international-coordination, EU-AI-Act, enforcement, geopolitics, 2026-inflection]
+processed_by: theseus
+processed_date: 2026-03-18
+enrichments_applied: ["AI development is a critical juncture in institutional history where the mismatch between capabilities and governance creates a window for transformation.md", "compute export controls are the most impactful AI governance mechanism but target geopolitical competition not safety leaving capability development unconstrained.md", "only binding regulation with enforcement teeth changes frontier AI lab behavior because every voluntary commitment has been eroded abandoned or made conditional on competitor behavior when commercially inconvenient.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -61,3 +65,11 @@ PRIMARY CONNECTION: [[AI development is a critical juncture in institutional his
 WHY ARCHIVED: Provides establishment policy view on 2026 AI governance landscape. Most valuable for confirming the international coordination failure (binding agreements unlikely). The legal accountability gap for autonomous AI decisions may be worth extracting.
 
 EXTRACTION HINT: Use for evidence enrichment on coordination gap claims. The legal accountability claim ("autonomous AI, no human author") may be worth extracting if not already in KB.
+
+
+## Key Facts
+- EU AI Act penalties: up to €35 million or 7% of global turnover
+- China amended Cybersecurity Law in 2026 emphasizing state oversight
+- US 'One Big Beautiful Bill Act' appropriates billions for Pentagon AI priorities
+- US state-level AI rules taking effect across 2026
+- Michael Horowitz (CFR fellow) states 'large-scale binding international agreements on AI governance are unlikely in 2026'

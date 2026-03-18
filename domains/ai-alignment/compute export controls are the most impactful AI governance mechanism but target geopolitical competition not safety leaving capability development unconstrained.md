@@ -24,6 +24,12 @@ This creates a structural asymmetry: the most effective governance mechanism add
 
 For alignment, this means the governance infrastructure that exists (export controls) is misaligned with the governance infrastructure that's needed (safety requirements). The state has demonstrated it CAN govern AI development through binding mechanisms — it chooses to govern distribution, not safety.
 
+
+### Additional Evidence (extend)
+*Source: [[2026-03-18-cfr-how-2026-decides-ai-future-governance]] | Added: 2026-03-18*
+
+The CFR article confirms diverging governance philosophies between democracies and authoritarian systems, with China's amended Cybersecurity Law emphasizing state oversight while the US pursues standard-setting body engagement. Horowitz notes the US 'must engage in standard-setting bodies to counter China's AI governance influence,' indicating that the most active governance is competitive positioning rather than safety coordination.
+
 ---
 
 Relevant Notes:
