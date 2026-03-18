@@ -7,10 +7,14 @@ date: 2025-10-17
 domain: entertainment
 secondary_domains: [cultural-dynamics, collective-intelligence]
 format: essay
-status: unprocessed
+status: null-result
 priority: high
 triage_tag: claim
 tags: [scp-foundation, collaborative-fiction, quality-control, community-governance, narrative-coherence, worldbuilding]
+processed_by: clay
+processed_date: 2026-03-18
+extraction_model: "anthropic/claude-sonnet-4.5"
+extraction_notes: "LLM returned 2 claims, 2 rejected by validator"
 ---
 
 ## Content
@@ -46,3 +50,13 @@ Analysis of the SCP Foundation as the largest collaborative writing project in h
 ## Curator Notes
 PRIMARY CONNECTION: community governance over IP production quality (Session 5 research theme)
 WHY ARCHIVED: SCP Foundation provides the longest-running, largest-scale case study of community-governed narrative production. Directly challenges or extends the four-tier governance spectrum from Session 5 by adding a "protocol + voting" model.
+
+
+## Key Facts
+- SCP Foundation has ~9,800 SCP objects as of 2025
+- SCP Foundation has 6,300+ Foundation Tales
+- SCP Foundation operates across 16 language branches
+- SCP Foundation has operated for 18 years (2007-2025)
+- American Journalism article in 2022 suggested SCP may be the largest collaborative writing project in history
+- SCP submissions below -10 community votes are deleted
+- SCP formalized rigorous editing process by 2009
