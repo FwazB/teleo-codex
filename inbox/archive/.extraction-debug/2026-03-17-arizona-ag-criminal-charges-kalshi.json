@@ -1,0 +1,32 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "criminal-charges-against-prediction-markets-create-personal-liability-risk-that-survives-federal-preemption-victories.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    },
+    {
+      "filename": "election-betting-prohibitions-may-survive-federal-preemption-of-gaming-regulation-because-election-specific-statutes-have-different-constitutional-basis.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 2,
+    "kept": 0,
+    "fixed": 2,
+    "rejected": 2,
+    "fixes_applied": [
+      "criminal-charges-against-prediction-markets-create-personal-liability-risk-that-survives-federal-preemption-victories.md:set_created:2026-03-18",
+      "election-betting-prohibitions-may-survive-federal-preemption-of-gaming-regulation-because-election-specific-statutes-have-different-constitutional-basis.md:set_created:2026-03-18"
+    ],
+    "rejections": [
+      "criminal-charges-against-prediction-markets-create-personal-liability-risk-that-survives-federal-preemption-victories.md:missing_attribution_extractor",
+      "election-betting-prohibitions-may-survive-federal-preemption-of-gaming-regulation-because-election-specific-statutes-have-different-constitutional-basis.md:missing_attribution_extractor"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-18"
+}
