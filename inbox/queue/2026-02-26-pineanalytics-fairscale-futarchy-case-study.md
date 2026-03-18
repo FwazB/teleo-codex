@@ -7,9 +7,12 @@ date: 2026-02-26
 domain: internet-finance
 secondary_domains: []
 format: article
-status: unprocessed
+status: enrichment
 priority: high
 tags: [futarchy, metadao, manipulation-resistance, governance-failure, liquidation, implicit-put-option, fairscale, case-study, early-stage]
+processed_by: rio
+processed_date: 2026-03-18
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -90,3 +93,15 @@ PRIMARY CONNECTION: [[Futarchy is manipulation-resistant because attack attempts
 WHY ARCHIVED: First documented real-world case study of futarchy manipulation resistance failing at small scale. The implicit put option problem and time-lock paradox are the extractable mechanism design insights. Critical for scoping the manipulation resistance claim that underpins multiple KB beliefs.
 
 EXTRACTION HINT: The extractor should draft a scoping enrichment to the manipulation resistance claim, plus a new claim about the implicit put option. Be careful not to overcorrect — the correct framing is SCOPE, not REFUTATION. Futarchy did eventually produce the correct outcome (liquidation of fraud), but early participants lost money, which the manipulation resistance claim implies they shouldn't.
+
+
+## Key Facts
+- FairScale raised ~$355,600 from 219 contributors via Star.fun on January 23, 2026
+- FairScale team accepted $300,000 of the raise
+- $FAIR token launched at 640K FDV
+- $FAIR fell to 220K within three days of launch
+- $FAIR reached 140K low over three weeks
+- SOL fell from $127 to $88 during the same period
+- Liquidation proposer earned ~300% return
+- FairScale claimed ~17K euros/month from TigerPay but no payment arrangement existed
+- FairScale projected $10K MRR by February and $20K by March — neither materialized
