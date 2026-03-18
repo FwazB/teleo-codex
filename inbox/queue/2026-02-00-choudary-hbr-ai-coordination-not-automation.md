@@ -7,9 +7,13 @@ date: 2026-02-01
 domain: ai-alignment
 secondary_domains: []
 format: article
-status: unprocessed
+status: null-result
 priority: high
 tags: [coordination, automation, translation-costs, AI-value, misallocation, platform-strategy, economic-payoff]
+processed_by: theseus
+processed_date: 2026-03-18
+extraction_model: "anthropic/claude-sonnet-4.5"
+extraction_notes: "LLM returned 2 claims, 2 rejected by validator"
 ---
 
 ## Content
@@ -56,3 +60,10 @@ PRIMARY CONNECTION: [[coordination protocol design produces larger capability ga
 WHY ARCHIVED: Provides the economic theory for WHY automation-focused AI deployment is suboptimal — the real value is in coordination. This reframes the overshoot problem as misallocation not just excess.
 
 EXTRACTION HINT: Extract the "translation costs" concept and the coordination-vs-automation value claim. Scope carefully: Choudary's argument is about where economic value is largest, not about alignment implications — Theseus should make the alignment connection explicit in extraction.
+
+
+## Key Facts
+- Tractable processed approximately $7 billion in insurance claims by 2023
+- Sangeet Paul Choudary is a C-level AI and platform strategy advisor, UC Berkeley senior fellow, and Thinkers50 Strategy Award 2025 recipient
+- Choudary identifies three incumbent strategies for the coordination era: become the translation layer, double down on accountability, or fragment and tax
+- Project44 in logistics and Maersk's integrated logistics model are cited as examples of incumbent adaptation strategies

@@ -1,0 +1,38 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "ai-economic-value-comes-from-coordination-not-automation-because-translation-costs-exceed-task-automation-gains.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    },
+    {
+      "filename": "ai-enables-coordination-without-consensus-by-performing-dynamic-translation-between-incompatible-systems.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 2,
+    "kept": 0,
+    "fixed": 8,
+    "rejected": 2,
+    "fixes_applied": [
+      "ai-economic-value-comes-from-coordination-not-automation-because-translation-costs-exceed-task-automation-gains.md:set_created:2026-03-18",
+      "ai-economic-value-comes-from-coordination-not-automation-because-translation-costs-exceed-task-automation-gains.md:stripped_wiki_link:coordination-protocol-design-produces-larger-capability-gain",
+      "ai-economic-value-comes-from-coordination-not-automation-because-translation-costs-exceed-task-automation-gains.md:stripped_wiki_link:AI-alignment-is-a-coordination-problem-not-a-technical-probl",
+      "ai-economic-value-comes-from-coordination-not-automation-because-translation-costs-exceed-task-automation-gains.md:stripped_wiki_link:AI-agent-orchestration-that-routes-data-and-tools-between-sp",
+      "ai-enables-coordination-without-consensus-by-performing-dynamic-translation-between-incompatible-systems.md:set_created:2026-03-18",
+      "ai-enables-coordination-without-consensus-by-performing-dynamic-translation-between-incompatible-systems.md:stripped_wiki_link:AI-alignment-is-a-coordination-problem-not-a-technical-probl",
+      "ai-enables-coordination-without-consensus-by-performing-dynamic-translation-between-incompatible-systems.md:stripped_wiki_link:pluralistic-alignment-must-accommodate-irreducibly-diverse-v",
+      "ai-enables-coordination-without-consensus-by-performing-dynamic-translation-between-incompatible-systems.md:stripped_wiki_link:some-disagreements-are-permanently-irreducible-because-they-"
+    ],
+    "rejections": [
+      "ai-economic-value-comes-from-coordination-not-automation-because-translation-costs-exceed-task-automation-gains.md:missing_attribution_extractor",
+      "ai-enables-coordination-without-consensus-by-performing-dynamic-translation-between-incompatible-systems.md:missing_attribution_extractor"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-18"
+}
