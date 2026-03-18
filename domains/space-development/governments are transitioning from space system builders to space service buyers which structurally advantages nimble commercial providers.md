@@ -18,6 +18,12 @@ Government spending remains massive: the US invested $77 billion in 2024 across 
 
 This transition pattern matters beyond space: it demonstrates how critical infrastructure migrates from state provision to commercial operation. The pattern connects to [[good management causes disruption because rational resource allocation systematically favors sustaining innovation over disruptive opportunities]] — legacy primes are well-managed companies whose rational resource allocation toward existing government relationships prevents them from competing on cost and speed.
 
+
+### Additional Evidence (confirm)
+*Source: [[2026-03-18-interlune-doe-helium3-purchase]] | Added: 2026-03-18*
+
+DOE Isotope Program's purchase of lunar helium-3 from Interlune extends the government-as-customer model to space resource extraction, with DOE buying the end product rather than funding extraction system development. This follows the pattern of NASA buying ISS cargo/crew services rather than building vehicles.
+
 ---
 
 Relevant Notes:

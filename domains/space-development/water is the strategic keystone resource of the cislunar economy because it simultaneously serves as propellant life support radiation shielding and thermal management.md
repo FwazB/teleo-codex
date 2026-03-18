@@ -18,6 +18,12 @@ The strategic implication: whoever controls water extraction at the lunar south 
 
 This creates a strategic concentration risk: the most critical resource for the cislunar economy is located in a geographically constrained region (lunar south pole permanently shadowed craters) where multiple nations are targeting landing sites. This mirrors terrestrial resource concentration dynamics — [[space governance gaps are widening not narrowing because technology advances exponentially while institutional design advances linearly]] — but in a domain where no established resource rights framework exists.
 
+
+### Additional Evidence (challenge)
+*Source: [[2026-03-18-interlune-doe-helium3-purchase]] | Added: 2026-03-18*
+
+Interlune's DOE contract for helium-3 delivery by 2029 and Bluefors contract for 1,000 liters annually (~$300M value) demonstrate that helium-3 may achieve commercial viability before water because it has immediate high-value terrestrial customers (quantum computing coolant) willing to pay extraction-justifying prices, while water faces competition from falling Earth launch costs for in-space applications.
+
 ---
 
 Relevant Notes:
