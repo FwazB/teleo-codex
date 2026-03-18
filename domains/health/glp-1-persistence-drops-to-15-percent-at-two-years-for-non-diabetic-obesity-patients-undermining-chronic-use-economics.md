@@ -83,6 +83,12 @@ WHO's conditional recommendation requiring behavioral therapy combination provid
 
 Weight regain data shows that even among patients who complete treatment, GLP-1 alone produces 8.7 kg regain (vs 7.6 kg placebo) while GLP-1 + exercise produces only 3.5 kg regain. This means low persistence may be economically rational for patients if the medication alone doesn't create lasting value—the 15% two-year persistence rate may reflect patients discovering that medication without lifestyle change produces temporary results.
 
+
+### Additional Evidence (extend)
+*Source: [[2026-01-13-aon-glp1-employer-cost-savings-cancer-reduction]] | Added: 2026-03-18*
+
+Aon data shows the 80%+ adherent cohort captures dramatically stronger cost reductions (9 percentage points lower for diabetes, 7 points for weight loss), confirming that adherence is the binding variable for economic viability. The adherence-dependent savings pattern means low persistence rates eliminate cost-effectiveness even when clinical benefits exist.
+
 ---
 
 Relevant Notes:

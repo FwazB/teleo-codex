@@ -43,6 +43,12 @@ The source does not provide granular income-stratified discontinuation rates, so
 
 The Trump Administration deal establishes a $50/month out-of-pocket maximum for Medicare beneficiaries, explicitly targeting affordability as a persistence barrier. The $245/month Medicare price (down from ~$1,350) combined with the OOP cap is designed to address the affordability-driven discontinuation pattern observed in lower-income populations.
 
+
+### Additional Evidence (confirm)
+*Source: [[2026-01-13-aon-glp1-employer-cost-savings-cancer-reduction]] | Added: 2026-03-18*
+
+Aon's commercial claims data (employer-sponsored insurance) shows strong adherence effects, but the sample is biased toward higher-income employed populations. The fact that even in this relatively advantaged cohort, adherence is the key determinant of cost-effectiveness supports the claim that affordability barriers in lower-income populations would be even more binding.
+
 ---
 
 Relevant Notes:

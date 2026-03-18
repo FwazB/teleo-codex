@@ -101,6 +101,12 @@ If GLP-1 + exercise produces durable weight maintenance (3.5 kg regain vs 8.7 kg
 
 Value in Health modeling study shows Medicare saves $715M over 10 years with comprehensive semaglutide access across all indications, challenging the universal inflationary framing. The distinction is payment structure: risk-bearing integrated payers can be net positive while fragmented systems remain inflationary. T2D savings ($892M) exceed obesity costs ($205M) when multi-indication benefits compound.
 
+
+### Additional Evidence (challenge)
+*Source: [[2026-01-13-aon-glp1-employer-cost-savings-cancer-reduction]] | Added: 2026-03-18*
+
+Aon's temporal cost analysis shows medical costs rise 23% in year 1 but grow only 2% after 12 months (vs 6% for non-users), with diabetes patients showing 6-9 percentage point lower cost growth at 30 months. This suggests the 'inflationary through 2035' claim may only apply to short-term payers, while long-term risk-bearers see net savings.
+
 ---
 
 Relevant Notes:
