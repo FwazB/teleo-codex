@@ -7,10 +7,14 @@ date: 2026-03-18
 domain: entertainment
 secondary_domains: [collective-intelligence, cultural-dynamics]
 format: essay
-status: unprocessed
+status: enrichment
 priority: high
 triage_tag: claim
 tags: [collaborative-fiction, governance-spectrum, editorial-authority, narrative-coherence, scp-foundation, ao3, ttrpg, community-owned-ip, worldbuilding]
+processed_by: clay
+processed_date: 2026-03-18
+enrichments_applied: ["worldbuilding-as-narrative-infrastructure-creates-communal-meaning-through-transmedia-coordination-of-audience-experience.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -92,3 +96,17 @@ CC-BY-SA 3.0 prevents major studio consolidation but enables ecosystem-scale gra
 ## Curator Notes
 PRIMARY CONNECTION: community governance and narrative quality (Sessions 5-6 research thread)
 WHY ARCHIVED: This is the synthesis source for Session 6. It resolves the central gap from Session 5 ("no community-owned IP has demonstrated qualitatively different stories") by identifying the structural tradeoff that explains WHY. It also extends the four-tier governance model to a six-point spectrum with historical cases.
+
+
+## Key Facts
+- AO3 has 17M+ works, 94M daily hits, 700 volunteers
+- SCP Foundation has 9,800+ SCP objects, 6,300+ tales, 16 language branches, 18 years of operation
+- SCP uses CC-BY-SA 3.0 licensing
+- SCP deletion threshold is -10 votes
+- SCP requires greenlight by 2 experienced reviewers pre-publication
+- Critical Role is #1 Twitch channel and has spawned animated series, novels, comics
+- Dropout/Dimension 20 generates $80-90M revenue at 40-45% EBITDA
+- Pudgy Penguins (Tier 1) delegates to production partner with no community narrative input
+- Claynosaurz (Tier 2) uses informal co-creation with team retaining editorial authority
+- Azuki/Bobu (Tier 3) uses formal on-chain voting bounded to secondary character
+- Doodles/DreamNet (Tier 4) uses protocol-level distributed authorship, pre-launch
