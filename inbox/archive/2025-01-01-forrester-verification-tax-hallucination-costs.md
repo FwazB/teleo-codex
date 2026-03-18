@@ -7,11 +7,15 @@ date: 2025-01-01
 domain: ai-alignment
 secondary_domains: [internet-finance]
 format: essay
-status: unprocessed
+status: null-result
 priority: high
 triage_tag: claim
 tags: [verification-tax, hallucination-costs, productivity-paradox, human-oversight, economic-incentives]
 flagged_for_rio: ["$67.4B in global hallucination losses — economic data on AI reliability costs"]
+processed_by: theseus
+processed_date: 2026-03-18
+extraction_model: "anthropic/claude-sonnet-4.5"
+extraction_notes: "LLM returned 2 claims, 2 rejected by validator"
 ---
 
 ## Content
@@ -50,3 +54,15 @@ Synthesis of multiple data points on the economic cost of verifying AI outputs:
 ## Curator Notes
 PRIMARY CONNECTION: scalable oversight degrades rapidly as capability gaps grow with debate achieving only 50 percent success at moderate gaps
 WHY ARCHIVED: Provides ECONOMIC data on oversight costs that complement the theoretical oversight degradation claim. The verification tax concept bridges the technical finding (oversight degrades) to economic consequences (verification costs compound).
+
+
+## Key Facts
+- Forrester Research (2025): $14,200/employee/year in hallucination mitigation costs
+- Microsoft (2025): 4.3 hours/week average verification time for knowledge workers
+- Forbes (2024): 77% of employees report AI increased workloads and hampered productivity
+- $67.4 billion in global losses from AI hallucinations in 2024
+- Hallucination detection tools market grew 318% between 2023-2025
+- 76% of enterprises run human-in-the-loop processes to catch hallucinations
+- 47% of enterprise AI users made major decisions based on potentially inaccurate AI content
+- Forrester estimates 22% decrease in productivity due to manual verification overhead
+- 95% of organizations see no measurable returns on AI investments (MIT Media Lab)
