@@ -1,0 +1,44 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "prediction-market-state-federal-jurisdiction-crisis-will-reach-supreme-court-because-district-courts-reached-irreconcilable-conclusions-on-event-contract-preemption.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    },
+    {
+      "filename": "prediction-market-jurisdiction-precedent-determines-whether-futarchy-governance-markets-face-state-gaming-regulation-because-sports-contracts-are-the-test-case-for-all-event-contracts.md",
+      "issues": [
+        "no_frontmatter"
+      ]
+    },
+    {
+      "filename": "post-loper-light-de-novo-judicial-review-increases-prediction-market-jurisdiction-uncertainty-because-courts-no-longer-defer-to-cftc-interpretation.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 3,
+    "kept": 0,
+    "fixed": 7,
+    "rejected": 3,
+    "fixes_applied": [
+      "prediction-market-state-federal-jurisdiction-crisis-will-reach-supreme-court-because-district-courts-reached-irreconcilable-conclusions-on-event-contract-preemption.md:set_created:2026-03-18",
+      "prediction-market-state-federal-jurisdiction-crisis-will-reach-supreme-court-because-district-courts-reached-irreconcilable-conclusions-on-event-contract-preemption.md:stripped_wiki_link:polymarket-achieved-us-regulatory-legitimacy-through-qcx-acq",
+      "prediction-market-state-federal-jurisdiction-crisis-will-reach-supreme-court-because-district-courts-reached-irreconcilable-conclusions-on-event-contract-preemption.md:stripped_wiki_link:Polymarket vindicated prediction markets over polling in 202",
+      "prediction-market-jurisdiction-precedent-determines-whether-futarchy-governance-markets-face-state-gaming-regulation-because-sports-contracts-are-the-test-case-for-all-event-contracts.md:set_created:2026-03-18",
+      "prediction-market-jurisdiction-precedent-determines-whether-futarchy-governance-markets-face-state-gaming-regulation-because-sports-contracts-are-the-test-case-for-all-event-contracts.md:stripped_wiki_link:futarchy-governed entities are structurally not securities b",
+      "prediction-market-jurisdiction-precedent-determines-whether-futarchy-governance-markets-face-state-gaming-regulation-because-sports-contracts-are-the-test-case-for-all-event-contracts.md:stripped_wiki_link:Living Capital vehicles likely fail the Howey test for secur",
+      "post-loper-light-de-novo-judicial-review-increases-prediction-market-jurisdiction-uncertainty-because-courts-no-longer-defer-to-cftc-interpretation.md:set_created:2026-03-18"
+    ],
+    "rejections": [
+      "prediction-market-state-federal-jurisdiction-crisis-will-reach-supreme-court-because-district-courts-reached-irreconcilable-conclusions-on-event-contract-preemption.md:missing_attribution_extractor",
+      "prediction-market-jurisdiction-precedent-determines-whether-futarchy-governance-markets-face-state-gaming-regulation-because-sports-contracts-are-the-test-case-for-all-event-contracts.md:no_frontmatter",
+      "post-loper-light-de-novo-judicial-review-increases-prediction-market-jurisdiction-uncertainty-because-courts-no-longer-defer-to-cftc-interpretation.md:missing_attribution_extractor"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-18"
+}

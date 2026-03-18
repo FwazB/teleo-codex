@@ -18,6 +18,12 @@ This flywheel structure illustrates why [[proxy inertia is the most reliable pre
 
 The question for the space industry is not whether SpaceX will be dominant but whether any competitor can build a comparably integrated system before the lead becomes insurmountable. The pattern matches [[good management causes disruption because rational resource allocation systematically favors sustaining innovation over disruptive opportunities]] — incumbent launch providers are well-managed companies making rational decisions that systematically prevent them from competing with SpaceX's architecture.
 
+
+### Additional Evidence (challenge)
+*Source: [[2026-03-18-blue-origin-ng3-booster-reuse]] | Added: 2026-03-18*
+
+Blue Origin's patient capital model ($14B+ Bezos investment) produced a second operational reusable heavy-lift provider with successful booster landing on only 2nd orbital attempt (NG-2) and first reuse attempt at ~3 month turnaround (NG-3). The booster is designed for 25+ flights, approaching Falcon 9's operational reuse economics. This demonstrates that sustained capital investment without revenue pressure can produce competitive reusable launch capability, challenging the necessity of SpaceX's specific vertical integration model.
+
 ---
 
 Relevant Notes:

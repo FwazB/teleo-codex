@@ -67,6 +67,10 @@ The futarchy governance protocol on Solana. Implements decision markets through 
 - **2024-08-31** — Passed proposal to enter services agreement with Organization Technology LLC, creating US entity vehicle for paying contributors with $1.378M annualized burn rate. Entity owns no IP (all owned by MetaDAO LLC) and cannot encumber MetaDAO LLC. Agreement cancellable with 30-day notice or immediately for material breach.
 - **2024-03-19** — Colosseum proposes $250,000 OTC acquisition of META with TWAP-based pricing (market price up to $850, voided above $1,200), 20% immediate unlock and 80% 12-month linear vest. Proposal passed 2024-03-24. Includes commitment to sponsor DAO track ($50-80K prize pool) in next Solana hackathon after Renaissance at no cost to MetaDAO.
 - **2024-03-19** — Colosseum proposed $250,000 OTC acquisition of META tokens with dynamic pricing (TWAP-based up to $850, void above $1,200) and 12-month vesting structure; proposal passed 2024-03-24
+- **2026-02-07** — [[metadao-hurupay-ico-failure]] First ICO failure: Hurupay failed to reach $3M minimum, full refunds issued
+- **2026-02** — Community rejected via futarchy a $6M OTC deal offering VCs 30% discount on META tokens; rejection triggered 16% price surge
+- **2026-03-26** — P2P.me ICO scheduled, targeting $6M raise
+- **2026-02-07** — [[metadao-hurupay-ico-failure]] Failed: First ICO failure, Hurupay did not reach $3M minimum despite $7.2M monthly volume
 ## Key Decisions
 | Date | Proposal | Proposer | Category | Outcome |
 |------|----------|----------|----------|---------|

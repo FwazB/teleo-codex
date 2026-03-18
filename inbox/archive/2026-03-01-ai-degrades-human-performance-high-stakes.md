@@ -7,11 +7,15 @@ date: 2026-03-01
 domain: ai-alignment
 secondary_domains: [health]
 format: essay
-status: unprocessed
+status: null-result
 priority: high
 triage_tag: claim
 tags: [human-ai-performance, high-stakes, degradation, nursing, aviation, nuclear, joint-activity-testing]
 flagged_for_vida: ["450 nursing students/nurses tested with AI in ICU cases — performance degrades 96-120% when AI predictions mislead"]
+processed_by: theseus
+processed_date: 2026-03-18
+extraction_model: "anthropic/claude-sonnet-4.5"
+extraction_notes: "LLM returned 3 claims, 3 rejected by validator"
 ---
 
 ## Content
@@ -63,3 +67,10 @@ Cross-domain analysis of how AI degrades human performance in critical settings:
 ## Curator Notes
 PRIMARY CONNECTION: human-in-the-loop clinical AI degrades to worse-than-AI-alone because physicians both de-skill from reliance and introduce errors when overriding correct outputs
 WHY ARCHIVED: Extends our existing clinical AI degradation claim with cross-domain evidence (nursing, aviation, nuclear) and quantifies the asymmetric risk profile. The cognitive restructuring mechanism is a novel finding.
+
+
+## Key Facts
+- 450 nursing students and licensed nurses participated in ICU case review study with four AI configurations
+- AI weather monitoring in aviation missed microbursts during landing, doubling crew workload and halving preparation time
+- Nuclear energy AI warning systems misclassified gradual coolant pressure drops as benign, leading to cascading subsystem failures
+- Study tested four AI configurations: no assistance, predictions only, predictions plus annotations, and full AI support
