@@ -1,0 +1,38 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "ai-mediated-community-narrative-governance-shifts-quality-determination-from-editorial-vision-to-market-reception.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    },
+    {
+      "filename": "community-narrative-governance-evolved-from-representative-voting-to-contribution-reception-economics.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 2,
+    "kept": 0,
+    "fixed": 8,
+    "rejected": 2,
+    "fixes_applied": [
+      "ai-mediated-community-narrative-governance-shifts-quality-determination-from-editorial-vision-to-market-reception.md:set_created:2026-03-16",
+      "ai-mediated-community-narrative-governance-shifts-quality-determination-from-editorial-vision-to-market-reception.md:stripped_wiki_link:meme-propagation-selects-for-simplicity-novelty-and-conformi",
+      "ai-mediated-community-narrative-governance-shifts-quality-determination-from-editorial-vision-to-market-reception.md:stripped_wiki_link:consumer-definition-of-quality-is-fluid-and-revealed-through",
+      "ai-mediated-community-narrative-governance-shifts-quality-determination-from-editorial-vision-to-market-reception.md:stripped_wiki_link:the-internet-as-cognitive-environment-structurally-opposes-m",
+      "community-narrative-governance-evolved-from-representative-voting-to-contribution-reception-economics.md:set_created:2026-03-16",
+      "community-narrative-governance-evolved-from-representative-voting-to-contribution-reception-economics.md:stripped_wiki_link:community-ownership-accelerates-growth-through-aligned-evang",
+      "community-narrative-governance-evolved-from-representative-voting-to-contribution-reception-economics.md:stripped_wiki_link:fanchise-management-is-a-stack-of-increasing-fan-engagement-",
+      "community-narrative-governance-evolved-from-representative-voting-to-contribution-reception-economics.md:stripped_wiki_link:entertainment-IP-should-be-treated-as-a-multi-sided-platform"
+    ],
+    "rejections": [
+      "ai-mediated-community-narrative-governance-shifts-quality-determination-from-editorial-vision-to-market-reception.md:missing_attribution_extractor",
+      "community-narrative-governance-evolved-from-representative-voting-to-contribution-reception-economics.md:missing_attribution_extractor"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-16"
+}
