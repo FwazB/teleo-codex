@@ -34,19 +34,19 @@ Dropout reached 1M+ subscribers by October 2025. Nebula revenue more than double
 
 
 ### Additional Evidence (confirm)
-*Source: [[2026-03-01-multiple-creator-economy-owned-revenue-statistics]] | Added: 2026-03-16*
+*Source: 2026-03-01-multiple-creator-economy-owned-revenue-statistics | Added: 2026-03-16*
 
 88% of high-earning creators now leverage their own websites and 75% have membership communities, showing that owned infrastructure has become standard practice for successful creators, not an experimental edge case.
 
 
 ### Additional Evidence (extend)
-*Source: [[2026-03-01-cvleconomics-creator-owned-platforms-future-media-work]] | Added: 2026-03-16*
+*Source: 2026-03-01-cvleconomics-creator-owned-platforms-future-media-work | Added: 2026-03-16*
 
 Dropout specifically generates $80-90M annual revenue with 1M+ subscribers, representing 18-21% of the total $430M creator-owned streaming market. This single-platform data point confirms the category-level aggregates and provides unit economics: $80-90 ARPU, 40-45% EBITDA margins, $3.0-3.3M revenue per employee.
 
 
 ### Additional Evidence (extend)
-*Source: [[2025-10-01-variety-dropout-superfan-tier-1m-subscribers]] | Added: 2026-03-16*
+*Source: 2025-10-01-variety-dropout-superfan-tier-1m-subscribers | Added: 2026-03-16*
 
 Dropout crossed 1M paid subscribers in October 2025 with 31% YoY growth, representing ARR 'north of $30M' at 40-45% EBITDA margins. This adds a major data point: single creator-owned platform now at $30M+ ARR with 40 employees (~$750K revenue per employee), confirming the commercial viability at scale.
 
