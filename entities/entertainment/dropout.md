@@ -23,6 +23,7 @@ Creator-owned streaming platform focused on comedy content. Reached 1M+ subscrib
 
 - **2026-03-01** — CVL Economics analysis reveals 1M+ subscribers generating $80-90M revenue with 40-45% EBITDA margins and 40 full-time employees, achieving $3.0-3.3M revenue per employee. Platform maintains stable pricing for 3+ years, grandfathers legacy subscriber rates, encourages password sharing, and distributes profits to all contributors including unsuccessful auditionees. Estimated to have reached 50-67% penetration of total addressable market.
 - **2025-10-01** — Crossed 1M paid subscribers (31% YoY growth); launched $129.99/year superfan tier at fan demand; Game Changer S7 premiere reached 1M views in 2 weeks (most-watched episode ever); ARR north of $30M with 40-45% EBITDA margins
+- **2025-10-01** — Crossed 1 million subscribers (31% YoY growth). Launched $129.99/year superfan tier in response to fan requests to support platform at higher price point.
 ## Relationship to KB
 
 - [[creator-owned-streaming-infrastructure-has-reached-commercial-scale-with-430M-annual-creator-revenue-across-13M-subscribers]]
