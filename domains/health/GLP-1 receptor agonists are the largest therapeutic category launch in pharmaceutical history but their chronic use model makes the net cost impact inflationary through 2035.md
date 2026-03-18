@@ -85,9 +85,15 @@ BALANCE Model's dual payment mechanism (capitation adjustment + reinsurance) plu
 
 
 ### Additional Evidence (challenge)
-*Source: [[2025-12-01-who-glp1-guidelines-behavioral-therapy-combination]] | Added: 2026-03-18*
+*Source: 2025-12-01-who-glp1-guidelines-behavioral-therapy-combination | Added: 2026-03-18*
 
 WHO's conditional recommendation structure and behavioral therapy requirement suggest the 'chronic use model' framing may be incomplete. The guideline establishes medication-plus-behavioral-therapy as the standard, not medication alone, which may have different economics than the pure pharmaceutical model. WHO also announced it will develop 'an evidence-based prioritization framework to identify which adults with obesity should be prioritized for GLP-1 treatment'—implying targeted use rather than universal chronic treatment.
+
+
+### Additional Evidence (challenge)
+*Source: [[2026-03-01-glp1-lifestyle-modification-efficacy-combined-approach]] | Added: 2026-03-18*
+
+If GLP-1 + exercise produces durable weight maintenance (3.5 kg regain vs 8.7 kg for medication alone), then the chronic use assumption may be wrong. Patients who establish exercise habits during a 1-2 year medication window may not need indefinite treatment, fundamentally changing the cost trajectory. The inflationary projection assumes continuous medication; the combination data suggests a time-limited intervention model may be viable.
 
 ---
 
