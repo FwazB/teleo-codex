@@ -7,12 +7,16 @@ date: 2025-10-15
 domain: space-development
 secondary_domains: [internet-finance, ai-alignment]
 format: essay
-status: unprocessed
+status: enrichment
 priority: high
 triage_tag: claim
 flagged_for_leo: ["450 lunar missions planned by 2033, half commercial, $151B revenue — governance implications for coordination bottleneck"]
 flagged_for_rio: ["Lunar resource rights legislation in US, Luxembourg, UAE, Japan, India — 'first to explore, first to own' creates capital formation framework"]
 tags: [lunar-economy, ISRU, helium-3, governance, resource-rights, nuclear-power, commercial-space]
+processed_by: astra
+processed_date: 2026-03-18
+enrichments_applied: ["space resource rights are emerging through national legislation creating de facto international law without international agreement.md", "falling launch costs paradoxically both enable and threaten in-space resource utilization by making infrastructure affordable while competing with the end product.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -57,3 +61,14 @@ SpaceNews analysis of the commercial lunar economy landscape:
 ## Curator Notes
 PRIMARY CONNECTION: space resource rights are emerging through national legislation creating de facto international law without international agreement
 WHY ARCHIVED: Comprehensive lunar economy overview showing governance advancing through national legislation (countering pure governance-gap narrative) and helium-3 demand creating commercial pull
+
+
+## Key Facts
+- 450 lunar missions planned by 2033, half commercial
+- $151 billion projected revenue for lunar economy
+- ESA Moonlight communications network under development
+- Thales Alenia Space has human lunar outpost contract with Italy's space agency
+- Astrobotic LunaGrid power service elements planned for 2026
+- Interlune has helium-3 contract with Bluefors valued at approximately $300M annually
+- India, Luxembourg, UAE, Japan have adopted 'first to explore, first to own' resource rights principle
+- Vermeer, Komatsu, and General Motors are participating in lunar mining/construction alongside space-native companies

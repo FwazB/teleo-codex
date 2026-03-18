@@ -18,6 +18,12 @@ The UNCOPUOS Working Group on Space Resource Activities produced draft Recommend
 
 This pattern — national legislation creating de facto international norms through accumulation of consistent domestic practice — is a governance design insight with implications beyond space. It demonstrates that when multilateral treaty-making stalls, coordinated unilateral action by like-minded states can establish operative legal frameworks. This parallels the Artemis Accords approach: [[the Artemis Accords replace multilateral treaty-making with bilateral norm-setting to create governance through coalition practice rather than universal consensus]]. Both represent governance emergence through practice rather than negotiation.
 
+
+### Additional Evidence (extend)
+*Source: [[2026-03-18-spacenews-lunar-economy-resources-reactors]] | Added: 2026-03-18*
+
+SpaceNews reports that India has now adopted 'first to explore, first to own' principle alongside US, Luxembourg, UAE, and Japan. The article notes Congress enacted laws establishing this principle and it has been 'adopted by India, Luxembourg, UAE, Japan' creating 'de facto international law through national legislation without international agreement.' This extends the coalition beyond the original Artemis Accords signatories and shows the framework spreading to major emerging space powers.
+
 ---
 
 Relevant Notes:
