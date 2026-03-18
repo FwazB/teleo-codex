@@ -26,6 +26,12 @@ The W-series cadence provides evidence of the payoff: 4 launches in 2025 alone, 
 ## Limitations
 This claim infers cost reduction from vertical integration and cadence acceleration, but does not cite specific per-mission cost data or manufacturing cost breakdowns. The causal link between vertical integration and cadence is plausible but not directly demonstrated in the source material. Varda's scale is orders of magnitude smaller than SpaceX's; the same compounding effects may not materialize at their current operational level. This is rated `experimental` rather than `likely` because the mechanism is sound but cost reduction remains inferred rather than demonstrated.
 
+
+### Additional Evidence (confirm)
+*Source: [[2026-03-18-varda-w5-vertically-integrated-bus]] | Added: 2026-03-18*
+
+Varda W-5 mission (January 2026) successfully deployed first vertically integrated satellite bus and in-house manufactured C-PICA heatshield, completing full mission lifecycle control. This is the 5th mission (4 in 2025 alone), demonstrating the vertical integration thesis is now operational at scale, not theoretical.
+
 ---
 
 Relevant Notes:
