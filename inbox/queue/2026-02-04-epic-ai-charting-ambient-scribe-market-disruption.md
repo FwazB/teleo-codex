@@ -7,10 +7,14 @@ date: 2026-02-04
 domain: health
 secondary_domains: [ai-alignment]
 format: news
-status: unprocessed
+status: enrichment
 priority: high
 tags: [epic, ai-scribe, ambient-documentation, clinical-ai, abridge, microsoft, market-dynamics, ehr]
 flagged_for_theseus: ["Epic's AI Charting is a platform entrenchment move — the clinical AI safety question is whether EHR-native AI has different oversight properties than external tools"]
+processed_by: vida
+processed_date: 2026-03-18
+enrichments_applied: ["AI scribes reached 92 percent provider adoption in under 3 years because documentation is the rare healthcare workflow where AI value is immediate unambiguous and low-risk.md", "AI-native health companies achieve 3-5x the revenue productivity of traditional health services because AI eliminates the linear scaling constraint between headcount and output.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -65,3 +69,13 @@ Epic Systems announced its AI Charting feature on February 4, 2026 — a native 
 PRIMARY CONNECTION: [[AI scribes reached 92 percent provider adoption in under 3 years because documentation is the rare healthcare workflow where AI value is immediate unambiguous and low-risk]]
 WHY ARCHIVED: Epic's platform move challenges the interpretation that scribe adoption = sustainable moat for clinical AI companies. This is a market structure shift, not just competitive news.
 EXTRACTION HINT: The "good enough" dynamic is the key claim — extract that as a claim about how platform incumbents commoditize beachhead use cases in health IT
+
+
+## Key Facts
+- Epic Systems controls 42% of acute hospital EHR market share and covers 55% of US hospital beds
+- Abridge won top ambient scribe slot in 2025 KLAS annual report
+- Abridge has 150+ health system deployments as of Feb 2026
+- Ambient scribe market estimated at $2B
+- Epic AI Charting announced February 4, 2026
+- Early Epic AI Charting pilots show comparable performance on simple note types, significantly behind on complex specialties
+- Standalone scribe contracts can reach millions annually for health systems

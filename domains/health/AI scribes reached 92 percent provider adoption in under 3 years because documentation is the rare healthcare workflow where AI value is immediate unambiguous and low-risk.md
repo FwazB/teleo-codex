@@ -49,6 +49,12 @@ The 92% figure applies to 'deploying, implementing, or piloting' ambient AI as o
 
 WVU Medicine expanded Abridge ambient AI across 25 hospitals including rural facilities in March 2026, one month after Epic AI Charting launch. This rural expansion suggests ambient AI has passed from pilot phase to broad deployment phase, as enterprise technology typically enters academic medical centers first, then regional health systems, then rural/critical access hospitals last. The fact that a state academic health system serving one of the most rural and medically underserved states chose to expand Abridge post-Epic launch provides implicit market validation of Abridge's competitive position.
 
+
+### Additional Evidence (challenge)
+*Source: [[2026-02-04-epic-ai-charting-ambient-scribe-market-disruption]] | Added: 2026-03-18*
+
+Epic's AI Charting launch (Feb 2026) threatens to commoditize the ambient documentation beachhead that standalone AI companies used to establish clinical trust. Epic's 42% acute hospital market share and native EHR integration create 'good enough' dynamics where technical superiority matters less than bundled convenience. Early pilots show Epic comparable on simple notes but behind on complex specialties, suggesting the high-adoption documentation use case is splitting into commodity (Epic-captured) and premium (specialty-focused) segments. This challenges the interpretation that scribe adoption = sustainable moat—the beachhead may be rapidly commoditized by platform incumbents.
+
 ---
 
 Relevant Notes:

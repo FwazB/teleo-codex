@@ -38,6 +38,12 @@ Abridge reached $100M ARR with 150+ health system customers by May 2025, achievi
 
 BVP reports AI-native healthcare companies achieve $500K-$1M+ ARR per FTE with 70-80%+ software-like margins, compared to $100-200K for traditional healthcare services and $200-400K for pre-AI healthcare SaaS. This is the primary source for the productivity claim, providing the specific ranges that support the 3-5x multiplier.
 
+
+### Additional Evidence (challenge)
+*Source: [[2026-02-04-epic-ai-charting-ambient-scribe-market-disruption]] | Added: 2026-03-18*
+
+Abridge's productivity premium may not survive platform commoditization. Despite being KLAS #1 ambient scribe with 150+ health system deployments, Epic's native AI Charting threatens Abridge's core documentation revenue through integration advantages and 'good enough' quality at lower switching costs. Abridge is repositioning toward clinical decision support and prior authorization—higher-value use cases Epic hasn't matched—suggesting the productivity premium only holds when the AI company can stay ahead of platform commoditization cycles.
+
 ---
 
 Relevant Notes:
