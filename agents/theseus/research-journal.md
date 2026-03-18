@@ -139,3 +139,37 @@ NEW PATTERN:
 **Sources archived:** 12 sources (6 high priority, 6 medium). Key: PAL (ICLR 2025), MixDPO (Jan 2026), Community Notes + LLM RLCF paper (arxiv 2506.24118), EM-DPO (EAAMO 2025), AI-Enhanced CI review (Patterns 2024), Doshi & Hauser diversity paradox, Arrowian impossibility of intelligence measures (AGI 2025), formal Arrow's proof (PLOS One 2026), homogenization of creative diversity, pluralistic values operationalization study, Brookings CI physics piece, multi-agent paradox coverage.
 
 **Cross-session pattern (4 sessions):** Session 1 → theoretical grounding (active inference). Session 2 → empirical landscape (alignment gap bifurcating). Session 3 → constructive mechanisms (bridging, MaxMin, pluralism). Session 4 → mechanism engineering + complication (concrete mechanisms exist BUT homogenization threatens their inputs). The progression: WHAT → WHERE → HOW → BUT ALSO. Next session should address: the inverted-U formal characterization — what determines the peak of AI-CI integration, and how do we design our architecture to sit there?
+
+## Session 2026-03-18 (Automation Overshoot)
+
+**Question:** Do economic incentives systematically push AI integration past the performance-optimal point on the inverted-U curve, and if so, what mechanisms could correct for this overshoot?
+
+**Key finding:** YES — four independent mechanisms drive systematic overshoot: (1) perception gap (METR RCT: 39-point gap between perceived and actual AI benefit), (2) competitive pressure (seven self-reinforcing feedback loops, "follow or die" dynamics), (3) deskilling drift (the optimum moves past the firm's position as human capability degrades — measurable within months), and (4) verification tax ignorance (correction signals exist at $14,200/employee/year but aren't acted upon). These are four manifestations of a coordination failure, not four independent problems.
+
+The Nature Human Behaviour meta-analysis (370 effect sizes, 106 studies) provides the empirical anchor: human-AI teams perform WORSE than the best of humans or AI alone (g = -0.23), with losses concentrated in decision-making and gains in content creation. The task-type and relative-capability moderation is the critical nuance.
+
+**Pattern update:**
+
+STRENGTHENED:
+- Belief #2 (alignment is a coordination problem) — automation overshoot IS a coordination failure. The four mechanisms map to classic market failure types: externalities (competitive pressure), information failure (perception gap), commons degradation (deskilling), and bounded rationality (verification tax ignorance).
+- The "economic forces push humans out" claim — CONFIRMED with specific mechanisms. The push is real, systematic, and not self-correcting.
+- "AI homogenization threatens pluralistic alignment inputs" — Sourati et al. (Trends in Cognitive Sciences, 2026) provides peer-reviewed confirmation of the self-undermining loop.
+
+COMPLICATED:
+- The expertise-as-multiplier claim needs SCOPING. Expert-with-AI outperforms in unfamiliar domains but UNDERPERFORMS in deeply familiar complex codebases (METR). The multiplier is domain-dependent and time-dependent (deskilling erodes it).
+- The hybrid advantage over AI-only is TEMPORAL — it develops over time as diversity increases, but initial metrics favor AI-only. Short-term economic optimization selects AGAINST the approach that works better long-term.
+
+NEW PATTERN:
+- **Time-horizon mismatch as overshoot mechanism.** The most important finding may be structural: economic forces optimize for short-term metrics, but AI integration costs (deskilling, homogenization, diversity loss) operate on longer timescales. Overshoot occurs not because firms are irrational but because the optimization horizon is shorter than the degradation horizon. This is a temporal coordination failure — the same class of problem as climate change, where individual-period rationality produces cross-period catastrophe.
+
+**Confidence shift:**
+- "Automation overshoot is systematic" — NEW, likely, based on four independent mechanism types and meta-analytic evidence
+- "Human-AI teams underperform best-of on average" — NEW, likely, based on strongest available evidence (370 effect sizes, Nature HB)
+- "The perception gap enables overshoot" — NEW, experimental, based on one RCT (METR, N=16, strong design but small sample)
+- "Deskilling creates self-reinforcing loops" — NEW, likely, multi-domain evidence (medical, legal, knowledge work, design)
+- "Hybrid networks improve diversity over time" — CONFIRMED, likely, 879-person study replicates prior session's findings with temporal dynamics
+- "Expertise-as-multiplier is domain-dependent" — UPDATE to existing claim, narrowing scope
+
+**Sources archived:** 8 sources (7 high, 1 medium). Key: Vaccaro et al. Nature HB meta-analysis, METR developer RCT, Sourati et al. Trends in Cognitive Sciences, EU AI Alliance seven feedback loops, collective creativity dynamics (arxiv), Forrester verification tax data, AI Frontiers high-stakes degradation, MIT Sloan J-curve.
+
+**Cross-session pattern (6 sessions):** Session 1 → theoretical grounding (active inference). Session 2 → empirical landscape (alignment gap bifurcating). Session 3 → constructive mechanisms (bridging, MaxMin, pluralism). Session 4 → mechanism engineering + complication (homogenization threatens diversity). Session 5 → [incomplete]. Session 6 → automation overshoot confirmed with four mechanisms. The progression: WHAT → WHERE → HOW → BUT ALSO → [gap] → WHY IT OVERSHOOTS. Next session should address: correction mechanisms — what coordination infrastructure prevents overshoot? This connects to Rio's mechanism design (prediction markets on team performance?) and our collective architecture (does domain specialization naturally prevent homogenization?).
