@@ -27,6 +27,12 @@ This creates a fundamental tradeoff for futarchy adoption: play money enables pe
 - Behavioral pattern: 41% hedged positions in final days to avoid losses
 - Play-money structure: no real capital at risk
 
+
+### Additional Evidence (confirm)
+*Source: [[2026-03-18-telegram-m3taversal-futairdbot-what-are-examples-of-futarchy-being-ma]] | Added: 2026-03-18*
+
+Play-money futarchy fails because there's no downside risk - people participate but the predictions are uncalibrated since nobody loses anything for being wrong. This serves as indirect evidence that the skin-in-the-game mechanism matters for manipulation resistance, though it's not direct proof of manipulation resistance in real-money systems.
+
 ---
 
 Relevant Notes:
