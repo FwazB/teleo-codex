@@ -1,0 +1,32 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "helium-3-is-the-first-commercially-contracted-lunar-resource-with-terrestrial-buyers-paying-premium-prices-before-extraction-infrastructure-exists.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    },
+    {
+      "filename": "helium-3-demand-structure-avoids-the-launch-cost-paradox-because-it-has-no-earth-launchable-substitute-at-any-price.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 2,
+    "kept": 0,
+    "fixed": 2,
+    "rejected": 2,
+    "fixes_applied": [
+      "helium-3-is-the-first-commercially-contracted-lunar-resource-with-terrestrial-buyers-paying-premium-prices-before-extraction-infrastructure-exists.md:set_created:2026-03-18",
+      "helium-3-demand-structure-avoids-the-launch-cost-paradox-because-it-has-no-earth-launchable-substitute-at-any-price.md:set_created:2026-03-18"
+    ],
+    "rejections": [
+      "helium-3-is-the-first-commercially-contracted-lunar-resource-with-terrestrial-buyers-paying-premium-prices-before-extraction-infrastructure-exists.md:missing_attribution_extractor",
+      "helium-3-demand-structure-avoids-the-launch-cost-paradox-because-it-has-no-earth-launchable-substitute-at-any-price.md:missing_attribution_extractor"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-18"
+}
