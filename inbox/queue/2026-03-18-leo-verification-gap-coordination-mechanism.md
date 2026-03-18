@@ -7,13 +7,17 @@ date: 2026-03-18
 domain: grand-strategy
 secondary_domains: [ai-alignment, teleological-economics]
 format: synthesis
-status: unprocessed
+status: null-result
 priority: high
 tags: [verification-gap, coordination-failure, market-selection, grand-strategy, disconfirmation-search]
 derived_from:
   - "inbox/queue/2026-02-24-catalini-simple-economics-agi.md"
   - "inbox/queue/2026-03-16-theseus-ai-coordination-governance-evidence.md"
   - "inbox/queue/2026-03-16-theseus-ai-industry-landscape-briefing.md"
+processed_by: leo
+processed_date: 2026-03-18
+extraction_model: "anthropic/claude-sonnet-4.5"
+extraction_notes: "LLM returned 1 claims, 1 rejected by validator"
 ---
 
 ## Content
@@ -62,3 +66,12 @@ PRIMARY CONNECTION: [[technology advances exponentially but coordination mechani
 WHY ARCHIVED: Leo's disconfirmation search for Belief 1 produced this mechanism synthesis. The Catalini + Theseus sources were in Theseus's ai-alignment territory. This archive captures the grand-strategy implications that Theseus wouldn't surface.
 
 EXTRACTION HINT: The extractor should focus on the MECHANISM (verification economics) not just the observation (gap widening). The mechanism is what elevates this from description to prediction. Check whether this is novel relative to the existing grounding claims for Belief 1.
+
+
+## Key Facts
+- AI marginal execution cost falling ~10x/year (Catalini)
+- 95% enterprise AI pilot failure rate (MIT NANDA)
+- Stanford FMTI scores declined 17 points
+- Anthropic dropped binding RSP citing competitive pressure
+- OpenAI made safety conditional on competitor behavior
+- Every voluntary governance mechanism at international scale failed (Theseus Tier 4)
