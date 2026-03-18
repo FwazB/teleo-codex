@@ -1,0 +1,25 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "food-is-medicine-evidence-quality-varies-by-intervention-type-with-medically-tailored-meals-showing-strong-utilization-reduction-while-produce-prescriptions-lack-clinical-outcome-data.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 1,
+    "kept": 0,
+    "fixed": 2,
+    "rejected": 1,
+    "fixes_applied": [
+      "food-is-medicine-evidence-quality-varies-by-intervention-type-with-medically-tailored-meals-showing-strong-utilization-reduction-while-produce-prescriptions-lack-clinical-outcome-data.md:set_created:2026-03-18",
+      "food-is-medicine-evidence-quality-varies-by-intervention-type-with-medically-tailored-meals-showing-strong-utilization-reduction-while-produce-prescriptions-lack-clinical-outcome-data.md:stripped_wiki_link:SDOH-interventions-show-strong-ROI-but-adoption-stalls-becau"
+    ],
+    "rejections": [
+      "food-is-medicine-evidence-quality-varies-by-intervention-type-with-medically-tailored-meals-showing-strong-utilization-reduction-while-produce-prescriptions-lack-clinical-outcome-data.md:missing_attribution_extractor"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-18"
+}
