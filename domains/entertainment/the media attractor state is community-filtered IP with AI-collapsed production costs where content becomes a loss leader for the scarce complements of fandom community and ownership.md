@@ -302,6 +302,12 @@ Beast Industries' $5B valuation and revenue trajectory ($899M → $1.6B → $4.7
 
 Dropout's behavior confirms the loss-leader prediction: they maintain identical pricing for 3+ years, grandfather legacy subscribers, and explicitly encourage password sharing — all behaviors that treat content as customer acquisition rather than direct monetization. The 40-45% margins come from eliminating distributor costs, not from maximizing per-user extraction.
 
+
+### Additional Evidence (confirm)
+*Source: [[2026-03-02-transformativeworks-ao3-statistics-2025-update]] | Added: 2026-03-18*
+
+AO3 reached 17M+ works and 879M weekly page views (125M daily) with zero editorial curation, using only folksonomy tagging and community self-selection (kudos, bookmarks, comments as social signals). The platform grew 22% year-over-year in 2025 despite being 17 years old, demonstrating that community filtering scales without quality gatekeeping. AO3's 'Don't Like, Don't Read' policy with tag-based discoverability proves community-filtered content can achieve massive scale.
+
 ---
 
 Relevant Notes:

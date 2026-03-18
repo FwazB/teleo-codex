@@ -35,6 +35,12 @@ Claynosaurz-Mediawan partnership provides concrete implementation of the co-crea
 
 Dropout, Nebula, and Critical Role all serve niche audiences with high willingness-to-pay through community-driven (not algorithm-driven) discovery. Critical Role's Beacon explicitly segments content by engagement level: some YouTube/Twitch-first (broad reach), some Beacon-exclusive (high engagement), some early access on Beacon (intermediate engagement). This tiered access structure maps directly to the fanchise stack concept, with free content as entry point and owned-platform subscriptions as higher engagement tier. Nebula's ~2/3 annual membership rate indicates subscribers making deliberate, high-commitment choices rather than casual consumption.
 
+
+### Additional Evidence (extend)
+*Source: [[2026-03-02-transformativeworks-ao3-statistics-2025-update]] | Added: 2026-03-18*
+
+AO3 represents the 'co-creation without ownership' configuration on the fanchise stack: 17M+ fan-created works across 77,100+ fandoms, 10M registered users, all content freely accessible with no financial stake. The platform's 22% YoY growth and 5M comments/month demonstrate sustained engagement at the co-creation rung without requiring ownership mechanisms. This establishes co-creation as independently viable, not merely a stepping stone to ownership.
+
 ---
 
 Relevant Notes:
