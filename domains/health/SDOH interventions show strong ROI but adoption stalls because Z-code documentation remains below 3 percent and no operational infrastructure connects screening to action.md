@@ -23,6 +23,12 @@ The near-term trajectory: mandatory outpatient screening by 2026, Z-code adoptio
 
 The Commonwealth Fund's 2024 international comparison provides quantified evidence of the population-level cost of not operationalizing SDOH interventions at scale. The US ranks second-worst on equity (9th of 10 countries) and last on health outcomes (10th of 10), with the highest healthcare spending (>16% of GDP). This outcome gap relative to peer nations with lower spending demonstrates the opportunity cost of the US healthcare system's failure to systematically address social determinants. Countries with better equity and access outcomes (Australia, Netherlands) achieve superior population health despite similar or lower clinical quality and lower spending ratios. The international comparison quantifies what the SDOH adoption gap costs: the US achieves worst population health outcomes among wealthy peer nations despite world-class clinical care, suggesting that the 3% Z-code documentation rate represents billions in foregone health gains.
 
+
+### Additional Evidence (challenge)
+*Source: [[2025-04-07-tufts-health-affairs-medically-tailored-meals-50-states]] | Added: 2026-03-18*
+
+The JAMA Internal Medicine 2024 RCT testing intensive food-as-medicine intervention (10 meals/week + education + coaching for 1 year) found NO significant difference in HbA1c, hospitalization, ED use, or total claims between treatment and control groups. This challenges the assumption that SDOH interventions produce strong ROI—the RCT evidence shows null clinical outcomes despite addressing food insecurity directly.
+
 ---
 
 Relevant Notes:

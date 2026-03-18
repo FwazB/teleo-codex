@@ -7,10 +7,14 @@ date: 2025-04-07
 domain: health
 secondary_domains: []
 format: paper
-status: unprocessed
+status: enrichment
 priority: high
 triage_tag: claim
 tags: [food-as-medicine, medically-tailored-meals, cost-effectiveness, SDOH, behavioral-health-infrastructure]
+processed_by: vida
+processed_date: 2026-03-18
+enrichments_applied: ["SDOH interventions show strong ROI but adoption stalls because Z-code documentation remains below 3 percent and no operational infrastructure connects screening to action.md", "medical care explains only 10-20 percent of health outcomes because behavioral social and genetic factors dominate as four independent methodologies confirm.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -58,3 +62,12 @@ Geisinger Fresh Food Farmacy (pilot, n=37):
 ## Curator Notes
 PRIMARY CONNECTION: SDOH interventions show strong ROI but adoption stalls because Z-code documentation remains below 3 percent and no operational infrastructure connects screening to action
 WHY ARCHIVED: The simulation-vs-RCT tension is the most important finding of this session. It challenges the assumption that addressing social determinants automatically improves health — the causal pathway may be more complex than "fix the determinant, fix the outcome."
+
+
+## Key Facts
+- Tufts simulation model projects 10.8M hospitalizations prevented and $111.1B net savings over 5 years from MTM intervention
+- Eligible MTM population: 14+ million Americans with average $30,900 annual healthcare expenditure
+- Mean MTM program expense: $11.15 per meal (Food is Medicine Coalition 2024 survey)
+- JAMA 2024 RCT: intensive food intervention showed HbA1c difference of -0.10 (95% CI -0.46 to 0.25, P=.57) vs control
+- Geisinger pilot (n=37): HbA1c dropped from 9.6 to 7.5, healthcare costs dropped 80%
+- AHA 2025 review covered 14 US RCTs, found inconsistent clinical outcomes despite improved diet quality
