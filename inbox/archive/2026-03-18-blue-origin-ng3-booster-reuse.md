@@ -7,10 +7,14 @@ date: 2026-02-26
 domain: space-development
 secondary_domains: []
 format: report
-status: unprocessed
+status: enrichment
 priority: medium
 triage_tag: entity
 tags: [Blue-Origin, New-Glenn, reusability, booster-reuse, AST-SpaceMobile]
+processed_by: astra
+processed_date: 2026-03-18
+enrichments_applied: ["reusability without rapid turnaround and minimal refurbishment does not reduce launch costs as the Space Shuttle proved over 30 years.md", "SpaceX vertical integration across launch broadband and manufacturing creates compounding cost advantages that no competitor can replicate piecemeal.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -44,3 +48,12 @@ tags: [Blue-Origin, New-Glenn, reusability, booster-reuse, AST-SpaceMobile]
 ## Curator Notes
 PRIMARY CONNECTION: SpaceX vertical integration across launch broadband and manufacturing creates compounding cost advantages that no competitor can replicate piecemeal
 WHY ARCHIVED: Tests whether patient capital (Blue Origin) can produce a second reusable heavy-lift provider, narrowing single-player dependency
+
+
+## Key Facts
+- New Glenn booster designed for 25+ flights
+- NG-3 mission originally targeted NET late February 2026
+- As of March 18, 2026, no confirmed launch result for NG-3
+- Blue Origin phasing in higher-thrust engine variants and reusable fairing starting with NG-3
+- AST SpaceMobile BlueBird 7 has 2,400 sq ft phased array, largest commercial comms array in LEO
+- BlueBird satellites provide 120 Mbps to standard phones
