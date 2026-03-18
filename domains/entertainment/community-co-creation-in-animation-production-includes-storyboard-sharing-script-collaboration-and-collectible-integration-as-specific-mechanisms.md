@@ -47,7 +47,7 @@ DreamNet adds a fourth mechanism: AI-mediated distributed authorship where commu
 
 
 ### Additional Evidence (extend)
-*Source: [[2025-11-01-claynosaurz-mipjunior-community-governance-model]] | Added: 2026-03-18*
+*Source: 2025-11-01-claynosaurz-mipjunior-community-governance-model | Added: 2026-03-18*
 
 Claynosaurz adds three specific mechanisms to the co-creation toolkit: (1) IP bible updated weekly with community input, making canonical world rules responsive to community discussion, (2) social media engagement signals as continuous feedback loop replacing discrete collaboration events, and (3) fan artist employment pipeline where exceptional community creators are absorbed into the professional production team. These mechanisms operate without formal voting or governance authority.
 

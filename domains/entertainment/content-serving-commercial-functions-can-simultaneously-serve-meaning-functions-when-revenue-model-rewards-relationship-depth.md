@@ -31,7 +31,7 @@ This challenges the assumption that commercial optimization necessarily degrades
 
 
 ### Additional Evidence (confirm)
-*Source: [[2025-01-01-sage-algorithmic-content-creation-systematic-review]] | Added: 2026-03-16*
+*Source: 2025-01-01-sage-algorithmic-content-creation-systematic-review | Added: 2026-03-16*
 
 LinkedIn's algorithm redesign to 'emphasize authentic professional storytelling over promotional content' and actively demote 'engagement baiting tactics' demonstrates that platform-level intervention can realign commercial incentives with meaning functions. This confirms that revenue model architecture determines whether commercial and meaning functions align or conflict.
 
