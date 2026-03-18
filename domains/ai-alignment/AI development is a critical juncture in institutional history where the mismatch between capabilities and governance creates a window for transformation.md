@@ -19,6 +19,12 @@ Critical junctures are windows, not guarantees. They can close. Acemoglu also do
 
 CFR fellow Michael Horowitz explicitly states that 'large-scale binding international agreements on AI governance are unlikely in 2026,' confirming that the governance window remains open not because of progress but because of coordination failure. Kat Duffy frames 2026 as the year when 'truly operationalizing AI governance will be the sticky wicket'—implementation, not design, is the bottleneck.
 
+
+### Additional Evidence (challenge)
+*Source: [[2026-03-18-hks-governance-by-procurement-bilateral]] | Added: 2026-03-18*
+
+The HKS analysis shows the governance window is being used in a concerning direction: bilateral negotiations between governments and tech companies are becoming the de facto governance mechanism, operating without transparency or accountability. The mismatch is not creating space for better governance—it's creating space for opaque, power-asymmetric private contracts that bypass democratic processes entirely.
+
 ---
 
 Relevant Notes:

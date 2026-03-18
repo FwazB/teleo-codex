@@ -23,6 +23,12 @@ This strengthens [[AI alignment is a coordination problem not a technical proble
 
 **Structural analysis: the state monopoly on force (Thompson/Karp).** Ben Thompson provides the theoretical framework explaining why the Pentagon's action is not an aberration but a structural inevitability. The nation-state's foundational function is the monopoly on legitimate force. If AI constitutes a weapon of mass destruction — which both Anthropic's leadership and the Pentagon implicitly agree it does — then no government can permit private companies to unilaterally decide how that weapon is deployed. This isn't about whether the government's AI safety judgment is correct; it's about the structural impossibility of private control over weapons-grade capability in a system where the state monopolizes force. Alex Karp (Palantir CEO) sharpens the practical implication: AI companies that refuse military cooperation while displacing white-collar workers create a political constituency for nationalization. If AI eliminates millions of professional jobs but the companies producing it refuse to serve the military, governments face a population that is both economically displaced and defensively dependent on uncooperative private firms. The political calculus makes some form of state control inevitable. This reframes the supply chain designation from a bureaucratic overreach to a structural assertion of state authority — and suggests alignment strategies that depend on private-sector safety culture are building on structurally unstable ground. (Source: Ben Thompson, Stratechery analysis, cited in Noah Smith, "If AI is a weapon, why don't we regulate it like one?", Noahopinion, Mar 6, 2026.)
 
+
+### Additional Evidence (confirm)
+*Source: [[2026-03-18-hks-governance-by-procurement-bilateral]] | Added: 2026-03-18*
+
+The 2026 DoD/Anthropic confrontation provides a concrete example: the Department of War threatened to blacklist Anthropic unless it removed safeguards against mass surveillance and autonomous weapons. Anthropic refused publicly, and the Pentagon retaliated. This is a direct instance of government functioning as an alignment-degrader rather than a correction mechanism, adding to competitive pressure rather than enforcing safety constraints.
+
 ---
 
 Relevant Notes:
