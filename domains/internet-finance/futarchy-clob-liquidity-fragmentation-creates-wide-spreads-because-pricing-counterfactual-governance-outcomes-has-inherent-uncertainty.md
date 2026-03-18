@@ -25,9 +25,15 @@ This connects to [[MetaDAOs futarchy implementation shows limited trading volume
 
 
 ### Additional Evidence (confirm)
-*Source: [[2024-01-24-futardio-proposal-develop-amm-program-for-futarchy]] | Added: 2026-03-16*
+*Source: 2024-01-24-futardio-proposal-develop-amm-program-for-futarchy | Added: 2026-03-16*
 
 The proposal identifies that 'estimating a fair price for the future value of MetaDao under pass/fail conditions is difficult, and most reasonable estimates will have a wide range. This uncertainty discourages people from risking their funds with limit orders near the midpoint price, and has the effect of reducing liquidity (and trading).' This is cited as 'the main reason for switching to AMMs.'
+
+
+### Additional Evidence (extend)
+*Source: [[2026-03-18-telegram-m3taversal-futairdbot-what-about-leverage-in-the-metadao-eco]] | Added: 2026-03-18*
+
+Rio identifies that MetaDAO conditional token markets with leveraged positions face compounded liquidity challenges: not just the inherent uncertainty of pricing counterfactuals, but also the accumulated fragility from correlated leverage in thin markets. This suggests liquidity fragmentation interacts with leverage to amplify rather than dampen market dysfunction.
 
 ---
 
