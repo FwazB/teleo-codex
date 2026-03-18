@@ -1,0 +1,27 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "hybrid-human-ai-networks-increase-diversity-over-time-through-complementary-stability-novelty-roles.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 1,
+    "kept": 0,
+    "fixed": 4,
+    "rejected": 1,
+    "fixes_applied": [
+      "hybrid-human-ai-networks-increase-diversity-over-time-through-complementary-stability-novelty-roles.md:set_created:2026-03-18",
+      "hybrid-human-ai-networks-increase-diversity-over-time-through-complementary-stability-novelty-roles.md:stripped_wiki_link:collective-intelligence-requires-diversity-as-a-structural-p",
+      "hybrid-human-ai-networks-increase-diversity-over-time-through-complementary-stability-novelty-roles.md:stripped_wiki_link:centaur-team-performance-depends-on-role-complementarity-not",
+      "hybrid-human-ai-networks-increase-diversity-over-time-through-complementary-stability-novelty-roles.md:stripped_wiki_link:human-ideas-naturally-converge-toward-similarity-over-social"
+    ],
+    "rejections": [
+      "hybrid-human-ai-networks-increase-diversity-over-time-through-complementary-stability-novelty-roles.md:missing_attribution_extractor"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-18"
+}
