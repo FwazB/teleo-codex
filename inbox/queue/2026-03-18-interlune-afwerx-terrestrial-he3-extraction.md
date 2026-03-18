@@ -7,10 +7,14 @@ date: 2025-12-01
 domain: space-development
 secondary_domains: []
 format: news
-status: unprocessed
+status: enrichment
 priority: medium
 tags: [interlune, helium-3, afwerx, terrestrial-extraction, dual-use, strategic-hedging, supply-chain]
 flagged_for_rio: ["Interlune hedging lunar play with terrestrial He-3 extraction — changes investment thesis and moat analysis"]
+processed_by: astra
+processed_date: 2026-03-18
+enrichments_applied: ["falling launch costs paradoxically both enable and threaten in-space resource utilization by making infrastructure affordable while competing with the end product.md", "falling launch costs paradoxically both enable and threaten in-space resource utilization by making infrastructure affordable while competing with the end product.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -53,3 +57,11 @@ Interlune received a $1.25M AFWERX (Air Force small business innovation) contrac
 PRIMARY CONNECTION: [[falling launch costs paradoxically both enable and threaten in-space resource utilization by making infrastructure affordable while competing with the end product]] — terrestrial He-3 extraction is an even more direct threat to the lunar case than falling launch costs
 WHY ARCHIVED: Counterintuitive finding that challenges the "only lunar can solve He-3 scarcity" narrative; important for calibrating confidence on lunar He-3 claims
 EXTRACTION HINT: The key insight is the strategic ambiguity: Is Interlune's terrestrial play moat-building or thesis-undermining? Extract as a challenge/nuance to the "no scalable terrestrial alternative" claim.
+
+
+## Key Facts
+- Interlune received $1.25M AFWERX Phase II contract in December 2025
+- Contract objective is cryogenic distillation to separate He-3 from natural helium (He-4) gas streams
+- Target application is quantum computing cryogenics
+- Natural helium contains approximately 0.0001% He-3/He-4 ratio
+- Lunar regolith contains approximately 2mg He-3 per tonne
