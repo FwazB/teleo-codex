@@ -35,15 +35,21 @@ No data yet on whether community involvement actually changes creative decisions
 
 
 ### Additional Evidence (extend)
-*Source: [[2025-06-01-variety-mediawan-claynosaurz-animated-series]] | Added: 2026-03-15*
+*Source: 2025-06-01-variety-mediawan-claynosaurz-animated-series | Added: 2026-03-15*
 
 Claynosaurz describes community as 'co-conspirators who have a real impact on Claynosaurz's future' and states community input helps shape narrative and content direction. However, the source does not specify the mechanisms (storyboard sharing, script collaboration, etc.) — only that community influence exists. This extends the claim by adding another case but doesn't confirm the specific mechanisms.
 
 
 ### Additional Evidence (extend)
-*Source: [[2025-07-21-thenftbuzz-doodles-dreamnet-protocol]] | Added: 2026-03-16*
+*Source: 2025-07-21-thenftbuzz-doodles-dreamnet-protocol | Added: 2026-03-16*
 
 DreamNet adds a fourth mechanism: AI-mediated distributed authorship where community members produce narrative content (characters, lore, locations) that AI synthesizes, with audience reception determining what becomes canon. This is structurally different from storyboard sharing or script collaboration because it removes editorial gatekeeping entirely — the 'market' for story elements determines narrative direction through the WorldState ledger.
+
+
+### Additional Evidence (extend)
+*Source: [[2025-11-01-claynosaurz-mipjunior-community-governance-model]] | Added: 2026-03-18*
+
+Claynosaurz adds three specific mechanisms to the co-creation toolkit: (1) IP bible updated weekly with community input, making canonical world rules responsive to community discussion, (2) social media engagement signals as continuous feedback loop replacing discrete collaboration events, and (3) fan artist employment pipeline where exceptional community creators are absorbed into the professional production team. These mechanisms operate without formal voting or governance authority.
 
 ---
 
