@@ -41,6 +41,12 @@ England's social prescribing provides international counterpoint: 1.3M annual re
 
 Community health worker programs demonstrate the same payment boundary stall: only 20 states have Medicaid State Plan Amendments for CHW reimbursement 17 years after Minnesota's 2008 approval, despite 39 RCTs showing $2.47 ROI. The billing infrastructure bottleneck is identical to Z-code documentation failure — SPAs typically use 9896x CPT codes but uptake remains slow because community-based organizations lack contracting infrastructure and Medicaid does not cover provider travel costs (the largest CHW overhead expense). 7 states have established dedicated CHW offices and 6 enacted new reimbursement legislation in 2024-2025, but the gap between evidence (strong) and operational infrastructure (absent) mirrors the SDOH screening-to-action gap.
 
+
+### Additional Evidence (challenge)
+*Source: [[2025-01-01-produce-prescriptions-diabetes-care-critique]] | Added: 2026-03-18*
+
+The Diabetes Care perspective challenges the 'strong ROI' claim for SDOH interventions by questioning whether produce prescriptions—a specific SDOH intervention—actually produce clinical outcomes. The observational evidence showing improvements may reflect methodological artifacts (self-selection, regression to mean) rather than true causal effects. This suggests the ROI evidence for SDOH interventions may be weaker than claimed, particularly for single-factor interventions like food provision.
+
 ---
 
 Relevant Notes:
