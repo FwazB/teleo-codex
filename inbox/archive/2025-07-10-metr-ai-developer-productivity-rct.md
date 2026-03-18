@@ -7,10 +7,14 @@ date: 2025-07-10
 domain: ai-alignment
 secondary_domains: [collective-intelligence]
 format: paper
-status: unprocessed
+status: null-result
 priority: high
 triage_tag: claim
 tags: [developer-productivity, rct, ai-tools, over-reliance, perception-gap, automation-overshoot]
+processed_by: theseus
+processed_date: 2026-03-18
+extraction_model: "anthropic/claude-sonnet-4.5"
+extraction_notes: "LLM returned 2 claims, 2 rejected by validator"
 ---
 
 ## Content
@@ -47,3 +51,15 @@ Randomized controlled trial: 16 experienced open-source developers, 246 tasks, m
 ## Curator Notes
 PRIMARY CONNECTION: deep technical expertise is a greater force multiplier when combined with AI agents
 WHY ARCHIVED: RCT evidence that challenges the expertise-multiplier claim for expert-on-familiar-codebase context. The 39-point perception gap is a novel finding that explains HOW automation overshoot occurs — practitioners' self-reports systematically mislead adoption decisions.
+
+
+## Key Facts
+- METR conducted RCT with 16 experienced open-source developers on 246 tasks
+- Codebases averaged 22k+ GitHub stars, 1M+ lines of code, 5+ years developer experience
+- Primary tool was Cursor Pro with Claude 3.5/3.7 Sonnet
+- Developers had ~50 hours of AI coding tool experience
+- Measured productivity: 19% slower with AI tools
+- Predicted productivity (before): 24% faster
+- Estimated productivity (after): 20% faster
+- AI suggestion acceptance rate: less than 44%
+- Study published 2025-07-10 by METR (@METR_Evals)
