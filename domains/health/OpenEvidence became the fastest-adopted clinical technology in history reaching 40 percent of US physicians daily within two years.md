@@ -17,6 +17,12 @@ What makes this significant is the adoption speed. Reaching 40% of US physicians
 
 The incumbent response is UpToDate ExpertAI (Wolters Kluwer, Q4 2025), leveraging its trusted brand and install base. The competitive dynamic -- startup vs incumbent in clinical decision support -- will determine whether AI clinical knowledge becomes a winner-take-all market or fragments.
 
+
+### Additional Evidence (extend)
+*Source: [[2026-01-01-openevidence-clinical-ai-growth-12b-valuation]] | Added: 2026-03-18*
+
+OpenEvidence scale as of January 2026: 20M clinical consultations/month (up from 8.5M in 2025, representing 2,000%+ YoY growth), valuation increased from $3.5B to $12B in months, reached 1M consultations in a single day (March 10, 2026 milestone), used across 10,000+ hospitals. First AI to score 100% on all parts of USMLE. Despite this scale, 44% of physicians remain concerned about accuracy/misinformation and 19% about lack of oversight/explainability—trust barriers persist even among heavy users.
+
 ---
 
 Relevant Notes:

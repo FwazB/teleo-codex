@@ -17,6 +17,12 @@ A deeper finding from a Stanford/Harvard study challenges even the "similar accu
 
 The implication for AI deployment strategy: the highest-value clinical AI applications are not diagnostic augmentation but workflow automation (ambient documentation, administrative burden reduction) and safety netting (AI triage catching missed findings). The centaur model may still apply to medicine, but the interaction design must prevent physicians from overriding AI on tasks where AI demonstrably outperforms -- a politically and ethically charged constraint.
 
+
+### Additional Evidence (challenge)
+*Source: [[2026-01-01-openevidence-clinical-ai-growth-12b-valuation]] | Added: 2026-03-18*
+
+OpenEvidence achieved 100% USMLE score (first AI in history) and is now deployed at 20M consultations/month across 40%+ of US physicians, creating the first large-scale empirical test of whether benchmark performance translates to population health outcomes. The absence of published outcomes data at this deployment scale represents a critical evidence gap—if benchmark performance doesn't translate to clinical impact, we should see evidence of that at 20M monthly consultations.
+
 ---
 
 Relevant Notes:

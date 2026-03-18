@@ -25,6 +25,12 @@ The emerging consensus: healthcare AI is a platform shift, not a bubble, but the
 
 Abridge raised $300M Series E at $5B valuation and Ambiance raised $243M Series C at $1.04B valuation by early 2026, demonstrating the capital concentration in category leaders. Function Health's $300M Series C at $2.2B valuation further confirms winner-take-most dynamics in health AI.
 
+
+### Additional Evidence (confirm)
+*Source: [[2026-01-01-openevidence-clinical-ai-growth-12b-valuation]] | Added: 2026-03-18*
+
+OpenEvidence valuation trajectory demonstrates winner-take-most dynamics: $3.5B → $6B → $12B in under 12 months, with $250M Series D led by Thrive Capital and DST Global. This 3.4x valuation increase in months while 35% of healthcare AI deals are flat/down rounds confirms capital concentration in category leaders.
+
 ---
 
 Relevant Notes:
