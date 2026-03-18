@@ -21,6 +21,7 @@ Pine Analytics (@PineAnalytics) is the most credible independent research source
 - **2025-Q4** — Published MetaDAO quarterly analysis
 - **2026-02-26** — Published "The FairScale Saga: A Case Study in Early-Stage Futarchy"
 
+- **March 15, 2026** — Published pre-ICO analysis of P2P.me identifying 182x gross profit multiple valuation concern, user growth plateau, and runway constraints
 ## Key Research
 
 ### FairScale Case Study (2026-02-26)
