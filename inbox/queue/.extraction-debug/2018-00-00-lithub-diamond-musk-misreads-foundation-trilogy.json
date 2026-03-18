@@ -1,0 +1,24 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "fiction-to-reality-pipeline-transmits-philosophical-architecture-not-guaranteed-wisdom.md",
+      "issues": [
+        "no_frontmatter"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 1,
+    "kept": 0,
+    "fixed": 1,
+    "rejected": 1,
+    "fixes_applied": [
+      "fiction-to-reality-pipeline-transmits-philosophical-architecture-not-guaranteed-wisdom.md:set_created:2026-03-18"
+    ],
+    "rejections": [
+      "fiction-to-reality-pipeline-transmits-philosophical-architecture-not-guaranteed-wisdom.md:no_frontmatter"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-18"
+}
