@@ -7,9 +7,13 @@ date: 2024-12-01
 domain: health
 secondary_domains: []
 format: journal-article
-status: unprocessed
+status: null-result
 priority: high
 tags: [medically-tailored-meals, mtm, rct, hba1c, null-result, diabetes, food-as-medicine, pilot-trial]
+processed_by: vida
+processed_date: 2026-03-18
+extraction_model: "anthropic/claude-sonnet-4.5"
+extraction_notes: "LLM returned 1 claims, 1 rejected by validator"
 ---
 
 ## Content
@@ -66,3 +70,13 @@ Pilot randomized trial of medically tailored meals for low-income adults with ty
 PRIMARY CONNECTION: Food-as-medicine clinical evidence — the most intensive intervention type (MTM + dietitian) also shows null HbA1c result
 WHY ARCHIVED: Critical new evidence that the simulation-vs-RCT gap persists even for the "best" FIM intervention — changes the confidence level for food-as-medicine clinical outcome claims
 EXTRACTION HINT: Pair with the JAMA Doyle RCT null result. Two controlled trials, two intervention types (food pharmacy vs. MTM), same null HbA1c finding. This is a pattern, not a single study artifact.
+
+
+## Key Facts
+- Maryland pilot RCT enrolled 74 adults with type 2 diabetes, 77% completed data collection
+- Study demographics: mean age 48 years, 40% male, 77% Black, mean baseline HbA1c 10.3%
+- Intervention: 12 medically tailored frozen meals + fresh produce bag weekly for 3 months, plus monthly dietitian calls for 6 months
+- Treatment group HbA1c change: -0.7%, Control group: -0.6% (not statistically significant)
+- Control group reported more favorable diabetes medication changes than treatment group
+- Study funded by Robert Wood Johnson Foundation
+- Published in Journal of General Internal Medicine 2024
