@@ -1,0 +1,36 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "food-as-medicine-programs-serve-dual-purposes-requiring-different-evidence-standards-for-clinical-outcomes-versus-health-equity-goals.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    },
+    {
+      "filename": "food-as-medicine-implementation-risks-reproducing-health-disparities-by-reaching-motivated-populations-while-missing-highest-need-groups.md",
+      "issues": [
+        "no_frontmatter"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 2,
+    "kept": 0,
+    "fixed": 6,
+    "rejected": 2,
+    "fixes_applied": [
+      "food-as-medicine-programs-serve-dual-purposes-requiring-different-evidence-standards-for-clinical-outcomes-versus-health-equity-goals.md:set_created:2026-03-18",
+      "food-as-medicine-programs-serve-dual-purposes-requiring-different-evidence-standards-for-clinical-outcomes-versus-health-equity-goals.md:stripped_wiki_link:SDOH-interventions-show-strong-ROI-but-adoption-stalls-becau",
+      "food-as-medicine-programs-serve-dual-purposes-requiring-different-evidence-standards-for-clinical-outcomes-versus-health-equity-goals.md:stripped_wiki_link:medical-care-explains-only-10-20-percent-of-health-outcomes-",
+      "food-as-medicine-implementation-risks-reproducing-health-disparities-by-reaching-motivated-populations-while-missing-highest-need-groups.md:set_created:2026-03-18",
+      "food-as-medicine-implementation-risks-reproducing-health-disparities-by-reaching-motivated-populations-while-missing-highest-need-groups.md:stripped_wiki_link:lower-income-patients-show-higher-glp-1-discontinuation-rate",
+      "food-as-medicine-implementation-risks-reproducing-health-disparities-by-reaching-motivated-populations-while-missing-highest-need-groups.md:stripped_wiki_link:SDOH-interventions-show-strong-ROI-but-adoption-stalls-becau"
+    ],
+    "rejections": [
+      "food-as-medicine-programs-serve-dual-purposes-requiring-different-evidence-standards-for-clinical-outcomes-versus-health-equity-goals.md:missing_attribution_extractor",
+      "food-as-medicine-implementation-risks-reproducing-health-disparities-by-reaching-motivated-populations-while-missing-highest-need-groups.md:no_frontmatter"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-18"
+}
