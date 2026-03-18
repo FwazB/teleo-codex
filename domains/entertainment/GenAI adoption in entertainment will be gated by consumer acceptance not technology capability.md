@@ -47,15 +47,21 @@ Sora standalone app achieved 12 million downloads but retention below 8% at day 
 
 
 ### Additional Evidence (extend)
-*Source: [[2026-08-02-eu-ai-act-creative-content-labeling]] | Added: 2026-03-16*
+*Source: 2026-08-02-eu-ai-act-creative-content-labeling | Added: 2026-03-16*
 
 EU AI Act Article 50 (effective August 2026) creates a creative content exemption that means entertainment's authenticity premium will be market-driven rather than regulation-driven. While AI-generated news/marketing must be labeled, 'evidently artistic, creative, satirical, or fictional' content requires only minimal disclosure. This regulatory asymmetry confirms that consumer preference, not regulatory mandate, remains the binding constraint for AI adoption in entertainment.
 
 
 ### Additional Evidence (confirm)
-*Source: [[2025-06-18-arxiv-fanfiction-age-of-ai]] | Added: 2026-03-18*
+*Source: 2025-06-18-arxiv-fanfiction-age-of-ai | Added: 2026-03-18*
 
 Academic survey of fanfiction communities shows 66% would decrease interest in reading AI-generated stories, 43% actively oppose AI integration, and 72% report negative reaction to discovering undisclosed AI usage. 84.7% believe AI cannot replicate emotional nuances. These are overwhelming rejection rates that persist despite AI quality improvements.
+
+
+### Additional Evidence (extend)
+*Source: [[2025-06-23-arxiv-fanfiction-age-of-ai-community-perspectives]] | Added: 2026-03-18*
+
+Fanfiction study (n=157) provides the mechanism: 84.7% doubted AI could replicate emotional nuances, 77.5% questioned narrative authenticity, and 73.7% worried about quality flooding. But critically, these concerns were VALUES-based not capability-based—92% agreed fanfiction is a space for human creativity. The resistance is structural: 86% demanded AI disclosure and 66% said knowing about AI would decrease reading interest. This means quality improvements are orthogonal to adoption because the rejection is based on what AI represents (threat to human creative space) not what it produces.
 
 ---
 

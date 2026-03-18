@@ -39,24 +39,30 @@ This advantage compounds with the scarcity economics documented in the media att
 
 
 ### Additional Evidence (extend)
-*Source: [[2025-06-18-arxiv-fanfiction-age-of-ai]] | Added: 2026-03-18*
+*Source: 2025-06-18-arxiv-fanfiction-age-of-ai | Added: 2026-03-18*
 
 Fanfiction communities demonstrate that provenance verification is not just about authenticity but about community participation: members evaluate through 'evidence of author engagement with source material' and value the craft-development journey. 68.6% expressed ethical concerns about unauthorized scraping of fan works for AI training, viewing it as appropriation of unpaid creative labor within gift-economy communities. This extends the provenance advantage: community-owned IP has both inherent provenance AND community investment in protecting that provenance.
 
 
 ### Additional Evidence (confirm)
-*Source: [[2026-03-18-scp-wiki-governance-mechanisms]] | Added: 2026-03-18*
+*Source: 2026-03-18-scp-wiki-governance-mechanisms | Added: 2026-03-18*
 
 SCP Foundation enforces human-only authorship through permanent bans for AI-generated content while maintaining fully open IP (Creative Commons). This demonstrates that open IP + human-made premium can coexist as a coherent strategy—the community chose to keep IP open while restricting production methods to preserve authenticity.
+
+
+### Additional Evidence (confirm)
+*Source: [[2025-06-23-arxiv-fanfiction-age-of-ai-community-perspectives]] | Added: 2026-03-18*
+
+Fanfiction communities demonstrate the provenance premium empirically: 86% demand AI disclosure, 66% reduce reading interest when AI is involved, and 72.2% report negative feelings discovering retrospective AI use. The community structure makes provenance legible—writers are known, their history is visible, and AI use is detectable through community norms. This confirms that community-owned structures have built-in authenticity verification that corporate IP lacks.
 
 ---
 
 Relevant Notes:
-- [[human-made is becoming a premium label analogous to organic as AI-generated content becomes dominant]]
+- human-made is becoming a premium label analogous to organic as AI-generated content becomes dominant
 - [[the media attractor state is community-filtered IP with AI-collapsed production costs where content becomes a loss leader for the scarce complements of fandom community and ownership]]
 - [[entertainment IP should be treated as a multi-sided platform that enables fan creation rather than a unidirectional broadcast asset]]
 - [[progressive validation through community building reduces development risk by proving audience demand before production investment]]
 
 Topics:
 - [[entertainment]]
-- [[cultural-dynamics]]
+- cultural-dynamics
