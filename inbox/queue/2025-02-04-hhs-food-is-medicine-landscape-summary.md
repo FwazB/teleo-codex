@@ -7,9 +7,13 @@ date: 2025-02-04
 domain: health
 secondary_domains: []
 format: report
-status: unprocessed
+status: null-result
 priority: high
 tags: [food-is-medicine, federal-policy, sdoh, nutrition, medicaid, evidence-framework]
+processed_by: vida
+processed_date: 2026-03-18
+extraction_model: "anthropic/claude-sonnet-4.5"
+extraction_notes: "LLM returned 1 claims, 1 rejected by validator"
 ---
 
 ## Content
@@ -61,3 +65,10 @@ HHS, in collaboration with other federal departments through the Federal Food Is
 PRIMARY CONNECTION: Existing SDOH claim about intervention ROI
 WHY ARCHIVED: Federal taxonomy document that defines the intervention spectrum — essential context for any FIM claim in the KB
 EXTRACTION HINT: Extract the intervention taxonomy (MTMs vs. MTGs vs. produce prescriptions vs. education) with evidence quality for each. The document's own caveats are the most honest signal about the evidence base.
+
+
+## Key Facts
+- Federal Food Is Medicine definition: 'Interventions encompassing a broad range of approaches that promote optimal health and reduce disease burden by providing nutritious food — with human services, education, and policy change, through collaboration at the nexus of health care and community'
+- 16 states had approved or pending Section 1115 demonstrations for FIM coverage as of February 2025
+- HHS Food Is Medicine Landscape Summary published February 4, 2025
+- Federal FIM Collaborative includes USDA, CMS, HRSA, CDC, NIH, and HHS ODPHP
