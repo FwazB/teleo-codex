@@ -36,6 +36,12 @@ Voluntary safety commitments follow a predictable trajectory: announced with fan
 
 This pattern confirms [[voluntary safety pledges cannot survive competitive pressure because unilateral commitments are structurally punished when competitors advance without equivalent constraints]] with far more evidence than previously available. It also implies that [[AI alignment is a coordination problem not a technical problem]] is correct in diagnosis but insufficient as a solution — coordination through voluntary mechanisms has empirically failed. The question becomes: what coordination mechanisms have enforcement authority without requiring state coercion?
 
+
+### Additional Evidence (confirm)
+*Source: [[2026-03-18-cfr-how-2026-decides-ai-future-governance]] | Added: 2026-03-18*
+
+The EU AI Act's enforcement mechanisms (penalties up to €35 million or 7% of global turnover) and US state-level rules taking effect across 2026 represent the shift from voluntary commitments to binding regulation. The article frames 2026 as the year regulatory frameworks collide with actual deployment at scale, confirming that enforcement, not voluntary pledges, is the governance mechanism with teeth.
+
 ---
 
 Relevant Notes:

@@ -13,6 +13,12 @@ AI development is creating precisely this kind of critical juncture. The mismatc
 
 Critical junctures are windows, not guarantees. They can close. Acemoglu also documents backsliding risk -- even established democracies can experience institutional regression when elites exploit societal divisions. Any movement seeking to build new governance institutions during this juncture must be anti-fragile to backsliding. The institutional question is not just "how do we build better governance?" but "how do we build governance that resists recapture by concentrated interests once the juncture closes?"
 
+
+### Additional Evidence (confirm)
+*Source: [[2026-03-18-cfr-how-2026-decides-ai-future-governance]] | Added: 2026-03-18*
+
+CFR fellow Michael Horowitz explicitly states that 'large-scale binding international agreements on AI governance are unlikely in 2026,' confirming that the governance window remains open not because of progress but because of coordination failure. Kat Duffy frames 2026 as the year when 'truly operationalizing AI governance will be the sticky wicket'—implementation, not design, is the bottleneck.
+
 ---
 
 Relevant Notes:
