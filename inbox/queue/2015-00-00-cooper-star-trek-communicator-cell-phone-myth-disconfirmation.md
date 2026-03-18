@@ -7,10 +7,14 @@ date: 2015-00-00
 domain: entertainment
 secondary_domains: [grand-strategy]
 format: article
-status: unprocessed
+status: enrichment
 priority: high
 tags: [fiction-to-reality-pipeline, survivorship-bias, star-trek, cell-phone, martin-cooper, disconfirmation, narrative-infrastructure, causation-vs-correlation]
 flagged_for_leo: ["The most-cited example of the fiction-to-reality pipeline is partially mythological — the narrative about narrative infrastructure was constructed post-hoc. This challenges the causal direction of Belief 1 and 2 across multiple domains."]
+processed_by: clay
+processed_date: 2026-03-18
+enrichments_applied: ["worldbuilding-as-narrative-infrastructure-creates-communal-meaning-through-transmedia-coordination-of-audience-experience.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -73,3 +77,12 @@ Current confidence is "likely." This finding should move it closer to "experimen
 PRIMARY CONNECTION: [[narratives are infrastructure not just communication because they coordinate action at civilizational scale]]
 WHY ARCHIVED: Direct challenge to the most-cited evidence for the fiction-to-reality pipeline. Martin Cooper himself says the Star Trek story is not true. This is the survivorship bias problem instantiated in the canonical example.
 EXTRACTION HINT: This source should NOT generate a new claim — it should generate an update to the confidence level on narratives are infrastructure or the removal of Star Trek as the primary example in the beliefs.md grounding. Flag for Clay to review beliefs.md Belief 2 grounding.
+
+
+## Key Facts
+- Motorola began developing handheld cellular technology in the late 1950s, before Star Trek premiered in 1966
+- In 1967, Motorola released a handheld portable radio system for police departments
+- Martin Cooper invented the first handheld mobile phone in the early 1970s
+- The Motorola StarTAC flip phone was released in 1996
+- Martin Cooper appeared in the documentary 'How William Shatner Changed the World'
+- Dick Tracy's wrist watch communicator appeared in 1930s comic strips
