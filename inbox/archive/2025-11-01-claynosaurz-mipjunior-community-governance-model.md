@@ -7,9 +7,13 @@ date: 2025-11-01
 domain: entertainment
 secondary_domains: []
 format: article
-status: unprocessed
+status: enrichment
 priority: high
 tags: [claynosaurz, community-governance, co-creation, mipjunior, nicholas-cabana, informal-governance, ip-bible, uGC]
+processed_by: clay
+processed_date: 2026-03-18
+enrichments_applied: ["community-co-creation-in-animation-production-includes-storyboard-sharing-script-collaboration-and-collectible-integration-as-specific-mechanisms.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -73,3 +77,13 @@ PRIMARY CONNECTION: [[progressive validation through community building reduces 
 WHY ARCHIVED: Provides the most specific description of Claynosaurz's informal co-creation model, establishing it as "Tier 2" on the governance spectrum. Critical for the governance spectrum claim that synthesizes this session's main finding.
 
 EXTRACTION HINT: The key claim to extract is about the GOVERNANCE TIERS, not just Claynosaurz specifically. Use Claynosaurz as the evidence anchor but extract the broader pattern. Also flag the founder-dependency sustainability question — informal governance works only while founders are listening. What happens when the founding team changes?
+
+
+## Key Facts
+- Claynosaurz achieved 450M+ views and 200M+ impressions by late 2025
+- Claynosaurz community has 530K+ online subscribers across platforms
+- Claynosaurz reported nearly 1B social views at Annecy 2025 in June
+- Claynosaurz has 39-episode animated series in co-production with Mediawan Kids & Family
+- Gameloft is co-developing a Claynosaurz mobile game
+- Jesse Cleverly from Wildseed Studios (Mediawan) serves as showrunner for Claynosaurz series
+- Nicholas Cabana presented Claynosaurz model at MIPJunior 2025 in Cannes
