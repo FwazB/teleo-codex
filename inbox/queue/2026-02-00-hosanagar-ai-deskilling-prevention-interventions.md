@@ -7,9 +7,13 @@ date: 2026-02-01
 domain: ai-alignment
 secondary_domains: [health]
 format: article
-status: unprocessed
+status: null-result
 priority: high
 tags: [deskilling, human-competency, reliance-drills, analog-practice, automation-overshoot, organizational-intervention]
+processed_by: theseus
+processed_date: 2026-03-18
+extraction_model: "anthropic/claude-sonnet-4.5"
+extraction_notes: "LLM returned 2 claims, 2 rejected by validator"
 ---
 
 ## Content
@@ -59,3 +63,11 @@ PRIMARY CONNECTION: [[economic forces push humans out of every cognitive loop wh
 WHY ARCHIVED: First source with specific, concrete organizational interventions against deskilling drift — the third overshoot mechanism. Also provides the FAA regulatory template analogy.
 
 EXTRACTION HINT: Extractor should focus on (a) the reliance drills concept as a claim about minimum viable organizational intervention, and (b) FAA mandatory practice as regulatory template. Do not extract the case studies — those are already in KB from other sources.
+
+
+## Key Facts
+- Air France Flight 447 crashed in 2009 due to pilot inability to manually fly after automation failure
+- FAA instituted mandatory manual flying practice sessions for pilots following Air France 447
+- Endoscopists using AI for polyp detection had adenoma detection rates drop from 28% to 22% without AI
+- Students with unrestricted GPT-4 access underperformed peers who never used AI once access was removed
+- Kartik Hosanagar is a Wharton professor studying AI and organizational behavior
