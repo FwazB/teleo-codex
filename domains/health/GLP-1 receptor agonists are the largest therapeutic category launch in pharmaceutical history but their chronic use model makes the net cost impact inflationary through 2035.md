@@ -79,9 +79,15 @@ Danish cohort achieved same weight loss outcomes (16.7% at 64 weeks) using HALF 
 
 
 ### Additional Evidence (extend)
-*Source: [[2026-02-01-cms-balance-model-details-rfa-design]] | Added: 2026-03-16*
+*Source: 2026-02-01-cms-balance-model-details-rfa-design | Added: 2026-03-16*
 
 BALANCE Model's dual payment mechanism (capitation adjustment + reinsurance) plus manufacturer-funded lifestyle support represents the first major policy attempt to address the chronic-use cost structure. The Medicare GLP-1 Bridge (July 2026) provides immediate price relief while full model architecture is built, indicating urgency around cost containment.
+
+
+### Additional Evidence (challenge)
+*Source: [[2025-12-01-who-glp1-guidelines-behavioral-therapy-combination]] | Added: 2026-03-18*
+
+WHO's conditional recommendation structure and behavioral therapy requirement suggest the 'chronic use model' framing may be incomplete. The guideline establishes medication-plus-behavioral-therapy as the standard, not medication alone, which may have different economics than the pure pharmaceutical model. WHO also announced it will develop 'an evidence-based prioritization framework to identify which adults with obesity should be prioritized for GLP-1 treatment'—implying targeted use rather than universal chronic treatment.
 
 ---
 
