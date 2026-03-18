@@ -121,6 +121,18 @@ Q4 2025 achieved 6 ICO launches raising $18.7M with several exceeds exceeding mi
 
 Futardio extends MetaDAO's infrastructure to permissionless launches, demonstrating that the Autocrat program can scale beyond curated ICOs. The architecture separates the protocol layer (MetaDAO/Autocrat) from the application layer (Futardio), with Futardio handling anyone-can-launch while MetaDAO maintains curated quality.
 
+
+### Additional Evidence (extend)
+*Source: [[2026-03-17-metadao-q1-2026-update]] | Added: 2026-03-18*
+
+First MetaDAO ICO failure occurred February 7, 2026 when Hurupay (onchain neobank) failed to reach $3M minimum target despite strong metrics ($7.2M monthly volume, $500K+ revenue). All previous 8 ICOs since April 2025 had succeeded before this. Two competing interpretations: (1) the platform's quality filter works — not all projects pass, which strengthens rather than weakens the ownership coin thesis; (2) the investor base was thinning during the post-December 2025 revenue decline, and the failure reflects demand contraction rather than project-specific filtering. The evidence supports both readings — Hurupay's fundamentals were stronger than several projects that did raise successfully, which favors the demand-thinning interpretation, but the timing also coincided with broader emerging-market sentiment weakness.
+
+
+### Additional Evidence (extend)
+*Source: [[2026-03-17-metadao-q1-2026-update]] | Added: 2026-03-18*
+
+Revenue declined sharply since mid-December 2025, with the ICO cadence problem persisting due to the curated model limiting throughput. This is the key new signal — the platform's revenue trajectory has inverted despite strong cumulative metrics, suggesting the curated model's throughput ceiling may be binding.
+
 ---
 
 Relevant Notes:
