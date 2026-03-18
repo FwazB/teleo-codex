@@ -41,6 +41,12 @@ The spending gap grew from $18B (2015) to $84B (2025), a 4.7x increase while enr
 
 The 2027 reform package represents CMS executing sustained compression through regulatory tightening rather than waiting for fiscal crisis. The >$7 billion projected savings from chart review exclusion alone demonstrates arithmetic-driven reform acceleration.
 
+
+### Additional Evidence (extend)
+*Source: [[2025-01-01-nashp-chw-policy-trends-2024-2025]] | Added: 2026-03-18*
+
+States are building CHW infrastructure specifically as a hedge against federal Medicaid funding cuts (DOGE-era threats to matching funds). Milbank Memorial Fund's August 2025 framing: 'State Strategies for Engaging Community Health Workers Amid Federal Policy Shifts' signals states are planning for CHW programs WITHOUT federal matching funds. This is the inverse of the Medicare Advantage dynamic—states are building resilience infrastructure anticipating federal pullback, while MA reform is forced by fiscal arithmetic.
+
 ---
 
 Relevant Notes:
