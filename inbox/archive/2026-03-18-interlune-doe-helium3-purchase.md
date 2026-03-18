@@ -7,11 +7,15 @@ date: 2025-10-01
 domain: space-development
 secondary_domains: [internet-finance]
 format: essay
-status: unprocessed
+status: enrichment
 priority: high
 triage_tag: claim
 flagged_for_rio: ["First government purchase of space-extracted resource — creates precedent for capital formation around lunar ISRU"]
 tags: [helium-3, ISRU, lunar-mining, DOE, quantum-computing, interlune]
+processed_by: astra
+processed_date: 2026-03-18
+enrichments_applied: ["water is the strategic keystone resource of the cislunar economy because it simultaneously serves as propellant life support radiation shielding and thermal management.md", "falling launch costs paradoxically both enable and threaten in-space resource utilization by making infrastructure affordable while competing with the end product.md", "governments are transitioning from space system builders to space service buyers which structurally advantages nimble commercial providers.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -42,3 +46,11 @@ Timeline: multispectral camera on Griffin-1 (Jul 2026), extraction demo 2027, pi
 ## Curator Notes
 PRIMARY CONNECTION: water is the strategic keystone resource of the cislunar economy because it simultaneously serves as propellant life support radiation shielding and thermal management
 WHY ARCHIVED: Challenges the keystone resource assumption — helium-3 has immediate terrestrial customers willing to pay extraction-scale prices, which water-for-propellant does not
+
+
+## Key Facts
+- DOE Isotope Program purchased 3 liters of lunar helium-3 from Interlune for delivery by April 2029
+- Bluefors contracted for up to 1,000 liters of lunar helium-3 annually, estimated value ~$300M
+- Helium-3 applications include weapons detection, quantum computing cooling, medical imaging, and fusion energy
+- Interlune timeline: multispectral camera on Griffin-1 (July 2026), extraction demo (2027), pilot plant (2029)
+- Interlune has received NASA TechFlights grants, NSF SBIR Phase I award, and DOE IP funding

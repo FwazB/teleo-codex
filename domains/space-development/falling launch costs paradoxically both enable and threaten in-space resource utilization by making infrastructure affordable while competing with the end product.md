@@ -21,6 +21,12 @@ The paradox resolves through geography. The cost advantage of in-space resources
 
 The investment implication is that ISRU businesses should be evaluated not against current launch costs but against projected Starship-era costs. Capital should flow toward ISRU applications with the deepest geographic moats — [[water is the strategic keystone resource of the cislunar economy because it simultaneously serves as propellant life support radiation shielding and thermal management]] at lunar distances, not in LEO where cheap launch competes directly.
 
+
+### Additional Evidence (extend)
+*Source: [[2026-03-18-interlune-doe-helium3-purchase]] | Added: 2026-03-18*
+
+Helium-3 extraction avoids the launch cost competition problem that threatens water-for-propellant economics because helium-3's terrestrial scarcity and quantum computing demand create a market where lunar extraction competes against constrained Earth supply rather than against launch services. This suggests resources with high Earth-side value and limited terrestrial supply may be more economically viable than resources primarily valuable for in-space use.
+
 ---
 
 Relevant Notes:
