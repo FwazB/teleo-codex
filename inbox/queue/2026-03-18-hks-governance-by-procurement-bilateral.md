@@ -7,9 +7,13 @@ date: 2026-03-18
 domain: ai-alignment
 secondary_domains: []
 format: article
-status: unprocessed
+status: enrichment
 priority: high
 tags: [governance, procurement, bilateral-negotiation, international-coordination, anthropic, DoD, correction-failure, transparency]
+processed_by: theseus
+processed_date: 2026-03-18
+enrichments_applied: ["government designation of safety-conscious AI labs as supply chain risks inverts the regulatory dynamic by penalizing safety constraints rather than enforcing them.md", "AI development is a critical juncture in institutional history where the mismatch between capabilities and governance creates a window for transformation.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -53,3 +57,9 @@ PRIMARY CONNECTION: [[government designation of safety-conscious AI labs as supp
 WHY ARCHIVED: Confirms that government as correction mechanism is FAILING — more specifically, government is sometimes functioning as a coordination-BREAKER. This directly addresses the disconfirmation search for B1 (keystone belief). The DoD/Anthropic episode is the most concrete governance failure example since Anthropic RSP rollback.
 
 EXTRACTION HINT: Extract the bilateral negotiation claim with specific evidence. Also flag for enrichment of existing claim about government-as-supply-chain-risk with the DoD confrontation example.
+
+
+## Key Facts
+- Harvard Kennedy School Carr-Ryan Center for Human Rights published analysis on March 18, 2026 titled 'Governance by Procurement: How AI Rights Became a Bilateral Negotiation'
+- The article proposes multilateral corrections including: ITU technical standards, Global Digital Compact grounding AI governance in human rights law, ISO/IEC standards for AI management systems, and an international AI oversight body modeled after nuclear energy regulation
+- The Department of Defense was renamed to Department of War (formerly Defense) as of 2026
