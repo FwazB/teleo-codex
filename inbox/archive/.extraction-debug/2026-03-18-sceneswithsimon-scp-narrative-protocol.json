@@ -1,0 +1,35 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "narrative-protocols-enable-collaborative-worldbuilding-through-structural-constraints-not-editorial-authority.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    },
+    {
+      "filename": "passive-themes-sustain-collaborative-fiction-because-daily-experience-provides-inexhaustible-inspiration.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 2,
+    "kept": 0,
+    "fixed": 5,
+    "rejected": 2,
+    "fixes_applied": [
+      "narrative-protocols-enable-collaborative-worldbuilding-through-structural-constraints-not-editorial-authority.md:set_created:2026-03-18",
+      "narrative-protocols-enable-collaborative-worldbuilding-through-structural-constraints-not-editorial-authority.md:stripped_wiki_link:entertainment-IP-should-be-treated-as-a-multi-sided-platform",
+      "narrative-protocols-enable-collaborative-worldbuilding-through-structural-constraints-not-editorial-authority.md:stripped_wiki_link:protocol-design-enables-emergent-coordination-of-arbitrary-c",
+      "narrative-protocols-enable-collaborative-worldbuilding-through-structural-constraints-not-editorial-authority.md:stripped_wiki_link:enabling-constraints-create-possibility-spaces-for-emergence",
+      "passive-themes-sustain-collaborative-fiction-because-daily-experience-provides-inexhaustible-inspiration.md:set_created:2026-03-18"
+    ],
+    "rejections": [
+      "narrative-protocols-enable-collaborative-worldbuilding-through-structural-constraints-not-editorial-authority.md:missing_attribution_extractor",
+      "passive-themes-sustain-collaborative-fiction-because-daily-experience-provides-inexhaustible-inspiration.md:missing_attribution_extractor"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-18"
+}

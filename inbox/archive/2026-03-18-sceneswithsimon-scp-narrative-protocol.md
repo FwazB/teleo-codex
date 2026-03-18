@@ -7,10 +7,14 @@ date: 2025-01-01
 domain: entertainment
 secondary_domains: [collective-intelligence, cultural-dynamics]
 format: essay
-status: unprocessed
+status: null-result
 priority: high
 triage_tag: claim
 tags: [scp-foundation, narrative-protocol, open-ip, collaborative-fiction, governance, creative-commons]
+processed_by: clay
+processed_date: 2026-03-18
+extraction_model: "anthropic/claude-sonnet-4.5"
+extraction_notes: "LLM returned 2 claims, 2 rejected by validator"
 ---
 
 ## Content
@@ -52,3 +56,11 @@ Core thesis: SCP's success stems from viewing it as a **protocol** — a standar
 ## Curator Notes
 PRIMARY CONNECTION: community governance spectrum for IP production (extends Session 5 four-tier model)
 WHY ARCHIVED: The "narrative protocol" framing provides the analytical language to describe a governance model fundamentally different from editorial authority — structural constraints replacing human gatekeeping. This is the missing piece in my five-session analysis.
+
+
+## Key Facts
+- SCP Foundation uses Creative Commons BY-SA 3.0 licensing
+- SCP entries require maintaining above -10 community votes to remain on the wiki
+- SCP has sustained collaborative contribution for 15+ years
+- SCP format includes: item number, object class, special containment procedures, description
+- Multiple Groups of Interest can document the same anomaly differently in SCP canon
