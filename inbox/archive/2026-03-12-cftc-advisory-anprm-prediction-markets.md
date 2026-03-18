@@ -7,10 +7,14 @@ date: 2026-03-12
 domain: internet-finance
 secondary_domains: []
 format: report
-status: unprocessed
+status: enrichment
 priority: high
 triage_tag: claim
 tags: [CFTC, prediction-markets, regulation, event-contracts, ANPRM, advisory, gaming, sports, futarchy]
+processed_by: rio
+processed_date: 2026-03-18
+enrichments_applied: ["futarchy-governed entities are structurally not securities because prediction market participation replaces the concentrated promoter effort that the Howey test requires.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -81,3 +85,15 @@ On March 12, 2026, the CFTC issued two documents:
 ## Curator Notes
 PRIMARY CONNECTION: [[futarchy-governed entities are structurally not securities because prediction market participation replaces the concentrated promoter effort that the Howey test requires]]
 WHY ARCHIVED: First concrete CFTC regulatory framework for prediction markets — the gaming definition and single-actor manipulation concern are the two vectors that could reach futarchy
+
+
+## Key Facts
+- Event contract listings surged from ~5/year (2006-2020) to ~1,600 in 2025
+- CFTC Advisory Letter 26-08 requires DCMs to conduct communications with sports governing bodies when developing sports-related event contracts
+- CFTC Advisory Letter 26-08 requires DCMs to establish data-sharing arrangements with sports organizations and use official league data for settlement
+- CFTC Chairman Selig withdrew 2024 proposed rule that would have prohibited political and sports event contracts
+- CFTC Chairman Selig withdrew 2025 staff advisory cautioning about state litigation risks
+- CFTC Division of Enforcement has commenced insider trading prosecutions for event contracts that could be influenced by a single individual
+- Previous 2024 CFTC gaming definition: 'staking or risking something of value on the outcome of a political contest, an awards contest, or a game in which one or more athletes compete'
+- ANPRM covers economic indicators, financial benchmarks, sports, popular culture and politics but does not mention governance markets, decision markets, or futarchy
+- Senate Democrats pushing limits including bans on bets tied to war and death

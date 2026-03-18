@@ -76,6 +76,12 @@ The securities law question may be superseded by state gaming law enforcement. E
 
 Arizona's criminal charges against Kalshi demonstrate that being 'not a security' does not protect prediction market operators from criminal gambling prosecution. The structural separation that defeats Howey test classification is irrelevant to state gaming laws and election betting prohibitions. Criminal charges create personal liability for executives that persists regardless of securities law analysis.
 
+
+### Additional Evidence (challenge)
+*Source: [[2026-03-12-cftc-advisory-anprm-prediction-markets]] | Added: 2026-03-18*
+
+The CFTC's March 2026 ANPRM creates a parallel regulatory vector through the Commodity Exchange Act that could affect futarchy governance markets independently of securities law. If 'gaming' under CEA section 5c(c)(5)(C) is defined broadly, futarchy markets could face prohibition or restriction not because they're securities, but because they're classified as gaming contracts. This means proving futarchy entities aren't securities under Howey may be necessary but not sufficient for regulatory defensibility—they must also avoid the 'gaming' classification under the CEA.
+
 ---
 
 Relevant Notes:
