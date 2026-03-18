@@ -50,7 +50,7 @@ FLOW trial demonstrated 29% reduction in cardiovascular death (HR 0.71, 95% CI 0
 
 
 ### Additional Evidence (extend)
-*Source: [[2025-01-01-select-cost-effectiveness-analysis-obesity-cvd]] | Added: 2026-03-16*
+*Source: 2025-01-01-select-cost-effectiveness-analysis-obesity-cvd | Added: 2026-03-16*
 
 Quantified lifetime savings per subject: $14,431 from avoided T2D, $2,074 from avoided CKD, $1,512 from avoided CV events. Diabetes prevention is the dominant economic driver, not cardiovascular protection, suggesting targeting should prioritize metabolic risk over CV risk.
 

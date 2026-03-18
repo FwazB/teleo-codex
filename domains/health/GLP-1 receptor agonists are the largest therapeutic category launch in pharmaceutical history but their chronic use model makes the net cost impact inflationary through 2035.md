@@ -91,7 +91,7 @@ WHO's conditional recommendation structure and behavioral therapy requirement su
 
 
 ### Additional Evidence (challenge)
-*Source: [[2026-03-01-glp1-lifestyle-modification-efficacy-combined-approach]] | Added: 2026-03-18*
+*Source: 2026-03-01-glp1-lifestyle-modification-efficacy-combined-approach | Added: 2026-03-18*
 
 If GLP-1 + exercise produces durable weight maintenance (3.5 kg regain vs 8.7 kg for medication alone), then the chronic use assumption may be wrong. Patients who establish exercise habits during a 1-2 year medication window may not need indefinite treatment, fundamentally changing the cost trajectory. The inflationary projection assumes continuous medication; the combination data suggests a time-limited intervention model may be viable.
 

@@ -36,7 +36,7 @@ FLOW trial (N=3,533, median 3.4 years follow-up) showed 24% reduction in major k
 
 
 ### Additional Evidence (confirm)
-*Source: [[2025-01-01-select-cost-effectiveness-analysis-obesity-cvd]] | Added: 2026-03-16*
+*Source: 2025-01-01-select-cost-effectiveness-analysis-obesity-cvd | Added: 2026-03-16*
 
 SELECT trial economic model shows $2,074 per-subject lifetime savings from avoided CKD, supporting the claim that kidney protection generates substantial cost savings. However, diabetes prevention ($14,431) generates even larger savings.
 
