@@ -79,7 +79,7 @@ Danish cohort achieved same weight loss outcomes (16.7% at 64 weeks) using HALF 
 
 
 ### Additional Evidence (extend)
-*Source: [[2026-02-01-cms-balance-model-details-rfa-design]] | Added: 2026-03-16*
+*Source: 2026-02-01-cms-balance-model-details-rfa-design | Added: 2026-03-16*
 
 BALANCE Model's dual payment mechanism (capitation adjustment + reinsurance) plus manufacturer-funded lifestyle support represents the first major policy attempt to address the chronic-use cost structure. The Medicare GLP-1 Bridge (July 2026) provides immediate price relief while full model architecture is built, indicating urgency around cost containment.
 
