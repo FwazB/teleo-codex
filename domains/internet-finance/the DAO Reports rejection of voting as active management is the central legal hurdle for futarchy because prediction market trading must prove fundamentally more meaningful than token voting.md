@@ -45,10 +45,17 @@ The DAO Report is the strongest specific precedent against the futarchy-as-activ
 
 Since [[Living Capital vehicles likely fail the Howey test for securities classification because the structural separation of capital raise from investment decision eliminates the efforts of others prong]], Living Capital has the additional "slush fund" defense (no expectation of profit at purchase). But for operational companies like Avici or Ranger that raise money on metaDAO, the DAO Report is the precedent they must directly address.
 
+
+### Additional Evidence (challenge)
+*Source: [[2026-03-17-sec-cftc-token-taxonomy-interpretation]] | Added: 2026-03-18*
+
+The SEC's March 2026 Token Taxonomy framework partially obsoletes the 2017 DAO Report as the central regulatory obstacle. Under the new framework, the relevant question shifts: the hurdle is no longer proving that prediction market trading is "more meaningful than voting." Instead, it is: (1) at TOKEN LAUNCH, what representations were made about essential managerial efforts? (2) Have those representations been fulfilled or abandoned? (3) Is the network sufficiently decentralized that no central team drives profit expectations? The Transition Point mechanism and investment contract termination doctrine change the strategic landscape — prediction market trading's "meaningfulness" matters only insofar as it demonstrates that profit expectations don't derive from a central team's efforts, which is a LOWER bar than proving trading is "fundamentally more meaningful than voting." The DAO Report remains relevant precedent but is no longer the binding constraint this claim posits.
+
 ---
 
 Relevant Notes:
 - [[Living Capital vehicles likely fail the Howey test for securities classification because the structural separation of capital raise from investment decision eliminates the efforts of others prong]] — the Living Capital-specific Howey analysis; this note addresses the broader metaDAO question
+- [[the SECs investment contract termination doctrine creates a formal regulatory off-ramp where crypto assets can transition from securities to commodities by demonstrating fulfilled promises or sufficient decentralization]] — the new framework that lowers the bar
 - [[futarchy is manipulation-resistant because attack attempts create profitable opportunities for defenders]] — the self-correcting mechanism that distinguishes futarchy from voting
 - [[MetaDAOs Autocrat program implements futarchy through conditional token markets where proposals create parallel pass and fail universes settled by time-weighted average price over a three-day window]] — the specific mechanism regulators must evaluate
 - [[speculative markets aggregate information through incentive and selection effects not wisdom of crowds]] — the theoretical basis for why markets are mechanistically different from votes
