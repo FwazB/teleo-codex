@@ -7,10 +7,14 @@ date: 2026-03-00
 domain: internet-finance
 secondary_domains: []
 format: essay
-status: unprocessed
+status: enrichment
 priority: high
 triage_tag: claim
 tags: [prediction-markets, preemption, litigation, CFTC, gaming, CEA, case-law, futarchy]
+processed_by: rio
+processed_date: 2026-03-18
+enrichments_applied: ["polymarket-achieved-us-regulatory-legitimacy-through-qcx-acquisition-establishing-prediction-markets-as-cftc-regulated-derivatives.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -54,10 +58,18 @@ For futarchy: this matters because a futarchy governance market operating on Sol
 **KB connections:**
 - The express preemption gap is the root cause of all the litigation — claim candidate
 - The "dual compliance" problem for decentralized protocols is novel and not in the KB
-- Connects to [[Ooki DAO proved that DAOs without legal wrappers face general partnership liability]] — same pattern of decentralized protocols facing worse legal treatment than centralized ones
+- Connects to Ooki DAO proved that DAOs without legal wrappers face general partnership liability — same pattern of decentralized protocols facing worse legal treatment than centralized ones
 
 **Extraction hints:** Focus on the express preemption gap and the centralized vs decentralized asymmetry in preemption analysis.
 
 ## Curator Notes
 PRIMARY CONNECTION: [[futarchy-governed entities are structurally not securities because prediction market participation replaces the concentrated promoter effort that the Howey test requires]]
 WHY ARCHIVED: Most detailed preemption doctrine analysis with full case citations — identifies the structural legal gap (no express preemption) driving the entire jurisdiction crisis
+
+
+## Key Facts
+- KalshiEx v. Martin, No. 1:25-cv-01283 (D. Md. Aug. 1, 2025) - Maryland district court case
+- Fourth Circuit appeal No. 25-1892 - Maryland case on appeal
+- KalshiEx v. Orgel, No. 3:26-cv-00034 (M.D. Tenn. Jan. 9, 2026) - Tennessee district court case
+- Blue Lake Rancheria v. Kalshi, No. 3:25-cv-06162 (N.D. Cal. July 22, 2025) - tribal case holding IGRA doesn't apply to third-party platforms
+- Pelayo et al v. Kalshi Inc., No. 1:25-cv-09913 (S.D.N.Y. Nov. 26, 2025) - consumer class action alleging state gambling law violations
