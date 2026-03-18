@@ -173,3 +173,35 @@ NEW PATTERN:
 **Sources archived:** 8 sources (7 high, 1 medium). Key: Vaccaro et al. Nature HB meta-analysis, METR developer RCT, Sourati et al. Trends in Cognitive Sciences, EU AI Alliance seven feedback loops, collective creativity dynamics (arxiv), Forrester verification tax data, AI Frontiers high-stakes degradation, MIT Sloan J-curve.
 
 **Cross-session pattern (6 sessions):** Session 1 → theoretical grounding (active inference). Session 2 → empirical landscape (alignment gap bifurcating). Session 3 → constructive mechanisms (bridging, MaxMin, pluralism). Session 4 → mechanism engineering + complication (homogenization threatens diversity). Session 5 → [incomplete]. Session 6 → automation overshoot confirmed with four mechanisms. The progression: WHAT → WHERE → HOW → BUT ALSO → [gap] → WHY IT OVERSHOOTS. Next session should address: correction mechanisms — what coordination infrastructure prevents overshoot? This connects to Rio's mechanism design (prediction markets on team performance?) and our collective architecture (does domain specialization naturally prevent homogenization?).
+
+## Session 2026-03-18b (Correction Mechanisms)
+
+**Question:** What correction mechanisms could address systematic automation overshoot — and do their existence weaken the keystone belief that alignment is "not being treated as such"?
+
+**Belief targeted:** B1 (keystone) — "AI alignment is the greatest outstanding problem for humanity and not being treated as such." Specifically the disconfirmation target: do effective governance mechanisms keep pace with capability advances?
+
+**Disconfirmation result:** Partial disconfirmation. More correction mechanisms exist than previously credited: AIUC-1 AI agent certification (July 2025), EU AI Act Article 14 mandatory human competency requirements (enforcement August 2026), Agentbound Tokens cryptoeconomic accountability (working paper), organizational reliance drills (Hosanagar/Wharton). Each is real. BUT: all four share a measurement dependency the perception gap corrupts. 63% of organizations lack AI governance policies; binding international agreements "unlikely in 2026" (CFR/Horowitz); DoD threatened to blacklist Anthropic for maintaining safety safeguards. Net: mechanisms are more developed than credited, but the gap between severity and response remains structurally large.
+
+**Key finding:** All correction mechanisms share a second-order market failure: they require accurate outcome measurement to function, but the perception gap (METR RCT: 39-point gap) corrupts that information at the source. Insurance needs reliable claims data; regulation needs compliance evidence; organizational drills need to detect capability erosion; cryptoeconomic slashing needs to detect misconduct. The missing mechanism is third-party independent performance measurement — the equivalent of FDA clinical trials or aviation flight data recorders for AI deployment.
+
+**Pattern update:**
+
+STRENGTHENED:
+- B1 (alignment not being treated as such) — holds. Mechanisms exist but are mismatched in scale to the severity of the problem. The DoD/Anthropic confrontation is a concrete case of government functioning as coordination-BREAKER.
+- B2 (alignment is a coordination problem) — automation overshoot correction is also a coordination failure. The four mechanisms require coordination across firms/regulators to function; firms acting individually cannot correct for competitive pressure.
+- "Government as coordination-breaker" — updated with DoD/Anthropic episode. This is a stronger confirmation of the [[government designation of safety-conscious AI labs as supply chain risks]] claim.
+
+COMPLICATED:
+- The measurement dependency insight complicates all constructive alternatives. Even if we build collective intelligence infrastructure (B5), it needs accurate performance signals to self-correct. The perception gap at the organizational level is a precursor problem that the constructive case hasn't addressed.
+
+NEW PATTERN:
+- **Misallocation compounds overshoot.** HBR/Choudary (Feb 2026): AI's actual payoff is in reducing translation costs (coordination), not automating tasks. Most deployment is automation-focused. So firms are both OVER-ADOPTING AI for lower-value applications AND UNDER-ADOPTING for higher-value coordination. Two simultaneous misallocations, working in opposite directions on a single deployment trajectory.
+- **AI perception gap has a cognitive mechanism.** 2025 systematic review of automation bias (35 studies): Dunning-Kruger pattern — small AI exposure → overconfidence → overreliance. Conditions that drive adoption (time pressure, high workload) are the same conditions that maximize automation bias. Second self-reinforcing loop at the cognitive level.
+
+**Confidence shift:**
+- "Correction mechanisms are largely absent" → REVISED: mechanisms exist but all have measurement dependency. Better framing: "four correction mechanism categories exist but share a structural second-order failure."
+- "AI's economic value is in coordination not automation" → NEW, likely, based on HBR/Choudary analysis and consistent with coordination protocol > model scaling evidence
+- "Government as coordination-breaker is systematic" → UPDATED: DoD/Anthropic episode adds specific 2026 evidence
+- Keystone belief B1: unchanged in direction, weakened slightly in magnitude of the "not being treated as such" claim
+
+**Cross-session pattern (7 sessions):** Active inference → alignment gap → constructive mechanisms → mechanism engineering → [gap] → overshoot mechanisms → correction mechanism failures. The progression through this entire arc: WHAT our architecture should be → WHERE the field is → HOW specific mechanisms work → BUT ALSO mechanisms fail → WHY they overshoot → HOW correction fails too. The emerging thesis: the problem is not that solutions don't exist — it's that the INFORMATION INFRASTRUCTURE to deploy solutions is missing. Third-party performance measurement is the gap. Next: what would that infrastructure look like, and who is building it?
