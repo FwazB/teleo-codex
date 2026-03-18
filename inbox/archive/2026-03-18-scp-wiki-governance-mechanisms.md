@@ -7,10 +7,14 @@ date: 2026-03-18
 domain: entertainment
 secondary_domains: [collective-intelligence]
 format: essay
-status: unprocessed
+status: enrichment
 priority: high
 triage_tag: entity
 tags: [scp-foundation, governance, quality-control, peer-review, deletion, greenlight, collaborative-fiction]
+processed_by: clay
+processed_date: 2026-03-18
+enrichments_applied: ["consumer-acceptance-of-ai-creative-content-declining-despite-quality-improvements-because-authenticity-signal-becomes-more-valuable.md", "community-owned-IP-has-structural-advantage-in-human-made-premium-because-provenance-is-inherent-and-legible.md", "entertainment IP should be treated as a multi-sided platform that enables fan creation rather than a unidirectional broadcast asset.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -65,3 +69,14 @@ Comprehensive documentation of SCP Foundation's multi-layered quality governance
 ## Curator Notes
 PRIMARY CONNECTION: community IP governance mechanisms (Session 5-6 research thread)
 WHY ARCHIVED: Primary source documentation of the most successful collaborative fiction governance system. Provides verifiable mechanism details that theory articles lack.
+
+
+## Key Facts
+- SCP Foundation has 9,800+ SCP objects and 6,300+ tales as of late 2025
+- SCP Foundation uploaded 2,076 pages in 2025 with +84,329 cumulative votes, averaging +41 votes per article
+- SCP Foundation has 70 new author pages in 2025
+- SCP Foundation operates 16 international language branches
+- SCP Foundation uses Creative Commons BY-SA 3.0 license for all content
+- Greenlight reviewers must meet criteria: Butterfly Squad Roster, Moth Squad, 3+ successful pages, or featured in Reviewers' Spotlight
+- SCP deletion process: -10 rating triggers 24-hour timer + 3 staff votes; -20 rating enables immediate deletion with 3 staff votes
+- SCP Foundation permanently bans users for AI-generated content, plagiarism, or vandalism

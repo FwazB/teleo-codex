@@ -23,6 +23,12 @@ The IP-as-platform model also illuminates why since [[information cascades creat
 
 Claynosaurz production model treats IP as multi-sided platform by: (1) sharing storyboards and scripts with community during production (enabling creative input), (2) featuring community members' owned collectibles within episodes (enabling asset integration), and (3) explicitly framing approach as 'collaborate with emerging talent from the creator economy and develop original transmedia projects that expand the Claynosaurz universe beyond the screen.' This implements the platform model within a professional co-production with Mediawan, demonstrating that multi-sided platform approach is viable at scale with traditional studio partners, not just independent creator context.
 
+
+### Additional Evidence (extend)
+*Source: [[2026-03-18-scp-wiki-governance-mechanisms]] | Added: 2026-03-18*
+
+SCP Foundation's four-layer quality governance (greenlight peer review → community voting → staff deletion → emergency bypass) provides a concrete implementation model for how multi-sided IP platforms maintain quality at scale. The system processed 2,076 new pages in 2025 with average +41 votes per article, demonstrating the architecture works for high-volume collaborative production.
+
 ---
 
 Relevant Notes:
