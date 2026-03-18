@@ -35,6 +35,12 @@ This challenges the assumption that commercial optimization necessarily degrades
 
 LinkedIn's algorithm redesign to 'emphasize authentic professional storytelling over promotional content' and actively demote 'engagement baiting tactics' demonstrates that platform-level intervention can realign commercial incentives with meaning functions. This confirms that revenue model architecture determines whether commercial and meaning functions align or conflict.
 
+
+### Additional Evidence (challenge)
+*Source: [[2025-02-01-animation-magazine-lil-pudgys-launch-thesoul]] | Added: 2026-03-18*
+
+TheSoul Publishing's business model (ad-supported, algorithmically optimized for reach) structurally prioritizes volume over narrative depth. Their flagship properties (5-Minute Crafts, Bright Side) are high-volume, shallow-engagement content. Pudgy Penguins chose this partner for Lil Pudgys despite stated ambitions to become 'the Disney of Web3' with 'emotional, story-driven, culturally resonant' content. The partnership structure suggests reach optimization may be incompatible with narrative depth when the production partner's revenue model rewards impressions over relationship depth.
+
 ---
 
 Relevant Notes:
