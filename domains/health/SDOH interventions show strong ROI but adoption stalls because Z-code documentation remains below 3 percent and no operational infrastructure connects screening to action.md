@@ -29,6 +29,12 @@ The Commonwealth Fund's 2024 international comparison provides quantified eviden
 
 The JAMA Internal Medicine 2024 RCT testing intensive food-as-medicine intervention (10 meals/week + education + coaching for 1 year) found NO significant difference in HbA1c, hospitalization, ED use, or total claims between treatment and control groups. This challenges the assumption that SDOH interventions produce strong ROI—the RCT evidence shows null clinical outcomes despite addressing food insecurity directly.
 
+
+### Additional Evidence (extend)
+*Source: [[2025-09-01-lancet-public-health-social-prescribing-england-national-rollout]] | Added: 2026-03-18*
+
+England's social prescribing provides international counterpoint: 1.3M annual referrals with 3,300 link workers represents the operational infrastructure that US SDOH interventions lack. However, UK achieved scale without evidence quality - 15 of 17 economic studies were uncontrolled, 38% attrition, SROI ratios of £1.17-£7.08 but ROI only 0.11-0.43. This suggests infrastructure alone is insufficient without measurement systems.
+
 ---
 
 Relevant Notes:
