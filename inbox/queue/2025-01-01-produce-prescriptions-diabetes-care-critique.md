@@ -7,9 +7,13 @@ date: 2025-01-01
 domain: health
 secondary_domains: []
 format: perspective
-status: unprocessed
+status: enrichment
 priority: medium
 tags: [produce-prescriptions, food-is-medicine, diabetes, evidence-critique, causal-inference, intervention-design]
+processed_by: vida
+processed_date: 2026-03-18
+enrichments_applied: ["medical care explains only 10-20 percent of health outcomes because behavioral social and genetic factors dominate as four independent methodologies confirm.md", "SDOH interventions show strong ROI but adoption stalls because Z-code documentation remains below 3 percent and no operational infrastructure connects screening to action.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -62,3 +66,10 @@ Perspective piece in Diabetes Care (American Diabetes Association) with the poin
 PRIMARY CONNECTION: The food-as-medicine causal inference gap claim from Session 1
 WHY ARCHIVED: ADA's own journal questioning produce prescription evidence — the clinical community's internal skepticism, not external debunking
 EXTRACTION HINT: The distinction between "food matters for health" (proven) and "produce vouchers improve diabetes outcomes" (unproven) is the precise claim to extract
+
+
+## Key Facts
+- Diabetes Care published a perspective titled 'Food Is Medicine, but Are Produce Prescriptions?' in 2023
+- Observational evaluations of produce prescriptions include multisite 9-program studies and Recipe4Health
+- Produce prescription programs showing HbA1c improvements typically enroll patients with baseline HbA1c >9%
+- The American Diabetes Association's journal is questioning the evidence standard for produce prescriptions

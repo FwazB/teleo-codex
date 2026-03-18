@@ -53,6 +53,12 @@ WHO's three-pillar framework for GLP-1 obesity treatment explicitly positions me
 
 While social determinants predict health outcomes in observational studies, RCT evidence from food-as-medicine interventions shows that directly addressing social determinants (food insecurity) does not automatically improve clinical outcomes. The AHA 2025 systematic review of 14 US RCTs found Food Is Medicine programs improve diet quality and food security but "impact on clinical outcomes was inconsistent and often failed to reach statistical significance." This suggests the causal pathway from social determinants to health is more complex than simple resource provision.
 
+
+### Additional Evidence (extend)
+*Source: [[2025-01-01-produce-prescriptions-diabetes-care-critique]] | Added: 2026-03-18*
+
+The Diabetes Care perspective provides a specific mechanism example: produce prescription programs may improve food security (a social determinant) without improving clinical outcomes (HbA1c, diabetes control) because the causal pathway from social disadvantage to disease is not reversible through single-factor interventions. This demonstrates the 10-20% medical care contribution in practice—addressing one SDOH factor (food access) doesn't overcome the compound effects of poverty, stress, and social disadvantage.
+
 ---
 
 Relevant Notes:
