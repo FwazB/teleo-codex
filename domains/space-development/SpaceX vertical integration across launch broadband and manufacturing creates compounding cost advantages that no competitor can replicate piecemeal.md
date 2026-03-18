@@ -24,6 +24,12 @@ The question for the space industry is not whether SpaceX will be dominant but w
 
 Blue Origin's patient capital model ($14B+ Bezos investment) produced a second operational reusable heavy-lift provider with successful booster landing on only 2nd orbital attempt (NG-2) and first reuse attempt at ~3 month turnaround (NG-3). The booster is designed for 25+ flights, approaching Falcon 9's operational reuse economics. This demonstrates that sustained capital investment without revenue pressure can produce competitive reusable launch capability, challenging the necessity of SpaceX's specific vertical integration model.
 
+
+### Additional Evidence (extend)
+*Source: [[2026-03-18-varda-w5-vertically-integrated-bus]] | Added: 2026-03-18*
+
+Varda's vertical integration milestone (own bus + own heatshield) demonstrates the pattern extends beyond launch to space manufacturing. The C-PICA heatshield manufactured in-house at El Segundo enables faster iteration cycles and cost reduction through the same flywheel mechanism SpaceX uses for Falcon 9.
+
 ---
 
 Relevant Notes:

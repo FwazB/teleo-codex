@@ -7,10 +7,14 @@ date: 2026-01-29
 domain: space-development
 secondary_domains: []
 format: essay
-status: unprocessed
+status: enrichment
 priority: medium
 triage_tag: entity
 tags: [Varda, space-manufacturing, reentry, vertical-integration, pharmaceuticals]
+processed_by: astra
+processed_date: 2026-03-18
+enrichments_applied: ["varda-vertical-integration-reduces-space-manufacturing-access-costs.md", "SpaceX vertical integration across launch broadband and manufacturing creates compounding cost advantages that no competitor can replicate piecemeal.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -41,3 +45,13 @@ Varda Space Industries successfully executed the reentry of its W-5 capsule on J
 ## Curator Notes
 PRIMARY CONNECTION: Varda Space Industries validates commercial space manufacturing with four orbital missions 329M raised and monthly launch cadence by 2026
 WHY ARCHIVED: Vertical integration milestone — Varda now controls full mission lifecycle, accelerating toward manufacturing cadence
+
+
+## Key Facts
+- Varda W-5 mission launched and reentered January 29, 2026
+- W-5 used Varda's first vertically integrated satellite bus (previous missions used third-party buses)
+- C-PICA (Conformal Phenolic Impregnated Carbon Ablator) heatshield manufactured in-house at El Segundo headquarters
+- W-5 payload was for U.S. Navy under AFRL Prometheus program for hypersonic flight data collection
+- Mission duration: 9 weeks in orbit
+- Landing site: Koonibba Test Range, South Australia
+- Varda has completed 5 missions total (W-1 through W-5), with 4 launches in 2025 alone
