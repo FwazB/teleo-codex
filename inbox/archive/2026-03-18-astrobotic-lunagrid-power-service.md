@@ -7,11 +7,15 @@ date: 2025-06-15
 domain: space-development
 secondary_domains: [internet-finance]
 format: essay
-status: unprocessed
+status: enrichment
 priority: high
 triage_tag: entity
 flagged_for_rio: ["Power-as-a-service on the Moon is a bottleneck-position play — connects to value accruing to bottleneck positions in emerging architectures"]
 tags: [lunar-power, ISRU, infrastructure, astrobotic, LunaGrid, bootstrapping]
+processed_by: astra
+processed_date: 2026-03-18
+enrichments_applied: ["power is the binding constraint on all space operations because every capability from ISRU to manufacturing to life support is power-limited.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -47,3 +51,12 @@ Astrobotic is creating LunaGrid, a scalable commercial power infrastructure serv
 ## Curator Notes
 PRIMARY CONNECTION: power is the binding constraint on all space operations because every capability from ISRU to manufacturing to life support is power-limited
 WHY ARCHIVED: First commercial attempt to solve the lunar power constraint — tests whether the three-loop bootstrapping problem can be addressed commercially
+
+
+## Key Facts
+- LunaGrid-Lite will deploy 500m of ultra-light cable and transmit 1 kW of power
+- LunaGrid-Lite completed Critical Design Review and will be flight-ready by Q2 2026
+- LunaGrid commissioning planned for 2028 at lunar south pole
+- VSAT baseline system provides 10 kW, VSAT-XL provides 50 kW
+- Astrobotic received $34.6M NASA contract for power demonstration mission
+- Honda partnership provides regenerative fuel cell technology for lunar night survival
