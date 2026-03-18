@@ -1,0 +1,35 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "human-ai-teams-underperform-best-individual-performer-on-average.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    },
+    {
+      "filename": "decision-tasks-versus-content-creation-determines-human-ai-combination-value.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 2,
+    "kept": 0,
+    "fixed": 5,
+    "rejected": 2,
+    "fixes_applied": [
+      "human-ai-teams-underperform-best-individual-performer-on-average.md:set_created:2026-03-18",
+      "human-ai-teams-underperform-best-individual-performer-on-average.md:stripped_wiki_link:centaur-teams-succeed-only-when-role-boundaries-prevent-huma",
+      "human-ai-teams-underperform-best-individual-performer-on-average.md:stripped_wiki_link:economic-forces-push-humans-out-of-every-cognitive-loop-wher",
+      "decision-tasks-versus-content-creation-determines-human-ai-combination-value.md:set_created:2026-03-18",
+      "decision-tasks-versus-content-creation-determines-human-ai-combination-value.md:stripped_wiki_link:economic-forces-push-humans-out-of-every-cognitive-loop-wher"
+    ],
+    "rejections": [
+      "human-ai-teams-underperform-best-individual-performer-on-average.md:missing_attribution_extractor",
+      "decision-tasks-versus-content-creation-determines-human-ai-combination-value.md:missing_attribution_extractor"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-18"
+}
