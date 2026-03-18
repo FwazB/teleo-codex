@@ -7,9 +7,13 @@ date: 2026-03-09
 domain: space-development
 secondary_domains: []
 format: news
-status: unprocessed
+status: enrichment
 priority: high
 tags: [starship, spacex, raptor3, v3, launch-cost, keystone-variable, capability-gap]
+processed_by: astra
+processed_date: 2026-03-18
+enrichments_applied: ["Starship achieving routine operations at sub-100 dollars per kg is the single largest enabling condition for the entire space industrial economy.md", "Starship economics depend on cadence and reuse rate not vehicle cost because a 90M vehicle flown 100 times beats a 50M expendable by 17x.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -55,3 +59,17 @@ Starship Flight 12 is targeting April 2026 (approximately April 9 per early Marc
 PRIMARY CONNECTION: [[Starship achieving routine operations at sub-100 dollars per kg is the single largest enabling condition for the entire space industrial economy]]
 WHY ARCHIVED: First V3 flight is the empirical test of the keystone variable enabler; result will determine whether V3 spec claims are validated or need revision
 EXTRACTION HINT: Hold until Flight 12 result. Then: was payload capacity demonstrated? Did Raptor 3 achieve expected thrust? Update the $/kg cost curve calculation if data is available.
+
+
+## Key Facts
+- Starship Flight 12 targets April 9, 2026 (early March estimate)
+- First V3 booster: Super Heavy B19
+- First V3 ship: Starship S39
+- Raptor 3 thrust: ~280 tonnes each (22% more than Raptor 2)
+- Raptor 3 weight reduction: ~2,425 lbs lighter per engine vs Raptor 2
+- V3 stated payload: 100+ tonnes to LEO
+- V2 payload capacity: ~35 tonnes to LEO (non-reusable configuration)
+- 40,000+ seconds of Raptor 3 static fire testing accumulated by March 2026
+- B18 (first V3 booster) had anomaly during pressure testing March 2, 2026 - no engines/propellant involved
+- Flight 12 will use new Orbital Launch Pad 2 (OLP-2) for first time
+- V3 targets full vehicle reusability including ship catch

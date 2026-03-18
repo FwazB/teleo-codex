@@ -31,6 +31,12 @@ Starship has not yet achieved full reusability or routine operations. The projec
 
 Starship V3 demonstrates 3x payload capacity jump (35t to 100+ tonnes LEO) with Raptor 3 engines delivering 280 tonnes thrust (22% increase) and 2,425 lbs lighter per engine. First V3 flight (B19/S39) slipped from March to April 2026 after B18 anomaly during pressure tests. 40,000+ seconds of Raptor 3 test time accumulated. B19 completed full propellant loading in ~30 minutes, operationally significant for launch cadence. This represents hardware maturation toward the sub-$100/kg threshold through capability scaling rather than incremental improvement.
 
+
+### Additional Evidence (extend)
+*Source: [[2026-03-18-starship-flight12-v3-april-2026]] | Added: 2026-03-18*
+
+Starship V3 specifications show 100+ tonnes to LEO payload capacity (vs. ~35t for V2), representing a 3x payload increase. With 33 Raptor 3 engines at ~280 tonnes thrust each (22% more than Raptor 2) and 2,425 lbs lighter per engine, the V3 vehicle increases the payload denominator by 3x independent of reuse rate improvements. Flight 12 in April 2026 will be the first empirical test of these specifications. The 3x payload jump means fixed costs (vehicle amortization, ground operations, regulatory) are spread over 3x more mass, driving $/kg down proportionally even before cadence improvements.
+
 ---
 
 Relevant Notes:

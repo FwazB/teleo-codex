@@ -22,6 +22,12 @@ As of early 2026, Starship has completed 11 full-scale test flights, demonstrate
 
 Most analysts converge on $30-100/kg by 2030-2035 as the central expectation. Citi's bull case is $30/kg by 2040, bear case $300/kg. Even the pessimistic scenario (limited to 5-10 flights per vehicle) yields $200-500/kg — still 5-10x cheaper than current Falcon 9 pricing. Nearly all economic projections for the space industry through 2040 are implicitly bets on where Starship lands within this range.
 
+
+### Additional Evidence (extend)
+*Source: [[2026-03-18-starship-flight12-v3-april-2026]] | Added: 2026-03-18*
+
+V3's 100+ tonne payload capacity changes the denominator in the $/kg calculation independent of reuse rate. A V3 vehicle carrying 100t has fundamentally different economics than a V2 vehicle carrying 35t even at identical reflight rates, because the payload mass increase is achieved through engine performance (Raptor 3 at 280t thrust vs Raptor 2) rather than additional vehicle cost. This means the payload scaling benefit compounds with reuse rate benefits rather than trading off against them.
+
 ---
 
 Relevant Notes:
