@@ -43,6 +43,12 @@ This advantage compounds with the scarcity economics documented in the media att
 
 Fanfiction communities demonstrate that provenance verification is not just about authenticity but about community participation: members evaluate through 'evidence of author engagement with source material' and value the craft-development journey. 68.6% expressed ethical concerns about unauthorized scraping of fan works for AI training, viewing it as appropriation of unpaid creative labor within gift-economy communities. This extends the provenance advantage: community-owned IP has both inherent provenance AND community investment in protecting that provenance.
 
+
+### Additional Evidence (confirm)
+*Source: [[2026-03-18-scp-wiki-governance-mechanisms]] | Added: 2026-03-18*
+
+SCP Foundation enforces human-only authorship through permanent bans for AI-generated content while maintaining fully open IP (Creative Commons). This demonstrates that open IP + human-made premium can coexist as a coherent strategy—the community chose to keep IP open while restricting production methods to preserve authenticity.
+
 ---
 
 Relevant Notes:
