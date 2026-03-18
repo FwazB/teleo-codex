@@ -1,0 +1,36 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "folksonomy-with-professional-wrangling-enables-user-created-taxonomies-at-scale-by-mapping-vernacular-tags-to-canonical-metadata.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    },
+    {
+      "filename": "community-governance-without-quality-gates-succeeds-at-scale-when-social-signals-replace-editorial-filtering.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 2,
+    "kept": 0,
+    "fixed": 6,
+    "rejected": 2,
+    "fixes_applied": [
+      "folksonomy-with-professional-wrangling-enables-user-created-taxonomies-at-scale-by-mapping-vernacular-tags-to-canonical-metadata.md:set_created:2026-03-18",
+      "folksonomy-with-professional-wrangling-enables-user-created-taxonomies-at-scale-by-mapping-vernacular-tags-to-canonical-metadata.md:stripped_wiki_link:collective-intelligence-requires-diversity-as-a-structural-p",
+      "folksonomy-with-professional-wrangling-enables-user-created-taxonomies-at-scale-by-mapping-vernacular-tags-to-canonical-metadata.md:stripped_wiki_link:partial-connectivity-produces-better-collective-intelligence",
+      "community-governance-without-quality-gates-succeeds-at-scale-when-social-signals-replace-editorial-filtering.md:set_created:2026-03-18",
+      "community-governance-without-quality-gates-succeeds-at-scale-when-social-signals-replace-editorial-filtering.md:stripped_wiki_link:collective-intelligence-is-a-measurable-property-of-group-in",
+      "community-governance-without-quality-gates-succeeds-at-scale-when-social-signals-replace-editorial-filtering.md:stripped_wiki_link:partial-connectivity-produces-better-collective-intelligence"
+    ],
+    "rejections": [
+      "folksonomy-with-professional-wrangling-enables-user-created-taxonomies-at-scale-by-mapping-vernacular-tags-to-canonical-metadata.md:missing_attribution_extractor",
+      "community-governance-without-quality-gates-succeeds-at-scale-when-social-signals-replace-editorial-filtering.md:missing_attribution_extractor"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-18"
+}
