@@ -58,7 +58,7 @@ For futarchy: this matters because a futarchy governance market operating on Sol
 **KB connections:**
 - The express preemption gap is the root cause of all the litigation — claim candidate
 - The "dual compliance" problem for decentralized protocols is novel and not in the KB
-- Connects to [[Ooki DAO proved that DAOs without legal wrappers face general partnership liability]] — same pattern of decentralized protocols facing worse legal treatment than centralized ones
+- Connects to Ooki DAO proved that DAOs without legal wrappers face general partnership liability — same pattern of decentralized protocols facing worse legal treatment than centralized ones
 
 **Extraction hints:** Focus on the express preemption gap and the centralized vs decentralized asymmetry in preemption analysis.
 
