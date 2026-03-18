@@ -122,3 +122,33 @@ Third finding: Formal governance scope constraint — the most rigorous governan
 - Belief 4 (meaning crisis design window): NEUTRAL — the governance gap doesn't close the window; it just reveals that the infrastructure for deploying the window is still maturing. The window remains open; the mechanisms to exploit it are developing.
 - Belief 3 (production cost collapse → community = new scarcity): UNCHANGED — strong evidence from Sessions 1-4, not directly tested in Session 5.
 - NEW: Community economics hypothesis — voluntary premium subscription (Dropout superfan tier) and token ownership (Doodles DOOD) may be functionally equivalent mechanisms for aligning fan incentive with creator success. This would mean Web3 infrastructure is NOT the unique enabler of community economics.
+
+---
+
+## Session 2026-03-18 (Session 6)
+**Question:** Can collective authorship produce coherent narrative at scale without centralized editorial authority? Evidence from SCP Foundation, AO3, TTRPG actual play, and collaborative worldbuilding projects.
+
+**Key finding:** There is a fundamental tradeoff between editorial distribution and narrative coherence. Distributed authorship produces scalable worldbuilding (SCP Foundation: 9,800+ objects, 6,300+ tales, 18 years, possibly the largest collaborative writing project in history). Coherent linear narrative requires concentrated editorial authority (TTRPG actual play: DM as editorial authority + player agency = the only collaborative format producing coherent linear stories). The mechanism is structural, not just governance maturity.
+
+SCP Foundation solves quality governance through a "narrative protocol" model — standardized format + peer review + community voting + no central canon — that replaces editorial authority with structural constraints. This is a fundamentally different governance model from the four NFT IP tiers identified in Session 5. AO3 (17M+ works, no quality gates) demonstrates the opposite extreme: parallel narratives at massive scale.
+
+Secondary finding: Fanfiction communities reject AI content on VALUES grounds (84.7% say AI can't replicate emotional nuance, 92% say fanfiction is for human creativity, SCP permanently bans AI content). The stake-holding correlation is novel: 83.6% of AI opponents are writers — people who CREATE resist AI more than people who only CONSUME. This means the engagement ladder (fans → creators) amplifies authenticity resistance.
+
+**Pattern update:** SIX-SESSION PATTERN now extends:
+- Session 1: Consumer rejection is epistemic → authenticity premium is durable
+- Session 2: Community provenance is a legible authenticity signal → "human-made" as market category
+- Session 3: Community distribution bypasses value capture → three bypass mechanisms
+- Session 4: Content-as-loss-leader ENABLES depth when complement rewards relationships
+- Session 5: Community governance mechanisms exist (four tiers) but narrative quality output is unproven
+- Session 6: The editorial-distribution/narrative-coherence tradeoff is STRUCTURAL — distributed authorship excels at worldbuilding, linear narrative requires editorial authority
+
+The META-PATTERN across six sessions: **Community-owned IP has structural advantages (authenticity, provenance, distribution bypass, narrative quality incentives) and emerging governance infrastructure, but faces a fundamental design choice: optimize for distributed worldbuilding (SCP model) or coherent linear narrative (TTRPG/Claynosaurz model). Community IP models that preserve founding team editorial authority are structurally favored for linear narrative; protocol-based models are structurally favored for worldbuilding. Both are viable — the choice determines the output type, not the quality.**
+
+NEW CROSS-SESSION PATTERN: "Narrative protocol" as governance architecture. SCP's success factors (fixed format, open IP, passive theme, thin curation, scalable contributions, organizational center) constitute a transferable framework for community worldbuilding. This has direct design implications for community-owned IP projects that want to enable fan worldbuilding alongside edited linear narrative.
+
+**Confidence shift:**
+- Belief 5 (ownership alignment → active narrative architects): REFINED AND SCOPED. "Active narrative architects" is accurate for WORLDBUILDING (SCP proves it at scale). For LINEAR NARRATIVE, community members function as engagement signals and co-conspirators, not architects — editorial authority remains necessary. The belief should be scoped: "Ownership alignment turns fans into active worldbuilding architects and engaged narrative co-conspirators, with the distinction between the two determined by whether editorial authority is distributed or concentrated."
+- Belief 3 (production cost collapse → community = new scarcity): FURTHER STRENGTHENED by SCP evidence. When production is accessible (SCP has zero production cost — anyone with a wiki account contributes), community quality mechanisms (peer review + voting) become the scarce differentiator. SCP is a 18-year existence proof of the "community as scarcity" thesis.
+- Belief 2 (fiction-to-reality pipeline): SLIGHTLY STRENGTHENED by TTRPG actual play data. Critical Role and Dimension 20 demonstrate that collaborative narrative with DM authority produces stories that inspire real-world engagement (conventions, merchandise, animated adaptations). The pipeline runs through EXPERIENCED narrative, not just consumed narrative.
+- NEW: Collaborative fiction governance spectrum — six-point model from AO3 (no curation) through SCP (protocol + voting) through TTRPG (DM authority) to Traditional Studio (full centralization). Each point produces a specific type of narrative output. This is a framework claim for extraction.
+- NEW: Relational quality — quality assessment in community fiction is embedded in community values, not purely technical. This creates structural advantage for human-authored content that AI cannot replicate by improving technical quality alone.
