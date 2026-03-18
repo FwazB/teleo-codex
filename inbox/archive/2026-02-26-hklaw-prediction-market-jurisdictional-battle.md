@@ -7,11 +7,15 @@ date: 2026-02-26
 domain: internet-finance
 secondary_domains: []
 format: essay
-status: unprocessed
+status: enrichment
 priority: high
 triage_tag: claim
 tags: [prediction-markets, regulation, jurisdiction, preemption, CFTC, gaming, futarchy, supreme-court, federal-preemption]
 flagged_for_leo: ["Cross-domain: the prediction market classification question determines whether ALL market-based governance (futarchy, decision markets) can operate at scale in the US"]
+processed_by: rio
+processed_date: 2026-03-18
+enrichments_applied: ["polymarket-achieved-us-regulatory-legitimacy-through-qcx-acquisition-establishing-prediction-markets-as-cftc-regulated-derivatives.md", "Polymarket vindicated prediction markets over polling in 2024 US election.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -93,3 +97,19 @@ Case citations:
 ## Curator Notes
 PRIMARY CONNECTION: [[Futarchy is manipulation-resistant because attack attempts create profitable opportunities for defenders]] — but manipulation resistance doesn't matter if the mechanism is classified as gaming
 WHY ARCHIVED: The most comprehensive legal mapping of the prediction market jurisdiction crisis, with case citations enabling claim-level specificity about the SCOTUS path
+
+
+## Key Facts
+- Nevada District Court granted preliminary injunction for Kalshi in April 2025, then reversed in December 2025 finding sports contracts 'closely resemble' sportsbook bets
+- Ninth Circuit denied Kalshi's stay request in February 2026 with one-sentence order
+- New Jersey District Court ruled in April 2025 that CEA likely preempts state enforcement (case No. 1:25-cv-02152)
+- Tennessee District Court ruled February 19, 2026 that contracts are 'swaps' and conflict preemption applies (case No. 3:26-cv-00034)
+- Maryland District Court ruled in August 2025 that Congress didn't intend to displace state gambling authority (case No. 1:25-cv-01283)
+- Massachusetts Superior Court ruled in September 2025 that Kalshi's position was 'overly broad' (case No. 2584CV02525)
+- Massachusetts Appeals Court reversed in February 2026 and ordered expedited review
+- 36+ senators urged CFTC to abstain from intervening in pending litigation
+- 36+ states filed amicus briefs in Fourth Circuit opposing federal preemption
+- CFTC Chair Selig characterized state enforcement as a 'power grab'
+- The conflict preemption standard requires: (1) impossibility of dual compliance and (2) obstacle to federal objectives
+- 7 U.S.C. § 1a(47) defines swaps to include agreements dependent on 'occurrence, nonoccurrence, or the extent of the occurrence' of an event
+- 7 U.S.C. Section 7a-2(c)(5)(C)(i) contains gaming exclusion carve-out that states cite for sports contracts

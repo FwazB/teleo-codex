@@ -40,6 +40,12 @@ Polymarket's 2024 election success has created a regulatory backlash that threat
 
 Kalshi faces 19 federal lawsuits across three categories (8 state/tribal offensive, 6 Kalshi offensive, 5 consumer class action), revealing that prediction market regulatory risk extends beyond CFTC approval to include state gambling law preemption and consumer protection litigation. Court split shows D.C. ruled election betting isn't 'gaming' while Maryland ruled Kalshi wagers constitute games, creating circuit split on federal preemption.
 
+
+### Additional Evidence (extend)
+*Source: [[2026-02-26-hklaw-prediction-market-jurisdictional-battle]] | Added: 2026-03-18*
+
+The very success of prediction markets in the 2024 election triggered the state regulatory backlash. Holland & Knight's analysis shows 50+ active cases across jurisdictions, with states arguing that the growth and visibility of platforms like Polymarket demonstrates they are operating as unlicensed gambling operations. The vindication of prediction markets as forecasting tools paradoxically increased their regulatory risk by making them visible targets for state gaming enforcement.
+
 ---
 
 Relevant Notes:
