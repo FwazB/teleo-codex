@@ -1,0 +1,27 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "commercial-lunar-landing-reliability-is-the-binding-constraint-on-lunar-isru-deployment-independent-of-launch-cost-or-technology-readiness.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 1,
+    "kept": 0,
+    "fixed": 4,
+    "rejected": 1,
+    "fixes_applied": [
+      "commercial-lunar-landing-reliability-is-the-binding-constraint-on-lunar-isru-deployment-independent-of-launch-cost-or-technology-readiness.md:set_created:2026-03-18",
+      "commercial-lunar-landing-reliability-is-the-binding-constraint-on-lunar-isru-deployment-independent-of-launch-cost-or-technology-readiness.md:stripped_wiki_link:launch-cost-reduction-is-the-keystone-variable-that-unlocks-",
+      "commercial-lunar-landing-reliability-is-the-binding-constraint-on-lunar-isru-deployment-independent-of-launch-cost-or-technology-readiness.md:stripped_wiki_link:the-30-year-space-economy-attractor-state-is-a-cislunar-indu",
+      "commercial-lunar-landing-reliability-is-the-binding-constraint-on-lunar-isru-deployment-independent-of-launch-cost-or-technology-readiness.md:stripped_wiki_link:water-is-the-strategic-keystone-resource-of-the-cislunar-eco"
+    ],
+    "rejections": [
+      "commercial-lunar-landing-reliability-is-the-binding-constraint-on-lunar-isru-deployment-independent-of-launch-cost-or-technology-readiness.md:missing_attribution_extractor"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-18"
+}
