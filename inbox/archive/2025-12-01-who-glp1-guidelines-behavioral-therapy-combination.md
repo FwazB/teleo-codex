@@ -7,9 +7,13 @@ date: 2025-12-01
 domain: health
 secondary_domains: []
 format: guideline
-status: unprocessed
+status: enrichment
 priority: high
 tags: [who, glp-1, obesity, guidelines, behavioral-therapy, global-health, equity, access, semaglutide, tirzepatide, liraglutide]
+processed_by: vida
+processed_date: 2026-03-18
+enrichments_applied: ["glp-1-persistence-drops-to-15-percent-at-two-years-for-non-diabetic-obesity-patients-undermining-chronic-use-economics.md", "GLP-1 receptor agonists are the largest therapeutic category launch in pharmaceutical history but their chronic use model makes the net cost impact inflationary through 2035.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -62,3 +66,10 @@ This is worth a separate archive from the basic WHO announcement because the beh
 PRIMARY CONNECTION: GLP-1 cost-effectiveness under capitation requires solving the adherence paradox (March 12 claim candidate)
 WHY ARCHIVED: WHO formal guideline establishing behavioral therapy + GLP-1 as global standard of care — this changes the economic model analysis since behavioral support is now the baseline, not an add-on
 EXTRACTION HINT: The conditional recommendation structure and the behavioral therapy requirement are the extractable elements. The basic fact of WHO approving GLP-1s is in the existing archive; this archive is specifically about the standard-of-care implications.
+
+
+## Key Facts
+- WHO issued conditional recommendations for liraglutide, semaglutide, and tirzepatide in obesity treatment on 2025-12-01
+- WHO guideline was published simultaneously in JAMA
+- WHO will develop an evidence-based prioritization framework for GLP-1 treatment by 2026
+- Conditionality based on: limited long-term efficacy/safety data, current high costs, inadequate health-system preparedness, equity implications
