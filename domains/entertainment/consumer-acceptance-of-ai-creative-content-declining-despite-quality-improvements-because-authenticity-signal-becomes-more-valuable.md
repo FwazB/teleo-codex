@@ -47,6 +47,12 @@ Fanfiction community data shows rejection is VALUES-based not quality-based: 92%
 
 SCP Foundation—the most successful open-IP collaborative fiction project with 9,800+ objects—permanently bans AI-generated text or images in user-facing content. This is a deliberate policy choice by a community that explicitly values open IP and collaborative creation, suggesting the AI ban is about preserving human authorship as a core value, not protecting commercial interests.
 
+
+### Additional Evidence (confirm)
+*Source: [[2025-06-23-arxiv-fanfiction-age-of-ai-community-perspectives]] | Added: 2026-03-18*
+
+Fanfiction community data shows 72.2% reported negative feelings upon discovering retrospective AI use, and 66% said AI disclosure would decrease reading interest. The transparency demand (86% insisted on disclosure) reveals that authenticity is about PROCESS not output—readers want to know if a human made it, regardless of quality. This confirms the authenticity signal mechanism: the value is in knowing a human created it, not in detecting quality differences.
+
 ---
 
 Relevant Notes:

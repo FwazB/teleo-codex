@@ -41,6 +41,12 @@ Dropout, Nebula, and Critical Role all serve niche audiences with high willingne
 
 AO3 represents the 'co-creation without ownership' configuration on the fanchise stack: 17M+ fan-created works across 77,100+ fandoms, 10M registered users, all content freely accessible with no financial stake. The platform's 22% YoY growth and 5M comments/month demonstrate sustained engagement at the co-creation rung without requiring ownership mechanisms. This establishes co-creation as independently viable, not merely a stepping stone to ownership.
 
+
+### Additional Evidence (extend)
+*Source: [[2025-06-23-arxiv-fanfiction-age-of-ai-community-perspectives]] | Added: 2026-03-18*
+
+The engagement ladder has an unmodeled implication: as fans climb toward co-creation (becoming writers), they develop STRONGER resistance to AI, not weaker. 83.58% of AI opponents were writers vs readers. This means the ladder creates a defensive moat—the more invested fans become as creators, the more they protect the creative space from AI. Veteran writers (10+ years) showed strongest resistance. This suggests community-owned IP models that encourage fan creation may be inherently AI-resistant because they convert consumers into creators who then defend the space.
+
 ---
 
 Relevant Notes:
