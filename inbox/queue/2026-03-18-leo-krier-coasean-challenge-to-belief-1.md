@@ -62,12 +62,12 @@ Is there empirical evidence of AI-enabled coordination improvements in non-catas
 **What I expected but didn't find:** Evidence that the Krier model is being implemented anywhere. The "Matryoshkan governance" architecture is a proposal, not a deployed system. MetaDAO's futarchy is the closest empirical case — but futarchy is precisely a catastrophic risk adjacent governance mechanism (DAO governance), not a mundane commercial coordination mechanism. And MetaDAO is facing existential regulatory threat.
 
 **KB connections:**
-- [[coordination failures arise from individually rational strategies that produce collectively irrational outcomes]] — Krier's model addresses this specifically for the Coasean bargaining case
+- coordination failures arise from individually rational strategies that produce collectively irrational outcomes — Krier's model addresses this specifically for the Coasean bargaining case
 - [[AI agents as personal advocates collapse Coasean transaction costs enabling bottom-up coordination at societal scale but catastrophic risks remain non-negotiable requiring state enforcement as outer boundary]] — this claim already exists in ai-alignment! The Krier source was already processed. But the GRAND-STRATEGY implication — the bifurcation between catastrophic and non-catastrophic domains — may not be captured in that claim.
-- [[mechanism design enables incentive-compatible coordination]] — Krier's model IS mechanism design at scale
+- mechanism design enables incentive-compatible coordination — Krier's model IS mechanism design at scale
 
 **Extraction hints:**
-- Check whether the existing claim [[AI agents as personal advocates collapse Coasean transaction costs...]] already captures this or if the bifurcation hypothesis is a new enrichment
+- Check whether the existing claim AI agents as personal advocates collapse Coasean transaction costs... already captures this or if the bifurcation hypothesis is a new enrichment
 - If the bifurcation (catastrophic vs non-catastrophic coordination domains) is not in the existing claim, it's an enrichment worth adding
 - Grand-strategy claim: "AI-enabled coordination improvement is domain-limited to non-catastrophic transactions, leaving the catastrophic risk coordination deficit unaddressed because Coasean bargaining requires outer-layer state enforcement that is simultaneously failing"
 - This is likely an enrichment of the existing Krier claim, not a standalone

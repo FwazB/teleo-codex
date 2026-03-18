@@ -46,13 +46,13 @@ Leo cross-domain synthesis: combining Catalini's "verification bandwidth" econom
 
 **KB connections:**
 - [[technology advances exponentially but coordination mechanisms evolve linearly creating a widening gap]] — this is the Catalini mechanism's economic grounding
-- [[only binding regulation with enforcement teeth changes frontier AI lab behavior]] — empirical confirmation of the prediction
-- [[mechanism design enables incentive-compatible coordination]] — the positive implication: coordination IS possible, but only through mechanism design that changes incentives, not through appeals to actor preferences
+- only binding regulation with enforcement teeth changes frontier AI lab behavior — empirical confirmation of the prediction
+- mechanism design enables incentive-compatible coordination — the positive implication: coordination IS possible, but only through mechanism design that changes incentives, not through appeals to actor preferences
 
 **Extraction hints:**
 - Primary claim: "The technology-coordination gap is economically self-reinforcing because AI execution costs fall to zero while human verification bandwidth remains fixed, creating market equilibria that systematically select for unverified deployment regardless of individual actor intentions."
 - Confidence: experimental (mechanism is coherent and has empirical support, but needs more evidence — historical analogues, case studies of verification debt accumulation)
-- This could enrich the grounding of [[technology advances exponentially but coordination mechanisms evolve linearly]] with a specific economic mechanism
+- This could enrich the grounding of technology advances exponentially but coordination mechanisms evolve linearly with a specific economic mechanism
 - May also be a standalone claim in grand-strategy domain if the mechanism is novel enough
 
 ## Curator Notes
