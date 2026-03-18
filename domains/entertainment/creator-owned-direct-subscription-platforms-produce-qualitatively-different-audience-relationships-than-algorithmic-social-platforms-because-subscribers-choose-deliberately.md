@@ -34,6 +34,12 @@ Nebula reports approximately 2/3 of subscribers on annual memberships, indicatin
 
 88% of high-earning 'Entrepreneurial Creators' leverage their own websites and 75% have membership communities, compared to 'Social-First' creators who earn 189% less. The income differential provides economic evidence that owned platforms create different (and more valuable) audience relationships.
 
+
+### Additional Evidence (confirm)
+*Source: [[2025-11-01-critical-role-legend-vox-machina-mighty-nein-distribution-graduation]] | Added: 2026-03-18*
+
+Critical Role maintained Beacon (owned subscription platform) simultaneously with Amazon Prime distribution. The Amazon partnership did NOT require abandoning the owned platform — they coexist. This proves distribution graduation to traditional media does not require choosing between reach and direct relationship; both are achievable simultaneously when community ownership is maintained throughout the trajectory.
+
 ---
 
 Relevant Notes:

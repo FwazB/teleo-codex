@@ -7,9 +7,13 @@ date: 2025-11-01
 domain: entertainment
 secondary_domains: []
 format: article
-status: unprocessed
+status: enrichment
 priority: medium
 tags: [critical-role, TTRPG, actual-play, distribution-graduation, amazon-prime, animation, community-IP, legend-of-vox-machina, mighty-nein]
+processed_by: clay
+processed_date: 2026-03-18
+enrichments_applied: ["creator-owned-direct-subscription-platforms-produce-qualitatively-different-audience-relationships-than-algorithmic-social-platforms-because-subscribers-choose-deliberately.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -67,3 +71,14 @@ Synthesized from multiple sources covering Critical Role Productions' distributi
 PRIMARY CONNECTION: [[progressive validation through community building reduces development risk by proving audience demand before production investment]]
 WHY ARCHIVED: Critical Role is the most complete distribution graduation case study — Twitch → owned platform → Amazon while maintaining community. Validates Session 3's distribution graduation pattern with a more complete data set than existed in the original KB claims.
 EXTRACTION HINT: Focus on the graduation arc (each step validates before investing more) and the TTRPG editorial model (DM authority = creative coherence that made Amazon want the IP). The 100% RT score across both series is the quality validation.
+
+
+## Key Facts
+- Legend of Vox Machina has 100% critic score on Rotten Tomatoes across all three seasons
+- The Mighty Nein has 100% critic score on Rotten Tomatoes
+- Legend of Vox Machina Season 4 premieres June 3, 2026
+- Legend of Vox Machina Season 5 already confirmed as final season
+- Critical Role Kickstarter raised $11.4M in 2019, making it the 3rd largest animation Kickstarter ever
+- As of February 2025, Legend of Vox Machina had 19.7x average US show demand and ranked in 99.1th percentile in comedy genre
+- Critical Role was #1 grossing Twitch channel for multiple years
+- Critical Role launched Beacon subscription platform in 2021
