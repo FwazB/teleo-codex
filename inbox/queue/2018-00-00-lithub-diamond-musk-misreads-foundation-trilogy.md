@@ -38,7 +38,7 @@ Literary critic Jonny Diamond argues that Elon Musk fundamentally misapplies Asi
 
 **KB connections:**
 - [[narratives are infrastructure not just communication because they coordinate action at civilizational scale]] — Diamond's critique accepts this; his argument is about whether the narrative was applied correctly
-- [[no designed master narrative has achieved organic adoption at civilizational scale]] — Foundation was not "designed" as civilizational narrative; its adoption was emergent (Musk found it, wasn't targeted)
+- no designed master narrative has achieved organic adoption at civilizational scale — Foundation was not "designed" as civilizational narrative; its adoption was emergent (Musk found it, wasn't targeted)
 
 **Extraction hints:**
 - Possible refinement of pipeline claim: "The fiction-to-reality pipeline transmits philosophical architecture, not guaranteed wisdom — narrative shapes what founders decide to build, but doesn't verify that the building serves the stated civilizational goal"
@@ -47,6 +47,6 @@ Literary critic Jonny Diamond argues that Elon Musk fundamentally misapplies Asi
 **Context:** Jonny Diamond is Literary Hub's editor in chief. The article appeared after the 2017 Rolling Stone Musk profile made Foundation's influence widely known. Date approximate (2018).
 
 ## Curator Notes (structured handoff for extractor)
-PRIMARY CONNECTION: [[the fiction-to-reality pipeline is real but probabilistic]]
+PRIMARY CONNECTION: the fiction-to-reality pipeline is real but probabilistic
 WHY ARCHIVED: Critical counter-perspective that accepts the pipeline's causal direction while questioning the quality of outcome. Adds important nuance: pipeline transmits influence, not wisdom.
 EXTRACTION HINT: Could yield a refinement or challenge to the pipeline claim — "pipeline shapes strategic mission but doesn't guarantee the mission is well-formed." Consider as evidence for the "probabilistic" qualifier in Belief 2.

@@ -42,8 +42,8 @@ Compilation of Elon Musk quotes about Isaac Asimov's Foundation series and its i
 
 **KB connections:**
 - [[narratives are infrastructure not just communication because they coordinate action at civilizational scale]] — this is the strongest real-world evidence
-- [[the fiction-to-reality pipeline is real but probabilistic]] — Foundation → SpaceX is the replacement canonical example after Star Trek disconfirmation
-- [[master narrative crisis is a design window not a catastrophe]] — Foundation itself IS civilizational narrative that commissioned action
+- the fiction-to-reality pipeline is real but probabilistic — Foundation → SpaceX is the replacement canonical example after Star Trek disconfirmation
+- master narrative crisis is a design window not a catastrophe — Foundation itself IS civilizational narrative that commissioned action
 
 **Extraction hints:**
 1. Refine the fiction-to-reality pipeline mechanism: "philosophical architecture" channel is the dominant mechanism, not "desire creation" or "technology commissioning"
@@ -55,4 +55,4 @@ Compilation of Elon Musk quotes about Isaac Asimov's Foundation series and its i
 ## Curator Notes (structured handoff for extractor)
 PRIMARY CONNECTION: [[narratives are infrastructure not just communication because they coordinate action at civilizational scale]]
 WHY ARCHIVED: Provides verified evidence for the fiction-to-reality pipeline's primary surviving example after Star Trek disconfirmation. Changes the mechanism understanding: pipeline works through philosophical architecture, not technology commissioning.
-EXTRACTION HINT: Refine existing claim [[the fiction-to-reality pipeline is real but probabilistic]] — update the mechanism description and replace/qualify Star Trek example with Foundation → SpaceX. The mechanism is: narrative → strategic philosophy → organizational mission, not narrative → technology desire → invention.
+EXTRACTION HINT: Refine existing claim the fiction-to-reality pipeline is real but probabilistic — update the mechanism description and replace/qualify Star Trek example with Foundation → SpaceX. The mechanism is: narrative → strategic philosophy → organizational mission, not narrative → technology desire → invention.
