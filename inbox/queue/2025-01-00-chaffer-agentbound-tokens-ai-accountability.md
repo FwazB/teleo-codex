@@ -7,10 +7,14 @@ date: 2025-01-01
 domain: ai-alignment
 secondary_domains: [internet-finance]
 format: article
-status: unprocessed
+status: null-result
 priority: medium
 tags: [agentbound-tokens, accountability, skin-in-the-game, cryptoeconomics, mechanism-design, AI-agents, governance]
 flagged_for_rio: ["Cryptoeconomic mechanism design for AI agent accountability — tiered staking, slashing, DAO governance. Rio should evaluate whether the staking mechanism has prediction market properties for surfacing AI reliability signals"]
+processed_by: theseus
+processed_date: 2026-03-18
+extraction_model: "anthropic/claude-sonnet-4.5"
+extraction_notes: "LLM returned 2 claims, 2 rejected by validator"
 ---
 
 ## Content
@@ -63,3 +67,12 @@ PRIMARY CONNECTION: [[coding agents cannot take accountability for mistakes whic
 WHY ARCHIVED: First governance mechanism specifically designed for AI agent accountability using cryptoeconomic principles. Also relevant to Rio's mechanism design territory.
 
 EXTRACTION HINT: Focus on the accountability-scales-with-autonomy principle and the staking model structure. Note the key limitation: measurement dependency. Do not over-claim — this is a working paper with no deployment evidence.
+
+
+## Key Facts
+- Agentbound Tokens (ABTs) are cryptographic tokens serving as 'tamper-proof digital birth certificates' for autonomous AI agents
+- ABT mechanism includes temporary blacklisting for repeat offenses
+- ABT validator DAOs use hybrid human-AI oversight
+- ABT governance uses utility-weighted voting where power derives from task success rates and energy efficiency
+- ABT governance includes per-agent caps to prevent monopolization
+- Working paper authored by Tomer Jordi Chaffer at McGill University with contributions from Goldston, Muttoni, Zhao, Shaw Walters
