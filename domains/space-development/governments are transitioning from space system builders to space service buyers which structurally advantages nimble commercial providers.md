@@ -30,6 +30,12 @@ DOE Isotope Program's purchase of lunar helium-3 from Interlune extends the gove
 
 VIPER cancellation shows the transition is not strategic but reactive. Government didn't choose to buy commercial ISRU characterization services—it cancelled its own mission due to cost/schedule failure, and commercial operators filled the gap with different objectives (Interlune mapping helium-3 for commercial purposes, not comprehensive volatiles characterization). The commercial replacements are not service providers fulfilling government requirements; they're independent operators pursuing their own resource interests while government capability is absent.
 
+
+### Additional Evidence (confirm)
+*Source: [[2026-03-18-bluefors-interlune-he3-quantum-demand]] | Added: 2026-03-18*
+
+U.S. DOE Isotope Program signed contract for 3 liters of lunar He-3 by April 2029, explicitly described as 'first government purchase of space-extracted resource.' Government is buying the product, not building the extraction system.
+
 ---
 
 Relevant Notes:
