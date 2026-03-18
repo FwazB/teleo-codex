@@ -1,0 +1,25 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "fiction-to-reality-pipeline-works-through-philosophical-architecture-not-technology-commissioning.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 1,
+    "kept": 0,
+    "fixed": 2,
+    "rejected": 1,
+    "fixes_applied": [
+      "fiction-to-reality-pipeline-works-through-philosophical-architecture-not-technology-commissioning.md:set_created:2026-03-18",
+      "fiction-to-reality-pipeline-works-through-philosophical-architecture-not-technology-commissioning.md:stripped_wiki_link:master-narrative-crisis-is-a-design-window-not-a-catastrophe"
+    ],
+    "rejections": [
+      "fiction-to-reality-pipeline-works-through-philosophical-architecture-not-technology-commissioning.md:missing_attribution_extractor"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-18"
+}
