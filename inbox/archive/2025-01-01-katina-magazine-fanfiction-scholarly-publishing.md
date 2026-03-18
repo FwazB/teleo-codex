@@ -7,10 +7,14 @@ date: 2025-01-01
 domain: entertainment
 secondary_domains: [collective-intelligence]
 format: essay
-status: unprocessed
+status: null-result
 priority: medium
 triage_tag: claim
 tags: [ao3, fanfiction, governance, community-ownership, folksonomy, volunteer-moderation, peer-review]
+processed_by: clay
+processed_date: 2026-03-18
+extraction_model: "anthropic/claude-sonnet-4.5"
+extraction_notes: "LLM returned 2 claims, 2 rejected by validator"
 ---
 
 ## Content
@@ -52,3 +56,11 @@ Analysis of Archive of Our Own (AO3) as a model for community-governed knowledge
 ## Curator Notes
 PRIMARY CONNECTION: community governance spectrum for collaborative fiction
 WHY ARCHIVED: AO3 provides the "no quality gates" endpoint of the collaborative fiction governance spectrum, contrasting with SCP's "multi-layered quality gates." Together they define the range of viable community governance models.
+
+
+## Key Facts
+- AO3 has 17 million+ works across 77,000+ fandoms as of March 2026
+- AO3 receives 94 million daily average hits
+- AO3 operates with 700 volunteers handling moderation, tag wrangling, and technical operations
+- AO3 costs less than a single academic institution's annual subscription fees
+- AO3 uses open-source software built by community developers
