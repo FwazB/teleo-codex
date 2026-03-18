@@ -27,6 +27,12 @@ The academic framing is significant: top-tier musicology journals treating conce
 - "Society is craving communal experiences amid increasing isolation"
 - Tour as "cultural touchstone" where "audiences see themselves reflected in Swift's evolution"
 
+
+### Additional Evidence (confirm)
+*Source: [[2026-03-18-synthesis-collaborative-fiction-governance-spectrum]] | Added: 2026-03-18*
+
+SCP Foundation with 9,800+ objects and 6,300+ tales demonstrates that protocol-distributed authorship (standardized format + peer review + voting) produces coherent worldbuilding at massive scale without centralized editorial authority. The emergent canonical clusters form organically through community consensus rather than top-down coordination. This confirms that worldbuilding can scale through structural constraints rather than editorial control, though it does NOT produce linear narrative (which requires concentrated authority per the tradeoff claim).
+
 ---
 
 Relevant Notes:
