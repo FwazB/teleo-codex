@@ -41,6 +41,16 @@ The Claynosaurz-Mediawan co-production will launch on YouTube first, then sell t
 
 Pudgy Penguins chose to launch Lil Pudgys on its own YouTube channel (13K subscribers) rather than leveraging TheSoul Publishing's 2B+ follower distribution network. This extends the claim by showing that YouTube-first distribution can mean building a DEDICATED brand channel rather than parasitizing existing platform reach. The decision prioritizes brand ownership over reach maximization, suggesting YouTube-first is not just about platform primacy but about audience ownership architecture.
 
+
+### Auto-enrichment (near-duplicate conversion, similarity=1.00)
+*Source: PR #1238 — "youtube first distribution for major studio coproductions signals platform primacy over traditional broadcast windowing"*
+*Auto-converted by substantive fixer. Review: revert if this evidence doesn't belong here.*
+
+### Additional Evidence (confirm)
+*Source: [[2025-10-01-variety-claynosaurz-creator-led-transmedia]] | Added: 2026-03-18*
+
+Claynosaurz 39-episode animated series launching YouTube-first before selling to TV/streaming, co-produced with Method Animation (Mediawan). Nic Cabana frames this as 'already here' not speculative, with community's 1B social views creating guaranteed algorithmic traction that studios pay millions to achieve through marketing.
+
 ---
 
 Relevant Notes:
