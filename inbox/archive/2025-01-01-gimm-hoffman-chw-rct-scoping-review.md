@@ -7,10 +7,14 @@ date: 2025-01-01
 domain: health
 secondary_domains: []
 format: paper
-status: unprocessed
+status: enrichment
 priority: high
 triage_tag: claim
 tags: [community-health-workers, RCT, evidence-review, SDOH, behavioral-health-infrastructure]
+processed_by: vida
+processed_date: 2026-03-18
+enrichments_applied: ["federal-budget-scoring-methodology-systematically-undervalues-preventive-interventions-because-10-year-window-excludes-long-term-savings.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -43,3 +47,14 @@ Complementary evidence from IMPaCT (Penn Medicine):
 ## Curator Notes
 PRIMARY CONNECTION: SDOH interventions show strong ROI but adoption stalls because Z-code documentation remains below 3 percent and no operational infrastructure connects screening to action
 WHY ARCHIVED: Fills the most critical gap in Vida's KB — the evidence for what actually works to change non-clinical health determinants at scale. The 39 RCTs + IMPaCT ROI data provide the strongest evidence base for Belief 2's operational implications.
+
+
+## Key Facts
+- 39 RCTs on CHW interventions in US settings identified between 2000-2023
+- 13 of 39 RCTs examined specific health outcomes
+- 100% of outcome-focused RCTs showed positive results
+- IMPaCT reduced hospital days by 65%
+- IMPaCT doubled patient satisfaction with primary care
+- IMPaCT generated $1.4M annual Medicaid savings after 12 months
+- Most rigorous CHW trials occurred in health care systems and safety-net providers/CHCs
+- Limited CHW research exists in public health agencies or insurance organizations
