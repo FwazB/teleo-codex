@@ -33,6 +33,12 @@ Ruiz-Serra et al. (2024) provide formal evidence for the coordination framing th
 
 The UK AI4CI research strategy treats alignment as a coordination and governance challenge requiring institutional infrastructure. The seven trust properties (human agency, security, privacy, transparency, fairness, value alignment, accountability) are framed as system architecture requirements, not as technical ML problems. The strategy emphasizes 'establishing and managing appropriate infrastructure in a way that is secure, well-governed and sustainable' and includes regulatory sandboxes, trans-national governance, and trustworthiness assessment as core components. The research agenda focuses on coordination mechanisms (federated learning, FAIR principles, multi-stakeholder governance) rather than on technical alignment methods like RLHF or interpretability.
 
+
+### Additional Evidence (confirm)
+*Source: [[2026-01-15-eu-ai-alliance-seven-feedback-loops]] | Added: 2026-03-18*
+
+The source identifies three market failure mechanisms driving over-adoption: (1) negative externalities where firms don't internalize demand destruction, (2) coordination failure where 'follow or die' dynamics force adoption despite systemic risks, (3) information asymmetry where adoption signals inevitability. All three are coordination failures, not technical capability gaps.
+
 ---
 
 Relevant Notes:
