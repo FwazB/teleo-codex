@@ -7,9 +7,13 @@ date: 2025-06-01
 domain: health
 secondary_domains: [internet-finance]
 format: paper
-status: unprocessed
+status: enrichment
 priority: high
 tags: [glp-1, semaglutide, medicare, cost-effectiveness, cardiovascular, CKD, MASH]
+processed_by: vida
+processed_date: 2026-03-18
+enrichments_applied: ["GLP-1 receptor agonists are the largest therapeutic category launch in pharmaceutical history but their chronic use model makes the net cost impact inflationary through 2035.md", "glp-1-multi-organ-protection-creates-compounding-value-across-kidney-cardiovascular-and-metabolic-endpoints.md", "semaglutide-reduces-kidney-disease-progression-24-percent-and-delays-dialysis-creating-largest-per-patient-cost-savings.md", "the healthcare cost curve bends up through 2035 because new curative and screening capabilities create more treatable conditions faster than prices decline.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -39,3 +43,15 @@ Key findings:
 PRIMARY CONNECTION: [[GLP-1 receptor agonists are the largest therapeutic category launch in pharmaceutical history but their chronic use model makes the net cost impact inflationary through 2035]]
 WHY ARCHIVED: This study provides the strongest evidence that the "inflationary through 2035" framing needs scope qualification — system-level vs. payer-level economics diverge when downstream savings accrue to the same entity
 EXTRACTION HINT: Focus on the distinction between system-level cost impact (inflationary) and risk-bearing payer impact (potentially cost-saving). This is the core VBC interaction.
+
+
+## Key Facts
+- Medicare semaglutide modeling shows net savings of $715M over 10 years (range: $412M to $1.04B)
+- T2D-related impact: savings of ~$892 million over 10 years
+- Obesity-related impact: added costs of ~$205 million over 10 years
+- MASH-related impact: savings of ~$28 million over 10 years
+- 38,950 cardiovascular events avoided over 10 years with comprehensive semaglutide access
+- 6,180 deaths avoided (CV events + CKD/MASH progression)
+- Per 100,000 subjects treated: 2,791 non-fatal MIs avoided, 3,000 coronary revascularizations avoided, 487 non-fatal strokes avoided, 115 CV deaths avoided
+- Average per-subject lifetime treatment costs: $47,353
+- Savings from avoided T2D: $14,431/subject; avoided CKD: $2,074/subject; avoided CV events: $1,512/subject
