@@ -66,6 +66,12 @@ Medicare modeling quantifies the compound value: 38,950 CV events avoided, 6,180
 
 Aon's 192K patient study found adherent GLP-1 users (80%+) had 47% fewer MACE hospitalizations for women and 26% for men, with the sex differential suggesting larger cardiovascular benefits for women than previously documented.
 
+
+### Additional Evidence (extend)
+*Source: [[2026-01-13-aon-glp1-employer-cost-savings-cancer-reduction]] | Added: 2026-03-19*
+
+Aon's 192,000+ patient analysis adds cancer risk reduction to the multi-organ benefit profile: female GLP-1 users showed ~50% lower ovarian cancer incidence and 14% lower breast cancer incidence. Also associated with lower rates of osteoporosis, rheumatoid arthritis, and fewer hospitalizations for alcohol/drug abuse and bariatric surgery. The sex-differential in MACE reduction (47% for women vs 26% for men) suggests benefits may be larger for women, which has implications for risk adjustment in Medicare Advantage.
+
 ---
 
 Relevant Notes:
