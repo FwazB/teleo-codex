@@ -57,6 +57,12 @@ EuCo2Al9 ADR materials create a terrestrial alternative to lunar He-3 extraction
 
 Interlune's milestone-gated financing structure suggests investors are managing the 'launch cost competition' risk by deferring capital deployment until technology proves out. The $23M raised vs. $500M+ contracts ratio shows investors won't fund full-scale infrastructure until extraction is demonstrated, precisely because falling launch costs create uncertainty about whether lunar He-3 can compete with terrestrial alternatives or Earth-launched supplies.
 
+
+### Additional Evidence (extend)
+*Source: [[2026-01-29-interlune-5m-safe-500m-contracts-2026-milestones]] | Added: 2026-03-19*
+
+Interlune's $500M+ contract portfolio with delivery targets 2028-2037 demonstrates that lunar He-3 extraction has achieved demand-side validation before technology validation. The Bluefors contract alone (10,000 liters/year) would require returning material to Earth at scale that CEO Rob Meyerson acknowledges is 'too large to return to Earth,' creating a structural tension where the business case depends on Earth delivery but the volumes may force in-space utilization development. This extends the launch cost paradox: falling costs enabled the business model (affordable lunar infrastructure), but if launch costs fall further, terrestrial He-3 extraction (Interlune's AFWERX contract) could compete with the lunar product.
+
 ---
 
 Relevant Notes:
