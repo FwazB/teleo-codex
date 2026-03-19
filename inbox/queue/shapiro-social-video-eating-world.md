@@ -7,9 +7,13 @@ date_published: "2024-01-01"
 date_archived: "2025-04-23"
 archived_by: "clay"
 domain: "entertainment"
-status: unprocessed
+status: null-result
 claims_extracted:
   - "social video is already 25 percent of all video consumption and growing because dopamine-optimized formats match generational attention patterns"
+processed_by: leo
+processed_date: 2026-03-19
+extraction_model: "anthropic/claude-sonnet-4.5"
+extraction_notes: "LLM returned 3 claims, 3 rejected by validator"
 ---
 # the mediator
 
@@ -535,3 +539,31 @@ Substack is the home for great culture
 *   The first image shows a profile picture of several people, followed by the words "41 Likes 6 Restacks". Below that are the words "Previous" and "Next".
 *   The second image shows a screenshot of a Substack post with comments and related articles. The related articles are "28 Days of Media Slides", "Quality is a Serious Problem", and "The Relentless, Inevitable March of the Creator Economy".
 *   The third image shows a call to action to subscribe to a newsletter.
+
+
+## Key Facts
+- Nielsen's The Gauge shows YouTube at 9.9% of all TV usage in June 2024, which equals 11.3% of actual TV viewing after excluding the 12% 'Other' category (gaming, audio, DVD)
+- Nielsen's YouTube TV viewing share has grown from ~7% in August 2022 to 11.3% in June 2024
+- Activate estimates U.S. adults spend 4 hours 48 minutes daily on professional video and 36 minutes on social video
+- eMarketer estimates U.S. adults spend 4 hours 48 minutes daily on professional video and 1 hour 12 minutes on social video
+- MIDG panel tracks 30 million U.S. participants across mobile, PC, and CTV
+- MIDG data shows social video at 32% of digital video consumption in March 2024, up from 29% in 2022
+- Social Blade reports 64 million creators on YouTube alone
+- Average TikTok video watch time is estimated at 3-8 seconds
+- Average U.S. adult TikTok user spends 55 minutes per day on the platform (eMarketer)
+- Accenture survey found 59% of consumers regard user-generated content as equally entertaining as traditional media
+- Deloitte survey shows Gen Z has highest percentage preferring UGC because they don't have to search for content
+- BCG GIFT survey (March 2024) shows Gen Z prefers short-form for: has content/creators who reflect me (76%), has content that helps me better live my life (71%), ability to find videos I like (65%)
+- Serialized short-form apps (FlexTV, DreameShort, Kalos TV, GoodShort, MiniShortes, Playlet, ReelShort) have been downloaded 120 million times worldwide
+- Ressa Teesa's 'Who TF Did I Marry!?' TikTok series first installment viewed about 40 million times
+- Paramount uploaded entire 2004 Mean Girls film to TikTok as 23 videos for one day as promotional stunt
+- YouTube videos can now be up to 15 hours long (previously limited to 10 minutes)
+- TikTok is experimenting with raising video length to 60 minutes for some users
+- Music.ly (TikTok predecessor) once limited clips to 15 seconds
+- YouTube pays out 55% of advertising revenue to creators
+- Professional video production globally costs about $250 billion
+- U.S. film and TV industry employs roughly 500,000 people
+- Disney acquired Maker Studios in 2014 and absorbed it into Disney Digital Network a few years later
+- Influencer marketing estimated at $24 billion in 2024
+- Social commerce estimated at $600 billion globally, ~$100 billion in U.S.
+- Netflix discontinued 'Surprise Me' feature because users tend to come with specific content in mind
