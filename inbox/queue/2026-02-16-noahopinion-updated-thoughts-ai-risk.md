@@ -6,6 +6,7 @@ date: 2026-02-16
 processed_by: theseus
 processed_date: 2026-03-06
 type: newsletter
+domain: ai-alignment
 status: complete (13 pages)
 claims_extracted:
   - "economic forces push humans out of every cognitive loop where output quality is independently verifiable because human-in-the-loop is a cost that competitive markets eliminate"

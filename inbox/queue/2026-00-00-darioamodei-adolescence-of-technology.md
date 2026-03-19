@@ -7,6 +7,7 @@ url: https://darioamodei.com/essay/the-adolescence-of-technology
 processed_by: theseus
 processed_date: 2026-03-07
 type: essay
+domain: ai-alignment
 status: complete (10,000+ words)
 claims_extracted:
   - "AI personas emerge from pre-training data as a spectrum of humanlike motivations rather than developing monomaniacal goals which makes AI behavior more unpredictable but less catastrophically focused than instrumental convergence predicts"

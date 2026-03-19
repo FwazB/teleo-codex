@@ -6,6 +6,7 @@ date: 2026-03-02
 processed_by: theseus
 processed_date: 2026-03-06
 type: newsletter
+domain: ai-alignment
 status: complete (13 pages)
 claims_extracted:
   - "three conditions gate AI takeover risk autonomy robotics and production chain control and current AI satisfies none of them which bounds near-term catastrophic risk despite superhuman cognitive capabilities"

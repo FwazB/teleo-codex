@@ -6,6 +6,7 @@ date: 2026-03-06
 processed_by: theseus
 processed_date: 2026-03-06
 type: newsletter
+domain: ai-alignment
 status: complete (14 pages)
 claims_extracted:
   - "nation-states will inevitably assert control over frontier AI development because the monopoly on force is the foundational state function and weapons-grade AI capability in private hands is structurally intolerable to governments"

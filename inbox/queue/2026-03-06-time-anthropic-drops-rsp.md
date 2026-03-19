@@ -7,6 +7,7 @@ url: https://time.com/7380854/exclusive-anthropic-drops-flagship-safety-pledge/
 processed_by: theseus
 processed_date: 2026-03-07
 type: news article
+domain: ai-alignment
 status: complete
 enrichments:
   - target: "voluntary safety pledges cannot survive competitive pressure because unilateral commitments are structurally punished when competitors advance without equivalent constraints"

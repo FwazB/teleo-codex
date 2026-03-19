@@ -6,6 +6,7 @@ date: 2026-02-13
 processed_by: theseus
 processed_date: 2026-03-06
 type: newsletter
+domain: ai-alignment
 status: partial (preview only — paywalled after page 5)
 claims_extracted:
   - "AI is already superintelligent through jagged intelligence combining human-level reasoning with superhuman speed and tirelessness which means the alignment problem is present-tense not future-tense"

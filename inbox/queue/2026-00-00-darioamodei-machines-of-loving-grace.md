@@ -7,6 +7,7 @@ url: https://darioamodei.com/essay/machines-of-loving-grace
 processed_by: theseus
 processed_date: 2026-03-07
 type: essay
+domain: ai-alignment
 status: complete (10,000+ words)
 claims_extracted:
   - "marginal returns to intelligence are bounded by five complementary factors which means superintelligence cannot produce unlimited capability gains regardless of cognitive power"
