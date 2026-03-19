@@ -308,6 +308,12 @@ Dropout's behavior confirms the loss-leader prediction: they maintain identical 
 
 AO3 reached 17M+ works and 879M weekly page views (125M daily) with zero editorial curation, using only folksonomy tagging and community self-selection (kudos, bookmarks, comments as social signals). The platform grew 22% year-over-year in 2025 despite being 17 years old, demonstrating that community filtering scales without quality gatekeeping. AO3's 'Don't Like, Don't Read' policy with tag-based discoverability proves community-filtered content can achieve massive scale.
 
+
+### Additional Evidence (confirm)
+*Source: [[2026-03-02-transformativeworks-ao3-statistics-2025-update]] | Added: 2026-03-19*
+
+AO3 reached 17M+ works across 77,100+ fandoms with 879M weekly page views (125M daily) as of March 2026, representing 22% year-over-year traffic growth. The platform operates with zero editorial curation, using only folksonomy tagging and community self-selection ('Don't Like, Don't Read' policy). This demonstrates that community filtering through social signals (kudos, bookmarks, comments) can scale to massive volumes without quality gatekeeping, supporting the claim that community filtering replaces traditional editorial curation in the media attractor state.
+
 ---
 
 Relevant Notes:

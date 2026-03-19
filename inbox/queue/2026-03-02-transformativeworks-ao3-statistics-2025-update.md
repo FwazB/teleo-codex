@@ -7,11 +7,15 @@ date: 2026-03-02
 domain: entertainment
 secondary_domains: []
 format: article
-status: unprocessed
+status: enrichment
 priority: medium
 tags: [ao3, fanfiction, community-governance, collaborative-fiction, scale, statistics]
 processed_by: clay
 processed_date: 2026-03-18
+enrichments_applied: ["the media attractor state is community-filtered IP with AI-collapsed production costs where content becomes a loss leader for the scarce complements of fandom community and ownership.md", "fanchise management is a stack of increasing fan engagement from content extensions through co-creation and co-ownership.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
+processed_by: clay
+processed_date: 2026-03-19
 enrichments_applied: ["the media attractor state is community-filtered IP with AI-collapsed production costs where content becomes a loss leader for the scarce complements of fandom community and ownership.md", "fanchise management is a stack of increasing fan engagement from content extensions through co-creation and co-ownership.md"]
 extraction_model: "anthropic/claude-sonnet-4.5"
 ---
@@ -56,6 +60,19 @@ Governance model: "Fan-run, donor-supported organization staffed by volunteers."
 PRIMARY CONNECTION: [[the media attractor state is community-filtered IP with AI-collapsed production costs where content becomes a loss leader for the scarce complements of fandom community and ownership]]
 WHY ARCHIVED: AO3 is the existence proof for community-governed creative production at massive scale without editorial authority — directly tests the "distributed authorship = coherent narrative?" question from Session 6
 EXTRACTION HINT: Focus on the no-curation model + scale as evidence for the governance spectrum claim (AO3 end = parallel narratives); contrast with SCP's light-curation model
+
+
+## Key Facts
+- AO3 had 17,020,000+ fanworks as of March 2, 2026
+- AO3 spans 77,100+ fandoms
+- AO3 reached 10 million registered users in January 2026
+- AO3 recorded 879 million page views in the first week of 2026 (~125 million daily)
+- AO3 recorded 5 million comments in December 2025, a first-time milestone
+- November 2025 generated 146.6 million MORE weekly page views than November 2024 (22% growth)
+- AO3 traffic peaks on Sundays (UTC) and dips Thursday-Friday
+- AO3 experienced a July 2025 database outage requiring bookmark migration
+- AO3 has approximately 700+ volunteers serving as tag wranglers, support staff, and coders
+- AO3 was founded in 2008 by the Organization for Transformative Works
 
 
 ## Key Facts
