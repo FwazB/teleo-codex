@@ -30,6 +30,12 @@ SpaceNews reports that India has now adopted 'first to explore, first to own' pr
 
 The U.S. DOE contract to purchase 3 liters of lunar He-3 by April 2029 is the first government purchase of a space-extracted resource, establishing operational precedent for the resource rights regime. The transaction demonstrates that U.S. national legislation (Space Act of 2015) is sufficient legal framework for government procurement of space resources without requiring international treaty consensus.
 
+
+### Additional Evidence (extend)
+*Source: [[2026-01-29-interlune-5m-safe-500m-contracts-2026-milestones]] | Added: 2026-03-19*
+
+The U.S. DOE contract for 3 liters of lunar He-3 by April 2029 represents the first government purchase of a space-extracted resource, creating a precedent for government recognition of private property rights in space resources. While the volume is symbolic (3 liters), the legal significance is structural: a federal agency is contracting for delivery of material extracted from the Moon, implicitly recognizing the contractor's right to extract and sell that material. This is de facto resource rights emerging through procurement practice rather than treaty negotiation.
+
 ---
 
 Relevant Notes:
