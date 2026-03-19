@@ -7,9 +7,13 @@ date: 2026-03-17
 domain: internet-finance
 secondary_domains: []
 format: thread
-status: unprocessed
+status: enrichment
 priority: medium
 tags: [cftc, anprm, prediction-markets, regulation, futarchy, governance-markets, comment-period]
+processed_by: rio
+processed_date: 2026-03-19
+enrichments_applied: ["futarchy-governed entities are structurally not securities because prediction market participation replaces the concentrated promoter effort that the Howey test requires.md", "the SECs treatment of staking rewards as service payments establishes that mechanical participation in network consensus is not an investment contract.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -61,3 +65,12 @@ WilmerHale client alert analyzing CFTC's March 12, 2026 Advance Notice of Propos
 PRIMARY CONNECTION: [[futarchy-governed entities are structurally not securities because prediction market participation replaces the concentrated promoter effort that the Howey test requires]]
 WHY ARCHIVED: Confirms the regulatory gap: CFTC ANPRM does not address governance markets, meaning the comment window is open for ecosystem players to proactively define the category
 EXTRACTION HINT: The evidence here is negative (absence of governance market coverage) rather than positive. The claim should be framed around the regulatory gap and the comment opportunity, not around what the ANPRM covers.
+
+
+## Key Facts
+- CFTC published Advance Notice of Proposed Rulemaking on prediction markets on March 12, 2026
+- ANPRM published in Federal Register March 16, 2026 as Document No. 2026-05105
+- Comment deadline is 45 days from Federal Register publication, approximately April 30, 2026
+- ANPRM contains 40 questions covering: DCM core principles, public interest considerations, CEA Section 5c(c)(5)(C) activities, procedural aspects, insider information risks, and contract classifications
+- Advisory Letter 26-08 focuses on sports contract manipulation risks and settlement integrity with sports authorities
+- WilmerHale is a major regulatory law firm frequently cited on crypto regulation
