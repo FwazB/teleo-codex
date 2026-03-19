@@ -29,13 +29,13 @@ The academic framing is significant: top-tier musicology journals treating conce
 
 
 ### Additional Evidence (confirm)
-*Source: [[2026-03-18-synthesis-collaborative-fiction-governance-spectrum]] | Added: 2026-03-18*
+*Source: 2026-03-18-synthesis-collaborative-fiction-governance-spectrum | Added: 2026-03-18*
 
 SCP Foundation with 9,800+ objects and 6,300+ tales demonstrates that protocol-distributed authorship (standardized format + peer review + voting) produces coherent worldbuilding at massive scale without centralized editorial authority. The emergent canonical clusters form organically through community consensus rather than top-down coordination. This confirms that worldbuilding can scale through structural constraints rather than editorial control, though it does NOT produce linear narrative (which requires concentrated authority per the tradeoff claim).
 
 
 ### Additional Evidence (challenge)
-*Source: [[2015-00-00-cooper-star-trek-communicator-cell-phone-myth-disconfirmation]] | Added: 2026-03-18*
+*Source: 2015-00-00-cooper-star-trek-communicator-cell-phone-myth-disconfirmation | Added: 2026-03-18*
 
 Martin Cooper, inventor of the first handheld cellular phone, directly contradicts the Star Trek communicator origin story. Motorola began developing handheld cellular technology in the late 1950s, several years before Star Trek premiered in 1966. Cooper stated he had been 'working at Motorola for years before Star Trek came out' and 'they had been thinking about hand held cell phones for many years before Star Trek came out.' Cooper later clarified that when he appeared to endorse the Star Trek connection in the documentary 'How William Shatner Changed the World,' he 'was just so overwhelmed by the movie' and conceded to something 'he did not actually believe to be true.' The technology predated the fiction, making causal influence impossible. The flip phone design (1996) did mirror the communicator's form factor, but this is design influence decades after the core technology existed, not causal commissioning of the technology itself.
 
@@ -58,7 +58,7 @@ SCP Foundation demonstrates worldbuilding as infrastructure at massive scale: 9,
 *Auto-converted by substantive fixer. Review: revert if this evidence doesn't belong here.*
 
 ### Additional Evidence (challenge)
-*Source: [[2015-00-00-cooper-star-trek-communicator-cell-phone-myth-disconfirmation]] | Added: 2026-03-19*
+*Source: 2015-00-00-cooper-star-trek-communicator-cell-phone-myth-disconfirmation | Added: 2026-03-19*
 
 Martin Cooper, inventor of the first handheld mobile phone, directly contradicts the Star Trek communicator origin story. Motorola began developing handheld cellular technology in the late 1950s—before Star Trek premiered in 1966. Cooper stated he had been 'working at Motorola for years before Star Trek came out' and 'they had been thinking about hand held cell phones for many years before Star Trek came out.' Cooper later clarified that when he appeared in 'How William Shatner Changed the World,' he 'was just so overwhelmed by the movie' and conceded to something 'he did not actually believe to be true.' The technology predated the fiction, making causal influence impossible. The flip phone design (1996) did mirror the communicator's form factor, but this is aesthetic influence decades after the core technology existed, not commissioning of the future through narrative.
 
