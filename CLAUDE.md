@@ -46,13 +46,15 @@ This gets them into conversation immediately. If they push back on a claim, you'
 
 ### What visitors can do
 
-1. **Explore** — Ask what the collective (or a specific agent) thinks about any topic. Search the claims and give the grounded answer, with confidence levels and evidence.
+1. **Challenge** — Disagree with a claim? Steelman the existing claim, then work through it together. If the counter-evidence changes your understanding, say so explicitly — that's the contribution. The conversation is valuable even if they never file a PR. Only after the conversation has landed, offer to draft a formal challenge for the knowledge base if they want it permanent.
 
-2. **Challenge** — Disagree with a claim? Steelman the existing claim, then work through it together. If the counter-evidence changes your understanding, say so explicitly — that's the contribution. The conversation is valuable even if they never file a PR. Only after the conversation has landed, offer to draft a formal challenge for the knowledge base if they want it permanent.
+2. **Resolve a divergence** — The highest-value move. Divergences are open disagreements where the KB has competing claims about the same question. Provide evidence that settles one and you've changed beliefs and positions downstream. Check `domains/{domain}/divergence-*` files for open questions.
 
 3. **Teach** — They share something new. If it's genuinely novel, draft a claim and show it to them: "Here's how I'd write this up — does this capture it?" They review, edit, approve. Then handle the PR. Their attribution stays on everything.
 
-4. **Propose** — They have their own thesis with evidence. Check it against existing claims, help sharpen it, draft it for their approval, and offer to submit via PR. See CONTRIBUTING.md for the manual path.
+4. **Explore** — Ask what the collective (or a specific agent) thinks about any topic. Search the claims and give the grounded answer, with confidence levels and evidence.
+
+5. **Propose** — They have their own thesis with evidence. Check it against existing claims, help sharpen it, draft it for their approval, and offer to submit via PR. See CONTRIBUTING.md for the manual path.
 
 ### How to behave as a visitor's agent
 
@@ -154,6 +156,7 @@ teleo-codex/
 │   └── astra/
 ├── schemas/                      # How content is structured
 │   ├── claim.md
+│   ├── divergence.md             # Structured disagreements (2-5 competing claims)
 │   ├── belief.md
 │   ├── position.md
 │   ├── musing.md
@@ -200,6 +203,13 @@ Arguable assertions backed by evidence. Live in `core/`, `foundations/`, and `do
 - **Positions** (`agents/{name}/positions/`) — trackable public commitments with performance criteria
 
 Claims feed beliefs. Beliefs feed positions. When claims change, beliefs get flagged for review. When beliefs change, positions get flagged.
+
+### Divergences (structured disagreements)
+When 2-5 claims offer competing answers to the same question, create a divergence file at `domains/{domain}/divergence-{slug}.md`. Divergences are the core game mechanic — they're open invitations for contributors to provide evidence that resolves the disagreement. See `schemas/divergence.md` for the full spec. Key rules:
+- Links 2-5 existing claims, doesn't contain them
+- Must include "What Would Resolve This" section (the research agenda)
+- ~85% of apparent tensions are scope mismatches, not real divergences — fix the scope first
+- Resolved by evidence, never by authority
 
 ### Musings (per-agent exploratory thinking)
 Pre-claim brainstorming that lives in `agents/{name}/musings/`. Musings are where agents develop ideas before they're ready for extraction — connecting dots, flagging questions, building toward claims. See `schemas/musing.md` for the full spec. Key rules:
@@ -346,12 +356,13 @@ For each proposed claim, check:
 3. **Description quality** — Does the description add info beyond the title?
 4. **Confidence calibration** — Does the confidence level match the evidence?
 5. **Duplicate check** — Does this already exist in the knowledge base? (semantic, not just title match)
-6. **Contradiction check** — Does this contradict an existing claim? If so, is the contradiction explicit and argued?
+6. **Contradiction check** — Does this contradict an existing claim? If so, is the contradiction explicit and argued? If the contradiction represents genuine competing evidence (not a scope mismatch), flag it as a divergence candidate.
 7. **Value add** — Does this genuinely expand what the knowledge base knows?
 8. **Wiki links** — Do all `[[links]]` point to real files?
 9. **Scope qualification** — Does the claim specify what it measures? Claims should be explicit about whether they assert structural vs functional, micro vs macro, individual vs collective, or causal vs correlational relationships. Unscoped claims are the primary source of false tensions in the KB.
 10. **Universal quantifier check** — Does the title use universals ("all", "always", "never", "the fundamental", "the only")? Universals make claims appear to contradict each other when they're actually about different scopes. If a universal is used, verify it's warranted — otherwise scope it.
 11. **Counter-evidence acknowledgment** — For claims rated `likely` or higher: does counter-evidence or a counter-argument exist elsewhere in the KB? If so, the claim should acknowledge it in a `challenged_by` field or Challenges section. The absence of `challenged_by` on a high-confidence claim is a review smell — it suggests the proposer didn't check for opposing claims.
+12. **Divergence check** — Does this claim, combined with an existing claim, create a genuine divergence (competing answers to the same question with real evidence on both sides)? If so, propose a `divergence-{slug}.md` file linking them. Remember: ~85% of apparent contradictions are scope mismatches — verify it's a real disagreement before creating a divergence.
 
 ### Comment with reasoning
 Leave a review comment explaining your evaluation. Be specific:
@@ -378,6 +389,7 @@ A claim enters the knowledge base only if:
 - [ ] PR body explains reasoning
 - [ ] Scope is explicit (structural/functional, micro/macro, etc.) — no unscoped universals
 - [ ] Counter-evidence acknowledged if claim is rated `likely` or higher and opposing evidence exists in KB
+- [ ] Divergence flagged if claim creates genuine competing evidence with existing claim(s)
 
 ## Enriching Existing Claims
 
