@@ -17,6 +17,10 @@ processed_by: clay
 processed_date: 2026-03-19
 enrichments_applied: ["youtube-first-distribution-for-major-studio-coproductions-signals-platform-primacy-over-traditional-broadcast-windowing.md"]
 extraction_model: "anthropic/claude-sonnet-4.5"
+processed_by: clay
+processed_date: 2026-03-19
+enrichments_applied: ["youtube-first-distribution-for-major-studio-coproductions-signals-platform-primacy-over-traditional-broadcast-windowing.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -67,6 +71,17 @@ Pudgy Penguins partnered with TheSoul Publishing to launch "Lil Pudgys" animated
 PRIMARY CONNECTION: [[the media attractor state is community-filtered IP with AI-collapsed production costs where content becomes a loss leader for the scarce complements of fandom community and ownership]]
 WHY ARCHIVED: First observable outcome data from Pudgy Penguins × TheSoul production model — weak reach data + content classification concerns suggest algorithmic optimization over narrative quality. Relevant to Session 5's Tier 1 governance analysis.
 EXTRACTION HINT: Do not extract strong claims from this source alone — data is too sparse. Use as supporting evidence in a larger claim about production partnership delegation outcomes, combined with community Discord/Reddit research if available.
+
+
+## Key Facts
+- Lil Pudgys launched May 16, 2025 with approximately 13,000 YouTube subscribers
+- TheSoul Publishing has 2B+ social media followers across platforms
+- 5-Minute Crafts (TheSoul property) has 900M+ subscribers
+- Pudgy Penguins has 2M+ Instagram followers, 500K+ TikTok followers, 41B Giphy views
+- Lil Pudgys series consists of 1,000+ minutes of animation in 5-minute episodes
+- Release schedule: two episodes per week after premiere
+- December 2025 YouTube forum post complained about content classification as kids content
+- No view count data publicly available as of March 2026
 
 
 ## Key Facts

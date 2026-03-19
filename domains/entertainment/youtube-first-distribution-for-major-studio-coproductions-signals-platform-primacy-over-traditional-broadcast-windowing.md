@@ -57,6 +57,12 @@ Claynosaurz 39-episode animated series launching YouTube-first before selling to
 
 Lil Pudgys launched YouTube-first with 13,000 subscribers at premiere (May 2025), relying on TheSoul Publishing's 2B+ social follower network for cross-platform promotion. The low subscriber base at launch combined with no reported view count data 10 months later suggests YouTube-first distribution requires either pre-built channel audiences OR algorithmic virality optimization, not just production partner reach on other platforms.
 
+
+### Additional Evidence (extend)
+*Source: [[2025-05-16-lil-pudgys-youtube-launch-thesoul-reception-data]] | Added: 2026-03-19*
+
+Lil Pudgys launched May 16, 2025 with TheSoul Publishing (2B+ social followers) but achieved only ~13,000 YouTube subscribers at launch. After 10+ months of operation (through March 2026), no performance metrics have been publicly disclosed despite TheSoul's typical practice of prominently promoting reach data. A December 2025 YouTube forum complaint noted content was marked as 'kids content' despite potentially inappropriate classification, suggesting algorithmic optimization over audience targeting. The absence of 'millions of views' claims in promotional materials is notable given TheSoul's standard marketing approach.
+
 ---
 
 Relevant Notes:
