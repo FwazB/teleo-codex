@@ -119,6 +119,12 @@ International generic competition beginning January 2026 (Canada patent expiry, 
 
 If GLP-1 + exercise combination produces durable weight maintenance (3.5 kg regain vs 8.7 kg for medication alone), and if behavioral change persists after medication discontinuation, then the chronic use model may not be necessary for long-term value capture. This challenges the inflationary cost projection if the optimal intervention is time-limited medication + permanent behavioral change rather than lifetime pharmacotherapy.
 
+
+### Additional Evidence (challenge)
+*Source: [[2026-03-01-glp1-lifestyle-modification-efficacy-combined-approach]] | Added: 2026-03-19*
+
+If GLP-1 + exercise combination creates durable weight maintenance (3.5 kg regain vs 8.7 kg for medication alone) that persists after discontinuation, the chronic use economic model may be unnecessarily pessimistic. Value could accrue from shorter medication courses paired with intensive behavioral support, reducing long-term pharmaceutical spend while maintaining clinical benefits.
+
 ---
 
 Relevant Notes:
