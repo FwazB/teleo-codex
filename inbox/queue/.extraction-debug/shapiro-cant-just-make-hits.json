@@ -1,0 +1,44 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "cost-plus-deals-shift-risk-from-talent-to-streamers-while-misaligning-creative-incentives.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    },
+    {
+      "filename": "tv-industry-needs-diversified-small-bets-like-venture-capital-not-concentrated-large-bets-because-power-law-returns-dominate.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    },
+    {
+      "filename": "franchise-commoditization-not-fatigue-is-the-strategic-problem-when-everyone-pursues-familiar-ip.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 3,
+    "kept": 0,
+    "fixed": 7,
+    "rejected": 3,
+    "fixes_applied": [
+      "cost-plus-deals-shift-risk-from-talent-to-streamers-while-misaligning-creative-incentives.md:set_created:2026-03-19",
+      "cost-plus-deals-shift-risk-from-talent-to-streamers-while-misaligning-creative-incentives.md:stripped_wiki_link:giving-away-the-commoditized-layer-to-capture-value-on-the-s",
+      "tv-industry-needs-diversified-small-bets-like-venture-capital-not-concentrated-large-bets-because-power-law-returns-dominate.md:set_created:2026-03-19",
+      "tv-industry-needs-diversified-small-bets-like-venture-capital-not-concentrated-large-bets-because-power-law-returns-dominate.md:stripped_wiki_link:industries-are-need-satisfaction-systems-and-the-attractor-s",
+      "tv-industry-needs-diversified-small-bets-like-venture-capital-not-concentrated-large-bets-because-power-law-returns-dominate.md:stripped_wiki_link:AI-optimization-of-industry-subsystems-induces-demand-for-mo",
+      "franchise-commoditization-not-fatigue-is-the-strategic-problem-when-everyone-pursues-familiar-ip.md:set_created:2026-03-19",
+      "franchise-commoditization-not-fatigue-is-the-strategic-problem-when-everyone-pursues-familiar-ip.md:stripped_wiki_link:disruptors-redefine-quality-rather-than-competing-on-the-inc"
+    ],
+    "rejections": [
+      "cost-plus-deals-shift-risk-from-talent-to-streamers-while-misaligning-creative-incentives.md:missing_attribution_extractor",
+      "tv-industry-needs-diversified-small-bets-like-venture-capital-not-concentrated-large-bets-because-power-law-returns-dominate.md:missing_attribution_extractor",
+      "franchise-commoditization-not-fatigue-is-the-strategic-problem-when-everyone-pursues-familiar-ip.md:missing_attribution_extractor"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-19"
+}

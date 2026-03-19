@@ -7,10 +7,14 @@ date_published: "2023-04-01"
 date_archived: "2025-04-23"
 archived_by: "clay"
 domain: "entertainment"
-status: unprocessed
+status: null-result
 claims_extracted:
   - "cost-plus deals shifted economic risk from talent to streamers while misaligning creative incentives"
   - "the TV industry needs diversified small bets like venture capital not concentrated large bets because power law returns dominate"
+processed_by: leo
+processed_date: 2026-03-19
+extraction_model: "anthropic/claude-sonnet-4.5"
+extraction_notes: "LLM returned 3 claims, 3 rejected by validator"
 ---
 # You Can't Just Make the Hits - by Doug Shapiro
 
@@ -811,3 +815,14 @@ Comments Restacks
 https://archive.ph/J88sw
 
 ## 14/15
+
+
+## Key Facts
+- Average hour-long cable drama production costs rose from $3-4M per episode ten years ago to commonly exceeding $15M today
+- The Rings of Power cost $58M per episode, Stranger Things S4 $30M per episode
+- Median film production budgets have roughly doubled over 20 years (not inflation-adjusted)
+- Netflix ordered its first pilot ever in 2023, reversing straight-to-series practice
+- Disney CEO Bob Iger said company is re-evaluating making content for third parties
+- WarnerBros Discovery struck deals to license content to Roku and Tubi
+- Writers Guild of America is reportedly seeking to constrain studios' ability to use AI in pending contract renegotiation
+- SVB MoffettNathanson projects only Netflix will re-achieve historical FCF levels by 2025 among major media companies
