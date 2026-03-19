@@ -77,6 +77,9 @@ The futarchy governance protocol on Solana. Implements decision markets through 
 - **2026-03** — [[metadao-vc-discount-rejection]] Passed: Community rejected $6M OTC deal offering 30% VC discount via futarchy vote, triggering 16% META price surge
 - **2026-03-17** — Revenue decline continues since mid-December 2025; platform generated ~$2.4M total revenue since Futarchy AMM launch (60% AMM, 40% Meteora LP)
 - **2026-01-15** — DeepWaters Capital analysis reveals $3.8M cumulative trading volume across 65 governance proposals ($58K average per proposal), with platform AMM processing $300M volume and generating $1.5M in fees
+- **2026-03-08** — Ownership Radio #1 community call covering MetaDAO ecosystem, Futardio, and futarchy governance mechanisms
+- **2026-03-15** — Ownership Radio community call on ownership coins and new Futardio launches
+- **2026-02-15** — Pine Analytics documents absence of MetaDAO protocol-level response to FairScale implicit put option problem two months after January 2026 failure, with P2P.me launching March 26 using same governance structure
 ## Key Decisions
 | Date | Proposal | Proposer | Category | Outcome |
 |------|----------|----------|----------|---------|
