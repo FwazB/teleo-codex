@@ -7,10 +7,14 @@ date_published: "2025-06-02"
 date_archived: "2025-06-02"
 archived_by: "clay"
 domain: "entertainment"
-status: unprocessed
+status: null-result
 claims_extracted:
   - "progressive validation through community building reduces development risk by proving audience demand before production investment"
   - "traditional media buyers now seek content with pre-existing community engagement data as risk mitigation"
+processed_by: leo
+processed_date: 2026-03-19
+extraction_model: "anthropic/claude-sonnet-4.5"
+extraction_notes: "LLM returned 2 claims, 2 rejected by validator"
 ---
 # Mediawan Kids & Family to Turn Claynosaurz Into Animated Series
 
@@ -75,3 +79,13 @@ across screens, shelves, and generations.
 We're all about changing the game and becoming a beacon for Web3. Mediawan
 understands how important this is to us, and the gamified content opportunities that we
 can explore. This is the next chapter—and it's a big one.
+
+
+## Key Facts
+- Claynosaurz has 450K+ social media following as of June 2025
+- Claynosaurz content has generated 500M+ short-form views
+- Miraculous: Tales of Ladybug & Cat Noir generated $2B+ franchise revenue
+- Miraculous has 35B+ YouTube views and 100M monthly active viewers
+- Miraculous airs in 120+ countries and is translated into 50+ languages
+- Mediawan Kids & Family has produced/distributed 2,500+ half-hours of content
+- Claynosaurz is developing a mobile game with Gameloft
