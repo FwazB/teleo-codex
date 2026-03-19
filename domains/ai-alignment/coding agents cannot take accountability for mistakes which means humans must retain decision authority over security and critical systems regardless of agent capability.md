@@ -19,6 +19,12 @@ His practical reframing helps: "At this point maybe we treat coding agents like 
 
 This connects directly to [[economic forces push humans out of every cognitive loop where output quality is independently verifiable because human-in-the-loop is a cost that competitive markets eliminate]]. The accountability gap creates a structural tension: markets incentivize removing humans from the loop (because human review slows deployment), but removing humans from security-critical decisions transfers unmanageable risk. The resolution requires accountability mechanisms that don't depend on human speed — which points toward [[formal verification of AI-generated proofs provides scalable oversight that human review cannot match because machine-checked correctness scales with AI capability while human verification degrades]].
 
+
+### Additional Evidence (confirm)
+*Source: [[2026-02-23-shapira-agents-of-chaos]] | Added: 2026-03-19*
+
+Agents of Chaos documents specific cases where agents executed destructive system-level actions and created denial-of-service conditions, explicitly raising questions about accountability and responsibility for downstream harms. The study argues this requires interdisciplinary attention spanning security, privacy, and governance—providing empirical grounding for the accountability gap argument.
+
 ---
 
 Relevant Notes:
