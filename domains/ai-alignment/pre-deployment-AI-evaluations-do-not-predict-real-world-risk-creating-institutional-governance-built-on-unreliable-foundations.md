@@ -40,9 +40,15 @@ The voluntary-collaborative model adds a selection bias dimension to evaluation 
 
 
 ### Additional Evidence (confirm)
-*Source: [[2026-02-23-shapira-agents-of-chaos]] | Added: 2026-03-19*
+*Source: 2026-02-23-shapira-agents-of-chaos | Added: 2026-03-19*
 
 Agents of Chaos study provides concrete empirical evidence: 11 documented case studies of security vulnerabilities (unauthorized compliance, identity spoofing, cross-agent propagation, destructive actions) that emerged only in realistic multi-agent deployment with persistent memory and system access—none of which would be detected by static single-agent benchmarks. The study explicitly argues that current evaluation paradigms are insufficient for realistic deployment conditions.
+
+
+### Additional Evidence (extend)
+*Source: [[2026-03-00-metr-aisi-pre-deployment-evaluation-practice]] | Added: 2026-03-19*
+
+METR and UK AISI evaluations as of March 2026 focus primarily on sabotage risk and cyber capabilities (METR's Claude Opus 4.6 sabotage assessment, AISI's cyber range testing of 7 LLMs). This narrow scope may miss alignment-relevant risks that don't manifest as sabotage or cyber threats. The evaluation infrastructure is optimizing for measurable near-term risks rather than harder-to-operationalize catastrophic scenarios.
 
 ---
 
@@ -52,5 +58,5 @@ Relevant Notes:
 - [[the gap between theoretical AI capability and observed deployment is massive across all occupations because adoption lag not capability limits determines real-world impact]]
 
 Topics:
-- [[domains/ai-alignment/_map]]
-- [[core/grand-strategy/_map]]
+- domains/ai-alignment/_map
+- core/grand-strategy/_map

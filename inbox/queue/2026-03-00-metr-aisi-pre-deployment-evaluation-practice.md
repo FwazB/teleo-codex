@@ -7,9 +7,13 @@ date: 2026-03-01
 domain: ai-alignment
 secondary_domains: []
 format: article
-status: unprocessed
+status: enrichment
 priority: medium
 tags: [evaluation-infrastructure, pre-deployment, METR, AISI, voluntary-collaborative, Inspect, Claude-Opus-4-6, cyber-evaluation]
+processed_by: theseus
+processed_date: 2026-03-19
+enrichments_applied: ["pre-deployment-AI-evaluations-do-not-predict-real-world-risk-creating-institutional-governance-built-on-unreliable-foundations.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 processed_by: theseus
 processed_date: 2026-03-19
 enrichments_applied: ["pre-deployment-AI-evaluations-do-not-predict-real-world-risk-creating-institutional-governance-built-on-unreliable-foundations.md"]
@@ -49,7 +53,7 @@ Synthesized overview of the two main organizations conducting pre-deployment AI 
 **KB connections:**
 - [[voluntary safety pledges cannot survive competitive pressure because unilateral commitments are structurally punished when competitors advance without equivalent constraints]] — voluntary evaluation has the same structural problem; a lab can simply not invite METR
 - [[technology advances exponentially but coordination mechanisms evolve linearly creating a widening gap]] — METR and AISI are growing their evaluation capacity, but AI capabilities are growing faster; the gap widens in every period
-- [[government designation of safety-conscious AI labs as supply chain risks inverts the regulatory dynamic]] — AISI renaming to "Security Institute" is a softer version of the same dynamic — government safety infrastructure shifting to serve government security interests rather than existential risk reduction
+- government designation of safety-conscious AI labs as supply chain risks inverts the regulatory dynamic — AISI renaming to "Security Institute" is a softer version of the same dynamic — government safety infrastructure shifting to serve government security interests rather than existential risk reduction
 
 **Extraction hints:**
 - Key claim: "Pre-deployment AI evaluation operates on a voluntary-collaborative model where evaluators (METR, AISI) require lab cooperation, meaning labs that decline evaluation face no consequence"
@@ -72,3 +76,14 @@ EXTRACTION HINT: Focus on the voluntary-collaborative limitation: no evaluation 
 - UK AISI was renamed from 'AI Safety Institute' to 'AI Security Institute' in 2026
 - UK AISI tested 7 LLMs on custom cyber ranges as of March 16, 2026
 - METR maintains a Frontier AI Safety Policies repository covering Amazon, Anthropic, Google DeepMind, Meta, Microsoft, and OpenAI
+
+
+## Key Facts
+- METR reviewed Anthropic's Claude Opus 4.6 sabotage risk report on March 12, 2026
+- UK AISI tested 7 LLMs on custom cyber ranges as of March 16, 2026
+- UK AISI was renamed from 'AI Safety Institute' to 'AI Security Institute' in 2026
+- METR maintains a Frontier AI Safety Policies repository covering Amazon, Anthropic, Google DeepMind, Meta, Microsoft, and OpenAI
+- UK AISI released the Inspect evaluation framework in April 2024
+- UK AISI released Inspect Scout transcript analysis tool on February 25, 2026
+- UK AISI released ControlArena library for AI control experiments on October 22, 2025
+- UK AISI conducted international joint testing exercise on agentic systems in July 2025
