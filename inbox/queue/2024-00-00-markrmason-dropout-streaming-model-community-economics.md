@@ -18,6 +18,10 @@ processed_by: clay
 processed_date: 2026-03-19
 enrichments_applied: ["indie-streaming-platforms-emerged-as-category-by-2024-with-convergent-structural-patterns-across-content-verticals.md", "creator-owned-streaming-infrastructure-has-reached-commercial-scale-with-430M-annual-creator-revenue-across-13M-subscribers.md", "creator-owned-streaming-uses-dual-platform-strategy-with-free-tier-for-acquisition-and-owned-platform-for-monetization.md"]
 extraction_model: "anthropic/claude-sonnet-4.5"
+processed_by: clay
+processed_date: 2026-03-19
+enrichments_applied: ["indie-streaming-platforms-emerged-as-category-by-2024-with-convergent-structural-patterns-across-content-verticals.md", "creator-owned-streaming-infrastructure-has-reached-commercial-scale-with-430M-annual-creator-revenue-across-13M-subscribers.md", "creator-owned-streaming-uses-dual-platform-strategy-with-free-tier-for-acquisition-and-owned-platform-for-monetization.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -96,3 +100,16 @@ EXTRACTION HINT: Extract the superfan tier / voluntary over-payment as the core 
 - Dimension 20 sold out Madison Square Garden (January 2025)
 - Brennan Lee Mulligan signed 3-year Dropout deal while joining Critical Role Campaign 4
 - Dropout distributed profit sharing to anyone earning $1+ in 2023
+
+
+## Key Facts
+- Dropout ARR: $30M+ (2023)
+- Dropout subscribers: 1M+ (October 2025)
+- Dropout subscriber growth: 100% in 2023
+- Dropout superfan tier price: $129.99/year
+- Dropout standard subscription: ~$60-70/year
+- Dropout first paid marketing: late 2022
+- Dimension 20 sold out Madison Square Garden (January 2025)
+- Dropout distributed profit sharing to anyone earning $1+ in 2023
+- Sam Reich quote: fans 'wanted to over-pay' for superfan tier
+- Brennan Lee Mulligan signed 3-year Dropout deal while joining Critical Role Campaign 4

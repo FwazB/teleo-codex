@@ -35,6 +35,12 @@ Dropout maintains YouTube presence (15M+ subscribers from CollegeHumor era) for 
 
 Dropout uses social media clips (YouTube, TikTok, Instagram) as free acquisition layer and drives conversion to paid subscription platform. The company had no paid marketing until late 2022, relying entirely on organic social clips to drive 100% subscriber growth in 2023. This validates the dual-platform model where algorithmic platforms provide discovery and owned platforms capture monetization.
 
+
+### Additional Evidence (confirm)
+*Source: [[2024-00-00-markrmason-dropout-streaming-model-community-economics]] | Added: 2026-03-19*
+
+Dropout relies entirely on organic social media clips for subscriber acquisition (no paid marketing until late 2022), using YouTube and social platforms as free distribution while monetizing through owned subscription platform. This dual-platform strategy drove 100% subscriber growth in 2023.
+
 ---
 
 Relevant Notes:
