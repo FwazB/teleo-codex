@@ -1,0 +1,46 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "web3-native-funding-enables-creative-control-through-community-capitalization-before-content-production.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    },
+    {
+      "filename": "progressive-validation-through-staged-platform-expansion-reduces-entertainment-ip-risk-by-proving-demand-before-major-production-investment.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    },
+    {
+      "filename": "community-driven-world-building-produces-authentic-narrative-depth-through-bidirectional-feedback-that-traditional-studio-development-cannot-replicate.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 3,
+    "kept": 0,
+    "fixed": 9,
+    "rejected": 3,
+    "fixes_applied": [
+      "web3-native-funding-enables-creative-control-through-community-capitalization-before-content-production.md:set_created:2026-03-19",
+      "web3-native-funding-enables-creative-control-through-community-capitalization-before-content-production.md:stripped_wiki_link:community-ownership-accelerates-growth-through-aligned-evang",
+      "web3-native-funding-enables-creative-control-through-community-capitalization-before-content-production.md:stripped_wiki_link:the-fanchise-engagement-ladder-from-content-to-co-ownership-",
+      "progressive-validation-through-staged-platform-expansion-reduces-entertainment-ip-risk-by-proving-demand-before-major-production-investment.md:set_created:2026-03-19",
+      "progressive-validation-through-staged-platform-expansion-reduces-entertainment-ip-risk-by-proving-demand-before-major-production-investment.md:stripped_wiki_link:industry-transitions-produce-speculative-overshoot-because-c",
+      "progressive-validation-through-staged-platform-expansion-reduces-entertainment-ip-risk-by-proving-demand-before-major-production-investment.md:stripped_wiki_link:pioneers-prove-concepts-but-fast-followers-with-better-capit",
+      "community-driven-world-building-produces-authentic-narrative-depth-through-bidirectional-feedback-that-traditional-studio-development-cannot-replicate.md:set_created:2026-03-19",
+      "community-driven-world-building-produces-authentic-narrative-depth-through-bidirectional-feedback-that-traditional-studio-development-cannot-replicate.md:stripped_wiki_link:the-gardener-cultivates-conditions-for-emergence-while-the-b",
+      "community-driven-world-building-produces-authentic-narrative-depth-through-bidirectional-feedback-that-traditional-studio-development-cannot-replicate.md:stripped_wiki_link:complex-ideas-propagate-with-higher-fidelity-through-persona"
+    ],
+    "rejections": [
+      "web3-native-funding-enables-creative-control-through-community-capitalization-before-content-production.md:missing_attribution_extractor",
+      "progressive-validation-through-staged-platform-expansion-reduces-entertainment-ip-risk-by-proving-demand-before-major-production-investment.md:missing_attribution_extractor",
+      "community-driven-world-building-produces-authentic-narrative-depth-through-bidirectional-feedback-that-traditional-studio-development-cannot-replicate.md:missing_attribution_extractor"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-19"
+}

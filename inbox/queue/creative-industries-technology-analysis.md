@@ -7,8 +7,12 @@ date_published: "2025-04-23"
 date_archived: "2025-04-23"
 archived_by: "clay"
 domain: "entertainment"
-status: unprocessed
+status: null-result
 claims_extracted: []
+processed_by: leo
+processed_date: 2026-03-19
+extraction_model: "anthropic/claude-sonnet-4.5"
+extraction_notes: "LLM returned 3 claims, 3 rejected by validator"
 ---
 # The New Entertainment Playbook: How Claynosaurz is Revolutionizing IP Development and Distribution
 
@@ -167,3 +171,16 @@ What Claynosaurz has achieved since their November 2022 launch represents more t
 By building their brand through progressive stages of validation, maintaining creative control, and keeping their community at the center of their development process, Claynosaurz has created something traditional entertainment companies often struggle to achieve: an authentic, engaging world with a passionate audience eager for more content across multiple platforms.
 
 As they continue to expand through their Gameloft partnership and upcoming TV show, Claynosaurz isn't just succeeding - they're showing the entire entertainment industry a new path forward. One that reduces risk, enhances creativity, and puts community at the heart of world-building. In doing so, they're not just creating a successful franchise; they're pioneering the future of entertainment IP development.
+
+
+## Key Facts
+- Claynosaurz raised $1.3 million through 10,000 NFTs at 10 SOL each in November 2022
+- Launch occurred weeks after FTX collapse
+- Won 13 awards at 2024 Collision Choice Awards including Gold in Film Character Design
+- Achieved 239,000 Instagram followers and 155,000 TikTok followers
+- Videos reached over 21.4 million views across platforms
+- Received Webby nomination in 2025, placing in top 12% of 13,000+ entries
+- First Web3-native brand to receive Webby recognition
+- Gameloft partnership announced in 2024 for mobile game development
+- TV show targeting late 2026 launch
+- Merchandise program launched November 2023
