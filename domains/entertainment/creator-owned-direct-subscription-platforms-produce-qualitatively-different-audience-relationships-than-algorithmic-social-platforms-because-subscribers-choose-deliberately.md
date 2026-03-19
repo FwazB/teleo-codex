@@ -50,6 +50,12 @@ Critical Role maintained Beacon (owned subscription platform) simultaneously wit
 
 Critical Role maintained owned subscription platform (Beacon, launched 2021) SIMULTANEOUSLY with Amazon Prime distribution, contradicting the assumption that distribution graduation requires choosing between reach and value capture. The dual-platform strategy persists even after achieving traditional media success: Beacon coexists with two Amazon series in parallel production. This demonstrates that community IP can achieve both reach (Amazon's distribution) and value capture (owned platform) simultaneously when the community relationship was built before traditional media partnership.
 
+
+### Additional Evidence (confirm)
+*Source: [[2025-11-01-critical-role-legend-vox-machina-mighty-nein-distribution-graduation]] | Added: 2026-03-19*
+
+Critical Role maintained Beacon (owned subscription platform launched 2021) simultaneously with Amazon Prime distribution. The coexistence proves distribution graduation to traditional media does NOT require abandoning owned-platform community relationships. Critical Role achieved both reach (Amazon) and direct relationship (Beacon) simultaneously, contradicting the assumption that distribution graduation requires choosing one or the other.
+
 ---
 
 Relevant Notes:

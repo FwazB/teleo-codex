@@ -7,11 +7,15 @@ date: 2025-11-01
 domain: entertainment
 secondary_domains: []
 format: article
-status: unprocessed
+status: enrichment
 priority: medium
 tags: [critical-role, TTRPG, actual-play, distribution-graduation, amazon-prime, animation, community-IP, legend-of-vox-machina, mighty-nein]
 processed_by: clay
 processed_date: 2026-03-18
+enrichments_applied: ["creator-owned-direct-subscription-platforms-produce-qualitatively-different-audience-relationships-than-algorithmic-social-platforms-because-subscribers-choose-deliberately.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
+processed_by: clay
+processed_date: 2026-03-19
 enrichments_applied: ["creator-owned-direct-subscription-platforms-produce-qualitatively-different-audience-relationships-than-algorithmic-social-platforms-because-subscribers-choose-deliberately.md"]
 extraction_model: "anthropic/claude-sonnet-4.5"
 ---
@@ -82,3 +86,16 @@ EXTRACTION HINT: Focus on the graduation arc (each step validates before investi
 - As of February 2025, Legend of Vox Machina had 19.7x average US show demand and ranked in 99.1th percentile in comedy genre
 - Critical Role was #1 grossing Twitch channel for multiple years
 - Critical Role launched Beacon subscription platform in 2021
+
+
+## Key Facts
+- The Legend of Vox Machina has 100% critic score on Rotten Tomatoes across all three seasons
+- The Mighty Nein has 100% critic score on Rotten Tomatoes
+- Legend of Vox Machina Season 4 premieres June 3, 2026
+- Legend of Vox Machina Season 5 already confirmed as final season
+- Critical Role Kickstarter raised $11.4M in 2019, 3rd largest animation Kickstarter
+- As of February 2025, Legend of Vox Machina had 19.7x average US show demand
+- Critical Role was #1 grossing Twitch channel for multiple years
+- Critical Role launched Beacon subscription platform in 2021
+- Critical Role started as live play on Geek & Sundry in 2015
+- Critical Role launched independent Twitch/YouTube channel in 2018
