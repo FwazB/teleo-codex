@@ -32,6 +32,12 @@ The problem compounds the alignment challenge: even if safety research produces 
 - Risk management remains "largely voluntary" while regulatory regimes begin formalizing requirements based on these unreliable evaluation methods
 - The report identifies this as a structural governance problem, not a technical limitation that engineering can solve
 
+
+### Additional Evidence (extend)
+*Source: [[2026-03-00-metr-aisi-pre-deployment-evaluation-practice]] | Added: 2026-03-19*
+
+The voluntary-collaborative model adds a selection bias dimension to evaluation unreliability: evaluations only happen when labs consent, meaning the sample of evaluated models is systematically biased toward labs confident in their safety measures. Labs with weaker safety practices can avoid evaluation entirely.
+
 ---
 
 Relevant Notes:
