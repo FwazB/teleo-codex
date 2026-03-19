@@ -1,0 +1,25 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "defense-quantum-computing-he3-substitution-creates-systematic-demand-erosion.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 1,
+    "kept": 0,
+    "fixed": 2,
+    "rejected": 1,
+    "fixes_applied": [
+      "defense-quantum-computing-he3-substitution-creates-systematic-demand-erosion.md:set_created:2026-03-19",
+      "defense-quantum-computing-he3-substitution-creates-systematic-demand-erosion.md:stripped_wiki_link:falling-launch-costs-paradoxically-both-enable-and-threaten-"
+    ],
+    "rejections": [
+      "defense-quantum-computing-he3-substitution-creates-systematic-demand-erosion.md:missing_attribution_extractor"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-19"
+}
