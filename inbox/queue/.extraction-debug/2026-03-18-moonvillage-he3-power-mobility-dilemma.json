@@ -1,0 +1,24 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "heat-based-helium-3-extraction-faces-power-mobility-dilemma.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 1,
+    "kept": 0,
+    "fixed": 1,
+    "rejected": 1,
+    "fixes_applied": [
+      "heat-based-helium-3-extraction-faces-power-mobility-dilemma.md:set_created:2026-03-19"
+    ],
+    "rejections": [
+      "heat-based-helium-3-extraction-faces-power-mobility-dilemma.md:missing_attribution_extractor"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-19"
+}

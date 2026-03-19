@@ -7,9 +7,13 @@ date: 2026-03-18
 domain: space-development
 secondary_domains: []
 format: analysis
-status: unprocessed
+status: enrichment
 priority: high
 tags: [helium-3, lunar-isru, feasibility, critical-analysis, power-constraints]
+processed_by: astra
+processed_date: 2026-03-19
+enrichments_applied: ["power is the binding constraint on all space operations because every capability from ISRU to manufacturing to life support is power-limited.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -49,3 +53,12 @@ Two approaches both fail:
 PRIMARY CONNECTION: [[power is the binding constraint on all space operations because every capability from ISRU to manufacturing to life support is power-limited]]
 WHY ARCHIVED: Provides the strongest counter-evidence to the "He-3 as viable first lunar resource" thesis; necessary for calibrating confidence on He-3 extraction claims
 EXTRACTION HINT: The key scope distinction is heat-based vs. non-thermal extraction. A claim accurately characterizing this paper must specify that it applies to heat-based methods only.
+
+
+## Key Facts
+- He-3 concentration on lunar surface is approximately 2 mg per tonne of regolith
+- He-3 is predominantly found in particles smaller than 100 micrometers
+- Over 150 tonnes of regolith must be processed per gram of He-3 extracted
+- He-3 is distributed across approximately 40 million km² of lunar surface
+- Traditional thermal extraction requires heating to 800°C
+- A 12 MW solar concentrator can process 1,258 tonnes of regolith per hour using thermal methods

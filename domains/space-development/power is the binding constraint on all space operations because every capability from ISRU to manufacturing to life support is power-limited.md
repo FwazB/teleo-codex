@@ -36,6 +36,12 @@ LunaGrid-Lite completed CDR in August 2025 and is fabricating flight hardware fo
 
 Interlune's full-scale lunar excavator prototype processes 100 metric tons of regolith per hour, but the press release emphasizes 'reduced power consumption' without providing specific kW requirements. This creates an observable gap between demonstrated hardware capability (excavation throughput) and the power infrastructure needed to operate it continuously. LunaGrid's 1kW demonstration scale is orders of magnitude below what continuous 100-tonne/hour excavation would require, making power the binding constraint on whether this hardware can actually operate as designed.
 
+
+### Additional Evidence (extend)
+*Source: [[2026-03-18-moonvillage-he3-power-mobility-dilemma]] | Added: 2026-03-19*
+
+Heat-based He-3 extraction quantifies the power constraint: requires seven-digit wattage (>1 MW) per mobile processing unit or 12 MW solar concentrator for centralized processing at 1,258 tonnes/hour throughput. The 2mg/tonne concentration and 40 million km² distribution area create a power-mobility coupling where neither distributed nor centralized architectures are viable with current technology.
+
 ---
 
 Relevant Notes:
