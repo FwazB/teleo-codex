@@ -7,11 +7,15 @@ date: 2026-03-19
 domain: health
 secondary_domains: [ai-alignment, grand-strategy]
 format: synthesis
-status: unprocessed
+status: enrichment
 priority: high
 tags: [ai-biology-acceleration, healthspan-constraint, belief-disconfirmation, social-determinants, verification-bandwidth, civilizational-health]
 flagged_for_leo: ["This synthesis directly addresses whether healthspan is civilization's binding constraint in the AI era — Leo's civilizational framework needs to incorporate this compositional shift"]
 flagged_for_theseus: ["The Amodei complementary factors framework (physical world speed, data needs, intrinsic complexity, human constraints, physical laws) explains why AI doesn't eliminate behavioral health constraints — Theseus should evaluate whether this framework holds for superintelligence timelines"]
+processed_by: vida
+processed_date: 2026-03-19
+enrichments_applied: ["medical care explains only 10-20 percent of health outcomes because behavioral social and genetic factors dominate as four independent methodologies confirm.md", "AI compresses drug discovery timelines by 30-40 percent but has not yet improved the 90 percent clinical failure rate that determines industry economics.md", "glp-1-persistence-drops-to-15-percent-at-two-years-for-non-diabetic-obesity-patients-undermining-chronic-use-economics.md", "human-in-the-loop clinical AI degrades to worse-than-AI-alone because physicians both de-skill from reliance and introduce errors when overriding correct outputs.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -115,3 +119,11 @@ PRIMARY CONNECTION: [[medical care explains only 10-20 percent of health outcome
 WHY ARCHIVED: Documents the keystone belief disconfirmation search result — Belief 1 survives the AI-acceleration challenge because the 80-90% non-clinical determinants are explicitly excluded from what biology can address, per Amodei's own complementary factors framework.
 
 EXTRACTION HINT: Extract the claim that AI-accelerated biology doesn't change the 80-90%/10-20% split — and that this REINFORCES rather than undermines the importance of non-clinical health infrastructure. The Amodei self-defeat (his framework defeats his own health prediction as sufficient for population health) is the key insight.
+
+
+## Key Facts
+- Ginkgo Bioworks + GPT-5 compressed 150 years of protein engineering into weeks (Smith 2026)
+- Amodei predicts AI will compress 50-100 years of biological progress into 5-10 years
+- Amodei predicts potential lifespan doubling to ~150 years from AI-accelerated biology
+- FDA moving from animal testing to AI models and organ-on-chip (April 2025 roadmap)
+- Aon claims data: AI analysis reveals GLP-1 → 50% ovarian cancer risk reduction in 192K-patient dataset

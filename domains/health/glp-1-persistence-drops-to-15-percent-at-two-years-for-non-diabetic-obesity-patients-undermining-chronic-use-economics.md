@@ -89,6 +89,12 @@ Weight regain data shows that even among patients who complete treatment, GLP-1 
 
 Aon data shows the 80%+ adherent cohort captures dramatically stronger cost reductions (9 percentage points lower for diabetes, 7 points for weight loss), confirming that adherence is the binding variable for economic viability. The adherence-dependent savings pattern means low persistence rates eliminate cost-effectiveness even when clinical benefits exist.
 
+
+### Additional Evidence (extend)
+*Source: [[2026-03-19-vida-ai-biology-acceleration-healthspan-constraint]] | Added: 2026-03-19*
+
+GLP-1 behavioral adherence failures demonstrate that even breakthrough pharmacology cannot overcome behavioral determinants: patients on GLP-1 alone show same weight regain as placebo without behavior change. This is direct evidence that the 'human constraints' factor (Amodei framework) limits pharmaceutical efficacy independent of drug quality.
+
 ---
 
 Relevant Notes:

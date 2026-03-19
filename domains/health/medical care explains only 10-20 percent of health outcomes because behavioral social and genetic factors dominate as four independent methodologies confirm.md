@@ -59,6 +59,12 @@ While social determinants predict health outcomes in observational studies, RCT 
 
 The Diabetes Care perspective provides a specific mechanism example: produce prescription programs may improve food security (a social determinant) without improving clinical outcomes (HbA1c, diabetes control) because the causal pathway from social disadvantage to disease is not reversible through single-factor interventions. This demonstrates the 10-20% medical care contribution in practice—addressing one SDOH factor (food access) doesn't overcome the compound effects of poverty, stress, and social disadvantage.
 
+
+### Additional Evidence (confirm)
+*Source: [[2026-03-19-vida-ai-biology-acceleration-healthspan-constraint]] | Added: 2026-03-19*
+
+Amodei's complementary factors framework explicitly identifies 'human constraints' (behavior change, social systems, meaning-making) as a factor that bounds AI returns even in biological science. This provides theoretical grounding for why the 80-90% non-clinical determinants remain unaddressed by AI-accelerated biology—they fall into the 'human constraints' category that AI cannot optimize.
+
 ---
 
 Relevant Notes:

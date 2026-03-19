@@ -15,6 +15,12 @@ Insilico Medicine achieved the most significant milestone: positive Phase IIa re
 
 The critical question is whether AI can move the needle beyond Phase I. The pharmaceutical industry's overall ~90% clinical failure rate has not demonstrably changed. "Faster to clinic" is proven; "more likely to work in patients" is not. If AI cracks later-stage success rates, the economic impact dwarfs everything else in healthcare -- a single percentage point improvement in Phase II/III success is worth billions. But the proof is still ahead of us.
 
+
+### Additional Evidence (extend)
+*Source: [[2026-03-19-vida-ai-biology-acceleration-healthspan-constraint]] | Added: 2026-03-19*
+
+Smith 2026 provides concrete evidence of compression magnitude: Ginkgo Bioworks + GPT-5 compressed 150 years of protein engineering into weeks. This is consistent with Amodei's 10-20x prediction (50-100 years → 5-10 years) and confirms that discovery-phase compression is already happening at scale, not speculative.
+
 ---
 
 Relevant Notes:
