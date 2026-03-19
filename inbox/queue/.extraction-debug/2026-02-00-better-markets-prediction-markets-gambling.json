@@ -1,13 +1,13 @@
 {
   "rejected_claims": [
     {
-      "filename": "futarchy-governance-markets-survive-gaming-classification-through-legitimate-commercial-purpose-test.md",
+      "filename": "prediction-markets-face-statutory-gaming-prohibition-under-cea-section-5c-that-mechanism-design-cannot-solve.md",
       "issues": [
         "missing_attribution_extractor"
       ]
     },
     {
-      "filename": "cftc-lacks-institutional-capacity-for-nationwide-gambling-enforcement.md",
+      "filename": "futarchy-governance-markets-may-survive-gaming-classification-through-legitimate-commercial-purpose-test.md",
       "issues": [
         "missing_attribution_extractor"
       ]
@@ -19,14 +19,14 @@
     "fixed": 2,
     "rejected": 2,
     "fixes_applied": [
-      "futarchy-governance-markets-survive-gaming-classification-through-legitimate-commercial-purpose-test.md:set_created:2026-03-18",
-      "cftc-lacks-institutional-capacity-for-nationwide-gambling-enforcement.md:set_created:2026-03-18"
+      "prediction-markets-face-statutory-gaming-prohibition-under-cea-section-5c-that-mechanism-design-cannot-solve.md:set_created:2026-03-19",
+      "futarchy-governance-markets-may-survive-gaming-classification-through-legitimate-commercial-purpose-test.md:set_created:2026-03-19"
     ],
     "rejections": [
-      "futarchy-governance-markets-survive-gaming-classification-through-legitimate-commercial-purpose-test.md:missing_attribution_extractor",
-      "cftc-lacks-institutional-capacity-for-nationwide-gambling-enforcement.md:missing_attribution_extractor"
+      "prediction-markets-face-statutory-gaming-prohibition-under-cea-section-5c-that-mechanism-design-cannot-solve.md:missing_attribution_extractor",
+      "futarchy-governance-markets-may-survive-gaming-classification-through-legitimate-commercial-purpose-test.md:missing_attribution_extractor"
     ]
   },
   "model": "anthropic/claude-sonnet-4.5",
-  "date": "2026-03-18"
+  "date": "2026-03-19"
 }
