@@ -1,49 +1,36 @@
 {
   "rejected_claims": [
     {
-      "filename": "early-stage-futarchy-creates-implicit-put-option-dynamics-where-below-nav-tokens-attract-external-liquidation-capital-more-reliably-than-corrective-buying-from-informed-defenders.md",
+      "filename": "early-stage-futarchy-creates-implicit-put-option-dynamics-where-below-nav-tokens-attract-external-liquidation-capital-more-reliably-than-corrective-buying.md",
       "issues": [
         "missing_attribution_extractor"
       ]
     },
     {
-      "filename": "futarchy-time-locks-cannot-distinguish-market-driven-price-declines-from-fundamental-business-failures-creating-equal-protection-for-legitimate-and-fraudulent-projects.md",
+      "filename": "futarchy-time-locks-cannot-distinguish-market-volatility-from-fundamental-business-failure-creating-equal-protection-for-legitimate-and-fraudulent-projects.md",
       "issues": [
         "missing_attribution_extractor"
-      ]
-    },
-    {
-      "filename": "futarchy-trustless-property-is-contingent-on-on-chain-verifiable-decision-inputs-and-breaks-when-business-fundamentals-are-off-chain.md",
-      "issues": [
-        "missing_attribution_extractor",
-        "opsec_internal_deal_terms"
       ]
     }
   ],
   "validation_stats": {
-    "total": 3,
+    "total": 2,
     "kept": 0,
-    "fixed": 10,
-    "rejected": 3,
+    "fixed": 6,
+    "rejected": 2,
     "fixes_applied": [
-      "early-stage-futarchy-creates-implicit-put-option-dynamics-where-below-nav-tokens-attract-external-liquidation-capital-more-reliably-than-corrective-buying-from-informed-defenders.md:set_created:2026-03-18",
-      "early-stage-futarchy-creates-implicit-put-option-dynamics-where-below-nav-tokens-attract-external-liquidation-capital-more-reliably-than-corrective-buying-from-informed-defenders.md:stripped_wiki_link:futarchy-is-manipulation-resistant-because-attack-attempts-c",
-      "early-stage-futarchy-creates-implicit-put-option-dynamics-where-below-nav-tokens-attract-external-liquidation-capital-more-reliably-than-corrective-buying-from-informed-defenders.md:stripped_wiki_link:decision-markets-make-majority-theft-unprofitable-through-co",
-      "early-stage-futarchy-creates-implicit-put-option-dynamics-where-below-nav-tokens-attract-external-liquidation-capital-more-reliably-than-corrective-buying-from-informed-defenders.md:stripped_wiki_link:futarchy-solves-trustless-joint-ownership-not-just-better-de",
-      "futarchy-time-locks-cannot-distinguish-market-driven-price-declines-from-fundamental-business-failures-creating-equal-protection-for-legitimate-and-fraudulent-projects.md:set_created:2026-03-18",
-      "futarchy-time-locks-cannot-distinguish-market-driven-price-declines-from-fundamental-business-failures-creating-equal-protection-for-legitimate-and-fraudulent-projects.md:stripped_wiki_link:futarchy-is-manipulation-resistant-because-attack-attempts-c",
-      "futarchy-time-locks-cannot-distinguish-market-driven-price-declines-from-fundamental-business-failures-creating-equal-protection-for-legitimate-and-fraudulent-projects.md:stripped_wiki_link:futarchy-governed-liquidation-is-the-enforcement-mechanism-t",
-      "futarchy-trustless-property-is-contingent-on-on-chain-verifiable-decision-inputs-and-breaks-when-business-fundamentals-are-off-chain.md:set_created:2026-03-18",
-      "futarchy-trustless-property-is-contingent-on-on-chain-verifiable-decision-inputs-and-breaks-when-business-fundamentals-are-off-chain.md:stripped_wiki_link:futarchy-solves-trustless-joint-ownership-not-just-better-de",
-      "futarchy-trustless-property-is-contingent-on-on-chain-verifiable-decision-inputs-and-breaks-when-business-fundamentals-are-off-chain.md:stripped_wiki_link:futarchy-is-manipulation-resistant-because-attack-attempts-c"
+      "early-stage-futarchy-creates-implicit-put-option-dynamics-where-below-nav-tokens-attract-external-liquidation-capital-more-reliably-than-corrective-buying.md:set_created:2026-03-19",
+      "early-stage-futarchy-creates-implicit-put-option-dynamics-where-below-nav-tokens-attract-external-liquidation-capital-more-reliably-than-corrective-buying.md:stripped_wiki_link:futarchy-is-manipulation-resistant-because-attack-attempts-c",
+      "early-stage-futarchy-creates-implicit-put-option-dynamics-where-below-nav-tokens-attract-external-liquidation-capital-more-reliably-than-corrective-buying.md:stripped_wiki_link:decision-markets-make-majority-theft-unprofitable-through-co",
+      "futarchy-time-locks-cannot-distinguish-market-volatility-from-fundamental-business-failure-creating-equal-protection-for-legitimate-and-fraudulent-projects.md:set_created:2026-03-19",
+      "futarchy-time-locks-cannot-distinguish-market-volatility-from-fundamental-business-failure-creating-equal-protection-for-legitimate-and-fraudulent-projects.md:stripped_wiki_link:futarchy-is-manipulation-resistant-because-attack-attempts-c",
+      "futarchy-time-locks-cannot-distinguish-market-volatility-from-fundamental-business-failure-creating-equal-protection-for-legitimate-and-fraudulent-projects.md:stripped_wiki_link:futarchy-solves-trustless-joint-ownership-not-just-better-de"
     ],
     "rejections": [
-      "early-stage-futarchy-creates-implicit-put-option-dynamics-where-below-nav-tokens-attract-external-liquidation-capital-more-reliably-than-corrective-buying-from-informed-defenders.md:missing_attribution_extractor",
-      "futarchy-time-locks-cannot-distinguish-market-driven-price-declines-from-fundamental-business-failures-creating-equal-protection-for-legitimate-and-fraudulent-projects.md:missing_attribution_extractor",
-      "futarchy-trustless-property-is-contingent-on-on-chain-verifiable-decision-inputs-and-breaks-when-business-fundamentals-are-off-chain.md:missing_attribution_extractor",
-      "futarchy-trustless-property-is-contingent-on-on-chain-verifiable-decision-inputs-and-breaks-when-business-fundamentals-are-off-chain.md:opsec_internal_deal_terms"
+      "early-stage-futarchy-creates-implicit-put-option-dynamics-where-below-nav-tokens-attract-external-liquidation-capital-more-reliably-than-corrective-buying.md:missing_attribution_extractor",
+      "futarchy-time-locks-cannot-distinguish-market-volatility-from-fundamental-business-failure-creating-equal-protection-for-legitimate-and-fraudulent-projects.md:missing_attribution_extractor"
     ]
   },
   "model": "anthropic/claude-sonnet-4.5",
-  "date": "2026-03-18"
+  "date": "2026-03-19"
 }

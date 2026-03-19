@@ -7,12 +7,16 @@ date: 2026-02-26
 domain: internet-finance
 secondary_domains: []
 format: article
-status: unprocessed
+status: processed
 priority: high
 tags: [futarchy, metadao, manipulation-resistance, governance-failure, liquidation, implicit-put-option, fairscale, case-study, early-stage]
 processed_by: rio
 processed_date: 2026-03-18
 extraction_model: "anthropic/claude-sonnet-4.5"
+processed_by: rio
+processed_date: 2026-03-19
+extraction_model: "anthropic/claude-sonnet-4.5"
+extraction_notes: "LLM returned 2 claims, 2 rejected by validator"
 ---
 
 ## Content
@@ -102,6 +106,18 @@ EXTRACTION HINT: The extractor should draft a scoping enrichment to the manipula
 - $FAIR fell to 220K within three days of launch
 - $FAIR reached 140K low over three weeks
 - SOL fell from $127 to $88 during the same period
+- Liquidation proposer earned ~300% return
+- FairScale claimed ~17K euros/month from TigerPay but no payment arrangement existed
+- FairScale projected $10K MRR by February and $20K by March — neither materialized
+
+
+## Key Facts
+- FairScale raised ~$355,600 from 219 contributors on January 23, 2026
+- FairScale team accepted $300,000 of the raise
+- $FAIR launched at 640K FDV
+- $FAIR fell to 220K within three days
+- $FAIR reached 140K low over three weeks
+- SOL fell from $127 to $88 during same period
 - Liquidation proposer earned ~300% return
 - FairScale claimed ~17K euros/month from TigerPay but no payment arrangement existed
 - FairScale projected $10K MRR by February and $20K by March — neither materialized
