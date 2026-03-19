@@ -7,10 +7,14 @@ date_published: "2025-01-01"
 date_archived: "2025-04-23"
 archived_by: "clay"
 domain: "entertainment"
-status: unprocessed
+status: null-result
 claims_extracted:
   - "cost-plus deals shifted economic risk from talent to streamers while misaligning creative incentives"
   - "progressive validation through community building reduces development risk by proving audience demand before production investment"
+processed_by: leo
+processed_date: 2026-03-19
+extraction_model: "anthropic/claude-sonnet-4.5"
+extraction_notes: "LLM returned 3 claims, 3 rejected by validator"
 ---
 Human beings have always been creative. This innate ability sets us apart from the rest of the animal kingdom. However, it is only in the last hundred years or so that our creativity has been leveraged to create massive industries. The creative industries, which include movies, TV shows, books, art, games, science, and social media, are among the fastest-growing and most interesting segments of our economy. 
 
@@ -297,3 +301,19 @@ How this would work is that a founder would get in touch with a sci fi author th
 This strategy is made more appealing by ChatGPT and generative AI. The cost of content production, both script development and special effects will come down precipitously over the next decade. TV shows and movies that would previously have only been accessible to the largest studios with massive budgets will become cheap enough to be produced by any large independent studio. 
 
 As blockbusters become less and less expensive, having a series of them will become incredibly important to streamers. However, there are not that many storylines that you can invest billions of dollars into across the length of a franchise and have it end up well. You need extremely strong IP. 
+
+
+## Key Facts
+- The global publishing industry is controlled by 5 companies that account for 90% of anticipated top-selling books
+- Traditional publishing authors receive 5-20% of royalties after advance repayment
+- Literary agents typically take 15% of author net pay
+- Self-published authors retain 50-70% of book royalties
+- In 2011, 148k books and 87k eBooks were self-published; by 2017 this grew to 1.5 million
+- YouTube makes over $30 billion per year in ad revenue
+- The creator economy is valued at over $100 billion
+- Streaming platforms typically use cost-plus deals with 10-20% premiums over budget
+- Independent production houses routinely invest $500k-1m developing a piece of IP
+- Content spending growth slowed from 8% last year to 2% this year
+- Billy Eilish recorded a Grammy-winning album with only a microphone and laptop
+- Everything Everywhere All At Once was edited on a years-old iMac using commercially available software
+- After the first two Transformer movies, GM saw a 10% gain in sales for yellow Camaros
