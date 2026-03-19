@@ -42,6 +42,12 @@ Blue Origin achieved booster landing on only their 2nd attempt (NG-2, Nov 2025) 
 
 Orbital Reef's multi-party structure (Blue Origin, Sierra Space, Boeing) appears to be creating coordination delays and funding allocation challenges, contrasting with vertically integrated approaches. Blue Origin's capital allocation across New Shepard, New Glenn, BE-4 engines, and Orbital Reef simultaneously may be straining even Bezos's 'patient capital' model—the first signal that Blue Origin's multi-program strategy faces resource constraints. This suggests vertical integration advantages extend beyond technical efficiency to capital allocation coherence.
 
+
+### Additional Evidence (extend)
+*Source: [[2026-03-18-new-glenn-ng3-booster-reuse-pending]] | Added: 2026-03-19*
+
+New Glenn's 3-month booster turnaround for NG-3 provides the first competitive benchmark for non-SpaceX reuse cadence. While slower than SpaceX's sub-30-day record, it demonstrates that Blue Origin can achieve operational reuse, testing whether the vertical integration moat is absolute or whether focused competitors can achieve competitive (if not superior) reuse economics through alternative architectures.
+
 ---
 
 ### Additional Evidence (extend)
