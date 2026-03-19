@@ -30,6 +30,12 @@ Interlune's DOE contract for helium-3 delivery by 2029 and Bluefors contract for
 
 He-3 for quantum computing represents a different resource category: first commercially contracted lunar surface extraction product with terrestrial buyers at premium prices ($200-300M/year contract value). Water is keystone for in-space operations; He-3 is first export product to Earth. Scope qualifier needed: water dominates in-space resource utilization, but He-3 may be the first economically viable lunar mining product.
 
+
+### Additional Evidence (challenge)
+*Source: [[2026-03-18-bluefors-interlune-he3-quantum-demand]] | Added: 2026-03-19*
+
+Helium-3 is the first commercially contracted lunar resource product with multiple independent buyers (Bluefors, DOE, Maybell Quantum) paying premium prices ($200-300M/year implied value) before extraction infrastructure exists. This challenges the claim that water is THE strategic keystone — water may be the keystone for in-space operations, but He-3 is the first commercially motivated lunar surface extraction product with terrestrial buyers.
+
 ---
 
 Relevant Notes:
