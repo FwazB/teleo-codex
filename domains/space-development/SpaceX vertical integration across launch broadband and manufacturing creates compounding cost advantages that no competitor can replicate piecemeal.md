@@ -44,9 +44,9 @@ Orbital Reef's multi-party structure (Blue Origin, Sierra Space, Boeing) appears
 
 
 ### Additional Evidence (extend)
-*Source: [[2026-03-18-new-glenn-ng3-booster-reuse-pending]] | Added: 2026-03-19*
+*Source: [[2026-03-00-commercial-stations-haven1-slip-orbital-reef-delays]] | Added: 2026-03-19*
 
-New Glenn's 3-month booster turnaround for NG-3 provides the first competitive benchmark for non-SpaceX reuse cadence. While slower than SpaceX's sub-30-day record, it demonstrates that Blue Origin can achieve operational reuse, testing whether the vertical integration moat is absolute or whether focused competitors can achieve competitive (if not superior) reuse economics through alternative architectures.
+Orbital Reef's multi-party structure (Blue Origin, Sierra Space, Boeing partnership) is experiencing delays and funding constraints, contrasting with Axiom's more integrated approach which remains on schedule. The complex coordination required across three major aerospace companies for Orbital Reef appears to be creating execution friction that single-entity or tightly integrated programs avoid. This extends the vertical integration advantage beyond SpaceX to suggest that multi-party space infrastructure programs face systematic coordination overhead that integrated operators do not.
 
 ---
 
