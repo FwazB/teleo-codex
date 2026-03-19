@@ -59,6 +59,12 @@ Fanfiction community data shows 72.2% reported negative feelings upon discoverin
 
 Fanfiction community data shows 86% insist authors disclose AI involvement, 66% said knowing about AI would decrease reading interest, and 72.2% reported negative feelings upon discovering retrospective AI use. The transparency demands and negative reactions persist even for high-quality output, confirming that authenticity signaling (human-made provenance) is the primary value driver, not technical quality assessment.
 
+
+### Additional Evidence (confirm)
+*Source: [[2025-06-23-arxiv-fanfiction-age-of-ai-community-perspectives]] | Added: 2026-03-19*
+
+Fanfiction community data confirms authenticity premium: 86% insisted authors disclose AI involvement, 66% said knowing about AI would decrease reading interest, and 72.2% reported negative feelings upon discovering retrospective AI use. The emotional authenticity concern (84.7% doubted AI could replicate emotional nuances) shows audiences value human creative effort independent of technical output quality.
+
 ---
 
 Relevant Notes:

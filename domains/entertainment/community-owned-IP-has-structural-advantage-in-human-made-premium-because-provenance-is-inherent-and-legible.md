@@ -61,6 +61,12 @@ Fanfiction communities demonstrate the provenance premium empirically: 86% deman
 
 Fanfiction communities demonstrate the provenance premium through transparency demands: 86% insisted authors disclose AI involvement, and 66% said knowing about AI would decrease reading interest. The 72.2% who reported negative feelings upon discovering retrospective AI use shows that provenance verification is a core value driver. Community-owned IP with inherent provenance legibility (knowing the creator is a community member) has structural advantage over platforms where provenance must be actively signaled and verified.
 
+
+### Additional Evidence (confirm)
+*Source: [[2025-06-23-arxiv-fanfiction-age-of-ai-community-perspectives]] | Added: 2026-03-19*
+
+Fanfiction communities demonstrate strong demand for provenance transparency: 86% insisted authors disclose AI involvement, and 66% said knowing about AI would decrease reading interest. The 92% agreement that 'Fanfiction is a space for human creativity' shows human-made is already functioning as a premium label in these communities, with disclosure serving as the provenance mechanism.
+
 ---
 
 Relevant Notes:

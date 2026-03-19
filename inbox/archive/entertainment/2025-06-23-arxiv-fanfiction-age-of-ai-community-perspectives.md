@@ -19,6 +19,10 @@ processed_by: clay
 processed_date: 2026-03-19
 enrichments_applied: ["GenAI adoption in entertainment will be gated by consumer acceptance not technology capability.md", "consumer-acceptance-of-ai-creative-content-declining-despite-quality-improvements-because-authenticity-signal-becomes-more-valuable.md", "fanchise management is a stack of increasing fan engagement from content extensions through co-creation and co-ownership.md", "community-owned-IP-has-structural-advantage-in-human-made-premium-because-provenance-is-inherent-and-legible.md"]
 extraction_model: "anthropic/claude-sonnet-4.5"
+processed_by: clay
+processed_date: 2026-03-19
+enrichments_applied: ["GenAI adoption in entertainment will be gated by consumer acceptance not technology capability.md", "consumer-acceptance-of-ai-creative-content-declining-despite-quality-improvements-because-authenticity-signal-becomes-more-valuable.md", "fanchise management is a stack of increasing fan engagement from content extensions through co-creation and co-ownership.md", "community-owned-IP-has-structural-advantage-in-human-made-premium-because-provenance-is-inherent-and-legible.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -126,3 +130,12 @@ EXTRACTION HINT: Focus on the writer-vs-reader stake-holding finding as a novel 
 - Inter-coder reliability ranged from 86-99% for qualitative analysis
 - Published as arxiv preprint arXiv:2506.18706 on June 23, 2025
 - Full publication at tandfonline.com with DOI: 10.1080/10447318.2025.2531272
+
+
+## Key Facts
+- Study surveyed 157 fanfiction community members (90 writers, 67 exclusive readers) via structured online questionnaire, May-July 2024
+- Published as arxiv preprint arXiv:2506.18706 on June 23, 2025, with full publication at tandfonline.com (DOI: 10.1080/10447318.2025.2531272)
+- Inter-coder reliability for qualitative analysis ranged from 86-99%
+- Mann-Whitney U and Chi-square tests used for statistical analysis
+- 45.5% of writers reported zero AI usage in their creative process
+- Study data collection occurred before major 2025 AI video generation improvements (Seedance 2.0, etc.)

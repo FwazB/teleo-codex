@@ -53,6 +53,12 @@ The engagement ladder has an unmodeled implication: as fans climb toward co-crea
 
 The engagement ladder has an unmodeled implication: as fans climb from consumption to co-creation (becoming writers), they develop stronger AI resistance, not weaker. Writers showed 83.58% representation among AI opponents despite being only 57% of sample, and veteran writers (10+ years) showed strongest resistance. This suggests the co-creation tier of the engagement ladder creates identity investment that makes participants defend their creative role against AI replacement, which has design implications for community IP strategies.
 
+
+### Additional Evidence (extend)
+*Source: [[2025-06-23-arxiv-fanfiction-age-of-ai-community-perspectives]] | Added: 2026-03-19*
+
+The engagement ladder has an unmodeled implication: as fans climb toward co-creation (becoming writers), they develop STRONGER resistance to AI replacement, not weaker. 83.58% of AI opponents in fanfiction communities were writers, and veteran writers (10+ years) showed strongest resistance with statistical significance (p<0.05). This means the higher fans climb the engagement ladder, the more they identify as creators and defend their creative space.
+
 ---
 
 Relevant Notes:
