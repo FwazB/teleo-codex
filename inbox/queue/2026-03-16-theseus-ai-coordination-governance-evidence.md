@@ -6,10 +6,14 @@ url: null
 date_published: 2026-03-16
 date_archived: 2026-03-16
 domain: ai-alignment
-status: unprocessed
+status: enrichment
 processed_by: theseus
 tags: [ai-governance, coordination, safety-commitments, regulation, enforcement, voluntary-pledges]
 sourced_via: "Theseus research agent — 45 web searches synthesized from Brookings, Stanford FMTI, EU legislation, OECD, government publications, TechCrunch, TIME, CNN, Fortune, academic papers"
+processed_by: theseus
+processed_date: 2026-03-19
+enrichments_applied: ["AI transparency is declining not improving because Stanford FMTI scores dropped 17 points in one year while frontier labs dissolved safety teams and removed safety language from mission statements.md", "Anthropics RSP rollback under commercial pressure is the first empirical confirmation that binding safety commitments cannot survive the competitive dynamics of frontier AI development.md", "voluntary safety pledges cannot survive competitive pressure because unilateral commitments are structurally punished when competitors advance without equivalent constraints.md", "compute export controls are the most impactful AI governance mechanism but target geopolitical competition not safety leaving capability development unconstrained.md", "AI investment concentration where 58 percent of funding flows to megarounds and two companies capture 14 percent of all global venture capital creates a structural oligopoly that alignment governance must account for.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 # Empirical Evidence: AI Coordination and Governance Mechanisms That Changed Behavior
@@ -51,3 +55,19 @@ Core finding: almost no international AI governance mechanism has produced verif
 - Insurance/liability: market projected $29.7B by 2033. Creates market incentives aligned with safety.
 - Third-party auditing: METR, Apollo Research. Apollo warns ecosystem unsustainable without regulatory mandate.
 - Futarchy: implemented for DAO governance (MetaDAO, Optimism experiment) but not yet for AI governance.
+
+
+## Key Facts
+- EU AI Act: Apple paused Apple Intelligence in EU, Meta changed ads, EUR 500M+ fines under DMA
+- China implemented mandatory algorithm filing with criminal enforcement (August 2023)
+- US export controls: tiered country system, deployment caps, Nvidia compliance chips (H800, A800)
+- Stanford FMTI transparency scores: -17 points mean (2024→2025), Meta -29, Mistral -37, OpenAI -14
+- OpenAI removed 'safely' from mission statement (November 2025)
+- OpenAI dissolved Superalignment team (May 2024) and Mission Alignment team (February 2026)
+- Google accused by 60 UK lawmakers of violating Seoul commitments (Gemini 2.5 Pro, April 2025)
+- 450+ organizations lobbied on AI in 2025 (up from 6 in 2016), $92M in lobbying fees Q1-Q3 2025
+- California SB 1047 vetoed after industry lobbying
+- Watermarking: 38% implementation rate across frontier labs
+- US AISI defunded/rebranded after initial establishment
+- UK-US joint evaluation of OpenAI o1 model conducted
+- Insurance/liability market projected $29.7B by 2033
