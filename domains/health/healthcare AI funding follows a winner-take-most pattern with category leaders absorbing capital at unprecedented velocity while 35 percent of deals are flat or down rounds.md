@@ -31,6 +31,12 @@ Abridge raised $300M Series E at $5B valuation and Ambiance raised $243M Series 
 
 OpenEvidence valuation trajectory demonstrates winner-take-most dynamics: $3.5B → $6B → $12B in under 12 months, with $250M Series D led by Thrive Capital and DST Global. This 3.4x valuation increase in months while 35% of healthcare AI deals are flat/down rounds confirms capital concentration in category leaders.
 
+
+### Additional Evidence (confirm)
+*Source: [[2026-01-01-openevidence-clinical-ai-growth-12b-valuation]] | Added: 2026-03-19*
+
+OpenEvidence valuation trajectory demonstrates extreme winner-take-most dynamics: $3.5B → $6B → $12B in under 12 months, with a $250M Series D in January 2026. This represents the fastest capital absorption in clinical AI history, with valuation tripling while the broader market shows 35% of deals at flat or down rounds. OpenEvidence is capturing category-defining capital velocity in clinical reasoning AI, separate from the ambient scribe market.
+
 ---
 
 ### Additional Evidence (confirm)

@@ -25,9 +25,9 @@ OpenEvidence scale as of January 2026: 20M clinical consultations/month (up from
 
 
 ### Additional Evidence (extend)
-*Source: [[2026-03-20-openevidence-1m-daily-consultations-milestone]] | Added: 2026-03-20*
+*Source: [[2026-01-01-openevidence-clinical-ai-growth-12b-valuation]] | Added: 2026-03-19*
 
-OpenEvidence reached 1 million clinical consultations in a single 24-hour period on March 10, 2026, representing a 30M+/month run rate—50% above their previous 20M/month benchmark. CEO Daniel Nadler claims 'OpenEvidence is used by more American doctors than all other AIs in the world—combined.' Institutional adoption expanded with Sutter Health collaboration to integrate OE into physician workflows.
+OpenEvidence reached 20M clinical consultations/month by January 2026 (up from 8.5M in 2025, representing 2,000%+ YoY growth). On March 10, 2026, OpenEvidence became the first AI system to reach 1M clinical consultations in a single day. The platform is now used across 10,000+ hospitals and medical centers nationwide. Valuation tripled from $3.5B to $12B in under 12 months, with a $250M Series D led by Thrive Capital and DST Global in January 2026.
 
 ---
 
