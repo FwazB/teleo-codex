@@ -33,6 +33,14 @@ The first government-established AI safety evaluation body, created after the Bl
 - **2024-12** — Joint pre-deployment evaluation of OpenAI o1 with US AISI
 - **2025-02** — Rebranded to "AI Security Institute"
 
+- **2026-03-16** — Published cyber capability testing results on 7 LLMs using custom-built cyber ranges
+- **2026-00-00** — Renamed from 'AI Safety Institute' to 'AI Security Institute'
+- **2026-02-25** — Released Inspect Scout transcript analysis tool
+- **2026-02-17** — Published universal jailbreak assessment against best-defended systems
+- **2025-10-22** — Released ControlArena library for AI control experiments
+- **2025-07-00** — Conducted international joint testing exercise on agentic systems
+- **2025-05-00** — Released HiBayES statistical modeling framework
+- **2024-04-00** — Released open-source Inspect evaluation framework
 ## Alignment Significance
 The UK AISI is the strongest evidence that institutional infrastructure CAN be created from international coordination — but also the strongest evidence that institutional infrastructure without enforcement authority has limited impact. Labs grant access voluntarily. The rebrand from "safety" to "security" mirrors the broader political shift away from safety framing.
 
