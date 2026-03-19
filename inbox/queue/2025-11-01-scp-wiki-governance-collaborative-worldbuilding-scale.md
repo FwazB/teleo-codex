@@ -7,10 +7,14 @@ date: 2025-11-01
 domain: entertainment
 secondary_domains: [ai-alignment]
 format: article
-status: unprocessed
+status: enrichment
 priority: high
 tags: [SCP-Foundation, collaborative-fiction, governance, worldbuilding, narrative-protocol, quality-control, community-authorship, CC-BY-SA]
 flagged_for_theseus: ["SCP Foundation's 18-year protocol-based governance without central authority is a collective intelligence case study — standardized interfaces enabling distributed coordination"]
+processed_by: clay
+processed_date: 2026-03-19
+enrichments_applied: ["worldbuilding-as-narrative-infrastructure-creates-communal-meaning-through-transmedia-coordination-of-audience-experience.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -75,3 +79,18 @@ Success factors identified by community analysts:
 PRIMARY CONNECTION: [[narratives are infrastructure not just communication because they coordinate action at civilizational scale]]
 WHY ARCHIVED: SCP is the most important case study for the governance spectrum claim (Session 6). 18 years of protocol-governed collaborative worldbuilding at massive scale — the existence proof that distributed authorship can produce coherent output at scale if the scope is worldbuilding (not linear narrative).
 EXTRACTION HINT: Extract the "narrative protocol" framework as a claim — the six structural features (fixed format, open IP, scalable contributions, passive theme, thin curation, organizational center) are a transferable model. Also: the staff/creative authority distinction is critical — infrastructure staff ≠ creative gatekeepers.
+
+
+## Key Facts
+- SCP Foundation has 9,800+ SCP objects as of late 2025
+- SCP Foundation has 6,300+ Tales as of late 2025
+- SCP Foundation operates in 16 language branches (English + 15 others)
+- SCP Foundation uses CC BY-SA (Creative Commons Attribution-ShareAlike) license
+- SCP Foundation was founded in 2008, originated on 4chan /x/ board in 2007
+- First SCP article was SCP-173, written by anonymous user
+- American Journalism Review (2022) described SCP as potentially the largest collaborative writing project in human history
+- Greenlight system requires 2+ experienced reviewers to approve concepts before drafting
+- Reviewers need 3+ successful articles or roster membership to be greenlighters
+- Post-publication voting uses -10 threshold for deletion review, -20 for immediate deletion
+- Staff deletion requires 3 staff votes + 24-hour timer
+- AI-generated content results in permanent ban + summary deletion

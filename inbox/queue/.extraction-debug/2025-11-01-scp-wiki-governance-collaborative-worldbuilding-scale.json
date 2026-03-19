@@ -1,0 +1,32 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "collaborative-fiction-exhibits-tradeoff-between-editorial-distribution-and-narrative-coherence.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    },
+    {
+      "filename": "narrative-protocols-can-replace-editorial-authority-for-worldbuilding-through-six-structural-features.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 2,
+    "kept": 0,
+    "fixed": 2,
+    "rejected": 2,
+    "fixes_applied": [
+      "collaborative-fiction-exhibits-tradeoff-between-editorial-distribution-and-narrative-coherence.md:set_created:2026-03-19",
+      "narrative-protocols-can-replace-editorial-authority-for-worldbuilding-through-six-structural-features.md:set_created:2026-03-19"
+    ],
+    "rejections": [
+      "collaborative-fiction-exhibits-tradeoff-between-editorial-distribution-and-narrative-coherence.md:missing_attribution_extractor",
+      "narrative-protocols-can-replace-editorial-authority-for-worldbuilding-through-six-structural-features.md:missing_attribution_extractor"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-19"
+}
