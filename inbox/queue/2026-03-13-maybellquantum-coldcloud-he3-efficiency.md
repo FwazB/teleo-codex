@@ -7,9 +7,13 @@ date: 2026-03-13
 domain: space-development
 secondary_domains: []
 format: article
-status: unprocessed
+status: enrichment
 priority: high
 tags: [helium-3, quantum-computing, cryogenics, interlune, demand-signal, efficiency]
+processed_by: astra
+processed_date: 2026-03-19
+enrichments_applied: ["the space manufacturing killer app sequence is pharmaceuticals now ZBLAN fiber in 3-5 years and bioprinted organs in 15-25 years each catalyzing the next tier of orbital infrastructure.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -50,3 +54,14 @@ PRIMARY CONNECTION: [[the space manufacturing killer app sequence is pharmaceuti
 WHY ARCHIVED: Direct evidence that He-3 demand per qubit is falling while volume commitments are maintained — this is the core tension in the Pattern 4 demand case.
 
 EXTRACTION HINT: Focus on the combination: Maybell holds Interlune contract + launches 80% efficiency improvement. Extract claim that He-3 demand growth is decoupled from qubit count scaling. Note the architectural innovation (distributed centralized cooling) as the mechanism — not materials substitution.
+
+
+## Key Facts
+- ColdCloud achieves 90% reduction in electricity per qubit compared to legacy dilution refrigerators
+- ColdCloud achieves 90% reduction in cooling water per qubit
+- ColdCloud reduces He-3 consumption by up to 80% per qubit
+- ColdCloud reduces cooldown times from days to hours
+- ColdCloud achieves more than 10x energy efficiency vs. legacy systems
+- Maybell-cycle achieves roughly 16x thermodynamic efficiency improvement at 4-Kelvin stage
+- First ColdCloud system scheduled for late 2026, broader deployments in 2027
+- Maybell's Interlune He-3 supply agreement covers thousands of liters from 2029-2035

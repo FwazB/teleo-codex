@@ -1,0 +1,26 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "quantum-computing-he3-demand-decouples-from-qubit-scaling-through-architectural-efficiency.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 1,
+    "kept": 0,
+    "fixed": 3,
+    "rejected": 1,
+    "fixes_applied": [
+      "quantum-computing-he3-demand-decouples-from-qubit-scaling-through-architectural-efficiency.md:set_created:2026-03-19",
+      "quantum-computing-he3-demand-decouples-from-qubit-scaling-through-architectural-efficiency.md:stripped_wiki_link:the space manufacturing killer app sequence is pharmaceutica",
+      "quantum-computing-he3-demand-decouples-from-qubit-scaling-through-architectural-efficiency.md:stripped_wiki_link:falling launch costs paradoxically both enable and threaten "
+    ],
+    "rejections": [
+      "quantum-computing-he3-demand-decouples-from-qubit-scaling-through-architectural-efficiency.md:missing_attribution_extractor"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-19"
+}

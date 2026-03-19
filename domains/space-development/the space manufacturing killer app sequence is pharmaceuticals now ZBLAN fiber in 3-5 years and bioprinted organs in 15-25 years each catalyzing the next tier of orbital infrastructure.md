@@ -38,6 +38,12 @@ Each tier depends on unproven assumptions. Pharma depends on some polymorphs bei
 
 Helium-3 extraction represents a fourth commercial track that doesn't fit the existing pharmaceutical→fiber→organs sequence. Interlune's timeline (2027 resource validation, 2029 pilot plant, early 2030s commercial operation at 10kg He-3/year) runs parallel to but independent of the microgravity manufacturing sequence. This suggests multiple distinct value chains may develop simultaneously rather than a single sequential progression.
 
+
+### Additional Evidence (extend)
+*Source: [[2026-03-13-maybellquantum-coldcloud-he3-efficiency]] | Added: 2026-03-19*
+
+Maybell Quantum's ColdCloud demonstrates the same pattern in He-3 demand: real commercial contracts exist (Interlune supply agreement maintained), but architectural efficiency improvements (80% reduction per qubit) mean actual consumption grows much slower than qubit count scaling would suggest. The killer app demand is real but quantity forecasting requires modeling efficiency curves, not just deployment rates.
+
 ---
 
 Relevant Notes:
