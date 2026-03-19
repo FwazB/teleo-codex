@@ -133,6 +133,12 @@ First MetaDAO ICO failure occurred February 7, 2026 when Hurupay (onchain neoban
 
 Revenue declined sharply since mid-December 2025, with the ICO cadence problem persisting due to the curated model limiting throughput. This is the key new signal — the platform's revenue trajectory has inverted despite strong cumulative metrics, suggesting the curated model's throughput ceiling may be binding.
 
+
+### Additional Evidence (extend)
+*Source: [[2026-03-19-metadao-ownership-radio-march-2026]] | Added: 2026-03-19*
+
+MetaDAO hosted two Ownership Radio community calls in March 2026 (March 8 and March 15) focused on ecosystem updates, Futardio launches, and upcoming ICOs like P2P.me (March 26), but neither session addressed protocol-level changes or the FairScale implicit put option problem from January 2026. This suggests MetaDAO's community communication prioritizes new launches over governance mechanism reflection.
+
 ---
 
 Relevant Notes:
