@@ -7,9 +7,12 @@ date: 2026-02-15
 domain: internet-finance
 secondary_domains: []
 format: thread
-status: unprocessed
+status: enrichment
 priority: high
 tags: [fairscale, futarchy, mechanism-design, implicit-put-option, governance-design, metadao, trust-assumptions]
+processed_by: rio
+processed_date: 2026-03-19
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -61,3 +64,12 @@ Pine Analytics post-mortem analysis of the FairScale governance failure and prop
 PRIMARY CONNECTION: Futarchy solves trustless joint ownership not just better decision-making
 WHY ARCHIVED: Pine's design fix analysis confirms the "all fixes require off-chain trust" finding from Session 4 and documents the absence of MetaDAO protocol response
 EXTRACTION HINT: Focus on the "all three solutions reintroduce off-chain trust" finding — this is the key structural insight, not the FairScale-specific narrative. The claim should generalize: futarchy's trustless property is conditional on input verifiability, not the mechanism itself.
+
+
+## Key Facts
+- FairScale launched Jan 23, 2026
+- FairScale raised $355,600 from 219 contributors via Star.fun
+- FairScale token fell from 640K FDV to 140K FDV over three weeks
+- FairScale liquidation proposer earned ~300% return
+- P2P.me launches March 26, 2026 with 50% liquid at TGE
+- Ranger Finance survived a market downturn due to time-locks
