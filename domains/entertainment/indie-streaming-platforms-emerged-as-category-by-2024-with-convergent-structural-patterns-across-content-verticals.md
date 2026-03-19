@@ -48,6 +48,12 @@ Dropout reached $30M+ ARR and profitability in 2023 as a niche TTRPG/game show p
 
 Dropout reached $30M+ ARR and 1M+ subscribers by October 2025, achieving profitability in 2023. The platform grew 100% in 2023 with no paid marketing until late 2022, relying entirely on organic social media clips. This confirms indie streaming platforms can reach commercial scale with niche content (TTRPG actual play, improv game shows) when community alignment is strong.
 
+
+### Additional Evidence (confirm)
+*Source: [[2026-03-01-variety-dropout-superfan-tier-1million-subscribers]] | Added: 2026-03-19*
+
+Dropout's growth trajectory (1M subscribers, 31% YoY growth, fan-requested premium tier) demonstrates the indie streaming category pattern: subscription-first revenue, no advertising, organic social distribution, and community-responsive product decisions. The superfan tier specifically shows how indie platforms can experiment with pricing structures that major streamers cannot.
+
 ---
 
 Relevant Notes:

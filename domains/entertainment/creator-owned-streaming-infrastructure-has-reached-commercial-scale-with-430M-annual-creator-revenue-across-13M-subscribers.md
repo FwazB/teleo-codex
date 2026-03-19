@@ -62,6 +62,12 @@ Dropout contributes $30M+ ARR to the indie streaming category as of 2023, with 1
 
 Dropout specifically contributes $30M+ ARR to the indie streaming category total. The platform's profitability and profit-sharing model (distributed to anyone earning $1+ in 2023) demonstrates creator-owned infrastructure can sustain both platform operations and contributor compensation at scale.
 
+
+### Additional Evidence (confirm)
+*Source: [[2026-03-01-variety-dropout-superfan-tier-1million-subscribers]] | Added: 2026-03-19*
+
+Dropout crossed 1 million subscribers in October 2025 with 31% year-over-year growth, representing a major indie streaming platform reaching seven-figure subscriber scale. This adds to the evidence that creator-owned streaming is commercially viable at scale.
+
 ---
 
 Relevant Notes:
