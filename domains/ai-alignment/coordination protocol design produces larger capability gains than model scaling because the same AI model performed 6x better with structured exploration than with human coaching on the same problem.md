@@ -37,6 +37,12 @@ The finding also strengthens [[no research group is building alignment through c
 
 Since [[the alignment tax creates a structural race to the bottom because safety training costs capability and rational competitors skip it]], coordination-based alignment that *increases* capability rather than taxing it would face no race-to-the-bottom pressure. The Residue prompt is alignment infrastructure that happens to make the system more capable, not less.
 
+
+### Additional Evidence (extend)
+*Source: [[2025-11-29-sistla-evaluating-llms-open-source-games]] | Added: 2026-03-19*
+
+Open-source game framework provides 'interpretability, inter-agent transparency, and formal verifiability' as coordination infrastructure. The paper shows agents adapting mechanisms across repeated games, suggesting protocol design (the game structure) shapes strategic behavior more than base model capability.
+
 ---
 
 Relevant Notes:

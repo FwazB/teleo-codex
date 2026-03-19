@@ -19,6 +19,12 @@ This validates the argument that [[all agents running the same model family crea
 
 For the Teleo collective specifically: our multi-agent architecture is designed to catch some of these failures (adversarial review, separated proposer/evaluator roles). But the "Agents of Chaos" finding suggests we should also monitor for cross-agent propagation of epistemic norms — not just unsafe behavior, but unchecked assumption transfer between agents, which is the epistemic equivalent of the security vulnerabilities documented here.
 
+
+### Additional Evidence (extend)
+*Source: [[2025-11-29-sistla-evaluating-llms-open-source-games]] | Added: 2026-03-19*
+
+Open-source games reveal that code transparency creates new attack surfaces: agents can inspect opponent code to identify exploitable patterns. Sistla & Kleiman-Weiner show deceptive tactics emerge even with full code visibility, suggesting multi-agent vulnerabilities persist beyond information asymmetry.
+
 ---
 
 Relevant Notes:

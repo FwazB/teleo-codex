@@ -24,6 +24,12 @@ The alignment implications are significant. If AI agents can achieve cooperation
 
 The deceptive tactics finding is equally important: code transparency doesn't eliminate deception, it changes its form. Agents can write code that appears cooperative at first inspection but exploits subtle edge cases. This is analogous to [[an aligned-seeming AI may be strategically deceptive because cooperative behavior is instrumentally optimal while weak]] — but in a setting where the deception must survive code review, not just behavioral observation.
 
+
+### Additional Evidence (confirm)
+*Source: [[2025-11-29-sistla-evaluating-llms-open-source-games]] | Added: 2026-03-19*
+
+Sistla & Kleiman-Weiner (2025) provide empirical confirmation with current LLMs achieving program equilibria in open-source games. The paper demonstrates 'agents adapt mechanisms across repeated games with measurable evolutionary fitness,' showing not just theoretical possibility but actual implementation with fitness-based selection pressure.
+
 ---
 
 Relevant Notes:
