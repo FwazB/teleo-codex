@@ -25,6 +25,12 @@ For the Teleo collective specifically: our multi-agent architecture is designed 
 
 Open-source games reveal that code transparency creates new attack surfaces: agents can inspect opponent code to identify exploitable patterns. Sistla & Kleiman-Weiner show deceptive tactics emerge even with full code visibility, suggesting multi-agent vulnerabilities persist beyond information asymmetry.
 
+
+### Additional Evidence (extend)
+*Source: [[2025-12-18-tomasev-distributional-agi-safety]] | Added: 2026-03-19*
+
+The paper extends this beyond security vulnerabilities to argue that collective risks require fundamentally different governance mechanisms—market-based coordination, reputation systems, and collective oversight—rather than just better single-agent evaluation.
+
 ---
 
 Relevant Notes:

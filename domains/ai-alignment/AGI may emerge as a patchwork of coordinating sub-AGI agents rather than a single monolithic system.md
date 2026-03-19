@@ -19,6 +19,12 @@ This directly validates the LivingIP architecture. Since [[collective superintel
 
 Since [[intelligence is a property of networks not individuals]], the Patchwork AGI hypothesis applies this principle to artificial general intelligence itself. And since [[emergence is the fundamental pattern of intelligence from ant colonies to brains to civilizations]], AGI emerging from agent coordination would follow the same pattern seen at every other scale.
 
+
+### Additional Evidence (confirm)
+*Source: [[2025-12-18-tomasev-distributional-agi-safety]] | Added: 2026-03-19*
+
+Tomašev et al. (2025) formalize this as the 'patchwork AGI hypothesis' and argue it's the primary near-term risk scenario, proposing 'virtual agentic sandbox economies' as the governance response. They emphasize rapid deployment of coordinating agents makes this more urgent than monolithic superintelligence alignment.
+
 ---
 
 Relevant Notes:

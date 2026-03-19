@@ -43,6 +43,12 @@ Since [[the alignment tax creates a structural race to the bottom because safety
 
 Open-source game framework provides 'interpretability, inter-agent transparency, and formal verifiability' as coordination infrastructure. The paper shows agents adapting mechanisms across repeated games, suggesting protocol design (the game structure) shapes strategic behavior more than base model capability.
 
+
+### Additional Evidence (extend)
+*Source: [[2025-12-18-tomasev-distributional-agi-safety]] | Added: 2026-03-19*
+
+The patchwork AGI hypothesis suggests coordination protocols don't just improve performance—they're the mechanism through which general capability emerges from sub-AGI components, making protocol design the critical path to AGI rather than a performance optimization.
+
 ---
 
 Relevant Notes:

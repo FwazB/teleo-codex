@@ -45,6 +45,12 @@ The source identifies three market failure mechanisms driving over-adoption: (1)
 
 Krier provides institutional mechanism: personal AI agents enable Coasean bargaining at scale by collapsing transaction costs (discovery, negotiation, enforcement), shifting governance from top-down planning to bottom-up market coordination within state-enforced safety boundaries. Proposes 'Matryoshkan alignment' with nested layers: outer (legal/constitutional), middle (competitive providers), inner (individual customization).
 
+
+### Additional Evidence (confirm)
+*Source: [[2025-12-18-tomasev-distributional-agi-safety]] | Added: 2026-03-19*
+
+Tomašev et al. provide technical grounding for this claim by showing that distributed AGI emergence shifts the alignment problem from individual objective specification to system-level coordination governance, requiring market mechanisms and collective oversight infrastructure.
+
 ---
 
 Relevant Notes:

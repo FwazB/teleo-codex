@@ -1,0 +1,32 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "distributed-agi-safety-requires-system-level-governance-not-individual-agent-alignment.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    },
+    {
+      "filename": "rapid-agent-deployment-makes-distributed-safety-more-urgent-than-superintelligence-alignment.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 2,
+    "kept": 0,
+    "fixed": 2,
+    "rejected": 2,
+    "fixes_applied": [
+      "distributed-agi-safety-requires-system-level-governance-not-individual-agent-alignment.md:set_created:2026-03-19",
+      "rapid-agent-deployment-makes-distributed-safety-more-urgent-than-superintelligence-alignment.md:set_created:2026-03-19"
+    ],
+    "rejections": [
+      "distributed-agi-safety-requires-system-level-governance-not-individual-agent-alignment.md:missing_attribution_extractor",
+      "rapid-agent-deployment-makes-distributed-safety-more-urgent-than-superintelligence-alignment.md:missing_attribution_extractor"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-19"
+}
