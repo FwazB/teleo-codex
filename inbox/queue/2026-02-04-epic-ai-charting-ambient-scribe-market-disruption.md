@@ -7,12 +7,16 @@ date: 2026-02-04
 domain: health
 secondary_domains: [ai-alignment]
 format: news
-status: unprocessed
+status: enrichment
 priority: high
 tags: [epic, ai-scribe, ambient-documentation, clinical-ai, abridge, microsoft, market-dynamics, ehr]
 flagged_for_theseus: ["Epic's AI Charting is a platform entrenchment move — the clinical AI safety question is whether EHR-native AI has different oversight properties than external tools"]
 processed_by: vida
 processed_date: 2026-03-18
+enrichments_applied: ["AI scribes reached 92 percent provider adoption in under 3 years because documentation is the rare healthcare workflow where AI value is immediate unambiguous and low-risk.md", "AI-native health companies achieve 3-5x the revenue productivity of traditional health services because AI eliminates the linear scaling constraint between headcount and output.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
+processed_by: vida
+processed_date: 2026-03-19
 enrichments_applied: ["AI scribes reached 92 percent provider adoption in under 3 years because documentation is the rare healthcare workflow where AI value is immediate unambiguous and low-risk.md", "AI-native health companies achieve 3-5x the revenue productivity of traditional health services because AI eliminates the linear scaling constraint between headcount and output.md"]
 extraction_model: "anthropic/claude-sonnet-4.5"
 ---
@@ -79,3 +83,13 @@ EXTRACTION HINT: The "good enough" dynamic is the key claim — extract that as 
 - Epic AI Charting announced February 4, 2026
 - Early Epic AI Charting pilots show comparable performance on simple note types, significantly behind on complex specialties
 - Standalone scribe contracts can reach millions annually for health systems
+
+
+## Key Facts
+- Epic Systems controls 42% of acute hospital EHR market share as of Feb 2026
+- Epic covers 55% of US hospital beds
+- Abridge won top ambient scribe slot in 2025 KLAS annual report
+- Abridge has 150+ health system deployments as of Feb 2026
+- Ambient scribe market estimated at $2B
+- Standalone AI scribe contracts can reach millions annually for health systems
+- Early Epic AI Charting pilots show comparable performance on simple note types, significantly behind on complex specialties

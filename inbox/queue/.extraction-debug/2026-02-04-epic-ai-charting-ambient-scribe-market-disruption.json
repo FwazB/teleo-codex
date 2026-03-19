@@ -1,7 +1,7 @@
 {
   "rejected_claims": [
     {
-      "filename": "ehr-native-ai-commoditizes-ambient-documentation-through-good-enough-integration-forcing-standalone-scribes-to-differentiate-on-clinical-decision-support.md",
+      "filename": "platform-incumbents-commoditize-beachhead-use-cases-through-good-enough-native-integration-forcing-startups-to-differentiate-on-complexity-not-quality.md",
       "issues": [
         "missing_attribution_extractor"
       ]
@@ -13,12 +13,12 @@
     "fixed": 1,
     "rejected": 1,
     "fixes_applied": [
-      "ehr-native-ai-commoditizes-ambient-documentation-through-good-enough-integration-forcing-standalone-scribes-to-differentiate-on-clinical-decision-support.md:set_created:2026-03-18"
+      "platform-incumbents-commoditize-beachhead-use-cases-through-good-enough-native-integration-forcing-startups-to-differentiate-on-complexity-not-quality.md:set_created:2026-03-19"
     ],
     "rejections": [
-      "ehr-native-ai-commoditizes-ambient-documentation-through-good-enough-integration-forcing-standalone-scribes-to-differentiate-on-clinical-decision-support.md:missing_attribution_extractor"
+      "platform-incumbents-commoditize-beachhead-use-cases-through-good-enough-native-integration-forcing-startups-to-differentiate-on-complexity-not-quality.md:missing_attribution_extractor"
     ]
   },
   "model": "anthropic/claude-sonnet-4.5",
-  "date": "2026-03-18"
+  "date": "2026-03-19"
 }
