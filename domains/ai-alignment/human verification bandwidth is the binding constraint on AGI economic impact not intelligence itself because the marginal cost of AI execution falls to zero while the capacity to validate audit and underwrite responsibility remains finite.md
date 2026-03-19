@@ -24,6 +24,12 @@ This provides the economic mechanism for why [[scalable oversight degrades rapid
 
 For the Teleo collective: our multi-agent review pipeline is explicitly a verification scaling mechanism. The triage-first architecture proposal addresses exactly this bottleneck — don't spend verification bandwidth on sources unlikely to produce mergeable claims.
 
+
+### Additional Evidence (extend)
+*Source: [[2026-02-24-catalini-simple-economics-agi]] | Added: 2026-03-19*
+
+Catalini et al. provide the full economic framework for why verification bandwidth is the constraint: they identify two competing cost curves (AI execution approaching zero vs. bounded human verification), two mechanisms that degrade verification over time (Missing Junior Loop and Codifier's Curse), and the economic incentive structure that makes unverified deployment rational at firm level. This extends the existing claim by showing not just that verification is the bottleneck, but WHY competitive markets systematically underinvest in it.
+
 ---
 
 Relevant Notes:

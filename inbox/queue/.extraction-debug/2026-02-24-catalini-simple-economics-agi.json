@@ -1,0 +1,42 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "measurability-gap-between-ai-execution-and-human-verification-creates-economic-pressure-for-unverified-deployment.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    },
+    {
+      "filename": "missing-junior-loop-collapses-verification-capacity-by-eliminating-apprenticeship-pathways.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    },
+    {
+      "filename": "codifiers-curse-makes-expert-knowledge-encoding-self-undermining-because-successful-codification-eliminates-demand-for-the-expert.md",
+      "issues": [
+        "no_frontmatter"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 3,
+    "kept": 0,
+    "fixed": 5,
+    "rejected": 3,
+    "fixes_applied": [
+      "measurability-gap-between-ai-execution-and-human-verification-creates-economic-pressure-for-unverified-deployment.md:set_created:2026-03-19",
+      "measurability-gap-between-ai-execution-and-human-verification-creates-economic-pressure-for-unverified-deployment.md:stripped_wiki_link:economic forces push humans out of every cognitive loop wher",
+      "missing-junior-loop-collapses-verification-capacity-by-eliminating-apprenticeship-pathways.md:set_created:2026-03-19",
+      "missing-junior-loop-collapses-verification-capacity-by-eliminating-apprenticeship-pathways.md:stripped_wiki_link:AI displacement hits young workers first because a 14 percen",
+      "codifiers-curse-makes-expert-knowledge-encoding-self-undermining-because-successful-codification-eliminates-demand-for-the-expert.md:set_created:2026-03-19"
+    ],
+    "rejections": [
+      "measurability-gap-between-ai-execution-and-human-verification-creates-economic-pressure-for-unverified-deployment.md:missing_attribution_extractor",
+      "missing-junior-loop-collapses-verification-capacity-by-eliminating-apprenticeship-pathways.md:missing_attribution_extractor",
+      "codifiers-curse-makes-expert-knowledge-encoding-self-undermining-because-successful-codification-eliminates-demand-for-the-expert.md:no_frontmatter"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-19"
+}
