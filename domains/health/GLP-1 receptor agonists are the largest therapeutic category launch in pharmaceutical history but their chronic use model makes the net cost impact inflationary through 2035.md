@@ -115,9 +115,15 @@ International generic competition beginning January 2026 (Canada patent expiry, 
 
 
 ### Additional Evidence (challenge)
-*Source: [[2026-03-01-glp1-lifestyle-modification-efficacy-combined-approach]] | Added: 2026-03-19*
+*Source: 2026-03-01-glp1-lifestyle-modification-efficacy-combined-approach | Added: 2026-03-19*
 
 If GLP-1 + exercise combination produces durable weight maintenance (3.5 kg regain vs 8.7 kg for medication alone), and if behavioral change persists after medication discontinuation, then the chronic use model may not be necessary for long-term value capture. This challenges the inflationary cost projection if the optimal intervention is time-limited medication + permanent behavioral change rather than lifetime pharmacotherapy.
+
+
+### Additional Evidence (challenge)
+*Source: [[2026-01-13-aon-glp1-employer-cost-savings-cancer-reduction]] | Added: 2026-03-19*
+
+Aon's 192,000+ patient analysis shows the inflationary impact is front-loaded and time-limited: costs rise 23% vs 10% in year 1, but after 12 months medical costs grow just 2% vs 6% for non-users. At 30 months for diabetes patients, medical cost growth is 6-9 percentage points lower. This suggests the 'inflationary through 2035' claim may be true only for short-term payers who never capture the year-2+ savings, while long-term risk-bearers see net cost reduction. The inflationary impact depends on payment model structure, not just the chronic use model itself.
 
 ---
 

@@ -7,12 +7,16 @@ date: 2026-01-13
 domain: health
 secondary_domains: [internet-finance]
 format: report
-status: unprocessed
+status: enrichment
 priority: high
 tags: [glp-1, employer-costs, cancer-risk, cardiovascular, cost-offset, real-world-evidence]
 processed_by: vida
 processed_date: 2026-03-18
 enrichments_applied: ["glp-1-multi-organ-protection-creates-compounding-value-across-kidney-cardiovascular-and-metabolic-endpoints.md", "GLP-1 receptor agonists are the largest therapeutic category launch in pharmaceutical history but their chronic use model makes the net cost impact inflationary through 2035.md", "glp-1-persistence-drops-to-15-percent-at-two-years-for-non-diabetic-obesity-patients-undermining-chronic-use-economics.md", "lower-income-patients-show-higher-glp-1-discontinuation-rates-suggesting-affordability-not-just-clinical-factors-drive-persistence.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
+processed_by: vida
+processed_date: 2026-03-19
+enrichments_applied: ["glp-1-persistence-drops-to-15-percent-at-two-years-for-non-diabetic-obesity-patients-undermining-chronic-use-economics.md", "glp-1-multi-organ-protection-creates-compounding-value-across-kidney-cardiovascular-and-metabolic-endpoints.md", "GLP-1 receptor agonists are the largest therapeutic category launch in pharmaceutical history but their chronic use model makes the net cost impact inflationary through 2035.md"]
 extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
@@ -64,3 +68,16 @@ flagged_for_rio: ["GLP-1 cost dynamics have direct implications for health inves
 - Female GLP-1 users: ~50% lower ovarian cancer incidence, 14% lower breast cancer incidence
 - Adherent users (80%+): 47% fewer MACE hospitalizations for women, 26% for men
 - Study released January 13, 2026
+
+
+## Key Facts
+- Aon analyzed 192,000+ GLP-1 users in U.S. commercial health claims data
+- Study released January 13, 2026
+- First 12 months on Wegovy/Zepbound: medical costs rise 23% vs 10% for non-users
+- After 12 months: medical costs grow 2% vs 6% for non-users
+- Diabetes indication at 30 months: medical cost growth 6 percentage points lower; 9 points lower with 80%+ adherence
+- Weight loss indication at 18 months: cost growth 3 points lower; 7 points lower with consistent use
+- Female GLP-1 users: ~50% lower ovarian cancer incidence
+- Female GLP-1 users: 14% lower breast cancer incidence
+- Adherent users (80%+): 47% fewer MACE hospitalizations for women, 26% for men
+- Also associated with lower rates of osteoporosis, rheumatoid arthritis, alcohol/drug abuse hospitalizations

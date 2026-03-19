@@ -97,9 +97,15 @@ GLP-1 behavioral adherence failures demonstrate that even breakthrough pharmacol
 
 
 ### Additional Evidence (extend)
-*Source: [[2026-03-01-glp1-lifestyle-modification-efficacy-combined-approach]] | Added: 2026-03-19*
+*Source: 2026-03-01-glp1-lifestyle-modification-efficacy-combined-approach | Added: 2026-03-19*
 
 Weight regain data shows GLP-1 alone (8.7 kg regain) performs no better than placebo (7.6 kg) after discontinuation, while combination with exercise reduces regain to 3.5 kg. This suggests the low persistence rates may be economically rational from a patient perspective if medication alone provides no durable benefit—patients who discontinue without establishing exercise habits return to baseline regardless of medication duration.
+
+
+### Additional Evidence (extend)
+*Source: [[2026-01-13-aon-glp1-employer-cost-savings-cancer-reduction]] | Added: 2026-03-19*
+
+Aon data shows benefits scale dramatically with adherence: for diabetes patients, medical cost growth is 6 percentage points lower at 30 months overall, but 9 points lower with 80%+ adherence. For weight loss patients, cost growth is 3 points lower at 18 months overall, but 7 points lower with consistent use. Adherent users (80%+) show 47% fewer MACE hospitalizations for women and 26% for men. This confirms that adherence is the binding variable—the 80%+ adherent cohort shows the strongest effects across all outcomes, making low persistence rates even more economically damaging.
 
 ---
 
