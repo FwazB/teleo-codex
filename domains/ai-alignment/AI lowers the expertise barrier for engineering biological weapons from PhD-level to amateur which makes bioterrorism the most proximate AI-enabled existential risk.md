@@ -33,6 +33,12 @@ The International AI Safety Report 2026 (multi-government committee, February 20
 
 STREAM framework proposes standardized ChemBio evaluation reporting with 23-expert consensus on disclosure requirements. The focus on ChemBio as the initial domain for standardized dangerous capability reporting signals that this is recognized across government, civil society, academia, and frontier labs as the highest-priority risk domain requiring transparency infrastructure.
 
+
+### Additional Evidence (extend)
+*Source: [[2025-08-00-mccaslin-stream-chembio-evaluation-reporting]] | Added: 2026-03-19*
+
+STREAM framework specifically targets ChemBio dangerous capability evaluations as its initial focus area, with a 3-page reporting template and gold standard examples. The multi-stakeholder development process (government, civil society, academia, frontier labs) signals recognition that bioweapon capability is the priority domain for standardized evaluation disclosure.
+
 ---
 
 Relevant Notes:

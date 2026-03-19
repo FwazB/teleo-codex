@@ -47,6 +47,12 @@ STREAM proposal identifies that current model reports lack 'sufficient detail to
 
 Stanford FMTI 2024→2025 data: mean transparency score declined 17 points. Meta -29 points, Mistral -37 points, OpenAI -14 points. OpenAI removed 'safely' from mission statement (Nov 2025), dissolved Superalignment team (May 2024) and Mission Alignment team (Feb 2026). Google accused by 60 UK lawmakers of violating Seoul commitments with Gemini 2.5 Pro (Apr 2025).
 
+
+### Additional Evidence (extend)
+*Source: [[2025-08-00-mccaslin-stream-chembio-evaluation-reporting]] | Added: 2026-03-19*
+
+STREAM framework (August 2025) provides concrete evidence of the transparency gap: a 23-expert multi-stakeholder group including government and frontier AI companies developed standardized reporting requirements for dangerous capability evaluations, indicating that current model reports lack sufficient disclosure detail for independent assessment. The framework's focus on ChemBio evaluations addresses the most proximate AI-enabled existential risk.
+
 ---
 
 Relevant Notes:

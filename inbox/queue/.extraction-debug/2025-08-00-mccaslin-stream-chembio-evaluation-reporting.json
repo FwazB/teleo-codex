@@ -10,10 +10,13 @@
   "validation_stats": {
     "total": 1,
     "kept": 0,
-    "fixed": 1,
+    "fixed": 4,
     "rejected": 1,
     "fixes_applied": [
-      "ai-model-reports-lack-standardized-dangerous-capability-disclosure-preventing-independent-assessment.md:set_created:2026-03-19"
+      "ai-model-reports-lack-standardized-dangerous-capability-disclosure-preventing-independent-assessment.md:set_created:2026-03-19",
+      "ai-model-reports-lack-standardized-dangerous-capability-disclosure-preventing-independent-assessment.md:stripped_wiki_link:AI lowers the expertise barrier for engineering biological w",
+      "ai-model-reports-lack-standardized-dangerous-capability-disclosure-preventing-independent-assessment.md:stripped_wiki_link:AI transparency is declining not improving because Stanford ",
+      "ai-model-reports-lack-standardized-dangerous-capability-disclosure-preventing-independent-assessment.md:stripped_wiki_link:pre-deployment-AI-evaluations-do-not-predict-real-world-risk"
     ],
     "rejections": [
       "ai-model-reports-lack-standardized-dangerous-capability-disclosure-preventing-independent-assessment.md:missing_attribution_extractor"
