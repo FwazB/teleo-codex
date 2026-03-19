@@ -1,0 +1,45 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "cost-plus-deals-shifted-risk-to-streamers-while-misaligning-creative-incentives.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    },
+    {
+      "filename": "progressive-validation-through-community-building-reduces-development-risk-by-proving-audience-demand-before-production-investment.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    },
+    {
+      "filename": "generative-ai-cost-reduction-enables-independent-production-of-studio-quality-content.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 3,
+    "kept": 0,
+    "fixed": 8,
+    "rejected": 3,
+    "fixes_applied": [
+      "cost-plus-deals-shifted-risk-to-streamers-while-misaligning-creative-incentives.md:set_created:2026-03-19",
+      "cost-plus-deals-shifted-risk-to-streamers-while-misaligning-creative-incentives.md:stripped_wiki_link:giving-away-the-commoditized-layer-to-capture-value-on-the-s",
+      "progressive-validation-through-community-building-reduces-development-risk-by-proving-audience-demand-before-production-investment.md:set_created:2026-03-19",
+      "progressive-validation-through-community-building-reduces-development-risk-by-proving-audience-demand-before-production-investment.md:stripped_wiki_link:the-fanchise-engagement-ladder-from-content-to-co-ownership-",
+      "progressive-validation-through-community-building-reduces-development-risk-by-proving-audience-demand-before-production-investment.md:stripped_wiki_link:two-phase-disruption-where-distribution-moats-fall-first-and",
+      "generative-ai-cost-reduction-enables-independent-production-of-studio-quality-content.md:set_created:2026-03-19",
+      "generative-ai-cost-reduction-enables-independent-production-of-studio-quality-content.md:stripped_wiki_link:two-phase-disruption-where-distribution-moats-fall-first-and",
+      "generative-ai-cost-reduction-enables-independent-production-of-studio-quality-content.md:stripped_wiki_link:knowledge-embodiment-lag-means-technology-is-available-decad"
+    ],
+    "rejections": [
+      "cost-plus-deals-shifted-risk-to-streamers-while-misaligning-creative-incentives.md:missing_attribution_extractor",
+      "progressive-validation-through-community-building-reduces-development-risk-by-proving-audience-demand-before-production-investment.md:missing_attribution_extractor",
+      "generative-ai-cost-reduction-enables-independent-production-of-studio-quality-content.md:missing_attribution_extractor"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-19"
+}
