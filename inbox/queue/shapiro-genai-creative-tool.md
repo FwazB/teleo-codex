@@ -7,9 +7,13 @@ date_published: "2024-06-01"
 date_archived: "2025-04-23"
 archived_by: "clay"
 domain: "entertainment"
-status: unprocessed
+status: null-result
 claims_extracted:
   - "GenAI is simultaneously sustaining and disruptive depending on whether users pursue progressive syntheticization or progressive control"
+processed_by: leo
+processed_date: 2026-03-19
+extraction_model: "anthropic/claude-sonnet-4.5"
+extraction_notes: "LLM returned 2 claims, 2 rejected by validator"
 ---
 # GenAl is Foremost a Creative Tool - by Doug Shapiro
 
@@ -355,3 +359,9 @@ I will read the post as usual but first: we had the same idea for the a prompt! 
 1 reply by Doug Shapiro
 
 11/12
+
+## Key Facts
+- ChatGPT-4o is reportedly trained on 10 trillion words
+- According to Coatue presentation (June 2024), two-thirds of S&P 500 returns and 90% of NASDAQ-100 returns YTD were AI-related
+- Symbolic AI dominated AI research from 1950s-1980s before sub-symbolic approaches became prominent
+- IBM's Deep Blue (1997) used symbolic AI to beat Kasparov; DeepMind's AlphaGo (2015) used hybrid symbolic/sub-symbolic systems
