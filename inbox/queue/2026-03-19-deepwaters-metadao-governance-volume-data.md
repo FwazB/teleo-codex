@@ -7,9 +7,12 @@ date: 2026-01-15
 domain: internet-finance
 secondary_domains: []
 format: thread
-status: unprocessed
+status: enrichment
 priority: high
 tags: [metadao, futarchy, governance-markets, trading-volume, liquidity, decision-markets, manipulation-resistance]
+processed_by: rio
+processed_date: 2026-03-19
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -57,3 +60,11 @@ DeepWaters Capital valuation analysis of MetaDAO includes the first systematic d
 PRIMARY CONNECTION: [[MetaDAOs futarchy implementation shows limited trading volume in uncontested decisions]]
 WHY ARCHIVED: Provides the first systematic empirical measure of governance market depth — $58K average across 65 proposals — directly relevant to evaluating whether manipulation resistance holds in typical MetaDAO governance
 EXTRACTION HINT: The $58K average is the key number. The extractor should use it to contextualize the manipulation resistance claim — is $58K sufficient depth for the mechanism to work? Compare to documented cases (FairScale: failed; META VC discount rejection: succeeded) to infer the minimum threshold.
+
+
+## Key Facts
+- MetaDAO decision markets: $3.8M cumulative trading volume across 65 proposals
+- MetaDAO decision markets: $58K average trading volume per proposal
+- MetaDAO AMM: $300M total volume processed, $1.5M in fees generated
+- MetaDAO ICOs through Nov 2025: 7 launches, $17.6M raised, $290M+ in total commitments
+- MetaDAO 2030 projection: ~587 active proposals, $289K average trading volume per proposal, $170M total volume
