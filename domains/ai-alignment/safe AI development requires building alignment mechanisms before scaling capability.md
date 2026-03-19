@@ -5,6 +5,12 @@ domain: ai-alignment
 created: 2026-03-11
 confidence: likely
 source: "AI Safety Grant Application (LivingIP)"
+
+### Additional Evidence (extend)
+*Source: [[2024-12-00-uuk-mitigations-gpai-systemic-risks-76-experts]] | Added: 2026-03-19*
+
+Expert consensus from 76 specialists across 5 risk domains defines what 'building alignment mechanisms' should include: third-party pre-deployment audits, safety incident reporting with information sharing, and pre-deployment risk assessments are the top-3 priorities with >60% cross-domain agreement. The convergence of biosecurity experts, AI safety researchers, critical infrastructure specialists, democracy defenders, and discrimination researchers on the same top-3 list provides empirical specification of which mechanisms matter most.
+
 ---
 
 # safe AI development requires building alignment mechanisms before scaling capability

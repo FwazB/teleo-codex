@@ -42,6 +42,12 @@ This pattern confirms [[voluntary safety pledges cannot survive competitive pres
 
 The EU AI Act's enforcement mechanisms (penalties up to €35 million or 7% of global turnover) and US state-level rules taking effect across 2026 represent the shift from voluntary commitments to binding regulation. The article frames 2026 as the year regulatory frameworks collide with actual deployment at scale, confirming that enforcement, not voluntary pledges, is the governance mechanism with teeth.
 
+
+### Additional Evidence (confirm)
+*Source: [[2024-12-00-uuk-mitigations-gpai-systemic-risks-76-experts]] | Added: 2026-03-19*
+
+Third-party pre-deployment audits are the top expert consensus priority (>60% agreement across AI safety, CBRN, critical infrastructure, democratic processes, and discrimination domains), yet no major lab implements them. This is the strongest available evidence that voluntary commitments cannot deliver what safety requires—the entire expert community agrees on the priority, and it still doesn't happen.
+
 ---
 
 Relevant Notes:
