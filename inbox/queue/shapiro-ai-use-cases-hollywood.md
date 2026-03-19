@@ -7,10 +7,14 @@ date_published: "2023-09-01"
 date_archived: "2025-04-23"
 archived_by: "clay"
 domain: "entertainment"
-status: unprocessed
+status: null-result
 claims_extracted:
   - "GenAI adoption in entertainment will be gated by consumer acceptance not technology capability"
   - "non-ATL production costs will converge with the cost of compute as AI replaces labor across the production chain"
+processed_by: leo
+processed_date: 2026-03-19
+extraction_model: "anthropic/claude-sonnet-4.5"
+extraction_notes: "LLM returned 2 claims, 2 rejected by validator"
 ---
 # 4/23/25, 6:56 PM Al Use Cases in Hollywood - by Doug Shapiro - The Mediator
 
@@ -548,3 +552,18 @@ Share
 Next →
 
 20/22
+
+
+## Key Facts
+- Median blockbuster film budget is approximately $200 million (2023)
+- Avatar 2: The Way of Water production costs exceeded $400 million
+- Barbie production budget was $145 million
+- Game of Thrones final season cost $15 million per episode
+- Lord of Rings series cost over $25 million per episode
+- Avengers: Infinity War involved approximately 4,500 people
+- Avatar: Way of Water had 98% of shots requiring VFX
+- Average VFX spend on big-budget films is ~$50 million, reaching $100 million for effects-heavy films
+- Film production budgets typically break down as: 15-20% above-the-line, 50% below-the-line, 25-30% post-production, remainder other
+- Approximately 2/3 of film production costs are labor
+- Runway Gen-2 increased video generation length from 4 seconds to 18 seconds
+- Disney used GenAI to create the title sequence for Secret Invasion
