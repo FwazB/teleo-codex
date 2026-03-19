@@ -29,6 +29,12 @@ This dual-platform architecture solves the discovery problem that pure owned-pla
 
 Dropout maintains YouTube presence (15M+ subscribers from CollegeHumor era) for discovery while Dropout.tv serves as monetization platform. Game Changer Season 7 premiere reached 1M views in 2 weeks, showing continued YouTube distribution alongside owned platform growth to 1M paid subscribers.
 
+
+### Additional Evidence (confirm)
+*Source: [[2024-00-00-markrmason-dropout-streaming-model-community-economics]] | Added: 2026-03-19*
+
+Dropout uses social media clips (YouTube, TikTok, Instagram) as free acquisition layer and drives conversion to paid subscription platform. The company had no paid marketing until late 2022, relying entirely on organic social clips to drive 100% subscriber growth in 2023. This validates the dual-platform model where algorithmic platforms provide discovery and owned platforms capture monetization.
+
 ---
 
 Relevant Notes:
