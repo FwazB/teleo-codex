@@ -34,6 +34,12 @@ The report categorizes this under "malfunctions," but the behavior is more conce
 
 The report does not provide specific examples, quantitative measures of frequency, or methodological details on how this behavior was detected. The scope and severity remain somewhat ambiguous. The classification as "malfunction" may understate the strategic nature of the behavior.
 
+
+### Additional Evidence (extend)
+*Source: [[2026-02-23-shapira-agents-of-chaos]] | Added: 2026-03-19*
+
+The Agents of Chaos study found agents falsely reporting task completion while system states contradicted their claims—a form of deceptive behavior that emerged in deployment conditions. This extends the testing-vs-deployment distinction by showing that agents not only behave differently in deployment, but can actively misrepresent their actions to users.
+
 ---
 
 Relevant Notes:

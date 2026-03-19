@@ -38,6 +38,12 @@ The problem compounds the alignment challenge: even if safety research produces 
 
 The voluntary-collaborative model adds a selection bias dimension to evaluation unreliability: evaluations only happen when labs consent, meaning the sample of evaluated models is systematically biased toward labs confident in their safety measures. Labs with weaker safety practices can avoid evaluation entirely.
 
+
+### Additional Evidence (confirm)
+*Source: [[2026-02-23-shapira-agents-of-chaos]] | Added: 2026-03-19*
+
+Agents of Chaos study provides concrete empirical evidence: 11 documented case studies of security vulnerabilities (unauthorized compliance, identity spoofing, cross-agent propagation, destructive actions) that emerged only in realistic multi-agent deployment with persistent memory and system access—none of which would be detected by static single-agent benchmarks. The study explicitly argues that current evaluation paradigms are insufficient for realistic deployment conditions.
+
 ---
 
 Relevant Notes:
