@@ -7,9 +7,13 @@ date: 2025-10-01
 domain: entertainment
 secondary_domains: []
 format: article
-status: unprocessed
+status: enrichment
 priority: medium
 tags: [claynosaurz, creator-led, transmedia, youtube-distribution, community-first]
+processed_by: clay
+processed_date: 2026-03-19
+enrichments_applied: ["youtube-first-distribution-for-major-studio-coproductions-signals-platform-primacy-over-traditional-broadcast-windowing.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -45,3 +49,12 @@ Variety article on Nic Cabana's VIEW Conference presentation on Claynosaurz's cr
 PRIMARY CONNECTION: progressive validation through community building reduces development risk by proving audience demand before production investment
 WHY ARCHIVED: Evidences the YouTube-first distribution model as operational (not theoretical) — community as marketing engine for platform-based distribution
 EXTRACTION HINT: The key insight isn't the YouTube distribution per se but the COMMUNITY→ALGORITHM dynamic: pre-existing community creates launch traction that normally costs millions in marketing. This is a specific mechanism claim.
+
+
+## Key Facts
+- Claynosaurz has 39 x 7-minute animated episodes in production
+- Method Animation (Mediawan) is co-production partner
+- Gameloft mobile game in co-development
+- Claynosaurz community has generated nearly 1B social views
+- Nic Cabana presented at VIEW Conference 2025
+- Internal incubator for creative teams planned
