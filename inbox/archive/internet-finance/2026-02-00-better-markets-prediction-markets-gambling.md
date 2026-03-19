@@ -7,13 +7,17 @@ date: 2026-02-00
 domain: internet-finance
 secondary_domains: []
 format: essay
-status: unprocessed
+status: enrichment
 priority: high
 triage_tag: claim
 tags: [prediction-markets, gambling, regulation, CFTC, gaming, counter-argument, CEA]
 processed_by: rio
 processed_date: 2026-03-18
 enrichments_applied: ["futarchy-governed entities are structurally not securities because prediction market participation replaces the concentrated promoter effort that the Howey test requires.md", "polymarket-achieved-us-regulatory-legitimacy-through-qcx-acquisition-establishing-prediction-markets-as-cftc-regulated-derivatives.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
+processed_by: rio
+processed_date: 2026-03-19
+enrichments_applied: ["polymarket-achieved-us-regulatory-legitimacy-through-qcx-acquisition-establishing-prediction-markets-as-cftc-regulated-derivatives.md", "futarchy-governed entities are structurally not securities because prediction market participation replaces the concentrated promoter effort that the Howey test requires.md"]
 extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
@@ -69,5 +73,12 @@ WHY ARCHIVED: Steelman of the opposition — the strongest articulated case agai
 ## Key Facts
 - The CFTC issued a rule in 2011 under CEA Section 5c(c)(5)(C) that 'flatly banned all event contracts that involve war, assassination, terrorism, gaming, or any activity unlawful under state or federal law'
 - Senator Blanche Lincoln stated the intent was NOT to 'enable gambling through supposed event contracts' and specifically named sports events
+- Kalshi previously admitted 'Congress did not want sports betting conducted on derivatives markets' when defending election contracts
+- Better Markets is a financial reform advocacy group influential with Democratic lawmakers and regulators
+
+
+## Key Facts
+- The CFTC issued a rule in 2011 under CEA Section 5c(c)(5)(C) that banned all event contracts involving war, assassination, terrorism, gaming, or unlawful activities
+- Senator Blanche Lincoln stated legislative intent was NOT to enable gambling through event contracts and specifically named sports events
 - Kalshi previously admitted 'Congress did not want sports betting conducted on derivatives markets' when defending election contracts
 - Better Markets is a financial reform advocacy group influential with Democratic lawmakers and regulators
