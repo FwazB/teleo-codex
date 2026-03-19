@@ -53,6 +53,7 @@ Frontier AI safety laboratory founded by former OpenAI VP of Research Dario Amod
 - **2026-03** — Reached $380B valuation, ~$19B annualized revenue (10x YoY sustained 3 years)
 - **2026-03** — Claude Code achieved 54% enterprise coding market share, $2.5B+ run-rate
 - **2026-03** — Surpassed OpenAI at 40% enterprise LLM spend
+- **2026-03** — Department of War threatened to blacklist Anthropic unless it removed safeguards against mass surveillance and autonomous weapons. Anthropic refused publicly and faced Pentagon retaliation.
 ## Competitive Position
 Strongest position in enterprise AI and coding. Revenue growth (10x YoY) outpaces all competitors. The safety brand was the primary differentiator — the RSP rollback creates strategic ambiguity. CEO publicly uncomfortable with power concentration while racing to concentrate it.
 
