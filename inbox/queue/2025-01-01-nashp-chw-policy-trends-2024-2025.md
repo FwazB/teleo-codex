@@ -7,9 +7,13 @@ date: 2025-01-01
 domain: health
 secondary_domains: []
 format: policy-report
-status: unprocessed
+status: enrichment
 priority: medium
 tags: [community-health-workers, chw, medicaid, state-policy, spa, reimbursement, scaling, workforce]
+processed_by: vida
+processed_date: 2026-03-18
+enrichments_applied: ["medicare-fiscal-pressure-forces-ma-reform-by-2030s-through-arithmetic-not-ideology.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -69,3 +73,16 @@ NASHP annual update on state community health worker Medicaid policies, tracking
 PRIMARY CONNECTION: Session 1 CHW scaling claim — updated baseline from 20 to >24 SPAs with coverage in more than half of states
 WHY ARCHIVED: Annual CHW policy update — tracks progress on the infrastructure scaling that Session 1 identified as the binding constraint
 EXTRACTION HINT: Don't just extract the number of states. Extract the pattern: steady incremental progress on CHW coverage is now threatened by federal funding uncertainty from DOGE/Medicaid cuts, adding a new risk dimension to the scaling timeline.
+
+
+## Key Facts
+- 20 states had full CHW Medicaid SPAs as of March 2024 (Session 1 baseline)
+- More than half of state Medicaid programs now have some form of CHW/P/CHR coverage and payment policy as of January 2025
+- Four new SPAs approved in 2024-2025: Colorado, Georgia, Oklahoma, Washington
+- Approximately 24-25 states now have full CHW SPAs
+- 7 states now have dedicated CHW offices (up from fewer in Session 1)
+- 15 states have Section 1115 waivers for CHW services (stable from Session 1)
+- CHW FFS payment rates range from $18 to $50 per 30 minutes (January 2025)
+- Milbank Memorial Fund published model SPA guidance in November 2025
+- Transportation remains the largest overhead for CHW programs and is not covered by Medicaid as a CHW program cost
+- Community care hub model emerging as coordination layer between payers, CBOs, and CHW workforce
