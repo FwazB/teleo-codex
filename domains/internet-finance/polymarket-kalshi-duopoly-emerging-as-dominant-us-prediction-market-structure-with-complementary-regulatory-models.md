@@ -34,7 +34,7 @@ The duopoly thesis assumes regulatory barriers remain high. If CFTC streamlines 
 
 
 ### Additional Evidence (extend)
-*Source: [[2026-01-30-npr-kalshi-19-federal-lawsuits]] | Added: 2026-03-18*
+*Source: 2026-01-30-npr-kalshi-19-federal-lawsuits | Added: 2026-03-18*
 
 Kalshi litigation outcome affects competitors Robinhood, Coinbase, FanDuel, and DraftKings, all of which recently announced rival prediction market services. A Kalshi loss could shut down the entire US prediction market industry beyond Polymarket's offshore model, while a Kalshi victory establishes federal preemption precedent reshaping sports betting regulation nationally.
 
