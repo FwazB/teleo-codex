@@ -38,13 +38,13 @@ Critical Role's Beacon launched May 2024 at $5.99/month and experienced ~20% Twi
 
 
 ### Additional Evidence (confirm)
-*Source: [[2024-00-00-markrmason-dropout-streaming-model-community-economics]] | Added: 2026-03-18*
+*Source: 2024-00-00-markrmason-dropout-streaming-model-community-economics | Added: 2026-03-18*
 
 Dropout reached $30M+ ARR and profitability in 2023 as a niche TTRPG/game show platform. Dimension 20 sold out Madison Square Garden in January 2025. This adds TTRPG actual play to the indie streaming category alongside other verticals, with similar patterns: niche focus, subscription-first, organic social distribution.
 
 
 ### Additional Evidence (confirm)
-*Source: [[2024-00-00-markrmason-dropout-streaming-model-community-economics]] | Added: 2026-03-19*
+*Source: 2024-00-00-markrmason-dropout-streaming-model-community-economics | Added: 2026-03-19*
 
 Dropout reached $30M+ ARR and 1M+ subscribers by October 2025, achieving profitability in 2023. The platform grew 100% in 2023 with no paid marketing until late 2022, relying entirely on organic social media clips. This confirms indie streaming platforms can reach commercial scale with niche content (TTRPG actual play, improv game shows) when community alignment is strong.
 
