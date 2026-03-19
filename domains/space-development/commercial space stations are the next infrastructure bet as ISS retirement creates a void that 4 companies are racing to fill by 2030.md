@@ -23,6 +23,12 @@ The launch cost connection transforms the economics entirely. ISS cost approxima
 
 The attractor state is a marketplace of orbital platforms serving manufacturing, research, tourism, and defense customers — not a single government monument. This transition from state-owned to commercially operated orbital infrastructure directly extends [[governments are transitioning from space system builders to space service buyers which structurally advantages nimble commercial providers]], with NASA becoming a customer rather than an operator.
 
+
+### Additional Evidence (challenge)
+*Source: [[2026-03-00-commercial-stations-haven1-slip-orbital-reef-delays]] | Added: 2026-03-19*
+
+Haven-1 has slipped from 2026 to 2027 (second delay), with first crewed mission now targeting summer 2027. Orbital Reef faces reported funding constraints at Blue Origin despite passing System Definition Review. Only Axiom remains on schedule with Hab One targeting 2026 ISS attachment. The ISS deorbit remains fixed at 2031, meaning the operational overlap window for knowledge transfer is compressing from 5+ years to potentially 4 years or less. This timeline slippage extends even to commercial programs with private capital, suggesting Pattern 2 (institutional timeline slippage) applies beyond government programs.
+
 ---
 
 Relevant Notes:

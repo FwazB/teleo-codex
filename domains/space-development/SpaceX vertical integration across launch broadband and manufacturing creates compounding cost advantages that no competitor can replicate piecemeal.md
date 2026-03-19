@@ -36,6 +36,12 @@ Varda's vertical integration milestone (own bus + own heatshield) demonstrates t
 
 Blue Origin achieved booster landing on only their 2nd attempt (NG-2, Nov 2025) and is now demonstrating reuse on NG-3 with a 3-month turnaround. This suggests non-SpaceX players can achieve operational reuse cadence faster than SpaceX's historical learning curve, challenging the claim that SpaceX's advantages are unreplicable. However, the 3-month turnaround is still 3-6x slower than SpaceX's mature operations, so the competitive moat may be in optimization speed rather than capability access.
 
+
+### Additional Evidence (extend)
+*Source: [[2026-03-00-commercial-stations-haven1-slip-orbital-reef-delays]] | Added: 2026-03-19*
+
+Orbital Reef's multi-party structure (Blue Origin, Sierra Space, Boeing) appears to be creating coordination delays and funding allocation challenges, contrasting with vertically integrated approaches. Blue Origin's capital allocation across New Shepard, New Glenn, BE-4 engines, and Orbital Reef simultaneously may be straining even Bezos's 'patient capital' model—the first signal that Blue Origin's multi-program strategy faces resource constraints. This suggests vertical integration advantages extend beyond technical efficiency to capital allocation coherence.
+
 ---
 
 Relevant Notes:
