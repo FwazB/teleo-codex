@@ -7,9 +7,13 @@ date: 2026-01-01
 domain: ai-alignment
 secondary_domains: []
 format: paper
-status: unprocessed
+status: null-result
 priority: high
 tags: [evaluation-infrastructure, third-party-audit, AAL-framework, voluntary-collaborative, deception-resilient, governance-gap]
+processed_by: theseus
+processed_date: 2026-03-19
+extraction_model: "anthropic/claude-sonnet-4.5"
+extraction_notes: "LLM returned 2 claims, 2 rejected by validator"
 ---
 
 ## Content
@@ -56,3 +60,15 @@ PRIMARY CONNECTION: [[safe AI development requires building alignment mechanisms
 WHY ARCHIVED: Most comprehensive description of the evaluation infrastructure field in early 2026. Defines the gap between current capability and what rigorous evaluation requires. The technical infeasibility of deception-resilient evaluation (AAL-3/4) is a major finding that strengthens B1's "not being treated as such" claim.
 
 EXTRACTION HINT: Focus on the AAL framework structure, the technical infeasibility of AAL-3/4, and the voluntary-collaborative limitation. These three elements together describe the core gap in evaluation infrastructure.
+
+
+## Key Facts
+- AAL-1 represents current peak practice: time-bounded system audits relying substantially on company-provided information
+- AAL-2 is near-term goal: greater access to non-public information, less reliance on company statements, not yet standard
+- AAL-3 and AAL-4 require deception-resilient verification and are currently not technically feasible
+- METR and AISI currently perform AAL-1 level evaluations
+- Paper has 28+ authors from 27 organizations including GovAI, MIT CSAIL, Cambridge, Stanford, Yale, Anthropic contributors, Epoch AI, Apollo Research
+- Yoshua Bengio is a co-author
+- Published January 2026, approximately 3 months after Anthropic RSP rollback
+- Adoption model relies on market-based incentives: competitive procurement, insurance differentiation, audit credentials as competitive advantage
+- Current adoption is voluntary and concentrated among a few developers with only emerging pilots
