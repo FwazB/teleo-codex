@@ -56,10 +56,10 @@ WVU Medicine expanded Abridge ambient AI across 25 hospitals including rural fac
 Epic's AI Charting launch (Feb 2026) threatens to commoditize the ambient documentation beachhead that standalone AI companies used to establish clinical trust. Epic's 42% acute hospital market share and native EHR integration create 'good enough' dynamics where technical superiority matters less than bundled convenience. Early pilots show Epic comparable on simple notes but behind on complex specialties, suggesting the high-adoption documentation use case is splitting into commodity (Epic-captured) and premium (specialty-focused) segments. This challenges the interpretation that scribe adoption = sustainable moat—the beachhead may be rapidly commoditized by platform incumbents.
 
 
-### Additional Evidence (extend)
-*Source: [[2026-01-01-openevidence-clinical-ai-growth-12b-valuation]] | Added: 2026-03-19*
+### Additional Evidence (challenge)
+*Source: [[2026-02-04-epic-ai-charting-ambient-scribe-market-disruption]] | Added: 2026-03-19*
 
-OpenEvidence represents a distinct clinical AI category from ambient scribes: clinical reasoning/decision support rather than documentation automation. While scribes (like Abridge) reached 92% adoption for documentation, OpenEvidence reached 40%+ daily physician usage for clinical reasoning at point of care. This suggests two parallel clinical AI beachheads: (1) documentation automation (ambient scribes), and (2) clinical reasoning support (OpenEvidence). The 44% physician concern rate about accuracy/misinformation despite heavy use indicates clinical reasoning AI faces persistent trust barriers that documentation AI does not.
+Epic's February 2026 AI Charting launch threatens to commoditize the documentation beachhead. While AI scribes achieved 92% provider adoption, Epic's native integration advantage (full patient history access, single-vendor IT preference, add-on pricing vs. millions in standalone contracts) means the 'easy adoption' use case may not translate to sustainable competitive moats. Abridge CEO Shiv Rao is repositioning the company as 'more than an AI scribe' by pursuing prior authorization and clinical decision support, suggesting the documentation-only market is now contested. The high adoption rate may have been a function of being first to an undefended use case rather than a durable advantage.
 
 ---
 
