@@ -1,0 +1,27 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "privacy-enhancing-technologies-enable-independent-ai-scrutiny-without-ip-compromise-but-legal-authority-to-require-scrutiny-does-not-exist.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 1,
+    "kept": 0,
+    "fixed": 4,
+    "rejected": 1,
+    "fixes_applied": [
+      "privacy-enhancing-technologies-enable-independent-ai-scrutiny-without-ip-compromise-but-legal-authority-to-require-scrutiny-does-not-exist.md:set_created:2026-03-19",
+      "privacy-enhancing-technologies-enable-independent-ai-scrutiny-without-ip-compromise-but-legal-authority-to-require-scrutiny-does-not-exist.md:stripped_wiki_link:voluntary-safety-pledges-cannot-survive-competitive-pressure",
+      "privacy-enhancing-technologies-enable-independent-ai-scrutiny-without-ip-compromise-but-legal-authority-to-require-scrutiny-does-not-exist.md:stripped_wiki_link:only-binding-regulation-with-enforcement-teeth-changes-front",
+      "privacy-enhancing-technologies-enable-independent-ai-scrutiny-without-ip-compromise-but-legal-authority-to-require-scrutiny-does-not-exist.md:stripped_wiki_link:safe-AI-development-requires-building-alignment-mechanisms-b"
+    ],
+    "rejections": [
+      "privacy-enhancing-technologies-enable-independent-ai-scrutiny-without-ip-compromise-but-legal-authority-to-require-scrutiny-does-not-exist.md:missing_attribution_extractor"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-19"
+}
