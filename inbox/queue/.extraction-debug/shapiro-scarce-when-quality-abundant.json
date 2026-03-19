@@ -1,0 +1,34 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "consumer-quality-definition-is-revealed-preference-not-production-value.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    },
+    {
+      "filename": "value-accrues-to-scarce-resources-and-shifts-when-relative-scarcity-changes.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 2,
+    "kept": 0,
+    "fixed": 4,
+    "rejected": 2,
+    "fixes_applied": [
+      "consumer-quality-definition-is-revealed-preference-not-production-value.md:set_created:2026-03-19",
+      "consumer-quality-definition-is-revealed-preference-not-production-value.md:stripped_wiki_link:disruptors-redefine-quality-rather-than-competing-on-the-inc",
+      "value-accrues-to-scarce-resources-and-shifts-when-relative-scarcity-changes.md:set_created:2026-03-19",
+      "value-accrues-to-scarce-resources-and-shifts-when-relative-scarcity-changes.md:stripped_wiki_link:giving-away-the-commoditized-layer-to-capture-value-on-the-s"
+    ],
+    "rejections": [
+      "consumer-quality-definition-is-revealed-preference-not-production-value.md:missing_attribution_extractor",
+      "value-accrues-to-scarce-resources-and-shifts-when-relative-scarcity-changes.md:missing_attribution_extractor"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-19"
+}
