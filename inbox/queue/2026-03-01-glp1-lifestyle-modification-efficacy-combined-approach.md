@@ -7,11 +7,15 @@ date: 2026-03-01
 domain: health
 secondary_domains: []
 format: review
-status: unprocessed
+status: enrichment
 priority: high
 tags: [glp-1, lifestyle-modification, exercise, sarcopenia, muscle-preservation, adherence, weight-regain, obesity]
 processed_by: vida
 processed_date: 2026-03-18
+enrichments_applied: ["glp-1-persistence-drops-to-15-percent-at-two-years-for-non-diabetic-obesity-patients-undermining-chronic-use-economics.md", "GLP-1 receptor agonists are the largest therapeutic category launch in pharmaceutical history but their chronic use model makes the net cost impact inflationary through 2035.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
+processed_by: vida
+processed_date: 2026-03-19
 enrichments_applied: ["glp-1-persistence-drops-to-15-percent-at-two-years-for-non-diabetic-obesity-patients-undermining-chronic-use-economics.md", "GLP-1 receptor agonists are the largest therapeutic category launch in pharmaceutical history but their chronic use model makes the net cost impact inflationary through 2035.md"]
 extraction_model: "anthropic/claude-sonnet-4.5"
 ---
@@ -88,3 +92,13 @@ EXTRACTION HINT: Focus on the GLP-1 alone vs. GLP-1+exercise regain comparison â
 - Up to 50% of adults over 80 experience sarcopenia; aging reduces muscle mass 12-16% independent of weight loss interventions
 - Tirzepatide may have better muscle preservation profile than semaglutide (preliminary data, not FDA-approved for this indication)
 - BALANCE model includes lifestyle support component but specific exercise programming details not specified in source
+
+
+## Key Facts
+- WHO December 2025 guidelines specifically recommend GLP-1 therapies 'combined with intensive behavioral therapy to maximize and sustain benefits'
+- Meta-analysis of 22 RCTs with 2,258 participants found approximately 25% of GLP-1 weight loss is lean mass
+- Without exercise, 15-40% of GLP-1 weight loss is lean mass; with resistance training, lean mass loss is substantially reduced
+- Up to 50% of adults over 80 experience sarcopenia; aging reduces muscle mass 12-16% independent of weight loss interventions
+- At week 52 all intervention groups regained weight after stopping; by week 104: placebo +7.6 kg, liraglutide only +8.7 kg, exercise only +5.4 kg, combination +3.5 kg
+- Tirzepatide may have better muscle preservation profile than semaglutide (preliminary data, not FDA-approved for this indication)
+- ADA notes new therapies claiming 'enhanced quality of weight loss by improving muscle preservation' but no FDA-approved compounds with proven muscle preservation yet

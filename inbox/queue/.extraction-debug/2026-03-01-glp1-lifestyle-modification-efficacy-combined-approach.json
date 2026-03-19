@@ -10,16 +10,17 @@
   "validation_stats": {
     "total": 1,
     "kept": 0,
-    "fixed": 2,
+    "fixed": 3,
     "rejected": 1,
     "fixes_applied": [
-      "glp-1-combined-with-structured-exercise-achieves-60-percent-better-weight-maintenance-than-medication-alone-after-discontinuation.md:set_created:2026-03-18",
-      "glp-1-combined-with-structured-exercise-achieves-60-percent-better-weight-maintenance-than-medication-alone-after-discontinuation.md:stripped_wiki_link:glp-1-persistence-drops-to-15-percent-at-two-years-for-non-d"
+      "glp-1-combined-with-structured-exercise-achieves-60-percent-better-weight-maintenance-than-medication-alone-after-discontinuation.md:set_created:2026-03-19",
+      "glp-1-combined-with-structured-exercise-achieves-60-percent-better-weight-maintenance-than-medication-alone-after-discontinuation.md:stripped_wiki_link:glp-1-persistence-drops-to-15-percent-at-two-years-for-non-d",
+      "glp-1-combined-with-structured-exercise-achieves-60-percent-better-weight-maintenance-than-medication-alone-after-discontinuation.md:stripped_wiki_link:GLP-1 receptor agonists are the largest therapeutic category"
     ],
     "rejections": [
       "glp-1-combined-with-structured-exercise-achieves-60-percent-better-weight-maintenance-than-medication-alone-after-discontinuation.md:missing_attribution_extractor"
     ]
   },
   "model": "anthropic/claude-sonnet-4.5",
-  "date": "2026-03-18"
+  "date": "2026-03-19"
 }
