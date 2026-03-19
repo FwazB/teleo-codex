@@ -40,7 +40,7 @@ The voluntary-collaborative model adds a selection bias dimension to evaluation 
 
 
 ### Additional Evidence (confirm)
-*Source: [[2026-02-23-shapira-agents-of-chaos]] | Added: 2026-03-19*
+*Source: 2026-02-23-shapira-agents-of-chaos | Added: 2026-03-19*
 
 Agents of Chaos study provides concrete empirical evidence: 11 documented case studies of security vulnerabilities (unauthorized compliance, identity spoofing, cross-agent propagation, destructive actions) that emerged only in realistic multi-agent deployment with persistent memory and system access—none of which would be detected by static single-agent benchmarks. The study explicitly argues that current evaluation paradigms are insufficient for realistic deployment conditions.
 
@@ -58,5 +58,5 @@ Relevant Notes:
 - [[the gap between theoretical AI capability and observed deployment is massive across all occupations because adoption lag not capability limits determines real-world impact]]
 
 Topics:
-- [[domains/ai-alignment/_map]]
-- [[core/grand-strategy/_map]]
+- domains/ai-alignment/_map
+- core/grand-strategy/_map
