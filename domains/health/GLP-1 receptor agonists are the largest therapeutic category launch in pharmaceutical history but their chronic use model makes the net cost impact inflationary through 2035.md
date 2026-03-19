@@ -113,6 +113,12 @@ Aon's temporal cost analysis shows medical costs rise 23% in year 1 but grow onl
 
 International generic competition beginning January 2026 (Canada patent expiry, immediate Sandoz/Apotex/Teva filings) creates price compression trajectory faster than 'inflationary through 2035' assumes. Oral Wegovy launched at $149-299/month (5-8x reduction vs $1,300/month injectable). China/India generics projected at $40-50/month by 2030. Aon 192K patient study shows break-even timing is highly price-sensitive: at $1,300/month, multi-year retention required; at $50-150/month, Aon data suggests cost savings within 12-18 months under capitation. The 'inflationary through 2035' conclusion holds at current US pricing but becomes invalid if international generic arbitrage and oral formulation competition compress effective prices to $50-150/month range by 2030. Scope qualification needed: claim is valid conditional on pricing trajectory assumptions that are now challenged by G7 patent cliff precedent.
 
+
+### Additional Evidence (challenge)
+*Source: [[2026-03-01-glp1-lifestyle-modification-efficacy-combined-approach]] | Added: 2026-03-19*
+
+If GLP-1 + exercise combination produces durable weight maintenance (3.5 kg regain vs 8.7 kg for medication alone), and if behavioral change persists after medication discontinuation, then the chronic use model may not be necessary for long-term value capture. This challenges the inflationary cost projection if the optimal intervention is time-limited medication + permanent behavioral change rather than lifetime pharmacotherapy.
+
 ---
 
 Relevant Notes:
