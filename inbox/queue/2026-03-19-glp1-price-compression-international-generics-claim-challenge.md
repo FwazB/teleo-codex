@@ -7,10 +7,14 @@ date: 2026-03-19
 domain: health
 secondary_domains: [internet-finance]
 format: synthesis
-status: unprocessed
+status: enrichment
 priority: high
 tags: [glp-1, generics, patent-cliff, price-trajectory, cost-effectiveness, kb-claim-challenge, scope-qualification]
 flagged_for_rio: ["GLP-1 price compression changes the investment economics for risk-bearing health plans — shorter time horizon to net savings under capitation"]
+processed_by: vida
+processed_date: 2026-03-19
+enrichments_applied: ["GLP-1 receptor agonists are the largest therapeutic category launch in pharmaceutical history but their chronic use model makes the net cost impact inflationary through 2035.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -96,3 +100,14 @@ PRIMARY CONNECTION: [[GLP-1 receptor agonists are the largest therapeutic catego
 WHY ARCHIVED: This is a direct scope challenge to the existing claim. The GLP-1 patent cliff data (GeneOnline) is already in queue but unprocessed; this synthesis connects it to the Aon cost data and makes the scope challenge explicit for the extractor.
 
 EXTRACTION HINT: Don't extract a new claim — update/scope-qualify the existing GLP-1 claim. The extractor should add a `challenged_by` reference and update the claim body with the price trajectory sensitivity analysis.
+
+
+## Key Facts
+- Canada semaglutide patents expired January 4, 2026 with immediate generic filings from Sandoz, Apotex, Teva
+- Brazil and India GLP-1 patent expirations March 2026
+- China has 17+ generic GLP-1 candidates in Phase 3 trials
+- Oral Wegovy launched January 2026 at $149-299/month vs $1,300/month for injectable semaglutide
+- Medicare negotiated semaglutide rate: $245/month
+- US/Europe GLP-1 patents extend to 2031-2032
+- Orforglipron (Lilly non-peptide oral GLP-1) potential approval Q2 2026
+- Amycretin shows 22% weight loss without plateau in trials
