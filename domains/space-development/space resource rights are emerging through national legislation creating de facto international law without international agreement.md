@@ -24,6 +24,12 @@ This pattern — national legislation creating de facto international norms thro
 
 SpaceNews reports that India has now adopted 'first to explore, first to own' principle alongside US, Luxembourg, UAE, and Japan. The article notes Congress enacted laws establishing this principle and it has been 'adopted by India, Luxembourg, UAE, Japan' creating 'de facto international law through national legislation without international agreement.' This extends the coalition beyond the original Artemis Accords signatories and shows the framework spreading to major emerging space powers.
 
+
+### Additional Evidence (confirm)
+*Source: [[2026-01-29-interlune-5m-safe-500m-contracts-2026-milestones]] | Added: 2026-03-19*
+
+The U.S. DOE contract to purchase 3 liters of lunar He-3 by April 2029 is the first government purchase of a space-extracted resource, establishing operational precedent for the resource rights regime. The transaction demonstrates that U.S. national legislation (Space Act of 2015) is sufficient legal framework for government procurement of space resources without requiring international treaty consensus.
+
 ---
 
 Relevant Notes:
