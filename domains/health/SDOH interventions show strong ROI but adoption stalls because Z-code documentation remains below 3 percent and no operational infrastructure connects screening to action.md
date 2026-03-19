@@ -49,9 +49,9 @@ The Diabetes Care perspective challenges the 'strong ROI' claim for SDOH interve
 
 
 ### Additional Evidence (challenge)
-*Source: [[2026-03-20-ccf-second-reconciliation-bill-healthcare-cuts-2026]] | Added: 2026-03-20*
+*Source: [[2025-01-01-produce-prescriptions-diabetes-care-critique]] | Added: 2026-03-19*
 
-The RSC's second reconciliation bill proposes site-neutral payments that would eliminate the enhanced FQHC reimbursement rates (~$300/visit vs ~$100/visit) that fund CHW programs. Combined with OBBBA's Medicaid cuts, this creates a two-vector attack on the institutional infrastructure that hosts most CHW programs. The challenge is not just documentation and operational infrastructure—the payment foundation itself is under legislative threat. Even if Z-code documentation improved and operational infrastructure was built, the revenue model that makes CHW programs economically viable within FQHCs would be eliminated by site-neutral payments.
+The ADA's Diabetes Care journal questions whether produce prescriptions—a specific SDOH intervention type—generate clinical benefit despite improving food security metrics. Observational studies show diet quality improvements but lack controlled evidence for HbA1c reduction. Programs enrolling patients with very poor baseline control (HbA1c >9%) show improvements that may reflect regression to the mean rather than intervention effect. The clinical diabetes community is signaling that 'food as medicine' framing has outrun the evidence base for this intervention category.
 
 ---
 
