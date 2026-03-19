@@ -53,3 +53,5 @@ Treasury controlled by token holders through futarchy-based governance. Team can
 - **February 2026** — Peak monthly volume of $3.95M
 - **March 15, 2026** — Pine Analytics publishes pre-ICO analysis identifying 182x gross profit multiple concern
 - **March 26, 2026** — ICO scheduled on MetaDAO
+
+- **2026-03-26** — [[p2p-me-metadao-ico]] Active: ICO scheduled, targeting $6M raise at $15.5M FDV with Pine Analytics identifying 182x gross profit multiple concerns
