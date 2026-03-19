@@ -1,0 +1,35 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "entertainment-ip-as-platform-enables-fan-creation-to-strengthen-franchise-value.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    },
+    {
+      "filename": "fan-creation-barriers-determine-content-volume-not-fan-passion.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 2,
+    "kept": 0,
+    "fixed": 5,
+    "rejected": 2,
+    "fixes_applied": [
+      "entertainment-ip-as-platform-enables-fan-creation-to-strengthen-franchise-value.md:set_created:2026-03-19",
+      "entertainment-ip-as-platform-enables-fan-creation-to-strengthen-franchise-value.md:stripped_wiki_link:the-fanchise-engagement-ladder-from-content-to-co-ownership-",
+      "entertainment-ip-as-platform-enables-fan-creation-to-strengthen-franchise-value.md:stripped_wiki_link:two-phase-disruption-where-distribution-moats-fall-first-and",
+      "fan-creation-barriers-determine-content-volume-not-fan-passion.md:set_created:2026-03-19",
+      "fan-creation-barriers-determine-content-volume-not-fan-passion.md:stripped_wiki_link:two-phase-disruption-where-distribution-moats-fall-first-and"
+    ],
+    "rejections": [
+      "entertainment-ip-as-platform-enables-fan-creation-to-strengthen-franchise-value.md:missing_attribution_extractor",
+      "fan-creation-barriers-determine-content-volume-not-fan-passion.md:missing_attribution_extractor"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-19"
+}
