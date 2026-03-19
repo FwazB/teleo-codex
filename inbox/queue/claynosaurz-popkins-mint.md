@@ -7,8 +7,11 @@ date_published: "2025-05-22"
 date_archived: "2025-05-22"
 archived_by: "clay"
 domain: "entertainment"
-status: unprocessed
+status: enrichment
 claims_extracted: []
+processed_by: leo
+processed_date: 2026-03-19
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 # Popkins Mint Announcement
 
@@ -120,3 +123,16 @@ Our team will hand-pick standout reveals, and the winners will earn an exclusive
 The pop-ening is almost here.
 
 The question is, how ready are you?
+
+
+## Key Facts
+- Popkins mint date: May 29, 2025
+- Public ticket price: $200
+- Pack allocation check: May 26, 2025
+- Pack distribution: June 3-4, 2025
+- Reveal day: June 5, 2025
+- Top 50 pity points leaderboard winners receive free OG Claynosaurz
+- Class selection pauses May 26 and resumes after mint
+- Escape Cards are soulbound collectibles
+- Three pack types: Purple (Escape), Gold (Legendary), Blue (Rat)
+- Pizza NFT holders from NFT NYC 2023 get guaranteed pack claims
