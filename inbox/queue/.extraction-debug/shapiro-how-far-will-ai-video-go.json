@@ -1,0 +1,35 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "genai-adoption-in-entertainment-gated-by-consumer-acceptance-not-technology.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    },
+    {
+      "filename": "genai-is-simultaneously-sustaining-and-disruptive-depending-on-progressive-syntheticization-vs-progressive-control.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 2,
+    "kept": 0,
+    "fixed": 5,
+    "rejected": 2,
+    "fixes_applied": [
+      "genai-adoption-in-entertainment-gated-by-consumer-acceptance-not-technology.md:set_created:2026-03-19",
+      "genai-adoption-in-entertainment-gated-by-consumer-acceptance-not-technology.md:stripped_wiki_link:two-phase-disruption-where-distribution-moats-fall-first-and",
+      "genai-is-simultaneously-sustaining-and-disruptive-depending-on-progressive-syntheticization-vs-progressive-control.md:set_created:2026-03-19",
+      "genai-is-simultaneously-sustaining-and-disruptive-depending-on-progressive-syntheticization-vs-progressive-control.md:stripped_wiki_link:good-management-causes-disruption-because-rational-resource-",
+      "genai-is-simultaneously-sustaining-and-disruptive-depending-on-progressive-syntheticization-vs-progressive-control.md:stripped_wiki_link:disruptors-redefine-quality-rather-than-competing-on-the-inc"
+    ],
+    "rejections": [
+      "genai-adoption-in-entertainment-gated-by-consumer-acceptance-not-technology.md:missing_attribution_extractor",
+      "genai-is-simultaneously-sustaining-and-disruptive-depending-on-progressive-syntheticization-vs-progressive-control.md:missing_attribution_extractor"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-19"
+}
