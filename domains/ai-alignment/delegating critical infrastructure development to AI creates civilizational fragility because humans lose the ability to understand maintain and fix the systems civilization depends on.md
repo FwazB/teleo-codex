@@ -19,6 +19,12 @@ Smith notes this is an overoptimization problem: each individual decision to use
 
 The timeline concern is that this fragility accumulates gradually and invisibly. There is no threshold event. Each generation of developers understands slightly less of the stack they maintain, each codebase becomes slightly more AI-dependent, and the gap between "what civilization runs on" and "what humans can maintain" widens until it becomes unbridgeable.
 
+
+### Additional Evidence (extend)
+*Source: [[2026-02-24-catalini-simple-economics-agi]] | Added: 2026-03-19*
+
+Catalini's framework shows this fragility emerges from economic incentives, not just technical capability. The Missing Junior Loop means no new experts are trained, while the Codifier's Curse means existing experts are incentivized to withhold knowledge. Together, these create a 'Hollow Economy' where infrastructure operates but nobody understands it—and this outcome is economically rational at the firm level even when catastrophic collectively.
+
 ---
 
 Relevant Notes:
