@@ -36,6 +36,12 @@ LunaGrid-Lite completed CDR in August 2025 and is fabricating flight hardware fo
 
 Interlune's full-scale lunar excavator prototype processes 100 metric tons of regolith per hour, but the press release emphasizes 'reduced power consumption' without providing specific kW requirements. This creates an observable gap between demonstrated hardware capability (excavation throughput) and the power infrastructure needed to operate it continuously. LunaGrid's 1kW demonstration scale is orders of magnitude below what continuous 100-tonne/hour excavation would require, making power the binding constraint on whether this hardware can actually operate as designed.
 
+
+### Additional Evidence (extend)
+*Source: [[2026-03-18-astrobotic-lunagrid-lite-cdr-flight-model]] | Added: 2026-03-19*
+
+LunaGrid-Lite completed Critical Design Review in August 2025 and entered flight model fabrication, targeting mid-2026 deployment for the first commercial power transmission demonstration on the Moon (1 kW over 500m cable). The roadmap shows LunaGrid VSAT at 10 kW by 2028 and VSAT-XL at 50 kW later. This creates a 5-7 year gap between demonstration (2026) and the power levels required for commercial-scale He-3 extraction (~1 MW+), potentially constraining Interlune's 2029 pilot plant timeline unless nuclear fission surface power supplements the solar system.
+
 ---
 
 Relevant Notes:
