@@ -7,10 +7,14 @@ date: 2026-03-19
 domain: internet-finance
 secondary_domains: []
 format: thread
-status: unprocessed
+status: enrichment
 priority: high
 tags: [prediction-markets, kalshi, ninth-circuit, nevada, preemption, gaming-law, regulation, futarchy]
 flagged_for_leo: ["Partisan dimension: Democratic AGs vs Trump-appointed CFTC chair — political battleground implications for prediction markets as democratic infrastructure"]
+processed_by: rio
+processed_date: 2026-03-19
+enrichments_applied: ["polymarket-achieved-us-regulatory-legitimacy-through-qcx-acquisition-establishing-prediction-markets-as-cftc-regulated-derivatives.md", "polymarket-kalshi-duopoly-emerging-as-dominant-us-prediction-market-structure-with-complementary-regulatory-models.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -55,3 +59,17 @@ The Ninth Circuit Court of Appeals denied Kalshi's motion for an administrative 
 PRIMARY CONNECTION: "Futarchy governance markets may be legally distinguishable from sports prediction markets because they serve a legitimate corporate governance function" (Session 3 claim candidate — not yet in KB)
 WHY ARCHIVED: The Ninth Circuit ruling significantly advances the circuit split toward SCOTUS, accelerating the existential regulatory risk for futarchy governance
 EXTRACTION HINT: This is primarily evidence for the regulatory claims, not the mechanism claims. The extractor should link this to the "prediction market jurisdiction crisis will reach SCOTUS" claim candidate from Session 3 and update confidence from "likely" to "very likely" given today's ruling.
+
+
+## Key Facts
+- Ninth Circuit Court of Appeals denied Kalshi's motion for administrative stay on March 19, 2026
+- Nevada can now seek temporary restraining order (TRO) against Kalshi
+- Dan Wallach (gaming lawyer) estimates TRO would push Kalshi out of Nevada for at least two weeks
+- Fourth Circuit (Maryland) ruled pro-state on preemption question
+- Ninth Circuit (Nevada) ruling allows state TRO to proceed
+- Third Circuit (New Jersey) ruled pro-Kalshi on federal preemption
+- Tennessee ruled pro-federal preemption
+- Ohio, Connecticut, and New York initially issued TROs pro-Kalshi
+- Arizona filed first criminal charges against Kalshi on March 17, 2026
+- Circuit split now exists across Fourth, Ninth, and Third Circuits on CFTC preemption of state gaming laws
+- SCOTUS review likely by late 2026 or early 2027 due to circuit split
