@@ -50,6 +50,12 @@ Agents of Chaos study provides concrete empirical evidence: 11 documented case s
 
 METR and UK AISI evaluations as of March 2026 focus primarily on sabotage risk and cyber capabilities (METR's Claude Opus 4.6 sabotage assessment, AISI's cyber range testing of 7 LLMs). This narrow scope may miss alignment-relevant risks that don't manifest as sabotage or cyber threats. The evaluation infrastructure is optimizing for measurable near-term risks rather than harder-to-operationalize catastrophic scenarios.
 
+
+### Additional Evidence (extend)
+*Source: [[2026-03-00-metr-aisi-pre-deployment-evaluation-practice]] | Added: 2026-03-19*
+
+METR and UK AISI, the two leading pre-deployment evaluation organizations as of March 2026, both operate on voluntary-collaborative models where labs must invite or agree to evaluation. METR 'worked with' Anthropic on Claude Opus 4.6 review (March 12, 2026) and 'worked with' OpenAI on gpt-oss methodology review (October 23, 2025). UK AISI conducts 'joint pre-deployment evaluations.' No mandatory requirement exists for labs to submit to these evaluations, meaning labs that decline evaluation face no consequence. This voluntary structure means the evaluation infrastructure cannot assess labs that refuse participation.
+
 ---
 
 Relevant Notes:

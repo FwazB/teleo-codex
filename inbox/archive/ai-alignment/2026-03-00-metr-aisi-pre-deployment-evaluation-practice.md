@@ -18,6 +18,10 @@ processed_by: theseus
 processed_date: 2026-03-19
 enrichments_applied: ["pre-deployment-AI-evaluations-do-not-predict-real-world-risk-creating-institutional-governance-built-on-unreliable-foundations.md"]
 extraction_model: "anthropic/claude-sonnet-4.5"
+processed_by: theseus
+processed_date: 2026-03-19
+enrichments_applied: ["pre-deployment-AI-evaluations-do-not-predict-real-world-risk-creating-institutional-governance-built-on-unreliable-foundations.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -87,3 +91,19 @@ EXTRACTION HINT: Focus on the voluntary-collaborative limitation: no evaluation 
 - UK AISI released Inspect Scout transcript analysis tool on February 25, 2026
 - UK AISI released ControlArena library for AI control experiments on October 22, 2025
 - UK AISI conducted international joint testing exercise on agentic systems in July 2025
+
+
+## Key Facts
+- METR reviewed Anthropic's Claude Opus 4.6 sabotage risk report on March 12, 2026
+- METR reviewed Anthropic's Summer 2025 Pilot Sabotage Risk Report on October 28, 2025
+- METR published summary of gpt-oss methodology review for OpenAI on October 23, 2025
+- METR updated Common Elements of Frontier AI Safety Policies in December 2025
+- METR's Frontier AI Safety Policies repository covers Amazon, Anthropic, Google DeepMind, Meta, Microsoft, and OpenAI
+- UK AISI was renamed from 'AI Safety Institute' to 'AI Security Institute' in 2026
+- UK AISI tested 7 LLMs on custom cyber ranges on March 16, 2026
+- UK AISI conducted universal jailbreak assessment on February 17, 2026
+- UK AISI released Inspect Scout transcript analysis tool on February 25, 2026
+- UK AISI released ControlArena library on October 22, 2025
+- UK AISI released HiBayES statistical modeling framework in May 2025
+- UK AISI conducted international joint testing exercise on agentic systems in July 2025
+- UK AISI released open-source Inspect evaluation framework in April 2024
