@@ -7,10 +7,14 @@ date: 2026-02-00
 domain: space-development
 secondary_domains: []
 format: article
-status: unprocessed
+status: enrichment
 priority: medium
 tags: [helium-3, adr, quantum-computing, china, materials-science, substitution-risk, rare-earth]
 flagged_for_leo: ["China's rare-earth advantages in He-3-free ADR materials — geopolitical strategic minerals angle"]
+processed_by: astra
+processed_date: 2026-03-19
+enrichments_applied: ["falling launch costs paradoxically both enable and threaten in-space resource utilization by making infrastructure affordable while competing with the end product.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -58,3 +62,12 @@ PRIMARY CONNECTION: Pattern 4 (He-3 demand) — this is the strongest academic c
 WHY ARCHIVED: Nature publication quality + Chinese strategic framing + rapid DARPA response = highest-credibility signal that He-3-free ADR is a real research direction with institutional backing.
 
 EXTRACTION HINT: Lead with the temperature floor uncertainty as the key caveat. The alloy is promising but its deployment-readiness for quantum computing (vs. lab demonstration) depends on the temperature question. Extract as experimental confidence claim pending temperature validation.
+
+
+## Key Facts
+- EuCo2Al9 published in Nature in February 2026 by CAS Institute of Theoretical Physics and Shanghai Jiao Tong University
+- DARPA issued urgent call for He-3-free cooling on January 27, 2026
+- China controls approximately 70% of global rare-earth production and processing
+- ADR systems typically reach 100-500mK operating temperatures
+- Superconducting qubits require 10-25mK operating temperatures
+- Kiutra (Germany) already commercially deploys ADR-based He-3-free cooling systems
