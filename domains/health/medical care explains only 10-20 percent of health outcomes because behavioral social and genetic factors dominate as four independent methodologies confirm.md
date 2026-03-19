@@ -65,6 +65,12 @@ The Diabetes Care perspective provides a specific mechanism example: produce pre
 
 Amodei's complementary factors framework explicitly identifies 'human constraints' (behavior change, social systems, meaning-making) as a factor that bounds AI returns even in biological science. This provides theoretical grounding for why the 80-90% non-clinical determinants remain unaddressed by AI-accelerated biology—they fall into the 'human constraints' category that AI cannot optimize.
 
+
+### Additional Evidence (extend)
+*Source: [[2025-01-01-produce-prescriptions-diabetes-care-critique]] | Added: 2026-03-19*
+
+The produce prescription evidence gap illustrates the mechanism: knowing that social factors (food quality) drive health outcomes doesn't automatically mean that interventions targeting those factors (food vouchers) improve health. Food insecurity may be a proxy for poverty/stress/disadvantage rather than a direct causal factor. The ADA perspective shows that even when the correlation between social factors and health is proven, the causal pathway for interventions remains uncertain—food provision may improve food security without improving clinical outcomes if the underlying social determinants remain unaddressed.
+
 ---
 
 Relevant Notes:
