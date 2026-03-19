@@ -47,6 +47,12 @@ AO3 represents the 'co-creation without ownership' configuration on the fanchise
 
 The engagement ladder has an unmodeled implication: as fans climb toward co-creation (becoming writers), they develop STRONGER resistance to AI, not weaker. 83.58% of AI opponents were writers vs readers. This means the ladder creates a defensive moat—the more invested fans become as creators, the more they protect the creative space from AI. Veteran writers (10+ years) showed strongest resistance. This suggests community-owned IP models that encourage fan creation may be inherently AI-resistant because they convert consumers into creators who then defend the space.
 
+
+### Additional Evidence (extend)
+*Source: [[2025-06-23-arxiv-fanfiction-age-of-ai-community-perspectives]] | Added: 2026-03-19*
+
+The engagement ladder has an unmodeled implication: as fans climb from consumption to co-creation (becoming writers), they develop stronger AI resistance, not weaker. Writers showed 83.58% representation among AI opponents despite being only 57% of sample, and veteran writers (10+ years) showed strongest resistance. This suggests the co-creation tier of the engagement ladder creates identity investment that makes participants defend their creative role against AI replacement, which has design implications for community IP strategies.
+
 ---
 
 Relevant Notes:

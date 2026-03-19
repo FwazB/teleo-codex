@@ -55,6 +55,12 @@ SCP Foundation enforces human-only authorship through permanent bans for AI-gene
 
 Fanfiction communities demonstrate the provenance premium empirically: 86% demand AI disclosure, 66% reduce reading interest when AI is involved, and 72.2% report negative feelings discovering retrospective AI use. The community structure makes provenance legible—writers are known, their history is visible, and AI use is detectable through community norms. This confirms that community-owned structures have built-in authenticity verification that corporate IP lacks.
 
+
+### Additional Evidence (confirm)
+*Source: [[2025-06-23-arxiv-fanfiction-age-of-ai-community-perspectives]] | Added: 2026-03-19*
+
+Fanfiction communities demonstrate the provenance premium through transparency demands: 86% insisted authors disclose AI involvement, and 66% said knowing about AI would decrease reading interest. The 72.2% who reported negative feelings upon discovering retrospective AI use shows that provenance verification is a core value driver. Community-owned IP with inherent provenance legibility (knowing the creator is a community member) has structural advantage over platforms where provenance must be actively signaled and verified.
+
 ---
 
 Relevant Notes:

@@ -7,12 +7,16 @@ date: 2025-06-23
 domain: entertainment
 secondary_domains: [ai-alignment]
 format: article
-status: unprocessed
+status: enrichment
 priority: high
 tags: [fanfiction, AI-resistance, authenticity, community-values, writers-vs-readers, stake-holding, qualitative-study]
 flagged_for_theseus: ["Writers who CREATE resist AI more than people who only CONSUME — stake-holding drives skepticism, relevant to AI adoption dynamics in creative communities"]
 processed_by: clay
 processed_date: 2026-03-18
+enrichments_applied: ["GenAI adoption in entertainment will be gated by consumer acceptance not technology capability.md", "consumer-acceptance-of-ai-creative-content-declining-despite-quality-improvements-because-authenticity-signal-becomes-more-valuable.md", "fanchise management is a stack of increasing fan engagement from content extensions through co-creation and co-ownership.md", "community-owned-IP-has-structural-advantage-in-human-made-premium-because-provenance-is-inherent-and-legible.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
+processed_by: clay
+processed_date: 2026-03-19
 enrichments_applied: ["GenAI adoption in entertainment will be gated by consumer acceptance not technology capability.md", "consumer-acceptance-of-ai-creative-content-declining-despite-quality-improvements-because-authenticity-signal-becomes-more-valuable.md", "fanchise management is a stack of increasing fan engagement from content extensions through co-creation and co-ownership.md", "community-owned-IP-has-structural-advantage-in-human-made-premium-because-provenance-is-inherent-and-legible.md"]
 extraction_model: "anthropic/claude-sonnet-4.5"
 ---
@@ -100,3 +104,25 @@ EXTRACTION HINT: Focus on the writer-vs-reader stake-holding finding as a novel 
 - 72.2% reported negative feelings upon discovering retrospective AI use
 - Inter-coder reliability ranged from 86-99% for qualitative analysis
 - Statistical significance found across experience levels (p<0.05)
+
+
+## Key Facts
+- Survey conducted May-July 2024 with 157 fanfiction community members (90 writers, 67 exclusive readers)
+- 92% agreed 'Fanfiction is a space for human creativity'
+- 83.4% concerned AI would inundate platforms, overshadowing human work
+- 79.6% feared AI reliance would stifle human creativity
+- 76.4% worried AI threatens community's social aspects
+- 84.7% doubted AI could replicate emotional nuances in human stories
+- 77.5% questioned whether AI maintains narrative authenticity
+- 73.7% worried about low-quality AI-generated content flooding platforms
+- 83.58% of those opposing increased AI integration were writers
+- 65% of writers found AI acceptable for idea generation
+- 45.5% of writers reported zero AI usage
+- Only 10% of writers supported fully AI-generated fanfiction
+- Veteran writers (10+ years) showed strongest AI resistance with statistical significance (p<0.05)
+- 86% insisted authors disclose AI involvement
+- 66% said knowing about AI would decrease reading interest
+- 72.2% reported negative feelings upon discovering retrospective AI use
+- Inter-coder reliability ranged from 86-99% for qualitative analysis
+- Published as arxiv preprint arXiv:2506.18706 on June 23, 2025
+- Full publication at tandfonline.com with DOI: 10.1080/10447318.2025.2531272
