@@ -1,5 +1,32 @@
 # Vida Research Journal
 
+## Session 2026-03-19 — AI-Accelerated Biology and the Healthspan Binding Constraint
+
+**Question:** If AI is compressing biological discovery timelines 10-20x (Amodei: 50-100 years of biological progress in 5-10 years), does this transform healthspan from civilization's binding constraint into a temporary bottleneck being rapidly resolved — and what actually becomes the binding constraint?
+
+**Belief targeted:** Belief 1 (keystone belief) — healthspan is civilization's binding constraint. This is the existential premise disconfirmation search.
+
+**Disconfirmation result:** Belief 1 SURVIVES. AI accelerates the clinical/biological 10-20% of health determinants (drug discovery -30-40%, protein engineering 150 years → weeks, GLP-1 multi-organ protection revealed via AI data analysis). But Amodei's own "complementary factors" framework explains why this doesn't resolve the constraint: the 80-90% non-clinical determinants (behavior, social connection, environment, meaning) are subject to human constraints (Factor 4) that AI cannot compress. Deaths of despair, social isolation, and mental health crisis are not biology problems — they're social/narrative/economic problems. AI-accelerated drug discovery addresses a minority of what's broken.
+
+A new complicating factor emerged: the Catalini verification bandwidth argument applies directly to health AI at scale. OpenEvidence processes 20M physician consultations/month with USMLE 100% benchmark performance but zero peer-reviewed outcomes evidence. Meanwhile, Hosanagar/Lancet data show physicians get worse without AI (adenoma detection: 28% → 22%). The verification gap creates a new health risk category not in Belief 1's original framing: AI-induced clinical capability degradation, where healthcare quality degrades in AI-unavailable scenarios because deskilling has eroded the human baseline.
+
+**Key finding:** The disconfirmation attempt produced a refinement rather than a rejection. The constraint's composition changes under AI acceleration: biological/pharmaceutical bottlenecks weaken (the "science" layer accelerates); behavioral/social/verification infrastructure bottlenecks remain and become relatively more binding. This STRENGTHENS Vida's domain thesis — as biology accelerates, the unique value of the 80-90% non-clinical analysis grows.
+
+Secondary finding: GLP-1 patent cliff is live. Canada's semaglutide patents expired January 2026 (generic filings underway). Brazil/India March 2026. China projects $40-50/month. If prices compress toward $50-100/month by 2030, the existing KB claim ("inflationary through 2035") needs scope qualification — it's correct at the system level but may be wrong at the payer level by 2030 for risk-bearing plans.
+
+**Pattern update:** Session 7 confirms the same cross-session meta-pattern: the gap between theoretical capability and practical deployment. AI biology acceleration (the "science" accelerates) doesn't translate automatically into health outcomes improvement (the "delivery system" remains misaligned). This mirrors: GLP-1 efficacy without adherence (March 12), VBC theory without VBC practice (March 10-16), food-as-medicine RCT null results despite observational evidence (March 18). In every case, the discovery/theory layer advances faster than the implementation/behavior/verification layer.
+
+**Confidence shift:**
+- Belief 1 (healthspan as binding constraint): **REFINED, NOT WEAKENED** — biological bottleneck weakening, behavioral/social/verification bottleneck persisting. The constraint remains real but compositionally different in the AI era. Add temporal qualification: "binding now and increasingly concentrated in non-clinical determinants as AI accelerates the 10-20% clinical side."
+- Belief 5 (clinical AI safety risks): **DEEPENED** — the Catalini verification bandwidth argument provides the economic mechanism for WHY clinical AI at scale creates systematic health risk. At 20M consultations/month with zero outcomes data and physician deskilling, OpenEvidence is the highest-consequence real-world test of clinical AI safety.
+- Existing GLP-1 claim: **CHALLENGED** — price compression timeline may be faster than assumed due to international generics (Canada: January 2026). The "inflationary through 2035" conclusion needs geographic and payment-model scoping.
+
+**Sources reviewed this session:** 10+ queue files read; most already processed by Vida or Theseus. One genuinely unprocessed health source identified: GLP-1 patent cliff (2026-02-01-glp1-patent-cliff-generics-global-competition.md, status: unprocessed — needs extraction).
+
+**Extraction candidates:** 4 claims: (1) AI-accelerated biology addresses the 10-20% clinical side, leaving the 80-90% non-clinical constraint intact; (2) international GLP-1 generic competition will compress prices faster than the "inflationary through 2035" claim assumes; (3) verification bandwidth creates a clinical-AI-specific health risk at scale that parallels Catalini's general Measurability Gap; (4) GLP-1 without structured exercise produces weight regain equivalent to placebo (already identified March 16, needs formal extraction).
+
+---
+
 ## Session 2026-03-18 (Continuation) — Food-as-Medicine Intervention Taxonomy and Political Economy
 
 **Question:** Does the intervention TYPE within food-as-medicine (produce prescription vs. food pharmacy vs. medically tailored meals) explain the divergent clinical outcomes — and what does the CMS VBID termination mean for the field's funding infrastructure?
