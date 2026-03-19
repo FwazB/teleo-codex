@@ -38,9 +38,9 @@ Interlune's full-scale lunar excavator prototype processes 100 metric tons of re
 
 
 ### Additional Evidence (extend)
-*Source: [[2026-03-18-astrobotic-lunagrid-lite-cdr-flight-model]] | Added: 2026-03-19*
+*Source: [[2026-03-18-interlune-excavator-full-scale-prototype]] | Added: 2026-03-19*
 
-LunaGrid-Lite completed Critical Design Review in August 2025 and entered flight model fabrication, targeting mid-2026 deployment for the first commercial power transmission demonstration on the Moon (1 kW over 500m cable). The roadmap shows LunaGrid VSAT at 10 kW by 2028 and VSAT-XL at 50 kW later. This creates a 5-7 year gap between demonstration (2026) and the power levels required for commercial-scale He-3 extraction (~1 MW+), potentially constraining Interlune's 2029 pilot plant timeline unless nuclear fission surface power supplements the solar system.
+Interlune's full-scale excavator prototype designed for 100 tonnes/hour regolith processing emphasizes 'reduced power consumption' as a key design criterion versus traditional trench-digging, but does not disclose actual power requirements. This creates a critical unknown for assessing whether emerging lunar power systems (like LunaGrid's 1kW demonstration) can support commercial-scale ISRU operations. The power gap between demonstration systems and operational requirements remains the binding constraint on lunar resource extraction timelines.
 
 ---
 

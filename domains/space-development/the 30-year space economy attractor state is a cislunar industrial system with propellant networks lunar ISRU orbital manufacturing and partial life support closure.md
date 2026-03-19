@@ -38,6 +38,12 @@ Artemis restructuring pushes first lunar landing to 2028 and reveals that lunar 
 
 The pathway to lunar ISRU is now delayed and uncertain. VIPER cancelled July 2024, PRIME-1 drill barely operated before IM-2 tipped, no government resource characterization missions before 2028. Commercial replacements (Interlune camera, Blue Origin Oasis) are mapping missions, not the drilling and volatiles analysis VIPER was designed to provide. NASA's Artemis review states lunar resource knowledge is 'insufficient to proceed without significant risk.' The 30-year attractor state assumes ISRU as a foundational layer, but the characterization data required to de-risk ISRU investment is now 4+ years delayed.
 
+
+### Additional Evidence (confirm)
+*Source: [[2026-03-18-interlune-excavator-full-scale-prototype]] | Added: 2026-03-19*
+
+Interlune's progression from sub-scale prototype (2024) to full-scale prototype (2026) to planned Resource Development Mission (2027) to pilot plant (2029) to commercial operation (early 2030s) provides a concrete timeline for lunar ISRU development. The 10 kg He-3/year commercial target and 100 tonnes/hour excavation rate establish specific throughput benchmarks for the first commercial lunar resource extraction operation, validating the 30-year cislunar industrial system timeline with actual hardware development milestones.
+
 ---
 
 Relevant Notes:

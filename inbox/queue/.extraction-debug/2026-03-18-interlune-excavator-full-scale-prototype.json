@@ -1,0 +1,27 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "lunar-helium-3-extraction-has-achieved-full-scale-hardware-prototype-stage.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 1,
+    "kept": 0,
+    "fixed": 4,
+    "rejected": 1,
+    "fixes_applied": [
+      "lunar-helium-3-extraction-has-achieved-full-scale-hardware-prototype-stage.md:set_created:2026-03-19",
+      "lunar-helium-3-extraction-has-achieved-full-scale-hardware-prototype-stage.md:stripped_wiki_link:power is the binding constraint on all space operations beca",
+      "lunar-helium-3-extraction-has-achieved-full-scale-hardware-prototype-stage.md:stripped_wiki_link:the 30-year space economy attractor state is a cislunar indu",
+      "lunar-helium-3-extraction-has-achieved-full-scale-hardware-prototype-stage.md:stripped_wiki_link:water is the strategic keystone resource of the cislunar eco"
+    ],
+    "rejections": [
+      "lunar-helium-3-extraction-has-achieved-full-scale-hardware-prototype-stage.md:missing_attribution_extractor"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-19"
+}
