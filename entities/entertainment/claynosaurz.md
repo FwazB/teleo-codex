@@ -31,6 +31,7 @@ Community-driven animated IP founded by former VFX artists from Sony Pictures, A
 - **2025-10-01** — Announced 39 x 7-minute animated series launching YouTube-first with Method Animation (Mediawan) co-production. Gameloft mobile game in co-development. Nearly 1B social views across community.
 - **2025-10-01** — Announced 39-episode animated series launching YouTube-first, co-produced with Method Animation (Mediawan), followed by traditional TV/streaming sales. Community has generated nearly 1B social views. Gameloft mobile game in co-development.
 - **2025-10-01** — Announced 39-episode animated series launching YouTube-first, co-produced with Method Animation (Mediawan), with Gameloft mobile game in co-development. Community has generated nearly 1B social views.
+- **2025-05-22** — Announced Popkins mint mechanics: $200 public tickets, guaranteed packs for class-selected OG/Saga holders and Dactyls, refund mechanism for failed catches, pity points leaderboard with OG Claynosaurz prizes for top 50
 ## Relationship to KB
 
 - Implements [[fanchise management is a stack of increasing fan engagement from content extensions through co-creation and co-ownership]] through specific co-creation mechanisms
