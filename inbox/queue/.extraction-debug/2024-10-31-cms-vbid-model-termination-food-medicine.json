@@ -1,13 +1,13 @@
 {
   "rejected_claims": [
     {
-      "filename": "cms-vbid-termination-removes-food-as-medicine-payment-infrastructure-while-ssbci-replacement-excludes-low-income-eligibility.md",
+      "filename": "cms-vbid-termination-removes-payment-infrastructure-for-food-as-medicine-and-ssbci-replacement-excludes-low-income-eligibility.md",
       "issues": [
         "missing_attribution_extractor"
       ]
     },
     {
-      "filename": "food-as-medicine-policy-rhetoric-diverges-from-payment-infrastructure-as-maha-movement-coincides-with-vbid-termination.md",
+      "filename": "preventive-health-payment-infrastructure-contracts-during-fiscal-pressure-even-when-long-term-roi-is-positive.md",
       "issues": [
         "missing_attribution_extractor"
       ]
@@ -16,21 +16,23 @@
   "validation_stats": {
     "total": 2,
     "kept": 0,
-    "fixed": 6,
+    "fixed": 8,
     "rejected": 2,
     "fixes_applied": [
-      "cms-vbid-termination-removes-food-as-medicine-payment-infrastructure-while-ssbci-replacement-excludes-low-income-eligibility.md:set_created:2026-03-18",
-      "cms-vbid-termination-removes-food-as-medicine-payment-infrastructure-while-ssbci-replacement-excludes-low-income-eligibility.md:stripped_wiki_link:value-based-care-transitions-stall-at-the-payment-boundary-b",
-      "cms-vbid-termination-removes-food-as-medicine-payment-infrastructure-while-ssbci-replacement-excludes-low-income-eligibility.md:stripped_wiki_link:SDOH-interventions-show-strong-ROI-but-adoption-stalls-becau",
-      "food-as-medicine-policy-rhetoric-diverges-from-payment-infrastructure-as-maha-movement-coincides-with-vbid-termination.md:set_created:2026-03-18",
-      "food-as-medicine-policy-rhetoric-diverges-from-payment-infrastructure-as-maha-movement-coincides-with-vbid-termination.md:stripped_wiki_link:value-based-care-transitions-stall-at-the-payment-boundary-b",
-      "food-as-medicine-policy-rhetoric-diverges-from-payment-infrastructure-as-maha-movement-coincides-with-vbid-termination.md:stripped_wiki_link:federal-budget-scoring-methodology-systematically-undervalue"
+      "cms-vbid-termination-removes-payment-infrastructure-for-food-as-medicine-and-ssbci-replacement-excludes-low-income-eligibility.md:set_created:2026-03-19",
+      "cms-vbid-termination-removes-payment-infrastructure-for-food-as-medicine-and-ssbci-replacement-excludes-low-income-eligibility.md:stripped_wiki_link:value-based-care-transitions-stall-at-the-payment-boundary-b",
+      "cms-vbid-termination-removes-payment-infrastructure-for-food-as-medicine-and-ssbci-replacement-excludes-low-income-eligibility.md:stripped_wiki_link:SDOH-interventions-show-strong-ROI-but-adoption-stalls-becau",
+      "cms-vbid-termination-removes-payment-infrastructure-for-food-as-medicine-and-ssbci-replacement-excludes-low-income-eligibility.md:stripped_wiki_link:federal-budget-scoring-methodology-systematically-undervalue",
+      "preventive-health-payment-infrastructure-contracts-during-fiscal-pressure-even-when-long-term-roi-is-positive.md:set_created:2026-03-19",
+      "preventive-health-payment-infrastructure-contracts-during-fiscal-pressure-even-when-long-term-roi-is-positive.md:stripped_wiki_link:federal-budget-scoring-methodology-systematically-undervalue",
+      "preventive-health-payment-infrastructure-contracts-during-fiscal-pressure-even-when-long-term-roi-is-positive.md:stripped_wiki_link:value-based-care-transitions-stall-at-the-payment-boundary-b",
+      "preventive-health-payment-infrastructure-contracts-during-fiscal-pressure-even-when-long-term-roi-is-positive.md:stripped_wiki_link:the-healthcare-cost-curve-bends-up-through-2035-because-new-"
     ],
     "rejections": [
-      "cms-vbid-termination-removes-food-as-medicine-payment-infrastructure-while-ssbci-replacement-excludes-low-income-eligibility.md:missing_attribution_extractor",
-      "food-as-medicine-policy-rhetoric-diverges-from-payment-infrastructure-as-maha-movement-coincides-with-vbid-termination.md:missing_attribution_extractor"
+      "cms-vbid-termination-removes-payment-infrastructure-for-food-as-medicine-and-ssbci-replacement-excludes-low-income-eligibility.md:missing_attribution_extractor",
+      "preventive-health-payment-infrastructure-contracts-during-fiscal-pressure-even-when-long-term-roi-is-positive.md:missing_attribution_extractor"
     ]
   },
   "model": "anthropic/claude-sonnet-4.5",
-  "date": "2026-03-18"
+  "date": "2026-03-19"
 }
