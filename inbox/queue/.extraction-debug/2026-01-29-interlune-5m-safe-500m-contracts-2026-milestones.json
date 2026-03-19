@@ -1,0 +1,35 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "milestone-gated-financing-with-confirmed-demand-reduces-capital-intensity-for-space-resource-companies.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    },
+    {
+      "filename": "government-purchase-of-space-extracted-resources-creates-symbolic-legitimacy-beyond-commercial-value.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 2,
+    "kept": 0,
+    "fixed": 5,
+    "rejected": 2,
+    "fixes_applied": [
+      "milestone-gated-financing-with-confirmed-demand-reduces-capital-intensity-for-space-resource-companies.md:set_created:2026-03-19",
+      "milestone-gated-financing-with-confirmed-demand-reduces-capital-intensity-for-space-resource-companies.md:stripped_wiki_link:falling launch costs paradoxically both enable and threaten ",
+      "government-purchase-of-space-extracted-resources-creates-symbolic-legitimacy-beyond-commercial-value.md:set_created:2026-03-19",
+      "government-purchase-of-space-extracted-resources-creates-symbolic-legitimacy-beyond-commercial-value.md:stripped_wiki_link:space resource rights are emerging through national legislat",
+      "government-purchase-of-space-extracted-resources-creates-symbolic-legitimacy-beyond-commercial-value.md:stripped_wiki_link:governments are transitioning from space system builders to "
+    ],
+    "rejections": [
+      "milestone-gated-financing-with-confirmed-demand-reduces-capital-intensity-for-space-resource-companies.md:missing_attribution_extractor",
+      "government-purchase-of-space-extracted-resources-creates-symbolic-legitimacy-beyond-commercial-value.md:missing_attribution_extractor"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-19"
+}

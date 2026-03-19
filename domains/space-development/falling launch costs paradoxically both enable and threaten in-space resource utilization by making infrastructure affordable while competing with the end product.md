@@ -51,6 +51,12 @@ Interlune's terrestrial He-3 extraction program suggests the threat to lunar res
 
 EuCo2Al9 ADR materials create a terrestrial alternative to lunar He-3 extraction, demonstrating the substitution risk pattern at the materials level. If rare-earth ADR can achieve qubit-temperature cooling without He-3, it eliminates the quantum computing demand driver for lunar He-3 mining before space infrastructure costs fall enough to make extraction economical. This extends the launch cost paradox from 'cheap launch competes with space resources' to 'terrestrial material substitution races against space infrastructure deployment.'
 
+
+### Additional Evidence (extend)
+*Source: [[2026-01-29-interlune-5m-safe-500m-contracts-2026-milestones]] | Added: 2026-03-19*
+
+Interlune's milestone-gated financing structure suggests investors are managing the 'launch cost competition' risk by deferring capital deployment until technology proves out. The $23M raised vs. $500M+ contracts ratio shows investors won't fund full-scale infrastructure until extraction is demonstrated, precisely because falling launch costs create uncertainty about whether lunar He-3 can compete with terrestrial alternatives or Earth-launched supplies.
+
 ---
 
 Relevant Notes:
