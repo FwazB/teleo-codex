@@ -39,6 +39,12 @@ The UK AI4CI research strategy treats alignment as a coordination and governance
 
 The source identifies three market failure mechanisms driving over-adoption: (1) negative externalities where firms don't internalize demand destruction, (2) coordination failure where 'follow or die' dynamics force adoption despite systemic risks, (3) information asymmetry where adoption signals inevitability. All three are coordination failures, not technical capability gaps.
 
+
+### Additional Evidence (extend)
+*Source: [[2025-09-26-krier-coasean-bargaining-at-scale]] | Added: 2026-03-19*
+
+Krier provides institutional mechanism: personal AI agents enable Coasean bargaining at scale by collapsing transaction costs (discovery, negotiation, enforcement), shifting governance from top-down planning to bottom-up market coordination within state-enforced safety boundaries. Proposes 'Matryoshkan alignment' with nested layers: outer (legal/constitutional), middle (competitive providers), inner (individual customization).
+
 ---
 
 Relevant Notes:
