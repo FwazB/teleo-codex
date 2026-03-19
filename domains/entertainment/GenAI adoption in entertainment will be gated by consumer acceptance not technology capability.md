@@ -63,6 +63,12 @@ Academic survey of fanfiction communities shows 66% would decrease interest in r
 
 Fanfiction study (n=157) provides the mechanism: 84.7% doubted AI could replicate emotional nuances, 77.5% questioned narrative authenticity, and 73.7% worried about quality flooding. But critically, these concerns were VALUES-based not capability-based—92% agreed fanfiction is a space for human creativity. The resistance is structural: 86% demanded AI disclosure and 66% said knowing about AI would decrease reading interest. This means quality improvements are orthogonal to adoption because the rejection is based on what AI represents (threat to human creative space) not what it produces.
 
+
+### Additional Evidence (extend)
+*Source: [[2025-06-23-arxiv-fanfiction-age-of-ai-community-perspectives]] | Added: 2026-03-19*
+
+Survey of 157 fanfiction community members found that AI resistance is values-based and scales with creative investment, not capability assessment. 92% agreed 'Fanfiction is a space for human creativity' and 84.7% doubted AI could replicate emotional nuances, but the key finding is that 83.58% of AI opponents were writers (vs 57% of sample), revealing that resistance intensifies as fans become creators. This suggests the consumer acceptance gate operates through identity protection mechanisms, not quality evaluation — the more invested someone is in creative practice, the stronger their resistance regardless of AI capability improvements.
+
 ---
 
 Relevant Notes:
