@@ -40,6 +40,16 @@ Nebula reports approximately 2/3 of subscribers on annual memberships, indicatin
 
 Critical Role maintained Beacon (owned subscription platform) simultaneously with Amazon Prime distribution. The Amazon partnership did NOT require abandoning the owned platform — they coexist. This proves distribution graduation to traditional media does not require choosing between reach and direct relationship; both are achievable simultaneously when community ownership is maintained throughout the trajectory.
 
+
+### Auto-enrichment (near-duplicate conversion, similarity=1.00)
+*Source: PR #1394 — "creator owned direct subscription platforms produce qualitatively different audience relationships than algorithmic social platforms because subscribers choose deliberately"*
+*Auto-converted by substantive fixer. Review: revert if this evidence doesn't belong here.*
+
+### Additional Evidence (extend)
+*Source: [[2025-11-01-critical-role-legend-vox-machina-mighty-nein-distribution-graduation]] | Added: 2026-03-19*
+
+Critical Role maintained owned subscription platform (Beacon, launched 2021) SIMULTANEOUSLY with Amazon Prime distribution, contradicting the assumption that distribution graduation requires choosing between reach and value capture. The dual-platform strategy persists even after achieving traditional media success: Beacon coexists with two Amazon series in parallel production. This demonstrates that community IP can achieve both reach (Amazon's distribution) and value capture (owned platform) simultaneously when the community relationship was built before traditional media partnership.
+
 ---
 
 Relevant Notes:
