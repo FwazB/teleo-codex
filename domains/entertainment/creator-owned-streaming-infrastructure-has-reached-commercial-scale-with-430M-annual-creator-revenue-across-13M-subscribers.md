@@ -68,6 +68,12 @@ Dropout specifically contributes $30M+ ARR to the indie streaming category total
 
 Dropout crossed 1 million subscribers in October 2025 with 31% year-over-year growth, representing a major indie streaming platform reaching seven-figure subscriber scale. This adds to the evidence that creator-owned streaming is commercially viable at scale.
 
+
+### Additional Evidence (confirm)
+*Source: [[2026-03-01-variety-dropout-superfan-tier-1million-subscribers]] | Added: 2026-03-19*
+
+Dropout crossed 1 million subscribers in October 2025 with 31% year-over-year growth (2024→2025), demonstrating continued scaling of creator-owned streaming infrastructure. The platform launched a superfan tier at $129.99/year (2x standard pricing) in response to fan demand, showing pricing power beyond standard subscription economics.
+
 ---
 
 Relevant Notes:

@@ -14,6 +14,10 @@ processed_by: clay
 processed_date: 2026-03-19
 enrichments_applied: ["creator-owned-streaming-infrastructure-has-reached-commercial-scale-with-430M-annual-creator-revenue-across-13M-subscribers.md", "indie-streaming-platforms-emerged-as-category-by-2024-with-convergent-structural-patterns-across-content-verticals.md"]
 extraction_model: "anthropic/claude-sonnet-4.5"
+processed_by: clay
+processed_date: 2026-03-19
+enrichments_applied: ["creator-owned-streaming-infrastructure-has-reached-commercial-scale-with-430M-annual-creator-revenue-across-13M-subscribers.md", "indie-streaming-platforms-emerged-as-category-by-2024-with-convergent-structural-patterns-across-content-verticals.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -70,3 +74,13 @@ EXTRACTION HINT: Focus on the fan-originated tier (they ASKED for it) as the nov
 - Dimension 20 MSG live taping sold out in January 2025 (20,000 seat capacity)
 - Brennan Lee Mulligan signed 3-year Dropout deal while simultaneously participating in Critical Role Campaign 4
 - Dropout did not use paid marketing until 2022; distribution relies on short clips shared organically by fans
+
+
+## Key Facts
+- Dropout crossed 1 million subscribers in October 2025
+- Dropout subscriber growth 2024→2025: 31%
+- Dropout superfan tier pricing: $129.99/year (approximately 2x standard tier)
+- Dropout did not use paid marketing until 2022
+- Dimension 20 MSG live taping sold out in January 2025 (20,000 seat capacity)
+- Brennan Lee Mulligan signed 3-year Dropout deal while simultaneously participating in Critical Role Campaign 4
+- Sam Reich quote: fans 'wanted to over-pay' to support the platform

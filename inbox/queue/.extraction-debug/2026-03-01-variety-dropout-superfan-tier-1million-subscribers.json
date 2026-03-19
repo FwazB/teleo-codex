@@ -1,7 +1,7 @@
 {
   "rejected_claims": [
     {
-      "filename": "fan-requested-premium-tiers-signal-community-governance-of-pricing-without-formal-ownership.md",
+      "filename": "fan-requested-premium-tiers-signal-community-governance-of-pricing-without-formal-ownership-structures.md",
       "issues": [
         "missing_attribution_extractor"
       ]
@@ -13,12 +13,12 @@
     "fixed": 3,
     "rejected": 1,
     "fixes_applied": [
-      "fan-requested-premium-tiers-signal-community-governance-of-pricing-without-formal-ownership.md:set_created:2026-03-19",
-      "fan-requested-premium-tiers-signal-community-governance-of-pricing-without-formal-ownership.md:stripped_wiki_link:community-ownership-accelerates-growth-through-aligned-evang",
-      "fan-requested-premium-tiers-signal-community-governance-of-pricing-without-formal-ownership.md:stripped_wiki_link:fanchise-management-is-a-stack-of-increasing-fan-engagement-"
+      "fan-requested-premium-tiers-signal-community-governance-of-pricing-without-formal-ownership-structures.md:set_created:2026-03-19",
+      "fan-requested-premium-tiers-signal-community-governance-of-pricing-without-formal-ownership-structures.md:stripped_wiki_link:community-ownership-accelerates-growth-through-aligned-evang",
+      "fan-requested-premium-tiers-signal-community-governance-of-pricing-without-formal-ownership-structures.md:stripped_wiki_link:fanchise-management-is-a-stack-of-increasing-fan-engagement-"
     ],
     "rejections": [
-      "fan-requested-premium-tiers-signal-community-governance-of-pricing-without-formal-ownership.md:missing_attribution_extractor"
+      "fan-requested-premium-tiers-signal-community-governance-of-pricing-without-formal-ownership-structures.md:missing_attribution_extractor"
     ]
   },
   "model": "anthropic/claude-sonnet-4.5",

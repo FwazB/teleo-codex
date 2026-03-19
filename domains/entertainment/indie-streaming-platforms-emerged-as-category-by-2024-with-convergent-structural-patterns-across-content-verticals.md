@@ -54,6 +54,12 @@ Dropout reached $30M+ ARR and 1M+ subscribers by October 2025, achieving profita
 
 Dropout's growth trajectory (1M subscribers, 31% YoY growth, fan-requested premium tier) demonstrates the indie streaming category pattern: subscription-first revenue, no advertising, organic social distribution, and community-responsive product decisions. The superfan tier specifically shows how indie platforms can experiment with pricing structures that major streamers cannot.
 
+
+### Additional Evidence (extend)
+*Source: [[2026-03-01-variety-dropout-superfan-tier-1million-subscribers]] | Added: 2026-03-19*
+
+Dropout's distribution strategy relies on organic social clips shared by fans with no paid marketing until 2022. The platform uses short-form clips as acquisition funnel for subscription conversion, validating the dual-platform strategy pattern (free social for discovery, owned platform for monetization). Sam Reich explicitly states they 'don't want to promote...too loudly' about the superfan tier, prioritizing community-driven growth over marketing-driven acquisition.
+
 ---
 
 Relevant Notes:
