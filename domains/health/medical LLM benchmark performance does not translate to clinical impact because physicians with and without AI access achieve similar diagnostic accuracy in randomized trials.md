@@ -23,6 +23,12 @@ The implication for AI deployment strategy: the highest-value clinical AI applic
 
 OpenEvidence achieved 100% USMLE score (first AI in history) and is now deployed at 20M consultations/month across 40%+ of US physicians, creating the first large-scale empirical test of whether benchmark performance translates to population health outcomes. The absence of published outcomes data at this deployment scale represents a critical evidence gap—if benchmark performance doesn't translate to clinical impact, we should see evidence of that at 20M monthly consultations.
 
+
+### Additional Evidence (challenge)
+*Source: [[2026-01-01-openevidence-clinical-ai-growth-12b-valuation]] | Added: 2026-03-19*
+
+OpenEvidence became the first AI in history to score 100% on all parts of the USMLE, exceeding any human score on the most challenging medical licensing exam. This creates an empirical test case: OpenEvidence is now deployed at scale (20M consultations/month, 40%+ of US physicians daily) with perfect benchmark performance, yet no peer-reviewed outcomes data demonstrates whether this translates to improved patient outcomes. The absence of outcomes data at this scale represents a critical gap in validating whether benchmark performance predicts clinical impact.
+
 ---
 
 Relevant Notes:
