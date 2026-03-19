@@ -16,15 +16,13 @@ created: 2026-03-19
 
 # Does AI substitute for human labor or complement it — and at what phase does the pattern shift?
 
-This is the central empirical question behind the AI displacement thesis. The KB currently holds claims that predict opposite near-term outcomes from the same technological change, each backed by real data.
+This is the central empirical question behind the AI displacement thesis. The KB holds 4 claims with real evidence that diverge on two axes:
 
-The economic logic claim argues that competitive markets systematically eliminate human oversight wherever output quality is independently verifiable — code review, ad copy, diagnostic imaging. The mechanism is cost: human-in-the-loop is an expense that rational firms cut when AI output is measurable.
+**Axis 1 — Substitution vs complementarity:** Two claims predict systematic labor substitution (economic forces push humans out of verifiable loops; young workers displaced first as leading indicator). Two others say complementarity is the dominant mechanism at the current phase (firm-level productivity gains without employment reduction; macro shock absorbers prevent economy-wide crisis).
 
-The complementarity claim points to EU firm-level data (Aldasoro et al., BIS) showing ~4% productivity gains with no employment reduction. The pattern is capital deepening — firms use AI to augment existing workers, not replace them.
+**Axis 2 — If substitution, what pattern?** Within the substitution camp, the structural claim predicts systematic displacement across all verifiable tasks, while the temporal claim predicts concentrated displacement in entry-level cohorts first, with incumbents temporarily protected by organizational inertia — not by irreplaceability.
 
-The macro shock absorber claim argues that even where job-level displacement occurs, structural buffers (savings, labor mobility, new job creation) prevent economy-wide crisis.
-
-The young worker displacement claim provides the leading indicator: a 14% drop in job-finding rates for 22-25 year olds in AI-exposed occupations, suggesting substitution IS happening but concentrated where organizational inertia is lowest.
+The complementarity evidence comes from EU firm-level data (Aldasoro et al., BIS) showing ~4% productivity gains with no employment reduction. Capital deepening, not labor substitution, is the observed mechanism — at least in the current phase.
 
 ## Divergent Claims
 
