@@ -1,0 +1,48 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "five-factors-determine-disruption-speed-and-extent.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    },
+    {
+      "filename": "hollywood-vulnerable-to-disruption-because-consumer-adoption-barriers-are-zero-while-high-end-market-is-stagnant.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    },
+    {
+      "filename": "social-video-already-disrupting-hollywood-at-low-end-with-ai-tools-accelerating-upmarket-movement.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 3,
+    "kept": 0,
+    "fixed": 11,
+    "rejected": 3,
+    "fixes_applied": [
+      "five-factors-determine-disruption-speed-and-extent.md:set_created:2026-03-19",
+      "five-factors-determine-disruption-speed-and-extent.md:stripped_wiki_link:disruptors-redefine-quality-rather-than-competing-on-the-inc",
+      "five-factors-determine-disruption-speed-and-extent.md:stripped_wiki_link:good-management-causes-disruption-because-rational-resource-",
+      "five-factors-determine-disruption-speed-and-extent.md:stripped_wiki_link:incumbents-fail-to-respond-to-visible-disruption-because-ext",
+      "hollywood-vulnerable-to-disruption-because-consumer-adoption-barriers-are-zero-while-high-end-market-is-stagnant.md:set_created:2026-03-19",
+      "hollywood-vulnerable-to-disruption-because-consumer-adoption-barriers-are-zero-while-high-end-market-is-stagnant.md:stripped_wiki_link:AI-optimization-of-industry-subsystems-induces-demand-for-mo",
+      "hollywood-vulnerable-to-disruption-because-consumer-adoption-barriers-are-zero-while-high-end-market-is-stagnant.md:stripped_wiki_link:purpose-built-full-stack-systems-outcompete-acquisition-base",
+      "hollywood-vulnerable-to-disruption-because-consumer-adoption-barriers-are-zero-while-high-end-market-is-stagnant.md:stripped_wiki_link:two-phase-disruption-where-distribution-moats-fall-first-and",
+      "social-video-already-disrupting-hollywood-at-low-end-with-ai-tools-accelerating-upmarket-movement.md:set_created:2026-03-19",
+      "social-video-already-disrupting-hollywood-at-low-end-with-ai-tools-accelerating-upmarket-movement.md:stripped_wiki_link:disruptors-redefine-quality-rather-than-competing-on-the-inc",
+      "social-video-already-disrupting-hollywood-at-low-end-with-ai-tools-accelerating-upmarket-movement.md:stripped_wiki_link:two-phase-disruption-where-distribution-moats-fall-first-and"
+    ],
+    "rejections": [
+      "five-factors-determine-disruption-speed-and-extent.md:missing_attribution_extractor",
+      "hollywood-vulnerable-to-disruption-because-consumer-adoption-barriers-are-zero-while-high-end-market-is-stagnant.md:missing_attribution_extractor",
+      "social-video-already-disrupting-hollywood-at-low-end-with-ai-tools-accelerating-upmarket-movement.md:missing_attribution_extractor"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-19"
+}
