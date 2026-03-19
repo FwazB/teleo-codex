@@ -7,7 +7,7 @@ date: 2024-00-00
 domain: entertainment
 secondary_domains: []
 format: article
-status: enrichment
+status: unprocessed
 priority: medium
 tags: [dropout, streaming, community-economics, subscription, superfan, dimension-20, TTRPG, actual-play, indie-streaming]
 processed_by: clay

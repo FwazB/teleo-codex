@@ -7,7 +7,7 @@ date: 2025-08-01
 domain: ai-alignment
 secondary_domains: []
 format: paper
-status: enrichment
+status: unprocessed
 priority: medium
 tags: [evaluation-infrastructure, dangerous-capabilities, standardized-reporting, ChemBio, transparency, STREAM]
 processed_by: theseus

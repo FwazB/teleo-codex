@@ -7,7 +7,7 @@ date_published: "2025-06-02"
 date_archived: "2025-06-02"
 archived_by: "clay"
 domain: "entertainment"
-status: "processed"
+status: unprocessed
 claims_extracted:
   - "progressive validation through community building reduces development risk by proving audience demand before production investment"
   - "traditional media buyers now seek content with pre-existing community engagement data as risk mitigation"

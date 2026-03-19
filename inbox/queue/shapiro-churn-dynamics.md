@@ -7,7 +7,7 @@ date_published: "2023-05-01"
 date_archived: "2025-04-23"
 archived_by: "clay"
 domain: "entertainment"
-status: "processed"
+status: unprocessed
 claims_extracted:
   - "streaming churn may be permanently uneconomic because maintenance marketing consumes up to half of average revenue per user"
 ---

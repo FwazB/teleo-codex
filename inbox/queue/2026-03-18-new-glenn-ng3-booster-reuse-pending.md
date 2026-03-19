@@ -7,7 +7,7 @@ date: 2026-03-18
 domain: space-development
 secondary_domains: []
 format: news
-status: enrichment
+status: unprocessed
 priority: medium
 tags: [blue-origin, new-glenn, reusability, booster-reuse, competitive-landscape, launch-cadence]
 processed_by: astra

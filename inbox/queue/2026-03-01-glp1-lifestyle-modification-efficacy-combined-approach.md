@@ -7,7 +7,7 @@ date: 2026-03-01
 domain: health
 secondary_domains: []
 format: review
-status: enrichment
+status: unprocessed
 priority: high
 tags: [glp-1, lifestyle-modification, exercise, sarcopenia, muscle-preservation, adherence, weight-regain, obesity]
 processed_by: vida

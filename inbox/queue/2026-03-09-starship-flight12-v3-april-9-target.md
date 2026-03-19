@@ -7,7 +7,7 @@ date: 2026-03-09
 domain: space-development
 secondary_domains: []
 format: article
-status: enrichment
+status: unprocessed
 priority: high
 tags: [starship, spacex, starship-v3, raptor-3, launch-economics, keystone-variable, flight-12]
 processed_by: astra

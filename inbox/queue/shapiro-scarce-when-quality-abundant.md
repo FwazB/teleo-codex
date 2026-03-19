@@ -7,7 +7,7 @@ date_published: "2023-10-01"
 date_archived: "2025-04-23"
 archived_by: "clay"
 domain: "entertainment"
-status: "processed"
+status: unprocessed
 claims_extracted:
   - "consumer definition of quality is fluid and revealed through preference not fixed by production value"
   - "fanchise management is a stack of increasing fan engagement from content extensions through co-creation and co-ownership"

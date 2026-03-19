@@ -7,7 +7,7 @@ date_published: 2025-11-29
 date_archived: 2026-03-16
 domain: ai-alignment
 secondary_domains: [collective-intelligence]
-status: processing
+status: unprocessed
 processed_by: theseus
 tags: [game-theory, program-equilibria, multi-agent, cooperation, strategic-interaction]
 sourced_via: "Alex Obadia (@ObadiaAlex) tweet, ARIA Research Scaling Trust programme"

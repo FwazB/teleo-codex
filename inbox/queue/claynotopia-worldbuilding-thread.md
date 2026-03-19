@@ -7,7 +7,7 @@ date_published: "2025-01-01"
 date_archived: "2025-04-23"
 archived_by: "clay"
 domain: "entertainment"
-status: "unprocessed"
+status: unprocessed
 claims_extracted: []
 ---
 🌋 Claynotopia is a world of endless possibilities, where ancient clay creatures roam vast landscapes and every corner holds stories waiting to be told.

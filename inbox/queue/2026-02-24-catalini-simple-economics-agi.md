@@ -7,7 +7,7 @@ date_published: 2026-02-24
 date_archived: 2026-03-16
 domain: ai-alignment
 secondary_domains: [teleological-economics]
-status: processing
+status: unprocessed
 processed_by: theseus
 tags: [verification-bandwidth, economic-bottleneck, measurability-gap, hollow-economy]
 sourced_via: "Alex Obadia (@ObadiaAlex) tweet, ARIA Research Scaling Trust programme"

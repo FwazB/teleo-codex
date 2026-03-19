@@ -7,7 +7,7 @@ date: 2025-06-01
 domain: health
 secondary_domains: [internet-finance]
 format: paper
-status: enrichment
+status: unprocessed
 priority: high
 tags: [glp-1, semaglutide, medicare, cost-effectiveness, cardiovascular, CKD, MASH]
 processed_by: vida

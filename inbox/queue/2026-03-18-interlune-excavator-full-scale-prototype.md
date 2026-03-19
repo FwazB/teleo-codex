@@ -7,7 +7,7 @@ date: 2026-03-18
 domain: space-development
 secondary_domains: []
 format: press-release
-status: enrichment
+status: unprocessed
 priority: high
 tags: [lunar-isru, helium-3, interlune, excavation, space-manufacturing, lunar-resources]
 flagged_for_rio: ["First lunar resource company to demonstrate full-scale hardware — investment/valuation milestone"]

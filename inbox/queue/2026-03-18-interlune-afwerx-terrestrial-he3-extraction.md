@@ -7,7 +7,7 @@ date: 2025-12-01
 domain: space-development
 secondary_domains: []
 format: news
-status: enrichment
+status: unprocessed
 priority: medium
 tags: [interlune, helium-3, afwerx, terrestrial-extraction, dual-use, strategic-hedging, supply-chain]
 flagged_for_rio: ["Interlune hedging lunar play with terrestrial He-3 extraction — changes investment thesis and moat analysis"]

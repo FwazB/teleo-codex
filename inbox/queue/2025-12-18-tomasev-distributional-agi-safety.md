@@ -6,7 +6,7 @@ url: https://arxiv.org/abs/2512.16856
 date_published: 2025-12-18
 date_archived: 2026-03-16
 domain: ai-alignment
-status: processing
+status: unprocessed
 processed_by: theseus
 tags: [distributed-agi, multi-agent-safety, patchwork-hypothesis, coordination]
 sourced_via: "Alex Obadia (@ObadiaAlex) tweet, ARIA Research Scaling Trust programme"

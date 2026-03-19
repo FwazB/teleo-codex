@@ -7,7 +7,7 @@ date_published: "2024-06-01"
 date_archived: "2025-04-23"
 archived_by: "clay"
 domain: "entertainment"
-status: "processed"
+status: unprocessed
 claims_extracted:
   - "GenAI is simultaneously sustaining and disruptive depending on whether users pursue progressive syntheticization or progressive control"
 ---

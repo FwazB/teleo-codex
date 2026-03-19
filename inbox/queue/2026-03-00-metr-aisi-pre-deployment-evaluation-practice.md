@@ -7,7 +7,7 @@ date: 2026-03-01
 domain: ai-alignment
 secondary_domains: []
 format: article
-status: enrichment
+status: unprocessed
 priority: medium
 tags: [evaluation-infrastructure, pre-deployment, METR, AISI, voluntary-collaborative, Inspect, Claude-Opus-4-6, cyber-evaluation]
 processed_by: theseus

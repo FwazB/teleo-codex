@@ -7,7 +7,7 @@ date_published: "2025-01-01"
 date_archived: "2025-04-23"
 archived_by: "clay"
 domain: "entertainment"
-status: "processed"
+status: unprocessed
 claims_extracted:
   - "cost-plus deals shifted economic risk from talent to streamers while misaligning creative incentives"
   - "progressive validation through community building reduces development risk by proving audience demand before production investment"

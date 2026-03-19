@@ -7,7 +7,7 @@ date: 2026-02-26
 domain: internet-finance
 secondary_domains: []
 format: article
-status: enrichment
+status: unprocessed
 priority: high
 tags: [futarchy, metadao, manipulation-resistance, governance-failure, liquidation, implicit-put-option, fairscale, case-study, early-stage]
 processed_by: rio

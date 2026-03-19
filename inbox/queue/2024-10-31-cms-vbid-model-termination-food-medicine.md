@@ -7,7 +7,7 @@ date: 2024-10-31
 domain: health
 secondary_domains: [internet-finance]
 format: announcement
-status: enrichment
+status: unprocessed
 priority: high
 tags: [vbid, cms, medicare-advantage, food-as-medicine, payment-policy, supplemental-benefits, ssbci]
 flagged_for_rio: ["CMS VBID termination is a major payment model policy shift — intersects with Rio's VBC and MA economics analysis"]

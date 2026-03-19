@@ -7,7 +7,7 @@ date_published: "2023-08-01"
 date_archived: "2025-04-23"
 archived_by: "clay"
 domain: "entertainment"
-status: "processed"
+status: unprocessed
 claims_extracted:
   - "entertainment IP should be treated as a multi-sided platform that enables fan creation rather than a unidirectional broadcast asset"
 ---

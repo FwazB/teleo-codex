@@ -7,7 +7,7 @@ date_published: "2025-05-22"
 date_archived: "2025-05-22"
 archived_by: "clay"
 domain: "entertainment"
-status: "unprocessed"
+status: unprocessed
 claims_extracted: []
 ---
 # Popkins Mint Announcement

@@ -7,7 +7,7 @@ date: 2026-02-00
 domain: internet-finance
 secondary_domains: []
 format: essay
-status: enrichment
+status: unprocessed
 priority: high
 triage_tag: claim
 tags: [prediction-markets, gambling, regulation, CFTC, gaming, counter-argument, CEA]

@@ -7,7 +7,7 @@ date: 2015-00-00
 domain: entertainment
 secondary_domains: [grand-strategy]
 format: article
-status: enrichment
+status: unprocessed
 priority: high
 tags: [fiction-to-reality-pipeline, survivorship-bias, star-trek, cell-phone, martin-cooper, disconfirmation, narrative-infrastructure, causation-vs-correlation]
 flagged_for_leo: ["The most-cited example of the fiction-to-reality pipeline is partially mythological — the narrative about narrative infrastructure was constructed post-hoc. This challenges the causal direction of Belief 1 and 2 across multiple domains."]

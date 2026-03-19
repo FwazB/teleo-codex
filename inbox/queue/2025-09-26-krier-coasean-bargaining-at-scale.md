@@ -7,7 +7,7 @@ date_published: 2025-09-26
 date_archived: 2026-03-16
 domain: ai-alignment
 secondary_domains: [collective-intelligence, teleological-economics]
-status: processing
+status: unprocessed
 processed_by: theseus
 tags: [coase-theorem, transaction-costs, agent-governance, decentralization, coordination]
 sourced_via: "Alex Obadia (@ObadiaAlex) tweet, ARIA Research Scaling Trust programme"

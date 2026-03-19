@@ -7,7 +7,7 @@ date_published: "2023-01-01"
 date_archived: "2025-04-23"
 archived_by: "clay"
 domain: "entertainment"
-status: "processed"
+status: unprocessed
 claims_extracted:
   - "media disruption follows two sequential phases as distribution moats fall first and creation moats fall second"
 ---

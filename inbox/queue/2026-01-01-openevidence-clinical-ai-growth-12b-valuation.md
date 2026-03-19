@@ -7,7 +7,7 @@ date: 2026-01-01
 domain: health
 secondary_domains: [ai-alignment]
 format: company-announcement
-status: enrichment
+status: unprocessed
 priority: medium
 tags: [openevidence, clinical-ai, decision-support, physician-adoption, clinical-decision-support, health-ai, trust]
 processed_by: vida

@@ -7,7 +7,7 @@ date: 2026-03-09
 domain: space-development
 secondary_domains: []
 format: news
-status: enrichment
+status: unprocessed
 priority: high
 tags: [starship, spacex, raptor3, v3, launch-cost, keystone-variable, capability-gap]
 processed_by: astra

@@ -7,7 +7,7 @@ date_published: "2023-09-01"
 date_archived: "2025-04-23"
 archived_by: "clay"
 domain: "entertainment"
-status: "processed"
+status: unprocessed
 claims_extracted:
   - "GenAI adoption in entertainment will be gated by consumer acceptance not technology capability"
   - "non-ATL production costs will converge with the cost of compute as AI replaces labor across the production chain"

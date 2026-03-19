@@ -7,7 +7,7 @@ date: 2026-03-15
 domain: internet-finance
 secondary_domains: []
 format: article
-status: enrichment
+status: unprocessed
 priority: medium
 tags: [metadao, ICO, p2p, ownership-coins, futarchy, valuation, governance, filter-mechanism]
 processed_by: rio

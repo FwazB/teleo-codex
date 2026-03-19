@@ -7,7 +7,7 @@ date_published: "2023-06-01"
 date_archived: "2025-04-23"
 archived_by: "clay"
 domain: "entertainment"
-status: "processed"
+status: unprocessed
 claims_extracted:
   - "creator and corporate media economies are zero-sum because total media time is stagnant and every marginal hour shifts between them"
 ---

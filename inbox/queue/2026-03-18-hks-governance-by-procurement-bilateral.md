@@ -7,7 +7,7 @@ date: 2026-03-18
 domain: ai-alignment
 secondary_domains: []
 format: article
-status: enrichment
+status: unprocessed
 priority: high
 tags: [governance, procurement, bilateral-negotiation, international-coordination, anthropic, DoD, correction-failure, transparency]
 processed_by: theseus

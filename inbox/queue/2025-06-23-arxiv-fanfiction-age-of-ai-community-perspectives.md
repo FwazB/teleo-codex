@@ -7,7 +7,7 @@ date: 2025-06-23
 domain: entertainment
 secondary_domains: [ai-alignment]
 format: article
-status: enrichment
+status: unprocessed
 priority: high
 tags: [fanfiction, AI-resistance, authenticity, community-values, writers-vs-readers, stake-holding, qualitative-study]
 flagged_for_theseus: ["Writers who CREATE resist AI more than people who only CONSUME — stake-holding drives skepticism, relevant to AI adoption dynamics in creative communities"]

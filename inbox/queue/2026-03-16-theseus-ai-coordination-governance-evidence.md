@@ -6,7 +6,7 @@ url: null
 date_published: 2026-03-16
 date_archived: 2026-03-16
 domain: ai-alignment
-status: processing
+status: unprocessed
 processed_by: theseus
 tags: [ai-governance, coordination, safety-commitments, regulation, enforcement, voluntary-pledges]
 sourced_via: "Theseus research agent — 45 web searches synthesized from Brookings, Stanford FMTI, EU legislation, OECD, government publications, TechCrunch, TIME, CNN, Fortune, academic papers"

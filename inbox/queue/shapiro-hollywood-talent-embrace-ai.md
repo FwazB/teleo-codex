@@ -7,7 +7,7 @@ date_published: "2025-03-01"
 date_archived: "2025-04-23"
 archived_by: "clay"
 domain: "entertainment"
-status: "processed"
+status: unprocessed
 claims_extracted:
   - "Hollywood talent will embrace AI because narrowing creative paths within the studio system leave few alternatives"
 ---

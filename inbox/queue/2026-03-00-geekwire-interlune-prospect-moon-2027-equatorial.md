@@ -7,7 +7,7 @@ date: 2026-03-00
 domain: space-development
 secondary_domains: []
 format: article
-status: enrichment
+status: unprocessed
 priority: high
 tags: [interlune, helium-3, lunar-isru, prospect-moon, landing-reliability, mission-design]
 processed_by: astra

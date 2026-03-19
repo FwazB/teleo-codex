@@ -7,7 +7,7 @@ date: 2026-01-13
 domain: health
 secondary_domains: [internet-finance]
 format: report
-status: enrichment
+status: unprocessed
 priority: high
 tags: [glp-1, employer-costs, cancer-risk, cardiovascular, cost-offset, real-world-evidence]
 processed_by: vida

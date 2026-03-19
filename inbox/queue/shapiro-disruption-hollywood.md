@@ -7,7 +7,7 @@ date_published: "2023-07-05"
 date_archived: "2025-04-23"
 archived_by: "clay"
 domain: "entertainment"
-status: "processed"
+status: unprocessed
 claims_extracted:
   - "five factors determine the speed and extent of disruption including quality definition change and ease of incumbent replication"
 ---

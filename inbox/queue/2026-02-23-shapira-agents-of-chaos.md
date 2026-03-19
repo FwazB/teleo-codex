@@ -6,7 +6,7 @@ url: https://arxiv.org/abs/2602.20021
 date_published: 2026-02-23
 date_archived: 2026-03-16
 domain: ai-alignment
-status: processing
+status: unprocessed
 processed_by: theseus
 tags: [multi-agent-safety, red-teaming, autonomous-agents, emergent-vulnerabilities]
 sourced_via: "Alex Obadia (@ObadiaAlex) tweet, ARIA Research Scaling Trust programme"

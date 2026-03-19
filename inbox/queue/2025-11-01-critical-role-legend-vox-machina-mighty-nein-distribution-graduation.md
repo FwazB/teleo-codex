@@ -7,7 +7,7 @@ date: 2025-11-01
 domain: entertainment
 secondary_domains: []
 format: article
-status: enrichment
+status: unprocessed
 priority: medium
 tags: [critical-role, TTRPG, actual-play, distribution-graduation, amazon-prime, animation, community-IP, legend-of-vox-machina, mighty-nein]
 processed_by: clay

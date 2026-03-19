@@ -7,7 +7,7 @@ date: 2026-03-19
 domain: health
 secondary_domains: [ai-alignment, grand-strategy]
 format: synthesis
-status: enrichment
+status: unprocessed
 priority: high
 tags: [ai-biology-acceleration, healthspan-constraint, belief-disconfirmation, social-determinants, verification-bandwidth, civilizational-health]
 flagged_for_leo: ["This synthesis directly addresses whether healthspan is civilization's binding constraint in the AI era — Leo's civilizational framework needs to incorporate this compositional shift"]

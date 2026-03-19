@@ -7,7 +7,7 @@ date_published: 2026-02-28
 date_archived: 2026-03-16
 domain: ai-alignment
 secondary_domains: [teleological-economics]
-status: processing
+status: unprocessed
 processed_by: theseus
 tags: [formal-verification, lean, ai-generated-code, proof-verification, trust-infrastructure]
 sourced_via: "Alex Obadia (@ObadiaAlex) tweet, ARIA Research Scaling Trust programme"

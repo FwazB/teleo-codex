@@ -7,7 +7,7 @@ date_published: "2023-03-01"
 date_archived: "2025-04-23"
 archived_by: "clay"
 domain: "entertainment"
-status: "processed"
+status: unprocessed
 claims_extracted:
   - "information cascades create power law distributions in culture because consumers use popularity as a quality signal when choice is overwhelming"
 ---

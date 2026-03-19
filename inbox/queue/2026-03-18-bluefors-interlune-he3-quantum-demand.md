@@ -7,7 +7,7 @@ date: 2025-09-17
 domain: space-development
 secondary_domains: [ai-alignment]
 format: press-release
-status: enrichment
+status: unprocessed
 priority: high
 tags: [helium-3, quantum-computing, demand-signal, interlune, bluefors, lunar-resources, commercial-contracts]
 flagged_for_rio: ["First private-sector anchor buyer for a space-extracted resource — capital formation implications and contract structure analysis needed"]

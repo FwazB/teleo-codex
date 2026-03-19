@@ -7,7 +7,7 @@ date: 2025-05-16
 domain: entertainment
 secondary_domains: []
 format: article
-status: enrichment
+status: unprocessed
 priority: medium
 tags: [pudgy-penguins, lil-pudgys, thesoul-publishing, community-ip, production-partnership, narrative-quality, animated-series, launch-data]
 processed_by: clay
