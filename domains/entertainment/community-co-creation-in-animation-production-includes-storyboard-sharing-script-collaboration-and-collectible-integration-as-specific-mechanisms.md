@@ -57,6 +57,12 @@ Claynosaurz adds three specific mechanisms to the co-creation toolkit: (1) IP bi
 
 Pudgy Penguins' Lil Pudgys production included none of the co-creation mechanisms (storyboard sharing, script collaboration) despite being community-owned IP. The 200+ episode series was produced through a partnership with TheSoul Publishing with no documented community input into narrative decisions, character development, or story arcs. This reveals that co-creation mechanisms are not inherent to community-owned IP but require deliberate governance design.
 
+
+### Additional Evidence (challenge)
+*Source: [[2025-02-01-animation-magazine-lil-pudgys-launch-thesoul]] | Added: 2026-03-19*
+
+Pudgy Penguins' Lil Pudgys production reveals the absence of co-creation mechanisms as a deliberate choice. Despite being community-owned IP with 2M+ Instagram followers and strong retail presence, the production partnership with TheSoul Publishing included no documented community input on story direction, character voices, or narrative arcs. The self-financed structure gave Pudgy Penguins full creative control, yet they chose not to implement storyboard sharing, script collaboration, or other co-creation mechanisms. This suggests co-creation is not a natural evolution of community-owned IP but requires intentional governance design.
+
 ---
 
 Relevant Notes:

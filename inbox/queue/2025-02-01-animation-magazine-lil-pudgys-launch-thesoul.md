@@ -7,11 +7,15 @@ date: 2025-02-01
 domain: entertainment
 secondary_domains: [internet-finance]
 format: article
-status: unprocessed
+status: enrichment
 priority: high
 tags: [pudgy-penguins, lil-pudgys, thesoul-publishing, animated-series, community-ip, youtube, narrative-quality]
 processed_by: clay
 processed_date: 2026-03-18
+enrichments_applied: ["community-co-creation-in-animation-production-includes-storyboard-sharing-script-collaboration-and-collectible-integration-as-specific-mechanisms.md", "content-serving-commercial-functions-can-simultaneously-serve-meaning-functions-when-revenue-model-rewards-relationship-depth.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
+processed_by: clay
+processed_date: 2026-03-19
 enrichments_applied: ["community-co-creation-in-animation-production-includes-storyboard-sharing-script-collaboration-and-collectible-integration-as-specific-mechanisms.md", "content-serving-commercial-functions-can-simultaneously-serve-meaning-functions-when-revenue-model-rewards-relationship-depth.md"]
 extraction_model: "anthropic/claude-sonnet-4.5"
 ---
@@ -85,3 +89,16 @@ EXTRACTION HINT: The extractor should focus on what the ABSENCE of community gov
 - Premiere scheduled for Spring 2025
 - Pudgy Penguins metrics at launch: 2M+ Instagram followers, 500K+ TikTok followers, 41 billion Giphy views, $10M+ retail toy sales
 - DappRadar reported episodes garnering 'millions of views' with 300B+ cumulative social/digital views across brand by early 2026
+
+
+## Key Facts
+- Lil Pudgys series features four penguin roommates: Atlas, Eureka, Snofia, Springer
+- Setting: UnderBerg, a hidden world inside an iceberg
+- Format: ~5-minute episodes, 200+ episodes totaling 1,000+ minutes
+- Release cadence: 2 new episodes per week after premiere
+- Distribution: Exclusive to Pudgy Penguins YouTube channel (13,000 subscribers at launch)
+- Premiere: Spring 2025
+- Production: Self-financed by Pudgy Penguins (not a licensing deal)
+- TheSoul Publishing: 2 billion+ social media followers, known for 5-Minute Crafts
+- Pudgy Penguins metrics at launch: 2M+ Instagram, 500K+ TikTok, 41B Giphy views, $10M+ retail toy sales
+- DappRadar (June 2025): Episodes garnering 'millions of views', 300B+ cumulative social/digital views across brand by early 2026
