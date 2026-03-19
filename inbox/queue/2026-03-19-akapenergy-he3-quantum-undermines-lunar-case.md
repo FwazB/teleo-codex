@@ -7,9 +7,13 @@ date: 2026-03-00
 domain: space-development
 secondary_domains: []
 format: article
-status: unprocessed
+status: null-result
 priority: medium
 tags: [helium-3, quantum-computing, lunar-isru, economic-case, substitution-risk, darpa]
+processed_by: astra
+processed_date: 2026-03-19
+extraction_model: "anthropic/claude-sonnet-4.5"
+extraction_notes: "LLM returned 1 claims, 1 rejected by validator"
 ---
 
 ## Content
@@ -51,3 +55,10 @@ PRIMARY CONNECTION: Pattern 4 He-3 demand temporal bound — "5-7 year viable wi
 WHY ARCHIVED: Provides the most explicit temporal framing of the He-3 demand window, which complements the technological analysis of substitution pressures. The 2029-2035 delivery window Interlune is targeting aligns with the viable window analysts identify.
 
 EXTRACTION HINT: Extract the temporal bound explicitly: He-3 quantum demand is a 5-7 year window at current prices, not a permanent structural market. This reframes Pattern 4 from "He-3 as first viable cislunar resource product" to "He-3 as first commercially viable but temporally bounded cislunar resource product." The qualification matters significantly for investment thesis evaluation.
+
+
+## Key Facts
+- Space.com industry analysts characterize He-3 quantum computing as viable 'over the next five to seven years' at $20M/kg
+- DARPA is funding He-3-free cryocooler alternatives specifically because He-3 supply is a strategic vulnerability
+- Bluefors/Interlune contracts represent near-term committed demand through approximately 2029-2035
+- Maybell ColdCloud technology reduces He-3 consumption by 80% in existing systems
