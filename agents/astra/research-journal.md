@@ -47,3 +47,31 @@ LunaGrid power gap identified: LunaGrid path (1kW 2026 → 10kW 2028 → 50kW la
 - New experimental belief forming: "Helium-3 extraction may precede water-for-propellant ISRU as the first commercially viable lunar surface industry not because the physics is easier, but because the demand structure is fundamentally different — terrestrial buyers at extraction-scale prices before in-space infrastructure exists."
 
 **Sources archived:** 8 sources — Interlune full-scale excavator prototype (with Vermeer), Moon Village Association power-mobility critique, Interlune core IP (non-thermal extraction), Bluefors/quantum demand signal, He-3 market pricing and supply scarcity, Astrobotic LunaGrid-Lite CDR, Griffin-1 July 2026 delay with Interlune camera payload, NG-3 booster reuse NET March status, Starship Flight 12 April targeting, Interlune AFWERX terrestrial extraction contract.
+
+## Session 2026-03-19
+**Question:** Is the helium-3 quantum computing demand signal robust against technological alternatives, or are concurrent He-3-free cooling technologies creating a demand substitution risk that limits the long-horizon commercial case?
+**Belief targeted:** Pattern 4 (He-3 as first viable cislunar resource product, "no terrestrial alternative at scale"). Indirectly targets Belief #1 (launch cost keystone) — if He-3 creates a pre-Starship cislunar resource market via a different entry point, the keystone framing gains nuance.
+**Disconfirmation result:** Significant partial disconfirmation of Pattern 4's durability. Three concurrent technology pressures found:
+1. **Substitution:** Kiutra (He-3-free ADR) already commercially deployed worldwide at research institutions. EuCo2Al9 China Nature paper (Feb 2026) — He-3-free ADR alloy with rare-earth advantages. DARPA issued *urgent* call for He-3-free cryocoolers (January 27, 2026).
+2. **Efficiency compression:** Maybell ColdCloud (March 13, 2026) — Interlune's own customer launching 80% per-qubit He-3 reduction. ZPC PSR — 95% He-3 volume reduction, deploying Spring 2026.
+3. **Temporal bound from industry analysts:** "$20M/kg viable for 5-7 years" for quantum computing He-3 demand — analysts already framing this as a time-limited window, not a structural market.
+
+Contracts for 2029-2035 look solid (Bluefors, Maybell, DOE, $500M+ total). The near-term demand case is NOT disconfirmed. But Pattern 4's "no terrestrial alternative at scale" premise is false — Kiutra is already deployed — and demand growth is likely slower than qubit scaling because efficiency improvements decouple per-qubit demand from qubit count.
+
+**Key finding:** Pattern 4 requires qualification: "He-3 demand is real and contracted for 2029-2035, but is temporally bounded — concurrent efficiency improvements (ColdCloud: 80% per qubit) and He-3-free alternatives (Kiutra commercial, DARPA program) create substitution risk that limits demand growth after 2035." The 5-7 year viable window framing is consistent with Interlune's delivery timeline, which is actually reassuring for the near-term case.
+
+New finding: **Interlune's Prospect Moon 2027 targets equatorial near-side, not south pole.** Trading He-3 concentration for landing reliability. This directly evidences Pattern 5 (landing reliability as independent bottleneck) — the extraction site selection is shaped by landing risk, not only resource economics.
+
+**Pattern update:**
+- Pattern 4 SIGNIFICANTLY QUALIFIED: He-3 demand is real but temporally bounded (2029-2035 window) with substitution and efficiency pressures converging on the horizon.
+- Pattern 5 REINFORCED: Interlune's equatorial near-side mission choice is direct engineering evidence of landing reliability shaping ISRU site selection.
+- Pattern 2 CONFIRMED again: Commercial stations — Haven-1 slipped to 2027 (again), Orbital Reef facing funding concerns.
+- Pattern 7 (NEW): He-3 demand substitution is geopolitically structured — DARPA seeks He-3-free to eliminate supply vulnerability; China develops He-3-free using rare-earth advantages to reduce US/Russia tritium dependence. Two independent geopolitical pressures both pointing at He-3 demand reduction.
+
+**Confidence shift:**
+- Pattern 4 (He-3 as first viable cislunar resource): WEAKENED in long-horizon framing. Near-term contracts look sound. Post-2035 structural demand uncertain.
+- Pattern 5 (landing reliability bottleneck): STRENGTHENED by Interlune's equatorial choice.
+- Belief #1 (launch cost keystone): UNCHANGED. He-3 economics are not primarily gated by launch cost — Falcon Heavy gets to lunar orbit already. Landing reliability and extraction technology are the independent gates for lunar surface resources.
+- "Water is keystone cislunar resource" claim: MAINTAINED for in-space operations. He-3 demand is for terrestrial buyers only, which makes it a different market segment.
+
+**Sources archived:** 8 sources — Maybell ColdCloud 80% per-qubit He-3 reduction; DARPA urgent He-3-free cryocooler call; EuCo2Al9 China Nature ADR alloy; Kiutra €13M commercial deployment; ZPC PSR Spring 2026; Interlune Prospect Moon 2027 equatorial target; AKA Penn Energy temporal bound analysis; Starship Flight 12 V3 April 9; Commercial stations Haven-1/Orbital Reef slippage; Interlune $5M SAFE and milestone gate structure.
