@@ -45,6 +45,12 @@ The largest and most-valued AI laboratory. OpenAI pioneered the transformer-base
 - **2026-02** — Raised $110B at $840B valuation, restructured to PBC
 - **2026** — IPO preparation underway
 
+- **2025-2026** — John Schulman departed for Thinking Machines Lab
+- **2026-03** — Reached $840B valuation, ~$25B annualized revenue
+- **2026-03** — 68% consumer market share, 27% enterprise LLM spend
+- **2026-03** — Released GPT-5/5.2/5.3
+- **2026-03** — Restructured to Public Benefit Corporation
+- **2026-03** — IPO expected H2 2026-2027
 ## Competitive Position
 Highest valuation and strongest consumer brand, but losing enterprise share to Anthropic. The Microsoft partnership (exclusive API hosting) provides distribution but also dependency. Key vulnerability: the enterprise coding market — where Anthropic's Claude Code dominates — may prove more valuable than consumer chat.
 
