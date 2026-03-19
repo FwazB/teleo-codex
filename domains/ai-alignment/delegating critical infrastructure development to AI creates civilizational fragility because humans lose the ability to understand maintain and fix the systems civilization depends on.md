@@ -25,6 +25,12 @@ The timeline concern is that this fragility accumulates gradually and invisibly.
 
 Catalini's framework shows this fragility emerges from economic incentives, not just technical capability. The Missing Junior Loop means no new experts are trained, while the Codifier's Curse means existing experts are incentivized to withhold knowledge. Together, these create a 'Hollow Economy' where infrastructure operates but nobody understands it—and this outcome is economically rational at the firm level even when catastrophic collectively.
 
+
+### Additional Evidence (extend)
+*Source: [[2026-02-24-catalini-simple-economics-agi]] | Added: 2026-03-19*
+
+Catalini et al. formalize this as the 'Hollow Economy' trajectory where the Measurability Gap (execution capability exceeding verification capacity) combines with the Missing Junior Loop (apprenticeship collapse) to create systems that operate beyond human comprehension. The paper frames this as an economic attractor state, not just a technical risk—competitive pressure makes unverified deployment rational even when civilizationally catastrophic.
+
 ---
 
 Relevant Notes:

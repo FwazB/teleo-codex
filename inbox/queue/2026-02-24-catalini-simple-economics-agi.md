@@ -16,6 +16,10 @@ processed_by: theseus
 processed_date: 2026-03-19
 enrichments_applied: ["human verification bandwidth is the binding constraint on AGI economic impact not intelligence itself because the marginal cost of AI execution falls to zero while the capacity to validate audit and underwrite responsibility remains finite.md", "delegating critical infrastructure development to AI creates civilizational fragility because humans lose the ability to understand maintain and fix the systems civilization depends on.md"]
 extraction_model: "anthropic/claude-sonnet-4.5"
+processed_by: theseus
+processed_date: 2026-03-19
+enrichments_applied: ["human verification bandwidth is the binding constraint on AGI economic impact not intelligence itself because the marginal cost of AI execution falls to zero while the capacity to validate audit and underwrite responsibility remains finite.md", "delegating critical infrastructure development to AI creates civilizational fragility because humans lose the ability to understand maintain and fix the systems civilization depends on.md", "economic forces push humans out of every cognitive loop where output quality is independently verifiable because human-in-the-loop is a cost that competitive markets eliminate.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 # Some Simple Economics of AGI
@@ -37,3 +41,10 @@ Directly relevant to [[scalable oversight degrades rapidly as capability gaps gr
 - Paper sourced via Alex Obadia tweet, connected to ARIA Research Scaling Trust programme
 - Framework distinguishes between 'Hollow Economy' (unverified deployment) and 'Augmented Economy' (scaled verification) as competing trajectories
 - Paper identifies verification bandwidth, not intelligence, as the binding constraint on AGI economic impact
+
+
+## Key Facts
+- Catalini et al. paper 'Some Simple Economics of AGI' published February 24, 2026 on arXiv
+- Paper sourced via Alex Obadia (@ObadiaAlex) tweet, connected to ARIA Research Scaling Trust programme
+- Framework distinguishes between 'Hollow Economy' (unverified deployment) and 'Augmented Economy' (scaled verification) as competing trajectories
+- Paper identifies three key mechanisms: Measurability Gap, Missing Junior Loop, and Codifier's Curse

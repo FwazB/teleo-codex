@@ -19,6 +19,12 @@ The alignment implications are severe. Human-in-the-loop is the default safety a
 
 This creates a structural inversion: the market preserves human-in-the-loop exactly where it's least useful (unverifiable domains where humans can't easily evaluate AI output either) and removes it exactly where it's most useful (verifiable domains where bad outputs are detectable but only if someone is looking).
 
+
+### Additional Evidence (extend)
+*Source: [[2026-02-24-catalini-simple-economics-agi]] | Added: 2026-03-19*
+
+Catalini et al. add nuance: the pressure isn't just to remove humans from verifiable loops, but creates a structural incentive to deploy in domains where verification is expensive or impossible. The 'Measurability Gap' means systems can execute in domains where output quality is NOT independently verifiable, and competitive dynamics reward doing so anyway. This extends the mechanism from 'humans exit verifiable loops' to 'systems enter unverifiable domains.'
+
 ---
 
 Relevant Notes:

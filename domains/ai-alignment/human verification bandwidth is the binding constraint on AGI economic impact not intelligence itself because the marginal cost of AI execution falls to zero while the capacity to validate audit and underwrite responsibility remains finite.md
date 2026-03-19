@@ -30,6 +30,12 @@ For the Teleo collective: our multi-agent review pipeline is explicitly a verifi
 
 Catalini et al. provide the full economic framework for why verification bandwidth is the constraint: they identify two competing cost curves (AI execution approaching zero vs. bounded human verification), two mechanisms that degrade verification over time (Missing Junior Loop and Codifier's Curse), and the economic incentive structure that makes unverified deployment rational at firm level. This extends the existing claim by showing not just that verification is the bottleneck, but WHY competitive markets systematically underinvest in it.
 
+
+### Additional Evidence (extend)
+*Source: [[2026-02-24-catalini-simple-economics-agi]] | Added: 2026-03-19*
+
+Catalini et al. provide the economic mechanism for WHY verification bandwidth becomes binding: competitive markets create structural pressure for 'unverified deployment' because verification is expensive while execution approaches zero cost. This generates what they term the 'Measurability Gap' and drives toward a 'Hollow Economy' trajectory where systems operate beyond human oversight. The paper identifies two compounding forces: the 'Missing Junior Loop' (apprenticeship collapse) and 'Codifier's Curse' (experts eliminating their own future employment).
+
 ---
 
 Relevant Notes:
