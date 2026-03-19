@@ -80,6 +80,7 @@ The futarchy governance protocol on Solana. Implements decision markets through 
 - **2026-03-08** — Ownership Radio #1 community call covering MetaDAO ecosystem, Futardio, and futarchy governance mechanisms
 - **2026-03-15** — Ownership Radio community call on ownership coins and new Futardio launches
 - **2026-02-15** — Pine Analytics documents absence of MetaDAO protocol-level response to FairScale implicit put option problem two months after January 2026 failure, with P2P.me launching March 26 using same governance structure
+- **2026-03-26** — [[metadao-p2p-me-ico]] Active: P2P.me ICO vote scheduled, testing futarchy quality filter on stretched valuation (182x gross profit multiple)
 ## Key Decisions
 | Date | Proposal | Proposer | Category | Outcome |
 |------|----------|----------|----------|---------|
