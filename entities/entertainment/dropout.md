@@ -26,6 +26,7 @@ Creator-owned streaming platform focused on comedy content. Reached 1M+ subscrib
 - **2025-10-01** — Crossed 1 million subscribers (31% YoY growth). Launched $129.99/year superfan tier in response to fan requests to support platform at higher price point.
 - **2025-10-01** — Crossed 1 million subscribers (31% YoY growth). Launched $129.99/year superfan tier in response to fan requests for higher-priced support option. Dimension 20 MSG live show sold out (January 2025). Brennan Lee Mulligan signed 3-year deal while simultaneously participating in Critical Role Campaign 4.
 - **2025-10-01** — Crossed 1 million subscribers with 31% YoY growth; launched $129.99/year superfan tier in response to fan requests to support platform
+- **2025-10-01** — Crossed 1 million subscribers (31% YoY growth); launched $129.99/year superfan tier originated by fan request
 ## Relationship to KB
 
 - [[creator-owned-streaming-infrastructure-has-reached-commercial-scale-with-430M-annual-creator-revenue-across-13M-subscribers]]
