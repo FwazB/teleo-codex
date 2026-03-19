@@ -205,3 +205,37 @@ NEW PATTERN:
 - Keystone belief B1: unchanged in direction, weakened slightly in magnitude of the "not being treated as such" claim
 
 **Cross-session pattern (7 sessions):** Active inference → alignment gap → constructive mechanisms → mechanism engineering → [gap] → overshoot mechanisms → correction mechanism failures. The progression through this entire arc: WHAT our architecture should be → WHERE the field is → HOW specific mechanisms work → BUT ALSO mechanisms fail → WHY they overshoot → HOW correction fails too. The emerging thesis: the problem is not that solutions don't exist — it's that the INFORMATION INFRASTRUCTURE to deploy solutions is missing. Third-party performance measurement is the gap. Next: what would that infrastructure look like, and who is building it?
+
+## Session 2026-03-19 (Third-Party AI Evaluation Infrastructure)
+
+**Question:** What third-party AI performance measurement infrastructure currently exists or is being proposed, and does its development pace suggest governance is keeping pace with capability advances?
+
+**Belief targeted:** B1 (keystone) — "AI alignment is the greatest outstanding problem for humanity and not being treated as such." Specific disconfirmation target: are governance mechanisms keeping pace with capability advances?
+
+**Disconfirmation result:** Partial disconfirmation — more sophisticated than expected. Third-party evaluation infrastructure is building faster than I credited: METR does actual pre-deployment evaluations (Claude Opus 4.6 sabotage review, March 2026), UK AISI has built open-source evaluation tools (Inspect, ControlArena) and tested 7 LLMs on cyber ranges. Brundage et al. (January 2026, 28+ authors from 27 orgs including GovAI, MIT, Stanford, Yale, Epoch AI) published the most comprehensive audit framework to date. BUT: (1) The most rigorous levels (AAL-3/4, "deception-resilient") are NOT technically feasible; (2) All evaluations are voluntary-collaborative — labs can decline; (3) NIST Executive Order was rescinded January 20, 2025, eliminating government-mandated framework; (4) Expert consensus (76 specialists) identifies third-party pre-deployment audits as top-3 priority, yet no mandatory requirement exists. B1 holds: the mechanisms being built are real but voluntary, collaborative, and scaling linearly against exponential capability growth.
+
+**Key finding:** The evaluation infrastructure field has had a phase transition from diagnosis to construction in 2025-2026. But the structural architecture is wrong: voluntary-collaborative (not independent), mandated by market incentives (not regulation), and the most important levels (deception-resilient AAL-3/4) are not yet technically achievable. The analogy to FDA clinical trial independence fails entirely — there is no requirement that evaluators be independent of the labs they evaluate.
+
+**Pattern update:**
+
+STRENGTHENED:
+- B1 (not being treated as such) — holds, but now more precisely characterized. The problem is not absence of evaluation infrastructure, but structural inadequacy: voluntary-collaborative evaluation cannot detect deception (AAL-3/4 infeasible), and no mandatory requirement exists.
+- "Voluntary safety commitments collapse under competitive pressure" — evaluation infrastructure has the same structural weakness. Labs that don't want evaluation simply don't invite evaluators.
+- "Technology advances exponentially but coordination mechanisms evolve linearly" — confirmed by capability trajectory (BRIDGE: 50% task horizon doubles every 6 months) against evaluation infrastructure (one framework proposal, one new standard at a time).
+
+COMPLICATED:
+- The "not being treated as such" framing is too simple. People ARE treating it seriously (Brundage et al. with 28 authors and Yoshua Bengio, 76 expert consensus study, METR and AISI doing real work). But the structural architecture of what's being built is inadequate — voluntary not mandatory, collaborative not independent. Better framing: "being treated with insufficient structural seriousness — the mechanisms being built are voluntary-collaborative when the problem requires independent-mandatory."
+
+NEW PATTERN:
+- **Technology-law gap in evaluation infrastructure**: Privacy-enhancing technologies can enable genuinely independent AI scrutiny without compromising IP (Beers & Toner, OpenMined deployments at Christchurch Call and AISI). The technical barrier is solved. The remaining gap is legal authority to require frontier AI labs to submit to independent evaluation. This is a specific, tractable policy intervention point.
+- **AISI renaming signal**: UK AI Safety Institute renamed to AI Security Institute in 2026. The only government-funded AI safety evaluation body is shifting mandate from existential risk to cybersecurity. This is a softer version of the DoD/Anthropic coordination-breaking dynamic — government infrastructure reorienting away from alignment-relevant evaluation.
+
+**Confidence shift:**
+- "Third-party evaluation infrastructure is absent" → REVISED: infrastructure exists but at AAL-1 (voluntary-collaborative ceiling). AAL-3/4 (deception-resilient) not feasible. Better framing: "evaluation exists but structurally limited to what labs cooperate with."
+- "Expert consensus on evaluation priorities" → NEW: 76 experts converge on third-party pre-deployment audits as top-3 priority. Strong signal about what's needed.
+- "Government as coordination-breaker" → EXTENDED: NIST EO rescission + AISI renaming = two independent signals of government infrastructure shifting away from alignment-relevant evaluation.
+- "Technology-law gap in independent evaluation" → NEW, likely: Beers & Toner show PET infrastructure works (deployed in 2 cases). Legal authority to mandate frontier AI labs to submit is the specific missing piece.
+
+**Sources archived:** 6 sources (4 high, 2 medium). Key: Brundage et al. AAL framework (arXiv:2601.11699), Kim et al. CMU assurance framework (arXiv:2601.22424), Uuk et al. 76-expert study (arXiv:2412.02145), Beers & Toner PET scrutiny (arXiv:2502.05219), STREAM standard (arXiv:2508.09853), METR/AISI practice synthesis.
+
+**Cross-session pattern (8 sessions):** Active inference → alignment gap → constructive mechanisms → mechanism engineering → [gap] → overshoot mechanisms → correction mechanism failures → evaluation infrastructure limits. The full arc: WHAT architecture → WHERE field is → HOW mechanisms work → BUT ALSO they fail → WHY they overshoot → HOW correction fails → WHAT the missing infrastructure looks like → WHERE the legal mandate gap is. Thesis now highly specific: the technical infrastructure for independent AI evaluation exists (PETs, METR, AISI tools); what's missing is legal mandate for independence (not voluntary-collaborative) and the technical feasibility of deception-resilient evaluation (AAL-3/4). Next: Does EU AI Act Article 43 create mandatory conformity assessment for frontier AI? Is there emerging legislative pathway to mandate independent evaluation?
