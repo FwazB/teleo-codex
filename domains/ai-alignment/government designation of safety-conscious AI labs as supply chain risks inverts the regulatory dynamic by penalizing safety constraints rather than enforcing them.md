@@ -29,12 +29,6 @@ This strengthens [[AI alignment is a coordination problem not a technical proble
 
 The 2026 DoD/Anthropic confrontation provides a concrete example: the Department of War threatened to blacklist Anthropic unless it removed safeguards against mass surveillance and autonomous weapons. Anthropic refused publicly, and the Pentagon retaliated. This is a direct instance of government functioning as an alignment-degrader rather than a correction mechanism, adding to competitive pressure rather than enforcing safety constraints.
 
-
-### Additional Evidence (confirm)
-*Source: [[2026-03-18-hks-governance-by-procurement-bilateral]] | Added: 2026-03-19*
-
-The Department of War (formerly Defense) threatened to blacklist Anthropic in 2026 unless it removed safeguards against mass surveillance and autonomous weapons. When Anthropic refused publicly, the Pentagon retaliated. This is a concrete instance of government functioning as alignment-degrader rather than correction mechanism—the government actively penalized safety constraints through supply chain designation threats.
-
 ---
 
 Relevant Notes:

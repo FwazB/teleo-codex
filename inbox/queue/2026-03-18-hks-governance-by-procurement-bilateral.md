@@ -11,10 +11,6 @@ status: enrichment
 priority: high
 tags: [governance, procurement, bilateral-negotiation, international-coordination, anthropic, DoD, correction-failure, transparency]
 processed_by: theseus
-processed_date: 2026-03-18
-enrichments_applied: ["government designation of safety-conscious AI labs as supply chain risks inverts the regulatory dynamic by penalizing safety constraints rather than enforcing them.md", "AI development is a critical juncture in institutional history where the mismatch between capabilities and governance creates a window for transformation.md"]
-extraction_model: "anthropic/claude-sonnet-4.5"
-processed_by: theseus
 processed_date: 2026-03-19
 enrichments_applied: ["government designation of safety-conscious AI labs as supply chain risks inverts the regulatory dynamic by penalizing safety constraints rather than enforcing them.md", "AI development is a critical juncture in institutional history where the mismatch between capabilities and governance creates a window for transformation.md", "voluntary safety pledges cannot survive competitive pressure because unilateral commitments are structurally punished when competitors advance without equivalent constraints.md"]
 extraction_model: "anthropic/claude-sonnet-4.5"
@@ -67,9 +63,3 @@ EXTRACTION HINT: Extract the bilateral negotiation claim with specific evidence.
 - Harvard Kennedy School Carr-Ryan Center for Human Rights published analysis on March 18, 2026 titled 'Governance by Procurement: How AI Rights Became a Bilateral Negotiation'
 - The article proposes multilateral corrections including: ITU technical standards, Global Digital Compact grounding AI governance in human rights law, ISO/IEC standards for AI management systems, and an international AI oversight body modeled after nuclear energy regulation
 - The Department of Defense was renamed to Department of War (formerly Defense) as of 2026
-
-
-## Key Facts
-- Harvard Kennedy School Carr-Ryan Center for Human Rights published 'Governance by Procurement: How AI Rights Became a Bilateral Negotiation' on March 18, 2026
-- The Department of Defense was renamed to Department of War as of 2026
-- HKS proposes multilateral corrections including ITU technical standards, Global Digital Compact, ISO/IEC standards for AI management systems, and international AI oversight body modeled after nuclear energy regulation

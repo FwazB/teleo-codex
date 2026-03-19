@@ -25,12 +25,6 @@ CFR fellow Michael Horowitz explicitly states that 'large-scale binding internat
 
 The HKS analysis shows the governance window is being used in a concerning direction: bilateral negotiations between governments and tech companies are becoming the de facto governance mechanism, operating without transparency or accountability. The mismatch is not creating space for better governance—it's creating space for opaque, power-asymmetric private contracts that bypass democratic processes entirely.
 
-
-### Additional Evidence (extend)
-*Source: [[2026-03-18-hks-governance-by-procurement-bilateral]] | Added: 2026-03-19*
-
-The governance window is being filled by bilateral government-tech negotiations rather than multilateral frameworks. HKS documents that 'the most consequential human rights questions in AI are being decided in bilateral negotiations between governments and technology companies' without transparency or accountability. This shows how the mismatch is being resolved—through ad hoc private contracts, not institutional transformation.
-
 ---
 
 Relevant Notes:
