@@ -1,0 +1,45 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "short-form-video-changes-quality-definition-by-deemphasizing-production-values.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    },
+    {
+      "filename": "virtual-production-with-real-time-rendering-can-reduce-hybrid-production-costs-by-30-40-percent.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    },
+    {
+      "filename": "web3-inverts-content-production-risk-by-building-community-first-then-developing-ip.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 3,
+    "kept": 0,
+    "fixed": 8,
+    "rejected": 3,
+    "fixes_applied": [
+      "short-form-video-changes-quality-definition-by-deemphasizing-production-values.md:set_created:2026-03-19",
+      "short-form-video-changes-quality-definition-by-deemphasizing-production-values.md:stripped_wiki_link:disruptors-redefine-quality-rather-than-competing-on-the-inc",
+      "short-form-video-changes-quality-definition-by-deemphasizing-production-values.md:stripped_wiki_link:two-phase-disruption-where-distribution-moats-fall-first-and",
+      "virtual-production-with-real-time-rendering-can-reduce-hybrid-production-costs-by-30-40-percent.md:set_created:2026-03-19",
+      "virtual-production-with-real-time-rendering-can-reduce-hybrid-production-costs-by-30-40-percent.md:stripped_wiki_link:two-phase-disruption-where-distribution-moats-fall-first-and",
+      "web3-inverts-content-production-risk-by-building-community-first-then-developing-ip.md:set_created:2026-03-19",
+      "web3-inverts-content-production-risk-by-building-community-first-then-developing-ip.md:stripped_wiki_link:community-ownership-accelerates-growth-through-aligned-evang",
+      "web3-inverts-content-production-risk-by-building-community-first-then-developing-ip.md:stripped_wiki_link:the-fanchise-engagement-ladder-from-content-to-co-ownership-"
+    ],
+    "rejections": [
+      "short-form-video-changes-quality-definition-by-deemphasizing-production-values.md:missing_attribution_extractor",
+      "virtual-production-with-real-time-rendering-can-reduce-hybrid-production-costs-by-30-40-percent.md:missing_attribution_extractor",
+      "web3-inverts-content-production-risk-by-building-community-first-then-developing-ip.md:missing_attribution_extractor"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-19"
+}
