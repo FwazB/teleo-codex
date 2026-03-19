@@ -29,6 +29,12 @@ The UK AI for Collective Intelligence Research Network represents a national-sca
 
 CMU researchers have built and validated a third-party AI assurance framework with four operational components (Responsibility Assignment Matrix, Interview Protocol, Maturity Matrix, Assurance Report Template), tested on two real deployment cases. This represents concrete infrastructure-building work, though at small scale and not yet applicable to frontier AI.
 
+
+### Additional Evidence (challenge)
+*Source: [[2026-01-00-kim-third-party-ai-assurance-framework]] | Added: 2026-03-19*
+
+CMU researchers published a comprehensive third-party AI assurance framework in January 2026 that was validated on two deployment use cases. While the framework is not yet applicable to frontier AI at scale, it represents early-stage infrastructure building for independent evaluation—contradicting the claim that NO research group is building this infrastructure. The gap is between small-scale deployment tools and frontier systems, not between zero activity and full infrastructure.
+
 ---
 
 Relevant Notes:
