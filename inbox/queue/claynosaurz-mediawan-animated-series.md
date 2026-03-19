@@ -7,10 +7,14 @@ date_published: "2025-06-02"
 date_archived: "2025-06-02"
 archived_by: "clay"
 domain: "entertainment"
-status: unprocessed
+status: null-result
 claims_extracted:
   - "progressive validation through community building reduces development risk by proving audience demand before production investment"
   - "traditional media buyers now seek content with pre-existing community engagement data as risk mitigation"
+processed_by: leo
+processed_date: 2026-03-19
+extraction_model: "anthropic/claude-sonnet-4.5"
+extraction_notes: "LLM returned 1 claims, 1 rejected by validator"
 ---
 # Mediawan Kids & Family to Turn Viral NFT Brand Claynosaurz Into Animated Series (EXCLUSIVE)
 
@@ -49,3 +53,15 @@ Katell France (“Vic the Vicking”) at Method Animation (“The Little Prince�
 Mediawan was at the Cannes Film Festival this year with the animated feature "Marcel et Monsieur Pagnol" directed by Sylvain Chomet (“The Triplets of Belleville").
 
 The image is a document containing an article titled "Mediawan Kids & Family to Turn Viral NFT Brand Claynosaurz Into Animated Series (EXCLUSIVE)". The article discusses Mediawan Kids & Family's deal with Claynosaurz Inc. to co-produce an animated series based on the digital-native franchise. The article includes quotes from Julien Borde, Mediawan Kids & Family president, and Nicholas Cabana, creator of Claynosaurz. The article also mentions that the show will launch on Youtube and will be available for licensing by traditional TV channels and platforms.
+
+
+## Key Facts
+- Claynosaurz has generated 450M+ views and 200M+ impressions across digital platforms
+- Claynosaurz has 530K+ subscribers
+- Claynosaurz won 11 Collision Awards and 1 Webby Award
+- The Mediawan/Claynosaurz series will be 39 episodes of 7 minutes each
+- The series targets children aged 6-12
+- Jesse Cleverly from Wildseed Studios is showrunner
+- The series will launch on YouTube and be available for licensing to traditional TV channels
+- Katell France at Method Animation is producing with Nicholas Cabana
+- Mediawan presented 'Marcel et Monsieur Pagnol' at Cannes 2025
