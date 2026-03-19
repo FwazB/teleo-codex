@@ -7,9 +7,13 @@ date: 2025-02-01
 domain: ai-alignment
 secondary_domains: []
 format: paper
-status: unprocessed
+status: null-result
 priority: high
 tags: [evaluation-infrastructure, privacy-enhancing-technologies, OpenMined, external-scrutiny, Christchurch-Call, AISI, deployed]
+processed_by: theseus
+processed_date: 2026-03-19
+extraction_model: "anthropic/claude-sonnet-4.5"
+extraction_notes: "LLM returned 1 claims, 1 rejected by validator"
 ---
 
 ## Content
@@ -53,3 +57,11 @@ PRIMARY CONNECTION: [[safe AI development requires building alignment mechanisms
 WHY ARCHIVED: Provides evidence that the technical barrier to independent AI evaluation is solvable. The key insight — technology ready, legal framework missing — precisely locates the bottleneck in evaluation infrastructure development.
 
 EXTRACTION HINT: Focus on the technology-law gap: PET infrastructure works (two deployments), but legal authority to require frontier AI labs to submit to independent evaluation doesn't exist. This is the specific intervention point.
+
+
+## Key Facts
+- Helen Toner was Director of Strategy at CISA
+- Helen Toner is at Georgetown
+- The Christchurch Call is a voluntary initiative
+- UK AI Safety Institute has conducted frontier model evaluations using PET infrastructure
+- The paper was published February 2025
