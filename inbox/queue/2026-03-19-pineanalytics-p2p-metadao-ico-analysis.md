@@ -44,8 +44,8 @@ Pine Analytics publishes detailed pre-launch analysis of P2P.me ahead of its Mar
 **What I expected but didn't find:** Any mention of governance design changes post-FairScale to address the implicit put option problem. The P2P.me governance structure appears identical to prior ICOs — no milestone locks, no dispute resolution triggers.
 
 **KB connections:**
-- [[MetaDAO empirical results show smaller participants gaining influence through futarchy]] — this ICO tests whether futarchy governance can correctly filter a stretched valuation
-- [[Legacy ICOs failed because team treasury control created extraction incentives that scaled with success]] — P2P.me structure (futarchy-controlled treasury) is designed to prevent this
+- MetaDAO empirical results show smaller participants gaining influence through futarchy — this ICO tests whether futarchy governance can correctly filter a stretched valuation
+- Legacy ICOs failed because team treasury control created extraction incentives that scaled with success — P2P.me structure (futarchy-controlled treasury) is designed to prevent this
 - [[MetaDAOs futarchy implementation shows limited trading volume in uncontested decisions]] — if consensus exists around P2P.me's stretched valuation, does engagement drop?
 
 **Extraction hints:**
@@ -56,6 +56,6 @@ Pine Analytics publishes detailed pre-launch analysis of P2P.me ahead of its Mar
 
 ## Curator Notes
 
-PRIMARY CONNECTION: [[MetaDAO empirical results show smaller participants gaining influence through futarchy]]
+PRIMARY CONNECTION: MetaDAO empirical results show smaller participants gaining influence through futarchy
 WHY ARCHIVED: Live test of futarchy governance quality after first ICO failure; tests whether community or analyst judgment dominates in a contested valuation case
 EXTRACTION HINT: Focus on whether the ICO passes/fails relative to Pine's valuation concerns — the outcome is the evidence, not just the pre-launch analysis. Schedule a follow-up after March 26.

@@ -46,18 +46,18 @@ Pine Analytics post-mortem analysis of the FairScale governance failure and prop
 **What I expected but didn't find:** Any quantitative analysis of how many MetaDAO ICOs had high-float structures (>40% liquid at TGE) that would be susceptible to the FairScale pattern. If P2P.me (50% liquid at TGE) is not unusual, the ecosystem has a systematic risk that's unaddressed.
 
 **KB connections:**
-- [[Futarchy solves trustless joint ownership not just better decision-making]] — DIRECTLY CHALLENGED: the "trustless" property only holds when ownership claims rest on on-chain-verifiable inputs. Off-chain revenue claims break the trustless property.
-- [[Decision markets make majority theft unprofitable through conditional token arbitrage]] — FairScale shows the mechanism inverts: liquidation proposals become theft-enabling rather than theft-preventing when information asymmetry favors the proposer and defenders can't rebuy above NAV
-- [[Redistribution proposals are futarchys hardest unsolved problem because they can increase measured welfare while reducing productive value creation]] — FairScale is a different category of failure from redistribution proposals, but the same underlying problem: mechanism cannot price in off-chain externalities
+- Futarchy solves trustless joint ownership not just better decision-making — DIRECTLY CHALLENGED: the "trustless" property only holds when ownership claims rest on on-chain-verifiable inputs. Off-chain revenue claims break the trustless property.
+- Decision markets make majority theft unprofitable through conditional token arbitrage — FairScale shows the mechanism inverts: liquidation proposals become theft-enabling rather than theft-preventing when information asymmetry favors the proposer and defenders can't rebuy above NAV
+- Redistribution proposals are futarchys hardest unsolved problem because they can increase measured welfare while reducing productive value creation — FairScale is a different category of failure from redistribution proposals, but the same underlying problem: mechanism cannot price in off-chain externalities
 
 **Extraction hints:**
 - Claim candidate: "Futarchy governance for early-stage businesses with off-chain revenue claims faces a structural off-chain trust gap because all proposed fixes (milestone verification, dispute resolution, contributor whitelisting) require trusted human judgment that the on-chain mechanism cannot replace"
-- Enrichment candidate: Update [[Futarchy solves trustless joint ownership not just better decision-making]] with scope qualifier: "the trustless property holds when ownership claims rest on on-chain-verifiable inputs; off-chain business fundamentals require trust assumptions that futarchy cannot eliminate"
+- Enrichment candidate: Update Futarchy solves trustless joint ownership not just better decision-making with scope qualifier: "the trustless property holds when ownership claims rest on on-chain-verifiable inputs; off-chain business fundamentals require trust assumptions that futarchy cannot eliminate"
 
 **Context:** Pine Analytics has been the most consistent MetaDAO analyst. Their FairScale analysis combines the mechanism design analysis (implicit put option) with the empirical post-mortem. Their conclusion that futarchy "functions well as price discovery but poorly as governance for early-stage businesses" is the clearest analyst statement of the scope boundary.
 
 ## Curator Notes
 
-PRIMARY CONNECTION: [[Futarchy solves trustless joint ownership not just better decision-making]]
+PRIMARY CONNECTION: Futarchy solves trustless joint ownership not just better decision-making
 WHY ARCHIVED: Pine's design fix analysis confirms the "all fixes require off-chain trust" finding from Session 4 and documents the absence of MetaDAO protocol response
 EXTRACTION HINT: Focus on the "all three solutions reintroduce off-chain trust" finding — this is the key structural insight, not the FairScale-specific narrative. The claim should generalize: futarchy's trustless property is conditional on input verifiability, not the mechanism itself.

@@ -42,18 +42,18 @@ Detailed explanation of MetaDAO's Futarchy AMM liquidity borrowing mechanism, so
 **What I expected but didn't find:** Specific data on governance market depth per proposal type. The mechanism design is documented, but the empirical liquidity distribution across proposal types (ICO governance vs. treasury spending vs. strategic decisions) is not.
 
 **KB connections:**
-- [[Futarchy is manipulation-resistant because attack attempts create profitable opportunities for defenders]] — NEEDS SCOPING: this holds only when spot liquidity is deep; for small-cap ICO tokens, the 50% borrowing mechanism provides thin governance markets where the FairScale implicit put option risk is live
+- Futarchy is manipulation-resistant because attack attempts create profitable opportunities for defenders — NEEDS SCOPING: this holds only when spot liquidity is deep; for small-cap ICO tokens, the 50% borrowing mechanism provides thin governance markets where the FairScale implicit put option risk is live
 - [[MetaDAOs futarchy implementation shows limited trading volume in uncontested decisions]] — the 50% borrowing mechanism confirms this: uncontested decisions = normal market depth; contested decisions = 50% pool borrowed, which may create liquidity fragmentation
-- [[Optimal governance requires mixing mechanisms because different decisions have different manipulation risk profiles]] — the "80 IQ" admission supports this claim: futarchy at small scale needs to be mixed with other mechanisms for complex decisions
+- Optimal governance requires mixing mechanisms because different decisions have different manipulation risk profiles — the "80 IQ" admission supports this claim: futarchy at small scale needs to be mixed with other mechanisms for complex decisions
 
 **Extraction hints:**
 - Claim candidate: "MetaDAO's liquidity borrowing mechanism creates a market-cap-dependent governance quality gradient where manipulation resistance scales with token spot liquidity, making futarchy most reliable for established protocols and least reliable for early-stage ICO tokens"
-- Enrichment candidate: Update [[Futarchy is manipulation-resistant because attack attempts create profitable opportunities for defenders]] with scope qualifier: "holds when spot liquidity is sufficient (governance market depth > attacker's capital); fails when 50% of spot liquidity provides insufficient depth for competitive arbitrage"
+- Enrichment candidate: Update Futarchy is manipulation-resistant because attack attempts create profitable opportunities for defenders with scope qualifier: "holds when spot liquidity is sufficient (governance market depth > attacker's capital); fails when 50% of spot liquidity provides insufficient depth for competitive arbitrage"
 
 **Context:** Kollan House is MetaDAO's founder/lead developer. His "80 IQ" framing is a deliberate self-scoping of the mechanism's current capability. This is intellectually honest and strengthens the claim that the manipulation resistance claim needs scoping — the mechanism's designer acknowledges it himself.
 
 ## Curator Notes
 
-PRIMARY CONNECTION: [[Futarchy is manipulation-resistant because attack attempts create profitable opportunities for defenders]]
+PRIMARY CONNECTION: Futarchy is manipulation-resistant because attack attempts create profitable opportunities for defenders
 WHY ARCHIVED: Provides the mechanism explanation for WHY manipulation resistance scales with market cap — the 50% borrowing design codifies the relationship
 EXTRACTION HINT: Focus on deriving the scope condition from the mechanism design — governance market depth = f(spot liquidity) = f(market cap). This gives a precise scope qualifier for the manipulation resistance claim.

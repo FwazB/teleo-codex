@@ -71,7 +71,7 @@ Cross-session memory. Review after 5+ sessions for cross-session patterns.
 ## Session 2026-03-18 (Session 4)
 **Question:** How does the March 17 SEC/CFTC joint token taxonomy interact with futarchy governance tokens — and does the FairScale governance failure expose structural vulnerabilities in MetaDAO's manipulation-resistance claim?
 
-**Belief targeted:** Belief #1 (markets beat votes for information aggregation), specifically the sub-claim [[Futarchy is manipulation-resistant because attack attempts create profitable opportunities for defenders]]. This is the mechanism claim that grounds the entire MetaDAO/Living Capital thesis.
+**Belief targeted:** Belief #1 (markets beat votes for information aggregation), specifically the sub-claim Futarchy is manipulation-resistant because attack attempts create profitable opportunities for defenders. This is the mechanism claim that grounds the entire MetaDAO/Living Capital thesis.
 
 **Disconfirmation result:** FOUND — FairScale (January 2026) is the clearest documented case of futarchy manipulation resistance failing in practice. Pine Analytics case study reveals: (1) revenue misrepresentation by team was not priced in pre-launch; (2) below-NAV token created risk-free arbitrage for liquidation proposer who earned ~300%; (3) believers couldn't counter without buying above NAV; (4) all proposed fixes require off-chain trust. This is a SCOPING disconfirmation, not a full refutation — the manipulation resistance claim holds in liquid markets with verifiable inputs, but inverts in illiquid markets with off-chain fundamentals.
 

@@ -37,6 +37,6 @@ Sessions are community calls, not protocol upgrade announcements.
 
 ## Curator Notes
 
-PRIMARY CONNECTION: [[MetaDAO empirical results show smaller participants gaining influence through futarchy]]
+PRIMARY CONNECTION: MetaDAO empirical results show smaller participants gaining influence through futarchy
 WHY ARCHIVED: Confirms community communication context in March 2026, absence of FairScale response discussion
 EXTRACTION HINT: Low priority. Use only as supporting context if extracting claims about MetaDAO's governance evolution post-FairScale.
