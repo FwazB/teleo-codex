@@ -7,8 +7,12 @@ date_published: "2025-01-01"
 date_archived: "2025-04-23"
 archived_by: "clay"
 domain: "entertainment"
-status: unprocessed
+status: null-result
 claims_extracted: []
+processed_by: leo
+processed_date: 2026-03-19
+extraction_model: "anthropic/claude-sonnet-4.5"
+extraction_notes: "LLM returned 0 claims, 0 rejected by validator"
 ---
 🌋 Claynotopia is a world of endless possibilities, where ancient clay creatures roam vast landscapes and every corner holds stories waiting to be told.
 
@@ -71,3 +75,11 @@ Clay's mission is clear: help make web3 the future of media and entertainment, w
 This is about building something unprecedented - an IP that's truly a platform for creativity. Where community stories expand our universe and the best ideas shape our future. I'm leading the way in creating an identity for my favorite Clayno, hoping to inspire others to build rich stories for theirs.
 
 15/ Follow @aiCLAYno to help build this future. He'll be explaining how you can contribute to his ongoing development and tell stories through his voice. This is just the beginning. Let's make Claynotopia bigger than any of us imagined. 🌋
+
+
+## Key Facts
+- Claynosaurz has four active subDAOs: The Crimson Clan (33 members), The Sandsparks, Sky Chicky DAO, and Apres Mount Lodge
+- Sky Taxis originated as community imagination about Dactyl transportation and evolved into canonical lore
+- Clay Living Agent was created by gifting a Midas Dactyl Ancient avatar
+- The project has an achievement system with social rewards
+- Clay character concept draws inspiration from Wan Shi Tong (Avatar) and Gwaihir (Middle-earth)
