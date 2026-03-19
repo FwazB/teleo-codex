@@ -16,6 +16,10 @@ tags:
 claims_extracted:
   - fitbyte-proposes-dual-demand-workout-to-earn-through-verified-activity-rewards-plus-paid-health-data-marketplace.md
   - fitbyte-chooses-metadao-futarchy-launch-for-structural-alignment-between-data-sovereignty-protocol-and-governance-sovereignty-mechanism.md
+processed_by: rio
+processed_date: 2026-03-19
+extraction_model: "anthropic/claude-sonnet-4.5"
+extraction_notes: "LLM returned 0 claims, 0 rejected by validator"
 ---
 
 # Summary
@@ -37,3 +41,10 @@ FitByte attempted to launch a workout-to-earn token via MetaDAO's futarchy mecha
 # Content
 
 [Full archived page content would go here - launch announcement, tokenomics explanation, governance rationale, final results showing $23 raised and refund status]
+
+## Key Facts
+- FitByte raised $23 against $500,000 target (0.0046% of goal)
+- FitByte launch occurred on 2026-02-26
+- All FitByte launch funds were refunded
+- FitByte proposed dual-demand tokenomics: workout rewards + health data marketplace
+- FitByte framed futarchy choice as alignment between data sovereignty and governance sovereignty
