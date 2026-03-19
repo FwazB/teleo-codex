@@ -7,9 +7,13 @@ date: 2024-12-01
 domain: ai-alignment
 secondary_domains: []
 format: paper
-status: unprocessed
+status: enrichment
 priority: high
 tags: [evaluation-infrastructure, third-party-audit, expert-consensus, systemic-risk, mitigation-prioritization]
+processed_by: theseus
+processed_date: 2026-03-19
+enrichments_applied: ["safe AI development requires building alignment mechanisms before scaling capability.md", "voluntary safety pledges cannot survive competitive pressure because unilateral commitments are structurally punished when competitors advance without equivalent constraints.md", "only binding regulation with enforcement teeth changes frontier AI lab behavior because every voluntary commitment has been eroded abandoned or made conditional on competitor behavior when commercially inconvenient.md", "AI transparency is declining not improving because Stanford FMTI scores dropped 17 points in one year while frontier labs dissolved safety teams and removed safety language from mission statements.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -51,3 +55,11 @@ PRIMARY CONNECTION: [[safe AI development requires building alignment mechanisms
 WHY ARCHIVED: Provides expert consensus evidence for the evaluation infrastructure gap. The convergence of 76 specialists from multiple risk domains on third-party audits as top-3 priority is the strongest available evidence that this is the right priority.
 
 EXTRACTION HINT: Focus on the top-3 mitigation list and the "external scrutiny, proactive evaluation and transparency" principle. These are the specific expert consensus claims worth extracting as evidence for why the current voluntary-collaborative model is insufficient.
+
+
+## Key Facts
+- Survey included 76 specialists across AI safety, critical infrastructure, democratic processes, CBRN risks, and discrimination/bias domains
+- 27 mitigation measures were evaluated through literature review
+- Top-3 mitigations had >60% agreement across all risk domains
+- Top-3 mitigations appeared in >40% of experts' preferred combinations
+- Paper is 78 pages and published December 2024
