@@ -45,11 +45,14 @@ The middleware claim argues AI's clinical value is as a translator between raw c
 - If middleware is essential: AI augments rather than replaces. The physician remains in the loop but at a different layer — interpreting AI-processed insights rather than raw data or AI recommendations.
 - If task-dependent: Both are right in their domain. The deployment model is: AI decides on pattern-recognition diagnostics, AI translates on continuous monitoring, physicians handle complex multi-factor clinical decisions. This would dissolve the divergence into scope.
 
+**Cross-domain note:** The mode of human involvement may be the determining variable. Real-time oversight of individual AI outputs (where humans de-skill) is structurally different from adversarial challenge of published AI claims (where humans bring orthogonal priors). The clinical degradation finding is a domain-specific instance of the general oversight degradation pattern, but it may not apply to adversarial review architectures like the Teleo collective's contributor model.
+
 ---
 
 Relevant Notes:
 - [[the physician role shifts from information processor to relationship manager as AI automates documentation triage and evidence synthesis]] — the role shift both claims point toward
 - [[medical LLM benchmark performance does not translate to clinical impact because physicians with and without AI access achieve similar diagnostic accuracy in randomized trials]] — additional evidence on the gap
+- [[scalable oversight degrades rapidly as capability gaps grow with debate achieving only 50 percent success at moderate gaps]] — general oversight degradation pattern that the clinical finding instantiates
 
 Topics:
 - [[_map]]
