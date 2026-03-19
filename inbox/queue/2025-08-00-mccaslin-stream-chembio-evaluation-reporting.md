@@ -7,9 +7,13 @@ date: 2025-08-01
 domain: ai-alignment
 secondary_domains: []
 format: paper
-status: unprocessed
+status: enrichment
 priority: medium
 tags: [evaluation-infrastructure, dangerous-capabilities, standardized-reporting, ChemBio, transparency, STREAM]
+processed_by: theseus
+processed_date: 2026-03-19
+enrichments_applied: ["AI lowers the expertise barrier for engineering biological weapons from PhD-level to amateur which makes bioterrorism the most proximate AI-enabled existential risk.md", "AI transparency is declining not improving because Stanford FMTI scores dropped 17 points in one year while frontier labs dissolved safety teams and removed safety language from mission statements.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -53,3 +57,11 @@ PRIMARY CONNECTION: [[AI lowers the expertise barrier for engineering biological
 WHY ARCHIVED: Provides evidence of emerging standardization for dangerous capability evaluation reporting. The multi-stakeholder process (government, academia, AI companies) signals potential for eventual adoption.
 
 EXTRACTION HINT: Focus on the disclosure gap: labs currently report their own dangerous capability evaluations without standardized format, preventing independent assessment of rigor.
+
+
+## Key Facts
+- STREAM (Standard for Transparently Reporting Evaluations in AI Model Reports) proposed August 2025
+- STREAM developed by 23 experts from government, civil society, academia, and frontier AI companies
+- STREAM includes 3-page reporting template and gold standard examples
+- Initial STREAM focus is chemical and biological (ChemBio) dangerous capability evaluations
+- STREAM has two stated purposes: practical guidance for AI developers and enabling third-party assessment of evaluation rigor
