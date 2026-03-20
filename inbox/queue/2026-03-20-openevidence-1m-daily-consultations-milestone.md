@@ -7,10 +7,14 @@ date: 2026-03-10
 domain: health
 secondary_domains: [ai-alignment]
 format: press release + PMC study
-status: unprocessed
+status: enrichment
 priority: high
 tags: [openevidence, clinical-ai, physician-ai, outcomes-evidence, scale, verification-bandwidth, deskilling]
 flagged_for_theseus: ["verification bandwidth at scale — 1M daily consultations with zero prospective outcomes evidence is the Catalini Measurability Gap playing out in real clinical settings; cross-domain with Theseus's alignment work on oversight degradation"]
+processed_by: vida
+processed_date: 2026-03-20
+enrichments_applied: ["human-in-the-loop clinical AI degrades to worse-than-AI-alone because physicians both de-skill from reliance and introduce errors when overriding correct outputs.md", "OpenEvidence became the fastest-adopted clinical technology in history reaching 40 percent of US physicians daily within two years.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -60,3 +64,15 @@ flagged_for_theseus: ["verification bandwidth at scale — 1M daily consultation
 PRIMARY CONNECTION: [[human-in-the-loop clinical AI degrades to worse-than-AI-alone because physicians both de-skill from reliance and introduce errors when overriding correct outputs]]
 WHY ARCHIVED: Escalation of the clinical AI safety thread — scale has jumped from 20M/month to 30M+/month in a single milestone announcement, with no new outcomes evidence added. The asymmetry between scale and evidence is now acute enough to be a standalone claim.
 EXTRACTION HINT: Extractor should focus on the ASYMMETRY between scale and evidence, not just the scale itself. The claim should be specific about why this asymmetry creates risk: (1) verification bandwidth saturation, (2) deskilling degrading the oversight capacity, (3) absence of adverse event reporting infrastructure.
+
+
+## Key Facts
+- OpenEvidence conducted 1 million clinical consultations with NPI-verified physicians in a single 24-hour period on March 10, 2026
+- OpenEvidence's previous benchmark was 20 million consultations per month
+- Current run rate is 30M+ consultations per month (50% above previous benchmark)
+- PMC12033599 study evaluated 5 patient cases retrospectively, comparing OE responses to physician decisions
+- The PMC study found OE responses 'consistently provided accurate, evidence-based responses that aligned with CDM made by physicians' and 'reinforced the physician's plans'
+- Sutter Health announced collaboration to bring OpenEvidence into physician workflows
+- OpenEvidence has platform partnerships with NEJM, JAMA, NCCN, and Cochrane Library
+- 44% of physicians expressed concerns about accuracy/misinformation despite heavy OpenEvidence use (from March 19 session data)
+- FDA FAERS handles drug adverse events, MAUDE handles device adverse events, but no equivalent exists for clinical AI
