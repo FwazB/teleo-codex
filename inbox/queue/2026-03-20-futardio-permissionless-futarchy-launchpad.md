@@ -7,9 +7,12 @@ date: 2026-03-20
 domain: internet-finance
 secondary_domains: []
 format: website
-status: unprocessed
+status: enrichment
 priority: high
 tags: [futarchy, metadao-ecosystem, permissionless-launchpad, governance, capital-formation, omfg, leverage]
+processed_by: rio
+processed_date: 2026-03-20
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -58,3 +61,15 @@ tags: [futarchy, metadao-ecosystem, permissionless-launchpad, governance, capita
 PRIMARY CONNECTION: Teleocap makes capital formation permissionless by letting anyone propose investment terms while AI agents evaluate debate and futarchy determines funding
 WHY ARCHIVED: Futard.io is a direct competitor or ecosystem parallel to the MetaDAO futarchy launchpad, with substantially different capital formation patterns ($17.9M committed vs MetaDAO's $3.8M governance volume) — the ecosystem bifurcation is a KB gap
 EXTRACTION HINT: Focus on the concentration problem (67% in platform governance token) and the "experimental technology" self-assessment — both scope the permissionless capital formation thesis
+
+
+## Key Facts
+- Futard.io has processed 52 total launches as of March 20, 2026
+- Futard.io has $17.9M total capital committed across all launches
+- Futard.io has 1,032 funders participating
+- Futardio cult token raised $11.4M, representing 67% of platform total
+- Superclaw raised $6M on Futard.io
+- Mycorealms raised $82K on Futard.io
+- Futard.io uses monthly spending limits as investor protection mechanism
+- Futard.io explicitly warns users it is 'experimental technology'
+- Futard.io advises users to 'never commit more than you can afford to lose'

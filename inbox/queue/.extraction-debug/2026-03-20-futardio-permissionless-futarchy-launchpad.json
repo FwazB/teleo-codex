@@ -1,0 +1,36 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "permissionless-futarchy-launchpads-concentrate-capital-in-platform-governance-tokens-not-project-portfolios.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    },
+    {
+      "filename": "futarchy-ecosystem-bifurcation-into-competing-launchpad-venues-rather-than-protocol-convergence.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 2,
+    "kept": 0,
+    "fixed": 6,
+    "rejected": 2,
+    "fixes_applied": [
+      "permissionless-futarchy-launchpads-concentrate-capital-in-platform-governance-tokens-not-project-portfolios.md:set_created:2026-03-20",
+      "permissionless-futarchy-launchpads-concentrate-capital-in-platform-governance-tokens-not-project-portfolios.md:stripped_wiki_link:cryptos-primary-use-case-is-capital-formation-not-payments-o",
+      "permissionless-futarchy-launchpads-concentrate-capital-in-platform-governance-tokens-not-project-portfolios.md:stripped_wiki_link:MetaDAO-is-the-futarchy-launchpad-on-Solana-where-projects-r",
+      "futarchy-ecosystem-bifurcation-into-competing-launchpad-venues-rather-than-protocol-convergence.md:set_created:2026-03-20",
+      "futarchy-ecosystem-bifurcation-into-competing-launchpad-venues-rather-than-protocol-convergence.md:stripped_wiki_link:MetaDAO-is-the-futarchy-launchpad-on-Solana-where-projects-r",
+      "futarchy-ecosystem-bifurcation-into-competing-launchpad-venues-rather-than-protocol-convergence.md:stripped_wiki_link:futarchy-governed-permissionless-launches-require-brand-sepa"
+    ],
+    "rejections": [
+      "permissionless-futarchy-launchpads-concentrate-capital-in-platform-governance-tokens-not-project-portfolios.md:missing_attribution_extractor",
+      "futarchy-ecosystem-bifurcation-into-competing-launchpad-venues-rather-than-protocol-convergence.md:missing_attribution_extractor"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-20"
+}
