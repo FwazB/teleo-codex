@@ -43,18 +43,18 @@ tags: [hyperliquid, memecoin, purr, community-airdrop, ownership-alignment, spec
 **What surprised me:** The explicit admission that PURR has "no revenue, no product, no team" combined with a bullish recommendation. This is intellectually honest but represents a capitulation to the "vibes are alpha" thesis. If even Pine is recommending based on wealth effect narrative rather than fundamentals, the quality signal from analysts may be degrading.
 
 **KB connections:**
-- [[Community ownership accelerates growth through aligned evangelism not passive holding]] — PURR is a test case. Zero VC allocation + community hold → sticky holding behavior. BUT: the wealth effect thesis (holding because HYPE goes up) is different from "aligned evangelism for the product." PURR holders aren't evangelizing a product; they're holding an ecosystem beta play.
-- [[Ownership alignment turns network effects from extractive to generative]] — PURR's community distribution is aligned on paper (no VC dump) but the alignment is speculative, not productive. Holders benefit from HYPE appreciation, not from making PURR useful.
+- Community ownership accelerates growth through aligned evangelism not passive holding — PURR is a test case. Zero VC allocation + community hold → sticky holding behavior. BUT: the wealth effect thesis (holding because HYPE goes up) is different from "aligned evangelism for the product." PURR holders aren't evangelizing a product; they're holding an ecosystem beta play.
+- Ownership alignment turns network effects from extractive to generative — PURR's community distribution is aligned on paper (no VC dump) but the alignment is speculative, not productive. Holders benefit from HYPE appreciation, not from making PURR useful.
 
 **What I expected but didn't find:** Any comparison between PURR and actual ownership coin theses (Ethereum pre-PoS community, Hyperliquid HYPE itself). The cleaner comparison would be HYPE → PURR vs ETH → ecosystem L2 tokens: in both cases the second-layer community asset captures ecosystem momentum without productive alignment.
 
 **Extraction hints:**
 - Claim candidate: "Community airdrop creates 'sticky holder' dynamics through survivor bias — early sellers exit, leaving conviction holders whose high basis creates reflexive demand during momentum phases"
-- Potential challenge: to [[Community ownership accelerates growth through aligned evangelism not passive holding]] — PURR holders demonstrate sticky behavior without product evangelism; the stickiness may be about cost basis psychology rather than genuine alignment
+- Potential challenge: to Community ownership accelerates growth through aligned evangelism not passive holding — PURR holders demonstrate sticky behavior without product evangelism; the stickiness may be about cost basis psychology rather than genuine alignment
 
 **Context:** Pine's pivot to memecoin recommendations after three consecutive AVOID calls (on fundamentally analyzed ICOs) suggests a tactical shift: when fundamental analysis keeps finding overvalued products, the rational move is to switch to purely sentiment-driven plays where there are no fundamentals to misrepresent. This is a meta-signal about the current state of on-chain ICO market quality.
 
 ## Curator Notes (structured handoff for extractor)
-PRIMARY CONNECTION: [[Community ownership accelerates growth through aligned evangelism not passive holding]]
+PRIMARY CONNECTION: Community ownership accelerates growth through aligned evangelism not passive holding
 WHY ARCHIVED: PURR tests whether community ownership creates growth through product evangelism (claim) or merely through survivor-bias stickiness (alternative mechanism) — the distinction matters for Living Capital thesis, which relies on ownership alignment producing informed defenders, not just stubborn holders
 EXTRACTION HINT: The survivor-bias mechanism (conviction OGs remain after weak hands exit) is a distinct mechanism from product evangelism; flag whether the KB claim can distinguish between these two ownership dynamics

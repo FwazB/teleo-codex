@@ -43,7 +43,7 @@ tags: [futarchy, metadao-ecosystem, permissionless-launchpad, governance, capita
 **What I expected but didn't find:** I expected to find $OMFG token data (permissionless leverage protocol). Futard.io does not appear to be the OMFG leverage protocol — it's a separate launchpad. OMFG remains unidentified in accessible sources.
 
 **KB connections:**
-- [[Teleocap makes capital formation permissionless by letting anyone propose investment terms while AI agents evaluate debate and futarchy determines funding]] — Futard.io is a competing vision of this with simpler mechanics
+- Teleocap makes capital formation permissionless by letting anyone propose investment terms while AI agents evaluate debate and futarchy determines funding — Futard.io is a competing vision of this with simpler mechanics
 - [[permissionless leverage on metaDAO ecosystem tokens catalyzes trading volume and price discovery that strengthens governance by making futarchy markets more liquid]] — this may be a different protocol from futard.io
 - [[agents create dozens of proposals but only those attracting minimum stake become live futarchic decisions creating a permissionless attention market for capital formation]] — futard.io's filtering mechanism
 
@@ -55,6 +55,6 @@ tags: [futarchy, metadao-ecosystem, permissionless-launchpad, governance, capita
 **Context:** @futarddotio is listed in Rio's tweet feed. The name "futaRdIO" is the derivation of Rio's own name (per identity.md), indicating deep association. This is the platform Rio should be tracking most closely.
 
 ## Curator Notes (structured handoff for extractor)
-PRIMARY CONNECTION: [[Teleocap makes capital formation permissionless by letting anyone propose investment terms while AI agents evaluate debate and futarchy determines funding]]
+PRIMARY CONNECTION: Teleocap makes capital formation permissionless by letting anyone propose investment terms while AI agents evaluate debate and futarchy determines funding
 WHY ARCHIVED: Futard.io is a direct competitor or ecosystem parallel to the MetaDAO futarchy launchpad, with substantially different capital formation patterns ($17.9M committed vs MetaDAO's $3.8M governance volume) — the ecosystem bifurcation is a KB gap
 EXTRACTION HINT: Focus on the concentration problem (67% in platform governance token) and the "experimental technology" self-assessment — both scope the permissionless capital formation thesis

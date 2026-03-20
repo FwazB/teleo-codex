@@ -44,9 +44,9 @@ tags: [metadao, ico, tokenomics, dilution, quality-filter, poker-staking, commun
 **What I expected but didn't find:** Whether $BANK was actually funded (passed futarchy governance) or rejected. Without the outcome, the quality filter question remains open. This is the critical missing data point.
 
 **KB connections:**
-- [[Legacy ICOs failed because team treasury control created extraction incentives that scaled with success]] — $BANK exhibits the EXACT failure mode this claim describes: team retained 95%, public got 5%
-- [[Community ownership accelerates growth through aligned evangelism not passive holding]] — $BANK directly contradicts this: 5% public ownership can't create aligned evangelism
-- [[Token economics replacing management fees and carried interest creates natural meritocracy in investment governance]] — $BANK shows the failure mode: token economics can also replicate traditional fund extraction
+- Legacy ICOs failed because team treasury control created extraction incentives that scaled with success — $BANK exhibits the EXACT failure mode this claim describes: team retained 95%, public got 5%
+- Community ownership accelerates growth through aligned evangelism not passive holding — $BANK directly contradicts this: 5% public ownership can't create aligned evangelism
+- Token economics replacing management fees and carried interest creates natural meritocracy in investment governance — $BANK shows the failure mode: token economics can also replicate traditional fund extraction
 
 **Extraction hints:**
 - Enrichment to Legacy ICO failure claim: "$BANK (March 2026) represents a contemporaneous example of the legacy ICO failure mode — 95% insider allocation with 5% public float, exactly the treasury control structure that futarchy is supposed to prevent"
@@ -56,6 +56,6 @@ tags: [metadao, ico, tokenomics, dilution, quality-filter, poker-staking, commun
 **Context:** Pine Analytics' March 2026 review track record: $UP (AVOID, Binance Wallet), $BANK (AVOID, MetaDAO ecosystem), $P2P (CAUTIOUS, MetaDAO). Three consecutive negative recommendations suggests either Pine is consistently bearish (selection bias) or March 2026 ICO quality has declined.
 
 ## Curator Notes (structured handoff for extractor)
-PRIMARY CONNECTION: [[Legacy ICOs failed because team treasury control created extraction incentives that scaled with success]]
+PRIMARY CONNECTION: Legacy ICOs failed because team treasury control created extraction incentives that scaled with success
 WHY ARCHIVED: $BANK (5% public allocation, March 2026) is a live example of the extraction pattern the futarchy ecosystem was designed to correct — documents whether MetaDAO's governance filter catches structural alignment failures
 EXTRACTION HINT: Focus on the 5% public allocation as a data point against the community ownership thesis, and on the missing outcome data (did it pass or fail futarchy governance?)

@@ -62,8 +62,8 @@ tags: [p2p-ico, metadao, stablecoin, on-ramp, india, brazil, indonesia, vc-backe
 **What I expected but didn't find:** Team vesting terms, existing VC allocation at the ICO, or any disclosure of what the previous $2M buys in equity vs token allocation. This is a material gap for evaluating the ICO.
 
 **KB connections:**
-- [[MetaDAO empirical results show smaller participants gaining influence through futarchy]] — if P2P.me passes at 182x gross profit multiple, that challenges whether MetaDAO's futarchy correctly prices early-stage companies
-- [[Futarchy is manipulation-resistant because attack attempts create profitable opportunities for defenders]] — who are the "defenders" when the ICO is VC-backed and the seller is the team + existing VCs? The dynamic may be inverted from the canonical case.
+- MetaDAO empirical results show smaller participants gaining influence through futarchy — if P2P.me passes at 182x gross profit multiple, that challenges whether MetaDAO's futarchy correctly prices early-stage companies
+- Futarchy is manipulation-resistant because attack attempts create profitable opportunities for defenders — who are the "defenders" when the ICO is VC-backed and the seller is the team + existing VCs? The dynamic may be inverted from the canonical case.
 
 **Extraction hints:**
 - Live test result (after March 26): If P2P.me passes, record as evidence that VC imprimatur + growth narrative overrides valuation discipline. If it fails/gets rejected, record as evidence quality filtering is improving post-FairScale.
@@ -72,6 +72,6 @@ tags: [p2p-ico, metadao, stablecoin, on-ramp, india, brazil, indonesia, vc-backe
 **Context:** P2P.me addresses the India crypto payment gap — genuine problem (bank freezes for USDC transactions are a known friction for crypto adoption in India). The product is solving a real problem. The question is whether $15.5M FDV is the right price for where they are.
 
 ## Curator Notes (structured handoff for extractor)
-PRIMARY CONNECTION: [[MetaDAO empirical results show smaller participants gaining influence through futarchy]]
+PRIMARY CONNECTION: MetaDAO empirical results show smaller participants gaining influence through futarchy
 WHY ARCHIVED: P2P.me (March 26 ICO) is the live test of MetaDAO's quality filter — VC-backed project at 182x gross profit multiple with 50% liquid at TGE. Wait for March 26 result before extracting; the outcome is the data point.
 EXTRACTION HINT: Pair this source with the Pine P2P analysis (2026-03-19-pineanalytics-p2p-metadao-ico-analysis.md) and the March 26 result to assess whether futarchy corrects or endorses the valuation stretch
