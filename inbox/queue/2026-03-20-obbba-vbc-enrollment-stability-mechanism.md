@@ -7,9 +7,13 @@ date: 2026-01-01
 domain: health
 secondary_domains: []
 format: analysis
-status: unprocessed
+status: enrichment
 priority: high
 tags: [vbc, enrollment-stability, obbba, medicaid, prevention-economics, capitation, attractor-state]
+processed_by: vida
+processed_date: 2026-03-20
+enrichments_applied: ["the healthcare attractor state is a prevention-first system where aligned payment continuous monitoring and AI-augmented care delivery create a flywheel that profits from health rather than sickness.md", "value-based care transitions stall at the payment boundary because 60 percent of payments touch value metrics but only 14 percent bear full risk.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -63,3 +67,12 @@ Coverage fragmentation creates "hidden costs" — hospitals and health systems w
 PRIMARY CONNECTION: [[the healthcare attractor state is a prevention-first system where aligned payment continuous monitoring and AI-augmented care delivery create a flywheel that profits from health rather than sickness]]
 WHY ARCHIVED: Documents the specific mechanism by which OBBBA threatens VBC — not through payment model change (which would be Vida's expected attack vector) but through population stability destruction. This is an unexpected pathway to VBC transition failure.
 EXTRACTION HINT: Extractor should write a claim specifically about the ENROLLMENT STABILITY MECHANISM, not just "OBBBA cuts Medicaid." The claim should argue: VBC economics require 12-36 month enrollment continuity; OBBBA destroys that continuity; therefore VBC transition is delayed not just slowed. This is a precise causal chain, not a general "cuts are bad" argument.
+
+
+## Key Facts
+- OBBBA work requirements projected to cause 5.3M coverage losses by 2034 (CBO)
+- OBBBA semi-annual redeterminations projected to cause 700K additional uninsured
+- OBBBA provider tax freeze projected to cause 1.2M additional uninsured
+- NASHP projects $204B increase in uncompensated care from OBBBA provisions
+- CHW programs typically have 12-18 month payback periods
+- Prevention investment decisions typically require 12-24 month commitment horizons
