@@ -45,7 +45,7 @@ The Trump Administration deal establishes a $50/month out-of-pocket maximum for 
 
 
 ### Additional Evidence (confirm)
-*Source: [[2026-01-13-aon-glp1-employer-cost-savings-cancer-reduction]] | Added: 2026-03-18*
+*Source: 2026-01-13-aon-glp1-employer-cost-savings-cancer-reduction | Added: 2026-03-18*
 
 Aon's commercial claims data (employer-sponsored insurance) shows strong adherence effects, but the sample is biased toward higher-income employed populations. The fact that even in this relatively advantaged cohort, adherence is the key determinant of cost-effectiveness supports the claim that affordability barriers in lower-income populations would be even more binding.
 
