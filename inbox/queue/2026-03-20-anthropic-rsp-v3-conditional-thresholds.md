@@ -7,9 +7,12 @@ date: 2026-02-24
 domain: ai-alignment
 secondary_domains: []
 format: policy-document
-status: unprocessed
+status: enrichment
 priority: high
 tags: [RSP, Anthropic, voluntary-safety, conditional-commitment, METR, frog-boiling, competitive-pressure, alignment-tax, B1-confirmation]
+processed_by: theseus
+processed_date: 2026-03-20
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -52,3 +55,12 @@ Anthropic released **Responsible Scaling Policy v3.0** on February 24, 2026 — 
 PRIMARY CONNECTION: [[voluntary safety pledges cannot survive competitive pressure because unilateral commitments are structurally punished when competitors advance without equivalent constraints]]
 WHY ARCHIVED: Provides the most current and specific evidence of the voluntary-commitment collapse mechanism — not hypothetical but documented with RSP v1→v3 structural change and Kaplan quotes
 EXTRACTION HINT: The structural change (unconditional → dual-condition) is the key extractable claim; the frog-boiling quote from METR is supporting evidence; the $30B context explains the financial incentive driving the change
+
+
+## Key Facts
+- Anthropic released RSP v3.0 on February 24, 2026
+- RSP v3.0 introduces Frontier Safety Roadmaps and Risk Reports
+- RSP v3.0 requires capability assessments on 6-month intervals
+- Jared Kaplan stated 'We felt that it wouldn't actually help anyone for us to stop training AI models' in TIME interview March 6, 2026
+- Anthropic raised $30B at approximately $380B valuation with 10x annual revenue growth (context for RSP v3.0 release)
+- METR (Anthropic's evaluation partner) warned of 'frog-boiling effect' from RSP v3.0 changes
