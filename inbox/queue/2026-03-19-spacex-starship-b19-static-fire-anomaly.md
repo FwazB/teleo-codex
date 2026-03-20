@@ -7,9 +7,13 @@ date: 2026-03-19
 domain: space-development
 secondary_domains: []
 format: news
-status: unprocessed
+status: enrichment
 priority: medium
 tags: [starship, spacex, raptor3, v3, static-fire, flight-12, launch-cost, keystone-variable, delay-risk]
+processed_by: astra
+processed_date: 2026-03-20
+enrichments_applied: ["Starship achieving routine operations at sub-100 dollars per kg is the single largest enabling condition for the entire space industrial economy.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -63,3 +67,16 @@ All four must clear before launch. The April 9 target was always aggressive; thi
 PRIMARY CONNECTION: [[Starship achieving routine operations at sub-100 dollars per kg is the single largest enabling condition for the entire space industrial economy]] — this is an update to the timeline and risk profile
 WHY ARCHIVED: Static fire anomaly on the day before research date is material new information for the Flight 12 risk profile; the April 9 target is now more uncertain
 EXTRACTION HINT: Do not extract a claim from this alone — pair with the Flight 12 result when available. The claim to update is the keystone variable enabler claim, once V3 specs are empirically validated or modified.
+
+
+## Key Facts
+- Starship Booster 19 conducted a 10-engine static fire test on March 19, 2026 that ended abruptly
+- The anomaly was ground-side (OLP-2 infrastructure), not engine-related
+- SpaceX is preparing for a 33-engine static fire test of B19
+- Flight 12 target date is NET April 9, 2026 at 5:30pm CST
+- FAA had not granted Flight 12 launch license as of late January 2026
+- Ship 39 is separately moving through preflight test objectives
+- Raptor 3 engines produce ~280 tonnes thrust each (22% more than Raptor 2)
+- Raptor 3 engines are 2,425 lbs lighter per engine than Raptor 2
+- V3 target payload capacity is 100+ tonnes to LEO vs ~35 tonnes for V2 non-reusable
+- Flight 12 will launch from new Orbital Launch Pad 2 (OLP-2)
