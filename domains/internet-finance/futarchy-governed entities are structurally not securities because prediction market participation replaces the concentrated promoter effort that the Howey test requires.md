@@ -106,6 +106,18 @@ Better Markets' gaming prohibition argument reveals a complementary legal defens
 
 The CFTC's March 2026 ANPRM on prediction markets contains 40 questions focused entirely on sports/entertainment event contracts and DCM (Designated Contract Market) regulation, with zero questions about governance markets, DAO decision markets, or futarchy applications. This regulatory silence means futarchy governance mechanisms exist in an unaddressed gap: they are neither explicitly enabled by the CFTC framework (which focuses on centralized exchanges) nor restricted by it. The comment deadline of approximately April 30, 2026 represents the only near-term opportunity to proactively define the governance market category before the ANPRM process closes. WilmerHale's legal analysis, reflecting institutional legal guidance, does not mention governance/DAO/futarchy distinctions at all, suggesting the legal industry has not yet mapped this application. This creates a dual risk: (1) futarchy governance markets lack the safe harbor that DCM-regulated prediction markets may receive, and (2) the gaming classification vector that states are pursuing remains unaddressed at the federal level.
 
+
+### Additional Evidence (challenge)
+*Source: [[2026-03-19-clarity-act-gaming-preemption-gap]] | Added: 2026-03-20*
+
+The CLARITY Act's Section 308 preempts state securities laws for digital commodities but explicitly does NOT preempt state gaming laws. This means even if CLARITY Act passes and resolves securities classification questions, states retain authority to classify prediction markets as gambling. The gaming classification risk persists regardless of securities law resolution, creating a dual-track regulatory threat where futarchy-governed entities could simultaneously avoid securities classification while facing state gaming enforcement. Arizona criminal charges and Nevada TRO demonstrate active state enforcement despite federal securities clarity.
+
+
+### Additional Evidence (extend)
+*Source: [[2026-03-19-clarity-act-gaming-preemption-gap]] | Added: 2026-03-20*
+
+The legislative path to resolving prediction market jurisdiction requires either (1) a separate CEA amendment adding express preemption for state gaming laws, or (2) a CLARITY Act amendment adding Section 308-equivalent preemption for gaming classifications. No such legislative vehicle currently exists. The CFTC ANPRM can define legitimate event contracts through rulemaking but cannot override state gaming laws—only Congress can preempt. This means the only near-term path to federal preemption is SCOTUS adjudication (likely 2027), not legislation.
+
 ---
 
 Relevant Notes:

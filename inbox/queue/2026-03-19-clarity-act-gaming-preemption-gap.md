@@ -7,9 +7,13 @@ date: 2026-03-19
 domain: internet-finance
 secondary_domains: []
 format: thread
-status: unprocessed
+status: enrichment
 priority: high
 tags: [clarity-act, preemption, prediction-markets, cftc, state-gaming-laws, futarchy, regulation, legislative]
+processed_by: rio
+processed_date: 2026-03-20
+enrichments_applied: ["futarchy-governed entities are structurally not securities because prediction market participation replaces the concentrated promoter effort that the Howey test requires.md", "futarchy-governed entities are structurally not securities because prediction market participation replaces the concentrated promoter effort that the Howey test requires.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -63,3 +67,13 @@ Research synthesis from multiple sources on whether the CLARITY Act (Digital Ass
 PRIMARY CONNECTION: [[futarchy-governed entities are structurally not securities because prediction market participation replaces the concentrated promoter effort that the Howey test requires]]
 WHY ARCHIVED: Closes the "legislative fix" thread from Session 3 — the CLARITY Act does not contain express preemption for state gaming laws, meaning the gaming classification risk persists regardless of CLARITY Act outcome
 EXTRACTION HINT: This is a negative finding (what the bill does NOT include). Frame as closing a thread rather than opening a new claim: update existing regulatory claims to note that the CLARITY Act preemption argument applies to securities classification only, not gaming classification.
+
+
+## Key Facts
+- CLARITY Act (H.R. 3633) Section 308 preempts state securities laws for digital commodities
+- CLARITY Act contains no express preemption language for state gaming or gambling laws
+- Polymarket odds for CLARITY Act signing in 2026 dropped from 72% to 42% as of March 19, 2026
+- Senate Agriculture Committee has parallel bill (DCIA) with different scope than House CLARITY Act
+- CFTC ANPRM can define legitimate event contracts but cannot preempt state gaming laws
+- Commodity Exchange Act has no express preemption for state gambling laws
+- Arizona has filed criminal charges and Nevada TRO is imminent following Ninth Circuit ruling
