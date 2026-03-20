@@ -7,9 +7,13 @@ date: 2024-07-12
 domain: ai-alignment
 secondary_domains: []
 format: legislation
-status: unprocessed
+status: null-result
 priority: medium
 tags: [EU-AI-Act, Article-43, conformity-assessment, self-assessment, notified-bodies, high-risk-AI, independence, FDA-comparison]
+processed_by: theseus
+processed_date: 2026-03-20
+extraction_model: "anthropic/claude-sonnet-4.5"
+extraction_notes: "LLM returned 1 claims, 1 rejected by validator"
 ---
 
 ## Content
@@ -46,3 +50,13 @@ Article 43 establishes conformity assessment procedures for **high-risk AI syste
 PRIMARY CONNECTION: voluntary safety pledges cannot survive competitive pressure — self-certification under Article 43 has the same structural weakness as voluntary commitments; labs certify their own compliance
 WHY ARCHIVED: Corrects common misreading of EU AI Act as creating FDA-equivalent independent evaluation via Article 43; clarifies that independent evaluation runs through Article 92 (reactive) not Article 43 (conformity)
 EXTRACTION HINT: This is primarily a clarifying/corrective source; extractor should check whether any existing KB claims overstate Article 43's independence requirements and note the Article 43 / Article 92 distinction
+
+
+## Key Facts
+- EU AI Act Article 43 governs conformity assessment for high-risk AI systems (Annex III categories)
+- High-risk AI in Annex III points 2-8 use internal control (self-assessment) only
+- High-risk AI in Annex III point 1 (biometric identification) may choose between internal control OR notified body assessment
+- Third-party notified body required only when: harmonized standards don't exist, common specifications unavailable, provider hasn't fully applied standards, or standards published with restrictions
+- For law enforcement and immigration uses, the market surveillance authority acts as the notified body
+- Article 43 applies to high-risk AI systems (classification by use case), distinct from GPAI systemic risk provisions (Articles 51-56) which govern models by training compute scale
+- Article 92 provides compulsory AI Office evaluation as a separate mechanism from Article 43 conformity assessment
