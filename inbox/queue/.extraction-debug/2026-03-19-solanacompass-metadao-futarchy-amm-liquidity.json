@@ -1,0 +1,26 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "metadao-liquidity-borrowing-creates-market-cap-dependent-governance-quality-gradient.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 1,
+    "kept": 0,
+    "fixed": 3,
+    "rejected": 1,
+    "fixes_applied": [
+      "metadao-liquidity-borrowing-creates-market-cap-dependent-governance-quality-gradient.md:set_created:2026-03-20",
+      "metadao-liquidity-borrowing-creates-market-cap-dependent-governance-quality-gradient.md:stripped_wiki_link:futarchy-is-manipulation-resistant-because-attack-attempts-c",
+      "metadao-liquidity-borrowing-creates-market-cap-dependent-governance-quality-gradient.md:stripped_wiki_link:optimal-governance-requires-mixing-mechanisms-because-differ"
+    ],
+    "rejections": [
+      "metadao-liquidity-borrowing-creates-market-cap-dependent-governance-quality-gradient.md:missing_attribution_extractor"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-20"
+}

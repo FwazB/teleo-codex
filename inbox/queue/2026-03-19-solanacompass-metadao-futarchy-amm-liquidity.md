@@ -7,9 +7,12 @@ date: 2026-02-01
 domain: internet-finance
 secondary_domains: []
 format: thread
-status: unprocessed
+status: enrichment
 priority: high
 tags: [metadao, futarchy-amm, liquidity, governance-markets, mechanism-design, spot-pool]
+processed_by: rio
+processed_date: 2026-03-20
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -57,3 +60,11 @@ Detailed explanation of MetaDAO's Futarchy AMM liquidity borrowing mechanism, so
 PRIMARY CONNECTION: Futarchy is manipulation-resistant because attack attempts create profitable opportunities for defenders
 WHY ARCHIVED: Provides the mechanism explanation for WHY manipulation resistance scales with market cap — the 50% borrowing design codifies the relationship
 EXTRACTION HINT: Focus on deriving the scope condition from the mechanism design — governance market depth = f(spot liquidity) = f(market cap). This gives a precise scope qualifier for the manipulation resistance claim.
+
+
+## Key Facts
+- MetaDAO's futarchy AMM borrows 50% of total spot liquidity when a proposal launches
+- The remaining 50% of liquidity continues servicing regular token trades during proposals
+- Previously, proposers needed approximately $150,000 in capital to fund proposal markets
+- MetaDAO implemented spending limits based on real-world observations
+- MetaDAO transitioned from capped to uncapped raises based on feedback
