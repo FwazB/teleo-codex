@@ -82,6 +82,7 @@ The futarchy governance protocol on Solana. Implements decision markets through 
 - **2026-02-15** — Pine Analytics documents absence of MetaDAO protocol-level response to FairScale implicit put option problem two months after January 2026 failure, with P2P.me launching March 26 using same governance structure
 - **2026-03-26** — [[metadao-p2p-me-ico]] Active: P2P.me ICO vote scheduled, testing futarchy quality filter on stretched valuation (182x gross profit multiple)
 - **2026-02-01** — Kollan House explains 50% spot liquidity borrowing mechanism in Solana Compass interview, revealing governance market depth scales with token market cap
+- **2026-03-20** — GitHub repository shows v0.6.0 (November 2025) remains current release with 6 open PRs; 4+ month gap represents longest period without release; no protocol-level changes addressing FairScale vulnerability
 ## Key Decisions
 | Date | Proposal | Proposer | Category | Outcome |
 |------|----------|----------|----------|---------|
