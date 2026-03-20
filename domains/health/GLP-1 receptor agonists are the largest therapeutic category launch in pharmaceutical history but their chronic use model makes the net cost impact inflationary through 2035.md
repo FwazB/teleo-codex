@@ -125,6 +125,12 @@ If GLP-1 + exercise combination produces durable weight maintenance (3.5 kg rega
 
 Aon's 192,000+ patient analysis shows the inflationary impact is front-loaded and time-limited: costs rise 23% vs 10% in year 1, but after 12 months medical costs grow just 2% vs 6% for non-users. At 30 months for diabetes patients, medical cost growth is 6-9 percentage points lower. This suggests the 'inflationary through 2035' claim may be true only for short-term payers who never capture the year-2+ savings, while long-term risk-bearers see net cost reduction. The inflationary impact depends on payment model structure, not just the chronic use model itself.
 
+
+### Additional Evidence (challenge)
+*Source: [[2026-03-20-stat-glp1-semaglutide-india-patent-expiry-generics]] | Added: 2026-03-20*
+
+India's March 20 2026 patent expiration launched 50+ generic brands at 50-60% price reduction (₹3,000-5,000/month vs ₹8,000-16,000 branded), with analysts projecting 90% price reduction over 5 years. Patents also expire in 2026 in Canada, Brazil, Turkey, China. University of Liverpool shows production costs as low as $3/month. US patents hold until 2031-2033, creating geographic bifurcation where international markets experience deflationary pressure starting 2026 while US remains inflationary through 2033.
+
 ---
 
 Relevant Notes:

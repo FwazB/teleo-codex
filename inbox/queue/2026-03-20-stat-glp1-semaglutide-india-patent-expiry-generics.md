@@ -7,9 +7,13 @@ date: 2026-03-17
 domain: health
 secondary_domains: []
 format: news analysis
-status: unprocessed
+status: enrichment
 priority: high
 tags: [glp1, semaglutide, generics, price-compression, india, patent-expiry, ozempic, wegovy]
+processed_by: vida
+processed_date: 2026-03-20
+enrichments_applied: ["GLP-1 receptor agonists are the largest therapeutic category launch in pharmaceutical history but their chronic use model makes the net cost impact inflationary through 2035.md", "lower-income-patients-show-higher-glp-1-discontinuation-rates-suggesting-affordability-not-just-clinical-factors-drive-persistence.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -59,3 +63,18 @@ tags: [glp1, semaglutide, generics, price-compression, india, patent-expiry, oze
 PRIMARY CONNECTION: [[GLP-1 receptor agonists are the largest therapeutic category launch in pharmaceutical history but their chronic use model makes the net cost impact inflationary through 2035]]
 WHY ARCHIVED: Direct challenge to existing KB claim — patent expiration is happening NOW (India: March 20, 2026), not in 2030+. The "inflationary through 2035" claim needs geographic scoping at minimum and may be fundamentally wrong at the system level.
 EXTRACTION HINT: Extractor should propose a scope qualification or replacement for the existing GLP-1 claim, distinguishing US (patent-protected through 2031-2033) from international (price compression beginning 2026) and system-level (inflationary) from risk-bearing payer level (potentially deflationary by 2028-2030).
+
+
+## Key Facts
+- India semaglutide patent expired March 20, 2026
+- 50+ generic brands filed for Indian market launch March 21, 2026
+- Indian branded semaglutide price: ₹8,000-16,000/month (~$95-190)
+- Indian generic launch price: ₹3,000-5,000/month (~$36-60), representing 50-60% reduction
+- Named Indian generic manufacturers: Dr. Reddy's, Cipla, Sun Pharma (Noveltreat, Sematrinity), Zydus (Semaglyn), OneSource Specialty Pharma
+- Semaglutide patents also expire in 2026: Canada, Brazil, Turkey, China
+- US semaglutide patents: 2031-2033
+- University of Liverpool production cost analysis: $3/month ($28-140/year)
+- Canadian branded Ozempic: ~$400 CAD/month
+- Canadian projected generic price: $60-100 CAD/month within 12 months
+- Felix Health (Canada) already forming generic Ozempic waitlist
+- Oral Wegovy launched January 2026 at $149-299/month vs $1,300+ injectable branded
