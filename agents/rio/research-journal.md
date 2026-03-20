@@ -71,7 +71,7 @@ Cross-session memory. Review after 5+ sessions for cross-session patterns.
 ## Session 2026-03-18 (Session 4)
 **Question:** How does the March 17 SEC/CFTC joint token taxonomy interact with futarchy governance tokens — and does the FairScale governance failure expose structural vulnerabilities in MetaDAO's manipulation-resistance claim?
 
-**Belief targeted:** Belief #1 (markets beat votes for information aggregation), specifically the sub-claim [[Futarchy is manipulation-resistant because attack attempts create profitable opportunities for defenders]]. This is the mechanism claim that grounds the entire MetaDAO/Living Capital thesis.
+**Belief targeted:** Belief #1 (markets beat votes for information aggregation), specifically the sub-claim Futarchy is manipulation-resistant because attack attempts create profitable opportunities for defenders. This is the mechanism claim that grounds the entire MetaDAO/Living Capital thesis.
 
 **Disconfirmation result:** FOUND — FairScale (January 2026) is the clearest documented case of futarchy manipulation resistance failing in practice. Pine Analytics case study reveals: (1) revenue misrepresentation by team was not priced in pre-launch; (2) below-NAV token created risk-free arbitrage for liquidation proposer who earned ~300%; (3) believers couldn't counter without buying above NAV; (4) all proposed fixes require off-chain trust. This is a SCOPING disconfirmation, not a full refutation — the manipulation resistance claim holds in liquid markets with verifiable inputs, but inverts in illiquid markets with off-chain fundamentals.
 
@@ -95,3 +95,67 @@ New cross-session pattern emerging: MetaDAO ecosystem is running three parallel 
 **Sources archived this session:** 2 (Pine Analytics FairScale case study, Pine Analytics P2P.me ICO analysis)
 
 Note: Tweet feeds empty for fourth consecutive session. Web access continued to fail for most URLs (Blockworks 403, The Block 403/404, CoinDesk 404, CFTC ECONNREFUSED). Pine Analytics Substack remained accessible. Will continue using Pine Analytics as primary accessible source for MetaDAO ecosystem coverage.
+
+---
+
+## Session 2026-03-19 (Session 5)
+
+**Question:** Does the typical MetaDAO governance decision meet the "liquid markets with verifiable inputs" threshold that makes futarchy's manipulation resistance hold — and if thin markets are the norm, does this void the manipulation resistance claim in practice?
+
+**Belief targeted:** Belief #1 (markets beat votes for information aggregation), specifically the scope qualifier added in Session 4: "liquid markets with verifiable inputs." The target was to test whether this qualifier describes typical MetaDAO operating conditions or edge cases only.
+
+**Disconfirmation result:** MATERIAL SCOPING CONFIRMED. Three converging data points establish that the manipulation resistance threshold is NOT met in typical MetaDAO governance:
+1. **$58K average per proposal** across 65 governance decisions ($3.8M cumulative) — MetaDAO's own valuation community describes this as "signal mechanisms, not high-conviction capital allocation tools"
+2. **50% liquidity borrowing mechanism** ties governance depth to spot liquidity to token market cap — small-cap ICO tokens (the growth thesis) are structurally in the FairScale risk zone
+3. **Kollan House "80 IQ" admission** — MetaDAO's creator explicitly scoped the mechanism to catastrophic decision prevention, not complex governance
+
+The flagship evidence for manipulation resistance (VC discount rejection, 16% META surge) is survivorship-biased — it describes governance of META itself (most liquid ecosystem token), not governance of the small-cap ICOs that constitute MetaDAO's permissionless capital formation thesis.
+
+**Belief #1 does NOT collapse.** Markets beat votes in the conditions where the conditions are met. The 2024 Polymarket evidence is unaffected. But the operational claim — futarchy provides manipulation-resistant governance for MetaDAO's full ecosystem — applies reliably only to established protocols, not to the typical early-stage ICO governance decision.
+
+**Key finding:** A minimum viable pool size exists for futarchy governance integrity. The 50% liquidity borrowing mechanism means governance market depth = f(token market cap). Living Capital's first vehicle (~$600K target) would operate below the estimated ~$1M threshold where FairScale-type risk is live. The design needs to account for sub-threshold governance before the first raise.
+
+**Major external event:** Ninth Circuit denied Kalshi's administrative stay TODAY (March 19, 2026). Nevada can now pursue a TRO that could exclude Kalshi from the state within days. Combined with the Maryland Fourth Circuit ruling, the circuit split is now confirmed at the appellate level — SCOTUS review likely in 2026/2027. AND: the CLARITY Act does NOT include express preemption for state gaming laws — the legislative fix I flagged in Session 3 doesn't exist in the current bill.
+
+**Pattern update:**
+- Sessions 1-4: "Regulatory bifurcation" — federal clarity increasing while state opposition escalates
+- **Session 5 update: Pattern confirms but accelerates.** Ninth Circuit joins Fourth Circuit in the pro-state column. CLARITY Act doesn't fix the gaming preemption gap. SCOTUS is now the only resolution path. Timeline: 2027 at earliest.
+- **New pattern identified:** "Governance quality gradient" — manipulation resistance scales with token market cap. MetaDAO's mechanism design (50% borrowing) formally encodes this. The manipulation resistance claim is accurate for the top of the ecosystem (META itself) and misleading for the typical case (small-cap ICO governance).
+
+**Confidence shift:**
+- Belief #1 (markets beat votes): **NARROWED THIRD TIME** — now qualified by: (a) ordinal selection > calibrated prediction (Session 1); (b) liquid markets with verifiable inputs (Session 4); (c) "liquid" in MetaDAO context requires token market cap sufficient for ~$500K+ spot pool, which most ICO tokens lack at launch (Session 5). The mechanism is real; the operational scope is much narrower than the belief implies.
+- Belief #3 (futarchy solves trustless joint ownership): **FURTHER COMPLICATED** — "trustless" property requires on-chain verifiable inputs AND sufficient market cap for deep governance markets. Early-stage companies with off-chain revenue claims fail both conditions. The claim needs significant scope qualifiers to survive the FairScale + $58K average evidence.
+- Belief #6 (regulatory defensibility through decentralization): **WORSENED** — Ninth Circuit moving pro-state; CLARITY Act won't fix gaming preemption; no near-term legislative or regulatory resolution. The gaming classification risk has no available fix except SCOTUS, which is 1-2 years away.
+
+**Sources archived this session:** 7 (Pine Analytics P2P.me ICO analysis, Solana Compass Futarchy AMM liquidity borrowing mechanism, CoinDesk Ninth Circuit Nevada ruling, DeepWaters Capital governance volume data, WilmerHale CFTC ANPRM analysis, Pine Analytics FairScale design fixes update, CLARITY Act gaming preemption gap synthesis, MetaDAO Ownership Radio March 2026 context)
+
+Note: Tweet feeds empty for fifth consecutive session. Web access improved this session — CoinDesk policy, WilmerHale, Solana Compass, and DeepWaters Capital all accessible. Pine Analytics Substack accessible. Blockworks 403 again. The Block 403. ICM Analytics and MetaDAO Futarchy AMM (CoinGecko) returned 403.
+
+---
+
+## Session 2026-03-20 (Session 6)
+
+**Question:** Does MetaDAO's futarchy actually discriminate on ICO quality, or does community enthusiasm dominate — and what is the $OMFG permissionless leverage thesis?
+
+**Belief targeted:** Belief #1 (markets beat votes), specifically testing whether MetaDAO's market functions as a quality filter for ICOs — the behavioral dimension that complements the structural scoping from Sessions 4-5.
+
+**Disconfirmation result:** PARTIAL. Found a new mechanism by which market-based quality filtering fails — airdrop farming. The $UP (Unitas Labs) case documents how points campaigns inflate TVL before TGE, creating false positive quality signals that collapse post-launch. This is distinct from the FairScale implicit put option problem (Session 4) — it's a pre-launch signal corruption rather than a post-launch governance failure. Found a pattern (three consecutive Pine AVOID/CAUTIOUS calls on March 2026 ICOs) that suggests systematic quality problems, but cannot confirm whether MetaDAO's market is filtering them without post-launch outcome data. P2P.me result (March 26) will be the key data point.
+
+**Key finding:** Futarchy appears to govern projects but not select them. The KB conflates two distinct functions: (1) governance of established projects (strong evidence — VC discount rejection on META) and (2) ICO quality selection (weaker evidence — FairScale, Hurupay both reached launch before market provided negative feedback). If this distinction holds, the manipulation resistance claim applies fully to #1 and partially to #2 (delayed correction rather than prevention).
+
+Also: Futard.io is a parallel permissionless futarchy launchpad with 52 launches and $17.9M committed — substantially more than MetaDAO's governance volume. "Futardio cult" governance token raised $11.4M (67% of platform total), exhibiting the exact capital concentration problem that community ownership thesis claims futarchy prevents.
+
+**Pattern update:**
+- Sessions 1-5: "Regulatory bifurcation" pattern (federal clarity + state escalation)
+- Session 5: "Governance quality gradient" (manipulation resistance scales with market cap)
+- **Session 6: New pattern emerging — "Airdrop farming corrupts quality signals."** Pre-TGE incentive campaigns (points, airdrops, farming) systematically inflate TVL and create false quality signals, corrupting the selection mechanism before futarchy governance begins. This is a pre-mechanism problem, not a mechanism failure.
+- **Session 6 also: "Permissionless capital concentrates in meta-bets."** Futard.io's 67% concentration in its own governance token suggests that when capital formation is truly permissionless, contributors favor the meta-bet (platform governance) over diversified project selection. This challenges the "permissionless capital formation = portfolio diversification" assumption.
+
+**Confidence shift:**
+- Belief #1 (markets beat votes): **NARROWED FOURTH TIME.** New scope qualifier: (d) "participant incentives aligned with project success, not airdrop extraction." The belief now has four explicit scope qualifiers. This is getting narrow enough that it should be formalized as a claim enrichment.
+- Belief #2 (ownership alignment → generative network effects): **COMPLICATED.** PURR evidence shows community airdrop creates sticky holding through survivor-bias psychology (cost-basis trapping), which is distinct from the "aligned evangelism" the claim asserts. The mechanism may not be evangelism — it may be reflexive holding that looks like alignment but operates through different incentives.
+- Belief #6 (regulatory defensibility through decentralization): No update this session — Kalshi/Nevada TRO status inaccessible through web fetching.
+
+**Sources archived this session:** 5 (Futard.io platform overview, Pine Analytics $BANK analysis, Pine Analytics $UP analysis, Pine Analytics PURR analysis, P2P.me website business data, MetaDAO GitHub state — low priority)
+
+Note: Tweet feeds empty for sixth consecutive session. Web access continues to improve. Pine Analytics Substack accessible. CoinGecko 403. DEX screener 403. Birdeye 403. Court document aggregators 403. CFTC press release search returned no results. The Block 403. Reuters prediction market articles not found. OMFG token data remains inaccessible — possibly not yet liquid enough to appear in aggregators.

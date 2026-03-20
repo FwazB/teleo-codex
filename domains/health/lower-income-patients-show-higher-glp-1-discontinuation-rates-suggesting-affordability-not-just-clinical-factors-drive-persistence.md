@@ -45,9 +45,15 @@ The Trump Administration deal establishes a $50/month out-of-pocket maximum for 
 
 
 ### Additional Evidence (confirm)
-*Source: [[2026-01-13-aon-glp1-employer-cost-savings-cancer-reduction]] | Added: 2026-03-18*
+*Source: 2026-01-13-aon-glp1-employer-cost-savings-cancer-reduction | Added: 2026-03-18*
 
 Aon's commercial claims data (employer-sponsored insurance) shows strong adherence effects, but the sample is biased toward higher-income employed populations. The fact that even in this relatively advantaged cohort, adherence is the key determinant of cost-effectiveness supports the claim that affordability barriers in lower-income populations would be even more binding.
+
+
+### Additional Evidence (extend)
+*Source: [[2026-03-20-stat-glp1-semaglutide-india-patent-expiry-generics]] | Added: 2026-03-20*
+
+OBBBA work requirements threaten to remove ~10M from Medicaid coverage precisely when international GLP-1 prices are dropping 50-90% but US prices remain patent-protected at $1,300/month through 2033. This creates structural access failure where coverage loss and price compression move in opposite directions for the population with highest metabolic disease burden.
 
 ---
 

@@ -1,0 +1,37 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "eu-ai-act-article-92-creates-compulsory-evaluation-powers-but-reactive-not-proactive.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    },
+    {
+      "filename": "eu-ai-act-flexible-compliance-pathways-allow-self-certification-partially-reintroducing-voluntary-commitment-weakness.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 2,
+    "kept": 0,
+    "fixed": 7,
+    "rejected": 2,
+    "fixes_applied": [
+      "eu-ai-act-article-92-creates-compulsory-evaluation-powers-but-reactive-not-proactive.md:set_created:2026-03-20",
+      "eu-ai-act-article-92-creates-compulsory-evaluation-powers-but-reactive-not-proactive.md:stripped_wiki_link:voluntary-safety-pledges-cannot-survive-competitive-pressure",
+      "eu-ai-act-article-92-creates-compulsory-evaluation-powers-but-reactive-not-proactive.md:stripped_wiki_link:only-binding-regulation-with-enforcement-teeth-changes-front",
+      "eu-ai-act-article-92-creates-compulsory-evaluation-powers-but-reactive-not-proactive.md:stripped_wiki_link:pre-deployment-AI-evaluations-do-not-predict-real-world-risk",
+      "eu-ai-act-flexible-compliance-pathways-allow-self-certification-partially-reintroducing-voluntary-commitment-weakness.md:set_created:2026-03-20",
+      "eu-ai-act-flexible-compliance-pathways-allow-self-certification-partially-reintroducing-voluntary-commitment-weakness.md:stripped_wiki_link:voluntary-safety-pledges-cannot-survive-competitive-pressure",
+      "eu-ai-act-flexible-compliance-pathways-allow-self-certification-partially-reintroducing-voluntary-commitment-weakness.md:stripped_wiki_link:only-binding-regulation-with-enforcement-teeth-changes-front"
+    ],
+    "rejections": [
+      "eu-ai-act-article-92-creates-compulsory-evaluation-powers-but-reactive-not-proactive.md:missing_attribution_extractor",
+      "eu-ai-act-flexible-compliance-pathways-allow-self-certification-partially-reintroducing-voluntary-commitment-weakness.md:missing_attribution_extractor"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-20"
+}

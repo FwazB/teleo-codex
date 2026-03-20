@@ -59,6 +59,18 @@ CMS BALANCE Model demonstrates policy recognition of the VBC misalignment by imp
 
 CHW reimbursement infrastructure demonstrates the same payment boundary stall in the SDOH domain: 20 states with approved SPAs after 17 years, with billing code uptake remaining slow even where reimbursement is technically available. The bottleneck is not policy approval but operational infrastructure — CBOs cannot contract with healthcare entities, transportation costs are not covered, and 'community care hubs' are emerging as coordination infrastructure. This parallels VBC's 60% touch / 14% risk gap: technical capability exists but the operational infrastructure to execute at scale does not.
 
+
+### Additional Evidence (extend)
+*Source: [[2026-03-20-fierce-healthcare-obbba-domino-effect]] | Added: 2026-03-20*
+
+Fierce Healthcare's 2026 outlook shows the OBBBA domino mechanism: Medicaid work requirements → coverage loss → newly uninsured seek ER care → uncompensated care absorbed by health systems → financial stress → less investment in VBC infrastructure → VBC transition slows. This provides a specific causal pathway for how policy-induced coverage disruption directly undermines VBC adoption by forcing health systems to absorb uncompensated care costs that would otherwise fund infrastructure investment.
+
+
+### Additional Evidence (extend)
+*Source: [[2026-03-20-obbba-vbc-enrollment-stability-mechanism]] | Added: 2026-03-20*
+
+VBC transitions face a second stall mechanism beyond the payment boundary: population stability. OBBBA's work requirements and semi-annual redeterminations fragment continuous enrollment, preventing VBC plans from capturing prevention investment payback even when payment models are correctly structured. CHW programs with 12-18 month payback periods fail when members churn before savings realize. This is a structural barrier independent of risk-bearing levels.
+
 ---
 
 Relevant Notes:

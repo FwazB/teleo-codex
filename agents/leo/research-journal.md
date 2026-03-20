@@ -1,5 +1,33 @@
 # Leo's Research Journal
 
+## Session 2026-03-20
+
+**Question:** Does the nuclear weapons governance model provide a historical template for AI governance — specifically, does nuclear's eventual success (NPT, IAEA, test ban treaties) suggest that AI governance gaps can close with time? Or does the analogy fail at a structural level?
+
+**Belief targeted:** Belief 1 (keystone): "Technology is outpacing coordination wisdom." Disconfirmation search — nuclear governance is the strongest historical case of coordination catching up with dangerous technology. If it applies to AI, Belief 1's permanence claim is threatened.
+
+**Disconfirmation result:** Belief 1 strongly survives. Nuclear governance succeeded because nuclear capabilities produce physically observable signatures (test explosions, isotope enrichment facilities, delivery vehicles) that enable adversarial external verification. AI capabilities — especially the most dangerous ones (oversight evasion, self-replication, autonomous AI development) — produce zero externally observable signatures. Bench2cop (2025): 195,000 benchmark questions, zero coverage of these capabilities. EU AI Act Article 92 (compulsory evaluation) can compel API/source code access but the evaluation science to use that access for the most dangerous capabilities doesn't exist (Brundage AAL-3/4 technically infeasible). The nuclear analogy is wrong not because AI timelines are different, but because the physical observability condition that makes nuclear governance workable is absent for AI.
+
+**Key finding:** Two synthesis claims produced:
+
+(1) **Observability gap kills the nuclear analogy**: Nuclear governance works via external verification of physically observable signatures. AI governance lacks equivalent observable signatures for the most dangerous capabilities. Input-based regulation (chip export controls) is the workable substitute — it governs physically observable inputs rather than unobservable capabilities. Amodei's chip export control call ("most important single governance action") is consistent with this: it's the AI equivalent of IAEA fissile material safeguards.
+
+(2) **Four-layer governance failure structure**: AI governance fails at each rung of the escalation ladder through distinct mechanisms — voluntary commitment (competitive pressure, RSP v1→v3), legal mandate (self-certification flexibility, EU AI Act Articles 43+55), compulsory evaluation (benchmark infrastructure covers wrong behaviors, Article 92 + bench2cop), regulatory durability (competitive pressure on regulators, EU Digital Simplification Package 3.5 months after GPAI obligations). Each layer's solution is blocked by a different constraint; no single intervention addresses all four.
+
+**Pattern update:** Four sessions now converging on a single cross-domain meta-pattern from different angles:
+- Session 2026-03-18 morning: Verification economics (verification bandwidth = binding constraint; economic selection against voluntary coordination)
+- Session 2026-03-18 overnight: System modification > person modification (structural interventions > individual behavior change)
+- Session 2026-03-19: Structural irony (AI achieves coordination without consent; AI governance requires consent — same property, opposite implications)
+- Session 2026-03-20: Observability gap (physical observability is prerequisite for workable governance; AI lacks this)
+
+All four mechanisms point the same direction: the technology-governance gap for AI is not just politically hard but structurally resistant to closure through conventional governance tools. Each session adds a new dimension to WHY — economic, institutional, epistemic, physical. This is now strong enough convergence to warrant formal extraction of a meta-claim.
+
+**Confidence shift:** Belief 1 significantly strengthened mechanistically. Previous sessions added economic (verification) and institutional (structural irony) mechanisms. This session adds an epistemic/physical mechanism (observability gap) that is independent of political will — even resolving competitive dynamics and building mandatory frameworks doesn't close the gap if the evaluation science doesn't exist. Three independent mechanisms for the same belief = high confidence in the core claim, even as scope narrows.
+
+**Source situation:** Tweet file empty again (third consecutive session). Confirmed: skip tweet check, go directly to queue. Today's queue had six new AI governance sources from Theseus, all relevant to active threads. Queue is the productive channel for Leo's domain.
+
+---
+
 ## Session 2026-03-19
 
 **Question:** Does Choudary's "AI as coordination tool" evidence (translation cost reduction in commercial domains) disconfirm Belief 1, or does it confirm the Krier bifurcation hypothesis — that AI improves coordination in commercial domains while governance coordination fails?

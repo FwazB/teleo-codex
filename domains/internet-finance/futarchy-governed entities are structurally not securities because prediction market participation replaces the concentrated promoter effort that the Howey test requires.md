@@ -94,6 +94,18 @@ The SEC's March 2026 Token Taxonomy interpretation strongly supports this claim'
 
 Better Markets' analysis of the CEA's gaming prohibition reveals that the 'legitimate commercial purpose' and 'independent financial significance' tests may be the parallel framework in derivatives law to the Howey test in securities law. Just as futarchy governance may avoid securities classification by eliminating concentrated promoter effort, it may avoid gaming classification by demonstrating genuine corporate governance function. The legal strategy is structurally similar: show that the mechanism serves a legitimate business purpose beyond speculation.
 
+
+### Additional Evidence (extend)
+*Source: [[2026-02-00-better-markets-prediction-markets-gambling]] | Added: 2026-03-19*
+
+Better Markets' gaming prohibition argument reveals a complementary legal defense for futarchy: the 'legitimate commercial purpose' test. While the Howey securities analysis focuses on whether there are 'efforts of others,' the CEA gaming prohibition focuses on whether the contract serves a genuine hedging or commercial function. Futarchy governance markets may satisfy both tests simultaneously—they lack concentrated promoter effort (Howey) AND they serve legitimate corporate governance functions (CEA commercial purpose exception). This dual defense is stronger than either alone.
+
+
+### Additional Evidence (challenge)
+*Source: [[2026-03-19-wilmerhale-cftc-anprm-analysis]] | Added: 2026-03-19*
+
+The CFTC's March 2026 ANPRM on prediction markets contains 40 questions focused entirely on sports/entertainment event contracts and DCM (Designated Contract Market) regulation, with zero questions about governance markets, DAO decision markets, or futarchy applications. This regulatory silence means futarchy governance mechanisms exist in an unaddressed gap: they are neither explicitly enabled by the CFTC framework (which focuses on centralized exchanges) nor restricted by it. The comment deadline of approximately April 30, 2026 represents the only near-term opportunity to proactively define the governance market category before the ANPRM process closes. WilmerHale's legal analysis, reflecting institutional legal guidance, does not mention governance/DAO/futarchy distinctions at all, suggesting the legal industry has not yet mapped this application. This creates a dual risk: (1) futarchy governance markets lack the safe harbor that DCM-regulated prediction markets may receive, and (2) the gaming classification vector that states are pursuing remains unaddressed at the federal level.
+
 ---
 
 Relevant Notes:

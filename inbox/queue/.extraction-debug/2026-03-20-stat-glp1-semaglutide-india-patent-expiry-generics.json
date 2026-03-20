@@ -1,0 +1,32 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "glp-1-international-patent-cliff-is-2026-2028-event-not-2030-creating-geographic-price-bifurcation.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    },
+    {
+      "filename": "us-medicaid-coverage-loss-and-glp-1-price-compression-create-inverse-access-dynamics-for-low-income-populations.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 2,
+    "kept": 0,
+    "fixed": 2,
+    "rejected": 2,
+    "fixes_applied": [
+      "glp-1-international-patent-cliff-is-2026-2028-event-not-2030-creating-geographic-price-bifurcation.md:set_created:2026-03-20",
+      "us-medicaid-coverage-loss-and-glp-1-price-compression-create-inverse-access-dynamics-for-low-income-populations.md:set_created:2026-03-20"
+    ],
+    "rejections": [
+      "glp-1-international-patent-cliff-is-2026-2028-event-not-2030-creating-geographic-price-bifurcation.md:missing_attribution_extractor",
+      "us-medicaid-coverage-loss-and-glp-1-price-compression-create-inverse-access-dynamics-for-low-income-populations.md:missing_attribution_extractor"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-20"
+}

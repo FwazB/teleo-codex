@@ -28,6 +28,12 @@ As Steven Woolf, the study's lead author, puts it: "this is an emergent crisis. 
 
 This data powerfully validates [[the epidemiological transition marks the shift from material scarcity to social disadvantage as the primary driver of health outcomes in developed nations]]. The US is the richest country in the world spending more on healthcare than any other nation, yet ranks in the mid-40s globally in life expectancy alongside Lebanon, Cuba, and Chile. The problem is not material -- it is psychosocial, and the current healthcare system is structurally incapable of addressing it because it treats symptoms not causes.
 
+
+### Additional Evidence (extend)
+*Source: [[2026-03-20-annals-internal-medicine-obbba-health-outcomes]] | Added: 2026-03-20*
+
+OBBBA adds a second mechanism for US life expectancy decline: policy-driven coverage loss (16,000+ preventable deaths annually, per Annals of Internal Medicine peer-reviewed study). This mechanism compounds deaths of despair because the populations losing Medicaid coverage heavily overlap with deaths-of-despair populations (rural, economically restructured regions). The mortality signal will appear in 2028-2030 data as a distinct but interacting pathway.
+
 ---
 
 Relevant Notes:

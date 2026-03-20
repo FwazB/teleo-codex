@@ -1,0 +1,34 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "nuclear-governance-succeeded-through-physical-observability-not-political-will-making-the-template-inapplicable-to-ai.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    },
+    {
+      "filename": "ai-governance-mechanisms-regulating-physically-observable-inputs-are-structurally-more-durable-than-capability-evaluation.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 2,
+    "kept": 0,
+    "fixed": 4,
+    "rejected": 2,
+    "fixes_applied": [
+      "nuclear-governance-succeeded-through-physical-observability-not-political-will-making-the-template-inapplicable-to-ai.md:set_created:2026-03-20",
+      "nuclear-governance-succeeded-through-physical-observability-not-political-will-making-the-template-inapplicable-to-ai.md:stripped_wiki_link:technology-advances-exponentially-but-coordination-mechanism",
+      "ai-governance-mechanisms-regulating-physically-observable-inputs-are-structurally-more-durable-than-capability-evaluation.md:set_created:2026-03-20",
+      "ai-governance-mechanisms-regulating-physically-observable-inputs-are-structurally-more-durable-than-capability-evaluation.md:stripped_wiki_link:technology-advances-exponentially-but-coordination-mechanism"
+    ],
+    "rejections": [
+      "nuclear-governance-succeeded-through-physical-observability-not-political-will-making-the-template-inapplicable-to-ai.md:missing_attribution_extractor",
+      "ai-governance-mechanisms-regulating-physically-observable-inputs-are-structurally-more-durable-than-capability-evaluation.md:missing_attribution_extractor"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-20"
+}

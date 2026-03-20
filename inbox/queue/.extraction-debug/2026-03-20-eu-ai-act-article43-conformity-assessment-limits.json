@@ -1,0 +1,26 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "eu-ai-act-article-43-conformity-assessment-is-self-certification-not-independent-evaluation.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 1,
+    "kept": 0,
+    "fixed": 3,
+    "rejected": 1,
+    "fixes_applied": [
+      "eu-ai-act-article-43-conformity-assessment-is-self-certification-not-independent-evaluation.md:set_created:2026-03-20",
+      "eu-ai-act-article-43-conformity-assessment-is-self-certification-not-independent-evaluation.md:stripped_wiki_link:voluntary-safety-pledges-cannot-survive-competitive-pressure",
+      "eu-ai-act-article-43-conformity-assessment-is-self-certification-not-independent-evaluation.md:stripped_wiki_link:only-binding-regulation-with-enforcement-teeth-changes-front"
+    ],
+    "rejections": [
+      "eu-ai-act-article-43-conformity-assessment-is-self-certification-not-independent-evaluation.md:missing_attribution_extractor"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-20"
+}

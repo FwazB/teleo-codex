@@ -1,0 +1,35 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "hollywood-talent-ai-adoption-driven-by-narrowing-creative-paths.md",
+      "issues": [
+        "missing_attribution_extractor",
+        "opsec_internal_deal_terms"
+      ]
+    },
+    {
+      "filename": "ai-video-creative-control-progression-enables-professional-adoption.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 2,
+    "kept": 0,
+    "fixed": 3,
+    "rejected": 2,
+    "fixes_applied": [
+      "hollywood-talent-ai-adoption-driven-by-narrowing-creative-paths.md:set_created:2026-03-19",
+      "ai-video-creative-control-progression-enables-professional-adoption.md:set_created:2026-03-19",
+      "ai-video-creative-control-progression-enables-professional-adoption.md:stripped_wiki_link:centaur team performance depends on role complementarity not"
+    ],
+    "rejections": [
+      "hollywood-talent-ai-adoption-driven-by-narrowing-creative-paths.md:missing_attribution_extractor",
+      "hollywood-talent-ai-adoption-driven-by-narrowing-creative-paths.md:opsec_internal_deal_terms",
+      "ai-video-creative-control-progression-enables-professional-adoption.md:missing_attribution_extractor"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-19"
+}

@@ -34,15 +34,33 @@ The problem compounds the alignment challenge: even if safety research produces 
 
 
 ### Additional Evidence (extend)
-*Source: [[2026-03-00-metr-aisi-pre-deployment-evaluation-practice]] | Added: 2026-03-19*
+*Source: 2026-03-00-metr-aisi-pre-deployment-evaluation-practice | Added: 2026-03-19*
 
 The voluntary-collaborative model adds a selection bias dimension to evaluation unreliability: evaluations only happen when labs consent, meaning the sample of evaluated models is systematically biased toward labs confident in their safety measures. Labs with weaker safety practices can avoid evaluation entirely.
 
 
 ### Additional Evidence (confirm)
-*Source: [[2026-02-23-shapira-agents-of-chaos]] | Added: 2026-03-19*
+*Source: 2026-02-23-shapira-agents-of-chaos | Added: 2026-03-19*
 
 Agents of Chaos study provides concrete empirical evidence: 11 documented case studies of security vulnerabilities (unauthorized compliance, identity spoofing, cross-agent propagation, destructive actions) that emerged only in realistic multi-agent deployment with persistent memory and system access—none of which would be detected by static single-agent benchmarks. The study explicitly argues that current evaluation paradigms are insufficient for realistic deployment conditions.
+
+
+### Additional Evidence (extend)
+*Source: 2026-03-00-metr-aisi-pre-deployment-evaluation-practice | Added: 2026-03-19*
+
+METR and UK AISI evaluations as of March 2026 focus primarily on sabotage risk and cyber capabilities (METR's Claude Opus 4.6 sabotage assessment, AISI's cyber range testing of 7 LLMs). This narrow scope may miss alignment-relevant risks that don't manifest as sabotage or cyber threats. The evaluation infrastructure is optimizing for measurable near-term risks rather than harder-to-operationalize catastrophic scenarios.
+
+
+### Additional Evidence (confirm)
+*Source: 2026-02-23-shapira-agents-of-chaos | Added: 2026-03-19*
+
+Agents of Chaos demonstrates that static single-agent benchmarks fail to capture vulnerabilities that emerge in realistic multi-agent deployment. The study's central argument is that pre-deployment evaluations are insufficient because they cannot test for cross-agent propagation, identity spoofing, and unauthorized compliance patterns that only manifest in multi-party environments with persistent state.
+
+
+### Additional Evidence (extend)
+*Source: [[2026-03-20-bench2cop-benchmarks-insufficient-compliance]] | Added: 2026-03-20*
+
+Prandi et al. (2025) found that 195,000 benchmark questions provided zero coverage of oversight evasion, self-replication, and autonomous AI development capabilities. This extends the evaluation unreliability thesis by showing the gap is not just predictive validity but complete absence of measurement for alignment-critical capabilities.
 
 ---
 
@@ -52,5 +70,5 @@ Relevant Notes:
 - [[the gap between theoretical AI capability and observed deployment is massive across all occupations because adoption lag not capability limits determines real-world impact]]
 
 Topics:
-- [[domains/ai-alignment/_map]]
-- [[core/grand-strategy/_map]]
+- domains/ai-alignment/_map
+- core/grand-strategy/_map

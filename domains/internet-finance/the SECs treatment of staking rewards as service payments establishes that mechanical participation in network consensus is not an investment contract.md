@@ -21,6 +21,12 @@ This precedent has direct implications for futarchy governance mechanisms:
 
 3. **Third-party delegation as the boundary.** The staking distinction (self-staking vs pool delegation) maps onto futarchy (direct market participation vs delegated governance). Direct prediction market trading should qualify as mechanical participation; a fund that trades conditional tokens on behalf of passive investors may cross into investment contract territory.
 
+
+### Additional Evidence (extend)
+*Source: [[2026-03-19-wilmerhale-cftc-anprm-analysis]] | Added: 2026-03-19*
+
+The CFTC ANPRM's focus on 'contracts resolving based on the action of a single individual or small group' for heightened scrutiny is framed in the sports context (referee calls, athlete performance), not governance markets. This suggests a potential argument for governance markets: if prediction market participation in futarchy is mechanical trading activity (like staking) rather than reliance on a promoter's efforts, it may parallel the SEC's staking framework. However, the ANPRM's complete silence on this application means the argument has not been tested or acknowledged by regulators.
+
 ---
 
 Relevant Notes:

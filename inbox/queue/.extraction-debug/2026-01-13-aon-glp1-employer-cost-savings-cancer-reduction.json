@@ -1,13 +1,13 @@
 {
   "rejected_claims": [
     {
-      "filename": "glp-1-cost-effectiveness-requires-long-term-risk-bearing-because-savings-lag-drug-costs-by-12-18-months.md",
+      "filename": "glp-1-cost-effectiveness-requires-long-term-risk-bearing-because-medical-savings-lag-drug-costs-by-12-18-months.md",
       "issues": [
         "missing_attribution_extractor"
       ]
     },
     {
-      "filename": "glp-1-female-users-show-50-percent-ovarian-cancer-reduction-and-14-percent-breast-cancer-reduction.md",
+      "filename": "glp-1-receptor-agonists-show-50-percent-ovarian-cancer-reduction-in-women-suggesting-multi-system-benefits-beyond-metabolic-endpoints.md",
       "issues": [
         "missing_attribution_extractor"
       ]
@@ -19,14 +19,14 @@
     "fixed": 2,
     "rejected": 2,
     "fixes_applied": [
-      "glp-1-cost-effectiveness-requires-long-term-risk-bearing-because-savings-lag-drug-costs-by-12-18-months.md:set_created:2026-03-18",
-      "glp-1-female-users-show-50-percent-ovarian-cancer-reduction-and-14-percent-breast-cancer-reduction.md:set_created:2026-03-18"
+      "glp-1-cost-effectiveness-requires-long-term-risk-bearing-because-medical-savings-lag-drug-costs-by-12-18-months.md:set_created:2026-03-19",
+      "glp-1-receptor-agonists-show-50-percent-ovarian-cancer-reduction-in-women-suggesting-multi-system-benefits-beyond-metabolic-endpoints.md:set_created:2026-03-19"
     ],
     "rejections": [
-      "glp-1-cost-effectiveness-requires-long-term-risk-bearing-because-savings-lag-drug-costs-by-12-18-months.md:missing_attribution_extractor",
-      "glp-1-female-users-show-50-percent-ovarian-cancer-reduction-and-14-percent-breast-cancer-reduction.md:missing_attribution_extractor"
+      "glp-1-cost-effectiveness-requires-long-term-risk-bearing-because-medical-savings-lag-drug-costs-by-12-18-months.md:missing_attribution_extractor",
+      "glp-1-receptor-agonists-show-50-percent-ovarian-cancer-reduction-in-women-suggesting-multi-system-benefits-beyond-metabolic-endpoints.md:missing_attribution_extractor"
     ]
   },
   "model": "anthropic/claude-sonnet-4.5",
-  "date": "2026-03-18"
+  "date": "2026-03-19"
 }

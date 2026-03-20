@@ -1,0 +1,41 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "streaming-churn-may-be-permanently-uneconomic-because-maintenance-marketing-consumes-up-to-half-of-arpu.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    },
+    {
+      "filename": "resubscribe-rates-above-30-percent-indicate-churning-on-and-off-is-becoming-habitual-consumer-behavior-not-transitional-friction.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    },
+    {
+      "filename": "good-bundles-reduce-churn-through-transparent-discounts-while-bad-bundles-reduce-churn-through-forced-packaging.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 3,
+    "kept": 0,
+    "fixed": 4,
+    "rejected": 3,
+    "fixes_applied": [
+      "streaming-churn-may-be-permanently-uneconomic-because-maintenance-marketing-consumes-up-to-half-of-arpu.md:set_created:2026-03-19",
+      "streaming-churn-may-be-permanently-uneconomic-because-maintenance-marketing-consumes-up-to-half-of-arpu.md:stripped_wiki_link:two-phase-disruption-where-distribution-moats-fall-first-and",
+      "resubscribe-rates-above-30-percent-indicate-churning-on-and-off-is-becoming-habitual-consumer-behavior-not-transitional-friction.md:set_created:2026-03-19",
+      "good-bundles-reduce-churn-through-transparent-discounts-while-bad-bundles-reduce-churn-through-forced-packaging.md:set_created:2026-03-19"
+    ],
+    "rejections": [
+      "streaming-churn-may-be-permanently-uneconomic-because-maintenance-marketing-consumes-up-to-half-of-arpu.md:missing_attribution_extractor",
+      "resubscribe-rates-above-30-percent-indicate-churning-on-and-off-is-becoming-habitual-consumer-behavior-not-transitional-friction.md:missing_attribution_extractor",
+      "good-bundles-reduce-churn-through-transparent-discounts-while-bad-bundles-reduce-churn-through-forced-packaging.md:missing_attribution_extractor"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-19"
+}

@@ -34,9 +34,15 @@ The duopoly thesis assumes regulatory barriers remain high. If CFTC streamlines 
 
 
 ### Additional Evidence (extend)
-*Source: [[2026-01-30-npr-kalshi-19-federal-lawsuits]] | Added: 2026-03-18*
+*Source: 2026-01-30-npr-kalshi-19-federal-lawsuits | Added: 2026-03-18*
 
 Kalshi litigation outcome affects competitors Robinhood, Coinbase, FanDuel, and DraftKings, all of which recently announced rival prediction market services. A Kalshi loss could shut down the entire US prediction market industry beyond Polymarket's offshore model, while a Kalshi victory establishes federal preemption precedent reshaping sports betting regulation nationally.
+
+
+### Additional Evidence (challenge)
+*Source: [[2026-03-19-coindesk-ninth-circuit-nevada-kalshi]] | Added: 2026-03-19*
+
+The emerging circuit split (Fourth and Ninth Circuits pro-state, Third Circuit pro-federal) creates operational exclusion zones for prediction markets regardless of CFTC registration. Nevada can now exclude Kalshi for at least two weeks pending preliminary injunction hearing, and Arizona filed first criminal charges against Kalshi on March 17, 2026. This state-by-state enforcement pattern fragments the market rather than enabling a stable duopoly structure, as platforms face different legal treatment across jurisdictions.
 
 ---
 

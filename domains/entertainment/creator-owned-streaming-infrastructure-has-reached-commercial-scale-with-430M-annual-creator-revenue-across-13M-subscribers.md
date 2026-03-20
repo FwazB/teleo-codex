@@ -52,15 +52,31 @@ Dropout crossed 1M paid subscribers in October 2025 with 31% YoY growth, represe
 
 
 ### Additional Evidence (confirm)
-*Source: [[2024-00-00-markrmason-dropout-streaming-model-community-economics]] | Added: 2026-03-18*
+*Source: 2024-00-00-markrmason-dropout-streaming-model-community-economics | Added: 2026-03-18*
 
 Dropout contributes $30M+ ARR to the indie streaming category as of 2023, with 1M+ subscribers by October 2025. Platform is profitable and distributed profit sharing to all contributors earning $1+ in 2023. This adds another data point to the commercial scale thesis for creator-owned streaming.
 
 
 ### Additional Evidence (confirm)
-*Source: [[2024-00-00-markrmason-dropout-streaming-model-community-economics]] | Added: 2026-03-19*
+*Source: 2024-00-00-markrmason-dropout-streaming-model-community-economics | Added: 2026-03-19*
 
 Dropout specifically contributes $30M+ ARR to the indie streaming category total. The platform's profitability and profit-sharing model (distributed to anyone earning $1+ in 2023) demonstrates creator-owned infrastructure can sustain both platform operations and contributor compensation at scale.
+
+
+### Additional Evidence (confirm)
+*Source: [[2026-03-01-variety-dropout-superfan-tier-1million-subscribers]] | Added: 2026-03-19*
+
+Dropout crossed 1 million subscribers in October 2025 with 31% year-over-year growth, representing a major indie streaming platform reaching seven-figure subscriber scale. This adds to the evidence that creator-owned streaming is commercially viable at scale.
+
+
+### Auto-enrichment (near-duplicate conversion, similarity=1.00)
+*Source: PR #1435 — "creator owned streaming infrastructure has reached commercial scale with 430m annual creator revenue across 13m subscribers"*
+*Auto-converted by substantive fixer. Review: revert if this evidence doesn't belong here.*
+
+### Additional Evidence (confirm)
+*Source: [[2024-00-00-markrmason-dropout-streaming-model-community-economics]] | Added: 2026-03-19*
+
+Dropout's $30M+ ARR as a single indie streaming platform provides a concrete data point for the aggregate creator-owned streaming revenue. The platform demonstrates that niche content (TTRPG actual play, game shows) can sustain profitable streaming operations at scale without mass-market positioning.
 
 ---
 

@@ -23,6 +23,12 @@ The incumbent response is UpToDate ExpertAI (Wolters Kluwer, Q4 2025), leveragin
 
 OpenEvidence scale as of January 2026: 20M clinical consultations/month (up from 8.5M in 2025, representing 2,000%+ YoY growth), valuation increased from $3.5B to $12B in months, reached 1M consultations in a single day (March 10, 2026 milestone), used across 10,000+ hospitals. First AI to score 100% on all parts of USMLE. Despite this scale, 44% of physicians remain concerned about accuracy/misinformation and 19% about lack of oversight/explainability—trust barriers persist even among heavy users.
 
+
+### Additional Evidence (extend)
+*Source: [[2026-03-20-openevidence-1m-daily-consultations-milestone]] | Added: 2026-03-20*
+
+OpenEvidence reached 1 million clinical consultations in a single 24-hour period on March 10, 2026, representing a 30M+/month run rate—50% above their previous 20M/month benchmark. CEO Daniel Nadler claims 'OpenEvidence is used by more American doctors than all other AIs in the world—combined.' Institutional adoption expanded with Sutter Health collaboration to integrate OE into physician workflows.
+
 ---
 
 Relevant Notes:

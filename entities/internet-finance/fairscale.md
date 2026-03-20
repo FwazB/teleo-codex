@@ -29,6 +29,7 @@ FairScale was a Solana-based reputation infrastructure project that raised ~$355
 - **2026-02** — Liquidation proposer earned ~300% return
 
 - **2026-02** — [[fairscale-liquidation-proposal]] Passed: 100% treasury liquidation authorized based on revenue misrepresentation; proposer earned ~300% return
+- **2026-02-15** — Pine Analytics publishes post-mortem analysis documenting that all three proposed design fixes (milestone verification, dispute resolution, contributor whitelisting) reintroduce off-chain trust assumptions
 ## Revenue Misrepresentation Details
 
 - **TigerPay:** Claimed ~17K euros/month → community verification found no payment arrangement

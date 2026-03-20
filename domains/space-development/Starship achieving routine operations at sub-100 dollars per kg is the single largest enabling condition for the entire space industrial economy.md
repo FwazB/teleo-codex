@@ -37,6 +37,12 @@ Starship V3 demonstrates 3x payload capacity jump (35t to 100+ tonnes LEO) with 
 
 Starship V3 specifications show 100+ tonnes to LEO payload capacity (vs. ~35t for V2), representing a 3x payload increase. With 33 Raptor 3 engines at ~280 tonnes thrust each (22% more than Raptor 2) and 2,425 lbs lighter per engine, the V3 vehicle increases the payload denominator by 3x independent of reuse rate improvements. Flight 12 in April 2026 will be the first empirical test of these specifications. The 3x payload jump means fixed costs (vehicle amortization, ground operations, regulatory) are spread over 3x more mass, driving $/kg down proportionally even before cadence improvements.
 
+
+### Additional Evidence (challenge)
+*Source: [[2026-03-19-spacex-starship-b19-static-fire-anomaly]] | Added: 2026-03-20*
+
+Starship V3 Flight 12 experienced a static fire anomaly on March 19, 2026. The 10-engine test of Booster 19 ended abruptly due to a ground-side infrastructure issue at OLP-2, not an engine failure. The critical 33-engine static fire test is still pending. With FAA license approval also uncertain and the April 9, 2026 launch target now more doubtful, V3's 100+ tonne to LEO capacity remains unvalidated. This adds timeline risk to the keystone enabling condition - the phase transition to sub-$100/kg depends on V3 validation, which is delayed.
+
 ---
 
 Relevant Notes:

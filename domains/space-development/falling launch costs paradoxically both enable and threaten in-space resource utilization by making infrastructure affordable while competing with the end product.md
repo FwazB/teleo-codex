@@ -57,6 +57,12 @@ EuCo2Al9 ADR materials create a terrestrial alternative to lunar He-3 extraction
 
 Interlune's milestone-gated financing structure suggests investors are managing the 'launch cost competition' risk by deferring capital deployment until technology proves out. The $23M raised vs. $500M+ contracts ratio shows investors won't fund full-scale infrastructure until extraction is demonstrated, precisely because falling launch costs create uncertainty about whether lunar He-3 can compete with terrestrial alternatives or Earth-launched supplies.
 
+
+### Additional Evidence (extend)
+*Source: [[2025-07-30-jacs-kyb3f10-adr-27mK-helium-free]] | Added: 2026-03-20*
+
+ADR systems using frustrated magnets (KYb3F10) achieved 27.2 mK in July 2025, approaching superconducting qubit temperatures and demonstrating that He-3 substitution technology is advancing faster than previously assumed. The gap between research ADR (27.2 mK) and qubit requirements (10-15 mK) is now only ~2x, compared to commercial ADR at 100-300 mK (4-10x gap). This accelerates the substitution timeline for He-3 demand in quantum computing, the primary terrestrial application driving cislunar He-3 extraction economics.
+
 ---
 
 Relevant Notes:

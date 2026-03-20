@@ -60,9 +60,21 @@ The Kalshi litigation reveals that CFTC regulation alone does not resolve state 
 
 
 ### Additional Evidence (challenge)
-*Source: [[2026-02-00-better-markets-prediction-markets-gambling]] | Added: 2026-03-18*
+*Source: 2026-02-00-better-markets-prediction-markets-gambling | Added: 2026-03-18*
 
 Better Markets presents the strongest counter-argument to CFTC exclusive jurisdiction: the CEA already prohibits gaming contracts under Section 5c(c)(5)(C), and sports prediction markets ARE gaming by any reasonable definition. Kalshi's own prior admission that 'Congress did not want sports betting conducted on derivatives markets' undermines the current industry position. This suggests Polymarket's regulatory legitimacy may be more fragile than assumed—state AGs have a statutory basis to challenge CFTC jurisdiction, not just a turf war.
+
+
+### Additional Evidence (challenge)
+*Source: 2026-02-00-better-markets-prediction-markets-gambling | Added: 2026-03-19*
+
+Better Markets argues that CFTC jurisdiction over prediction markets is legally unsound because the CEA Section 5c(c)(5)(C) already prohibits gaming contracts, and sports/entertainment prediction markets are gaming by definition. They cite Senator Blanche Lincoln's legislative intent that the CEA was NOT meant to 'enable gambling through supposed event contracts' and specifically named sports events. Most damaging: Kalshi's own prior admission that 'Congress did not want sports betting conducted on derivatives markets' when defending election contracts, which undermines the current CFTC jurisdiction claim.
+
+
+### Additional Evidence (challenge)
+*Source: [[2026-03-19-coindesk-ninth-circuit-nevada-kalshi]] | Added: 2026-03-19*
+
+Ninth Circuit denied Kalshi's motion for administrative stay on March 19, 2026, allowing Nevada to proceed with temporary restraining order that would exclude Kalshi from the state entirely. This demonstrates that CFTC regulation does not preempt state gaming law enforcement, contradicting the assumption that CFTC-regulated status provides comprehensive regulatory legitimacy. Fourth Circuit (Maryland) and Ninth Circuit (Nevada) both now allow state enforcement while Third Circuit (New Jersey) ruled for federal preemption, creating a circuit split that undermines any claim of settled regulatory legitimacy.
 
 ---
 

@@ -7,9 +7,13 @@ date_published: "2023-01-01"
 date_archived: "2025-04-23"
 archived_by: "clay"
 domain: "entertainment"
-status: unprocessed
+status: null-result
 claims_extracted:
   - "media disruption follows two sequential phases as distribution moats fall first and creation moats fall second"
+processed_by: leo
+processed_date: 2026-03-19
+extraction_model: "anthropic/claude-sonnet-4.5"
+extraction_notes: "LLM returned 3 claims, 3 rejected by validator"
 ---
 # 4/23/25, 7:06 PM Forget Peak TV, Here Comes Infinite TV - by Doug Shapiro
 
@@ -757,3 +761,17 @@ Thanks for reading The Mediator! Subscribe for free to receive new posts and sup
 The image shows two like buttons.
 
 ### 19/21
+
+
+## Key Facts
+- YouTube has 2.6 billion global users and ~100 million channels uploading 30,000 hours of content every hour
+- TikTok has 1.8 billion users and 83% of users also upload content
+- Average hour-long cable drama production costs were $3-4 million ten years ago, now commonly exceed $15 million per episode
+- Avengers: Infinity War had almost 4,500 people in cast and crew according to IMDb credits
+- The Rings of Power cost $58 million per episode
+- House of the Dragon first season lists 1,875 people in cast and crew including over 600 in visual effects
+- Veronica Mars reboot raised $5.7 million on Kickstarter from 90,000 fans
+- 100,000 music tracks are uploaded to streaming services each day
+- 64% of new SVOD originals in first half of 2022 were based on existing IP according to Ampere Analysis
+- 35% of TikTok users report consciously watching less TV since starting to use TikTok (as of March 2021)
+- Shibuya raised $7 million led by a16z and Variant

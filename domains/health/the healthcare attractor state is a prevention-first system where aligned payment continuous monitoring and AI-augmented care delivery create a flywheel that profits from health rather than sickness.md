@@ -315,6 +315,12 @@ The BALANCE Model is the first federal policy explicitly designed to test the pr
 
 WHO's three-pillar framework mirrors the attractor state architecture: (1) creating healthier environments through population-level policies = prevention infrastructure, (2) protecting individuals at high risk = targeted intervention, (3) ensuring access to lifelong person-centered care = continuous monitoring and aligned incentives. The WHO explicitly positions GLP-1s within this comprehensive system rather than as standalone pharmacotherapy, confirming that medication effectiveness depends on embedding within structural prevention infrastructure.
 
+
+### Additional Evidence (challenge)
+*Source: [[2026-03-20-obbba-vbc-enrollment-stability-mechanism]] | Added: 2026-03-20*
+
+OBBBA's work requirements and semi-annual redeterminations create enrollment fragmentation that prevents VBC plans from capturing prevention investment ROI. With 5.3M losing coverage through work requirements and 700K through semi-annual churn, the continuous enrollment assumption underlying the prevention-first attractor state is being actively degraded by policy. The attractor requires conditions (stable enrollment, 12-36 month investment horizons) that OBBBA is systematically destroying.
+
 ---
 
 Relevant Notes:

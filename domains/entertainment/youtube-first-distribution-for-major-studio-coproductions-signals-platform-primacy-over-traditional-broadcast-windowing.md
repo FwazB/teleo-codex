@@ -53,9 +53,25 @@ Claynosaurz 39-episode animated series launching YouTube-first before selling to
 
 
 ### Additional Evidence (extend)
-*Source: [[2025-05-16-lil-pudgys-youtube-launch-thesoul-reception-data]] | Added: 2026-03-19*
+*Source: 2025-05-16-lil-pudgys-youtube-launch-thesoul-reception-data | Added: 2026-03-19*
 
 Lil Pudgys launched YouTube-first with 13,000 subscribers at premiere (May 2025), relying on TheSoul Publishing's 2B+ social follower network for cross-platform promotion. The low subscriber base at launch combined with no reported view count data 10 months later suggests YouTube-first distribution requires either pre-built channel audiences OR algorithmic virality optimization, not just production partner reach on other platforms.
+
+
+### Additional Evidence (confirm)
+*Source: [[2025-10-01-variety-claynosaurz-creator-led-transmedia]] | Added: 2026-03-19*
+
+Claynosaurz 39-episode animated series launching on YouTube first before selling to TV/streaming, co-produced with Method Animation (Mediawan). Nic Cabana frames this as 'already here' not speculative, with community's 1B social views creating guaranteed algorithmic traction that studios pay millions to achieve through marketing.
+
+
+### Auto-enrichment (near-duplicate conversion, similarity=1.00)
+*Source: PR #1442 — "youtube first distribution for major studio coproductions signals platform primacy over traditional broadcast windowing"*
+*Auto-converted by substantive fixer. Review: revert if this evidence doesn't belong here.*
+
+### Additional Evidence (extend)
+*Source: [[2025-05-16-lil-pudgys-youtube-launch-thesoul-reception-data]] | Added: 2026-03-19*
+
+Lil Pudgys launched May 16, 2025 with TheSoul Publishing (2B+ social followers) but achieved only ~13,000 YouTube subscribers at launch. After 10+ months of operation (through March 2026), no performance metrics have been publicly disclosed despite TheSoul's typical practice of prominently promoting reach data. A December 2025 YouTube forum complaint noted content was marked as 'kids content' despite potentially inappropriate classification, suggesting algorithmic optimization over audience targeting. The absence of 'millions of views' claims in promotional materials is notable given TheSoul's standard marketing approach.
 
 ---
 

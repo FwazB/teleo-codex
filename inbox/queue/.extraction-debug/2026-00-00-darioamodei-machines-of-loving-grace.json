@@ -1,0 +1,35 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "physical-world-bottlenecks-constrain-ai-acceleration-to-10-20x-not-100-1000x.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    },
+    {
+      "filename": "opt-out-problem-creates-dystopian-underclass-when-ai-benefits-require-participation.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 2,
+    "kept": 0,
+    "fixed": 5,
+    "rejected": 2,
+    "fixes_applied": [
+      "physical-world-bottlenecks-constrain-ai-acceleration-to-10-20x-not-100-1000x.md:set_created:2026-03-19",
+      "physical-world-bottlenecks-constrain-ai-acceleration-to-10-20x-not-100-1000x.md:stripped_wiki_link:marginal-returns-to-intelligence-are-bounded-by-five-complem",
+      "physical-world-bottlenecks-constrain-ai-acceleration-to-10-20x-not-100-1000x.md:stripped_wiki_link:recursive-self-improvement-creates-explosive-intelligence-ga",
+      "opt-out-problem-creates-dystopian-underclass-when-ai-benefits-require-participation.md:set_created:2026-03-19",
+      "opt-out-problem-creates-dystopian-underclass-when-ai-benefits-require-participation.md:stripped_wiki_link:AI-displacement-hits-young-workers-first-because-a-14-percen"
+    ],
+    "rejections": [
+      "physical-world-bottlenecks-constrain-ai-acceleration-to-10-20x-not-100-1000x.md:missing_attribution_extractor",
+      "opt-out-problem-creates-dystopian-underclass-when-ai-benefits-require-participation.md:missing_attribution_extractor"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-19"
+}

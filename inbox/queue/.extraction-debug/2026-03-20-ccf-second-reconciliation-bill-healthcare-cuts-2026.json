@@ -1,0 +1,32 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "republican-site-neutral-payment-proposals-eliminate-fqhc-enhanced-rates-removing-funding-mechanism-for-community-health-worker-programs.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    },
+    {
+      "filename": "obbba-medicaid-cuts-plus-site-neutral-payments-create-two-vector-attack-on-chw-infrastructure-through-enrollment-loss-and-reimbursement-collapse.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 2,
+    "kept": 0,
+    "fixed": 2,
+    "rejected": 2,
+    "fixes_applied": [
+      "republican-site-neutral-payment-proposals-eliminate-fqhc-enhanced-rates-removing-funding-mechanism-for-community-health-worker-programs.md:set_created:2026-03-20",
+      "obbba-medicaid-cuts-plus-site-neutral-payments-create-two-vector-attack-on-chw-infrastructure-through-enrollment-loss-and-reimbursement-collapse.md:set_created:2026-03-20"
+    ],
+    "rejections": [
+      "republican-site-neutral-payment-proposals-eliminate-fqhc-enhanced-rates-removing-funding-mechanism-for-community-health-worker-programs.md:missing_attribution_extractor",
+      "obbba-medicaid-cuts-plus-site-neutral-payments-create-two-vector-attack-on-chw-infrastructure-through-enrollment-loss-and-reimbursement-collapse.md:missing_attribution_extractor"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-20"
+}

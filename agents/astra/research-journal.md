@@ -4,6 +4,30 @@ Cross-session pattern tracker. Review after 5+ sessions for convergent observati
 
 ---
 
+## Session 2026-03-20
+**Question:** Can He-3-free ADR reach 10-25mK for superconducting qubits, or does it plateau at 100-500mK — and what does the answer mean for the He-3 substitution timeline?
+**Belief targeted:** Pattern 4 (He-3 demand temporal bound): specifically testing whether research ADR has a viable path to superconducting qubit temperatures within Interlune's delivery window (2029-2035).
+**Disconfirmation result:** SIGNIFICANT UPDATE TO PRIOR ASSUMPTION. Previous session assumed "if ADR plateaus at 100-500 mK, substitution risk is 15-20 years away." New finding: ADR does NOT plateau at 100-500 mK. Research programs have achieved sub-30 mK (LEMON: continuous, March 2025; KYb3F10 JACS: 27.2 mK, July 2025). The gap to superconducting qubit requirements (10-25 mK) is now ~2x, not 4-10x. Commercial He-3-free alternatives at qubit temperatures are plausible within 5-8 years, overlapping with Interlune's 2029-2035 delivery window. Substitution risk is EARLIER than prior session assumed.
+
+Secondary correction: Prior session's "Kiutra commercially deployed" finding was misleading — commercial ADR is at 100-300 mK, NOT at qubit temperatures. He-3-free alternatives for superconducting qubits do not yet exist commercially.
+
+**Key finding:** Research ADR has reached sub-30 mK via two independent programs (LEMON: EU-funded, continuous cADR; KYb3F10: Chinese frustrated magnet, 27.2 mK JACS paper). DARPA issued an urgent call for He-3-free sub-kelvin cryocoolers (January 2026), implying a 2-4 year path to deployable defense-grade systems. Commercial He-3-free systems at qubit temperatures are plausible by 2028-2032 — overlapping with Interlune's delivery window. The He-3 demand temporal bound (solid 2029-2032, uncertain 2032-2035) holds, but the earlier bound is now tighter than prior session suggested.
+
+Secondary: NG-3 still not launched (3rd consecutive session). Starship B19 10-engine static fire ended abruptly (ground-side issue, March 19); 33-engine fire still needed; April 9 target at risk.
+
+**Pattern update:**
+- Pattern 4 CALIBRATED: He-3 demand solid through 2029-2032; 2032-2035 is the risk window (not post-2035 as implied previously). Commercial He-3-free ADR at qubit temperatures plausible by 2028-2030 (LEMON + DARPA overlap). The near-term contract window is shorter than Pattern 4's prior framing suggested.
+- Pattern 2 CONFIRMED again: NG-3 still not launched 3+ sessions in. Starship V3 at risk of April slip. Institutional/announced timelines continue to slip.
+- Pattern 7 REFINED: DARPA urgency + Chinese KYb3F10 team responding to the same temperature frontier = two independent geopolitical pressures accelerating He-3-free development simultaneously.
+
+**Confidence shift:**
+- Pattern 4 (He-3 demand viability): WEAKENED further in 2032-2035 band. Near-term (2029-2032) remains credible. The 5-7 year viable window is now calibrated against research evidence, not just analyst opinion.
+- Belief #1 (launch cost keystone): UNCHANGED. He-3 demand dynamics are independent of launch cost.
+- Pattern 2 (institutional timelines slipping): STRENGTHENED — NG-3 non-launch pattern (3 sessions of "imminent") is a data signal.
+- New question: Does KYb3F10 frustrated magnet approach offer a faster commercial path than LEMON's cADR approach? Follow up.
+
+---
+
 ## Session 2026-03-11
 **Question:** How fast is the reusability gap closing, and does this change the single-player dependency diagnosis?
 **Key finding:** The reusability gap is closing much faster than predicted — from multiple directions simultaneously. Blue Origin landed a booster on its 2nd orbital attempt (Nov 2025) and is reflying it by Feb 2026. China demonstrated controlled first-stage sea landing (Feb 2026) and launches a reusable variant in April 2026. The KB claim of "5-8 years" for China is already outdated by 3-6 years. BUT: while the reusability gap closes, the capability gap widens — Starship V3 at 100t to LEO is in a different class than anything competitors are building. The nature of single-player dependency is shifting from "only SpaceX can land boosters" to "only SpaceX can deliver Starship-class payload mass."

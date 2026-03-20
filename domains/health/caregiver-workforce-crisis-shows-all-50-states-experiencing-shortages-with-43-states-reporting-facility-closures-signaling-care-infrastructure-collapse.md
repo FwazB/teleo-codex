@@ -33,6 +33,12 @@ None identified. This is a descriptive claim about measured workforce conditions
 
 AARP 2025 data confirms: 92% of nursing homes report significant/severe shortages, ~70% of assisted living facilities report similar shortages, all 50 states face home care worker shortages, and 43 states have seen HCBS provider closures due to worker shortages. Median paid caregiver wage is only $15.43/hour, yet facilities still cannot attract workers.
 
+
+### Additional Evidence (extend)
+*Source: [[2026-03-20-fierce-healthcare-obbba-domino-effect]] | Added: 2026-03-20*
+
+ARPA home care funding expires end of 2026, creating a funding cliff for the home care workforce. 40% of home care workers live in low-income households and 1/3 rely on Medicaid themselves. The ARPA expiry compounds the existing workforce crisis by removing federal funding support at the same time that OBBBA work requirements threaten workers' own Medicaid coverage. This is a supply-side shock layered on top of the existing shortage.
+
 ---
 
 Relevant Notes:

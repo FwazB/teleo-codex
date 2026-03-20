@@ -58,6 +58,18 @@ MetaDAO's Q3 roadmap explicitly prioritized UI performance improvements, targeti
 
 The 'Do NOT TRADE' instruction on a testing proposal demonstrates operational complexity friction in futarchy systems. Users must distinguish between proposals that should be traded (governance decisions) and proposals that should not be traded (system tests), adding cognitive load to an already complex mechanism.
 
+
+### Additional Evidence (extend)
+*Source: [[2026-03-19-metadao-ownership-radio-march-2026]] | Added: 2026-03-19*
+
+The absence of FairScale design discussion in two March 2026 MetaDAO community calls, despite the January 2026 FairScale failure revealing an implicit put option problem, indicates that futarchy adoption friction includes organizational reluctance to publicly address mechanism failures even when they reveal important design limitations.
+
+
+### Additional Evidence (extend)
+*Source: [[2026-03-20-metadao-github-development-state]] | Added: 2026-03-20*
+
+The 4-month development pause after FairScale (November 2025 to March 2026) suggests either resource constraints or strategic uncertainty about how to address futarchy's discovered vulnerabilities. With 6 open PRs but no releases, the development team appears to be working on changes but has not yet committed to a direction, indicating the complexity of addressing the mechanism's fundamental issues.
+
 ---
 
 Relevant Notes:
