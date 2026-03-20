@@ -38,8 +38,8 @@ Not all automation is substitution. The centaur model — human-robot teaming wh
 - [[three conditions gate AI takeover risk autonomy robotics and production chain control and current AI satisfies none of them which bounds near-term catastrophic risk despite superhuman cognitive capabilities]] — the three-conditions framework: robotics as the missing link between AI capability and physical-world impact
 - [[knowledge embodiment lag means technology is available decades before organizations learn to use it optimally creating a productivity paradox]] — AI capability exists; the knowledge embodiment lag is in physical deployment
 - [[the atoms-to-bits spectrum positions industries between defensible-but-linear and scalable-but-commoditizable with the sweet spot where physical data generation feeds software that scales independently]] — robots as the ultimate atoms-to-bits machines: physical interaction generates training data
-- [[the self-sustaining space operations threshold requires closing three interdependent loops simultaneously -- power water and manufacturing]] — autonomous robotics is implicit in all three loops
+- the self-sustaining space operations threshold requires closing three interdependent loops simultaneously -- power water and manufacturing — autonomous robotics is implicit in all three loops
 - [[products are crystallized imagination that augment human capacity beyond individual knowledge by embodying practical uses of knowhow in physical order]] — robots as products that augment human physical capability
 
 Topics:
-- [[robotics and automation]]
+- robotics and automation

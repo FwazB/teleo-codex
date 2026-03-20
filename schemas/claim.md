@@ -63,8 +63,8 @@ Titles are prose propositions — complete thoughts that work as sentences.
 [Argument — why this claim is supported, what evidence underlies it]
 
 ## Evidence
-- [[evidence-note-1]] — what this evidence contributes
-- [[evidence-note-2]] — what this evidence contributes
+- evidence-note-1 — what this evidence contributes
+- evidence-note-2 — what this evidence contributes
 
 ## Challenges
 [Known counter-evidence or counter-arguments, if any]
@@ -72,10 +72,10 @@ Titles are prose propositions — complete thoughts that work as sentences.
 ---
 
 Relevant Notes:
-- [[related-claim]] — relationship description
+- related-claim — relationship description
 
 Topics:
-- [[domain-topic-map]]
+- domain-topic-map
 ```
 
 ## Quality Checks
