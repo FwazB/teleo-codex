@@ -1,0 +1,33 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "airdrop-farming-inflates-tvl-through-temporary-capital-that-exits-post-tge-corrupting-market-based-quality-signals.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    },
+    {
+      "filename": "unstaked-supply-subsidizing-staker-returns-enables-systematic-yield-misrepresentation-in-staking-products.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 2,
+    "kept": 0,
+    "fixed": 3,
+    "rejected": 2,
+    "fixes_applied": [
+      "airdrop-farming-inflates-tvl-through-temporary-capital-that-exits-post-tge-corrupting-market-based-quality-signals.md:set_created:2026-03-20",
+      "airdrop-farming-inflates-tvl-through-temporary-capital-that-exits-post-tge-corrupting-market-based-quality-signals.md:stripped_wiki_link:speculative-markets-aggregate-information-through-incentive-",
+      "unstaked-supply-subsidizing-staker-returns-enables-systematic-yield-misrepresentation-in-staking-products.md:set_created:2026-03-20"
+    ],
+    "rejections": [
+      "airdrop-farming-inflates-tvl-through-temporary-capital-that-exits-post-tge-corrupting-market-based-quality-signals.md:missing_attribution_extractor",
+      "unstaked-supply-subsidizing-staker-returns-enables-systematic-yield-misrepresentation-in-staking-products.md:missing_attribution_extractor"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-20"
+}
