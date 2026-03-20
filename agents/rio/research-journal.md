@@ -130,3 +130,32 @@ The flagship evidence for manipulation resistance (VC discount rejection, 16% ME
 **Sources archived this session:** 7 (Pine Analytics P2P.me ICO analysis, Solana Compass Futarchy AMM liquidity borrowing mechanism, CoinDesk Ninth Circuit Nevada ruling, DeepWaters Capital governance volume data, WilmerHale CFTC ANPRM analysis, Pine Analytics FairScale design fixes update, CLARITY Act gaming preemption gap synthesis, MetaDAO Ownership Radio March 2026 context)
 
 Note: Tweet feeds empty for fifth consecutive session. Web access improved this session — CoinDesk policy, WilmerHale, Solana Compass, and DeepWaters Capital all accessible. Pine Analytics Substack accessible. Blockworks 403 again. The Block 403. ICM Analytics and MetaDAO Futarchy AMM (CoinGecko) returned 403.
+
+---
+
+## Session 2026-03-20 (Session 6)
+
+**Question:** Does MetaDAO's futarchy actually discriminate on ICO quality, or does community enthusiasm dominate — and what is the $OMFG permissionless leverage thesis?
+
+**Belief targeted:** Belief #1 (markets beat votes), specifically testing whether MetaDAO's market functions as a quality filter for ICOs — the behavioral dimension that complements the structural scoping from Sessions 4-5.
+
+**Disconfirmation result:** PARTIAL. Found a new mechanism by which market-based quality filtering fails — airdrop farming. The $UP (Unitas Labs) case documents how points campaigns inflate TVL before TGE, creating false positive quality signals that collapse post-launch. This is distinct from the FairScale implicit put option problem (Session 4) — it's a pre-launch signal corruption rather than a post-launch governance failure. Found a pattern (three consecutive Pine AVOID/CAUTIOUS calls on March 2026 ICOs) that suggests systematic quality problems, but cannot confirm whether MetaDAO's market is filtering them without post-launch outcome data. P2P.me result (March 26) will be the key data point.
+
+**Key finding:** Futarchy appears to govern projects but not select them. The KB conflates two distinct functions: (1) governance of established projects (strong evidence — VC discount rejection on META) and (2) ICO quality selection (weaker evidence — FairScale, Hurupay both reached launch before market provided negative feedback). If this distinction holds, the manipulation resistance claim applies fully to #1 and partially to #2 (delayed correction rather than prevention).
+
+Also: Futard.io is a parallel permissionless futarchy launchpad with 52 launches and $17.9M committed — substantially more than MetaDAO's governance volume. "Futardio cult" governance token raised $11.4M (67% of platform total), exhibiting the exact capital concentration problem that community ownership thesis claims futarchy prevents.
+
+**Pattern update:**
+- Sessions 1-5: "Regulatory bifurcation" pattern (federal clarity + state escalation)
+- Session 5: "Governance quality gradient" (manipulation resistance scales with market cap)
+- **Session 6: New pattern emerging — "Airdrop farming corrupts quality signals."** Pre-TGE incentive campaigns (points, airdrops, farming) systematically inflate TVL and create false quality signals, corrupting the selection mechanism before futarchy governance begins. This is a pre-mechanism problem, not a mechanism failure.
+- **Session 6 also: "Permissionless capital concentrates in meta-bets."** Futard.io's 67% concentration in its own governance token suggests that when capital formation is truly permissionless, contributors favor the meta-bet (platform governance) over diversified project selection. This challenges the "permissionless capital formation = portfolio diversification" assumption.
+
+**Confidence shift:**
+- Belief #1 (markets beat votes): **NARROWED FOURTH TIME.** New scope qualifier: (d) "participant incentives aligned with project success, not airdrop extraction." The belief now has four explicit scope qualifiers. This is getting narrow enough that it should be formalized as a claim enrichment.
+- Belief #2 (ownership alignment → generative network effects): **COMPLICATED.** PURR evidence shows community airdrop creates sticky holding through survivor-bias psychology (cost-basis trapping), which is distinct from the "aligned evangelism" the claim asserts. The mechanism may not be evangelism — it may be reflexive holding that looks like alignment but operates through different incentives.
+- Belief #6 (regulatory defensibility through decentralization): No update this session — Kalshi/Nevada TRO status inaccessible through web fetching.
+
+**Sources archived this session:** 5 (Futard.io platform overview, Pine Analytics $BANK analysis, Pine Analytics $UP analysis, Pine Analytics PURR analysis, P2P.me website business data, MetaDAO GitHub state — low priority)
+
+Note: Tweet feeds empty for sixth consecutive session. Web access continues to improve. Pine Analytics Substack accessible. CoinGecko 403. DEX screener 403. Birdeye 403. Court document aggregators 403. CFTC press release search returned no results. The Block 403. Reuters prediction market articles not found. OMFG token data remains inaccessible — possibly not yet liquid enough to appear in aggregators.
