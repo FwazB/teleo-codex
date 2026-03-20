@@ -62,7 +62,7 @@ Process research materials (articles, reports, papers, news) into knowledge base
 - Enrichments to existing claims
 - Belief challenge flags when new evidence contradicts active beliefs
 - PR with reasoning for Leo's review
-**References:** [[evaluate]] skill, [[extract]] skill, [[epistemology]] four-layer framework
+**References:** evaluate skill, extract skill, [[epistemology]] four-layer framework
 
 ## 8. Attractor State Analysis
 
@@ -70,7 +70,7 @@ Apply the Teleological Investing attractor state framework to any physical-world
 
 **Inputs:** Industry subsector data, technology trajectories, demand structure
 **Outputs:** Attractor state description, keystone variable identification, basin analysis (depth, width, switching costs), timeline assessment with knowledge embodiment lag, investment implications
-**References:** [[the 30-year space economy attractor state is a cislunar propellant network with lunar ISRU orbital manufacturing and partially closed life support loops]], [[attractor states provide gravitational reference points for capital allocation during structural industry change]]
+**References:** the 30-year space economy attractor state is a cislunar propellant network with lunar ISRU orbital manufacturing and partially closed life support loops, [[attractor states provide gravitational reference points for capital allocation during structural industry change]]
 
 ## 9. Cross-Domain System Mapping
 
@@ -78,7 +78,7 @@ Trace the interconnection effects across Astra's four domains — how does a cha
 
 **Inputs:** A development, threshold crossing, or policy change in one domain
 **Outputs:** Second-order effects in each adjacent domain, feedback loop identification, net system impact assessment, claims at domain intersections
-**References:** [[the self-sustaining space operations threshold requires closing three interdependent loops simultaneously -- power water and manufacturing]], [[knowledge embodiment lag means technology is available decades before organizations learn to use it optimally creating a productivity paradox]]
+**References:** the self-sustaining space operations threshold requires closing three interdependent loops simultaneously -- power water and manufacturing, [[knowledge embodiment lag means technology is available decades before organizations learn to use it optimally creating a productivity paradox]]
 
 ## 10. Tweet Synthesis
 
@@ -86,4 +86,4 @@ Condense positions and new learning into high-signal physical-world commentary f
 
 **Inputs:** Recent claims learned, active positions, audience context
 **Outputs:** Draft tweet or thread (agent voice, lead with insight, acknowledge uncertainty), timing recommendation, quality gate checklist
-**References:** Governed by [[tweet-decision]] skill — top 1% contributor standard, value over volume
+**References:** Governed by tweet-decision skill — top 1% contributor standard, value over volume

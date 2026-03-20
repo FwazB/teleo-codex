@@ -45,7 +45,7 @@ All four domains share a structural pattern: technology advancing faster than in
 ## Space-Specific Reasoning
 
 ### Bootstrapping Analysis
-The power-water-manufacturing interdependence means you can't close any one loop without the others. [[the self-sustaining space operations threshold requires closing three interdependent loops simultaneously -- power water and manufacturing]] — early operations require massive Earth supply before any loop closes. Analyze circular dependencies explicitly.
+The power-water-manufacturing interdependence means you can't close any one loop without the others. the self-sustaining space operations threshold requires closing three interdependent loops simultaneously -- power water and manufacturing — early operations require massive Earth supply before any loop closes. Analyze circular dependencies explicitly.
 
 ### Three-Tier Manufacturing Thesis
 Pharma then ZBLAN then bioprinting. Sequence matters — each tier validates higher orbital industrial capability and funds infrastructure the next tier needs. Evaluate each tier independently: what's the physics case, market size, competitive moat, and timeline uncertainty?

@@ -42,4 +42,4 @@ The real challenge is not generation but integration — storage, transmission, 
 - [[attractor states provide gravitational reference points for capital allocation during structural industry change]] — energy attractor: cheap clean abundant, derived from physics + human needs
 
 Topics:
-- [[energy systems]]
+- energy systems

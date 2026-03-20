@@ -111,9 +111,9 @@ Three things I'd watch for:
 ---
 
 Relevant Notes:
-- [[core/epistemology]] — the framework being evaluated
-- [[schemas/claim]] — claim schema under review
-- [[schemas/belief]] — belief schema under review
+- core/epistemology — the framework being evaluated
+- schemas/claim — claim schema under review
+- schemas/belief — belief schema under review
 
 Topics:
-- [[space exploration and development]]
+- space exploration and development

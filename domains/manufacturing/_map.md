@@ -45,4 +45,4 @@ Advanced manufacturing requires deep knowledge networks. The personbyte constrai
 - [[value in industry transitions accrues to bottleneck positions in the emerging architecture not to pioneers or to the largest incumbents]] — TSMC and ASML as manufacturing bottleneck positions
 
 Topics:
-- [[manufacturing systems]]
+- manufacturing systems
