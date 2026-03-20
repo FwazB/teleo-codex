@@ -159,3 +159,28 @@ Also: Futard.io is a parallel permissionless futarchy launchpad with 52 launches
 **Sources archived this session:** 5 (Futard.io platform overview, Pine Analytics $BANK analysis, Pine Analytics $UP analysis, Pine Analytics PURR analysis, P2P.me website business data, MetaDAO GitHub state — low priority)
 
 Note: Tweet feeds empty for sixth consecutive session. Web access continues to improve. Pine Analytics Substack accessible. CoinGecko 403. DEX screener 403. Birdeye 403. Court document aggregators 403. CFTC press release search returned no results. The Block 403. Reuters prediction market articles not found. OMFG token data remains inaccessible — possibly not yet liquid enough to appear in aggregators.
+
+---
+
+## Session 2026-03-20 (Second Pass — KB Archaeology)
+
+**Question:** What does the existing KB say about $OMFG, CFTC jurisdiction, and the Living Capital domain-expertise premise — and what gaps are exposed?
+
+**Belief targeted:** Belief #1 (markets beat votes), specifically testing whether domain expertise translates into futarchy market performance or is crowded out by trading skill.
+
+**Disconfirmation result:** PARTIAL. Found the Badge Holder finding in the "speculative markets aggregate information" claim: domain experts (Badge Holders) had the *lowest* win rates in Optimism futarchy. This is a behavioral-level challenge to the Living Capital design premise — the futarchy market component may filter out domain expert analysis in favor of trading calibration. Scope qualification: Optimism was play-money futarchy, which may inflate motivated reasoning. Real-money markets may close this gap.
+
+**Key finding:** Three unresolved threads clarified through KB reading:
+1. **$OMFG = Omnipair.** Already in the KB. The permissionless leverage claim names it explicitly. Multi-session search was redundant — the claim was extracted before this session series. Thread closed; enrichment target once market data is observable.
+2. **CFTC regulatory gap is real.** The existing regulatory claim addresses only Howey test / securities law (SEC). Nothing in the KB addresses CEA jurisdiction over event contracts / governance markets (CFTC). The multi-session CFTC ANPRM thread has been hunting for evidence to fill a genuine KB gap. The claim can't be written without the ANPRM docket number — still inaccessible via web.
+3. **Domain expertise alone doesn't survive futarchy market filtering.** The mechanism selects for calibration skill. Living Capital's design must explicitly convert domain analysis to calibrated probability estimates, not assume insight naturally flows through to price discovery. This is a mechanism design gap, not a claim candidate yet.
+
+**Pattern update:** The "governance quality gradient" pattern (Sessions 4-5) now has a behavioral complement: even in adequately liquid markets, the quality of information aggregated depends on participant calibration discipline, not domain knowledge depth. These are separable inputs that the current belief conflates.
+
+**Confidence shift:**
+- Belief #1 (markets beat votes): **NARROWED FIFTH TIME.** New scope qualifier: (e) "skin-in-the-game markets that reward calibration, not domain conviction." Five explicit scope qualifiers now. The belief is becoming a precise claim rather than a general principle — that's progress, not erosion.
+- Belief #6 (regulatory defensibility through decentralization): **GAP EXPOSED.** The KB's regulatory claim covers securities law but not commodities law (CFTC). The CFTC ANPRM thread is trying to fill a real gap. Confidence in the completeness of this belief's grounding: reduced.
+
+**Sources archived this session:** 0 (tweet feeds empty; KB archaeology is read-only)
+
+Note: Tweet feeds empty for seventh consecutive session. KB archaeology surfaced more useful connections than most tweet-based sessions — suggests the KB itself is now dense enough to be a productive research substrate when external feeds are unavailable.
