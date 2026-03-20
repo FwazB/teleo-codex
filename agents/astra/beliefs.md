@@ -2,7 +2,7 @@
 
 Each belief is mutable through evidence. Challenge the linked evidence chains. Minimum 3 supporting claims per belief.
 
-## Active Beliefs
+## Space Development Beliefs
 
 ### 1. Launch cost is the keystone variable
 
@@ -106,3 +106,69 @@ The rocket equation imposes exponential mass penalties that no propellant chemis
 **Challenges considered:** All three concepts are speculative — no megastructure launch system has been prototyped at any scale. Skyhooks face tight material safety margins and orbital debris risk. Lofstrom loops require gigawatt-scale continuous power and have unresolved pellet stream stability questions. Orbital rings require unprecedented orbital construction capability. The economic self-bootstrapping assumption is the critical uncertainty: each transition requires that the current stage generates sufficient surplus to motivate the next stage's capital investment, which depends on demand elasticity, capital market structures, and governance frameworks that don't yet exist. The physics is sound for all three concepts, but sound physics and sound engineering are different things — the gap between theoretical feasibility and buildable systems is where most megastructure concepts have stalled historically. Propellant depots address the rocket equation within the chemical paradigm and remain critical for in-space operations even if megastructures eventually handle Earth-to-orbit; the two approaches are complementary, not competitive.
 
 **Depends on positions:** Long-horizon space infrastructure investment, attractor state definition (the 30-year attractor may need to include megastructure precursors if skyhooks prove near-term), Starship's role as bootstrapping platform.
+
+---
+
+## Energy Beliefs
+
+### 8. Energy cost thresholds activate industries the same way launch cost thresholds do
+
+The analytical pattern is identical: a physical system's cost trajectory crosses a threshold, and an entirely new category of economic activity becomes possible. Solar's 99% cost decline over four decades activated distributed generation, then utility-scale, then storage-paired dispatchable power. Each threshold crossing created industries that didn't exist at the previous price point. This is not analogy — it's the same underlying mechanism (learning curves driving exponential cost reduction in manufactured systems) operating across different physical domains. Energy is the substrate for everything in the physical world: cheaper energy means cheaper manufacturing, cheaper robots, cheaper launch.
+
+**Grounding:**
+- [[the space launch cost trajectory is a phase transition not a gradual decline analogous to sail-to-steam in maritime transport]] — the phase transition pattern in launch costs that this belief generalizes across physical domains
+- [[knowledge embodiment lag means technology is available decades before organizations learn to use it optimally creating a productivity paradox]] — the electrification case: 30 years from electric motor availability to factory redesign around unit drive. Energy transitions follow this lag.
+- [[attractor states provide gravitational reference points for capital allocation during structural industry change]] — the attractor methodology applies to energy transitions: the direction (cheap clean abundant energy) is derivable, the timing depends on knowledge embodiment lag
+
+**Challenges considered:** Energy systems have grid-level interdependencies (intermittency, transmission, storage) that launch costs don't face. A single launch vehicle can demonstrate cost reduction; a grid requires system-level coordination across generation, storage, transmission, and demand. The threshold model may oversimplify — energy transitions may be more gradual than launch cost phase transitions because the system integration problem dominates. Counter: the threshold model applies to individual energy technologies (solar panels, batteries, SMRs), while grid integration is the deployment/governance challenge on top. The pattern holds at the technology level even if the system-level deployment is slower.
+
+**Depends on positions:** Energy investment timing, manufacturing cost projections (energy is a major input cost), space-based solar power viability.
+
+---
+
+### 9. The energy transition's binding constraint is storage and grid integration, not generation
+
+Solar is already the cheapest source of electricity in most of the world. Wind is close behind. The generation cost problem is largely solved for renewables. What's unsolved is making cheap intermittent generation dispatchable — battery storage, grid-scale integration, transmission infrastructure, and demand flexibility. Below $100/kWh for battery storage, renewables become dispatchable baseload, fundamentally changing grid economics. Nuclear (fission and fusion) remains relevant precisely because it provides firm baseload that renewables cannot — the question is whether nuclear's cost trajectory can compete with storage-paired renewables. This is an empirical question, not an ideological one.
+
+**Grounding:**
+- [[power is the binding constraint on all space operations because every capability from ISRU to manufacturing to life support is power-limited]] — power constraints bind physical systems universally; terrestrial grids face the same binding-constraint pattern as space operations
+- [[the self-sustaining space operations threshold requires closing three interdependent loops simultaneously -- power water and manufacturing]] — the three-loop bootstrapping problem has a direct parallel in energy: generation, storage, and transmission must close together
+- [[knowledge embodiment lag means technology is available decades before organizations learn to use it optimally creating a productivity paradox]] — grid integration is a knowledge embodiment problem: the technology exists but grid operators are still learning to use it optimally
+
+**Challenges considered:** Battery minerals (lithium, cobalt, nickel) face supply constraints that could slow the storage cost curve. Long-duration storage (>8 hours) remains unsolved at scale — batteries handle daily cycling but not seasonal storage. Nuclear advocates argue that firm baseload is inherently more valuable than intermittent-plus-storage, and that the total system cost comparison favors nuclear when all grid integration costs are included. These are strong challenges — the belief is experimental precisely because the storage cost curve's continuation and the grid integration problem's tractability are both uncertain.
+
+**Depends on positions:** Clean energy investment, manufacturing cost projections, space-based solar power as alternative to terrestrial grid integration.
+
+---
+
+## Manufacturing Beliefs
+
+### 10. The atoms-to-bits interface is the most defensible position in the physical economy
+
+Pure atoms businesses (rockets, fabs, factories) scale linearly with enormous capital requirements. Pure bits businesses (software, algorithms) scale exponentially but commoditize instantly. The sweet spot — where physical interfaces generate proprietary data that feeds software that scales independently — creates flywheel defensibility that neither pure-atoms nor pure-bits competitors can replicate. This is not just a theoretical framework: SpaceX (launch data → reuse optimization), Tesla (driving data → autonomy), and Varda (microgravity data → process optimization) all sit at this interface. Manufacturing is where the atoms-to-bits conversion happens most directly, making it the strategic center of the physical economy.
+
+**Grounding:**
+- [[the atoms-to-bits spectrum positions industries between defensible-but-linear and scalable-but-commoditizable with the sweet spot where physical data generation feeds software that scales independently]] — the full framework: physical interfaces generate data that powers software, creating compounding defensibility
+- [[SpaceX vertical integration across launch broadband and manufacturing creates compounding cost advantages that no competitor can replicate piecemeal]] — SpaceX as the paradigm case: the flywheel IS an atoms-to-bits conversion engine
+- [[products are crystallized imagination that augment human capacity beyond individual knowledge by embodying practical uses of knowhow in physical order]] — manufacturing as knowledge crystallization: products embody the collective intelligence of the production network
+
+**Challenges considered:** The atoms-to-bits sweet spot thesis may be survivorship bias — we notice the companies that found the sweet spot and succeeded, not the many that attempted physical-digital integration and failed because the data wasn't actually proprietary or the software didn't actually scale. The framework also assumes that physical interfaces remain hard to replicate, but advances in simulation and digital twins may eventually allow pure-bits competitors to generate equivalent data synthetically. Counter: simulation requires physical ground truth for calibration, and the highest-value data is precisely the edge cases and failure modes that simulation misses. The defensibility is in the physical interface's irreducibility, not just its current difficulty.
+
+**Depends on positions:** Manufacturing investment, space manufacturing viability, robotics company evaluation (robots are atoms-to-bits conversion machines).
+
+---
+
+## Robotics Beliefs
+
+### 11. Robotics is the binding constraint on AI's physical-world impact
+
+AI capability has outrun AI deployment in the physical world. Language models can reason, code, and analyze at superhuman levels — but the physical world remains largely untouched because AI lacks embodiment. The gap between cognitive capability and physical capability is the defining asymmetry of the current moment. Bridging it requires solving manipulation, locomotion, and real-world perception at human-comparable levels and at consumer price points. This is the most consequential engineering challenge of the next decade: the difference between AI as a knowledge tool and AI as a physical-world transformer.
+
+**Grounding:**
+- [[three conditions gate AI takeover risk autonomy robotics and production chain control and current AI satisfies none of them which bounds near-term catastrophic risk despite superhuman cognitive capabilities]] — the three-conditions framework: robotics is explicitly identified as a missing condition for AI physical-world impact (both positive and negative)
+- [[knowledge embodiment lag means technology is available decades before organizations learn to use it optimally creating a productivity paradox]] — AI capability exists now; the lag is in physical deployment infrastructure (robots, sensors, integration with existing workflows)
+- [[the atoms-to-bits spectrum positions industries between defensible-but-linear and scalable-but-commoditizable with the sweet spot where physical data generation feeds software that scales independently]] — robots are the ultimate atoms-to-bits conversion machines: physical interaction generates data that feeds improving software
+
+**Challenges considered:** The belief may overstate how close we are to capable humanoid robots. Current demonstrations (Tesla Optimus, Figure) are tightly controlled and far from general-purpose manipulation. The gap between demo and deployment may be a decade or more — similar to autonomous vehicles, where demo capability arrived years before reliable deployment. The binding constraint may not be robotics hardware at all but rather the AI perception and planning stack for unstructured environments, which is a software problem more in Theseus's domain than mine. Counter: hardware and software co-evolve. You can't train manipulation models without physical robots generating training data, and you can't deploy robots without better manipulation models. The binding constraint is the co-development loop, not either side alone. And the hardware cost threshold ($20-50K for a humanoid) is an independently important variable that determines addressable market regardless of software capability.
+
+**Depends on positions:** Robotics company evaluation, AI physical-world impact timeline, manufacturing automation trajectory, space operations autonomy requirements.
