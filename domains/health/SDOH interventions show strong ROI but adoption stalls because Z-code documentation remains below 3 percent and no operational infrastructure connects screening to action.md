@@ -47,6 +47,12 @@ Community health worker programs demonstrate the same payment boundary stall: on
 
 The Diabetes Care perspective challenges the 'strong ROI' claim for SDOH interventions by questioning whether produce prescriptions—a specific SDOH intervention—actually produce clinical outcomes. The observational evidence showing improvements may reflect methodological artifacts (self-selection, regression to mean) rather than true causal effects. This suggests the ROI evidence for SDOH interventions may be weaker than claimed, particularly for single-factor interventions like food provision.
 
+
+### Additional Evidence (challenge)
+*Source: [[2026-03-20-ccf-second-reconciliation-bill-healthcare-cuts-2026]] | Added: 2026-03-20*
+
+The RSC's second reconciliation bill proposes site-neutral payments that would eliminate the enhanced FQHC reimbursement rates (~$300/visit vs ~$100/visit) that fund CHW programs. Combined with OBBBA's Medicaid cuts, this creates a two-vector attack on the institutional infrastructure that hosts most CHW programs. The challenge is not just documentation and operational infrastructure—the payment foundation itself is under legislative threat. Even if Z-code documentation improved and operational infrastructure was built, the revenue model that makes CHW programs economically viable within FQHCs would be eliminated by site-neutral payments.
+
 ---
 
 Relevant Notes:

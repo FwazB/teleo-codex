@@ -7,9 +7,13 @@ date: 2026-01-22
 domain: health
 secondary_domains: []
 format: policy analysis
-status: unprocessed
+status: enrichment
 priority: medium
 tags: [reconciliation, medicaid, site-neutral-payments, rsc, second-bill, fqhc, republican]
+processed_by: vida
+processed_date: 2026-03-20
+enrichments_applied: ["SDOH interventions show strong ROI but adoption stalls because Z-code documentation remains below 3 percent and no operational infrastructure connects screening to action.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -56,3 +60,13 @@ The House Republican Study Committee (RSC) unveiled a framework for a second bud
 PRIMARY CONNECTION: [[SDOH interventions show strong ROI but adoption stalls because Z-code documentation remains below 3 percent and no operational infrastructure connects screening to action]]
 WHY ARCHIVED: The second reconciliation bill adds a SECOND threat to SDOH/CHW infrastructure on top of OBBBA. Site-neutral payments specifically target FQHCs, which are the primary institutional channel for CHW programs. Together with provider tax freeze (OBBBA), this creates a compound threat to the payment infrastructure that CHW scaling requires.
 EXTRACTION HINT: Extract as a compound claim: OBBBA (provider tax freeze) + second bill (site-neutral) = two-vector attack on CHW infrastructure. The extractor should show how these two mechanisms interact, not treat them as independent.
+
+
+## Key Facts
+- House Republican Study Committee unveiled framework for second budget reconciliation bill in January 2026
+- Second bill proposes eliminating Medicaid and CHIP eligibility for lawfully present immigrants effective October 1, 2026
+- Site-neutral payment provisions would require Medicare and potentially Medicaid to pay same rate regardless of service delivery setting
+- FQHCs currently receive approximately $300 per visit vs ~$100 in physician offices
+- 43% of FQHC revenue comes from Medicaid
+- RSC represents most conservative House Republican faction
+- Site-neutral payments likely to survive Senate Byrd Rule as significant budgetary provision
