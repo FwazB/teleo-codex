@@ -7,9 +7,13 @@ date: 2025-07-01
 domain: health
 secondary_domains: []
 format: peer-reviewed study
-status: unprocessed
+status: enrichment
 priority: high
 tags: [obbba, medicaid, preventable-deaths, health-outcomes, coverage-loss, rural-hospitals]
+processed_by: vida
+processed_date: 2026-03-20
+enrichments_applied: ["Americas declining life expectancy is driven by deaths of despair concentrated in populations and regions most damaged by economic restructuring since the 1980s.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -54,3 +58,13 @@ Peer-reviewed study in Annals of Internal Medicine modeling the health consequen
 PRIMARY CONNECTION: [[Americas declining life expectancy is driven by deaths of despair concentrated in populations and regions most damaged by economic restructuring since the 1980s]]
 WHY ARCHIVED: Documents a second mechanism for US life expectancy decline — now policy-driven coverage loss in addition to deaths of despair. These mechanisms interact: the populations losing Medicaid are heavily overlapping with deaths-of-despair populations.
 EXTRACTION HINT: Extractor should create TWO claims: (1) OBBBA coverage loss mortality mechanism (16,000 deaths, peer-reviewed), (2) rural hospital closure projection (infrastructure collapse claim). Don't conflate them.
+
+
+## Key Facts
+- OBBBA passed July 4, 2025
+- CBO final score projects 10 million coverage loss by 2034
+- Study projects 380,000 missed mammograms annually
+- Study projects 1.2 million people accruing additional medical debt
+- Study projects $7.6 billion in new total medical debt nationally
+- Study projects $135 billion economic contraction over 10 years
+- Study projects 300,000+ jobs lost over 10 years
