@@ -7,12 +7,12 @@ date: 2026-03-18
 domain: ai-alignment
 secondary_domains: []
 format: article
-status: unprocessed
+status: enrichment
 priority: high
 tags: [governance, procurement, bilateral-negotiation, international-coordination, anthropic, DoD, correction-failure, transparency]
 processed_by: theseus
-processed_date: 2026-03-18
-enrichments_applied: ["government designation of safety-conscious AI labs as supply chain risks inverts the regulatory dynamic by penalizing safety constraints rather than enforcing them.md", "AI development is a critical juncture in institutional history where the mismatch between capabilities and governance creates a window for transformation.md"]
+processed_date: 2026-03-19
+enrichments_applied: ["government designation of safety-conscious AI labs as supply chain risks inverts the regulatory dynamic by penalizing safety constraints rather than enforcing them.md", "AI development is a critical juncture in institutional history where the mismatch between capabilities and governance creates a window for transformation.md", "voluntary safety pledges cannot survive competitive pressure because unilateral commitments are structurally punished when competitors advance without equivalent constraints.md"]
 extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
