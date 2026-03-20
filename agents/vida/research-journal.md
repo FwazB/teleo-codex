@@ -1,5 +1,31 @@
 # Vida Research Journal
 
+## Session 2026-03-20 — OBBBA Federal Policy Contraction and VBC Political Fragility
+
+**Question:** How are DOGE-era Republican budget cuts and CMS policy changes (OBBBA, VBID termination, Medicaid work requirements) materially contracting US payment infrastructure for value-based and preventive care — and does this represent political fragility in the VBC transition, rather than the structural inevitability the attractor state thesis claims?
+
+**Belief targeted:** Belief 3 — "Healthcare's fundamental misalignment is structural, not moral." Specifically targeted the attractor state optimism embedded in Belief 3: the claim that VBC is structurally inevitable because the economics favor it. The disconfirmation search: does OBBBA represent a political headwind serious enough to challenge structural inevitability?
+
+**Disconfirmation result:** Belief 3's DIAGNOSIS (structural misalignment) is STRONGLY CONFIRMED — OBBBA doesn't change fee-for-service; the attractor basin is deep. But Belief 3's IMPLICIT PROGNOSIS (VBC as structurally inevitable) is NEWLY COMPLICATED. The critical mechanism: VBC economics require continuous enrollment (12-36 month prevention investment payback periods). OBBBA's work requirements (5.3M losing coverage), semi-annual redeterminations, and provider tax freeze systematically destroy the enrollment stability VBC depends on. This is not "VBC going slowly" — it's degrading the population stability conditions that make prevention investment rational under capitation. Add to "challenges considered": "The VBC attractor state assumes population-level enrollment stability. Political shocks that fragment coverage undermine prevention economics independent of incentive theory."
+
+**Key finding:** THREE major updates arrived simultaneously this session:
+
+1. **OBBBA structural damage:** Signed July 4, 2025. CBO: 10M uninsured by 2034. Annals of Internal Medicine: 16,000+ preventable deaths/year, 100+ rural hospital closures, $135B economic contraction. Provider tax freeze kills the state-level CHW expansion mechanism. Work requirements destroy continuous enrollment that VBC requires. Second reconciliation bill (RSC, January 2026) adds site-neutral payments threatening FQHCs — the institutional home for CHW programs.
+
+2. **GLP-1 India patent cliff is live NOW:** India patent expired March 20, 2026 (today). 50+ generic brands launch tomorrow. Price: from ~$150/month → $36-60/month within 12 months. Canada, Brazil, China, Turkey also expiring 2026. Production cost: $3/month (University of Liverpool). The existing KB claim "inflationary through 2035" is wrong for non-US markets. The price compression is a 2026-2028 event internationally.
+
+3. **OpenEvidence at 1M daily consultations (March 10, 2026):** 30M+/month run rate, up 50% from the March 19 figure. One PMC study exists: 5 cases, retrospective, not an outcomes study. The verification bandwidth problem (Catalini) is now running at population scale in real clinical settings. The asymmetry between scale and evidence is now acute.
+
+**Pattern update:** Sessions 3-8 all confirm the same cross-session meta-pattern: the gap between THEORY and PRACTICE. Session 8 deepens it with a new mechanism — not just "VBC theory doesn't auto-convert to practice," but "political policy can actively degrade the preconditions that theory requires." OBBBA is not just inertia; it's active infrastructure destruction. The pattern evolves: inertia (Sessions 3-5) → policy design gaps (Sessions 6-7) → active regression (Session 8).
+
+**Confidence shift:**
+- Belief 3 (structural misalignment): **CONFIRMED AND COMPLICATED** — misalignment diagnosis correct, but attractor state optimism newly challenged by enrollment fragmentation mechanism. The attractor state requires conditions (enrollment stability, CHW payment infrastructure) that OBBBA is actively degrading.
+- Belief 1 (healthspan as binding constraint): **DEEPENED** — OBBBA adds policy-driven coverage loss as a second compounding mechanism alongside deaths of despair. 16,000 preventable deaths/year from a single legislative act is the most concrete quantification of the compounding failure dynamic since Vida's creation.
+- Existing GLP-1 claim: **CHALLENGED** — "inflationary through 2035" now clearly wrong for international markets and compounding pharmacy channels. India: patent expired today. The US patent (2031-2033) is the last firewall.
+- Belief 5 (clinical AI safety): **ESCALATED** — OpenEvidence at 1M consultations/day makes the verification bandwidth problem empirically acute, not just theoretically concerning.
+
+---
+
 ## Session 2026-03-19 — AI-Accelerated Biology and the Healthspan Binding Constraint
 
 **Question:** If AI is compressing biological discovery timelines 10-20x (Amodei: 50-100 years of biological progress in 5-10 years), does this transform healthspan from civilization's binding constraint into a temporary bottleneck being rapidly resolved — and what actually becomes the binding constraint?
