@@ -53,6 +53,12 @@ Stanford FMTI 2024→2025 data: mean transparency score declined 17 points. Meta
 
 The Bench-2-CoP analysis reveals that even when labs do conduct evaluations, the benchmark infrastructure itself is architecturally incapable of measuring loss-of-control risks. This compounds the transparency decline: labs are not just hiding information, they're using evaluation tools that cannot detect the most critical failure modes even if applied honestly.
 
+
+### Additional Evidence (extend)
+*Source: [[2026-03-20-bench2cop-benchmarks-insufficient-compliance]] | Added: 2026-03-20*
+
+The Bench-2-CoP analysis reveals that the transparency decline extends beyond organizational commitments to the technical evaluation infrastructure itself. Even if labs wanted to demonstrate compliance with EU AI Act Article 55, the benchmark tools they would use to provide evidence have zero coverage of the alignment-critical capabilities (oversight evasion, self-replication, autonomous AI development) that the regulation is designed to govern. This creates a technical barrier to transparency that exists independently of organizational incentives — labs cannot transparently report on capabilities that their evaluation tools do not measure.
+
 ---
 
 Relevant Notes:

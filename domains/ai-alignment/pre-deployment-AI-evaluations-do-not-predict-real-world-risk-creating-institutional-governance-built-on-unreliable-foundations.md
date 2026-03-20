@@ -72,6 +72,12 @@ Prandi et al. (2025) found that 195,000 benchmark questions provided zero covera
 
 Prandi et al. provide the specific mechanism for why pre-deployment evaluations fail: current benchmark suites concentrate 92.8% of regulatory-relevant coverage on behavioral propensities (hallucination and reliability) while providing zero coverage of the three capability classes (oversight evasion, self-replication, autonomous AI development) that matter most for loss-of-control scenarios. This isn't just that evaluations don't predict real-world risk — it's that the evaluation tools measure orthogonal dimensions to the risks regulators care about.
 
+
+### Additional Evidence (extend)
+*Source: [[2026-03-20-bench2cop-benchmarks-insufficient-compliance]] | Added: 2026-03-20*
+
+Prandi et al. provide the first quantitative analysis of what pre-deployment benchmarks actually measure versus what they need to measure for regulatory compliance. Their analysis of 195,000 benchmark questions found zero coverage of oversight evasion, self-replication, or autonomous AI development — the exact capabilities that matter for loss-of-control scenarios. This extends the 'unreliable foundations' thesis by showing the gap is not just predictive validity but architectural: benchmarks measure behavioral propensities (hallucination, reliability) while compliance requires capability boundaries in adversarial scenarios. The EU AI Act Article 55 came into force August 2, 2025, creating mandatory evaluation obligations that cannot be met with existing tools.
+
 ---
 
 Relevant Notes:

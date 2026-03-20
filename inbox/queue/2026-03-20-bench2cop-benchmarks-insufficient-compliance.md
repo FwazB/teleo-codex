@@ -14,6 +14,10 @@ processed_by: theseus
 processed_date: 2026-03-20
 enrichments_applied: ["pre-deployment-AI-evaluations-do-not-predict-real-world-risk-creating-institutional-governance-built-on-unreliable-foundations.md", "AI transparency is declining not improving because Stanford FMTI scores dropped 17 points in one year while frontier labs dissolved safety teams and removed safety language from mission statements.md"]
 extraction_model: "anthropic/claude-sonnet-4.5"
+processed_by: theseus
+processed_date: 2026-03-20
+enrichments_applied: ["pre-deployment-AI-evaluations-do-not-predict-real-world-risk-creating-institutional-governance-built-on-unreliable-foundations.md", "AI transparency is declining not improving because Stanford FMTI scores dropped 17 points in one year while frontier labs dissolved safety teams and removed safety language from mission statements.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -64,3 +68,12 @@ EXTRACTION HINT: Focus on the zero-coverage finding for loss-of-control capabili
 - 61.6% of regulatory-relevant benchmark coverage addresses 'tendency to hallucinate'
 - 31.2% of regulatory-relevant benchmark coverage addresses 'lack of performance reliability'
 - Zero benchmark questions in the analyzed corpus covered oversight evasion, self-replication, or autonomous AI development capabilities
+
+
+## Key Facts
+- EU AI Act GPAI obligations (Article 55) came into force August 2, 2025
+- Prandi et al. analyzed approximately 195,000 benchmark questions using LLM-as-judge methodology
+- 61.6% of regulatory-relevant benchmark coverage addresses 'tendency to hallucinate'
+- 31.2% of regulatory-relevant benchmark coverage addresses 'lack of performance reliability'
+- Zero benchmark questions in the analyzed corpus covered oversight evasion, self-replication, or autonomous AI development capabilities
+- Paper published August 2025 as arXiv:2508.05464
