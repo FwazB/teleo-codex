@@ -7,9 +7,13 @@ date: 2025-08-01
 domain: ai-alignment
 secondary_domains: []
 format: paper
-status: unprocessed
+status: enrichment
 priority: high
 tags: [benchmarking, EU-AI-Act, compliance, evaluation-gap, loss-of-control, oversight-evasion, independent-evaluation, GPAI]
+processed_by: theseus
+processed_date: 2026-03-20
+enrichments_applied: ["pre-deployment-AI-evaluations-do-not-predict-real-world-risk-creating-institutional-governance-built-on-unreliable-foundations.md", "AI transparency is declining not improving because Stanford FMTI scores dropped 17 points in one year while frontier labs dissolved safety teams and removed safety language from mission statements.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -52,3 +56,11 @@ The paper examines whether current AI benchmarks are adequate for EU AI Act regu
 PRIMARY CONNECTION: [[scalable oversight degrades rapidly as capability gaps grow with debate achieving only 50 percent success at moderate gaps]]
 WHY ARCHIVED: Creates empirical bridge between EU AI Act mandatory obligations and the practical impossibility of compliance through existing evaluation tools — closes the loop on the "evaluation infrastructure building but architecturally wrong" thesis
 EXTRACTION HINT: Focus on the zero-coverage finding for loss-of-control capabilities — this is the most striking and specific number, and it directly supports the argument that compliance infrastructure exists on paper but not in practice
+
+
+## Key Facts
+- EU AI Act GPAI obligations (Article 55) came into force August 2, 2025
+- Prandi et al. analyzed approximately 195,000 benchmark questions using LLM-as-judge methodology
+- 61.6% of regulatory-relevant benchmark coverage addresses 'tendency to hallucinate'
+- 31.2% of regulatory-relevant benchmark coverage addresses 'lack of performance reliability'
+- Zero benchmark questions in the analyzed corpus covered oversight evasion, self-replication, or autonomous AI development capabilities

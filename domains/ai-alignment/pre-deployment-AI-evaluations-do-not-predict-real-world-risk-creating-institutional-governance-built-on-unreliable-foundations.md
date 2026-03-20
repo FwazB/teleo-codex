@@ -52,9 +52,15 @@ METR and UK AISI evaluations as of March 2026 focus primarily on sabotage risk a
 
 
 ### Additional Evidence (confirm)
-*Source: [[2026-02-23-shapira-agents-of-chaos]] | Added: 2026-03-19*
+*Source: 2026-02-23-shapira-agents-of-chaos | Added: 2026-03-19*
 
 Agents of Chaos demonstrates that static single-agent benchmarks fail to capture vulnerabilities that emerge in realistic multi-agent deployment. The study's central argument is that pre-deployment evaluations are insufficient because they cannot test for cross-agent propagation, identity spoofing, and unauthorized compliance patterns that only manifest in multi-party environments with persistent state.
+
+
+### Additional Evidence (extend)
+*Source: [[2026-03-20-bench2cop-benchmarks-insufficient-compliance]] | Added: 2026-03-20*
+
+Prandi et al. (2025) found that 195,000 benchmark questions provided zero coverage of oversight evasion, self-replication, and autonomous AI development capabilities. This extends the evaluation unreliability thesis by showing the gap is not just predictive validity but complete absence of measurement for alignment-critical capabilities.
 
 ---
 
