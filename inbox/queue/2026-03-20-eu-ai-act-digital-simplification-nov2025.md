@@ -7,9 +7,13 @@ date: 2025-11-19
 domain: ai-alignment
 secondary_domains: []
 format: policy-document
-status: unprocessed
+status: null-result
 priority: medium
 tags: [EU-AI-Act, Digital-Simplification-Package, deregulation, GPAI, amendments, enforcement-gap]
+processed_by: theseus
+processed_date: 2026-03-20
+extraction_model: "anthropic/claude-sonnet-4.5"
+extraction_notes: "LLM returned 0 claims, 0 rejected by validator"
 ---
 
 ## Content
@@ -44,3 +48,11 @@ On **November 19, 2025**, the European Commission proposed "targeted amendments"
 PRIMARY CONNECTION: [[technology advances exponentially but coordination mechanisms evolve linearly creating a widening gap]]
 WHY ARCHIVED: Documents the pattern of rapid regulatory pushback following mandatory obligation implementation — important for assessing durability of EU AI Act enforcement
 EXTRACTION HINT: This source is incomplete — specific amendment content not confirmed. Extractor should search specifically for "EU AI Act Digital Simplification Package" + specific article amendments before extracting a claim. Flag as needing follow-up.
+
+
+## Key Facts
+- EU AI Act GPAI Code of Practice finalized July 2025
+- EU AI Act GPAI obligations applied August 2, 2025
+- European Commission proposed Digital Simplification Package amendments November 19, 2025
+- Digital Simplification Package is part of EU competitiveness agenda under Commissioner Teresa Ribera
+- Specific AI Act provisions targeted by amendments not publicly confirmed in accessible sources
