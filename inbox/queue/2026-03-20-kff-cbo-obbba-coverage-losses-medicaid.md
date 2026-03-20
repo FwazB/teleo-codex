@@ -54,8 +54,8 @@ The Congressional Budget Office's final score for the One Big Beautiful Bill Act
 **What I expected but didn't find:** Direct OBBBA provisions targeting CHW or VBC programs specifically. The impact is indirect but structurally severe: coverage fragmentation → prevention economics fail; provider tax freeze → CHW infrastructure can't scale. No specific "CHW program" cut — just systematic erosion of every condition VBC and CHW need to function.
 
 **KB connections:**
-- Directly challenges [[the healthcare attractor state is a prevention-first system...]] — the attractor requires enrollment stability that OBBBA breaks
-- Extends [[value-based care transitions stall at the payment boundary]] — now adding a new stall mechanism: population stability
+- Directly challenges the healthcare attractor state is a prevention-first system... — the attractor requires enrollment stability that OBBBA breaks
+- Extends value-based care transitions stall at the payment boundary — now adding a new stall mechanism: population stability
 - Contextualizes the March 18 finding on CHW reimbursement (20 states with SPAs) — provider tax freeze prevents the other 30 states from catching up
 
 **Extraction hints:** Multiple claims possible — OBBBA coverage loss timeline (proven), VBC enrollment stability mechanism (structural analysis), provider tax freeze CHW impact (likely), rural health transformation offset (partial counterpoint).

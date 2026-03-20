@@ -48,7 +48,7 @@ The House Republican Study Committee (RSC) unveiled a framework for a second bud
 **KB connections:**
 - Extends the OBBBA coverage loss story — the second bill adds site-neutral FQHC threat on top of Medicaid enrollment loss
 - Directly threatens the CHW infrastructure that the March 18 session identified as most RCT-validated non-clinical intervention
-- Connects to [[healthcare is a complex adaptive system requiring simple enabling rules]] — the opposite of what these cuts are doing
+- Connects to healthcare is a complex adaptive system requiring simple enabling rules — the opposite of what these cuts are doing
 
 **Extraction hints:** The site-neutral FQHC threat is the specific extractable claim. Something like: "Republican site-neutral payment proposals would eliminate FQHCs' enhanced per-visit payment differential, removing the funding mechanism that makes community health worker programs economically viable within the institution that hosts most of them."
 

@@ -44,7 +44,7 @@ Peer-reviewed study in Annals of Internal Medicine modeling the health consequen
 **What I expected but didn't find:** A stronger response from the VBC community about the enrollment instability problem. The Annals study focuses on coverage loss as a mortality mechanism, not on what it means for VBC business models. The VBC-specific analysis is missing from peer-reviewed literature — this is a gap.
 
 **KB connections:**
-- Extends [[Americas declining life expectancy is driven by deaths of despair...]] — OBBBA adds policy-driven coverage loss as a second compounding mechanism
+- Extends Americas declining life expectancy is driven by deaths of despair... — OBBBA adds policy-driven coverage loss as a second compounding mechanism
 - New context for Belief 1 (healthspan as binding constraint): the compounding failure is accelerating, now with a new policy-driven vector
 - Cross-reference: the 100+ rural hospital closures will disproportionately affect regions where deaths of despair are concentrated — geographic overlap creates compounding effect
 

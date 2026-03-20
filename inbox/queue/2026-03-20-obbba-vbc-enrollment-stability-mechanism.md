@@ -53,8 +53,8 @@ Coverage fragmentation creates "hidden costs" — hospitals and health systems w
 **What I expected but didn't find:** Any VBC plan announcement about adjusting their population health investment strategy in response to OBBBA. If VBC plans understood that work requirements would fragment their enrolled populations, they would be planning for it. Either they haven't grasped the implication, or they're not talking about it publicly.
 
 **KB connections:**
-- Extends [[value-based care transitions stall at the payment boundary...]] with a NEW stall mechanism: population stability (in addition to the existing payment boundary and full risk-bearing gap)
-- Challenges [[the healthcare attractor state is a prevention-first system...]] — the attractor requires conditions that OBBBA is degrading
+- Extends value-based care transitions stall at the payment boundary... with a NEW stall mechanism: population stability (in addition to the existing payment boundary and full risk-bearing gap)
+- Challenges the healthcare attractor state is a prevention-first system... — the attractor requires conditions that OBBBA is degrading
 - Cross-domain: Rio should evaluate whether there are financial mechanisms (multi-year capitation contracts, reinsurance, risk corridors) that could protect VBC plans from OBBBA enrollment fragmentation
 
 **Extraction hints:** The specific claim to extract: "OBBBA's work requirements and semi-annual redeterminations fragment the continuous enrollment that value-based care prevention economics require, because prevention investment payback periods (12-36 months) exceed the enrollment stability the law creates." This is a structural/mechanism claim that is distinct from the coverage loss count and mortality projections.
