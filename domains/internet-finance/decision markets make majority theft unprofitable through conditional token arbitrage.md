@@ -24,6 +24,12 @@ This mechanism proof connects to [[optimal governance requires mixing mechanisms
 
 The VC discount rejection case shows the mechanism working in practice: the market literally priced in 'we rejected the extractive deal' as positive (16% price surge), proving that conditional markets make minority exploitation unprofitable. The community rejected a deal that would have diluted their position, and the token price rewarded that decision.
 
+
+### Additional Evidence (confirm)
+*Source: X research — @jimistgeil, @arihantbansal, @donovanchoy, @nonstopTheo | Added: 2026-03-20*
+
+**NAV floor arbitrage (mtnCapital, ~Sep 2025).** The mtnCapital wind-down is the FIRST futarchy-governed liquidation, predating Ranger by ~6 months. When the fund failed to deploy capital successfully, futarchy governance enabled orderly wind-down with capital returned at ~$0.604/MTN. Theia Research executed the textbook NAV arbitrage: bought 297K $MTN at avg $0.485 (below redemption value), voted for wind-down, redeemed at $0.604 — profiting ~$35K. This confirms the conditional token arbitrage mechanism creates a price floor at NAV: when token price < redemption value, rational actors buy and vote to liquidate, guaranteeing profit and enforcing the floor. The mechanism works in both directions — preventing extraction (Ben Hawkins, VC discount rejection) AND creating orderly liquidation when projects fail (mtnCapital, Ranger). See [[mtncapital-wind-down]] for full decision record.
+
 ---
 
 Relevant Notes:
