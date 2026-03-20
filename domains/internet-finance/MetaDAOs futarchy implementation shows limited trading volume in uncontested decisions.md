@@ -53,6 +53,12 @@ The ISC treasury swap proposal (Gp3ANMRTdGLPNeMGFUrzVFaodouwJSEXHbg5rFUi9roJ) wa
 
 Q4 2025 data shows governance proposal volume increased 17.5x from $205K to $3.6M as ecosystem expanded from 2 to 8 protocols, suggesting engagement scales with ecosystem size rather than being structurally limited. The original claim may have been measuring early-stage adoption rather than inherent mechanism limitations.
 
+
+### Additional Evidence (extend)
+*Source: [[2026-03-20-metadao-github-development-state]] | Added: 2026-03-20*
+
+MetaDAO's GitHub repository shows no releases since v0.6.0 (November 2025) as of March 2026, a 4+ month gap representing the longest period without a release in the project's history. The repository has 6 open PRs but no merged protocol-level changes addressing the FairScale implicit put option vulnerability documented in January 2026. The absence of OMFG token code, leverage mechanisms, or governance improvements in the codebase confirms the core futarchy mechanism has remained stable without evolution in response to discovered vulnerabilities.
+
 ---
 
 Relevant Notes:

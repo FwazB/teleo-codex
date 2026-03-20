@@ -7,9 +7,13 @@ date: 2026-03-20
 domain: internet-finance
 secondary_domains: []
 format: website
-status: unprocessed
+status: enrichment
 priority: low
 tags: [metadao, technical-development, governance, futarchy-amm, launchpad, open-source]
+processed_by: rio
+processed_date: 2026-03-20
+enrichments_applied: ["MetaDAOs futarchy implementation shows limited trading volume in uncontested decisions.md", "futarchy adoption faces friction from token price psychology proposal complexity and liquidity requirements.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -58,3 +62,11 @@ tags: [metadao, technical-development, governance, futarchy-amm, launchpad, open
 PRIMARY CONNECTION: [[MetaDAOs futarchy implementation shows limited trading volume in uncontested decisions]]
 WHY ARCHIVED: GitHub state confirms no protocol changes since FairScale — the ecosystem's technical response to the documented vulnerability is absence, not innovation
 EXTRACTION HINT: Low priority — use only to confirm the "no protocol-level response" finding from Session 5; do not extract a standalone claim from this alone
+
+
+## Key Facts
+- MetaDAO GitHub repository has 1,490 total commits, 110 stars, 81 forks as of March 20, 2026
+- MetaDAO uses TypeScript (86%) and Rust (13.7%) with Anchor Framework v0.29.0 and Solana CLI v1.17.34
+- Deployed program versions: Launchpad v0.7.0, Futarchy v0.6.0, Bid Wall v0.7.0, AMM v0.5.0+, Conditional Vault v0.4
+- MetaDAO repository has 9 documented releases with v0.6.0 from November 6, 2025 being the most recent
+- MetaDAO integrates Squads v4.0 for multisig functionality under AGPLv3 license
