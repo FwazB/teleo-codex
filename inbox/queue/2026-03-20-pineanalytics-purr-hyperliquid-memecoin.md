@@ -7,9 +7,13 @@ date: 2026-03-16
 domain: internet-finance
 secondary_domains: []
 format: article
-status: unprocessed
+status: enrichment
 priority: medium
 tags: [hyperliquid, memecoin, purr, community-airdrop, ownership-alignment, speculation, wealth-effect, pine-analytics, sentiment-shift]
+processed_by: rio
+processed_date: 2026-03-20
+enrichments_applied: ["futarchy-governed-meme-coins-attract-speculative-capital-at-scale.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -58,3 +62,13 @@ tags: [hyperliquid, memecoin, purr, community-airdrop, ownership-alignment, spec
 PRIMARY CONNECTION: Community ownership accelerates growth through aligned evangelism not passive holding
 WHY ARCHIVED: PURR tests whether community ownership creates growth through product evangelism (claim) or merely through survivor-bias stickiness (alternative mechanism) — the distinction matters for Living Capital thesis, which relies on ownership alignment producing informed defenders, not just stubborn holders
 EXTRACTION HINT: The survivor-bias mechanism (conviction OGs remain after weak hands exit) is a distinct mechanism from product evangelism; flag whether the KB claim can distinguish between these two ownership dynamics
+
+
+## Key Facts
+- PURR launched April 16, 2024 with 500M token airdrop to Hyperliquid points holders
+- PURR has 1 billion max supply with ~598M current supply (deflationary)
+- 400M PURR deployed as liquidity were burned
+- PURR/HYPE ratio is ~0.0024 as of March 2026, down ~90% from late 2024 peaks
+- PURR daily trading volume is under $1M
+- Pine Analytics recommended PURR despite it having no team, product, or revenue
+- Pine Analytics previously issued AVOID ratings on $UP, $BANK, and cautious on $P2P

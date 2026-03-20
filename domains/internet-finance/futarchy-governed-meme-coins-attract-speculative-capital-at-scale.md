@@ -18,6 +18,12 @@ Rock Game raised $272 against a $10 target (27.2x oversubscription) on futardio,
 
 XorraBet raised N/A (effectively $0) against a $410K target despite positioning as a futarchy-governed betting platform with a $166B addressable market narrative. This suggests futarchy governance alone does not guarantee capital attraction when the underlying product lacks market validation or credibility.
 
+
+### Additional Evidence (extend)
+*Source: [[2026-03-20-pineanalytics-purr-hyperliquid-memecoin]] | Added: 2026-03-20*
+
+PURR (non-futarchy memecoin) demonstrates that pure community distribution without governance innovation can achieve similar speculative capital attraction. 500M token airdrop to Hyperliquid points holders, zero VC allocation, and ecosystem momentum positioning created 'conviction holder' base. Pine's recommendation pivot from fundamental analysis to pure memecoin plays suggests the speculative capital attraction mechanism may be distribution structure + ecosystem positioning rather than futarchy governance specifically.
+
 ---
 
 # Futarchy-governed meme coins attract speculative capital at scale
