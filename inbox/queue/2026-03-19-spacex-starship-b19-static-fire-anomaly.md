@@ -52,7 +52,7 @@ All four must clear before launch. The April 9 target was always aggressive; thi
 
 **KB connections:**
 - [[Starship achieving routine operations at sub-100 dollars per kg is the single largest enabling condition for the entire space industrial economy]] — V3 is not validated until Flight 12 succeeds
-- [[SpaceX vertical integration across launch broadband and manufacturing creates compounding cost advantages]] — Starship program resilience depends on maintaining cadence through anomalies
+- SpaceX vertical integration across launch broadband and manufacturing creates compounding cost advantages — Starship program resilience depends on maintaining cadence through anomalies
 
 **Extraction hints:**
 - Update to: 2026-03-18-starship-flight12-v3-april-2026.md (the previously archived source)

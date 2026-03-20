@@ -54,7 +54,7 @@ Kiutra is European (Munich), EU-funded, and NOT focused on China's strategic int
 
 **KB connections:**
 - Pattern 4 (He-3 demand temporal bound): LEMON project could produce commercial He-3-free alternatives at qubit temperatures by 2028-2030
-- [[space governance gaps are widening not narrowing]]: Technology is outrunning assumptions embedded in existing He-3 contracts
+- space governance gaps are widening not narrowing: Technology is outrunning assumptions embedded in existing He-3 contracts
 - Interlune Bluefors contract (2028-2037): overlaps with when He-3-free alternatives might emerge commercially
 
 **Extraction hints:**

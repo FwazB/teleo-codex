@@ -51,7 +51,7 @@ The DARPA call appears to reflect awareness of research progress (sub-30 mK achi
 
 **KB connections:**
 - Pattern 7 (He-3 demand substitution is geopolitically structured): DARPA program confirms US geopolitical dimension of He-3-free development
-- [[space resource rights are emerging through national legislation]]: The US government is simultaneously enabling He-3 extraction (DOE first purchase) and trying to eliminate defense He-3 dependence (DARPA) — a genuinely contradictory position
+- space resource rights are emerging through national legislation: The US government is simultaneously enabling He-3 extraction (DOE first purchase) and trying to eliminate defense He-3 dependence (DARPA) — a genuinely contradictory position
 - Interlune DOE contract (3 liters by April 2029): DOE is buying He-3 even as DARPA is trying to eliminate He-3 dependence — different agencies, different time horizons
 
 **Extraction hints:**
