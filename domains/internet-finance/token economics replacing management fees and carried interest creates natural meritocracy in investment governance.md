@@ -15,6 +15,12 @@ Living Capital replaces this with token economics that directly reward decision-
 
 The mechanism aligns with several core LivingIP principles. Since [[ownership alignment turns network effects from extractive to generative]], the token structure ensures that value flows to those who generate it rather than to intermediaries who merely facilitate access. Since [[blind meritocratic voting forces independent thinking by hiding interim results while showing engagement]], combining token-locked voting with blind mechanisms could further strengthen decision quality. Since [[gamified contribution with ownership stakes aligns individual sharing with collective intelligence growth]], the token emissions function as the ownership stakes that incentivize high-quality participation. The result is an investment governance model where authority is earned through demonstrated judgment rather than granted through capital contribution alone.
 
+
+### Additional Evidence (challenge)
+*Source: [[2026-03-20-pineanalytics-bank-ico-dilution]] | Added: 2026-03-20*
+
+$BANK demonstrates the failure mode where token economics replicate rather than replace traditional fund extraction. The 95% insider allocation with 5% public float mirrors the carried interest structure of traditional funds, where GPs retain the majority of upside while LPs bear the risk. Pine Analytics notes that even at the high end of poker staking profit share (50-80% to backers), the economics don't justify 95% dilution, suggesting the token structure extracted more value than traditional fund terms would have.
+
 ---
 
 Relevant Notes:

@@ -7,9 +7,13 @@ date: 2026-03-04
 domain: internet-finance
 secondary_domains: []
 format: article
-status: unprocessed
+status: enrichment
 priority: medium
 tags: [metadao, ico, tokenomics, dilution, quality-filter, poker-staking, community-ownership, pine-analytics]
+processed_by: rio
+processed_date: 2026-03-20
+enrichments_applied: ["MetaDAO is the futarchy launchpad on Solana where projects raise capital through unruggable ICOs governed by conditional markets creating the first platform for ownership coins at scale.md", "token economics replacing management fees and carried interest creates natural meritocracy in investment governance.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -59,3 +63,12 @@ tags: [metadao, ico, tokenomics, dilution, quality-filter, poker-staking, commun
 PRIMARY CONNECTION: Legacy ICOs failed because team treasury control created extraction incentives that scaled with success
 WHY ARCHIVED: $BANK (5% public allocation, March 2026) is a live example of the extraction pattern the futarchy ecosystem was designed to correct — documents whether MetaDAO's governance filter catches structural alignment failures
 EXTRACTION HINT: Focus on the 5% public allocation as a data point against the community ownership thesis, and on the missing outcome data (did it pass or fail futarchy governance?)
+
+
+## Key Facts
+- $BANK total supply: 1 billion tokens
+- $BANK public allocation: 5% (50 million tokens), fully unlocked at TGE
+- $BANK remaining allocation: poker bankroll 25%, liquidity 24%, treasury 20%, marketing 15%, private sales 10%, Raydium pool 1%
+- Poker staking typical terms: 20-50% performance fee + 5-10% management fee, leaving backers with 50-80% of winnings
+- Pine Analytics issued AVOID recommendation for $BANK on March 4, 2026
+- Pine Analytics March 2026 track record: three consecutive negative recommendations ($UP, $BANK, $P2P)
