@@ -37,7 +37,7 @@ Evaluates **twelve frontier AI safety frameworks** published following the 2024 
 **What I expected but didn't find:** Any framework achieving above 50% — suggesting the entire field hasn't developed the risk management maturity that safety-critical industries (aviation, nuclear, pharmaceutical) have. The 35% top score is specifically compared to established safety management principles, not to some aspirational ideal.
 
 **KB connections:**
-- [[voluntary safety pledges cannot survive competitive pressure]] — this paper shows the problem is deeper: even companies that ARE publishing safety frameworks are doing so at 8-35% of safety-critical industry standards
+- voluntary safety pledges cannot survive competitive pressure — this paper shows the problem is deeper: even companies that ARE publishing safety frameworks are doing so at 8-35% of safety-critical industry standards
 - [[safe AI development requires building alignment mechanisms before scaling capability]] — these frameworks are supposed to be the alignment mechanisms, and they're at 8-35% completion
 - Brundage et al. AAL framework (previous session): AAL-1 is "peak of current voluntary practice." This paper quantifies what AAL-1 actually looks like: 8-35% of safety-critical industry standards.
 

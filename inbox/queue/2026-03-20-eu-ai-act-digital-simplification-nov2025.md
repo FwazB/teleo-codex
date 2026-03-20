@@ -34,7 +34,7 @@ On **November 19, 2025**, the European Commission proposed "targeted amendments"
 
 **KB connections:**
 - [[technology advances exponentially but coordination mechanisms evolve linearly creating a widening gap]] — if simplification amendments weaken enforcement, the gap widens further
-- [[voluntary safety pledges cannot survive competitive pressure]] — EU legislative amendments under competitive pressure may follow the same structural logic as voluntary pledge weakening
+- voluntary safety pledges cannot survive competitive pressure — EU legislative amendments under competitive pressure may follow the same structural logic as voluntary pledge weakening
 
 **Extraction hints:** This source is primarily a flag rather than a substantive claim source. The claim candidate: "EU AI Act enforcement faced simplification pressure within 3.5 months of GPAI obligations taking effect — suggesting the regulatory implementation cycle for AI governance may itself be subject to competitive erosion dynamics similar to voluntary commitment collapse." But this needs confirmation of what the amendments actually propose.
 

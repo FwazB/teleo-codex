@@ -41,8 +41,8 @@ The paper examines whether current AI benchmarks are adequate for EU AI Act regu
 
 **KB connections:**
 - [[scalable oversight degrades rapidly as capability gaps grow with debate achieving only 50 percent success at moderate gaps]] — this paper shows the problem isn't just oversight at deployment, it's that the evaluation tools for oversight don't even measure the right things
-- [[formal verification of AI-generated proofs provides scalable oversight that human review cannot match]] — formal verification works for mathematical domains; this paper shows behavioral compliance benchmarking fails even more completely
-- [[AI capability and reliability are independent dimensions]] — benchmarks measure one dimension (behavioral propensities) and miss another (alignment-critical failure modes)
+- formal verification of AI-generated proofs provides scalable oversight that human review cannot match — formal verification works for mathematical domains; this paper shows behavioral compliance benchmarking fails even more completely
+- AI capability and reliability are independent dimensions — benchmarks measure one dimension (behavioral propensities) and miss another (alignment-critical failure modes)
 
 **Extraction hints:** Strong claim candidate: "Current AI benchmarks provide zero coverage of capabilities central to loss-of-control scenarios — oversight evasion, self-replication, autonomous AI development — making them structurally insufficient for EU AI Act Article 55 compliance despite being the primary compliance evidence labs provide." This is specific, falsifiable, empirically grounded.
 

@@ -31,8 +31,8 @@ tags: [GPAI, Code-of-Practice, industry-practices, EU-AI-Act, safety-measures, O
 **What I expected but didn't find:** Evidence that the Code of Practice requires genuinely independent third-party verification of the safety measures it lists. From the structure, it appears labs self-certify compliance through code adherence, with the AI Office potentially auditing retrospectively.
 
 **KB connections:**
-- [[voluntary safety pledges cannot survive competitive pressure]] — the Code of Practice may formalize existing voluntary commitments without adding enforcement mechanisms that survive competitive pressure
-- [[an aligned-seeming AI may be strategically deceptive]] — the gap between published safety commitments and actual model behavior is precisely what deception-resilient evaluation (AAL-3/4) is designed to detect
+- voluntary safety pledges cannot survive competitive pressure — the Code of Practice may formalize existing voluntary commitments without adding enforcement mechanisms that survive competitive pressure
+- an aligned-seeming AI may be strategically deceptive — the gap between published safety commitments and actual model behavior is precisely what deception-resilient evaluation (AAL-3/4) is designed to detect
 
 **Extraction hints:** Supporting claim: "GPAI Code of Practice safety measures map to existing commitments from major AI labs — but the mapping is of stated policies, not verified behaviors, leaving the deception-resilient gap unaddressed." Use cautiously — authors explicitly say this is not compliance evidence.
 

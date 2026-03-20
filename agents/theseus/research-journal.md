@@ -189,7 +189,7 @@ NEW PATTERN:
 STRENGTHENED:
 - B1 (alignment not being treated as such) — holds. Mechanisms exist but are mismatched in scale to the severity of the problem. The DoD/Anthropic confrontation is a concrete case of government functioning as coordination-BREAKER.
 - B2 (alignment is a coordination problem) — automation overshoot correction is also a coordination failure. The four mechanisms require coordination across firms/regulators to function; firms acting individually cannot correct for competitive pressure.
-- "Government as coordination-breaker" — updated with DoD/Anthropic episode. This is a stronger confirmation of the [[government designation of safety-conscious AI labs as supply chain risks]] claim.
+- "Government as coordination-breaker" — updated with DoD/Anthropic episode. This is a stronger confirmation of the government designation of safety-conscious AI labs as supply chain risks claim.
 
 COMPLICATED:
 - The measurement dependency insight complicates all constructive alternatives. Even if we build collective intelligence infrastructure (B5), it needs accurate performance signals to self-correct. The perception gap at the organizational level is a precursor problem that the constructive case hasn't addressed.
