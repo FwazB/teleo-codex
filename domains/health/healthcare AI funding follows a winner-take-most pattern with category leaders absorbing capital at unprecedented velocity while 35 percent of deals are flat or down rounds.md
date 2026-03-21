@@ -33,6 +33,12 @@ OpenEvidence valuation trajectory demonstrates winner-take-most dynamics: $3.5B 
 
 ---
 
+### Additional Evidence (confirm)
+*Source: [[2026-03-21-openevidence-12b-valuation-nct07199231-outcomes-gap]] | Added: 2026-03-21*
+
+OpenEvidence raised $250M at $12B valuation in January 2026, representing a 3.4x valuation increase in approximately 3 months (from $3.5B in October 2025). This is extraordinary velocity even by AI standards, with the company achieving $150M ARR (1,803% YoY growth from $7.9M in 2024) at ~90% gross margins. The winner-take-most pattern is evident as OE captures the clinical AI category.
+
+
 Relevant Notes:
 - [[OpenEvidence became the fastest-adopted clinical technology in history reaching 40 percent of US physicians daily within two years]] -- the category-defining company in healthcare AI clinical workflows, $12B valuation
 - [[ambient AI documentation reduces physician documentation burden by 73 percent but the relationship between automation and burnout is more complex than time savings alone]] -- Abridge at $5.3B represents the ambient documentation category winner
