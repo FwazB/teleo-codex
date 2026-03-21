@@ -31,6 +31,12 @@ CMU researchers have built and validated a third-party AI assurance framework wi
 
 ---
 
+### Additional Evidence (challenge)
+*Source: [[2026-03-21-aisi-control-research-program-synthesis]] | Added: 2026-03-21*
+
+UK AISI has built systematic evaluation infrastructure for loss-of-control capabilities (monitoring, sandbagging, self-replication, cyber attack scenarios) across 11+ papers in 2025-2026. The infrastructure gap is not in evaluation research but in collective intelligence approaches and in the governance-research translation layer that would integrate these evaluations into binding compliance requirements.
+
+
 Relevant Notes:
 - [[AI alignment is a coordination problem not a technical problem]] -- the gap in collective alignment validates the coordination framing
 - [[collective superintelligence is the alternative to monolithic AI controlled by a few]] -- the only project proposing the infrastructure nobody else is building

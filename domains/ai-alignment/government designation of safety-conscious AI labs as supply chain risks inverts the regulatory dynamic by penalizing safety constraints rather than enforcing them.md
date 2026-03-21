@@ -31,6 +31,12 @@ The 2026 DoD/Anthropic confrontation provides a concrete example: the Department
 
 ---
 
+### Additional Evidence (extend)
+*Source: [[2026-03-21-aisi-control-research-program-synthesis]] | Added: 2026-03-21*
+
+UK AISI's renaming from AI Safety Institute to AI Security Institute represents a softer version of the same dynamic: government body shifts institutional focus away from alignment-relevant control evaluations (which it had been systematically building) toward cybersecurity concerns, suggesting mandate drift under political or commercial pressure.
+
+
 Relevant Notes:
 - [[AI alignment is a coordination problem not a technical problem]] -- government as coordination-breaker rather than coordinator is a new dimension of the coordination failure
 - [[the alignment tax creates a structural race to the bottom because safety training costs capability and rational competitors skip it]] -- the supply chain designation adds a government-imposed cost to the alignment tax

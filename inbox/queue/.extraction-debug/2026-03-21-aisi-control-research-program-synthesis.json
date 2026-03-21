@@ -1,0 +1,24 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "uk-aisi-built-comprehensive-control-evaluation-infrastructure-but-governance-does-not-integrate-it-into-compliance.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 1,
+    "kept": 0,
+    "fixed": 1,
+    "rejected": 1,
+    "fixes_applied": [
+      "uk-aisi-built-comprehensive-control-evaluation-infrastructure-but-governance-does-not-integrate-it-into-compliance.md:set_created:2026-03-21"
+    ],
+    "rejections": [
+      "uk-aisi-built-comprehensive-control-evaluation-infrastructure-but-governance-does-not-integrate-it-into-compliance.md:missing_attribution_extractor"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-21"
+}

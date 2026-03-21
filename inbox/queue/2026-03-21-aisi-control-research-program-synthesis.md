@@ -7,9 +7,13 @@ date: 2026-03-01
 domain: ai-alignment
 secondary_domains: []
 format: thread
-status: unprocessed
+status: enrichment
 priority: high
 tags: [AISI, control-evaluation, oversight-evasion, sandbagging, monitoring, ControlArena, UK, institutional, loss-of-control]
+processed_by: theseus
+processed_date: 2026-03-21
+enrichments_applied: ["no research group is building alignment through collective intelligence infrastructure despite the field converging on problems that require it.md", "government designation of safety-conscious AI labs as supply chain risks inverts the regulatory dynamic by penalizing safety constraints rather than enforcing them.md", "only binding regulation with enforcement teeth changes frontier AI lab behavior because every voluntary commitment has been eroded abandoned or made conditional on competitor behavior when commercially inconvenient.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -60,3 +64,11 @@ The AISI also published "A sketch of an AI control safety case" (arXiv:2501.1731
 PRIMARY CONNECTION: [[no research group is building alignment through collective intelligence infrastructure despite the field converging on problems that require it]] — this claim may need scoping/updating
 WHY ARCHIVED: AISI's research program is the primary counterevidence to the "evaluation infrastructure absent" characterization from previous sessions; needs to be integrated into KB as it significantly complicates the picture
 EXTRACTION HINT: Extract the research-compliance translation gap as the primary claim — NOT "nothing is being built" but "what's being built stays in research; the governance pipeline doesn't pull it in"
+
+
+## Key Facts
+- UK AISI published 11+ papers on control evaluations between April 2025 and March 2026
+- RepliBench contains 20 task families and 86 total tasks for evaluating autonomous replication
+- Claude 3.7 Sonnet achieved >50% success rate on hardest RepliBench variants
+- AISI's sandbagging detection methods completely failed in game settings (December 2025)
+- UK AISI was renamed to UK AI Security Institute in 2026

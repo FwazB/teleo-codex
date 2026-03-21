@@ -50,6 +50,12 @@ Third-party pre-deployment audits are the top expert consensus priority (>60% ag
 
 ---
 
+### Additional Evidence (confirm)
+*Source: [[2026-03-21-aisi-control-research-program-synthesis]] | Added: 2026-03-21*
+
+Despite UK AISI building comprehensive control evaluation infrastructure (RepliBench, control monitoring frameworks, sandbagging detection, cyber attack scenarios), there is no evidence of regulatory adoption into EU AI Act Article 55 or other mandatory compliance frameworks. The research exists but governance does not pull it into enforceable standards, confirming that technical capability without binding requirements does not change deployment behavior.
+
+
 Relevant Notes:
 - [[voluntary safety pledges cannot survive competitive pressure because unilateral commitments are structurally punished when competitors advance without equivalent constraints]] — confirmed with extensive evidence across multiple labs and governance mechanisms
 - [[AI alignment is a coordination problem not a technical problem]] — correct diagnosis, but voluntary coordination has failed; enforcement-backed coordination is the only kind that works
