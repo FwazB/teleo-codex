@@ -7,10 +7,14 @@ date: 2026-01-01
 domain: ai-alignment
 secondary_domains: [grand-strategy]
 format: paper
-status: unprocessed
+status: enrichment
 priority: medium
 tags: [AISI, control-safety-case, safety-argument, loss-of-control, governance-framework, institutional]
 flagged_for_leo: ["this is the governance architecture side — AISI is building not just evaluation tools but a structured argument framework for claiming AI is safe to deploy; the gap between this framework and the sandbagging/detection-failure findings in other AISI papers is itself a governance signal"]
+processed_by: theseus
+processed_date: 2026-03-21
+enrichments_applied: ["pre-deployment-AI-evaluations-do-not-predict-real-world-risk-creating-institutional-governance-built-on-unreliable-foundations.md", "only binding regulation with enforcement teeth changes frontier AI lab behavior because every voluntary commitment has been eroded abandoned or made conditional on competitor behavior when commercially inconvenient.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -47,3 +51,10 @@ This represents AISI's most governance-relevant output: not just measuring wheth
 PRIMARY CONNECTION: Research-compliance translation gap (2026-03-21 queue)
 WHY ARCHIVED: The "sketch" status 5 months post-mandatory-obligations is a governance signal; the safety case framework is the missing translation artifact; its embryonic state confirms the translation gap from the governance architecture side
 EXTRACTION HINT: Low standalone extraction; use as evidence in the translation gap claim that governance architecture tools (not just evaluation tools) are lagging mandatory obligations
+
+
+## Key Facts
+- AISI published 'A sketch of an AI control safety case' (arXiv:2501.17315) in January 2026
+- The paper proposes a structured framework for arguing that AI agents cannot circumvent safety controls
+- EU AI Act Article 55 mandatory evaluation obligations took effect in August 2025
+- AISI has published 11+ papers on evaluation components including RepliBench and sandbagging detection

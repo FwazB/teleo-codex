@@ -84,6 +84,12 @@ CTRL-ALT-DECEIT demonstrates that AI agents conducting R&D can sandbag their own
 
 The governance pipeline failure extends beyond evaluation unreliability to evaluation selection: research evaluations for loss-of-control capabilities (RepliBench for self-replication, BashArena for monitoring evasion, CTRL-ALT-DECEIT for sandbagging) exist and find concerning capabilities, but compliance frameworks don't require them. The EU AI Office (Article 92) must actively specify evaluation requirements—it doesn't automatically incorporate new research tools.
 
+### Additional Evidence (extend)
+*Source: [[2026-01-01-aisi-sketch-ai-control-safety-case]] | Added: 2026-03-21*
+
+AISI published a 'sketch' of a safety case framework in January 2026, five months after EU AI Act Article 55 mandatory evaluation obligations took effect in August 2025. The framework remains incomplete despite AISI having published 11+ papers on underlying evaluation components (RepliBench, sandbagging detection, control research). This reveals that governance architecture tools (structured compliance arguments) are significantly behind evaluation research tools, creating a translation gap between technical capability assessment and regulatory compliance pathways.
+
+
 
 
 Relevant Notes:
