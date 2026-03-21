@@ -29,6 +29,12 @@ Anthropic's own language in RSP documentation: commitments are 'very hard to mee
 
 ---
 
+### Additional Evidence (extend)
+*Source: [[2026-01-01-metr-time-horizon-task-doubling-6months]] | Added: 2026-03-21*
+
+The 6-month capability doubling creates structural pressure on safety commitments: any pause or constraint that lasts longer than one doubling period (6 months) puts the constrained lab 2x behind competitors in autonomous task completion capability. This quantifies the competitive penalty that makes voluntary commitments unsustainable.
+
+
 Relevant Notes:
 - [[voluntary safety pledges cannot survive competitive pressure because unilateral commitments are structurally punished when competitors advance without equivalent constraints]] — the RSP rollback is the empirical confirmation
 - [[AI alignment is a coordination problem not a technical problem]] — voluntary commitments fail; coordination mechanisms might not

@@ -7,10 +7,14 @@ date: 2026-01-01
 domain: ai-alignment
 secondary_domains: [grand-strategy]
 format: thread
-status: unprocessed
+status: enrichment
 priority: high
 tags: [METR, time-horizon, capability-growth, autonomous-tasks, exponential-growth, evaluation-obsolescence, grand-strategy]
 flagged_for_leo: ["capability growth rate is the key grand-strategy input — doubling every 6 months means evaluation calibrated today is inadequate within 12 months; intersects with 13-month BashArena inversion finding"]
+processed_by: theseus
+processed_date: 2026-03-21
+enrichments_applied: ["pre-deployment-AI-evaluations-do-not-predict-real-world-risk-creating-institutional-governance-built-on-unreliable-foundations.md", "Anthropics RSP rollback under commercial pressure is the first empirical confirmation that binding safety commitments cannot survive the competitive dynamics of frontier AI development.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -48,3 +52,11 @@ The research measures the maximum length of tasks that frontier AI models can co
 PRIMARY CONNECTION: [[technology advances exponentially but coordination mechanisms evolve linearly creating a widening gap]]
 WHY ARCHIVED: Provides specific quantified capability growth rate (6-month task horizon doubling) — the most precise estimate available for the technology side of Belief 1's technology-coordination gap
 EXTRACTION HINT: Focus on the governance obsolescence implication — the doubling rate means evaluation infrastructure is structurally inadequate within roughly one model generation, which the BashArena 13-month inversion empirically confirms
+
+
+## Key Facts
+- METR's Time Horizon research was originally published in March 2025
+- The research was updated in January 2026 with newer model performance data
+- METR projects AI agents may match human researchers on months-long projects within approximately a decade from 2025-2026
+- The metric tracks maximum length of autonomous tasks, not raw benchmark performance
+- METR is Anthropic's external evaluation partner

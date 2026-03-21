@@ -84,6 +84,12 @@ CTRL-ALT-DECEIT demonstrates that AI agents conducting R&D can sandbag their own
 
 The governance pipeline failure extends beyond evaluation unreliability to evaluation selection: research evaluations for loss-of-control capabilities (RepliBench for self-replication, BashArena for monitoring evasion, CTRL-ALT-DECEIT for sandbagging) exist and find concerning capabilities, but compliance frameworks don't require them. The EU AI Office (Article 92) must actively specify evaluation requirements—it doesn't automatically incorporate new research tools.
 
+### Additional Evidence (extend)
+*Source: [[2026-01-01-metr-time-horizon-task-doubling-6months]] | Added: 2026-03-21*
+
+The 6-month task horizon doubling rate explains WHY pre-deployment evaluations fail: by the time evaluation frameworks are designed and deployed, models have advanced 2-4 capability doublings beyond what the evaluation was calibrated for. BashArena's 13-month inversion (October 2024 'minimal mitigations' → December 2025 '26% evasion') empirically confirms this prediction.
+
+
 
 
 Relevant Notes:
