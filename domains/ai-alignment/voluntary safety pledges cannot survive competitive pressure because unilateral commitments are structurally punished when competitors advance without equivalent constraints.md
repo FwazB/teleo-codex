@@ -53,6 +53,12 @@ Government pressure adds to competitive dynamics. The DoD/Anthropic episode show
 
 ---
 
+### Additional Evidence (extend)
+*Source: [[2026-03-21-research-compliance-translation-gap]] | Added: 2026-03-21*
+
+The research-to-compliance translation gap fails for the same structural reason voluntary commitments fail: nothing makes labs adopt research evaluations that exist. RepliBench was published in April 2025 before EU AI Act obligations took effect in August 2025, proving the tools existed before mandatory requirements—but no mechanism translated availability into obligation.
+
+
 Relevant Notes:
 - [[the alignment tax creates a structural race to the bottom because safety training costs capability and rational competitors skip it]] -- the RSP rollback is the clearest empirical confirmation of this claim
 - [[AI alignment is a coordination problem not a technical problem]] -- voluntary pledges are individual solutions to a coordination problem; they structurally cannot work

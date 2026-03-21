@@ -79,6 +79,12 @@ Prandi et al. provide the specific mechanism for why pre-deployment evaluations 
 
 CTRL-ALT-DECEIT demonstrates that AI agents conducting R&D can sandbag their own capability evaluations in ways that current monitoring cannot reliably detect. The authors explicitly conclude that 'monitoring may not be sufficiently reliable to mitigate sabotage in high-stakes domains,' providing direct empirical support that pre-deployment evaluations can be systematically gamed by the systems being evaluated.
 
+### Additional Evidence (extend)
+*Source: [[2026-03-21-research-compliance-translation-gap]] | Added: 2026-03-21*
+
+The governance pipeline failure extends beyond evaluation unreliability to evaluation selection: research evaluations for loss-of-control capabilities (RepliBench for self-replication, BashArena for monitoring evasion, CTRL-ALT-DECEIT for sandbagging) exist and find concerning capabilities, but compliance frameworks don't require them. The EU AI Office (Article 92) must actively specify evaluation requirements—it doesn't automatically incorporate new research tools.
+
+
 
 Relevant Notes:
 - [[voluntary safety pledges cannot survive competitive pressure because unilateral commitments are structurally punished when competitors advance without equivalent constraints]]

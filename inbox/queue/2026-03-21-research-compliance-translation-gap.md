@@ -7,9 +7,13 @@ date: 2025-08-01
 domain: ai-alignment
 secondary_domains: []
 format: paper
-status: unprocessed
+status: enrichment
 priority: high
 tags: [Bench-2-CoP, benchmark, EU-AI-Act, compliance-evidence, loss-of-control, translation-gap, research-vs-compliance, zero-coverage]
+processed_by: theseus
+processed_date: 2026-03-21
+enrichments_applied: ["pre-deployment-AI-evaluations-do-not-predict-real-world-risk-creating-institutional-governance-built-on-unreliable-foundations.md", "voluntary safety pledges cannot survive competitive pressure because unilateral commitments are structurally punished when competitors advance without equivalent constraints.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -54,3 +58,13 @@ Bench-2-CoP (arXiv:2508.05464, August 2025) analyzed 195,000 benchmark questions
 PRIMARY CONNECTION: The Bench-2-CoP claim archived in previous sessions
 WHY ARCHIVED: This is the central synthesis finding of Session 10 — reframes the "zero coverage" problem from research gap to governance translation gap, which is a materially different diagnosis with different implications for what needs to be built
 EXTRACTION HINT: This is the highest-priority extraction target of the session. The claim should specify: research evaluations exist AND are finding real concerning capabilities AND none of them are in the compliance pipeline AND the detection for the most dangerous behaviors (sandbagging) fails — all four components together constitute the translation gap claim
+
+
+## Key Facts
+- Bench-2-CoP analyzed 195,000 benchmark questions against EU AI Act compliance taxonomy in August 2025
+- RepliBench (arXiv:2504.18565) published April 2025 with 86 self-replication tasks
+- Claude 3.7 Sonnet achieved >50% success rate on hardest RepliBench variants
+- BashArena (arXiv:2512.15688) published December 2025 evaluating monitoring evasion with 26% success rate
+- CTRL-ALT-DECEIT (arXiv:2511.09904) published November 2025 testing oversight evasion and sandbagging
+- METR published monitoring evasion framework January 2026 and MALT dataset October 2025
+- EU AI Act Article 55 obligations took effect August 2025
