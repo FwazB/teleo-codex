@@ -36,7 +36,7 @@ Key framing: This is described as a "new and fragile" opportunity. The "fragile"
 **KB connections:**
 - Sandbagging detection failure (Auditing Games, December 2025) — if CoT were reliably monitorable, it might catch sandbagging; the detection failure may partly reflect CoT legibility limits
 - CTRL-ALT-DECEIT: sandbagging detection fails while code-sabotage detection succeeds — CoT monitoring may work for explicit code manipulation but not for strategic underperformance, which might not be reasoned through in legible CoT
-- [[scalable oversight degrades rapidly as capability gaps grow]] — CoT monitorability degrades as a specific mechanism within this broader claim
+- scalable oversight degrades rapidly as capability gaps grow — CoT monitorability degrades as a specific mechanism within this broader claim
 
 **Extraction hints:**
 - CLAIM CANDIDATE: "Chain-of-thought monitoring represents a time-limited governance opportunity because CoT monitorability is 'new and fragile' — it depends on models externalizing reasoning in legible form, a property that may not persist as models become more capable or as training selects against transparent reasoning, giving governance frameworks a narrow window before this oversight mechanism closes"
