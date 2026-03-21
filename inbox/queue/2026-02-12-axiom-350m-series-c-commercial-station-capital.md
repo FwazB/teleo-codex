@@ -7,9 +7,13 @@ date: 2026-02-12
 domain: space-development
 secondary_domains: []
 format: article
-status: unprocessed
+status: enrichment
 priority: high
 tags: [commercial-stations, capital-formation, axiom-space, ISS-replacement, anchor-customer]
+processed_by: astra
+processed_date: 2026-03-21
+enrichments_applied: ["commercial space stations are the next infrastructure bet as ISS retirement creates a void that 4 companies are racing to fill by 2030.md", "governments are transitioning from space system builders to space service buyers which structurally advantages nimble commercial providers.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -43,3 +47,14 @@ Separate from this round: NASA's CLD Phase 2 awards (which would have provided $
 PRIMARY CONNECTION: [[commercial space stations are the next infrastructure bet as ISS retirement creates a void that 4 companies are racing to fill by 2030]]
 WHY ARCHIVED: Evidence that capital is concentrating in strongest contender while NASA anchor customer role is uncertain — structural dynamics of commercial station competition
 EXTRACTION HINT: Focus on two-part claim: (1) capital market dynamics favoring strongest contender over sector diversity; (2) private capital substituting for frozen government anchor customer role
+
+
+## Key Facts
+- Axiom Space announced $350M Series C on February 12, 2026
+- Round co-led by Type One Ventures and Qatar Investment Authority
+- Participants include 1789 Capital (Trump Jr.-affiliated), 4iG (Hungary, $100M), and LuminArx Capital
+- Axiom's total cumulative disclosed financing: approximately $2.55 billion
+- Axiom holds $2.2B+ in customer contracts
+- Axiom has completed 5 private astronaut missions with unbroken success record
+- NASA froze CLD Phase 2 awards on January 28, 2026
+- Phase 2 was designed to provide $1-1.5B in anchor customer funding to 2+ station developers

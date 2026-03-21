@@ -38,6 +38,12 @@ U.S. DOE Isotope Program signed contract for 3 liters of lunar He-3 by April 202
 
 ---
 
+### Additional Evidence (challenge)
+*Source: [[2026-02-12-axiom-350m-series-c-commercial-station-capital]] | Added: 2026-03-21*
+
+NASA's Phase 2 CLD awards were frozen in Jan 2026 pending 'alignment with national space policy,' demonstrating that the government-as-buyer transition is politically contested and can be reversed or paused. Axiom's $350M private raise the same month suggests private capital can substitute for government anchor customer programs, but only for the strongest contender—not for the broader commercial sector.
+
+
 Relevant Notes:
 - [[good management causes disruption because rational resource allocation systematically favors sustaining innovation over disruptive opportunities]] — legacy primes rationally optimize for existing procurement relationships while commercial-first competitors redefine the game
 - [[proxy inertia is the most reliable predictor of incumbent failure because current profitability rationally discourages pursuit of viable futures]] — cost-plus profitability prevents legacy primes from adopting commercial-speed innovation

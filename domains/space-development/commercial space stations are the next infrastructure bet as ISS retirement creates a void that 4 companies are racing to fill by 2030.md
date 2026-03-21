@@ -31,6 +31,12 @@ Haven-1 has slipped from 2026 to 2027 (second delay), with first crewed mission 
 
 ---
 
+### Additional Evidence (extend)
+*Source: [[2026-02-12-axiom-350m-series-c-commercial-station-capital]] | Added: 2026-03-21*
+
+Axiom raised $350M in Feb 2026, bringing total disclosed financing to $2.55B and establishing itself as the best-capitalized independent station developer. This occurred two weeks after NASA froze Phase 2 CLD awards, demonstrating that capital concentration in the strongest contender accelerates even when government anchor customer programs stall.
+
+
 Relevant Notes:
 - [[governments are transitioning from space system builders to space service buyers which structurally advantages nimble commercial providers]] — ISS replacement via commercial contracts is the paradigm case of this transition
 - [[launch cost reduction is the keystone variable that unlocks every downstream space industry at specific price thresholds]] — commercial stations become economically viable at specific $/kg thresholds that Starship approaches

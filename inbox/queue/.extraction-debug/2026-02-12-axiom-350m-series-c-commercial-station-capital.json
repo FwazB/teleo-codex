@@ -1,0 +1,32 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "commercial-station-capital-concentrates-in-strongest-contender-during-anchor-customer-uncertainty.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    },
+    {
+      "filename": "sovereign-wealth-and-political-capital-substitute-for-frozen-government-anchor-customer-programs.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 2,
+    "kept": 0,
+    "fixed": 2,
+    "rejected": 2,
+    "fixes_applied": [
+      "commercial-station-capital-concentrates-in-strongest-contender-during-anchor-customer-uncertainty.md:set_created:2026-03-21",
+      "sovereign-wealth-and-political-capital-substitute-for-frozen-government-anchor-customer-programs.md:set_created:2026-03-21"
+    ],
+    "rejections": [
+      "commercial-station-capital-concentrates-in-strongest-contender-during-anchor-customer-uncertainty.md:missing_attribution_extractor",
+      "sovereign-wealth-and-political-capital-substitute-for-frozen-government-anchor-customer-programs.md:missing_attribution_extractor"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-21"
+}
