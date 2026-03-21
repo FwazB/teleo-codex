@@ -133,6 +133,12 @@ India's March 20 2026 patent expiration launched 50+ generic brands at 50-60% pr
 
 ---
 
+### Additional Evidence (extend)
+*Source: [[2026-03-21-dr-reddys-semaglutide-87-country-export-plan]] | Added: 2026-03-21*
+
+The Delhi High Court ruling enabling Indian generic exports creates a bifurcated global market where 48% of the world's obesity burden will have access to generic semaglutide by end-2026, while US/EU/Japan markets remain under patent protection until 2031-2033. This means the 'inflationary through 2035' timeline applies primarily to Western markets, while developing markets will see deflationary pressure from generic competition starting 2026. The Canada launch (May 2026) will be the first high-income country test case for generic semaglutide pricing and utilization patterns.
+
+
 Relevant Notes:
 - [[the healthcare cost curve bends up through 2035 because new curative and screening capabilities create more treatable conditions faster than prices decline]] -- GLP-1s are the largest single contributor to the inflationary cost trajectory
 - [[value-based care transitions stall at the payment boundary because 60 percent of payments touch value metrics but only 14 percent bear full risk]] -- VBC's promise of bending the cost curve faces GLP-1 spending as a direct counterforce

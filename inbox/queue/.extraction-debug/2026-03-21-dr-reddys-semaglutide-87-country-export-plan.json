@@ -1,0 +1,32 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "delhi-high-court-evergreening-rejection-enables-indian-generic-semaglutide-exports-to-patent-expired-countries.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    },
+    {
+      "filename": "generic-semaglutide-reaches-48-percent-global-obesity-burden-by-end-2026-creating-parallel-market-us-patent-wall-cannot-contain.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 2,
+    "kept": 0,
+    "fixed": 2,
+    "rejected": 2,
+    "fixes_applied": [
+      "delhi-high-court-evergreening-rejection-enables-indian-generic-semaglutide-exports-to-patent-expired-countries.md:set_created:2026-03-21",
+      "generic-semaglutide-reaches-48-percent-global-obesity-burden-by-end-2026-creating-parallel-market-us-patent-wall-cannot-contain.md:set_created:2026-03-21"
+    ],
+    "rejections": [
+      "delhi-high-court-evergreening-rejection-enables-indian-generic-semaglutide-exports-to-patent-expired-countries.md:missing_attribution_extractor",
+      "generic-semaglutide-reaches-48-percent-global-obesity-burden-by-end-2026-creating-parallel-market-us-patent-wall-cannot-contain.md:missing_attribution_extractor"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-21"
+}

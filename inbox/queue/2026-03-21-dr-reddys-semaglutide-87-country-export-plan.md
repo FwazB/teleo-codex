@@ -7,9 +7,13 @@ date: 2026-03-09
 domain: health
 secondary_domains: []
 format: article
-status: unprocessed
+status: enrichment
 priority: high
 tags: [glp1, semaglutide, dr-reddys, india-export, patent-court, global-generics, canada, evergreening]
+processed_by: vida
+processed_date: 2026-03-21
+enrichments_applied: ["GLP-1 receptor agonists are the largest therapeutic category launch in pharmaceutical history but their chronic use model makes the net cost impact inflationary through 2035.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -72,3 +76,11 @@ PRIMARY CONNECTION: [[GLP-1 receptor agonists are the largest therapeutic catego
 WHY ARCHIVED: The court ruling is the enabling legal event for the global generic rollout. Without it, Indian manufacturers faced patent litigation risk even in countries where primary patents expired. The ruling removes that risk and establishes the "evergreening" challenge precedent.
 
 EXTRACTION HINT: The extractor should focus on: (1) the court's "evergreening and double patenting" rejection — this is a legal standard that will govern future generic challenges; (2) the 48% of global obesity burden coverage by end-2026; (3) the Canada May 2026 launch as the first high-income-country generic launch.
+
+
+## Key Facts
+- Delhi High Court division bench ruled March 9, 2026 in favor of Dr. Reddy's
+- Dr. Reddy's is India's largest generic pharmaceutical exporter
+- Semaglutide patent expiry dates: India March 20, 2026; Canada January 2026; China March 2026; Brazil 2026; Turkey 2026; US/EU/Japan 2031-2033
+- Dr. Reddy's targeting 87 countries for generic semaglutide starting 2026
+- 10 countries with 2026 patent expiries represent 48% of global obesity burden
