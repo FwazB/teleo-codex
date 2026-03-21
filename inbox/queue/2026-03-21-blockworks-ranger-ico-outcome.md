@@ -7,9 +7,13 @@ date: 2026-01-10
 domain: internet-finance
 secondary_domains: []
 format: article
-status: unprocessed
+status: enrichment
 priority: medium
 tags: [metadao, futarchy, ico, ranger-finance, tokenomics, unlock-schedule]
+processed_by: rio
+processed_date: 2026-03-21
+enrichments_applied: ["futarchy-excels-at-relative-selection-but-fails-at-absolute-prediction-because-ordinal-ranking-works-while-cardinal-estimation-requires-calibration.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -45,3 +49,15 @@ The Blockworks article notes MetaDAO was already "eyeing a reset" at the time of
 PRIMARY CONNECTION: futarchy selection claims; tokenomics design in internet-finance domain
 WHY ARCHIVED: Illustrates the selection-accuracy vs. post-ICO-performance distinction; seed unlock timing as specific mechanism design gap
 EXTRACTION HINT: Focus on the scope distinction — futarchy can select correctly for "will this raise its minimum" while failing to select for "will this create value for public investors post-TGE." These are different questions. Extract the scope limitation, not a blanket failure claim.
+
+
+## Key Facts
+- Ranger Finance raised $6M minimum on MetaDAO ICO platform around January 6-10, 2026
+- RNGR token hit all-time high on TGE date (January 10, 2026)
+- As of March 2026, RNGR trading at $0.20-$0.75 (sources vary)
+- CoinMarketCap data: market cap ~$2.1M, FDV ~$18.5M, down 74-90% from ATH
+- Daily trading volume: $106K-$134K (thin liquidity)
+- 40% of RNGR supply unlocked at TGE for seed investors
+- Seed investors entered at 27x lower valuation than public ICO price
+- MetaDAO was 'eyeing a reset' at time of Ranger ICO (January 2026)
+- Ranger is part of cluster of troubled MetaDAO ICOs in January 2026 (Ranger, Trove)
