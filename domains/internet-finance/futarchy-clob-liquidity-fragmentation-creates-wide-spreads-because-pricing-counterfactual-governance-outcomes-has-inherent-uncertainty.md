@@ -37,6 +37,12 @@ Rio identifies that MetaDAO conditional token markets with leveraged positions f
 
 ---
 
+### Additional Evidence (confirm)
+*Source: [[2026-03-21-academic-prediction-market-failure-modes]] | Added: 2026-03-21*
+
+Tetlock (Columbia, 2008) found that liquidity directly affects prediction market efficiency, with thin order books allowing a single trader's opinion to dominate pricing. The LMSR automated market maker was invented by Robin Hanson specifically because thin markets fail—this is an admission baked into the mechanism design itself.
+
+
 Relevant Notes:
 - [[MetaDAOs futarchy implementation shows limited trading volume in uncontested decisions]]
 - [[MetaDAOs Autocrat program implements futarchy through conditional token markets where proposals create parallel pass and fail universes settled by time-weighted average price over a three-day window]]

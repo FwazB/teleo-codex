@@ -35,6 +35,12 @@ Play-money structure is the primary confound—Badge Holders may have treated th
 
 ---
 
+### Additional Evidence (confirm)
+*Source: [[2026-03-21-academic-prediction-market-failure-modes]] | Added: 2026-03-21*
+
+The participation concentration finding (top 50 traders = 70% of volume) supports this by showing that markets are dominated by a small group of highly active traders, suggesting trading skill and activity level matter more than broad domain knowledge distribution.
+
+
 Relevant Notes:
 - [[speculative markets aggregate information through incentive and selection effects not wisdom of crowds.md]]
 - [[futarchy is manipulation-resistant because attack attempts create profitable opportunities for defenders.md]]
