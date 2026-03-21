@@ -7,9 +7,13 @@ date: 2026-02-07
 domain: internet-finance
 secondary_domains: []
 format: article
-status: unprocessed
+status: enrichment
 priority: medium
 tags: [metadao, futarchy, ico, mechanism-design, hurupay, capital-formation]
+processed_by: rio
+processed_date: 2026-03-21
+enrichments_applied: ["MetaDAO is the futarchy launchpad on Solana where projects raise capital through unruggable ICOs governed by conditional markets creating the first platform for ownership coins at scale.md", "futarchy-excels-at-relative-selection-but-fails-at-absolute-prediction-because-ordinal-ranking-works-while-cardinal-estimation-requires-calibration.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -56,3 +60,14 @@ Both interpretations are consistent with the data. Without a control (what would
 PRIMARY CONNECTION: futarchy selection mechanism claims (mechanism design in internet-finance domain)
 WHY ARCHIVED: Documents the first minimum-miss on MetaDAO; raises the sentiment-contamination vs. quality-rejection ambiguity problem
 EXTRACTION HINT: The extractor should focus on the interpretive ambiguity — this source supports BOTH pro-futarchy and anti-futarchy readings, which makes it valuable for calibrating the confidence level on selection claims
+
+
+## Key Facts
+- Hurupay ICO ran February 3-7, 2026
+- Hurupay raised $2,003,593 against $3M minimum (67% of target)
+- All committed capital was fully refunded under MetaDAO's unruggable ICO mechanics
+- Hurupay had $7.2M/month transaction volume at time of ICO
+- Hurupay had $500K+ monthly revenue at time of ICO
+- A Polymarket event tracked Hurupay commitments in real-time
+- This was the first failed ICO on MetaDAO platform (all prior ICOs hit minimum)
+- Failure followed troubled ICOs from Trove Markets and Ranger Finance

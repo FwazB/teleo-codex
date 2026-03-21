@@ -54,6 +54,12 @@ BlockRock explicitly argues futarchy works better for liquid asset allocation th
 
 Ranger Finance case shows futarchy can succeed at ordinal selection (this project vs. others for fundraising) while failing at cardinal prediction (what will the token price be post-TGE given unlock schedules). The market selected Ranger successfully for ICO but didn't price in the 40% seed unlock creating 74-90% drawdown, suggesting the mechanism works for relative comparison but not for absolute outcome forecasting when structural features like vesting schedules matter.
 
+### Additional Evidence (challenge)
+*Source: [[2026-03-21-phemex-hurupay-ico-failure]] | Added: 2026-03-21*
+
+Hurupay had $7.2M/month transaction volume and $500K+ monthly revenue but failed to raise $3M. The market rejection is interpretively ambiguous: either (A) correct valuation assessment (mechanism working) or (B) platform reputation contamination from prior Trove/Ranger failures (mechanism producing noise). Without controls, we cannot distinguish quality signal from sentiment contagion, revealing a fundamental limitation in interpreting futarchy selection outcomes.
+
+
 
 Relevant Notes:
 - MetaDAOs futarchy implementation shows limited trading volume in uncontested decisions.md
