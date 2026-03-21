@@ -85,6 +85,7 @@ The futarchy governance protocol on Solana. Implements decision markets through 
 - **2026-03-20** — GitHub repository shows v0.6.0 (November 2025) remains current release with 6 open PRs; 4+ month gap represents longest period without release; no protocol-level changes addressing FairScale vulnerability
 - **2026-03-26** — [[metadao-p2p-me-ico]] Active: P2P.me ICO vote scheduled, testing futarchy governance on stretched valuation (182x GP multiple)
 - **2026-02-01** — Kollan House explains 50% liquidity borrowing mechanism in Solana Compass interview, revealing governance market depth = 0.5 × spot liquidity and acknowledging mechanism 'operates at approximately 80 IQ' for catastrophic decision filtering
+- **2026-03-21** — [[metadao-fund-futarchy-research-hanson-gmu]] Active: $80,007 USDC for 6-month academic research at GMU led by Robin Hanson. First rigorous experimental test of futarchy decision-market governance. 500 student participants. GMU waived F&A overhead and absorbed GRA costs, making actual resource commitment ~$112K.
 ## Key Decisions
 | Date | Proposal | Proposer | Category | Outcome |
 |------|----------|----------|----------|---------|
@@ -96,6 +97,7 @@ The futarchy governance protocol on Solana. Implements decision markets through 
 | 2024-11-21 | [[metadao-create-futardio]] | unknown | Strategy | Failed |
 | 2025-01-28 | [[metadao-token-split-elastic-supply]] | @aradtski | Mechanism | Failed |
 | 2025-02-10 | [[metadao-hire-robin-hanson]] | Proph3t | Hiring | Passed |
+| 2026-03-21 | [[metadao-fund-futarchy-research-hanson-gmu]] | Proph3t & Kollan | Operations | Active |
 | 2025-02-26 | [[metadao-release-launchpad]] | Proph3t & Kollan | Strategy | Passed |
 | 2025-08-07 | [[metadao-migrate-meta-token]] | Proph3t & Kollan | Mechanism | Passed |
 
