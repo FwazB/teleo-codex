@@ -86,6 +86,7 @@ The futarchy governance protocol on Solana. Implements decision markets through 
 - **2026-03-26** — metadao-p2p-me-ico Active: P2P.me ICO vote scheduled, testing futarchy governance on stretched valuation (182x GP multiple)
 - **2026-02-01** — Kollan House explains 50% liquidity borrowing mechanism in Solana Compass interview, revealing governance market depth = 0.5 × spot liquidity and acknowledging mechanism 'operates at approximately 80 IQ' for catastrophic decision filtering
 - **2026-03-21** — [[metadao-fund-futarchy-research-hanson-gmu]] Active: $80,007 USDC for 6-month academic research at GMU led by Robin Hanson. First rigorous experimental test of futarchy decision-market governance. 500 student participants. GMU waived F&A overhead and absorbed GRA costs, making actual resource commitment ~$112K.
+- **2026-03-21** — [[metadao-meta036-fund-futarchy-research-hanson-gmu]] Active: $80K GMU research proposal by Robin Hanson to experimentally validate futarchy governance (50% likelihood)
 ## Key Decisions
 | Date | Proposal | Proposer | Category | Outcome |
 |------|----------|----------|----------|---------|
