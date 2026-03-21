@@ -4,6 +4,31 @@ Cross-session pattern tracker. Review after 5+ sessions for convergent observati
 
 ---
 
+## Session 2026-03-21
+**Question:** Has NG-3 launched, and what does commercial space station stalling reveal about whether launch cost or something else (capital, governance, technology) is the actual binding constraint on the next space economy phase?
+
+**Belief targeted:** Belief #1 (launch cost is keystone variable) — specifically testing whether commercial stations are stalling despite adequate launch access, implying a different binding constraint is now operative.
+
+**Disconfirmation result:** IMPORTANT SCOPE REFINEMENT, NOT FALSIFICATION. The data shows that for commercial stations, launch costs have already cleared their activation threshold — Falcon 9 is available at ~$67M and Haven-1's delay is explicitly due to manufacturing pace (life support integration), not launch access. Starlab's $90M launch contract is ~3% of the $2.8-3.3B total development cost. The post-threshold binding constraints are: (1) NASA anchor customer uncertainty (Phase 2 frozen January 28, 2026), (2) capital formation (concentrating in strongest contender — Axiom $350M Series C), and (3) technology development pace (habitation systems, life support integration). This does NOT falsify Belief #1 — it confirms launch cost must be cleared first. But it establishes that Belief #1's scope is "phase 1 gate," not the only gate in the space economy development sequence.
+
+**Key finding:** NASA CLD Phase 2 frozen January 28, 2026 (one week after Trump inauguration) — $1-1.5B in anchor customer development funding on hold "pending national space policy alignment." This is the most significant governance constraint found this research thread. Simultaneously, Axiom raised $350M Series C (February 12, backed by Qatar Investment Authority and Trump-affiliated 1789 Capital) — demonstrating capital independence from NASA two weeks after the freeze. Capital is concentrating in the strongest contender while the sector's anchor customer role is uncertain.
+
+Secondary: NG-3 still not launched (4th consecutive session). Starship Flight 12 now targeting late April (April 9 eliminated). Pattern 2 continues unbroken across all players.
+
+**Pattern update:**
+- **Pattern 8 (NEW): Launch cost as phase-1 gate, not universal gate.** For commercial stations, Falcon 9 costs have cleared the threshold. The operative constraints are now capital, governance (Phase 2 freeze), and technology development. This is a recurring structure: each space economy phase has its own binding constraint, and once launch cost clears (which it has for many LEO applications), a new constraint becomes primary. This will likely recur at each new capability threshold (Starship ops → lunar surface → orbital manufacturing).
+- **Pattern 2 CONFIRMED (again):** NG-3 (4 sessions), Starship Flight 12 (April slip), Haven-1 (Q1 2027), NASA Phase 2 (frozen). Institutional timelines — commercial AND government — are slipping systematically.
+- **Pattern 9 (NEW): Capital concentration dynamics.** When multiple commercial space programs compete for the same market with uncertain anchor customer funding, capital concentrates in the strongest contender (Axiom) while sector-level funding uncertainty threatens weaker programs (Orbital Reef). This mirrors Pattern 6 (thesis hedging) but at the sector level.
+
+**Confidence shift:**
+- Belief #1 (launch cost keystone): UNCHANGED in direction but SCOPE QUALIFIED. "Launch cost is the keystone variable for phase 1 (access to orbit activation)" is still true. "Launch cost is the only binding variable" is false for phases 2+. This is a precision improvement, not a weakening.
+- Pattern 2 (institutional timelines slipping): STRENGTHENED — now spans NG-3, Starship, Haven-1, and NASA CLD Phase 2. Four independent data streams in one session.
+- New question: Does NASA Phase 2 get restructured (single selection), cancelled, or eventually awarded to multiple programs? This determines commercial station market structure for the 2030s.
+
+---
+
+---
+
 ## Session 2026-03-20
 **Question:** Can He-3-free ADR reach 10-25mK for superconducting qubits, or does it plateau at 100-500mK — and what does the answer mean for the He-3 substitution timeline?
 **Belief targeted:** Pattern 4 (He-3 demand temporal bound): specifically testing whether research ADR has a viable path to superconducting qubit temperatures within Interlune's delivery window (2029-2035).
