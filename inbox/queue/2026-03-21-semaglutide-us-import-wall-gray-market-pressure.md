@@ -7,9 +7,13 @@ date: 2026-03-21
 domain: health
 secondary_domains: []
 format: article
-status: unprocessed
+status: enrichment
 priority: medium
 tags: [glp1, semaglutide, us-importation, compounding-pharmacy, fda, gray-market, patent-wall, personal-import]
+processed_by: vida
+processed_date: 2026-03-21
+enrichments_applied: ["GLP-1 receptor agonists are the largest therapeutic category launch in pharmaceutical history but their chronic use model makes the net cost impact inflationary through 2035.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -74,3 +78,14 @@ PRIMARY CONNECTION: [[GLP-1 receptor agonists are the largest therapeutic catego
 WHY ARCHIVED: This documents the mechanism that keeps the US "inflationary" claim partially true for legal channels while explaining why the claim is being eroded by gray market channels. The compounding closure and import wall are the specific regulatory barriers that maintain the US/international price gap.
 
 EXTRACTION HINT: The extractor should focus on: (1) February 2025 compounding closure — the specific date the legal access pathway closed; (2) FDA's explicit gray market warning — this is an admission that price arbitrage will produce illegal importation at scale; (3) the 2031-2033 patent expiry as the only legal resolution date for the US market.
+
+
+## Key Facts
+- FDA removed injectable semaglutide from drug shortage list on February 21, 2025
+- India semaglutide patents expired March 2026
+- Novo Nordisk's higher-dose Wegovy received FDA approval March 20, 2026
+- FDA established import alert 66-80 to screen non-compliant GLP-1 APIs
+- Natco generic semaglutide costs approximately $15/month
+- Wegovy costs approximately $1,200/month in the US
+- US patent protection for Ozempic extends to 2031-2033
+- Compounding pharmacies legally produced semaglutide during 2023-2025 shortage period
