@@ -7,10 +7,14 @@ date: 2026-01-21
 domain: health
 secondary_domains: [ai-alignment]
 format: article
-status: unprocessed
+status: enrichment
 priority: high
 tags: [openevidence, clinical-ai, outcomes-gap, deskilling, automation-bias, valuation, nct07199231, verification-bandwidth, medical-superintelligence]
 flagged_for_theseus: ["$12B clinical AI valuation with zero outcomes evidence — directly relevant to AI safety at scale; prospective trial NCT07199231 is the first real-world test of clinical AI safety methodology; 'reinforces plans' finding from PMC study could be a Goodhart's Law failure mode"]
+processed_by: vida
+processed_date: 2026-03-21
+enrichments_applied: ["OpenEvidence became the fastest-adopted clinical technology in history reaching 40 percent of US physicians daily within two years.md", "healthcare AI funding follows a winner-take-most pattern with category leaders absorbing capital at unprecedented velocity while 35 percent of deals are flat or down rounds.md", "medical LLM benchmark performance does not translate to clinical impact because physicians with and without AI access achieve similar diagnostic accuracy in randomized trials.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -96,3 +100,16 @@ PRIMARY CONNECTION: [[human-in-the-loop clinical AI degrades to worse-than-AI-al
 WHY ARCHIVED: The PMC finding ("reinforces plans") provides the first direct clinical evidence about OE's mechanism — and it partially CHALLENGES the deskilling KB claim by suggesting OE isn't changing decisions, just confirming them. This needs to be in the KB to update the clinical AI safety picture.
 
 EXTRACTION HINT: The extractor should focus on: (1) the PMC "reinforces plans" finding and its implications for the deskilling mechanism; (2) the $12B valuation vs. zero outcomes evidence asymmetry as a documented KB tension; (3) NCT07199231 as the methodology reference for future outcomes data.
+
+
+## Key Facts
+- OpenEvidence Series D: $250M at $12B valuation, January 21, 2026
+- OpenEvidence previous valuation: $3.5B (October 2025 Series C)
+- OpenEvidence total funding: ~$700M
+- OpenEvidence 2025 revenue: $150M ARR, up 1,803% YoY from $7.9M in 2024
+- OpenEvidence gross margins: ~90%
+- OpenEvidence usage: 18M monthly consultations (December 2025) → 30M+ monthly (March 2026)
+- OpenEvidence milestone: 1 million consultations in a single day (March 10, 2026)
+- OpenEvidence reach: 10,000+ hospitals, 40%+ of US physicians use daily
+- NCT07199231 status: Data collection underway as of March 2026, results unpublished
+- NCT07199231 design: 6-month prospective study with medicine/psychiatry residents at community health centers

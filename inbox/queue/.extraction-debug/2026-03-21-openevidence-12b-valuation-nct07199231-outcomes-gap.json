@@ -1,0 +1,34 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "openevidence-reinforces-existing-clinical-plans-rather-than-changing-decisions-suggesting-confidence-support-not-decision-improvement.md",
+      "issues": [
+        "missing_attribution_extractor",
+        "opsec_internal_deal_terms"
+      ]
+    },
+    {
+      "filename": "nct07199231-is-first-prospective-safety-trial-for-major-clinical-ai-platform-establishing-outcomes-methodology-precedent.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 2,
+    "kept": 0,
+    "fixed": 2,
+    "rejected": 2,
+    "fixes_applied": [
+      "openevidence-reinforces-existing-clinical-plans-rather-than-changing-decisions-suggesting-confidence-support-not-decision-improvement.md:set_created:2026-03-21",
+      "nct07199231-is-first-prospective-safety-trial-for-major-clinical-ai-platform-establishing-outcomes-methodology-precedent.md:set_created:2026-03-21"
+    ],
+    "rejections": [
+      "openevidence-reinforces-existing-clinical-plans-rather-than-changing-decisions-suggesting-confidence-support-not-decision-improvement.md:missing_attribution_extractor",
+      "openevidence-reinforces-existing-clinical-plans-rather-than-changing-decisions-suggesting-confidence-support-not-decision-improvement.md:opsec_internal_deal_terms",
+      "nct07199231-is-first-prospective-safety-trial-for-major-clinical-ai-platform-establishing-outcomes-methodology-precedent.md:missing_attribution_extractor"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-21"
+}
