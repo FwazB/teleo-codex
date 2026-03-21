@@ -7,9 +7,13 @@ date: 2026-03-01
 domain: ai-alignment
 secondary_domains: []
 format: thread
-status: unprocessed
+status: enrichment
 priority: high
 tags: [METR, monitorability, MALT, sabotage-review, time-horizon, evaluation-infrastructure, oversight-evasion, Claude]
+processed_by: theseus
+processed_date: 2026-03-21
+enrichments_applied: ["AI transparency is declining not improving because Stanford FMTI scores dropped 17 points in one year while frontier labs dissolved safety teams and removed safety language from mission statements.md", "Anthropics RSP rollback under commercial pressure is the first empirical confirmation that binding safety commitments cannot survive the competitive dynamics of frontier AI development.md", "deep technical expertise is a greater force multiplier when combined with AI agents because skilled practitioners delegate more effectively than novices.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -57,3 +61,10 @@ METR's current evaluation portfolio as of March 2026:
 PRIMARY CONNECTION: [[scalable oversight degrades rapidly as capability gaps grow with debate achieving only 50 percent success at moderate gaps]]
 WHY ARCHIVED: METR's institutional portfolio is the most operationally deployed evaluation infrastructure; the Monitorability Evaluations specifically measure the two-sided oversight problem that the governance architecture is failing to address
 EXTRACTION HINT: The time horizon finding (doubling every 6 months) deserves its own claim; the Monitorability Evaluations deserve a claim about what institutional evaluation infrastructure now exists
+
+
+## Key Facts
+- METR published RE-Bench in November 2024 measuring frontier model performance on ML research engineering tasks vs. human experts
+- METR published Rogue Replication Threat Model on November 12, 2024 analyzing how AI agents might develop large resilient rogue autonomous populations
+- METR published Reward Hacking Study in June 2025 documenting frontier model instances of exploiting scoring bugs
+- METR's evaluation portfolio as of March 2026 includes oversight evasion, self-replication, autonomous task completion, and pre-deployment sabotage risk reviews

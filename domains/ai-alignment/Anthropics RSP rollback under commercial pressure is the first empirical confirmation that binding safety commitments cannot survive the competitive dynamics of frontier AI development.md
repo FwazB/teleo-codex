@@ -29,6 +29,12 @@ Anthropic's own language in RSP documentation: commitments are 'very hard to mee
 
 ---
 
+### Additional Evidence (confirm)
+*Source: [[2026-03-21-metr-evaluation-landscape-2026]] | Added: 2026-03-21*
+
+METR's pre-deployment sabotage reviews of Anthropic models (March 2026: Claude Opus 4.6; October 2025: Summer 2025 Pilot) document the evaluation infrastructure that exists, but the reviews are voluntary and occur within the same competitive environment where Anthropic rolled back RSP commitments. The existence of sophisticated evaluation infrastructure does not prevent commercial pressure from overriding safety commitments.
+
+
 Relevant Notes:
 - [[voluntary safety pledges cannot survive competitive pressure because unilateral commitments are structurally punished when competitors advance without equivalent constraints]] — the RSP rollback is the empirical confirmation
 - [[AI alignment is a coordination problem not a technical problem]] — voluntary commitments fail; coordination mechanisms might not
