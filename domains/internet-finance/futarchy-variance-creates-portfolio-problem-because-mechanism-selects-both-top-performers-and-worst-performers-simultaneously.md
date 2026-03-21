@@ -40,10 +40,10 @@ Trove Markets was one of 6 ICOs in MetaDAO's Q4 2025 success quarter. The same s
 
 
 Relevant Notes:
-- [[Living Capital vehicles pair Living Agent domain expertise with futarchy-governed investment to direct capital toward crucial innovations.md]]
-- [[optimal governance requires mixing mechanisms because different decisions have different manipulation risk profiles.md]]
-- [[futarchy adoption faces friction from token price psychology proposal complexity and liquidity requirements.md]]
+- Living Capital vehicles pair Living Agent domain expertise with futarchy-governed investment to direct capital toward crucial innovations.md
+- optimal governance requires mixing mechanisms because different decisions have different manipulation risk profiles.md
+- futarchy adoption faces friction from token price psychology proposal complexity and liquidity requirements.md
 
 Topics:
-- [[domains/internet-finance/_map]]
-- [[core/living-capital/_map]]
+- domains/internet-finance/_map
+- core/living-capital/_map
