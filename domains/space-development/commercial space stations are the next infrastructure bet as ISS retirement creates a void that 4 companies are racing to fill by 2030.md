@@ -36,6 +36,12 @@ Haven-1 has slipped from 2026 to 2027 (second delay), with first crewed mission 
 
 Haven-1, the first privately-funded commercial station attempt, has slipped 6 months (mid-2026 to Q1 2027) due to life support and thermal control integration pace. The delay is explicitly NOT launch-cost-related — Falcon 9 is available and affordable. This suggests the 'race to 2030' may be constrained more by technology maturation timelines than by capital or launch access, potentially widening the gap between first-mover aspirations and operational reality.
 
+### Additional Evidence (extend)
+*Source: [[2026-02-26-starlab-ccdr-full-scale-development]] | Added: 2026-03-21*
+
+Starlab completed Commercial Critical Design Review (CCDR) with NASA in February 2026, transitioning from design to full-scale development. This is the first commercial station program to reach CCDR milestone. Timeline: CDR expected late 2026, hardware fabrication 2026-2027, integration 2027-2028, single-flight Starship launch in 2028. The 2028 launch gives Starlab a 3-year operational window before ISS deorbits in 2031. Partnership consortium includes Voyager (prime, NYSE:VOYG), Airbus (inflatable habitat), Mitsubishi, MDA Space (robotics), Palantir (operations/data), Northrop Grumman (integration). Station designed for 12 simultaneous researchers. Development costs projected at $2.8-3.3B total, with $217.5M NASA Phase 1 funding and $15M Texas Space Commission funding. Critical constraint: NASA Phase 2 funding frozen as of January 28, 2026, creating funding gap of potentially $500M-$750M that private consortium must fill.
+
+
 
 Relevant Notes:
 - [[governments are transitioning from space system builders to space service buyers which structurally advantages nimble commercial providers]] — ISS replacement via commercial contracts is the paradigm case of this transition

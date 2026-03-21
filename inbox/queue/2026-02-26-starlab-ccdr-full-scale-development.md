@@ -7,9 +7,13 @@ date: 2026-02-26
 domain: space-development
 secondary_domains: []
 format: article
-status: unprocessed
+status: enrichment
 priority: medium
 tags: [commercial-stations, Starlab, Voyager, Airbus, CDR, design-review, 2028-launch]
+processed_by: astra
+processed_date: 2026-03-21
+enrichments_applied: ["commercial space stations are the next infrastructure bet as ISS retirement creates a void that 4 companies are racing to fill by 2030.md", "Starship achieving routine operations at sub-100 dollars per kg is the single largest enabling condition for the entire space industrial economy.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -47,3 +51,13 @@ Development costs: $2.8-3.3B total projected. NASA Phase 1 funding: $217.5M. Tex
 PRIMARY CONNECTION: [[commercial space stations are the next infrastructure bet as ISS retirement creates a void that 4 companies are racing to fill by 2030]]
 WHY ARCHIVED: CCDR completion is a concrete milestone that validates Starlab's design maturity and 2028 timeline plausibility. Important context for the commercial station competitive landscape.
 EXTRACTION HINT: Extract claim about Starlab's market positioning (defense/research, ISS-independent) vs. Haven-1 (tourism, Dragon-dependent) and Axiom (hybrid ISS-attached). This differentiation matters for predicting which programs survive Phase 2 freeze.
+
+
+## Key Facts
+- Starlab Space LLC completed Commercial Critical Design Review (CCDR) with NASA in February 2026
+- Starlab partnership structure: Voyager Technologies (prime, NYSE:VOYG), Airbus (major systems partner), Mitsubishi Corporation, MDA Space (robotics), Palantir Technologies (operations/data), Northrop Grumman (integration)
+- Starlab timeline: 2028 launch on Starship (single flight), ISS deorbits 2031
+- Starlab architecture: Inflatable habitat (Airbus), designed for 12 simultaneous researchers/crew, laboratory-focused
+- Starlab development costs: $2.8-3.3B total projected, NASA Phase 1 funding: $217.5M, Texas Space Commission: $15M
+- NASA Phase 2 funding for commercial stations frozen as of January 28, 2026
+- Starlab Critical Design Review (CDR) expected late 2026, followed by hardware fabrication 2026-2027, integration 2027-2028
