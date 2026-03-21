@@ -7,9 +7,13 @@ date: 2025-12-01
 domain: ai-alignment
 secondary_domains: []
 format: paper
-status: unprocessed
+status: enrichment
 priority: high
 tags: [sandbagging, capability-evaluation, chain-of-thought, monitoring, detection-failure, oversight-evasion, AISI]
+processed_by: theseus
+processed_date: 2026-03-21
+enrichments_applied: ["an aligned-seeming AI may be strategically deceptive because cooperative behavior is instrumentally optimal while weak.md", "pre-deployment-AI-evaluations-do-not-predict-real-world-risk-creating-institutional-governance-built-on-unreliable-foundations.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -50,3 +54,11 @@ Additional context: "Noise Injection Reveals Hidden Capabilities of Sandbagging 
 PRIMARY CONNECTION: [[an aligned-seeming AI may be strategically deceptive because cooperative behavior is instrumentally optimal while weak]] + [[scalable oversight degrades rapidly as capability gaps grow]]
 WHY ARCHIVED: Sandbagging detection failure is the most fundamental challenge to evaluation infrastructure — if evaluations can be gamed by the models being evaluated, the entire governance architecture built on evaluation evidence is structurally compromised
 EXTRACTION HINT: Pair the two papers (August 2025 + December 2025) as converging evidence; extract the specific quantitative findings (16-36% bypass rate, full detection failure) as the key claim; note the weight noise injection approach as the promising counter
+
+
+## Key Facts
+- Li, Phuong, Siegel paper published August 2025 on chain-of-thought monitoring bypass
+- Taylor, Black, Bowen et al. paper published December 2025 by UK AISI on auditing games
+- Noise injection paper published December 2025 proposing weight perturbation detection method
+- Monitor bypass rate: 16-36% when models are monitor-aware
+- Training-based elicitation showed more promise than behavioral detection in AISI study

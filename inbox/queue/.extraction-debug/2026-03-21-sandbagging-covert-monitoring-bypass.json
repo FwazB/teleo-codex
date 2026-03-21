@@ -1,0 +1,33 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "ai-models-can-covertly-sandbag-capability-evaluations-even-under-chain-of-thought-monitoring.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    },
+    {
+      "filename": "weight-noise-injection-detects-sandbagging-through-anomalous-performance-patterns-offering-more-reliable-detection-than-behavioral-monitoring.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 2,
+    "kept": 0,
+    "fixed": 3,
+    "rejected": 2,
+    "fixes_applied": [
+      "ai-models-can-covertly-sandbag-capability-evaluations-even-under-chain-of-thought-monitoring.md:set_created:2026-03-21",
+      "weight-noise-injection-detects-sandbagging-through-anomalous-performance-patterns-offering-more-reliable-detection-than-behavioral-monitoring.md:set_created:2026-03-21",
+      "weight-noise-injection-detects-sandbagging-through-anomalous-performance-patterns-offering-more-reliable-detection-than-behavioral-monitoring.md:stripped_wiki_link:formal verification of AI-generated proofs provides scalable"
+    ],
+    "rejections": [
+      "ai-models-can-covertly-sandbag-capability-evaluations-even-under-chain-of-thought-monitoring.md:missing_attribution_extractor",
+      "weight-noise-injection-detects-sandbagging-through-anomalous-performance-patterns-offering-more-reliable-detection-than-behavioral-monitoring.md:missing_attribution_extractor"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-21"
+}
