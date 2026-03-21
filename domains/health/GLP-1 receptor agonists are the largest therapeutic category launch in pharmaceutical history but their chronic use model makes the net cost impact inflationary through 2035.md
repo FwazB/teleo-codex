@@ -133,6 +133,12 @@ India's March 20 2026 patent expiration launched 50+ generic brands at 50-60% pr
 
 ---
 
+### Additional Evidence (challenge)
+*Source: [[2026-03-21-natco-semaglutide-india-day1-launch-1290]] | Added: 2026-03-21*
+
+Natco Pharma launched generic semaglutide in India at ₹1,290/month ($15.50) on March 20, 2026, the day the patent expired. This is 90% below innovator pricing and 2-3x lower than analyst projections made days earlier ($40-77/month within a year). 50+ manufacturers from 40+ companies are entering the market, with Sun Pharma, Zydus, Dr. Reddy's, and Eris launching on Day 1. The 'inflationary through 2035' timeline is empirically wrong for international markets—price compression is happening in 2026, not 2030+.
+
+
 Relevant Notes:
 - [[the healthcare cost curve bends up through 2035 because new curative and screening capabilities create more treatable conditions faster than prices decline]] -- GLP-1s are the largest single contributor to the inflationary cost trajectory
 - [[value-based care transitions stall at the payment boundary because 60 percent of payments touch value metrics but only 14 percent bear full risk]] -- VBC's promise of bending the cost curve faces GLP-1 spending as a direct counterforce

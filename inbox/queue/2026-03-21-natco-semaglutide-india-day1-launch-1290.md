@@ -7,9 +7,13 @@ date: 2026-03-20
 domain: health
 secondary_domains: []
 format: article
-status: unprocessed
+status: enrichment
 priority: high
 tags: [glp1, semaglutide, india-generics, price-war, natco, patent-expiry, affordability]
+processed_by: vida
+processed_date: 2026-03-21
+enrichments_applied: ["GLP-1 receptor agonists are the largest therapeutic category launch in pharmaceutical history but their chronic use model makes the net cost impact inflationary through 2035.md", "glp-1-persistence-drops-to-15-percent-at-two-years-for-non-diabetic-obesity-patients-undermining-chronic-use-economics.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -74,3 +78,16 @@ PRIMARY CONNECTION: [[GLP-1 receptor agonists are the largest therapeutic catego
 WHY ARCHIVED: Direct empirical update to an existing KB claim — "inflationary through 2035" is now wrong for India and other international markets. The timeline is 2026-2028 for international, not 2030+.
 
 EXTRACTION HINT: The extractor should focus on: (1) the specific price figure (₹1,290 = $15.50/month, 90% below innovator); (2) the speed of price compression (Day-1 launch exceeded analyst 12-month projections); (3) the market expansion framing (200K of 250M obese Indians treated). Do NOT extract from Novo Nordisk's "quality/trust" response — that's competitive positioning, not evidence.
+
+
+## Key Facts
+- Semaglutide patent expired in India on March 20, 2026
+- Natco launched at ₹1,290/month for lower dose, ₹1,750/month for highest dose
+- 50+ brand names expected from 40+ manufacturers by end of 2026
+- Day-1 entrants: Sun Pharma (Noveltreat, Sematrinity), Zydus (Semaglyn, Mashema), Dr. Reddy's, Eris Lifesciences
+- Novo Nordisk preemptively cut prices by 37%
+- Novo obtained FDA approval for higher-dose Wegovy (US) on same day as India patent expiry
+- India obesity market (~₹1,400 crore) projected to double within a year
+- Global GLP-1 market forecast: $58 billion in 2026
+- Natco's vial format is first time semaglutide offered in vial form in India
+- Pen device version expected April 2026 at ₹4,000-4,500/month

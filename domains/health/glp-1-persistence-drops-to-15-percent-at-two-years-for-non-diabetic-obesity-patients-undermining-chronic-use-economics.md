@@ -109,6 +109,12 @@ Aon data shows benefits scale dramatically with adherence: for diabetes patients
 
 ---
 
+### Additional Evidence (extend)
+*Source: [[2026-03-21-natco-semaglutide-india-day1-launch-1290]] | Added: 2026-03-21*
+
+Novo Nordisk's response to India's generic launch reveals market expansion strategy: only 200,000 of 250 million obese Indians are currently on GLP-1s. The company is competing on 'market expansion over price war,' suggesting the primary barrier is access/awareness, not price sensitivity. This implies persistence challenges may be access-driven in international markets rather than purely adherence-driven.
+
+
 Relevant Notes:
 - [[GLP-1 receptor agonists are the largest therapeutic category launch in pharmaceutical history but their chronic use model makes the net cost impact inflationary through 2035]]
 - [[value-based care transitions stall at the payment boundary because 60 percent of payments touch value metrics but only 14 percent bear full risk]]
