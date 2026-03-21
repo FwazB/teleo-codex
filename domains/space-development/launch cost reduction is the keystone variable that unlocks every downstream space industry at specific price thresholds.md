@@ -25,6 +25,12 @@ The keystone variable framing implies a single bottleneck, but space development
 
 ---
 
+### Additional Evidence (extend)
+*Source: [[2026-01-21-haven1-delay-2027-manufacturing-pace]] | Added: 2026-03-21*
+
+Haven-1's delay provides a boundary condition: once launch cost crosses below a threshold (~$67M for Falcon 9), the binding constraint shifts to technology development pace (life support integration, avionics, thermal control). For commercial stations in 2026, launch cost is no longer the keystone variable — it has been solved. The new keystone is knowledge embodiment in complex habitation systems.
+
+
 Relevant Notes:
 - [[attractor states provide gravitational reference points for capital allocation during structural industry change]] — launch cost thresholds are specific attractor states that pull industry structure toward new configurations
 - [[Starship achieving routine operations at sub-100 dollars per kg is the single largest enabling condition for the entire space industrial economy]] — the specific vehicle creating the phase transition

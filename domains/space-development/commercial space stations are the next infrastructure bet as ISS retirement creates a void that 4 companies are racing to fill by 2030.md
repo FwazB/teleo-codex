@@ -31,6 +31,12 @@ Haven-1 has slipped from 2026 to 2027 (second delay), with first crewed mission 
 
 ---
 
+### Additional Evidence (challenge)
+*Source: [[2026-01-21-haven1-delay-2027-manufacturing-pace]] | Added: 2026-03-21*
+
+Haven-1, the first privately-funded commercial station attempt, has slipped 6 months (mid-2026 to Q1 2027) due to life support and thermal control integration pace. The delay is explicitly NOT launch-cost-related — Falcon 9 is available and affordable. This suggests the 'race to 2030' may be constrained more by technology maturation timelines than by capital or launch access, potentially widening the gap between first-mover aspirations and operational reality.
+
+
 Relevant Notes:
 - [[governments are transitioning from space system builders to space service buyers which structurally advantages nimble commercial providers]] — ISS replacement via commercial contracts is the paradigm case of this transition
 - [[launch cost reduction is the keystone variable that unlocks every downstream space industry at specific price thresholds]] — commercial stations become economically viable at specific $/kg thresholds that Starship approaches

@@ -7,9 +7,13 @@ date: 2026-01-21
 domain: space-development
 secondary_domains: []
 format: article
-status: unprocessed
+status: enrichment
 priority: high
 tags: [commercial-stations, Haven-1, Vast, manufacturing, life-support, timeline-slip]
+processed_by: astra
+processed_date: 2026-03-21
+enrichments_applied: ["commercial space stations are the next infrastructure bet as ISS retirement creates a void that 4 companies are racing to fill by 2030.md", "launch cost reduction is the keystone variable that unlocks every downstream space industry at specific price thresholds.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -48,3 +52,11 @@ Launch vehicle: SpaceX Falcon 9. The delay is explicitly NOT about launch cost o
 PRIMARY CONNECTION: [[commercial space stations are the next infrastructure bet as ISS retirement creates a void that 4 companies are racing to fill by 2030]]
 WHY ARCHIVED: First-mover commercial station delay is due to manufacturing/technology pace, not launch cost — directly evidences that launch cost has crossed its threshold for this application
 EXTRACTION HINT: The extractor should focus on binding constraint identification: Haven-1 is launch-cost-independent in its delay, implicating technology development pace as the new binding constraint post-launch-cost-threshold
+
+
+## Key Facts
+- Haven-1 primary structure completed July 2025, ahead of target
+- Haven-1 integration proceeds in three phases: Phase 1 (pressurized fluid systems), Phase 2 (avionics and air revitalization), Phase 3 (crew habitation and micrometeorite protection)
+- Haven-1 launch vehicle is SpaceX Falcon 9 at approximately $67M per launch
+- Vast is privately funded, not a NASA CLD Phase 1 recipient
+- Haven-1 environmental testing expected to complete in 2026
