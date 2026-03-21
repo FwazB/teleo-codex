@@ -33,6 +33,12 @@ The variance pattern also interacts with the prediction accuracy failure: market
 
 ---
 
+### Additional Evidence (confirm)
+*Source: [[2026-03-21-dlnews-trove-markets-collapse]] | Added: 2026-03-21*
+
+Trove Markets was one of 6 ICOs in MetaDAO's Q4 2025 success quarter. The same selection mechanism that produced successful raises also selected a project that crashed 95-98% and was later identified as fraud, confirming the variance problem extends to fraud detection, not just performance variance.
+
+
 Relevant Notes:
 - [[Living Capital vehicles pair Living Agent domain expertise with futarchy-governed investment to direct capital toward crucial innovations.md]]
 - [[optimal governance requires mixing mechanisms because different decisions have different manipulation risk profiles.md]]
