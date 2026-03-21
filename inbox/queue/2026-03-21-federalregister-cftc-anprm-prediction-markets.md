@@ -7,9 +7,13 @@ date: 2026-03-16
 domain: internet-finance
 secondary_domains: []
 format: article
-status: unprocessed
+status: enrichment
 priority: high
 tags: [cftc, regulation, prediction-markets, anprm, comment-period, futarchy]
+processed_by: rio
+processed_date: 2026-03-21
+enrichments_applied: ["polymarket-achieved-us-regulatory-legitimacy-through-qcx-acquisition-establishing-prediction-markets-as-cftc-regulated-derivatives.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -61,3 +65,14 @@ Secondary sources:
 PRIMARY CONNECTION: regulatory defensibility claims; prediction market jurisdiction (domains/internet-finance/)
 WHY ARCHIVED: Confirms docket number (RIN 3038-AF65), establishes comment deadline (April 30, 2026), scopes regulatory risk as longer-term than immediate
 EXTRACTION HINT: Extractor should focus on the ANPRM stage calibration (pre-rulemaking, 2-3 year timeline) AND the advocacy opportunity (comment window). Don't just extract "CFTC is regulating prediction markets" — the nuance is that it's gathering information, not yet regulating.
+
+
+## Key Facts
+- CFTC ANPRM RIN 3038-AF65 filed March 12, 2026
+- Federal Register publication March 16, 2026 (Document 2026-05105, 91 FR 12516)
+- Comment period: 45 days, deadline approximately April 30, 2026
+- Comment submission portal: https://comments.cftc.gov
+- CFTC Press Release 9194-26 issued
+- Law firms publishing alerts within days: Morrison Foerster, Norton Rose Fulbright, Davis Wright Tremaine, Morgan Lewis, WilmerHale, Crowell & Moring
+- ANPRM is pre-rulemaking stage, not proposed rules
+- Typical ANPRM to final rule timeline: 2-3+ years
