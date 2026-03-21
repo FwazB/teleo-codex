@@ -7,9 +7,13 @@ date: 2026-03-21
 domain: internet-finance
 secondary_domains: []
 format: article
-status: unprocessed
+status: null-result
 priority: medium
 tags: [metadao, p2p-me, ico, prediction-markets, capital-formation, multicoin, coinbase-ventures]
+processed_by: rio
+processed_date: 2026-03-21
+extraction_model: "anthropic/claude-sonnet-4.5"
+extraction_notes: "LLM returned 0 claims, 0 rejected by validator"
 ---
 
 ## Content
@@ -46,3 +50,14 @@ Secondary source: https://pineanalytics.substack.com/p/p2p-metadao-ico-analysis
 PRIMARY CONNECTION: MetaDAO ICO platform claims; futarchy selection as mechanism
 WHY ARCHIVED: Pre-ICO record for tracking purposes; documents tier-1 backing as platform validation signal
 EXTRACTION HINT: Do NOT extract claims from this source until after March 30 close. The announcement itself has no extractable KB claim — the outcome does. Check back after close for result archiving.
+
+
+## Key Facts
+- P2P.me ICO launches March 26, 2026 and closes March 30, 2026
+- P2P.me ICO targets $6M raise at ~$15.5M FDV with token price $0.01 per $P2P
+- P2P.me raised $2M seed round from Multicoin Capital and Coinbase Ventures in April 2025
+- P2P.me has 23,000+ registered users as of March 2026
+- P2P.me reached $1.97M monthly volume peak in February 2026
+- P2P.me has averaged 27% month-over-month volume growth over 16 months
+- P2P.me B2B SDK launching June 2026
+- Pine Analytics published dedicated ICO analysis on March 19, 2026
