@@ -7,9 +7,13 @@ date: 2026-01-20
 domain: internet-finance
 secondary_domains: []
 format: article
-status: unprocessed
+status: enrichment
 priority: high
 tags: [metadao, futarchy, ico, rug-pull, mechanism-failure, trove-markets]
+processed_by: rio
+processed_date: 2026-03-21
+enrichments_applied: ["futarchy-variance-creates-portfolio-problem-because-mechanism-selects-both-top-performers-and-worst-performers-simultaneously.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -54,3 +58,15 @@ Secondary sources:
 PRIMARY CONNECTION: futarchy manipulation-resistance claims (manipulation-resistant-because-attack-attempts-profitable.md or equivalent)
 WHY ARCHIVED: Direct empirical challenge to futarchy's selection superiority thesis; reveals product design gap in "Unruggable ICO" branding
 EXTRACTION HINT: Focus on the post-TGE protection gap as a new claim, and on Trove as a challenge to manipulation-resistance claims with scope qualification (not refutation — pre-ICO manipulation resistance is different from post-TGE fraud protection)
+
+
+## Key Facts
+- Trove Markets raised $11.4-11.5M in MetaDAO ICO between January 8-12, 2026
+- Trove Markets TGE occurred January 20, 2026
+- TROVE token crashed 95-98% from ~$20M FDV to under $600K
+- Team retained ~$9.4M of ICO funds
+- ZachXBT found $45K sent to crypto casino deposit address
+- Bubblemaps revealed KOL wallets received full refunds while retail lost 95-98%
+- Protos identified perpetrator as Chinese crypto scammer
+- No class action filed as of March 21, 2026
+- Trove was one of 6 ICOs in MetaDAO's Q4 2025 quarter
