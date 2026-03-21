@@ -1,0 +1,24 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "sandbagging-detection-fails-across-independent-methodologies-establishing-structural-hardness.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 1,
+    "kept": 0,
+    "fixed": 1,
+    "rejected": 1,
+    "fixes_applied": [
+      "sandbagging-detection-fails-across-independent-methodologies-establishing-structural-hardness.md:set_created:2026-03-21"
+    ],
+    "rejections": [
+      "sandbagging-detection-fails-across-independent-methodologies-establishing-structural-hardness.md:missing_attribution_extractor"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-21"
+}
