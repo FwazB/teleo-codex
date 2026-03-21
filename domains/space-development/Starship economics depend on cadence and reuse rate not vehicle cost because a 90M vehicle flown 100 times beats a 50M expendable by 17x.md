@@ -30,6 +30,12 @@ V3's 100+ tonne payload capacity changes the denominator in the $/kg calculation
 
 ---
 
+### Additional Evidence (extend)
+*Source: [[2026-03-21-starship-flight12-late-april-update]] | Added: 2026-03-21*
+
+V3's higher payload capability (100 tonnes vs 21 tonnes demonstrated on V2) is economically meaningless without operational cadence. The late April 2026 launch timeline for Flight 12 means first V3 operational data won't arrive until Q2 2026 at earliest, delaying the cadence ramp that drives per-flight economics. The 33-engine static fire requirement and 23 remaining engines to install on B19 indicate SpaceX is still in vehicle validation phase, not operational phase.
+
+
 Relevant Notes:
 - [[reusability without rapid turnaround and minimal refurbishment does not reduce launch costs as the Space Shuttle proved over 30 years]] — Starship's design explicitly addresses every Shuttle failure mode
 - [[launch cost reduction is the keystone variable that unlocks every downstream space industry at specific price thresholds]] — Starship's cost curve determines which downstream industries become viable and when

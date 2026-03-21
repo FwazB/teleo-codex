@@ -45,6 +45,12 @@ Starship V3 Flight 12 experienced a static fire anomaly on March 19, 2026. The 1
 
 ---
 
+### Additional Evidence (extend)
+*Source: [[2026-03-21-starship-flight12-late-april-update]] | Added: 2026-03-21*
+
+Starship V3 (Block 3) launch now delayed to late April 2026 at earliest, with Booster 19 requiring 23 additional Raptor 3 engines to be installed before the critical 33-engine static fire. The March 16 10-engine test ended early due to ground support equipment issues, not engine problems. V3 is designed for ~100-tonne payload to LEO in fully reusable configuration versus V2's demonstrated ~21-tonne performance, representing a 5x capability increase. Each slip in V3 operational readiness extends the timeline for achieving sub-$100/kg economics and delays downstream dependencies including Starlab's 2028 single-launch architecture and commercial station deployment generally.
+
+
 Relevant Notes:
 - [[launch cost reduction is the keystone variable that unlocks every downstream space industry at specific price thresholds]] — Starship is the specific vehicle creating the next threshold crossing
 - [[attractor states provide gravitational reference points for capital allocation during structural industry change]] — Starship achieving routine operations is the phase transition that activates multiple space economy attractor states simultaneously

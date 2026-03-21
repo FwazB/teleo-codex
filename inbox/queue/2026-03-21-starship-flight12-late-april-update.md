@@ -7,9 +7,13 @@ date: 2026-03-21
 domain: space-development
 secondary_domains: []
 format: article
-status: unprocessed
+status: enrichment
 priority: medium
 tags: [Starship, SpaceX, Flight-12, static-fire, V3, timeline, Raptor-3]
+processed_by: astra
+processed_date: 2026-03-21
+enrichments_applied: ["Starship achieving routine operations at sub-100 dollars per kg is the single largest enabling condition for the entire space industrial economy.md", "Starship economics depend on cadence and reuse rate not vehicle cost because a 90M vehicle flown 100 times beats a 50M expendable by 17x.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -45,3 +49,12 @@ Previous context (from session 2026-03-20): The 10-engine fire was confirmed as 
 PRIMARY CONNECTION: [[Starship achieving routine operations at sub-100 dollars per kg is the single largest enabling condition for the entire space industrial economy]]
 WHY ARCHIVED: V3 operational readiness update — late April launch vs. April 9 target. Routine cadence tracking for the keystone variable.
 EXTRACTION HINT: This is context/update for the keystone belief, not a new claim. Extractor should note timeline slip but not extract a new claim unless combined with other session data.
+
+
+## Key Facts
+- Starship Flight 12 will use Booster 19 and Ship 39 in V3/Block 3 configuration
+- B19 conducted a 10-engine Raptor 3 static fire on March 16, 2026 that ended early due to GSE issue
+- B19 has 23 of 33 engines remaining to be installed as of March 21, 2026
+- V3 is designed for ~100-tonne payload to LEO in fully reusable configuration
+- V2 demonstrated ~21-tonne payload performance
+- Flight 12 launch now expected in second half of April 2026 at earliest
