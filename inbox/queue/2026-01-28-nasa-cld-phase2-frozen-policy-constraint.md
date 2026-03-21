@@ -7,9 +7,13 @@ date: 2026-01-28
 domain: space-development
 secondary_domains: []
 format: article
-status: unprocessed
+status: enrichment
 priority: high
 tags: [commercial-stations, NASA, governance, CLD, policy, Trump-administration, anchor-customer]
+processed_by: astra
+processed_date: 2026-03-21
+enrichments_applied: ["space governance gaps are widening not narrowing because technology advances exponentially while institutional design advances linearly.md", "governments are transitioning from space system builders to space service buyers which structurally advantages nimble commercial providers.md", "commercial space stations are the next infrastructure bet as ISS retirement creates a void that 4 companies are racing to fill by 2030.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -45,3 +49,15 @@ This is distinct from operations: Vast and Axiom were awarded new private astron
 PRIMARY CONNECTION: [[space governance gaps are widening not narrowing because technology advances exponentially while institutional design advances linearly]]
 WHY ARCHIVED: Concrete example of governance failure directly constraining commercial space economy — policy uncertainty becoming the binding constraint for commercial stations
 EXTRACTION HINT: Focus on the mechanism: anchor customer uncertainty → capital formation risk → program viability questions. This is governance-as-binding-constraint, not launch-cost-as-binding-constraint.
+
+
+## Key Facts
+- NASA CLD Phase 2 freeze announced January 28, 2026
+- Trump administration inaugurated January 20, 2026 (one week before freeze)
+- CLD Phase 2 was planned to award $1-1.5B in funded Space Act Agreements for FY2026-2031
+- Proposal deadline had been December 1, 2025
+- Awards were originally targeted for April 2026
+- Axiom announced $350M raise on February 12, 2026 (two weeks after freeze)
+- Vast and Axiom awarded new private astronaut missions (PAM) to ISS in February 2026
+- Space Force budget increased 39% to $40B in same period
+- CLD program had already been revised once from fixed-price contracts to funded SAAs due to $4B funding shortfall concerns

@@ -38,6 +38,12 @@ U.S. DOE Isotope Program signed contract for 3 liters of lunar He-3 by April 202
 
 ---
 
+### Additional Evidence (challenge)
+*Source: [[2026-01-28-nasa-cld-phase2-frozen-policy-constraint]] | Added: 2026-03-21*
+
+The CLD Phase 2 freeze represents a potential reversal of the builder-to-buyer transition. While the Biden administration's CLD program embodied the anchor customer model, the Trump administration's policy review suggests skepticism of this approach. The freeze occurred while Space Force budget increased 39% to $40B, indicating defense space investment continues but civil anchor customer commitments are under review. This challenges the assumption that the transition is unidirectional or inevitable.
+
+
 Relevant Notes:
 - [[good management causes disruption because rational resource allocation systematically favors sustaining innovation over disruptive opportunities]] — legacy primes rationally optimize for existing procurement relationships while commercial-first competitors redefine the game
 - [[proxy inertia is the most reliable predictor of incumbent failure because current profitability rationally discourages pursuit of viable futures]] — cost-plus profitability prevents legacy primes from adopting commercial-speed innovation

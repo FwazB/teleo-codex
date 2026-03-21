@@ -31,6 +31,12 @@ Haven-1 has slipped from 2026 to 2027 (second delay), with first crewed mission 
 
 ---
 
+### Additional Evidence (extend)
+*Source: [[2026-01-28-nasa-cld-phase2-frozen-policy-constraint]] | Added: 2026-03-21*
+
+The infrastructure bet now faces a governance constraint layer. Axiom's $350M raise (February 12, 2026) two weeks after the CLD freeze suggests differential vulnerability: companies that can demonstrate capital independence may survive policy uncertainty, while those dependent on NASA anchor customer funding face existential risk. The race to fill the ISS void is now also a race to demonstrate financial viability without guaranteed government revenue.
+
+
 Relevant Notes:
 - [[governments are transitioning from space system builders to space service buyers which structurally advantages nimble commercial providers]] — ISS replacement via commercial contracts is the paradigm case of this transition
 - [[launch cost reduction is the keystone variable that unlocks every downstream space industry at specific price thresholds]] — commercial stations become economically viable at specific $/kg thresholds that Starship approaches
