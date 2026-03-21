@@ -184,3 +184,50 @@ Note: Tweet feeds empty for sixth consecutive session. Web access continues to i
 **Sources archived this session:** 0 (tweet feeds empty; KB archaeology is read-only)
 
 Note: Tweet feeds empty for seventh consecutive session. KB archaeology surfaced more useful connections than most tweet-based sessions — suggests the KB itself is now dense enough to be a productive research substrate when external feeds are unavailable.
+
+---
+
+## Session 2026-03-21 (Session 8)
+
+**Question:** Is the participation quality filter in live futarchy deployments (MetaDAO/Futard.io) being corrupted enough to undermine the epistemic advantage over voting?
+
+**Belief targeted:** Belief #1 (markets beat votes for information aggregation). Searched for: academic evidence that prediction markets fail under thin liquidity/concentration; empirical evidence that futarchy-selected MetaDAO projects fail post-selection; controlled comparison data on futarchy vs. alternatives.
+
+**Disconfirmation result:** STRONG PARTIAL. Found three independent lines of disconfirmation evidence:
+
+1. **Participation concentration (academic):** Top 50 traders = 70% of volume in empirical prediction market studies. "Crowd wisdom" approximates expert panels in cognitive diversity, not genuine crowds. This is the most underrated challenge in the futarchy literature and largely absent from the KB.
+
+2. **Mellers et al. poll parity (academic):** Calibrated aggregation of self-reported beliefs matched prediction market accuracy in geopolitical events. If this holds, the epistemic advantage of markets may be structural (manipulation resistance, continuous updating) rather than epistemic (skin-in-the-game selects better forecasters). This challenges the mechanism claim embedded in Belief #1.
+
+3. **Trove Markets selection failure:** MetaDAO's futarchy markets successfully selected Trove (minimum hit, $11.4M raised) — which turned out to be fraud (95-98% token crash, $9.4M retained). The mechanism did not detect fraud risk pre-TGE. However: the "Unruggable ICO" protection has a critical post-TGE gap — it only triggers for minimum-miss scenarios, not post-TGE fund misappropriation. This is a product design failure as much as a mechanism failure.
+
+4. **Optimism Season 7 metric endogeneity:** TVL metric used for futarchy governance was strongly correlated with market prices, not operational performance — a circularity problem. Futarchy requires exogenous performance metrics; endogenous metrics corrupt the mechanism.
+
+**Belief #1 does NOT collapse.** Hurupay's rejection (mechanism correctly said "no") shows the negative signal works. The academic findings are domain-scoped (geopolitics, not financial selection). But the belief is now qualified by a fifth scope condition beyond Session 7's count.
+
+**Key finding:** The "Unruggable ICO" label is misleading product framing. The mechanism only unruggles for minimum-miss scenarios. Post-TGE fund misappropriation (the Trove pattern) is unprotected. This is a specific, archivable claim that doesn't yet exist in the KB and has direct Living Capital design implications.
+
+**Second key finding:** MetaDAO confirmed still application-gated (not permissionless). "Permissionless futarchy" is aspirational. This means the theoretical properties of the mechanism (open participation, adversarial price discovery) are partially gated before the market even activates. All claims about permissionless futarchy need scope qualification.
+
+**Pattern update:**
+- Sessions 1-5: "Regulatory bifurcation" (federal clarity + state escalation)
+- Sessions 4-5: "Governance quality gradient" (manipulation resistance scales with market cap)
+- Session 6: "Airdrop farming corrupts quality signals" (pre-mechanism problem)
+- Sessions 7-8 (cross-session): The belief-narrowing pattern continues. Belief #1 now has 6 explicit scope qualifiers accumulated across 8 sessions. This is not erosion — it's formalization. The belief is converging toward a precise, defensible claim that can survive serious challenge.
+
+**New pattern identified:** "Post-selection performance vs. selection accuracy" — futarchy's selection accuracy and post-ICO token performance are measuring different things. Ranger Finance was selected (minimum hit) but structurally failed (40% seed unlock at TGE). The failure was in tokenomics design, not market selection. The KB conflates these two metrics when evaluating futarchy's performance. Needs a claim or scope qualifier.
+
+**CFTC ANPRM update:** Docket confirmed — RIN 3038-AF65, deadline April 30, 2026. Still at pre-rulemaking ANPRM stage (2-3 year timeline to final rule). Dense law firm mobilization suggests industry treating as high-stakes even at this early stage. Comment period is an advocacy window.
+
+**P2P.me update:** Tier-1 backed (Multicoin + Coinbase Ventures), strong metrics (27% MoM growth, $1.97M monthly volume). ICO launches March 26, closes March 30. Most time-sensitive thread.
+
+**Confidence shift:**
+- Belief #1 (markets beat votes): **NARROWED SIXTH TIME.** New scope qualifier: (f) performance metric must be exogenous to the market mechanism (Optimism endogeneity failure). Additionally: participation concentration finding suggests crowd-wisdom framing is inaccurate; the mechanism selects from ~50 calibrated traders, not a genuine crowd. Belief survives but the "why" is shifting — from "crowds aggregate information" to "skin-in-the-game selects calibrated minority."
+- Belief #3 (futarchy solves trustless joint ownership): **WEAKENED MARGINALLY.** The Trove case shows "trustless" can be violated through post-TGE fund misappropriation without triggering any mechanism protection. The trustless property is conditional on raise mechanics, not absolute.
+- Belief #6 (regulatory defensibility through decentralization): **NO NEW UPDATE** — CFTC ANPRM confirmed but no new regulatory development. Still awaiting P2P.me outcome and CLARITY Act progress.
+
+**Sources archived this session:** 7 (Trove Markets collapse, Hurupay ICO failure, Ranger Finance outcome, CFTC ANPRM Federal Register, MetaDAO Q4 2025 report, Academic prediction market failure modes synthesis, MetaDAO capital formation layer + permissionless gap, P2P.me ICO pre-announcement)
+
+Note: Tweet feeds empty for eighth consecutive session. Web access continued to improve — multiple news sources accessible, academic papers findable. Pine Analytics and Federal Register accessible. Blockworks accessible via search results. CoinGecko and DEX screeners still 403.
+
+**Cross-session pattern (now 8 sessions):** Belief #1 has been narrowed in every single session. The narrowing follows a consistent pattern: theoretical claim → operational scope conditions exposed → scope conditions formalized as qualifiers. The belief is not being disproven; it's being operationalized. After 8 sessions, the belief that was stated as "markets beat votes for information aggregation" should probably be written as "skin-in-the-game markets beat votes for ordinal selection when: (a) markets are liquid enough for competitive participation, (b) performance metrics are exogenous, (c) inputs are on-chain verifiable, (d) participation exceeds ~50 active traders, (e) incentives reward calibration not extraction, (f) participants have heterogeneous information." This is now specific enough to extract as a formal claim.
