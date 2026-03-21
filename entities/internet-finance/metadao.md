@@ -58,8 +58,8 @@ The futarchy governance protocol on Solana. Implements decision markets through 
 - **2024-03-02** — [[metadao-increase-meta-liquidity-dutch-auction]] passed: completed Dutch auction and liquidity provision, moving all protocol-owned liquidity to Meteora 1% fee pool
 - **2025-01-27** — [[metadao-otc-trade-theia-2]] proposed: Theia offers $500K for 370.370 META at 14% premium with 12-month vesting
 - **2025-01-30** — [[metadao-otc-trade-theia-2]] passed: Theia acquires 370.370 META tokens for $500,000 USDC
-- **2023-11-18** — [[metadao-develop-lst-vote-market]] proposed: first product development proposal requesting 3,000 META to build Votium-style validator bribe platform for MNDE/mSOL holders
-- **2023-11-29** — [[metadao-develop-lst-vote-market]] passed: approved LST Vote Market development with projected $10.5M enterprise value addition
+- **2023-11-18** — metadao-develop-lst-vote-market proposed: first product development proposal requesting 3,000 META to build Votium-style validator bribe platform for MNDE/mSOL holders
+- **2023-11-29** — metadao-develop-lst-vote-market passed: approved LST Vote Market development with projected $10.5M enterprise value addition
 - **2023-12-03** — Proposed Autocrat v0.1 migration with configurable proposal slots and 3-day default duration
 - **2023-12-13** — Completed Autocrat v0.1 migration, moving 990,000 META, 10,025 USDC, and 5.5 SOL to new program despite unverifiable build
 - **2024-01-24** — Proposed AMM program to replace CLOB markets, addressing liquidity fragmentation and state rent costs (Proposal CF9QUBS251FnNGZHLJ4WbB2CVRi5BtqJbCqMi47NX1PG)
@@ -67,23 +67,23 @@ The futarchy governance protocol on Solana. Implements decision markets through 
 - **2024-08-31** — Passed proposal to enter services agreement with Organization Technology LLC, creating US entity vehicle for paying contributors with $1.378M annualized burn rate. Entity owns no IP (all owned by MetaDAO LLC) and cannot encumber MetaDAO LLC. Agreement cancellable with 30-day notice or immediately for material breach.
 - **2024-03-19** — Colosseum proposes $250,000 OTC acquisition of META with TWAP-based pricing (market price up to $850, voided above $1,200), 20% immediate unlock and 80% 12-month linear vest. Proposal passed 2024-03-24. Includes commitment to sponsor DAO track ($50-80K prize pool) in next Solana hackathon after Renaissance at no cost to MetaDAO.
 - **2024-03-19** — Colosseum proposed $250,000 OTC acquisition of META tokens with dynamic pricing (TWAP-based up to $850, void above $1,200) and 12-month vesting structure; proposal passed 2024-03-24
-- **2026-02-07** — [[metadao-hurupay-ico-failure]] First ICO failure: Hurupay failed to reach $3M minimum, full refunds issued
+- **2026-02-07** — metadao-hurupay-ico-failure First ICO failure: Hurupay failed to reach $3M minimum, full refunds issued
 - **2026-02** — Community rejected via futarchy a $6M OTC deal offering VCs 30% discount on META tokens; rejection triggered 16% price surge
 - **2026-03-26** — P2P.me ICO scheduled, targeting $6M raise
-- **2026-02-07** — [[metadao-hurupay-ico-failure]] Failed: First ICO failure, Hurupay did not reach $3M minimum despite $7.2M monthly volume
-- **2026-03-18** — [[metadao-ban-hawkins-proposals]] Failed: Community rejected Ban Hawkins' governance proposals through futarchy markets
-- **2026-03-18** — [[metadao-first-launchpad-proposal]] Failed: Initial launchpad proposal rejected through futarchy markets
-- **2026-02-07** — [[metadao-hurupay-ico]] Failed: First MetaDAO ICO failure - Hurupay failed to reach $3M minimum, full refunds issued
+- **2026-02-07** — metadao-hurupay-ico-failure Failed: First ICO failure, Hurupay did not reach $3M minimum despite $7.2M monthly volume
+- **2026-03-18** — metadao-ban-hawkins-proposals Failed: Community rejected Ban Hawkins' governance proposals through futarchy markets
+- **2026-03-18** — metadao-first-launchpad-proposal Failed: Initial launchpad proposal rejected through futarchy markets
+- **2026-02-07** — metadao-hurupay-ico Failed: First MetaDAO ICO failure - Hurupay failed to reach $3M minimum, full refunds issued
 - **2026-03** — [[metadao-vc-discount-rejection]] Passed: Community rejected $6M OTC deal offering 30% VC discount via futarchy vote, triggering 16% META price surge
 - **2026-03-17** — Revenue decline continues since mid-December 2025; platform generated ~$2.4M total revenue since Futarchy AMM launch (60% AMM, 40% Meteora LP)
 - **2026-01-15** — DeepWaters Capital analysis reveals $3.8M cumulative trading volume across 65 governance proposals ($58K average per proposal), with platform AMM processing $300M volume and generating $1.5M in fees
 - **2026-03-08** — Ownership Radio #1 community call covering MetaDAO ecosystem, Futardio, and futarchy governance mechanisms
 - **2026-03-15** — Ownership Radio community call on ownership coins and new Futardio launches
 - **2026-02-15** — Pine Analytics documents absence of MetaDAO protocol-level response to FairScale implicit put option problem two months after January 2026 failure, with P2P.me launching March 26 using same governance structure
-- **2026-03-26** — [[metadao-p2p-me-ico]] Active: P2P.me ICO vote scheduled, testing futarchy quality filter on stretched valuation (182x gross profit multiple)
+- **2026-03-26** — metadao-p2p-me-ico Active: P2P.me ICO vote scheduled, testing futarchy quality filter on stretched valuation (182x gross profit multiple)
 - **2026-02-01** — Kollan House explains 50% spot liquidity borrowing mechanism in Solana Compass interview, revealing governance market depth scales with token market cap
 - **2026-03-20** — GitHub repository shows v0.6.0 (November 2025) remains current release with 6 open PRs; 4+ month gap represents longest period without release; no protocol-level changes addressing FairScale vulnerability
-- **2026-03-26** — [[metadao-p2p-me-ico]] Active: P2P.me ICO vote scheduled, testing futarchy governance on stretched valuation (182x GP multiple)
+- **2026-03-26** — metadao-p2p-me-ico Active: P2P.me ICO vote scheduled, testing futarchy governance on stretched valuation (182x GP multiple)
 - **2026-02-01** — Kollan House explains 50% liquidity borrowing mechanism in Solana Compass interview, revealing governance market depth = 0.5 × spot liquidity and acknowledging mechanism 'operates at approximately 80 IQ' for catastrophic decision filtering
 - **2026-03-21** — [[metadao-fund-futarchy-research-hanson-gmu]] Active: $80,007 USDC for 6-month academic research at GMU led by Robin Hanson. First rigorous experimental test of futarchy decision-market governance. 500 student participants. GMU waived F&A overhead and absorbed GRA costs, making actual resource commitment ~$112K.
 ## Key Decisions
