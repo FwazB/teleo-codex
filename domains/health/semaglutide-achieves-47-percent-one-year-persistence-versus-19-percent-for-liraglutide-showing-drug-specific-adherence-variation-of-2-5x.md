@@ -32,6 +32,12 @@ If a payer's goal is to maximize the probability of sustained adherence (and thu
 
 ---
 
+### Additional Evidence (extend)
+*Source: [[2026-03-21-tirzepatide-patent-thicket-2041-glp1-bifurcation]] | Added: 2026-03-21*
+
+The drug-specific adherence variation becomes economically critical with the tirzepatide/semaglutide bifurcation: if tirzepatide maintains higher persistence than semaglutide (as it did vs. liraglutide), the premium pricing may be justified by better real-world adherence. However, no head-to-head persistence data exists yet for tirzepatide vs. semaglutide at population scale. The bifurcation creates a natural experiment: will patients on generic semaglutide at $15-77/month show different persistence than those on branded tirzepatide at $1,000+/month? Affordability vs. efficacy becomes testable.
+
+
 Relevant Notes:
 - [[GLP-1 receptor agonists are the largest therapeutic category launch in pharmaceutical history but their chronic use model makes the net cost impact inflationary through 2035]]
 - [[value-based care transitions stall at the payment boundary because 60 percent of payments touch value metrics but only 14 percent bear full risk]]

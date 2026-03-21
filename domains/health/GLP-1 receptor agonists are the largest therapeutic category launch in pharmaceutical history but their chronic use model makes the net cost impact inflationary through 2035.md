@@ -138,6 +138,12 @@ India's March 20 2026 patent expiration launched 50+ generic brands at 50-60% pr
 
 Natco Pharma launched generic semaglutide in India at ₹1,290/month ($15.50) on March 20, 2026, the day the patent expired. This is 90% below innovator pricing and 2-3x lower than analyst projections made days earlier ($40-77/month within a year). 50+ manufacturers from 40+ companies are entering the market, with Sun Pharma, Zydus, Dr. Reddy's, and Eris launching on Day 1. The 'inflationary through 2035' timeline is empirically wrong for international markets—price compression is happening in 2026, not 2030+.
 
+### Additional Evidence (challenge)
+*Source: [[2026-03-21-tirzepatide-patent-thicket-2041-glp1-bifurcation]] | Added: 2026-03-21*
+
+The claim treats GLP-1 agonists as a unified category with uniform chronic-use economics, but tirzepatide's patent thicket (2036 primary, 2041 formulation) creates 10-15 more years of exclusivity than semaglutide (2026-2033), bifurcating the market into a commodity tier (semaglutide generics, $15-77/month) and premium tier (tirzepatide, $1,000+/month) from 2026-2036. Any claim about 'GLP-1 economics' after 2026 must distinguish between these two drugs explicitly—they are now fundamentally different economic products with different cost trajectories.
+
+
 
 Relevant Notes:
 - [[the healthcare cost curve bends up through 2035 because new curative and screening capabilities create more treatable conditions faster than prices decline]] -- GLP-1s are the largest single contributor to the inflationary cost trajectory

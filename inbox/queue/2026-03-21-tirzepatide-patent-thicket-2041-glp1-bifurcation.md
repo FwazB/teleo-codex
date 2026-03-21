@@ -7,9 +7,13 @@ date: 2026-03-21
 domain: health
 secondary_domains: []
 format: article
-status: unprocessed
+status: enrichment
 priority: high
 tags: [glp1, tirzepatide, mounjaro, zepbound, patent-thicket, eli-lilly, semaglutide-bifurcation, cipla-lilly, india-obesity]
+processed_by: vida
+processed_date: 2026-03-21
+enrichments_applied: ["GLP-1 receptor agonists are the largest therapeutic category launch in pharmaceutical history but their chronic use model makes the net cost impact inflationary through 2035.md", "semaglutide-achieves-47-percent-one-year-persistence-versus-19-percent-for-liraglutide-showing-drug-specific-adherence-variation-of-2-5x.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -76,3 +80,14 @@ PRIMARY CONNECTION: [[GLP-1 receptor agonists are the largest therapeutic catego
 WHY ARCHIVED: This source provides the structural basis for why the existing GLP-1 KB claim needs to be split into two claims — one for semaglutide (commodity trajectory) and one for tirzepatide (premium/inflationary trajectory). Without this distinction, any claim about "GLP-1 economics" after 2026 is ambiguous.
 
 EXTRACTION HINT: The extractor should focus on: (1) the specific patent thicket dates (2036 primary, 2041 last expiry); (2) the bifurcation structure — semaglutide vs. tirzepatide are now fundamentally different economic products; (3) Cipla's dual role as evidence of how the pharmaceutical industry is adapting to the bifurcation.
+
+
+## Key Facts
+- Tirzepatide primary compound patent expires January 5, 2036
+- Tirzepatide last patent (formulation/device thicket) expires approximately December 30, 2041
+- Tirzepatide patent challenge eligibility begins May 13, 2026
+- Semaglutide India patents expired March 20, 2026
+- Semaglutide US patents expire 2031-2033
+- Eli Lilly partnered with Cipla to launch tirzepatide under 'Yurpeak' brand in India
+- Lilly is filing for additional tirzepatide indications: heart failure, sleep apnea, kidney disease, MASH
+- i-mak.org documented GLP-1 patent evergreening strategies in 'Heavy Price of GLP-1 Drugs' report

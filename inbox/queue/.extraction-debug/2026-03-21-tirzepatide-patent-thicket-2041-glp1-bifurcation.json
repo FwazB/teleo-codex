@@ -1,0 +1,32 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "tirzepatide-patent-thicket-extends-to-2041-creating-10-15-year-bifurcation-from-semaglutide-generics.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    },
+    {
+      "filename": "cipla-dual-role-as-generic-semaglutide-entrant-and-lilly-tirzepatide-partner-exemplifies-portfolio-hedge-strategy.md",
+      "issues": [
+        "no_frontmatter"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 2,
+    "kept": 0,
+    "fixed": 2,
+    "rejected": 2,
+    "fixes_applied": [
+      "tirzepatide-patent-thicket-extends-to-2041-creating-10-15-year-bifurcation-from-semaglutide-generics.md:set_created:2026-03-21",
+      "cipla-dual-role-as-generic-semaglutide-entrant-and-lilly-tirzepatide-partner-exemplifies-portfolio-hedge-strategy.md:set_created:2026-03-21"
+    ],
+    "rejections": [
+      "tirzepatide-patent-thicket-extends-to-2041-creating-10-15-year-bifurcation-from-semaglutide-generics.md:missing_attribution_extractor",
+      "cipla-dual-role-as-generic-semaglutide-entrant-and-lilly-tirzepatide-partner-exemplifies-portfolio-hedge-strategy.md:no_frontmatter"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-21"
+}
