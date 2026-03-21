@@ -28,7 +28,7 @@ This claim describes a frontier-practitioner effect — top-tier experts getting
 ### Additional Evidence (challenge)
 *Source: [[2026-03-21-metr-evaluation-landscape-2026]] | Added: 2026-03-21*
 
-METR's developer productivity RCT found that AI tools made experienced developers '19% longer' to complete tasks, showing negative productivity for experts. This directly contradicts the force multiplier hypothesis and suggests that current AI tools may actually impair expert performance, consistent with the prior METR developer RCT finding.
+METR's developer productivity RCT found that AI tools made experienced developers '19% longer' to complete tasks, showing negative productivity for experts on time-to-completion metrics. This complicates the force multiplier hypothesis — the RCT measured task completion speed, not delegation quality or the scope of what experts can attempt. An expert who takes longer but produces better-scoped, more ambitious outputs is compatible with both this finding and the original claim. However, if the productivity drag persists across task types, it provides counter-evidence to at least one dimension of the expertise advantage.
 
 
 Relevant Notes:

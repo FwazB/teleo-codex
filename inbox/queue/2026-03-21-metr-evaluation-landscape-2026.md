@@ -7,7 +7,7 @@ date: 2026-03-01
 domain: ai-alignment
 secondary_domains: []
 format: thread
-status: enrichment
+status: processed
 priority: high
 tags: [METR, monitorability, MALT, sabotage-review, time-horizon, evaluation-infrastructure, oversight-evasion, Claude]
 processed_by: theseus
