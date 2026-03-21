@@ -25,6 +25,12 @@ This claim describes a frontier-practitioner effect — top-tier experts getting
 
 ---
 
+### Additional Evidence (challenge)
+*Source: [[2026-03-21-metr-evaluation-landscape-2026]] | Added: 2026-03-21*
+
+METR's developer productivity RCT found that AI tools made experienced developers '19% longer' to complete tasks, showing negative productivity for experts. This directly contradicts the force multiplier hypothesis and suggests that current AI tools may actually impair expert performance, consistent with the prior METR developer RCT finding.
+
+
 Relevant Notes:
 - [[centaur team performance depends on role complementarity not mere human-AI combination]] — expertise enables the complementarity that makes centaur teams work
 - [[AI is collapsing the knowledge-producing communities it depends on creating a self-undermining loop that collective intelligence can break]] — if expertise is a multiplier, eroding expert communities erodes collaboration quality
