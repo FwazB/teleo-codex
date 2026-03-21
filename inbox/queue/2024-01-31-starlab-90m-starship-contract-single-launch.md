@@ -7,9 +7,12 @@ date: 2024-01-31
 domain: space-development
 secondary_domains: []
 format: article
-status: unprocessed
+status: enrichment
 priority: high
 tags: [commercial-stations, Starlab, Starship, Voyager, Airbus, launch-architecture, ISS-replacement]
+processed_by: astra
+processed_date: 2026-03-21
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -49,3 +52,16 @@ The "ISS deadline" creates urgency: Starlab needs to be in orbit before ISS deor
 PRIMARY CONNECTION: [[Starship achieving routine operations at sub-100 dollars per kg is the single largest enabling condition for the entire space industrial economy]]
 WHY ARCHIVED: Starlab's $90M launch vs. $3B total development reveals that for large infrastructure, Starship's operational readiness — not its cost — is the binding launch constraint. Strong evidence for scoping Belief #1.
 EXTRACTION HINT: Focus on the cost proportion insight (3% of total) and the operational readiness constraint distinction — this is important nuance for refining the keystone variable claim
+
+
+## Key Facts
+- Starlab total projected development cost: $2.8-3.3 billion
+- Starlab NASA CLD Phase 1 funding: $217.5 million
+- Starlab Texas Space Commission funding: $15 million
+- Starship launch contract value: $90 million
+- Starlab target launch: No earlier than 2028
+- ISS planned deorbit: ~2031
+- Starship target payload capacity: ~100 tonnes to LEO
+- Starlab completed Commercial Critical Design Review (CCDR) in February 2026
+- Voyager Technologies ticker: NYSE: VOYG
+- Starlab partnership: Voyager (prime) + Airbus + Mitsubishi + MDA Space + Palantir + Northrop Grumman
