@@ -7,9 +7,13 @@ date: 2026-03-21
 domain: health
 secondary_domains: []
 format: article
-status: unprocessed
+status: null-result
 priority: medium
 tags: [obbba, rural-health-transformation, rht, work-requirements, medicaid, state-implementation, vbc-infrastructure, geographic-inequality]
+processed_by: vida
+processed_date: 2026-03-21
+extraction_model: "anthropic/claude-sonnet-4.5"
+extraction_notes: "LLM returned 2 claims, 2 rejected by validator"
 ---
 
 ## Content
@@ -95,3 +99,13 @@ PRIMARY CONNECTION: [[the healthcare attractor state is a prevention-first syste
 WHY ARCHIVED: The RHT provision adds a counterbalancing investment in prevention/behavioral health to the OBBBA picture that the March 20 session missed. The attractor state analysis needs to account for OBBBA as redistribution (rural prevention investment) not just extraction (Medicaid cuts).
 
 EXTRACTION HINT: The extractor should focus on: (1) the $50B RHT figure and its prevention/behavioral health scope; (2) the geographic redistribution mechanism (urban Medicaid expansion → rural health investment); (3) work requirements as a legally settled provision that 8 states are already moving to implement early.
+
+
+## Key Facts
+- Medicare Advantage now covers 54% of eligible beneficiaries as of Q1 2026, up from 50% in previous data
+- 7 states seeking early work requirement implementation via Section 1115 waivers: Arizona, Arkansas, Iowa, Montana, Ohio, South Carolina, Utah
+- Nebraska implementing work requirements WITHOUT a waiver using state plan amendment
+- HHS interim final rule on work requirements due June 2026
+- 22 state AGs challenged OBBBA's abortion provider defund provision; federal judge issued preliminary injunction for Planned Parenthood health centers only
+- OBBBA work requirements mandatory implementation deadline: January 1, 2027
+- All 7 state waiver applications pending at CMS as of January 23, 2026
