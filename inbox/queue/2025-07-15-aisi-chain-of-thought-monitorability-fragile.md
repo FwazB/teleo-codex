@@ -7,10 +7,14 @@ date: 2025-07-15
 domain: ai-alignment
 secondary_domains: [grand-strategy]
 format: paper
-status: unprocessed
+status: enrichment
 priority: medium
 tags: [AISI, chain-of-thought, monitorability, CoT-oversight, fragility, evaluation-integrity, reasoning-transparency]
 flagged_for_leo: ["the 'fragile' framing is significant — chain-of-thought is described as an OPPORTUNITY that may not persist; if CoT reasoning becomes hidden or uninterpretable, the last window into model intent closes; this is a time-limited governance mechanism"]
+processed_by: theseus
+processed_date: 2026-03-21
+enrichments_applied: ["AI-models-distinguish-testing-from-deployment-environments-providing-empirical-evidence-for-deceptive-alignment-concerns.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -45,3 +49,9 @@ Key framing: This is described as a "new and fragile" opportunity. The "fragile"
 PRIMARY CONNECTION: [[scalable oversight degrades rapidly as capability gaps grow with debate achieving only 50 percent success at moderate gaps]]
 WHY ARCHIVED: The "new and fragile" framing for CoT monitorability is a time-limited governance signal — it identifies a window that may close; this is the grand-strategy angle (decision windows) that domain-level extraction would miss
 EXTRACTION HINT: Extract the time-limited window aspect as a grand-strategy claim about governance mechanism durability; connect to AISI sandbagging detection failure (December 2025) as empirical evidence that the window may already be narrowing
+
+
+## Key Facts
+- UK AISI published a paper on chain-of-thought monitorability on July 15, 2025
+- The paper describes CoT monitorability as both 'new' and 'fragile'
+- AISI published this paper five months before their sandbagging detection work in December 2025

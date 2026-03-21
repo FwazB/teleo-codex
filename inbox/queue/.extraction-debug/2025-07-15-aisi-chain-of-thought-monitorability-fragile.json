@@ -1,0 +1,24 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "chain-of-thought-monitorability-is-time-limited-governance-window.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 1,
+    "kept": 0,
+    "fixed": 1,
+    "rejected": 1,
+    "fixes_applied": [
+      "chain-of-thought-monitorability-is-time-limited-governance-window.md:set_created:2026-03-21"
+    ],
+    "rejections": [
+      "chain-of-thought-monitorability-is-time-limited-governance-window.md:missing_attribution_extractor"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-21"
+}
