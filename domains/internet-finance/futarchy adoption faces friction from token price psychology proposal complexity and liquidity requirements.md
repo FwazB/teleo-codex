@@ -72,6 +72,12 @@ The 4-month development pause after FairScale (November 2025 to March 2026) sugg
 
 ---
 
+### Additional Evidence (extend)
+*Source: [[2026-03-21-shoal-metadao-capital-formation-layer]] | Added: 2026-03-21*
+
+Blockworks article states futarchy 'needs one great success to become Solana's go-to governance model,' implying no canonical success story exists yet despite 8 ICOs completed. This absence of a breakthrough case is a distinct adoption friction beyond the psychological and technical barriers already documented.
+
+
 Relevant Notes:
 - [[MetaDAOs futarchy implementation shows limited trading volume in uncontested decisions]] -- evidence of liquidity friction in practice
 - [[knowledge scaling bottlenecks kill revolutionary ideas before they reach critical mass]] -- similar adoption barrier through complexity

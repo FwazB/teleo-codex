@@ -54,6 +54,12 @@ BlockRock explicitly argues futarchy works better for liquid asset allocation th
 
 Ranger Finance case shows futarchy can succeed at ordinal selection (this project vs. others for fundraising) while failing at cardinal prediction (what will the token price be post-TGE given unlock schedules). The market selected Ranger successfully for ICO but didn't price in the 40% seed unlock creating 74-90% drawdown, suggesting the mechanism works for relative comparison but not for absolute outcome forecasting when structural features like vesting schedules matter.
 
+### Additional Evidence (challenge)
+*Source: [[2026-03-21-shoal-metadao-capital-formation-layer]] | Added: 2026-03-21*
+
+No systematic comparison of futarchy-selected vs. non-futarchy ICOs on matched metrics exists in the literature as of Q1 2026. Without controlled comparisons, claims about futarchy's selection advantage remain theoretical, not empirical. The $390M committed vs. $25.6M raised oversubscription data shows demand but not relative performance.
+
+
 
 Relevant Notes:
 - MetaDAOs futarchy implementation shows limited trading volume in uncontested decisions.md

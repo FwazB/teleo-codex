@@ -147,6 +147,12 @@ $BANK (March 2026) launched with 5% public allocation and 95% insider retention,
 
 ---
 
+### Additional Evidence (challenge)
+*Source: [[2026-03-21-shoal-metadao-capital-formation-layer]] | Added: 2026-03-21*
+
+As of Q1 2026, MetaDAO's ICO launchpad remains application-gated, not permissionless. Shoal.gg explicitly identifies 'permissionless launches' as a near-term catalyst (future state), not current operational reality. This contradicts the 'permissionless' framing in existing KB claims about MetaDAO's capital formation layer.
+
+
 Relevant Notes:
 - MetaDAOs Cayman SPC houses all launched projects as ring-fenced SegCos under a single entity with MetaDAO LLC as sole Director -- the legal structure housing all projects
 - [[MetaDAOs Autocrat program implements futarchy through conditional token markets where proposals create parallel pass and fail universes settled by time-weighted average price over a three-day window]] -- the governance mechanism

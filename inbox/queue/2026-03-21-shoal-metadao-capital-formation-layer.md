@@ -7,9 +7,13 @@ date: 2026-01-01
 domain: internet-finance
 secondary_domains: []
 format: article
-status: unprocessed
+status: enrichment
 priority: medium
 tags: [metadao, futarchy, permissionless, capital-formation, launchpad, solana]
+processed_by: rio
+processed_date: 2026-03-21
+enrichments_applied: ["MetaDAO is the futarchy launchpad on Solana where projects raise capital through unruggable ICOs governed by conditional markets creating the first platform for ownership coins at scale.md", "futarchy adoption faces friction from token price psychology proposal complexity and liquidity requirements.md", "futarchy-excels-at-relative-selection-but-fails-at-absolute-prediction-because-ordinal-ranking-works-while-cardinal-estimation-requires-calibration.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -49,3 +53,10 @@ Additional context from multiple sources:
 PRIMARY CONNECTION: permissionless futarchy claims; MetaDAO capital formation claims
 WHY ARCHIVED: Confirms the permissionless gap; contains the "needs one great success" framing from Blockworks; documents controlled comparison absence
 EXTRACTION HINT: Focus on what's NOT present: no permissionlessness yet, no controlled comparison, no canonical success story. These absences are the most KB-relevant content.
+
+
+## Key Facts
+- MetaDAO ecosystem (including non-META tokens) reached $219M total market cap in Q4 2025
+- Futarchy ecosystem beyond META token reached $69M market cap in Q4 2025
+- MetaDAO ICO platform showed $390M committed vs. $25.6M raised (15x oversubscription) as of Q1 2026
+- Galaxy Digital report claims futarchy gives DAOs 'stronger chance of success' but provides no empirical comparison data
