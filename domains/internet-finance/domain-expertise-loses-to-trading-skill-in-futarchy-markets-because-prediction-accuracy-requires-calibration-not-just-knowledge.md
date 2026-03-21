@@ -42,9 +42,9 @@ The participation concentration finding (top 50 traders = 70% of volume) support
 
 
 Relevant Notes:
-- [[speculative markets aggregate information through incentive and selection effects not wisdom of crowds.md]]
-- [[futarchy is manipulation-resistant because attack attempts create profitable opportunities for defenders.md]]
+- speculative markets aggregate information through incentive and selection effects not wisdom of crowds.md
+- futarchy is manipulation-resistant because attack attempts create profitable opportunities for defenders.md
 
 Topics:
-- [[domains/internet-finance/_map]]
-- [[foundations/collective-intelligence/_map]]
+- domains/internet-finance/_map
+- foundations/collective-intelligence/_map

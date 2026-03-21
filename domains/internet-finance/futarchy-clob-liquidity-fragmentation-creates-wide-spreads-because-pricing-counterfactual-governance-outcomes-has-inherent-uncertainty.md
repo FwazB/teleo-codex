@@ -31,7 +31,7 @@ The proposal identifies that 'estimating a fair price for the future value of Me
 
 
 ### Additional Evidence (extend)
-*Source: [[2026-03-18-telegram-m3taversal-futairdbot-what-about-leverage-in-the-metadao-eco]] | Added: 2026-03-18*
+*Source: 2026-03-18-telegram-m3taversal-futairdbot-what-about-leverage-in-the-metadao-eco | Added: 2026-03-18*
 
 Rio identifies that MetaDAO conditional token markets with leveraged positions face compounded liquidity challenges: not just the inherent uncertainty of pricing counterfactuals, but also the accumulated fragility from correlated leverage in thin markets. This suggests liquidity fragmentation interacts with leverage to amplify rather than dampen market dysfunction.
 
