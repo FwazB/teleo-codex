@@ -49,6 +49,12 @@ BlockRock explicitly argues futarchy works better for liquid asset allocation th
 
 ---
 
+### Additional Evidence (extend)
+*Source: [[2026-03-21-blockworks-ranger-ico-outcome]] | Added: 2026-03-21*
+
+Ranger Finance case shows futarchy can succeed at ordinal selection (this project vs. others for fundraising) while failing at cardinal prediction (what will the token price be post-TGE given unlock schedules). The market selected Ranger successfully for ICO but didn't price in the 40% seed unlock creating 74-90% drawdown, suggesting the mechanism works for relative comparison but not for absolute outcome forecasting when structural features like vesting schedules matter.
+
+
 Relevant Notes:
 - MetaDAOs futarchy implementation shows limited trading volume in uncontested decisions.md
 - speculative markets aggregate information through incentive and selection effects not wisdom of crowds.md

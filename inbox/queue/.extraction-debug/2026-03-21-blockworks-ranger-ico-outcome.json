@@ -1,0 +1,28 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "seed-unlock-schedules-at-tge-create-structural-sell-pressure-that-futarchy-ico-markets-fail-to-price-in.md",
+      "issues": [
+        "missing_attribution_extractor",
+        "opsec_internal_deal_terms"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 1,
+    "kept": 0,
+    "fixed": 3,
+    "rejected": 1,
+    "fixes_applied": [
+      "seed-unlock-schedules-at-tge-create-structural-sell-pressure-that-futarchy-ico-markets-fail-to-price-in.md:set_created:2026-03-21",
+      "seed-unlock-schedules-at-tge-create-structural-sell-pressure-that-futarchy-ico-markets-fail-to-price-in.md:stripped_wiki_link:MetaDAO-ico-platform-demonstrates-15x-oversubscription-valid",
+      "seed-unlock-schedules-at-tge-create-structural-sell-pressure-that-futarchy-ico-markets-fail-to-price-in.md:stripped_wiki_link:futarchy-excels-at-relative-selection-but-fails-at-absolute-"
+    ],
+    "rejections": [
+      "seed-unlock-schedules-at-tge-create-structural-sell-pressure-that-futarchy-ico-markets-fail-to-price-in.md:missing_attribution_extractor",
+      "seed-unlock-schedules-at-tge-create-structural-sell-pressure-that-futarchy-ico-markets-fail-to-price-in.md:opsec_internal_deal_terms"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-21"
+}
