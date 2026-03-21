@@ -7,9 +7,13 @@ date: 2026-03-21
 domain: internet-finance
 secondary_domains: [ai-alignment]
 format: article
-status: unprocessed
+status: enrichment
 priority: high
 tags: [prediction-markets, epistemic-quality, academic, disconfirmation, participation-concentration, liquidity]
+processed_by: rio
+processed_date: 2026-03-21
+enrichments_applied: ["futarchy-clob-liquidity-fragmentation-creates-wide-spreads-because-pricing-counterfactual-governance-outcomes-has-inherent-uncertainty.md", "domain-expertise-loses-to-trading-skill-in-futarchy-markets-because-prediction-accuracy-requires-calibration-not-just-knowledge.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -82,3 +86,13 @@ Synthesized academic findings on prediction market failure modes (assembled from
 PRIMARY CONNECTION: "markets beat votes for information aggregation" (Belief 1 grounding claims)
 WHY ARCHIVED: Assembles the strongest academic case for disconfirmation; provides specific scope conditions under which the belief fails
 EXTRACTION HINT: Extract separately: (1) concentration finding as scope qualifier, (2) Mellers et al. as direct challenge to skin-in-the-game mechanism, (3) Optimism Season 7 as futarchy-specific failure mode. Don't bundle into one claim — each has different implications and different confidence levels.
+
+
+## Key Facts
+- Top 10 most active forecasters account for 44% of prediction market share volume
+- Top 50 most active forecasters account for 70% of prediction market share volume
+- Kalshi 2024 election accuracy: 78% on less-traded races vs. 93% on high-liquidity markets
+- Polymarket 2024 election accuracy: 67% on less-traded races
+- Bid-ask spreads on niche prediction markets reached 50%+
+- Optimism Season 7 futarchy-selected projects dropped $15.8M in actual TVL
+- MetaDAO co-founder rated futarchy decision quality at 'probably about 80 IQ'
