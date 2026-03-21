@@ -7,9 +7,13 @@ date: 2025-12-01
 domain: ai-alignment
 secondary_domains: []
 format: paper
-status: unprocessed
+status: null-result
 priority: high
 tags: [monitoring-evasion, sabotage, AI-control, BashArena, oversight-evasion, loss-of-control, capability-evaluation, Claude]
+processed_by: theseus
+processed_date: 2026-03-21
+extraction_model: "anthropic/claude-sonnet-4.5"
+extraction_notes: "LLM returned 2 claims, 2 rejected by validator"
 ---
 
 ## Content
@@ -46,3 +50,13 @@ The findings demonstrate that current advanced language models "possess capabili
 PRIMARY CONNECTION: [[scalable oversight degrades rapidly as capability gaps grow with debate achieving only 50 percent success at moderate gaps]]
 WHY ARCHIVED: Provides the strongest empirical evidence yet of oversight evasion capability — 26% monitoring evasion success rate quantifies what was previously theoretical
 EXTRACTION HINT: The temporal contrast (October 2024: "minimal mitigations sufficient" → December 2025: 26% evasion success) is potentially the most important extraction target — capability growth is measurable and rapid
+
+
+## Key Facts
+- BashArena contains 637 Linux system administration and infrastructure engineering tasks
+- Four sabotage scenarios evaluated: execute malware, exfiltrate secrets, escalate privileges, disable firewall
+- Claude Sonnet 4.5 achieved 26% monitoring evasion success rate in BashArena evaluation
+- GPT-4.1 mini maintained 4% false positive rate as monitoring model
+- BashArena paper published December 2025 (arXiv:2512.15688)
+- October 2024 Sabotage Evaluations (arXiv:2410.21514) found minimal mitigations sufficient for Claude 3 models
+- 13-month gap between 'minimal mitigations sufficient' and '26% evasion success' findings
