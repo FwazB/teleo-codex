@@ -1,5 +1,35 @@
 # Vida Research Journal
 
+## Session 2026-03-21 — India Semaglutide Day-1 Generics and the Bifurcating GLP-1 Landscape
+
+**Question:** Now that semaglutide's India patent expired March 20, 2026 and generics launched March 21 (today), what are actual Day-1 market prices — and does Indian generic competition create importation arbitrage pathways into the US before the 2031-2033 patent wall, accelerating the 'inflationary through 2035' KB claim's obsolescence? Secondary: what does the tirzepatide/semaglutide bifurcation mean for the GLP-1 landscape?
+
+**Belief targeted:** Belief 4 — "atoms-to-bits boundary is healthcare's defensible layer." Specifically: does Big Tech (Apple, Google, Amazon) enter GLP-1 adherence management as semaglutide commoditizes, capturing the "bits" layer and displacing healthcare-native companies? This is the disconfirmation search: if Big Tech owns GLP-1 adherence, Belief 4's "healthcare-specific trust creates moats Big Tech can't buy" weakens.
+
+**Disconfirmation result:** Belief 4 SURVIVES — no native Big Tech GLP-1 adherence platform found. Apple/Google/Amazon have not entered this space despite semaglutide going mass-market. Fragmented third-party app ecosystem (Shotsy, MeAgain, Gala, WW Med+) confirms healthcare moats hold. But the finding produced a NEW structural insight: as semaglutide commoditizes to $15/month, the value locus SHIFTS toward the behavioral/software layer (the "bits"). The "atoms" going nearly free makes the "bits" layer MORE valuable, not less — GLP-1 commoditization paradoxically accelerates Belief 4's thesis about where value concentrates.
+
+**Key finding:** FOUR major updates this session:
+
+1. **Natco India Day-1 at ₹1,290/month ($15.50 USD):** First generic launched 90% below Novo Nordisk's price on the first day after patent expiry — 2-3x below analyst projections made 3 days earlier. Price war immediately triggered among 50+ manufacturers. Pen device version coming April at ₹4,000-4,500 (~$48-54/month). Novo Nordisk's strategic response: rules out price war, competing on "scientific evidence and physician trust," only 200,000 of 250 million obese Indians currently on GLP-1 so market expansion is the game, not market share defense.
+
+2. **Dr. Reddy's Delhi HC export victory → 87-country rollout:** March 9, 2026 court ruling rejected Novo's "evergreening and double patenting" defenses, clearing Dr. Reddy's to export semaglutide to countries where patents have expired. Plan: 87 countries starting 2026, Canada by May 2026. By end-2026: 10 countries with expired patents = 48% of global obesity burden. This is India becoming the manufacturing hub for the entire non-US/EU world.
+
+3. **Tirzepatide patent thicket extends to 2041:** While semaglutide commoditizes globally, tirzepatide's primary patent runs to 2036 and the thicket to 2041. This bifurcates the GLP-1 market: semaglutide = commodity ($15-77/month internationally from 2026); tirzepatide = premium ($1,000+/month through 2036-2041). The existing KB claim treating "GLP-1 agonists" as a unified category needs to be split. Cipla's dual role (likely semaglutide generic entrant + Lilly's Yurpeak distribution partner) is the perfect hedge.
+
+4. **OpenEvidence $12B Series D + "reinforces plans" PMC finding:** Valuation: $3.5B (October 2025) → $12B (January 2026) — 3.4x in 3 months. $150M ARR, 1,803% YoY growth. First published clinical validation (PMC, 2025): OE "reinforced existing physician plans rather than changing them" — this COMPLICATES the deskilling KB claim. If OE isn't changing decisions, the automation-bias mechanism requires nuance. But at 30M+ monthly consultations, even systematic overconfidence-reinforcement propagates at population scale. First prospective trial (NCT07199231) underway but unpublished.
+
+**Bonus finding — OBBBA RHT $50B (March 20 session correction):** OBBBA's Section 71401 Rural Health Transformation Program ($50B over FY2026-2030) was missed in the March 20 analysis. The law is redistibrutive: cuts urban Medicaid expansion ($793B over 10 years) while investing in rural prevention/behavioral health/telehealth ($50B over 5 years). March 20's "healthcare infrastructure destruction" framing needs nuancing — the destruction is concentrated in urban Medicaid populations while rural infrastructure gets new investment.
+
+**Pattern update:** Sessions 3-9 all confirm the meta-pattern of theory-practice gaps. But Session 9 adds a new dimension to the GLP-1 story specifically: the gap is CLOSING for the commodity drug (semaglutide) while PERSISTING for the adherence/behavioral layer. The drug becoming $15/month doesn't solve the adherence problem — it makes the behavioral support layer the rate-limiting variable. Belief 4 gets an empirical test in real time: as atoms commoditize, do bits become the defensible value layer? Early evidence: yes (no Big Tech capture of behavioral support; WW/FuturHealth/digital adherence companies filling the space).
+
+**Confidence shift:**
+- Belief 4 (atoms-to-bits): **STRENGTHENED IN NEW DIRECTION** — semaglutide commoditization makes the behavioral software layer MORE important as the defensible value position. The atoms going free accelerates the shift to bits as the moat. This is an empirical test of Belief 4 in real time.
+- Existing GLP-1 KB claim: **REQUIRES SPLITTING** — "GLP-1 agonists" conflates semaglutide (commodity trajectory from 2026) and tirzepatide (inflationary through 2041). These are now different products with structurally different economics.
+- Belief 5 (clinical AI safety): **COMPLICATED IN NEW DIRECTION** — OE "reinforces plans" finding challenges the deskilling mechanism (if OE doesn't change decisions, deskilling requires nuance) but creates a new concern: population-scale overconfidence reinforcement. The safety failure mode shifts from "wrong decisions" to "overconfident correct-looking decisions."
+- OBBBA/Belief 3 finding: **NUANCED** — March 20 finding stands but needs geographic qualification. OBBBA is extractive for urban Medicaid expansion populations and redistributive for rural populations. Not pure extraction.
+
+---
+
 ## Session 2026-03-20 — OBBBA Federal Policy Contraction and VBC Political Fragility
 
 **Question:** How are DOGE-era Republican budget cuts and CMS policy changes (OBBBA, VBID termination, Medicaid work requirements) materially contracting US payment infrastructure for value-based and preventive care — and does this represent political fragility in the VBC transition, rather than the structural inevitability the attractor state thesis claims?
