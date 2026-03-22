@@ -7,9 +7,13 @@ date: 2026-02-11
 domain: health
 secondary_domains: [ai-alignment]
 format: press release
-status: unprocessed
+status: enrichment
 priority: medium
 tags: [openevidence, sutter-health, epic-ehr, clinical-ai, ehr-integration, workflow-ai, automation-bias, california]
+processed_by: vida
+processed_date: 2026-03-22
+enrichments_applied: ["OpenEvidence became the fastest-adopted clinical technology in history reaching 40 percent of US physicians daily within two years.md", "human-in-the-loop clinical AI degrades to worse-than-AI-alone because physicians both de-skill from reliance and introduce errors when overriding correct outputs.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -56,3 +60,12 @@ Announced February 11, 2026: Sutter Health (one of California's largest health s
 PRIMARY CONNECTION: Session 9 finding on OpenEvidence scale (30M+ monthly consultations, valuation-evidence asymmetry)
 WHY ARCHIVED: First major EHR integration of OE — changes the automation bias risk profile from standalone app to in-workflow embedded tool; no safety evaluation mentioned pre-deployment
 EXTRACTION HINT: Focus on the governance gap: EHR embedding without prospective safety validation. This is a structural claim about how health system procurement decisions interact with clinical AI safety evidence requirements.
+
+
+## Key Facts
+- Sutter Health operates 30 hospitals and 900+ care centers in California
+- Sutter Health has approximately 12,000 affiliated physicians
+- Sutter Health serves approximately 3.3 million patients annually
+- OpenEvidence-Sutter Health integration announced February 11, 2026
+- Integration enables natural-language search for guidelines, peer-reviewed studies, and clinical evidence within Epic EHR
+- Stated goal includes 'advance healthcare sustainability and medical AI safety'
