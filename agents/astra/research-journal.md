@@ -4,6 +4,27 @@ Cross-session pattern tracker. Review after 5+ sessions for convergent observati
 
 ---
 
+## Session 2026-03-22
+**Question:** With NASA Phase 2 CLD frozen and commercial stations showing capital stress, is government anchor demand — not launch cost — the true keystone variable for LEO infrastructure, and has the commercial station market already consolidated toward Axiom?
+
+**Belief targeted:** Belief #1 (launch cost is keystone variable) — pushed harder than prior sessions. Tested whether government anchor demand is the *primary* gate, making launch cost reduction a necessary but secondary variable. If commercial stations collapse without NASA CLD, it suggests the market was always government-created, not commercially self-sustaining.
+
+**Disconfirmation result:** PARTIAL CONFIRMATION of disconfirmation hypothesis — REQUIRES THREE-PHASE EXTENSION OF BELIEF #1. Evidence strongly confirms that government anchor demand IS the primary near-term demand formation mechanism for commercial LEO infrastructure: (1) Phase 2 freeze creates capital crisis for Orbital Reef specifically; (2) Congress extending ISS to 2032 because commercial stations won't be ready = government maintaining supply because private demand can't sustain itself; (3) NASA downgraded requirement from "permanently crewed" to "crew-tended" = anchor customer softening requirements to match market capability rather than market meeting specifications. BUT: market leader (Axiom, $2.55B) and second entrant (Vast) are viable without Phase 2 — private capital CAN sustain the 1-2 strongest players. The demand threshold is not absolute; it's a floor that eliminates the weakest programs while the strongest survive.
+
+**Key finding:** Blue Origin filed FCC application March 19 for "Project Sunrise" — 51,600+ orbital data center satellites in sun-synchronous orbit, targeting AI compute relocation to orbit. This is Blue Origin's attempt to replicate the SpaceX/Starlink vertical integration flywheel — creating captive New Glenn demand. This is Pattern 9 confirmed and extended: the orbital data center as a new market formation vector independent of human spaceflight/NASA demand. Simultaneously, NG-3 reached its 5th consecutive session without launch, with commercial consequences now materializing (AST SpaceMobile D2D service at risk). NASA awarded Vast its first-ever ISS private astronaut mission alongside Axiom's 5th — explicit anti-monopoly positioning via the PAM mechanism.
+
+**Pattern update:**
+- **Pattern 9 (NEW/EXTENDED): Blue Origin vertical integration flywheel.** Project Sunrise is Blue Origin's attempt to replicate SpaceX/Starlink dynamics: captive megaconstellation creates captive launch demand, transforming New Glenn economics. This is a new development not present in any prior session. Implication: if Blue Origin resources shift from Orbital Reef toward Project Sunrise, the commercial station market may consolidate further toward Axiom + Vast (Tier 1) and Starlab (Tier 2 with defense cross-subsidy), leaving Orbital Reef as the most at-risk program.
+- **Pattern 2 CONFIRMED (again — 8 sessions):** NG-3 (5th session, commercial consequences now material), Starship Flight 12 (33-engine static fire still pending, mid-late April), NASA Phase 2 (frozen, no replacement date). Congress extending ISS to 2032 is itself an institutional response to slippage.
+- **Demand threshold pattern (NEW in this session):** Government anchor demand serves as a demand bridge during the period when private commercial demand is insufficient to sustain market formation. NASA's Phase 2 CLD, PAM mechanism, and ISS extension are all instruments of this bridge. Once private demand crosses a threshold (tourism, pharma, research pipelines sufficient), the bridge becomes optional. The space economy has not yet crossed that threshold.
+
+**Confidence shift:**
+- Belief #1 (launch cost keystone): FURTHER SCOPE REFINED — now requires a three-phase model: Phase 1 (launch cost gate), Phase 2 (demand formation gate — government anchor demand is primary), Phase 3 (private demand self-sustaining). The threshold economics framework remains valid but must be applied to demand as well as supply.
+- Pattern 2 (institutional timelines slipping): STRONGEST CONFIDENCE YET — 8 consecutive sessions, spans SpaceX, Blue Origin, NASA, Congress, commercial programs. This is now a systemic observation, not a sampling artifact.
+- Concern: If Blue Origin's Project Sunrise succeeds, it could eventually validate Belief #7 (megastructures as bootstrapping technology) in a different form — not orbital rings or Lofstrom loops, but megaconstellations creating the orbital economy baseline that makes larger infrastructure viable.
+
+---
+
 ## Session 2026-03-21
 **Question:** Has NG-3 launched, and what does commercial space station stalling reveal about whether launch cost or something else (capital, governance, technology) is the actual binding constraint on the next space economy phase?
 
