@@ -7,9 +7,12 @@ date: 2025-02-13
 domain: ai-alignment
 secondary_domains: []
 format: news-synthesis
-status: unprocessed
+status: enrichment
 priority: medium
 tags: [AISI, AI-Security-Institute, mandate-drift, UK-AI-policy, national-security, RepliBench, alignment-programs, Anthropic-MOU, government-coordination-breaker]
+processed_by: theseus
+processed_date: 2026-03-22
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -59,3 +62,12 @@ On February 13, 2025, the UK government announced the renaming of the AI Safety 
 PRIMARY CONNECTION: domains/ai-alignment/government-coordination-breaker and voluntary-safety-pledge-failure claims
 WHY ARCHIVED: Completes the AISI mandate drift thread; the Anthropic MOU detail is new and important for evaluation independence claims; the temporal coordination with US NIST EO rescission suggests a pattern worth claiming
 EXTRACTION HINT: The combination of (AISI renamed + Anthropic MOU + NIST EO rescission, all within 4 weeks of each other) as a coordinated deemphasis signal is the strongest claim candidate; each event individually is less significant than their temporal clustering
+
+
+## Key Facts
+- UK AI Safety Institute renamed to AI Security Institute on February 13, 2025
+- Science Minister Peter Kyle stated new mandate focuses on 'serious AI risks with security implications' including chemical and biological weapons uplift, cyberattacks, fraud, and CSAM
+- AI Now Institute characterized the shift as narrowing 'attention away from ethics, bias, and rights'
+- Frontier AI Trends Report published December 2025 under new AI Security Institute name
+- US rescinded Biden NIST executive order on AI January 20, 2025
+- UK AISI renaming occurred 24 days after US NIST EO rescission
