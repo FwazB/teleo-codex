@@ -7,9 +7,13 @@ date: 2025-10-00
 domain: ai-alignment
 secondary_domains: []
 format: legislation-analysis
-status: unprocessed
+status: null-result
 priority: high
 tags: [California, SB53, frontier-AI-regulation, compliance-evidence, independent-evaluation, voluntary-testing, self-reporting, Stelling-et-al, governance-architecture]
+processed_by: theseus
+processed_date: 2026-03-22
+extraction_model: "anthropic/claude-sonnet-4.5"
+extraction_notes: "LLM returned 2 claims, 2 rejected by validator"
 ---
 
 ## Content
@@ -61,3 +65,12 @@ California SB 53 — the Transparency in Frontier AI Act — was signed by Gover
 PRIMARY CONNECTION: domains/ai-alignment/governance-evaluation-inadequacy claims (Sessions 8-10 arc)
 WHY ARCHIVED: Definitively clarifies the California legislative picture that has been ambiguous across multiple sessions; confirms the self-reporting + voluntary evaluation architecture that Session 9 diagnosed as substantively inadequate
 EXTRACTION HINT: The key claim is the contrast between what SB 53 appears to require (safety frameworks + third-party evaluation) vs. what it actually mandates (transparency reports disclosing whether you used a third party, not requiring you to)
+
+
+## Key Facts
+- California SB 53 was signed September 29, 2025 and becomes effective January 1, 2026
+- SB 53 applies to developers training models with >10^26 FLOPs AND having $500M+ annual gross revenue
+- SB 53 requires alignment with NIST AI Risk Management Framework or ISO/IEC 42001
+- Civil fines under SB 53 can reach $1 million per violation
+- AB 2013 is a separate California law covering only training data transparency
+- SB 1047 was vetoed in 2024; SB 53 is its successor with weaker requirements
