@@ -58,6 +58,12 @@ Government pressure adds to competitive dynamics. The DoD/Anthropic episode show
 
 The research-to-compliance translation gap fails for the same structural reason voluntary commitments fail: nothing makes labs adopt research evaluations that exist. RepliBench was published in April 2025 before EU AI Act obligations took effect in August 2025, proving the tools existed before mandatory requirements—but no mechanism translated availability into obligation.
 
+### Additional Evidence (extend)
+*Source: [[2024-00-00-govai-coordinated-pausing-evaluation-scheme]] | Added: 2026-03-22*
+
+The coordinated pausing proposal shows that even multilateral voluntary commitments (Version 2: collective agreement) face structural barriers beyond competitive pressure—antitrust law may prohibit the coordination mechanism itself. This suggests the problem is deeper than incentive misalignment: legal architecture actively blocks the coordination that would solve the competitive race.
+
+
 
 Relevant Notes:
 - [[the alignment tax creates a structural race to the bottom because safety training costs capability and rational competitors skip it]] -- the RSP rollback is the clearest empirical confirmation of this claim

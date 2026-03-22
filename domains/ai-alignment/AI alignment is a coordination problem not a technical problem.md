@@ -47,6 +47,12 @@ Krier provides institutional mechanism: personal AI agents enable Coasean bargai
 
 ---
 
+### Additional Evidence (extend)
+*Source: [[2024-00-00-govai-coordinated-pausing-evaluation-scheme]] | Added: 2026-03-22*
+
+GovAI's coordinated pausing proposal provides the specific legal mechanism blocking coordination: antitrust law treats collective agreements to pause development among competing AI labs as potential cartel behavior, making voluntary coordination legally risky even when technically feasible. This is the concrete instantiation of the coordination problem—not just misaligned incentives, but legal architecture that prohibits the coordination mechanism.
+
+
 Relevant Notes:
 - [[the internet enabled global communication but not global cognition]] -- the coordination infrastructure gap that makes this problem unsolvable with existing tools
 - [[the alignment problem dissolves when human values are continuously woven into the system rather than specified in advance]] -- the structural solution to this coordination failure

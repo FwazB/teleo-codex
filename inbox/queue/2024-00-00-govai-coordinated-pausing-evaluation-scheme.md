@@ -7,9 +7,13 @@ date: 2024-00-00
 domain: ai-alignment
 secondary_domains: [internet-finance]
 format: paper
-status: unprocessed
+status: enrichment
 priority: high
 tags: [coordinated-pausing, evaluation-based-coordination, dangerous-capabilities, mandatory-evaluation, governance-architecture, antitrust, GovAI, B1-disconfirmation, translation-gap]
+processed_by: theseus
+processed_date: 2026-03-22
+enrichments_applied: ["AI alignment is a coordination problem not a technical problem.md", "voluntary safety pledges cannot survive competitive pressure because unilateral commitments are structurally punished when competitors advance without equivalent constraints.md", "only binding regulation with enforcement teeth changes frontier AI lab behavior because every voluntary commitment has been eroded abandoned or made conditional on competitor behavior when commercially inconvenient.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -56,3 +60,11 @@ GovAI proposes an evaluation-based coordination scheme in which frontier AI deve
 PRIMARY CONNECTION: domains/ai-alignment/alignment-reframed-as-coordination-problem.md and translation-gap findings
 WHY ARCHIVED: The most detailed published proposal for closing the research-to-compliance translation gap; also provides the specific legal obstacle (antitrust) explaining why voluntary coordination can't solve the problem
 EXTRACTION HINT: The antitrust obstacle to coordinated pausing is the key claim — it explains why the translation gap requires government mandate (Version 4) not just industry coordination, connecting to the FDA vs. SEC model distinction
+
+
+## Key Facts
+- GovAI proposed coordinated pausing scheme has four versions: voluntary pausing, collective agreement, single auditor model, and legal mandate
+- Coordinated pausing triggers on models failing dangerous capability evaluations for: chemical weapons design, safety-critical software exploitation, disinformation synthesis, evading human control
+- Five-step coordinated pausing process: evaluate → pause if failed → notify others → others pause related work → analyze and resume when safe
+- GovAI explicitly identifies antitrust law as a practical obstacle requiring resolution
+- AI development is dominated by handful of large companies: OpenAI, Anthropic, Google DeepMind, Meta

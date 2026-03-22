@@ -1,0 +1,38 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "evaluation-based-coordination-faces-antitrust-obstacles-because-collective-pausing-resembles-cartel-behavior.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    },
+    {
+      "filename": "legal-mandate-is-only-antitrust-safe-version-of-coordinated-pausing.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 2,
+    "kept": 0,
+    "fixed": 8,
+    "rejected": 2,
+    "fixes_applied": [
+      "evaluation-based-coordination-faces-antitrust-obstacles-because-collective-pausing-resembles-cartel-behavior.md:set_created:2026-03-22",
+      "evaluation-based-coordination-faces-antitrust-obstacles-because-collective-pausing-resembles-cartel-behavior.md:stripped_wiki_link:AI alignment is a coordination problem not a technical probl",
+      "evaluation-based-coordination-faces-antitrust-obstacles-because-collective-pausing-resembles-cartel-behavior.md:stripped_wiki_link:voluntary safety pledges cannot survive competitive pressure",
+      "evaluation-based-coordination-faces-antitrust-obstacles-because-collective-pausing-resembles-cartel-behavior.md:stripped_wiki_link:only binding regulation with enforcement teeth changes front",
+      "legal-mandate-is-only-antitrust-safe-version-of-coordinated-pausing.md:set_created:2026-03-22",
+      "legal-mandate-is-only-antitrust-safe-version-of-coordinated-pausing.md:stripped_wiki_link:evaluation-based-coordination-faces-antitrust-obstacles-beca",
+      "legal-mandate-is-only-antitrust-safe-version-of-coordinated-pausing.md:stripped_wiki_link:only binding regulation with enforcement teeth changes front",
+      "legal-mandate-is-only-antitrust-safe-version-of-coordinated-pausing.md:stripped_wiki_link:nation-states will inevitably assert control over frontier A"
+    ],
+    "rejections": [
+      "evaluation-based-coordination-faces-antitrust-obstacles-because-collective-pausing-resembles-cartel-behavior.md:missing_attribution_extractor",
+      "legal-mandate-is-only-antitrust-safe-version-of-coordinated-pausing.md:missing_attribution_extractor"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-22"
+}
