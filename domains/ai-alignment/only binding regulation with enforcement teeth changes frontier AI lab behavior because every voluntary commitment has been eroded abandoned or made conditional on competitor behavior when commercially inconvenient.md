@@ -55,6 +55,12 @@ Third-party pre-deployment audits are the top expert consensus priority (>60% ag
 
 Despite UK AISI building comprehensive control evaluation infrastructure (RepliBench, control monitoring frameworks, sandbagging detection, cyber attack scenarios), there is no evidence of regulatory adoption into EU AI Act Article 55 or other mandatory compliance frameworks. The research exists but governance does not pull it into enforceable standards, confirming that technical capability without binding requirements does not change deployment behavior.
 
+### Additional Evidence (confirm)
+*Source: [[2026-01-17-charnock-external-access-dangerous-capability-evals]] | Added: 2026-03-22*
+
+The paper's focus on operationalizing the EU Code of Practice (binding regulation) rather than voluntary access arrangements confirms that regulatory requirements are driving the conversation about evaluator access. The authors explicitly frame their work as providing technical specifications for compliance, not voluntary best practices.
+
+
 
 Relevant Notes:
 - [[voluntary safety pledges cannot survive competitive pressure because unilateral commitments are structurally punished when competitors advance without equivalent constraints]] — confirmed with extensive evidence across multiple labs and governance mechanisms

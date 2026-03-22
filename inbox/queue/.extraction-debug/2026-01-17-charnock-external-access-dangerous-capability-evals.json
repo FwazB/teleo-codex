@@ -1,0 +1,41 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "external-evaluators-predominantly-have-black-box-access-creating-systematic-false-negatives.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    },
+    {
+      "filename": "white-box-model-access-is-technically-feasible-via-privacy-enhancing-technologies.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    },
+    {
+      "filename": "eu-code-appropriate-access-operationalized-through-three-tier-taxonomy.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 3,
+    "kept": 0,
+    "fixed": 4,
+    "rejected": 3,
+    "fixes_applied": [
+      "external-evaluators-predominantly-have-black-box-access-creating-systematic-false-negatives.md:set_created:2026-03-22",
+      "external-evaluators-predominantly-have-black-box-access-creating-systematic-false-negatives.md:stripped_wiki_link:pre-deployment-AI-evaluations-do-not-predict-real-world-risk",
+      "white-box-model-access-is-technically-feasible-via-privacy-enhancing-technologies.md:set_created:2026-03-22",
+      "eu-code-appropriate-access-operationalized-through-three-tier-taxonomy.md:set_created:2026-03-22"
+    ],
+    "rejections": [
+      "external-evaluators-predominantly-have-black-box-access-creating-systematic-false-negatives.md:missing_attribution_extractor",
+      "white-box-model-access-is-technically-feasible-via-privacy-enhancing-technologies.md:missing_attribution_extractor",
+      "eu-code-appropriate-access-operationalized-through-three-tier-taxonomy.md:missing_attribution_extractor"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-22"
+}

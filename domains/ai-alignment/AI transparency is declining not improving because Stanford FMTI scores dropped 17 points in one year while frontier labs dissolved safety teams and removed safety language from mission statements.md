@@ -60,6 +60,12 @@ The Bench-2-CoP analysis reveals that even when labs do conduct evaluations, the
 
 METR's pre-deployment sabotage risk reviews (March 2026: Claude Opus 4.6; October 2025: Anthropic Summer 2025 Pilot; November 2025: GPT-5.1-Codex-Max; August 2025: GPT-5; June 2025: DeepSeek/Qwen; April 2025: o3/o4-mini) represent the most operationally deployed AI evaluation infrastructure outside academic research, but these reviews remain voluntary and are not incorporated into mandatory compliance requirements by any regulatory body (EU AI Office, NIST). The institutional structure exists but lacks binding enforcement.
 
+### Additional Evidence (extend)
+*Source: [[2026-01-17-charnock-external-access-dangerous-capability-evals]] | Added: 2026-03-22*
+
+Charnock et al. (2026) provide evidence that transparency decline extends to evaluator access: external dangerous capability evaluations predominantly operate at AL1 (black-box) despite the EU Code of Practice requiring 'appropriate access.' The gap between regulatory language and actual practice suggests transparency commitments are not translating into operational access for third-party evaluators.
+
+
 
 Relevant Notes:
 - [[pre-deployment-AI-evaluations-do-not-predict-real-world-risk-creating-institutional-governance-built-on-unreliable-foundations]] — declining transparency compounds the evaluation problem
