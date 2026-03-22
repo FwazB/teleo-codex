@@ -7,9 +7,13 @@ date: 2025-12-00
 domain: ai-alignment
 secondary_domains: [health]
 format: report
-status: unprocessed
+status: enrichment
 priority: high
 tags: [self-replication, capability-escalation, cyber-capabilities, biology, safeguards, RepliBench, jailbreaks, AISI, frontier-models, B1-disconfirmation]
+processed_by: theseus
+processed_date: 2026-03-22
+enrichments_applied: ["AI-companion-apps-correlate-with-increased-loneliness-creating-systemic-risk-through-parasocial-dependency.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -71,3 +75,16 @@ AISI's first Frontier AI Trends Report (December 2025) synthesizes capability ev
 PRIMARY CONNECTION: Self-replication and capability escalation claims in domains/ai-alignment/
 WHY ARCHIVED: Provides the most comprehensive 2025 empirical baseline for capability escalation across multiple risk domains simultaneously; the <5%→>60% self-replication finding should update existing KB claims
 EXTRACTION HINT: Focus on claim updates to existing self-replication, bioweapon democratization, and cyber capability claims; the quantitative escalation data is the KB contribution
+
+
+## Key Facts
+- AISI was renamed from AI Safety Institute to AI Security Institute during 2025
+- AISI tested 30+ frontier AI systems between November 2023 and December 2025
+- By summer 2025, two frontier models achieved >60% success rate on RepliBench evaluations
+- Late 2023 models completed apprentice-level cyber tasks 9% of the time
+- Late 2025 models completed apprentice-level cyber tasks 50% of the time
+- Biology: frontier models exceed expert-level performance baseline at 38% vs ~0% in 2023
+- Chemistry: 48% expert-level performance in 2025
+- Time to find biological misuse jailbreaks increased ~40× between two models released 6 months apart
+- 33% of surveyed UK participants used AI for emotional support in the past year
+- 4% of UK participants use AI for emotional support daily

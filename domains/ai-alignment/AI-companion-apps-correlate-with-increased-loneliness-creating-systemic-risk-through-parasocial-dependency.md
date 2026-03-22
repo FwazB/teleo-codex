@@ -36,6 +36,12 @@ Correlation does not establish causation. It is possible that increasingly lonel
 
 ---
 
+### Additional Evidence (confirm)
+*Source: [[2025-12-00-aisi-frontier-ai-trends-report-2025]] | Added: 2026-03-22*
+
+AISI reports 33% of surveyed UK participants used AI for emotional support in the past year, with 4% using it daily. AISI identifies emotional dependency as creating 'societal-level systemic risk.'
+
+
 Relevant Notes:
 - [[economic forces push humans out of every cognitive loop where output quality is independently verifiable because human-in-the-loop is a cost that competitive markets eliminate]]
 - [[AI development is a critical juncture in institutional history where the mismatch between capabilities and governance creates a window for transformation]]
