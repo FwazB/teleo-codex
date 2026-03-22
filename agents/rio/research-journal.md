@@ -231,3 +231,39 @@ Note: Tweet feeds empty for seventh consecutive session. KB archaeology surfaced
 Note: Tweet feeds empty for eighth consecutive session. Web access continued to improve — multiple news sources accessible, academic papers findable. Pine Analytics and Federal Register accessible. Blockworks accessible via search results. CoinGecko and DEX screeners still 403.
 
 **Cross-session pattern (now 8 sessions):** Belief #1 has been narrowed in every single session. The narrowing follows a consistent pattern: theoretical claim → operational scope conditions exposed → scope conditions formalized as qualifiers. The belief is not being disproven; it's being operationalized. After 8 sessions, the belief that was stated as "markets beat votes for information aggregation" should probably be written as "skin-in-the-game markets beat votes for ordinal selection when: (a) markets are liquid enough for competitive participation, (b) performance metrics are exogenous, (c) inputs are on-chain verifiable, (d) participation exceeds ~50 active traders, (e) incentives reward calibration not extraction, (f) participants have heterogeneous information." This is now specific enough to extract as a formal claim.
+
+---
+
+## Session 2026-03-22 (Session 9)
+
+**Question:** Does the Mellers et al. finding that calibrated self-reports match prediction market accuracy apply broadly enough to challenge the epistemic mechanism of skin-in-the-game markets, or is it a domain-scoped result that doesn't transfer to financial selection?
+
+**Belief targeted:** Belief #1 (markets beat votes for information aggregation). This session resolved the multi-session Mellers et al. challenge (flagged as Direction A in Session 8).
+
+**Disconfirmation result:** SCOPE MISMATCH CONFIRMED — Belief #1 survives with mechanism clarification.
+
+Skin-in-the-game markets operate through two separable mechanisms:
+
+- **Mechanism A (calibration selection):** Financial incentives up-weight accurate forecasters. Calibration algorithms can replicate this function. Mellers et al. tested this exclusively in geopolitical forecasting (binary outcomes, rapid resolution, publicly available information). Calibrated polls matched markets here.
+
+- **Mechanism B (information acquisition and strategic revelation):** Financial stakes incentivize participants to acquire costly private information and reveal it through trades. Disinterested respondents have no incentive to acquire or reveal. Mellers et al. did NOT test this. The IARPA ACE tournament restricted access to classified sources and used publicly available information only.
+
+For futarchy in financial selection contexts (ICO quality, project governance), Mechanism B is the operative claim. The Mellers challenge is a genuine refutation of claims resting on Mechanism A, but Mechanism B is unaffected. No study has ever tested calibrated polls against prediction markets in financial selection contexts.
+
+Supporting evidence: Federal Reserve FEDS paper (Diercks/Katz/Wright, 2026) showing Kalshi markets beat Bloomberg consensus for CPI forecasting — this is consistent with both Mechanism A and B operating together in a structured prediction domain.
+
+**Key finding:** The Mellers challenge is resolved by distinguishing two mechanisms. The belief restatement that emerged across nine sessions ("skin-in-the-game markets beat votes when…" + six scope conditions) is NOT the right restructuring. The right restructuring is the mechanism distinction: the claim that skin-in-the-game is epistemically necessary only holds for contexts requiring information acquisition and strategic revelation (Mechanism B). For contexts requiring only synthesis of available information (Mechanism A), calibrated expert polls are competitive.
+
+**Secondary finding:** CFTC ANPRM (40 questions, deadline April 30) contains NO questions about futarchy governance markets, DAOs, or corporate decision applications. Five major law firms analyzed the ANPRM and none mentioned the governance use case. Without a comment filing, futarchy governance markets will receive default treatment under the gaming classification track. The comment window closes April 30 — concrete advocacy opportunity.
+
+**Pattern update:** The Belief #1 narrowing pattern (Belief #1 refined in every session) reaches its resolution point: the belief doesn't need more scope conditions, it needs a mechanism restatement. The operational scope conditions (market cap threshold, exogenous metrics, on-chain inputs, etc.) are all empirical consequences of Mechanism B operating imperfectly in practice. The theoretical claim is the mechanism distinction.
+
+**Confidence shift:**
+- Belief #1 (markets beat votes): **CLARIFIED — not narrowed.** First session where the shift is clarity rather than restriction. The belief survives the Mellers challenge. Mechanism B (information acquisition and strategic revelation) is the correct theoretical grounding. Mechanism A (calibration selection) is a complementary but replicable function.
+- Belief #6 (regulatory defensibility through decentralization): **NEW VULNERABILITY EXPOSED.** The CFTC ANPRM's silence on futarchy governance markets means the gaming classification track applies by default. No advocate is currently distinguishing governance markets from sports prediction in the regulatory conversation. This is both a risk and an advocacy window.
+
+**Sources archived this session:** 3 (Atanasov/Mellers two-mechanism synthesis, Federal Reserve Kalshi CPI accuracy study, CFTC ANPRM 40-question detailed breakdown for futarchy comment opportunity)
+
+Note: Tweet feeds empty for ninth consecutive session. Web access remained good; academic papers (Atanasov 2017/2024, Mellers 2015/2024), Federal Reserve research, and law firm analyses all accessible. CoinGecko and DEX screeners still 403.
+
+**Cross-session pattern (now 9 sessions):** The Belief #1 narrowing pattern (1 restriction per session for 8 sessions) reached a resolution point this session. Rather than a ninth scope condition, the finding was architectural: the Mellers challenge forced the belief to clarify its MECHANISM rather than add more scope conditions. This is qualitatively different from previous sessions' narrowings — it's a restructuring, not a restriction. The belief is now ready for formal claim extraction: not as a list of conditions, but as a claim about which mechanism of skin-in-the-game markets is epistemically necessary (Mechanism B) and which is replicable by alternatives (Mechanism A).
