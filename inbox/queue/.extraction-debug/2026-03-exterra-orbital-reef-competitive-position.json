@@ -1,0 +1,36 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "commercial-station-market-stratified-by-development-phase-march-2026.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    },
+    {
+      "filename": "orbital-reef-phase-2-dependency-creates-existential-fragility.md",
+      "issues": [
+        "missing_attribution_extractor",
+        "opsec_internal_deal_terms"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 2,
+    "kept": 0,
+    "fixed": 4,
+    "rejected": 2,
+    "fixes_applied": [
+      "commercial-station-market-stratified-by-development-phase-march-2026.md:set_created:2026-03-22",
+      "commercial-station-market-stratified-by-development-phase-march-2026.md:stripped_wiki_link:commercial space stations are the next infrastructure bet as",
+      "orbital-reef-phase-2-dependency-creates-existential-fragility.md:set_created:2026-03-22",
+      "orbital-reef-phase-2-dependency-creates-existential-fragility.md:stripped_wiki_link:commercial space stations are the next infrastructure bet as"
+    ],
+    "rejections": [
+      "commercial-station-market-stratified-by-development-phase-march-2026.md:missing_attribution_extractor",
+      "orbital-reef-phase-2-dependency-creates-existential-fragility.md:missing_attribution_extractor",
+      "orbital-reef-phase-2-dependency-creates-existential-fragility.md:opsec_internal_deal_terms"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-22"
+}

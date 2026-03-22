@@ -46,6 +46,12 @@ Starlab completed Commercial Critical Design Review (CCDR) with NASA in February
 
 NASA awarded Axiom Mission 5 and Vast's first PAM in February 2026, demonstrating active government demand for commercial station services even before stations are operational. Vast's PAM award before Haven-1 launches shows NASA creating operational experience and revenue streams that reduce commercial station development risk.
 
+### Additional Evidence (extend)
+*Source: [[2026-03-exterra-orbital-reef-competitive-position]] | Added: 2026-03-22*
+
+As of March 2026, the four-player race has stratified into three distinct tiers by development phase: Axiom/Vast (manufacturing hardware), Starlab (design-to-manufacturing transition), and Orbital Reef (late design/SDR completion). The execution gap between tiers is 2-3 milestone phases, with Orbital Reef facing existential dependency on frozen Phase 2 CLD funding to bridge the capital-intensive transition to manufacturing.
+
+
 
 
 

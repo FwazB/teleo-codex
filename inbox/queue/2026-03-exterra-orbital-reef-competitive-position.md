@@ -7,9 +7,13 @@ date: 2026-03-01
 domain: space-development
 secondary_domains: []
 format: thread
-status: unprocessed
+status: enrichment
 priority: medium
 tags: [orbital-reef, blue-origin, sierra-space, commercial-station, competitive-position, NASA-CLD, manufacturing-readiness]
+processed_by: astra
+processed_date: 2026-03-22
+enrichments_applied: ["commercial space stations are the next infrastructure bet as ISS retirement creates a void that 4 companies are racing to fill by 2030.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -52,3 +56,14 @@ tags: [orbital-reef, blue-origin, sierra-space, commercial-station, competitive-
 PRIMARY CONNECTION: single-player-dependency-is-greatest-near-term-fragility (Orbital Reef as the fragile second player whose failure would concentrate the market further)
 WHY ARCHIVED: Best available competitive landscape assessment for commercial station market tiering — useful for extracting market structure claims
 EXTRACTION HINT: The three-tier stratification (manufacturing / design-to-mfg / late design) is the extractable claim — it's specific enough to disagree with and evidenced by milestone comparisons
+
+
+## Key Facts
+- Orbital Reef received $172M total Phase 1 NASA CLD funding (Blue Origin + Sierra Space combined)
+- Starlab received $217.5M total Phase 1 NASA CLD funding plus $40B financing facility
+- Axiom Space received ~$80M Phase 1 NASA CLD funding plus $2.55B private capital as of February 2026
+- Orbital Reef completed System Definition Review in June 2025
+- Starlab completed Commercial Critical Design Review in 2025
+- Axiom Space passed Manufacturing Readiness Review in 2021
+- Blue Origin and Sierra Space partnership tension became public via CNBC in September 2023
+- Sierra Space planning 2026 LIFE habitat pathfinder launch
