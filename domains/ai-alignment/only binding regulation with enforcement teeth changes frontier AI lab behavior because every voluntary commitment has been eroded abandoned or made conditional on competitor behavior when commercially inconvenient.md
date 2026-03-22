@@ -38,20 +38,20 @@ This pattern confirms [[voluntary safety pledges cannot survive competitive pres
 
 
 ### Additional Evidence (confirm)
-*Source: [[2026-03-18-cfr-how-2026-decides-ai-future-governance]] | Added: 2026-03-18*
+*Source: 2026-03-18-cfr-how-2026-decides-ai-future-governance | Added: 2026-03-18*
 
 The EU AI Act's enforcement mechanisms (penalties up to €35 million or 7% of global turnover) and US state-level rules taking effect across 2026 represent the shift from voluntary commitments to binding regulation. The article frames 2026 as the year regulatory frameworks collide with actual deployment at scale, confirming that enforcement, not voluntary pledges, is the governance mechanism with teeth.
 
 
 ### Additional Evidence (confirm)
-*Source: [[2024-12-00-uuk-mitigations-gpai-systemic-risks-76-experts]] | Added: 2026-03-19*
+*Source: 2024-12-00-uuk-mitigations-gpai-systemic-risks-76-experts | Added: 2026-03-19*
 
 Third-party pre-deployment audits are the top expert consensus priority (>60% agreement across AI safety, CBRN, critical infrastructure, democratic processes, and discrimination domains), yet no major lab implements them. This is the strongest available evidence that voluntary commitments cannot deliver what safety requires—the entire expert community agrees on the priority, and it still doesn't happen.
 
 ---
 
 ### Additional Evidence (confirm)
-*Source: [[2026-03-21-aisi-control-research-program-synthesis]] | Added: 2026-03-21*
+*Source: 2026-03-21-aisi-control-research-program-synthesis | Added: 2026-03-21*
 
 Despite UK AISI building comprehensive control evaluation infrastructure (RepliBench, control monitoring frameworks, sandbagging detection, cyber attack scenarios), there is no evidence of regulatory adoption into EU AI Act Article 55 or other mandatory compliance frameworks. The research exists but governance does not pull it into enforceable standards, confirming that technical capability without binding requirements does not change deployment behavior.
 

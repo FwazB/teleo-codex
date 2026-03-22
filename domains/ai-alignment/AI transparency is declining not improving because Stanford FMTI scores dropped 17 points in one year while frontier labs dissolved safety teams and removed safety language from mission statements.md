@@ -49,14 +49,14 @@ Stanford FMTI 2024→2025 data: mean transparency score declined 17 points. Meta
 
 
 ### Additional Evidence (extend)
-*Source: [[2026-03-20-bench2cop-benchmarks-insufficient-compliance]] | Added: 2026-03-20*
+*Source: 2026-03-20-bench2cop-benchmarks-insufficient-compliance | Added: 2026-03-20*
 
 The Bench-2-CoP analysis reveals that even when labs do conduct evaluations, the benchmark infrastructure itself is architecturally incapable of measuring loss-of-control risks. This compounds the transparency decline: labs are not just hiding information, they're using evaluation tools that cannot detect the most critical failure modes even if applied honestly.
 
 ---
 
 ### Additional Evidence (extend)
-*Source: [[2026-03-21-metr-evaluation-landscape-2026]] | Added: 2026-03-21*
+*Source: 2026-03-21-metr-evaluation-landscape-2026 | Added: 2026-03-21*
 
 METR's pre-deployment sabotage risk reviews (March 2026: Claude Opus 4.6; October 2025: Anthropic Summer 2025 Pilot; November 2025: GPT-5.1-Codex-Max; August 2025: GPT-5; June 2025: DeepSeek/Qwen; April 2025: o3/o4-mini) represent the most operationally deployed AI evaluation infrastructure outside academic research, but these reviews remain voluntary and are not incorporated into mandatory compliance requirements by any regulatory body (EU AI Office, NIST). The institutional structure exists but lacks binding enforcement.
 
