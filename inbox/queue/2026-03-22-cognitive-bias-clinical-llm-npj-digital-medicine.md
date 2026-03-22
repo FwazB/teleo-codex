@@ -7,9 +7,13 @@ date: 2025-01-01
 domain: health
 secondary_domains: [ai-alignment]
 format: research paper
-status: unprocessed
+status: enrichment
 priority: medium
 tags: [cognitive-bias, llm, clinical-ai, anchoring-bias, framing-bias, automation-bias, confirmation-bias, npj-digital-medicine]
+processed_by: vida
+processed_date: 2026-03-22
+enrichments_applied: ["human-in-the-loop clinical AI degrades to worse-than-AI-alone because physicians both de-skill from reliance and introduce errors when overriding correct outputs.md", "medical LLM benchmark performance does not translate to clinical impact because physicians with and without AI access achieve similar diagnostic accuracy in randomized trials.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -60,3 +64,12 @@ Published in npj Digital Medicine (2025, PMC12246145). The paper provides a taxo
 PRIMARY CONNECTION: "clinical AI augments physicians but creates novel safety risks requiring centaur design" (Belief 5)
 WHY ARCHIVED: Provides cognitive mechanism explanation for why "reinforcement" is dangerous — LLM anchoring + confirmation bias means OE reinforces the physician's initial (potentially biased) frame, not the correct frame
 EXTRACTION HINT: The amplification framing is the key claim to extract: LLMs don't just replicate human cognitive biases, they may amplify them by confirming anchored/framed clinical assessments without the contextual resistance of experienced clinicians.
+
+
+## Key Facts
+- npj Digital Medicine published a cognitive bias taxonomy for clinical LLMs in 2025 (PMC12246145)
+- A second npj Digital Medicine paper on mitigation frameworks was published in 2024 (PMC11494053)
+- GPT-4 study found incorrect initial diagnoses consistently influenced later reasoning until multi-agent setup challenged the anchor
+- GPT-4 diagnostic accuracy declined when cases were reframed with disruptive behaviors or irrelevant details
+- NCT06963957 RCT (medRxiv August 2025) confirmed automation bias in clinical settings
+- NCT07328815 is a registered trial testing behavioral nudges to reduce automation bias

@@ -30,6 +30,12 @@ OpenEvidence achieved 100% USMLE score (first AI in history) and is now deployed
 
 OpenEvidence's medRxiv preprint (November 2025) showed 24% accuracy for relevant answers on complex open-ended clinical scenarios, despite achieving 100% on USMLE-type multiple choice questions. This 76-percentage-point gap between benchmark performance and open-ended clinical scenarios confirms that structured test performance does not predict real-world clinical utility.
 
+### Additional Evidence (extend)
+*Source: [[2026-03-22-cognitive-bias-clinical-llm-npj-digital-medicine]] | Added: 2026-03-22*
+
+The cognitive bias taxonomy explains one mechanism for the benchmark-to-practice gap: LLMs may perform well on isolated diagnostic tasks but amplify cognitive biases in real clinical workflows where anchoring, framing, and confirmation bias interact with physician decision-making. The framing bias finding (GPT-4 accuracy declining with 'disruptive behaviors or other salient but irrelevant details') suggests that real-world clinical contexts introduce noise that benchmarks don't capture.
+
+
 
 Relevant Notes:
 - [[human-in-the-loop clinical AI degrades to worse-than-AI-alone because physicians both de-skill from reliance and introduce errors when overriding correct outputs]] -- Stanford/Harvard study shows physician overrides degrade AI performance from 90% to 68%

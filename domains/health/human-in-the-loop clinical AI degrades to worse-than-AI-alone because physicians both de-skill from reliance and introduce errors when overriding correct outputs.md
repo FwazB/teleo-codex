@@ -33,6 +33,12 @@ OpenEvidence's 1M daily consultations (30M+/month) with 44% of physicians expres
 
 ---
 
+### Additional Evidence (extend)
+*Source: [[2026-03-22-cognitive-bias-clinical-llm-npj-digital-medicine]] | Added: 2026-03-22*
+
+The npj Digital Medicine cognitive bias taxonomy provides the mechanism for WHY human-in-the-loop degrades: LLM anchoring + confirmation bias creates a reinforcement loop where physicians' initial (potentially biased) frames are confirmed by AI rather than challenged. The GPT-4 study showing 'incorrect initial diagnoses consistently influenced later reasoning' explains the cognitive architecture behind the degradation—it's not just de-skilling, it's active amplification of human cognitive errors through AI confirmation.
+
+
 Relevant Notes:
 - [[centaur team performance depends on role complementarity not mere human-AI combination]] -- the chess centaur model does NOT generalize to clinical medicine where physician overrides degrade AI performance
 - [[medical LLM benchmark performance does not translate to clinical impact because physicians with and without AI access achieve similar diagnostic accuracy in randomized trials]] -- the multi-hospital RCT found similar diagnostic accuracy with/without AI; the Stanford/Harvard study found AI alone dramatically superior
