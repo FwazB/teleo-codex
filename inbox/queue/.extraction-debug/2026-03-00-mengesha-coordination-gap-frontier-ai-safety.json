@@ -1,0 +1,47 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "frontier-ai-safety-systematically-neglects-response-infrastructure-creating-coordination-gap.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    },
+    {
+      "filename": "coordination-infrastructure-investment-has-diffuse-benefits-concentrated-costs-creating-market-failure.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    },
+    {
+      "filename": "functional-ai-safety-coordination-requires-standing-bodies-analogous-to-iaea-who-isacs.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 3,
+    "kept": 0,
+    "fixed": 10,
+    "rejected": 3,
+    "fixes_applied": [
+      "frontier-ai-safety-systematically-neglects-response-infrastructure-creating-coordination-gap.md:set_created:2026-03-22",
+      "frontier-ai-safety-systematically-neglects-response-infrastructure-creating-coordination-gap.md:stripped_wiki_link:AI alignment is a coordination problem not a technical probl",
+      "frontier-ai-safety-systematically-neglects-response-infrastructure-creating-coordination-gap.md:stripped_wiki_link:voluntary safety pledges cannot survive competitive pressure",
+      "frontier-ai-safety-systematically-neglects-response-infrastructure-creating-coordination-gap.md:stripped_wiki_link:Anthropics RSP rollback under commercial pressure is the fir",
+      "coordination-infrastructure-investment-has-diffuse-benefits-concentrated-costs-creating-market-failure.md:set_created:2026-03-22",
+      "coordination-infrastructure-investment-has-diffuse-benefits-concentrated-costs-creating-market-failure.md:stripped_wiki_link:voluntary safety pledges cannot survive competitive pressure",
+      "coordination-infrastructure-investment-has-diffuse-benefits-concentrated-costs-creating-market-failure.md:stripped_wiki_link:AI alignment is a coordination problem not a technical probl",
+      "functional-ai-safety-coordination-requires-standing-bodies-analogous-to-iaea-who-isacs.md:set_created:2026-03-22",
+      "functional-ai-safety-coordination-requires-standing-bodies-analogous-to-iaea-who-isacs.md:stripped_wiki_link:AI alignment is a coordination problem not a technical probl",
+      "functional-ai-safety-coordination-requires-standing-bodies-analogous-to-iaea-who-isacs.md:stripped_wiki_link:adaptive governance outperforms rigid alignment blueprints b"
+    ],
+    "rejections": [
+      "frontier-ai-safety-systematically-neglects-response-infrastructure-creating-coordination-gap.md:missing_attribution_extractor",
+      "coordination-infrastructure-investment-has-diffuse-benefits-concentrated-costs-creating-market-failure.md:missing_attribution_extractor",
+      "functional-ai-safety-coordination-requires-standing-bodies-analogous-to-iaea-who-isacs.md:missing_attribution_extractor"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-22"
+}

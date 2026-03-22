@@ -7,9 +7,13 @@ date: 2026-03-00
 domain: ai-alignment
 secondary_domains: []
 format: paper
-status: unprocessed
+status: enrichment
 priority: high
 tags: [coordination-gap, institutional-readiness, frontier-AI-safety, precommitment, incident-response, coordination-failure, nuclear-analogies, pandemic-preparedness, B2-confirms]
+processed_by: theseus
+processed_date: 2026-03-22
+enrichments_applied: ["AI alignment is a coordination problem not a technical problem.md", "voluntary safety pledges cannot survive competitive pressure because unilateral commitments are structurally punished when competitors advance without equivalent constraints.md", "Anthropics RSP rollback under commercial pressure is the first empirical confirmation that binding safety commitments cannot survive the competitive dynamics of frontier AI development.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -62,3 +66,10 @@ This paper identifies a systematic weakness in current frontier AI safety approa
 PRIMARY CONNECTION: domains/ai-alignment/alignment-reframed-as-coordination-problem.md
 WHY ARCHIVED: Identifies a fifth layer of governance inadequacy (response gap) distinct from the four layers established in sessions 7-10; also provides concrete design analogies from nuclear safety and pandemic preparedness
 EXTRACTION HINT: Claim about the structural market failure of voluntary response infrastructure is the highest KB value — the mechanism (diffuse benefits, concentrated costs) is what makes voluntary coordination insufficient
+
+
+## Key Facts
+- Paper published March 2026 on arxiv.org/abs/2603.10015
+- Author is Isaak Mengesha, subjects cs.CY (Computers and Society) and General Economics
+- Paper draws analogies from three domains: nuclear safety (IAEA, NPT), pandemic preparedness (WHO, IHR), critical infrastructure (ISACs)
+- Proposes three mechanism types: precommitment frameworks, shared incident protocols, standing coordination venues
