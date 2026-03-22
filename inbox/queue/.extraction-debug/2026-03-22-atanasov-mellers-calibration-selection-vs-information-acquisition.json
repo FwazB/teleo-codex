@@ -1,0 +1,25 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "prediction-market-epistemic-mechanisms-separate-into-calibration-selection-and-information-acquisition.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 1,
+    "kept": 0,
+    "fixed": 2,
+    "rejected": 1,
+    "fixes_applied": [
+      "prediction-market-epistemic-mechanisms-separate-into-calibration-selection-and-information-acquisition.md:set_created:2026-03-22",
+      "prediction-market-epistemic-mechanisms-separate-into-calibration-selection-and-information-acquisition.md:stripped_wiki_link:speculative markets aggregate information more accurately th"
+    ],
+    "rejections": [
+      "prediction-market-epistemic-mechanisms-separate-into-calibration-selection-and-information-acquisition.md:missing_attribution_extractor"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-22"
+}

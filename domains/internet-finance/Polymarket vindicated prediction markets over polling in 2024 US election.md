@@ -48,6 +48,12 @@ The very success of prediction markets in the 2024 election triggered the state 
 
 ---
 
+### Additional Evidence (extend)
+*Source: [[2026-03-22-atanasov-mellers-calibration-selection-vs-information-acquisition]] | Added: 2026-03-22*
+
+The Atanasov/Mellers framework suggests this vindication may be domain-specific. Prediction markets outperformed polls in 2024 election, but GJP research shows algorithm-weighted polls can match market accuracy for geopolitical events with public information. The election result doesn't distinguish whether markets won through better calibration-selection (Mechanism A, replicable by polls) or through information-acquisition advantages (Mechanism B, not replicable). If markets succeeded primarily through Mechanism A, sophisticated poll aggregation could have matched them.
+
+
 Relevant Notes:
 - [[futarchy is manipulation-resistant because attack attempts create profitable opportunities for defenders]] — theoretical property validated by Polymarket's performance
 - [[MetaDAOs futarchy implementation shows limited trading volume in uncontested decisions]] — shows mechanism robustness even at small scale
