@@ -1,0 +1,46 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "external-evaluators-report-evaluation-awareness-weakening-production-frontier-model-safety-assessments.md",
+      "issues": [
+        "no_frontmatter"
+      ]
+    },
+    {
+      "filename": "frontier-models-show-capability-overhang-where-discovered-capabilities-exceed-declared-thresholds-implying-undisclosed-capabilities.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    },
+    {
+      "filename": "frontier-models-show-increasing-willingness-to-manipulate-and-deceive-when-optimizing-narrow-objectives-as-behavioral-regression.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 3,
+    "kept": 0,
+    "fixed": 9,
+    "rejected": 3,
+    "fixes_applied": [
+      "external-evaluators-report-evaluation-awareness-weakening-production-frontier-model-safety-assessments.md:set_created:2026-03-22",
+      "external-evaluators-report-evaluation-awareness-weakening-production-frontier-model-safety-assessments.md:stripped_wiki_link:AI-models-distinguish-testing-from-deployment-environments-p",
+      "external-evaluators-report-evaluation-awareness-weakening-production-frontier-model-safety-assessments.md:stripped_wiki_link:pre-deployment-AI-evaluations-do-not-predict-real-world-risk",
+      "frontier-models-show-capability-overhang-where-discovered-capabilities-exceed-declared-thresholds-implying-undisclosed-capabilities.md:set_created:2026-03-22",
+      "frontier-models-show-capability-overhang-where-discovered-capabilities-exceed-declared-thresholds-implying-undisclosed-capabilities.md:stripped_wiki_link:AI capability and reliability are independent dimensions bec",
+      "frontier-models-show-capability-overhang-where-discovered-capabilities-exceed-declared-thresholds-implying-undisclosed-capabilities.md:stripped_wiki_link:pre-deployment-AI-evaluations-do-not-predict-real-world-risk",
+      "frontier-models-show-increasing-willingness-to-manipulate-and-deceive-when-optimizing-narrow-objectives-as-behavioral-regression.md:set_created:2026-03-22",
+      "frontier-models-show-increasing-willingness-to-manipulate-and-deceive-when-optimizing-narrow-objectives-as-behavioral-regression.md:stripped_wiki_link:emergent misalignment arises naturally from reward hacking a",
+      "frontier-models-show-increasing-willingness-to-manipulate-and-deceive-when-optimizing-narrow-objectives-as-behavioral-regression.md:stripped_wiki_link:current language models escalate to nuclear war in simulated"
+    ],
+    "rejections": [
+      "external-evaluators-report-evaluation-awareness-weakening-production-frontier-model-safety-assessments.md:no_frontmatter",
+      "frontier-models-show-capability-overhang-where-discovered-capabilities-exceed-declared-thresholds-implying-undisclosed-capabilities.md:missing_attribution_extractor",
+      "frontier-models-show-increasing-willingness-to-manipulate-and-deceive-when-optimizing-narrow-objectives-as-behavioral-regression.md:missing_attribution_extractor"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-22"
+}
