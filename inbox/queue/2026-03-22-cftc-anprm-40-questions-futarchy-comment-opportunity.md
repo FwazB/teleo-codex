@@ -7,9 +7,13 @@ date: 2026-03-22
 domain: internet-finance
 secondary_domains: []
 format: article
-status: unprocessed
+status: enrichment
 priority: high
 tags: [cftc, anprm, prediction-markets, regulation, futarchy, governance-markets, comment-period, advocacy, RIN-3038-AF65]
+processed_by: rio
+processed_date: 2026-03-22
+enrichments_applied: ["futarchy-governed entities are structurally not securities because prediction market participation replaces the concentrated promoter effort that the Howey test requires.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -103,3 +107,12 @@ The full 40-question structure was reconstructed from these law firm analyses (t
 PRIMARY CONNECTION: [[futarchy-governed entities are structurally not securities because prediction market participation replaces the concentrated promoter effort that the Howey test requires]]
 WHY ARCHIVED: Specific regulatory advocacy opportunity (April 30 comment deadline) with concrete question-by-question entry points for futarchy distinction argument; fills gap in WilmerHale archive's question-level detail
 EXTRACTION HINT: Two claims to extract: (1) the ANPRM silence / default risk observation, (2) the specific economic-purpose-test and gaming-distinction arguments available to futarchy governance markets. Time-sensitive — comment deadline April 30, 2026.
+
+
+## Key Facts
+- CFTC ANPRM RIN 3038-AF65 contains 40 questions across six categories
+- Comment deadline for CFTC ANPRM is approximately April 30, 2026
+- Five major law firms (Norton Rose Fulbright, Morrison Foerster, WilmerHale, Crowell & Moring, Morgan Lewis) analyzed the ANPRM
+- ANPRM includes only one explicit crypto/DeFi question: 'Are there any considerations specific to blockchain-based prediction markets?'
+- ANPRM Questions 13-22 address public interest determinations including potential revival of economic purpose test
+- ANPRM Questions 29-32 address inside information and scenarios where single individuals or small groups can control outcomes
