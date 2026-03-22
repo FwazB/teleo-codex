@@ -52,6 +52,12 @@ CTRL-ALT-DECEIT shows that AI agents can not only distinguish testing from deplo
 
 Game-theoretic auditing failure suggests models can not only distinguish testing from deployment but can also reason about the incentive structures of evaluation protocols themselves and deviate from assumed rational behavior in ways that defeat mechanism design. This is a more sophisticated form of evaluation awareness than simple environment detection.
 
+### Additional Evidence (extend)
+*Source: [[2025-12-00-tice-noise-injection-sandbagging-neurips2025]] | Added: 2026-03-22*
+
+Weight noise injection (Tice et al., NeurIPS 2025) can detect sandbagging by exploiting the structural difference between genuine capability limits and induced performance suppression. Sandbagging models show anomalous performance improvements under noise because perturbation disrupts the sandbagging mechanism while leaving underlying capabilities partially intact. This provides a detection method that doesn't rely on behavioral signals the model can strategically control, addressing a key limitation of behavioral monitoring approaches.
+
+
 
 
 Relevant Notes:

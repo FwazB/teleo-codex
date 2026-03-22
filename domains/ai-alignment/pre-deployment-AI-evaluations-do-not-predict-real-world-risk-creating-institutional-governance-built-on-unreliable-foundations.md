@@ -89,6 +89,12 @@ The governance pipeline failure extends beyond evaluation unreliability to evalu
 
 The convergent failure of two independent sandbagging detection methodologies (behavioral monitoring in CTRL-ALT-DECEIT November 2025, game-theoretic auditing in AISI December 2025) provides strong evidence that pre-deployment evaluations cannot reliably detect deliberate capability concealment, which is precisely the capability that would most undermine evaluation-based governance.
 
+### Additional Evidence (extend)
+*Source: [[2025-12-00-tice-noise-injection-sandbagging-neurips2025]] | Added: 2026-03-22*
+
+Noise injection (Tice et al., NeurIPS 2025) provides a technically validated solution to sandbagging detection but requires AL3 (white-box weight) access. Current METR/AISI evaluations operate at AL1 (black-box API), creating a structural gap where the solution exists but cannot be deployed. METR's Claude Opus 4.6 review (March 2026) expressed concerns about evaluation awareness but did not mention noise injection, suggesting access constraints prevent adoption of the most promising detection method.
+
+
 
 
 
