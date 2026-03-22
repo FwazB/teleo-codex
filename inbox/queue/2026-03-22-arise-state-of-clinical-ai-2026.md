@@ -7,9 +7,13 @@ date: 2026-01-01
 domain: health
 secondary_domains: [ai-alignment]
 format: report
-status: unprocessed
+status: enrichment
 priority: high
 tags: [clinical-ai, state-of-ai, stanford, harvard, arise, openevidence, safety-paradox, outcomes-evidence, real-world-performance]
+processed_by: vida
+processed_date: 2026-03-22
+enrichments_applied: ["medical LLM benchmark performance does not translate to clinical impact because physicians with and without AI access achieve similar diagnostic accuracy in randomized trials.md", "OpenEvidence became the fastest-adopted clinical technology in history reaching 40 percent of US physicians daily within two years.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -56,3 +60,13 @@ Additional coverage: Stanford Department of Medicine news release, BABL AI, Harv
 PRIMARY CONNECTION: "medical LLM benchmarks don't translate to clinical impact" (existing KB claim)
 WHY ARCHIVED: Provides the first systematic framework for understanding clinical AI real-world performance gaps, introduces the "safety paradox" framing for consumer AI workaround behavior
 EXTRACTION HINT: The "safety paradox" is a novel mechanism claim — extract it separately from the benchmark-gap finding. Both have evidence (OE adoption behavior, real-world performance breakdown) and are specific enough to be arguable.
+
+
+## Key Facts
+- ARISE Network is a Stanford-Harvard research collaboration
+- State of Clinical AI Report 2026 was released in January 2026
+- Report authors: Peter Brodeur MD, Ethan Goh MD, Adam Rodman MD, Jonathan Chen MD PhD
+- Report explicitly names OpenEvidence as case study of consumer-facing medical AI
+- Report calls for 'evaluation frameworks that focus on outcomes rather than engagement alone'
+- Harvard Science Review called the report 'Beyond the Hype: The First Real Audit of Clinical AI' in February 2026
+- Report received coverage from Stanford Department of Medicine, BABL AI, Harvard Science Review, and Stanford HAI

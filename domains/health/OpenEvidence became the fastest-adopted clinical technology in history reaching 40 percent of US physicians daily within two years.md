@@ -36,6 +36,12 @@ OpenEvidence reached 1 million clinical consultations in a single 24-hour period
 
 OpenEvidence reached 30M+ monthly consultations by March 2026, including a historic milestone of 1 million consultations in a single day on March 10, 2026. The company projects 'more than 100 million Americans will be treated by a clinician using OpenEvidence this year.' This represents continued exponential growth from the 18M monthly consultations reported in December 2025.
 
+### Additional Evidence (challenge)
+*Source: [[2026-03-22-arise-state-of-clinical-ai-2026]] | Added: 2026-03-22*
+
+ARISE report reframes OpenEvidence adoption as shadow-IT workaround behavior rather than validation of clinical value. Clinicians use OE to 'bypass slow internal IT systems' because institutional tools are too slow for clinical workflows. This suggests rapid adoption reflects institutional system failure, not OE's clinical superiority.
+
+
 
 Relevant Notes:
 - [[centaur team performance depends on role complementarity not mere human-AI combination]] -- OpenEvidence is the clinical centaur: AI provides evidence synthesis, physician provides judgment
