@@ -1,0 +1,36 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "commercial-station-developers-require-phase-2-anchor-funding-to-bridge-design-to-manufacturing-gap.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    },
+    {
+      "filename": "defense-revenue-cross-subsidy-creates-commercial-station-resilience-independent-of-nasa-timing.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 2,
+    "kept": 0,
+    "fixed": 6,
+    "rejected": 2,
+    "fixes_applied": [
+      "commercial-station-developers-require-phase-2-anchor-funding-to-bridge-design-to-manufacturing-gap.md:set_created:2026-03-22",
+      "commercial-station-developers-require-phase-2-anchor-funding-to-bridge-design-to-manufacturing-gap.md:stripped_wiki_link:commercial space stations are the next infrastructure bet as",
+      "commercial-station-developers-require-phase-2-anchor-funding-to-bridge-design-to-manufacturing-gap.md:stripped_wiki_link:governments are transitioning from space system builders to ",
+      "defense-revenue-cross-subsidy-creates-commercial-station-resilience-independent-of-nasa-timing.md:set_created:2026-03-22",
+      "defense-revenue-cross-subsidy-creates-commercial-station-resilience-independent-of-nasa-timing.md:stripped_wiki_link:commercial space stations are the next infrastructure bet as",
+      "defense-revenue-cross-subsidy-creates-commercial-station-resilience-independent-of-nasa-timing.md:stripped_wiki_link:defense spending is the new catalyst for space investment wi"
+    ],
+    "rejections": [
+      "commercial-station-developers-require-phase-2-anchor-funding-to-bridge-design-to-manufacturing-gap.md:missing_attribution_extractor",
+      "defense-revenue-cross-subsidy-creates-commercial-station-resilience-independent-of-nasa-timing.md:missing_attribution_extractor"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-22"
+}

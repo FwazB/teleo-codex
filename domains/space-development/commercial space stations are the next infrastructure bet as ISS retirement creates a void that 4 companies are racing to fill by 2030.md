@@ -46,6 +46,12 @@ Starlab completed Commercial Critical Design Review (CCDR) with NASA in February
 
 NASA awarded Axiom Mission 5 and Vast's first PAM in February 2026, demonstrating active government demand for commercial station services even before stations are operational. Vast's PAM award before Haven-1 launches shows NASA creating operational experience and revenue streams that reduce commercial station development risk.
 
+### Additional Evidence (extend)
+*Source: [[2026-03-22-voyager-technologies-q4-fy2025-starlab-financials]] | Added: 2026-03-22*
+
+Voyager Technologies completed Starlab's commercial Critical Design Review (CCDR) in 2025, marking 31 total milestones completed with $183.2M NASA cash received inception-to-date. The company maintains $704.7M liquidity (+15% sequential) specifically to bridge the design-to-manufacturing transition, demonstrating that commercial station developers are actively progressing through development gates with substantial capital reserves.
+
+
 
 
 
