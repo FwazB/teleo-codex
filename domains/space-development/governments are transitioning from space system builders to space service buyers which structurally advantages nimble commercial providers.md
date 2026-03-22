@@ -38,6 +38,12 @@ U.S. DOE Isotope Program signed contract for 3 liters of lunar He-3 by April 202
 
 ---
 
+### Additional Evidence (confirm)
+*Source: [[2026-02-12-nasa-vast-axiom-pam5-pam6-iss]] | Added: 2026-03-22*
+
+NASA's PAM program structure has NASA purchasing crew consumables, cargo delivery, and storage from commercial providers (Vast, Axiom), while NASA sells cold sample return capability back to them. This bidirectional service exchange demonstrates government operating as customer rather than prime contractor.
+
+
 Relevant Notes:
 - [[good management causes disruption because rational resource allocation systematically favors sustaining innovation over disruptive opportunities]] — legacy primes rationally optimize for existing procurement relationships while commercial-first competitors redefine the game
 - [[proxy inertia is the most reliable predictor of incumbent failure because current profitability rationally discourages pursuit of viable futures]] — cost-plus profitability prevents legacy primes from adopting commercial-speed innovation

@@ -41,6 +41,12 @@ Haven-1, the first privately-funded commercial station attempt, has slipped 6 mo
 
 Starlab completed Commercial Critical Design Review (CCDR) with NASA in February 2026, transitioning from design to full-scale development. This is the first commercial station program to reach CCDR milestone. Timeline: CDR expected late 2026, hardware fabrication 2026-2027, integration 2027-2028, single-flight Starship launch in 2028. The 2028 launch gives Starlab a 3-year operational window before ISS deorbits in 2031. Partnership consortium includes Voyager (prime, NYSE:VOYG), Airbus (inflatable habitat), Mitsubishi, MDA Space (robotics), Palantir (operations/data), Northrop Grumman (integration). Station designed for 12 simultaneous researchers. Development costs projected at $2.8-3.3B total, with $217.5M NASA Phase 1 funding and $15M Texas Space Commission funding. Critical constraint: NASA Phase 2 funding frozen as of January 28, 2026, creating funding gap of potentially $500M-$750M that private consortium must fill.
 
+### Additional Evidence (extend)
+*Source: [[2026-02-12-nasa-vast-axiom-pam5-pam6-iss]] | Added: 2026-03-22*
+
+NASA awarded Axiom Mission 5 and Vast's first PAM in February 2026, demonstrating active government demand for commercial station services even before stations are operational. Vast's PAM award before Haven-1 launches shows NASA creating operational experience and revenue streams that reduce commercial station development risk.
+
+
 
 
 Relevant Notes:

@@ -7,9 +7,13 @@ date: 2026-02-12
 domain: space-development
 secondary_domains: []
 format: thread
-status: unprocessed
+status: enrichment
 priority: high
 tags: [private-astronaut-mission, ISS, Vast, Axiom, NASA-CLD, commercial-station, demand-formation]
+processed_by: astra
+processed_date: 2026-03-22
+enrichments_applied: ["commercial space stations are the next infrastructure bet as ISS retirement creates a void that 4 companies are racing to fill by 2030.md", "governments are transitioning from space system builders to space service buyers which structurally advantages nimble commercial providers.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -50,3 +54,14 @@ Sources: NASASpaceFlight (Feb 26), Daily Galaxy (March), Phys.org (Feb), Aviatio
 PRIMARY CONNECTION: space-governance-must-be-designed-before-settlements-exist (PAMs as governance demand-bridge mechanism) AND the pending claim about government anchor demand
 WHY ARCHIVED: Critical evidence that NASA is actively maintaining multi-party competition via PAM mechanism even during Phase 2 freeze — challenges simple "NASA freeze = market collapse" framing
 EXTRACTION HINT: The anti-monopoly positioning inference is the key claim. Focus on NASA simultaneously awarding first PAM to newcomer and 5th to incumbent — this is deliberate portfolio management.
+
+
+## Key Facts
+- NASA awarded Axiom Mission 5 on February 12, 2026, targeting early 2027
+- NASA awarded Vast's first private astronaut mission on February 12, 2026, targeting summer 2027
+- Vast's PAM will last approximately 14 days
+- Both missions will launch on SpaceX Crew Dragon
+- Vast will purchase crew consumables, cargo delivery, and storage from NASA
+- NASA will purchase cold sample return capability from Vast
+- NASA Administrator Jared Isaacman stated PAMs 'create opportunities for new ideas, companies, and capabilities'
+- Phase 2 CLD was frozen on January 28, 2026, two weeks before these PAM awards
