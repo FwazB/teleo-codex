@@ -7,9 +7,13 @@ date: 2026-03-08
 domain: space-development
 secondary_domains: []
 format: thread
-status: unprocessed
+status: enrichment
 priority: medium
 tags: [commercial-station, Axiom, Vast, Starlab, Orbital-Reef, competitive-analysis, milestones]
+processed_by: astra
+processed_date: 2026-03-22
+enrichments_applied: ["commercial space stations are the next infrastructure bet as ISS retirement creates a void that 4 companies are racing to fill by 2030.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -53,3 +57,16 @@ tags: [commercial-station, Axiom, Vast, Starlab, Orbital-Reef, competitive-analy
 PRIMARY CONNECTION: microgravity-manufacturing-value-case-real-but-unproven (commercial stations as prerequisite infrastructure)
 WHY ARCHIVED: Clean competitive snapshot with milestone data — useful as reference for market structure extraction
 EXTRACTION HINT: The Palantir/Hilton consortium diversification is an interesting detail for downstream market positioning claims (tourism + AI analytics as revenue streams, not just NASA research)
+
+
+## Key Facts
+- ISS retirement scheduled for 2030
+- Axiom Space passed Manufacturing Readiness Review in 2021
+- Axiom Space raised $350M Series C with QIA as co-lead, cumulative $2.55B raised
+- Vast Haven-1 module completed and in testing as of March 2026
+- Starlab completed 28th milestone (CCDR) in March 2026
+- Starlab consortium includes Palantir (data analytics/AI) and Hilton (hospitality design)
+- Starlab designed for single Starship launch when fully outfitted
+- Orbital Reef has completed only SRR and SDR as of March 2026
+- No commercial station has announced a firm launch date as of March 2026
+- Former Axiom CEO Phil McAlister suggested market may support only one commercial station
