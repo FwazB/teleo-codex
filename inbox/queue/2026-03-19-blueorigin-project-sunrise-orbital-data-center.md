@@ -7,11 +7,14 @@ date: 2026-03-19
 domain: space-development
 secondary_domains: [energy, manufacturing]
 format: thread
-status: unprocessed
+status: enrichment
 priority: high
 tags: [blue-origin, orbital-data-center, megaconstellation, new-glenn, launch-economics, AI-infrastructure]
 flagged_for_rio: ["sovereign wealth and capital markets entering orbital compute — Blue Origin pursuing Bezos AWS-in-space thesis"]
 flagged_for_theseus: ["AI compute demand as driver of orbital infrastructure — Project Sunrise is specifically targeting AI training/inference compute relocation to orbit"]
+processed_by: astra
+processed_date: 2026-03-22
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -52,3 +55,11 @@ Blue Origin's target launch cadence: up to 8 New Glenn launches per year.
 PRIMARY CONNECTION: launch-cost-is-the-keystone-variable (Project Sunrise changes the demand-side economics, not just supply-side cost)
 WHY ARCHIVED: Major strategic shift — Blue Origin declaring orbital data center megaconstellation introduces new vertical integration vector that could transform New Glenn's unit economics and Blue Origin's competitive position
 EXTRACTION HINT: Focus on the vertical integration parallel to SpaceX/Starlink AND the AI-demand-as-orbital-driver thesis. Both are genuinely novel KB contributions.
+
+
+## Key Facts
+- Blue Origin filed FCC application for Project Sunrise on March 19, 2026
+- Project Sunrise proposes 51,600 satellites in sun-synchronous orbit at 500-1,800 km altitude
+- Blue Origin's stated New Glenn launch cadence target is 8 launches per year
+- Project Sunrise uses 'TeraWave satellite network' for high-speed optical communications
+- FCC filing frames business case as relocating 'energy and water-intensive compute away from terrestrial data centers'
