@@ -7,9 +7,13 @@ date: 2026-01-02
 domain: health
 secondary_domains: [ai-alignment]
 format: research paper
-status: unprocessed
+status: enrichment
 priority: high
 tags: [clinical-ai-safety, llm-errors, omission-bias, noharm-benchmark, stanford, harvard, clinical-benchmarks, medical-ai]
+processed_by: vida
+processed_date: 2026-03-22
+enrichments_applied: ["human-in-the-loop clinical AI degrades to worse-than-AI-alone because physicians both de-skill from reliance and introduce errors when overriding correct outputs.md", "OpenEvidence became the fastest-adopted clinical technology in history reaching 40 percent of US physicians daily within two years.md", "medical LLM benchmark performance does not translate to clinical impact because physicians with and without AI access achieve similar diagnostic accuracy in randomized trials.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -49,3 +53,15 @@ Related coverage: ppc.land, allhealthtech.com
 PRIMARY CONNECTION: "clinical AI augments physicians but creates novel safety risks requiring centaur design" (Belief 5 supporting claim)
 WHY ARCHIVED: Defines the dominant clinical AI failure mode (omission vs. commission) — directly reframes the risk profile of tools like OpenEvidence
 EXTRACTION HINT: Focus on the 76.6% omission figure and its interaction with OE's "reinforces plans" mechanism. Also extract the benchmark-safety correlation gap (r=0.61) as a second claim challenging USMLE-based safety marketing.
+
+
+## Key Facts
+- NOHARM study tested 31 LLMs on 100 primary care cases from Stanford Health Care
+- Study included 12,747 expert annotations for 4,249 clinical management options
+- Cases drawn from 16,399 real electronic consultations at Stanford Health Care
+- Study published to arxiv December 2025 (2512.01241)
+- Findings reported by Stanford Medicine January 2, 2026
+- Best performers: Gemini 2.5 Flash, LiSA 1.0 at 11.8-14.6 severe errors per 100 cases
+- Worst performers: o4 mini, GPT-4o mini at 39.9-40.1 severe errors per 100 cases
+- Multi-agent approach reduces harm by mean difference 8.0% (95% CI 4.0-12.1%)
+- Best models outperform generalist physicians by mean difference 9.7% (95% CI 7.0-12.5%)

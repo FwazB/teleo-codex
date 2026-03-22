@@ -1,0 +1,36 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "clinical-ai-errors-are-76-percent-omissions-not-commissions-making-oversight-ineffective.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    },
+    {
+      "filename": "medical-benchmark-performance-does-not-predict-clinical-safety-with-only-0-61-correlation-between-usmle-scores-and-harm-rates.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 2,
+    "kept": 0,
+    "fixed": 6,
+    "rejected": 2,
+    "fixes_applied": [
+      "clinical-ai-errors-are-76-percent-omissions-not-commissions-making-oversight-ineffective.md:set_created:2026-03-22",
+      "clinical-ai-errors-are-76-percent-omissions-not-commissions-making-oversight-ineffective.md:stripped_wiki_link:human-in-the-loop clinical AI degrades to worse-than-AI-alon",
+      "clinical-ai-errors-are-76-percent-omissions-not-commissions-making-oversight-ineffective.md:stripped_wiki_link:OpenEvidence became the fastest-adopted clinical technology ",
+      "medical-benchmark-performance-does-not-predict-clinical-safety-with-only-0-61-correlation-between-usmle-scores-and-harm-rates.md:set_created:2026-03-22",
+      "medical-benchmark-performance-does-not-predict-clinical-safety-with-only-0-61-correlation-between-usmle-scores-and-harm-rates.md:stripped_wiki_link:medical LLM benchmark performance does not translate to clin",
+      "medical-benchmark-performance-does-not-predict-clinical-safety-with-only-0-61-correlation-between-usmle-scores-and-harm-rates.md:stripped_wiki_link:healthcare AI regulation needs blank-sheet redesign because "
+    ],
+    "rejections": [
+      "clinical-ai-errors-are-76-percent-omissions-not-commissions-making-oversight-ineffective.md:missing_attribution_extractor",
+      "medical-benchmark-performance-does-not-predict-clinical-safety-with-only-0-61-correlation-between-usmle-scores-and-harm-rates.md:missing_attribution_extractor"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-22"
+}

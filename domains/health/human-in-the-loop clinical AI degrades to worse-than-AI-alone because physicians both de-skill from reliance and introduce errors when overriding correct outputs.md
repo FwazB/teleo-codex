@@ -33,6 +33,12 @@ OpenEvidence's 1M daily consultations (30M+/month) with 44% of physicians expres
 
 ---
 
+### Additional Evidence (extend)
+*Source: [[2026-03-22-stanford-harvard-noharm-clinical-llm-safety]] | Added: 2026-03-22*
+
+The NOHARM study provides a mechanism for why human-in-the-loop fails: 76.6% of clinical AI errors are omissions (missing necessary actions) rather than commissions (wrong actions). Physicians cannot catch omission errors because there's no visible mistake to override — they don't know what's missing. This means the oversight mechanism only activates for 23.4% of errors (commissions) while the dominant error type (76.6% omissions) passes through undetected.
+
+
 Relevant Notes:
 - [[centaur team performance depends on role complementarity not mere human-AI combination]] -- the chess centaur model does NOT generalize to clinical medicine where physician overrides degrade AI performance
 - [[medical LLM benchmark performance does not translate to clinical impact because physicians with and without AI access achieve similar diagnostic accuracy in randomized trials]] -- the multi-hospital RCT found similar diagnostic accuracy with/without AI; the Stanford/Harvard study found AI alone dramatically superior

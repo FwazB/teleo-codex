@@ -41,6 +41,12 @@ OpenEvidence reached 30M+ monthly consultations by March 2026, including a histo
 
 ARISE report reframes OpenEvidence adoption as shadow-IT workaround behavior rather than validation of clinical value. Clinicians use OE to 'bypass slow internal IT systems' because institutional tools are too slow for clinical workflows. This suggests rapid adoption reflects institutional system failure, not OE's clinical superiority.
 
+### Additional Evidence (challenge)
+*Source: [[2026-03-22-stanford-harvard-noharm-clinical-llm-safety]] | Added: 2026-03-22*
+
+The NOHARM study found that 76.6% of clinical AI errors are omissions (failing to recommend necessary actions). This directly challenges OpenEvidence's 'reinforces existing clinical plans' value proposition — if a physician's plan contains an omission (the most common error type), AI confirmation makes that omission more fixed rather than catching it. The tool's core mechanism may amplify the dominant failure mode rather than mitigating it.
+
+
 
 
 Relevant Notes:

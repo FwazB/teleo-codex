@@ -35,6 +35,12 @@ OpenEvidence's medRxiv preprint (November 2025) showed 24% accuracy for relevant
 
 ARISE report identifies specific failure modes: real-world performance 'breaks down when systems must manage uncertainty, incomplete information, or multi-step workflows.' This provides mechanistic detail for why benchmark performance doesn't translate — benchmarks test pattern recognition on complete data while clinical care requires uncertainty management.
 
+### Additional Evidence (confirm)
+*Source: [[2026-03-22-stanford-harvard-noharm-clinical-llm-safety]] | Added: 2026-03-22*
+
+The NOHARM study found only moderate correlation (r=0.61-0.64) between USMLE/benchmark performance and actual clinical safety outcomes. Models scoring 100% on USMLE still produced severe harm in 11.8-14.6% of real cases. This confirms that benchmark performance is a weak predictor of clinical utility and extends the finding from diagnostic accuracy to safety outcomes.
+
+
 
 
 Relevant Notes:
