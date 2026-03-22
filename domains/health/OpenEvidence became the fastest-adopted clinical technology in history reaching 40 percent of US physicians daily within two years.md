@@ -41,6 +41,12 @@ OpenEvidence reached 30M+ monthly consultations by March 2026, including a histo
 
 ARISE report reframes OpenEvidence adoption as shadow-IT workaround behavior rather than validation of clinical value. Clinicians use OE to 'bypass slow internal IT systems' because institutional tools are too slow for clinical workflows. This suggests rapid adoption reflects institutional system failure, not OE's clinical superiority.
 
+### Additional Evidence (extend)
+*Source: [[2026-03-22-openevidence-sutter-health-epic-integration]] | Added: 2026-03-22*
+
+Sutter Health (3.3M patients, ~12,000 physicians) integrated OpenEvidence into Epic EHR workflows in February 2026, marking the first major health-system-wide EHR embedding. This shifts OpenEvidence from standalone app to in-workflow clinical tool, institutionalizing what ARISE identified as physicians bypassing institutional IT governance.
+
+
 
 
 Relevant Notes:
