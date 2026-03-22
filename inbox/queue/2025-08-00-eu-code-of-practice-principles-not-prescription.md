@@ -7,9 +7,13 @@ date: 2025-08-00
 domain: ai-alignment
 secondary_domains: []
 format: regulatory-document
-status: unprocessed
+status: enrichment
 priority: medium
 tags: [EU-AI-Act, Code-of-Practice, GPAI, systemic-risk, evaluation-requirements, principles-based, no-mandatory-benchmarks, loss-of-control, Article-55, Article-92, enforcement-2026]
+processed_by: theseus
+processed_date: 2026-03-22
+enrichments_applied: ["only binding regulation with enforcement teeth changes frontier AI lab behavior because every voluntary commitment has been eroded abandoned or made conditional on competitor behavior when commercially inconvenient.md", "AI transparency is declining not improving because Stanford FMTI scores dropped 17 points in one year while frontier labs dissolved safety teams and removed safety language from mission statements.md", "pre-deployment-AI-evaluations-do-not-predict-real-world-risk-creating-institutional-governance-built-on-unreliable-foundations.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -65,3 +69,16 @@ The EU GPAI Code of Practice was finalized July 10, 2025 and endorsed by the Com
 PRIMARY CONNECTION: domains/ai-alignment/ governance evaluation claims and the 0% loss-of-control coverage finding
 WHY ARCHIVED: The definitive regulatory source showing the Code of Practice evaluation requirements are principles-based; explains structurally why the 0% compliance benchmark coverage of loss-of-control capabilities is a product of regulatory design, not oversight
 EXTRACTION HINT: The key claim is the regulatory architecture finding: mandatory evaluation + vague content requirements = structural permission to avoid loss-of-control evaluation; this is different from "voluntary evaluation"
+
+
+## Key Facts
+- EU GPAI Code of Practice finalized July 10, 2025
+- Code endorsed by Commission and AI Board August 1, 2025
+- Full enforcement with fines begins August 2, 2026
+- Article 55 systemic-risk threshold: 10^25 FLOP
+- Measure 3.1 requires model-independent information gathering through forecasting and expert panels
+- Measure 3.2 requires state-of-the-art model evaluations in relevant modalities
+- Required documentation: evaluation design, execution, scoring, sample outputs
+- Example methods listed: Q&A sets, task-based evaluations, benchmarks, red-teaming, human uplift studies, model organisms, simulations, proxy evaluations
+- Loss-of-control capabilities (oversight evasion, self-replication, autonomous AI development) not explicitly named in evaluation requirements
+- Appendix 3 referenced for evaluation specifications but also principles-based

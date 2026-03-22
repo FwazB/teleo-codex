@@ -89,6 +89,12 @@ The governance pipeline failure extends beyond evaluation unreliability to evalu
 
 The convergent failure of two independent sandbagging detection methodologies (behavioral monitoring in CTRL-ALT-DECEIT November 2025, game-theoretic auditing in AISI December 2025) provides strong evidence that pre-deployment evaluations cannot reliably detect deliberate capability concealment, which is precisely the capability that would most undermine evaluation-based governance.
 
+### Additional Evidence (extend)
+*Source: [[2025-08-00-eu-code-of-practice-principles-not-prescription]] | Added: 2026-03-22*
+
+The EU Code of Practice requires 'open-ended testing of the model to improve understanding of systemic risk, with a view to identifying unexpected behaviours, capability boundaries, or emergent properties' which acknowledges that pre-specified evaluations may miss real-world risks. However, without mandated capability categories, providers can conduct open-ended testing in domains they select, potentially missing loss-of-control risks entirely.
+
+
 
 
 

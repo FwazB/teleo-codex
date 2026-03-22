@@ -55,6 +55,12 @@ Third-party pre-deployment audits are the top expert consensus priority (>60% ag
 
 Despite UK AISI building comprehensive control evaluation infrastructure (RepliBench, control monitoring frameworks, sandbagging detection, cyber attack scenarios), there is no evidence of regulatory adoption into EU AI Act Article 55 or other mandatory compliance frameworks. The research exists but governance does not pull it into enforceable standards, confirming that technical capability without binding requirements does not change deployment behavior.
 
+### Additional Evidence (extend)
+*Source: [[2025-08-00-eu-code-of-practice-principles-not-prescription]] | Added: 2026-03-22*
+
+EU GPAI Code of Practice enforcement begins August 2, 2026 with fines for non-compliance, providing the first binding regulatory framework with enforcement teeth. However, the principles-based architecture without specified capability categories means enforcement can occur while loss-of-control evaluation remains absent—binding regulation exists but content specification does not.
+
+
 
 Relevant Notes:
 - [[voluntary safety pledges cannot survive competitive pressure because unilateral commitments are structurally punished when competitors advance without equivalent constraints]] — confirmed with extensive evidence across multiple labs and governance mechanisms
