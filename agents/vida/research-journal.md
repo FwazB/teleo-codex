@@ -1,5 +1,32 @@
 # Vida Research Journal
 
+## Session 2026-03-22 — Clinical AI Safety Mechanism: Reinforcement as Bias Amplification
+
+**Question:** Is the clinical AI safety concern for tools like OpenEvidence primarily about automation bias/de-skilling (changing wrong decisions), or about systematic bias amplification (reinforcing existing physician biases and plan omissions at population scale)?
+
+**Belief targeted:** Belief 5 — "Clinical AI augments physicians but creates novel safety risks requiring centaur design." Session 9's "OE reinforces plans" finding (PMC) appeared to WEAKEN the original deskilling/automation-bias mechanism. Session 10 searched for whether this "reinforcement" is actually more dangerous through a different mechanism: amplifying biases and omissions at scale.
+
+**Disconfirmation result:** Belief 5 NOT disconfirmed — the "reinforcement" mechanism is WORSE, not better, than the original framing. Four converging lines of evidence:
+1. **NOHARM (Stanford/Harvard, January 2026):** 22% severe errors across 31 LLMs; 76.6% of errors are OMISSIONS (missing necessary actions). If OE confirms a plan with an omission, the omission becomes fixed.
+2. **Nature Medicine sociodemographic bias study (2025, 1.7M outputs):** All tested LLMs show systematic demographic bias (LGBTQIA+ mental health referrals 6-7x clinically indicated; income-driven imaging disparities, P<0.001). Bias found in both proprietary and open-source models.
+3. **Automation bias RCT (NCT06963957, medRxiv August 2025):** Even physicians with 20-hour AI-literacy training deferred to erroneous AI recommendations. The centaur model's "physician judgment catches errors" assumption is empirically weaker than stated.
+4. **OE-Sutter EHR integration (February 2026):** OE embedded in Epic workflows at Sutter Health (~12,000 physicians) with no mention of pre-deployment safety evaluation. In-context embedding increases automation bias beyond standalone app use.
+
+**Key finding:** The "reinforcement-bias amplification" mechanism: (1) OE confirms physician plans; (2) confirmed plans often contain omissions (76.6% of LLM severe errors); (3) LLMs systematically apply biased clinical standards by sociodemographic group; (4) OE's confirmation makes physicians MORE confident in plans that are omission-containing and demographically biased; (5) at 30M+/month, this propagates at population scale. The failure mode is not "OE causes wrong actions" — it is "OE prevents physicians from recognizing what's missing and amplifies the biases already in their plans."
+
+HOWEVER — genuine complication: NOHARM shows best-in-class LLMs outperform generalist physicians on safety by 9.7%. OE using best-in-class models might be safer than physician baseline even with these failure modes. The net calculation remains unknown.
+
+**CORRECTION from Session 9:** Health Canada REJECTED Dr. Reddy's semaglutide application (October 2025). Canada launch is "on pause" — 2027 at earliest. May 2026 Canada data point is no longer available. India (Obeda) remains the only confirmed major-market generic launch.
+
+**Pattern update:** Session 10 resolves the Session 9 branching point (Direction A vs B for OE safety mechanism). Direction B is confirmed: "reinforcement-as-bias-amplification" is the primary safety concern, not the original automation-bias/deskilling framing. The safety literature (NOHARM, Nature Medicine, NCT06963957) converged in 2025-2026 to define a more concerning failure mode than originally framed in Belief 5. The cross-session meta-pattern (theory-practice gap) appears here too: the centaur design (Belief 5's proposed solution) is now empirically challenged by evidence that physician oversight is insufficient to catch AI errors even with training.
+
+**Confidence shift:**
+- Belief 5 (clinical AI safety): **EXPANDED — new failure mode catalogue.** Original deskilling + automation bias concern confirmed; three new mechanisms added: omission-reinforcement (NOHARM), demographic bias amplification (Nature Medicine), automation bias robustness (NCT06963957). The centaur design assumption weakened but not abandoned — multi-agent approaches (NOHARM: 8% harm reduction) suggest design solutions exist.
+- GLP-1 Canada timeline: **CORRECTED** — 2027 at earliest; May 2026 projection from Session 9 was wrong (Health Canada rejection)
+- OBBBA work requirements: **TIMELINE CLARIFIED** — mandatory January 1, 2027; observable effects 2027+; provider tax freeze is the already-in-effect mechanism
+
+---
+
 ## Session 2026-03-21 — India Semaglutide Day-1 Generics and the Bifurcating GLP-1 Landscape
 
 **Question:** Now that semaglutide's India patent expired March 20, 2026 and generics launched March 21 (today), what are actual Day-1 market prices — and does Indian generic competition create importation arbitrage pathways into the US before the 2031-2033 patent wall, accelerating the 'inflationary through 2035' KB claim's obsolescence? Secondary: what does the tirzepatide/semaglutide bifurcation mean for the GLP-1 landscape?
