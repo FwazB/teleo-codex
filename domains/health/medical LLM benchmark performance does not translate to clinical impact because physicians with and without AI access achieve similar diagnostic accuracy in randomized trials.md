@@ -35,6 +35,12 @@ OpenEvidence's medRxiv preprint (November 2025) showed 24% accuracy for relevant
 
 ARISE report identifies specific failure modes: real-world performance 'breaks down when systems must manage uncertainty, incomplete information, or multi-step workflows.' This provides mechanistic detail for why benchmark performance doesn't translate — benchmarks test pattern recognition on complete data while clinical care requires uncertainty management.
 
+### Additional Evidence (extend)
+*Source: [[2026-03-22-nature-medicine-llm-sociodemographic-bias]] | Added: 2026-03-22*
+
+Nature Medicine 2025 study (1.7M outputs, 9 LLMs) shows that even when LLMs produce clinically accurate recommendations, they systematically vary those recommendations based on demographic framing (race, income, LGBTQIA+ status) in ways not supported by clinical guidelines. This extends the benchmark-to-impact gap: models can be diagnostically accurate on average while still producing demographically biased recommendations that worsen health equity.
+
+
 
 
 Relevant Notes:

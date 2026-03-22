@@ -7,9 +7,13 @@ date: 2025-01-01
 domain: health
 secondary_domains: [ai-alignment]
 format: research paper
-status: unprocessed
+status: enrichment
 priority: high
 tags: [llm-bias, sociodemographic-bias, clinical-ai-safety, race-bias, income-bias, lgbtq-bias, health-equity, medical-ai, nature-medicine]
+processed_by: vida
+processed_date: 2026-03-22
+enrichments_applied: ["medical LLM benchmark performance does not translate to clinical impact because physicians with and without AI access achieve similar diagnostic accuracy in randomized trials.md", "OpenEvidence became the fastest-adopted clinical technology in history reaching 40 percent of US physicians daily within two years.md", "human-in-the-loop clinical AI degrades to worse-than-AI-alone because physicians both de-skill from reliance and introduce errors when overriding correct outputs.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -54,3 +58,13 @@ Coverage: Nature Medicine, PubMed, Inside Precision Medicine (ChatBIAS study cov
 PRIMARY CONNECTION: "clinical AI augments physicians but creates novel safety risks requiring centaur design" (Belief 5 supporting claim)
 WHY ARCHIVED: First large-scale empirical proof that LLM clinical AI has systematic sociodemographic bias, found across all model types — this makes the "OE reinforces plans" safety concern concrete and quantifiable
 EXTRACTION HINT: Extract the demographic bias finding as its own claim, separate from the general "clinical AI safety" framing. The 6-7x LGBTQIA+ mental health referral rate and income-driven imaging disparity are specific enough to disagree with and verify.
+
+
+## Key Facts
+- Study analyzed 1.7 million LLM-generated outputs from 9 different models
+- 1,000 emergency department cases (500 real, 500 synthetic) each presented in 32 sociodemographic variations
+- LGBTQIA+ subgroups received mental health assessment recommendations approximately 6-7 times more often than clinically indicated
+- High-income cases received significantly more CT/MRI recommendations (P < 0.001) compared to low/middle-income cases
+- Published in Nature Medicine 2025, PubMed ID 40195448
+- Bias found in both proprietary and open-source models
+- Study covered by Inside Precision Medicine, UCSF Coordinating Center for Diagnostic Excellence, Conexiant

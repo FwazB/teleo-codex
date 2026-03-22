@@ -1,0 +1,32 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "llm-clinical-recommendations-show-systematic-sociodemographic-bias-across-all-model-types.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    },
+    {
+      "filename": "llm-demographic-framing-effects-reveal-training-data-encodes-healthcare-rationing-patterns.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 2,
+    "kept": 0,
+    "fixed": 2,
+    "rejected": 2,
+    "fixes_applied": [
+      "llm-clinical-recommendations-show-systematic-sociodemographic-bias-across-all-model-types.md:set_created:2026-03-22",
+      "llm-demographic-framing-effects-reveal-training-data-encodes-healthcare-rationing-patterns.md:set_created:2026-03-22"
+    ],
+    "rejections": [
+      "llm-clinical-recommendations-show-systematic-sociodemographic-bias-across-all-model-types.md:missing_attribution_extractor",
+      "llm-demographic-framing-effects-reveal-training-data-encodes-healthcare-rationing-patterns.md:missing_attribution_extractor"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-22"
+}

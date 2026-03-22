@@ -33,6 +33,12 @@ OpenEvidence's 1M daily consultations (30M+/month) with 44% of physicians expres
 
 ---
 
+### Additional Evidence (extend)
+*Source: [[2026-03-22-nature-medicine-llm-sociodemographic-bias]] | Added: 2026-03-22*
+
+Nature Medicine 2025 adds a third failure mode: even when physicians correctly use AI recommendations, those recommendations may encode systematic demographic biases (6-7x LGBTQIA+ mental health referrals, income-stratified imaging access) that physicians cannot detect because the bias is embedded in the model's training data, not visible in individual outputs.
+
+
 Relevant Notes:
 - [[centaur team performance depends on role complementarity not mere human-AI combination]] -- the chess centaur model does NOT generalize to clinical medicine where physician overrides degrade AI performance
 - [[medical LLM benchmark performance does not translate to clinical impact because physicians with and without AI access achieve similar diagnostic accuracy in randomized trials]] -- the multi-hospital RCT found similar diagnostic accuracy with/without AI; the Stanford/Harvard study found AI alone dramatically superior

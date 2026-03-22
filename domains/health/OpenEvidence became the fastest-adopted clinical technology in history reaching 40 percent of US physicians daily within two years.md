@@ -41,6 +41,12 @@ OpenEvidence reached 30M+ monthly consultations by March 2026, including a histo
 
 ARISE report reframes OpenEvidence adoption as shadow-IT workaround behavior rather than validation of clinical value. Clinicians use OE to 'bypass slow internal IT systems' because institutional tools are too slow for clinical workflows. This suggests rapid adoption reflects institutional system failure, not OE's clinical superiority.
 
+### Additional Evidence (challenge)
+*Source: [[2026-03-22-nature-medicine-llm-sociodemographic-bias]] | Added: 2026-03-22*
+
+Nature Medicine 2025 found systematic sociodemographic bias in LLM clinical recommendations across all model types, with LGBTQIA+ cases receiving mental health referrals 6-7x more often than clinically indicated and income determining imaging access (P < 0.001). If OpenEvidence "reinforces physician plans" at 30M+ monthly consultations, and those plans already contain demographic biases, OE may be amplifying rather than reducing healthcare inequities at unprecedented scale.
+
+
 
 
 Relevant Notes:
