@@ -7,9 +7,12 @@ date: 2026-03-22
 domain: space-development
 secondary_domains: []
 format: thread
-status: unprocessed
+status: enrichment
 priority: medium
 tags: [new-glenn, blue-origin, NG-3, launch-cadence, reusability, AST-SpaceMobile, pattern-2]
+processed_by: astra
+processed_date: 2026-03-22
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -52,3 +55,14 @@ tags: [new-glenn, blue-origin, NG-3, launch-cadence, reusability, AST-SpaceMobil
 PRIMARY CONNECTION: single-player-dependency-is-greatest-near-term-fragility (customer concentration risk on single launch provider)
 WHY ARCHIVED: Longitudinal Pattern 2 evidence — strongest data point yet for institutional timeline slippage, now with measurable commercial stakes
 EXTRACTION HINT: The claim to extract is about launch cadence demonstration being independent of orbital insertion capability — Blue Origin has proved the latter but not the former
+
+
+## Key Facts
+- New Glenn NG-1 and NG-2 successfully reached orbit
+- New Glenn NG-3 carries AST SpaceMobile BlueBird 7 (Block 2 FM2) satellite
+- BlueBird 7 was encapsulated February 19, 2026
+- NG-3 will reuse the booster 'Never Tell Me The Odds' from NG-2
+- NG-3 has been delayed 5+ consecutive weeks as of March 22, 2026
+- AST SpaceMobile needs 45-60 Block 2 satellites for viable D2D service
+- Analyst Tim Farrar expects only 21-42 satellites deployed by end-2026 if delays continue
+- Blue Origin has provided no public explanation for NG-3 delays
