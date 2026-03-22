@@ -43,6 +43,12 @@ U.S. DOE Isotope Program signed contract for 3 liters of lunar He-3 by April 202
 
 NASA's PAM program structure has NASA purchasing crew consumables, cargo delivery, and storage from commercial providers (Vast, Axiom), while NASA sells cold sample return capability back to them. This bidirectional service exchange demonstrates government operating as customer rather than prime contractor.
 
+### Additional Evidence (confirm)
+*Source: [[2026-03-22-voyager-technologies-q4-fy2025-starlab-financials]] | Added: 2026-03-22*
+
+Voyager's Space Solutions revenue declined 36% YoY to $47.6M as 'NASA services contract wind-down' (ISS-related services) accelerates, while Starlab development (commercial station as service model) received $56M in milestone payments in 2025. This demonstrates the active transition from government-operated infrastructure to commercial service procurement in real-time.
+
+
 
 Relevant Notes:
 - [[good management causes disruption because rational resource allocation systematically favors sustaining innovation over disruptive opportunities]] — legacy primes rationally optimize for existing procurement relationships while commercial-first competitors redefine the game

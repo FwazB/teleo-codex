@@ -7,9 +7,13 @@ date: 2026-03-01
 domain: space-development
 secondary_domains: []
 format: thread
-status: unprocessed
+status: enrichment
 priority: medium
 tags: [Starlab, Voyager-Technologies, commercial-station, financials, NASA-milestones, capital-structure]
+processed_by: astra
+processed_date: 2026-03-22
+enrichments_applied: ["commercial space stations are the next infrastructure bet as ISS retirement creates a void that 4 companies are racing to fill by 2030.md", "governments are transitioning from space system builders to space service buyers which structurally advantages nimble commercial providers.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -59,3 +63,23 @@ tags: [Starlab, Voyager-Technologies, commercial-station, financials, NASA-miles
 PRIMARY CONNECTION: Post-threshold constraint claims about capital formation
 WHY ARCHIVED: Best available financial data on commercial station development economics — quantifies the capital structure and Phase 2 dependency
 EXTRACTION HINT: The defense cross-subsidy insight is novel — Starlab may be more resilient than Orbital Reef because Voyager has a profitable defense business. This is a structural advantage not visible in NASA-funding comparisons alone.
+
+
+## Key Facts
+- Voyager Technologies FY2025 revenue: $166.4M (+15% YoY)
+- Voyager Q4 2025 revenue: $46.7M (+24% YoY)
+- Voyager year-end liquidity (12/31/25): $704.7M (+15% sequential quarterly increase)
+- Voyager total backlog (12/31/25): $265.6M (+33% YoY)
+- Voyager funded backlog: $146.1M
+- Voyager FY2025 net loss: $(116.1)M
+- Voyager Q4 2025 net loss: $(30.2)M
+- Voyager FY2025 adjusted EBITDA: $(69.9)M
+- Voyager Defense & National Security segment FY2025: $123.0M (+59% YoY)
+- Voyager Defense & National Security Q4 2025: $35.7M (+63% YoY)
+- Voyager Space Solutions segment FY2025: $47.6M (-36% YoY)
+- Voyager Space Solutions Q4 2025: $12.5M (-29% YoY)
+- Starlab 2025 NASA milestone cash: $56.0M
+- Starlab inception-to-date milestone cash: $183.2M
+- Starlab milestones completed: 31 total, 10 in 2025, 4 in Q4 2025
+- Starlab Phase 1 total funding: $217.5M NASA + $15M Texas Space Commission + $40B financing facility
+- Voyager 2026 revenue guidance: $225-255M (+35-53% projected growth)
