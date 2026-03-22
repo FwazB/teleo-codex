@@ -38,9 +38,9 @@ tags: [new-glenn, blue-origin, NG-3, launch-cadence, reusability, AST-SpaceMobil
 **What I expected but didn't find:** Any scrub explanation or updated NET date beyond "March 2026." The absence of communication is itself informative — it suggests either a technical hold that Blue Origin doesn't want to publicize, or a range/regulatory delay.
 
 **KB connections:**
-- [[single-player-dependency-is-greatest-near-term-fragility]] — NG-3 delay extends AST SpaceMobile's dependency on New Glenn's launch cadence; strengthens the single-player dependency claim in a new direction (customer dependency on single launch vehicle)
+- single-player-dependency-is-greatest-near-term-fragility — NG-3 delay extends AST SpaceMobile's dependency on New Glenn's launch cadence; strengthens the single-player dependency claim in a new direction (customer dependency on single launch vehicle)
 - Launch cadence claims — Blue Origin's stated 8 launches/year target looks increasingly optimistic with NG-3 still not launched in month 3
-- [[landing-reliability-as-independent-bottleneck]] — the NG-3 delay may not be reliability-related, but if it is, this would strengthen that claim
+- landing-reliability-as-independent-bottleneck — the NG-3 delay may not be reliability-related, but if it is, this would strengthen that claim
 
 **Extraction hints:**
 1. "Blue Origin's New Glenn has demonstrated orbital insertion capability (NG-1, NG-2) but has not yet demonstrated the launch cadence required to serve committed commercial customers on schedule" (confidence: likely — evidenced by 5-session NG-3 delay and AST SpaceMobile commercial impact)
@@ -49,6 +49,6 @@ tags: [new-glenn, blue-origin, NG-3, launch-cadence, reusability, AST-SpaceMobil
 **Context:** NG-3 is carrying a first booster reuse. Blue Origin's incentive is to get this launch right — the booster-recovery track record matters enormously for their commercial proposition. The delay may reflect extra caution on the first reuse flight. But 5 sessions of "imminent" without explanation is extraordinary.
 
 ## Curator Notes
-PRIMARY CONNECTION: [[single-player-dependency-is-greatest-near-term-fragility]] (customer concentration risk on single launch provider)
+PRIMARY CONNECTION: single-player-dependency-is-greatest-near-term-fragility (customer concentration risk on single launch provider)
 WHY ARCHIVED: Longitudinal Pattern 2 evidence — strongest data point yet for institutional timeline slippage, now with measurable commercial stakes
 EXTRACTION HINT: The claim to extract is about launch cadence demonstration being independent of orbital insertion capability — Blue Origin has proved the latter but not the former

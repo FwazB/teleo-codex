@@ -45,8 +45,8 @@ Phil McAlister (NASA commercial space division director): "I do not feel like th
 **What I expected but didn't find:** Any specific contingency plan for programs if Phase 2 is delayed beyond 2026. Companies like Orbital Reef with weaker private capital positions face genuine viability risk if Phase 2 slips to 2027 or beyond.
 
 **KB connections:**
-- [[space-governance-must-be-designed-before-settlements-exist]] — Phase 2 freeze is the most concrete example of governance uncertainty creating industry constraint
-- [[single-player-dependency]] — Phase 2 freeze tests whether the commercial station market is resilient to NASA anchor uncertainty
+- space-governance-must-be-designed-before-settlements-exist — Phase 2 freeze is the most concrete example of governance uncertainty creating industry constraint
+- single-player-dependency — Phase 2 freeze tests whether the commercial station market is resilient to NASA anchor uncertainty
 - Orbital Reef competitive position — furthest behind (SDR only), most dependent on Phase 2 for capital
 
 **Extraction hints:**
@@ -57,6 +57,6 @@ Phil McAlister (NASA commercial space division director): "I do not feel like th
 **Context:** The January 28 freeze comes against the backdrop of the new administration reviewing all NASA programs. The commercial station programs had submitted proposals for Phase 2 assuming a December 2025 deadline and April 2026 awards. The freeze means they built financial models around revenue that may not arrive until 2027 at the earliest.
 
 ## Curator Notes
-PRIMARY CONNECTION: [[space-governance-must-be-designed-before-settlements-exist]] (governance freeze creating industry constraint)
+PRIMARY CONNECTION: space-governance-must-be-designed-before-settlements-exist (governance freeze creating industry constraint)
 WHY ARCHIVED: Central governance event — the freeze is the strongest evidence this session for government anchor demand as the primary demand formation mechanism for commercial LEO
 EXTRACTION HINT: The "permanently crewed → crew-tended" requirement downgrade is especially interesting: extract as a claim about NASA adjusting demand to market capability rather than market meeting NASA demand

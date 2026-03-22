@@ -43,8 +43,8 @@ None of the commercial stations have announced firm launch dates. ISS 2030 retir
 **What I expected but didn't find:** A clear legislative path for the ISS 2032 extension. The bill exists (NASA Authorization), but whether it passes and is signed is unclear. The ISS 2030 retirement date is still the operational assumption for most programs.
 
 **KB connections:**
-- [[space-governance-must-be-designed-before-settlements-exist]] — Congress extending ISS is governance filling the gap that commercial timelines created
-- [[multiplanetary-attractor-state-achievable-within-30-years]] — a post-ISS gap weakens this thesis: continuous human presence in LEO is a prerequisite for the attractor state
+- space-governance-must-be-designed-before-settlements-exist — Congress extending ISS is governance filling the gap that commercial timelines created
+- multiplanetary-attractor-state-achievable-within-30-years — a post-ISS gap weakens this thesis: continuous human presence in LEO is a prerequisite for the attractor state
 - Claims about government-as-anchor-customer — this confirms government demand is the structural load-bearer
 
 **Extraction hints:**
@@ -55,6 +55,6 @@ None of the commercial stations have announced firm launch dates. ISS 2030 retir
 **Context:** The ISS has been continuously inhabited since November 2000 — 25+ years of human presence. Congress is extending it not because it's technically superior, but because the alternative is a capability gap. This is the most vivid illustration of how government institutions create market demand in space — by maintaining platforms that commercial operators depend on for revenue and experience.
 
 ## Curator Notes
-PRIMARY CONNECTION: [[space-governance-must-be-designed-before-settlements-exist]]
+PRIMARY CONNECTION: space-governance-must-be-designed-before-settlements-exist
 WHY ARCHIVED: National security framing of LEO presence elevates this beyond commercial economics — government creating demand by maintaining supply, inverting the typical market structure
 EXTRACTION HINT: The Tiangong-as-only-inhabited-station scenario is the most politically compelling claim candidate — extract with exact temporal framing (if no commercial station by 2030)

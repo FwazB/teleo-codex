@@ -37,9 +37,9 @@ Blue Origin's target launch cadence: up to 8 New Glenn launches per year.
 **What I expected but didn't find:** Any indication of how Project Sunrise relates to Orbital Reef and Blue Origin's resource allocation. Does this signal that Orbital Reef is lower priority? The articles don't clarify. A massive megaconstellation program could divert Bezos attention/capital from the commercial station.
 
 **KB connections:**
-- [[launch-cost-is-the-keystone-variable]] — Project Sunrise creates captive demand that changes New Glenn's unit economics: launch becomes partially internal cost allocation, not external revenue
-- [[single-player-dependency-is-greatest-near-term-fragility]] — if Blue Origin succeeds with Project Sunrise, it reduces single-player (SpaceX) fragility in launch AND creates competition in orbital infrastructure
-- [[vertical-integration-flywheel-cannot-be-replicated-piecemeal]] — Project Sunrise may be Blue Origin's attempt to replicate exactly this flywheel
+- launch-cost-is-the-keystone-variable — Project Sunrise creates captive demand that changes New Glenn's unit economics: launch becomes partially internal cost allocation, not external revenue
+- single-player-dependency-is-greatest-near-term-fragility — if Blue Origin succeeds with Project Sunrise, it reduces single-player (SpaceX) fragility in launch AND creates competition in orbital infrastructure
+- vertical-integration-flywheel-cannot-be-replicated-piecemeal — Project Sunrise may be Blue Origin's attempt to replicate exactly this flywheel
 
 **Extraction hints:**
 1. "Blue Origin vertical integration flywheel via Project Sunrise mirrors SpaceX/Starlink model" (confidence: experimental — this is my inference, not stated)
@@ -49,6 +49,6 @@ Blue Origin's target launch cadence: up to 8 New Glenn launches per year.
 **Context:** Blue Origin has historically lagged SpaceX by 5-7 years on major milestones (reusability, large rockets). This could be Blue Origin reading the same market signal Jeff Bezos saw at Amazon circa 1999 — and accelerating before the window closes. The timing (March 2026) is notable: Project Sunrise announcement comes one week after Starship Flight 12 static fire prep, and one month after NG-2 booster reuse is established with NG-3.
 
 ## Curator Notes
-PRIMARY CONNECTION: [[launch-cost-is-the-keystone-variable]] (Project Sunrise changes the demand-side economics, not just supply-side cost)
+PRIMARY CONNECTION: launch-cost-is-the-keystone-variable (Project Sunrise changes the demand-side economics, not just supply-side cost)
 WHY ARCHIVED: Major strategic shift — Blue Origin declaring orbital data center megaconstellation introduces new vertical integration vector that could transform New Glenn's unit economics and Blue Origin's competitive position
 EXTRACTION HINT: Focus on the vertical integration parallel to SpaceX/Starlink AND the AI-demand-as-orbital-driver thesis. Both are genuinely novel KB contributions.

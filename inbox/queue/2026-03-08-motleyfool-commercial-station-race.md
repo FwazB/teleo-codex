@@ -41,7 +41,7 @@ tags: [commercial-station, Axiom, Vast, Starlab, Orbital-Reef, competitive-analy
 **What I expected but didn't find:** Any firm launch dates from any company. All four are still using "target" language.
 
 **KB connections:**
-- [[microgravity-manufacturing-value-case-real-but-unproven]] — commercial stations reaching orbit is a prerequisite; the race to 2027-2028 is the prerequisite race
+- microgravity-manufacturing-value-case-real-but-unproven — commercial stations reaching orbit is a prerequisite; the race to 2027-2028 is the prerequisite race
 - Market structure claims — three-tier stratification is observable fact
 
 **Extraction hints:**
@@ -50,6 +50,6 @@ tags: [commercial-station, Axiom, Vast, Starlab, Orbital-Reef, competitive-analy
 **Context:** The Motley Fool coverage is investor-oriented, which brings a useful lens: they're asking "which is winning" as a capital allocation question, not just a technical question. Their answer (Axiom and Vast closest to launch) aligns with the technical milestone analysis.
 
 ## Curator Notes
-PRIMARY CONNECTION: [[microgravity-manufacturing-value-case-real-but-unproven]] (commercial stations as prerequisite infrastructure)
+PRIMARY CONNECTION: microgravity-manufacturing-value-case-real-but-unproven (commercial stations as prerequisite infrastructure)
 WHY ARCHIVED: Clean competitive snapshot with milestone data — useful as reference for market structure extraction
 EXTRACTION HINT: The Palantir/Hilton consortium diversification is an interesting detail for downstream market positioning claims (tourism + AI analytics as revenue streams, not just NASA research)

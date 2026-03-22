@@ -32,7 +32,7 @@ AST SpaceMobile needs Blue Origin's New Glenn rocket to deliver its next-generat
 **What I expected but didn't find:** Any contingency plan from AST SpaceMobile (e.g., using Falcon 9 as backup). Block 2's 2,400 sq ft antenna may have form-factor constraints that limit launch vehicle options, but this isn't confirmed.
 
 **KB connections:**
-- [[single-player-dependency-is-greatest-near-term-fragility]] — AST SpaceMobile's Blue Origin dependency is a customer-level single-player dependency, distinct from the industry-level SpaceX dependency
+- single-player-dependency-is-greatest-near-term-fragility — AST SpaceMobile's Blue Origin dependency is a customer-level single-player dependency, distinct from the industry-level SpaceX dependency
 - Launch cadence as independent bottleneck — Blue Origin has demonstrated orbital insertion but not commercial cadence
 
 **Extraction hints:**
@@ -42,6 +42,6 @@ AST SpaceMobile needs Blue Origin's New Glenn rocket to deliver its next-generat
 **Context:** AST SpaceMobile is a publicly traded company (ticker: ASTS) with disclosure obligations. Blue Origin is private with no equivalent transparency requirements. This creates an information asymmetry: we know AST SpaceMobile's needs from their filings, but not Blue Origin's internal NG-3 status.
 
 ## Curator Notes
-PRIMARY CONNECTION: [[single-player-dependency-is-greatest-near-term-fragility]] (customer-level dependency variant)
+PRIMARY CONNECTION: single-player-dependency-is-greatest-near-term-fragility (customer-level dependency variant)
 WHY ARCHIVED: Concrete commercial consequences of launch cadence gap — the strongest quantified evidence that "launch vehicle operational readiness" is distinct from "launch vehicle technical capability"
 EXTRACTION HINT: Extract the cadence vs. capability distinction as a claim — it's specific, arguable, and evidenced by observable behavior

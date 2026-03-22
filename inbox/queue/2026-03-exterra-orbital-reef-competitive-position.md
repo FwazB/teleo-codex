@@ -39,8 +39,8 @@ tags: [orbital-reef, blue-origin, sierra-space, commercial-station, competitive-
 **What I expected but didn't find:** Any signal that Blue Origin is prioritizing Orbital Reef over Project Sunrise. The March 21 NSF article about Blue Origin's manufacturing ramp + data center ambitions doesn't address Orbital Reef status. Blue Origin's internal priority stack is opaque.
 
 **KB connections:**
-- [[single-player-dependency-is-greatest-near-term-fragility]] — Orbital Reef's structural weakness (Phase 1 only, $172M vs $2.55B Axiom) validates the fragility argument from a different angle: the second-place player is fragile
-- [[space-economy-market-structure]] — the execution gap between Axiom/Vast (manufacturing) vs Starlab (design-to-manufacturing) vs Orbital Reef (still in design) shows multi-tier market formation
+- single-player-dependency-is-greatest-near-term-fragility — Orbital Reef's structural weakness (Phase 1 only, $172M vs $2.55B Axiom) validates the fragility argument from a different angle: the second-place player is fragile
+- space-economy-market-structure — the execution gap between Axiom/Vast (manufacturing) vs Starlab (design-to-manufacturing) vs Orbital Reef (still in design) shows multi-tier market formation
 
 **Extraction hints:**
 1. "Commercial space station market has stratified into three tiers by development phase (March 2026): manufacturing (Axiom, Vast), design-to-manufacturing transition (Starlab), and late design (Orbital Reef)" (confidence: likely — evidenced by milestone comparisons)
@@ -49,6 +49,6 @@ tags: [orbital-reef, blue-origin, sierra-space, commercial-station, competitive-
 **Context:** Mike Turner at Exterra JSC has deep ISS supply chain expertise. His framing that "technical competence alone cannot overcome execution timing gaps" is an industry practitioner assessment, not just external analysis.
 
 ## Curator Notes
-PRIMARY CONNECTION: [[single-player-dependency-is-greatest-near-term-fragility]] (Orbital Reef as the fragile second player whose failure would concentrate the market further)
+PRIMARY CONNECTION: single-player-dependency-is-greatest-near-term-fragility (Orbital Reef as the fragile second player whose failure would concentrate the market further)
 WHY ARCHIVED: Best available competitive landscape assessment for commercial station market tiering — useful for extracting market structure claims
 EXTRACTION HINT: The three-tier stratification (manufacturing / design-to-mfg / late design) is the extractable claim — it's specific enough to disagree with and evidenced by milestone comparisons

@@ -47,7 +47,7 @@ tags: [Starlab, Voyager-Technologies, commercial-station, financials, NASA-miles
 
 **KB connections:**
 - Capital formation as post-threshold constraint — Voyager's financial structure shows how Phase 2 NASA funding is integrated into the capital plan (milestone payments sustain development; Phase 2 would dramatically accelerate)
-- [[single-player-dependency]] — Voyager's financial health makes Starlab a more robust second player than Orbital Reef
+- single-player-dependency — Voyager's financial health makes Starlab a more robust second player than Orbital Reef
 
 **Extraction hints:**
 1. "Commercial space station developers require government anchor funding (Phase 2 CLD) to bridge the gap between Phase 1 design milestone payments and the capital required for manufacturing and systems integration" (confidence: likely — evidenced by Voyager's capital structure and Phase 1 vs. Phase 2 funding comparison)
