@@ -119,6 +119,7 @@ The futarchy governance protocol on Solana. Implements decision markets through 
 - **2025-01-28** — Proposal 27 failed (2.4% TWAP): Rejected 1:1000 token split and elastic supply migration
 - **2025-02-10** — Proposal 28 passed (8% TWAP): Hired Robin Hanson as advisor for 0.1% supply (20.9 META) vested over 2 years
 - **2025-02-26** — Proposal 29 passed (25.9% TWAP): Approved launchpad for futarchy DAOs with anti-rug treasury mechanics
+- **2024** — [[metadao-proposal-1-lst-vote-market]] Passed: Approved development of LST bribe platform as first profit-generating product
 ## Key Decisions
 | Date | Proposal | Proposer | Category | Outcome |
 |------|----------|----------|----------|---------|
