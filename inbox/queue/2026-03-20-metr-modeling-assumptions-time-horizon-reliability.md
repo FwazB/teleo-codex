@@ -7,9 +7,13 @@ date: 2026-03-20
 domain: ai-alignment
 secondary_domains: []
 format: technical-note
-status: unprocessed
+status: enrichment
 priority: high
 tags: [metr, time-horizon, measurement-reliability, evaluation-saturation, Opus-4.6, modeling-uncertainty]
+processed_by: theseus
+processed_date: 2026-03-23
+enrichments_applied: ["Anthropics RSP rollback under commercial pressure is the first empirical confirmation that binding safety commitments cannot survive the competitive dynamics of frontier AI development.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -53,3 +57,14 @@ METR published a technical note (March 20, 2026 — 3 days before this session) 
 PRIMARY CONNECTION: [[scalable oversight degrades rapidly as capability gaps grow with debate achieving only 50 percent success at moderate gaps]]
 WHY ARCHIVED: Direct evidence that the primary capability measurement tool has 1.5-2x uncertainty at the frontier — governance cannot set enforceable thresholds on unmeasurable capabilities
 EXTRACTION HINT: The "measurement saturation" concept may deserve its own claim distinct from the scalable oversight degradation claim — it's about the measurement tools themselves failing, not the oversight mechanisms
+
+
+## Key Facts
+- METR published technical note on March 20, 2026 analyzing modeling assumption impacts on time horizon estimates
+- Opus 4.6 shows 50% time horizon variation of approximately 1.5x across modeling choices
+- Opus 4.6 shows 80% time horizon variation of approximately 2x across modeling choices
+- Task length noise contributes 25-40% potential reduction in time horizon estimates
+- Success rate curve modeling contributes up to 35% reduction in estimates
+- Opus 4.6 shows 40% reduction when excluding public tasks, driven by RE-Bench performance
+- Confidence interval for Opus 4.6's 50% time horizon spans 6-98 hours (16x range)
+- Older models show smaller modeling assumption impact due to more data and less extrapolation
