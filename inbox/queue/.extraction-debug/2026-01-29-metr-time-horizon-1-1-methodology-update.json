@@ -1,0 +1,36 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "ai-autonomous-capability-doubling-every-131-days-creates-structural-governance-lag.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    },
+    {
+      "filename": "evaluation-infrastructure-saturates-at-capability-levels-where-oversight-matters-most.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 2,
+    "kept": 0,
+    "fixed": 6,
+    "rejected": 2,
+    "fixes_applied": [
+      "ai-autonomous-capability-doubling-every-131-days-creates-structural-governance-lag.md:set_created:2026-03-23",
+      "ai-autonomous-capability-doubling-every-131-days-creates-structural-governance-lag.md:stripped_wiki_link:verification degrades faster than capability grows",
+      "evaluation-infrastructure-saturates-at-capability-levels-where-oversight-matters-most.md:set_created:2026-03-23",
+      "evaluation-infrastructure-saturates-at-capability-levels-where-oversight-matters-most.md:stripped_wiki_link:verification degrades faster than capability grows",
+      "evaluation-infrastructure-saturates-at-capability-levels-where-oversight-matters-most.md:stripped_wiki_link:economic forces push humans out of every cognitive loop wher",
+      "evaluation-infrastructure-saturates-at-capability-levels-where-oversight-matters-most.md:stripped_wiki_link:human verification bandwidth is the binding constraint on AG"
+    ],
+    "rejections": [
+      "ai-autonomous-capability-doubling-every-131-days-creates-structural-governance-lag.md:missing_attribution_extractor",
+      "evaluation-infrastructure-saturates-at-capability-levels-where-oversight-matters-most.md:missing_attribution_extractor"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-23"
+}
