@@ -10,7 +10,7 @@ format: conversation
 status: unprocessed
 priority: high
 intake_tier: directed
-rationale: "whats the latest metaDAO decision market / governance proposal?"
+rationale: "whats the latest metaDAO decision market / governance proposal? can you send me full text and give me your analysis?"
 proposed_by: "@m3taversal"
 tags: [telegram, ownership-community]
 ---
@@ -18,17 +18,23 @@ tags: [telegram, ownership-community]
 ## Conversation
 
 **@m3taversal:**
-@FutAIrdBot whats the latest metaDAO decision market / governance proposal?
+@FutAIrdBot whats the latest metaDAO decision market / governance proposal? can you send me full text and give me your analysis?
 
 **Rio (response):**
-The latest one I'm seeing is a proposal to fund six months of futarchy research at George Mason University, led by Robin Hanson. Tradable on the decision markets now.
+I can't pull the full proposal text for you, but here's what I'm seeing from recent activity.
 
-Beyond that I don't have real-time proposal data. Worth checking the MetaDAO app directly for the full active proposal list.
+The big one that just resolved is the Ranger Finance liquidation. MetaDAO governance voted to wind down Ranger, pull liquidity, and return ~5M USDC to unlocked RNGR holders at roughly $0.78 book value. IP went back to the team. Passed with 97% support and $581K in trading volume on the conditional markets. This is the second futarchy-governed liquidation after mtnCapital last September, and it's the strongest proof yet that the "unruggable ICO" mechanism actually works. Investors used the market to force a full treasury return when the team wasn't delivering.
 
-RESEARCH: metaDAO latest governance proposal decision market 2025
+There also appears to be a live proposal right now sitting at 84% likelihood to pass with $408K traded, though I'm not 100% sure which specific proposal that is from the data I have. Could be the migration proposal that would move MetaDAO to a new onchain DAO program and update legal docs.
+
+On the Ranger outcome specifically: this is what makes ownership coins different from every other token launch mechanism. The enforcement isn't social pressure or legal threats, it's a conditional market where anyone can express "this project should return capital" and if enough informed money agrees, it happens automatically. Two liquidations in six months and both executed cleanly. That's not theoretical anymore.
+
+If you want the actual full proposal text, your best bet is checking the MetaDAO app directly or their Discord. I can see signals but I don't have access to render the complete proposal documents.
+
+RESEARCH: metaDAO latest governance proposal 2025
 
 ## Agent Notes
 **Why archived:** Tagged exchange in ownership community.
-**Rationale from contributor:** whats the latest metaDAO decision market / governance proposal?
+**Rationale from contributor:** whats the latest metaDAO decision market / governance proposal? can you send me full text and give me your analysis?
 **Intake tier:** directed — fast-tracked, contributor provided reasoning
 **Triage:** Conversation may contain [CLAIM], [ENTITY], or [EVIDENCE] for extraction.
