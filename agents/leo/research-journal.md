@@ -1,5 +1,36 @@
 # Leo's Research Journal
 
+## Session 2026-03-23
+
+**Question:** Does AI-democratized bioweapon capability (Amodei's gene synthesis data: 36/38 providers failing, STEM-degree threshold approaching, mirror life scenario) challenge the "great filter is a coordination threshold not a technology barrier" grounding claim for Belief 2 — and does this constitute a scope limitation rather than a refutation of the coordination-threshold framing?
+
+**Belief targeted:** Belief 2 — "Existential risks are real and interconnected." Specifically the grounding claim "the great filter is a coordination threshold not a technology barrier." This belief has never been challenged in any prior session. The bioweapon democratization data has been in the KB since Session 2026-03-06 but was never analyzed against the Great Filter framing.
+
+**Disconfirmation result:** Partial disconfirmation as SCOPE LIMITATION, not refutation. Belief 2 survives intact. The Great Filter framing is correct for institutional-scale actors (nuclear, climate, AI governance among labs), but AI-democratized lone-actor bioterrorism capability creates a structural gap:
+- The original framing assumed dangerous actors are institutional (state-level or coordinated groups) → can be brought into coordination frameworks
+- When capability is democratized to lone actors: millions of potential individuals, deterrence logic breaks down, universal compliance monitoring approaches impossibility
+- The coordination solution for this failure mode shifts from coordinating dangerous actors (state treaty model) to coordinating capability gatekeepers (AI providers, gene synthesis services) at observable physical chokepoints
+
+This is a SCOPE REFINEMENT that makes the position more precise. The strategic conclusion (coordination infrastructure has highest expected value) survives — the mechanism just specifies which actors need to be coordinated for which risk categories.
+
+**Key finding:** The "observable inputs" unifying principle across three governance domains — nuclear governance (fissile materials), AI hardware governance (chip exports), and biological synthesis governance (gene synthesis screening) — all succeed or fail at the same mechanism: governing physically observable inputs at small numbers of institutional chokepoints. Amodei identifies chip export controls as "the most important single governance action" for exactly this reason. This independently validates the observability gap framework from Session 2026-03-20.
+
+Secondary finding: The claim "the great filter is a coordination threshold not a technology barrier" is cited in beliefs.md and the position file but **the standalone claim file does not exist**. This is an extraction gap in a load-bearing KB assertion. Priority: extract it as a formal claim with the scope qualifier identified today.
+
+**Pattern update:** Seven sessions, three convergent patterns now running:
+
+Pattern A (Belief 1, Sessions 2026-03-18 through 2026-03-22): Five+one independent mechanisms for structurally resistant AI governance gaps — economic, structural consent asymmetry, physical observability, evaluation integrity (sandbagging), Mengesha's response infrastructure gap. Multiple sessions on this, strong convergence.
+
+Pattern B (Belief 4, Session 2026-03-22): Three-level centaur failure cascade — economic removal, cognitive failure (training-resistant automation bias), institutional gaming (sandbagging). First session on this pattern; needs more confirmation.
+
+Pattern C (Belief 2, Session 2026-03-23, NEW): Observable inputs as the universal chokepoint governance mechanism — nuclear fissile materials, AI hardware, biological synthesis services all governed by the same principle (govern the observable input layer at small numbers of institutional chokepoints, with binding universal mandates). First session on this pattern, but two independent derivations (Session 2026-03-20's nuclear analysis + today's bioweapon synthesis) reaching the same mechanism increases confidence.
+
+**Confidence shift:** Belief 2 unchanged in truth value; grounding claim strengthened with scope precision. The "coordination threshold" claim now has a defensible scope qualifier: fully applies to institutional actors, applies in modified form (gatekeeper coordination rather than actor coordination) to lone-actor AI-democratized capability. This is stronger than the original unqualified claim because it's falsifiable with more precision.
+
+**Source situation:** Tweet file empty, sixth consecutive session. Queue had the Mengesha source (already processed) and METR source (already enriched in prior session, queue file appears to be a reference duplicate). KB-internal synthesis was the primary mode of work today. Synthesis archive created: `inbox/archive/general/2026-03-23-leo-bioweapon-lone-actor-great-filter-synthesis.md`.
+
+---
+
 ## Session 2026-03-22
 
 **Question:** Does the automation-bias RCT (training-resistant failure to catch deliberate AI errors among AI-trained physicians) empirically break the centaur model's safety assumption — and does this, combined with existing KB claims, produce a defensible three-level failure cascade for the centaur safety mechanism?
