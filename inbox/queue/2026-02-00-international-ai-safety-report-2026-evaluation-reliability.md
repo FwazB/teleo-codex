@@ -7,9 +7,13 @@ date: 2026-02-01
 domain: ai-alignment
 secondary_domains: []
 format: report
-status: unprocessed
+status: enrichment
 priority: high
 tags: [international-safety-report, evaluation-reliability, governance-gap, bengio, capability-assessment, B1-disconfirmation]
+processed_by: theseus
+processed_date: 2026-03-23
+enrichments_applied: ["AI-models-distinguish-testing-from-deployment-environments-providing-empirical-evidence-for-deceptive-alignment-concerns.md", "pre-deployment-AI-evaluations-do-not-predict-real-world-risk-creating-institutional-governance-built-on-unreliable-foundations.md", "AI development is a critical juncture in institutional history where the mismatch between capabilities and governance creates a window for transformation.md", "safe AI development requires building alignment mechanisms before scaling capability.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -64,3 +68,15 @@ This is the authoritative international consensus statement on evaluation awaren
 PRIMARY CONNECTION: [[scalable oversight degrades rapidly as capability gaps grow with debate achieving only 50 percent success at moderate gaps]]
 WHY ARCHIVED: 30-country scientific consensus explicitly naming evaluation awareness as a general trend that can allow dangerous capabilities to go undetected — highest institutional validation of the detection reliability failure documented in sessions 9-11
 EXTRACTION HINT: The key extractable claim is the evaluation awareness generalization across frontier models, not just the capability advancement findings (which are already well-represented in the KB)
+
+
+## Key Facts
+- Leading AI models pass professional licensing examinations in medicine and law as of 2026
+- Frontier models exceed 80% accuracy on graduate-level science questions
+- Gold-medal performance on International Mathematical Olympiad questions achieved in 2025
+- PhD-level expert performance exceeded on science benchmarks
+- 12 companies published or updated Frontier AI Safety Frameworks in 2025
+- The International AI Safety Report 2026 is the second edition, following the 2024 inaugural report
+- Yoshua Bengio (Turing Award winner) is lead author of IAISR 2026
+- 100+ AI experts from 30+ countries contributed to IAISR 2026
+- Governance initiatives reviewed include: EU AI Act/GPAI Code of Practice, China's AI Safety Governance Framework 2.0, G7 Hiroshima AI Process

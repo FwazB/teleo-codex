@@ -27,6 +27,12 @@ The HKS analysis shows the governance window is being used in a concerning direc
 
 ---
 
+### Additional Evidence (confirm)
+*Source: [[2026-02-00-international-ai-safety-report-2026-evaluation-reliability]] | Added: 2026-03-23*
+
+IAISR 2026 documents a 'growing mismatch between AI capability advance speed and governance pace' as international scientific consensus, with frontier models now passing professional licensing exams and achieving PhD-level performance while governance frameworks show 'limited real-world evidence of effectiveness.' This confirms the capability-governance gap at the highest institutional level.
+
+
 Relevant Notes:
 - [[technology advances exponentially but coordination mechanisms evolve linearly creating a widening gap]] -- the specific dynamic creating this critical juncture
 - [[adaptive governance outperforms rigid alignment blueprints because superintelligence development has too many unknowns for fixed plans]] -- the governance approach suited to critical juncture uncertainty

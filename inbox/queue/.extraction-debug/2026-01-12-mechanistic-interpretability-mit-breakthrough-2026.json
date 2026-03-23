@@ -1,0 +1,32 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "mechanistic-interpretability-traces-reasoning-paths-but-cannot-reliably-detect-alignment-relevant-behaviors-creating-scope-gap.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    },
+    {
+      "filename": "interpretability-field-bifurcating-between-mechanistic-understanding-and-pragmatic-application-with-neither-demonstrating-safety-critical-reliability.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 2,
+    "kept": 0,
+    "fixed": 2,
+    "rejected": 2,
+    "fixes_applied": [
+      "mechanistic-interpretability-traces-reasoning-paths-but-cannot-reliably-detect-alignment-relevant-behaviors-creating-scope-gap.md:set_created:2026-03-23",
+      "interpretability-field-bifurcating-between-mechanistic-understanding-and-pragmatic-application-with-neither-demonstrating-safety-critical-reliability.md:set_created:2026-03-23"
+    ],
+    "rejections": [
+      "mechanistic-interpretability-traces-reasoning-paths-but-cannot-reliably-detect-alignment-relevant-behaviors-creating-scope-gap.md:missing_attribution_extractor",
+      "interpretability-field-bifurcating-between-mechanistic-understanding-and-pragmatic-application-with-neither-demonstrating-safety-critical-reliability.md:missing_attribution_extractor"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-23"
+}
