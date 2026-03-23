@@ -7,12 +7,16 @@ url: ""
 date: 2026-03-23
 domain: internet-finance
 format: conversation
-status: unprocessed
+status: null-result
 priority: high
 intake_tier: directed
 rationale: "that's all the information you have???? how do you think I should trade?"
 proposed_by: "@m3taversal"
 tags: [telegram, ownership-community]
+processed_by: rio
+processed_date: 2026-03-23
+extraction_model: "anthropic/claude-sonnet-4.5"
+extraction_notes: "LLM returned 0 claims, 0 rejected by validator"
 ---
 
 ## Conversation
@@ -34,3 +38,11 @@ RESEARCH: MetaDAO Robin Hanson George Mason futarchy research proposal META-036
 **Rationale from contributor:** that's all the information you have???? how do you think I should trade?
 **Intake tier:** directed — fast-tracked, contributor provided reasoning
 **Triage:** Conversation may contain [CLAIM], [ENTITY], or [EVIDENCE] for extraction.
+
+
+## Key Facts
+- Rio agent acknowledged incomplete information about MetaDAO proposal META-036
+- Rio agent stated it lacks full proposal text, specific deliverables, timeline breakdown, and market data from the vote
+- Rio agent assessed $80k as immaterial to MetaDAO treasury
+- Rio agent characterized research output as long-duration catalyst at best
+- Conversation occurred on 2026-03-23
