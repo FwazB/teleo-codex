@@ -7,9 +7,13 @@ date: 2026-02-24
 domain: ai-alignment
 secondary_domains: []
 format: policy-document
-status: unprocessed
+status: enrichment
 priority: high
 tags: [anthropic, RSP, voluntary-safety, governance, evaluation-insufficiency, race-dynamics, B1-disconfirmation]
+processed_by: theseus
+processed_date: 2026-03-23
+enrichments_applied: ["pre-deployment-AI-evaluations-do-not-predict-real-world-risk-creating-institutional-governance-built-on-unreliable-foundations.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -59,3 +63,14 @@ Hard commitments replaced by publicly-graded non-binding "public goals" (Frontie
 PRIMARY CONNECTION: [[voluntary safety pledges cannot survive competitive pressure because unilateral commitments are structurally punished when competitors advance without equivalent constraints]]
 WHY ARCHIVED: Direct empirical confirmation of two separate mechanisms causing voluntary safety commitments to fail — competitive pressure AND evaluation science insufficiency
 EXTRACTION HINT: The evaluation science admission may be more important than the competitive pressure angle — it suggests hard commitments cannot be defined, not just that they won't be kept
+
+
+## Key Facts
+- Anthropic published Responsible Scaling Policy v3.0 on February 24, 2026
+- RSP v3.0 removed the hard capability-threshold pause trigger that was the centerpiece of v1.0 and v2.0
+- Anthropic stated 'the science of model evaluation isn't well-developed enough to provide definitive threshold assessments'
+- RSP v3.0 introduced a 'dual-track' approach: unilateral commitments and industry recommendations
+- The new policy includes Frontier Safety Roadmaps and risk reports every 3-6 months with external expert reviewer access
+- CNN, Semafor, and Winbuzzer characterized the change as 'Anthropic drops hard safety limits' and 'scales back AI safety pledge'
+- Semafor headline: 'Anthropic eases AI safety restrictions to avoid slowing development'
+- The policy change occurred during Anthropic's conflict with the Pentagon over 'supply chain risk' designation
