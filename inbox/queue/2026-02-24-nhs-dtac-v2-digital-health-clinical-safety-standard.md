@@ -7,9 +7,13 @@ date: 2026-02-24
 domain: health
 secondary_domains: [ai-alignment]
 format: regulatory document
-status: unprocessed
+status: null-result
 priority: medium
 tags: [nhs, dtac, regulatory, clinical-ai-safety, digital-health-standards, uk, mandatory-compliance, belief-3, belief-5]
+processed_by: vida
+processed_date: 2026-03-23
+extraction_model: "anthropic/claude-sonnet-4.5"
+extraction_notes: "LLM returned 2 claims, 2 rejected by validator"
 ---
 
 ## Content
@@ -58,3 +62,12 @@ NHS England published Version 2 of the Digital Technology Assessment Criteria (D
 PRIMARY CONNECTION: EU AI Act high-risk healthcare AI obligations — DTAC V2 is the UK parallel creating mandatory clinical safety assessment
 WHY ARCHIVED: First mandatory UK clinical safety standard applying to digital health tools; companion to EU AI Act creating a 2026 regulatory wave that could force clinical AI safety disclosure
 EXTRACTION HINT: Extract alongside the EU AI Act archive. Frame together as the "2026 regulatory wave": NHS DTAC V2 (April) and EU AI Act (August) represent the first regulatory framework requiring clinical AI safety demonstration in major markets. This is the structural mechanism that could force OE model transparency. Confidence for the regulatory facts: proven. Confidence for OE-specific implications: experimental (depends on whether OE is deployed in NHS settings).
+
+
+## Key Facts
+- NHS England published DTAC Version 2 on February 24, 2026
+- DTAC V2 compliance deadline is April 6, 2026 (41 days after publication)
+- DTAC V2 covers clinical safety, data protection, interoperability, and usability for digital health tools in NHS settings
+- EU AI Act Annex III classifies healthcare AI as high-risk with mandatory obligations effective August 2, 2026
+- NIST announced AI Agent Standards Initiative in February 2026 focusing on agent identity, authorization, and security but without healthcare-specific guidance
+- Previous DTAC versions were voluntary standards; V2 makes compliance mandatory for NHS deployment
