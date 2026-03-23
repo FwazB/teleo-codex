@@ -25,6 +25,12 @@ The key limitation: these are proposals, not final rules. The rulemaking process
 
 ---
 
+### Additional Evidence (challenge)
+*Source: [[2026-01-13-nasaa-clarity-act-concerns]] | Added: 2026-03-23*
+
+NASAA's opposition to the Clarity Act demonstrates that state securities regulators view federal safe harbors as threatening their enforcement jurisdiction, suggesting that even if federal frameworks provide clarity, state-level regulatory fragmentation may persist as states assert concurrent jurisdiction or refuse to recognize federal preemption.
+
+
 Relevant Notes:
 - [[the SECs investment contract termination doctrine creates a formal regulatory off-ramp where crypto assets can transition from securities to commodities by demonstrating fulfilled promises or sufficient decentralization]] — the safe harbor operationalizes this doctrine
 - [[Living Capital vehicles likely fail the Howey test for securities classification because the structural separation of capital raise from investment decision eliminates the efforts of others prong]] — safe harbor creates new pathways complementing the structural argument

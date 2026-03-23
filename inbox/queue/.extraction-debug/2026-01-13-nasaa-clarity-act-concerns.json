@@ -1,0 +1,26 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "nasaa-clarity-act-opposition-reveals-state-regulator-resistance-to-federal-preemption-of-crypto-securities-jurisdiction.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 1,
+    "kept": 0,
+    "fixed": 3,
+    "rejected": 1,
+    "fixes_applied": [
+      "nasaa-clarity-act-opposition-reveals-state-regulator-resistance-to-federal-preemption-of-crypto-securities-jurisdiction.md:set_created:2026-03-23",
+      "nasaa-clarity-act-opposition-reveals-state-regulator-resistance-to-federal-preemption-of-crypto-securities-jurisdiction.md:stripped_wiki_link:the SEC frameworks silence on prediction markets and conditi",
+      "nasaa-clarity-act-opposition-reveals-state-regulator-resistance-to-federal-preemption-of-crypto-securities-jurisdiction.md:stripped_wiki_link:the SEC-CFTC jurisdictional split assigns SEC primary market"
+    ],
+    "rejections": [
+      "nasaa-clarity-act-opposition-reveals-state-regulator-resistance-to-federal-preemption-of-crypto-securities-jurisdiction.md:missing_attribution_extractor"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-23"
+}
