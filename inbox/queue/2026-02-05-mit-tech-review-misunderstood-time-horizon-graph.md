@@ -7,9 +7,13 @@ date: 2026-02-05
 domain: ai-alignment
 secondary_domains: []
 format: article
-status: unprocessed
+status: enrichment
 priority: medium
 tags: [metr, time-horizon, capability-measurement, public-understanding, AI-progress, media-interpretation]
+processed_by: theseus
+processed_date: 2026-03-23
+enrichments_applied: ["the gap between theoretical AI capability and observed deployment is massive across all occupations because adoption lag not capability limits determines real-world impact.md", "agent-generated code creates cognitive debt that compounds when developers cannot understand what was produced on their behalf.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -47,3 +51,10 @@ Note: Full article content was not accessible via WebFetch in this session — t
 PRIMARY CONNECTION: [[the gap between theoretical AI capability and observed deployment is massive across all occupations because adoption lag not capability limits determines real-world impact]]
 WHY ARCHIVED: Methodological context for the METR time horizon metric — the extractor should understand this clarification before extracting claims from the METR time horizon source
 EXTRACTION HINT: Lower extraction priority — primarily methodological. Consider as context document rather than claim source. Full article access needed before extraction.
+
+
+## Key Facts
+- MIT Technology Review published an explainer on METR's time horizon metric on February 5, 2026
+- METR time horizon measures task difficulty by human completion time, not model processing time
+- A model with a 12-hour time horizon can complete 12-hour human tasks in minutes
+- The metric is commonly misinterpreted as measuring how long the model itself takes to work

@@ -21,6 +21,12 @@ This is the practitioner-level manifestation of [[AI is collapsing the knowledge
 
 ---
 
+### Additional Evidence (extend)
+*Source: [[2026-02-05-mit-tech-review-misunderstood-time-horizon-graph]] | Added: 2026-03-23*
+
+The speed asymmetry in AI capability metrics compounds cognitive debt: if a model produces work equivalent to 12 human-hours in just minutes, humans cannot review it in real time. The METR time horizon metric measures task complexity but not execution speed, obscuring the verification bottleneck where AI output velocity exceeds human comprehension bandwidth.
+
+
 Relevant Notes:
 - [[AI capability and reliability are independent dimensions because Claude solved a 30-year open mathematical problem while simultaneously degrading at basic program execution during the same session]] — cognitive debt makes capability-reliability gaps invisible until failure
 - [[AI is collapsing the knowledge-producing communities it depends on creating a self-undermining loop that collective intelligence can break]] — cognitive debt is the micro-level version of knowledge commons erosion
