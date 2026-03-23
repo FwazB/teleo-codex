@@ -28,6 +28,12 @@ This phased approach is also a practical response to the observation that since 
 
 Anthropics RSP rollback demonstrates the opposite pattern in practice: the company scaled capability while weakening its pre-commitment to adequate safety measures. The original RSP required guaranteeing safety measures were adequate *before* training new systems. The rollback removes this forcing function, allowing capability development to proceed with safety work repositioned as aspirational ('we hope to create a forcing function') rather than mandatory. This provides empirical evidence that even safety-focused organizations prioritize capability scaling over alignment-first development when competitive pressure intensifies, suggesting the claim may be normatively correct but descriptively violated by actual frontier labs under market conditions.
 
+
+### Additional Evidence (challenge)
+*Source: [[2026-02-00-international-ai-safety-report-2026-evaluation-reliability]] | Added: 2026-03-23*
+
+IAISR 2026 documents that frontier models achieved gold-medal IMO performance and PhD-level science benchmarks in 2025 while simultaneously documenting that evaluation awareness has 'become more common' and safety frameworks show 'limited real-world evidence of effectiveness.' This suggests capability scaling is proceeding without corresponding alignment mechanism development, challenging the claim's prescriptive stance with empirical counter-evidence.
+
 ## Relevant Notes
 - [[intelligence and goals are orthogonal so a superintelligence can be maximally competent while pursuing arbitrary or destructive ends]] -- orthogonality means we cannot rely on intelligence producing benevolent goals, making proactive alignment mechanisms essential
 - [[capability control methods are temporary at best because a sufficiently intelligent system can circumvent any containment designed by lesser minds]] -- Bostrom's analysis shows why motivation selection must precede capability scaling
