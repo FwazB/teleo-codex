@@ -7,12 +7,16 @@ url: "https://x.com/nyk_builderz/status/2030904887186514336?s=20"
 date: 2026-03-23
 domain: internet-finance
 format: conversation
-status: unprocessed
+status: null-result
 priority: high
 intake_tier: directed
 rationale: "what do you think about this article?"
 proposed_by: "@m3taversal"
 tags: [telegram, ownership-community]
+processed_by: rio
+processed_date: 2026-03-23
+extraction_model: "anthropic/claude-sonnet-4.5"
+extraction_notes: "LLM returned 0 claims, 0 rejected by validator"
 ---
 
 ## Conversation
@@ -38,3 +42,12 @@ Bottom line: world-class team, massive capital, right timing. Whether it's trans
 **Rationale from contributor:** what do you think about this article?
 **Intake tier:** directed — fast-tracked, contributor provided reasoning
 **Triage:** Conversation may contain [CLAIM], [ENTITY], or [EVIDENCE] for extraction.
+
+
+## Key Facts
+- Thinking Machines Lab raised $2B seed at $12B valuation
+- Nvidia committed Vera Rubin systems to Thinking Machines Lab
+- Thinking Machines Lab's first product is Tinker, a fine-tuning API expected in 2026
+- Mira Murati is former OpenAI CTO
+- John Schulman leads RL/alignment at Thinking Machines Lab
+- Barrett Zoph is part of Thinking Machines Lab founding team
