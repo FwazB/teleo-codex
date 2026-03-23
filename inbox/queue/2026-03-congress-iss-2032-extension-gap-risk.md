@@ -7,9 +7,13 @@ date: 2026-03-01
 domain: space-development
 secondary_domains: []
 format: thread
-status: processing
+status: enrichment
 priority: high
 tags: [ISS, retirement, 2030, 2032, commercial-station, gap-risk, China, Tiangong, governance, Congress]
+processed_by: astra
+processed_date: 2026-03-23
+enrichments_applied: ["commercial space stations are the next infrastructure bet as ISS retirement creates a void that 4 companies are racing to fill by 2030.md", "governments are transitioning from space system builders to space service buyers which structurally advantages nimble commercial providers.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -58,3 +62,14 @@ None of the commercial stations have announced firm launch dates. ISS 2030 retir
 PRIMARY CONNECTION: space-governance-must-be-designed-before-settlements-exist
 WHY ARCHIVED: National security framing of LEO presence elevates this beyond commercial economics — government creating demand by maintaining supply, inverting the typical market structure
 EXTRACTION HINT: The Tiangong-as-only-inhabited-station scenario is the most politically compelling claim candidate — extract with exact temporal framing (if no commercial station by 2030)
+
+
+## Key Facts
+- ISS has been continuously inhabited since November 2000—over 25 years of human presence in LEO
+- NASA Authorization bill proposes ISS extension from 2030 to September 30, 2032
+- Axiom targeting 2027 launch for first module
+- Vast Haven-1 tested, targeting 2027 launch
+- Starlab completed CCDR, transitioning to manufacturing, 2028 Starship-dependent launch
+- Orbital Reef only completed SDR as of June 2025, furthest behind of the four providers
+- Phil McAlister, NASA commercial space division director, characterized post-ISS gap as 'schedule risk' not 'safety risk'
+- CNN published 'The end of the ISS is looming, and the US could have a big problem' on March 21, 2026

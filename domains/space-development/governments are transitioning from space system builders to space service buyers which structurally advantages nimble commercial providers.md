@@ -48,6 +48,12 @@ NASA's PAM program structure has NASA purchasing crew consumables, cargo deliver
 
 Voyager's Space Solutions revenue declined 36% YoY to $47.6M as 'NASA services contract wind-down' (ISS-related services) accelerates, while Starlab development (commercial station as service model) received $56M in milestone payments in 2025. This demonstrates the active transition from government-operated infrastructure to commercial service procurement in real-time.
 
+### Additional Evidence (challenge)
+*Source: [[2026-03-congress-iss-2032-extension-gap-risk]] | Added: 2026-03-23*
+
+The ISS extension to 2032 reveals that the government-to-commercial transition is not complete: rather than buying services from commercial providers, the government is extending its own infrastructure (ISS) because commercial providers cannot yet deliver. This suggests the transition is aspirational rather than achieved, and that government remains the system builder of last resort when commercial timelines slip.
+
+
 
 
 Relevant Notes:

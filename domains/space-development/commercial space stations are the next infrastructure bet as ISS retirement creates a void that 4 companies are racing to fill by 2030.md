@@ -51,6 +51,12 @@ NASA awarded Axiom Mission 5 and Vast's first PAM in February 2026, demonstratin
 
 Voyager Technologies completed Starlab's commercial Critical Design Review (CCDR) in 2025, marking 31 total milestones completed with $183.2M NASA cash received inception-to-date. The company maintains $704.7M liquidity (+15% sequential) specifically to bridge the design-to-manufacturing transition, demonstrating that commercial station developers are actively progressing through development gates with substantial capital reserves.
 
+### Additional Evidence (challenge)
+*Source: [[2026-03-congress-iss-2032-extension-gap-risk]] | Added: 2026-03-23*
+
+As of March 2026, none of the four commercial station providers (Axiom, Vast, Starlab, Orbital Reef) have announced firm launch dates, despite ISS 2030 retirement representing a hard operational deadline. Congressional action to extend ISS to 2032 is explicitly motivated by recognition that commercial alternatives are 'not yet ready.' This challenges the framing of commercial stations as a race being won and instead reveals it as a schedule risk requiring government intervention.
+
+
 
 
 
