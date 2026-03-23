@@ -77,6 +77,12 @@ The 4-month development pause after FairScale (November 2025 to March 2026) sugg
 
 If Drift Protocol adopts MetaDAO ownership coin structure despite already being live and generating significant fees, it suggests futarchy is being chosen for governance quality and anti-rug guarantees rather than just fundraising mechanics. This challenges the assumption that adoption friction is primarily about capital formation complexity, indicating the governance layer itself has sufficient value to justify migration costs.
 
+### Additional Evidence (confirm)
+*Source: [[2026-03-23-x-research-metadao-robin-hanson]] | Added: 2026-03-23*
+
+@wyatt_165 notes 'I've noticed a lot of confusion on CT around #Futarchy and #MetaDAO' and emphasizes the need to 'read the original articles and diving into Robin Hanson's ideas' to understand the mechanism, suggesting significant comprehension barriers exist even among crypto-native audiences.
+
+
 
 Relevant Notes:
 - [[MetaDAOs futarchy implementation shows limited trading volume in uncontested decisions]] -- evidence of liquidity friction in practice
