@@ -1,0 +1,26 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "llms-propagate-medical-misinformation-32-percent-average-47-percent-clinical-note-format.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 1,
+    "kept": 0,
+    "fixed": 3,
+    "rejected": 1,
+    "fixes_applied": [
+      "llms-propagate-medical-misinformation-32-percent-average-47-percent-clinical-note-format.md:set_created:2026-03-23",
+      "llms-propagate-medical-misinformation-32-percent-average-47-percent-clinical-note-format.md:stripped_wiki_link:human-in-the-loop clinical AI degrades to worse-than-AI-alon",
+      "llms-propagate-medical-misinformation-32-percent-average-47-percent-clinical-note-format.md:stripped_wiki_link:medical LLM benchmark performance does not translate to clin"
+    ],
+    "rejections": [
+      "llms-propagate-medical-misinformation-32-percent-average-47-percent-clinical-note-format.md:missing_attribution_extractor"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-23"
+}
