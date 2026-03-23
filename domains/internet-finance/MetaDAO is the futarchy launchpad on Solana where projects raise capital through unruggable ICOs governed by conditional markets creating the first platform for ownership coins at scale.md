@@ -172,6 +172,12 @@ P2P.me launch demonstrates tension in MetaDAO's value proposition. Critics quest
 
 MetaDAO proposed funding six months of futarchy research at George Mason University led by economist Robin Hanson, demonstrating institutional academic engagement with futarchy mechanisms beyond just implementation.
 
+### Additional Evidence (extend)
+*Source: [[2026-03-23-telegram-m3taversal-futairdbot-you-should-learn-about-this-i-know-dr]] | Added: 2026-03-23*
+
+Drift Protocol, the most legitimate DeFi protocol on Solana by revenue ($19.8M annual fees, ~$95M FDV, 3.5x price-to-book), is reportedly considering migration to a MetaDAO ownership coin structure. This would represent the first case of an established, revenue-generating protocol adopting futarchy governance post-launch, rather than using it for initial capital formation.
+
+
 
 
 
