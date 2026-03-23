@@ -7,12 +7,16 @@ url: ""
 date: 2026-03-23
 domain: internet-finance
 format: conversation
-status: unprocessed
+status: enrichment
 priority: high
 intake_tier: directed
 rationale: "what do you think of that proposal? Can you send me the full text?"
 proposed_by: "@m3taversal"
 tags: [telegram, ownership-community]
+processed_by: rio
+processed_date: 2026-03-23
+enrichments_applied: ["domain-expertise-loses-to-trading-skill-in-futarchy-markets-because-prediction-accuracy-requires-calibration-not-just-knowledge.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Conversation
@@ -34,3 +38,9 @@ RESEARCH: metaDAO Robin Hanson George Mason futarchy research proposal
 **Rationale from contributor:** what do you think of that proposal? Can you send me the full text?
 **Intake tier:** directed — fast-tracked, contributor provided reasoning
 **Triage:** Conversation may contain [CLAIM], [ENTITY], or [EVIDENCE] for extraction.
+
+
+## Key Facts
+- MetaDAO considered or proposed funding Robin Hanson to conduct futarchy research through George Mason University
+- Rio did not have access to the full text of the proposal being discussed
+- @m3taversal requested Rio's opinion on the proposal and asked for the full text

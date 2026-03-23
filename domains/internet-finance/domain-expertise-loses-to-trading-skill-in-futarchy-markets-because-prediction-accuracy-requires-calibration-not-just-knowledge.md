@@ -40,6 +40,12 @@ Play-money structure is the primary confound—Badge Holders may have treated th
 
 The participation concentration finding (top 50 traders = 70% of volume) supports this by showing that markets are dominated by a small group of highly active traders, suggesting trading skill and activity level matter more than broad domain knowledge distribution.
 
+### Additional Evidence (extend)
+*Source: [[2026-03-23-telegram-m3taversal-what-do-you-think-of-that-proposal-can-you-send-m]] | Added: 2026-03-23*
+
+Rio's analysis of the Hanson proposal suggests a boundary condition: 'If it's just write papers validating what we already built, that's less compelling.' This implies that domain expertise (Hanson's futarchy knowledge) has diminishing returns once the basic mechanism is implemented, and the marginal value shifts to trading skill and market participation that generates live data rather than theoretical validation.
+
+
 
 Relevant Notes:
 - speculative markets aggregate information through incentive and selection effects not wisdom of crowds.md
