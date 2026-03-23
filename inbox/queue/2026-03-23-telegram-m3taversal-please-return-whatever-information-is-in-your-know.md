@@ -7,12 +7,16 @@ url: ""
 date: 2026-03-23
 domain: internet-finance
 format: conversation
-status: unprocessed
+status: null-result
 priority: high
 intake_tier: directed
 rationale: "please return whatever information is in your knowledge base about it. I want to see the text from the decision market entity"
 proposed_by: "@m3taversal"
 tags: [telegram, ownership-community]
+processed_by: rio
+processed_date: 2026-03-23
+extraction_model: "anthropic/claude-sonnet-4.5"
+extraction_notes: "LLM returned 0 claims, 0 rejected by validator"
 ---
 
 ## Conversation
@@ -36,3 +40,11 @@ RESEARCH: MetaDAO Robin Hanson futarchy research George Mason proposal
 **Rationale from contributor:** please return whatever information is in your knowledge base about it. I want to see the text from the decision market entity
 **Intake tier:** directed — fast-tracked, contributor provided reasoning
 **Triage:** Conversation may contain [CLAIM], [ENTITY], or [EVIDENCE] for extraction.
+
+
+## Key Facts
+- Rio's knowledge base contains a claim about the Ranger Finance liquidation proposal as proof case for futarchy-governed liquidation
+- The Ranger Finance case had 97% pass rate, $581K in conditional market volume, ~5M USDC returned to unlocked RNGR holders at ~$0.78 book value
+- Rio's KB stores structured claims and entity summaries, not raw proposal documents
+- Rio does not have a separate entity for the Robin Hanson / GMU futarchy research proposal
+- Rio does not have full proposal text for either the Ranger Finance or Robin Hanson proposals
