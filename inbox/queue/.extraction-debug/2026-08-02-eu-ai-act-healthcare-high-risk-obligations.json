@@ -1,13 +1,13 @@
 {
   "rejected_claims": [
     {
-      "filename": "eu-ai-act-creates-first-mandatory-healthcare-ai-transparency-and-human-oversight-requirements-effective-august-2026.md",
+      "filename": "eu-ai-act-creates-first-mandatory-healthcare-ai-transparency-regime-effective-august-2026.md",
       "issues": [
         "missing_attribution_extractor"
       ]
     },
     {
-      "filename": "eu-ai-act-meaningful-human-oversight-requirement-may-be-incompatible-with-ehr-embedded-clinical-ai-that-presents-suggestions-at-decision-points.md",
+      "filename": "nhs-dtac-v2-creates-parallel-uk-clinical-ai-safety-regime-with-april-2026-deadline.md",
       "issues": [
         "missing_attribution_extractor"
       ]
@@ -16,19 +16,20 @@
   "validation_stats": {
     "total": 2,
     "kept": 0,
-    "fixed": 6,
+    "fixed": 7,
     "rejected": 2,
     "fixes_applied": [
-      "eu-ai-act-creates-first-mandatory-healthcare-ai-transparency-and-human-oversight-requirements-effective-august-2026.md:set_created:2026-03-23",
-      "eu-ai-act-creates-first-mandatory-healthcare-ai-transparency-and-human-oversight-requirements-effective-august-2026.md:stripped_wiki_link:healthcare-ai-regulation-needs-blank-sheet-redesign-because-",
-      "eu-ai-act-creates-first-mandatory-healthcare-ai-transparency-and-human-oversight-requirements-effective-august-2026.md:stripped_wiki_link:human-in-the-loop-clinical-ai-degrades-to-worse-than-ai-alon",
-      "eu-ai-act-meaningful-human-oversight-requirement-may-be-incompatible-with-ehr-embedded-clinical-ai-that-presents-suggestions-at-decision-points.md:set_created:2026-03-23",
-      "eu-ai-act-meaningful-human-oversight-requirement-may-be-incompatible-with-ehr-embedded-clinical-ai-that-presents-suggestions-at-decision-points.md:stripped_wiki_link:human-in-the-loop-clinical-ai-degrades-to-worse-than-ai-alon",
-      "eu-ai-act-meaningful-human-oversight-requirement-may-be-incompatible-with-ehr-embedded-clinical-ai-that-presents-suggestions-at-decision-points.md:stripped_wiki_link:OpenEvidence-became-the-fastest-adopted-clinical-technology-"
+      "eu-ai-act-creates-first-mandatory-healthcare-ai-transparency-regime-effective-august-2026.md:set_created:2026-03-23",
+      "eu-ai-act-creates-first-mandatory-healthcare-ai-transparency-regime-effective-august-2026.md:stripped_wiki_link:healthcare-AI-regulation-needs-blank-sheet-redesign-because-",
+      "eu-ai-act-creates-first-mandatory-healthcare-ai-transparency-regime-effective-august-2026.md:stripped_wiki_link:human-in-the-loop-clinical-AI-degrades-to-worse-than-AI-alon",
+      "eu-ai-act-creates-first-mandatory-healthcare-ai-transparency-regime-effective-august-2026.md:stripped_wiki_link:medical-LLM-benchmark-performance-does-not-translate-to-clin",
+      "nhs-dtac-v2-creates-parallel-uk-clinical-ai-safety-regime-with-april-2026-deadline.md:set_created:2026-03-23",
+      "nhs-dtac-v2-creates-parallel-uk-clinical-ai-safety-regime-with-april-2026-deadline.md:stripped_wiki_link:eu-ai-act-creates-first-mandatory-healthcare-ai-transparency",
+      "nhs-dtac-v2-creates-parallel-uk-clinical-ai-safety-regime-with-april-2026-deadline.md:stripped_wiki_link:healthcare-AI-regulation-needs-blank-sheet-redesign-because-"
     ],
     "rejections": [
-      "eu-ai-act-creates-first-mandatory-healthcare-ai-transparency-and-human-oversight-requirements-effective-august-2026.md:missing_attribution_extractor",
-      "eu-ai-act-meaningful-human-oversight-requirement-may-be-incompatible-with-ehr-embedded-clinical-ai-that-presents-suggestions-at-decision-points.md:missing_attribution_extractor"
+      "eu-ai-act-creates-first-mandatory-healthcare-ai-transparency-regime-effective-august-2026.md:missing_attribution_extractor",
+      "nhs-dtac-v2-creates-parallel-uk-clinical-ai-safety-regime-with-april-2026-deadline.md:missing_attribution_extractor"
     ]
   },
   "model": "anthropic/claude-sonnet-4.5",

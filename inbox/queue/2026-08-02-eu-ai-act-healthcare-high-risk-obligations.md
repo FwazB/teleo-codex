@@ -14,6 +14,10 @@ processed_by: vida
 processed_date: 2026-03-23
 extraction_model: "anthropic/claude-sonnet-4.5"
 extraction_notes: "LLM returned 2 claims, 2 rejected by validator"
+processed_by: vida
+processed_date: 2026-03-23
+extraction_model: "anthropic/claude-sonnet-4.5"
+extraction_notes: "LLM returned 2 claims, 2 rejected by validator"
 ---
 
 ## Content
@@ -86,3 +90,15 @@ EXTRACTION HINT: Extract the regulatory facts (high-risk classification, complia
 - EU AI Act requires public registration of high-risk AI systems in EU database
 - Training data must be 'well-documented, representative, and sufficient in quality' under EU AI Act
 - Meaningful human oversight must be 'designed into the system' per EU AI Act requirements
+
+
+## Key Facts
+- EU AI Act (Regulation 2024/1689) entered into force February 2, 2025
+- EU AI Act Annex III high-risk obligations effective August 2, 2026 for new deployments
+- EU AI Act full manufacturer obligations effective August 2, 2027 for all high-risk systems
+- NHS DTAC Version 2 published February 24, 2026
+- NHS DTAC Version 2 mandatory compliance deadline April 6, 2026
+- Healthcare AI classified as high-risk under EU AI Act Annex III and Article 6
+- EU AI Act requires public registration in EU database before market placement
+- EU AI Act mandates training data be 'well-documented, representative, and sufficient in quality'
+- EU AI Act requires disclosure of performance characteristics and limitations to users
