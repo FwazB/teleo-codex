@@ -177,6 +177,12 @@ MetaDAO proposed funding six months of futarchy research at George Mason Univers
 
 Drift Protocol, the most legitimate DeFi protocol on Solana by revenue ($19.8M annual fees, ~$95M FDV, 3.5x price-to-book), is reportedly considering migration to a MetaDAO ownership coin structure. This would represent the first case of an established, revenue-generating protocol adopting futarchy governance post-launch, rather than using it for initial capital formation.
 
+### Additional Evidence (confirm)
+*Source: [[2026-03-23-x-research-metadao-robin-hanson]] | Added: 2026-03-23*
+
+Multiple X posts reference Robin Hanson's direct involvement with MetaDAO, with @Alderwerelt noting 'MetaDAO proposed funding futarchy research at George Mason Uni with Robin Hanson' and @position_xbt reporting 'MetaDAO just dropped a new tradable proposal to fund six months of futarchy research at George Mason University. Led by economist Robin Hanson.' This confirms Hanson's ongoing engagement with MetaDAO's implementation beyond just theoretical origins.
+
+
 
 
 

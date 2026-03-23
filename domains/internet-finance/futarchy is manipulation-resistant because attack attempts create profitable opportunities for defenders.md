@@ -23,6 +23,12 @@ Polymarket's approach to manipulation resistance combines market self-correction
 
 ---
 
+### Additional Evidence (confirm)
+*Source: [[2026-03-23-x-research-metadao-robin-hanson]] | Added: 2026-03-23*
+
+@linfluence acknowledges the mechanism works as designed: 'you and robin hanson are correct on the mechanics: single actor can swing the outcome if they are willing to commit meaningful capital' - this confirms that manipulation requires capital commitment that creates arbitrage opportunities, validating the theoretical defense mechanism.
+
+
 Relevant Notes:
 - [[ownership alignment turns network effects from extractive to generative]] -- futarchy extends ownership alignment from value creation to decision-making
 - [[the alignment problem dissolves when human values are continuously woven into the system rather than specified in advance]] -- futarchy is a continuous alignment mechanism through market forces
