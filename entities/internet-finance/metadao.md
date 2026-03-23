@@ -122,6 +122,7 @@ The futarchy governance protocol on Solana. Implements decision markets through 
 - **2024** — [[metadao-proposal-1-lst-vote-market]] Passed: Approved development of LST bribe platform as first profit-generating product
 - **2026-03-21** — [[metadao-meta036-hanson-futarchy-research]] Active: $80K proposal for GMU academic research on futarchy mechanisms, 50% market likelihood
 - **2026-03-21** — [[metadao-meta036-hanson-futarchy-research]] Active: $80K GMU research proposal at 50% likelihood, first academic validation of futarchy mechanisms
+- **2026-03-13** — [[metadao-ranger-finance-liquidation]] Passed: Second successful futarchy-governed liquidation, $5.04M USDC returned to RNGR holders following material misrepresentation
 ## Key Decisions
 | Date | Proposal | Proposer | Category | Outcome |
 |------|----------|----------|----------|---------|
