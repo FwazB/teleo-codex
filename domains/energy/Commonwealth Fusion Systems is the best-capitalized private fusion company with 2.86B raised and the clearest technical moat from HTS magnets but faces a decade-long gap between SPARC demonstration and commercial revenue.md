@@ -34,4 +34,4 @@ Relevant Notes:
 - [[value in industry transitions accrues to bottleneck positions in the emerging architecture not to pioneers or to the largest incumbents]] — CFS's moat depends on whether HTS magnet manufacturing becomes a bottleneck position
 
 Topics:
-- [[energy systems]]
+- energy systems

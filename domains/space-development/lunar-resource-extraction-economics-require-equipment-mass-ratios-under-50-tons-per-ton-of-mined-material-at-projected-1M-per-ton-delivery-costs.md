@@ -34,4 +34,4 @@ Relevant Notes:
 - [[Starship achieving routine operations at sub-100 dollars per kg is the single largest enabling condition for the entire space industrial economy]] — the entire lunar mining thesis depends on this keystone variable
 
 Topics:
-- [[space exploration and development]]
+- space exploration and development

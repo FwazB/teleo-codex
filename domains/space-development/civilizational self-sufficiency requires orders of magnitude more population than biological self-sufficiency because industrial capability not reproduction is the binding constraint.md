@@ -25,8 +25,8 @@ AI and advanced automation may dramatically reduce the personbyte requirements f
 
 Relevant Notes:
 - [[the personbyte is a fundamental quantization limit on knowledge accumulation forcing all complex production into networked teams]] — the personbyte limit is why civilizational self-sufficiency requires large populations
-- [[the self-sustaining space operations threshold requires closing three interdependent loops simultaneously -- power water and manufacturing]] — the manufacturing loop is the most population-intensive
+- the self-sustaining space operations threshold requires closing three interdependent loops simultaneously -- power water and manufacturing — the manufacturing loop is the most population-intensive
 - [[the 30-year space economy attractor state is a cislunar industrial system with propellant networks lunar ISRU orbital manufacturing and partial life support closure]] — "partial" reflects that full industrial self-sufficiency is beyond the 30-year horizon
 
 Topics:
-- [[space exploration and development]]
+- space exploration and development

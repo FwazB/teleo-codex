@@ -37,4 +37,4 @@ Relevant Notes:
 - [[power is the binding constraint on all space operations because every capability from ISRU to manufacturing to life support is power-limited]] — compact fusion could eventually transform space power calculations if HTS magnets enable smaller reactors
 
 Topics:
-- [[energy systems]]
+- energy systems

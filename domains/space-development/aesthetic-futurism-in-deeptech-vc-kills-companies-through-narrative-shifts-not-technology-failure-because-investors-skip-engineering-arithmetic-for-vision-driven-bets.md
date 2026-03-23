@@ -36,4 +36,4 @@ Relevant Notes:
 - [[knowledge embodiment lag means technology is available decades before organizations learn to use it optimally creating a productivity paradox]] — the lag between vision and engineering reality is where aesthetic futurism thrives
 
 Topics:
-- [[space exploration and development]]
+- space exploration and development

@@ -31,4 +31,4 @@ Relevant Notes:
 - [[value in industry transitions accrues to bottleneck positions in the emerging architecture not to pioneers or to the largest incumbents]] — Blue Origin's multi-layer approach is a bet on controlling bottleneck positions across the stack
 
 Topics:
-- [[space exploration and development]]
+- space exploration and development

@@ -24,8 +24,8 @@ The lunar environment differs fundamentally from Mars in ways that limit direct 
 
 Relevant Notes:
 - [[the 30-year space economy attractor state is a cislunar industrial system with propellant networks lunar ISRU orbital manufacturing and partial life support closure]] — Moon-first strategy aligns with the cislunar attractor
-- [[the self-sustaining space operations threshold requires closing three interdependent loops simultaneously -- power water and manufacturing]] — the Moon provides the iteration environment to close these loops
+- the self-sustaining space operations threshold requires closing three interdependent loops simultaneously -- power water and manufacturing — the Moon provides the iteration environment to close these loops
 - [[Starship achieving routine operations at sub-100 dollars per kg is the single largest enabling condition for the entire space industrial economy]] — Starship's cargo capacity enables meaningful lunar infrastructure
 
 Topics:
-- [[space exploration and development]]
+- space exploration and development

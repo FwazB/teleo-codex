@@ -31,4 +31,4 @@ Relevant Notes:
 - [[Rocket Lab pivot to space systems reveals that vertical component integration may be more defensible than launch in the emerging space economy]] — Rocket Lab's $38.6B cap shows the market rewards the systems play, but achieving that requires navigating the Series A+ gap
 
 Topics:
-- [[space exploration and development]]
+- space exploration and development

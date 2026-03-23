@@ -31,4 +31,4 @@ Relevant Notes:
 - [[knowledge embodiment lag means technology is available decades before organizations learn to use it optimally creating a productivity paradox]] — HTS magnets existed before CFS; the breakthrough was engineering them at fusion scale
 
 Topics:
-- [[energy systems]]
+- energy systems
