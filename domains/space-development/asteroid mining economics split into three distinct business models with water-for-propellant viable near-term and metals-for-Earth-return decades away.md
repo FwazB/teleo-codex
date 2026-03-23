@@ -32,4 +32,4 @@ Relevant Notes:
 - [[falling launch costs paradoxically both enable and threaten in-space resource utilization by making infrastructure affordable while competing with the end product]] — the ISRU paradox directly constrains Model A economics
 
 Topics:
-- [[space exploration and development]]
+- space exploration and development

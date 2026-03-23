@@ -31,4 +31,4 @@ Relevant Notes:
 - [[reusable-launch-convergence-creates-us-china-duopoly-in-heavy-lift]] — the convergence toward two dominant launch providers
 
 Topics:
-- [[space exploration and development]]
+- space exploration and development

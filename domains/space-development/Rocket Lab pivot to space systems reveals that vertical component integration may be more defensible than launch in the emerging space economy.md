@@ -28,4 +28,4 @@ Relevant Notes:
 - [[value in industry transitions accrues to bottleneck positions in the emerging architecture not to pioneers or to the largest incumbents]] — Rocket Lab's component monopoly positions are the bet
 
 Topics:
-- [[space exploration and development]]
+- space exploration and development

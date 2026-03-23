@@ -41,4 +41,4 @@ Relevant Notes:
 - [[attractor states provide gravitational reference points for capital allocation during structural industry change]] — fusion is an attractor for clean firm power but the timeline is longer than most investors expect
 
 Topics:
-- [[energy systems]]
+- energy systems

@@ -31,4 +31,4 @@ Relevant Notes:
 - [[the gap between scientific breakeven and engineering breakeven is the central deception in fusion hype because wall-plug efficiency turns Q of 1 into net energy loss]] — materials durability is one of the engineering gaps between Q-scientific and Q-engineering
 
 Topics:
-- [[energy systems]]
+- energy systems

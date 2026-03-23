@@ -23,9 +23,9 @@ China's Lunar Palace and Vast's iterative ECLSS approach (orbital testing on eve
 ---
 
 Relevant Notes:
-- [[the self-sustaining space operations threshold requires closing three interdependent loops simultaneously -- power water and manufacturing]] — life support is the most challenging of the three loops
+- the self-sustaining space operations threshold requires closing three interdependent loops simultaneously -- power water and manufacturing — life support is the most challenging of the three loops
 - [[the 30-year space economy attractor state is a cislunar industrial system with propellant networks lunar ISRU orbital manufacturing and partial life support closure]] — "partial life support closure" reflects the realistic 30-year target
-- [[self-sufficient colony technologies are inherently dual-use because closed-loop systems required for space habitation directly reduce terrestrial environmental impact]] — BLSS technology exports directly to terrestrial sustainability
+- self-sufficient colony technologies are inherently dual-use because closed-loop systems required for space habitation directly reduce terrestrial environmental impact — BLSS technology exports directly to terrestrial sustainability
 
 Topics:
-- [[space exploration and development]]
+- space exploration and development

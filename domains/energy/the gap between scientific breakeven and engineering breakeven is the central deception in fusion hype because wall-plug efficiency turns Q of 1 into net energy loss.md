@@ -34,4 +34,4 @@ Relevant Notes:
 - [[industry transitions produce speculative overshoot because correct identification of the attractor state attracts capital faster than the knowledge embodiment lag can absorb it]] — conflation of Q-scientific with Q-engineering creates fertile ground for hype cycles
 
 Topics:
-- [[energy systems]]
+- energy systems

@@ -32,8 +32,8 @@ Financial sustainability beyond McCaleb's personal commitment is the key risk. V
 
 Relevant Notes:
 - [[commercial space stations are the next infrastructure bet as ISS retirement creates a void that 4 companies are racing to fill by 2030]] — competitive landscape for Haven-1 and Haven-2
-- [[the self-sustaining space operations threshold requires closing three interdependent loops simultaneously -- power water and manufacturing]] — Haven-2's closed-loop ECLSS addresses the water and air loops
+- the self-sustaining space operations threshold requires closing three interdependent loops simultaneously -- power water and manufacturing — Haven-2's closed-loop ECLSS addresses the water and air loops
 - [[the space manufacturing killer app sequence is pharmaceuticals now ZBLAN fiber in 3-5 years and bioprinted organs in 15-25 years each catalyzing the next tier of orbital infrastructure]] — Haven-1 payloads advance both pharmaceutical and life support threads
 
 Topics:
-- [[space exploration and development]]
+- space exploration and development
