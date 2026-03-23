@@ -7,12 +7,16 @@ url: ""
 date: 2026-03-23
 domain: internet-finance
 format: conversation
-status: unprocessed
+status: enrichment
 priority: high
 intake_tier: directed
 rationale: "research the upcoming P2p fundraise launch. Who are their investors? what major investors have come out and said they were publicly going to support the ICO?"
 proposed_by: "@m3taversal"
 tags: [telegram, ownership-community]
+processed_by: rio
+processed_date: 2026-03-23
+enrichments_applied: ["MetaDAO is the futarchy launchpad on Solana where projects raise capital through unruggable ICOs governed by conditional markets creating the first platform for ownership coins at scale.md", "MetaDAO is the futarchy launchpad on Solana where projects raise capital through unruggable ICOs governed by conditional markets creating the first platform for ownership coins at scale.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Conversation
@@ -36,3 +40,14 @@ RESEARCH: P2P.me MetaDAO ICO investors backing launch
 **Rationale from contributor:** research the upcoming P2p fundraise launch. Who are their investors? what major investors have come out and said they were publicly going to support the ICO?
 **Intake tier:** directed — fast-tracked, contributor provided reasoning
 **Triage:** Conversation may contain [CLAIM], [ENTITY], or [EVIDENCE] for extraction.
+
+
+## Key Facts
+- P2P.me has approximately 23,000 users as of March 2026
+- P2P.me peaked at $3.95M monthly volume
+- P2P.me generates approximately $500K in annualized revenue
+- P2P.me has gross profit of approximately $82K after costs
+- P2P.me burns $175K per month
+- P2P.me has a 25-person team
+- Theia Research holds 1,070+ META tokens
+- Felipe Montealegre is associated with Theia Research

@@ -152,6 +152,18 @@ $BANK (March 2026) launched with 5% public allocation and 95% insider retention,
 
 Hurupay ICO raised $2,003,593 against $3M minimum (67% of target) and all capital was fully refunded with no tokens issued, demonstrating the minimum-miss refund mechanism working exactly as designed. This is the first documented failed ICO on MetaDAO platform where the unruggable mechanism successfully returned capital.
 
+### Additional Evidence (extend)
+*Source: [[2026-03-23-telegram-m3taversal-futairdbot-research-the-upcoming-p2p-fundraise-la]] | Added: 2026-03-23*
+
+P2P.me is planning a MetaDAO permissionless launch with ~23k users and $3.95M monthly volume peak. The project has tight unit economics ($500K annualized revenue, $82K gross profit, $175K/month burn with 25-person team) going into the raise, demonstrating that MetaDAO is attracting operational businesses with real traction, not just speculative projects.
+
+### Additional Evidence (extend)
+*Source: [[2026-03-23-telegram-m3taversal-futairdbot-research-the-upcoming-p2p-fundraise-la]] | Added: 2026-03-23*
+
+Theia Research (Felipe Montealegre) identified as the most active institutional player in the MetaDAO ecosystem with 1,070+ META tokens, suggesting institutional capital is beginning to specialize in futarchy-governed launches as an asset class.
+
+
+
 
 Relevant Notes:
 - MetaDAOs Cayman SPC houses all launched projects as ring-fenced SegCos under a single entity with MetaDAO LLC as sole Director -- the legal structure housing all projects
