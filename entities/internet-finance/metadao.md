@@ -104,6 +104,8 @@ The futarchy governance protocol on Solana. Implements decision markets through 
 - **2026-03-23** — [[metadao-gmu-futarchy-research-funding]] Active: Proposal to fund futarchy research at GMU with Robin Hanson under discussion
 - **2026-03-23** — [[metadao-george-mason-futarchy-research]] Proposed: Six-month futarchy research program at George Mason University led by Robin Hanson
 - **2026-03-23** — MetaDAO proposed funding six months of futarchy research at George Mason University led by Robin Hanson through tradable governance proposal
+- **2023-Q4** — [[metadao-marinade-vote-market]] Passed: Approved Marinade vote market development, later pivoted to Saber
+- **2024-Q1** — [[metadao-multi-option-proposals]] Failed: Multi-modal proposal development rejected
 ## Key Decisions
 | Date | Proposal | Proposer | Category | Outcome |
 |------|----------|----------|----------|---------|
