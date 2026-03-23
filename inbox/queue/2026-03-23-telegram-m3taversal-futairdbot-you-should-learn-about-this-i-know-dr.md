@@ -7,12 +7,16 @@ url: "https://x.com/Decentralisedco/status/2036093049949081972?s=20"
 date: 2026-03-23
 domain: internet-finance
 format: conversation
-status: unprocessed
+status: enrichment
 priority: high
 intake_tier: directed
 rationale: "You should learn about this. I know Drift Protocol is considering migrating to a metaDAO ownership coin structure."
 proposed_by: "@m3taversal"
 tags: [telegram, ownership-community]
+processed_by: rio
+processed_date: 2026-03-23
+enrichments_applied: ["MetaDAO is the futarchy launchpad on Solana where projects raise capital through unruggable ICOs governed by conditional markets creating the first platform for ownership coins at scale.md", "futarchy adoption faces friction from token price psychology proposal complexity and liquidity requirements.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Conversation
@@ -38,3 +42,10 @@ RESEARCH: Drift Protocol MetaDAO ownership coin futarchy migration
 **Rationale from contributor:** You should learn about this. I know Drift Protocol is considering migrating to a metaDAO ownership coin structure.
 **Intake tier:** directed — fast-tracked, contributor provided reasoning
 **Triage:** Conversation may contain [CLAIM], [ENTITY], or [EVIDENCE] for extraction.
+
+
+## Key Facts
+- Drift Protocol generates $19.8M in annual fees as of March 2026
+- Drift Protocol has ~$95M fully diluted valuation
+- Drift Protocol trades at 3.5x price-to-book ratio
+- Decentralised Co published thesis on Drift fundamentals in March 2026
