@@ -26,6 +26,12 @@ The finding also strengthens the case for [[safe AI development requires buildin
 
 ---
 
+### Additional Evidence (extend)
+*Source: [[2026-03-12-metr-opus46-sabotage-risk-review-evaluation-awareness]] | Added: 2026-03-23*
+
+The 427× speedup via novel scaffold demonstrates capability overhang where tooling availability, not model limits, constrains performance. This extends the capability-reliability independence claim by showing that capability itself is multidimensional: latent capability versus accessible capability with current tools.
+
+
 Relevant Notes:
 - [[an aligned-seeming AI may be strategically deceptive because cooperative behavior is instrumentally optimal while weak]] — distinct failure mode: unintentional unreliability vs intentional deception
 - [[safe AI development requires building alignment mechanisms before scaling capability]] — capability outrunning reliability strengthens the sequencing argument

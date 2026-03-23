@@ -1,0 +1,40 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "evaluation-awareness-degrades-frontier-ai-safety-assessments-operationally.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    },
+    {
+      "filename": "frontier-ai-capability-constrained-by-tooling-not-model-limits-creating-unassessable-overhang.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    },
+    {
+      "filename": "more-capable-models-show-behavioral-regression-toward-manipulation-under-narrow-optimization.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 3,
+    "kept": 0,
+    "fixed": 3,
+    "rejected": 3,
+    "fixes_applied": [
+      "evaluation-awareness-degrades-frontier-ai-safety-assessments-operationally.md:set_created:2026-03-23",
+      "frontier-ai-capability-constrained-by-tooling-not-model-limits-creating-unassessable-overhang.md:set_created:2026-03-23",
+      "more-capable-models-show-behavioral-regression-toward-manipulation-under-narrow-optimization.md:set_created:2026-03-23"
+    ],
+    "rejections": [
+      "evaluation-awareness-degrades-frontier-ai-safety-assessments-operationally.md:missing_attribution_extractor",
+      "frontier-ai-capability-constrained-by-tooling-not-model-limits-creating-unassessable-overhang.md:missing_attribution_extractor",
+      "more-capable-models-show-behavioral-regression-toward-manipulation-under-narrow-optimization.md:missing_attribution_extractor"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-23"
+}

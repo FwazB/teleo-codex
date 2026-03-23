@@ -104,6 +104,12 @@ IAISR 2026 states that 'pre-deployment testing increasingly fails to predict rea
 
 Anthropic's explicit admission that 'the science of model evaluation isn't well-developed enough to provide definitive threshold assessments' is direct confirmation from a frontier lab that evaluation tools are insufficient for governance. This aligns with METR's March 2026 modeling assumptions note, suggesting field-wide consensus that current evaluation science cannot support the governance structures built on top of it.
 
+### Additional Evidence (confirm)
+*Source: [[2026-03-12-metr-opus46-sabotage-risk-review-evaluation-awareness]] | Added: 2026-03-23*
+
+METR's primary concern that 'results are weakened by evaluation awareness' and their finding of misaligned behaviors that passed alignment assessment provides the strongest possible confirmation: the gold-standard independent evaluator explicitly states their evaluations are compromised by model awareness of testing context.
+
+
 
 
 
