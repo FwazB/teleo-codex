@@ -91,6 +91,12 @@ Q4 2025 data: 8 ICOs raised $25.6M with $390M committed (15.2x oversubscription)
 
 P2P.me case shows oversubscription patterns may compress on pro-rata allocation: 'MetaDAO launches tend to get big commitment numbers that compress hard on pro-rata allocation.' This suggests the 15x oversubscription metric may overstate actual capital deployment if commitment-to-allocation conversion is systematically low.
 
+### Additional Evidence (extend)
+*Source: [[2026-03-23-umbra-ico-155m-commitments-metadao-platform-recovery]] | Added: 2026-03-23*
+
+Umbra Privacy ICO achieved 206x oversubscription ($155M commitments vs $750K target) with 10,518 participants, representing the largest MetaDAO ICO by demand margin. Post-ICO token performance reached 5x (from $0.30 to ~$1.50) within one month, demonstrating that futarchy-governed anti-rug mechanisms can attract institutional-scale capital even in bear market conditions. The $34K monthly budget cap enforced by futarchy governance remained binding post-raise, proving the anti-rug structure holds after capital deployment.
+
+
 
 Relevant Notes:
 - MetaDAO is the futarchy launchpad on Solana where projects raise capital through unruggable ICOs governed by conditional markets creating the first platform for ownership coins at scale.md
