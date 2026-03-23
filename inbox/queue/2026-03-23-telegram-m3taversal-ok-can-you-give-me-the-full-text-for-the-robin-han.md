@@ -7,12 +7,15 @@ url: ""
 date: 2026-03-23
 domain: internet-finance
 format: conversation
-status: unprocessed
+status: enrichment
 priority: high
 intake_tier: directed
 rationale: "ok can you give me the full text for the Robin Hanson proposal now?"
 proposed_by: "@m3taversal"
 tags: [telegram, ownership-community]
+processed_by: rio
+processed_date: 2026-03-23
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Conversation
@@ -30,3 +33,9 @@ If you need the complete text, the proposal account should be on-chain and likel
 **Rationale from contributor:** ok can you give me the full text for the Robin Hanson proposal now?
 **Intake tier:** directed — fast-tracked, contributor provided reasoning
 **Triage:** Conversation may contain [CLAIM], [ENTITY], or [EVIDENCE] for extraction.
+
+
+## Key Facts
+- META-036 proposal full text is not available in the KB, only a summary
+- The proposal account should be viewable on-chain through MetaDAO app or Solana explorer
+- User @m3taversal requested the full text of the Robin Hanson proposal
