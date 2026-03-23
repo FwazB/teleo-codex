@@ -1,5 +1,29 @@
 # Vida Research Journal
 
+## Session 2026-03-23 — OE Model Opacity, Multi-Agent Market Entry, and the Commercial-Research-Regulatory Trifurcation
+
+**Question:** Has OpenEvidence been specifically evaluated for the sociodemographic biases documented across all LLMs in Nature Medicine 2025 — and are multi-agent clinical AI architectures (NOHARM's proposed harm-reduction approach) entering the clinical market as a safety design?
+
+**Belief targeted:** Belief 5 (clinical AI safety). Disconfirmation target: the expanded failure mode catalogue from Session 10. If OE uses top-tier models with bias mitigation, the "reinforcement-as-bias-amplification" mechanism is weaker than concluded. Also targeting the NOHARM counter-evidence: best-in-class LLMs outperform physicians by 9.7% — if OE is best-in-class, net safety could be positive.
+
+**Disconfirmation result:** Belief 5 NOT disconfirmed. Direction A (OE-specific bias evaluation) returned EMPTY — no OE bias evaluation exists. OE's PMC12951846 review describes it as "unbiased" without any evidentiary support. This unsupported claim is a citation risk. Multi-agent IS entering the market (Mount Sinai, npj Health Systems, March 9, 2026) but framed as 65x efficiency gain, NOT as the 8% harm reduction that NOHARM documents. New fourth failure mode documented: Lancet Digital Health (Klang et al., February 2026) — LLMs propagate medical misinformation 32% of the time on average; 47% when misinformation is in clinical note format (the format of OE queries).
+
+**Key finding:** The 2026 clinical AI landscape is operating on THREE parallel tracks that are not converging:
+1. **Commercial track:** OE at $12B, 30M+/month, Sutter Health EHR embedding, Wiley content expansion — no safety disclosure, no NOHARM benchmark, no bias evaluation.
+2. **Research track:** Four failure modes now documented (omission-reinforcement, demographic bias, automation bias, misinformation propagation) — accumulating but not adopted commercially.
+3. **Regulatory track (NEW):** EU AI Act Annex III healthcare high-risk obligations (August 2, 2026); NHS DTAC V2 mandatory clinical safety standards (April 6, 2026, two weeks from now) — first external mechanisms that could force commercial-track safety disclosure.
+
+The meta-finding: regulatory pressure is the FIRST mechanism that could close the commercial-research gap. Market forces alone have not driven clinical AI safety disclosure in 11 sessions of evidence accumulation. The EU AI Act compliance deadline (5 months) is the most significant structural development in the clinical AI safety thread since it began in Session 8.
+
+**Pattern update:** Sessions 6-11 all confirm the commercial-research divergence. Session 11 adds the regulatory track as a third dimension — and identifies a PARADOX: multi-agent architecture is being adopted for efficiency (65x cost reduction), which means the safety benefits NOHARM documents may be realized accidentally by health systems that chose multi-agent for cost reasons. The right architecture may be adopted for the wrong reason.
+
+**Confidence shift:**
+- Belief 5 (clinical AI safety): **FOURTH FAILURE MODE ADDED** — medical misinformation propagation (Lancet Digital Health 2026: 32% average, 47% in clinical language). The failure mode catalogue is now: (1) omission-reinforcement, (2) demographic bias amplification, (3) automation bias robustness, (4) misinformation propagation.
+- Belief 3 (structural misalignment): **EXTENDED TO CLINICAL AI REGULATORY TRACK** — regulatory mandate filling the gap where market incentives failed; same pattern as VBC requiring CMS policy action rather than organic market transition. The EU AI Act is the CMS-equivalent for clinical AI safety.
+- OE model opacity: **DOCUMENTED AS KB FINDING** — the absence of safety disclosure at $12B valuation and 30M+/month is now explicitly archived; the PMC12951846 "unbiased" characterization without evidence is flagged as citation risk.
+
+---
+
 ## Session 2026-03-22 — Clinical AI Safety Mechanism: Reinforcement as Bias Amplification
 
 **Question:** Is the clinical AI safety concern for tools like OpenEvidence primarily about automation bias/de-skilling (changing wrong decisions), or about systematic bias amplification (reinforcing existing physician biases and plan omissions at population scale)?
