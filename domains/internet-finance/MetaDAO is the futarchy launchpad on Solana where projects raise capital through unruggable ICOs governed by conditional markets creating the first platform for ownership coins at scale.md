@@ -167,6 +167,12 @@ Theia Research (Felipe Montealegre) identified as the most active institutional 
 
 P2P.me launch demonstrates tension in MetaDAO's value proposition. Critics question 'why does a working P2P fiat ramp need a token?' for a product with 23k+ users and $4M monthly volume. The team frames it as 'community ownership infrastructure' but unit economics reveal tight margins: ~$500K annualized revenue, only ~$82K gross profit after costs, burning $175K/month. This suggests the token launch functions partly as a runway play dressed up as decentralization, undermining the narrative that futarchy-governed ICOs are primarily about governance quality rather than capital extraction.
 
+### Additional Evidence (extend)
+*Source: [[2026-03-23-x-research-metadao-robin-hanson-george-mason-futarchy-research-proposal]] | Added: 2026-03-23*
+
+MetaDAO proposed funding six months of futarchy research at George Mason University led by economist Robin Hanson, demonstrating institutional academic engagement with futarchy mechanisms beyond just implementation.
+
+
 
 
 
