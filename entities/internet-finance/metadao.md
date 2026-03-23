@@ -120,6 +120,8 @@ The futarchy governance protocol on Solana. Implements decision markets through 
 - **2025-02-10** — Proposal 28 passed (8% TWAP): Hired Robin Hanson as advisor for 0.1% supply (20.9 META) vested over 2 years
 - **2025-02-26** — Proposal 29 passed (25.9% TWAP): Approved launchpad for futarchy DAOs with anti-rug treasury mechanics
 - **2024** — [[metadao-proposal-1-lst-vote-market]] Passed: Approved development of LST bribe platform as first profit-generating product
+- **2026-03-21** — [[metadao-meta036-hanson-futarchy-research]] Active: $80K proposal for GMU academic research on futarchy mechanisms, 50% market likelihood
+- **2026-03-21** — [[metadao-meta036-hanson-futarchy-research]] Active: $80K GMU research proposal at 50% likelihood, first academic validation of futarchy mechanisms
 ## Key Decisions
 | Date | Proposal | Proposer | Category | Outcome |
 |------|----------|----------|----------|---------|
