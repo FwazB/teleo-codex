@@ -7,9 +7,13 @@ date: 2026-03-23
 domain: internet-finance
 secondary_domains: []
 format: tweet
-status: unprocessed
+status: null-result
 priority: medium
 tags: [futarchy, adoption, moloch-dao, launcher-eco, governance, cross-ecosystem]
+processed_by: rio
+processed_date: 2026-03-23
+extraction_model: "anthropic/claude-sonnet-4.5"
+extraction_notes: "LLM returned 0 claims, 0 rejected by validator"
 ---
 
 ## Content
@@ -43,3 +47,9 @@ Moloch.sol is the standard governance framework underlying many Ethereum DAOs (M
 PRIMARY CONNECTION: [[MetaDAO empirical results show smaller participants gaining influence through futarchy]]
 WHY ARCHIVED: Cross-ecosystem adoption signal; weak until launch confirmed, but worth tracking
 EXTRACTION HINT: Hold until LauncherEco confirms mainnet launch. Archive now as an intent signal only.
+
+
+## Key Facts
+- LauncherEco announced on 2026-03-23 that they are adding MetaDAO-style multi-outcome futarchy to Moloch.sol
+- Moloch.sol is the standard governance framework underlying many Ethereum DAOs
+- The announcement describes the work as 'what we're working on right now' suggesting active development, not a completed launch
