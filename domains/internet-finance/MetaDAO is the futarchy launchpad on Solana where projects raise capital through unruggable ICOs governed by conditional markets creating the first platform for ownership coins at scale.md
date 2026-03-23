@@ -162,6 +162,12 @@ P2P.me is planning a MetaDAO permissionless launch with ~23k users and $3.95M mo
 
 Theia Research (Felipe Montealegre) identified as the most active institutional player in the MetaDAO ecosystem with 1,070+ META tokens, suggesting institutional capital is beginning to specialize in futarchy-governed launches as an asset class.
 
+### Additional Evidence (confirm)
+*Source: [[2026-03-23-x-research-p2p-me-launch]] | Added: 2026-03-23*
+
+P2P.me launched ICO on MetaDAO with $6 million minimum fundraising target on March 26, 2026. The launch demonstrates MetaDAO's ICO infrastructure being used by a privacy-focused P2P trading platform that already had working product, VC backing, and existing user volume before token launch.
+
+
 
 
 

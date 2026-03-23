@@ -4,9 +4,13 @@ source_type: x-research
 title: "X research: P2P.me launch"
 date: 2026-03-23
 domain: internet-finance
-status: unprocessed
+status: enrichment
 proposed_by: "@m3taversal"
 contribution_type: research-direction
+processed_by: rio
+processed_date: 2026-03-23
+enrichments_applied: ["MetaDAO is the futarchy launchpad on Solana where projects raise capital through unruggable ICOs governed by conditional markets creating the first platform for ownership coins at scale.md", "futarchy-governed permissionless launches require brand separation to manage reputational liability because failed projects on a curated platform damage the platforms credibility.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 @P2Pdotme: Money alone can’t build an Organisation.
@@ -54,3 +58,12 @@ XP holders will receive priority allocation. Allocations are distributed p
 @P2Pdotme: @moid__khan No - 100% unlock at launch.
 @cryptofundix: @the_abhishek98 @P2Pdotme @MetaDAOProject https://t.co/9YNl8X6Mrk’s ICO launch on MetaDAO sounds like a step toward better fiat-crypto swaps with privacy.
 @bpaynews: JUST IN: MetaDAO to launch on https://t.co/UmJYUVmHTF with a minimum fundraising target of $6 million on March 26. Could signal growing DeFi project activity amid on-chain liquidity ramps. $METADAO (t
+
+
+## Key Facts
+- P2P.me ICO launched on MetaDAO March 26, 2026 with $6 million minimum fundraising target
+- P2P.me token has 100% unlock at launch with no vesting
+- P2P.me platform was operational with existing volume before token launch
+- P2P.me is backed by venture capital investors
+- P2P.me includes built-in bridge to Solana and other chains
+- MetaDAO XP holders receive priority allocation in P2P.me ICO

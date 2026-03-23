@@ -34,6 +34,12 @@ The implication for Living Capital: since [[agents create dozens of proposals bu
 
 ---
 
+### Additional Evidence (challenge)
+*Source: [[2026-03-23-x-research-p2p-me-launch]] | Added: 2026-03-23*
+
+P2P.me launch attracted significant skepticism on X with critics questioning why a working P2P platform needs a governance token, calling it 'max extraction arc' and comparing it to an ICO cash grab. Comments like '@The_Roshanx: Why a p2p platform need a governance token bc. Trust me This is just [extraction]' and '@PriyanshuPriyaj: The app works without a token... So why launch a token now?' show reputational spillover risk to MetaDAO as the launch platform.
+
+
 Relevant Notes:
 - [[agents create dozens of proposals but only those attracting minimum stake become live futarchic decisions creating a permissionless attention market for capital formation]] — the attention market may also need tiering
 - [[MetaDAO is the futarchy launchpad on Solana where projects raise capital through unruggable ICOs governed by conditional markets creating the first platform for ownership coins at scale]] — brand separation modifies the platform positioning
