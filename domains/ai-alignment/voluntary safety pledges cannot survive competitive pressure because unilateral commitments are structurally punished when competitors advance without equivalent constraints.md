@@ -63,6 +63,12 @@ The research-to-compliance translation gap fails for the same structural reason 
 
 The coordination gap provides the mechanism explaining why voluntary commitments fail even beyond racing dynamics: coordination infrastructure investments have diffuse benefits but concentrated costs, creating a public goods problem. Labs won't build shared response infrastructure unilaterally because competitors free-ride on the benefits while the builder bears full costs. This is distinct from the competitive pressure argument — it's about why shared infrastructure doesn't get built even when racing isn't the primary concern.
 
+### Additional Evidence (extend)
+*Source: [[2026-03-00-mengesha-coordination-gap-frontier-ai-safety]] | Added: 2026-03-23*
+
+Mengesha extends this to response infrastructure specifically: labs have no incentive to build shared coordination capacity unilaterally because costs concentrate on the builder while benefits diffuse to competitors. This explains why frontier AI has prevention infrastructure (internal evaluations) but not response infrastructure (cross-lab protocols) — the former yields private returns, the latter does not.
+
+
 
 
 Relevant Notes:

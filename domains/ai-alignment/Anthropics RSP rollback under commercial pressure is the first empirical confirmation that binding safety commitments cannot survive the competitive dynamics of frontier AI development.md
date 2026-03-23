@@ -44,6 +44,12 @@ The response gap explains a deeper problem than commitment erosion: even if comm
 
 METR's finding that their time horizon metric has 1.5-2x uncertainty for frontier models provides independent technical confirmation of Anthropic's RSP v3.0 admission that 'the science of model evaluation isn't well-developed enough.' Both organizations independently arrived at the same conclusion within two months: measurement tools are not ready for governance enforcement.
 
+### Additional Evidence (extend)
+*Source: [[2026-03-00-mengesha-coordination-gap-frontier-ai-safety]] | Added: 2026-03-23*
+
+Mengesha provides the theoretical mechanism for why Anthropic's RSP rollback was structurally predictable: without formal coordination architecture (standing bodies, precommitment frameworks, shared protocols), voluntary commitments cannot survive competitive pressure. The response gap makes learning from failures impossible at AI development pace.
+
+
 
 
 

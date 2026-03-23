@@ -52,6 +52,12 @@ Krier provides institutional mechanism: personal AI agents enable Coasean bargai
 
 Mengesha provides a fifth layer of coordination failure beyond the four established in sessions 7-10: the response gap. Even if we solve the translation gap (research to compliance), detection gap (sandbagging/monitoring), and commitment gap (voluntary pledges), institutions still lack the standing coordination infrastructure to respond when prevention fails. This is structural — it requires precommitment frameworks, shared incident protocols, and permanent coordination venues analogous to IAEA, WHO, and ISACs.
 
+### Additional Evidence (confirm)
+*Source: [[2026-03-00-mengesha-coordination-gap-frontier-ai-safety]] | Added: 2026-03-23*
+
+Mengesha 2026 identifies the coordination gap as a systematic weakness in frontier AI safety: policies focus on prevention (evaluations, gates) but neglect response infrastructure (incident protocols, standing bodies). The mechanism is a public goods problem where coordination investments yield diffuse benefits but concentrated costs, creating structural underinvestment even when all actors would benefit.
+
+
 
 Relevant Notes:
 - [[the internet enabled global communication but not global cognition]] -- the coordination infrastructure gap that makes this problem unsolvable with existing tools
