@@ -7,9 +7,13 @@ date: 2026-03-01
 domain: internet-finance
 secondary_domains: [mechanisms]
 format: academic-post
-status: unprocessed
+status: null-result
 priority: high
 tags: [futarchy, trustless-ownership, mechanism-design, limitations, decision-markets, theoretical]
+processed_by: rio
+processed_date: 2026-03-23
+extraction_model: "anthropic/claude-sonnet-4.5"
+extraction_notes: "LLM returned 2 claims, 2 rejected by validator"
 ---
 
 ## Content
@@ -61,3 +65,10 @@ Asset price satisfies all three. Revenue, TVL, and growth metrics often fail the
 PRIMARY CONNECTION: [[Futarchy solves trustless joint ownership not just better decision-making]]
 WHY ARCHIVED: Best available systematic taxonomy of futarchy's limitations from an ecosystem-aligned source; provides theoretical grounding for multiple existing KB claims and two new claim candidates
 EXTRACTION HINT: The objective function constraint is the highest-priority extraction target — it connects Optimism endogeneity (Session 8 evidence), Umbra Research theory, and the trustless ownership mechanism into a single precise claim. Extract this first.
+
+
+## Key Facts
+- Umbra Research published an analytical essay on futarchy as trustless joint ownership in March 2026
+- MetaDAO Proposal 6 involved Ben Hawkins attempting market manipulation
+- The manipulation attempt in Proposal 6 failed due to the cost of acquiring necessary META tokens
+- Umbra Research identifies five critical limitations: settlement ambiguity, custodial inadequacy, regulatory uncertainty, soft rug pulls, and objective function constraints

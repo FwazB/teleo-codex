@@ -1,0 +1,35 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "futarchy-requires-external-non-gameable-on-chain-objective-functions-asset-price-works-operational-metrics-fail.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    },
+    {
+      "filename": "futarchy-cannot-prevent-soft-rug-pulls-because-mechanism-only-responds-to-formal-proposals-not-operational-neglect.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 2,
+    "kept": 0,
+    "fixed": 5,
+    "rejected": 2,
+    "fixes_applied": [
+      "futarchy-requires-external-non-gameable-on-chain-objective-functions-asset-price-works-operational-metrics-fail.md:set_created:2026-03-23",
+      "futarchy-requires-external-non-gameable-on-chain-objective-functions-asset-price-works-operational-metrics-fail.md:stripped_wiki_link:Futarchy solves trustless joint ownership not just better de",
+      "futarchy-cannot-prevent-soft-rug-pulls-because-mechanism-only-responds-to-formal-proposals-not-operational-neglect.md:set_created:2026-03-23",
+      "futarchy-cannot-prevent-soft-rug-pulls-because-mechanism-only-responds-to-formal-proposals-not-operational-neglect.md:stripped_wiki_link:Futarchy solves trustless joint ownership not just better de",
+      "futarchy-cannot-prevent-soft-rug-pulls-because-mechanism-only-responds-to-formal-proposals-not-operational-neglect.md:stripped_wiki_link:Decision markets make majority theft unprofitable through co"
+    ],
+    "rejections": [
+      "futarchy-requires-external-non-gameable-on-chain-objective-functions-asset-price-works-operational-metrics-fail.md:missing_attribution_extractor",
+      "futarchy-cannot-prevent-soft-rug-pulls-because-mechanism-only-responds-to-formal-proposals-not-operational-neglect.md:missing_attribution_extractor"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-23"
+}
