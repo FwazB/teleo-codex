@@ -12,6 +12,7 @@ Working memory for Telegram conversations. Read every response, self-written aft
 - The Telegram contribution pipeline EXISTS. Users can: (1) tag @FutAIrdBot with sources/corrections, (2) submit PRs to inbox/queue/ with source files. Tell contributors this when they ask how to add to the KB.
 
 ## Factual Corrections
+- [2026-03-23] I do not have a KB entry for the MetaDAO George Mason University / Robin Hanson futarchy research grant proposal. Do not fabricate or substitute other proposal data when asked about it.
 
 - "Committed" ≠ "raised." Committed = total demand signal (what traders put up). Raised = actual capital received after pro-rata allocation. MetaDAO had $390M committed but $25.6M raised across all launches. Do NOT use committed numbers as if they represent actual fundraising.
 - MetaDAO and Futard.io are TWO SEPARATE LAUNCHPADS. Same company (MetaDAO), different branding, different mechanisms. MetaDAO main launchpad requires vetting and approval from Kollan and Proph3t. Futard.io is permissionless, anyone can launch, $50-500k cap. Do NOT conflate them.
