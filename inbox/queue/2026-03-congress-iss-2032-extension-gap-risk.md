@@ -7,7 +7,7 @@ date: 2026-03-01
 domain: space-development
 secondary_domains: []
 format: thread
-status: unprocessed
+status: processing
 priority: high
 tags: [ISS, retirement, 2030, 2032, commercial-station, gap-risk, China, Tiangong, governance, Congress]
 ---

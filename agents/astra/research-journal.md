@@ -4,6 +4,29 @@ Cross-session pattern tracker. Review after 5+ sessions for convergent observati
 
 ---
 
+## Session 2026-03-23
+**Question:** Does comparative analysis of space sector activation — contrasting sectors that fully commercialized (comms, EO) against sectors that cleared the launch cost threshold but haven't activated (commercial stations, in-space manufacturing, debris removal) — confirm a two-gate model (supply threshold + demand threshold) as the complete sector activation framework?
+
+**Belief targeted:** Belief #1 (launch cost is the keystone variable) — direct disconfirmation search. Tested whether the launch cost threshold is necessary but not sufficient, and whether demand-side thresholds are independently necessary conditions.
+
+**Disconfirmation result:** PARTIAL DISCONFIRMATION WITH SCOPE REFINEMENT — NOT FALSIFICATION. Result: No sector activated without clearing the supply (launch cost) gate. Gate 1 (launch cost threshold) holds as a necessary condition with no counter-examples across 7 sectors examined. But three sectors (commercial stations, in-space manufacturing, debris removal) cleared Gate 1 and still did not activate — establishing Gate 2 (demand threshold / revenue model independence) as a second independent necessary condition. Belief #1 survives as Clause A of a two-clause belief. Clause B (demand threshold) is the new knowledge.
+
+**Key finding:** The two-gate model. Every space sector requires two independent necessary conditions: (1) supply-side launch cost below sector-specific activation point, and (2) demand-side revenue model independence from government anchor demand. Satellite communications and EO cleared both. Commercial stations, in-space manufacturing, debris removal, and lunar ISRU cleared only Gate 1 (or approach it). The demand threshold is defined not by revenue magnitude but by revenue model independence: can the sector sustain operations if government anchor withdraws? Starlink can; commercial stations cannot. Critical new corollary: vertical integration (Starlink → Falcon 9; Project Sunrise → New Glenn) is the primary mechanism by which companies bypass the demand threshold — creating captive internal demand rather than waiting for independent commercial demand.
+
+**Pattern update:**
+- **Pattern 10 (NEW): Two-gate sector activation model.** Space sectors activate only when both supply threshold (launch cost) AND demand threshold (revenue model independence) are cleared. The supply threshold is necessary first — without it, no downstream activity is possible. But once cleared, demand formation becomes the binding constraint. This explains the current paradox: lowest launch costs in history, Starship imminent, yet commercial stations and in-space manufacturing are stalling. Neither violated Gate 1; both have not cleared Gate 2.
+- **Pattern 2 CONFIRMED (9th session):** NG-3 still unresolved (5+ sessions), Starship Flight 12 still pending static fire, NASA Phase 2 still frozen. Institutional timelines slipping is now a 9-session confirmed systemic observation.
+- **Pattern 9 EXTENDED:** Blue Origin Project Sunrise (51,600 orbital data center satellites, FCC filing March 19) is not just vertical integration — it's a demand threshold bypass strategy. The FCC filing is an attempt to create captive internal demand before independent commercial demand materializes. This is the generalizable pattern: companies that cannot wait for the demand threshold face a binary choice: vertical integration (create your own demand) or government dependency (wait for the anchor).
+
+**Confidence shift:**
+- Belief #1 (launch cost keystone): NARROWED — more precise, not weaker. Belief #1 is now Clause A of a two-clause belief. The addition of Clause B (demand threshold) makes the framework more accurate without removing the original claim's validity. Launch cost IS the keystone for Gate 1; demand formation IS the keystone for Gate 2. Neither gate is more fundamental — both are necessary conditions.
+- Two-gate model: CONFIDENCE = EXPERIMENTAL. Coherent across all 7 sectors examined. No counter-examples found. But sample size is small and theoretical grounding (formal infrastructure economics) has not been tested. The model needs grounding in analogous infrastructure sectors (electrical grid, mobile telephony, internet) before moving to "likely."
+- Pattern 2 (institutional timelines slipping): HIGHEST CONFIDENCE OF ANY PATTERN — 9 consecutive sessions, multiple independent data streams, spans commercial operators, government programs, and congressional timelines.
+
+**Sources archived:** 3 sources — Congress/ISS 2032 extension gap risk (queue to archive); Blue Origin Project Sunrise FCC filing (new archive); Two-gate sector activation model synthesis (internal analytical output, archived as claim candidate source).
+
+---
+
 ## Session 2026-03-22
 **Question:** With NASA Phase 2 CLD frozen and commercial stations showing capital stress, is government anchor demand — not launch cost — the true keystone variable for LEO infrastructure, and has the commercial station market already consolidated toward Axiom?
 
