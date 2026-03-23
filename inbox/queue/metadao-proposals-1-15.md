@@ -5,10 +5,14 @@ title: "MetaDAO Proposals 1-15 — Full Proposal Text"
 date: 2026-03-23
 domain: internet-finance
 format: governance-document
-status: unprocessed
+status: enrichment
 proposed_by: "@m3taversal"
 contribution_type: research-direction
 tags: [metadao, governance, proposals, decision-markets]
+processed_by: rio
+processed_date: 2026-03-23
+enrichments_applied: ["futarchy-proposals-with-favorable-economics-can-fail-due-to-participation-friction-not-market-disagreement.md", "amm-futarchy-reduces-state-rent-costs-by-99-percent-versus-clob-by-eliminating-orderbook-storage-requirements.md", "metadao-autocrat-migration-accepted-counterparty-risk-from-unverifiable-builds-prioritizing-iteration-speed-over-security-guarantees.md", "MetaDAOs futarchy implementation shows limited trading volume in uncontested decisions.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 # MetaDAO Proposals 1-15
@@ -1421,3 +1425,15 @@ For technical reasons, no META nor USDC would come directly from the DAO\'s trea
 
 Although we make no hard commitments, the META would likely be issued in 5-year locked form, as described here.
 
+
+
+## Key Facts
+- MetaDAO Proposal 1 estimated Marinade vote market would generate $135k-$150k annual revenue at 10-30% revshare
+- MetaDAO Proposal 3 estimated Saber vote market at $1 vote trade volume per $50 TVL based on Curve/Aura data
+- MetaDAO Proposal 5 noted CLOB minimum order size was 1 META as spam filter
+- MetaDAO Proposal 6 used 4/6 multisig: Proph3t, Dean, Nallok, Durden, Rar3, BlockchainFixesThis
+- MetaDAO Proposal 11 Dutch auction started 50% above spot, lowered 5% every 24h if >6% above spot
+- MetaDAO Proposal 13 budgeted $96k for FaaS MVP: $15k contracts, $10k audit, $32k UI, $13k data services, $26k PM
+- MetaDAO circulating supply was 14,530 META as of Feb 2024, 17,421 as of March 2024
+- MetaDAO treasury held 982,464 META before Proposal 12 burn
+- Realms has 293 DAOs as of Proposal 13 financial projections

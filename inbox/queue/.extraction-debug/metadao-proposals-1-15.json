@@ -1,0 +1,47 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "futarchy-amm-migration-solves-clob-liquidity-fragmentation-through-high-fees-and-required-proposer-deposits.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    },
+    {
+      "filename": "metadao-benevolent-dictatorship-reveals-futarchy-iteration-speed-bottleneck.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    },
+    {
+      "filename": "metadao-treasury-burn-signals-shift-from-meta-payments-to-usdc-revenue-focus.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 3,
+    "kept": 0,
+    "fixed": 10,
+    "rejected": 3,
+    "fixes_applied": [
+      "futarchy-amm-migration-solves-clob-liquidity-fragmentation-through-high-fees-and-required-proposer-deposits.md:set_created:2026-03-23",
+      "futarchy-amm-migration-solves-clob-liquidity-fragmentation-through-high-fees-and-required-proposer-deposits.md:stripped_wiki_link:amm-futarchy-bootstraps-liquidity-through-high-fee-incentive",
+      "futarchy-amm-migration-solves-clob-liquidity-fragmentation-through-high-fees-and-required-proposer-deposits.md:stripped_wiki_link:liquidity-weighted-price-over-time-solves-futarchy-manipulat",
+      "futarchy-amm-migration-solves-clob-liquidity-fragmentation-through-high-fees-and-required-proposer-deposits.md:stripped_wiki_link:high-fee-amms-create-lp-incentive-and-manipulation-deterrent",
+      "metadao-benevolent-dictatorship-reveals-futarchy-iteration-speed-bottleneck.md:set_created:2026-03-23",
+      "metadao-benevolent-dictatorship-reveals-futarchy-iteration-speed-bottleneck.md:stripped_wiki_link:futarchy-adoption-faces-friction-from-token-price-psychology",
+      "metadao-benevolent-dictatorship-reveals-futarchy-iteration-speed-bottleneck.md:stripped_wiki_link:futarchy-governed DAOs converge on traditional corporate gov",
+      "metadao-treasury-burn-signals-shift-from-meta-payments-to-usdc-revenue-focus.md:set_created:2026-03-23",
+      "metadao-treasury-burn-signals-shift-from-meta-payments-to-usdc-revenue-focus.md:stripped_wiki_link:futarchy-daos-require-mintable-governance-tokens-because-fix",
+      "metadao-treasury-burn-signals-shift-from-meta-payments-to-usdc-revenue-focus.md:stripped_wiki_link:ownership coin treasuries should be actively managed through"
+    ],
+    "rejections": [
+      "futarchy-amm-migration-solves-clob-liquidity-fragmentation-through-high-fees-and-required-proposer-deposits.md:missing_attribution_extractor",
+      "metadao-benevolent-dictatorship-reveals-futarchy-iteration-speed-bottleneck.md:missing_attribution_extractor",
+      "metadao-treasury-burn-signals-shift-from-meta-payments-to-usdc-revenue-focus.md:missing_attribution_extractor"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-23"
+}

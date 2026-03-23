@@ -29,6 +29,12 @@ MetaDAO proposal CF9QUBS251FnNGZHLJ4WbB2CVRi5BtqJbCqMi47NX1PG quantifies the cos
 
 ---
 
+### Additional Evidence (confirm)
+*Source: [[metadao-proposals-1-15]] | Added: 2026-03-23*
+
+Proposal 5 quantified the cost: CLOB pairs cost 3.75 SOL in state rent per proposal, which cannot be recouped. At 3-5 proposals/month, annual costs were 135-225 SOL ($11,475-$19,125 at then-current prices). AMMs cost 'almost nothing in state rent.' This is the specific cost basis for the 99% reduction claim.
+
+
 Relevant Notes:
 - [[MetaDAOs Autocrat program implements futarchy through conditional token markets where proposals create parallel pass and fail universes settled by time-weighted average price over a three-day window]]
 - metadao.md

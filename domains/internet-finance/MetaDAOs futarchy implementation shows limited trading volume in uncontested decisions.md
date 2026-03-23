@@ -61,6 +61,12 @@ MetaDAO's GitHub repository shows no releases since v0.6.0 (November 2025) as of
 
 ---
 
+### Additional Evidence (confirm)
+*Source: [[metadao-proposals-1-15]] | Added: 2026-03-23*
+
+Proposal 5 noted that 'most reasonable estimates will have a wide range' for future META value under pass/fail conditions, and 'this uncertainty discourages people from risking their funds with limit orders near the midpoint price, and has the effect of reducing liquidity (and trading).' This is the mechanism explanation for why uncontested proposals see low volume—not apathy, but rational uncertainty about counterfactual valuation.
+
+
 Relevant Notes:
 - [[futarchy is manipulation-resistant because attack attempts create profitable opportunities for defenders]] -- MetaDAO confirms the manipulation resistance claim empirically
 - [[optimal governance requires mixing mechanisms because different decisions have different manipulation risk profiles]] -- MetaDAO evidence supports reserving futarchy for contested, high-stakes decisions
