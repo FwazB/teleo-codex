@@ -42,6 +42,12 @@ The 220x oversubscription on Futardio's first raise means ~$10.95M had to be ref
 
 ---
 
+### Additional Evidence (extend)
+*Source: [[2026-03-23-umbra-ico-155m-commitments-metadao-platform-recovery]] | Added: 2026-03-23*
+
+Umbra's 206x oversubscription ($155M committed vs $3M raised) resulted in each subscriber receiving approximately 2% of their committed allocation, requiring ~$152M in refunds. This represents the largest documented capital inefficiency case in MetaDAO ICO history, with 98% of committed capital returned unused.
+
+
 Relevant Notes:
 - dutch-auction dynamic bonding curves solve the token launch pricing problem by tying descending prices to ascending supply curves eliminating instantaneous arbitrage.md (claim pending)
 - optimal governance requires mixing mechanisms because different decisions have different manipulation risk profiles.md

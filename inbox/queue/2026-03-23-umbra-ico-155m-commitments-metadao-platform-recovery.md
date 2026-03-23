@@ -7,9 +7,13 @@ date: 2026-02-01
 domain: internet-finance
 secondary_domains: []
 format: news-coverage
-status: unprocessed
+status: enrichment
 priority: high
 tags: [metadao, ico, umbra, futarchy, platform-recovery, oversubscription, anti-rug]
+processed_by: rio
+processed_date: 2026-03-23
+enrichments_applied: ["metadao-ico-platform-demonstrates-15x-oversubscription-validating-futarchy-governed-capital-formation.md", "pro-rata-ico-allocation-creates-capital-inefficiency-through-massive-oversubscription-refunds.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -59,3 +63,16 @@ Umbra launched after the Hurupay ICO failure (first MetaDAO minimum-miss). The 2
 PRIMARY CONNECTION: [[MetaDAO empirical results show smaller participants gaining influence through futarchy]]
 WHY ARCHIVED: Largest MetaDAO ICO by demand margin — definitive platform recovery signal after Hurupay; tests whether anti-rug mechanism holds post-raise
 EXTRACTION HINT: Focus on the anti-rug mechanism holding ($34K monthly budget cap, IP under DAO LLC) and the demand signal (206x). The 50-to-1 demand-to-raise gap is a claim candidate for platform throughput as binding constraint.
+
+
+## Key Facts
+- Umbra Privacy ICO closed February 2026 with $154,943,746 in commitments
+- Umbra ICO had 10,518 participating investors
+- Umbra ICO minimum target was $750,000
+- Umbra ICO actual raise was capped at $3M post-close
+- Umbra token offering price was $0.30
+- Umbra token price reached ~$1.50 by March 2026
+- Umbra monthly budget cap set at $34,000 via futarchy governance
+- Umbra legal structure uses Marshall Islands DAO LLC
+- Each Umbra ICO subscriber received approximately 2% of committed allocation
+- Umbra uses Arcium's MPC network for privacy computation
