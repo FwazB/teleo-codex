@@ -7,9 +7,13 @@ date: 2025-12-11
 domain: ai-alignment
 secondary_domains: []
 format: policy-document
-status: unprocessed
+status: null-result
 priority: medium
 tags: [trump, executive-order, california, SB53, preemption, state-ai-laws, governance, DOJ-litigation-task-force]
+processed_by: theseus
+processed_date: 2026-03-23
+extraction_model: "anthropic/claude-sonnet-4.5"
+extraction_notes: "LLM returned 2 claims, 2 rejected by validator"
 ---
 
 ## Content
@@ -55,3 +59,13 @@ President Trump signed "Ensuring a National Policy Framework for Artificial Inte
 PRIMARY CONNECTION: [[government designation of safety-conscious AI labs as supply chain risks inverts the regulatory dynamic by penalizing safety constraints rather than enforcing them]]
 WHY ARCHIVED: Part of a three-event pattern (Biden EO rescission, AISI renaming, Trump state preemption EO) where US governance infrastructure is actively moving away from mandatory frontier AI capability assessment
 EXTRACTION HINT: The synthesis claim about the complete US governance dismantlement (January 2025 - February 2026 window) would be the highest-value extraction — more valuable than individual event claims
+
+
+## Key Facts
+- Trump signed 'Ensuring a National Policy Framework for Artificial Intelligence' on December 11, 2025
+- DOJ AI Litigation Task Force effective date: January 10, 2026
+- California SB 53 effective date: January 1, 2026
+- California SB 53 threshold: >10^26 FLOP + $500M+ annual revenue
+- Time between SB 53 effective date and Task Force activation: 9 days
+- Draft EO explicitly cited California SB 53 by name; final text replaced with softer language
+- EO exemptions: child safety, infrastructure (except permitting), state procurement
