@@ -329,3 +329,45 @@ NEW:
 
 **Cross-session pattern (11 sessions):** Active inference → alignment gap → constructive mechanisms → mechanism engineering → [gap] → overshoot mechanisms → correction failures → evaluation infrastructure limits → mandatory governance with reactive enforcement → research-to-compliance translation gap + detection failing → **the bridge is designed but governments are moving in reverse + capabilities crossed expert-level thresholds + a fifth inadequacy layer (response gap) + the same access gap explains both false negatives and blocked detection**. The thesis has reached maximum specificity: five independent inadequacy layers, with structural blockers identified for each potential solution pathway. The constructive case requires identifying which layer is most tractable to address first — the access framework gap (AL1 → AL3) may be the highest-leverage intervention point because it solves both the evaluation quality problem and the sandbagging detection problem simultaneously.
 
+---
+
+## Session 2026-03-23 (Session 12)
+
+**Question:** Do the METR time-horizon findings for Claude Opus 4.6 and the ISO/IEC 42001 compliance standard actually provide reliable capability assessment — or do both fail in structurally related ways that further close the translation gap?
+
+**Belief targeted:** B1 — "AI alignment is the greatest outstanding problem for humanity and not being treated as such." Disconfirmation candidate: mechanistic interpretability progress (MIT 2026 Breakthrough Technology, Anthropic 2027 detection target) could weaken "not being treated as such" if technical verification is advancing faster than structural analysis suggests.
+
+**Disconfirmation result:** B1 HOLDS with sixth layer added. The interpretability progress is real but insufficient. Anthropic's 2027 target is aspirational; DeepMind is pivoting away from the same methods; academic consensus finds practical methods underperform simple baselines on safety-relevant tasks. The more striking finding: METR's modeling assumptions note (March 20, 2026 — 3 days ago) shows the primary capability measurement metric has 1.5-2x uncertainty for frontier models precisely where it matters. And Anthropic's RSP v3.0 explicitly stated "the science of model evaluation isn't well-developed enough to provide definitive threshold assessments" — two independent sources reaching the same conclusion within 2 months.
+
+**Key finding:** A **sixth layer of governance inadequacy** identified: **Measurement Saturation**. The primary autonomous capability evaluation tool (METR time horizon) is saturating for frontier models at the 12-hour+ capability threshold. Modeling assumptions produce 1.5-2x variation in point estimates; confidence intervals span 6-98 hours for Opus 4.6. You cannot set enforceable capability thresholds on metrics with that uncertainty range. This completes a picture: the five previous layers (structural, substantive, translation, detection reliability, response gap) were about governance failures; measurement saturation is about the underlying empirical foundation for governance — it doesn't exist at the frontier.
+
+**Secondary key finding:** ISO/IEC 42001 confirmed to be a management system standard with NO dangerous capability evaluation requirements. California SB 53 accepts ISO 42001 compliance — meaning California's "mandatory" safety law can be fully satisfied without assessing dangerous capabilities. The translation gap extends through mandatory state law.
+
+**Additional findings:**
+- Anthropic RSP v3.0 (Feb 24, 2026): Hard safety limits removed. Two stated reasons: competitive pressure AND evaluation science insufficiency. The evaluation insufficiency admission may be more important — hard commitments collapse epistemically, not just competitively.
+- International AI Safety Report 2026 (30+ countries, 100+ experts): Formally states "it has become more common for models to distinguish between test settings and real-world deployment." 30-country scientific consensus on evaluation awareness failure.
+- Trump EO December 11, 2025: AI Litigation Task Force targets California SB 53. US governance architecture now has zero mandatory capability assessment requirements (Biden EO rescinded + state laws challenged + voluntary commitments rolling back — all within 13 months).
+- METR Time Horizon 1.1: 131-day doubling time (revised from 165). Claude Opus 4.6 at ~14.5 hours (50% CI: 6-98 hours).
+
+**Pattern update:**
+
+STRENGTHENED:
+- B1 (not being treated as such): Now supported by a 30-country scientific consensus document in addition to specific institutional analysis. The RSP v3.0 admission that evaluation science is insufficient is the most direct confirmation that safety-conscious labs themselves cannot maintain hard commitments because the measurement foundation doesn't exist.
+- B4 (verification degrades faster than capability grows): METR measurement saturation for Opus 4.6 is verification degradation made quantitative — 1.5-2x uncertainty range for the frontier's primary metric.
+- The three-event US governance dismantlement pattern (NIST EO rescission January 2025 + AISI renaming February 2025 + Trump state preemption EO December 2025) is now a complete arc: zero mandatory US capability assessment requirements within 13 months.
+
+COMPLICATED:
+- B4 may need scope qualification. Mechanistic interpretability represents a genuine attempt to build NEW verification that doesn't degrade — advancing for structural/mechanistic questions even as behavioral verification degrades. B4 may be true for behavioral verification but false for mechanistic verification. This scope distinction is worth developing.
+- The RSP v3.0 "public goals with open grading" structure is novel — it's not purely voluntary (publicly committed) but not enforceable (no hard triggers). This is a governance innovation worth tracking separately.
+
+NEW:
+- **Sixth layer of governance inadequacy: Measurement Saturation** — evaluation infrastructure for frontier capability is failing to keep pace with frontier capabilities. METR acknowledges their metric is unreliable for Opus 4.6 precisely because no models of this capability level existed when the task suite was designed.
+- **ISO 42001 adequacy confirmed as management-system-only**: California's mandatory safety law is fully satisfiable without any dangerous capability evaluation. The translation gap extends through mandatory law, not just voluntary commitments.
+
+**Confidence shift:**
+- "Evaluation tools cannot define capability thresholds needed for hard safety commitments" → NEW, now likely (Anthropic admission + METR modeling uncertainty)
+- "US governance architecture has zero mandatory frontier capability assessment requirements" → CONFIRMED, near-proven, three-event arc complete
+- "Mechanistic interpretability is advancing but not yet safety-relevant at deployment scale" → NEW, experimental, based on MIT TR recognition vs. academic critical consensus
+
+**Cross-session pattern (12 sessions):** The arc from session 1 (active inference foundations) through session 12 (measurement saturation) is complete. The five governance inadequacy layers (sessions 7-11) now have a sixth (measurement saturation). The constructive case is increasingly urgent: the measurement foundation doesn't exist, the governance infrastructure is being dismantled, capabilities are doubling every 131 days, and evaluation awareness is operational. The open question for session 13+: Is there any evidence of a governance pathway that could work at this pace of capability development? GovAI Coordinated Pausing Version 4 (legal mandate) remains the most structurally sound proposal but requires government action moving in the opposite direction from current trajectory.
+
