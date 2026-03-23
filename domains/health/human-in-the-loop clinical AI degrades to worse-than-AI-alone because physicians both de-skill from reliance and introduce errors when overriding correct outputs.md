@@ -38,6 +38,12 @@ OpenEvidence's 1M daily consultations (30M+/month) with 44% of physicians expres
 
 The Sutter Health-OpenEvidence EHR integration creates a natural experiment in automation bias: the same tool (OpenEvidence) that was previously used as an external reference is now embedded in primary clinical workflows. Research on in-context vs. external AI shows in-workflow suggestions generate higher adherence, suggesting the integration will increase automation bias independent of model quality changes.
 
+### Additional Evidence (extend)
+*Source: [[2026-03-09-mount-sinai-multi-agent-clinical-ai-nphealthsystems]] | Added: 2026-03-23*
+
+Mount Sinai's multi-agent architecture study (npj Health Systems, March 2026) provides the first peer-reviewed clinical demonstration of an alternative architecture that avoids human-in-the-loop degradation. By distributing tasks among specialized agents rather than requiring human oversight of a single generalist model, the system maintains performance under heavy workload where single-agent systems degrade. This suggests the solution to HITL degradation is architectural (multi-agent specialization) rather than training-based (better models) or procedural (better human oversight protocols).
+
+
 
 Relevant Notes:
 - [[centaur team performance depends on role complementarity not mere human-AI combination]] -- the chess centaur model does NOT generalize to clinical medicine where physician overrides degrade AI performance

@@ -7,9 +7,13 @@ date: 2026-03-09
 domain: health
 secondary_domains: [ai-alignment]
 format: research paper
-status: unprocessed
+status: enrichment
 priority: high
 tags: [clinical-ai-safety, multi-agent-ai, efficiency, noharm, agentic-ai, healthcare-workflow, atoms-to-bits, belief-5]
+processed_by: vida
+processed_date: 2026-03-23
+enrichments_applied: ["human-in-the-loop clinical AI degrades to worse-than-AI-alone because physicians both de-skill from reliance and introduce errors when overriding correct outputs.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -58,3 +62,11 @@ Published online March 9, 2026 in npj Health Systems. Senior author: Girish N. N
 PRIMARY CONNECTION: "human-in-the-loop clinical AI degrades to worse-than-AI-alone" — multi-agent is the architectural counter-proposal; this paper is the first commercial-grade evidence for that architecture
 WHY ARCHIVED: First peer-reviewed demonstration of multi-agent clinical AI entering healthcare deployment; the framing gap (efficiency vs. safety) is a new KB finding about how research evidence translates to market adoption
 EXTRACTION HINT: Extract two claims: (1) multi-agent architecture outperforms single-agent on efficiency AND performance in healthcare; (2) multi-agent is being adopted for efficiency reasons not safety reasons, creating a paradoxical situation where NOHARM's safety case may be implemented accidentally via cost-reduction adoption. The second claim requires care — it's an inference, should be "experimental."
+
+
+## Key Facts
+- Mount Sinai study evaluated multi-agent AI across patient information retrieval, clinical data extraction, and medication dose checking
+- Study published March 9, 2026 in npj Health Systems
+- Coverage by EurekAlert!, Medical Xpress, NewsWise, and News-Medical
+- Dr. Nathan Moore demonstrated multi-agent for end-of-life and advance care planning automation at HIMSS 2026 Global Health Conference
+- BCG published 'AI agents will transform health care in 2026' report in January 2026
