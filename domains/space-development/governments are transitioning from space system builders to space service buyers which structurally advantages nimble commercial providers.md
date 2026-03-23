@@ -48,6 +48,12 @@ NASA's PAM program structure has NASA purchasing crew consumables, cargo deliver
 
 Voyager's Space Solutions revenue declined 36% YoY to $47.6M as 'NASA services contract wind-down' (ISS-related services) accelerates, while Starlab development (commercial station as service model) received $56M in milestone payments in 2025. This demonstrates the active transition from government-operated infrastructure to commercial service procurement in real-time.
 
+### Additional Evidence (challenge)
+*Source: [[2026-01-28-nasa-cld-phase2-frozen-saa-revised-approach]] | Added: 2026-03-23*
+
+NASA's Phase 2 CLD freeze demonstrates that the transition to service-buyer creates single-customer dependency risk. When NASA froze Phase 2 on January 28, 2026, all three commercial station programs faced simultaneous viability uncertainty because they lack diversified demand. The 'structural advantage' for commercial providers only holds if government demand is stable; when it's not, commercial programs are more fragile than government-built alternatives would be.
+
+
 
 
 Relevant Notes:

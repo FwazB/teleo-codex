@@ -7,9 +7,13 @@ date: 2026-01-28
 domain: space-development
 secondary_domains: []
 format: thread
-status: unprocessed
+status: enrichment
 priority: high
 tags: [NASA-CLD, Phase-2, commercial-station, governance, SAA, space-act-agreement, anchor-customer]
+processed_by: astra
+processed_date: 2026-03-23
+enrichments_applied: ["commercial space stations are the next infrastructure bet as ISS retirement creates a void that 4 companies are racing to fill by 2030.md", "governments are transitioning from space system builders to space service buyers which structurally advantages nimble commercial providers.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -60,3 +64,14 @@ Phil McAlister (NASA commercial space division director): "I do not feel like th
 PRIMARY CONNECTION: space-governance-must-be-designed-before-settlements-exist (governance freeze creating industry constraint)
 WHY ARCHIVED: Central governance event — the freeze is the strongest evidence this session for government anchor demand as the primary demand formation mechanism for commercial LEO
 EXTRACTION HINT: The "permanently crewed → crew-tended" requirement downgrade is especially interesting: extract as a claim about NASA adjusting demand to market capability rather than market meeting NASA demand
+
+
+## Key Facts
+- NASA Phase 2 CLD program frozen January 28, 2026
+- Phase 2 planned funding: $1-1.5 billion across FY2026-2031
+- Minimum 2 awards planned for Phase 2
+- Requirement changed from 'permanently crewed' to 'crew-tended' on July 31, 2025
+- Original proposal deadline: December 1, 2025
+- Original award target: April 2026
+- Phase 1 funding: Axiom ~$80M, Blue Origin $172M, Voyager $217.5M
+- Phil McAlister: 'I do not feel like this is a safety risk at all. It is a schedule risk.'

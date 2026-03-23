@@ -51,6 +51,12 @@ NASA awarded Axiom Mission 5 and Vast's first PAM in February 2026, demonstratin
 
 Voyager Technologies completed Starlab's commercial Critical Design Review (CCDR) in 2025, marking 31 total milestones completed with $183.2M NASA cash received inception-to-date. The company maintains $704.7M liquidity (+15% sequential) specifically to bridge the design-to-manufacturing transition, demonstrating that commercial station developers are actively progressing through development gates with substantial capital reserves.
 
+### Additional Evidence (challenge)
+*Source: [[2026-01-28-nasa-cld-phase2-frozen-saa-revised-approach]] | Added: 2026-03-23*
+
+NASA's January 28, 2026 Phase 2 CLD freeze placed the entire commercial station sector on hold indefinitely, and the July 2025 requirement reduction from 'permanently crewed' to 'crew-tended' suggests programs cannot meet the original operational bar. The freeze converts the 2030 timeline from a target to an open question, and the requirement softening reveals capability gaps that weren't visible in Phase 1 awards.
+
+
 
 
 
