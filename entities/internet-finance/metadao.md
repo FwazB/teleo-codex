@@ -106,6 +106,19 @@ The futarchy governance protocol on Solana. Implements decision markets through 
 - **2026-03-23** — MetaDAO proposed funding six months of futarchy research at George Mason University led by Robin Hanson through tradable governance proposal
 - **2023-Q4** — [[metadao-marinade-vote-market]] Passed: Approved Marinade vote market development, later pivoted to Saber
 - **2024-Q1** — [[metadao-multi-option-proposals]] Failed: Multi-modal proposal development rejected
+- **2024-05-27** — Proposal 16 passed: Migrated Autocrat program to v0.2 with conditional token merging, rent reclamation, and reduced pass threshold from 5% to 3%
+- **2024-05-27** — Proposal 18 passed (29.6% TWAP): Approved convex founder compensation for Proph3t and Nallok (2% per $1B market cap, max 10% at $5B, 4-year cliff)
+- **2024-06-27** — Proposal 19 passed (12.9% TWAP): Authorized $1.5M fundraise by selling up to 4,000 META at minimum $375/token ($7.81M valuation)
+- **2024-08-03** — Proposal 20 passed (52.4% TWAP): Approved Q3 roadmap focusing on market-based grants, team building in SF, and UI performance improvements
+- **2024-08-14** — Proposal 21 failed (2.1% TWAP): Rejected Futardio memecoin launchpad development
+- **2024-08-31** — Proposal 22 passed (20.8% TWAP): Entered services agreement with Organization Technology LLC for $1.378M annualized burn
+- **2024-10-22** — Proposal 23 passed (14.1% TWAP): Hired Advaith Sekharan as founding engineer at $180k/year + 1% token allocation (237 META)
+- **2024-10-30** — Proposal 24 failed (1.7% TWAP): Rejected $150k USDC swap into ISC inflation-resistant stablecurrency
+- **2025-01-03** — Proposal 25 failed (0.2% TWAP): Rejected Theia's $700k OTC purchase of 609 META at $1,149.425/token (12.7% discount, 6-month lock)
+- **2025-01-27** — Proposal 26 passed (14.3% TWAP): Approved Theia's $500k OTC purchase of 370.37 META at $1,350/token (14% premium, 12-month linear vest)
+- **2025-01-28** — Proposal 27 failed (2.4% TWAP): Rejected 1:1000 token split and elastic supply migration
+- **2025-02-10** — Proposal 28 passed (8% TWAP): Hired Robin Hanson as advisor for 0.1% supply (20.9 META) vested over 2 years
+- **2025-02-26** — Proposal 29 passed (25.9% TWAP): Approved launchpad for futarchy DAOs with anti-rug treasury mechanics
 ## Key Decisions
 | Date | Proposal | Proposer | Category | Outcome |
 |------|----------|----------|----------|---------|
