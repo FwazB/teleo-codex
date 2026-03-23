@@ -53,6 +53,12 @@ MetaDAO's fair launch structure demonstrates investor protection through three m
 
 ---
 
+### Additional Evidence (challenge)
+*Source: [[2026-03-23-telegram-m3taversal-futairdbot-what-are-people-saying-about-the-p2p]] | Added: 2026-03-23*
+
+P2P.me demonstrates that VC backing 'cuts both ways. Gives credibility but feeds the max extraction narrative.' This suggests that even with futarchy governance, the presence of traditional investors creates perception problems that undermine the anti-rug value proposition, as users question whether the mechanism truly protects against extraction or just provides sophisticated cover for it.
+
+
 Relevant Notes:
 - [[futarchy-governed liquidation is the enforcement mechanism that makes unruggable ICOs credible because investors can force full treasury return when teams materially misrepresent]] — the enforcement mechanism that makes anti-rug credible
 - [[MetaDAO is the futarchy launchpad on Solana where projects raise capital through unruggable ICOs governed by conditional markets creating the first platform for ownership coins at scale]] — parent claim this reframes

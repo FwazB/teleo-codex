@@ -86,6 +86,12 @@ Q4 2025 data: 8 ICOs raised $25.6M with $390M committed (15.2x oversubscription)
 
 ---
 
+### Additional Evidence (extend)
+*Source: [[2026-03-23-telegram-m3taversal-futairdbot-what-are-people-saying-about-the-p2p]] | Added: 2026-03-23*
+
+P2P.me case shows oversubscription patterns may compress on pro-rata allocation: 'MetaDAO launches tend to get big commitment numbers that compress hard on pro-rata allocation.' This suggests the 15x oversubscription metric may overstate actual capital deployment if commitment-to-allocation conversion is systematically low.
+
+
 Relevant Notes:
 - MetaDAO is the futarchy launchpad on Solana where projects raise capital through unruggable ICOs governed by conditional markets creating the first platform for ownership coins at scale.md
 - ownership coins primary value proposition is investor protection not governance quality because anti-rug enforcement through market-governed liquidation creates credible exit guarantees that no amount of decision optimization can match.md
