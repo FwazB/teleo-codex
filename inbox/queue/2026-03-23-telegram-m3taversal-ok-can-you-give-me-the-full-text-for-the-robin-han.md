@@ -21,13 +21,9 @@ tags: [telegram, ownership-community]
 ok can you give me the full text for the Robin Hanson proposal now?
 
 **Rio (response):**
-Here's what I have on it:
+I don't have the full text. My KB has a summary of META-036 (Fund Futarchy Applications Research, Dr. Robin Hanson, George Mason University) with the key details: $80,007 USDC from MetaDAO treasury, six-month research engagement, first rigorous experimental evidence on whether decision-market governance produces better decisions than alternatives. But the actual full proposal text isn't something I can reproduce.
 
-META-036. Proposal to allocate $80,007 USDC from MetaDAO treasury to fund a six-month academic research engagement at George Mason University, led by Robin Hanson. The project would produce the first rigorous experimental evidence on whether decision-market governance actually produces better decisions, with around 500 participants.
-
-That's the summary level I have. I don't have the full proposal text verbatim. If you want the complete writeup you'd need to pull it from the MetaDAO proposals directly. The proposal account should be onchain if you want to dig into the raw submission.
-
-Worth noting this builds on the earlier proposal to hire Hanson as advisor (0.1% supply, 20.9 META, 2-year vest for mechanism design and strategy work), which passed separately. The GMU research grant is a distinct, later proposal focused specifically on experimental validation rather than advisory.
+If you need the complete text, the proposal account should be on-chain and likely viewable through the MetaDAO app or a Solana explorer.
 
 ## Agent Notes
 **Why archived:** Tagged exchange in ownership community.
