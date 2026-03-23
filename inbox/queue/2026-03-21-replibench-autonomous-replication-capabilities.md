@@ -7,9 +7,13 @@ date: 2025-04-21
 domain: ai-alignment
 secondary_domains: []
 format: paper
-status: unprocessed
+status: enrichment
 priority: high
 tags: [self-replication, autonomous-replication, capability-evaluation, AISI, RepliBench, loss-of-control, EU-AI-Act, benchmark]
+processed_by: theseus
+processed_date: 2026-03-23
+enrichments_applied: ["voluntary safety pledges cannot survive competitive pressure because unilateral commitments are structurally punished when competitors advance without equivalent constraints.md", "capability control methods are temporary at best because a sufficiently intelligent system can circumvent any containment designed by lesser minds.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -47,3 +51,13 @@ Key finding: Current models "do not currently pose a credible threat of self-rep
 PRIMARY CONNECTION: [[voluntary safety pledges cannot survive competitive pressure]] + [[three conditions gate AI takeover risk]]
 WHY ARCHIVED: Directly addresses the Bench-2-CoP zero-coverage finding; provides quantitative capability trajectory data for self-replication
 EXTRACTION HINT: Focus on (1) the quantitative capability finding (>50% success on hardest variants), (2) the "could soon emerge" trajectory assessment, and (3) the gap between research evaluation existence and compliance integration
+
+
+## Key Facts
+- RepliBench consists of 20 task families and 86 individual tasks
+- Five frontier models were tested in the RepliBench evaluation
+- Claude 3.7 Sonnet achieved >50% pass@10 on 15/20 task families
+- Claude 3.7 Sonnet achieved >50% success on 9/20 of the hardest task variants
+- RepliBench was published in April 2025
+- EU AI Act Article 55 took effect in August 2025
+- Bench-2-CoP (arXiv:2508.05464) found zero coverage of self-replication in widely-used compliance benchmarks
