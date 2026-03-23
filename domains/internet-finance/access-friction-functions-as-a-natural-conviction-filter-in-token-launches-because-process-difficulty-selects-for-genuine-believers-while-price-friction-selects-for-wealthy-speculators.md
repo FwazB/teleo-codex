@@ -50,6 +50,12 @@ Access friction and price friction filter for different populations:
 
 ---
 
+### Additional Evidence (confirm)
+*Source: [[2026-03-23-x-research-p2p-me-ico]] | Added: 2026-03-23*
+
+P2P.me explicitly chose ICO over additional VC funding and structured launch with 'no airdrop, no promises, no referral' according to @p2pmebrasil, suggesting intentional friction design to filter for conviction rather than speculation.
+
+
 Relevant Notes:
 - [[early-conviction pricing is an unsolved mechanism design problem because systems that reward early believers attract extractive speculators while systems that prevent speculation penalize genuine supporters]] — the trilemma this claim extends with access-friction as a fourth variable
 - [[optimal token launch architecture is layered not monolithic because separating quality governance from price discovery from liquidity bootstrapping from community rewards lets each layer use the mechanism best suited to its objective]] — access friction as a possible additional layer

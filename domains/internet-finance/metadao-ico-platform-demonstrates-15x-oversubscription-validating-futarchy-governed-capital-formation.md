@@ -86,6 +86,12 @@ Q4 2025 data: 8 ICOs raised $25.6M with $390M committed (15.2x oversubscription)
 
 ---
 
+### Additional Evidence (extend)
+*Source: [[2026-03-23-x-research-p2p-me-ico]] | Added: 2026-03-23*
+
+P2P.me allocation mechanism uses XP-based tier system to manage oversubscription: Tier 3 users maintain 1.5x allocation during overdemand, creating graduated priority access rather than pure pro-rata distribution.
+
+
 Relevant Notes:
 - MetaDAO is the futarchy launchpad on Solana where projects raise capital through unruggable ICOs governed by conditional markets creating the first platform for ownership coins at scale.md
 - ownership coins primary value proposition is investor protection not governance quality because anti-rug enforcement through market-governed liquidation creates credible exit guarantees that no amount of decision optimization can match.md
