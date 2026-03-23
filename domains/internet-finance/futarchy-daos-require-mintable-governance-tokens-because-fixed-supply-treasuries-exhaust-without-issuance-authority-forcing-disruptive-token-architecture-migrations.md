@@ -46,6 +46,12 @@ Coal DAO executed a one-time supply increase from 21M to 25M tokens (19% increas
 
 ---
 
+### Additional Evidence (confirm)
+*Source: [[metadao-proposals-16-30]] | Added: 2026-03-23*
+
+Proposal 27 proposed migrating to a new token with 'supply sovereignty by giving MetaDAO governance ownership over the token program, which it currently does not have' and 'allow MetaDAO to expand the META supply through its futarchy-driven governance.' The proposal argued this enables 'becoming future-proof means embracing the unknown unknowns, which may create a need to mint tokens into the future for reasons that have yet to reveal themselves.' Market rejected it at 2.4%, but the proposal's existence confirms the constraint that fixed-supply tokens create operational limitations for futarchy DAOs.
+
+
 Relevant Notes:
 - [[futarchy adoption faces friction from token price psychology proposal complexity and liquidity requirements]] — unit bias was a compounding problem that mintability and token splits address
 - [[futarchy-governed DAOs converge on traditional corporate governance scaffolding for treasury operations because market mechanisms alone cannot provide operational security and legal compliance]] — Squads vault adoption in META migration is another data point for this convergence

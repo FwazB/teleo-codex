@@ -1,0 +1,46 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "futarchy-conditional-token-merging-solves-liquidity-fragmentation-across-concurrent-proposals.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    },
+    {
+      "filename": "futarchy-pass-threshold-reduction-increases-proposal-success-rate-by-lowering-market-confidence-requirement.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    },
+    {
+      "filename": "convex-founder-compensation-with-market-cap-milestones-creates-superlinear-alignment-by-rewarding-exponential-value-creation.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 3,
+    "kept": 0,
+    "fixed": 9,
+    "rejected": 3,
+    "fixes_applied": [
+      "futarchy-conditional-token-merging-solves-liquidity-fragmentation-across-concurrent-proposals.md:set_created:2026-03-23",
+      "futarchy-conditional-token-merging-solves-liquidity-fragmentation-across-concurrent-proposals.md:stripped_wiki_link:futarchy-clob-liquidity-fragmentation-creates-wide-spreads-b",
+      "futarchy-conditional-token-merging-solves-liquidity-fragmentation-across-concurrent-proposals.md:stripped_wiki_link:amm-futarchy-bootstraps-liquidity-through-high-fee-incentive",
+      "futarchy-pass-threshold-reduction-increases-proposal-success-rate-by-lowering-market-confidence-requirement.md:set_created:2026-03-23",
+      "futarchy-pass-threshold-reduction-increases-proposal-success-rate-by-lowering-market-confidence-requirement.md:stripped_wiki_link:futarchy-proposals-with-favorable-economics-can-fail-due-to-",
+      "futarchy-pass-threshold-reduction-increases-proposal-success-rate-by-lowering-market-confidence-requirement.md:stripped_wiki_link:MetaDAOs-futarchy-implementation-shows-limited-trading-volum",
+      "convex-founder-compensation-with-market-cap-milestones-creates-superlinear-alignment-by-rewarding-exponential-value-creation.md:set_created:2026-03-23",
+      "convex-founder-compensation-with-market-cap-milestones-creates-superlinear-alignment-by-rewarding-exponential-value-creation.md:stripped_wiki_link:performance-unlocked-team-tokens-with-price-multiple-trigger",
+      "convex-founder-compensation-with-market-cap-milestones-creates-superlinear-alignment-by-rewarding-exponential-value-creation.md:stripped_wiki_link:time-based-token-vesting-is-hedgeable-making-standard-lockup"
+    ],
+    "rejections": [
+      "futarchy-conditional-token-merging-solves-liquidity-fragmentation-across-concurrent-proposals.md:missing_attribution_extractor",
+      "futarchy-pass-threshold-reduction-increases-proposal-success-rate-by-lowering-market-confidence-requirement.md:missing_attribution_extractor",
+      "convex-founder-compensation-with-market-cap-milestones-creates-superlinear-alignment-by-rewarding-exponential-value-creation.md:missing_attribution_extractor"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-23"
+}

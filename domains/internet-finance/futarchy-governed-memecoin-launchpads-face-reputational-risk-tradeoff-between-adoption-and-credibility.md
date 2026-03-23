@@ -35,6 +35,12 @@ Phonon Studio AI raised $88,888 target but ended in 'Refunding' status within on
 
 ---
 
+### Additional Evidence (confirm)
+*Source: [[metadao-proposals-16-30]] | Added: 2026-03-23*
+
+Proposal 21 (Futardio memecoin launchpad) failed at 2.1% TWAP despite potential for 'driving attention and usage to futarchy.' The proposal explicitly acknowledged 'potential pitfalls' including 'makes futarchy look less serious' and 'may make it harder to sell DeFi DAOs / non-crypto organizations.' Market rejected it, then Proposal 29 (general launchpad for futarchy DAOs) passed at 25.9%, suggesting the market distinguished between memecoin-specific and general-purpose launchpad reputational risk.
+
+
 Relevant Notes:
 - futarchy-governed-permissionless-launches-require-brand-separation-to-manage-reputational-liability-because-failed-projects-on-a-curated-platform-damage-the-platforms-credibility
 - MetaDAO

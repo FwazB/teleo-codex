@@ -5,10 +5,14 @@ title: "MetaDAO Proposals 16-30 — Full Proposal Text"
 date: 2026-03-23
 domain: internet-finance
 format: governance-document
-status: unprocessed
+status: enrichment
 proposed_by: "@m3taversal"
 contribution_type: research-direction
 tags: [metadao, governance, proposals, decision-markets]
+processed_by: rio
+processed_date: 2026-03-23
+enrichments_applied: ["futarchy-governed-memecoin-launchpads-face-reputational-risk-tradeoff-between-adoption-and-credibility.md", "futarchy-daos-require-mintable-governance-tokens-because-fixed-supply-treasuries-exhaust-without-issuance-authority-forcing-disruptive-token-architecture-migrations.md", "amm-futarchy-reduces-state-rent-costs-by-99-percent-versus-clob-by-eliminating-orderbook-storage-requirements.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 # MetaDAO Proposals 16-30
@@ -969,3 +973,30 @@ At the start, launches would be permissioned by us. We would reserve the right t
 
 We would also have discretion to change the mechanics of launches (e.g. to adopt an IDO pool approach rather than the above fixed price approach) if we deem it +EV for MetaDAO
 
+
+
+## Key Facts
+- MetaDAO Proposal 16 passed with unspecified volume and trade count
+- MetaDAO Proposal 17 appears to be a mistake/null proposal that failed
+- MetaDAO Proposal 18 had 22.6k volume and 65 trades
+- MetaDAO Proposal 19 had 14.2k volume and 49 trades
+- MetaDAO Proposal 20 had 30.2k volume and 79 trades
+- MetaDAO Proposal 21 had 511.1k volume and 1.3k trades (highest volume in this set)
+- MetaDAO Proposal 22 had 74.2k volume and 233 trades
+- MetaDAO Proposal 23 had 285.7k volume and 763 trades
+- MetaDAO Proposal 24 had unspecified volume
+- MetaDAO Proposal 25 had 86k volume and 264 trades
+- MetaDAO Proposal 26 had 21.9k volume and 97 trades
+- MetaDAO Proposal 27 had 40.2k volume and 134 trades
+- MetaDAO Proposal 28 had 52k volume and 208 trades
+- MetaDAO Proposal 29 had 89.1k volume and 212 trades
+- MetaDAO's expected annualized burn rate as of August 2024 was $1.378M
+- MetaDAO's Q3 2024 roadmap included hiring 3 engineers at $190k/year each, $300k for audits, $80k/year for office space, $150k/year for growth person, and $100k/year for administrative expenses
+- MetaDAO treasury held approximately $2.2M USDC as of October 2024
+- MetaDAO v0.2 upgrade reduced minimum META lot sizes from 1 META to 0.1 META
+- MetaDAO v0.2 upgrade changed TWAP increments from 1% to $5 fixed increments
+- MetaDAO v0.2 upgrade set default TWAP value to $100 instead of $1
+- MetaDAO v0.2 upgrade requires proposals to have markets open minimum 10 days to allow rent retrieval
+- Proph3t and Nallok estimated their reservation wages at $250,000/year
+- Proph3t estimated his probability of MetaDAO success at 10% and effort cost utility at 1.7 (equivalent to $3M)
+- Nallok estimated his probability of MetaDAO success at 20% and effort cost utility at 3 (equivalent to $10M)

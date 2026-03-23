@@ -29,6 +29,12 @@ MetaDAO proposal CF9QUBS251FnNGZHLJ4WbB2CVRi5BtqJbCqMi47NX1PG quantifies the cos
 
 ---
 
+### Additional Evidence (confirm)
+*Source: [[metadao-proposals-16-30]] | Added: 2026-03-23*
+
+Proposal 16 notes 'Reclaimable rent: you will now be able to get back the ~4 SOL used to create OpenBook proposal markets. This should lower the friction involved in creating proposals.' The v0.2 upgrade added rent reclamation for CLOB markets, confirming that orderbook storage creates significant cost friction (~4 SOL = ~$600 at 2024 prices) that AMM-based futarchy would eliminate.
+
+
 Relevant Notes:
 - [[MetaDAOs Autocrat program implements futarchy through conditional token markets where proposals create parallel pass and fail universes settled by time-weighted average price over a three-day window]]
 - metadao.md
