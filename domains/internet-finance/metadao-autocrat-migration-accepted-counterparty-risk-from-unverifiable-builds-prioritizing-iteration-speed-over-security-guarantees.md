@@ -13,6 +13,12 @@ The proposal explicitly disclosed that the new Autocrat program "was unable to b
 
 ---
 
+### Additional Evidence (confirm)
+*Source: [[metadao-proposals-1-15]] | Added: 2026-03-23*
+
+Proposal 2 explicitly acknowledged: 'Unfortunately, for reasons I can't get into, I was unable to build this new program with solana-verifiable-build. You'd be placing trust in me that I didn't introduce a backdoor, not on the GitHub repo, that allows me to steal the funds.' The proposal passed anyway, migrating 990,000 META, 10,025 USDC, and 5.5 SOL to the unverifiable program. This demonstrates MetaDAO prioritized iteration velocity over security guarantees in early stages.
+
+
 Relevant Notes:
 - futarchy implementations must simplify theoretical mechanisms for production adoption because original designs include impractical elements that academics tolerate but users reject.md
 - futarchy adoption faces friction from token price psychology proposal complexity and liquidity requirements.md
