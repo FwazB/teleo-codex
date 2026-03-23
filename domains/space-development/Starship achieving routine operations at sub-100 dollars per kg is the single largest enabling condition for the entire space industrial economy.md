@@ -51,9 +51,15 @@ Starship V3 Flight 12 experienced a static fire anomaly on March 19, 2026. The 1
 Starlab's entire architecture depends on single-flight Starship deployment in 2028. The station uses an inflatable habitat design (Airbus) specifically sized for Starship's payload capacity, with no alternative launch vehicle option. This represents the first major commercial infrastructure project with no fallback to traditional launch vehicles. The 2028 timeline has zero schedule buffer: CCDR completed February 2026, CDR late 2026, hardware fabrication through 2027, integration 2027-2028. Any Starship delay cascades directly to Starlab's operational timeline, which must be operational before ISS deorbits in 2031.
 
 ### Additional Evidence (extend)
+<<<<<<< HEAD
 *Source: [[2026-03-19-space-com-starship-v3-first-static-fire]] | Added: 2026-03-24*
 
 First V3 Starship static fire completed March 19, 2026 with 10 Raptor 3 engines on Booster 19. Test ended early due to GSE issue. 23 additional engines still require installation before full 33-engine qualification test. V3 represents the vehicle generation designed to achieve 100+ tonne LEO payload capacity, up from 20-100t on V2. Flight 12 target moved from April 9 to mid-to-late April 2026.
+
+### Additional Evidence (extend)
+*Source: [[2026-03-18-starship-flight12-v3-april-2026]] | Added: 2026-03-23*
+
+Starship V3 (Flight 12, April 2026) increases payload capacity to 100+ tonnes to LEO, a 3x jump over V2's ~35 tonnes. This payload increase changes the cost-per-kg denominator independent of reuse improvements. Raptor 3 engines deliver ~280 tonnes thrust each (22% more than Raptor 2) while being ~2,425 lbs lighter per engine. 40,000+ seconds of Raptor 3 static fire testing accumulated by March 2026. Flight 12 is the first empirical test of the V3 vehicle specifications that enable sub-$100/kg economics.
 
 
 

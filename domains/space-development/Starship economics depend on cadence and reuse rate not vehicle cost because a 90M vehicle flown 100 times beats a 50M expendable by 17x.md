@@ -35,6 +35,11 @@ V3's 100+ tonne payload capacity changes the denominator in the $/kg calculation
 
 V3 Starship with Raptor 3 engines represents the hardware generation designed for high-cadence reuse. First static fire March 19, 2026 establishes physical existence of V3 paradigm. Flight 12 in April 2026 will be first operational test of the cadence-enabling vehicle configuration.
 
+### Additional Evidence (extend)
+*Source: [[2026-03-18-starship-flight12-v3-april-2026]] | Added: 2026-03-23*
+
+V3's 100+ tonne payload capacity changes the denominator in the $/kg calculation by 3x over V2 (~35t), meaning cost-per-kg improvements occur even at equivalent reflight rates. The fixed costs of launch operations are amortized over 3x more mass per flight, creating a step-function improvement in economics before any reusability gains.
+
 
 Relevant Notes:
 - [[reusability without rapid turnaround and minimal refurbishment does not reduce launch costs as the Space Shuttle proved over 30 years]] — Starship's design explicitly addresses every Shuttle failure mode
