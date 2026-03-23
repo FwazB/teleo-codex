@@ -7,9 +7,13 @@ date: 2024-01-01
 domain: internet-finance
 secondary_domains: [mechanisms, collective-intelligence]
 format: blog-post
-status: unprocessed
+status: null-result
 priority: high
 tags: [futarchy, robin-hanson, open-questions, mechanism-design, redistribution, information-revelation]
+processed_by: rio
+processed_date: 2026-03-23
+extraction_model: "anthropic/claude-sonnet-4.5"
+extraction_notes: "LLM returned 1 claims, 1 rejected by validator"
 ---
 
 ## Content
@@ -54,3 +58,10 @@ This piece is distinct from the META-036 research proposal (which targets "infor
 PRIMARY CONNECTION: [[Redistribution proposals are futarchys hardest unsolved problem because they can increase measured welfare while reducing productive value creation]]
 WHY ARCHIVED: Primary source for understanding Hanson's own conception of futarchy's theoretical gaps; the silence on Mechanism B as an open question is as informative as the explicit open questions he names
 EXTRACTION HINT: Prioritize the redistribution attack structure (wealth transfer indistinguishable from value creation) as an enrichment to the existing redistribution claim. The information revelation timing candidate is new.
+
+
+## Key Facts
+- Robin Hanson identifies four open research questions in futarchy: redistribution, statistical noise, information revelation timing, and agenda control
+- Hanson describes redistribution as 'the hardest issue I know of, where I'm still not sure what to do'
+- Hanson does not identify the basic information acquisition mechanism (Mechanism B) as an open research question
+- Hanson suggests organizations may need external 'laws and social norms that limit redistribution proposals'
