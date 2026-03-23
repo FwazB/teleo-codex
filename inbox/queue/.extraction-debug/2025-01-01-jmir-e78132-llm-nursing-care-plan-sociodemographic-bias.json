@@ -1,0 +1,35 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "llms-produce-sociodemographically-biased-nursing-care-plans-affecting-both-content-and-expert-rated-quality.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    },
+    {
+      "filename": "llm-sociodemographic-bias-is-robust-across-care-settings-specialties-and-ai-platforms.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 2,
+    "kept": 0,
+    "fixed": 5,
+    "rejected": 2,
+    "fixes_applied": [
+      "llms-produce-sociodemographically-biased-nursing-care-plans-affecting-both-content-and-expert-rated-quality.md:set_created:2026-03-23",
+      "llms-produce-sociodemographically-biased-nursing-care-plans-affecting-both-content-and-expert-rated-quality.md:stripped_wiki_link:human-in-the-loop clinical AI degrades to worse-than-AI-alon",
+      "llm-sociodemographic-bias-is-robust-across-care-settings-specialties-and-ai-platforms.md:set_created:2026-03-23",
+      "llm-sociodemographic-bias-is-robust-across-care-settings-specialties-and-ai-platforms.md:stripped_wiki_link:medical LLM benchmark performance does not translate to clin",
+      "llm-sociodemographic-bias-is-robust-across-care-settings-specialties-and-ai-platforms.md:stripped_wiki_link:healthcare AI regulation needs blank-sheet redesign because "
+    ],
+    "rejections": [
+      "llms-produce-sociodemographically-biased-nursing-care-plans-affecting-both-content-and-expert-rated-quality.md:missing_attribution_extractor",
+      "llm-sociodemographic-bias-is-robust-across-care-settings-specialties-and-ai-platforms.md:missing_attribution_extractor"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-23"
+}

@@ -38,6 +38,12 @@ OpenEvidence's 1M daily consultations (30M+/month) with 44% of physicians expres
 
 The Sutter Health-OpenEvidence EHR integration creates a natural experiment in automation bias: the same tool (OpenEvidence) that was previously used as an external reference is now embedded in primary clinical workflows. Research on in-context vs. external AI shows in-workflow suggestions generate higher adherence, suggesting the integration will increase automation bias independent of model quality changes.
 
+### Additional Evidence (extend)
+*Source: [[2025-01-01-jmir-e78132-llm-nursing-care-plan-sociodemographic-bias]] | Added: 2026-03-23*
+
+JMIR 2025 found that expert nurses rating AI-generated nursing care plans showed demographic bias in their quality assessments, meaning human evaluators perceive higher or lower quality based on patient demographics even when the AI generates the content. This extends the human-in-the-loop degradation mechanism beyond override errors to evaluation bias: if the quality rater shares the AI's demographic bias patterns, oversight cannot catch the bias because the human and AI errors are correlated rather than independent.
+
+
 
 Relevant Notes:
 - [[centaur team performance depends on role complementarity not mere human-AI combination]] -- the chess centaur model does NOT generalize to clinical medicine where physician overrides degrade AI performance
