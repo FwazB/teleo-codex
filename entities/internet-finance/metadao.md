@@ -95,6 +95,7 @@ The futarchy governance protocol on Solana. Implements decision markets through 
 - **2026-03-21** — [[metadao-meta036-hanson-futarchy-research]] Active: Proposal to fund $80K academic research at GMU led by Robin Hanson, trading at 50% likelihood
 - **2025-Q4** — Achieved first operating profitability with $2.51M in fee revenue from Futarchy AMM and Meteora pools; hosted 6 ICOs in quarter raising $18.7M; expanded futarchy ecosystem from 2 to 8 protocols; total equity grew from $4M to $16.5M
 - **2026-03-23** — [[metadao-theia-research-meta-otc]] Active: Theia Research proposed $630,000 OTC deal to acquire 700 $META tokens
+- **2026-03-23** — [[metadao-gmu-futarchy-research-funding-proposal]] Active: Six-month futarchy research funding at GMU led by Robin Hanson
 ## Key Decisions
 | Date | Proposal | Proposer | Category | Outcome |
 |------|----------|----------|----------|---------|
