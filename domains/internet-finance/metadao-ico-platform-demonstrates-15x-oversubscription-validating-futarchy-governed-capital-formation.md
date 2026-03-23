@@ -80,7 +80,7 @@ Colosseum's $250,000 OTC acquisition of META at market-determined pricing (TWAP 
 
 
 ### Additional Evidence (confirm)
-*Source: [[2026-03-09-pineanalytics-x-archive]] | Added: 2026-03-16*
+*Source: 2026-03-09-pineanalytics-x-archive | Added: 2026-03-16*
 
 Q4 2025 data: 8 ICOs raised $25.6M with $390M committed (15.2x oversubscription), 95% refund rate from oversubscription. $300M AMM volume generated $1.5M in fees. These metrics validate both the capital formation efficiency and the market depth supporting futarchy governance.
 
