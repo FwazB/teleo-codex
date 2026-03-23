@@ -46,6 +46,12 @@ ARISE report reframes OpenEvidence adoption as shadow-IT workaround behavior rat
 
 Sutter Health (3.3M patients, ~12,000 physicians) integrated OpenEvidence into Epic EHR workflows in February 2026, marking the first major health-system-wide EHR embedding. This shifts OpenEvidence from standalone app to in-workflow clinical tool, institutionalizing what ARISE identified as physicians bypassing institutional IT governance.
 
+### Additional Evidence (extend)
+*Source: [[2026-03-23-openevidence-model-opacity-safety-disclosure-absence]] | Added: 2026-03-23*
+
+As of March 2026, OpenEvidence has reached 30M+ monthly consultations (1M/day milestone March 10, 2026), 760,000 registered US physicians, $12B valuation, and EHR integration with Sutter Health (12,000 physicians). The company projects "more than 100 million Americans will be treated by a clinician using OpenEvidence this year." This adoption occurred without disclosed NOHARM safety benchmarks, demographic bias evaluation, or model architecture—meaning the fastest clinical AI adoption in history happened with unmeasurable safety profile against leading frameworks.
+
+
 
 
 

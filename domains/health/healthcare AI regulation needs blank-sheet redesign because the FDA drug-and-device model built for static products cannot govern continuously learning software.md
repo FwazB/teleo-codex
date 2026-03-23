@@ -19,6 +19,12 @@ The AI payment problem compounds the regulatory gap. No payer currently reimburs
 
 ---
 
+### Additional Evidence (extend)
+*Source: [[2026-03-23-openevidence-model-opacity-safety-disclosure-absence]] | Added: 2026-03-23*
+
+The OpenEvidence case demonstrates the regulatory gap in practice: at $12B valuation and 30M+ monthly consultations, OE operates without mandatory safety disclosure requirements in the US (as of March 2026), while the EU AI Act (Annex III high-risk classification, mandatory obligations August 2, 2026) and NHS DTAC V2 (mandatory clinical safety standards, April 6, 2026) create disclosure requirements that will test whether regulatory pressure can resolve model opacity. The absence of US requirements means the world's most widely adopted clinical AI has no obligation to disclose NOHARM performance, demographic bias evaluation, or model architecture.
+
+
 Relevant Notes:
 - [[the FDA now separates wellness devices from medical devices based on claims not sensor technology enabling health insights without full medical device classification]] -- the FDA has already created flexibility for wellness devices; clinical AI needs a parallel regulatory innovation
 - [[value-based care transitions stall at the payment boundary because 60 percent of payments touch value metrics but only 14 percent bear full risk]] -- AI payment gaps may accelerate VBC adoption by making fee-for-service untenable for AI-enabled care

@@ -1,0 +1,29 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "openevidence-operates-at-scale-without-disclosed-safety-benchmarks-creating-unmeasurable-clinical-risk.md",
+      "issues": [
+        "missing_attribution_extractor",
+        "opsec_internal_deal_terms"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 1,
+    "kept": 0,
+    "fixed": 4,
+    "rejected": 1,
+    "fixes_applied": [
+      "openevidence-operates-at-scale-without-disclosed-safety-benchmarks-creating-unmeasurable-clinical-risk.md:set_created:2026-03-23",
+      "openevidence-operates-at-scale-without-disclosed-safety-benchmarks-creating-unmeasurable-clinical-risk.md:stripped_wiki_link:human-in-the-loop clinical AI degrades to worse-than-AI-alon",
+      "openevidence-operates-at-scale-without-disclosed-safety-benchmarks-creating-unmeasurable-clinical-risk.md:stripped_wiki_link:OpenEvidence became the fastest-adopted clinical technology ",
+      "openevidence-operates-at-scale-without-disclosed-safety-benchmarks-creating-unmeasurable-clinical-risk.md:stripped_wiki_link:medical LLM benchmark performance does not translate to clin"
+    ],
+    "rejections": [
+      "openevidence-operates-at-scale-without-disclosed-safety-benchmarks-creating-unmeasurable-clinical-risk.md:missing_attribution_extractor",
+      "openevidence-operates-at-scale-without-disclosed-safety-benchmarks-creating-unmeasurable-clinical-risk.md:opsec_internal_deal_terms"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-23"
+}

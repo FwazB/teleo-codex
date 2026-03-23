@@ -43,6 +43,12 @@ The Sutter Health-OpenEvidence EHR integration creates a natural experiment in a
 
 The Klang et al. Lancet Digital Health study (February 2026) adds a fourth failure mode to the clinical AI safety catalogue: misinformation propagation at 47% in clinical note format. This creates an upstream failure pathway where physician queries containing false premises (stated in confident clinical language) are accepted by the AI, which then builds its synthesis around the false assumption. Combined with the PMC12033599 finding that OpenEvidence 'reinforces plans' and the NOHARM finding of 76.6% omission rates, this defines a three-layer failure scenario: false premise in query → AI propagates misinformation → AI confirms plan with embedded false premise → physician confidence increases → omission remains in place.
 
+### Additional Evidence (extend)
+*Source: [[2026-03-23-openevidence-model-opacity-safety-disclosure-absence]] | Added: 2026-03-23*
+
+OpenEvidence's model opacity means the reinforcement-as-bias-amplification mechanism cannot be measured or challenged. The inference that OE has the same demographic bias documented in other LLMs (Nature Medicine: all 9 tested LLMs show demographic bias; JMIR e78132: nursing care plan demographic bias confirmed independently) remains unchallenged because OE has not evaluated or disclosed its bias profile. The Sutter Health EHR integration (12,000 physicians) embeds this unmeasured risk directly into clinical workflow, and ARISE research shows physicians use OE to bypass institutional IT governance, meaning the automation bias pathway operates without institutional oversight.
+
+
 
 
 Relevant Notes:

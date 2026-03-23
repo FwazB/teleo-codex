@@ -7,9 +7,13 @@ date: 2026-03-23
 domain: health
 secondary_domains: [ai-alignment]
 format: meta-finding
-status: unprocessed
+status: enrichment
 priority: high
 tags: [openevidence, transparency, model-opacity, safety-disclosure, noharm, clinical-ai-safety, sutter-health, belief-5, regulatory-pressure]
+processed_by: vida
+processed_date: 2026-03-23
+enrichments_applied: ["human-in-the-loop clinical AI degrades to worse-than-AI-alone because physicians both de-skill from reliance and introduce errors when overriding correct outputs.md", "OpenEvidence became the fastest-adopted clinical technology in history reaching 40 percent of US physicians daily within two years.md", "healthcare AI regulation needs blank-sheet redesign because the FDA drug-and-device model built for static products cannot govern continuously learning software.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -64,3 +68,23 @@ This archive documents a research meta-finding from Session 11 (March 23, 2026):
 PRIMARY CONNECTION: "human-in-the-loop clinical AI degrades to worse-than-AI-alone because physicians both de-skill from reliance and introduce errors when overriding correct outputs" — OE's safety profile is unmeasurable against this risk because of model opacity
 WHY ARCHIVED: Documenting the absence of safety disclosure as a KB finding in its own right; baseline for tracking EU AI Act compliance response; the unsupported "unbiased" characterization in PMC12951846 is a citation risk worth flagging
 EXTRACTION HINT: Extract with care. The claim is about the STATE OF DISCLOSURE (what OE has and hasn't published), not about OE's actual safety profile (which is unknown). Keep the claim factual: "OE has not disclosed X" is provable; "OE is unsafe" is not supported. The regulatory pressure (EU AI Act August 2026) is the mechanism that could resolve this absence — note it in the challenges/context section of the claim.
+
+
+## Key Facts
+- OpenEvidence Series D valuation: $12B (January 2026, co-led by Thrive Capital and DST Global)
+- OpenEvidence ARR: $150M (2025), up 1,803% YoY
+- OpenEvidence monthly consultations: 30M+ as of March 2026
+- OpenEvidence daily consultation milestone: 1M/day reached March 10, 2026
+- OpenEvidence registered US physicians: 760,000
+- Sutter Health EHR integration: ~12,000 physicians (announced February 11, 2026)
+- OpenEvidence content partnerships: NEJM, JAMA, Lancet, Wiley (March 2026)
+- NOHARM framework tested 31 LLMs with severe error rates 11.8-40.1%, 76.6% omissions (arxiv 2512.01241)
+- Nature Medicine: all 9 tested LLMs show demographic bias
+- JMIR e78132: nursing care plan demographic bias confirmed independently
+- Lancet Digital Health (Klang, 2026): 47% misinformation propagation in clinical language
+- NCT06963957: automation bias survives 20-hour AI-literacy training
+- EU AI Act: healthcare AI Annex III high-risk classification, mandatory obligations August 2, 2026
+- NHS DTAC V2: mandatory clinical safety standards for digital health tools, April 6, 2026
+- PMC12951846 (Philip & Kurian, 2026) characterizes OpenEvidence as 'reliable, unbiased and validated' without citing bias evaluation evidence
+- PMC12033599: retrospective study finding OpenEvidence 'reinforces plans rather than modifying them'
+- NCT07199231: prospective trial registered but unpublished as of March 2026
