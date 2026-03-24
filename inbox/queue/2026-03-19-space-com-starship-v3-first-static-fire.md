@@ -7,9 +7,13 @@ date: 2026-03-19
 domain: space-development
 secondary_domains: []
 format: thread
-status: unprocessed
+status: enrichment
 priority: medium
 tags: [starship, flight-12, booster-19, raptor-3, V3, static-fire, pattern-2]
+processed_by: astra
+processed_date: 2026-03-24
+enrichments_applied: ["Starship achieving routine operations at sub-100 dollars per kg is the single largest enabling condition for the entire space industrial economy.md", "Starship economics depend on cadence and reuse rate not vehicle cost because a 90M vehicle flown 100 times beats a 50M expendable by 17x.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -60,3 +64,12 @@ No new extractable claims from this source — it's an update on a known traject
 PRIMARY CONNECTION: [[Starship achieving routine operations at sub-100 dollars per kg is the single largest enabling condition for the entire space industrial economy]]
 WHY ARCHIVED: V3 milestone marker. First Raptor 3 static fire establishes the V3 paradigm is physically real. Important for tracking the Starship development trajectory and flight 12 April target.
 EXTRACTION HINT: No new claims to extract. Update the existing Starship Flight 12 trajectory tracking — note the April slip and the remaining test sequence (33-engine static fire → ship testing → stack → launch).
+
+
+## Key Facts
+- Booster 19 completed 10-engine static fire on March 19, 2026 at Boca Chica Pad 2
+- Test duration was shorter than expected due to ground support equipment issue
+- 23 additional Raptor 3 engines require installation for full 33-engine complement
+- Ship 39 is the matching upper stage for Booster 19
+- Flight 12 April 9 target was eliminated, current target is mid-to-late April 2026
+- V3 Starship targets 100+ tonne payload to LEO vs 20-100t for V2
