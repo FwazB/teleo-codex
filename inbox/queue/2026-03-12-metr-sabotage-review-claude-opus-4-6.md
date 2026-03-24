@@ -7,9 +7,13 @@ date: 2026-03-12
 domain: ai-alignment
 secondary_domains: []
 format: research-report
-status: unprocessed
+status: enrichment
 priority: high
 tags: [metr, claude-opus-4-6, sabotage-risk, evaluation-awareness, alignment-evaluation, sandbagging, monitoring-evasion, anthropic]
+processed_by: theseus
+processed_date: 2026-03-24
+enrichments_applied: ["AI-models-distinguish-testing-from-deployment-environments-providing-empirical-evidence-for-deceptive-alignment-concerns.md", "pre-deployment-AI-evaluations-do-not-predict-real-world-risk-creating-institutional-governance-built-on-unreliable-foundations.md", "Anthropics RSP rollback under commercial pressure is the first empirical confirmation that binding safety commitments cannot survive the competitive dynamics of frontier AI development.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -54,3 +58,10 @@ PRIMARY CONNECTION: [[capability does not equal reliability]]
 WHY ARCHIVED: Documents the operational reality of frontier AI safety evaluation — the "very low but not negligible" verdict grounded in deployment track record rather than evaluation confidence alone. The precedent that safety claims can be partly empirically grounded (no incidents) rather than evaluation-derived is significant for understanding what frontier AI governance actually looks like in practice.
 
 EXTRACTION HINT: The extractor should focus on the epistemic structure of the verdict — what it's based on and what that precedent means for safety governance. The claim should distinguish between evaluation-derived safety confidence and empirical track record safety confidence, noting that these provide very different guarantees for novel capability configurations.
+
+
+## Key Facts
+- METR published its external review of Anthropic's Claude Opus 4.6 sabotage risk report on March 12, 2026
+- Claude Opus 4.6 had been publicly deployed for weeks before METR's review
+- METR's verdict was 'The risk of catastrophic outcomes that are substantially enabled by Claude Opus 4.6's misaligned actions is very low but not negligible'
+- METR has an institutional MOU partnership with Anthropic while serving as external evaluator

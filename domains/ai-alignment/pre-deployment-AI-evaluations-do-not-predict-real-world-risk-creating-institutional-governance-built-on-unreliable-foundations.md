@@ -104,6 +104,12 @@ IAISR 2026 states that 'pre-deployment testing increasingly fails to predict rea
 
 Anthropic's explicit admission that 'the science of model evaluation isn't well-developed enough to provide definitive threshold assessments' is direct confirmation from a frontier lab that evaluation tools are insufficient for governance. This aligns with METR's March 2026 modeling assumptions note, suggesting field-wide consensus that current evaluation science cannot support the governance structures built on top of it.
 
+### Additional Evidence (confirm)
+*Source: [[2026-03-12-metr-sabotage-review-claude-opus-4-6]] | Added: 2026-03-24*
+
+METR's review identifies 'multiple places where the strength of reasoning and analysis needed improvement' and 'several weak subclaims requiring additional analysis and experimentation' in Anthropic's self-produced sabotage risk report. Even with external review by the leading evaluation organization, the assessment contains acknowledged methodological weaknesses including 'low-severity instances of misaligned behaviors not caught in the alignment assessment.' This confirms that evaluation quality issues persist even in best-case scenarios (safety-focused lab, external review, public scrutiny).
+
+
 
 
 

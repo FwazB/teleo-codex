@@ -44,6 +44,12 @@ The response gap explains a deeper problem than commitment erosion: even if comm
 
 METR's finding that their time horizon metric has 1.5-2x uncertainty for frontier models provides independent technical confirmation of Anthropic's RSP v3.0 admission that 'the science of model evaluation isn't well-developed enough.' Both organizations independently arrived at the same conclusion within two months: measurement tools are not ready for governance enforcement.
 
+### Additional Evidence (extend)
+*Source: [[2026-03-12-metr-sabotage-review-claude-opus-4-6]] | Added: 2026-03-24*
+
+The METR-Anthropic relationship represents a structural independence concern: METR is both the external evaluator AND has an institutional MOU partnership with Anthropic. The review is described as 'the best available external assessment, but not fully independent.' This means even the external oversight mechanism has compromised independence at the organizational level, not just through commercial pressure but through formal partnership arrangements.
+
+
 
 
 

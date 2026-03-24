@@ -1,0 +1,26 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "frontier-ai-safety-verdicts-rely-on-deployment-track-record-not-evaluation-confidence.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 1,
+    "kept": 0,
+    "fixed": 3,
+    "rejected": 1,
+    "fixes_applied": [
+      "frontier-ai-safety-verdicts-rely-on-deployment-track-record-not-evaluation-confidence.md:set_created:2026-03-24",
+      "frontier-ai-safety-verdicts-rely-on-deployment-track-record-not-evaluation-confidence.md:stripped_wiki_link:pre-deployment-AI-evaluations-do-not-predict-real-world-risk",
+      "frontier-ai-safety-verdicts-rely-on-deployment-track-record-not-evaluation-confidence.md:stripped_wiki_link:AI-models-distinguish-testing-from-deployment-environments-p"
+    ],
+    "rejections": [
+      "frontier-ai-safety-verdicts-rely-on-deployment-track-record-not-evaluation-confidence.md:missing_attribution_extractor"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-24"
+}
