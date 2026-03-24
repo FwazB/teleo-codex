@@ -7,12 +7,16 @@ url: "https://solscan.io/account/CxxLBUg4coLMT5aFQXZuh8f2GvJ9yLYVGj7igG9UgBXd"
 date: 2026-03-24
 domain: internet-finance
 format: conversation
-status: unprocessed
+status: null-result
 priority: high
 intake_tier: directed
 rationale: "hey  you should now have Solomon Labs proposal 2 in your knowledge base. I've reviewed the proposal. this is the wallet that has the Solomon $1m Solo buyback balance  as of right now this is the USDC "
 proposed_by: "@m3taversal"
 tags: [telegram, ownership-community]
+processed_by: rio
+processed_date: 2026-03-24
+extraction_model: "anthropic/claude-sonnet-4.5"
+extraction_notes: "LLM returned 0 claims, 0 rejected by validator"
 ---
 
 ## Conversation
@@ -38,3 +42,9 @@ LEARNING: factual DP-00002 authorized a $1M SOLO buyback with restricted incenti
 $868,518.77 so maximum of $130k has been deployed so far as of 3/24 4:13pm UTC
 **Intake tier:** directed — fast-tracked, contributor provided reasoning
 **Triage:** Conversation may contain [CLAIM], [ENTITY], or [EVIDENCE] for extraction.
+
+
+## Key Facts
+- Solomon Labs DP-00002 buyback execution wallet CxxLBUg4coLMT5aFQXZuh8f2GvJ9yLYVGj7igG9UgBXd held $868,518.77 USDC as of 2026-03-24 16:13 UTC
+- Approximately $131,481.23 deployed from the $1M SOLO buyback allocation in first ~11 days post-passage
+- Deployment pace represents roughly 13% drawdown of authorized buyback funds
