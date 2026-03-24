@@ -197,6 +197,12 @@ MetaDAO reached first operating profitability in Q4 2025 with $2.51M in fee reve
 
 MetaDAO governance proposal with 84% likelihood to pass and $408k traded demonstrates active futarchy-governed decision-making. Multiple sources reference MetaDAO's operational governance continuing 'rain or shine' during market volatility.
 
+### Additional Evidence (extend)
+*Source: [[2026-03-23-telegram-m3taversal-futairdbot-what-are-people-saying-about-the-p2p]] | Added: 2026-03-24*
+
+P2P.me launch demonstrates MetaDAO ICO platform being used by projects with existing product-market fit (23k+ users, $4M monthly volume peak) rather than just early-stage concepts. The launch reveals tension between 'working product needs token' skepticism and 'community ownership infrastructure' framing, suggesting MetaDAO is attracting projects across maturity spectrum.
+
+
 
 
 

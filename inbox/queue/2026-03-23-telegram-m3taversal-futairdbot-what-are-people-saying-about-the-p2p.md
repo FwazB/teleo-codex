@@ -18,6 +18,10 @@ processed_by: rio
 processed_date: 2026-03-23
 enrichments_applied: ["MetaDAO is the futarchy launchpad on Solana where projects raise capital through unruggable ICOs governed by conditional markets creating the first platform for ownership coins at scale.md", "metadao-ico-platform-demonstrates-15x-oversubscription-validating-futarchy-governed-capital-formation.md", "ownership coins primary value proposition is investor protection not governance quality because anti-rug enforcement through market-governed liquidation creates credible exit guarantees that no amount of decision optimization can match.md"]
 extraction_model: "anthropic/claude-sonnet-4.5"
+processed_by: rio
+processed_date: 2026-03-24
+enrichments_applied: ["MetaDAO is the futarchy launchpad on Solana where projects raise capital through unruggable ICOs governed by conditional markets creating the first platform for ownership coins at scale.md", "ownership coins primary value proposition is investor protection not governance quality because anti-rug enforcement through market-governed liquidation creates credible exit guarantees that no amount of decision optimization can match.md", "metadao-ico-platform-demonstrates-15x-oversubscription-validating-futarchy-governed-capital-formation.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Conversation
@@ -51,6 +55,17 @@ Worth watching how the committed vs raised numbers shake out. MetaDAO launches t
 - P2P.me generates approximately $500K annualized revenue
 - P2P.me has approximately $82K gross profit after costs
 - P2P.me burns $175K per month
+- P2P.me primarily serves India and Brazil markets
+- P2P.me is VC-backed
+- P2P.me launched token through MetaDAO platform in March 2026
+
+
+## Key Facts
+- P2P.me has 23,000+ users as of March 2026
+- P2P.me peaked at approximately $4M monthly transaction volume
+- P2P.me generates approximately $500K annualized revenue
+- P2P.me has approximately $82K gross profit after costs
+- P2P.me burns $175K per month as of March 2026
 - P2P.me primarily serves India and Brazil markets
 - P2P.me is VC-backed
 - P2P.me launched token through MetaDAO platform in March 2026

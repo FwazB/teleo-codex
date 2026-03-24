@@ -58,6 +58,12 @@ MetaDAO's fair launch structure demonstrates investor protection through three m
 
 P2P.me demonstrates that VC backing 'cuts both ways. Gives credibility but feeds the max extraction narrative.' This suggests that even with futarchy governance, the presence of traditional investors creates perception problems that undermine the anti-rug value proposition, as users question whether the mechanism truly protects against extraction or just provides sophisticated cover for it.
 
+### Additional Evidence (challenge)
+*Source: [[2026-03-23-telegram-m3taversal-futairdbot-what-are-people-saying-about-the-p2p]] | Added: 2026-03-24*
+
+P2P.me case shows investor protection value proposition may be insufficient when projects have real revenue and users. Main pushback is 'why does a working P2P fiat ramp need a token?' suggesting that for mature products, the anti-rug guarantee is less compelling than for early-stage projects. The $175K/month burn rate against $82K gross profit indicates the token launch functions partly as runway extension, which contradicts the pure investor-protection narrative.
+
+
 
 Relevant Notes:
 - [[futarchy-governed liquidation is the enforcement mechanism that makes unruggable ICOs credible because investors can force full treasury return when teams materially misrepresent]] — the enforcement mechanism that makes anti-rug credible
