@@ -1,0 +1,32 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "infrastructure-two-gate-activation-pattern-confirmed-by-rural-electrification-and-broadband-analogues.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    },
+    {
+      "filename": "government-infrastructure-bridges-seed-demand-not-supply-as-operational-mechanism.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 2,
+    "kept": 0,
+    "fixed": 2,
+    "rejected": 2,
+    "fixes_applied": [
+      "infrastructure-two-gate-activation-pattern-confirmed-by-rural-electrification-and-broadband-analogues.md:set_created:2026-03-24",
+      "government-infrastructure-bridges-seed-demand-not-supply-as-operational-mechanism.md:set_created:2026-03-24"
+    ],
+    "rejections": [
+      "infrastructure-two-gate-activation-pattern-confirmed-by-rural-electrification-and-broadband-analogues.md:missing_attribution_extractor",
+      "government-infrastructure-bridges-seed-demand-not-supply-as-operational-mechanism.md:missing_attribution_extractor"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-24"
+}

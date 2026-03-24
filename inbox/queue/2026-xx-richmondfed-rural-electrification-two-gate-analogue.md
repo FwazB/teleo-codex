@@ -7,9 +7,13 @@ date: 2020-01-01
 domain: space-development
 secondary_domains: []
 format: thread
-status: unprocessed
+status: enrichment
 priority: medium
 tags: [two-gate-model, infrastructure-economics, rural-electrification, REA, demand-threshold, government-bridge, analogue]
+processed_by: astra
+processed_date: 2026-03-24
+enrichments_applied: ["space governance gaps are widening not narrowing because technology advances exponentially while institutional design advances linearly.md", "the space launch cost trajectory is a phase transition not a gradual decline analogous to sail-to-steam in maritime transport.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -63,3 +67,11 @@ Richmond Fed economic history article on rural electrification (2020 Q1), supple
 PRIMARY CONNECTION: [[launch cost reduction is the keystone variable that unlocks every downstream space industry at specific price thresholds]] — this source provides theoretical grounding that the two-gate model extends Belief #1 rather than replacing it
 WHY ARCHIVED: Empirical evidence from non-space domain confirming two-gate model generalizability. Critical for moving the two-gate model from "experimental" to "likely" confidence. The REA mechanism directly parallels NASA CLD's demand-seeding role.
 EXTRACTION HINT: Extract the generalizability claim (rural electricity + broadband as analogues) as a separate claim from the space-sector-specific two-gate claim. The generalizability is what moves confidence level. Do not extract without citing both historical cases.
+
+
+## Key Facts
+- REA authorized in 1936 to make loans for rural electrification infrastructure and appliance purchases
+- REA lines: 400 miles in 1936 → 115,230 miles by 1939 → 268,000 consumers served
+- Private utilities began entering rural markets after REA demonstrated viability, concentrating on most lucrative areas
+- Rural families' appliance adoption sequence: small appliances (irons, radios) first, then refrigerators, then running water
+- Urban areas had widespread electricity by the 1920s while rural areas remained largely unelectrified until post-1936
