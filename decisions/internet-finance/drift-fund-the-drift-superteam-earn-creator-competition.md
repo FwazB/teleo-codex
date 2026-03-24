@@ -36,3 +36,29 @@ Represents an early futarchy-governed marketing/grants decision where a protocol
 - [[drift]] - parent protocol governance decision
 - [[futardio]] - governance platform used
 - [[MetaDAOs futarchy implementation shows limited trading volume in uncontested decisions]] - may relate to why this failed
+
+## Full Proposal Text
+
+[Drift](https://docs.drift.trade/) is the largest open-sourced perpetual futures exchange built on Solana. Recently, Drift announced B.E.T, Solana's first capital efficient prediction market.
+
+To celebrate the launch of B.E.T. this proposal would fund a collection of bounties called "Drift Protocol Creator Competition".
+
+- The Drift Foundation Grants Program would fund a total prize pool of $8,250.
+- The outcome of the competition will serve in educating the community on and accelerating growth of B.E.T. through community engagement and creative content generation.
+
+If the proposal passes the competition would be run through [Superteam Earn](https://earn.superteam.fun/) and funded in DRIFT token distributed by the Drift Foundation Grants Program.
+
+This proposed competition offers three distinct bounty tracks as well as a grand prize, each with its own rewards:
+
+* Grand prize ($3,000)
+* Make an engaging video on B.E.T ($1,750)
+* Twitter thread on B.E.T ($1,750)
+* Share Trade Ideas on B.E.T ($1,750)
+
+Each individual contest will have a prize structure of:
+
+- 1st place: $1000
+- 2nd place: $500
+- 3rd place: $250
+
+Link to campaign details and evaluation criteria: [Link](https://docs.google.com/document/d/1QB0hPT0R_NvVqYh9UcNwRnf9ZE_ElWpDOjBLc8XgBAc/edit?usp=sharing)
