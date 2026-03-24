@@ -48,3 +48,9 @@ Relevant Entities:
 
 Topics:
 - [[internet finance and decision markets]]
+
+## Full Proposal Text
+
+*Source: futard.io, tabled 2024-11-21*
+
+Futardio is a great idea and needs to happen

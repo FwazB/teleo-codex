@@ -41,3 +41,25 @@ The proposal also highlighted a key production tradeoff: the upgrade was deploye
 - [[metadao]] - first major mechanism upgrade
 - [[MetaDAOs Autocrat program implements futarchy through conditional token markets where proposals create parallel pass and fail universes settled by time-weighted average price over a three-day window]] - configurable duration feature
 - [[futarchy implementations must simplify theoretical mechanisms for production adoption because original designs include impractical elements that academics tolerate but users reject]] - verifiable build tradeoff
+
+## Full Proposal Text
+
+*Source: futard.io, tabled 2023-12-03*
+
+## Overview
+
+I've made some improvements to the autocrat program. You can see these [here](https://github.com/metaDAOproject/meta-dao/pull/36/files). Most importantly, I've made the slots per proposal configurable, and changed its default to 3 days to allow for quicker feedback loops.
+
+This proposal migrates the 990,000 META, 10,025 USDC, and 5.5 SOL from the treasury owned by the first program to the treasury owned by the second program.
+
+## Key risks
+
+### Smart contract risk
+
+There is a risk that the new program contains an important bug that the first one didn't. I consider this risk small given that I didn't change that much of autocrat.
+
+### Counter-party risk
+
+Unfortunately, for reasons I can't get into, I was unable to build this new program with [solana-verifiable-build](https://github.com/Ellipsis-Labs/solana-verifiable-build). You'd be placing trust in me that I didn't introduce a backdoor, not on the GitHub repo, that allows me to steal the funds.
+
+For future versions, I should always be able to use verifiable builds.

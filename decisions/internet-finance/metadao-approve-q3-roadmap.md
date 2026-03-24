@@ -36,3 +36,26 @@ This roadmap represents MetaDAO's strategic pivot toward productizing futarchy g
 - [[metadao]] - quarterly strategic planning decision
 - [[futardio]] - platform where this proposal was decided
 - Related to [[MetaDAO is the futarchy launchpad on Solana where projects raise capital through unruggable ICOs governed by conditional markets creating the first platform for ownership coins at scale]]
+
+## Full Proposal Text
+
+*Source: futard.io, tabled 2024-08-03*
+
+Subject to the DAO's approval, this is what we'll be working on for the remainder of Q3:
+### Launch market-based grants decisions
+- Design a compelling market-based grants product
+	- Research and document existing grants programs across both SVM and EVM ecosystem
+	- Gather requirements and feedback from prospective users (DAOs)
+	- Gather requirements and feedback from decision market traders
+	- Create a 'cardboard cutout' design of what the UI will look like
+- Implement the product
+	- Write requisite smart contracts
+	- Get smart contracts audited, either by a firm or by individuals
+- Launch 5 organizations on the product
+- Process 8 proposals through the product
+### Start building the full-time team
+- Secure an office space in San Francisco
+- Interview 40 candidates for the engineering roles
+- Hire a Twitter intern
+### Improve the performance of the user interface
+- Reduce page load times from 14.6s to 1s

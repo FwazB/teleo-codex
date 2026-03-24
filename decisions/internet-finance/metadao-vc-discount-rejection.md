@@ -36,3 +36,9 @@ This was also a CONTESTED decision with meaningful engagement, providing counter
 ## Related
 - [[decision markets make majority theft unprofitable through conditional token arbitrage]]
 - [[futarchy-governed permissionless launches require brand separation to manage reputational liability because failed projects on a curated platform damage the platforms credibility]] — the VC discount rejection occurred on the curated MetaDAO platform, not futard.io
+
+## Full Proposal Text
+
+*Source: metadao.fi, tabled 2026-03*
+
+No dedicated source file exists for this proposal. The VC discount rejection is documented from on-chain data and the consolidated batch source (metadao-proposals-1-through-15.md). The proposal offered a $6M OTC deal giving VC firms a 30% discount on META tokens. The futarchy market rejected the deal, and META price surged 16% following the rejection.
