@@ -7,9 +7,13 @@ date: 2026-03-20
 domain: health
 secondary_domains: []
 format: blog-analysis
-status: unprocessed
+status: enrichment
 priority: medium
 tags: [openevidence, nhs-dtac, nice-esf, uk-healthcare, clinical-ai-safety, belief-5, regulatory-compliance, corpus-bias]
+processed_by: vida
+processed_date: 2026-03-24
+enrichments_applied: ["OpenEvidence became the fastest-adopted clinical technology in history reaching 40 percent of US physicians daily within two years.md", "healthcare AI regulation needs blank-sheet redesign because the FDA drug-and-device model built for static products cannot govern continuously learning software.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -70,3 +74,11 @@ iatroX Clinical AI Insights is a UK-focused clinical AI review publication that 
 PRIMARY CONNECTION: OE model opacity thread (Sessions 8-11) — extended to UK clinical corpus mismatch
 WHY ARCHIVED: Provides a previously undocumented clinical risk category for OE in non-US markets: guideline mismatch, not just LLM failure modes
 EXTRACTION HINT: Extract as "OE UK deployment risk" claim, keeping scope to UK clinical practice (NICE vs. AHA corpus misalignment); link to DTAC absence finding
+
+
+## Key Facts
+- NHS England launched ambient scribing supplier registry in January 2026 with 19 registered vendors
+- NHS England's April 2025 ambient scribing guidance requires clinical safety case (DCB0160), DPIA, mandatory human verification
+- DTAC V2 deadline was April 6, 2026
+- OpenEvidence Visits launched August 2025 as hybrid documentation+CDSS tool
+- UK-native DTAC-compliant alternatives include: iatroX, Medwise AI, Praktiki, Pathway
