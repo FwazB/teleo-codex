@@ -19,25 +19,25 @@ The near-term trajectory: mandatory outpatient screening by 2026, Z-code adoptio
 
 
 ### Additional Evidence (extend)
-*Source: [[2024-09-19-commonwealth-fund-mirror-mirror-2024]] | Added: 2026-03-12 | Extractor: anthropic/claude-sonnet-4.5*
+*Source: 2024-09-19-commonwealth-fund-mirror-mirror-2024 | Added: 2026-03-12 | Extractor: anthropic/claude-sonnet-4.5*
 
 The Commonwealth Fund's 2024 international comparison provides quantified evidence of the population-level cost of not operationalizing SDOH interventions at scale. The US ranks second-worst on equity (9th of 10 countries) and last on health outcomes (10th of 10), with the highest healthcare spending (>16% of GDP). This outcome gap relative to peer nations with lower spending demonstrates the opportunity cost of the US healthcare system's failure to systematically address social determinants. Countries with better equity and access outcomes (Australia, Netherlands) achieve superior population health despite similar or lower clinical quality and lower spending ratios. The international comparison quantifies what the SDOH adoption gap costs: the US achieves worst population health outcomes among wealthy peer nations despite world-class clinical care, suggesting that the 3% Z-code documentation rate represents billions in foregone health gains.
 
 
 ### Additional Evidence (challenge)
-*Source: [[2025-04-07-tufts-health-affairs-medically-tailored-meals-50-states]] | Added: 2026-03-18*
+*Source: 2025-04-07-tufts-health-affairs-medically-tailored-meals-50-states | Added: 2026-03-18*
 
 The JAMA Internal Medicine 2024 RCT testing intensive food-as-medicine intervention (10 meals/week + education + coaching for 1 year) found NO significant difference in HbA1c, hospitalization, ED use, or total claims between treatment and control groups. This challenges the assumption that SDOH interventions produce strong ROI—the RCT evidence shows null clinical outcomes despite addressing food insecurity directly.
 
 
 ### Additional Evidence (extend)
-*Source: [[2025-09-01-lancet-public-health-social-prescribing-england-national-rollout]] | Added: 2026-03-18*
+*Source: 2025-09-01-lancet-public-health-social-prescribing-england-national-rollout | Added: 2026-03-18*
 
 England's social prescribing provides international counterpoint: 1.3M annual referrals with 3,300 link workers represents the operational infrastructure that US SDOH interventions lack. However, UK achieved scale without evidence quality - 15 of 17 economic studies were uncontrolled, 38% attrition, SROI ratios of £1.17-£7.08 but ROI only 0.11-0.43. This suggests infrastructure alone is insufficient without measurement systems.
 
 
 ### Additional Evidence (extend)
-*Source: [[2025-01-01-nashp-chw-state-policies-2024-2025]] | Added: 2026-03-18*
+*Source: 2025-01-01-nashp-chw-state-policies-2024-2025 | Added: 2026-03-18*
 
 Community health worker programs demonstrate the same payment boundary stall: only 20 states have Medicaid State Plan Amendments for CHW reimbursement 17 years after Minnesota's 2008 approval, despite 39 RCTs showing $2.47 ROI. The billing infrastructure bottleneck is identical to Z-code documentation failure — SPAs typically use 9896x CPT codes but uptake remains slow because community-based organizations lack contracting infrastructure and Medicaid does not cover provider travel costs (the largest CHW overhead expense). 7 states have established dedicated CHW offices and 6 enacted new reimbursement legislation in 2024-2025, but the gap between evidence (strong) and operational infrastructure (absent) mirrors the SDOH screening-to-action gap.
 

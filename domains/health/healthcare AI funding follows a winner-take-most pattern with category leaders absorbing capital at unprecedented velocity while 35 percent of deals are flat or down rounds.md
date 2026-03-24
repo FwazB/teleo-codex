@@ -21,7 +21,7 @@ The emerging consensus: healthcare AI is a platform shift, not a bubble, but the
 
 
 ### Additional Evidence (confirm)
-*Source: [[2026-01-01-bvp-state-of-health-ai-2026]] | Added: 2026-03-16*
+*Source: 2026-01-01-bvp-state-of-health-ai-2026 | Added: 2026-03-16*
 
 Abridge raised $300M Series E at $5B valuation and Ambiance raised $243M Series C at $1.04B valuation by early 2026, demonstrating the capital concentration in category leaders. Function Health's $300M Series C at $2.2B valuation further confirms winner-take-most dynamics in health AI.
 
@@ -40,7 +40,7 @@ OpenEvidence valuation trajectory demonstrates extreme winner-take-most dynamics
 ---
 
 ### Additional Evidence (confirm)
-*Source: [[2026-03-21-openevidence-12b-valuation-nct07199231-outcomes-gap]] | Added: 2026-03-21*
+*Source: 2026-03-21-openevidence-12b-valuation-nct07199231-outcomes-gap | Added: 2026-03-21*
 
 OpenEvidence raised $250M at $12B valuation in January 2026, representing a 3.4x valuation increase in approximately 3 months (from $3.5B in October 2025). This is extraordinary velocity even by AI standards, with the company achieving $150M ARR (1,803% YoY growth from $7.9M in 2024) at ~90% gross margins. The winner-take-most pattern is evident as OE captures the clinical AI category.
 

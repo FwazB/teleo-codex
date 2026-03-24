@@ -128,17 +128,17 @@ If GLP-1 + exercise combination creates durable weight maintenance (3.5 kg regai
 ---
 
 ### Additional Evidence (challenge)
-*Source: [[2026-03-21-natco-semaglutide-india-day1-launch-1290]] | Added: 2026-03-21*
+*Source: 2026-03-21-natco-semaglutide-india-day1-launch-1290 | Added: 2026-03-21*
 
 Natco Pharma launched generic semaglutide in India at ₹1,290/month ($15.50) on March 20, 2026, the day the patent expired. This is 90% below innovator pricing and 2-3x lower than analyst projections made days earlier ($40-77/month within a year). 50+ manufacturers from 40+ companies are entering the market, with Sun Pharma, Zydus, Dr. Reddy's, and Eris launching on Day 1. The 'inflationary through 2035' timeline is empirically wrong for international markets—price compression is happening in 2026, not 2030+.
 
 ### Additional Evidence (extend)
-*Source: [[2026-03-21-semaglutide-us-import-wall-gray-market-pressure]] | Added: 2026-03-21*
+*Source: 2026-03-21-semaglutide-us-import-wall-gray-market-pressure | Added: 2026-03-21*
 
 US patent protection extends to 2031-2033 for Ozempic and Wegovy, creating a legal wall that prevents approved generic competition until then. The compounding pharmacy channel that provided affordable access during 2023-2025 closed in February 2025 when FDA removed semaglutide from the shortage list. This means the US will remain 'inflationary' through legal channels through 2031-2033, but gray market pressure from $15/month Indian generics versus $1,200/month Wegovy will create illegal importation at scale.
 
 ### Additional Evidence (challenge)
-*Source: [[2026-03-22-health-canada-rejects-dr-reddys-semaglutide]] | Added: 2026-03-22*
+*Source: 2026-03-22-health-canada-rejects-dr-reddys-semaglutide | Added: 2026-03-22*
 
 Health Canada rejected Dr. Reddy's generic semaglutide application in October 2025, delaying Canada launch to 2027 at earliest (8-12 month review cycle after resubmission). This contradicts the Session 9 projection of May 2026 Canada launch and reveals regulatory friction as a significant barrier to generic GLP-1 market entry. Canada's patents expired January 2026, but regulatory approval does not automatically follow patent expiration. The delay removes the primary high-income market data point for 2026, leaving only India's $15-55/month pricing as the sole confirmed generic market reference. Canada was expected to establish pricing floors for high-income markets with US-comparable health infrastructure, but that calibration point is now delayed 12+ months beyond patent cliff.
 

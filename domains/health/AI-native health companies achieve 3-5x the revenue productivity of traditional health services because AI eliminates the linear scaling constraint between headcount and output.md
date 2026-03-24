@@ -28,13 +28,13 @@ Since [[healthcares defensible layer is where atoms become bits because physical
 
 
 ### Additional Evidence (confirm)
-*Source: [[2025-06-01-abridge-valuation-growth-ai-scribe-metrics]] | Added: 2026-03-16*
+*Source: 2025-06-01-abridge-valuation-growth-ai-scribe-metrics | Added: 2026-03-16*
 
 Abridge reached $100M ARR with 150+ health system customers by May 2025, achieving $5.3B valuation. This represents the clearest real-world validation of AI-native productivity claims in healthcare - a documentation platform scaling to 9-figure revenue without the linear headcount scaling that would be required for traditional medical transcription or documentation services.
 
 
 ### Additional Evidence (confirm)
-*Source: [[2026-01-01-bvp-state-of-health-ai-2026]] | Added: 2026-03-16*
+*Source: 2026-01-01-bvp-state-of-health-ai-2026 | Added: 2026-03-16*
 
 BVP reports AI-native healthcare companies achieve $500K-$1M+ ARR per FTE with 70-80%+ software-like margins, compared to $100-200K for traditional healthcare services and $200-400K for pre-AI healthcare SaaS. This is the primary source for the productivity claim, providing the specific ranges that support the 3-5x multiplier.
 

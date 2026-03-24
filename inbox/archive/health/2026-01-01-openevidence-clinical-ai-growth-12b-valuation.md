@@ -58,7 +58,7 @@ This creates a two-track clinical AI story: (1) Abridge/ambient scribes for docu
 
 **What surprised me:** The USMLE 100% score and the 1M consultations/day milestone suggest OpenEvidence is in a different category from early clinical AI tools. At 20M consultations/month with verified physicians, this is larger than any previously deployed clinical decision support system.
 
-**What I expected but didn't find:** No peer-reviewed outcomes data on whether OpenEvidence-assisted consultations produce better patient outcomes. The benchmark performance (USMLE 100%) doesn't necessarily translate to clinical impact — existing KB claim [[medical LLM benchmark performance does not translate to clinical impact]] is a direct challenge to this data.
+**What I expected but didn't find:** No peer-reviewed outcomes data on whether OpenEvidence-assisted consultations produce better patient outcomes. The benchmark performance (USMLE 100%) doesn't necessarily translate to clinical impact — existing KB claim medical LLM benchmark performance does not translate to clinical impact is a direct challenge to this data.
 
 **KB connections:**
 - Updates: [[OpenEvidence became the fastest-adopted clinical technology in history reaching 40 percent of US physicians daily within two years]] — the claim is still accurate but understates 2026 scale

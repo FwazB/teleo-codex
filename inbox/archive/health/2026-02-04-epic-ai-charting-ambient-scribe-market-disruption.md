@@ -61,7 +61,7 @@ Epic Systems announced its AI Charting feature on February 4, 2026 — a native 
 **KB connections:**
 - Challenges the "beachhead" interpretation of: [[AI scribes reached 92 percent provider adoption in under 3 years because documentation is the rare healthcare workflow where AI value is immediate unambiguous and low-risk]]
 - The Epic threat parallels the "Big Tech risk" in Belief 4 (atoms-to-bits boundary) — but applied to documentation software, not hardware. The moat (clinical trust, regulatory expertise) may not apply to documentation where Epic already has the trust.
-- Connects to: [[AI-native health companies achieve 3-5x the revenue productivity of traditional health services]] — the question is whether that productivity premium survives platform commoditization
+- Connects to: AI-native health companies achieve 3-5x the revenue productivity of traditional health services — the question is whether that productivity premium survives platform commoditization
 
 **Extraction hints:**
 - CLAIM CANDIDATE: "Epic's native AI Charting threatens to commoditize ambient documentation, forcing standalone AI scribe companies to differentiate on clinical decision support and workflow automation rather than note quality"
