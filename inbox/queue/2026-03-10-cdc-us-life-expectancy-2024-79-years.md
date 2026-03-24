@@ -7,9 +7,13 @@ date: 2025-11-01
 domain: health
 secondary_domains: []
 format: government-data
-status: unprocessed
+status: enrichment
 priority: medium
 tags: [life-expectancy, deaths-of-despair, mortality-trends, belief-1, healthspan, cdc, public-health]
+processed_by: vida
+processed_date: 2026-03-24
+enrichments_applied: ["Americas declining life expectancy is driven by deaths of despair concentrated in populations and regions most damaged by economic restructuring since the 1980s.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -57,3 +61,12 @@ The surface improvement from 79.0 years masks a structural cohort problem:
 PRIMARY CONNECTION: Belief 1 disconfirmation context — why the surface recovery doesn't weaken the compounding failure thesis
 WHY ARCHIVED: Necessary counter-context for any KB claim about recent US life expectancy improvement; prevents misleading extraction of positive trend without structural caveat
 EXTRACTION HINT: Archive as paired with PNAS 2026 cohort study; the claim requires both sources to be accurate
+
+
+## Key Facts
+- US life expectancy at birth in 2024: 79.0 years (up 0.6 years from 78.4 in 2023)
+- 2024 marks third consecutive year of life expectancy improvement after COVID trough (2020-2021)
+- Post-1970 birth cohorts show earlier mortality than predecessors across CVD, cancer, and external causes (PNAS 2026)
+- 2010 period-effect deterioration affected every adult cohort simultaneously
+- Drug-related mortality drives almost all post-2012 growth in US life expectancy disadvantage
+- North America continues rising deaths of despair among young adults through 2025
