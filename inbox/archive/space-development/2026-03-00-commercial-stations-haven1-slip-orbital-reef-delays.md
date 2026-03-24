@@ -7,13 +7,9 @@ date: 2026-03-00
 domain: space-development
 secondary_domains: []
 format: article
-status: enrichment
+status: processed
 priority: medium
 tags: [commercial-stations, vast, haven-1, orbital-reef, blue-origin, axiom, iss-transition, timeline-slippage]
-processed_by: astra
-processed_date: 2026-03-19
-enrichments_applied: ["commercial space stations are the next infrastructure bet as ISS retirement creates a void that 4 companies are racing to fill by 2030.md", "SpaceX vertical integration across launch broadband and manufacturing creates compounding cost advantages that no competitor can replicate piecemeal.md"]
-extraction_model: "anthropic/claude-sonnet-4.5"
 processed_by: astra
 processed_date: 2026-03-19
 enrichments_applied: ["commercial space stations are the next infrastructure bet as ISS retirement creates a void that 4 companies are racing to fill by 2030.md", "SpaceX vertical integration across launch broadband and manufacturing creates compounding cost advantages that no competitor can replicate piecemeal.md"]
@@ -84,10 +80,3 @@ EXTRACTION HINT: Extract as claim enrichment to the commercial stations claim â€
 - Orbital Reef passed System Definition Review
 
 
-## Key Facts
-- ISS deorbit remains scheduled for 2031
-- NASA Phase 2 commercial station contracts total $1-1.5B across 2026-2031, selecting 1+ companies
-- Haven-1 completed cleanroom integration February 2026
-- Axiom-5 mission scheduled January 2027 launch
-- Orbital Reef passed System Definition Review as of early 2026
-- Haven-1 first crewed mission targeting summer 2027 for up to 14 days

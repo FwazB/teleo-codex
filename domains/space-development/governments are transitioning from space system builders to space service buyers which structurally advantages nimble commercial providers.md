@@ -37,11 +37,6 @@ VIPER cancellation shows the transition is not strategic but reactive. Governmen
 U.S. DOE Isotope Program signed contract for 3 liters of lunar He-3 by April 2029, explicitly described as 'first government purchase of space-extracted resource.' Government is buying the product, not building the extraction system.
 
 
-### Additional Evidence (extend)
-*Source: [[2026-03-18-bluefors-interlune-he3-quantum-demand]] | Added: 2026-03-19*
-
-U.S. DOE Isotope Program contracted for 3 liters of lunar He-3 by April 2029, marking the first government purchase of a space-extracted resource. This extends the government-as-buyer transition from launch services and space stations to lunar resource products.
-
 ---
 
 ### Additional Evidence (confirm)

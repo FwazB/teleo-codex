@@ -42,12 +42,6 @@ Blue Origin achieved booster landing on only their 2nd attempt (NG-2, Nov 2025) 
 
 Orbital Reef's multi-party structure (Blue Origin, Sierra Space, Boeing) appears to be creating coordination delays and funding allocation challenges, contrasting with vertically integrated approaches. Blue Origin's capital allocation across New Shepard, New Glenn, BE-4 engines, and Orbital Reef simultaneously may be straining even Bezos's 'patient capital' model—the first signal that Blue Origin's multi-program strategy faces resource constraints. This suggests vertical integration advantages extend beyond technical efficiency to capital allocation coherence.
 
-
-### Additional Evidence (extend)
-*Source: [[2026-03-00-commercial-stations-haven1-slip-orbital-reef-delays]] | Added: 2026-03-19*
-
-Orbital Reef's multi-party structure (Blue Origin, Sierra Space, Boeing partnership) is experiencing delays and funding constraints, contrasting with Axiom's more integrated approach which remains on schedule. The complex coordination required across three major aerospace companies for Orbital Reef appears to be creating execution friction that single-entity or tightly integrated programs avoid. This extends the vertical integration advantage beyond SpaceX to suggest that multi-party space infrastructure programs face systematic coordination overhead that integrated operators do not.
-
 ---
 
 ### Additional Evidence (extend)

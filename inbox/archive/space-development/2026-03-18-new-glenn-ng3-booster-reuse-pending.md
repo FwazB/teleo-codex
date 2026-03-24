@@ -7,15 +7,11 @@ date: 2026-03-18
 domain: space-development
 secondary_domains: []
 format: news
-status: enrichment
+status: processed
 priority: medium
 tags: [blue-origin, new-glenn, reusability, booster-reuse, competitive-landscape, launch-cadence]
 processed_by: astra
 processed_date: 2026-03-18
-enrichments_applied: ["reusability without rapid turnaround and minimal refurbishment does not reduce launch costs as the Space Shuttle proved over 30 years.md", "SpaceX vertical integration across launch broadband and manufacturing creates compounding cost advantages that no competitor can replicate piecemeal.md"]
-extraction_model: "anthropic/claude-sonnet-4.5"
-processed_by: astra
-processed_date: 2026-03-19
 enrichments_applied: ["reusability without rapid turnaround and minimal refurbishment does not reduce launch costs as the Space Shuttle proved over 30 years.md", "SpaceX vertical integration across launch broadband and manufacturing creates compounding cost advantages that no competitor can replicate piecemeal.md"]
 extraction_model: "anthropic/claude-sonnet-4.5"
 ---
@@ -73,11 +69,3 @@ EXTRACTION HINT: Hold until launch result is known. When available, extract a tu
 - New Glenn fairing size enables mission categories (like AST SpaceMobile's massive antenna deployment) unavailable on smaller rockets
 
 
-## Key Facts
-- New Glenn NG-3 targeting launch NET March 2026 from Cape Canaveral LC-36
-- NG-3 will refly booster 'Never Tell Me The Odds' from NG-2 (first landing Nov 2025)
-- Turnaround time for first New Glenn booster reuse: approximately 3 months
-- New Glenn booster designed for minimum 25 flights per Blue Origin specification
-- AST SpaceMobile BlueBird 7 features approximately 2,400 sq ft phased array, largest commercial communications array in LEO
-- BlueBird 7 payload encapsulated Feb 19, 2026
-- As of March 18, 2026, NG-3 launch result still pending

@@ -59,9 +59,9 @@ Interlune's milestone-gated financing structure suggests investors are managing 
 
 
 ### Additional Evidence (extend)
-*Source: [[2026-01-29-interlune-5m-safe-500m-contracts-2026-milestones]] | Added: 2026-03-19*
+*Source: [[2025-07-30-jacs-kyb3f10-adr-27mK-helium-free]] | Added: 2026-03-20*
 
-Interlune's $500M+ contract portfolio with delivery targets 2028-2037 demonstrates that lunar He-3 extraction has achieved demand-side validation before technology validation. The Bluefors contract alone (10,000 liters/year) would require returning material to Earth at scale that CEO Rob Meyerson acknowledges is 'too large to return to Earth,' creating a structural tension where the business case depends on Earth delivery but the volumes may force in-space utilization development. This extends the launch cost paradox: falling costs enabled the business model (affordable lunar infrastructure), but if launch costs fall further, terrestrial He-3 extraction (Interlune's AFWERX contract) could compete with the lunar product.
+ADR systems using frustrated magnets (KYb3F10) achieved 27.2 mK in July 2025, approaching superconducting qubit temperatures and demonstrating that He-3 substitution technology is advancing faster than previously assumed. The gap between research ADR (27.2 mK) and qubit requirements (10-15 mK) is now only ~2x, compared to commercial ADR at 100-300 mK (4-10x gap). This accelerates the substitution timeline for He-3 demand in quantum computing, the primary terrestrial application driving cislunar He-3 extraction economics.
 
 ---
 

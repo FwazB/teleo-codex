@@ -7,17 +7,13 @@ date: 2026-03-18
 domain: space-development
 secondary_domains: []
 format: press-release
-status: enrichment
+status: processed
 priority: high
 tags: [lunar-isru, helium-3, interlune, excavation, space-manufacturing, lunar-resources]
 flagged_for_rio: ["First lunar resource company to demonstrate full-scale hardware — investment/valuation milestone"]
 processed_by: astra
 processed_date: 2026-03-18
 enrichments_applied: ["power is the binding constraint on all space operations because every capability from ISRU to manufacturing to life support is power-limited.md", "the space manufacturing killer app sequence is pharmaceuticals now ZBLAN fiber in 3-5 years and bioprinted organs in 15-25 years each catalyzing the next tier of orbital infrastructure.md"]
-extraction_model: "anthropic/claude-sonnet-4.5"
-processed_by: astra
-processed_date: 2026-03-19
-enrichments_applied: ["power is the binding constraint on all space operations because every capability from ISRU to manufacturing to life support is power-limited.md", "the 30-year space economy attractor state is a cislunar industrial system with propellant networks lunar ISRU orbital manufacturing and partial life support closure.md"]
 extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
@@ -72,13 +68,3 @@ EXTRACTION HINT: Focus on the throughput rate (100 tonnes/hour), the Vermeer par
 - Interlune built a successful sub-scale excavator prototype in summer 2024
 
 
-## Key Facts
-- Interlune's excavator prototype is designed to process 100 metric tons of lunar regolith per hour
-- The excavator uses vision sensors and ground-penetrating radar for route planning
-- A robotic arm manages oversized surface rocks
-- Interlune's extraction system has four steps: Excavate → Sort → Extract → Separate
-- Interlune plans a 2027 Resource Development Mission with 50 kg payload
-- Target timeline: 2029 pilot plant, early 2030s commercial operation at 10 kg He-3/year
-- Vermeer Corporation is a $3B+ Iowa-based industrial equipment manufacturer
-- Interlune built a sub-scale excavator prototype in summer 2024
-- Current development phase wraps mid-2026; positive results could trigger next funding round

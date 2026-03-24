@@ -7,17 +7,13 @@ date: 2025-09-17
 domain: space-development
 secondary_domains: [ai-alignment]
 format: press-release
-status: enrichment
+status: processed
 priority: high
 tags: [helium-3, quantum-computing, demand-signal, interlune, bluefors, lunar-resources, commercial-contracts]
 flagged_for_rio: ["First private-sector anchor buyer for a space-extracted resource — capital formation implications and contract structure analysis needed"]
 flagged_for_theseus: ["Quantum computing infrastructure bottleneck: He-3 supply constrains quantum computer scaling — alignment implications if quantum AI depends on lunar supply"]
 processed_by: astra
 processed_date: 2026-03-18
-enrichments_applied: ["governments are transitioning from space system builders to space service buyers which structurally advantages nimble commercial providers.md", "water is the strategic keystone resource of the cislunar economy because it simultaneously serves as propellant life support radiation shielding and thermal management.md"]
-extraction_model: "anthropic/claude-sonnet-4.5"
-processed_by: astra
-processed_date: 2026-03-19
 enrichments_applied: ["governments are transitioning from space system builders to space service buyers which structurally advantages nimble commercial providers.md", "water is the strategic keystone resource of the cislunar economy because it simultaneously serves as propellant life support radiation shielding and thermal management.md"]
 extraction_model: "anthropic/claude-sonnet-4.5"
 ---
@@ -78,13 +74,3 @@ EXTRACTION HINT: The dual-claim opportunity here is (1) the empirical fact of co
 - Every major superconducting quantum computer (IBM, Google, D-Wave) uses He-3-dependent cooling
 
 
-## Key Facts
-- Bluefors contract: up to 10,000 liters/year lunar He-3, 2028-2037 delivery
-- Implied Bluefors contract value: $200-300M/year at $20,000-$30,000/liter
-- DOE Isotope Program: 3 liters lunar He-3 by April 2029
-- Over 700 Bluefors dilution refrigerator systems installed globally by 2023
-- Global terrestrial He-3 supply: low tens of kilograms/year from tritium decay
-- Terrestrial He-3 prices: $2,000-$20,000+ per liter, surged 400%+ recently
-- Dilution refrigerators operate below 0.3 Kelvin
-- Every major superconducting quantum computer (IBM, Google, D-Wave) uses He-3-dependent cooling
-- Interlune CEO: 'One quantum data center could consume more helium-3 than exists on Earth'

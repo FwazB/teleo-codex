@@ -12,7 +12,7 @@ challenged_by: "Lunar water ice abundance and extractability remain uncertain un
 
 Water in cislunar space is not merely a consumable — it is the most versatile resource in the space economy. Split via electrolysis, it becomes hydrogen fuel and oxygen oxidizer (LOX/LH2 propellant). Unprocessed, it serves as drinking water and life support. In bulk, it provides radiation shielding for habitats. As a fluid, it serves as thermal management medium. Lockheed Martin's water-based lunar architecture uses water as the central resource around which the entire operational concept is organized.
 
-Permanently shadowed craters at the lunar south pole contain water ice deposits trapped for billions of years, confirmed by LCROSS, Chandrayaan-1, and LRO. NASA's VIPER rover (launching late 2026) will characterize these deposits in detail — mapping hydrogen concentrations, analyzing soil composition, and detecting water molecules to provide ground truth for resource estimates that drive all ISRU planning. ESA's PROSPECT mission (2026) will demonstrate in-situ oxygen extraction from lunar minerals.
+Permanently shadowed craters at the lunar south pole contain water ice deposits trapped for billions of years, confirmed by LCROSS, Chandrayaan-1, and LRO. NASA's VIPER rover was cancelled in July 2024, leaving a critical characterization gap — no government mission is currently planned to provide ground truth on lunar water ice distribution, accessibility, and extraction viability before 2028. Commercial replacements (Interlune camera, Blue Origin Oasis) are mapping missions, not the drilling and volatiles analysis VIPER was designed to provide. ESA's PROSPECT mission (2026) will demonstrate in-situ oxygen extraction from lunar minerals.
 
 The strategic implication: whoever controls water extraction at the lunar south pole controls the cislunar economy. Water's value in orbit ($10,000-50,000/kg based on avoided launch costs) means that lunar water extraction is the first space resource business where the economics clearly close. The extraction process is well-understood (heat regolith, collect water vapor, purify), NASA has demonstrated oxygen extraction at greater than 20g O2/kWh thermal at greater than 20% yield, and the customer base (every mission beyond LEO that needs propellant) already exists.
 
@@ -30,11 +30,6 @@ Interlune's DOE contract for helium-3 delivery by 2029 and Bluefors contract for
 
 He-3 for quantum computing represents a different resource category: first commercially contracted lunar surface extraction product with terrestrial buyers at premium prices ($200-300M/year contract value). Water is keystone for in-space operations; He-3 is first export product to Earth. Scope qualifier needed: water dominates in-space resource utilization, but He-3 may be the first economically viable lunar mining product.
 
-
-### Additional Evidence (challenge)
-*Source: [[2026-03-18-bluefors-interlune-he3-quantum-demand]] | Added: 2026-03-19*
-
-Helium-3 is the first commercially contracted lunar resource product with multiple independent buyers (Bluefors, DOE, Maybell Quantum) paying premium prices ($200-300M/year implied value) before extraction infrastructure exists. This challenges the claim that water is THE strategic keystone — water may be the keystone for in-space operations, but He-3 is the first commercially motivated lunar surface extraction product with terrestrial buyers.
 
 ---
 

@@ -30,11 +30,6 @@ The attractor state is a marketplace of orbital platforms serving manufacturing,
 Haven-1 has slipped from 2026 to 2027 (second delay), with first crewed mission now targeting summer 2027. Orbital Reef faces reported funding constraints at Blue Origin despite passing System Definition Review. Only Axiom remains on schedule with Hab One targeting 2026 ISS attachment. The ISS deorbit remains fixed at 2031, meaning the operational overlap window for knowledge transfer is compressing from 5+ years to potentially 4 years or less. This timeline slippage extends even to commercial programs with private capital, suggesting Pattern 2 (institutional timeline slippage) applies beyond government programs.
 
 
-### Additional Evidence (challenge)
-*Source: [[2026-03-00-commercial-stations-haven1-slip-orbital-reef-delays]] | Added: 2026-03-19*
-
-Haven-1 has slipped from 2026 to 2027 (second delay), with first crewed mission now targeting summer 2027. Orbital Reef faces reported funding constraints at Blue Origin despite passing System Definition Review. Only Axiom remains on schedule with Hab One targeting 2026 ISS attachment and Axiom-5 mission scheduled for January 2027. The timeline compression is significant: if Haven-1 launches 2027 and ISS deorbits 2031, only 4 years of operational overlap remain for knowledge transfer, down from the originally planned 5+ years. This suggests commercial station programs are experiencing systematic timeline slippage similar to government programs (Pattern 2), contradicting the assumption that private capital and commercial incentives would maintain schedule discipline.
-
 ---
 
 ### Additional Evidence (challenge)

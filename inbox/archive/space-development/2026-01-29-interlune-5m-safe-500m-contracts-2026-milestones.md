@@ -7,14 +7,10 @@ date: 2026-01-29
 domain: space-development
 secondary_domains: []
 format: article
-status: enrichment
+status: processed
 priority: medium
 tags: [interlune, helium-3, lunar-isru, funding, contracts, milestone-gated, capital-formation]
 flagged_for_rio: ["Interlune's milestone-gated financing structure with $500M+ contracts — capital formation dynamics for first commercial lunar resource company"]
-processed_by: astra
-processed_date: 2026-03-19
-enrichments_applied: ["falling launch costs paradoxically both enable and threaten in-space resource utilization by making infrastructure affordable while competing with the end product.md", "space resource rights are emerging through national legislation creating de facto international law without international agreement.md"]
-extraction_model: "anthropic/claude-sonnet-4.5"
 processed_by: astra
 processed_date: 2026-03-19
 enrichments_applied: ["falling launch costs paradoxically both enable and threaten in-space resource utilization by making infrastructure affordable while competing with the end product.md", "space resource rights are emerging through national legislation creating de facto international law without international agreement.md"]
@@ -84,14 +80,3 @@ EXTRACTION HINT: Flag primarily for Rio — capital formation dynamics. For spac
 - Rob Meyerson quote: 'Scaling requires delivering to Earth; this amount is too large to return to Earth' (about Bluefors volume)
 
 
-## Key Facts
-- Interlune raised $5M via SAFE in January 2026
-- Interlune total funding to date: ~$23M ($18M seed + $5M SAFE)
-- Bluefors contract: up to 10,000 liters/year He-3, 2028-2037, estimated $200-300M/year at current prices
-- Maybell Quantum contract: thousands of liters He-3, 2029-2035
-- U.S. DOE contract: 3 liters He-3 by April 2029, first government purchase of space-extracted resource
-- Total Interlune contract portfolio: $500M+
-- Griffin-1 mission: July 2026, multispectral camera for He-3 concentration mapping
-- Excavator phase completion: mid-2026
-- Prospect Moon mission: 2027, extraction demonstration
-- Pilot plant target: 2029, commercial deliveries begin
