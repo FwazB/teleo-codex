@@ -114,6 +114,12 @@ Aon data shows benefits scale dramatically with adherence: for diabetes patients
 
 Novo Nordisk's response to India's generic launch reveals market expansion strategy: only 200,000 of 250 million obese Indians are currently on GLP-1s. The company is competing on 'market expansion over price war,' suggesting the primary barrier is access/awareness, not price sensitivity. This implies persistence challenges may be access-driven in international markets rather than purely adherence-driven.
 
+### Additional Evidence (extend)
+*Source: [[2025-04-01-jmir-glp1-digital-engagement-outcomes-retrospective]] | Added: 2026-03-24*
+
+US real-world data from JMIR 2025 shows digital engagement produces 11.53% weight loss vs. 8% for non-engaged participants at month 5 (3.5pp advantage). Study covers both semaglutide and tirzepatide, demonstrating the behavioral support effect generalizes across GLP-1/GIP receptor agonists. When supply and coverage issues are addressed, persistence improves to 63%, suggesting the adherence gap is partially addressable through digital platform integration (live coaching, monitoring, education).
+
+
 
 Relevant Notes:
 - [[GLP-1 receptor agonists are the largest therapeutic category launch in pharmaceutical history but their chronic use model makes the net cost impact inflationary through 2035]]
