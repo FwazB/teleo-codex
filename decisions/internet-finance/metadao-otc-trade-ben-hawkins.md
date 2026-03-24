@@ -36,3 +36,13 @@ This represents an early OTC trade proposal on MetaDAO's futarchy platform, test
 ## Relationship to KB
 - [[metadao]] - treasury governance decision
 - [[futardio]] - platform where proposal was executed
+
+## Full Proposal Text
+
+*Source: futard.io, tabled 2024-02-13*
+
+Ben Hawkins is requesting to mint 1500 META to GxHamnPVxsBaWdbUSjR4C5izhMv2snriGyYtjCkAVzze
+
+in exchange for Ben will send 50,000 USDC to be sent to ADCCEAbH8eixGj5t73vb4sKecSKo7ndgDSuWGvER4Loy the treasury to MetaDAO
+
+33.33 usdc per Meta
