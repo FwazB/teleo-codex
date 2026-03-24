@@ -44,6 +44,12 @@ Orbital Reef's multi-party structure (Blue Origin, Sierra Space, Boeing) appears
 
 ---
 
+### Additional Evidence (extend)
+*Source: [[2025-12-10-cnbc-starcloud-first-llm-trained-space-h100]] | Added: 2026-03-24*
+
+Starcloud's use of SpaceX rideshare to bootstrap orbital AI compute, combined with NVIDIA's strategic backing (GPU manufacturer + compute operator relationship), suggests a similar vertical-integration pattern emerging in the orbital data center sector. NVIDIA's Space Computing initiative and commitment to deploy Blackwell platforms by October 2026 creates a semiconductor-platform-vendor-to-orbital-operator relationship analogous to SpaceX's launch-to-Starlink integration. This may indicate that vertical integration advantages compound across different space industry segments, not just within SpaceX's specific stack.
+
+
 Relevant Notes:
 - [[proxy inertia is the most reliable predictor of incumbent failure because current profitability rationally discourages pursuit of viable futures]] — legacy launch providers are profitable on government contracts, rationally preventing them from building competing flywheels
 - [[good management causes disruption because rational resource allocation systematically favors sustaining innovation over disruptive opportunities]] — incumbent launch companies are well-managed companies making rational decisions that prevent competing with SpaceX

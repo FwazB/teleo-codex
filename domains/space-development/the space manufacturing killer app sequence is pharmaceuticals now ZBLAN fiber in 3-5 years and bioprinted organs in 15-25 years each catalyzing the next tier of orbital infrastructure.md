@@ -46,6 +46,12 @@ Maybell Quantum's ColdCloud demonstrates the same pattern in He-3 demand: real c
 
 ---
 
+### Additional Evidence (extend)
+*Source: [[2025-12-10-cnbc-starcloud-first-llm-trained-space-h100]] | Added: 2026-03-24*
+
+Orbital AI compute may represent a fourth tier or parallel sequence outside the pharma/ZBLAN/bioprinting framework. Starcloud's November 2025 H100 deployment demonstrates that orbital data centers can reach Gate 1 (technical viability) using standard rideshare payloads (60kg satellite), which is a lower entry barrier than microgravity manufacturing. The business model targets AI inference workloads benefiting from continuous solar power, which is a different value proposition than microgravity-enabled manufacturing. This suggests the three-tier manufacturing sequence may need updating to account for compute as a separate category with different economics and infrastructure requirements.
+
+
 Relevant Notes:
 - [[launch cost reduction is the keystone variable that unlocks every downstream space industry at specific price thresholds]] — declining launch costs activate each tier sequentially
 - [[Starship achieving routine operations at sub-100 dollars per kg is the single largest enabling condition for the entire space industrial economy]] — the specific vehicle that makes Tiers 2 and 3 economically viable

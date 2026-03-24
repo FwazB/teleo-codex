@@ -7,11 +7,15 @@ date: 2025-12-10
 domain: space-development
 secondary_domains: [manufacturing, robotics]
 format: thread
-status: unprocessed
+status: enrichment
 priority: high
 tags: [orbital-data-center, starcloud, nvidia-h100, AI-compute, LLM, space-manufacturing, threshold-economics, gate-1-cleared]
 flagged_for_theseus: ["First operational AI model training in orbit — does autonomous AI compute in orbit outside sovereign jurisdiction create new alignment/governance considerations?"]
 flagged_for_rio: ["NVIDIA-backed orbital AI compute startup with working hardware — what does the investment thesis look like at Gate 1 proof stage?"]
+processed_by: astra
+processed_date: 2026-03-24
+enrichments_applied: ["the space manufacturing killer app sequence is pharmaceuticals now ZBLAN fiber in 3-5 years and bioprinted organs in 15-25 years each catalyzing the next tier of orbital infrastructure.md", "power is the binding constraint on all space operations because every capability from ISRU to manufacturing to life support is power-limited.md", "SpaceX vertical integration across launch broadband and manufacturing creates compounding cost advantages that no competitor can replicate piecemeal.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -60,3 +64,14 @@ Starcloud launched Starcloud-1 on November 2, 2025, aboard a SpaceX rocket — a
 PRIMARY CONNECTION: [[the space manufacturing killer app sequence is pharmaceuticals now ZBLAN fiber in 3-5 years and bioprinted organs in 15-25 years each catalyzing the next tier of orbital infrastructure]]
 WHY ARCHIVED: Gate 1 proof-of-concept for orbital AI compute — the hardest evidence that this sector is real, not speculative. Changes the two-gate model's sector mapping (orbital data centers from "no evidence" to "Gate 1 cleared").
 EXTRACTION HINT: Extract the Gate 1 threshold crossing claim. Separately, flag the three-tier manufacturing thesis for update — orbital AI compute may be a new tier or a new sequence that doesn't fit the pharma/ZBLAN/bioprinting model.
+
+
+## Key Facts
+- Starcloud-1 launched November 2, 2025 aboard SpaceX rocket
+- Starcloud-1 is a 60kg satellite approximately the size of a small refrigerator
+- First NVIDIA H100 GPU deployed to orbit was on Starcloud-1
+- NanoGPT (created by OpenAI co-founder Andrej Karpathy) was trained on Shakespeare's complete works in orbit
+- Google Gemma LLM was run in orbit on the H100
+- Starcloud filed FCC application for 88,000 satellites on February 3, 2026
+- Next Starcloud satellite planned for October 2026 with multiple H100s and NVIDIA Blackwell platform
+- The H100 in orbit is reported as '100 times more powerful than any GPU compute that has been in space before'

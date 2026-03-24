@@ -38,6 +38,12 @@ Interlune's full-scale lunar excavator prototype processes 100 metric tons of re
 
 ---
 
+### Additional Evidence (extend)
+*Source: [[2025-12-10-cnbc-starcloud-first-llm-trained-space-h100]] | Added: 2026-03-24*
+
+Orbital AI compute in sun-synchronous orbit may be the first space operation where the power constraint is fundamentally solved rather than merely managed. Near-continuous solar illumination in SSO provides power for GPU compute without the grid, cooling, or water infrastructure constraints of terrestrial data centers. This is qualitatively different from ISRU or manufacturing, where power enables other processes; for compute, power-to-computation conversion is the primary operation. Starcloud's business model explicitly targets this advantage, suggesting that orbital compute may be the first space industry where power abundance (rather than power scarcity) is the architectural foundation.
+
+
 Relevant Notes:
 - [[launch cost reduction is the keystone variable that unlocks every downstream space industry at specific price thresholds]] — launch cost gates access to orbit; power gates capability once there. Together they form the two deepest constraints in the space economy dependency tree
 - [[attractor states provide gravitational reference points for capital allocation during structural industry change]] — power infrastructure represents the deepest attractor in the space economy dependency tree
