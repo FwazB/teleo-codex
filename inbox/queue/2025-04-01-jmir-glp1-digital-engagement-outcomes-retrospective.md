@@ -7,9 +7,13 @@ date: 2025-04-01
 domain: health
 secondary_domains: []
 format: research-paper
-status: unprocessed
+status: enrichment
 priority: medium
 tags: [glp1, semaglutide, digital-health, behavioral-support, adherence, weight-loss, atoms-to-bits, belief-4, real-world-data]
+processed_by: vida
+processed_date: 2026-03-24
+enrichments_applied: ["glp-1-persistence-drops-to-15-percent-at-two-years-for-non-diabetic-obesity-patients-undermining-chronic-use-economics.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -59,3 +63,12 @@ PMC archive: PMC11997532.
 PRIMARY CONNECTION: Belief 4 atoms-to-bits + Session 4/5 GLP-1 adherence thread
 WHY ARCHIVED: US real-world confirmation of Danish study finding; adds data point for oral semaglutide FDA approval as a potential adherence game-changer
 EXTRACTION HINT: Update existing GLP-1 adherence claim with US real-world data; create new claim for oral semaglutide adherence pathway if not already in KB
+
+
+## Key Facts
+- JMIR 2025 study (PMC11997532) shows engaged GLP-1 users achieve 11.53% mean weight loss vs. 8% for non-engaged at month 5
+- Study covers both semaglutide and tirzepatide, demonstrating cross-molecule effect
+- GLP-1 persistence improves from ~50% to 63% when supply and coverage issues are addressed
+- Danish study previously showed online weight-loss program + semaglutide at half typical dose → 16.7% weight loss over 64 weeks
+- Oral semaglutide received FDA approval for weight management in 2026
+- Digital platform components: live group video coaching, text-based in-app support, dynamic educational content, real-time weight monitoring, medication adherence tracking
