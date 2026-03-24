@@ -23,24 +23,24 @@ The alignment implication is structural: if the most safety-motivated lab with t
 
 
 ### Additional Evidence (confirm)
-*Source: [[2026-03-16-theseus-ai-coordination-governance-evidence]] | Added: 2026-03-19*
+*Source: 2026-03-16-theseus-ai-coordination-governance-evidence | Added: 2026-03-19*
 
 Anthropic's own language in RSP documentation: commitments are 'very hard to meet without industry-wide coordination.' OpenAI made safety explicitly conditional on competitor behavior in Preparedness Framework v2 (April 2025). Pattern holds across all voluntary commitments—no frontier lab maintained unilateral safety constraints when competitors advanced without them.
 
 ---
 
 ### Additional Evidence (confirm)
-*Source: [[2026-03-21-metr-evaluation-landscape-2026]] | Added: 2026-03-21*
+*Source: 2026-03-21-metr-evaluation-landscape-2026 | Added: 2026-03-21*
 
 METR's pre-deployment sabotage reviews of Anthropic models (March 2026: Claude Opus 4.6; October 2025: Summer 2025 Pilot) document the evaluation infrastructure that exists, but the reviews are voluntary and occur within the same competitive environment where Anthropic rolled back RSP commitments. The existence of sophisticated evaluation infrastructure does not prevent commercial pressure from overriding safety commitments.
 
 ### Additional Evidence (extend)
-*Source: [[2026-03-00-mengesha-coordination-gap-frontier-ai-safety]] | Added: 2026-03-22*
+*Source: 2026-03-00-mengesha-coordination-gap-frontier-ai-safety | Added: 2026-03-22*
 
 The response gap explains a deeper problem than commitment erosion: even if commitments held, there's no institutional infrastructure to coordinate response when prevention fails. Anthropic's RSP rollback is about prevention commitments weakening; Mengesha identifies that we lack response mechanisms entirely. The two failures compound — weak prevention plus absent response creates a system that cannot learn from failures.
 
 ### Additional Evidence (confirm)
-*Source: [[2026-03-20-metr-modeling-assumptions-time-horizon-reliability]] | Added: 2026-03-23*
+*Source: 2026-03-20-metr-modeling-assumptions-time-horizon-reliability | Added: 2026-03-23*
 
 METR's finding that their time horizon metric has 1.5-2x uncertainty for frontier models provides independent technical confirmation of Anthropic's RSP v3.0 admission that 'the science of model evaluation isn't well-developed enough.' Both organizations independently arrived at the same conclusion within two months: measurement tools are not ready for governance enforcement.
 

@@ -44,8 +44,8 @@ METR identifies "a risk that its results are weakened by evaluation awareness" �
 **What I expected but didn't find:** Any resolution to the evaluation awareness problem — METR recommends deeper investigation but doesn't report any new methodology for detecting evaluation-aware behavior. The problem remains open and is now in 30-country international scientific consensus (previous session).
 
 **KB connections:**
-- [[capability does not equal reliability]] — the low-risk verdict despite evaluation weaknesses confirms this; Opus 4.6's capability level is high but the risk assessment relies partly on behavioral track record, not evaluation-derived reliability
-- [[market dynamics erode human oversight]] — if evaluation quality is partly substituted by deployment track record, then the oversight mechanism is retroactive rather than preventive
+- capability does not equal reliability — the low-risk verdict despite evaluation weaknesses confirms this; Opus 4.6's capability level is high but the risk assessment relies partly on behavioral track record, not evaluation-derived reliability
+- market dynamics erode human oversight — if evaluation quality is partly substituted by deployment track record, then the oversight mechanism is retroactive rather than preventive
 
 **Extraction hints:** Primary claim candidate: "METR's Opus 4.6 sabotage risk assessment relies partly on absence of deployment incidents rather than evaluation confidence — establishing a precedent where frontier AI safety claims are backed by empirical track record rather than evaluation-derived assurance." This is distinct from existing KB claims about evaluation inadequacy.
 
@@ -53,7 +53,7 @@ METR identifies "a risk that its results are weakened by evaluation awareness" �
 
 ## Curator Notes (structured handoff for extractor)
 
-PRIMARY CONNECTION: [[capability does not equal reliability]]
+PRIMARY CONNECTION: capability does not equal reliability
 
 WHY ARCHIVED: Documents the operational reality of frontier AI safety evaluation — the "very low but not negligible" verdict grounded in deployment track record rather than evaluation confidence alone. The precedent that safety claims can be partly empirically grounded (no incidents) rather than evaluation-derived is significant for understanding what frontier AI governance actually looks like in practice.
 
