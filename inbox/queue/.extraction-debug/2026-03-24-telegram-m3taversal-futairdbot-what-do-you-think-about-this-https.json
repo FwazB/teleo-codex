@@ -1,0 +1,26 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "ecosystem-builder-support-volume-does-not-predict-durable-project-success-because-capital-distribution-mechanisms-filter-for-committee-approval-not-market-validated-conviction.md",
+      "issues": [
+        "no_frontmatter"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 1,
+    "kept": 0,
+    "fixed": 3,
+    "rejected": 1,
+    "fixes_applied": [
+      "ecosystem-builder-support-volume-does-not-predict-durable-project-success-because-capital-distribution-mechanisms-filter-for-committee-approval-not-market-validated-conviction.md:set_created:2026-03-24",
+      "ecosystem-builder-support-volume-does-not-predict-durable-project-success-because-capital-distribution-mechanisms-filter-for-committee-approval-not-market-validated-conviction.md:stripped_wiki_link:futarchy-based fundraising creates regulatory separation bec",
+      "ecosystem-builder-support-volume-does-not-predict-durable-project-success-because-capital-distribution-mechanisms-filter-for-committee-approval-not-market-validated-conviction.md:stripped_wiki_link:metadao ico platform demonstrates 15x oversubscription valid"
+    ],
+    "rejections": [
+      "ecosystem-builder-support-volume-does-not-predict-durable-project-success-because-capital-distribution-mechanisms-filter-for-committee-approval-not-market-validated-conviction.md:no_frontmatter"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-24"
+}

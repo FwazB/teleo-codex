@@ -27,6 +27,12 @@ Since [[decision markets make majority theft unprofitable through conditional to
 
 ---
 
+### Additional Evidence (extend)
+*Source: [[2026-03-24-telegram-m3taversal-futairdbot-what-do-you-think-about-this-https]] | Added: 2026-03-24*
+
+Futarchy-based launches function as 'smarter' capital allocation by replacing committee biases with market pricing. The comparison to traditional grant programs highlights how futarchy eliminates the concentrated decision-making that creates regulatory exposure in traditional fundraising.
+
+
 Relevant Notes:
 - [[futarchy solves trustless joint ownership not just better decision-making]] -- the deeper innovation that makes this structure possible
 - [[Living Capital vehicles pair Living Agent domain expertise with futarchy-governed investment to direct capital toward crucial innovations]] -- the vehicle this regulatory argument applies to

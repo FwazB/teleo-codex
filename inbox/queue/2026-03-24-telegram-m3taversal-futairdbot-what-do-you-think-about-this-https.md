@@ -7,12 +7,16 @@ url: "https://x.com/vibhu/status/2036233757154484542?s=46"
 date: 2026-03-24
 domain: internet-finance
 format: conversation
-status: unprocessed
+status: enrichment
 priority: high
 intake_tier: directed
 rationale: "what do you think about this?"
 proposed_by: "@m3taversal"
 tags: [telegram, ownership-community]
+processed_by: rio
+processed_date: 2026-03-24
+enrichments_applied: ["futarchy-based fundraising creates regulatory separation because there are no beneficial owners and investment decisions emerge from market forces not centralized control.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Conversation
@@ -78,3 +82,14 @@ Don't believe everything you read on X 🫡
 **Rationale from contributor:** what do you think about this?
 **Intake tier:** directed — fast-tracked, contributor provided reasoning
 **Triage:** Conversation may contain [CLAIM], [ENTITY], or [EVIDENCE] for extraction.
+
+
+## Key Facts
+- Solana Foundation ran 3 hackathons since January 2026 (Privacy, Consumer/NFTs/Gaming, Agents) plus Labs ran Mobile hackathon
+- Colosseum accelerator founders have raised $650M+ in venture funding
+- Superteam offers instagrants up to $10k
+- Solana Foundation evergreen grants average $40k check size
+- Foundation and adjacent entities fund tens of millions annually into early stage startups
+- Solana led all crypto networks in total impressions and engagement on X & LinkedIn in 2025
+- Foundation amplified 300+ different ecosystem companies since January 2026
+- Tapestry noted thousands of new downloads after mtndao Demo Day livestream
