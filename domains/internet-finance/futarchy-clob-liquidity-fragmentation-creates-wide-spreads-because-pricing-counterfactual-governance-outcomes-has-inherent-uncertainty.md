@@ -42,6 +42,12 @@ Rio identifies that MetaDAO conditional token markets with leveraged positions f
 
 Tetlock (Columbia, 2008) found that liquidity directly affects prediction market efficiency, with thin order books allowing a single trader's opinion to dominate pricing. The LMSR automated market maker was invented by Robin Hanson specifically because thin markets fail—this is an admission baked into the mechanism design itself.
 
+### Additional Evidence (confirm)
+*Source: [[2026-03-24-telegram-m3taversal-interesting-hadnt-thought-about-it-that-way-any]] | Added: 2026-03-24*
+
+Sanctum Wonder proposal markets had insufficient volume/liquidity to be considered credible by the team, leading to abandonment of futarchy experimentation. Low liquidity undermined the mechanism's credibility as a decision-making tool.
+
+
 
 Relevant Notes:
 - [[MetaDAOs futarchy implementation shows limited trading volume in uncontested decisions]]

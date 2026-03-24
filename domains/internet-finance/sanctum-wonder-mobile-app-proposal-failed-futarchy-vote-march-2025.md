@@ -70,3 +70,9 @@ This case raises questions about the optimal scope for futarchy mechanisms:
 - Should DAOs mix governance mechanisms based on decision type?
 
 These questions connect to [[optimal governance requires mixing mechanisms for different decision types]], though this single case provides only weak evidence for any particular answer.
+
+### Additional Evidence (extend)
+*Source: [[2026-03-24-telegram-m3taversal-interesting-hadnt-thought-about-it-that-way-any]] | Added: 2026-03-24*
+
+Sanctum's futarchy markets were generally considered thin relative to MetaDAO's, which is part of why the experiment didn't get much follow-through. If the markets aren't liquid enough to feel credible, the team has less reason to keep using them.
+

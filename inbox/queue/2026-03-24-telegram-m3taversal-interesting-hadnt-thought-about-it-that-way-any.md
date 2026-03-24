@@ -7,12 +7,16 @@ url: ""
 date: 2026-03-24
 domain: internet-finance
 format: conversation
-status: unprocessed
+status: enrichment
 priority: high
 intake_tier: directed
 rationale: "interesting, hadnt thought about it that way. Any idea how much that sanctum proposal did in volume or is it too old for that info?"
 proposed_by: "@m3taversal"
 tags: [telegram, ownership-community]
+processed_by: rio
+processed_date: 2026-03-24
+enrichments_applied: ["sanctum-wonder-mobile-app-proposal-failed-futarchy-vote-march-2025.md", "futarchy-clob-liquidity-fragmentation-creates-wide-spreads-because-pricing-counterfactual-governance-outcomes-has-inherent-uncertainty.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Conversation
@@ -32,3 +36,9 @@ RESEARCH: Sanctum CLOUD futarchy proposal volume liquidity 2025
 **Rationale from contributor:** interesting, hadnt thought about it that way. Any idea how much that sanctum proposal did in volume or is it too old for that info?
 **Intake tier:** directed — fast-tracked, contributor provided reasoning
 **Triage:** Conversation may contain [CLAIM], [ENTITY], or [EVIDENCE] for extraction.
+
+
+## Key Facts
+- Volume data on Sanctum Wonder proposal is not available in accessible sources as of March 2026
+- Sanctum Wonder proposal failed in late March 2025
+- Sanctum's futarchy markets had lower liquidity than MetaDAO's markets
