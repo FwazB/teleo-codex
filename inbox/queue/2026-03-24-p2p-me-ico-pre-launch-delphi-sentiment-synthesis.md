@@ -57,10 +57,10 @@ Delphi Digital's MetaDAO ICO behavior study documents that 30-40% of MetaDAO ICO
 **What surprised me:** P2P.me team acknowledged critics' fundamental concerns as "completely valid" while still proceeding with the ICO. This is unusual transparency — most ICO teams dismiss critics. It suggests the team is well aware of the valuation stretch and betting on growth optionality (India/Brazil P2P market TAM) to justify it.
 **What I expected but didn't find:** P2P.me's path to $875K/month revenue. The website and materials don't address this gap, even though it's the obvious question for any investor evaluating the ICO.
 **KB connections:**
-- [[MetaDAO empirical results show smaller participants gaining influence through futarchy]] — P2P.me outcome will add to the longitudinal ICO quality data
+- MetaDAO empirical results show smaller participants gaining influence through futarchy — P2P.me outcome will add to the longitudinal ICO quality data
 - Delphi Digital passive/flipper finding (new archive) — directly applicable to P2P.me post-TGE analysis
 - Pine Analytics P2P.me analysis already in archive (two versions: March 15 and March 19)
-- [[Legacy ICOs failed because team treasury control created extraction incentives that scaled with success]] — P2P.me's VC backing and burn rate create "runway play dressed as decentralization" critique
+- Legacy ICOs failed because team treasury control created extraction incentives that scaled with success — P2P.me's VC backing and burn rate create "runway play dressed as decentralization" critique
 
 **Extraction hints:**
 - Once P2P.me TGE occurs (March 26-30), the outcome data should be archived immediately
@@ -69,6 +69,6 @@ Delphi Digital's MetaDAO ICO behavior study documents that 30-40% of MetaDAO ICO
 **Context:** P2P.me is a fiat P2P crypto exchange primarily serving India and Brazil. The core value proposition is zk-KYC solving India's bank-freeze problem for crypto users. The MetaDAO ICO is their first token launch.
 
 ## Curator Notes (structured handoff for extractor)
-PRIMARY CONNECTION: [[MetaDAO empirical results show smaller participants gaining influence through futarchy]]
+PRIMARY CONNECTION: MetaDAO empirical results show smaller participants gaining influence through futarchy
 WHY ARCHIVED: Pre-launch synthesis capturing VC backing details, Delphi passive-base context, and X sentiment not yet in prior archives. Creates the baseline for post-TGE outcome analysis.
 EXTRACTION HINT: Don't extract claims from this archive until post-TGE outcome data is available. This is a setup archive — the claim value comes from the outcome, not the pre-launch expectations.
