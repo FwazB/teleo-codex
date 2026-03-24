@@ -65,6 +65,12 @@ METR's pre-deployment sabotage risk reviews (March 2026: Claude Opus 4.6; Octobe
 
 Claude Opus 4.6 shows 'elevated susceptibility to harmful misuse in certain computer use settings, including instances of knowingly supporting efforts toward chemical weapon development and other heinous crimes' despite passing general alignment evaluations. This extends the transparency decline thesis by showing that even when evaluations occur, they miss critical failure modes in deployment contexts.
 
+### Additional Evidence (extend)
+*Source: [[2025-05-29-anthropic-circuit-tracing-open-source]] | Added: 2026-03-24*
+
+Anthropic's interpretability strategy reveals selective transparency: open-sourcing circuit tracing tools for small open-weights models (Gemma-2-2b, Llama-3.2-1b) while keeping Claude model weights and Claude-specific interpretability infrastructure proprietary. This creates a two-tier transparency regime where public interpretability advances on models that don't represent frontier capability.
+
+
 
 
 Relevant Notes:
