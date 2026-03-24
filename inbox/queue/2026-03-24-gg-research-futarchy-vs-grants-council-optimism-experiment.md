@@ -7,9 +7,13 @@ date: 2026-03-24
 domain: internet-finance
 secondary_domains: [collective-intelligence]
 format: analysis
-status: unprocessed
+status: enrichment
 priority: high
 tags: [optimism, futarchy, grants, committee-selection, comparative-governance, empirical]
+processed_by: rio
+processed_date: 2026-03-24
+enrichments_applied: ["futarchy-variance-creates-portfolio-problem-because-mechanism-selects-both-top-performers-and-worst-performers-simultaneously.md", "futarchy-excels-at-relative-selection-but-fails-at-absolute-prediction-because-ordinal-ranking-works-while-cardinal-estimation-requires-calibration.md", "play-money-futarchy-attracts-participation-but-produces-uncalibrated-predictions-because-absence-of-downside-risk-removes-selection-pressure.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -60,3 +64,13 @@ Note: Source URL accessibility not confirmed by research agent; content synthesi
 PRIMARY CONNECTION: [[futarchy-variance-creates-portfolio-problem-because-mechanism-selects-both-top-performers-and-worst-performers-simultaneously]]
 WHY ARCHIVED: Provides the EV vs. variance framing for the Optimism comparison that converts the empirical data into a design principle. The "futarchy favored high-risk/high-reward; committee favored consistency" framing is the canonical distillation of the experiment's mechanism design lesson.
 EXTRACTION HINT: Focus on the EV vs. variance distinction as a design principle, not just as an empirical finding. The claim should be: the mechanism choice between futarchy and committee governance should be made based on the allocator's objective function (maximize EV vs. minimize variance), and the Optimism experiment provides empirical support for this design principle.
+
+
+## Key Facts
+- Optimism v1 futarchy experiment ran March-June 2025 with 84-day measurement window
+- Futarchy selected projects achieved ~$32.5M TVL advantage over Grants Council selections in aggregate
+- Both mechanisms selected Rocket Pool and SuperForm (2 overlapping picks)
+- Futarchy's top performer was Balancer & Beets (+$27.8M TVL)
+- Grants Council's divergent picks were Extra Finance, Gyroscope, and Reservoir
+- 45% of projects didn't disclose plans to forecasters in the Optimism experiment
+- Prediction markets overshot actual TVL by 8x in the Optimism experiment

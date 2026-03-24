@@ -1,0 +1,24 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "futarchy-produces-higher-expected-value-than-committee-selection-but-higher-variance-making-mechanism-choice-dependent-on-risk-tolerance.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 1,
+    "kept": 0,
+    "fixed": 1,
+    "rejected": 1,
+    "fixes_applied": [
+      "futarchy-produces-higher-expected-value-than-committee-selection-but-higher-variance-making-mechanism-choice-dependent-on-risk-tolerance.md:set_created:2026-03-24"
+    ],
+    "rejections": [
+      "futarchy-produces-higher-expected-value-than-committee-selection-but-higher-variance-making-mechanism-choice-dependent-on-risk-tolerance.md:missing_attribution_extractor"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-24"
+}
