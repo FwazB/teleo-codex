@@ -102,7 +102,7 @@ Umbra Privacy ICO achieved 206x oversubscription ($155M commitments vs $750K tar
 Through Q4 2025, MetaDAO hosted 8 total ICOs raising $25.6M from $390M in committed capital (15x aggregate oversubscription). 6 of these ICOs launched in Q4 2025 alone, with $18.7M raised in that quarter. The $390M committed vs. $25.6M raised ratio suggests the oversubscription metric may overstate genuine investor conviction, as most capital was signaling interest rather than actually deploying.
 
 ### Additional Evidence (extend)
-*Source: [[2026-03-19-pineanalytics-p2p-metadao-ico-analysis]] | Added: 2026-03-24*
+*Source: 2026-03-19-pineanalytics-p2p-metadao-ico-analysis | Added: 2026-03-24*
 
 P2P.me ICO targeting $6M at $15.5M FDV represents a stretched valuation case (182x gross profit multiple) that tests whether MetaDAO's futarchy governance can correctly filter overpriced deals. Pine Analytics identifies fundamental concerns: $82K annual gross profit, plateaued user growth since mid-2025, and 50% liquid float at TGE creating FairScale-style liquidation risk. The outcome (pass/fail after March 26, 2026) will provide evidence on whether community judgment overrides analyst signals or whether futarchy markets correctly price stretched valuations.
 
