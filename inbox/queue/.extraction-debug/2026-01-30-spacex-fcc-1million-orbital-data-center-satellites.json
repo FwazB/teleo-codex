@@ -1,0 +1,32 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "spacex-1m-odc-satellites-creates-captive-starship-demand-at-200x-starlink-scale.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    },
+    {
+      "filename": "orbital-data-center-governance-challenges-activating-faster-than-prior-space-sectors.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 2,
+    "kept": 0,
+    "fixed": 2,
+    "rejected": 2,
+    "fixes_applied": [
+      "spacex-1m-odc-satellites-creates-captive-starship-demand-at-200x-starlink-scale.md:set_created:2026-03-24",
+      "orbital-data-center-governance-challenges-activating-faster-than-prior-space-sectors.md:set_created:2026-03-24"
+    ],
+    "rejections": [
+      "spacex-1m-odc-satellites-creates-captive-starship-demand-at-200x-starlink-scale.md:missing_attribution_extractor",
+      "orbital-data-center-governance-challenges-activating-faster-than-prior-space-sectors.md:missing_attribution_extractor"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-24"
+}

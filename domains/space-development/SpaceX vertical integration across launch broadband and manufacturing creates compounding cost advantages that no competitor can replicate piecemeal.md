@@ -44,6 +44,12 @@ Orbital Reef's multi-party structure (Blue Origin, Sierra Space, Boeing) appears
 
 ---
 
+### Additional Evidence (extend)
+*Source: [[2026-01-30-spacex-fcc-1million-orbital-data-center-satellites]] | Added: 2026-03-24*
+
+SpaceX's January 2026 FCC filing for 1 million ODC satellites extends the vertical integration thesis to a third captive demand source (after Starlink and external customers). At 1M satellites with 10-year replacement cycles, SpaceX would need 274 satellite launches per day, creating internal Starship demand that dwarfs all external customers combined and justifies manufacturing at scales where marginal costs approach propellant-only economics.
+
+
 Relevant Notes:
 - [[proxy inertia is the most reliable predictor of incumbent failure because current profitability rationally discourages pursuit of viable futures]] — legacy launch providers are profitable on government contracts, rationally preventing them from building competing flywheels
 - [[good management causes disruption because rational resource allocation systematically favors sustaining innovation over disruptive opportunities]] — incumbent launch companies are well-managed companies making rational decisions that prevent competing with SpaceX

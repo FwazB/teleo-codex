@@ -19,6 +19,12 @@ Ground equipment at $155.3 billion is the single largest segment by revenue, oft
 
 ---
 
+### Additional Evidence (extend)
+*Source: [[2026-01-30-spacex-fcc-1million-orbital-data-center-satellites]] | Added: 2026-03-24*
+
+SpaceX's 1 million ODC satellite filing (January 2026) represents a new sector category not included in current $1T projections. If executed, orbital AI compute would add a major revenue stream beyond launch, broadband, and manufacturing—suggesting the $1T estimate may be conservative.
+
+
 Relevant Notes:
 - [[launch cost reduction is the keystone variable that unlocks every downstream space industry at specific price thresholds]] — the $613B economy exists at current launch costs; each cost reduction unlocks new segments
 - [[attractor states provide gravitational reference points for capital allocation during structural industry change]] — the $1T convergence point acts as an attractor for capital allocation decisions

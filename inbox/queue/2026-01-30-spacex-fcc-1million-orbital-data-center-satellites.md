@@ -7,11 +7,15 @@ date: 2026-01-30
 domain: space-development
 secondary_domains: [energy, manufacturing]
 format: thread
-status: unprocessed
+status: enrichment
 priority: high
 tags: [spacex, orbital-data-center, FCC, megaconstellation, AI-inference, solar-power, sun-synchronous, vertical-integration, demand-threshold]
 flagged_for_theseus: ["1M autonomous AI compute satellites outside sovereign jurisdiction — what are the governance/alignment implications of AI infrastructure moving to orbit at this scale?"]
 flagged_for_rio: ["SpaceX 1M ODC satellites creates new captive Starship/Falcon launch demand on top of Starlink — does this change the SpaceX valuation thesis and the competitive dynamics of the orbital data center capital race?"]
+processed_by: astra
+processed_date: 2026-03-24
+enrichments_applied: ["SpaceX vertical integration across launch broadband and manufacturing creates compounding cost advantages that no competitor can replicate piecemeal.md", "the space economy reached 613 billion in 2024 and is converging on 1 trillion by 2032 making it a major global industry not a speculative frontier.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -64,3 +68,13 @@ SpaceX filed an application with the FCC on January 30, 2026 for authorization t
 PRIMARY CONNECTION: [[SpaceX vertical integration across launch broadband and manufacturing creates compounding cost advantages that no competitor can replicate piecemeal]]
 WHY ARCHIVED: SpaceX extending vertical integration playbook to AI compute at unprecedented scale (1M satellites). Changes the demand threshold dynamics for SpaceX's own launch economics and creates new competitive dynamics in the emerging ODC sector.
 EXTRACTION HINT: Extract the governance gap claim first — it has the clearest evidence (documented FCC challenges, AAS action alert). The vertical integration claim is stronger hypothesis than the Sunrise claim (SpaceX has demonstrated the flywheel; Blue Origin hasn't). Don't conflate filing intent with execution certainty.
+
+
+## Key Facts
+- SpaceX filed FCC application on January 30, 2026 for up to 1 million LEO satellites
+- Orbital altitudes: 500-2,000 km; inclinations: 30-degree and sun-synchronous
+- Purpose: distributed processing nodes for large-scale AI inference, solar-powered
+- FCC accepted filing February 4, 2026; public comment deadline March 6, 2026
+- American Astronomical Society issued action alert for public comments
+- SpaceX filed one month before Blue Origin's Project Sunrise (March 19, 2026)
+- Starcloud deployed first ODC demonstration in November 2025 via rideshare
