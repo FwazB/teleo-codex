@@ -7,10 +7,14 @@ date: 2026-02-10
 domain: health
 secondary_domains: [ai-alignment]
 format: research-paper
-status: unprocessed
+status: enrichment
 priority: high
 tags: [clinical-ai-safety, llm-medical-advice, real-world-deployment, benchmark-performance-gap, automation-bias, public-health-ai, belief-5, oxford]
 flagged_for_theseus: ["Real-world deployment gap between LLM benchmark performance and user interaction outcomes — AI safety/alignment implication beyond healthcare"]
+processed_by: vida
+processed_date: 2026-03-24
+enrichments_applied: ["medical LLM benchmark performance does not translate to clinical impact because physicians with and without AI access achieve similar diagnostic accuracy in randomized trials.md", "human-in-the-loop clinical AI degrades to worse-than-AI-alone because physicians both de-skill from reliance and introduce errors when overriding correct outputs.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -57,3 +61,14 @@ Press coverage: University of Oxford newsroom (Feb 10), The Register ("AI chatbo
 PRIMARY CONNECTION: Belief 5 "clinical AI augments but creates novel safety risks requiring centaur design" — fifth failure mode documented
 WHY ARCHIVED: Establishes the real-world deployment gap as distinct from automation bias; challenges the assumption that high benchmark performance predicts improved clinical outcomes
 EXTRACTION HINT: Extract as standalone claim — distinguish from automation bias (different mechanism: there, physician defers to wrong AI; here, user fails to extract correct guidance from right AI)
+
+
+## Key Facts
+- Oxford Internet Institute and Nuffield Department of Primary Care published RCT in Nature Medicine, February 2026, Vol. 32, p. 609–615
+- Study enrolled 1,298 participants across 10 medical scenarios
+- LLMs tested: GPT-4o, Llama 3, Command R+
+- LLM solo performance: 94.9% condition identification, 56.3% appropriate disposition
+- User-assisted performance: <34.5% condition identification, <44.2% appropriate disposition
+- Control group (traditional methods) performed comparably to LLM-assisted group
+- Study was preregistered and randomized
+- MLCommons co-sponsored the research
