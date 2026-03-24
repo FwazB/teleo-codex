@@ -134,6 +134,7 @@ The futarchy governance protocol on Solana. Implements decision markets through 
 - **2026-03** — [[metadao-gmu-futarchy-research-funding]] Active: Proposal to fund six-month futarchy research engagement with Robin Hanson at GMU
 - **2024-06-30** — BDF3M term expired and was not renewed, with Futarchy-as-a-Service having launched in May 2024 addressing the underlying operational bottleneck
 - **2026-03-22** — [[metadao-umbra-privacy-proposal-2026]] Active: Umbra Privacy proposal at 84% pass likelihood with $408K conditional market volume
+- **2026-03-21** — [[metadao-meta036-hanson-futarchy-research]] Active at 50% likelihood: $80K academic research proposal for GMU futarchy validation study led by Robin Hanson
 ## Key Decisions
 | Date | Proposal | Proposer | Category | Outcome |
 |------|----------|----------|----------|---------|
