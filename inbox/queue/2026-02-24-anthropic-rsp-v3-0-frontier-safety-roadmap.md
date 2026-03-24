@@ -7,9 +7,12 @@ date: 2026-02-24
 domain: ai-alignment
 secondary_domains: []
 format: policy-document
-status: unprocessed
+status: enrichment
 priority: high
 tags: [rsp, responsible-scaling-policy, frontier-safety-roadmap, capability-thresholds, asl, evaluation-governance, anthropic]
+processed_by: theseus
+processed_date: 2026-03-24
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -66,3 +69,13 @@ PRIMARY CONNECTION: [[voluntary safety pledges cannot survive competitive pressu
 WHY ARCHIVED: RSP v3.0 is the primary empirical test of whether Anthropic's governance evolution is moving toward or away from structural accountability. The Frontier Safety Roadmap adds concrete milestones not present in v2.0, but the "moderate confidence" on interpretability and redacted Risk Reports are significant limitations.
 
 EXTRACTION HINT: Two competing claims worth developing — (1) RSP v3.0's Frontier Safety Roadmap represents a genuine governance innovation (public grading, concrete milestones, internal forcing function) that goes beyond prior voluntary commitments; (2) RSP v3.0's self-imposed, redacted, and legally-unenforceable structure cannot close the accountability gap identified by independent evaluators. These may coexist as a divergence rather than resolving to one claim.
+
+
+## Key Facts
+- RSP v3.0 effective date: February 24, 2026
+- Evaluation interval changed from 3 months (v2.0) to 6 months (v3.0)
+- Frontier Safety Roadmap milestones: April 2026 (1-3 moonshot security projects), July 2026 (policy recommendations), October 2026 (alignment assessments with moderate confidence), January 2027 (world-class red-teaming), July 2027 (broad security maturity)
+- ASL-3 safeguards remain in effect under v3.0
+- METR continues external evaluation partnership
+- Risk Reports published at anthropic.com/feb-2026-risk-report are substantially redacted
+- AI R&D capability threshold split into: (1) ability to fully automate entry-level AI research work; (2) ability to cause dramatic acceleration in effective scaling rate

@@ -1,0 +1,37 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "rsp-frontier-safety-roadmaps-create-public-accountability-through-concrete-milestones-but-lack-enforcement-mechanisms.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    },
+    {
+      "filename": "interpretability-moderate-confidence-october-2026-tests-whether-mechanistic-understanding-can-scale-with-capability.md",
+      "issues": [
+        "no_frontmatter"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 2,
+    "kept": 0,
+    "fixed": 7,
+    "rejected": 2,
+    "fixes_applied": [
+      "rsp-frontier-safety-roadmaps-create-public-accountability-through-concrete-milestones-but-lack-enforcement-mechanisms.md:set_created:2026-03-24",
+      "rsp-frontier-safety-roadmaps-create-public-accountability-through-concrete-milestones-but-lack-enforcement-mechanisms.md:stripped_wiki_link:voluntary-safety-pledges-cannot-survive-competitive-pressure",
+      "rsp-frontier-safety-roadmaps-create-public-accountability-through-concrete-milestones-but-lack-enforcement-mechanisms.md:stripped_wiki_link:only-binding-regulation-with-enforcement-teeth-changes-front",
+      "rsp-frontier-safety-roadmaps-create-public-accountability-through-concrete-milestones-but-lack-enforcement-mechanisms.md:stripped_wiki_link:Anthropics-RSP-rollback-under-commercial-pressure-is-the-fir",
+      "interpretability-moderate-confidence-october-2026-tests-whether-mechanistic-understanding-can-scale-with-capability.md:set_created:2026-03-24",
+      "interpretability-moderate-confidence-october-2026-tests-whether-mechanistic-understanding-can-scale-with-capability.md:stripped_wiki_link:formal-verification-of-AI-generated-proofs-provides-scalable",
+      "interpretability-moderate-confidence-october-2026-tests-whether-mechanistic-understanding-can-scale-with-capability.md:stripped_wiki_link:AI-safety-evaluation-infrastructure-is-voluntary-collaborati"
+    ],
+    "rejections": [
+      "rsp-frontier-safety-roadmaps-create-public-accountability-through-concrete-milestones-but-lack-enforcement-mechanisms.md:missing_attribution_extractor",
+      "interpretability-moderate-confidence-october-2026-tests-whether-mechanistic-understanding-can-scale-with-capability.md:no_frontmatter"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-24"
+}
