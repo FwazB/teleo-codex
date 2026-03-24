@@ -187,6 +187,12 @@ Multiple X posts reference Robin Hanson's direct involvement with MetaDAO, with 
 
 P2P.me is conducting an ICO through MetaDAO's platform, demonstrating the platform's use for non-custodial fiat-to-crypto ramps. The project has ~23K registered users, peaked at $3.95M monthly volume, and operates primarily in India (78%) and Brazil (15%). Community engagement around allocation multipliers (3x preferential allocations) shows the ICO mechanics in practice.
 
+### Additional Evidence (extend)
+*Source: [[2026-03-21-pineanalytics-metadao-q4-2025-report]] | Added: 2026-03-24*
+
+MetaDAO reached first operating profitability in Q4 2025 with $2.51M in fee revenue from Futarchy AMM and Meteora pools. The platform expanded from 2 to 8 futarchy-governed protocols in a single quarter, with non-META futarchy market cap reaching $69M. This demonstrates the platform has achieved operational sustainability and meaningful ecosystem adoption beyond its native token. However, revenue 'declined sharply since mid-December' as ICO activity slowed, and the platform maintains 15+ quarters of runway at current burn rate.
+
+
 
 
 
