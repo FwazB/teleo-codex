@@ -39,6 +39,12 @@ V3's 3x payload jump from V2 (35t to 100+ tonnes) within a single vehicle genera
 
 ---
 
+### Additional Evidence (extend)
+*Source: [[2026-xx-richmondfed-rural-electrification-two-gate-analogue]] | Added: 2026-03-24*
+
+Rural electrification provides a second phase-transition analogue: supply threshold crossed quietly in the 1910s-1920s (urban electrification), demand threshold crossed suddenly with REA catalyst in 1936, then rapid adoption (400 miles of REA lines in 1936 → 115,230 miles by 1939). The transition pattern is supply readiness + catalytic intervention + rapid scaling, not gradual linear adoption.
+
+
 Relevant Notes:
 - [[launch cost reduction is the keystone variable that unlocks every downstream space industry at specific price thresholds]] — the threshold dynamics that define the phase transition
 - [[Starship achieving routine operations at sub-100 dollars per kg is the single largest enabling condition for the entire space industrial economy]] — the specific vehicle driving the current transition
