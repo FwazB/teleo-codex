@@ -7,9 +7,13 @@ date: 2025-11-01
 domain: health
 secondary_domains: [ai-alignment]
 format: research-paper
-status: unprocessed
+status: enrichment
 priority: medium
 tags: [clinical-ai-safety, benchmark-performance-gap, llm-evaluation, knowledge-practice-gap, real-world-deployment, belief-5, systematic-review]
+processed_by: vida
+processed_date: 2026-03-24
+enrichments_applied: ["medical LLM benchmark performance does not translate to clinical impact because physicians with and without AI access achieve similar diagnostic accuracy in randomized trials.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -53,3 +57,14 @@ Published in *Journal of Medical Internet Research* (JMIR), 2025, Vol. 2025, e84
 PRIMARY CONNECTION: Belief 5 — clinical AI safety evaluation methodology gap
 WHY ARCHIVED: Provides systematic evidence that the KB's reliance on benchmark performance data (e.g., "OE scores 100% on USMLE") is epistemically weak — and establishes that the Oxford RCT deployment gap finding is part of a systematic pattern
 EXTRACTION HINT: Extract the 5%/95% finding as a standalone methodological claim about the clinical AI evaluation field; pair with Oxford Nature Medicine RCT as empirical confirmation
+
+
+## Key Facts
+- JMIR systematic review analyzed 761 LLM evaluation studies across 39 benchmarks
+- Only 5% of 761 studies assessed performance on real patient care data
+- 95% of studies relied on medical examination questions (USMLE-style) or case vignettes
+- Leading models achieve 84-90% accuracy on USMLE benchmarks
+- Diagnostic accuracy drops from 82% on case vignettes to 62.7% on multi-turn dialogues (19.3pp decrease)
+- npj Digital Medicine study: six LLMs averaged 57.2% total score, 54.7% safety score, 62.3% effectiveness
+- 13.3% performance drop in high-risk scenarios versus average scenarios (npj Digital Medicine)
+- LLMs show markedly lower performance on script concordance testing than on multiple-choice benchmarks
