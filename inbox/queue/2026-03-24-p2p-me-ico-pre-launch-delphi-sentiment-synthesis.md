@@ -7,9 +7,13 @@ date: 2026-03-24
 domain: internet-finance
 secondary_domains: []
 format: synthesis
-status: unprocessed
+status: enrichment
 priority: high
 tags: [p2p-me, ico, metadao, valuation, vc-backing, delphi, pre-launch]
+processed_by: rio
+processed_date: 2026-03-24
+enrichments_applied: ["metadao-ico-platform-demonstrates-15x-oversubscription-validating-futarchy-governed-capital-formation.md", "metadao-ico-platform-demonstrates-15x-oversubscription-validating-futarchy-governed-capital-formation.md", "futarchy-governed-memecoin-launchpads-face-reputational-risk-tradeoff-between-adoption-and-credibility.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -72,3 +76,21 @@ Delphi Digital's MetaDAO ICO behavior study documents that 30-40% of MetaDAO ICO
 PRIMARY CONNECTION: MetaDAO empirical results show smaller participants gaining influence through futarchy
 WHY ARCHIVED: Pre-launch synthesis capturing VC backing details, Delphi passive-base context, and X sentiment not yet in prior archives. Creates the baseline for post-TGE outcome analysis.
 EXTRACTION HINT: Don't extract claims from this archive until post-TGE outcome data is available. This is a setup archive — the claim value comes from the outcome, not the pre-launch expectations.
+
+
+## Key Facts
+- P2P.me ICO launches March 26, 2026 on MetaDAO platform
+- P2P.me token supply: 25.8M; ICO price: $0.60/token; FDV: ~$15.5M
+- P2P.me has 23,000+ registered users (78% India, 15% Brazil)
+- P2P.me monthly volume peak: ~$3.95M (February 2026)
+- P2P.me weekly active users: 2,000-2,500
+- P2P.me cumulative revenue through mid-March 2026: ~$327K
+- P2P.me monthly burn: $175K
+- P2P.me self-sustainability threshold: ~$875K/month revenue
+- Multicoin Capital invested $1.4M at $15M FDV (January 2025)
+- Coinbase Ventures invested $500K at $19.5M FDV (February 2025)
+- Alliance DAO invested $350K (March 2024)
+- Delphi Digital study: 30-40% of MetaDAO ICO participants are passives/flippers
+- Pine Analytics issued CAUTIOUS rating for P2P.me (182x gross profit multiple)
+- P2P.me team called critics' concerns 'completely valid' while proceeding with ICO
+- Hurupay failed on MetaDAO ICO platform in recent cycle

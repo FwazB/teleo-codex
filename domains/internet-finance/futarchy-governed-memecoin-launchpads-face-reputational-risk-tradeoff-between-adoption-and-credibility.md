@@ -35,6 +35,12 @@ Phonon Studio AI raised $88,888 target but ended in 'Refunding' status within on
 
 ---
 
+### Additional Evidence (extend)
+*Source: [[2026-03-24-p2p-me-ico-pre-launch-delphi-sentiment-synthesis]] | Added: 2026-03-24*
+
+P2P.me ICO (March 26, 2026) follows Trove/Hurupay/Ranger failure sequence, creating longitudinal data on MetaDAO's ICO filter quality. Pine Analytics issued CAUTIOUS rating citing 182x gross profit multiple and path-to-sustainability concerns. The outcome will test whether futarchy markets can distinguish between (a) fundamentally weak projects that should fail, (b) high-risk/high-upside bets that justify stretched valuations, or (c) allocation FOMO overwhelming market discipline. Current X sentiment shows 'mostly allocation FOMO, not fundamental analysis.'
+
+
 Relevant Notes:
 - futarchy-governed-permissionless-launches-require-brand-separation-to-manage-reputational-liability-because-failed-projects-on-a-curated-platform-damage-the-platforms-credibility
 - MetaDAO

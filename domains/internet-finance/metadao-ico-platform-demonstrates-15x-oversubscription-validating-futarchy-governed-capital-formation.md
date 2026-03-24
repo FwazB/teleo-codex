@@ -111,6 +111,18 @@ P2P.me ICO targeting $6M at $15.5M FDV represents a stretched valuation case (18
 
 P2P.me launch expected to show 'big commitment numbers that compress hard on pro-rata allocation' according to @m3taversal, suggesting the oversubscription pattern continues beyond initial MetaDAO launches. This indicates sustained demand rather than novelty-driven early adoption.
 
+### Additional Evidence (extend)
+*Source: [[2026-03-24-p2p-me-ico-pre-launch-delphi-sentiment-synthesis]] | Added: 2026-03-24*
+
+Delphi Digital's MetaDAO ICO behavior study documents that 30-40% of MetaDAO ICO participants are passives/flippers, creating structural post-TGE selling pressure independent of project quality. This finding provides a mechanism-level explanation for post-TGE token performance patterns: even successful ICOs face headwinds from the passive/flipper base who allocated for exposure rather than conviction. P2P.me's March 26, 2026 launch will test whether this structural selling pressure can be separated from project-specific fundamentals (182x gross profit multiple, $175K monthly burn vs ~$500K annualized revenue).
+
+### Additional Evidence (challenge)
+*Source: [[2026-03-24-p2p-me-ico-pre-launch-delphi-sentiment-synthesis]] | Added: 2026-03-24*
+
+P2P.me team acknowledged fundamental critics' concerns as 'completely valid' while proceeding with ICO, suggesting awareness of valuation stretch (FDV ~$15.5M vs ~$82K annual gross profit). This transparency is unusual for ICO teams and creates a natural experiment: if the ICO succeeds despite acknowledged fundamental weakness, it tests whether MetaDAO's futarchy filter actually selects for quality or merely for allocation FOMO. Competitor Hurupay's recent failure on MetaDAO ICO platform creates 'fool me twice' risk.
+
+
+
 
 
 
