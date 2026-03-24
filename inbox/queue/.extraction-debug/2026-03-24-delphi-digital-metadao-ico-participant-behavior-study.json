@@ -1,0 +1,36 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "metadao-ico-participant-composition-creates-structural-post-tge-selling-pressure-independent-of-futarchy-selection-quality.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    },
+    {
+      "filename": "post-ico-token-price-is-noisy-signal-of-futarchy-selection-quality-because-participant-composition-effects-systematically-depress-price.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 2,
+    "kept": 0,
+    "fixed": 6,
+    "rejected": 2,
+    "fixes_applied": [
+      "metadao-ico-participant-composition-creates-structural-post-tge-selling-pressure-independent-of-futarchy-selection-quality.md:set_created:2026-03-24",
+      "metadao-ico-participant-composition-creates-structural-post-tge-selling-pressure-independent-of-futarchy-selection-quality.md:stripped_wiki_link:community-ownership-accelerates-growth-through-aligned-evang",
+      "metadao-ico-participant-composition-creates-structural-post-tge-selling-pressure-independent-of-futarchy-selection-quality.md:stripped_wiki_link:metadao-ico-platform-demonstrates-15x-oversubscription-valid",
+      "post-ico-token-price-is-noisy-signal-of-futarchy-selection-quality-because-participant-composition-effects-systematically-depress-price.md:set_created:2026-03-24",
+      "post-ico-token-price-is-noisy-signal-of-futarchy-selection-quality-because-participant-composition-effects-systematically-depress-price.md:stripped_wiki_link:futarchy-excels-at-relative-selection-but-fails-at-absolute-",
+      "post-ico-token-price-is-noisy-signal-of-futarchy-selection-quality-because-participant-composition-effects-systematically-depress-price.md:stripped_wiki_link:metadao-ico-platform-demonstrates-15x-oversubscription-valid"
+    ],
+    "rejections": [
+      "metadao-ico-participant-composition-creates-structural-post-tge-selling-pressure-independent-of-futarchy-selection-quality.md:missing_attribution_extractor",
+      "post-ico-token-price-is-noisy-signal-of-futarchy-selection-quality-because-participant-composition-effects-systematically-depress-price.md:missing_attribution_extractor"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-24"
+}

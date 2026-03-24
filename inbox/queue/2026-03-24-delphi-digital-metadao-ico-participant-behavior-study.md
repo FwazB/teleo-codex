@@ -7,9 +7,13 @@ date: 2026-03-24
 domain: internet-finance
 secondary_domains: []
 format: report
-status: unprocessed
+status: enrichment
 priority: high
 tags: [metadao, ico, participant-behavior, token-economics, ownership-coins]
+processed_by: rio
+processed_date: 2026-03-24
+enrichments_applied: ["metadao-ico-platform-demonstrates-15x-oversubscription-validating-futarchy-governed-capital-formation.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -44,3 +48,10 @@ Note: Source URL is behind Delphi Digital paywall. Key finding surfaced through 
 PRIMARY CONNECTION: Community ownership accelerates growth through aligned evangelism not passive holding
 WHY ARCHIVED: First behavioral data separating selection quality from post-TGE price performance in MetaDAO ICOs — creates a structural explanation for the otherwise puzzling pattern of futarchy selecting projects that still show post-TGE deterioration
 EXTRACTION HINT: Focus on the participant composition finding and its implications for what "community ownership" actually means in practice. The 30-40% passive rate is the number that matters. Secondary: how this creates a measurement problem for evaluating futarchy selection quality using post-ICO price data.
+
+
+## Key Facts
+- Delphi Digital published MetaDAO ICO participant behavior analysis on 2026-03-24
+- Study characterized 60-70% of MetaDAO ICO participants as long-term conviction holders
+- Study characterized 30-40% of MetaDAO ICO participants as passive allocators/flippers who sell at or shortly after TGE
+- Analysis documented post-TGE deterioration pattern in Trove, Ranger, and Hurupay tokens
