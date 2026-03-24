@@ -1,0 +1,35 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "orbital-data-center-governance-gap-emerged-before-commercial-operations-because-six-companies-filed-megaconstellation-applications-while-no-regulatory-framework-exists.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    },
+    {
+      "filename": "ai-sovereignty-framing-of-orbital-compute-creates-qualitatively-new-governance-challenge-because-governments-explicitly-describe-infrastructure-outside-any-single-nations-jurisdiction.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 2,
+    "kept": 0,
+    "fixed": 5,
+    "rejected": 2,
+    "fixes_applied": [
+      "orbital-data-center-governance-gap-emerged-before-commercial-operations-because-six-companies-filed-megaconstellation-applications-while-no-regulatory-framework-exists.md:set_created:2026-03-24",
+      "orbital-data-center-governance-gap-emerged-before-commercial-operations-because-six-companies-filed-megaconstellation-applications-while-no-regulatory-framework-exists.md:stripped_wiki_link:space-governance-gaps-are-widening-not-narrowing-because-tec",
+      "ai-sovereignty-framing-of-orbital-compute-creates-qualitatively-new-governance-challenge-because-governments-explicitly-describe-infrastructure-outside-any-single-nations-jurisdiction.md:set_created:2026-03-24",
+      "ai-sovereignty-framing-of-orbital-compute-creates-qualitatively-new-governance-challenge-because-governments-explicitly-describe-infrastructure-outside-any-single-nations-jurisdiction.md:stripped_wiki_link:space-governance-gaps-are-widening-not-narrowing-because-tec",
+      "ai-sovereignty-framing-of-orbital-compute-creates-qualitatively-new-governance-challenge-because-governments-explicitly-describe-infrastructure-outside-any-single-nations-jurisdiction.md:stripped_wiki_link:space-resource-rights-are-emerging-through-national-legislat"
+    ],
+    "rejections": [
+      "orbital-data-center-governance-gap-emerged-before-commercial-operations-because-six-companies-filed-megaconstellation-applications-while-no-regulatory-framework-exists.md:missing_attribution_extractor",
+      "ai-sovereignty-framing-of-orbital-compute-creates-qualitatively-new-governance-challenge-because-governments-explicitly-describe-infrastructure-outside-any-single-nations-jurisdiction.md:missing_attribution_extractor"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-24"
+}

@@ -7,10 +7,13 @@ date: 2026-03-20
 domain: space-development
 secondary_domains: []
 format: thread
-status: unprocessed
+status: enrichment
 priority: high
 tags: [orbital-data-center, governance-gap, AI-sovereignty, regulation, data-sovereignty, pattern-3]
 flagged_for_theseus: ["AI sovereignty and governance in orbit — compute outside sovereign jurisdiction creates new alignment/governance considerations that terrestrial AI governance frameworks don't address"]
+processed_by: astra
+processed_date: 2026-03-24
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -58,3 +61,13 @@ Rest of World (March 20, 2026) framing the orbital data center race from a regul
 PRIMARY CONNECTION: [[space governance gaps are widening not narrowing because technology advances exponentially while institutional design advances linearly]]
 WHY ARCHIVED: First source specifically documenting the governance gap in orbital data centers — establishes Pattern 3 is active for this new sector. The AI sovereignty angle is the most novel element: framing orbital compute as sovereignty infrastructure rather than just commercial compute creates a qualitatively new governance challenge.
 EXTRACTION HINT: The governance gap claim is extractable now (documented evidence, clear pattern). The AI sovereignty claim is a flag for Theseus — it's directly relevant to AI alignment, autonomous AI systems outside jurisdiction, and AI governance frameworks.
+
+
+## Key Facts
+- SpaceX filed FCC application for 1M-satellite constellation in January 2026
+- Blue Origin filed FCC application for 51,600-satellite constellation in March 2026
+- Starcloud filed FCC application for 88,000-satellite constellation in Q1 2026
+- Sophia Space raised $10M in February 2026
+- A Chinese firm (likely 200,000-satellite state consortium) is pursuing orbital data centers
+- Google's Project Suncatcher is an orbital data center initiative
+- Astronomy community challenged SpaceX's FCC filing for orbital data centers
