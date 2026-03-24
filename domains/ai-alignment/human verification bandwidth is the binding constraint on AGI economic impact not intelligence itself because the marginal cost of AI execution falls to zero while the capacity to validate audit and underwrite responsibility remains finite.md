@@ -32,6 +32,12 @@ Catalini et al. provide the full economic framework for why verification bandwid
 
 ---
 
+### Additional Evidence (confirm)
+*Source: [[2025-08-12-metr-algorithmic-vs-holistic-evaluation-developer-rct]] | Added: 2026-03-24*
+
+The 42-minute average fix time per agent PR (one-third of original human task time) quantifies the verification burden. Even when AI completes tasks algorithmically, human verification and correction remains necessary and substantial, supporting the claim that verification bandwidth is the binding constraint.
+
+
 Relevant Notes:
 - [[scalable oversight degrades rapidly as capability gaps grow with debate achieving only 50 percent success at moderate gaps]] — Catalini provides the economic mechanism for why oversight degrades
 - [[coordination failures arise from individually rational strategies that produce collectively irrational outcomes because the Nash equilibrium of non-cooperation dominates when trust and enforcement are absent]] — the Codifier's Curse is a coordination failure

@@ -119,6 +119,12 @@ Anthropic's explicit admission that 'the science of model evaluation isn't well-
 
 METR's scaffold sensitivity finding (GPT-4o and o3 performing better under Vivaria than Inspect) adds a new dimension to evaluation unreliability: the same model produces different capability estimates depending on evaluation infrastructure, introducing cross-model comparison uncertainty that governance frameworks do not account for.
 
+### Additional Evidence (confirm)
+*Source: [[2025-08-12-metr-algorithmic-vs-holistic-evaluation-developer-rct]] | Added: 2026-03-24*
+
+METR's finding that algorithmic scoring (the standard pre-deployment evaluation method) showed 38% success while holistic evaluation showed 0% production-ready demonstrates that pre-deployment evaluations systematically overestimate real-world capability. METR explicitly acknowledges this creates problems for their own time horizon capability estimates.
+
+
 
 
 

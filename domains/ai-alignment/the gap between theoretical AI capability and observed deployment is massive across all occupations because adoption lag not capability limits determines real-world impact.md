@@ -40,6 +40,12 @@ The International AI Safety Report 2026 (multi-government committee, February 20
 
 METR's time horizon metric measures task difficulty by human completion time, not model processing time. A model with a 5-hour time horizon completes tasks that take humans 5 hours, but may finish them in minutes. This speed asymmetry is not captured in the metric itself, meaning the gap between theoretical capability (task completion) and deployment impact includes both adoption lag AND the unmeasured throughput advantage that organizations fail to utilize.
 
+### Additional Evidence (confirm)
+*Source: [[2025-08-12-metr-algorithmic-vs-holistic-evaluation-developer-rct]] | Added: 2026-03-24*
+
+The 19% productivity slowdown in experienced developers using AI tools is direct empirical evidence that adoption does not translate to productivity gains even when tools are used. The RCT design eliminates selection effects and the experienced-developer population controls for skill level.
+
+
 
 Relevant Notes:
 - [[AI capability and reliability are independent dimensions because Claude solved a 30-year open mathematical problem while simultaneously degrading at basic program execution during the same session]] — capability exists but deployment is uneven
