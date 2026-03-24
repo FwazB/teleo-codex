@@ -14,10 +14,6 @@ processed_by: vida
 processed_date: 2026-03-18
 enrichments_applied: ["OpenEvidence became the fastest-adopted clinical technology in history reaching 40 percent of US physicians daily within two years.md", "medical LLM benchmark performance does not translate to clinical impact because physicians with and without AI access achieve similar diagnostic accuracy in randomized trials.md", "healthcare AI funding follows a winner-take-most pattern with category leaders absorbing capital at unprecedented velocity while 35 percent of deals are flat or down rounds.md"]
 extraction_model: "anthropic/claude-sonnet-4.5"
-processed_by: vida
-processed_date: 2026-03-19
-enrichments_applied: ["OpenEvidence became the fastest-adopted clinical technology in history reaching 40 percent of US physicians daily within two years.md", "medical LLM benchmark performance does not translate to clinical impact because physicians with and without AI access achieve similar diagnostic accuracy in randomized trials.md", "healthcare AI funding follows a winner-take-most pattern with category leaders absorbing capital at unprecedented velocity while 35 percent of deals are flat or down rounds.md", "AI scribes reached 92 percent provider adoption in under 3 years because documentation is the rare healthcare workflow where AI value is immediate unambiguous and low-risk.md"]
-extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -76,18 +72,6 @@ This creates a two-track clinical AI story: (1) Abridge/ambient scribes for docu
 PRIMARY CONNECTION: [[OpenEvidence became the fastest-adopted clinical technology in history reaching 40 percent of US physicians daily within two years]]
 WHY ARCHIVED: Significant scale update — the existing claim understates 2026 metrics by an order of magnitude. Also: USMLE 100% creates the benchmark vs. outcomes tension in practice, not theory.
 EXTRACTION HINT: Update the existing claim with scale metrics, but flag the benchmark-to-outcomes translation tension as a challenge to both the OpenEvidence claim and the benchmark performance claim
-
-
-## Key Facts
-- OpenEvidence reached 8.5M clinical consultations/month in 2025
-- OpenEvidence reached 20M clinical consultations/month by January 2026
-- OpenEvidence valuation: $3.5B → $6B → $12B in under 12 months
-- OpenEvidence Series D: $250M led by Thrive Capital and DST Global (January 2026)
-- OpenEvidence first AI to score 100% on USMLE (all parts)
-- OpenEvidence used across 10,000+ hospitals and medical centers
-- March 10, 2026: OpenEvidence reached 1M consultations in one day
-- 44% of physicians concerned about OpenEvidence accuracy/misinformation risk
-- 19% of physicians concerned about lack of physician oversight/explainability
 
 
 ## Key Facts

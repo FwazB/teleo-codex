@@ -40,13 +40,13 @@ BVP reports AI-native healthcare companies achieve $500K-$1M+ ARR per FTE with 7
 
 
 ### Additional Evidence (challenge)
-*Source: [[2026-02-04-epic-ai-charting-ambient-scribe-market-disruption]] | Added: 2026-03-18*
+*Source: 2026-02-04-epic-ai-charting-ambient-scribe-market-disruption | Added: 2026-03-18*
 
 Abridge's productivity premium may not survive platform commoditization. Despite being KLAS #1 ambient scribe with 150+ health system deployments, Epic's native AI Charting threatens Abridge's core documentation revenue through integration advantages and 'good enough' quality at lower switching costs. Abridge is repositioning toward clinical decision support and prior authorization—higher-value use cases Epic hasn't matched—suggesting the productivity premium only holds when the AI company can stay ahead of platform commoditization cycles.
 
 
 ### Additional Evidence (challenge)
-*Source: [[2026-02-04-epic-ai-charting-ambient-scribe-market-disruption]] | Added: 2026-03-19*
+*Source: 2026-02-04-epic-ai-charting-ambient-scribe-market-disruption | Added: 2026-03-19*
 
 Epic's platform commoditization of AI scribes suggests the productivity premium may not survive when incumbents add 'good enough' AI to existing workflows. Abridge's 150+ health system deployments and best-in-class accuracy face pressure from Epic's native integration, which doesn't require matching quality—just being sufficient for most documentation use cases. If platform incumbents can capture high-volume segments with lower-quality but better-integrated AI, the revenue productivity advantage may only persist in high-complexity niches where integration advantages don't overcome the quality gap.
 

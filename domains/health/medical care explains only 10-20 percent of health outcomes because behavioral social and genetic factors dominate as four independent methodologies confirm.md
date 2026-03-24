@@ -55,7 +55,7 @@ While social determinants predict health outcomes in observational studies, RCT 
 
 
 ### Additional Evidence (extend)
-*Source: [[2025-01-01-produce-prescriptions-diabetes-care-critique]] | Added: 2026-03-18*
+*Source: 2025-01-01-produce-prescriptions-diabetes-care-critique | Added: 2026-03-18*
 
 The Diabetes Care perspective provides a specific mechanism example: produce prescription programs may improve food security (a social determinant) without improving clinical outcomes (HbA1c, diabetes control) because the causal pathway from social disadvantage to disease is not reversible through single-factor interventions. This demonstrates the 10-20% medical care contribution in practice—addressing one SDOH factor (food access) doesn't overcome the compound effects of poverty, stress, and social disadvantage.
 
@@ -67,7 +67,7 @@ Amodei's complementary factors framework explicitly identifies 'human constraint
 
 
 ### Additional Evidence (extend)
-*Source: [[2025-01-01-produce-prescriptions-diabetes-care-critique]] | Added: 2026-03-19*
+*Source: 2025-01-01-produce-prescriptions-diabetes-care-critique | Added: 2026-03-19*
 
 The produce prescription evidence gap illustrates the mechanism: knowing that social factors (food quality) drive health outcomes doesn't automatically mean that interventions targeting those factors (food vouchers) improve health. Food insecurity may be a proxy for poverty/stress/disadvantage rather than a direct causal factor. The ADA perspective shows that even when the correlation between social factors and health is proven, the causal pathway for interventions remains uncertain—food provision may improve food security without improving clinical outcomes if the underlying social determinants remain unaddressed.
 

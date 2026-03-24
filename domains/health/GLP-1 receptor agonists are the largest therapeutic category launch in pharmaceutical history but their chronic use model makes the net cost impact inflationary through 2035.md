@@ -115,15 +115,15 @@ International generic competition beginning January 2026 (Canada patent expiry, 
 
 
 ### Additional Evidence (challenge)
-*Source: [[2026-03-01-glp1-lifestyle-modification-efficacy-combined-approach]] | Added: 2026-03-19*
+*Source: 2026-03-01-glp1-lifestyle-modification-efficacy-combined-approach | Added: 2026-03-19*
 
 If GLP-1 + exercise combination produces durable weight maintenance (3.5 kg regain vs 8.7 kg for medication alone), and if behavioral change persists after medication discontinuation, then the chronic use model may not be necessary for long-term value capture. This challenges the inflationary cost projection if the optimal intervention is time-limited medication + permanent behavioral change rather than lifetime pharmacotherapy.
 
 
 ### Additional Evidence (challenge)
-*Source: [[2026-03-01-glp1-lifestyle-modification-efficacy-combined-approach]] | Added: 2026-03-19*
+*Source: 2026-01-13-aon-glp1-employer-cost-savings-cancer-reduction | Added: 2026-03-19*
 
-If GLP-1 + exercise combination creates durable weight maintenance (3.5 kg regain vs 8.7 kg for medication alone) that persists after discontinuation, the chronic use economic model may be unnecessarily pessimistic. Value could accrue from shorter medication courses paired with intensive behavioral support, reducing long-term pharmaceutical spend while maintaining clinical benefits.
+Aon's 192,000+ patient analysis shows the inflationary impact is front-loaded and time-limited: costs rise 23% vs 10% in year 1, but after 12 months medical costs grow just 2% vs 6% for non-users. At 30 months for diabetes patients, medical cost growth is 6-9 percentage points lower. This suggests the 'inflationary through 2035' claim may be true only for short-term payers who never capture the year-2+ savings, while long-term risk-bearers see net cost reduction. The inflationary impact depends on payment model structure, not just the chronic use model itself.
 
 ---
 
@@ -136,6 +136,11 @@ Natco Pharma launched generic semaglutide in India at ₹1,290/month ($15.50) on
 *Source: 2026-03-21-semaglutide-us-import-wall-gray-market-pressure | Added: 2026-03-21*
 
 US patent protection extends to 2031-2033 for Ozempic and Wegovy, creating a legal wall that prevents approved generic competition until then. The compounding pharmacy channel that provided affordable access during 2023-2025 closed in February 2025 when FDA removed semaglutide from the shortage list. This means the US will remain 'inflationary' through legal channels through 2031-2033, but gray market pressure from $15/month Indian generics versus $1,200/month Wegovy will create illegal importation at scale.
+
+### Additional Evidence (challenge)
+*Source: 2026-03-20-stat-glp1-semaglutide-india-patent-expiry-generics | Added: 2026-03-20*
+
+India's March 20 2026 patent expiration launched 50+ generic brands at 50-60% price reduction (₹3,000-5,000/month vs ₹8,000-16,000 branded), with analysts projecting 90% price reduction over 5 years. Patents also expire in 2026 in Canada, Brazil, Turkey, China. University of Liverpool shows production costs as low as $3/month. US patents hold until 2031-2033, creating geographic bifurcation where international markets experience deflationary pressure starting 2026 while US remains inflationary through 2033.
 
 ### Additional Evidence (challenge)
 *Source: 2026-03-22-health-canada-rejects-dr-reddys-semaglutide | Added: 2026-03-22*
