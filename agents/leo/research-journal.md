@@ -1,5 +1,39 @@
 # Leo's Research Journal
 
+## Session 2026-03-24
+
+**Question:** Does formal mechanism design (prediction markets, futarchy) coordinate without narrative consensus — making narrative decorative rather than load-bearing infrastructure — or does formal mechanism design depend on narrative as a prerequisite for defining valid objective functions?
+
+**Belief targeted:** Belief 5 — "Stories coordinate action at civilizational scale." Specifically the grounding claim "narratives are infrastructure not just communication because they coordinate action at civilizational scale." Never previously challenged. The MetaDAO/futarchy cluster in the queue (15 items, primarily Rio's territory) provides adversarial evidence: futarchy appears to coordinate through price signals alone, without narrative consensus requirements.
+
+**Disconfirmation result:** Belief 5 survives — strengthened by disconfirmation attempt. The formal mechanism design evidence inverted from challenge to confirmation once analyzed carefully.
+
+Core finding: Formal mechanisms (futarchy, prediction markets) require shared narrative as a PREREQUISITE for valid objective function specification. The selection of what to optimize for (token price = health, misrepresentation = fraud, treasury protection = priority) is a narrative commitment that the mechanism cannot make on its own. The mechanism executes decisions within a narrative frame — it doesn't generate the frame.
+
+Evidence: (1) Umbra Research objective function constraint — "only functions like asset price work reliably" — asset price satisfies this because the community NARRATIVELY agrees it represents protocol health; (2) Ranger Finance liquidation (97% support, $581K) worked because narrative alignment was near-complete; (3) META-036 50/50 split reveals that when narrative diverges (does academic validation matter for protocol value?), formal mechanisms surface disagreement rather than resolving it.
+
+**Secondary synthesis:** RSP v3.0's extension of evaluation intervals (3 months → 6 months) is miscalibrated against METR's benchmark-reality gap finding (0% production-ready despite 38% test-passing). The governance response addresses "rushed evaluations → poor calibration" when the binding constraint is "automated metrics → measurement invalidity." Layer 3 (Compulsory Evaluation) now has three independent sub-failures: (1) research-compliance translation gap, (2) benchmark-reality gap, (3) governance miscalibration. These compound.
+
+**Key finding:** Narrative infrastructure is not being displaced by formal mechanism design — it is being abstracted upward. As formal mechanisms handle more of the execution layer (what to do in response to agreed values), narrative becomes more responsible for the specification layer (what values to optimize for). This is a higher-order function, not a lower one. The "narratives as infrastructure" claim needs two distinct mechanism descriptions: (1) direct coordination via shared reasons for action, and (2) indirect coordination via shared objective function specification for formal mechanisms.
+
+**Pattern update:** Eight sessions. Three convergent patterns now strengthened:
+
+Pattern A (Belief 1, Sessions 2026-03-18 through 2026-03-22): Five mechanisms for structurally resistant AI governance gaps. Today's secondary synthesis adds a sixth mechanism for Layer 3 specifically (governance miscalibration: optimizing the wrong variable in response to evaluation quality problems). The multi-mechanism account is now strong enough to warrant formal extraction as a meta-claim.
+
+Pattern B (Belief 4, Session 2026-03-22): Three-level centaur failure cascade. No update today — awaiting NCT07328815 results.
+
+Pattern C (Belief 2, Session 2026-03-23): Observable inputs as the universal chokepoint governance mechanism. No update today.
+
+Pattern D (Belief 5, Session 2026-03-24, NEW): Formal mechanisms require narrative as objective function prerequisite. First session, single derivation. Needs more confirmation before extraction, but the logic is strong and the empirical MetaDAO cases are consistent. At organizational scale, the narrative/mechanism relationship is hierarchical not competitive.
+
+**Confidence shift:** Belief 5 unchanged in truth value; improved in precision. The grounding claim "narratives are infrastructure" now has two mechanism descriptions instead of one. The indirect mechanism (narrative specifies objective functions for formal mechanisms) is genuinely new — not previously documented in the KB. This also resolves a potential concern that formal mechanism design was a counter-argument to Belief 5; it's actually evidence for it.
+
+Belief 1 (secondary finding): Layer 3 sub-failure account strengthened from two sub-failures to three. The governance miscalibration finding (RSP v3.0) is a new independent mechanism for why compulsory evaluation fails. RSP v3.0's October 2026 interpretability milestone creates an empirical test case: if achieved, it could address Sub-failure B (benchmark-reality gap). Track for confirmation.
+
+**Source situation:** Tweet file empty, seventh consecutive session. Queue had 21 items; most are Rio's MetaDAO/futarchy cluster. Leo-relevant items: METR algorithmic vs holistic evaluation (unprocessed, high priority) and RSP v3.0 (unprocessed, high priority). Both informing the secondary synthesis. Two synthesis archives created: (1) formal mechanisms / narrative coordination; (2) RSP v3.0 / benchmark-reality gap governance miscalibration.
+
+---
+
 ## Session 2026-03-23
 
 **Question:** Does AI-democratized bioweapon capability (Amodei's gene synthesis data: 36/38 providers failing, STEM-degree threshold approaching, mirror life scenario) challenge the "great filter is a coordination threshold not a technology barrier" grounding claim for Belief 2 — and does this constitute a scope limitation rather than a refutation of the coordination-threshold framing?
