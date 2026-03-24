@@ -6,7 +6,7 @@ domain: internet-finance
 status: failed
 parent_entity: "[[runbookai]]"
 platform: futardio
-proposal_url: "https://www.futard.io/launch/9DfNVpcDm6x1GXUa8wik8YVZhiw7dTmmhefVBWVZuAg8"
+proposal_url: "https://v1.metadao.fi/runbookai/trade/9DfNVpcDm6x1GXUa8wik8YVZhiw7dTmmhefVBWVZuAg8"
 proposal_date: 2026-03-05
 resolution_date: 2026-03-06
 category: fundraise

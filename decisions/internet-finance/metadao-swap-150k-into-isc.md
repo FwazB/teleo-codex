@@ -7,7 +7,7 @@ status: failed
 parent_entity: "[[metadao]]"
 platform: "futardio"
 proposer: "@Richard_ISC"
-proposal_url: "https://www.futard.io/proposal/Gp3ANMRTdGLPNeMGFUrzVFaodouwJSEXHbg5rFUi9roJ"
+proposal_url: "https://v1.metadao.fi/MetaDAO/trade/Gp3ANMRTdGLPNeMGFUrzVFaodouwJSEXHbg5rFUi9roJ"
 proposal_date: 2024-10-30
 resolution_date: 2024-11-03
 category: "treasury"

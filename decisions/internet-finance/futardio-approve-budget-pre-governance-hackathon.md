@@ -7,7 +7,7 @@ status: passed
 parent_entity: "[[futardio]]"
 platform: "futardio"
 proposer: "E2BjNZBAnT6yM52AANm2zDJ1ZLRQqEF6gbPqFZ51AJQh"
-proposal_url: "https://www.futard.io/proposal/2LKqzegdHrcrrRCHSuTS2fMjjJuZDfzuRKMnzPhzeD42"
+proposal_url: "https://v1.metadao.fi/futuredao/trade/2LKqzegdHrcrrRCHSuTS2fMjjJuZDfzuRKMnzPhzeD42"
 proposal_date: 2024-08-30
 resolution_date: 2024-09-02
 category: "grants"

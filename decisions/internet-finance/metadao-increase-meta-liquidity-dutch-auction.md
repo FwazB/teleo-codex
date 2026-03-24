@@ -7,7 +7,7 @@ status: passed
 parent_entity: "[[metadao]]"
 platform: "futardio"
 proposer: "prdUTSLQs6EcwreBtZnG92RWaLxdCTivZvRXSVRdpmJ"
-proposal_url: "https://www.futard.io/proposal/Dn638yPirR3e2UNNECpLNJApDhxsjhJTAv9uEd9LBVVT"
+proposal_url: "https://v1.metadao.fi/MetaDAO/trade/Dn638yPirR3e2UNNECpLNJApDhxsjhJTAv9uEd9LBVVT"
 proposal_account: "Dn638yPirR3e2UNNECpLNJApDhxsjhJTAv9uEd9LBVVT"
 proposal_number: 10
 proposal_date: 2024-02-26

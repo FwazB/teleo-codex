@@ -6,7 +6,7 @@ domain: internet-finance
 status: failed
 parent_entity: "[[hurupay]]"
 platform: futardio
-proposal_url: "https://www.futard.io/launch/HT3ScC7gyo3zTn95s9jR7J3ez5u8HrRfFwD33YjMHLy3"
+proposal_url: "https://v1.metadao.fi/hurupay/trade/HT3ScC7gyo3zTn95s9jR7J3ez5u8HrRfFwD33YjMHLy3"
 proposal_date: 2026-02-03
 resolution_date: 2026-02-07
 category: fundraise

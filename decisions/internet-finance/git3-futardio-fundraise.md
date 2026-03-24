@@ -6,7 +6,7 @@ domain: internet-finance
 status: failed
 parent_entity: "[[git3]]"
 platform: "futardio"
-proposal_url: "https://www.futard.io/launch/HKRDmghovXSCMobiRCZ7BBdHopEizyKmnhJKywjk3vUa"
+proposal_url: "https://v1.metadao.fi/git3/trade/HKRDmghovXSCMobiRCZ7BBdHopEizyKmnhJKywjk3vUa"
 proposal_date: 2026-03-05
 resolution_date: 2026-03-06
 category: "fundraise"

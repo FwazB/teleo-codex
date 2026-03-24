@@ -7,7 +7,7 @@ status: failed
 parent_entity: "[[sanctum]]"
 platform: "futardio"
 proposer: "proPaC9tVZEsmgDtNhx15e7nSpoojtPD3H9h4GqSqB2"
-proposal_url: "https://www.futard.io/proposal/C61vTUyxTq5SWwbrTFEyYeXpGQLKhRRvRrGsu6YUa6CX"
+proposal_url: "https://v1.metadao.fi/sanctum/trade/C61vTUyxTq5SWwbrTFEyYeXpGQLKhRRvRrGsu6YUa6CX"
 proposal_account: "C61vTUyxTq5SWwbrTFEyYeXpGQLKhRRvRrGsu6YUa6CX"
 proposal_date: 2025-08-20
 resolution_date: 2025-08-23
@@ -37,3 +37,15 @@ This proposal represents an alternative approach to the token vesting hedgeabili
 - [[time-based-token-vesting-is-hedgeable-making-standard-lockups-meaningless-as-alignment-mechanisms-because-investors-can-short-sell-to-neutralize-lockup-exposure-while-appearing-locked]] - alternative mechanism to hedging
 - [[futarchy-adoption-faces-friction-from-token-price-psychology-proposal-complexity-and-liquidity-requirements]] - demonstrates complexity friction
 - [[MetaDAOs-futarchy-implementation-shows-limited-trading-volume-in-uncontested-decisions]] - low volume uncontested decision pattern
+
+## Full Proposal Text
+
+*Source: futard.io, tabled 2025-08-20*
+
+9% of token supply from investors is currently unlocking monthly for next 24 months.
+
+This proposal would empower the Sanctum Team to offer investors immediate unlocks of their vesting CLOUD, forfeiting 35% of their CLOUD to the Team Reserve (which the team undertakes not to redistribute for at least the next 24 months).
+
+The net result would be an increase of up to 27 million additional CLOUD to the Team Reserve & a decreased token overhang.
+
+Read the full proposal here https://research.sanctum.so/t/cloud-005-should-sanctum-offer-investors-early-unlocks-of-their-cloud-under-deliberation/1793

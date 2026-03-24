@@ -7,7 +7,7 @@ status: failed
 parent_entity: "[[drift]]"
 platform: "futardio"
 proposer: "Artemis Labs"
-proposal_url: "https://www.futard.io/proposal/G95shxDXSSTcgi2DTJ2h79JCefVNQPm8dFeDzx7qZ2ks"
+proposal_url: "https://v1.metadao.fi/drift/trade/G95shxDXSSTcgi2DTJ2h79JCefVNQPm8dFeDzx7qZ2ks"
 proposal_date: 2024-07-01
 resolution_date: 2024-07-04
 category: "grants"

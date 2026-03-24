@@ -7,7 +7,7 @@ status: passed
 parent_entity: "[[metadao]]"
 platform: "futardio"
 proposer: "HfFi634cyurmVVDr9frwu4MjGLJzz9XbAJz981HdVaNz"
-proposal_url: "https://www.futard.io/proposal/BqMrwwZYdpbXNsfpcxxG2DyiQ7uuKB69PznPWZ33GrZW"
+proposal_url: "https://v1.metadao.fi/MetaDAO/trade/BqMrwwZYdpbXNsfpcxxG2DyiQ7uuKB69PznPWZ33GrZW"
 proposal_date: 2024-03-26
 resolution_date: 2024-03-31
 category: "strategy"

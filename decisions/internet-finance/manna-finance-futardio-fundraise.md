@@ -7,7 +7,7 @@ status: failed
 parent_entity: "[[manna-finance]]"
 platform: "futardio"
 proposer: "Manna Finance team"
-proposal_url: "https://www.futard.io/launch/5whxoTjxW4oKeSN4C8yf5JUur7pcSChkPWgmhSZQ8oD5"
+proposal_url: "https://v1.metadao.fi/manna-finance/trade/5whxoTjxW4oKeSN4C8yf5JUur7pcSChkPWgmhSZQ8oD5"
 proposal_date: 2026-03-03
 resolution_date: 2026-03-04
 category: "fundraise"

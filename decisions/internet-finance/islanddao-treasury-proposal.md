@@ -7,7 +7,7 @@ status: passed
 parent_entity: "[[deans-list]]"
 platform: "futardio"
 proposer: "futard.io"
-proposal_url: "https://www.futard.io/proposal/8SwPfzKhaZ2SQfgfJYfeVRTXALZs2qyFj7kX1dEkd29h"
+proposal_url: "https://v1.metadao.fi/deans-list/trade/8SwPfzKhaZ2SQfgfJYfeVRTXALZs2qyFj7kX1dEkd29h"
 proposal_date: 2024-10-10
 resolution_date: 2024-10-14
 category: "treasury"

@@ -7,7 +7,7 @@ status: passed
 parent_entity: "[[deans-list]]"
 platform: "futardio"
 proposer: "proPaC9tVZEsmgDtNhx15e7nSpoojtPD3H9h4GqSqB2"
-proposal_url: "https://www.futard.io/proposal/C2Up9wYYJM1A94fgJz17e3Xsr8jft2qYMwrR6s4ckaKK"
+proposal_url: "https://v1.metadao.fi/deans-list/trade/C2Up9wYYJM1A94fgJz17e3Xsr8jft2qYMwrR6s4ckaKK"
 proposal_date: 2024-12-16
 resolution_date: 2024-12-19
 category: "treasury"
@@ -48,3 +48,31 @@ Demonstrates futarchy-governed treasury operations addressing sell pressure dyna
 - [[deans-list]] - treasury governance decision
 - [[time-based-token-vesting-is-hedgeable-making-standard-lockups-meaningless-as-alignment-mechanisms-because-investors-can-short-sell-to-neutralize-lockup-exposure-while-appearing-locked]] - vesting as sell pressure management
 - [[futarchy-adoption-faces-friction-from-token-price-psychology-proposal-complexity-and-liquidity-requirements]] - proposal complexity example
+
+## Full Proposal Text
+
+*Source: futard.io, tabled 2024-12-16*
+
+### Summary
+Introduces a 3-week vesting period for all DAO payments, where payments unvest linearly starting from day 1.
+
+### Rationale
+1. Discourage Market Manipulation: Vesting prevents immediate liquidation
+2. Support Price Growth: Slowed token release creates buffer period for price stabilization
+
+### Implementation
+- All payments vest over 3-week period with linear daily schedule
+- Distributed via token streaming contract
+
+### Valuation Assumptions
+- Current selling pressure: 80% (2,400 USDC of 3,000 USDC weekly payments sold immediately)
+- With vesting: only 33% liquidated each week (1,000 USDC), reducing sell pressure by 1,400 USDC/week
+
+### Projected Outcomes
+| Scenario | Price Increase | New Valuation | Increase |
+|----------|---------------|---------------|----------|
+| Conservative | 15% | 595.7k | 77.7k |
+| Optimistic | 25% | 647.5k | 129.5k |
+
+### TWAP Calculation
+- Current MCAP + 3% = 518,000 + 15,540 = 533,500

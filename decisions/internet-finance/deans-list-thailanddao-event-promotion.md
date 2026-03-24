@@ -7,7 +7,7 @@ status: failed
 parent_entity: "[[deans-list]]"
 platform: "futardio"
 proposer: "HfFi634cyurmVVDr9frwu4MjGLJzz9XbAJz981HdVaNz"
-proposal_url: "https://www.futard.io/proposal/DgXa6gy7nAFFWe8VDkiReQYhqe1JSYQCJWUBV8Mm6aM"
+proposal_url: "https://v1.metadao.fi/deans-list/trade/DgXa6gy7nAFFWe8VDkiReQYhqe1JSYQCJWUBV8Mm6aM"
 proposal_date: 2024-06-22
 resolution_date: 2024-06-25
 autocrat_version: "0.3"
@@ -72,3 +72,31 @@ The proposal was modeled on MonkeDAO and SuperTeam precedents, framing DAO membe
 - [[futarchy adoption faces friction from token price psychology proposal complexity and liquidity requirements]] — confirmed by this failure case
 - [[MetaDAOs futarchy implementation shows limited trading volume in uncontested decisions]] — extended to contested proposals
 - [[MetaDAOs Autocrat program implements futarchy through conditional token markets where proposals create parallel pass and fail universes settled by time-weighted average price over a three-day window]] — implementation details
+
+## Full Proposal Text
+
+*Source: futard.io, tabled 2024-06-22*
+
+### Introduction
+This proposal aims to create a promotional event to increase governance power engagement within the Dean's List DAO by offering exclusive perks related to the ThailandDAO event (25 Sept. - 25 Oct. in Koh Samui Thailand). The initiative will cover airplane fares and accommodation for the top 5 governance power holders. The leaderboard will award invitations to IRL events, potential airdrops from partners, and other perks.
+
+For the duration of the promotional campaign, DL DAO contributors can opt-in to receive payments in $DEAN tokens at a 10% discount.
+
+### Detailed Steps
+1. Announcement and Marketing: Launch comprehensive marketing campaign
+2. Leaderboard Creation: Real-time governance power rankings
+3. Exclusive Perks:
+   - Top 5 Members: Airplane fares and accommodation covered for 12 days at DL DAO Villa
+   - Top 50 Members: IRL event invitations, partner airdrops, continuous perks
+4. Payment Option: Contributors can receive payments in $DEAN at 10% discount for three months
+5. Feedback Review Session: IslandDAO attendees create feedback report, paid in $DEAN
+
+### Financial Projections
+- Airplane Fares and Accommodation for Top 5: $10,000
+- IRL Events and Parties for Top 50: $5,000
+- Total Estimated Cost: $15,000
+- Token Allocation: 5-7 million $DEAN tokens
+- Current FDV: $123,263 → Target FDV: Over $2,000,000
+
+### Futarchy Proposal Conditions
+Required: 3% increase in TWAP of FDV. Trading period: 3 days.

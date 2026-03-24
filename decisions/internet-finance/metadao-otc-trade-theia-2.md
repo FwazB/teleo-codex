@@ -7,7 +7,7 @@ status: passed
 parent_entity: "[[metadao]]"
 platform: "futardio"
 proposer: "proPaC9tVZEsmgDtNhx15e7nSpoojtPD3H9h4GqSqB2"
-proposal_url: "https://www.futard.io/proposal/3tApJXw2REQAZZyehiaAnQSdauVNviNbXsuS4inn8PAe"
+proposal_url: "https://v1.metadao.fi/MetaDAO/trade/3tApJXw2REQAZZyehiaAnQSdauVNviNbXsuS4inn8PAe"
 proposal_date: 2025-01-27
 resolution_date: 2025-01-30
 category: "fundraise"
