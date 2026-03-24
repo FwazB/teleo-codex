@@ -7,12 +7,16 @@ url: "https://git.livingip.xyz/teleo/teleo-codex/src/branch/main/decisions/inter
 date: 2026-03-24
 domain: internet-finance
 format: conversation
-status: unprocessed
+status: null-result
 priority: high
 intake_tier: directed
 rationale: "futarchy.metaDAO.fi is not a real site. The link to the proposal and full proposal are in your knowledge base here:  link has some issues with capitalization. This is the link to the full proposal"
 proposed_by: "@m3taversal"
 tags: [telegram, ownership-community]
+processed_by: rio
+processed_date: 2026-03-24
+extraction_model: "anthropic/claude-sonnet-4.5"
+extraction_notes: "LLM returned 0 claims, 0 rejected by validator"
 ---
 
 ## Conversation
@@ -34,3 +38,9 @@ teleo-codex/decisions/internet-finance/metadao-appoint-nallok-proph3t-benevolent
 **Rationale from contributor:** futarchy.metaDAO.fi is not a real site. The link to the proposal and full proposal are in your knowledge base here:  link has some issues with capitalization. This is the link to the full proposal
 **Intake tier:** directed — fast-tracked, contributor provided reasoning
 **Triage:** Conversation may contain [CLAIM], [ENTITY], or [EVIDENCE] for extraction.
+
+
+## Key Facts
+- The correct URL for MetaDAO Proposal 14 is https://v1.metadao.fi/metadao/trade/BqMrwwZYdpbXNsfpcxxG2DyiQ7uuKB69PznPWZ33GrZW (case-sensitive)
+- futarchy.metaDAO.fi is not a real site
+- The codex entry for MetaDAO Proposal 14 is at https://git.livingip.xyz/teleo/teleo-codex/src/branch/main/decisions/internet-finance/metadao-appoint-nallok-proph3t-benevolent-dictators.md
