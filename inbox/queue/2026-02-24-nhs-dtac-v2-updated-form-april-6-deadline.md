@@ -7,9 +7,12 @@ date: 2026-02-24
 domain: health
 secondary_domains: []
 format: news
-status: unprocessed
+status: enrichment
 priority: low
 tags: [nhs-dtac, regulatory-compliance, digital-health, uk-healthcare, clinical-ai-safety, belief-5]
+processed_by: vida
+processed_date: 2026-03-24
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -59,3 +62,13 @@ Source also: Periculo Cyber (cyber security compliance specialists), Acorn Compl
 PRIMARY CONNECTION: Session 11 regulatory track finding — corrects overstatement about April 6 deadline significance
 WHY ARCHIVED: Prevents future sessions from treating the DTAC V2 April 6 deadline as a major regulatory event — it's a form update, not a new substantive requirement
 EXTRACTION HINT: Do not extract as a standalone claim; use as context correction for Session 11 regulatory track framing
+
+
+## Key Facts
+- NHS DTAC V2 published February 24, 2026
+- DTAC V2 has 25% fewer questions than V1
+- DTAC V2 de-duplicates with DSPT (Data Security and Protection Toolkit) and pre-acquisition questionnaire
+- DTAC V2 mandatory from April 6, 2026
+- Five core DTAC domains unchanged: Clinical Safety, Data Protection, Technical Security, Interoperability, Usability & Accessibility
+- DCB0129/DCB0160 clinical safety requirements unchanged
+- Previous DTAC version not to be used from April 6, 2026 onwards
