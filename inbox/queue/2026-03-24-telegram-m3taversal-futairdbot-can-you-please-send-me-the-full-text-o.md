@@ -7,12 +7,16 @@ url: ""
 date: 2026-03-24
 domain: internet-finance
 format: conversation
-status: unprocessed
+status: null-result
 priority: high
 intake_tier: directed
 rationale: "can you please send me the full text of the metaDAO benevolent dictator proposal?"
 proposed_by: "@m3taversal"
 tags: [telegram, ownership-community]
+processed_by: rio
+processed_date: 2026-03-24
+extraction_model: "anthropic/claude-sonnet-4.5"
+extraction_notes: "LLM returned 0 claims, 0 rejected by validator"
 ---
 
 ## Conversation
@@ -72,3 +76,11 @@ Codex source: https://git.livingip.xyz/teleo/teleo-codex/src/branch/main/decisio
 **Rationale from contributor:** can you please send me the full text of the metaDAO benevolent dictator proposal?
 **Intake tier:** directed — fast-tracked, contributor provided reasoning
 **Triage:** Conversation may contain [CLAIM], [ENTITY], or [EVIDENCE] for extraction.
+
+
+## Key Facts
+- MetaDAO Proposal 14 requested 1,015 META and 100,000 USDC for 7 months total compensation
+- The benevolent dictator term ran from proposal finalization through June 30, 2026
+- Proposers set OKR of completing 10 GitHub issues per week
+- META compensation was likely issued in 5-year locked form
+- Compensation came from multisigs rather than DAO treasury for technical reasons
