@@ -97,7 +97,7 @@ P2P.me case shows oversubscription patterns may compress on pro-rata allocation:
 Umbra Privacy ICO achieved 206x oversubscription ($155M commitments vs $750K target) with 10,518 participants, representing the largest MetaDAO ICO by demand margin. Post-ICO token performance reached 5x (from $0.30 to ~$1.50) within one month, demonstrating that futarchy-governed anti-rug mechanisms can attract institutional-scale capital even in bear market conditions. The $34K monthly budget cap enforced by futarchy governance remained binding post-raise, proving the anti-rug structure holds after capital deployment.
 
 ### Additional Evidence (extend)
-*Source: [[2026-03-21-pineanalytics-metadao-q4-2025-report]] | Added: 2026-03-24*
+*Source: 2026-03-21-pineanalytics-metadao-q4-2025-report | Added: 2026-03-24*
 
 Through Q4 2025, MetaDAO hosted 8 total ICOs raising $25.6M from $390M in committed capital (15x aggregate oversubscription). 6 of these ICOs launched in Q4 2025 alone, with $18.7M raised in that quarter. The $390M committed vs. $25.6M raised ratio suggests the oversubscription metric may overstate genuine investor conviction, as most capital was signaling interest rather than actually deploying.
 
