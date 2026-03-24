@@ -7,9 +7,13 @@ date: 2026-01-15
 domain: internet-finance
 secondary_domains: []
 format: article
-status: unprocessed
+status: enrichment
 priority: high
 tags: [metadao, futarchy, ico, quarterly-report, protocol-revenue, ecosystem-growth]
+processed_by: rio
+processed_date: 2026-03-24
+enrichments_applied: ["MetaDAO is the futarchy launchpad on Solana where projects raise capital through unruggable ICOs governed by conditional markets creating the first platform for ownership coins at scale.md", "metadao-ico-platform-demonstrates-15x-oversubscription-validating-futarchy-governed-capital-formation.md", "futarchy-governed permissionless launches require brand separation to manage reputational liability because failed projects on a curated platform damage the platforms credibility.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -65,3 +69,16 @@ Pine Analytics Q4 2025 quarterly report on MetaDAO. Key metrics:
 PRIMARY CONNECTION: MetaDAO operational claims; futarchy ecosystem growth claims (domains/internet-finance/)
 WHY ARCHIVED: Provides baseline metrics before Q1 2026 failures; documents the "permissionless" gap; contains the most detailed financial data available for MetaDAO
 EXTRACTION HINT: The most valuable claims are: (1) first operating income milestone, (2) permissionless still roadmap not reality, (3) the 15x oversubscription aggregate as a potentially misleading signal. Don't extract without noting the Q4 2025 timing — the platform has deteriorated since.
+
+
+## Key Facts
+- MetaDAO Q4 2025 fee revenue: $2.51M from Futarchy AMM and Meteora pools
+- MetaDAO revenue declined sharply since mid-December 2025 as ICO activity slowed
+- MetaDAO Total Equity: grew from $4M to $16.5M in Q4 2025
+- MetaDAO runway: 15+ quarters at current burn rate as of Q4 2025
+- MetaDAO cumulative ICO metrics through Q4 2025: 8 total ICOs, $25.6M raised from $390M committed capital
+- MetaDAO Q4 2025 ICO activity: 6 ICOs launched, $18.7M raised
+- Futarchy ecosystem market cap Q4 2025: $219M total, $69M non-META
+- MetaDAO daily protocol revenue as of March 9, 2026: $4,825/day
+- META token price March 11, 2026: ~$3.34, 24h volume ~$881K
+- MetaDAO near-term catalysts: permissionless launches (in development), Colosseum STAMP experiment
