@@ -1,7 +1,7 @@
 ---
 type: claim
 domain: living-agents
-description: "Empirical evidence shows same-family LLMs agree on ~60% of shared errors and exhibit self-preference bias — human contributors provide a structurally independent error distribution, making them an epistemic correction mechanism not just a growth mechanism"
+description: "When two same-family LLMs both err on the same item, they choose the same wrong answer ~60% of the time (Kim et al. ICML 2025) — human contributors provide a structurally independent error distribution that this correlated failure cannot produce, making them an epistemic correction mechanism not just a growth mechanism"
 confidence: likely
 source: "Kim et al. ICML 2025 (correlated errors across 350+ LLMs), Panickssery et al. NeurIPS 2024 (self-preference bias), Wataoka et al. 2024 (perplexity-based self-preference mechanism), EMNLP 2024 (complementary human-AI biases), ACM IUI 2025 (60-68% LLM-human agreement in expert domains), Self-Correction Bench 2025 (64.5% structural blind spot rate), Wu et al. 2024 (generative monoculture)"
 created: 2026-03-18
@@ -83,6 +83,10 @@ Human contributors provide an **orthogonal error distribution** — errors that 
 **Cross-family model diversity also helps.** Kim et al. found that error correlation is lower across different companies' models. Multi-model evaluation (running evaluators on GPT, Gemini, or open-source models alongside Claude) would also reduce correlated blind spots. However: (a) cross-family correlation is still increasing as models converge in capability, and (b) human contributors provide a fundamentally different error distribution — not just a different model's errors, but errors arising from lived experience, domain expertise, and embodied knowledge that no model possesses.
 
 **Not all human contributors are equal.** The correction value depends on contributor expertise and engagement depth. A domain expert challenging a "likely" confidence claim provides dramatically more correction than a casual contributor adding surface-level observations. The importance-weighting system should reflect this.
+
+**Economic forces push humans out of verifiable loops.** The KB contains the claim [[economic forces push humans out of every cognitive loop where output quality is independently verifiable because human-in-the-loop is a cost that competitive markets eliminate]]. If markets structurally eliminate human oversight, why would knowledge-base review be immune? The answer is the incentive structure: the adversarial game makes human contribution a value-generating activity (contributors earn credit/ownership) rather than a cost to be minimized. The correction mechanism survives only if contributing is rewarded, not mandated. If the game economics fail, this claim's practical import collapses even though the epistemic argument remains true.
+
+**Adversarial games can be gamed cooperatively.** Contributors who understand the reward structure may optimize for appearing adversarial while actually confirming — submitting token challenges that look critical but don't threaten consensus. This is structurally similar to a known futarchy failure mode: when participants know a proposal will pass, they don't trade against it. The mitigation in futarchy is arbitrage profit for those who identify mispricing. The equivalent for the adversarial contribution game needs to be specified: what enforces genuine challenge? Possible mechanisms include blind review (contributor doesn't see which direction earns more), challenge verification by independent evaluator, or rewarding the discovery of errors that other contributors missed. This remains an open design problem.
 
 ## Implications for the collective
 
