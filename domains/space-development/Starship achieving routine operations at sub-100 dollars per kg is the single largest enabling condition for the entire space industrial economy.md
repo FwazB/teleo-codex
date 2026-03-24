@@ -55,6 +55,12 @@ Starlab's entire architecture depends on single-flight Starship deployment in 20
 
 First V3 Starship static fire completed March 19, 2026 with 10 Raptor 3 engines on Booster 19. Test ended early due to GSE issue. 23 additional engines still require installation before full 33-engine qualification test. V3 represents the vehicle generation designed to achieve 100+ tonne LEO payload capacity, up from 20-100t on V2. Flight 12 target moved from April 9 to mid-to-late April 2026.
 
+### Additional Evidence (extend)
+*Source: [[2026-03-18-starship-flight12-v3-april-2026]] | Added: 2026-03-24*
+
+Starship V3 increases payload capacity to 100+ tonnes LEO (3x over V2's ~35t), with Raptor 3 engines providing 280 tonnes thrust each (22% more than Raptor 2) and 2,425 lbs lighter per engine. Flight 12 in April 2026 will be the first empirical test of these specifications. The 3x payload increase changes the cost-per-kg denominator independent of reuse improvements—fixed costs are amortized over 3x more mass, potentially halving $/kg even at equivalent reflight rates.
+
+
 
 
 Relevant Notes:

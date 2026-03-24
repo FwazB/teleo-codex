@@ -7,11 +7,15 @@ date: 2026-03-09
 domain: space-development
 secondary_domains: []
 format: news
-status: unprocessed
+status: enrichment
 priority: high
 tags: [starship, spacex, raptor3, v3, launch-cost, keystone-variable, capability-gap]
 processed_by: astra
 processed_date: 2026-03-18
+enrichments_applied: ["Starship achieving routine operations at sub-100 dollars per kg is the single largest enabling condition for the entire space industrial economy.md", "Starship economics depend on cadence and reuse rate not vehicle cost because a 90M vehicle flown 100 times beats a 50M expendable by 17x.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
+processed_by: astra
+processed_date: 2026-03-24
 enrichments_applied: ["Starship achieving routine operations at sub-100 dollars per kg is the single largest enabling condition for the entire space industrial economy.md", "Starship economics depend on cadence and reuse rate not vehicle cost because a 90M vehicle flown 100 times beats a 50M expendable by 17x.md"]
 extraction_model: "anthropic/claude-sonnet-4.5"
 ---
@@ -71,5 +75,19 @@ EXTRACTION HINT: Hold until Flight 12 result. Then: was payload capacity demonst
 - V2 payload capacity: ~35 tonnes to LEO (non-reusable configuration)
 - 40,000+ seconds of Raptor 3 static fire testing accumulated by March 2026
 - B18 (first V3 booster) had anomaly during pressure testing March 2, 2026 - no engines/propellant involved
+- Flight 12 will use new Orbital Launch Pad 2 (OLP-2) for first time
+- V3 targets full vehicle reusability including ship catch
+
+
+## Key Facts
+- Starship Flight 12 targets April 9, 2026
+- Super Heavy B19 is the first V3 booster
+- Starship S39 is the first V3 ship
+- Raptor 3 produces ~280 tonnes thrust (22% more than Raptor 2)
+- Raptor 3 is ~2,425 lbs lighter per engine than Raptor 2
+- V3 stated payload: 100+ tonnes to LEO
+- V2 payload: ~35 tonnes to LEO (non-reusable)
+- 40,000+ seconds of Raptor 3 static fire testing completed by March 2026
+- B18 had pressure test anomaly March 2, 2026 (no engines/propellant involved)
 - Flight 12 will use new Orbital Launch Pad 2 (OLP-2) for first time
 - V3 targets full vehicle reusability including ship catch
