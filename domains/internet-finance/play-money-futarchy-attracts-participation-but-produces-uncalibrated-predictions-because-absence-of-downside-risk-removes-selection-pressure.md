@@ -35,6 +35,12 @@ Play-money futarchy fails because there's no downside risk - people participate 
 
 ---
 
+### Additional Evidence (confirm)
+*Source: [[2026-03-24-gg-research-futarchy-vs-grants-council-optimism-experiment]] | Added: 2026-03-24*
+
+Optimism experiment used play-money (Butter platform) and produced 8x prediction overshoot, confirming that absence of real stakes inflates prediction inaccuracy. However, the selection quality (which projects to fund) still outperformed committee selection on aggregate TVL, suggesting play-money can work for relative ranking even when absolute predictions fail.
+
+
 Relevant Notes:
 - futarchy adoption faces friction from token price psychology proposal complexity and liquidity requirements.md
 - speculative markets aggregate information through incentive and selection effects not wisdom of crowds.md

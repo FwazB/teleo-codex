@@ -38,6 +38,12 @@ The variance pattern also interacts with the prediction accuracy failure: market
 
 Trove Markets was one of 6 ICOs in MetaDAO's Q4 2025 success quarter. The same selection mechanism that produced successful raises also selected a project that crashed 95-98% and was later identified as fraud, confirming the variance problem extends to fraud detection, not just performance variance.
 
+### Additional Evidence (confirm)
+*Source: [[2026-03-24-gg-research-futarchy-vs-grants-council-optimism-experiment]] | Added: 2026-03-24*
+
+Optimism experiment empirically confirmed this: futarchy's divergent picks included both the top performer (Balancer & Beets, +$27.8M TVL) and the worst performer, while Grants Council showed consistent mid-range outcomes. The variance is not a bug but a structural feature of the mechanism's risk profile.
+
+
 
 Relevant Notes:
 - Living Capital vehicles pair Living Agent domain expertise with futarchy-governed investment to direct capital toward crucial innovations.md
