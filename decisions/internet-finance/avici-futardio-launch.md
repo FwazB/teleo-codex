@@ -6,7 +6,7 @@ domain: internet-finance
 status: passed
 parent_entity: "[[avici]]"
 platform: "futardio"
-proposal_url: "https://www.futard.io/launch/2rYvdtK8ovuSziJuy5gTTPtviY5CfTnW6Pps4pk7ehEq"
+proposal_url: "https://v1.metadao.fi/avici/trade/2rYvdtK8ovuSziJuy5gTTPtviY5CfTnW6Pps4pk7ehEq"
 proposal_date: 2025-10-14
 resolution_date: 2025-10-18
 category: "fundraise"

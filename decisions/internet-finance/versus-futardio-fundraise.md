@@ -6,7 +6,7 @@ domain: internet-finance
 status: failed
 parent_entity: "[[versus]]"
 platform: "futardio"
-proposal_url: "https://www.futard.io/launch/97zmRbfpCR88KkFucJnUvMKEaFg5ay6GxQSWmyEsdi67"
+proposal_url: "https://v1.metadao.fi/versus/trade/97zmRbfpCR88KkFucJnUvMKEaFg5ay6GxQSWmyEsdi67"
 proposal_date: 2026-03-03
 resolution_date: 2026-03-04
 category: "fundraise"

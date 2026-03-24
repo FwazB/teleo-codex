@@ -7,7 +7,7 @@ status: failed
 parent_entity: "[[futardio]]"
 platform: "futardio"
 proposer: "unknown"
-proposal_url: "https://www.futard.io/launch/9VHgNjV7Lg7t6o6QqSa3Jjj1TNXftxGHnLMQFtcqpK5J"
+proposal_url: "https://v1.metadao.fi/futuredao/trade/9VHgNjV7Lg7t6o6QqSa3Jjj1TNXftxGHnLMQFtcqpK5J"
 proposal_date: 2026-03-03
 resolution_date: 2026-03-03
 category: "fundraise"

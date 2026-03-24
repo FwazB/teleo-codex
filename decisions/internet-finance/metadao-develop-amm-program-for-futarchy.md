@@ -7,7 +7,7 @@ status: passed
 parent_entity: "[[metadao]]"
 platform: "futardio"
 proposer: "joebuild"
-proposal_url: "https://www.futard.io/proposal/CF9QUBS251FnNGZHLJ4WbB2CVRi5BtqJbCqMi47NX1PG"
+proposal_url: "https://v1.metadao.fi/MetaDAO/trade/CF9QUBS251FnNGZHLJ4WbB2CVRi5BtqJbCqMi47NX1PG"
 proposal_date: 2024-01-24
 resolution_date: 2024-01-29
 category: "mechanism"

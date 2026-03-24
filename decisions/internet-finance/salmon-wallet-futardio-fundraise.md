@@ -6,7 +6,7 @@ domain: internet-finance
 status: failed
 parent_entity: "[[salmon-wallet]]"
 platform: futardio
-proposal_url: "https://www.futard.io/launch/Aakx1gdDoNQYqiv5uoqdXx56mGr6AbZh73SWpxHrk2qF"
+proposal_url: "https://v1.metadao.fi/salmon-wallet/trade/Aakx1gdDoNQYqiv5uoqdXx56mGr6AbZh73SWpxHrk2qF"
 proposal_date: 2026-03-03
 resolution_date: 2026-03-04
 category: fundraise

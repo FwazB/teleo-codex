@@ -7,7 +7,7 @@ status: passed
 parent_entity: "[[sanctum]]"
 platform: "futardio"
 proposer: "proPaC9tVZEsmgDtNhx15e7nSpoojtPD3H9h4GqSqB2"
-proposal_url: "https://www.futard.io/proposal/4BTTxsV98Rhm1qjDe2yPdXtj7j7KBSuGtVQ6rUNWjjXf"
+proposal_url: "https://v1.metadao.fi/sanctum/trade/4BTTxsV98Rhm1qjDe2yPdXtj7j7KBSuGtVQ6rUNWjjXf"
 proposal_date: 2025-02-06
 resolution_date: 2025-02-09
 autocrat_version: "0.3"

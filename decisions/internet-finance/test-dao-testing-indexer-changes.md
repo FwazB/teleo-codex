@@ -7,7 +7,7 @@ status: failed
 parent_entity: "[[test-dao]]"
 platform: "futardio"
 proposer: "BF8hxzzR4KuVxfsyAUFyy26E6y2GhsSZgBoUQrygwof1"
-proposal_url: "https://www.futard.io/proposal/35mgLHTJYhyEWjsLHDd4jZNQ6jwuZ4E214TUm1hA8vB2"
+proposal_url: "https://v1.metadao.fi/test-dao/trade/35mgLHTJYhyEWjsLHDd4jZNQ6jwuZ4E214TUm1hA8vB2"
 proposal_date: 2025-07-02
 resolution_date: 2025-07-02
 category: "mechanism"

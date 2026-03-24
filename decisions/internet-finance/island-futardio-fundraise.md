@@ -7,7 +7,7 @@ status: failed
 parent_entity: "[[island]]"
 platform: futardio
 proposer: "xpmaxxer"
-proposal_url: "https://www.futard.io/launch/FpFytak8JZwVntqDh9G95zqXXVJNXMxRFUYY959AXeZj"
+proposal_url: "https://v1.metadao.fi/island/trade/FpFytak8JZwVntqDh9G95zqXXVJNXMxRFUYY959AXeZj"
 proposal_date: 2026-03-04
 resolution_date: 2026-03-05
 category: fundraise

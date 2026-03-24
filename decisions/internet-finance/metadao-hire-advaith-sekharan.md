@@ -7,7 +7,7 @@ status: passed
 parent_entity: "[[metadao]]"
 platform: "futardio"
 proposer: "Nallok, Proph3t"
-proposal_url: "https://www.futard.io/proposal/B82Dw1W6cfngH7BRukAyKXvXzP4T2cDsxwKYfxCftoC2"
+proposal_url: "https://v1.metadao.fi/MetaDAO/trade/B82Dw1W6cfngH7BRukAyKXvXzP4T2cDsxwKYfxCftoC2"
 proposal_date: 2024-10-22
 resolution_date: 2024-10-26
 category: "hiring"

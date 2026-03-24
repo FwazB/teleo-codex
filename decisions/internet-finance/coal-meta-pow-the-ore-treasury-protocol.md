@@ -7,7 +7,7 @@ status: passed
 parent_entity: "coal"
 platform: "futardio"
 proposer: "futard.io"
-proposal_url: "https://www.futard.io/proposal/G33HJH2J2zRqqcHZKMggkQurvqe1cmaDtfBz3hgmuuAg"
+proposal_url: "https://v1.metadao.fi/coal/trade/G33HJH2J2zRqqcHZKMggkQurvqe1cmaDtfBz3hgmuuAg"
 proposal_date: 2025-11-07
 resolution_date: 2025-11-10
 category: "mechanism"
@@ -48,3 +48,27 @@ The proposal also shows MetaDAO's evolution from fundraising platform to complex
 - coal - parent entity, economic model redesign
 - [[MetaDAO is the futarchy launchpad on Solana where projects raise capital through unruggable ICOs governed by conditional markets creating the first platform for ownership coins at scale]] - governance platform
 - [[dynamic performance-based token minting replaces fixed emission schedules by tying new token creation to measurable outcomes creating algorithmic meritocracy in token distribution]] - related mechanism design pattern
+
+## Full Proposal Text
+
+*Source: futard.io, tabled 2025-11-07*
+
+Forge INGOT using COAL and ORE. Craft pickaxes using COAL, INGOT, and WOOD. Mine COAL with pickaxes.
+
+When COAL strengthens, crafting scales up, more picks come online, more INGOT gets smelted, and more ORE flows into the treasury. If COAL weakens, crafting slows without breaking the system. Tools are evergreen and cheaper to repair than to recraft.
+
+Goal: simple, mechanical "ownership coin" loop that reliably accumulates ORE in the COAL treasury, ties behavior to COAL/ORE price dynamics, and is straightforward to implement on Solana.
+
+**Tokens:**
+- COAL: Mineable with 25M max supply, halving-band emissions. Burned for smelting and licenses.
+- ORE: External hard asset. Paid only at smelting. 100% goes to COAL treasury.
+- INGOT: Minted by burning 100 COAL + paying ~12.10 ORE. Used for crafting and repairs.
+- WOOD: Produced by axes. Used for crafting and repairs.
+
+**Pickaxes:** Gate access to COAL emissions. Craft cost: 1 INGOT + 8 WOOD + c(y) COAL license. Daily repair: ~0.083 INGOT + 0.3 WOOD. Power decays 4%/day without repair. Each active pick drives ~1 ORE/day to treasury.
+
+**Dynamic License c(y):** c(y) = c0 * (y/y_ref)^p where y = P_ORE/P_COAL. Defaults: c0=200, y_ref=50, p=3, clamped 1-300. When COAL is strong (y low), license cost falls and more picks come online. When COAL is weak (y high), crafting slows automatically.
+
+**Governance Parameters:** License curve (c0, y_ref, p, bounds, EMA window), repair/decay rates, axe WOOD output, ORE flow targets.
+
+**Vote:** YES = adopt Meta-PoW as the new COAL economic model. NO = keep current model unchanged.

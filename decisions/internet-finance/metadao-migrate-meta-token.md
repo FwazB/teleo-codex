@@ -10,7 +10,7 @@ last_updated: 2026-03-11
 parent_entity: "[[metadao]]"
 platform: "futardio"
 proposer: "Proph3t & Kollan"
-proposal_url: "https://www.futard.io/proposal/4grb3pea8ZSqE3ghx76Fn43Q97mAh64XjgwL9AXaB3Pe"
+proposal_url: "https://v1.metadao.fi/MetaDAO/trade/4grb3pea8ZSqE3ghx76Fn43Q97mAh64XjgwL9AXaB3Pe"
 proposal_date: 2025-08-07
 resolution_date: 2025-08-10
 category: mechanism

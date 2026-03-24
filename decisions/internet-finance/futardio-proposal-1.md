@@ -7,7 +7,7 @@ status: failed
 parent_entity: "[[futardio]]"
 platform: "futardio"
 proposer: "HfFi634cyurmVVDr9frwu4MjGLJzz9XbAJz981HdVaNz"
-proposal_url: "https://www.futard.io/proposal/iPzWdGBZiHMT5YhR2m4WtTNbFW3KgExH2dRAsgWydPf"
+proposal_url: "https://v1.metadao.fi/futuredao/trade/iPzWdGBZiHMT5YhR2m4WtTNbFW3KgExH2dRAsgWydPf"
 proposal_date: 2024-05-27
 resolution_date: 2024-05-31
 category: "mechanism"

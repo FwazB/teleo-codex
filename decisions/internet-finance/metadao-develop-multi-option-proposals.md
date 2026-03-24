@@ -7,7 +7,7 @@ status: failed
 parent_entity: "[[metadao]]"
 platform: "futardio"
 proposer: "agrippa"
-proposal_url: "https://www.futard.io/proposal/J7dWFgSSuMg3BNZBAKYp3AD5D2yuaaLUmyKqvxBZgHht"
+proposal_url: "https://v1.metadao.fi/MetaDAO/trade/J7dWFgSSuMg3BNZBAKYp3AD5D2yuaaLUmyKqvxBZgHht"
 proposal_date: 2024-02-20
 resolution_date: 2024-02-25
 category: "mechanism"

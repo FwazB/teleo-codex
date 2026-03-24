@@ -10,7 +10,7 @@ last_updated: 2026-03-11
 parent_entity: "[[metadao]]"
 platform: "futardio"
 proposer: "Proph3t & Kollan"
-proposal_url: "https://www.futard.io/proposal/HREoLZVrY5FHhPgBFXGGc6XAA3hPjZw1UZcahhumFkef"
+proposal_url: "https://v1.metadao.fi/MetaDAO/trade/HREoLZVrY5FHhPgBFXGGc6XAA3hPjZw1UZcahhumFkef"
 proposal_date: 2025-02-26
 resolution_date: 2025-03-01
 category: strategy

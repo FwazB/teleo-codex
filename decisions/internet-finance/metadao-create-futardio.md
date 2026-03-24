@@ -10,7 +10,7 @@ last_updated: 2026-03-11
 parent_entity: "[[metadao]]"
 platform: "futardio"
 proposer: "unknown"
-proposal_url: "https://www.futard.io/proposal/zN9Uft1zEsh9h7Wspeg5bTNirBBvtBTaJ6i5KcEnbAb"
+proposal_url: "https://v1.metadao.fi/MetaDAO/trade/zN9Uft1zEsh9h7Wspeg5bTNirBBvtBTaJ6i5KcEnbAb"
 proposal_date: 2024-11-21
 resolution_date: 2024-11-25
 category: strategy

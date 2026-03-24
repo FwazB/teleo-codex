@@ -7,7 +7,7 @@ status: passed
 parent_entity: "[[deans-list]]"
 platform: "futardio"
 proposer: "futard.io"
-proposal_url: "https://www.futard.io/proposal/5c2XSWQ9rVPge2Umoz1yenZcAwRaQS5bC4i4w87B1WUp"
+proposal_url: "https://v1.metadao.fi/deans-list/trade/5c2XSWQ9rVPge2Umoz1yenZcAwRaQS5bC4i4w87B1WUp"
 proposal_date: 2024-07-18
 resolution_date: 2024-07-22
 category: "treasury"
@@ -45,3 +45,25 @@ The 80% sell-off assumption acknowledges that DAO workers need liquid compensati
 - [[deans-list]] - treasury mechanism change
 - [[MetaDAOs Autocrat program implements futarchy through conditional token markets where proposals create parallel pass and fail universes settled by time-weighted average price over a three-day window]] - governance platform
 - [[treasury-buyback-model-creates-constant-buy-pressure-by-converting-revenue-to-governance-token-purchases]] - mechanism claim
+
+## Full Proposal Text
+
+*Source: futard.io, tabled 2024-07-18*
+
+The proposed model involves continuing to charge clients in USDC and using the collected USDC to purchase $DEAN tokens. These tokens will be distributed to DAO citizens as payment for their work, replacing USDC payments. The DAO tax will remain in USDC to hedge against $DEAN price fluctuations. This creates constant buying pressure on the $DEAN token.
+
+Example: DAO Tax @ 20%, Cost of dApp review 2500 $USDC
+- 500 $USDC goes to the treasury
+- 2000 $USDC used for purchasing $DEAN tokens (560k $DEAN, price goes up)
+- DAO Citizens paid 560k $DEAN; 80% sell to pay bills (448k $DEAN hits market)
+- Price always achieves a higher low on each cycle
+
+### Detailed Analysis
+- Current FDV: $337,074
+- Daily Trading Volume: $500
+- Circulating Supply: 100,000,000 $DEAN
+- Current Price: $0.00337
+
+With 400 USDC daily purchase (80% increase in buy volume), estimated 24% price increase, 15% decrease from sell pressure.
+- Initial FDV: $337,074 → New FDV: $355,028 (5.33% increase)
+- Exceeds TWAP 3% requirement ($347,186)

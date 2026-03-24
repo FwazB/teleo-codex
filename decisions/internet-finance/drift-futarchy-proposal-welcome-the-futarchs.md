@@ -7,7 +7,7 @@ status: passed
 parent_entity: "[[drift]]"
 platform: "futardio"
 proposer: "HfFi634cyurmVVDr9frwu4MjGLJz9XbAJz981HdVaNz"
-proposal_url: "https://www.futard.io/proposal/9jAnAupCdPQCFvuAMr5ZkmxDdEKqsneurgvUnx7Az9zS"
+proposal_url: "https://v1.metadao.fi/drift/trade/9jAnAupCdPQCFvuAMr5ZkmxDdEKqsneurgvUnx7Az9zS"
 proposal_date: 2024-05-30
 resolution_date: 2024-06-02
 category: "grants"
