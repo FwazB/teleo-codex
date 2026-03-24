@@ -125,6 +125,7 @@ The futarchy governance protocol on Solana. Implements decision markets through 
 - **2026-03-13** — [[metadao-ranger-finance-liquidation]] Passed: Second successful futarchy-governed liquidation, $5.04M USDC returned to RNGR holders following material misrepresentation
 - **2026-03-13** — [[ranger-finance-liquidation]] Passed: Liquidated Ranger Finance, returning $5.047M USDC to token holders after material misrepresentation discovered (second successful futarchy-governed liquidation)
 - **2024-03-31** — [[metadao-appoint-nallok-proph3t-benevolent-dictators]] Passed: Appointed Proph3t and Nallok as BDF3M to address execution bottlenecks, covering 7 months compensation (1015 META + 100k USDC)
+- **2026-03-24** — [[metadao-appoint-nallok-proph3t-benevolent-dictators]] Passed: Appointed Nallok and Proph3t as interim leaders for three months to accelerate execution while improving futarchy mechanisms
 ## Key Decisions
 | Date | Proposal | Proposer | Category | Outcome |
 |------|----------|----------|----------|---------|
