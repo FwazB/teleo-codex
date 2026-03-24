@@ -7,7 +7,7 @@ status: passed
 parent_entity: "[[metadao]]"
 platform: "futardio"
 proposer: "Proph3t"
-proposal_url: "https://v1.metadao.fi/MetaDAO/trade/GPT8dFcpHfssMuULYKT9qERPY3heMoxwZHxgKgPw3TYM"
+proposal_url: "https://v1.metadao.fi/metadao/trade/GPT8dFcpHfssMuULYKT9qERPY3heMoxwZHxgKgPw3TYM"
 proposal_date: 2023-12-16
 resolution_date: 2023-12-22
 category: "mechanism"

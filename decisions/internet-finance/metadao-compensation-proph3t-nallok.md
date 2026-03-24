@@ -10,7 +10,7 @@ last_updated: 2026-03-11
 parent_entity: "[[metadao]]"
 platform: "futardio"
 proposer: "Proph3t & Nallok"
-proposal_url: "https://v1.metadao.fi/MetaDAO/trade/BgHv9GutbnsXZLZQHqPL8BbGWwtcaRDWx82aeRMNmJbG"
+proposal_url: "https://v1.metadao.fi/metadao/trade/BgHv9GutbnsXZLZQHqPL8BbGWwtcaRDWx82aeRMNmJbG"
 proposal_date: 2024-05-27
 resolution_date: 2024-05-31
 category: hiring

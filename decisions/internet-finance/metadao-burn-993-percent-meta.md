@@ -10,7 +10,7 @@ last_updated: 2026-03-11
 parent_entity: "[[metadao]]"
 platform: "futardio"
 proposer: "doctor.sol & rar3"
-proposal_url: "https://v1.metadao.fi/MetaDAO/trade/ELwCkHt1U9VBpUFJ7qGoVMatEwLSr1HYj9q9t8JQ1NcU"
+proposal_url: "https://v1.metadao.fi/metadao/trade/ELwCkHt1U9VBpUFJ7qGoVMatEwLSr1HYj9q9t8JQ1NcU"
 proposal_date: 2024-03-03
 resolution_date: 2024-03-08
 category: treasury

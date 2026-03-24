@@ -7,7 +7,7 @@ status: failed
 parent_entity: "[[metadao]]"
 platform: "futardio"
 proposer: "Ben Hawkins"
-proposal_url: "https://v1.metadao.fi/MetaDAO/trade/US8j6iLf9GkokZbk89Bo1qnGBees5etv5sEfsfvCoZK"
+proposal_url: "https://v1.metadao.fi/metadao/trade/US8j6iLf9GkokZbk89Bo1qnGBees5etv5sEfsfvCoZK"
 proposal_date: 2024-02-13
 resolution_date: 2024-02-18
 category: "treasury"

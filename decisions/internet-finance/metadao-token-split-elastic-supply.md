@@ -10,7 +10,7 @@ last_updated: 2026-03-11
 parent_entity: "[[metadao]]"
 platform: "futardio"
 proposer: "@aradtski"
-proposal_url: "https://v1.metadao.fi/MetaDAO/trade/CBhieBvzo5miQBrdaM7vALpgNLt4Q5XYCDfNLaE2wXJA"
+proposal_url: "https://v1.metadao.fi/metadao/trade/CBhieBvzo5miQBrdaM7vALpgNLt4Q5XYCDfNLaE2wXJA"
 proposal_date: 2025-01-28
 resolution_date: 2025-01-31
 category: mechanism

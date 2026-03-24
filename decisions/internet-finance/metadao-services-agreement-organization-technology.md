@@ -7,7 +7,7 @@ status: passed
 parent_entity: "[[metadao]]"
 platform: "futardio"
 proposer: "Nallok, Proph3t"
-proposal_url: "https://v1.metadao.fi/MetaDAO/trade/53EDms4zPkp4khbwBT3eXWhMALiMwssg7f5zckq22tH5"
+proposal_url: "https://v1.metadao.fi/metadao/trade/53EDms4zPkp4khbwBT3eXWhMALiMwssg7f5zckq22tH5"
 proposal_date: 2024-08-31
 resolution_date: 2024-09-03
 category: "treasury"

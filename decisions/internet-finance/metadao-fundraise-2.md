@@ -10,7 +10,7 @@ last_updated: 2026-03-11
 parent_entity: "[[metadao]]"
 platform: "futardio"
 proposer: "Proph3t"
-proposal_url: "https://v1.metadao.fi/MetaDAO/trade/9BMRY1HBe61MJoKEd9AAW5iNQyws2vGK6vuL49oR3AzX"
+proposal_url: "https://v1.metadao.fi/metadao/trade/9BMRY1HBe61MJoKEd9AAW5iNQyws2vGK6vuL49oR3AzX"
 proposal_date: 2024-06-26
 resolution_date: 2024-06-30
 category: fundraise

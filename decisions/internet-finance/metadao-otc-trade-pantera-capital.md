@@ -7,7 +7,7 @@ status: failed
 parent_entity: "[[metadao]]"
 platform: "futardio"
 proposer: "HfFi634cyurmVVDr9frwu4MjGLJzz9XbAJz981HdVaNz"
-proposal_url: "https://v1.metadao.fi/MetaDAO/trade/H59VHchVsy8UVLotZLs7YaFv2FqTH5HAeXc4Y48kxieY"
+proposal_url: "https://v1.metadao.fi/metadao/trade/H59VHchVsy8UVLotZLs7YaFv2FqTH5HAeXc4Y48kxieY"
 proposal_date: 2024-02-18
 resolution_date: 2024-02-23
 category: "fundraise"

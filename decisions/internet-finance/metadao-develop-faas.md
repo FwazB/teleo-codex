@@ -10,7 +10,7 @@ last_updated: 2026-03-11
 parent_entity: "[[metadao]]"
 platform: "futardio"
 proposer: "0xNallok"
-proposal_url: "https://v1.metadao.fi/MetaDAO/trade/D9pGGmG2rCJ5BXzbDoct7EcQL6F6A57azqYHdpWJL9Cc"
+proposal_url: "https://v1.metadao.fi/metadao/trade/D9pGGmG2rCJ5BXzbDoct7EcQL6F6A57azqYHdpWJL9Cc"
 proposal_date: 2024-03-13
 resolution_date: 2024-03-19
 category: strategy

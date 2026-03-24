@@ -10,7 +10,7 @@ last_updated: 2026-03-11
 parent_entity: "[[metadao]]"
 platform: "futardio"
 proposer: "HenryE & Proph3t"
-proposal_url: "https://v1.metadao.fi/MetaDAO/trade/HXohDRKtDcXNKnWysjyjK8S5SvBe76J5o4NdcF4jj963"
+proposal_url: "https://v1.metadao.fi/metadao/trade/HXohDRKtDcXNKnWysjyjK8S5SvBe76J5o4NdcF4jj963"
 proposal_date: 2024-03-28
 resolution_date: 2024-04-03
 category: mechanism
