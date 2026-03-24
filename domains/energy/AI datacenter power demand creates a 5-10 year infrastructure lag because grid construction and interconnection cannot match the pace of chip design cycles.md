@@ -1,0 +1,42 @@
+---
+type: claim
+domain: energy
+description: "Projected 8-9% of US electricity by 2030 for datacenters, nuclear deals cover 2-3 GW near-term against 25-30 GW needed, grid interconnection averages 5+ years with only 20% of projects reaching commercial operation"
+confidence: likely
+source: "Astra, Theseus compute infrastructure research 2026-03-24; IEA, Goldman Sachs April 2024, de Vries 2023 in Joule, grid interconnection queue data"
+created: 2026-03-24
+secondary_domains: ["ai-alignment", "manufacturing"]
+depends_on:
+  - "power is the binding constraint on all space operations because every capability from ISRU to manufacturing to life support is power-limited"
+  - "knowledge embodiment lag means technology is available decades before organizations learn to use it optimally creating a productivity paradox"
+challenged_by:
+  - "Nuclear SMRs and modular gas turbines may provide faster power deployment than traditional grid construction"
+  - "Efficiency improvements in inference hardware may reduce power demand growth below current projections"
+---
+
+# AI datacenter power demand creates a 5-10 year infrastructure lag because grid construction and interconnection cannot match the pace of chip design cycles
+
+AI datacenter power demand is projected to consume 8-9% of US electricity by 2030, up from ~2.5% in 2024. This represents 25-30 GW of additional capacity needed. But new power generation takes 3-7 years to build, and US grid interconnection queues average 5+ years with only ~20% of projects reaching commercial operation.
+
+The timescale mismatch is severe: chip design cycles operate on 1-2 year cadences (NVIDIA releases a new architecture annually), algorithmic efficiency improvements happen in months, but the power infrastructure to run the chips takes 5-10 years. This is the longest-horizon constraint on AI compute scaling and the one least susceptible to engineering innovation.
+
+Nuclear power deals for AI datacenters have been announced: Microsoft-Constellation (Three Mile Island restart), Amazon-X-Energy (SMRs), Google-Kairos (advanced fission). These cover 2-3 GW near-term — meaningful but an order of magnitude short of the projected 25-30 GW need. The rest must come from gas, renewables+storage, or grid expansion that faces permitting, construction, and interconnection delays.
+
+This creates a structural parallel with space development: [[power is the binding constraint on all space operations because every capability from ISRU to manufacturing to life support is power-limited]]. The same pattern applies terrestrially — every AI capability is ultimately power-limited, and the power infrastructure cannot match the pace of capability demand.
+
+The energy permitting timeline now exceeds construction timelines in many jurisdictions — a governance gap directly analogous to the technology-governance lag in space, where regulatory frameworks haven't adapted to the pace of technological change.
+
+## Challenges
+
+Nuclear SMRs (NuScale, X-Energy, Kairos) and modular gas turbines may provide faster power deployment than traditional grid construction, potentially compressing the lag from 5-10 years to 3-5 years. Efficiency improvements in inference hardware (the training-to-inference shift favoring power-efficient architectures) may reduce demand growth below current projections. Some hyperscalers are building private power infrastructure, bypassing the grid interconnection queue entirely. But even optimistic scenarios show power demand growing faster than supply through at least 2028-2030.
+
+---
+
+Relevant Notes:
+- [[power is the binding constraint on all space operations because every capability from ISRU to manufacturing to life support is power-limited]] — the same power constraint applies terrestrially for AI
+- [[physical infrastructure constraints on AI scaling create a natural governance window because packaging memory and power bottlenecks operate on 2-10 year timescales while capability research advances in months]] — power is the longest-horizon constraint in Theseus's governance window
+- [[knowledge embodiment lag means technology is available decades before organizations learn to use it optimally creating a productivity paradox]] — grid modernization follows the same lag pattern as electrification
+- [[fusion contributing meaningfully to global electricity is a 2040s event at the earliest because 2026-2030 demonstrations must succeed before capital flows to pilot plants that take another decade to build]] — fusion cannot solve the AI power problem in the relevant timeframe
+
+Topics:
+- [[energy systems]]
