@@ -17,6 +17,7 @@ Colosseum operates Solana's hackathon infrastructure, runs an accelerator progra
 - **2024-03-19** — [[metadao-otc-trade-colosseum]] proposed: $250,000 USDC acquisition of META tokens with 20% immediate unlock and 80% vested over 12 months
 - **2024-03-24** — [[metadao-otc-trade-colosseum]] passed: Colosseum completed OTC acquisition of META tokens from MetaDAO treasury
 
+- **2026-03-24** — Vibhu reports $60M fund size, 0.67% acceptance rate, and $650M+ in follow-on VC for alumni
 ## Relationship to KB
 - [[metadao]] — strategic investor and ecosystem partner
 - Demonstrates institutional adoption of futarchy-governed token sales as fundraising mechanism
