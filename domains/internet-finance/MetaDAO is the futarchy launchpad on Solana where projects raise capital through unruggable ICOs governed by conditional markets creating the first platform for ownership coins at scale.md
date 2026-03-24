@@ -192,6 +192,12 @@ P2P.me is conducting an ICO through MetaDAO's platform, demonstrating the platfo
 
 MetaDAO reached first operating profitability in Q4 2025 with $2.51M in fee revenue from Futarchy AMM and Meteora pools. The platform expanded from 2 to 8 futarchy-governed protocols in a single quarter, with non-META futarchy market cap reaching $69M. This demonstrates the platform has achieved operational sustainability and meaningful ecosystem adoption beyond its native token. However, revenue 'declined sharply since mid-December' as ICO activity slowed, and the platform maintains 15+ quarters of runway at current burn rate.
 
+### Additional Evidence (confirm)
+*Source: [[2026-03-23-x-research-metadao-governance-proposal]] | Added: 2026-03-24*
+
+MetaDAO governance proposal with 84% likelihood to pass and $408k traded demonstrates active futarchy-governed decision-making. Multiple sources reference MetaDAO's operational governance continuing 'rain or shine' during market volatility.
+
+
 
 
 

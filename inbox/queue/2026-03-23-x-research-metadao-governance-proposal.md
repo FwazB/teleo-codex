@@ -4,9 +4,13 @@ source_type: x-research
 title: "X research: metaDAO governance proposal"
 date: 2026-03-23
 domain: internet-finance
-status: unprocessed
+status: processed
 proposed_by: "@m3taversal"
 contribution_type: research-direction
+processed_by: rio
+processed_date: 2026-03-24
+enrichments_applied: ["MetaDAO is the futarchy launchpad on Solana where projects raise capital through unruggable ICOs governed by conditional markets creating the first platform for ownership coins at scale.md", "MetaDAOs Autocrat program implements futarchy through conditional token markets where proposals create parallel pass and fail universes settled by time-weighted average price over a three-day window.md", "futarchy-governed liquidation is the enforcement mechanism that makes unruggable ICOs credible because investors can force full treasury return when teams materially misrepresent.md", "futarchy adoption faces friction from token price psychology proposal complexity and liquidity requirements.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 @UmbraPrivacy: One day left: 84% likelihood to pass, $408k traded.
@@ -40,3 +44,11 @@ On-chain g
 One such example is the lockup of funds raised until proposal spends are approved by prediction market outcomes (as o
 @position_xbt: MetaDAO just dropped a new tradable proposal to fund six months of futarchy research at George Mason University. Led by economist Robin Hanson, this engagement aims to rigorously study market-based go
 @hex_anon33: @Jossey91 MetaDAO operates on market-based governance, removing insider advantages entirely. If the proposal doesn’t pass, every contributor is automatically refunded. Risk free. Transparent. Communit
+
+
+## Key Facts
+- MetaDAO governance proposal reached 84% pass likelihood with $408k trading volume as of March 23, 2026
+- Ranger Protocol raised $8M+ on MetaDAO platform
+- Ranger liquidation returned 5.047M USDC to unlocked RNGR holders at approximately $0.78 book value
+- MetaDAO proposed funding six months of futarchy research at George Mason University with Robin Hanson
+- Launcher is adding MetaDAO-style multi-outcome futarchy to Moloch.sol

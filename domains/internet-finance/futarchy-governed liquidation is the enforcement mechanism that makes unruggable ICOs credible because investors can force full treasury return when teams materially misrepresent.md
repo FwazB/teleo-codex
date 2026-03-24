@@ -60,6 +60,12 @@ MycoRealms implements unruggable ICO structure with automatic refund mechanism: 
 
 ---
 
+### Additional Evidence (confirm)
+*Source: [[2026-03-23-x-research-metadao-governance-proposal]] | Added: 2026-03-24*
+
+Ranger case demonstrates this mechanism in practice: 'liquidity pulled, 5.047M USDC returned to unlocked RNGR holders (~$0.78 book value), IP returned to the team. On-chain governance delivering capital return.' This is a concrete example of futarchy-governed liquidation executing as designed.
+
+
 Relevant Notes:
 - [[decision markets make majority theft unprofitable through conditional token arbitrage]] — Ranger shows the mechanism works bidirectionally, protecting investors from team extraction
 - [[futarchy solves trustless joint ownership not just better decision-making]] — strongest real-world evidence: investors exercising ownership rights to liquidate without courts

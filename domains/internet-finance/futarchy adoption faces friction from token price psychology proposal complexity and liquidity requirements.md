@@ -87,6 +87,12 @@ If Drift Protocol adopts MetaDAO ownership coin structure despite already being 
 
 MetaDAO's decision to temporarily centralize authority through the BDF3M role demonstrates that futarchy's proposal overhead became an existential bottleneck. The proposers framed the costly and time-consuming proposal process as directly threatening MetaDAO's survival, requiring a governance pause to maintain execution velocity.
 
+### Additional Evidence (confirm)
+*Source: [[2026-03-23-x-research-metadao-governance-proposal]] | Added: 2026-03-24*
+
+The MetaDAO governance proposal is described as 'intentionally broad and operationally heavy' aiming to 'Migrate MetaDAO to a new onchain DAO & program, Update legal docs (Operating Agreement + MSA), Migrate treasury & liquidity' - demonstrating the operational complexity that creates adoption friction.
+
+
 
 
 
