@@ -67,6 +67,12 @@ Amodei's complementary factors framework explicitly identifies 'human constraint
 
 ---
 
+### Additional Evidence (confirm)
+*Source: [[2026-03-10-abrams-bramajo-pnas-birth-cohort-mortality-us-life-expectancy]] | Added: 2026-03-24*
+
+PNAS 2026 attributes US life expectancy stagnation to 'a complex convergence of rising chronic disease, shifting behavioral risks, and increases in certain cancers among younger adults' — explicitly identifying behavioral and social factors as the drivers of cohort-level mortality deterioration, not medical care quality.
+
+
 Relevant Notes:
 - [[social isolation costs Medicare 7 billion annually and carries mortality risk equivalent to smoking 15 cigarettes per day making loneliness a clinical condition not a personal problem]] -- loneliness is one of the most actionable SDOH factors with clear cost signature and robust evidence
 - [[SDOH interventions show strong ROI but adoption stalls because Z-code documentation remains below 3 percent and no operational infrastructure connects screening to action]] -- the 90% finding motivates SDOH intervention but the implementation gap persists

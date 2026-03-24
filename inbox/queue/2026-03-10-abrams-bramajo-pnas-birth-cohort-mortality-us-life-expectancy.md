@@ -7,9 +7,13 @@ date: 2026-03-10
 domain: health
 secondary_domains: []
 format: research-paper
-status: unprocessed
+status: enrichment
 priority: high
 tags: [life-expectancy, deaths-of-despair, birth-cohort, cardiovascular-disease, cancer, external-causes, mortality-trends, healthspan, belief-1]
+processed_by: vida
+processed_date: 2026-03-24
+enrichments_applied: ["Americas declining life expectancy is driven by deaths of despair concentrated in populations and regions most damaged by economic restructuring since the 1980s.md", "medical care explains only 10-20 percent of health outcomes because behavioral social and genetic factors dominate as four independent methodologies confirm.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -55,3 +59,10 @@ Coverage: News-Medical.net (March 10), UTMB newsroom (March 9), Subodh Verma MD 
 PRIMARY CONNECTION: Belief 1 "healthspan is civilization's binding constraint" — structural confirmation
 WHY ARCHIVED: Direct disconfirmation target for Belief 1 in Session 12; result is that Belief 1 is CONFIRMED and STRENGTHENED, not disconfirmed
 EXTRACTION HINT: Extract as TWO claims: (1) post-1970 cohort mortality deterioration across CVD+cancer+external causes; (2) 2010 period-effect deteriorating all adult cohorts simultaneously — these have different causal implications
+
+
+## Key Facts
+- CDC released 2024 US life expectancy data showing 79.0 years (up 0.6 from 78.4 in 2023)
+- PNAS published companion paper 'Cohort mortality forecasts indicate signs of deceleration in life expectancy gains' (doi: 10.1073/pnas.2519179122)
+- Study analyzed mortality changes from 1979–2023 for all-cause mortality and three cause groups (cardiovascular disease, cancer, external causes) across cohorts born between the 1890s and 1980s
+- 1950s birth cohort identified as inflection point where mortality improvements gave way to deterioration

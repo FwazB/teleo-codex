@@ -1,0 +1,32 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "us-life-expectancy-stagnation-driven-by-post-1970-birth-cohort-mortality-deterioration-across-cvd-cancer-external-causes.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    },
+    {
+      "filename": "2010-period-effect-deteriorated-mortality-across-all-adult-us-cohorts-simultaneously-indicating-systemic-environmental-shift.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 2,
+    "kept": 0,
+    "fixed": 2,
+    "rejected": 2,
+    "fixes_applied": [
+      "us-life-expectancy-stagnation-driven-by-post-1970-birth-cohort-mortality-deterioration-across-cvd-cancer-external-causes.md:set_created:2026-03-24",
+      "2010-period-effect-deteriorated-mortality-across-all-adult-us-cohorts-simultaneously-indicating-systemic-environmental-shift.md:set_created:2026-03-24"
+    ],
+    "rejections": [
+      "us-life-expectancy-stagnation-driven-by-post-1970-birth-cohort-mortality-deterioration-across-cvd-cancer-external-causes.md:missing_attribution_extractor",
+      "2010-period-effect-deteriorated-mortality-across-all-adult-us-cohorts-simultaneously-indicating-systemic-environmental-shift.md:missing_attribution_extractor"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-24"
+}
