@@ -7,12 +7,16 @@ url: ""
 date: 2026-03-24
 domain: internet-finance
 format: conversation
-status: unprocessed
+status: enrichment
 priority: high
 intake_tier: directed
 rationale: "what have people been saying about  P2p.me in recent X posts and articles? last 48 hrs, I've seen a lot of content on X and want a summary. Also which recent posts ahve gotten the most engagement?"
 proposed_by: "@m3taversal"
 tags: [telegram, ownership-community]
+processed_by: rio
+processed_date: 2026-03-24
+enrichments_applied: ["MetaDAO is the futarchy launchpad on Solana where projects raise capital through unruggable ICOs governed by conditional markets creating the first platform for ownership coins at scale.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Conversation
@@ -38,3 +42,13 @@ RESEARCH: P2P.me ICO MetaDAO allocation
 **Rationale from contributor:** what have people been saying about  P2p.me in recent X posts and articles? last 48 hrs, I've seen a lot of content on X and want a summary. Also which recent posts ahve gotten the most engagement?
 **Intake tier:** directed — fast-tracked, contributor provided reasoning
 **Triage:** Conversation may contain [CLAIM], [ENTITY], or [EVIDENCE] for extraction.
+
+
+## Key Facts
+- P2P.me operates as a non-custodial USDC-to-fiat ramp on Base
+- P2P.me has approximately 23,000 registered users
+- P2P.me peaked at $3.95M monthly volume
+- P2P.me's user base is 78% India and 15% Brazil
+- P2P.me is conducting an ICO through MetaDAO's platform
+- P2P.me ICO includes 3x preferential allocation multipliers for some participants
+- P2P.me responded to critique threads by pointing to DeFiLlama data on protocol revenue trends
