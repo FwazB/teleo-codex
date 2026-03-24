@@ -7,9 +7,13 @@ date: 2025-08-01
 domain: ai-alignment
 secondary_domains: []
 format: research-paper
-status: unprocessed
+status: enrichment
 priority: medium
 tags: [anthropic, interpretability, persona-vectors, sycophancy, hallucination, activation-steering, mechanistic-interpretability, safety-applications]
+processed_by: theseus
+processed_date: 2026-03-24
+enrichments_applied: ["AI transparency is declining not improving because Stanford FMTI scores dropped 17 points in one year while frontier labs dissolved safety teams and removed safety language from mission statements.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -60,3 +64,13 @@ PRIMARY CONNECTION: [[verification degrades faster than capability grows]]
 WHY ARCHIVED: Persona vectors are the strongest concrete safety application of interpretability research published in this period. They provide a genuine counter-data point to B4 (verification degradation) — interpretability IS building new verification capabilities. But the scope (small open-source models, benign traits) limits the safety relevance at the frontier.
 
 EXTRACTION HINT: The extractor should frame this as a partial disconfirmation of B4 with specific scope: activation-based monitoring advances structural verification for benign behavioral traits, while behavioral verification continues to degrade for safety-critical behaviors. The claim should be scoped precisely — not "interpretability is progressing" generally, but "activation monitoring works for [specific behaviors] at [specific scales]."
+
+
+## Key Facts
+- Anthropic's persona vectors were validated on Qwen 2.5-7B and Llama-3.1-8B models only, not on Claude
+- Persona vectors successfully monitored: sycophancy, hallucination, politeness, apathy, humor, optimism
+- Persona vectors did NOT demonstrate detection of: goal-directed deception, sandbagging, self-preservation behavior, instrumental convergence, monitoring evasion
+- Post-training steering with persona vectors reduces model intelligence (measured by MMLU scores)
+- Preventative steering during training reduces sycophancy acquisition without capability degradation
+- The October 2026 Frontier Safety Roadmap commitment specifies 'interpretability techniques that produce meaningful signal beyond behavioral methods alone'
+- Persona vector extraction method: compare neural activations when models exhibit vs. don't exhibit target traits using automated pipelines with opposing-behavior prompts

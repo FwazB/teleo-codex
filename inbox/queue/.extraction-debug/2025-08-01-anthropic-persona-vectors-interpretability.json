@@ -1,0 +1,25 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "activation-based-persona-monitoring-detects-behavioral-trait-shifts-in-small-models-but-not-validated-at-frontier-scale.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 1,
+    "kept": 0,
+    "fixed": 2,
+    "rejected": 1,
+    "fixes_applied": [
+      "activation-based-persona-monitoring-detects-behavioral-trait-shifts-in-small-models-but-not-validated-at-frontier-scale.md:set_created:2026-03-24",
+      "activation-based-persona-monitoring-detects-behavioral-trait-shifts-in-small-models-but-not-validated-at-frontier-scale.md:stripped_wiki_link:verification degrades faster than capability grows"
+    ],
+    "rejections": [
+      "activation-based-persona-monitoring-detects-behavioral-trait-shifts-in-small-models-but-not-validated-at-frontier-scale.md:missing_attribution_extractor"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-24"
+}

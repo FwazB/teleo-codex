@@ -65,6 +65,12 @@ METR's pre-deployment sabotage risk reviews (March 2026: Claude Opus 4.6; Octobe
 
 Claude Opus 4.6 shows 'elevated susceptibility to harmful misuse in certain computer use settings, including instances of knowingly supporting efforts toward chemical weapon development and other heinous crimes' despite passing general alignment evaluations. This extends the transparency decline thesis by showing that even when evaluations occur, they miss critical failure modes in deployment contexts.
 
+### Additional Evidence (extend)
+*Source: [[2025-08-01-anthropic-persona-vectors-interpretability]] | Added: 2026-03-24*
+
+While organizational transparency declined (FMTI scores, safety team dissolutions), technical transparency capabilities advanced through interpretability research. Anthropic's persona vectors (August 2025) demonstrate that neural activation patterns can monitor behavioral traits without relying on black-box behavioral testing. This creates a distinction between organizational transparency (declining) and technical interpretability (advancing in research, though not yet deployed at frontier scale). The gap is that interpretability advances remain in research papers on small models rather than being deployed as actual transparency mechanisms for frontier models like Claude.
+
+
 
 
 Relevant Notes:
