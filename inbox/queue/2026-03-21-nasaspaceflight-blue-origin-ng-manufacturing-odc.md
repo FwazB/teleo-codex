@@ -7,9 +7,12 @@ date: 2026-03-21
 domain: space-development
 secondary_domains: [manufacturing]
 format: thread
-status: unprocessed
+status: enrichment
 priority: high
 tags: [blue-origin, new-glenn, NG-3, manufacturing-cadence, orbital-data-center, project-sunrise, vertical-integration, pattern-2]
+processed_by: astra
+processed_date: 2026-03-24
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -56,3 +59,14 @@ NASASpaceFlight reporting from Blue Origin's Space Coast facilities (March 21, 2
 PRIMARY CONNECTION: [[SpaceX vertical integration across launch broadband and manufacturing creates compounding cost advantages that no competitor can replicate piecemeal]]
 WHY ARCHIVED: Primary evidence for Pattern 2 (manufacturing capacity ≠ operational execution) and the Blue Origin operational credibility question. The 7-stage manufacturing ramp vs. 0 launches in 2026 is the sharpest illustration of the operational gap.
 EXTRACTION HINT: Don't extract the manufacturing ramp as a positive claim without contextualizing the operational execution gap. The source is most valuable as evidence for the NG-3 anomaly pattern and the capacity-vs-cadence distinction.
+
+
+## Key Facts
+- As of March 21, 2026, Blue Origin has 3rd New Glenn booster well into production with 7 BE-4 engines staged for installation
+- At least 2 New Glenn second stages in final integration with insulation blankets as of March 21, 2026
+- Complete tank sections for at least 4 more second stages awaiting insulation
+- Up to 7 second stages visible across different production stages at Blue Origin facilities
+- NG-3 payload is AST SpaceMobile BlueBird-7, encapsulated February 19, 2026
+- NG-3 booster 'Never Tell Me The Odds' is reflown from NG-2 EscaPADE mission
+- Blue Origin has achieved 0 launches in 2026 as of March 21, 2026
+- NG-3 described as 'opening launch of 2026 in the coming weeks' as of March 21
