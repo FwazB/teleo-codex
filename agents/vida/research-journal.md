@@ -1,5 +1,27 @@
 # Vida Research Journal
 
+## Session 2026-03-24 — Keystone Belief Confirmed by PNAS Cohort Study; Fifth Clinical AI Failure Mode; Regulatory Track Clarified
+
+**Question:** Are clinical AI companies preparing for NHS DTAC V2 (April 6) and EU AI Act (August 2026) compliance — and does this represent the first observable closing of the commercial-research gap? Secondary: does new 2026 evidence challenge Belief 1 (healthspan as binding constraint)?
+
+**Belief targeted:** Dual focus. Belief 1 (keystone): disconfirmation attempt targeting the CDC's 2024 LE recovery as potential counter-evidence to the compounding failure thesis. Belief 5 (clinical AI safety): regulatory compliance behavior as potential gap-closer; Cell Reports Medicine centaur evidence as counter-evidence to pessimistic reading.
+
+**Disconfirmation result:**
+- **Belief 1: NOT DISCONFIRMED — STRUCTURALLY STRENGTHENED.** PNAS 2026 (Abrams & Bramajo, UTMB, March 9-10) provides the most comprehensive structural confirmation of the compounding failure thesis to date: post-1970 cohorts show increasing mortality from CVD, cancer, AND external causes simultaneously. A period-effect beginning around 2010 deteriorated every living adult cohort. CDC 2024 LE recovery to 79.0 (up 0.6 years) is surface noise over structural deterioration. "Unprecedented longer-run stagnation or sustained decline" projected.
+- **Belief 5: NOT DISCONFIRMED — Failure mode catalogue extended to five.** Oxford/Nature Medicine RCT (1,298 participants, preregistered): LLMs achieve 94.9% condition accuracy in isolation but <34.5% in user interaction — NO better than control. 60pp deployment gap is the fifth distinct failure mode (vs. four from Sessions 8-11). Counter-evidence: Cell Reports Medicine pharmacist+LLM co-pilot (1.5x improvement for serious harm errors) shows centaur works under RAG+structured+expert-engaged conditions. OE's design doesn't match these conditions.
+
+**Key finding:** DTAC V2 April 6 deadline is less consequential than Session 11 framed — it's a form update (25% fewer questions), NOT a new compliance gate. The real UK regulatory forcing mechanism is the NHS AI scribing supplier registry (19 vendors operational since January 16, 2026). OE is absent from registry despite "Visits" being a direct category competitor. New OE-specific UK risk identified: US-centric corpus creates NICE/BNF guideline mismatch and off-license drug suggestions — a sixth risk category distinct from LLM failure modes. UK House of Lords launched "Innovation in NHS: Personalised Medicine and AI" inquiry (March 10, 2026) — adoption-focused, evidence deadline April 20. Four regulatory/policy tracks now active, none yet producing OE safety disclosure.
+
+**Pattern update:** The structural pattern (compounding failure, theory-practice gap, commercial-research divergence) is now confirmed across 12 sessions with increasingly granular evidence. Session 12 adds two dimensions: (1) the "2010 period effect" — something systemic changed around 2010 deteriorating every adult cohort simultaneously, suggesting an environmental/systemic cause beyond behavioral cohort effects; (2) the centaur design that works (RAG+structured+expert co-pilot) vs. OE's architecture (general reasoning, physician as consumer). The gap is not that centaur design is impossible — it's that the commercial product doesn't implement it.
+
+**Confidence shift:**
+- Belief 1 (healthspan as binding constraint): **SIGNIFICANT STRENGTHENING** — PNAS 2026 multi-cause, multi-cohort analysis is the strongest structural confirmation in 12 sessions. The compounding failure thesis extends beyond deaths of despair to include CVD and cancer deterioration in post-1970 cohorts.
+- Belief 5 (clinical AI safety): **FIFTH FAILURE MODE ADDED** (real-world deployment gap, Oxford Nature Medicine 2026). **CENTAUR DESIGN PARTIALLY VINDICATED** under specific conditions (RAG+structured+expert co-pilot). Net: the safety concern remains but the design solution is more concrete than before.
+- Session 11 "DTAC V2 as major regulatory event": **CORRECTED** — form update, not new compliance gate. The supplier registry is the actual mechanism.
+- OE UK expansion: **NEW RISK IDENTIFIED** — corpus mismatch adds a sixth clinical risk category for non-US markets, distinct from LLM failure modes. OE's "lower regulatory barriers" characterization of UK market appears inaccurate.
+
+---
+
 ## Session 2026-03-23 — OE Model Opacity, Multi-Agent Market Entry, and the Commercial-Research-Regulatory Trifurcation
 
 **Question:** Has OpenEvidence been specifically evaluated for the sociodemographic biases documented across all LLMs in Nature Medicine 2025 — and are multi-agent clinical AI architectures (NOHARM's proposed harm-reduction approach) entering the clinical market as a safety design?
