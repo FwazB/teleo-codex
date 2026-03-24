@@ -61,6 +61,12 @@ Salmon Wallet explicitly highlights 'Founder incentives tied to token performanc
 
 ---
 
+### Additional Evidence (confirm)
+*Source: [[2026-03-19-pineanalytics-p2p-metadao-ico-analysis]] | Added: 2026-03-24*
+
+P2P.me implements performance-based team token unlocks with 2x–32x ICO price triggers via 3-month TWAP, while investor tokens lock for 12 months then stage over 12 months. This creates asymmetric alignment where team upside scales with performance while investors have standard vesting. Combined with 50% liquid float at TGE, this tests whether performance vesting can offset high initial float liquidation risk.
+
+
 Relevant Notes:
 - time-based token vesting is hedgeable making standard lockups meaningless as alignment mechanisms because investors can short-sell to neutralize lockup exposure while appearing locked.md
 - dynamic performance-based token minting replaces fixed emission schedules by tying new token creation to measurable outcomes creating algorithmic meritocracy in token distribution.md

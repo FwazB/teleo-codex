@@ -7,9 +7,13 @@ date: 2026-03-15
 domain: internet-finance
 secondary_domains: []
 format: thread
-status: unprocessed
+status: enrichment
 priority: high
 tags: [metadao, ico, p2p-me, valuation, futarchy, governance, ownership-coins]
+processed_by: rio
+processed_date: 2026-03-24
+enrichments_applied: ["metadao-ico-platform-demonstrates-15x-oversubscription-validating-futarchy-governed-capital-formation.md", "performance-unlocked-team-tokens-with-price-multiple-triggers-and-twap-settlement-create-long-term-alignment-without-initial-dilution.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -59,3 +63,16 @@ Pine Analytics publishes detailed pre-launch analysis of P2P.me ahead of its Mar
 PRIMARY CONNECTION: MetaDAO empirical results show smaller participants gaining influence through futarchy
 WHY ARCHIVED: Live test of futarchy governance quality after first ICO failure; tests whether community or analyst judgment dominates in a contested valuation case
 EXTRACTION HINT: Focus on whether the ICO passes/fails relative to Pine's valuation concerns — the outcome is the evidence, not just the pre-launch analysis. Schedule a follow-up after March 26.
+
+
+## Key Facts
+- P2P.me ICO targets $6M at ~$15.5M FDV on March 26, 2026
+- P2P.me has 23,000+ registered users as of March 2026
+- P2P.me peaked at $1.97M monthly volume in February 2026
+- P2P.me annual gross profit is ~$82K
+- P2P.me has 27% average month-on-month volume growth over 16 months
+- P2P.me operates in India (78% of users), Brazil, Argentina, Indonesia, and 20+ countries
+- P2P.me raised $2.33M from Multicoin Capital, Coinbase Ventures, and Alliance DAO
+- P2P.me monthly burn rate is $175K, providing ~34 months runway from $6M raise
+- P2P.me would need ~$875K monthly revenue to sustain independently (currently $34K–$47K/month)
+- Pine Analytics calculates P2P.me valuation at 182x gross profit multiple
