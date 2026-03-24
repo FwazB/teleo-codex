@@ -4,7 +4,7 @@ entity_type: decision_market
 name: "TriDash: Futardio ICO Launch"
 domain: internet-finance
 status: failed
-parent_entity: "[[tridash]]"
+parent_entity: "tridash"
 platform: "futardio"
 proposer: "TriDash team"
 proposal_url: "https://www.futard.io/launch/5jK8akFVVkM9JAJKps6M9eECCBoSLM7meR2Kf5Kc47f7"
@@ -34,7 +34,7 @@ TriDash attempted to raise $50,000 on Futardio to build a fast-paced prediction 
 TriDash represents an attempt to gamify prediction markets into short-duration competitive rounds, reducing resolution times from days to seconds. The failed raise suggests the Futardio platform struggles to attract capital even for modest $50K targets, and that gamified prediction market concepts without established traction face skepticism from futarchy-aligned investors.
 
 ## Relationship to KB
-- [[tridash]] — parent entity
+- tridash — parent entity
 - [[metadao]] — ICO platform
 
 ## Full Proposal Text

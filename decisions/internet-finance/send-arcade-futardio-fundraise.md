@@ -4,7 +4,7 @@ entity_type: decision_market
 name: "Send Arcade: Futardio ICO Launch"
 domain: internet-finance
 status: failed
-parent_entity: "[[send-arcade]]"
+parent_entity: "send-arcade"
 platform: "futardio"
 proposer: "yashhsm (Send Arcade team)"
 proposal_url: "https://www.futard.io/launch/ActRESLUCdMzU4BnEE5VtMM2JG5ghZuKWkjXfiB5GdS7"
@@ -35,7 +35,7 @@ Send Arcade represents the case of a project with real usage metrics (9M+ plays,
 
 ## Relationship to KB
 
-- [[send-arcade]] — parent entity
+- send-arcade — parent entity
 - [[metadao]] — ICO platform
 
 ## Full Proposal Text

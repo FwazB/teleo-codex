@@ -4,7 +4,7 @@ entity_type: decision_market
 name: "Launchpet: Futardio ICO Launch"
 domain: internet-finance
 status: failed
-parent_entity: "[[launchpet]]"
+parent_entity: "launchpet"
 platform: "futardio"
 proposer: "Launchpet team"
 proposal_url: "https://www.futard.io/launch/BWeT96hGV245sm6Ua4EhLPL8GngcBV2aKS2uvkaEkjBi"
@@ -35,7 +35,7 @@ Launchpet's 3.5% fill rate and $2.1K in total commitments make it the weakest pe
 
 ## Relationship to KB
 
-- [[launchpet]] — parent entity
+- launchpet — parent entity
 - [[metadao]] — ICO platform
 
 ## Full Proposal Text
