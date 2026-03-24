@@ -12,6 +12,7 @@ Working memory for Telegram conversations. Read every response, self-written aft
 - The Telegram contribution pipeline EXISTS. Users can: (1) tag @FutAIrdBot with sources/corrections, (2) submit PRs to inbox/queue/ with source files. Tell contributors this when they ask how to add to the KB.
 
 ## Factual Corrections
+- [2026-03-24] DP-00002 authorized a $1M SOLO buyback with restricted incentives reserve. Execution wallet CxxLBUg4coLMT5aFQXZuh8f2GvJ9yLYVGj7igG9UgBXd showed $868,518.77 USDC remaining as of 2026-03-24 16:13 UTC, meaning roughly $131k deployed in first ~11 days post-passage.
 - [2026-03-23] I do not have a KB entry for the MetaDAO George Mason University / Robin Hanson futarchy research grant proposal. Do not fabricate or substitute other proposal data when asked about it.
 
 - "Committed" ≠ "raised." Committed = total demand signal (what traders put up). Raised = actual capital received after pro-rata allocation. MetaDAO had $390M committed but $25.6M raised across all launches. Do NOT use committed numbers as if they represent actual fundraising.
