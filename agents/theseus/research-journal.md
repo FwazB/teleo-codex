@@ -371,3 +371,41 @@ NEW:
 
 **Cross-session pattern (12 sessions):** The arc from session 1 (active inference foundations) through session 12 (measurement saturation) is complete. The five governance inadequacy layers (sessions 7-11) now have a sixth (measurement saturation). The constructive case is increasingly urgent: the measurement foundation doesn't exist, the governance infrastructure is being dismantled, capabilities are doubling every 131 days, and evaluation awareness is operational. The open question for session 13+: Is there any evidence of a governance pathway that could work at this pace of capability development? GovAI Coordinated Pausing Version 4 (legal mandate) remains the most structurally sound proposal but requires government action moving in the opposite direction from current trajectory.
 
+## Session 2026-03-24 (Session 13)
+
+**Question:** Does the RSP v3.0 Frontier Safety Roadmap represent a credible constructive pathway through the six governance inadequacy layers — and does METR's developer productivity finding (AI made experienced developers 19% slower, 0% production-ready output) materially change the urgency framing for B1?
+
+**Belief targeted:** B1 (keystone) — "AI alignment is the greatest outstanding problem for humanity and not being treated as such." Two disconfirmation targets: (1) RSP v3.0 Frontier Safety Roadmap as genuine governance innovation; (2) benchmark-reality gap (METR developer RCT) weakening urgency of the six-layer arc.
+
+**Disconfirmation result:** MIXED — first genuine B1 urgency weakening found in 13 sessions, but structurally contained. The RSP v3.0 is more constructive than characterized (specific milestones, public grading, October 2026 alignment assessment) but remains self-imposed and independently-unverifiable. The METR developer productivity finding (19% slowdown, 0% production-ready) is the first genuine urgency-weakening evidence: if benchmark capability metrics overstate real-world autonomous capability, the 131-day doubling may not track dangerous capability at the same rate.
+
+**Key finding:** METR's RCT on experienced open-source developers (AI tools → 19% slower, Claude 3.7 Sonnet → 38% benchmark success but 0% production-ready PRs) establishes a benchmark-reality gap. All "passing" agent PRs had testing coverage deficiencies; 75% had documentation/linting gaps; 42 minutes additional human work needed per PR. METR explicitly states benchmark performance "significantly overstates practical utility." This is the primary evaluator acknowledging its own capability metrics may overstate real-world autonomous capability.
+
+**Secondary finding:** RSP v3.0's Frontier Safety Roadmap (Feb 24, 2026) is more concrete than previous characterization: specific milestones through July 2027, October 2026 alignment assessment with interpretability component ("moderate confidence"), and an explicit self-grading structure. The Risk Reports are substantially redacted, limiting external verification.
+
+**Additional findings:**
+- Anthropic's interpretability research (persona vectors, circuit tracing) validates on small open-source models (Qwen 2.5-7B, Llama-3.1-8B, Gemma-2-2b), not Claude. No safety-critical behavior detection demonstrated (no deception, sandbagging, monitoring evasion detection).
+- METR Opus 4.6 sabotage review (March 12): "very low but not negligible" risk verdict partially grounded in weeks of deployment without incidents — empirical track record substituting for evaluation confidence.
+- METR TH1.1 explicitly acknowledges task suite saturation; plan to expand is in progress but without specific targets.
+
+**Pattern update:**
+
+STRENGTHENED:
+- The six-layer governance inadequacy arc holds; RSP v3.0 doesn't resolve any of the six layers structurally (self-imposed, unverified, moderate-confidence interpretability)
+- B4 (verification degrades faster than capability grows) — behavioral verification confirmed to overstate capability; the benchmark-reality gap is B4's prediction made empirical
+
+WEAKENED:
+- B1 urgency specifically for autonomous task completion capability: if benchmark-measured doubling time doesn't translate to real-world dangerous autonomous capability at the same rate, the urgency case for general autonomous AI risk is weaker than benchmark analysis implies
+- The "not being treated as such" claim: RSP v3.0 Frontier Safety Roadmap is more substantive than prior voluntary commitments — not externally enforced, but publicly graded with specific milestones
+
+COMPLICATED:
+- B4 scope needs refinement: behavioral verification degrades (benchmark overstatement confirmed) while structural verification (interpretability) advances for wrong behaviors at wrong scale. B4 is true for safety-critical behavioral verification; partially false for narrow behavioral traits (sycophancy, hallucination) in small models.
+- The benchmark-reality gap applies to autonomous software task completion. It may NOT apply to self-replication, bio capability, cyber tasks, or monitoring evasion — where different evaluation methodologies are used. The urgency weakening is domain-specific.
+
+**Confidence shift:**
+- "Benchmark capability metrics reliably track dangerous autonomous capability growth" → CHALLENGED: METR RCT + 0% production-ready finding provides empirical evidence of systematic overestimation. The challenge is domain-specific (software tasks), not universal.
+- "RSP v3.0 simply removed hard safety thresholds" → REVISED: thresholds restructured and supplemented with Frontier Safety Roadmap. More nuanced than characterized — but structurally insufficient for the same reasons (self-imposed, not independently verified).
+- "Safety claims for frontier models are purely evaluation-derived" → REVISED: Opus 4.6 safety claim partly grounded in deployment track record (weeks without incidents), not just evaluation. This is an epistemically weaker but empirically grounded claim type.
+
+**Cross-session pattern (13 sessions):** Active inference → alignment gap → constructive mechanisms → mechanism engineering → [gap] → overshoot mechanisms → correction failures → evaluation infrastructure limits → mandatory governance with reactive enforcement → research-to-compliance translation gap + detection failing → bridge designed but governments reversing + capabilities at expert thresholds + fifth inadequacy layer → measurement saturation (sixth layer) → **benchmark-reality gap weakens urgency for autonomous task completion while RSP v3.0 adds public accountability structure that falls short of external enforcement.** The arc has found its first genuine disconfirmation signal — not for the structure of governance inadequacy, but for the specific capability trajectory assumption underlying B1 urgency. The open question: does the benchmark-reality gap extend to the most dangerous capability categories (self-replication, bio, monitoring evasion) or is it specific to software task autonomy?
+
