@@ -297,3 +297,44 @@ Hanson's "Futarchy Details" does NOT list information acquisition as an open que
 Note: Tweet feeds empty for tenth consecutive session. Queue contained rich Telegram conversation material from @m3taversal. Web access remained functional for news sources (Phemex, CryptoTimes accessible), Pine Analytics Substack, Umbra Research, and Hanson's Overcoming Bias. MetaDAO governance interface still returning 429. CoinGecko and DEX screeners still 403.
 
 **Cross-session pattern (now 10 sessions):** The Belief #1 narrowing/clarification arc has reached a resting point. Ten sessions of challenge, narrowing, and finally mechanism clarification have produced a claim that is ready to extract: "Skin-in-the-game markets have two separable epistemic mechanisms — calibration selection (replicable) and information acquisition/revelation (irreplaceable in financial selection) — and the first is now tested while the second remains experimentally unvalidated." The meta-observation: the process of systematic disconfirmation searches across 10 sessions produced more KB value than any amount of confirmation searching would have. The belief is now more precisely stated, more defensible, and better connected to empirical evidence than it was in Session 1.
+
+---
+
+## Session 2026-03-24 (Session 11)
+
+**Question:** What does the Delphi Digital MetaDAO ICO participant segmentation reveal about the structural source of post-TGE token underperformance — and does the Optimism v1 committee-vs-futarchy comparison support or challenge Belief #1?
+
+**Belief targeted:** Belief #1 (markets beat votes for information aggregation). Searched for: whether the Optimism controlled experiment shows committee selection outperforming futarchy — which would be the strongest available disconfirmation in an applied governance context.
+
+**Disconfirmation result:** QUALIFIED CONFIRMATION — not a disconfirmation.
+
+Optimism v1 (March-June 2025): futarchy outperformed the Grants Council by ~$32.5M TVL in aggregate expectation, but with higher variance (selected both top and bottom performers). Committee governance showed lower variance but worse expected return. GG Research canonical framing: "Futarchy favored high-risk/high-reward; the committee favored consistency." Belief #1 is supported in EV terms. The new scope condition it adds: the mechanism choice is goal-dependent — EV maximization favors futarchy; variance minimization favors committee. This is a design principle, not a refutation.
+
+**Key finding:** Three findings across today's sources:
+
+1. **Optimism EV vs. variance tradeoff** — futarchy produces better expected value but higher variance vs. committee selection. The "markets beat votes" claim is best understood as "markets produce better EV at higher variance." This changes the Living Capital design implication: a single-vehicle fund needs to account for futarchy's variance property; a diversified multi-vehicle structure can absorb it. The Optimism archive was already in the KB — today added the GG Research framing that makes the design implication explicit.
+
+2. **Delphi Digital 30-40% passive/flipper finding** — MetaDAO ICO participants include 30-40% passives and flippers who sell at TGE. This creates structural post-TGE selling pressure *independent of project quality*. This is the most important new finding: it separates "futarchy selected a bad project" from "futarchy selected a good project but post-TGE price fell anyway due to structural participant composition." Without this distinction, post-ICO price is a noisy signal for evaluating selection quality. This partially explains the Ranger/Trove/Hurupay post-ICO deterioration sequence — even the correctly-selected projects face structural headwinds.
+
+3. **BDF3M meta-governance framing** — the existing BDF3M archive missed the mechanism design insight: futarchy was used to *authorize* its own temporary suspension. This is "markets authorizing delegates" — an inversion of standard futarchy design (markets deciding vs. markets authorizing human decision-makers). The pattern did not recur; the mechanism self-healed. This adds a meta-governance capability to the futarchy evidence base that isn't captured in the existing KB.
+
+**Pattern update:**
+- Sessions 1-5: "Regulatory bifurcation" (federal clarity + state escalation)
+- Sessions 4-5: "Governance quality gradient" (manipulation resistance scales with market cap)
+- Session 6: "Airdrop farming corrupts quality signals" (pre-mechanism problem)
+- Sessions 7-10: Belief #1 mechanism clarification arc (Mechanism A vs. B distinction)
+- **Session 11: Three new patterns:**
+  - "EV vs. variance tradeoff" — futarchy vs. committee choice is objective-function-dependent
+  - "Structural post-TGE signal noise" — Delphi 30-40% passive base means post-ICO price conflates selection quality and participant composition effects
+  - "Meta-governance capability" — BDF3M shows futarchy can govern its own governance, not just substantive decisions
+
+**Confidence shift:**
+- Belief #1 (markets beat votes): **CONFIRMED WITH NEW SCOPE.** First session in 11 where Belief #1 is positively confirmed (not just not-refuted) by external comparative evidence. The Optimism experiment shows futarchy dominates committee governance in EV terms. New scope condition: this advantage is at the cost of higher variance. The belief is now: "markets produce better expected outcomes than committee governance but with higher variance — appropriate when EV maximization is the objective."
+- Belief #2 (ownership alignment → generative network effects): **CHALLENGED BY DELPHI DATA.** The 30-40% passive/flipper finding means community ownership creates aligned evangelism for ~60-70% of ICO participants, not 100%. The "aligned evangelism" mechanism operates at reduced capacity from structural day-one passive holders. Not a refutation — the belief holds for the conviction-holder cohort — but the scope qualifier is material.
+- Belief #3 (futarchy solves trustless joint ownership): **STABLE.** BDF3M temporarily suspended the trustless property via futarchy authorization. The temporary nature and non-recurrence means the trustless property recovered. Scope qualifier from Session 10 (works for post-discovery capital enforcement, not pre-launch fraud detection) still stands.
+
+**Sources archived this session:** 4 (Delphi Digital MetaDAO ICO participant behavior, Vibhu Solana Foundation infrastructure tweet, GG Research Optimism futarchy vs. committee comparative analysis, MetaDAO BDF3M meta-governance framing)
+
+Note: Tweet feeds empty for eleventh consecutive session. Queue had 4 new items (March 24) plus 3 unprocessed March 23 items. Web research via subagent produced strong new findings: Delphi Digital participant segmentation data, Optimism EV/variance framing, BDF3M pattern analysis, P2P.me pre-launch intelligence. META-036 outcome still not publicly indexed; P2P.me ICO launches in 2 days (March 26).
+
+**Cross-session pattern (now 11 sessions):** After 10 sessions of narrowing Belief #1, session 11 produced its first positive confirmation: the Optimism experiment directly supports the claim that markets outperform committees in expected value. The disconfirmation-first methodology has produced a belief that is now both more precisely scoped AND externally confirmed. The cross-session arc: Challenge (S1-8) → Clarification (S9-10) → Confirmation (S11). The belief enters the next phase ready for formal claim extraction as a mechanism-distinction claim about Mechanism B (information acquisition/revelation) being the irreplaceable epistemic contribution of skin-in-the-game markets.
