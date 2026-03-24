@@ -7,9 +7,13 @@ date: 2026-01-29
 domain: ai-alignment
 secondary_domains: []
 format: research-report
-status: unprocessed
+status: enrichment
 priority: high
 tags: [metr, time-horizon, capability-evaluation, task-saturation, measurement, frontier-ai, benchmark]
+processed_by: theseus
+processed_date: 2026-03-24
+enrichments_applied: ["pre-deployment-AI-evaluations-do-not-predict-real-world-risk-creating-institutional-governance-built-on-unreliable-foundations.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -68,3 +72,15 @@ PRIMARY CONNECTION: [[verification degrades faster than capability grows]]
 WHY ARCHIVED: TH1.1 provides the empirical grounding for "131-day doubling time" and simultaneously the evidence that the measurement tool tracking that doubling is saturating. The saturation acknowledgment from METR itself is the most reliable source for this claim.
 
 EXTRACTION HINT: The extractor should distinguish between two separate findings: (1) capability is doubling every 131 days — this is a finding; (2) the measurement tool for this doubling is saturating — this is also a finding. Both can be true simultaneously and both deserve separate KB claims. The saturation finding specifically challenges the reliability of the doubling-time estimate itself.
+
+
+## Key Facts
+- METR's full historical trend (2019-2025) estimates 196-day capability doubling time
+- METR's TH1.1 estimates 131-day capability doubling since 2023 (20% faster than previous 165-day estimate)
+- METR's TH1.1 estimates 89-day capability doubling since 2024
+- Claude Opus 4.5 achieved 320-minute (5.3 hour) time horizon in TH1.1
+- GPT-5 achieved 214-minute time horizon in TH1.1
+- o3 achieved 121-minute time horizon in TH1.1
+- METR doubled long-duration tasks from 14 to 31 in TH1.1
+- Only 5 of 31 long tasks in TH1.1 have actual human baseline times
+- GPT-4 variants saw 35-57% downward revisions in TH1.1 estimates
