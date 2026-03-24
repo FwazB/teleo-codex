@@ -7,9 +7,13 @@ date: 2026-01-16
 domain: health
 secondary_domains: [ai-alignment]
 format: news
-status: unprocessed
+status: null-result
 priority: high
 tags: [nhs-dtac, clinical-ai-safety, regulatory-compliance, openevidence, ambient-scribing, mhra, supplier-registry, uk-healthcare, belief-5]
+processed_by: vida
+processed_date: 2026-03-24
+extraction_model: "anthropic/claude-sonnet-4.5"
+extraction_notes: "LLM returned 2 claims, 2 rejected by validator"
 ---
 
 ## Content
@@ -60,3 +64,15 @@ NHS England published a self-certified supplier registry for AI-enabled ambient 
 PRIMARY CONNECTION: Session 11 regulatory track finding — NHS DTAC compliance is an observable forcing function
 WHY ARCHIVED: Provides concrete evidence that the NHS regulatory compliance mechanism is operational (19 vendors), and that OE is choosing not to comply despite clear competitive incentive
 EXTRACTION HINT: Focus on OE's conspicuous absence from registry + what DTAC compliance would require (clinical safety disclosure) — this is the structural gap claim
+
+
+## Key Facts
+- NHS England published AI scribing supplier registry on January 16, 2026
+- 19 vendors completed DTAC + MHRA Class 1 requirements by registry launch
+- Registry applications reopened February 3, 2026, remain open indefinitely
+- DTAC V2 published February 24, 2026 with 25% fewer questions
+- April 6, 2026 deadline: ALL NHS digital health procurement must use DTAC V2
+- NHS England April 2025 guidance mandates DCB0160, DPIA, MHRA determination, DTAC for AI scribing
+- OpenEvidence 'Visits' launched August 2025 as documentation + CDSS hybrid tool
+- OpenEvidence is not on the 19-vendor NHS registry as of January 2026
+- NHS DTAC requires DCB0160 clinical safety case including hazard identification, risk assessment, risk control measures, post-market surveillance
