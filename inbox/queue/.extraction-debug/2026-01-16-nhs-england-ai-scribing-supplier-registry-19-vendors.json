@@ -1,0 +1,36 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "nhs-dtac-compliance-creates-indirect-forcing-function-for-clinical-ai-safety-transparency-through-mandatory-clinical-safety-case-disclosure.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    },
+    {
+      "filename": "openevidence-uk-expansion-requires-choice-between-formal-nhs-compliance-with-safety-disclosure-or-informal-individual-clinician-use-without-reimbursement.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 2,
+    "kept": 0,
+    "fixed": 6,
+    "rejected": 2,
+    "fixes_applied": [
+      "nhs-dtac-compliance-creates-indirect-forcing-function-for-clinical-ai-safety-transparency-through-mandatory-clinical-safety-case-disclosure.md:set_created:2026-03-24",
+      "nhs-dtac-compliance-creates-indirect-forcing-function-for-clinical-ai-safety-transparency-through-mandatory-clinical-safety-case-disclosure.md:stripped_wiki_link:healthcare-AI-regulation-needs-blank-sheet-redesign-because-",
+      "nhs-dtac-compliance-creates-indirect-forcing-function-for-clinical-ai-safety-transparency-through-mandatory-clinical-safety-case-disclosure.md:stripped_wiki_link:OpenEvidence-became-the-fastest-adopted-clinical-technology-",
+      "openevidence-uk-expansion-requires-choice-between-formal-nhs-compliance-with-safety-disclosure-or-informal-individual-clinician-use-without-reimbursement.md:set_created:2026-03-24",
+      "openevidence-uk-expansion-requires-choice-between-formal-nhs-compliance-with-safety-disclosure-or-informal-individual-clinician-use-without-reimbursement.md:stripped_wiki_link:OpenEvidence-became-the-fastest-adopted-clinical-technology-",
+      "openevidence-uk-expansion-requires-choice-between-formal-nhs-compliance-with-safety-disclosure-or-informal-individual-clinician-use-without-reimbursement.md:stripped_wiki_link:prescription-digital-therapeutics-failed-as-a-business-model"
+    ],
+    "rejections": [
+      "nhs-dtac-compliance-creates-indirect-forcing-function-for-clinical-ai-safety-transparency-through-mandatory-clinical-safety-case-disclosure.md:missing_attribution_extractor",
+      "openevidence-uk-expansion-requires-choice-between-formal-nhs-compliance-with-safety-disclosure-or-informal-individual-clinician-use-without-reimbursement.md:missing_attribution_extractor"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-24"
+}
