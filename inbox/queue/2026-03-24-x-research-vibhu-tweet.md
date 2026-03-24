@@ -4,9 +4,13 @@ source_type: x-research
 title: "X research: vibhu tweet"
 date: 2026-03-24
 domain: internet-finance
-status: unprocessed
+status: null-result
 proposed_by: "@m3taversal"
 contribution_type: research-direction
+processed_by: rio
+processed_date: 2026-03-24
+extraction_model: "anthropic/claude-sonnet-4.5"
+extraction_notes: "LLM returned 0 claims, 0 rejected by validator"
 ---
 
 @millw11488: @vibhu @solana can confirm solana supports me sm through @toly himself
@@ -30,3 +34,11 @@ Who's the best to contact for this?
 > solana accidentally turned @Pedromiranda (and every pedro) into ped0 with one brutal tiktok typo
 > @vibhu defends @tokens launch amid community backlash
 > @calilyliu awak
+
+
+## Key Facts
+- Vibhu's tweet about a Solana project caused the app to grow from 20 to 500 users in 3 hours
+- Multiple community members jokingly claim Vibhu writes their tweets
+- Vibhu defended @tokens launch amid community backlash
+- Solana turned 6 years old
+- Solana accidentally created a typo calling @Pedromiranda 'ped0' in a TikTok
