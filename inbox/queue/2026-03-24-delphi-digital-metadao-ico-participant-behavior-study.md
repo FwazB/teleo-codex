@@ -29,10 +29,10 @@ Note: Source URL is behind Delphi Digital paywall. Key finding surfaced through 
 **What surprised me:** The 30-40% passive allocation rate is high for an ecosystem that brands itself around "ownership coins." If ownership alignment is the core thesis, a 30-40% non-aligned participant base is a significant gap between design intent and behavioral reality.
 **What I expected but didn't find:** Breakdown by specific ICO or project type. Does the passive rate vary by project quality? Are passives over-represented in Pine AVOID/CAUTIOUS-rated ICOs or uniformly distributed?
 **KB connections:**
-- Directly challenges [[Community ownership accelerates growth through aligned evangelism not passive holding]] — if 30-40% are passive holders, the "aligned evangelism" mechanism is operating at 60-70% capacity at best
+- Directly challenges Community ownership accelerates growth through aligned evangelism not passive holding — if 30-40% are passive holders, the "aligned evangelism" mechanism is operating at 60-70% capacity at best
 - Explains the post-TGE deterioration pattern observed in Trove, Ranger, and Hurupay — but now as a structural baseline, not project-specific failure
 - Connects to the AVICI 4.7% holder loss during 65% drawdown (Session 1) — consistent with passives having already exited before the drawdown
-- Provides a new scope qualifier for [[Ownership alignment turns network effects from extractive to generative]] — the alignment effect operates only on the non-passive cohort
+- Provides a new scope qualifier for Ownership alignment turns network effects from extractive to generative — the alignment effect operates only on the non-passive cohort
 **Extraction hints:**
 - Primary claim: "MetaDAO ICO participant composition includes 30-40% passive allocators/flippers, creating structural post-TGE selling pressure independent of futarchy selection quality"
 - Secondary claim: "Post-ICO token price is a noisy signal of MetaDAO's selection quality because participant composition effects systematically depress price regardless of project fundamentals"
@@ -41,6 +41,6 @@ Note: Source URL is behind Delphi Digital paywall. Key finding surfaced through 
 **Context:** Delphi Digital is a major crypto research firm (institutional membership). This is original research on MetaDAO participant behavior, not a re-analysis of public data. Source has credibility but paywall prevents full methodology review.
 
 ## Curator Notes (structured handoff for extractor)
-PRIMARY CONNECTION: [[Community ownership accelerates growth through aligned evangelism not passive holding]]
+PRIMARY CONNECTION: Community ownership accelerates growth through aligned evangelism not passive holding
 WHY ARCHIVED: First behavioral data separating selection quality from post-TGE price performance in MetaDAO ICOs — creates a structural explanation for the otherwise puzzling pattern of futarchy selecting projects that still show post-TGE deterioration
 EXTRACTION HINT: Focus on the participant composition finding and its implications for what "community ownership" actually means in practice. The 30-40% passive rate is the number that matters. Secondary: how this creates a measurement problem for evaluating futarchy selection quality using post-ICO price data.

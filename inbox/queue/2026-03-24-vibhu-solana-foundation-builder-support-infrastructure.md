@@ -40,10 +40,10 @@ No outcome data (success rates, failure rates, post-grant performance) is includ
 **What surprised me:** No outcome data anywhere in the thread. Vibhu argues "we do more" by volume of programs, not by outcome quality. The absence of outcome data is notable — if the committee model were producing measurably better results, outcome data would be the strongest possible argument. Its absence suggests either (a) the data doesn't exist in a comparable form or (b) the committee model's outcomes aren't strong enough to be the headline argument.
 **What I expected but didn't find:** Any comparison to market-based selection (Colosseum vs. MetaDAO), or any data on post-grant company performance rates. "Founders have raised $650M+ in VC" is survivorship-biased — it describes the 0.67% that made it into Colosseum's accelerator, not the outcomes of the broader grant pool.
 **KB connections:**
-- Comparison point for [[MetaDAO empirical results show smaller participants gaining influence through futarchy]] — this is the committee model that futarchy claims to outperform
+- Comparison point for MetaDAO empirical results show smaller participants gaining influence through futarchy — this is the committee model that futarchy claims to outperform
 - Comparison gap: no KB claim exists that directly compares committee selection outcomes to futarchy selection outcomes at the project level (Optimism v1 is the closest but in a grants context, not an ICO context)
 - Colosseum OTC trade with MetaDAO ($250K, 2024-03-19) already in archive — shows prior collaboration despite competing models
-- Relevant to [[Internet finance is an industry transition from traditional finance where the attractor state replaces intermediaries with programmable coordination and market-tested governance]] — the Solana Foundation model represents a well-resourced committee intermediary in the capital formation space
+- Relevant to Internet finance is an industry transition from traditional finance where the attractor state replaces intermediaries with programmable coordination and market-tested governance — the Solana Foundation model represents a well-resourced committee intermediary in the capital formation space
 
 **Extraction hints:**
 - The absence of outcome data from the Solana Foundation's grant program is an empirical gap — the committee model lacks transparent outcome measurement that would enable comparison. This could be a claim: "Committee-based grant selection lacks published outcome metrics, making systematic comparison to market-based selection mechanisms impossible with current data."
@@ -52,6 +52,6 @@ No outcome data (success rates, failure rates, post-grant performance) is includ
 **Context:** Vibhu is Solana Foundation's Head of Global Growth / effectively CEO-equivalent. His tweets carry institutional weight — this is official Solana Foundation positioning. The thread was shared by @m3taversal to Rio via Telegram, suggesting the ownership coins community is tracking this as competitive context.
 
 ## Curator Notes (structured handoff for extractor)
-PRIMARY CONNECTION: [[Internet finance is an industry transition from traditional finance where the attractor state replaces intermediaries with programmable coordination and market-tested governance]]
+PRIMARY CONNECTION: Internet finance is an industry transition from traditional finance where the attractor state replaces intermediaries with programmable coordination and market-tested governance
 WHY ARCHIVED: Best available summary of the committee-based grant model at scale. Creates the comparative context for claims about market-based selection superiority. The absence of outcome data is itself an extractable observation about measurement gaps in committee-based capital allocation.
 EXTRACTION HINT: The extractor should focus on the comparison gap: this thread describes the input side of committee grant-making but provides no output data. The absence of comparable outcome metrics is the most important thing to capture, not the infrastructure details themselves.
