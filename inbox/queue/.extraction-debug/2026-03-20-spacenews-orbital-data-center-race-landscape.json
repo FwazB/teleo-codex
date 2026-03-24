@@ -1,0 +1,35 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "orbital-data-center-sector-formation-speed-unprecedented-six-players-four-months.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    },
+    {
+      "filename": "china-orbital-data-center-200k-constellation-frames-ai-compute-as-sovereignty-infrastructure.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 2,
+    "kept": 0,
+    "fixed": 5,
+    "rejected": 2,
+    "fixes_applied": [
+      "orbital-data-center-sector-formation-speed-unprecedented-six-players-four-months.md:set_created:2026-03-24",
+      "orbital-data-center-sector-formation-speed-unprecedented-six-players-four-months.md:stripped_wiki_link:the-space-economy-reached-613-billion-in-2024-and-is-converg",
+      "orbital-data-center-sector-formation-speed-unprecedented-six-players-four-months.md:stripped_wiki_link:launch-cost-reduction-is-the-keystone-variable-that-unlocks-",
+      "china-orbital-data-center-200k-constellation-frames-ai-compute-as-sovereignty-infrastructure.md:set_created:2026-03-24",
+      "china-orbital-data-center-200k-constellation-frames-ai-compute-as-sovereignty-infrastructure.md:stripped_wiki_link:China-is-the-only-credible-peer-competitor-in-space-with-com"
+    ],
+    "rejections": [
+      "orbital-data-center-sector-formation-speed-unprecedented-six-players-four-months.md:missing_attribution_extractor",
+      "china-orbital-data-center-200k-constellation-frames-ai-compute-as-sovereignty-infrastructure.md:missing_attribution_extractor"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-24"
+}
