@@ -7,12 +7,15 @@ author: "multiple"
 date: 2026-03-24
 domain: internet-finance
 format: social-media-collection
-status: unprocessed
+status: enrichment
 proposed_by: "@m3taversal"
 contribution_type: research-direction
 research_query: "P2P.me MetaDAO launch allocation"
 tweet_count: 1
 tags: [x-research, telegram-research]
+processed_by: rio
+processed_date: 2026-03-24
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 # X Research: P2P.me MetaDAO launch allocation
@@ -31,3 +34,10 @@ XP holders will receive priority allocation. Allocations are distributed pro rat
 
 Don’t forget to check your XP and link your Solana address for preferential allocation: https://t.co/IjmXutzP8T
 
+
+
+## Key Facts
+- P2P.me is launching on MetaDAO as the ICO infrastructure platform
+- XP holders receive priority allocation in the P2P.me launch
+- Allocations are distributed pro rata with bonus multipliers for P2P points holders
+- Users must link Solana addresses to receive preferential allocation
