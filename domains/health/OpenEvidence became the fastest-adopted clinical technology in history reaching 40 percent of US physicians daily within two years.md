@@ -46,6 +46,12 @@ ARISE report reframes OpenEvidence adoption as shadow-IT workaround behavior rat
 
 Sutter Health (3.3M patients, ~12,000 physicians) integrated OpenEvidence into Epic EHR workflows in February 2026, marking the first major health-system-wide EHR embedding. This shifts OpenEvidence from standalone app to in-workflow clinical tool, institutionalizing what ARISE identified as physicians bypassing institutional IT governance.
 
+### Additional Evidence (extend)
+*Source: [[2026-03-20-iatrox-openevidence-uk-dtac-nice-esf-governance-review]] | Added: 2026-03-24*
+
+iatroX reports OE has 'signalled plans for global expansion as a key 2026 and beyond initiative' with UK, Canada, Australia identified as 'English-first markets with lower regulatory barriers.' However, iatroX notes this perception may be inaccurate for UK: NHS requires DTAC + MHRA Class 1 for formal deployment. OE's characterization of UK as having 'lower regulatory barriers' relative to US may be a strategic misjudgment—UK NHS has MORE formal digital health procurement governance than US (no federal equivalent to DTAC).
+
+
 
 
 

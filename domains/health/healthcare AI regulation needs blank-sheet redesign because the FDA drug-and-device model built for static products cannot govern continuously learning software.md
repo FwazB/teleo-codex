@@ -19,6 +19,12 @@ The AI payment problem compounds the regulatory gap. No payer currently reimburs
 
 ---
 
+### Additional Evidence (extend)
+*Source: [[2026-03-20-iatrox-openevidence-uk-dtac-nice-esf-governance-review]] | Added: 2026-03-24*
+
+UK NHS governance provides a contrasting model: DTAC (Digital Technology Assessment Criteria) + MHRA Class 1 registration + NICE Evidence Standards Framework creates a multi-layer assessment specifically for digital health tools. NHS England launched a supplier registry in January 2026 with 19 registered ambient voice transcription suppliers, all DTAC-compliant. This demonstrates an alternative regulatory approach to AI clinical tools that is more comprehensive than FDA's device-focused model.
+
+
 Relevant Notes:
 - [[the FDA now separates wellness devices from medical devices based on claims not sensor technology enabling health insights without full medical device classification]] -- the FDA has already created flexibility for wellness devices; clinical AI needs a parallel regulatory innovation
 - [[value-based care transitions stall at the payment boundary because 60 percent of payments touch value metrics but only 14 percent bear full risk]] -- AI payment gaps may accelerate VBC adoption by making fee-for-service untenable for AI-enabled care

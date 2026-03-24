@@ -1,0 +1,24 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "openevidence-us-corpus-creates-uk-clinical-safety-risk-through-guideline-mismatch.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 1,
+    "kept": 0,
+    "fixed": 1,
+    "rejected": 1,
+    "fixes_applied": [
+      "openevidence-us-corpus-creates-uk-clinical-safety-risk-through-guideline-mismatch.md:set_created:2026-03-24"
+    ],
+    "rejections": [
+      "openevidence-us-corpus-creates-uk-clinical-safety-risk-through-guideline-mismatch.md:missing_attribution_extractor"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-24"
+}
