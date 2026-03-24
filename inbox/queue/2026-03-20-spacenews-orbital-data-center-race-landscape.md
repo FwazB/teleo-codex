@@ -7,11 +7,14 @@ date: 2026-03-20
 domain: space-development
 secondary_domains: [energy]
 format: thread
-status: unprocessed
+status: enrichment
 priority: high
 tags: [orbital-data-center, competitive-landscape, spacex, blue-origin, google, starcloud, china, sector-activation, demand-threshold, AI-compute, solar-power]
 flagged_for_theseus: ["Multiple national strategies converging on orbital AI compute — China's 200K-satellite ODC constellation framed around data sovereignty and AI independence creates geopolitical AI infrastructure race with implications for AI governance"]
 flagged_for_rio: ["Full ODC competitive landscape: 6 players in 4 months (Nov 2025-Mar 2026) — new space infrastructure sector forming faster than any prior category. Capital formation dynamics for Gate 1 vs Gate 2 stage companies?"]
+processed_by: astra
+processed_date: 2026-03-24
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -67,3 +70,17 @@ Article notes all players cite "environmental benefits" (reduced water/energy/la
 PRIMARY CONNECTION: [[the space economy reached 613 billion in 2024 and is converging on 1 trillion by 2032 making it a major global industry not a speculative frontier]]
 WHY ARCHIVED: Establishes the full ODC competitive landscape for the first time. Critical context for any claim about the orbital data center sector — no claim about ODC can be well-grounded without this competitive picture.
 EXTRACTION HINT: Extract the sector formation speed claim and the architectural convergence claim as experimental confidence. Flag the China sovereignty framing for cross-domain synthesis with Leo (geopolitical competition) and Theseus (AI governance/autonomy). Do NOT extract demand validation claims — customer contracts are not documented.
+
+
+## Key Facts
+- Starcloud operational satellite launched November 2025
+- Starcloud FCC filing for 88,000 satellites: February 3, 2026
+- SpaceX FCC filing for 1,000,000 satellites: January 30, 2026
+- Blue Origin Project Sunrise FCC filing for 51,600 satellites: March 19, 2026
+- Blue Origin TeraWave program: 5,400 satellites
+- China state consortium ODC constellation: 200,000 satellites planned
+- Sophia Space raised $10M: February 2026
+- All major ODC constellations use solar power and sun-optimized orbits
+- All major ODC constellations target AI compute workloads specifically
+- No documented customer contracts for orbital AI compute in SpaceNews article
+- Combined planned ODC capacity across all players: 1.5M+ satellites
