@@ -1,0 +1,24 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "llm-copilot-with-rag-architecture-improves-pharmacist-medication-error-detection-by-1-5x-for-serious-harm-cases.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 1,
+    "kept": 0,
+    "fixed": 1,
+    "rejected": 1,
+    "fixes_applied": [
+      "llm-copilot-with-rag-architecture-improves-pharmacist-medication-error-detection-by-1-5x-for-serious-harm-cases.md:set_created:2026-03-24"
+    ],
+    "rejections": [
+      "llm-copilot-with-rag-architecture-improves-pharmacist-medication-error-detection-by-1-5x-for-serious-harm-cases.md:missing_attribution_extractor"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-24"
+}
