@@ -53,6 +53,12 @@ Voyager's Space Solutions revenue declined 36% YoY to $47.6M as 'NASA services c
 
 NASA's Phase 2 CLD freeze demonstrates that the transition to service-buyer creates single-customer dependency risk. When NASA froze Phase 2 on January 28, 2026, all three commercial station programs faced simultaneous viability uncertainty because they lack diversified demand. The 'structural advantage' for commercial providers only holds if government demand is stable; when it's not, commercial programs are more fragile than government-built alternatives would be.
 
+### Additional Evidence (challenge)
+*Source: [[2026-01-28-nasa-cld-phase2-frozen-saa-revised-approach]] | Added: 2026-03-24*
+
+NASA's Phase 2 CLD requirement downgrade from 'permanently crewed' to 'crew-tended' (July 2025) shows the customer adjusting specifications to match supplier capability rather than suppliers meeting customer requirements. The January 2026 freeze demonstrates that commercial providers remain dependent on government anchor demand rather than operating as independent service providers with diversified customer bases.
+
+
 
 
 

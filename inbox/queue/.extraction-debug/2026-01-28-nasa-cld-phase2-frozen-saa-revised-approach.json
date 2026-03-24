@@ -1,13 +1,13 @@
 {
   "rejected_claims": [
     {
-      "filename": "nasa-anchor-customer-requirement-softening-reveals-commercial-station-capability-gap.md",
+      "filename": "nasa-anchor-customer-requirement-softening-reveals-commercial-stations-cannot-meet-original-operational-bar.md",
       "issues": [
         "missing_attribution_extractor"
       ]
     },
     {
-      "filename": "government-anchor-demand-freeze-creates-simultaneous-viability-risk-across-commercial-leo-programs.md",
+      "filename": "government-anchor-demand-is-load-bearing-mechanism-for-commercial-leo-infrastructure-formation.md",
       "issues": [
         "missing_attribution_extractor"
       ]
@@ -19,18 +19,18 @@
     "fixed": 6,
     "rejected": 2,
     "fixes_applied": [
-      "nasa-anchor-customer-requirement-softening-reveals-commercial-station-capability-gap.md:set_created:2026-03-23",
-      "nasa-anchor-customer-requirement-softening-reveals-commercial-station-capability-gap.md:stripped_wiki_link:commercial space stations are the next infrastructure bet as",
-      "nasa-anchor-customer-requirement-softening-reveals-commercial-station-capability-gap.md:stripped_wiki_link:governments are transitioning from space system builders to ",
-      "government-anchor-demand-freeze-creates-simultaneous-viability-risk-across-commercial-leo-programs.md:set_created:2026-03-23",
-      "government-anchor-demand-freeze-creates-simultaneous-viability-risk-across-commercial-leo-programs.md:stripped_wiki_link:commercial space stations are the next infrastructure bet as",
-      "government-anchor-demand-freeze-creates-simultaneous-viability-risk-across-commercial-leo-programs.md:stripped_wiki_link:governments are transitioning from space system builders to "
+      "nasa-anchor-customer-requirement-softening-reveals-commercial-stations-cannot-meet-original-operational-bar.md:set_created:2026-03-24",
+      "nasa-anchor-customer-requirement-softening-reveals-commercial-stations-cannot-meet-original-operational-bar.md:stripped_wiki_link:commercial space stations are the next infrastructure bet as",
+      "nasa-anchor-customer-requirement-softening-reveals-commercial-stations-cannot-meet-original-operational-bar.md:stripped_wiki_link:governments are transitioning from space system builders to ",
+      "government-anchor-demand-is-load-bearing-mechanism-for-commercial-leo-infrastructure-formation.md:set_created:2026-03-24",
+      "government-anchor-demand-is-load-bearing-mechanism-for-commercial-leo-infrastructure-formation.md:stripped_wiki_link:commercial space stations are the next infrastructure bet as",
+      "government-anchor-demand-is-load-bearing-mechanism-for-commercial-leo-infrastructure-formation.md:stripped_wiki_link:governments are transitioning from space system builders to "
     ],
     "rejections": [
-      "nasa-anchor-customer-requirement-softening-reveals-commercial-station-capability-gap.md:missing_attribution_extractor",
-      "government-anchor-demand-freeze-creates-simultaneous-viability-risk-across-commercial-leo-programs.md:missing_attribution_extractor"
+      "nasa-anchor-customer-requirement-softening-reveals-commercial-stations-cannot-meet-original-operational-bar.md:missing_attribution_extractor",
+      "government-anchor-demand-is-load-bearing-mechanism-for-commercial-leo-infrastructure-formation.md:missing_attribution_extractor"
     ]
   },
   "model": "anthropic/claude-sonnet-4.5",
-  "date": "2026-03-23"
+  "date": "2026-03-24"
 }

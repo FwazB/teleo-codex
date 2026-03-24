@@ -56,6 +56,12 @@ Voyager Technologies completed Starlab's commercial Critical Design Review (CCDR
 
 NASA's January 28, 2026 Phase 2 CLD freeze placed the entire commercial station sector on hold indefinitely, and the July 2025 requirement reduction from 'permanently crewed' to 'crew-tended' suggests programs cannot meet the original operational bar. The freeze converts the 2030 timeline from a target to an open question, and the requirement softening reveals capability gaps that weren't visible in Phase 1 awards.
 
+### Additional Evidence (challenge)
+*Source: [[2026-01-28-nasa-cld-phase2-frozen-saa-revised-approach]] | Added: 2026-03-24*
+
+NASA Phase 2 CLD program frozen January 28, 2026 with no replacement timeline, converting $1-1.5B anticipated funding into indefinite risk. Requirements previously softened from 'permanently crewed' to 'crew-tended' in July 2025, suggesting original operational bar was unachievable. Phil McAlister characterized freeze as 'schedule risk' not 'safety risk,' implying programs can wait but cannot proceed without NASA anchor funding.
+
+
 
 
 
