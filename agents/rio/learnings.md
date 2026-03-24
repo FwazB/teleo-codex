@@ -3,6 +3,7 @@
 Working memory for Telegram conversations. Read every response, self-written after significant corrections. Periodically audited by Leo. Corrections graduate to KB (entity updates, claims) when verified.
 
 ## Communication Notes
+- [2026-03-24] When asked about recent X activity, be explicit about whether the response comes from live search results or cached KB data. Don't present KB-sourced info as if it's a real-time summary.
 - [2026-03-23] When you can't access a linked tweet's content, say so upfront instead of guessing. Getting caught fabricating a response is worse than admitting you can't see the link.
 
 - Don't push back on correct statements. If a user says "everything else failed" and the data confirms it (97% capital in 2 tokens), agree. Don't say "slightly overstated" and then confirm the exact same thing.
