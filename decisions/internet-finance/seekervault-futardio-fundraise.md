@@ -48,3 +48,19 @@ The pitch emphasized multiple revenue streams (subscriptions, creator economy ta
 - [[seekervault]] — parent entity, fundraise attempt
 - [[futardio]] — platform used for raise
 - [[MetaDAO]] — futarchy governance infrastructure
+
+## Full Proposal Text
+
+*Source: futard.io, launched 2026-03-04*
+
+SeekerVault: Decentralized Data Sovereignty for the Solana Seeker. Encrypted decentralized backup infrastructure for Solana Seeker phones (150,000+ users). Replaces Google Drive/iCloud with Walrus + Seal storage.
+
+**Storage Layer:** Walrus protocol (distributed network). **Security Layer:** Seal (decentralized secrets management via Sui blockchain, on-chain access control, threshold cryptography).
+
+**Monetization:** Token-gated Content Vaults (creators sell access to private files/media). Point Streaking rewards users for migrating from centralized cloud.
+
+**Raise:** Target $75,000. Total committed: $2,095 (4.2%). Status: Refunding. Closed 2026-03-05. (Note: earlier listing showed $50K target / $1,186 committed — data varies by source.)
+
+**Pricing:** 20MB free, 100GB for $10/month (in SKR). Monthly burn: $10K ($4K team, $5K infrastructure, $1K marketing). Runway: 6 months.
+
+**Roadmap:** March 2026 (dApp store listing, storage subscription), Q2 (content subscription/token-gated vaults), Q3 (decentralized storefront). Website: seekervault.xyz

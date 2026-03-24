@@ -82,3 +82,26 @@ First futarchy-governed treasury management proposal with formalized risk scorin
 
 Topics:
 - [[domains/internet-finance/_map]]
+
+## Full Proposal Text
+
+*Source: futard.io, tabled 2024-10-10*
+
+Establish a reserve within the Dean's List treasury on Realms for financial stability and long-term growth. Funded by allocating 2.5% of all USDC payments received by the DAO.
+
+**Treasury Management:** Managed by Kai (@DeFi_Kai) with quarterly performance reviews. Reserved funds held in Mango Delegate Account via Realms. Diversification options: USDY (yield-bearing USD) and JLP (Jupiter Liquidity Pools).
+
+**Risk Scoring Framework:**
+Rs = (w1·Volatility) + (w2·Liquidity Risk) + (w3·Market Cap Risk) + (w4·Historical Drawdown Risk)
+- Volatility Weight: 0.4
+- Liquidity Risk: 0.2
+- Market Cap Risk: 0.3
+- Drawdown Risk: 0.1
+- Assets Rs ≤ 0.5 are risky; Rs ≥ 0.5 are safer
+- Portfolio: 80/20 split (80% safe, 20% risky)
+
+**Performance Fee:** 5% of quarterly profit with 3-month vesting.
+
+**TWAP Requirement:** Current MCAP 523K USDC → target 539K USDC (3% increase). $DEAN price: 0.005227 → 0.005383.
+
+**First Quarter Deliverables:** Define rainy day scenarios, produce initial treasury reports (growth, allocation, expected returns, Sharpe ratio, max drawdown, risk management summary).

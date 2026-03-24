@@ -61,3 +61,21 @@ First empirical data point on futarchy adoption friction for operational softwar
 - [[futarchy adoption faces friction from token price psychology proposal complexity and liquidity requirements]] — empirical confirmation
 - [[MetaDAO is the futarchy launchpad on Solana where projects raise capital through unruggable ICOs governed by conditional markets creating the first platform for ownership coins at scale]] — platform scope expansion test
 - [[futarchy-governed DAOs converge on traditional corporate governance scaffolding for treasury operations because market mechanisms alone cannot provide operational security and legal compliance]] — included traditional operational structures
+
+## Full Proposal Text
+
+*Source: futard.io, launched 2026-02-22*
+
+Salmon Wallet: Community-owned wallet built for real decentralization. Open-source, no tracking, no backdoors, keys always in your hands. Building in public since 2022, listed on Solana wallet adapter.
+
+**Why MetaDAO:** Traditional token launches are broken (hidden OTC, insider allocations, teams walk away). MetaDAO's futarchy aligns with Salmon's values: funds locked in on-chain treasury, governance by market-driven prediction markets, IP (code, domains, accounts) assigned to DAO LLC (token holder owned), team unlocks performance-gated.
+
+**The Deal:** High-float fair launch (no seed/whale discounts), treasury controlled by governance from day one, founder incentives tied to token performance, full on-chain transparency.
+
+**Raise:** Target $350,000. Prior funding: $122.5K. Status: Refunding. Closed 2026-02-23.
+
+**Monthly Burn:** $25K ($18.3K team, $4.2K infrastructure, $2K growth, $500 governance/legal). Runway: 12 months.
+
+**Roadmap:** Q2 Android, Q3 iOS TestFlight, Q4 Wallet-as-a-Service, Q1 2027 cross-platform optimization.
+
+**Philosophy:** "If you can't verify it, you don't own it." Website: salmonwallet.io

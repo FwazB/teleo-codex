@@ -53,3 +53,29 @@ This proposal represents FutureDAO's expansion from pure infrastructure provider
 ## Timeline
 
 - **2024-06-14** — [[futardio-fund-rug-bounty-program]] passed: Approved $5K USDC funding for RugBounty.xyz platform development to incentivize community recovery from rug pulls
+
+## Full Proposal Text
+
+*Source: futard.io, tabled 2024-06-14*
+
+Fund FutureDAO's Rug Bounty Program (RugBounty.xyz) — a novel product to protect and empower communities affected by rug pulls.
+
+**Budget:** $5,000 USDC from FutureDAO treasury.
+- Platform Development: $3,000
+- Website: $1,000
+- QA: $1,000
+- API & Hosting: $1,000+
+- $FUTURE bounties: TBD
+
+**Mechanism:** Incentivizes individuals to onboard rugged project communities to FutureDAO's Token Migration tool.
+
+**Process:**
+1. Bounty creation with project details and rewards
+2. Community onboarding via Telegram, Discord, Twitter Spaces
+3. Multi-sig setup for trust
+4. Success threshold: 60% of presale target raised in SOL
+5. Bounty claim awarded to facilitators
+
+**Financial Projections:** If 8 project migrations in first year: 3 projects <$1M at 2% fee ($60K), 4 projects <$5M at 1.5% fee ($120K), 1 project <$20M at 1% fee ($50K) = $270K total.
+
+**Positioning:** FutureDAO as "S.E.R.T." (Solana Emergency Response Team).

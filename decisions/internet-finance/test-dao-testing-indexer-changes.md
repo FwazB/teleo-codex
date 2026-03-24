@@ -35,3 +35,9 @@ This appears to be a technical test proposal for platform infrastructure rather 
 ## Relationship to KB
 - [[test-dao]] - parent organization
 - [[futardio]] - platform hosting the decision market
+
+## Full Proposal Text
+
+*Source: futard.io, tabled 2025-07-02*
+
+Test proposal for indexer changes on the MetaDAO platform. No substantive governance content — purely technical infrastructure testing.

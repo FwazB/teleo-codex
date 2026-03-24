@@ -55,3 +55,19 @@ The case contrasts with both obvious successes (substantial oversubscription) an
 - hurupay-raised-2m-of-3m-target-on-futardio-before-refunding-suggesting-futarchy-governed-launches-face-liquidity-or-conviction-gaps — primary claim
 - [[MetaDAO is the futarchy launchpad on Solana where projects raise capital through unruggable ICOs governed by conditional markets creating the first platform for ownership coins at scale]] — platform context
 - [[futarchy adoption faces friction from token price psychology proposal complexity and liquidity requirements]] — mechanism friction
+
+## Full Proposal Text
+
+*Source: futard.io, launched 2026-02-03*
+
+Hurupay: Global FX and payroll platform focused on the last mile of on-chain FX. Loved by 20K+ remote workers, freelancers & businesses.
+
+**Traction (12 months):** $36M+ transaction volume, $500K+ revenue, 30,000+ users, 15 high-volume business customers. 4x transaction volume growth (32% month-over-month), scaled from $1.8M to $7.2M monthly volume.
+
+**Team:** Philip Mburu (CEO), Allan Okoth (CTO), James Mugambi (COO), Maxwel Ochieng (Founding Engineer), Collins Wanga (Compliance Lead).
+
+**Raise:** Target $3,000,000. Total committed: $2,003,593 (66.8%). Status: Refunding. Closed 2026-02-07.
+
+**Token Allocation:** ICO 39.02%, liquidity 11.31%, team 42.66% (3-year lockup), previous investors 7% (2-year vest).
+
+**Use of Funds:** Scale distribution/sales, expand sales/customer success, compliance/licensing (MTL, EU VASP), liquidity/FX depth, product expansion (cards, on-chain FX). Monthly spend: $250K. Revenue: ~0.5-2% fees on deposits/FX. Website: hurupay.com

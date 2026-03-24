@@ -44,3 +44,19 @@ The rapid closure (1 day) and refunding status suggests either lack of market in
 - [[futardio]] — fundraising platform
 - [[metadao]] — planned governance mechanism
 - Attempted implementation of [[futarchy-based fundraising creates regulatory separation because there are no beneficial owners and investment decisions emerge from market forces not centralized control]]
+
+## Full Proposal Text
+
+*Source: futard.io, launched 2026-03-03*
+
+Manna Finance: Lock SOL to mint solUSD at 0% interest rate. Liquity V1-style CDP protocol on Solana.
+
+**Mechanism:** Users deposit SOL, mint solUSD (pegged to $1), pay one-time borrowing fee (~0.5% base), no ongoing interest. Peg maintained via: (1) redemptions — solUSD always redeemable for $1 worth of SOL, (2) liquidations via Stability Pool where stakers earn SOL at discount. Governed via MetaDAO futarchy.
+
+**Raise:** Target $120,000. Total committed: $205 (0.17%). Status: Refunding. Closed 2026-03-04. Most severe fundraise failure on Futardio.
+
+**Competitive Advantage:** Only zero-interest CDP on Solana. Competitors: USX, USDv, jupUSD, USDGO.
+
+**Budget:** Monthly burn $10K ($7K team, $1K infrastructure, $1.5K marketing, $500 legal). Runway: 12 months. Audit: $15-25K.
+
+**Roadmap:** Month 1 (audit prep), Months 2-3 (audit & fixes), Month 4 (mainnet with $1M TVL cap), Months 5-6 (growth, token launch prep), Months 7-12 (DAO transition, V2 planning). Website: manna.finance

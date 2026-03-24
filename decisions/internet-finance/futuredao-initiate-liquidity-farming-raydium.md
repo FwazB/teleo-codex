@@ -40,3 +40,23 @@ Also extends MetaDAO's role beyond launch platform to ongoing operational govern
 - [[futardio]] - parent entity, governance platform
 - [[raydium]] - DeFi infrastructure provider
 - [[futarchy-governed DAOs converge on traditional corporate governance scaffolding for treasury operations because market mechanisms alone cannot provide operational security and legal compliance]] - confirms this pattern
+
+## Full Proposal Text
+
+*Source: futard.io, tabled 2024-11-08*
+
+Kick off liquidity farming for $FUTURE via Raydium farm. Allocate 1% of total token supply as rewards for liquidity providers.
+
+**Objective:** Enhance $FUTURE token liquidity, improve trading experiences, drive community engagement.
+
+**Implementation:**
+- Allocation: 1% of total $FUTURE supply as farm rewards
+- Pool: FUTURE-USDC CLMM pair on Raydium
+- Fee tier selection: 0.01%-1% based on token volatility
+- Duration: 7-90 days
+- Transaction fees: ~0.1 SOL for pool/farm creation
+
+**Expected Outcomes:**
+- Enhanced liquidity with reduced slippage
+- Community engagement through LP incentives
+- Increased token visibility on Raydium

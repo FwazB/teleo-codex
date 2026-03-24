@@ -49,3 +49,17 @@ The refunding outcome is notable because Git3 had a live MVP, clear technical ar
 - [[futardio]] — fundraising platform
 - [[MetaDAO]] — futarchy infrastructure provider
 - Demonstrates futarchy-governed fundraise failure despite live MVP and technical merit
+
+## Full Proposal Text
+
+*Source: futard.io, launched 2026-03-05*
+
+Git3: Bringing Git on-chain for true ownership and x402 monetization, backed by Irys Chain.
+
+**Core Features:** Git repositories stored on-chain as NFTs on Irys blockchain. Code ownership, censorship resistance, monetization through x402 protocol. GitHub Actions integration for seamless workflow. Agent interoperability via MCP.
+
+**Raise:** Target $100,000. Total committed: $28,266 (28.3%). Status: Refunding. Closed 2026-03-06.
+
+**Revenue Model:** Creator fees on NFT sales, protocol fees on x402 transactions, agent royalties. Monthly burn: ~$8,000. MVP live at git3.io.
+
+**Roadmap:** Phase 1 (core infrastructure & GitHub integration), Phase 2 (NFT marketplace & x402 integration), Phase 3 (ecosystem expansion & $GIT3 token).
