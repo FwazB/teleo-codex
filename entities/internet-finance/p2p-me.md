@@ -60,3 +60,4 @@ Treasury controlled by token holders through futarchy-based governance. Team can
 - **2026-03-26** — [[p2p-me-metadao-ico-march-2026]] Active: ICO scheduled, targeting $6M at $15.5M FDV
 - **2026-03-26** — [[p2p-me-metadao-ico-march-2026]] Status pending: ICO vote scheduled
 - **2026-03-26** — [[p2p-me-ico-launch]] Active: ICO launch on MetaDAO with $6M minimum fundraising target
+- **2026-03-24** — MetaDAO launch allocation structure announced: XP holders receive priority allocation with pro-rata distribution and bonus multipliers for P2P points holders
