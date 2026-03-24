@@ -36,6 +36,12 @@ OBBBA adds a second mechanism for US life expectancy decline: policy-driven cove
 
 ---
 
+### Additional Evidence (extend)
+*Source: [[2026-03-10-abrams-bramajo-pnas-birth-cohort-mortality-us-life-expectancy]] | Added: 2026-03-24*
+
+PNAS 2026 cohort analysis shows the deaths-of-despair framing is incomplete: post-1970 US birth cohorts show mortality deterioration not just in external causes (overdoses, suicide) but also in cardiovascular disease and cancer simultaneously. The problem is multi-causal across all three major cause categories, not primarily driven by external causes.
+
+
 Relevant Notes:
 - [[the epidemiological transition marks the shift from material scarcity to social disadvantage as the primary driver of health outcomes in developed nations]] -- the US life expectancy reversal is the most dramatic empirical confirmation of this claim
 - healthcare costs threaten to crowd out investment in humanitys future if the system is not restructured -- 75 percent of US healthcare dollars go to preventable diseases while government subsidizes the behaviors causing them
