@@ -7,9 +7,12 @@ date: 2026-03-24
 domain: internet-finance
 secondary_domains: []
 format: analysis
-status: unprocessed
+status: enrichment
 priority: medium
 tags: [metadao, futarchy, governance, meta-governance, delegation, bdf3m, mechanism-design]
+processed_by: rio
+processed_date: 2026-03-24
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -53,3 +56,12 @@ This is "markets authorizing delegates" — delegates didn't recommend to market
 PRIMARY CONNECTION: Optimal governance requires mixing mechanisms because different decisions have different manipulation risk profiles
 WHY ARCHIVED: The existing BDF3M archive missed the mechanism design insight. This archive captures the analytical framing derived from cross-session synthesis: futarchy can govern its own temporary suspension, which is a meta-governance capability distinct from the mechanism mixing claim.
 EXTRACTION HINT: The claim is about the pattern (markets authorizing delegates), not the specific BDF3M facts (those are in the existing archive). Focus on what it means that the mechanism was used to select "temporary suspension of the mechanism" as the welfare-maximizing policy — and that the suspension was time-bounded, not renewed, and was followed by the mechanism successfully addressing its own operational bottleneck.
+
+
+## Key Facts
+- MetaDAO Proposal 14 appointed Nallok and Proph3t as BDF3M with authority over retroactive compensation, business operations, and contributor compensation
+- BDF3M compensation was 1015 META + 100,000 USDC
+- BDF3M term ran March 26 - June 30, 2024 (3 months)
+- Futarchy-as-a-Service launched May 2024, one month before BDF3M expiry
+- No second BDF3M-style proposal has occurred in MetaDAO through March 2026
+- No academic treatment of 'markets authorizing delegates' exists in indexed literature as of March 2026
