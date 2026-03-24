@@ -1,0 +1,32 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "committee-based-grant-selection-lacks-published-outcome-metrics-making-systematic-comparison-to-market-based-selection-impossible.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    },
+    {
+      "filename": "capital-allocation-mechanism-evaluation-defaults-to-input-metrics-over-output-metrics-because-input-metrics-are-easier-to-measure-and-harder-to-challenge.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 2,
+    "kept": 0,
+    "fixed": 2,
+    "rejected": 2,
+    "fixes_applied": [
+      "committee-based-grant-selection-lacks-published-outcome-metrics-making-systematic-comparison-to-market-based-selection-impossible.md:set_created:2026-03-24",
+      "capital-allocation-mechanism-evaluation-defaults-to-input-metrics-over-output-metrics-because-input-metrics-are-easier-to-measure-and-harder-to-challenge.md:set_created:2026-03-24"
+    ],
+    "rejections": [
+      "committee-based-grant-selection-lacks-published-outcome-metrics-making-systematic-comparison-to-market-based-selection-impossible.md:missing_attribution_extractor",
+      "capital-allocation-mechanism-evaluation-defaults-to-input-metrics-over-output-metrics-because-input-metrics-are-easier-to-measure-and-harder-to-challenge.md:missing_attribution_extractor"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-24"
+}

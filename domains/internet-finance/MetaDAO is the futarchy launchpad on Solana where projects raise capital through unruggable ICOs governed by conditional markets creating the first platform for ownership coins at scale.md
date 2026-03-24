@@ -202,6 +202,12 @@ MetaDAO governance proposal with 84% likelihood to pass and $408k traded demonst
 
 P2P.me launch demonstrates MetaDAO ICO platform being used by projects with existing product-market fit (23k+ users, $4M monthly volume peak) rather than just early-stage concepts. The launch reveals tension between 'working product needs token' skepticism and 'community ownership infrastructure' framing, suggesting MetaDAO is attracting projects across maturity spectrum.
 
+### Additional Evidence (extend)
+*Source: [[2026-03-24-vibhu-solana-foundation-builder-support-infrastructure]] | Added: 2026-03-24*
+
+Solana Foundation's committee-based model (per Vibhu, 2026-03-24) deploys 'tens of millions collectively' per year through hackathons, grants, and accelerators but provides no published outcome metrics. This creates a direct comparison gap: MetaDAO's market-based selection operates at smaller scale but with transparent outcome tracking (15x oversubscription, conditional market prices), while the dominant committee model lacks comparable measurement infrastructure despite being orders of magnitude larger.
+
+
 
 
 
