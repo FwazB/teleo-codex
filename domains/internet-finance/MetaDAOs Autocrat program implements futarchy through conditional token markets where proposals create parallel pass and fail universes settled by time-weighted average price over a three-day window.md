@@ -97,6 +97,12 @@ Addy DAO proposal 16 explicitly instructs 'Do NOT TRADE' during testing phase, r
 
 ---
 
+### Additional Evidence (extend)
+*Source: [[2026-03-23-x-research-metadao-governance-proposal]] | Added: 2026-03-24*
+
+@LauncherEco working on adding 'MetaDAO-style multi-outcome futarchy to Moloch.sol as an autonomous governance mechanism' indicates the Autocrat architecture is being adapted to Ethereum governance frameworks, expanding beyond Solana.
+
+
 Relevant Notes:
 - [[futarchy enables trustless joint ownership by forcing dissenters to be bought out through pass markets]] -- the economic mechanism for minority protection
 - [[futarchy is manipulation-resistant because attack attempts create profitable opportunities for defenders]] -- why TWAP settlement makes manipulation expensive
