@@ -7,9 +7,13 @@ date: 2026-03-24
 domain: internet-finance
 secondary_domains: []
 format: tweet
-status: unprocessed
+status: enrichment
 priority: medium
 tags: [solana, grants, builder-support, committee-selection, capital-formation, comparison]
+processed_by: rio
+processed_date: 2026-03-24
+enrichments_applied: ["MetaDAO is the futarchy launchpad on Solana where projects raise capital through unruggable ICOs governed by conditional markets creating the first platform for ownership coins at scale.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -55,3 +59,14 @@ No outcome data (success rates, failure rates, post-grant performance) is includ
 PRIMARY CONNECTION: Internet finance is an industry transition from traditional finance where the attractor state replaces intermediaries with programmable coordination and market-tested governance
 WHY ARCHIVED: Best available summary of the committee-based grant model at scale. Creates the comparative context for claims about market-based selection superiority. The absence of outcome data is itself an extractable observation about measurement gaps in committee-based capital allocation.
 EXTRACTION HINT: The extractor should focus on the comparison gap: this thread describes the input side of committee grant-making but provides no output data. The absence of comparable outcome metrics is the most important thing to capture, not the infrastructure details themselves.
+
+
+## Key Facts
+- Solana Foundation ran 3+ hackathons since Jan 1, 2026: Privacy, Consumer/NFTs/Gaming, Agents, Mobile
+- Solana Foundation instagrants go up to $10K; evergreen grants average $40K; YC founder top-ups are $50K
+- Kalshi x Solana created $2M fund for prediction markets
+- Solana Foundation amplified 300+ different ecosystem companies since Jan 1, 2026
+- Solana Foundation operates dedicated handles: @capitalmarkets, @solanapayments, @x402
+- @Luminaries is a 50+ content creator collective for ecosystem stories
+- Solana Foundation supports 10 regular podcasts featuring ecosystem teams
+- Solana led all crypto networks in X/LinkedIn total impressions and engagement in 2025
