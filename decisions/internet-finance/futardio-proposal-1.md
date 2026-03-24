@@ -39,3 +39,11 @@ The 4-day voting window differs from the 3-day TWAP settlement window documented
 - [[futardio]] - first governance decision on platform
 - [[MetaDAOs Autocrat program implements futarchy through conditional token markets where proposals create parallel pass and fail universes settled by time-weighted average price over a three-day window]] - operational confirmation of mechanism
 - [[MetaDAOs futarchy implementation shows limited trading volume in uncontested decisions]] - failed proposal with no volume data supports this pattern
+
+## Full Proposal Text
+
+*Source: futard.io, tabled 2024-05-27*
+
+Minimal proposal — first test of Futardio platform using Autocrat v0.3. No substantive proposal content. Proposal #1 on the FutureDAO, testing the futarchy governance infrastructure.
+
+Raw data: Proposal account iPzWdGBZiHMT5YhR2m4WtTNbFW3KgExH2dRAsgWydPf, DAO account CNMZgxYsQpygk8CLN9Su1igwXX2kHtcawaNAGuBPv3G9, 4-day voting window (2024-05-27 to 2024-05-31). Failed.

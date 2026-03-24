@@ -38,3 +38,13 @@ This entity does not meet the significance threshold for detailed tracking. It a
 
 ## Relationship to KB
 - [[futardio]] - launch platform
+
+## Full Proposal Text
+
+*Source: futard.io, launched 2026-03-03*
+
+"Testing For The Boss" — test fundraise on Futardio platform. "The boss man says he needs this, so who am I to deny what genius should have or not have? Said the lord."
+
+**Raise:** Target $55,000. Status: Refunding (same day as launch). Claimed affiliation with spree.co. Does not meet significance threshold — platform test or trivial launch.
+
+Token: 5VV (5VVU7cm5krwecBNE3WJautt6Arm2DfTuAH2iVBM9meta).

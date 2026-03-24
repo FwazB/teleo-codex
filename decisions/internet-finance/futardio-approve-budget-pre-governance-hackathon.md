@@ -44,3 +44,24 @@ The proposal explicitly deferred monetization strategy, listing potential models
 ## Relationship to KB
 - [[futardio]] - product development funding
 - [[metadao]] - mentioned as complementary governance infrastructure
+
+## Full Proposal Text
+
+*Source: futard.io, tabled 2024-08-30*
+
+Approve $25,000 budget for developing Future's Pre-Governance Mandates tool and entry into Solana Radar Hackathon (September 1 - October 8, 2024).
+
+**Problem:** Low engagement and problematic outcomes from traditional DAO decision-making. Governance is so much more than voting.
+
+**Solution:** Tool combining decision-making engines with customizable surveys to gather community input, analyze issues, and refine proposals before formal governance votes. Complements (not competes with) MetaDAO, Realms, Squads, Align.
+
+**Budget Breakdown ($25,000):**
+- Decision-Making Engine & API Upgrades: $5,000
+- Mandates Wizard Upgrades: $3,000
+- dApp Build (Frontend): $7,000
+- dApp Build (Backend): $5,000
+- Documentation & Graphics: $5,000
+
+**Key Features:** Multi-criteria decision engine, customizable surveys, Web3 integration (wallet connect, Blinks), AI-powered analysis, mandates dashboard.
+
+**Monetization (deferred):** $FUTURE staking for unlimited access, one-time payments (70% to stakers, 30% to treasury), subscription model, consultancy.

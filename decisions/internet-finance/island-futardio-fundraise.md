@@ -49,3 +49,19 @@ The failure provides a data point on what Futardio's permissionless launch model
 - [[futardio]] — fundraise platform
 - [[island]] — parent entity
 - [[MetaDAO]] — governance infrastructure provider
+
+## Full Proposal Text
+
+*Source: futard.io, launched 2026-03-04*
+
+Island.ag: Discover the best DeFi yields. Earn Island Points. Travel in luxury for pennies.
+
+**Concept:** DeFi loyalty program + hotel booking platform for crypto travelers. Hotels have unsold inventory; crypto users are high-spending, globally mobile demographic. Secret sauce: direct hotel partnerships + gamified raffles for luxury stays.
+
+**Raise:** Target $50,000. Total committed: $250 (0.5%). Status: Refunding. Closed 2026-03-05.
+
+**Use of Funds:** ~80% marketing/distribution, ~10% infrastructure, ~10% operations. App developed via vibe coding with minimal costs.
+
+**Go-to-Market:** Shitposting on CT, travel-focused creators, UGC marketing, conferences. Participation raffle: anyone investing even $1 gets entered for $1,500 in tokens or all-paid luxury Alps holiday.
+
+**Founder:** xpmaxxer (hospitality industry background). Website: island.ag

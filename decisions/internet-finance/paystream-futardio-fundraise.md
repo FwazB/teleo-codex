@@ -46,3 +46,15 @@ This launch demonstrates continued strong demand for futarchy-governed fundraise
 - [[futardio]] — launch platform
 - [[metadao]] — governance infrastructure provider
 - [[MetaDAO is the futarchy launchpad on Solana where projects raise capital through unruggable ICOs governed by conditional markets creating the first platform for ownership coins at scale]] — mechanism context
+
+## Full Proposal Text
+
+*Source: futard.io, launched 2025-10-23*
+
+Paystream: Liquidity Optimizer for Solana. Modular protocol unifying peer-to-peer lending, leveraged liquidity provisioning, and yield routing.
+
+**Core Value:** Matches lenders and borrowers at fair mid-market rates. Automates routing and leverage-enabled LP strategies across Raydium CLMM, Meteora DLMM, DAMM v2 pools. Eliminates wide APY spreads in pool-based models (Kamino, Juplend). Capital-efficient engine where every dollar is always moving/earning.
+
+**Raise:** Target $550,000. Total committed: $6,149,247. Final raise: $750,000 (11.2x oversubscribed). Closed 2025-10-27.
+
+**Token:** PAYS (PAYZP1W3UmdEsNLJwmH61TNqACYJTvhXy8SCN4Tmeta). Website: paystream.finance

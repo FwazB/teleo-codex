@@ -44,3 +44,17 @@ Demonstrates market skepticism toward gaming studio fundraises even with live pr
 - [[insert-coin-labs]] — parent entity
 - [[MetaDAO]] — underlying futarchy infrastructure
 - Contrasts with [[futardio-cult-raised-11-4-million-in-one-day-through-futarchy-governed-meme-coin-launch]] showing market selectivity
+
+## Full Proposal Text
+
+*Source: futard.io, launched 2026-03-05*
+
+Insert Coin Labs: Web3 PVP gaming studio on Solana. Own a piece. Share the revenue.
+
+**Live Product:** Domin8 on mainnet — 232 games played, 55.1 SOL volume, +2.7 SOL net gain. Smart contracts audited by Excalead (Honorable Mention at Solana Breakpoint 2025).
+
+**Raise:** Target $50,000. Total committed: $2,508 (5%). Status: Refunding. Closed 2026-03-06.
+
+**Use of Funds:** 80% team ($40K — devs, game designer, concept artist), 20% liquidity ($10K — $INSERT LP). Monthly burn: $4K. Runway: ~10 months.
+
+**Roadmap:** Domin8 (live), 1v1 game (ready), casino hub (Q2 2026), Rabbit Royal (Q2 2026), Open API (Q3 2026), hackathon (Q4 2026). Website: iclabs.fun

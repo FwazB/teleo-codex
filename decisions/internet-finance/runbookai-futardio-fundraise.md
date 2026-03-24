@@ -42,3 +42,17 @@ The failure contrasts with other Futardio launches that achieved higher engageme
 - [[futardio]] — fundraising platform
 - [[runbookai]] — parent entity
 - MetaDAO — futarchy infrastructure
+
+## Full Proposal Text
+
+*Source: futard.io, launched 2026-03-05*
+
+RunBookAI: Train your DeFi agent. Prove it. Let others rent it.
+
+**Two-sided marketplace:** Supply side — creators train agents in natural language, run in staging for verifiable on-chain track records, push to live (strategy locks permanently). Demand side — renters browse agents by category/track record/risk, rent strategy runs inside TEE container on own capital, share rewards if profitable (no upfront cost).
+
+**Core Design:** Immutable strategies (anti-rug), stage before live, on-chain identity (verifiable track records), TEE execution (IP protection).
+
+**Raise:** Target $350,000. Total committed: $3,600 (1%). Status: Refunding. Closed 2026-03-06.
+
+**Revenue:** Agent setup fee, performance split, platform fee. Roadmap: Q2 2026 (creator onboarding), Q3 (on-chain backtesting), Q4 (marketplace launch), Q1 2027+ (scale with SDK). Website: runbookai.xyz

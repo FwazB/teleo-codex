@@ -51,3 +51,15 @@ The project's thesis challenges the commodity theory of money, arguing money ori
 - [[futardio]] — launch platform
 - [[MetaDAO is the futarchy launchpad on Solana where projects raise capital through unruggable ICOs governed by conditional markets creating the first platform for ownership coins at scale]] — platform mechanism
 - [[internet capital markets compress fundraising from months to days because permissionless raises eliminate gatekeepers while futarchy replaces due diligence bottlenecks with real-time market pricing]] — demonstrates compression thesis
+
+## Full Proposal Text
+
+*Source: futard.io, launched 2025-10-14*
+
+Avici DAO: Distributed internet banking infrastructure — spend cards, internet-native trust scores, unsecured loans, and mortgages.
+
+**Thesis:** Money originated from credit systems, not barter. Avici builds reputation-based undercollateralized lending for crypto.
+
+**Raise:** Target $2,000,000. Total committed: $34,230,976. Final raise: $3,500,000 (17.1x oversubscribed). Closed 2025-10-18.
+
+**Token:** AVICI (BANKJmvhT8tiJRsBSS1n2HryMBPvT5Ze4HU95DUAmeta). Website: avici.money

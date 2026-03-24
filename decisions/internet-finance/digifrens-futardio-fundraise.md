@@ -44,3 +44,15 @@ The project had substantial technical development already complete (TestFlight b
 - MetaDAO — underlying futarchy infrastructure
 - Contrasts with [[futardio-cult-raised-11-4-million-in-one-day-through-futarchy-governed-meme-coin-launch]] which succeeded at scale
 - Example of consumer application fundraising challenges in futarchy context
+
+## Full Proposal Text
+
+*Source: futard.io, launched 2026-03-03*
+
+DigiFrens: AI Companion iOS app pairing 3D/2D animated avatars with AI that builds a living model of user identity and emotional patterns.
+
+**Features:** 4 avatar characters, 6 AI providers (Apple Intelligence, OpenAI, Claude, on-device LLMs), 9-parallel retrieval memory system, HEXACO trait modeling, premium voice synthesis via ElevenLabs, full privacy on-device option.
+
+**Raise:** Target $200,000. Total committed: $6,600 (3.3%). Status: Refunding. Closed 2026-03-04.
+
+**Roadmap:** Gaussian Splatting avatars, App Store launch, macOS companion, on-device voice. Monthly burn: ~$10K. Website: digifrens.app

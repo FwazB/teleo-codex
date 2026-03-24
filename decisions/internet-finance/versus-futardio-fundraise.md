@@ -42,3 +42,17 @@ This represents one of the most dramatic failures in the Futardio launch ecosyst
 - [[futardio]] — launch platform
 - [[futarchy-governed-meme-coins-attract-speculative-capital-at-scale]] — counter-example to successful meme launches
 - [[futardio-cult-raised-11-4-million-in-one-day-through-futarchy-governed-meme-coin-launch]] — contrast with successful raise
+
+## Full Proposal Text
+
+*Source: futard.io, launched 2026-03-03*
+
+VERSUS: Provably fair AI-animated coinflip duels on Solana.
+
+**Concept:** Players bet with meme coins in 1v1 duels. AI generates real-time 3D duel animations unique per match. Example: $100 Pudgy Penguins vs $100 Avici — winner takes ~$199. Provably fair via smart contracts.
+
+**Token Mechanics:** 0.5%-1% of each bet (futarchy-voted) burns $VS token.
+
+**Raise:** Target $500,000. Total committed: $5,283 (1.06%). Status: Refunding. Closed 2026-03-04.
+
+**Use of Funds:** 75% branding/marketing/Twitter Gold, 25% development. Wholly owned by $VS token holders, all decisions via futarchy. Website: versus.gg

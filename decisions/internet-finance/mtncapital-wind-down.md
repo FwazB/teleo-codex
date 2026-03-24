@@ -51,3 +51,26 @@ This demonstrates the mechanism described in [[decision markets make majority th
 - [[decision markets make majority theft unprofitable through conditional token arbitrage]] — NAV arbitrage is empirical confirmation
 - [[futarchy-governed liquidation is the enforcement mechanism that makes unruggable ICOs credible because investors can force full treasury return when teams materially misrepresent]] — first live test
 - [[futarchy is manipulation-resistant because attack attempts create profitable opportunities for defenders]] — manipulation concerns test this claim
+
+## Full Proposal Text
+
+*Source: on-chain governance records, ~September 2025*
+
+First futarchy-governed liquidation on MetaDAO. Community voted to wind down mtnCapital operations and return treasury capital to token holders.
+
+**Redemption Rate:** ~$0.604 per $MTN token.
+
+**NAV Arbitrage Evidence:**
+- Theia Research purchased 297K $MTN at ~$0.485 (below redemption value)
+- Voted for wind-down via futarchy
+- Redeemed at ~$0.604
+- Profit: ~$35K on the arbitrage
+
+**Small-scale confirmation:** @arihantbansal traded $100 in pass market, redeemed for $101.
+
+**Manipulation concerns:** @_Dean_Machine flagged potential exploitation (Nov 2025), noting "someone has been taking advantage, going as far back as the mtnCapital raise, trading, and redemption."
+
+**Three-part liquidation sequence on MetaDAO:**
+1. mtnCapital (orderly wind-down, ~Sep 2025)
+2. Hurupay (failed minimum, Feb 2026)
+3. Ranger Finance (contested liquidation, Mar 2026)
