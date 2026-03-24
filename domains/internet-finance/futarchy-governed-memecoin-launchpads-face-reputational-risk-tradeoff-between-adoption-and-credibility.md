@@ -35,6 +35,12 @@ Phonon Studio AI raised $88,888 target but ended in 'Refunding' status within on
 
 ---
 
+### Additional Evidence (confirm)
+*Source: [[2026-03-24-telegram-m3taversal-futairdbot-what-is-the-consensus-on-p2p-me-in-rec]] | Added: 2026-03-24*
+
+P2P.me's ICO demonstrates the reputational risk pattern in practice. Despite MetaDAO's futarchy governance framework, the project's fundamentals (23k users, burning $175K/month against $82K gross profit) and marketing approach (allocation multiplier FOMO rather than fundamental analysis) show how projects with weak economics can use futarchy platforms as fundraising mechanisms. The team's acknowledgment of criticism as 'completely valid' while still proceeding with the ICO illustrates the tension between permissionless access and platform credibility.
+
+
 Relevant Notes:
 - futarchy-governed-permissionless-launches-require-brand-separation-to-manage-reputational-liability-because-failed-projects-on-a-curated-platform-damage-the-platforms-credibility
 - MetaDAO

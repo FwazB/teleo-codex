@@ -182,6 +182,12 @@ Drift Protocol, the most legitimate DeFi protocol on Solana by revenue ($19.8M a
 
 Multiple X posts reference Robin Hanson's direct involvement with MetaDAO, with @Alderwerelt noting 'MetaDAO proposed funding futarchy research at George Mason Uni with Robin Hanson' and @position_xbt reporting 'MetaDAO just dropped a new tradable proposal to fund six months of futarchy research at George Mason University. Led by economist Robin Hanson.' This confirms Hanson's ongoing engagement with MetaDAO's implementation beyond just theoretical origins.
 
+### Additional Evidence (challenge)
+*Source: [[2026-03-24-telegram-m3taversal-futairdbot-what-is-the-consensus-on-p2p-me-in-rec]] | Added: 2026-03-24*
+
+P2P.me's MetaDAO ICO demonstrates fundamental tension between futarchy governance and project viability. With 23k users, ~$500K annualized revenue, ~$82K gross profit, and $175K/month burn rate, P2P.me 'needs the ICO capital to survive, not just to grow.' The platform's ICO hype cycle is driven by 'allocation FOMO, not fundamental analysis,' with engagement centered on allocation multipliers rather than business fundamentals. This suggests MetaDAO's ICO mechanism may attract projects using futarchy governance as a fundraising vehicle of last resort rather than as a credible governance commitment.
+
+
 
 
 

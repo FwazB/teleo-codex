@@ -7,12 +7,16 @@ url: ""
 date: 2026-03-24
 domain: internet-finance
 format: conversation
-status: unprocessed
+status: enrichment
 priority: high
 intake_tier: directed
 rationale: "what is the consensus on P2p.me in recent X posts and articles? last 48 hrs, I've seen a lot of content on X and want a summary. Also which recent posts ahve gotten the most engagement?"
 proposed_by: "@m3taversal"
 tags: [telegram, ownership-community]
+processed_by: rio
+processed_date: 2026-03-24
+enrichments_applied: ["MetaDAO is the futarchy launchpad on Solana where projects raise capital through unruggable ICOs governed by conditional markets creating the first platform for ownership coins at scale.md", "futarchy-governed-memecoin-launchpads-face-reputational-risk-tradeoff-between-adoption-and-credibility.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Conversation
@@ -38,3 +42,16 @@ RESEARCH: P2P.me ICO MetaDAO engagement
 **Rationale from contributor:** what is the consensus on P2p.me in recent X posts and articles? last 48 hrs, I've seen a lot of content on X and want a summary. Also which recent posts ahve gotten the most engagement?
 **Intake tier:** directed — fast-tracked, contributor provided reasoning
 **Triage:** Conversation may contain [CLAIM], [ENTITY], or [EVIDENCE] for extraction.
+
+
+## Key Facts
+- P2P.me has approximately 23,000 users as of March 2026
+- P2P.me generates approximately $500K in annualized revenue
+- P2P.me has approximately $82K in gross profit
+- P2P.me burns approximately $175K per month
+- P2P.me's user base is 78% India, 15% Brazil
+- P2P.me is conducting an ICO through MetaDAO's platform
+- P2P.me's ICO marketing focuses on allocation multipliers (1x, 3x, etc.)
+- @p2pmebrasil is active in wallet setup content for Brazilian users
+- @Shillprofessor_ and @TheiaResearch published critiques of P2P.me fundamentals
+- P2P.me team acknowledged critiques as 'completely valid' while defending the project
