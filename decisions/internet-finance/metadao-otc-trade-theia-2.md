@@ -36,7 +36,7 @@ last_updated: 2026-03-24
 **Outcome:** Passed (2025-01-30). Three weeks after $700K attempt failed.
 
 **Connections:**
-- Theia pricing evolution: $700K at -12.7% discount (failed, [[metadao-otc-trade-theia-1]]) → $500K at +14% premium (this, passed) → $630K at +38% premium ([[metadao-otc-trade-theia-3]], passed). Market rewards premium-paying investors.
+- Theia pricing evolution: $700K at -12.7% discount (failed, metadao-otc-trade-theia-1) → $500K at +14% premium (this, passed) → $630K at +38% premium (metadao-otc-trade-theia-3, passed). Market rewards premium-paying investors.
 - This proposal adds "Active Governance" as a new value-add dimension — Theia commits to actively trading MetaDAO markets to deepen liquidity. The first OTC that explicitly promises governance participation as consideration.
 - References from Kamino cofounder and Metaplex Lead of Strategy — institutional social proof for MetaDAO
 - Proph3t's candid use-of-funds statement ("twitter videos") is unusual transparency that the market approved anyway
@@ -106,7 +106,7 @@ We are deeply impressed with the team, mission and community at MetaDAO. We woul
 
 ## Relationship to KB
 - [[metadao]] — parent entity
-- [[metadao-otc-trade-theia-1]] — first attempt (failed, $700K at -12.7% discount)
-- [[metadao-otc-trade-theia-3]] — third attempt (passed, $630K at +38% premium)
+- metadao-otc-trade-theia-1 — first attempt (failed, $700K at -12.7% discount)
+- metadao-otc-trade-theia-3 — third attempt (passed, $630K at +38% premium)
 - [[theia-research]] — institutional participant
 - [[publishing investment analysis openly before raising capital inverts hedge fund secrecy because transparency attracts domain-expert LPs who can independently verify the thesis]] — Theia's open research model

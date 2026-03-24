@@ -37,7 +37,7 @@ last_updated: 2026-03-24
 **Connections:**
 - This is the most aggressive treasury action in MetaDAO's history — burning 99.3% of treasury tokens. The market approved it, demonstrating futarchy can make radical structural decisions
 - The FDV perception problem ("high FDV discourages investors and participants") is exactly the friction documented in [[futarchy adoption faces friction from token price psychology proposal complexity and liquidity requirements]]
-- The explicit note about mintable token migration is prescient — the treasury later exhausted via Theia OTC ([[metadao-otc-trade-theia-3]]) and required token migration, validating [[futarchy-daos-require-mintable-governance-tokens-because-fixed-supply-treasuries-exhaust-without-issuance-authority-forcing-disruptive-token-architecture-migrations]]
+- The explicit note about mintable token migration is prescient — the treasury later exhausted via Theia OTC (metadao-otc-trade-theia-3) and required token migration, validating [[futarchy-daos-require-mintable-governance-tokens-because-fixed-supply-treasuries-exhaust-without-issuance-authority-forcing-disruptive-token-architecture-migrations]]
 - Community-authored proposals (not team) passing shows the futarchy mechanism isn't team-captured — external participants can propose radical changes and the market evaluates them on merit
 
 ---

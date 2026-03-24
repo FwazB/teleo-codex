@@ -120,6 +120,6 @@ Pre-money valuations at different prices:
 ## Relationship to KB
 - [[metadao]] — parent entity
 - [[metadao-otc-trade-ben-hawkins]] — concurrent proposal, also failed
-- [[metadao-otc-trade-ben-hawkins-2]] — concurrent proposal, also failed
+- metadao-otc-trade-ben-hawkins-2 — concurrent proposal, also failed
 - [[pantera-capital]] — proposer entity
 - [[decision markets make majority theft unprofitable through conditional token arbitrage]] — market rejected institutional capital at unfavorable terms
