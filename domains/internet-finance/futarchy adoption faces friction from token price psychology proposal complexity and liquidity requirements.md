@@ -82,6 +82,12 @@ If Drift Protocol adopts MetaDAO ownership coin structure despite already being 
 
 @wyatt_165 notes 'I've noticed a lot of confusion on CT around #Futarchy and #MetaDAO' and emphasizes the need to 'read the original articles and diving into Robin Hanson's ideas' to understand the mechanism, suggesting significant comprehension barriers exist even among crypto-native audiences.
 
+### Additional Evidence (confirm)
+*Source: [[2026-03-24-tg-shared-unknown-metadao-appoint-nallok-proph3t]] | Added: 2026-03-24*
+
+MetaDAO's decision to temporarily centralize authority through the BDF3M role demonstrates that futarchy's proposal overhead became an existential bottleneck. The proposers framed the costly and time-consuming proposal process as directly threatening MetaDAO's survival, requiring a governance pause to maintain execution velocity.
+
+
 
 
 Relevant Notes:

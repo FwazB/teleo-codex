@@ -45,6 +45,12 @@ MetaDAO's rejection of ISC treasury diversification shows futarchy markets apply
 
 ---
 
+### Additional Evidence (confirm)
+*Source: [[2026-03-24-tg-shared-unknown-metadao-appoint-nallok-proph3t]] | Added: 2026-03-24*
+
+MetaDAO appointed Proph3t and Nallok as 'Benevolent Dictators For 3 Months' (BDF3M) with authority over retroactive compensation, business operations, contributor compensation, and security improvements. The proposal explicitly stated this was to address 'slow execution speed caused by a costly and time-consuming proposal process' and estimated failure would decrease success probability by over 20%. The three-month term was designed as a bridge until futarchy could function autonomously.
+
+
 Relevant Notes:
 - [[optimal governance requires mixing mechanisms because different decisions have different manipulation risk profiles]] — extends to operations: markets for strategy, procedures for execution
 - [[MetaDAOs futarchy implementation shows limited trading volume in uncontested decisions]] — Solomon DP-00001 confirms: procedural proposals get thin markets
