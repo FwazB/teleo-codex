@@ -6,7 +6,7 @@ domain: internet-finance
 status: failed
 parent_entity: "[[insert-coin-labs]]"
 platform: futardio
-proposal_url: "https://www.futard.io/launch/62Yxd8gLQ2YYmY2TifhChJG4tVdf4b1oAHcMfwTL2WUu"
+proposal_url: "https://v1.metadao.fi/insert-coin-labs/trade/62Yxd8gLQ2YYmY2TifhChJG4tVdf4b1oAHcMfwTL2WUu"
 proposal_date: 2026-03-05
 resolution_date: 2026-03-06
 category: fundraise

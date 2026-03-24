@@ -7,7 +7,7 @@ status: passed
 parent_entity: "[[metadao]]"
 platform: futardio
 proposer: pR13Aev6U2DQ3sQTWSZrFzevNqYnvq5TM9c1qTKLfm8
-proposal_url: "https://www.futard.io/proposal/5qEyKCVyJZMFZSb3yxh6rQjqDYxASiLW7vFuuUTCYnb1"
+proposal_url: "https://v1.metadao.fi/MetaDAO/trade/5qEyKCVyJZMFZSb3yxh6rQjqDYxASiLW7vFuuUTCYnb1"
 proposal_date: 2024-03-19
 resolution_date: 2024-03-24
 category: fundraise

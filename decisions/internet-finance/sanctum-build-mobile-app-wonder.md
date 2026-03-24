@@ -7,7 +7,7 @@ status: failed
 parent_entity: "[[sanctum]]"
 platform: "futardio"
 proposer: "Sanctum team"
-proposal_url: "https://www.futard.io/proposal/2frDGSg1frwBeh3bc6R7XKR2wckyMTt6pGXLGLPgoota"
+proposal_url: "https://v1.metadao.fi/sanctum/trade/2frDGSg1frwBeh3bc6R7XKR2wckyMTt6pGXLGLPgoota"
 proposal_date: 2025-03-28
 resolution_date: 2025-03-31
 category: "strategy"

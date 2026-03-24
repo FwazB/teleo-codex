@@ -7,7 +7,7 @@ status: passed
 parent_entity: "[[drift]]"
 platform: "futardio"
 proposer: "Nallok, Divide"
-proposal_url: "https://www.futard.io/proposal/FXkyJpCVADXS6YZcz1Kppax8Kgih23t6yvze7ehELJpp"
+proposal_url: "https://v1.metadao.fi/drift/trade/FXkyJpCVADXS6YZcz1Kppax8Kgih23t6yvze7ehELJpp"
 proposal_date: 2024-11-25
 resolution_date: 2024-11-28
 category: "strategy"

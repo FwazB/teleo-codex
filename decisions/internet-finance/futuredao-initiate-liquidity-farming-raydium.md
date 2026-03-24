@@ -7,7 +7,7 @@ status: passed
 parent_entity: "[[futardio]]"
 platform: "futardio"
 proposer: "proPaC9tVZEsmgDtNhx15e7nSpoojtPD3H9h4GqSqB2"
-proposal_url: "https://www.futard.io/proposal/HiNWH2uKxjrmqZjn9mr8vWu5ytp2Nsz6qLsHWa5XQ1Vm"
+proposal_url: "https://v1.metadao.fi/futuredao/trade/HiNWH2uKxjrmqZjn9mr8vWu5ytp2Nsz6qLsHWa5XQ1Vm"
 proposal_date: 2024-11-08
 resolution_date: 2024-11-11
 category: "treasury"

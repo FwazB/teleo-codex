@@ -7,7 +7,7 @@ status: passed
 parent_entity: "[[coal]]"
 platform: "futardio"
 proposer: "proPaC9tVZEsmgDtNhx15e7nSpoojtPD3H9h4GqSqB2"
-proposal_url: "https://www.futard.io/proposal/6LcxhHS3JvDtbS1GoQS18EgH5Pzf7AnqQpR7D4HxmWpy"
+proposal_url: "https://v1.metadao.fi/coal/trade/6LcxhHS3JvDtbS1GoQS18EgH5Pzf7AnqQpR7D4HxmWpy"
 proposal_date: 2024-11-13
 resolution_date: 2024-11-17
 category: "mechanism"
@@ -39,3 +39,20 @@ The original emission schedule included automatic halvings at 5% circulating sup
 - [[coal]] - parent entity, first major governance decision
 - [[futardio]] - platform hosting the decision market
 - [[dynamic performance-based token minting replaces fixed emission schedules by tying new token creation to measurable outcomes creating algorithmic meritocracy in token distribution]] - related mechanism concept
+
+## Full Proposal Text
+
+*Source: futard.io, tabled 2024-11-13*
+
+Under the current schedule, the target emission rate halves with each 5% increase in the circulating supply. Following six halvings, the current emission target is 15.625 per minute (22,500 per day), resulting in an approximate annual inflation rate of 110%.
+
+According to this schedule, the next halving will occur at a circulating supply of 7,350,000, lowering the emission target to 7.8125 per minute (11,250 per day) and reducing the annual inflation rate to about 56%.
+
+This schedule was initially established after launch as a temporary framework and was never intended to be a long-term solution.
+
+Moving forward, we'll conduct bi-monthly decision markets to guide adjustments to the emission rate.
+
+**Details:**
+If this proposal passes, the emission rate will be fixed at a target of 7.8125 per minute. If it fails, the rate will remain at the current target of 15.625 per minute.
+
+A follow-up decision market will be held in early January, approximately two months from now, to determine the next rate adjustment.

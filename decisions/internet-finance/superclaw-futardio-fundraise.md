@@ -6,7 +6,7 @@ domain: internet-finance
 status: passed
 parent_entity: "[[superclaw]]"
 platform: "futardio"
-proposal_url: "https://www.futard.io/launch/5BV8dmpaYz7Rj54EFisJiw2EjfgupqAELbjy5mV5sCrE"
+proposal_url: "https://v1.metadao.fi/superclaw/trade/5BV8dmpaYz7Rj54EFisJiw2EjfgupqAELbjy5mV5sCrE"
 proposal_date: 2026-03-04
 resolution_date: 2026-03-05
 category: "fundraise"

@@ -7,7 +7,7 @@ status: failed
 parent_entity: "coal"
 platform: "futardio"
 proposer: "AH7F2EPHXWhfF5yc7xnv1zPbwz3YqD6CtAqbCyE9dy7r"
-proposal_url: "https://www.futard.io/proposal/DhY2YrMde6BxiqCrqUieoKt5TYzRwf2KYE3J2RQyQc7U"
+proposal_url: "https://v1.metadao.fi/coal/trade/DhY2YrMde6BxiqCrqUieoKt5TYzRwf2KYE3J2RQyQc7U"
 proposal_date: 2024-12-05
 resolution_date: 2024-12-08
 category: "treasury"
@@ -37,3 +37,23 @@ The rejection creates a sustainability question for COAL: how does a zero-premin
 ## Relationship to KB
 - Related to [[futarchy-daos-require-mintable-governance-tokens-because-fixed-supply-treasuries-exhaust-without-issuance-authority-forcing-disruptive-token-architecture-migrations]] — COAL attempted to add issuance authority post-launch
 - Related to [[MetaDAOs futarchy implementation shows limited trading volume in uncontested decisions]] — this was a contested decision that still failed
+
+## Full Proposal Text
+
+*Source: futard.io, tabled 2024-12-05*
+
+Since its fair launch in August 2024, $COAL has been a community-driven project with no pre-mine or team allocation. While this approach has ensured a fair start, it limits our ability to scale the project and reward community contributions.
+
+To ensure the long-term sustainability of the project, we propose establishing a **Development Fund through a 4.2% emissions allocation**.
+
+This fund will:
+- Support on-going protocol development and innovation
+- Reward community-driven initiatives and contributions
+- Enable marketing and growth initiatives to expand the $COAL ecosystem
+
+**Details:**
+The emissions allocation will be 4.2% of the current mining emission rate: 11,250 * 0.042 = 472.5 (development allocation per day).
+
+To avoid reducing mining rewards, this allocation will result in a 4.2% increase in total supply growth. Future emission rate adjustments will integrate this allocation into the base rate.
+
+The development allocation will be claimed weekly and transferred to a DAO-managed multisig wallet. All expenditures tracked and shared publicly.

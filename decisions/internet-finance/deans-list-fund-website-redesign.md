@@ -7,7 +7,7 @@ status: passed
 parent_entity: "[[deans-list]]"
 platform: "futardio"
 proposer: "Dean's List Nigeria Network State Multi-Sig"
-proposal_url: "https://www.futard.io/proposal/5V5MFN69yB2w82QWcWXyW84L3x881w5TanLpLnKAKyK4"
+proposal_url: "https://v1.metadao.fi/deans-list/trade/5V5MFN69yB2w82QWcWXyW84L3x881w5TanLpLnKAKyK4"
 proposal_date: 2024-12-30
 resolution_date: 2025-01-03
 category: "treasury"
@@ -54,3 +54,36 @@ Demonstrates futarchy-governed treasury allocation for operational infrastructur
 - [[deans-list]] - treasury decision
 - [[futardio]] - governance platform
 - [[futarchy-markets-can-price-cultural-spending-proposals-by-treating-community-cohesion-and-brand-equity-as-token-price-inputs]] - example of non-financial proposal valuation
+
+## Full Proposal Text
+
+*Source: futard.io, tabled 2024-12-30*
+
+### Summary
+Proposal to redesign the DeansListDAO website with a total budget of $3,500 ($2,800 USDC + $700 DEAN), aimed at improving user engagement, clarifying the DAO's mission, and creating a more intuitive platform.
+
+The current redesign is already live at https://deanslist.services/.
+
+### Rationale
+The old website failed to effectively communicate the core purpose of DeansListDAO, provide a clear onboarding path, showcase services, or integrate regional network states (Nigeria and Brazil).
+
+### Budget Breakdown
+- Total: $3,500
+- 80% ($2,800) paid upon proposal execution via Realms transfer
+- 20% ($700) paid monthly over a year via Realms grant instruction
+- Allocation: Dean's List Nigeria Network State Multi-Sig (100%)
+
+### Benefits
+- 50% increase in website engagement
+- 30% reduction in onboarding friction
+- Improved clarity of DAO's mission and services
+- Better conversion of visitors to active community members
+
+### Valuation Growth Impact
+- Current Treasury: ~$115,000
+- Current annual revenue from contracts: $150,000
+- Projected growth from improved visibility: +30-50% contracts
+- Current valuation: $450,000 → Projected: $468,000-$543,375
+
+### TWAP Calculation
+Current MCAP + 3% = $475,000 + $14,250 = $489,250

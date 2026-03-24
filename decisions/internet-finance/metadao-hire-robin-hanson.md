@@ -10,7 +10,7 @@ last_updated: 2026-03-11
 parent_entity: "[[metadao]]"
 platform: "futardio"
 proposer: "Proph3t"
-proposal_url: "https://www.futard.io/proposal/AnCu4QFDmoGpebfAM8Aa7kViouAk1JW6LJCJJer6ELBF"
+proposal_url: "https://v1.metadao.fi/MetaDAO/trade/AnCu4QFDmoGpebfAM8Aa7kViouAk1JW6LJCJJer6ELBF"
 proposal_date: 2025-02-10
 resolution_date: 2025-02-13
 category: hiring

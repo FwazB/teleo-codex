@@ -7,7 +7,7 @@ status: failed
 parent_entity: "[[sanctum]]"
 platform: "futardio"
 proposer: "proPaC9tVZEsmgDtNhx15e7nSpoojtPD3H9h4GqSqB2"
-proposal_url: "https://www.futard.io/proposal/CFZzTU9YBc2ESa9jXeiYsq1sbN2vg346gUunA5NC3iCj"
+proposal_url: "https://v1.metadao.fi/sanctum/trade/CFZzTU9YBc2ESa9jXeiYsq1sbN2vg346gUunA5NC3iCj"
 proposal_date: 2025-10-22
 resolution_date: 2025-10-25
 category: "treasury"

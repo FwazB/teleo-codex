@@ -7,7 +7,7 @@ status: failed
 parent_entity: "[[digifrens]]"
 platform: "futardio"
 proposer: "DigiFrens team"
-proposal_url: "https://www.futard.io/launch/HTyjkYarxpf115vPqGXYpPpS9jFMXzLLjGNnVjEGWuBg"
+proposal_url: "https://v1.metadao.fi/digifrens/trade/HTyjkYarxpf115vPqGXYpPpS9jFMXzLLjGNnVjEGWuBg"
 proposal_date: 2026-03-03
 resolution_date: 2026-03-04
 category: "fundraise"

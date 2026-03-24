@@ -6,7 +6,7 @@ domain: internet-finance
 status: passed
 parent_entity: "[[paystream]]"
 platform: "futardio"
-proposal_url: "https://www.futard.io/launch/13YpYe4k5GPaD2vZvvY7v7if31S1Wu8yWShkQs8MzLNh"
+proposal_url: "https://v1.metadao.fi/paystream/trade/13YpYe4k5GPaD2vZvvY7v7if31S1Wu8yWShkQs8MzLNh"
 proposal_date: 2025-10-23
 resolution_date: 2025-10-27
 category: "fundraise"

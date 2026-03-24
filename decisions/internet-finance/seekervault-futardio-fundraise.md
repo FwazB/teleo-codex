@@ -7,7 +7,7 @@ status: failed
 parent_entity: "[[seekervault]]"
 platform: "futardio"
 proposer: "gbflarcos, Beardkoda"
-proposal_url: "https://www.futard.io/launch/7AMzZD3JZ15FCX2eoC17KgJD5Ywum9J5i7E9BAbgc2vi"
+proposal_url: "https://v1.metadao.fi/seekervault/trade/7AMzZD3JZ15FCX2eoC17KgJD5Ywum9J5i7E9BAbgc2vi"
 proposal_date: 2026-03-08
 resolution_date: 2026-03-09
 category: "fundraise"

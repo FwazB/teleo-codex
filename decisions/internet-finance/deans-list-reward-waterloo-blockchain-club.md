@@ -7,7 +7,7 @@ status: passed
 parent_entity: "[[deans-list]]"
 platform: "futardio"
 proposer: "HfFi634cyurmVVDr9frwu4MjGLJzz9XbAJz981HdVaNz"
-proposal_url: "https://www.futard.io/proposal/7KkoRGyvzhvzKjxuPHjyxg77a52MeP6axyx7aywpGbdc"
+proposal_url: "https://v1.metadao.fi/deans-list/trade/7KkoRGyvzhvzKjxuPHjyxg77a52MeP6axyx7aywpGbdc"
 proposal_date: 2024-06-08
 resolution_date: 2024-06-11
 category: "grants"
@@ -41,3 +41,35 @@ This represents an early experiment in using futarchy for partnership and grant 
 - [[deans-list]] - parent organization making the grant decision
 - [[futardio]] - platform enabling the conditional market governance
 - [[MetaDAOs Autocrat program implements futarchy through conditional token markets where proposals create parallel pass and fail universes settled by time-weighted average price over a three-day window]] - mechanism used for this decision
+
+## Full Proposal Text
+
+*Source: futard.io, tabled 2024-06-08*
+
+### Introduction
+This proposal aims to allocate 1 million $DEAN tokens to the University of Waterloo Blockchain Club. The goal is to foster deeper collaboration, attract and incentivize top talent to contribute to our ecosystem and strengthen the overall partnership.
+
+### Goal
+1. Foster Deeper Collaboration: Strengthening the relationship between The Dean's List DAO and the University of Waterloo Blockchain Club.
+2. Attract & Incentivize Top Talent: Encouraging top-tier students to contribute to our ecosystem.
+
+### Benefits
+1. Strengthened Partnership & Potential Collaboration Opportunities
+2. Access to a Skilled Talent Pool: 200 students skilled in blockchain technology and web3 development
+3. Encourage Participation in the DL DAO Governance
+
+### Token Allocation and Value
+- Token Allocation: 1 million $DEAN tokens
+- Equivalent Value: 1 million $DEAN = 1300 $USDC
+- Fully Diluted Valuation: $115,655
+
+### Proposal Conditions
+For this proposal to pass, the partnership should result in a 5% increase in the TWAP of The Dean's List DAO's FDV. Trading period: 5 days.
+
+- Required Increase (5%): $5,783
+- Number of Students: 200
+- Average Increase per Student: $28.915
+- Benefit per Dollar: $4.45
+
+### Conclusion
+Strategic investment in the future growth and sustainability of The Dean's List DAO through partnership with the University of Waterloo Blockchain Club.

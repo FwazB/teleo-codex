@@ -7,7 +7,7 @@ status: passed
 parent_entity: "[[coal]]"
 platform: "futardio"
 proposer: "HAymbnVo1w5sC7hz8E6sdmzSuDpqUwKXWzBeshEAb7WC"
-proposal_url: "https://www.futard.io/proposal/6c1dnggYNpEZvz4fedJ19LAo8Pz2mTTvT6LxySYhpLbA"
+proposal_url: "https://v1.metadao.fi/coal/trade/6c1dnggYNpEZvz4fedJ19LAo8Pz2mTTvT6LxySYhpLbA"
 proposal_date: 2025-10-15
 resolution_date: 2025-10-18
 category: "treasury"
@@ -83,3 +83,38 @@ This proposal represents a comprehensive transition from experimental memecoin t
 - MetaDAO — source of airdrop recipients
 - [[futarchy-governed-meme-coins-attract-speculative-capital-at-scale]] — exemplifies governance model
 - [[futarchy-daos-require-mintable-governance-tokens-because-fixed-supply-treasuries-exhaust-without-issuance-authority-forcing-disruptive-token-architecture-migrations]] — demonstrates supply expansion mechanism
+
+## Full Proposal Text
+
+*Source: futard.io, tabled 2025-10-15*
+
+This proposal does 3 things:
+1/ Onboard META holders: One-time airdrop of 420 $coal to every $META holder (snapshot October 12, 2025).
+2/ Expand Supply for Growth: One-time mint to enable the airdrop, seed a dev fund, and provide initial liquidity.
+3/ Establish a Development Fund: Transparent treasury for ongoing development, community initiatives, and integrations.
+
+**Airdrop:**
+- Eligibility: All $META holders at snapshot (2,314 wallets) holding at least $100 worth of $META
+- Amount: 420 $coal per eligible wallet
+- Total: 971,880 $coal
+
+**Supply Update:**
+- Total supply: 21,000,000 → 25,000,000 $coal (one-time increase of 4,000,000)
+- 971,880 → Airdrop; 3,028,120 → Development Fund
+- Mining emissions: Unchanged
+
+**Development Fund:**
+- Manager: DAO treasury
+- Disbursements: up to 30,000 $coal per month to Grant (lead dev)
+- Large grants: Any single use >69,000 $coal requires separate decision market
+- Transparency: Public ledger, monthly forum report, verified addresses
+
+**Liquidity Kickstart:**
+An OTC buyer is lined up to purchase a portion of the Dev Fund; proceeds will seed the futarchy AMM and bootstrap $coal liquidity.
+
+**Moving into v0.6 DAO governance:**
+- TWAP delay: 1 day
+- Minimum liquidity: 1500 USDC, 2000 coal
+- Pass threshold: 100 bps
+- Coal staked: 10,000
+- Proposal length: 3 days
