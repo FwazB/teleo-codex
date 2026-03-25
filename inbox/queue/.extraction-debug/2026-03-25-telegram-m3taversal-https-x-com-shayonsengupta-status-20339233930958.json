@@ -1,0 +1,34 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "p2p-onramps-use-zktls-identity-proofs-and-graduated-trust-limits-to-solve-emerging-market-fiat-crypto-conversion-fraud.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    },
+    {
+      "filename": "stablecoin-onramp-distribution-requires-regional-gm-model-with-token-vesting-against-volume-milestones-because-local-compliance-and-liquidity-cannot-be-centrally-managed.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 2,
+    "kept": 0,
+    "fixed": 4,
+    "rejected": 2,
+    "fixes_applied": [
+      "p2p-onramps-use-zktls-identity-proofs-and-graduated-trust-limits-to-solve-emerging-market-fiat-crypto-conversion-fraud.md:set_created:2026-03-25",
+      "p2p-onramps-use-zktls-identity-proofs-and-graduated-trust-limits-to-solve-emerging-market-fiat-crypto-conversion-fraud.md:stripped_wiki_link:social-login-and-embedded-fiat-on-ramps-target-the-two-struc",
+      "stablecoin-onramp-distribution-requires-regional-gm-model-with-token-vesting-against-volume-milestones-because-local-compliance-and-liquidity-cannot-be-centrally-managed.md:set_created:2026-03-25",
+      "stablecoin-onramp-distribution-requires-regional-gm-model-with-token-vesting-against-volume-milestones-because-local-compliance-and-liquidity-cannot-be-centrally-managed.md:stripped_wiki_link:dynamic-performance-based-token-minting-replaces-fixed-emiss"
+    ],
+    "rejections": [
+      "p2p-onramps-use-zktls-identity-proofs-and-graduated-trust-limits-to-solve-emerging-market-fiat-crypto-conversion-fraud.md:missing_attribution_extractor",
+      "stablecoin-onramp-distribution-requires-regional-gm-model-with-token-vesting-against-volume-milestones-because-local-compliance-and-liquidity-cannot-be-centrally-managed.md:missing_attribution_extractor"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-25"
+}

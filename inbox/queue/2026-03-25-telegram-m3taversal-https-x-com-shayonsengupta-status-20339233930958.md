@@ -7,12 +7,16 @@ url: "https://x.com/shayonsengupta/status/2033923393095881205?s=20"
 date: 2026-03-25
 domain: internet-finance
 format: conversation
-status: unprocessed
+status: enrichment
 priority: high
 intake_tier: directed
 rationale: "you should already have Sdedic and Kuleen's posts."
 proposed_by: "@m3taversal"
 tags: [telegram, ownership-community]
+processed_by: rio
+processed_date: 2026-03-25
+enrichments_applied: ["MetaDAO is the futarchy launchpad on Solana where projects raise capital through unruggable ICOs governed by conditional markets creating the first platform for ownership coins at scale.md", "cryptos primary use case is capital formation not payments or store of value because permissionless token issuance solves the fundraising bottleneck that solo founders and small teams face.md", "futarchy-governed entities are structurally not securities because prediction market participation replaces the concentrated promoter effort that the Howey test requires.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Conversation
@@ -57,3 +61,13 @@ Artwork in header is Fernand Léger, The Builders
 **Rationale from contributor:** you should already have Sdedic and Kuleen's posts.
 **Intake tier:** directed — fast-tracked, contributor provided reasoning
 **Triage:** Conversation may contain [CLAIM], [ENTITY], or [EVIDENCE] for extraction.
+
+
+## Key Facts
+- Median fiat onramp conversion rate is under 10% globally
+- P2p.me has grown 30% month-over-month as of March 2025
+- P2p.me handles approximately $50M in annualized volume
+- Non-India markets represent over 50% of p2p.me transaction volume
+- P2p.me operates in India, Brazil, Indonesia, Argentina, Mexico, and Venezuela
+- MetaDAO ICO wave saw 15x oversubscription across 8 ICOs raising $25.6M against $390M committed
+- Stablecoins are described as 'the only net new primitive in Fintech in decades'

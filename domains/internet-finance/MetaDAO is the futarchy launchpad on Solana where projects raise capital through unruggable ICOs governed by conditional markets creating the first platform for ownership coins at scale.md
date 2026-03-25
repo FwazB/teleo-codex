@@ -217,6 +217,12 @@ MetaDAO has funded a six-month futarchy research engagement at George Mason Univ
 
 p2p.me is launching via MetaDAO's platform, with Shayon Sengupta (Multicoin partner) stating: 'Of all the ways to bring a token into this world today, the MetaDAO launch is among the most compelling paths I have seen. Tokenholder rights, fair auctions, and the opportunity to go direct, onchain, without the presence of centralized middlemen is very much in line with the ethos and principles with which the p2p.me team built the protocol.' This represents institutional validation of MetaDAO as a serious capital formation venue.
 
+### Additional Evidence (confirm)
+*Source: [[2026-03-25-telegram-m3taversal-https-x-com-shayonsengupta-status-20339233930958]] | Added: 2026-03-25*
+
+P2p.me launched via MetaDAO's futarchy ICO platform as part of the wave that saw 15x oversubscription across eight ICOs raising $25.6M against $390M committed. The project explicitly states that 'all IP, assets, and mint authority gradually transfers from the existing entity structure to the on-chain treasury with all ownership and governance directly transferred to tokenholders' and that 'there is no room for decentralization theatre, because decentralization is a strict requirement for this network to succeed.' This demonstrates MetaDAO's ICO structure being used for credible decentralization in a real-world fiat onramp business with regulatory exposure across multiple jurisdictions.
+
+
 
 
 

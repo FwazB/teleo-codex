@@ -125,6 +125,12 @@ The legislative path to resolving prediction market jurisdiction requires either
 
 The CFTC ANPRM creates a separate regulatory risk vector beyond securities classification: gaming/gambling classification under CEA Section 5c(c)(5)(C). The ANPRM's extensive treatment of the gaming distinction (Questions 13-22) asks what characteristics distinguish gaming from gambling and what role participant demographics play, but makes no mention of governance markets. This means futarchy governance markets face dual regulatory risk: even if the Howey defense holds against securities classification, the ANPRM silence creates default gaming classification risk unless stakeholders file comments distinguishing governance markets from sports/entertainment event contracts before April 30, 2026.
 
+### Additional Evidence (extend)
+*Source: [[2026-03-25-telegram-m3taversal-https-x-com-shayonsengupta-status-20339233930958]] | Added: 2026-03-25*
+
+Sengupta argues that for p2p.me specifically, 'the protocol's survival depends on no single entity being captured' because the business operates across multiple jurisdictions with different regulatory regimes. He states that 'credible decentralization' is 'a strict requirement for this network to succeed' not just a regulatory optimization. This adds a functional argument for why futarchy-governed entities in certain domains (cross-border financial infrastructure) have stronger decentralization requirements than typical DAOs: regulatory capture in any single jurisdiction could kill the entire network, making market-governed decentralization a survival mechanism not just a legal strategy.
+
+
 
 Relevant Notes:
 - [[Living Capital vehicles likely fail the Howey test for securities classification because the structural separation of capital raise from investment decision eliminates the efforts of others prong]] — the Living Capital-specific version with the "slush fund" framing

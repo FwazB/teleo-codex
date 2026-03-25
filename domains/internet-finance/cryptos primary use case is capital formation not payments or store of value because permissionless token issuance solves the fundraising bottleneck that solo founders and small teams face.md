@@ -51,6 +51,12 @@ MycoRealms demonstrates permissionless capital formation for physical infrastruc
 
 p2p.me demonstrates crypto capital formation solving a real-world problem: the team raised from Multicoin and scaled 30% MoM to $50M annualized volume across India, Brazil, Indonesia, Argentina, and Mexico. The post argues that 'despite fifteen years of technical progress in making the rails we use every day more performant and more accessible, getting new users to land fiat deposits inside an app is still a sisyphean task' with median conversion under 10%. p2p.me used crypto primitives (zkTLS proofs, segregated liquidity) to build trust infrastructure that traditional finance couldn't provide in emerging markets.
 
+### Additional Evidence (confirm)
+*Source: [[2026-03-25-telegram-m3taversal-https-x-com-shayonsengupta-status-20339233930958]] | Added: 2026-03-25*
+
+Sengupta argues that 'the most cynical refrain I have heard over the past year from some of my peers is that the dream of leveraging crypto capital markets and tokens to supercharge growth is over' but counters that 'the future is not predetermined. It has to be willed into existence.' He positions p2p.me's MetaDAO launch as proof that 'the power of tokens to enable novel forms of coordination and commerce' remains viable, specifically calling out 'tokenholder rights, fair auctions, and the opportunity to go direct, onchain, without the presence of centralized middlemen' as aligned with the protocol's ethos. This is a direct defense of crypto capital formation as a distinct use case against the post-2023 pessimism about token launches.
+
+
 
 Relevant Notes:
 - [[MetaDAO is the futarchy launchpad on Solana where projects raise capital through unruggable ICOs governed by conditional markets creating the first platform for ownership coins at scale]] — the platform that makes capital formation the primary crypto use case
