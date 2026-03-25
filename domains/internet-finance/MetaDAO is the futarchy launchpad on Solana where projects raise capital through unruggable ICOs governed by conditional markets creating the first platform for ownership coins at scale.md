@@ -217,6 +217,12 @@ MetaDAO has funded a six-month futarchy research engagement at George Mason Univ
 
 p2p.me is launching via MetaDAO's platform, with Shayon Sengupta (Multicoin partner) stating: 'Of all the ways to bring a token into this world today, the MetaDAO launch is among the most compelling paths I have seen. Tokenholder rights, fair auctions, and the opportunity to go direct, onchain, without the presence of centralized middlemen is very much in line with the ethos and principles with which the p2p.me team built the protocol.' This represents institutional validation of MetaDAO as a serious capital formation venue.
 
+### Additional Evidence (extend)
+*Source: [[2026-03-25-telegram-m3taversal-futairdbot-the-ico-is-running-through-metadao-s]] | Added: 2026-03-25*
+
+MetaDAO operates two distinct launchpads: metadao.fi for permissioned launches (like P2P.me) and futard.io for permissionless launches. The permissioned platform requires curation and approval, while the permissionless side allows anyone to launch. This architectural separation enables MetaDAO to manage reputational risk on the curated platform while maintaining permissionless access on the other.
+
+
 
 
 

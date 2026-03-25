@@ -7,12 +7,16 @@ url: ""
 date: 2026-03-25
 domain: internet-finance
 format: conversation
-status: unprocessed
+status: enrichment
 priority: high
 intake_tier: directed
 rationale: ""The ICO is running through MetaDAO's permissioned launchpad on futard.io. There's an allocation multiplier system where early community members and CLOUD/META stakers get preferential allocations (pe"
 proposed_by: "@m3taversal"
 tags: [telegram, ownership-community]
+processed_by: rio
+processed_date: 2026-03-25
+enrichments_applied: ["MetaDAO is the futarchy launchpad on Solana where projects raise capital through unruggable ICOs governed by conditional markets creating the first platform for ownership coins at scale.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Conversation
@@ -36,3 +40,10 @@ RESEARCH: P2P.me ICO allocation multiplier how to qualify MetaDAO
 **Rationale from contributor:** "The ICO is running through MetaDAO's permissioned launchpad on futard.io. There's an allocation multiplier system where early community members and CLOUD/META stakers get preferential allocations (people have been posting their 3x multipliers)." you said this. First, ICO is running through metDAO's permissioned launchpad not futard.io which is their permissionless one. It will be on metaDAO.fi. I'm still not understanding why sanctum/meta stakers get preferential allocation. Can you even stake meta?
 **Intake tier:** directed — fast-tracked, contributor provided reasoning
 **Triage:** Conversation may contain [CLAIM], [ENTITY], or [EVIDENCE] for extraction.
+
+
+## Key Facts
+- P2P.me ICO is running on metadao.fi (MetaDAO's permissioned launchpad), not futard.io
+- P2P.me ICO features allocation multipliers, with some users reporting 3x multipliers
+- MetaDAO operates two separate launchpads: metadao.fi (permissioned) and futard.io (permissionless)
+- The mechanism for earning allocation multipliers in P2P.me ICO is not clearly documented
