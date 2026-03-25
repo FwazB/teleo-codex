@@ -64,6 +64,12 @@ Hurupay had $7.2M/month transaction volume and $500K+ monthly revenue but failed
 
 The Optimism comparison adds the EV vs. variance dimension: futarchy's relative selection advantage (+$32.5M aggregate TVL) held despite 8x absolute prediction overshoot. The selection quality (which projects to fund) was superior even when the prediction quality (how much TVL they would generate) was catastrophically wrong. This suggests the relative selection mechanism is robust to calibration failures.
 
+### Additional Evidence (extend)
+*Source: [[2026-03-23-ranger-finance-metadao-liquidation-5m-usdc]] | Added: 2026-03-25*
+
+Ranger Finance reveals a critical scope boundary: futarchy's ICO selection market chose the project without pricing in false volume claims during fundraising (~$8M raised), but POST-discovery, the liquidation governance mechanism worked decisively. The mechanism is better at enforcing governance decisions after information emerges than at doing pre-launch due diligence with thin markets and off-chain information asymmetries. This suggests futarchy handles relative selection among known options better than absolute quality assessment with hidden information.
+
+
 
 
 

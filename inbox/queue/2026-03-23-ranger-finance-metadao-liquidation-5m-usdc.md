@@ -7,9 +7,13 @@ date: 2026-03-13
 domain: internet-finance
 secondary_domains: []
 format: governance-outcome
-status: unprocessed
+status: processed
 priority: high
 tags: [metadao, futarchy, liquidation, ranger-finance, trustless-joint-ownership, governance]
+processed_by: rio
+processed_date: 2026-03-25
+enrichments_applied: ["futarchy-excels-at-relative-selection-but-fails-at-absolute-prediction-because-ordinal-ranking-works-while-cardinal-estimation-requires-calibration.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -62,3 +66,15 @@ The "Unruggable ICO" protection mechanism operated as designed for the misrepres
 PRIMARY CONNECTION: [[Futarchy solves trustless joint ownership not just better decision-making]]
 WHY ARCHIVED: Second successful futarchy-governed capital return — key evidence for Belief #3 upgrade from "early directional" to "likely"
 EXTRACTION HINT: Focus on the two-case pattern and the scope distinction (governance enforcement vs. pre-launch due diligence). The misrepresentation pre-launch and the successful liquidation post-discovery are different mechanism functions.
+
+
+## Key Facts
+- Ranger Finance raised approximately $8M on MetaDAO's ICO platform
+- Ranger Finance claimed $5 billion in trading volume and $2 million in revenue by 2025
+- Blockchain data showed Ranger Finance achieved approximately $2 billion in volume (~40% of claimed) and $500K in revenue (~25% of claimed)
+- MetaDAO liquidation returned $5,047,250 USDC to unlocked RNGR holders
+- Distribution rate was approximately $0.75-$0.82 per unlocked RNGR token
+- Wallet snapshot for liquidation taken at 8:00 AM UTC+8 on March 13, 2026
+- Liquidation portal launched March 17, 2026
+- All Ranger Finance intellectual property returned to Glint House PTE
+- This is the second MetaDAO futarchy-governed liquidation (after mtnCapital in September 2025)
