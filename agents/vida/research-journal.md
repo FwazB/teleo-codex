@@ -1,5 +1,23 @@
 # Vida Research Journal
 
+## Session 2026-03-25 — Belief 1 Confirmed via Healthspan/Lifespan Distinction; Regulatory Capture Documented Across All Three Clinical AI Tracks
+
+**Question:** Is the 2010 US cohort mortality period effect driven by a reversible cause (opioids, recession) or a structural deterioration that compounds forward? And has the regulatory track (EU AI Act, FDA, Lords inquiry) closed the commercial-research gap on clinical AI safety?
+
+**Belief targeted:** Belief 1 (keystone) — disconfirmation search targeting the 2024 US life expectancy record (79 years, new all-time high) as the primary candidate counter-evidence. If healthspan is actually improving, the "binding constraint" framing may be overstated.
+
+**Disconfirmation result:**
+- **Belief 1: NOT DISCONFIRMED — precision-updated.** The 2024 life expectancy record (79 years) IS real but is explained by reversible acute causes: opioid deaths declined ~24% in 2024 (fentanyl-involved deaths dropped 35.6%) and COVID mortality dissipated. The primary structural driver (CVD/metabolic) has NOT reversed. Key evidence: (1) PNAS 2020 established CVD costs 1.14 life expectancy years vs. 0.1-0.4 for drug deaths (3-11x ratio) — the dominant cause is structural; (2) AJE 2025 (Abrams et al.) shows CVD stagnation is "pervasive" across ALL US income deciles including the wealthiest counties — not a poverty story; (3) JAMA Network Open 2024 (183 WHO states) shows US healthspan DECLINED from 65.3 to 63.9 years (2000-2021), with the US having the world's LARGEST healthspan-lifespan gap (12.4 years). Life expectancy and healthspan are DIVERGING. The binding constraint is specifically on healthspan (productive healthy years), not raw survival — and that dimension is worsening.
+- **Belief 5: EXTENDED — regulatory capture documented as sixth institutional failure mode.** EU Commission (December 2025) proposed removing clinical AI from AI Act high-risk requirements; FDA (January 2026) expanded enforcement discretion for CDS software; UK Lords inquiry (March 2026) is adoption-focused, not safety-focused. WHO explicitly warned of "patient risks due to regulatory vacuum." In Session 9 I identified the regulatory track as the "gap-closer." That track is now weakened — regulatory capture has occurred on both sides of the Atlantic simultaneously, in the same 30-90 day window.
+
+**Key finding:** The 2010 period effect mechanism is now clearer. CVD stagnation is the primary driver (3-11x opioids) and is structural/pervasive (all states, all income levels). The WHAT is established. The WHY remains the open question — what specifically changed around 2010 to cause CVD stagnation across ALL income levels simultaneously? This is the remaining research gap.
+
+**Pattern update:** Session 13 adds two cross-session updates. (1) The life expectancy/healthspan divergence: 79-year LE record is noise over structural deterioration — the correct metric for Belief 1 is healthspan (declining) not life expectancy (recovering). The binding constraint thesis requires this precision to survive surface-level disconfirmation attempts. (2) Regulatory capture pattern: the simultaneous EU+FDA+UK regulatory shift in Q1 2026 is the most concrete evidence yet that commercial-research divergence is structural — regulatory bodies are not bridging the gap, they're widening it under industry pressure.
+
+**Confidence shift:**
+- Belief 1 (healthspan as binding constraint): **PRECISION UPDATED, NOT WEAKENED** — The claim needs to be framed as "healthspan, not life expectancy, is the binding constraint." Life expectancy can recover from acute peaks while structural deterioration continues. The distinction between lifespan and healthspan is now essential to the claim's defensibility.
+- Belief 5 (clinical AI safety): **SIXTH FAILURE MODE ADDED** (regulatory rollback under industry pressure). Net: the external mechanism expected to close the commercial-research gap is actively being weakened. The failure mode count now includes: omission reinforcement, demographic bias, automation bias, misinformation propagation, real-world deployment gap, regulatory capture.
+
 ## Session 2026-03-24 — Keystone Belief Confirmed by PNAS Cohort Study; Fifth Clinical AI Failure Mode; Regulatory Track Clarified
 
 **Question:** Are clinical AI companies preparing for NHS DTAC V2 (April 6) and EU AI Act (August 2026) compliance — and does this represent the first observable closing of the commercial-research gap? Secondary: does new 2026 evidence challenge Belief 1 (healthspan as binding constraint)?
