@@ -7,9 +7,13 @@ date: 2025-08-12
 domain: ai-alignment
 secondary_domains: []
 format: blog-post
-status: unprocessed
+status: enrichment
 priority: high
 tags: [benchmark-inflation, holistic-evaluation, swe-bench, time-horizon, production-readiness, algorithmic-scoring]
+processed_by: theseus
+processed_date: 2026-03-25
+enrichments_applied: ["AI capability and reliability are independent dimensions because Claude solved a 30-year open mathematical problem while simultaneously degrading at basic program execution during the same session.md", "the gap between theoretical AI capability and observed deployment is massive across all occupations because adoption lag not capability limits determines real-world impact.md", "pre-deployment-AI-evaluations-do-not-predict-real-world-risk-creating-institutional-governance-built-on-unreliable-foundations.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -55,3 +59,15 @@ METR's research update that directly reconciles the apparent contradiction betwe
 PRIMARY CONNECTION: [[AI capability and reliability are independent dimensions]] — extends this from session behavior to systematic benchmark architecture failure
 WHY ARCHIVED: Provides METR's explicit acknowledgment of benchmark inflation for their own governance-relevant metric; closes the loop on the session 13 disconfirmation thread
 EXTRACTION HINT: Focus on (1) the specific quantitative gap (70-75% → 0%), (2) METR's explicit statement about what time horizon benchmarks miss, (3) the five failure mode taxonomy. Don't extract the developer productivity slowdown separately — that's the parent study; this is the theoretical reconciliation.
+
+
+## Key Facts
+- METR's holistic evaluation study examined 18 real repository tasks averaging 1.3 hours each
+- Frontier models achieve 70-75% success on SWE-Bench Verified under algorithmic scoring
+- Under holistic evaluation, 0% of passing PRs were fully mergeable without substantial revision
+- Models achieved 38% algorithmic success rate on METR's test set (similar to ~50% HCAST benchmark)
+- 100% of algorithmically-passing PRs had inadequate testing coverage
+- 75% of algorithmically-passing PRs had missing/incorrect documentation
+- 75% of algorithmically-passing PRs had linting/formatting/typing issues
+- Average of 26 minutes additional human work required per 'passing' PR
+- METR's time horizon benchmark shows 131-day capability doubling time

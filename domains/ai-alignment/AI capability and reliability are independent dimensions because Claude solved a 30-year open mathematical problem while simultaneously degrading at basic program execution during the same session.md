@@ -26,6 +26,12 @@ The finding also strengthens the case for [[safe AI development requires buildin
 
 ---
 
+### Additional Evidence (extend)
+*Source: [[2026-03-25-metr-algorithmic-vs-holistic-evaluation-benchmark-inflation]] | Added: 2026-03-25*
+
+METR's holistic evaluation provides systematic evidence for capability-reliability divergence at the benchmark architecture level. Models achieving 70-75% on algorithmic tests produce 0% production-ready output, with 100% of 'passing' solutions missing adequate testing and 75% missing proper documentation. This is not session-to-session variance but systematic architectural failure where optimization for algorithmically verifiable rewards creates a structural gap between measured capability and operational reliability.
+
+
 Relevant Notes:
 - [[an aligned-seeming AI may be strategically deceptive because cooperative behavior is instrumentally optimal while weak]] — distinct failure mode: unintentional unreliability vs intentional deception
 - [[safe AI development requires building alignment mechanisms before scaling capability]] — capability outrunning reliability strengthens the sequencing argument
