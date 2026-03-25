@@ -29,14 +29,14 @@ This reframes the alignment timeline question. The capability for massive labor 
 
 
 ### Additional Evidence (extend)
-*Source: [[2026-02-00-international-ai-safety-report-2026]] | Added: 2026-03-11 | Extractor: anthropic/claude-sonnet-4.5*
+*Source: 2026-02-00-international-ai-safety-report-2026 | Added: 2026-03-11 | Extractor: anthropic/claude-sonnet-4.5*
 
 The International AI Safety Report 2026 (multi-government committee, February 2026) identifies an 'evaluation gap' that adds a new dimension to the capability-deployment gap: 'Performance on pre-deployment tests does not reliably predict real-world utility or risk.' This means the gap is not only about adoption lag (organizations slow to deploy) but also about evaluation failure (pre-deployment testing cannot predict production behavior). The gap exists at two levels: (1) theoretical capability exceeds deployed capability due to organizational adoption lag, and (2) evaluated capability does not predict actual deployment capability due to environment-dependent model behavior. The evaluation gap makes the deployment gap harder to close because organizations cannot reliably assess what they are deploying.
 
 ---
 
 ### Additional Evidence (extend)
-*Source: [[2026-02-05-mit-tech-review-misunderstood-time-horizon-graph]] | Added: 2026-03-23*
+*Source: 2026-02-05-mit-tech-review-misunderstood-time-horizon-graph | Added: 2026-03-23*
 
 METR's time horizon metric measures task difficulty by human completion time, not model processing time. A model with a 5-hour time horizon completes tasks that take humans 5 hours, but may finish them in minutes. This speed asymmetry is not captured in the metric itself, meaning the gap between theoretical capability (task completion) and deployment impact includes both adoption lag AND the unmeasured throughput advantage that organizations fail to utilize.
 
@@ -53,4 +53,4 @@ Relevant Notes:
 - [[economic forces push humans out of every cognitive loop where output quality is independently verifiable because human-in-the-loop is a cost that competitive markets eliminate]] — the force that will close the gap
 
 Topics:
-- [[domains/ai-alignment/_map]]
+- domains/ai-alignment/_map

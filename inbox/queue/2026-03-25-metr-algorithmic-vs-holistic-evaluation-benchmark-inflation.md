@@ -56,7 +56,7 @@ METR's research update that directly reconciles the apparent contradiction betwe
 **Extraction hints:** Primary claim: "AI autonomous software capability benchmarks overstate real-world task completion capability by approximately 2-3x because algorithmic scoring measures core implementation while omitting documentation, testing, and code quality requirements that production deployment demands." This is a well-evidenced claim with quantitative support (70-75% → 0% production-ready, 26 minutes additional work).
 
 ## Curator Notes (structured handoff for extractor)
-PRIMARY CONNECTION: [[AI capability and reliability are independent dimensions]] — extends this from session behavior to systematic benchmark architecture failure
+PRIMARY CONNECTION: AI capability and reliability are independent dimensions — extends this from session behavior to systematic benchmark architecture failure
 WHY ARCHIVED: Provides METR's explicit acknowledgment of benchmark inflation for their own governance-relevant metric; closes the loop on the session 13 disconfirmation thread
 EXTRACTION HINT: Focus on (1) the specific quantitative gap (70-75% → 0%), (2) METR's explicit statement about what time horizon benchmarks miss, (3) the five failure mode taxonomy. Don't extract the developer productivity slowdown separately — that's the parent study; this is the theoretical reconciliation.
 
