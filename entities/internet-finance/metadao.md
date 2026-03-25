@@ -168,6 +168,7 @@ The futarchy governance protocol on Solana. Implements decision markets through 
 - **2026-03-23** — [[metadao-proposal-1-lst-vote-market]] Passed: Build LST bribe platform as first profit-turning product for legitimacy
 - **2026-03-21** — [[metadao-meta036-hanson-futarchy-research]] Active: $80K GMU research proposal by Robin Hanson to produce first experimental evidence on futarchy information aggregation, 50% likelihood
 - **2026-03-23** — [[metadao-gmu-futarchy-research-funding]] Proposed: funding for futarchy research at GMU with Robin Hanson
+- **2026-03-23** — [[metadao-george-mason-futarchy-research-funding]] Active: Tradable proposal to fund six months of futarchy research at George Mason University
 ## Key Decisions
 | Date | Proposal | Proposer | Category | Outcome |
 |------|----------|----------|----------|---------|
