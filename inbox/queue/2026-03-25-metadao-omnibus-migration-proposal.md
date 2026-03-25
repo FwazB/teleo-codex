@@ -51,9 +51,9 @@ The Squads multisig integration is particularly interesting for the trustless jo
 **What I expected but didn't find:** The proposal text. The 429 rate-limiting on MetaDAO's platform has been a recurring obstacle. This is the third session where a significant governance event is confirmed to exist but content is inaccessible.
 
 **KB connections:**
-- [[Futarchy-governed DAOs can use conditional markets to authorize temporary executive delegation]] (BDF3M meta-governance claim from Session 11) — the Squads integration may be the structural replacement for the temporary centralization
-- [[Futarchy is manipulation-resistant because attack attempts create profitable opportunities]] — program migrations directly affect the manipulation surface area
-- [[Ooki DAO proved entity structure is prerequisite for futarchy vehicles]] — legal document update component may relate to entity structuring
+- Futarchy-governed DAOs can use conditional markets to authorize temporary executive delegation (BDF3M meta-governance claim from Session 11) — the Squads integration may be the structural replacement for the temporary centralization
+- Futarchy is manipulation-resistant because attack attempts create profitable opportunities — program migrations directly affect the manipulation surface area
+- Ooki DAO proved entity structure is prerequisite for futarchy vehicles — legal document update component may relate to entity structuring
 
 **Extraction hints:**
 1. Once proposal text is accessible: extract as evidence for mechanism improvement claim (autocrat migration history pattern)

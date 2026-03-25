@@ -50,8 +50,8 @@ The highest-information actor (P2P team, who controls business decisions) can pu
 **What I expected but didn't find:** A formal Polymarket ruling or investigation. The allegation appears in the comment thread, not in any official announcement. This may mean: (a) Polymarket investigated and found nothing, (b) Polymarket hasn't investigated, or (c) the allegation was low-quality. Cannot determine which from available data.
 
 **KB connections:**
-- [[Futarchy is manipulation-resistant because attack attempts create profitable opportunities]] — this is a DIFFERENT manipulation type (prediction market social proof, not governance market)
-- [[Speculative markets aggregate information only when participants have incentives to acquire and reveal information (Mechanism B)]] — team participation corrupts Mechanism B by making the highest-information actor self-interested in the prediction
+- Futarchy is manipulation-resistant because attack attempts create profitable opportunities — this is a DIFFERENT manipulation type (prediction market social proof, not governance market)
+- Speculative markets aggregate information only when participants have incentives to acquire and reveal information (Mechanism B) — team participation corrupts Mechanism B by making the highest-information actor self-interested in the prediction
 
 **Extraction hints:**
 1. CLAIM CANDIDATE: Prediction market participation by project issuers in their own commitment markets creates circular social proof with no arbitrage correction — novel mechanism risk not in KB

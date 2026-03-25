@@ -60,9 +60,9 @@ Truth Predict (Trump Media, March 2026): Trump's media company entering predicti
 **What I expected but didn't find:** Any indication that MetaDAO, Robin Hanson, or Proph3t has submitted or is planning to submit a CFTC comment. META-036 (if it passed) would fund academic research that could inform such a comment, but the practical regulatory window closes before the research would complete.
 
 **KB connections:**
-- [[The gaming classification of prediction markets is the primary regulatory threat to futarchy governance — worse than the securities classification risk]] — this is the direct evidence that the gaming classification risk is unaddressed
-- [[CFTC ANPRM regulatory analysis]] (Session 9 archive, if filed) — enrichment target
-- [[Decentralized mechanism design creates regulatory defensibility]] (Belief #6) — the Howey analysis doesn't help here; the gaming classification requires a completely separate argument
+- The gaming classification of prediction markets is the primary regulatory threat to futarchy governance — worse than the securities classification risk — this is the direct evidence that the gaming classification risk is unaddressed
+- CFTC ANPRM regulatory analysis (Session 9 archive, if filed) — enrichment target
+- Decentralized mechanism design creates regulatory defensibility (Belief #6) — the Howey analysis doesn't help here; the gaming classification requires a completely separate argument
 
 **Extraction hints:**
 1. CLAIM: CFTC ANPRM contains no futarchy-specific questions, creating default gaming classification risk for governance decision markets — high confidence, directly documented
