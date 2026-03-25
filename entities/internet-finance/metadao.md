@@ -136,6 +136,7 @@ The futarchy governance protocol on Solana. Implements decision markets through 
 - **2026-03-22** — [[metadao-umbra-privacy-proposal-2026]] Active: Umbra Privacy proposal at 84% pass likelihood with $408K conditional market volume
 - **2026-03-21** — [[metadao-meta036-hanson-futarchy-research]] Active at 50% likelihood: $80K academic research proposal for GMU futarchy validation study led by Robin Hanson
 - **2026-03-21** — [[metadao-meta036-hanson-futarchy-research]] Active: $80K proposal to fund first rigorous experimental evidence on futarchy information aggregation at GMU, 50% likelihood
+- **2026-03-13** — [[metadao-ranger-finance-liquidation]] Passed: Liquidated Ranger Finance following material misrepresentation, returned $5.047M USDC to token holders
 ## Key Decisions
 | Date | Proposal | Proposer | Category | Outcome |
 |------|----------|----------|----------|---------|
