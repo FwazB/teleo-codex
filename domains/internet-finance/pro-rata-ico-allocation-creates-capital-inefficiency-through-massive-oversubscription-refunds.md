@@ -30,20 +30,20 @@ The lower volatility in recent launches could reflect declining speculative inte
 
 
 ### Additional Evidence (confirm)
-*Source: [[2025-11-14-futardio-launch-solomon]] | Added: 2026-03-16*
+*Source: 2025-11-14-futardio-launch-solomon | Added: 2026-03-16*
 
 Solomon's 51x oversubscription ($102.9M committed vs $8M accepted) required returning $94.9M to participants, demonstrating the capital inefficiency of oversubscribed raises even when the platform caps final acceptance.
 
 
 ### Additional Evidence (confirm)
-*Source: [[2026-03-09-futarddotio-x-archive]] | Added: 2026-03-16*
+*Source: 2026-03-09-futarddotio-x-archive | Added: 2026-03-16*
 
 The 220x oversubscription on Futardio's first raise means ~$10.95M had to be refunded through automated pro-rata allocation, demonstrating the capital inefficiency at extreme scale. The automated refund mechanism handled this cleanly but the capital was temporarily locked.
 
 ---
 
 ### Additional Evidence (extend)
-*Source: [[2026-03-23-umbra-ico-155m-commitments-metadao-platform-recovery]] | Added: 2026-03-23*
+*Source: 2026-03-23-umbra-ico-155m-commitments-metadao-platform-recovery | Added: 2026-03-23*
 
 Umbra's 206x oversubscription ($155M committed vs $3M raised) resulted in each subscriber receiving approximately 2% of their committed allocation, requiring ~$152M in refunds. This represents the largest documented capital inefficiency case in MetaDAO ICO history, with 98% of committed capital returned unused.
 

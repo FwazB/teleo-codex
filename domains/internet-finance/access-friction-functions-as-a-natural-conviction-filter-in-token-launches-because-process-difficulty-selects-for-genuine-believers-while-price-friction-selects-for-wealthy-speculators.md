@@ -51,7 +51,7 @@ Access friction and price friction filter for different populations:
 ---
 
 ### Additional Evidence (extend)
-*Source: [[2026-03-25-telegram-m3taversal-futairdbot-https-x-com-sjdedic-status-203424109]] | Added: 2026-03-25*
+*Source: 2026-03-25-telegram-m3taversal-futairdbot-https-x-com-sjdedic-status-203424109 | Added: 2026-03-25*
 
 P2P's XP-tiered allocation system creates process friction that filters for users who actually used the product rather than capital allocators showing up for the ICO. This is a deliberate filter mechanism where the people who get the biggest allocations are those who already demonstrated they're the target userbase, validating that process friction can select for genuine users over speculators.
 
