@@ -10,7 +10,7 @@ related_claims:
   - futarchy-governed-DAOs-converge-on-traditional-corporate-governance-scaffolding-over-time
   - optimal-governance-requires-mixing-mechanisms-for-different-decision-types
 sources:
-  - "[[2025-03-28-futardio-proposal-should-sanctum-build-a-sanctum-mobile-app-wonder]]"
+  - "2025-03-28-futardio-proposal-should-sanctum-build-a-sanctum-mobile-app-wonder"
 created: 2025-03-28
 ---
 
