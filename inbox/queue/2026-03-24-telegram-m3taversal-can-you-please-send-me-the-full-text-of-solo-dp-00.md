@@ -7,12 +7,15 @@ url: ""
 date: 2026-03-24
 domain: internet-finance
 format: conversation
-status: unprocessed
+status: processed
 priority: high
 intake_tier: directed
 rationale: "can you please send me the full text of SOLO DP-00002 proposal"
 proposed_by: "@m3taversal"
 tags: [telegram, ownership-community]
+processed_by: rio
+processed_date: 2026-03-25
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Conversation
@@ -48,3 +51,11 @@ That's where my copy cuts off unfortunately. The KB entry is truncated. If you h
 **Rationale from contributor:** can you please send me the full text of SOLO DP-00002 proposal
 **Intake tier:** directed — fast-tracked, contributor provided reasoning
 **Triage:** Conversation may contain [CLAIM], [ENTITY], or [EVIDENCE] for extraction.
+
+
+## Key Facts
+- SOLO DP-00002 was tabled on 2026-03-13 at futard.io
+- SOLO DP-00002 is version 1.0.2 and in draft status
+- The proposal includes a non-binding summary that is subordinate to governing instruments
+- The proposal mentions a future 'pips program' as an example of participation-based incentive frameworks
+- The available text is truncated and does not include the full Incentives Subcommittee details
