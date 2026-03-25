@@ -126,6 +126,12 @@ Solomon Labs ICO achieved 6x oversubscription initially, with projections reachi
 
 Kuleen Nimkar frames P2P ICO as testing whether the team can grow EM userbase and then monetize through DeFi activity. He's more confident in the monetization piece than user acquisition, which is the right ordering of concerns. The XP-tiered allocation system rewards people who actually used the product, not just capital allocators showing up for the ICO—a deliberate filter for users who already demonstrated they're the target userbase.
 
+### Additional Evidence (confirm)
+*Source: [[2026-03-25-tg-shared-sjdedic-2034241094121132483-s-20]] | Added: 2026-03-25*
+
+P2P.me ICO on MetaDAO described as 'one of the most compelling public sale opportunities we've seen in quite some time' by institutional participant Moonrock Capital, with FDV 15-25M and structure praised for fairness (100% unlock for participants vs locked investors and KPI-based team unlock).
+
+
 
 
 
