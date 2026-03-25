@@ -4,7 +4,7 @@ entity_type: decision_market
 name: "Cloak: Futardio ICO Launch"
 domain: internet-finance
 status: failed
-parent_entity: "[[cloak]]"
+parent_entity: "cloak"
 platform: "futardio"
 proposer: "Vaibhav and Prasad"
 proposal_url: "https://www.futard.io/launch/9MqyiXXJUAXQ1Uy5j2EV8hq21UeR3ruukWkZ1XGNhg3R"
@@ -34,7 +34,7 @@ Cloak attempted to raise $300,000 on Futardio to build private DCA infrastructur
 Cloak had one of the more substantive proposals in this batch: a working private beta on mainnet, clear revenue model targeting whale DCA privacy needs, and experienced founders from CoinDCX/Instadapp. The near-total failure to raise despite a working product and strong pitch suggests that Futardio's investor base is extremely thin and unable to fund even well-constructed proposals. The $300K target may also have been too ambitious for the platform's current liquidity.
 
 ## Relationship to KB
-- [[cloak]] — parent entity
+- cloak — parent entity
 - [[metadao]] — ICO platform
 
 ## Full Proposal Text

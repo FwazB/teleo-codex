@@ -4,7 +4,7 @@ entity_type: decision_market
 name: "NFA.space: Futardio ICO Launch"
 domain: internet-finance
 status: failed
-parent_entity: "[[nfaspace]]"
+parent_entity: "nfaspace"
 platform: "futardio"
 proposer: "Bogdan and Wiktoria"
 proposal_url: "https://www.futard.io/launch/FfPgTna1xXJJ43S7YkwgspJJMMnvTphMjotnczgegUgV"
@@ -34,7 +34,7 @@ NFA.space attempted to raise $125,000 on Futardio to build an on-chain RWA marke
 NFA.space is notable as a non-crypto-native project attempting to use futarchy governance for art curation decisions. The project had real traction (2,000+ artworks sold, $5K MRR) but failed to attract Futardio investors, suggesting a mismatch between the platform's investor base (crypto/DeFi-focused) and art marketplace value propositions. The concept of "art futarchy" -- using prediction markets to guide cultural curation decisions -- is intellectually interesting but found no market support on this platform.
 
 ## Relationship to KB
-- [[nfaspace]] — parent entity
+- nfaspace — parent entity
 - [[metadao]] — ICO platform
 
 ## Full Proposal Text
