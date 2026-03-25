@@ -159,6 +159,9 @@ The futarchy governance protocol on Solana. Implements decision markets through 
 - **2024-03-31** — [[metadao-appoint-nallok-proph3t-benevolent-dictators]] Passed: Appointed Proph3t and Nallok as BDF3M with 1015 META + 100,000 USDC compensation for 7 months to address execution bottlenecks
 - **2024** — Proposal 1 (LST Vote Market) passed, establishing first product-building initiative under Meta-DAO umbrella to prove the futarchy model through profit-turning products
 - **2024** — [[metadao-proposal-1-lst-vote-market]] Passed: First product-building initiative to prove futarchy model through LST bribe platform
+- **2026-03-21** — [[metadao-meta036-hanson-futarchy-research]] Active (50%): $80K GMU research engagement with Robin Hanson to experimentally validate futarchy mechanisms
+- **2026-03-21** — [[meta036-hanson-futarchy-research]] Active: $80K proposal for GMU academic research on futarchy information aggregation, 50% market likelihood
+- **2026-03-21** — [[metadao-meta036-hanson-futarchy-research]] Active: $80K GMU research proposal at 50% likelihood, first rigorous experimental validation of futarchy information aggregation
 ## Key Decisions
 | Date | Proposal | Proposer | Category | Outcome |
 |------|----------|----------|----------|---------|
