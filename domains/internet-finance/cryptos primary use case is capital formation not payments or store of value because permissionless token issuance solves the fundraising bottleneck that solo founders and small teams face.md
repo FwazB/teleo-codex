@@ -46,6 +46,12 @@ MycoRealms demonstrates permissionless capital formation for physical infrastruc
 
 ---
 
+### Additional Evidence (confirm)
+*Source: [[2026-03-25-tg-shared-shayonsengupta-2033923393095881205-s-20]] | Added: 2026-03-25*
+
+p2p.me demonstrates crypto capital formation solving a real-world problem: the team raised from Multicoin and scaled 30% MoM to $50M annualized volume across India, Brazil, Indonesia, Argentina, and Mexico. The post argues that 'despite fifteen years of technical progress in making the rails we use every day more performant and more accessible, getting new users to land fiat deposits inside an app is still a sisyphean task' with median conversion under 10%. p2p.me used crypto primitives (zkTLS proofs, segregated liquidity) to build trust infrastructure that traditional finance couldn't provide in emerging markets.
+
+
 Relevant Notes:
 - [[MetaDAO is the futarchy launchpad on Solana where projects raise capital through unruggable ICOs governed by conditional markets creating the first platform for ownership coins at scale]] — the platform that makes capital formation the primary crypto use case
 - [[internet capital markets compress fundraising from months to days because permissionless raises eliminate gatekeepers while futarchy replaces due diligence bottlenecks with real-time market pricing]] — the mechanism behind time compression

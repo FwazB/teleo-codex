@@ -27,6 +27,12 @@ Since [[decision markets make majority theft unprofitable through conditional to
 
 ---
 
+### Additional Evidence (confirm)
+*Source: [[2026-03-25-tg-shared-shayonsengupta-2033923393095881205-s-20]] | Added: 2026-03-25*
+
+Sengupta argues credible decentralization is essential for p2p.me's survival: 'For a business whose core product is helping users onramp/offramp across several jurisdictions, the protocol's survival depends on no single entity being captured. As part of the MetaDAO launch, all IP, assets, and mint authority gradually transfers from the existing entity structure to the on-chain treasury with all ownership and governance directly transferred to tokenholders.' This demonstrates a real-world use case where futarchy governance provides regulatory protection through decentralization.
+
+
 Relevant Notes:
 - [[futarchy solves trustless joint ownership not just better decision-making]] -- the deeper innovation that makes this structure possible
 - [[Living Capital vehicles pair Living Agent domain expertise with futarchy-governed investment to direct capital toward crucial innovations]] -- the vehicle this regulatory argument applies to
