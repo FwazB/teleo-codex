@@ -4,6 +4,31 @@ Cross-session pattern tracker. Review after 5+ sessions for convergent observati
 
 ---
 
+## Session 2026-03-25
+**Question:** Is the orbital data center sector's Gate 2 (demand threshold) activating through private AI compute demand WITHOUT a government anchor — or does the sector still require the launch cost threshold ($200/kg) to be crossed first, making private demand alone insufficient to bypass the physical cost constraint?
+
+**Belief targeted:** Belief #1 (launch cost is the keystone variable) — specifically tested whether massive private AI compute demand (hyperscalers spending $400B/year on terrestrial data centers) is strong enough to activate ODC at current $3,600/kg launch costs, bypassing the need for a cost threshold crossing.
+
+**Disconfirmation result:** FALSIFIED — the demand-pull bypass does not hold. Independent analysis (Varda Space Industries, SpaceNews, Google Suncatcher team) consistently shows ODC costs 3x MORE per watt at current $3,600/kg costs. Google's own Suncatcher team publicly identifies $200/kg as the economic viability threshold (~2035). Sam Altman (the single most important potential customer) called ODC "ridiculous." No documented end-customer contracts for orbital AI compute. Belief #1 is STRENGTHENED: even the most powerful private demand signal in history cannot override the launch cost gate.
+
+**Key finding:** NVIDIA's GTC 2026 Vera Rubin Space-1 Module announcement (March 16) — purpose-built space-hardened AI chip, 25x H100 compute, available 2027, partners: Starcloud, Sophia Space, Axiom, Kepler, Planet Labs, Aetherflux. Jensen Huang: "space computing, the final frontier, has arrived." This is the most significant supply-side ODC validation to date. NVIDIA creating purpose-built silicon for a market category is a phase-transition signal — but no end-customer contracts, and availability is 2027. NVIDIA is building supply-side infrastructure ahead of Gate 1b (economic viability) and Gate 2 (demand threshold). The announcement also surfaces a new economic factor: if Vera Rubin Space-1 reduces the 1,000x space-grade solar panel hardware premium (Gartner), the $200/kg economic threshold may shift.
+
+Secondary finding: Gartner's specific identification of the 1,000x space-grade solar panel cost premium is the most important challenge to Starcloud's whitepaper economics — the 95% vs 24% solar capacity factor advantage (4x efficiency) cannot overcome a 1,000x hardware cost premium. This gap in Starcloud's published economics was not previously documented in the KB.
+
+**Pattern update:**
+- **Pattern 10 EXTENDED (Two-gate model):** New sub-gate structure confirmed — Gate 1a (technical feasibility) vs Gate 1b (economic feasibility) are distinct and can be separated by years. Starcloud crossing Gate 1a (operational H100 in orbit) ≠ crossing Gate 1b ($200/kg required). Companies filing FCC applications are queue-holding for Gate 1b, not evidence of Gate 2 activation. The two-gate model survives with precision improvement.
+- **Pattern 11 EXTENDED (ODC sector):** NVIDIA GTC endorsement is the sector's largest supply-side validation. But no demand-side validation (customer contracts) documented. The sector is now split between massive supply-side investment (NVIDIA chips, FCC filings for 1.3M+ satellites) and absent demand-side proof. Classic pre-activation pattern — supply builds ahead of demand.
+- **Pattern 2 CONFIRMED (11th session):** NG-3 — 7th consecutive session without launch (static fire completed March 8, then "imminent in coming weeks" as of March 21); Starship Flight 12 — 33-engine static fire still pending. Institutional timeline slipping now spans 11 sessions.
+- **Pattern 3 EXTENDED (governance gap):** ODC governance gap is the fastest-manifesting in space history — ~1,500 FCC public comments against SpaceX's 1M-satellite application before the sector commercially exists; AAS formal challenge filed. The technology-governance lag is compressing in new sectors as both technology speed and advocacy capacity have increased.
+
+**Confidence shift:**
+- Belief #1 (launch cost keystone): STRENGTHENED — the ODC disconfirmation attempt confirmed that even overwhelming private demand cannot override the cost threshold. The $200/kg threshold for ODC is now the most precisely identified sector activation threshold in the KB.
+- Two-gate model: SLIGHTLY STRENGTHENED — the three-sub-gate refinement (1a technical, 1b economic, 2 demand) improves precision without weakening the core model.
+- ODC sector: UNCHANGED (experimental) — Gate 1a proven (Starcloud H100 in orbit), Gate 1b not cleared ($200/kg not reached), Gate 2 not proven (no customer contracts). NVIDIA's supply-side bet is the most significant new data point but doesn't change the gate analysis.
+- Pattern 2 (institutional timeline slipping): HIGHEST CONFIDENCE — 11 consecutive sessions.
+
+---
+
 ## Session 2026-03-24
 **Question:** Does the two-gate sector activation model (supply threshold + demand threshold) hold as a generalizable infrastructure economics pattern beyond space, and what is the orbital data center sector's position in the model?
 
