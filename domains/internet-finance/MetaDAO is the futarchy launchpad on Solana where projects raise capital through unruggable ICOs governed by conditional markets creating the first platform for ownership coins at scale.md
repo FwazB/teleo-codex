@@ -212,6 +212,12 @@ Solana Foundation's committee-based model (per Vibhu, 2026-03-24) deploys 'tens 
 
 MetaDAO has funded a six-month futarchy research engagement at George Mason University led by economist Robin Hanson, demonstrating institutional investment in academic validation of the futarchy mechanism. This represents a shift from pure implementation to formal research partnerships that could strengthen theoretical foundations and attract academic legitimacy.
 
+### Additional Evidence (confirm)
+*Source: [[2026-03-25-tg-shared-shayonsengupta-2033923393095881205-s-20]] | Added: 2026-03-25*
+
+p2p.me is launching via MetaDAO's platform, with Shayon Sengupta (Multicoin partner) stating: 'Of all the ways to bring a token into this world today, the MetaDAO launch is among the most compelling paths I have seen. Tokenholder rights, fair auctions, and the opportunity to go direct, onchain, without the presence of centralized middlemen is very much in line with the ethos and principles with which the p2p.me team built the protocol.' This represents institutional validation of MetaDAO as a serious capital formation venue.
+
+
 
 
 
