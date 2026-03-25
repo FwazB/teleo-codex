@@ -1,0 +1,36 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "performance-gated-team-vesting-with-price-multiple-triggers-eliminates-early-insider-selling-as-ownership-alignment-mechanism.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    },
+    {
+      "filename": "high-float-at-tge-creates-immediate-test-conditions-for-passive-allocator-selling-pressure-in-ico-markets.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 2,
+    "kept": 0,
+    "fixed": 6,
+    "rejected": 2,
+    "fixes_applied": [
+      "performance-gated-team-vesting-with-price-multiple-triggers-eliminates-early-insider-selling-as-ownership-alignment-mechanism.md:set_created:2026-03-25",
+      "performance-gated-team-vesting-with-price-multiple-triggers-eliminates-early-insider-selling-as-ownership-alignment-mechanism.md:stripped_wiki_link:performance-unlocked-team-tokens-with-price-multiple-trigger",
+      "performance-gated-team-vesting-with-price-multiple-triggers-eliminates-early-insider-selling-as-ownership-alignment-mechanism.md:stripped_wiki_link:time-based-token-vesting-is-hedgeable-making-standard-lockup",
+      "high-float-at-tge-creates-immediate-test-conditions-for-passive-allocator-selling-pressure-in-ico-markets.md:set_created:2026-03-25",
+      "high-float-at-tge-creates-immediate-test-conditions-for-passive-allocator-selling-pressure-in-ico-markets.md:stripped_wiki_link:metadao-ico-platform-demonstrates-15x-oversubscription-valid",
+      "high-float-at-tge-creates-immediate-test-conditions-for-passive-allocator-selling-pressure-in-ico-markets.md:stripped_wiki_link:pro-rata-ico-allocation-creates-capital-inefficiency-through"
+    ],
+    "rejections": [
+      "performance-gated-team-vesting-with-price-multiple-triggers-eliminates-early-insider-selling-as-ownership-alignment-mechanism.md:missing_attribution_extractor",
+      "high-float-at-tge-creates-immediate-test-conditions-for-passive-allocator-selling-pressure-in-ico-markets.md:missing_attribution_extractor"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-25"
+}

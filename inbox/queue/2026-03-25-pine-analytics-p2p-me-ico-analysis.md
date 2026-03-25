@@ -7,9 +7,13 @@ date: 2026-03-15
 domain: internet-finance
 secondary_domains: []
 format: thread
-status: unprocessed
+status: enrichment
 priority: high
 tags: [metadao, p2p-me, ico, tokenomics, ownership-coins, futarchy, performance-vesting]
+processed_by: rio
+processed_date: 2026-03-25
+enrichments_applied: ["metadao-ico-platform-demonstrates-15x-oversubscription-validating-futarchy-governed-capital-formation.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -73,3 +77,25 @@ Pine Analytics published a comprehensive pre-ICO analysis of P2P.me ahead of the
 PRIMARY CONNECTION: Performance-based team vesting as ownership alignment mechanism (novel, not yet in KB)
 WHY ARCHIVED: Most sophisticated ownership tokenomics design observed in MetaDAO history; testable prediction framework for post-TGE outcome
 EXTRACTION HINT: Lead with the vesting mechanism design, not the product description — that's what's new to the KB
+
+
+## Key Facts
+- P2P.me has 23,000+ registered users as of March 2026
+- 78% of P2P.me users are in India (18,071 users), 15% in Brazil
+- Weekly active users: 2,000-2,500 (10-11% of registered base)
+- Monthly volume peaked at $3.95M in February 2026
+- Cumulative revenue through mid-March 2026: $327.4K
+- Monthly revenue: $34K-$47K
+- Annual gross profit: ~$82K
+- 27% average MoM volume growth over 16 months
+- Team size: 25 staff
+- Monthly burn rate: $175K
+- Seed round: $2M (April 2025) from Multicoin Capital, Coinbase Ventures, Alliance DAO
+- ICO structure: 25.8M total supply, $0.60/token, 10M tokens for sale, $15.5M FDV
+- 50% float at TGE (highest in MetaDAO ICO history)
+- Team allocation: 30% with performance gates at 2x/4x/8x/16x/32x via 3-month TWAP
+- Investor allocation: 20% with 12-month lock then five equal tranches
+- 182x multiple on annual gross profit
+- User acquisition stagnated for six months
+- B2B SDK launching June 2026
+- No publicly available founder backgrounds

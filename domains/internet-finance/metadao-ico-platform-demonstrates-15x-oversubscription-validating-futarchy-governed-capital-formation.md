@@ -136,6 +136,12 @@ P2P.me ICO on MetaDAO described as 'one of the most compelling public sale oppor
 
 Futardio's parallel permissionless platform shows even more extreme oversubscription patterns: Superclaw achieved 11,902% oversubscription ($6M raised) and Futardio Cult 22,806% ($11.4M), suggesting permissionless mode may amplify rather than dampen oversubscription dynamics
 
+### Additional Evidence (extend)
+*Source: [[2026-03-25-pine-analytics-p2p-me-ico-analysis]] | Added: 2026-03-25*
+
+P2P.me ICO targets $6M with 10M tokens at $0.60, creating $15.5M FDV. This represents a 182x multiple on $82K annual gross profit, which Pine Analytics characterizes as 'stretched valuation.' The valuation premium suggests ICO participants are pricing future growth potential and mechanism credibility rather than current fundamentals, consistent with the oversubscription pattern but revealing the valuation boundaries where market enthusiasm meets financial skepticism.
+
+
 
 
 
