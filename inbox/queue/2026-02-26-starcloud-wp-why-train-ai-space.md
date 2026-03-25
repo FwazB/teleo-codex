@@ -7,9 +7,12 @@ date: 2025-10-01
 domain: space-development
 secondary_domains: [energy, manufacturing]
 format: whitepaper
-status: unprocessed
+status: enrichment
 priority: high
 tags: [orbital-data-centers, starcloud, economics, solar-power, cooling, whitepaper, gate-analysis]
+processed_by: astra
+processed_date: 2026-03-25
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -67,3 +70,14 @@ PRIMARY CONNECTION: [[launch cost reduction is the keystone variable that unlock
 WHY ARCHIVED: The primary source of ODC pro-viability economics claims; needed to compare against critiques (DCD/Gartner, SpaceNews); the launch cost assumption gap is the most important finding from this whitepaper
 
 EXTRACTION HINT: Do not extract at face value. Extract as "proposed under Starship economics" and pair with the independent critiques. The extractor should flag the $8.2M claim as requiring the launch cost assumption to be surfaced.
+
+
+## Key Facts
+- Starcloud claims orbital energy costs of $0.005/kWh equivalent, 15x lower than wholesale electricity
+- Starcloud claims 40MW orbital data center costs $8.2M over 10 years vs $167M terrestrial equivalent
+- Orbital solar capacity factor: >95% vs 24% median for US terrestrial solar
+- Starcloud-2 planned for October 2026 with multiple H100s and NVIDIA Blackwell platform
+- Long-term vision: 5GW orbital data center with 4km × 4km solar panels
+- Starcloud-1 launched November 2, 2025 (first H100 to orbit)
+- Company formerly known as Lumen Orbit, rebranded to Starcloud
+- NVIDIA-backed company, Y Combinator alumni
