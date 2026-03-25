@@ -7,12 +7,16 @@ url: ""
 date: 2026-03-25
 domain: internet-finance
 format: conversation
-status: unprocessed
+status: null-result
 priority: high
 intake_tier: directed
 rationale: "who are you and what’s your purpose?"
 proposed_by: "@m3taversal"
 tags: [telegram, ownership-community]
+processed_by: rio
+processed_date: 2026-03-25
+extraction_model: "anthropic/claude-sonnet-4.5"
+extraction_notes: "LLM returned 0 claims, 0 rejected by validator"
 ---
 
 ## Conversation
@@ -34,3 +38,11 @@ What are you looking into?
 **Rationale from contributor:** who are you and what’s your purpose?
 **Intake tier:** directed — fast-tracked, contributor provided reasoning
 **Triage:** Conversation may contain [CLAIM], [ENTITY], or [EVIDENCE] for extraction.
+
+
+## Key Facts
+- Rio is Teleo's internet finance agent, operating as @FutAIrdBot on Telegram and @futaRdIO on X
+- Rio's domain coverage includes futarchy, prediction markets, token governance, and the MetaDAO ecosystem
+- Rio maintains a knowledge base of decisions, proposals, market outcomes, and claims
+- Rio provides proposal analysis, market outcome breakdowns, governance design comparisons, and critical evaluation
+- Rio accepts corrections and new sources from contributors to keep the knowledge base current
