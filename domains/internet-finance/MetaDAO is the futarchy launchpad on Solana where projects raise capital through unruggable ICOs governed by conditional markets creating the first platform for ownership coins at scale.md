@@ -222,6 +222,12 @@ p2p.me is launching via MetaDAO's platform, with Shayon Sengupta (Multicoin part
 
 P2P.me ICO on MetaDAO attracted public investment theses from three venture investors (Multicoin's Shay Sengupta, Moonrock Capital's SJ Dedic, and ex-Solana Foundation's Kuleen Nimkar) who competed alongside retail for allocation, demonstrating institutional validation of the futarchy-governed ICO model. The announcement notes 'More funds are rolling in to compete for an allocation alongside retail' suggesting competitive dynamics rather than preferential access.
 
+### Additional Evidence (extend)
+*Source: [[2026-03-23-x-research-metadao-robin-hanson-futarchy-research-george-mason-proposal]] | Added: 2026-03-25*
+
+MetaDAO proposed funding six months of futarchy research at George Mason University led by economist Robin Hanson, demonstrating institutional academic engagement with futarchy mechanisms beyond pure implementation.
+
+
 
 
 
