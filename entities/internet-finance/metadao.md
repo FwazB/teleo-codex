@@ -166,6 +166,7 @@ The futarchy governance protocol on Solana. Implements decision markets through 
 - **2024-03-31** — [[metadao-appoint-nallok-proph3t-benevolent-dictators]] Passed: Appointed Proph3t and Nallok as Benevolent Dictators for 3 months (1015 META + 100k USDC) to overcome execution bottlenecks
 - **2026-03-23** — [[metadao-proposal-1-lst-vote-market]] Passed: First product proposal to build LST bribe platform for legitimacy through profit-turning products
 - **2026-03-23** — [[metadao-proposal-1-lst-vote-market]] Passed: Build LST bribe platform as first profit-turning product for legitimacy
+- **2026-03-21** — [[metadao-meta036-hanson-futarchy-research]] Active: $80K GMU research proposal by Robin Hanson to produce first experimental evidence on futarchy information aggregation, 50% likelihood
 ## Key Decisions
 | Date | Proposal | Proposer | Category | Outcome |
 |------|----------|----------|----------|---------|
