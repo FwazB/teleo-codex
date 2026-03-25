@@ -198,22 +198,22 @@ MetaDAO reached first operating profitability in Q4 2025 with $2.51M in fee reve
 MetaDAO governance proposal with 84% likelihood to pass and $408k traded demonstrates active futarchy-governed decision-making. Multiple sources reference MetaDAO's operational governance continuing 'rain or shine' during market volatility.
 
 ### Additional Evidence (extend)
-*Source: [[2026-03-23-telegram-m3taversal-futairdbot-what-are-people-saying-about-the-p2p]] | Added: 2026-03-24*
+*Source: 2026-03-23-telegram-m3taversal-futairdbot-what-are-people-saying-about-the-p2p | Added: 2026-03-24*
 
 P2P.me launch demonstrates MetaDAO ICO platform being used by projects with existing product-market fit (23k+ users, $4M monthly volume peak) rather than just early-stage concepts. The launch reveals tension between 'working product needs token' skepticism and 'community ownership infrastructure' framing, suggesting MetaDAO is attracting projects across maturity spectrum.
 
 ### Additional Evidence (extend)
-*Source: [[2026-03-24-vibhu-solana-foundation-builder-support-infrastructure]] | Added: 2026-03-24*
+*Source: 2026-03-24-vibhu-solana-foundation-builder-support-infrastructure | Added: 2026-03-24*
 
 Solana Foundation's committee-based model (per Vibhu, 2026-03-24) deploys 'tens of millions collectively' per year through hackathons, grants, and accelerators but provides no published outcome metrics. This creates a direct comparison gap: MetaDAO's market-based selection operates at smaller scale but with transparent outcome tracking (15x oversubscription, conditional market prices), while the dominant committee model lacks comparable measurement infrastructure despite being orders of magnitude larger.
 
 ### Additional Evidence (extend)
-*Source: [[2026-03-23-x-research-metadao-robin-hanson-futarchy-research-proposal-george-mason]] | Added: 2026-03-25*
+*Source: 2026-03-23-x-research-metadao-robin-hanson-futarchy-research-proposal-george-mason | Added: 2026-03-25*
 
 MetaDAO has funded a six-month futarchy research engagement at George Mason University led by economist Robin Hanson, demonstrating institutional investment in academic validation of the futarchy mechanism. This represents a shift from pure implementation to formal research partnerships that could strengthen theoretical foundations and attract academic legitimacy.
 
 ### Additional Evidence (confirm)
-*Source: [[2026-03-25-tg-shared-shayonsengupta-2033923393095881205-s-20]] | Added: 2026-03-25*
+*Source: 2026-03-25-tg-shared-shayonsengupta-2033923393095881205-s-20 | Added: 2026-03-25*
 
 p2p.me is launching via MetaDAO's platform, with Shayon Sengupta (Multicoin partner) stating: 'Of all the ways to bring a token into this world today, the MetaDAO launch is among the most compelling paths I have seen. Tokenholder rights, fair auctions, and the opportunity to go direct, onchain, without the presence of centralized middlemen is very much in line with the ethos and principles with which the p2p.me team built the protocol.' This represents institutional validation of MetaDAO as a serious capital formation venue.
 
