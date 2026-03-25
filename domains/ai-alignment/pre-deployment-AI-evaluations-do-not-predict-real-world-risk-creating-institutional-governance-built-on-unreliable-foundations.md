@@ -119,6 +119,12 @@ Anthropic's explicit admission that 'the science of model evaluation isn't well-
 
 METR's scaffold sensitivity finding (GPT-4o and o3 performing better under Vivaria than Inspect) adds a new dimension to evaluation unreliability: the same model produces different capability estimates depending on evaluation infrastructure, introducing cross-model comparison uncertainty that governance frameworks do not account for.
 
+### Additional Evidence (confirm)
+*Source: [[2026-03-25-aisi-replibench-methodology-component-tasks-simulated]] | Added: 2026-03-25*
+
+AISI's RepliBench uses simulated external services (cloud providers, payment processors) rather than real ones, and AISI explicitly disclaims that benchmark performance predicts real-world capability: 'Models are currently unlikely to succeed in real-world conditions.' The evaluation framework cannot test what it's designed to measure because testing real self-replication is too dangerous.
+
+
 
 
 

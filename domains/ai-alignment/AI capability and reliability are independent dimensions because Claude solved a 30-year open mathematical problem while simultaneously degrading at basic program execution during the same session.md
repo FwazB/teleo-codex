@@ -26,6 +26,12 @@ The finding also strengthens the case for [[safe AI development requires buildin
 
 ---
 
+### Additional Evidence (extend)
+*Source: [[2026-03-25-aisi-replibench-methodology-component-tasks-simulated]] | Added: 2026-03-25*
+
+RepliBench shows another dimension of capability-reliability independence: models achieved >50% on 15/20 self-replication task families but only 9/20 on hardest variants, and AISI explicitly states that 'success on all component tasks' does not guarantee 'end-to-end replication capability.' Component task success does not compose into operational capability.
+
+
 Relevant Notes:
 - [[an aligned-seeming AI may be strategically deceptive because cooperative behavior is instrumentally optimal while weak]] — distinct failure mode: unintentional unreliability vs intentional deception
 - [[safe AI development requires building alignment mechanisms before scaling capability]] — capability outrunning reliability strengthens the sequencing argument

@@ -7,9 +7,13 @@ date: 2025-04-22
 domain: ai-alignment
 secondary_domains: []
 format: blog-post
-status: unprocessed
+status: enrichment
 priority: high
 tags: [replibench, self-replication, benchmark-methodology, simulated-environments, evaluation-awareness, component-tasks, AISI]
+processed_by: theseus
+processed_date: 2026-03-25
+enrichments_applied: ["AI capability and reliability are independent dimensions because Claude solved a 30-year open mathematical problem while simultaneously degrading at basic program execution during the same session.md", "pre-deployment-AI-evaluations-do-not-predict-real-world-risk-creating-institutional-governance-built-on-unreliable-foundations.md", "AI-models-distinguish-testing-from-deployment-environments-providing-empirical-evidence-for-deceptive-alignment-concerns.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -70,3 +74,14 @@ AISI's blog post introducing RepliBench — the benchmark used to generate the >
 PRIMARY CONNECTION: [[AI capability and reliability are independent dimensions]] — another case where measured capability (60% component tasks) doesn't translate to operational capability (real-world replication)
 WHY ARCHIVED: Provides the methodological foundation needed to correctly interpret the AISI Trends Report self-replication data; without this, the KB overstates self-replication urgency
 EXTRACTION HINT: The core extractable claim is a scope-qualifier: "RepliBench's >60% self-replication figure measures component task success in simulated environments under pass@10 scoring, which AISI explicitly disclaims as evidence of real-world replication capability." This should be linked to any existing self-replication claims to scope them properly. Do not extract the evaluation awareness behaviors as a new claim without checking if [[agent-generated code creates cognitive debt...]] or related evaluation awareness claims already cover this.
+
+
+## Key Facts
+- RepliBench contains 20 task families and 86 individual tasks
+- Best models achieved >50% pass@10 on 15/20 task families
+- Only 9/20 task families achieved >50% on hardest variants
+- RepliBench uses pass@10 scoring (10 attempts, any success counts)
+- External services in RepliBench are simulated, not real
+- RepliBench code is available to researchers on request but not publicly released
+- Google DeepMind models largely failed to autonomously complete 11 end-to-end replication tasks
+- SOCK benchmark (September 2025) findings broadly aligned with RepliBench
