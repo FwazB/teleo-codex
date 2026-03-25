@@ -131,6 +131,12 @@ Kuleen Nimkar frames P2P ICO as testing whether the team can grow EM userbase an
 
 P2P.me ICO on MetaDAO described as 'one of the most compelling public sale opportunities we've seen in quite some time' by institutional participant Moonrock Capital, with FDV 15-25M and structure praised for fairness (100% unlock for participants vs locked investors and KPI-based team unlock).
 
+### Additional Evidence (confirm)
+*Source: [[2026-03-25-tg-shared-p2pdotme-2036713898309525835-s-20]] | Added: 2026-03-25*
+
+P2P sale attracted competitive interest from multiple venture funds publicly announcing participation, with the post noting 'More funds are rolling in to compete for an allocation alongside retail' 16 hours before the ICO, indicating strong demand signal.
+
+
 
 
 
