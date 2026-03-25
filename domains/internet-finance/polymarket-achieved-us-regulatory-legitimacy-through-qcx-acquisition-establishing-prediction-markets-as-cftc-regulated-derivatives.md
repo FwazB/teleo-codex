@@ -83,6 +83,12 @@ Ninth Circuit denied Kalshi's motion for administrative stay on March 19, 2026, 
 
 CFTC ANPRM RIN 3038-AF65 (March 2026) reopens the regulatory framework question for prediction markets despite Polymarket's QCX acquisition. The ANPRM asks whether to amend or issue new regulations on event contracts, suggesting the CFTC views the current framework as potentially inadequate. This creates uncertainty about whether the QCX acquisition path remains viable for other prediction market operators or whether new restrictions may emerge.
 
+### Additional Evidence (extend)
+*Source: [[2026-03-25-cftc-anprm-prediction-markets-law-firm-analysis]] | Added: 2026-03-25*
+
+Polymarket CFTC approval occurred in 2025 via QCX acquisition with $112M valuation. This established prediction markets as CFTC-regulated derivatives, but the March 2026 ANPRM shows the regulatory framework still treats all prediction markets uniformly without distinguishing governance applications.
+
+
 
 Relevant Notes:
 - [[Polymarket vindicated prediction markets over polling in 2024 US election]]

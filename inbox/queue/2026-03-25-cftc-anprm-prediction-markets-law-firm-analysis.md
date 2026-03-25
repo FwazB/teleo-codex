@@ -7,9 +7,13 @@ date: 2026-03-16
 domain: internet-finance
 secondary_domains: []
 format: thread
-status: unprocessed
+status: enrichment
 priority: high
 tags: [cftc, prediction-markets, futarchy, regulation, anprm, governance-markets, advocacy-gap]
+processed_by: rio
+processed_date: 2026-03-25
+enrichments_applied: ["polymarket-achieved-us-regulatory-legitimacy-through-qcx-acquisition-establishing-prediction-markets-as-cftc-regulated-derivatives.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -75,3 +79,12 @@ Truth Predict (Trump Media, March 2026): Trump's media company entering predicti
 PRIMARY CONNECTION: Gaming classification risk claim (identified in Sessions 2-3 as existential regulatory threat to futarchy)
 WHY ARCHIVED: Documents the advocacy gap and closes the loop on the multi-session CFTC regulatory thread; actionable with 36 days remaining
 EXTRACTION HINT: Extract as TWO claims: (1) the advocacy gap as an empirical fact, (2) the structural argument for distinguishing governance markets from event prediction — these are different claims with different confidence levels
+
+
+## Key Facts
+- CFTC ANPRM published March 16, 2026 in Federal Register (docket RIN 3038-AF65)
+- Comment period closes April 30, 2026 (45 days)
+- Prediction markets grew to >$13B industry size by March 2026
+- 19+ federal lawsuits in state-federal jurisdiction battle over prediction markets
+- No futarchy-specific comments filed in regulations.gov docket as of March 25, 2026
+- ANPRM contains 40+ questions on manipulation, settlement, insider trading, position limits, blockchain risk, and DCM Core Principles
