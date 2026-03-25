@@ -116,6 +116,12 @@ P2P.me launch expected to show 'big commitment numbers that compress hard on pro
 
 While 15x oversubscription validates demand for MetaDAO ICOs, Delphi Digital's participant analysis reveals that 30-40% of this demand comes from passive allocators and short-term flippers rather than conviction holders. This suggests oversubscription metrics may overstate genuine project support, as a significant portion of participants are portfolio diversifiers rather than aligned community members.
 
+### Additional Evidence (confirm)
+*Source: [[2026-03-25-x-research-solo-token-price-solomon]] | Added: 2026-03-25*
+
+Solomon Labs ICO achieved 6x oversubscription initially, with projections reaching 7-10x ($15-20M) by close against a $5-8M target. The oversubscription occurred despite Cloudflare infrastructure issues on MetaDAO platform, suggesting demand resilience.
+
+
 
 
 
