@@ -131,6 +131,12 @@ Kuleen Nimkar frames P2P ICO as testing whether the team can grow EM userbase an
 
 P2P.me ICO on MetaDAO described as 'one of the most compelling public sale opportunities we've seen in quite some time' by institutional participant Moonrock Capital, with FDV 15-25M and structure praised for fairness (100% unlock for participants vs locked investors and KPI-based team unlock).
 
+### Additional Evidence (extend)
+*Source: [[2026-03-25-futardio-capital-concentration-live-data]] | Added: 2026-03-25*
+
+Futardio's parallel permissionless platform shows even more extreme oversubscription patterns: Superclaw achieved 11,902% oversubscription ($6M raised) and Futardio Cult 22,806% ($11.4M), suggesting permissionless mode may amplify rather than dampen oversubscription dynamics
+
+
 
 
 

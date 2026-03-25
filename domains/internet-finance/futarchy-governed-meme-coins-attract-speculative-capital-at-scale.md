@@ -69,3 +69,8 @@ Key mechanisms:
 
 P2P.me ICO demonstrates futarchy-governed launches can attract institutional capital, not just retail speculation. Three venture investors publicly announced investment theses and competed for allocation in the same mechanism as retail participants, suggesting the governance model has credibility beyond meme-coin speculation.
 
+### Additional Evidence (confirm)
+*Source: [[2026-03-25-futardio-capital-concentration-live-data]] | Added: 2026-03-25*
+
+Futardio Cult raised $11.4M (63.7% of platform total) as a futarchy-governed meme coin, demonstrating 22,806% oversubscription and validating that governance tokens structured as meme coins can attract massive speculative capital
+
