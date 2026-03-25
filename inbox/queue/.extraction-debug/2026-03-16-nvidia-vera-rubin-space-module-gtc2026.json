@@ -1,0 +1,36 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "purpose-built-space-silicon-from-major-semiconductor-manufacturers-signals-orbital-data-center-transition-from-experimental-to-anticipated-market-category.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    },
+    {
+      "filename": "gtc-keynote-announcements-function-as-capital-formation-signals-because-nvidia-endorsement-precedes-mass-market-formation-by-3-5-years.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 2,
+    "kept": 0,
+    "fixed": 6,
+    "rejected": 2,
+    "fixes_applied": [
+      "purpose-built-space-silicon-from-major-semiconductor-manufacturers-signals-orbital-data-center-transition-from-experimental-to-anticipated-market-category.md:set_created:2026-03-25",
+      "purpose-built-space-silicon-from-major-semiconductor-manufacturers-signals-orbital-data-center-transition-from-experimental-to-anticipated-market-category.md:stripped_wiki_link:launch-cost-reduction-is-the-keystone-variable-that-unlocks-",
+      "purpose-built-space-silicon-from-major-semiconductor-manufacturers-signals-orbital-data-center-transition-from-experimental-to-anticipated-market-category.md:stripped_wiki_link:the-space-economy-reached-613-billion-in-2024-and-is-converg",
+      "gtc-keynote-announcements-function-as-capital-formation-signals-because-nvidia-endorsement-precedes-mass-market-formation-by-3-5-years.md:set_created:2026-03-25",
+      "gtc-keynote-announcements-function-as-capital-formation-signals-because-nvidia-endorsement-precedes-mass-market-formation-by-3-5-years.md:stripped_wiki_link:governments-are-transitioning-from-space-system-builders-to-",
+      "gtc-keynote-announcements-function-as-capital-formation-signals-because-nvidia-endorsement-precedes-mass-market-formation-by-3-5-years.md:stripped_wiki_link:defense-spending-is-the-new-catalyst-for-space-investment-wi"
+    ],
+    "rejections": [
+      "purpose-built-space-silicon-from-major-semiconductor-manufacturers-signals-orbital-data-center-transition-from-experimental-to-anticipated-market-category.md:missing_attribution_extractor",
+      "gtc-keynote-announcements-function-as-capital-formation-signals-because-nvidia-endorsement-precedes-mass-market-formation-by-3-5-years.md:missing_attribution_extractor"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-25"
+}

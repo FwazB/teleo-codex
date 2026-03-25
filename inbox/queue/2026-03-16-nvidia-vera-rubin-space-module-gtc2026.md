@@ -7,11 +7,15 @@ date: 2026-03-16
 domain: space-development
 secondary_domains: [manufacturing, robotics]
 format: announcement
-status: unprocessed
+status: null-result
 priority: high
 tags: [orbital-data-centers, nvidia, space-computing, vera-rubin, AI-chips, GTC2026]
 flagged_for_theseus: ["Purpose-built space AI chips outside sovereign jurisdiction — AI governance implications"]
 flagged_for_rio: ["NVIDIA GTC endorsement as capital formation signal for ODC sector"]
+processed_by: astra
+processed_date: 2026-03-25
+extraction_model: "anthropic/claude-sonnet-4.5"
+extraction_notes: "LLM returned 2 claims, 2 rejected by validator"
 ---
 
 ## Content
@@ -64,3 +68,13 @@ PRIMARY CONNECTION: [[launch cost reduction is the keystone variable that unlock
 WHY ARCHIVED: Supply-side validation by the dominant semiconductor manufacturer is a phase transition signal for ODC; NVIDIA has historically been right about nascent compute markets
 
 EXTRACTION HINT: Focus on the distinction between supply-side validation (chip announcement) vs demand-side activation (paying customers). The claim should be precise about which gate this crosses. Also extract the hardware cost premium reduction implication — if Vera Rubin Space-1 reduces the 1,000x Gartner premium, what does that do to the $200/kg threshold?
+
+
+## Key Facts
+- NVIDIA announced Vera Rubin Space-1 module at GTC 2026 on March 16, 2026
+- Vera Rubin Space-1 claims 25x more AI compute than H100 for orbital inference workloads
+- NVIDIA also announced IGX Thor (mission-critical edge AI) and Jetson Orin (smallest form factor) for space applications
+- Vera Rubin Space-1 availability projected for 2027
+- Partners include Aetherflux, Axiom Space, Kepler Communications, Planet Labs PBC, Sophia Space, Starcloud
+- Jensen Huang stated 'space computing, the final frontier, has arrived' at GTC 2026
+- Cooling challenge in space: no convection, only radiation
