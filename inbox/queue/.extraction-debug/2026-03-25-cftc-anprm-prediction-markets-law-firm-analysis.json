@@ -1,0 +1,34 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "futarchy-governance-markets-face-gaming-classification-risk-without-advocacy-distinguishing-them-from-event-prediction-contracts.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    },
+    {
+      "filename": "governance-decision-markets-are-structurally-distinguishable-from-event-prediction-contracts-through-endogenous-resolution-and-hedging-utility.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 2,
+    "kept": 0,
+    "fixed": 4,
+    "rejected": 2,
+    "fixes_applied": [
+      "futarchy-governance-markets-face-gaming-classification-risk-without-advocacy-distinguishing-them-from-event-prediction-contracts.md:set_created:2026-03-25",
+      "futarchy-governance-markets-face-gaming-classification-risk-without-advocacy-distinguishing-them-from-event-prediction-contracts.md:stripped_wiki_link:the-gaming-classification-of-prediction-markets-is-the-prima",
+      "governance-decision-markets-are-structurally-distinguishable-from-event-prediction-contracts-through-endogenous-resolution-and-hedging-utility.md:set_created:2026-03-25",
+      "governance-decision-markets-are-structurally-distinguishable-from-event-prediction-contracts-through-endogenous-resolution-and-hedging-utility.md:stripped_wiki_link:futarchy-governed-entities-are-structurally-not-securities-b"
+    ],
+    "rejections": [
+      "futarchy-governance-markets-face-gaming-classification-risk-without-advocacy-distinguishing-them-from-event-prediction-contracts.md:missing_attribution_extractor",
+      "governance-decision-markets-are-structurally-distinguishable-from-event-prediction-contracts-through-endogenous-resolution-and-hedging-utility.md:missing_attribution_extractor"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-25"
+}
