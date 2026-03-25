@@ -1,0 +1,36 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "xp-weighted-ico-allocation-aligns-fundraising-with-product-usage-by-giving-priority-to-users-who-generated-platform-value.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    },
+    {
+      "filename": "same-price-variable-allocation-ico-structure-eliminates-insider-discount-arbitrage-while-preserving-priority-for-aligned-participants.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 2,
+    "kept": 0,
+    "fixed": 6,
+    "rejected": 2,
+    "fixes_applied": [
+      "xp-weighted-ico-allocation-aligns-fundraising-with-product-usage-by-giving-priority-to-users-who-generated-platform-value.md:set_created:2026-03-25",
+      "xp-weighted-ico-allocation-aligns-fundraising-with-product-usage-by-giving-priority-to-users-who-generated-platform-value.md:stripped_wiki_link:access-friction-functions-as-a-natural-conviction-filter-in-",
+      "xp-weighted-ico-allocation-aligns-fundraising-with-product-usage-by-giving-priority-to-users-who-generated-platform-value.md:stripped_wiki_link:pro-rata-ico-allocation-creates-capital-inefficiency-through",
+      "same-price-variable-allocation-ico-structure-eliminates-insider-discount-arbitrage-while-preserving-priority-for-aligned-participants.md:set_created:2026-03-25",
+      "same-price-variable-allocation-ico-structure-eliminates-insider-discount-arbitrage-while-preserving-priority-for-aligned-participants.md:stripped_wiki_link:dutch-auction dynamic bonding curves solve the token launch ",
+      "same-price-variable-allocation-ico-structure-eliminates-insider-discount-arbitrage-while-preserving-priority-for-aligned-participants.md:stripped_wiki_link:token launches are hybrid-value auctions where common-value "
+    ],
+    "rejections": [
+      "xp-weighted-ico-allocation-aligns-fundraising-with-product-usage-by-giving-priority-to-users-who-generated-platform-value.md:missing_attribution_extractor",
+      "same-price-variable-allocation-ico-structure-eliminates-insider-discount-arbitrage-while-preserving-priority-for-aligned-participants.md:missing_attribution_extractor"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-25"
+}

@@ -50,6 +50,12 @@ Access friction and price friction filter for different populations:
 
 ---
 
+### Additional Evidence (extend)
+*Source: [[2026-03-25-telegram-m3taversal-futairdbot-please-search-p2p-me-allocation-and-ot]] | Added: 2026-03-25*
+
+P2P.me's XP-weighted allocation creates a third type of friction beyond process difficulty and price: historical engagement friction. Users who didn't use the product face allocation reduction not because they lack capital or patience, but because they lack demonstrated conviction through prior usage. This selects for users who valued the product before the fundraise, not just during it.
+
+
 Relevant Notes:
 - [[early-conviction pricing is an unsolved mechanism design problem because systems that reward early believers attract extractive speculators while systems that prevent speculation penalize genuine supporters]] — the trilemma this claim extends with access-friction as a fourth variable
 - [[optimal token launch architecture is layered not monolithic because separating quality governance from price discovery from liquidity bootstrapping from community rewards lets each layer use the mechanism best suited to its objective]] — access friction as a possible additional layer

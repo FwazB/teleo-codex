@@ -7,12 +7,16 @@ url: ""
 date: 2026-03-25
 domain: internet-finance
 format: conversation
-status: unprocessed
+status: enrichment
 priority: high
 intake_tier: directed
 rationale: "please search P2p.me allocation and other similar searches and read the posts. I want to understand how p2p.me is thinking about allocating their fundraise if it is massively oversubscribed"
 proposed_by: "@m3taversal"
 tags: [telegram, ownership-community]
+processed_by: rio
+processed_date: 2026-03-25
+enrichments_applied: ["access-friction-functions-as-a-natural-conviction-filter-in-token-launches-because-process-difficulty-selects-for-genuine-believers-while-price-friction-selects-for-wealthy-speculators.md", "pro-rata-ico-allocation-creates-capital-inefficiency-through-massive-oversubscription-refunds.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Conversation
@@ -46,3 +50,10 @@ RESEARCH: P2P.me ICO oversubscribed allocation tiers XP multiplier
 **Rationale from contributor:** please search P2p.me allocation and other similar searches and read the posts. I want to understand how p2p.me is thinking about allocating their fundraise if it is massively oversubscribed
 **Intake tier:** directed — fast-tracked, contributor provided reasoning
 **Triage:** Conversation may contain [CLAIM], [ENTITY], or [EVIDENCE] for extraction.
+
+
+## Key Facts
+- P2P.me ICO uses XP from P2P.me and Coins.me activity to determine allocation tiers
+- P2P.me allocation tiers: Tier 3 = 1.5x multiplier, Tier 2 = intermediate, Tier 1 = highest multiplier
+- All P2P.me ICO participants pay the same valuation regardless of tier
+- Extra allocation for high-tier users is redistributed from the same pool, not minted
