@@ -66,6 +66,12 @@ Salmon Wallet explicitly highlights 'Founder incentives tied to token performanc
 
 P2P.me implements performance-based team token unlocks with 2x–32x ICO price triggers via 3-month TWAP, while investor tokens lock for 12 months then stage over 12 months. This creates asymmetric alignment where team upside scales with performance while investors have standard vesting. Combined with 50% liquid float at TGE, this tests whether performance vesting can offset high initial float liquidation risk.
 
+### Additional Evidence (confirm)
+*Source: [[2026-03-25-x-research-solo-token-price-solomon]] | Added: 2026-03-25*
+
+Solomon Labs implements team token vesting with 2x/4x/8x/16x/32x price triggers from ICO price, with each trigger requiring an 18-month cliff before tokens unlock. Team receives 500,000 SOLO tokens per milestone. This creates compounding alignment requirements where reaching 2x only starts the clock for the next 18-month cliff, and team must achieve 4x to actually receive tokens from the 2x milestone.
+
+
 
 Relevant Notes:
 - time-based token vesting is hedgeable making standard lockups meaningless as alignment mechanisms because investors can short-sell to neutralize lockup exposure while appearing locked.md

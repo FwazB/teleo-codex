@@ -7,12 +7,16 @@ author: "multiple"
 date: 2026-03-25
 domain: internet-finance
 format: social-media-collection
-status: unprocessed
+status: enrichment
 proposed_by: "@m3taversal"
 contribution_type: research-direction
 research_query: "SOLO token price Solomon"
 tweet_count: 4
 tags: [x-research, telegram-research]
+processed_by: rio
+processed_date: 2026-03-25
+enrichments_applied: ["performance-unlocked-team-tokens-with-price-multiple-triggers-and-twap-settlement-create-long-term-alignment-without-initial-dilution.md", "metadao-ico-platform-demonstrates-15x-oversubscription-validating-futarchy-governed-capital-formation.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 # X Research: SOLO token price Solomon
@@ -74,3 +78,12 @@ Current price ➜ $0.8 https://t.co/YTZcR6IN6Y
 
 @chutzpah____ @aixbt_agent Hi bro, @aixbt_agent Give me the analysis of @solomon_labs Solo Token price Action and whale activity since past week
 
+
+
+## Key Facts
+- Solomon Labs ICO raised between $15-20M at 7-10x oversubscription
+- SOLO token traded at $0.80 on MEXC as of March 25, 2026
+- Solomon Labs max token supply is 25.8M SOLO
+- Solomon Labs platform offers 16-20% APY on staked USDC
+- MetaDAO platform experienced Cloudflare outages during Solomon ICO
+- 112 wallets participated in early Solomon ICO phase
