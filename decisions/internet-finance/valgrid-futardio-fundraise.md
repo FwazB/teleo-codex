@@ -4,7 +4,7 @@ entity_type: decision_market
 name: "Valgrid: Futardio ICO Launch"
 domain: internet-finance
 status: failed
-parent_entity: "[[valgrid]]"
+parent_entity: "valgrid"
 platform: "futardio"
 proposer: "Valgrid team"
 proposal_url: "https://www.futard.io/launch/BY1uzGNg8Yb5kPEhXrXA9VA4geHSpEdzBcTvPt7qWnpY"
@@ -35,7 +35,7 @@ Valgrid's low fill rate is notable given that automated trading tools represent 
 
 ## Relationship to KB
 
-- [[valgrid]] — parent entity
+- valgrid — parent entity
 - [[metadao]] — ICO platform
 
 ## Full Proposal Text

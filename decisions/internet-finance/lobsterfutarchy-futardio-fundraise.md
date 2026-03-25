@@ -4,7 +4,7 @@ entity_type: decision_market
 name: "LobsterFutarchy: Futardio ICO Launch"
 domain: internet-finance
 status: failed
-parent_entity: "[[lobsterfutarchy]]"
+parent_entity: "lobsterfutarchy"
 platform: "futardio"
 proposer: "LobsterFutarchy team"
 proposal_url: "https://www.futard.io/launch/2d9RAui8BGYh8Jt7dc49WSFTuXVRT4nNE4Sy2mUtALNZ"
@@ -34,7 +34,7 @@ LobsterFutarchy attempted to raise $500,000 on Futardio to build a control plane
 LobsterFutarchy positioned itself at the intersection of agentic AI and on-chain finance infrastructure, a thesis aligned with emerging trends around AI agents managing financial operations. The near-zero fill rate despite a timely narrative suggests that Futardio's investor pool cannot support raises above a few thousand dollars, regardless of proposal quality or narrative alignment. The $500K target was particularly ambitious given the platform's demonstrated capacity.
 
 ## Relationship to KB
-- [[lobsterfutarchy]] — parent entity
+- lobsterfutarchy — parent entity
 - [[metadao]] — ICO platform
 
 ## Full Proposal Text

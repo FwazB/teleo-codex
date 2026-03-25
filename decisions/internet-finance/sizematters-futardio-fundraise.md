@@ -4,7 +4,7 @@ entity_type: decision_market
 name: "SizeMatters: Futardio ICO Launch"
 domain: internet-finance
 status: failed
-parent_entity: "[[sizematters]]"
+parent_entity: "sizematters"
 platform: "futardio"
 proposer: "SizeMatters team"
 proposal_url: "https://www.futard.io/launch/CtynMdGE4CwJuUSoYhRf4powwKwT8bWo5Dq2KiBVEiKm"
@@ -35,7 +35,7 @@ SizeMatters represents one of the more unconventional projects in the Futardio v
 
 ## Relationship to KB
 
-- [[sizematters]] — parent entity
+- sizematters — parent entity
 - [[metadao]] — ICO platform
 
 ## Full Proposal Text
