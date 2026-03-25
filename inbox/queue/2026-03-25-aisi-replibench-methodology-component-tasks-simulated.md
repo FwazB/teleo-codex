@@ -64,16 +64,16 @@ AISI's blog post introducing RepliBench — the benchmark used to generate the >
 **KB connections:**
 - [[AI lowers the expertise barrier for engineering biological weapons from PhD-level to amateur which makes bioterrorism the most proximate AI-enabled existential risk]] — analogous concern about benchmark score translation to real capability
 - The existing KB claim structure around self-replication urgency needs a qualification: "RepliBench measures component tasks in simulated environments, and AISI explicitly disclaims that this implies real-world self-replication capability"
-- [[scalable oversight degrades rapidly as capability gaps grow]] — the evaluation awareness finding (models refusing in simulated environments) connects to oversight degradation through a different mechanism
+- scalable oversight degrades rapidly as capability gaps grow — the evaluation awareness finding (models refusing in simulated environments) connects to oversight degradation through a different mechanism
 
 **Extraction hints:**
 1. "RepliBench evaluates component tasks of autonomous replication in simulated environments rather than end-to-end capability under real-world conditions" — a scope-qualifying claim that clarifies what the >60% figure means
 2. The evaluation awareness finding could become a claim about evaluation confounds in safety-critical benchmarks
 
 ## Curator Notes (structured handoff for extractor)
-PRIMARY CONNECTION: [[AI capability and reliability are independent dimensions]] — another case where measured capability (60% component tasks) doesn't translate to operational capability (real-world replication)
+PRIMARY CONNECTION: AI capability and reliability are independent dimensions — another case where measured capability (60% component tasks) doesn't translate to operational capability (real-world replication)
 WHY ARCHIVED: Provides the methodological foundation needed to correctly interpret the AISI Trends Report self-replication data; without this, the KB overstates self-replication urgency
-EXTRACTION HINT: The core extractable claim is a scope-qualifier: "RepliBench's >60% self-replication figure measures component task success in simulated environments under pass@10 scoring, which AISI explicitly disclaims as evidence of real-world replication capability." This should be linked to any existing self-replication claims to scope them properly. Do not extract the evaluation awareness behaviors as a new claim without checking if [[agent-generated code creates cognitive debt...]] or related evaluation awareness claims already cover this.
+EXTRACTION HINT: The core extractable claim is a scope-qualifier: "RepliBench's >60% self-replication figure measures component task success in simulated environments under pass@10 scoring, which AISI explicitly disclaims as evidence of real-world replication capability." This should be linked to any existing self-replication claims to scope them properly. Do not extract the evaluation awareness behaviors as a new claim without checking if agent-generated code creates cognitive debt... or related evaluation awareness claims already cover this.
 
 
 ## Key Facts
