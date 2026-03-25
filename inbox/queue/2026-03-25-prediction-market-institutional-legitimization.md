@@ -42,8 +42,8 @@ Two March 2026 developments signal accelerating institutional adoption of predic
 **What I expected but didn't find:** Any 5c(c) Capital statement on the types of prediction market companies they'll invest in. If they invest in governance decision market platforms (futarchy), they become natural allies for regulatory advocacy. If they invest only in event prediction platforms, they're separate interests.
 
 **KB connections:**
-- [[Markets beat votes for information aggregation]] (Belief #1) — institutional legitimization is indirect evidence for societal acceptance of the "markets as better mechanism" thesis
-- [[CFTC ANPRM futarchy advocacy gap]] (see separate archive) — the institutional players mobilizing around prediction markets may or may not include futarchy advocates
+- Markets beat votes for information aggregation (Belief #1) — institutional legitimization is indirect evidence for societal acceptance of the "markets as better mechanism" thesis
+- CFTC ANPRM futarchy advocacy gap (see separate archive) — the institutional players mobilizing around prediction markets may or may not include futarchy advocates
 
 **Extraction hints:**
 1. CLAIM: Prediction market founders creating dedicated VC funds signals industry maturation beyond platform-building into capital formation infrastructure — institutional legitimization milestone

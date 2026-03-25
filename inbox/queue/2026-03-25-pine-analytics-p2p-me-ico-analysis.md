@@ -58,9 +58,9 @@ Pine Analytics published a comprehensive pre-ICO analysis of P2P.me ahead of the
 **What I expected but didn't find:** Founder backgrounds. The team section is completely blank in every indexed source. This is a meaningful transparency gap for an "ownership" thesis — you're aligned with people you can't identify.
 
 **KB connections:**
-- [[MetaDAO ICO participant composition includes 30-40% passive allocators]] — the 50% float will immediately surface this structural pressure post-TGE
-- [[Ownership alignment turns network effects from extractive to generative]] — the performance-gated vesting is the mechanism design instantiation of this belief
-- [[Futarchy is manipulation-resistant because attack attempts create profitable opportunities]] — contrast with the Polymarket controversy (see separate archive)
+- MetaDAO ICO participant composition includes 30-40% passive allocators — the 50% float will immediately surface this structural pressure post-TGE
+- Ownership alignment turns network effects from extractive to generative — the performance-gated vesting is the mechanism design instantiation of this belief
+- Futarchy is manipulation-resistant because attack attempts create profitable opportunities — contrast with the Polymarket controversy (see separate archive)
 
 **Extraction hints:**
 1. CLAIM: Performance-gated team vesting (no benefit below 2x ICO price) eliminates early insider selling as an ownership alignment mechanism — extract as a mechanism design innovation claim

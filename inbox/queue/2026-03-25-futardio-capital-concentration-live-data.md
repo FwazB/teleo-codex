@@ -53,9 +53,9 @@ Live data from the Futardio homepage, captured March 25, 2026.
 **What I expected but didn't find:** More distributed capital across the 52 launches. I expected the permissionless model to produce a long tail with some winners, like a decentralized VC portfolio. Instead it produced a power law with near-zero tail allocation. This is more extreme than even the Pareto distribution in traditional VC (where top 20% of investments typically return 80%).
 
 **KB connections:**
-- [[Futardio ecosystem]] (Session 6 archive) — this enriches the existing Session 6 observation with current data
-- [[Permissionless capital formation]] — the capital concentration challenges the democratization thesis of removing gatekeepers
-- [[MetaDAO ICO participant composition includes 30-40% passive allocators]] — related: both findings suggest futarchy-governed capital formation doesn't produce the idealized "aligned community of holders" that the ownership coins thesis predicts
+- Futardio ecosystem (Session 6 archive) — this enriches the existing Session 6 observation with current data
+- Permissionless capital formation — the capital concentration challenges the democratization thesis of removing gatekeepers
+- MetaDAO ICO participant composition includes 30-40% passive allocators — related: both findings suggest futarchy-governed capital formation doesn't produce the idealized "aligned community of holders" that the ownership coins thesis predicts
 
 **Extraction hints:**
 1. CLAIM: Permissionless futarchy capital formation concentrates in platform meta-bets — documented evidence from Futardio's 52-launch portfolio
