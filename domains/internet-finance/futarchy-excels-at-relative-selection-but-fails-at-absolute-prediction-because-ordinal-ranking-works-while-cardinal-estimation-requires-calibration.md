@@ -43,24 +43,24 @@ ORE's three-tier boost multiplier system (vanilla stake, critical pairs, extende
 
 
 ### Additional Evidence (extend)
-*Source: [[2026-03-05-futardio-launch-blockrock]] | Added: 2026-03-16*
+*Source: 2026-03-05-futardio-launch-blockrock | Added: 2026-03-16*
 
 BlockRock explicitly argues futarchy works better for liquid asset allocation than illiquid VC: 'Futarchy governance works by letting markets price competing outcomes, but private VC deals are difficult to price with asymmetric information, long timelines, and binary outcomes. Liquid asset allocation for risk-adjusted returns gives futarchy the pricing efficiency it requires.' This identifies information asymmetry and timeline as the boundary conditions where futarchy pricing breaks down.
 
 ---
 
 ### Additional Evidence (extend)
-*Source: [[2026-03-21-blockworks-ranger-ico-outcome]] | Added: 2026-03-21*
+*Source: 2026-03-21-blockworks-ranger-ico-outcome | Added: 2026-03-21*
 
 Ranger Finance case shows futarchy can succeed at ordinal selection (this project vs. others for fundraising) while failing at cardinal prediction (what will the token price be post-TGE given unlock schedules). The market selected Ranger successfully for ICO but didn't price in the 40% seed unlock creating 74-90% drawdown, suggesting the mechanism works for relative comparison but not for absolute outcome forecasting when structural features like vesting schedules matter.
 
 ### Additional Evidence (challenge)
-*Source: [[2026-03-21-phemex-hurupay-ico-failure]] | Added: 2026-03-21*
+*Source: 2026-03-21-phemex-hurupay-ico-failure | Added: 2026-03-21*
 
 Hurupay had $7.2M/month transaction volume and $500K+ monthly revenue but failed to raise $3M. The market rejection is interpretively ambiguous: either (A) correct valuation assessment (mechanism working) or (B) platform reputation contamination from prior Trove/Ranger failures (mechanism producing noise). Without controls, we cannot distinguish quality signal from sentiment contagion, revealing a fundamental limitation in interpreting futarchy selection outcomes.
 
 ### Additional Evidence (extend)
-*Source: [[2026-03-24-gg-research-futarchy-vs-grants-council-optimism-experiment]] | Added: 2026-03-24*
+*Source: 2026-03-24-gg-research-futarchy-vs-grants-council-optimism-experiment | Added: 2026-03-24*
 
 The Optimism comparison adds the EV vs. variance dimension: futarchy's relative selection advantage (+$32.5M aggregate TVL) held despite 8x absolute prediction overshoot. The selection quality (which projects to fund) was superior even when the prediction quality (how much TVL they would generate) was catastrophically wrong. This suggests the relative selection mechanism is robust to calibration failures.
 

@@ -52,10 +52,10 @@ The "Unruggable ICO" protection mechanism operated as designed for the misrepres
 **What I expected but didn't find:** Any detail about the conditional market volume on the Ranger LIQUIDATION proposal itself. The telegram source claims 97% support and $581K traded — if accurate, this would be the most decisive and highest-volume governance decision in MetaDAO history for a single-project matter. Need primary source verification.
 
 **KB connections:**
-- [[Futarchy solves trustless joint ownership not just better decision-making]] — direct evidence update. Two liquidations with capital returned is the strongest empirical support to date.
-- [[MetaDAO empirical results show smaller participants gaining influence through futarchy]] — minority RNGR holders successfully forced a liquidation against a team with information advantage
+- Futarchy solves trustless joint ownership not just better decision-making — direct evidence update. Two liquidations with capital returned is the strongest empirical support to date.
+- MetaDAO empirical results show smaller participants gaining influence through futarchy — minority RNGR holders successfully forced a liquidation against a team with information advantage
 - [[MetaDAOs futarchy implementation shows limited trading volume in uncontested decisions]] — if $581K traded, this was a contested decision (much higher than $58K average). Contested governance generates more market engagement — important scope qualifier.
-- [[Futarchy is manipulation-resistant because attack attempts create profitable opportunities for defenders]] — the FairScale implicit put option problem is separable from the liquidation governance question. Liquidation works; early-stage quality filtering doesn't.
+- Futarchy is manipulation-resistant because attack attempts create profitable opportunities for defenders — the FairScale implicit put option problem is separable from the liquidation governance question. Liquidation works; early-stage quality filtering doesn't.
 
 **Extraction hints:**
 - Claim candidate: "MetaDAO's futarchy governance has successfully executed capital return through two separate liquidation decisions, establishing a two-case empirical pattern for the trustless joint ownership mechanism"
@@ -63,7 +63,7 @@ The "Unruggable ICO" protection mechanism operated as designed for the misrepres
 - Watch: Does the governance market volume spike on contested decisions (vs. $58K average on uncontested)? Ranger liquidation may provide the data point.
 
 ## Curator Notes
-PRIMARY CONNECTION: [[Futarchy solves trustless joint ownership not just better decision-making]]
+PRIMARY CONNECTION: Futarchy solves trustless joint ownership not just better decision-making
 WHY ARCHIVED: Second successful futarchy-governed capital return — key evidence for Belief #3 upgrade from "early directional" to "likely"
 EXTRACTION HINT: Focus on the two-case pattern and the scope distinction (governance enforcement vs. pre-launch due diligence). The misrepresentation pre-launch and the successful liquidation post-discovery are different mechanism functions.
 
