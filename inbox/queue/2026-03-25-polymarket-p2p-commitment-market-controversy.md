@@ -7,9 +7,13 @@ date: 2026-03-25
 domain: internet-finance
 secondary_domains: []
 format: tweet
-status: unprocessed
+status: null-result
 priority: medium
 tags: [p2p-me, polymarket, prediction-markets, manipulation, self-dealing, futarchy, metadao-ico]
+processed_by: rio
+processed_date: 2026-03-25
+extraction_model: "anthropic/claude-sonnet-4.5"
+extraction_notes: "LLM returned 1 claims, 1 rejected by validator"
 ---
 
 ## Content
@@ -64,3 +68,13 @@ The highest-information actor (P2P team, who controls business decisions) can pu
 PRIMARY CONNECTION: Futarchy manipulation resistance claim — this is a NEW vector not addressed in existing KB claims
 WHY ARCHIVED: First documented case of alleged ICO-issuer participation in their own prediction market; structurally novel mechanism risk
 EXTRACTION HINT: Focus on the mechanism distinction (circular social proof vs. arbitrage-correctable governance manipulation) — the empirical allegation is secondary to the structural claim
+
+
+## Key Facts
+- Polymarket prediction market for P2P.me ICO commitments opened March 14, 2026
+- Market has 25 outcome tiers from >$1M to >$20M
+- Market closes July 1, 2026
+- Resolution source is official MetaDAO fundraise page at metadao.fi/projects/p2p-protocol/fundraise
+- As of March 25, 2026: >$1M at 98%, >$2M at 95%, >$6M at 77%, >$8M at 59%, >$20M at 30%
+- $935K total trading volume concentrated on the >$6M tranche
+- Polymarket rules prohibit market participants from influencing outcomes they trade on
