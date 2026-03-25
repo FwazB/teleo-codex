@@ -227,6 +227,12 @@ P2P.me ICO on MetaDAO attracted public investment theses from three venture inve
 
 MetaDAO proposed funding six months of futarchy research at George Mason University led by economist Robin Hanson, demonstrating institutional academic engagement with futarchy mechanisms beyond pure implementation.
 
+### Additional Evidence (extend)
+*Source: [[metadao-proposals-1-through-15]] | Added: 2026-03-25*
+
+Proposal 1 demonstrates MetaDAO's product strategy: building profit-turning products under the Meta-DAO umbrella to gain legitimacy. The LST bribe platform proposal shows the organization pursuing revenue-generating applications beyond pure governance infrastructure, treating product development as a legitimacy-building mechanism.
+
+
 
 
 
