@@ -22,3 +22,9 @@ The `claims_extracted` in the archive lists `social-login-and-embedded-fiat-on-r
 
 ## Recommendation
 Drop claim 3 from this PR entirely and resubmit it separately once it's properly extracted from the source material.
+
+### Additional Evidence (extend)
+*Source: [[2026-03-25-tg-shared-knimkar-2036423976281382950]] | Added: 2026-03-25*
+
+P2P.me demonstrates this pattern in emerging markets specifically, positioning as 'Cash App or Phantom for emerging markets users with the on/offramp product as the hook.' The team explicitly frames regulatory arbitrage as a feature (e.g., users in India avoiding 1% TDS tax), showing how on-ramps serve as distribution wedges for broader crypto adoption in markets where traditional finance has higher friction.
+
