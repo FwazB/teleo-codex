@@ -137,6 +137,8 @@ The futarchy governance protocol on Solana. Implements decision markets through 
 - **2026-03-21** — [[metadao-meta036-hanson-futarchy-research]] Active at 50% likelihood: $80K academic research proposal for GMU futarchy validation study led by Robin Hanson
 - **2026-03-21** — [[metadao-meta036-hanson-futarchy-research]] Active: $80K proposal to fund first rigorous experimental evidence on futarchy information aggregation at GMU, 50% likelihood
 - **2026-03-13** — [[metadao-ranger-finance-liquidation]] Passed: Liquidated Ranger Finance following material misrepresentation, returned $5.047M USDC to token holders
+- **2026-03-13** — [[ranger-finance-liquidation]] Passed: Second successful futarchy-governed liquidation, $5.04M USDC returned to RNGR holders following material misrepresentation discovery
+- **2026-03-13** — [[metadao-ranger-finance-liquidation]] Passed: Second successful futarchy-governed liquidation, $5.04M USDC returned to RNGR holders following material misrepresentation discovery
 ## Key Decisions
 | Date | Proposal | Proposer | Category | Outcome |
 |------|----------|----------|----------|---------|
