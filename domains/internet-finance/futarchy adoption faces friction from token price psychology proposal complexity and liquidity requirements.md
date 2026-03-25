@@ -92,6 +92,12 @@ MetaDAO's decision to temporarily centralize authority through the BDF3M role de
 
 The MetaDAO governance proposal is described as 'intentionally broad and operationally heavy' aiming to 'Migrate MetaDAO to a new onchain DAO & program, Update legal docs (Operating Agreement + MSA), Migrate treasury & liquidity' - demonstrating the operational complexity that creates adoption friction.
 
+### Additional Evidence (confirm)
+*Source: [[metadao-proposals-1-through-15]] | Added: 2026-03-25*
+
+Proposal 1's incomplete text ('A bribe market already exists, but it\s') suggests documentation and proposal clarity issues in early MetaDAO governance, providing concrete evidence of the proposal complexity friction identified in existing claims.
+
+
 
 
 
