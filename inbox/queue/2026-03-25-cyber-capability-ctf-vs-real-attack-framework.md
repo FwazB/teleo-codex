@@ -53,18 +53,18 @@ Low-translation bottlenecks (benchmark scores don't predict real impact):
 **What I expected but didn't find:** A clean benchmark-to-real-world correlation coefficient. The analysis is bottleneck-based (which phases translate, which don't) rather than an overall correlation. This is actually more useful for governance than an overall number would be.
 
 **KB connections:**
-- [[AI lowers the expertise barrier for engineering biological weapons from PhD-level to amateur]] — analogous threshold-crossing argument; cyber has more real-world evidence than bio
-- [[the gap between theoretical AI capability and observed deployment is massive across all occupations]] — cyber is the counterexample where real-world gap is smaller and in a different direction
-- [[economic forces push humans out of every cognitive loop where output quality is independently verifiable]] — reconnaissance/OSINT is independently verifiable (you either found the information or didn't); this is why AI displacement is strongest there
+- AI lowers the expertise barrier for engineering biological weapons from PhD-level to amateur — analogous threshold-crossing argument; cyber has more real-world evidence than bio
+- the gap between theoretical AI capability and observed deployment is massive across all occupations — cyber is the counterexample where real-world gap is smaller and in a different direction
+- economic forces push humans out of every cognitive loop where output quality is independently verifiable — reconnaissance/OSINT is independently verifiable (you either found the information or didn't); this is why AI displacement is strongest there
 
 **Extraction hints:**
 1. "AI cyber capability benchmarks (CTF challenges) systematically overstate exploitation capability while understating reconnaissance and scale-enhancement capability because CTF environments isolate single techniques from real attack phase dynamics" — new claim distinguishing benchmark direction by attack phase
 2. "Cyber is the exceptional dangerous capability domain where real-world evidence exceeds benchmark predictions because documented state-sponsored campaigns, zero-day discovery, and mass incident cataloguing confirm operational capability beyond isolated evaluation scores" — distinguishes cyber from bio/self-replication in the benchmark-reality gap framework
 
 ## Curator Notes (structured handoff for extractor)
-PRIMARY CONNECTION: [[AI lowers the expertise barrier for engineering biological weapons from PhD-level to amateur]] — compare/contrast: bio risk grounded in text benchmarks (gap large); cyber risk grounded in real-world incidents (gap smaller, different direction)
+PRIMARY CONNECTION: AI lowers the expertise barrier for engineering biological weapons from PhD-level to amateur — compare/contrast: bio risk grounded in text benchmarks (gap large); cyber risk grounded in real-world incidents (gap smaller, different direction)
 WHY ARCHIVED: Provides the most systematic treatment of the cyber benchmark-reality gap; documents that real-world cyber capability evidence already exists at scale, making the B1 urgency argument strongest for this domain
-EXTRACTION HINT: Two potential claims: (1) cyber benchmark gap is direction-asymmetric (overstates exploitation, understates reconnaissance); (2) cyber is the exceptional domain with documented real-world dangerous capability. Check first whether existing KB cyber claims already cover state-sponsored campaigns or zero-days before extracting — the existing claim [[current language models escalate to nuclear war in simulated conflicts]] is in the institutional context section; this cyber capability claim is different.
+EXTRACTION HINT: Two potential claims: (1) cyber benchmark gap is direction-asymmetric (overstates exploitation, understates reconnaissance); (2) cyber is the exceptional domain with documented real-world dangerous capability. Check first whether existing KB cyber claims already cover state-sponsored campaigns or zero-days before extracting — the existing claim current language models escalate to nuclear war in simulated conflicts is in the institutional context section; this cyber capability claim is different.
 
 
 ## Key Facts
