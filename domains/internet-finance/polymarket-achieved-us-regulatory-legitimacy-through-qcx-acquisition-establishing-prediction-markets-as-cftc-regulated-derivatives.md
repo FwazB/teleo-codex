@@ -83,6 +83,18 @@ Ninth Circuit denied Kalshi's motion for administrative stay on March 19, 2026, 
 
 CFTC ANPRM RIN 3038-AF65 (March 2026) reopens the regulatory framework question for prediction markets despite Polymarket's QCX acquisition. The ANPRM asks whether to amend or issue new regulations on event contracts, suggesting the CFTC views the current framework as potentially inadequate. This creates uncertainty about whether the QCX acquisition path remains viable for other prediction market operators or whether new restrictions may emerge.
 
+### Additional Evidence (extend)
+*Source: [[2026-03-25-prediction-market-institutional-legitimization]] | Added: 2026-03-25*
+
+5c(c) Capital (announced March 23, 2026) represents the next phase of institutional legitimization beyond regulatory approval: Shayne Coplan (Polymarket CEO) and Tarek Mansour (Kalshi CEO) created a dedicated venture capital fund to invest in prediction market companies and infrastructure. This positions prediction markets as a self-sustaining investment category with its own capital formation infrastructure, not just regulated products. The timing concurrent with the CFTC ANPRM comment period (March 12-April 30, 2026) suggests strategic coordination between regulatory advocacy and capital deployment.
+
+### Additional Evidence (extend)
+*Source: [[2026-03-25-prediction-market-institutional-legitimization]] | Added: 2026-03-25*
+
+Truth Predict (Trump Media & Technology Group, March 2026) extends prediction market legitimization to mainstream political/media brands. Trump Media launching a prediction market platform as an extension of Truth Social signals that prediction markets have achieved sufficient cultural legitimacy to be adopted by the highest-profile political media brand in the US. This represents a different legitimization vector than regulatory approval—mainstream brand adoption.
+
+
+
 
 Relevant Notes:
 - [[Polymarket vindicated prediction markets over polling in 2024 US election]]

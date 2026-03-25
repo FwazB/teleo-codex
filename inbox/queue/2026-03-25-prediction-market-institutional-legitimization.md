@@ -7,9 +7,13 @@ date: 2026-03-23
 domain: internet-finance
 secondary_domains: [ai-alignment]
 format: thread
-status: unprocessed
+status: enrichment
 priority: medium
 tags: [prediction-markets, institutional-adoption, 5cc-capital, truth-predict, cftc, legitimization, futarchy]
+processed_by: rio
+processed_date: 2026-03-25
+enrichments_applied: ["polymarket-achieved-us-regulatory-legitimacy-through-qcx-acquisition-establishing-prediction-markets-as-cftc-regulated-derivatives.md", "polymarket-achieved-us-regulatory-legitimacy-through-qcx-acquisition-establishing-prediction-markets-as-cftc-regulated-derivatives.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -56,3 +60,11 @@ Two March 2026 developments signal accelerating institutional adoption of predic
 PRIMARY CONNECTION: Belief #1 institutional legitimization evidence + CFTC ANPRM regulatory context
 WHY ARCHIVED: Two institutional developments in one week signal phase change in prediction market adoption; creates context for the regulatory advocacy gap
 EXTRACTION HINT: Don't extract as a standalone claim — use as evidence for enriching existing institutional adoption and regulatory trajectory claims; flag the potential interest-misalignment between event contract and governance decision market advocates
+
+
+## Key Facts
+- Prediction markets grew to >$13B industry size as of March 2026
+- 19+ federal lawsuits active in state-federal jurisdiction battle over prediction markets as of March 2026
+- CFTC ANPRM comment period open March 12 - April 30, 2026
+- Polymarket acquired QCX for $112M in 2025 to gain CFTC approval
+- Kalshi is CFTC-regulated as of March 2026
