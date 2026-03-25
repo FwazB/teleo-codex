@@ -42,6 +42,20 @@ The inference shift is directionally favorable for collective intelligence archi
 
 However, this does not guarantee distributed outcomes. NVIDIA's inference optimization (TensorRT-LLM, Blackwell's FP4 transformer engine) aims to maintain GPU dominance even for inference. And inference at scale (serving billions of users) still requires substantial centralized infrastructure — the distribution advantage applies most strongly at the edge and for specialized deployments.
 
+## Inference efficiency compounds through multiple independent mechanisms
+
+The inference shift is not a single trend — it is being accelerated by at least four independent compression mechanisms operating simultaneously:
+
+1. **Algorithmic compression (KV cache quantization):** Google's TurboQuant (arXiv 2504.19874, ICLR 2026) compresses KV caches to 3 bits per value with zero measurable accuracy loss, delivering 6x memory reduction and 8x attention speedup on H100 GPUs. The technique is data-oblivious (no calibration needed) and provably near-optimal. TurboQuant is one of 15+ competing KV cache methods (KIVI, KVQuant, RotateKV, PALU, Lexico), indicating a crowded research frontier where gains will continue compounding. Critically, these methods reduce the memory footprint of inference without changing the model itself — making deployment cheaper on existing hardware.
+
+2. **Architectural efficiency (Mixture of Experts):** DeepSeek's MoE architecture activates only 37B of 671B total parameters per inference call, delivering frontier performance at a fraction of the compute cost per token.
+
+3. **Hardware-native compression:** NVIDIA's NVFP4 on Blackwell provides hardware-native FP4 KV cache support, delivering 50% memory reduction with zero software complexity. This competes with algorithmic approaches but is NVIDIA-specific.
+
+4. **Precision reduction (quantization of model weights):** Methods like GPTQ, AWQ, and QuIP compress model weights to 4-bit or lower, enabling models that previously required 80GB+ HBM to run on consumer GPUs with 24GB VRAM.
+
+The compound effect of these independent mechanisms means inference cost-per-token declines faster than any single trend suggests. Each mechanism targets a different bottleneck (KV cache memory, active parameters, hardware precision, weight size), so they stack multiplicatively rather than diminishing each other.
+
 ## Challenges
 
 **NVIDIA may hold inference too.** NVIDIA's vertical integration strategy (CUDA + TensorRT + full-rack inference solutions) is designed to prevent the inference shift from eroding their position. If NVIDIA captures inference as effectively as training, the governance implications of the shift are muted.
