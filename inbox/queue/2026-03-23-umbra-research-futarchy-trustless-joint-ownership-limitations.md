@@ -14,6 +14,10 @@ processed_by: rio
 processed_date: 2026-03-23
 extraction_model: "anthropic/claude-sonnet-4.5"
 extraction_notes: "LLM returned 2 claims, 2 rejected by validator"
+processed_by: rio
+processed_date: 2026-03-25
+extraction_model: "anthropic/claude-sonnet-4.5"
+extraction_notes: "LLM returned 2 claims, 2 rejected by validator"
 ---
 
 ## Content
@@ -72,3 +76,10 @@ EXTRACTION HINT: The objective function constraint is the highest-priority extra
 - MetaDAO Proposal 6 involved Ben Hawkins attempting market manipulation
 - The manipulation attempt in Proposal 6 failed due to the cost of acquiring necessary META tokens
 - Umbra Research identifies five critical limitations: settlement ambiguity, custodial inadequacy, regulatory uncertainty, soft rug pulls, and objective function constraints
+
+
+## Key Facts
+- Umbra Research published 'Futarchy as Trustless Joint Ownership — Mechanism and Critical Limitations' in March 2026
+- The essay identifies five critical limitations: settlement ambiguity, custodial inadequacy, regulatory uncertainty, soft rug pulls, and objective function constraints
+- MetaDAO Proposal 6 involved Ben Hawkins attempting market manipulation that failed due to META acquisition costs
+- Umbra Research is an ecosystem-aligned source (not a critic) making the limitation taxonomy particularly credible
