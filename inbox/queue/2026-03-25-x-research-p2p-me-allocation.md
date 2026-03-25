@@ -4,9 +4,13 @@ source_type: x-research
 title: "X research: P2P.me allocation"
 date: 2026-03-25
 domain: internet-finance
-status: unprocessed
+status: enrichment
 proposed_by: "@m3taversal"
 contribution_type: research-direction
+processed_by: rio
+processed_date: 2026-03-25
+enrichments_applied: ["access-friction-functions-as-a-natural-conviction-filter-in-token-launches-because-process-difficulty-selects-for-genuine-believers-while-price-friction-selects-for-wealthy-speculators.md", "pro-rata-ico-allocation-creates-capital-inefficiency-through-massive-oversubscription-refunds.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 @P2Pdotme: All users check your allocation multipliers - see you at the ICO
@@ -69,3 +73,11 @@ If oversubscribed 👇
 • Excess funds refunded 💸
 • Non-XP users → pro-rata allocation
 From usage → owner
+
+
+## Key Facts
+- P2P.me announced ICO with allocation multiplier system on 2026-03-25
+- P2P.me XP tiers: Tier 1 = 3x, Tier 2 = 2x, Tier 3 = 1.5x allocation during oversubscription
+- P2P.me operates within P2P Foundation ecosystem alongside CoinsMe
+- All P2P.me ICO participants enter at same valuation regardless of tier
+- XP is earned through activity across P2P Foundation dApps

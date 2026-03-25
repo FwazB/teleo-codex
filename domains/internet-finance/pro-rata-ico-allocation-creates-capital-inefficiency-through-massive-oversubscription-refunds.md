@@ -47,6 +47,12 @@ The 220x oversubscription on Futardio's first raise means ~$10.95M had to be ref
 
 Umbra's 206x oversubscription ($155M committed vs $3M raised) resulted in each subscriber receiving approximately 2% of their committed allocation, requiring ~$152M in refunds. This represents the largest documented capital inefficiency case in MetaDAO ICO history, with 98% of committed capital returned unused.
 
+### Additional Evidence (confirm)
+*Source: [[2026-03-25-x-research-p2p-me-allocation]] | Added: 2026-03-25*
+
+P2P.me's allocation model explicitly addresses oversubscription by returning excess funds proportionally when demand exceeds supply, with XP tier holders maintaining higher allocation percentages. The mechanism acknowledges that 'you don't lose your spot, you just get a proportional allocation, and the rest of your funds come back' - confirming the capital inefficiency problem that pro-rata systems create.
+
+
 
 Relevant Notes:
 - dutch-auction dynamic bonding curves solve the token launch pricing problem by tying descending prices to ascending supply curves eliminating instantaneous arbitrage.md (claim pending)

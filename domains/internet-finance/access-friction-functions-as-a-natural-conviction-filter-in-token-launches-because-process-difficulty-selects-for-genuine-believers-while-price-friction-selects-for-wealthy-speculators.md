@@ -55,6 +55,12 @@ Access friction and price friction filter for different populations:
 
 P2P's XP-tiered allocation system creates process friction that filters for users who actually used the product rather than capital allocators showing up for the ICO. This is a deliberate filter mechanism where the people who get the biggest allocations are those who already demonstrated they're the target userbase, validating that process friction can select for genuine users over speculators.
 
+### Additional Evidence (extend)
+*Source: [[2026-03-25-x-research-p2p-me-allocation]] | Added: 2026-03-25*
+
+P2P.me implements XP-based allocation multipliers (Tier 3: 1.5x, Tier 2: 2x, Tier 1: 3x) that reward prior participation across their dApp ecosystem during oversubscription, creating process friction that selects for existing users rather than capital-only participants. All users enter at the same valuation with no hidden discounts, meaning allocation differences are purely based on demonstrated prior engagement, not wealth.
+
+
 
 Relevant Notes:
 - [[early-conviction pricing is an unsolved mechanism design problem because systems that reward early believers attract extractive speculators while systems that prevent speculation penalize genuine supporters]] — the trilemma this claim extends with access-friction as a fourth variable
