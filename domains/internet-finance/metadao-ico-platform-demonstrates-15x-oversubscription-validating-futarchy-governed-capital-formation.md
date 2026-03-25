@@ -112,7 +112,7 @@ P2P.me ICO targeting $6M at $15.5M FDV represents a stretched valuation case (18
 P2P.me launch expected to show 'big commitment numbers that compress hard on pro-rata allocation' according to @m3taversal, suggesting the oversubscription pattern continues beyond initial MetaDAO launches. This indicates sustained demand rather than novelty-driven early adoption.
 
 ### Additional Evidence (extend)
-*Source: [[2026-03-24-delphi-digital-metadao-ico-participant-behavior-study]] | Added: 2026-03-24*
+*Source: 2026-03-24-delphi-digital-metadao-ico-participant-behavior-study | Added: 2026-03-24*
 
 While 15x oversubscription validates demand for MetaDAO ICOs, Delphi Digital's participant analysis reveals that 30-40% of this demand comes from passive allocators and short-term flippers rather than conviction holders. This suggests oversubscription metrics may overstate genuine project support, as a significant portion of participants are portfolio diversifiers rather than aligned community members.
 
