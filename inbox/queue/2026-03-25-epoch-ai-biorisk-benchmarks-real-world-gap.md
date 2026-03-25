@@ -57,9 +57,9 @@ A systematic analysis of whether the biorisk evaluations deployed by AI labs act
 **What I expected but didn't find:** Any published evidence that AI actually enabled a real uplift attempt that would fail without AI assistance. All uplift evidence is benchmark-derived; no controlled trial of "can an amateur with AI assistance synthesize [dangerous pathogen] when they couldn't without it" has been published. This gap is itself informative — the physical-world test doesn't exist because it's unethical to run.
 
 **KB connections:**
-- [[AI lowers the expertise barrier for engineering biological weapons from PhD-level to amateur]] — directly qualifies this claim; VCT credibility confirmed but physical-world translation gap acknowledged
-- [[the gap between theoretical AI capability and observed deployment is massive across all occupations]] — same pattern in bio: high benchmark performance, unclear real-world translation
-- [[voluntary safety pledges cannot survive competitive pressure]] — the precautionary ASL-3 activation is voluntary; if the evaluation basis for thresholds is unreliable, what prevents future rollback?
+- AI lowers the expertise barrier for engineering biological weapons from PhD-level to amateur — directly qualifies this claim; VCT credibility confirmed but physical-world translation gap acknowledged
+- the gap between theoretical AI capability and observed deployment is massive across all occupations — same pattern in bio: high benchmark performance, unclear real-world translation
+- voluntary safety pledges cannot survive competitive pressure — the precautionary ASL-3 activation is voluntary; if the evaluation basis for thresholds is unreliable, what prevents future rollback?
 
 **Extraction hints:**
 1. "Bio capability benchmarks measure text-accessible knowledge stages of bioweapon development but cannot evaluate somatic tacit knowledge, physical infrastructure access, or iterative laboratory failure recovery — making high benchmark scores insufficient evidence for operational bioweapon development capability" — new claim scoping the bio risk benchmark limitations
