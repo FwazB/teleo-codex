@@ -50,6 +50,12 @@ Access friction and price friction filter for different populations:
 
 ---
 
+### Additional Evidence (extend)
+*Source: [[2026-03-25-telegram-m3taversal-futairdbot-https-x-com-sjdedic-status-203424109]] | Added: 2026-03-25*
+
+P2P's XP-tiered allocation system creates process friction that filters for users who actually used the product rather than capital allocators showing up for the ICO. This is a deliberate filter mechanism where the people who get the biggest allocations are those who already demonstrated they're the target userbase, validating that process friction can select for genuine users over speculators.
+
+
 Relevant Notes:
 - [[early-conviction pricing is an unsolved mechanism design problem because systems that reward early believers attract extractive speculators while systems that prevent speculation penalize genuine supporters]] — the trilemma this claim extends with access-friction as a fourth variable
 - [[optimal token launch architecture is layered not monolithic because separating quality governance from price discovery from liquidity bootstrapping from community rewards lets each layer use the mechanism best suited to its objective]] — access friction as a possible additional layer

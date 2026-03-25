@@ -121,6 +121,12 @@ While 15x oversubscription validates demand for MetaDAO ICOs, Delphi Digital's p
 
 Solomon Labs ICO achieved 6x oversubscription initially, with projections reaching 7-10x ($15-20M) by close against a $5-8M target. The oversubscription occurred despite Cloudflare infrastructure issues on MetaDAO platform, suggesting demand resilience.
 
+### Additional Evidence (extend)
+*Source: [[2026-03-25-telegram-m3taversal-futairdbot-https-x-com-sjdedic-status-203424109]] | Added: 2026-03-25*
+
+Kuleen Nimkar frames P2P ICO as testing whether the team can grow EM userbase and then monetize through DeFi activity. He's more confident in the monetization piece than user acquisition, which is the right ordering of concerns. The XP-tiered allocation system rewards people who actually used the product, not just capital allocators showing up for the ICO—a deliberate filter for users who already demonstrated they're the target userbase.
+
+
 
 
 

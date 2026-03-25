@@ -7,12 +7,16 @@ url: "https://x.com/sjdedic/status/2034241094121132483?s=20"
 date: 2026-03-25
 domain: internet-finance
 format: conversation
-status: unprocessed
+status: enrichment
 priority: high
 intake_tier: directed
 rationale: "you should always say if you are unable to get full text fyi so that users can follow-up"
 proposed_by: "@m3taversal"
 tags: [telegram, ownership-community]
+processed_by: rio
+processed_date: 2026-03-25
+enrichments_applied: ["metadao-ico-platform-demonstrates-15x-oversubscription-validating-futarchy-governed-capital-formation.md", "access-friction-functions-as-a-natural-conviction-filter-in-token-launches-because-process-difficulty-selects-for-genuine-believers-while-price-friction-selects-for-wealthy-speculators.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Conversation
@@ -82,3 +86,12 @@ The ticker is P2P.
 **Rationale from contributor:** you should always say if you are unable to get full text fyi so that users can follow-up
 **Intake tier:** directed — fast-tracked, contributor provided reasoning
 **Triage:** Conversation may contain [CLAIM], [ENTITY], or [EVIDENCE] for extraction.
+
+
+## Key Facts
+- P2P.me ICO on MetaDAO expected FDV between $15-25M
+- P2P.me growing at approximately 30% month-over-month
+- P2P.me started in India and expanded to Brazil, Indonesia, Argentina
+- P2P.me backed by Multicoin Capital and Moonrock Capital
+- P2P.me ICO structure: 100% unlock for participants, locked for investors, KPI-based team unlock
+- P2P.me uses XP-tiered allocation system for ICO participants
