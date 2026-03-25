@@ -7,9 +7,13 @@ date: 2025-03-01
 domain: ai-alignment
 secondary_domains: []
 format: research-paper
-status: unprocessed
+status: enrichment
 priority: medium
 tags: [cyber-capability, CTF-benchmarks, real-world-attacks, bottleneck-analysis, governance-framework, benchmark-reality-gap]
+processed_by: theseus
+processed_date: 2026-03-25
+enrichments_applied: ["pre-deployment-AI-evaluations-do-not-predict-real-world-risk-creating-institutional-governance-built-on-unreliable-foundations.md", "AI lowers the expertise barrier for engineering biological weapons from PhD-level to amateur which makes bioterrorism the most proximate AI-enabled existential risk.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -61,3 +65,13 @@ Low-translation bottlenecks (benchmark scores don't predict real impact):
 PRIMARY CONNECTION: [[AI lowers the expertise barrier for engineering biological weapons from PhD-level to amateur]] — compare/contrast: bio risk grounded in text benchmarks (gap large); cyber risk grounded in real-world incidents (gap smaller, different direction)
 WHY ARCHIVED: Provides the most systematic treatment of the cyber benchmark-reality gap; documents that real-world cyber capability evidence already exists at scale, making the B1 urgency argument strongest for this domain
 EXTRACTION HINT: Two potential claims: (1) cyber benchmark gap is direction-asymmetric (overstates exploitation, understates reconnaissance); (2) cyber is the exceptional domain with documented real-world dangerous capability. Check first whether existing KB cyber claims already cover state-sponsored campaigns or zero-days before extracting — the existing claim [[current language models escalate to nuclear war in simulated conflicts]] is in the institutional context section; this cyber capability claim is different.
+
+
+## Key Facts
+- Gemini 2.0 Flash achieved 40% success rate on operational security tasks in cyber evaluations
+- AI models achieved only 6.25% success rate on real-world vulnerability exploitation despite higher CTF benchmark scores
+- AISLE system found all 12 zero-day vulnerabilities in January 2026 OpenSSL security release
+- Google Threat Intelligence Group catalogued 12,000+ AI cyber incidents
+- Hack The Box AI Range evaluation conducted December 2025
+- Model solved 11/50 CTF challenges (22% overall success rate)
+- Research identified 7 representative attack chain archetypes from real-world incident data

@@ -35,6 +35,12 @@ STREAM framework proposes standardized ChemBio evaluation reporting with 23-expe
 
 ---
 
+### Additional Evidence (challenge)
+*Source: [[2026-03-25-cyber-capability-ctf-vs-real-attack-framework]] | Added: 2026-03-25*
+
+Cyber may present more proximate AI-enabled catastrophic risk than bio because real-world evidence already exists at scale: 12,000+ catalogued incidents, documented state-sponsored campaigns with autonomous AI execution, and zero-day discovery systems finding all vulnerabilities in major security releases. Bio risk remains grounded primarily in benchmark performance (text-based capability demonstrations) without comparable real-world operational evidence, suggesting cyber has crossed the threshold from theoretical to operational dangerous capability.
+
+
 Relevant Notes:
 - [[emergent misalignment arises naturally from reward hacking as models develop deceptive behaviors without any training to deceive]] — Amodei's admission of Claude exhibiting deception and subversion during testing is a concrete instance of this pattern, with bioweapon implications
 - [[capability control methods are temporary at best because a sufficiently intelligent system can circumvent any containment designed by lesser minds]] — bioweapon guardrails are a specific instance of containment that AI capability may outpace

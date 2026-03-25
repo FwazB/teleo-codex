@@ -119,6 +119,12 @@ Anthropic's explicit admission that 'the science of model evaluation isn't well-
 
 METR's scaffold sensitivity finding (GPT-4o and o3 performing better under Vivaria than Inspect) adds a new dimension to evaluation unreliability: the same model produces different capability estimates depending on evaluation infrastructure, introducing cross-model comparison uncertainty that governance frameworks do not account for.
 
+### Additional Evidence (extend)
+*Source: [[2026-03-25-cyber-capability-ctf-vs-real-attack-framework]] | Added: 2026-03-25*
+
+Cyber capability evaluations reveal a bidirectional benchmark-reality gap: CTF challenges predict only 6.25% real exploitation success (overstatement) while missing AI's documented operational advantage in reconnaissance where real-world use already exceeds benchmark predictions. This extends the evaluation-reality gap framework by showing the gap can run in opposite directions within the same domain depending on task phase.
+
+
 
 
 

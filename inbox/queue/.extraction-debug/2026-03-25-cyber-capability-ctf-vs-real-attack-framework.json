@@ -1,0 +1,37 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "cyber-capability-benchmarks-overstate-exploitation-understate-reconnaissance-due-to-phase-isolation.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    },
+    {
+      "filename": "cyber-is-exceptional-dangerous-capability-domain-with-documented-real-world-evidence-exceeding-benchmark-predictions.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 2,
+    "kept": 0,
+    "fixed": 7,
+    "rejected": 2,
+    "fixes_applied": [
+      "cyber-capability-benchmarks-overstate-exploitation-understate-reconnaissance-due-to-phase-isolation.md:set_created:2026-03-25",
+      "cyber-capability-benchmarks-overstate-exploitation-understate-reconnaissance-due-to-phase-isolation.md:stripped_wiki_link:pre-deployment-AI-evaluations-do-not-predict-real-world-risk",
+      "cyber-capability-benchmarks-overstate-exploitation-understate-reconnaissance-due-to-phase-isolation.md:stripped_wiki_link:AI lowers the expertise barrier for engineering biological w",
+      "cyber-is-exceptional-dangerous-capability-domain-with-documented-real-world-evidence-exceeding-benchmark-predictions.md:set_created:2026-03-25",
+      "cyber-is-exceptional-dangerous-capability-domain-with-documented-real-world-evidence-exceeding-benchmark-predictions.md:stripped_wiki_link:AI lowers the expertise barrier for engineering biological w",
+      "cyber-is-exceptional-dangerous-capability-domain-with-documented-real-world-evidence-exceeding-benchmark-predictions.md:stripped_wiki_link:pre-deployment-AI-evaluations-do-not-predict-real-world-risk",
+      "cyber-is-exceptional-dangerous-capability-domain-with-documented-real-world-evidence-exceeding-benchmark-predictions.md:stripped_wiki_link:current language models escalate to nuclear war in simulated"
+    ],
+    "rejections": [
+      "cyber-capability-benchmarks-overstate-exploitation-understate-reconnaissance-due-to-phase-isolation.md:missing_attribution_extractor",
+      "cyber-is-exceptional-dangerous-capability-domain-with-documented-real-world-evidence-exceeding-benchmark-predictions.md:missing_attribution_extractor"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-25"
+}
