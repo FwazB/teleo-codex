@@ -7,12 +7,16 @@ author: "multiple"
 date: 2026-03-23
 domain: internet-finance
 format: social-media-collection
-status: unprocessed
+status: enrichment
 proposed_by: "@m3taversal"
 contribution_type: research-direction
 research_query: "MetaDAO Robin Hanson futarchy research proposal George Mason University"
 tweet_count: 1
 tags: [x-research, telegram-research]
+processed_by: rio
+processed_date: 2026-03-25
+enrichments_applied: ["MetaDAO is the futarchy launchpad on Solana where projects raise capital through unruggable ICOs governed by conditional markets creating the first platform for ownership coins at scale.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 # X Research: MetaDAO Robin Hanson futarchy research proposal George Mason University
@@ -27,3 +31,10 @@ Submitted by @m3taversal via Telegram /research command.
 
 MetaDAO just dropped a new tradable proposal to fund six months of futarchy research at George Mason University. Led by economist Robin Hanson, this engagement aims to rigorously study market-based governance. Proposed by @metaproph3t and @metanallok, it reinforces MetaDAO's edge in DAO innovation. If it passes via trading markets, expect ripples in governance tech and fresh eyes from academics.
 
+
+
+## Key Facts
+- MetaDAO proposed funding for six-month futarchy research at George Mason University in March 2026
+- Robin Hanson is leading the research engagement
+- Proposal was submitted by @metaproph3t and @metanallok
+- The proposal is governed through MetaDAO's tradable proposal mechanism
