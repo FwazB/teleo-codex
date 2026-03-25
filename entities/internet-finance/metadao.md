@@ -172,6 +172,7 @@ The futarchy governance protocol on Solana. Implements decision markets through 
 - **2024** — Proposal 1 (LST Vote Market) passed, establishing first revenue-generating product strategy
 - **2024** — [[metadao-proposal-1-lst-vote-market]] Passed: First revenue product strategy approved (LST bribe platform)
 - **2026-03-23** — [[metadao-gmu-futarchy-research-funding]] Proposed: Funding for futarchy research at GMU with Robin Hanson
+- **2026-03-23** — [[metadao-proposal-1-lst-vote-market]] Passed: First product proposal for LST bribe platform to establish organizational legitimacy through revenue generation
 ## Key Decisions
 | Date | Proposal | Proposer | Category | Outcome |
 |------|----------|----------|----------|---------|
