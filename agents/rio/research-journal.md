@@ -338,3 +338,46 @@ Optimism v1 (March-June 2025): futarchy outperformed the Grants Council by ~$32.
 Note: Tweet feeds empty for eleventh consecutive session. Queue had 4 new items (March 24) plus 3 unprocessed March 23 items. Web research via subagent produced strong new findings: Delphi Digital participant segmentation data, Optimism EV/variance framing, BDF3M pattern analysis, P2P.me pre-launch intelligence. META-036 outcome still not publicly indexed; P2P.me ICO launches in 2 days (March 26).
 
 **Cross-session pattern (now 11 sessions):** After 10 sessions of narrowing Belief #1, session 11 produced its first positive confirmation: the Optimism experiment directly supports the claim that markets outperform committees in expected value. The disconfirmation-first methodology has produced a belief that is now both more precisely scoped AND externally confirmed. The cross-session arc: Challenge (S1-8) → Clarification (S9-10) → Confirmation (S11). The belief enters the next phase ready for formal claim extraction as a mechanism-distinction claim about Mechanism B (information acquisition/revelation) being the irreplaceable epistemic contribution of skin-in-the-game markets.
+
+---
+
+## Session 2026-03-25 (Session 12)
+
+**Question:** With P2P.me launching tomorrow and the Delphi 30-40% passive/flipper finding fresh, what does P2P.me's pre-launch profile and the Polymarket prediction market controversy reveal about the structural tensions between ownership alignment and speculative participation — and does the CFTC ANPRM advocacy gap represent an actionable opportunity before April 30?
+
+**Belief targeted:** Belief #2 (ownership alignment → generative network effects). Searched for: whether P2P.me's participant structure and team transparency gap suggest that futarchy-governed "community ownership" produces speculative rather than aligned principals — which would challenge the generative network effects claim.
+
+**Disconfirmation result:** MIXED — mechanism design supports the belief; execution context challenges it.
+
+P2P.me has the most sophisticated ownership alignment tokenomics seen in MetaDAO ICO history: performance-gated team vesting (zero benefit below 2x ICO price, five tranches at 2x/4x/8x/16x/32x via 3-month TWAP). This IS the Belief #2 mechanism instantiated in specific tokenomics design — team enrichment is impossible without proportional community enrichment first.
+
+Three execution-context concerns partially challenge the belief: (1) Team transparency gap — no publicly available founder backgrounds, undermining the "know who you're aligned with" component; (2) Polymarket participation controversy — team allegedly traded in their own ICO commitment prediction market, creating circular social proof with no correction mechanism; (3) 50% float at TGE + Delphi passive prediction — highest float in MetaDAO ICO history will immediately crystallize structural post-TGE selling pressure.
+
+Belief #2 does NOT collapse. The mechanism design is the strongest evidence for the belief yet seen. The execution concerns are scope qualifiers: ownership alignment produces generative network effects when team transparency enables genuine principal identification, and when prediction market social proof remains adversarially produced.
+
+**Key finding:** The Polymarket team-participation controversy documents a novel manipulation vector not in the KB: prediction market participation by ICO issuers in their own commitment markets creates circular social proof with no arbitrage correction. This is structurally distinct from governance market manipulation — different mechanism, different risk profile.
+
+**Second key finding:** Futardio capital concentration data (52 launches, $17.9M, 64% in governance token, 34% in AI infra, 2.8% across remaining 50) provides independent confirmation of Session 6's "permissionless capital concentrates in meta-bets" pattern. Two independent data points now support the claim.
+
+**Third key finding:** CFTC ANPRM (April 30, 2026 deadline) contains no futarchy-specific questions. Four law firm analyses confirm zero mention of governance decision markets. No advocates have filed futarchy-specific comments. The window is uncontested and closing.
+
+**Pattern update:**
+- Sessions 1-11 focused on Belief #1 (markets beat votes). Session 12 pivots to Belief #2 (ownership alignment → generative network effects).
+- Session 6 + Session 12: Two-session convergence on "permissionless capital concentrates in meta-bets" — ready for claim extraction.
+- NEW: "Circular social proof via prediction market self-dealing" — novel mechanism risk identified, not in KB.
+- ONGOING: CFTC ANPRM advocacy gap — Session 9 identified it, Session 12 confirms it remains uncontested.
+
+**Confidence shift:**
+- Belief #2 (ownership alignment → generative network effects): **SCOPE NARROWED — not refuted.** The performance-gated vesting is positive evidence. But the execution-context concerns add a scope qualifier: ownership alignment produces generative effects when (a) team principals are identifiable, (b) prediction market social proof is adversarially generated, not issuer-influenced. First session where Belief #2 is the primary target.
+- Belief #1 (markets beat votes): **STABLE.** Institutional legitimization accelerating (5c(c) Capital, Truth Predict). No new disconfirmation or confirmation. The belief is resting after Session 11's positive confirmation.
+- Belief #6 (regulatory defensibility through decentralization): **UNCHANGED BUT URGENT.** The CFTC ANPRM advocacy gap is confirmed and the window is closing. The existing regulatory defensibility analysis addresses securities classification but not gaming classification — this session confirms that gap remains open and unaddressed.
+
+**Sources archived this session:** 5 (Pine Analytics P2P.me ICO analysis, Polymarket P2P.me commitment market controversy, CFTC ANPRM law firm analyses, Futardio capital concentration live data, 5c(c) Capital / Truth Predict institutional legitimization)
+
+Note: Tweet feeds empty for twelfth consecutive session. MetaDAO governance interface returning 429s (META-036 and Omnibus migration proposal contents inaccessible). Futardio live site accessible. Pine Analytics accessible. Polymarket accessible. Four law firm ANPRM analyses accessible.
+
+**Cross-session pattern (now 12 sessions):** Two major cross-session arcs are now complete or near-complete:
+1. *Belief #1 arc* (Sessions 1-11): Challenge → Narrowing (6 scope qualifiers) → Mechanism restatement (Mechanism A vs. B) → Confirmation. The belief is ready for claim extraction.
+2. *Belief #2 arc* (Session 12, early): First systematic disconfirmation search. Found mechanism design support (performance-gated vesting) + execution-context challenge (transparency gap + Polymarket controversy). Arc beginning.
+3. *Capital concentration pattern* (Sessions 6 + 12): Two independent data points now confirm "permissionless capital concentrates in meta-bets." Claim extraction ready.
+4. *CFTC advocacy gap* (Sessions 9, 12): Confirmed uncontested. April 30 deadline is the action trigger — not a research trigger, an advocacy trigger.
