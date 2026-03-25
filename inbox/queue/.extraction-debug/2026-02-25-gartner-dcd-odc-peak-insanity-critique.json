@@ -1,0 +1,26 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "space-grade-hardware-cost-premium-eliminates-orbital-efficiency-advantages.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 1,
+    "kept": 0,
+    "fixed": 3,
+    "rejected": 1,
+    "fixes_applied": [
+      "space-grade-hardware-cost-premium-eliminates-orbital-efficiency-advantages.md:set_created:2026-03-25",
+      "space-grade-hardware-cost-premium-eliminates-orbital-efficiency-advantages.md:stripped_wiki_link:launch-cost-reduction-is-the-keystone-variable-that-unlocks-",
+      "space-grade-hardware-cost-premium-eliminates-orbital-efficiency-advantages.md:stripped_wiki_link:power-is-the-binding-constraint-on-all-space-operations-beca"
+    ],
+    "rejections": [
+      "space-grade-hardware-cost-premium-eliminates-orbital-efficiency-advantages.md:missing_attribution_extractor"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-25"
+}
