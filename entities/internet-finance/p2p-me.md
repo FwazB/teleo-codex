@@ -61,3 +61,4 @@ Treasury controlled by token holders through futarchy-based governance. Team can
 - **2026-03-26** — [[p2p-me-metadao-ico-march-2026]] Status pending: ICO vote scheduled
 - **2026-03-26** — [[p2p-me-ico-launch]] Active: ICO launch on MetaDAO with $6M minimum fundraising target
 - **2026-03-24** — MetaDAO launch allocation structure announced: XP holders receive priority allocation with pro-rata distribution and bonus multipliers for P2P points holders
+- **2026-03-25** — Announced $P2P token sale on MetaDAO with participation from Multicoin Capital, Moonrock Capital, and ex-Solana Foundation investors. Multiple VCs published public investment theses ahead of the ICO.
