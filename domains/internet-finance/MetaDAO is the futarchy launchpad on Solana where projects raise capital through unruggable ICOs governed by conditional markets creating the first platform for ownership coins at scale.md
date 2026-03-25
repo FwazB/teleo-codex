@@ -207,6 +207,12 @@ P2P.me launch demonstrates MetaDAO ICO platform being used by projects with exis
 
 Solana Foundation's committee-based model (per Vibhu, 2026-03-24) deploys 'tens of millions collectively' per year through hackathons, grants, and accelerators but provides no published outcome metrics. This creates a direct comparison gap: MetaDAO's market-based selection operates at smaller scale but with transparent outcome tracking (15x oversubscription, conditional market prices), while the dominant committee model lacks comparable measurement infrastructure despite being orders of magnitude larger.
 
+### Additional Evidence (extend)
+*Source: [[2026-03-23-x-research-metadao-robin-hanson-futarchy-research-proposal-george-mason]] | Added: 2026-03-25*
+
+MetaDAO has funded a six-month futarchy research engagement at George Mason University led by economist Robin Hanson, demonstrating institutional investment in academic validation of the futarchy mechanism. This represents a shift from pure implementation to formal research partnerships that could strengthen theoretical foundations and attract academic legitimacy.
+
+
 
 
 
