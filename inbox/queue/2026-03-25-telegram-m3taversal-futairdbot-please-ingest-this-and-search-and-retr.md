@@ -7,12 +7,16 @@ url: "https://x.com/P2Pdotme/status/2036713898309525835?s=20"
 date: 2026-03-25
 domain: internet-finance
 format: conversation
-status: unprocessed
+status: enrichment
 priority: high
 intake_tier: directed
 rationale: "please ingest this and search and retrieve full text for all of the tweet links in this tweet"
 proposed_by: "@m3taversal"
 tags: [telegram, ownership-community]
+processed_by: rio
+processed_date: 2026-03-25
+enrichments_applied: ["MetaDAO is the futarchy launchpad on Solana where projects raise capital through unruggable ICOs governed by conditional markets creating the first platform for ownership coins at scale.md", "futarchy-governed-meme-coins-attract-speculative-capital-at-scale.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Conversation
@@ -58,3 +62,10 @@ See you at the ICO in 16 hours - time for “WINNING”
 **Rationale from contributor:** please ingest this and search and retrieve full text for all of the tweet links in this tweet
 **Intake tier:** directed — fast-tracked, contributor provided reasoning
 **Triage:** Conversation may contain [CLAIM], [ENTITY], or [EVIDENCE] for extraction.
+
+
+## Key Facts
+- P2P.me conducted ICO on MetaDAO platform on March 25, 2026
+- Three venture investors publicly announced P2P.me investment theses: Shay Sengupta (Multicoin), SJ Dedic (Moonrock Capital), Kuleen Nimkar (ex-Solana Foundation)
+- P2P.me ICO had 16-hour countdown from announcement to sale
+- Venture funds competed for allocation alongside retail in P2P.me ICO

@@ -63,3 +63,9 @@ Key mechanisms:
 
 - [[futarchy-enables-conditional-ownership-coins]] - enriched with this data point
 - [[internet-capital-markets-compress-fundraising-timelines]] - enriched with this data point
+
+### Additional Evidence (extend)
+*Source: [[2026-03-25-telegram-m3taversal-futairdbot-please-ingest-this-and-search-and-retr]] | Added: 2026-03-25*
+
+P2P.me ICO demonstrates futarchy-governed launches can attract institutional capital, not just retail speculation. Three venture investors publicly announced investment theses and competed for allocation in the same mechanism as retail participants, suggesting the governance model has credibility beyond meme-coin speculation.
+
