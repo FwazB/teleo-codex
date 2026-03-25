@@ -7,9 +7,13 @@ date: 2025-07-10
 domain: ai-alignment
 secondary_domains: []
 format: research-paper
-status: unprocessed
+status: enrichment
 priority: medium
 tags: [developer-productivity, RCT, benchmark-reality-gap, METR, AI-tools, slowdown, human-AI-collaboration]
+processed_by: theseus
+processed_date: 2026-03-25
+enrichments_applied: ["pre-deployment-AI-evaluations-do-not-predict-real-world-risk-creating-institutional-governance-built-on-unreliable-foundations.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -56,3 +60,12 @@ METR's randomized controlled trial measuring how early-2025 AI tools affect prod
 PRIMARY CONNECTION: [[the gap between theoretical AI capability and observed deployment is massive across all occupations]] — provides the strongest empirical evidence that expert productivity with AI tools may decline, not just lag
 WHY ARCHIVED: Foundation for the benchmark-reality gap analysis; also contains the strongest RCT evidence on human-AI productivity in expert domains
 EXTRACTION HINT: CRITICAL DISTINCTION: This RCT measures human developers using AI tools → they were slower. The "0% production-ready" finding is from METR's separate holistic evaluation of autonomous AI agents. Do NOT conflate. The RCT is primarily about human+AI productivity, the holistic evaluation is about AI-only task completion. Both matter but for different KB claims.
+
+
+## Key Facts
+- METR's developer productivity RCT included 16 experienced developers from repos averaging 22k+ stars and 1M+ lines of code
+- The study analyzed 246 completed issues with 143 hours of screen recordings at ~10-second resolution (29% of total hours)
+- Primary AI tools tested were Cursor Pro with Claude 3.5/3.7 Sonnet
+- Developers forecast AI would reduce time by 24% before tasks, estimated 20% reduction after study, but actual result was 19% slower
+- The study used clustered standard errors and was at the edge of statistical power with 246 issues
+- Full paper published as arXiv 2507.09089 with GitHub data at METR/Measuring-Early-2025-AI-on-Exp-OSS-Devs

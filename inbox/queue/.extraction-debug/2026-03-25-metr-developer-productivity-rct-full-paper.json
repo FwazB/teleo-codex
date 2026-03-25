@@ -1,0 +1,26 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "ai-tools-create-productivity-illusion-where-experienced-developers-work-slower-while-perceiving-speedup.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 1,
+    "kept": 0,
+    "fixed": 3,
+    "rejected": 1,
+    "fixes_applied": [
+      "ai-tools-create-productivity-illusion-where-experienced-developers-work-slower-while-perceiving-speedup.md:set_created:2026-03-25",
+      "ai-tools-create-productivity-illusion-where-experienced-developers-work-slower-while-perceiving-speedup.md:stripped_wiki_link:deep-technical-expertise-is-a-greater-force-multiplier-when-",
+      "ai-tools-create-productivity-illusion-where-experienced-developers-work-slower-while-perceiving-speedup.md:stripped_wiki_link:the-gap-between-theoretical-AI-capability-and-observed-deplo"
+    ],
+    "rejections": [
+      "ai-tools-create-productivity-illusion-where-experienced-developers-work-slower-while-perceiving-speedup.md:missing_attribution_extractor"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-25"
+}
