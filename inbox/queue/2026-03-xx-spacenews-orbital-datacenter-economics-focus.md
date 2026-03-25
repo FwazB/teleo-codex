@@ -7,9 +7,13 @@ date: 2026-03-01
 domain: space-development
 secondary_domains: [energy, manufacturing]
 format: article
-status: unprocessed
+status: null-result
 priority: high
 tags: [orbital-data-centers, economics, launch-cost-threshold, gate-analysis, Starship, Google-Suncatcher]
+processed_by: astra
+processed_date: 2026-03-25
+extraction_model: "anthropic/claude-sonnet-4.5"
+extraction_notes: "LLM returned 2 claims, 2 rejected by validator"
 ---
 
 ## Content
@@ -69,3 +73,15 @@ PRIMARY CONNECTION: [[launch cost reduction is the keystone variable that unlock
 WHY ARCHIVED: Identifies the specific launch cost threshold ($200/kg) for ODC economic viability — this is the most precise cost threshold data point for any space sector in the KB; also confirms two-gate model (current demand signal insufficient to overcome cost gap)
 
 EXTRACTION HINT: Extract "$200/kg threshold" as a new data point extending the keystone variable claim. Also flag the "3x more expensive per watt" independent analysis as challenge evidence against Starcloud's 10-20x advantage claims.
+
+
+## Key Facts
+- Current LEO launch cost via Falcon 9: ~$3,600/kg as of March 2026
+- Google Suncatcher team identified $200/kg as ODC economic viability threshold
+- Projected timeline to $200/kg: ~2035 if Starship scales to 180 launches/year
+- Varda Space Industries analysis: ODCs cost ~3x more per watt than terrestrial data centers at current launch costs
+- Starcloud competing claim: 10-20x energy cost advantage (dependent on Starship-era economics)
+- Elon Musk WEF forecast: ODCs cheaper than terrestrial within three years, dependent on 2026 full Starship reusability
+- Orbital solar capacity factor: ~95% vs ~24% terrestrial
+- Andrew McCalip analysis: 'physics doesn't immediately kill it, but the economics are savage'
+- $3,600/kg to $200/kg represents 18x launch cost reduction requirement

@@ -31,6 +31,12 @@ Blue Origin's New Glenn NG-3 mission demonstrates a ~3-month booster turnaround 
 
 ---
 
+### Additional Evidence (extend)
+*Source: [[2026-03-19-spacex-starship-b19-partial-static-fire-10-engines]] | Added: 2026-03-25*
+
+V3 qualification timeline shows the challenge of validating new engine generations at scale. The 10-engine partial static fire (March 16) to 33-engine full static fire sequence demonstrates that even with successful engine startup, ground systems integration (GSE at new Pad 2) creates qualification bottlenecks. Each delay in V3 validation extends the timeline to operational reusability with Raptor 3.
+
+
 Relevant Notes:
 - [[launch cost reduction is the keystone variable that unlocks every downstream space industry at specific price thresholds]] — the Shuttle's failure to reduce costs delayed downstream industries by decades
 - [[the space launch cost trajectory is a phase transition not a gradual decline analogous to sail-to-steam in maritime transport]] — the Shuttle represents the failed pre-transition attempt at reusability; SpaceX represents the actual phase transition

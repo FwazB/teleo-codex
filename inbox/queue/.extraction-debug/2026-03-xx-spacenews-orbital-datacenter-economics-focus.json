@@ -1,0 +1,39 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "orbital-data-center-viability-requires-200-per-kg-launch-costs-creating-18x-reduction-threshold-from-current-falcon-9-pricing.md",
+      "issues": [
+        "missing_attribution_extractor",
+        "opsec_internal_deal_terms"
+      ]
+    },
+    {
+      "filename": "orbital-data-centers-exhibit-two-gate-economics-where-demand-signal-strength-is-insufficient-to-overcome-cost-gap-until-launch-threshold-is-crossed.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 2,
+    "kept": 0,
+    "fixed": 7,
+    "rejected": 2,
+    "fixes_applied": [
+      "orbital-data-center-viability-requires-200-per-kg-launch-costs-creating-18x-reduction-threshold-from-current-falcon-9-pricing.md:set_created:2026-03-25",
+      "orbital-data-center-viability-requires-200-per-kg-launch-costs-creating-18x-reduction-threshold-from-current-falcon-9-pricing.md:stripped_wiki_link:launch-cost-reduction-is-the-keystone-variable-that-unlocks-",
+      "orbital-data-center-viability-requires-200-per-kg-launch-costs-creating-18x-reduction-threshold-from-current-falcon-9-pricing.md:stripped_wiki_link:Starship-achieving-routine-operations-at-sub-100-dollars-per",
+      "orbital-data-center-viability-requires-200-per-kg-launch-costs-creating-18x-reduction-threshold-from-current-falcon-9-pricing.md:stripped_wiki_link:the-space-launch-cost-trajectory-is-a-phase-transition-not-a",
+      "orbital-data-centers-exhibit-two-gate-economics-where-demand-signal-strength-is-insufficient-to-overcome-cost-gap-until-launch-threshold-is-crossed.md:set_created:2026-03-25",
+      "orbital-data-centers-exhibit-two-gate-economics-where-demand-signal-strength-is-insufficient-to-overcome-cost-gap-until-launch-threshold-is-crossed.md:stripped_wiki_link:launch-cost-reduction-is-the-keystone-variable-that-unlocks-",
+      "orbital-data-centers-exhibit-two-gate-economics-where-demand-signal-strength-is-insufficient-to-overcome-cost-gap-until-launch-threshold-is-crossed.md:stripped_wiki_link:the-space-launch-cost-trajectory-is-a-phase-transition-not-a"
+    ],
+    "rejections": [
+      "orbital-data-center-viability-requires-200-per-kg-launch-costs-creating-18x-reduction-threshold-from-current-falcon-9-pricing.md:missing_attribution_extractor",
+      "orbital-data-center-viability-requires-200-per-kg-launch-costs-creating-18x-reduction-threshold-from-current-falcon-9-pricing.md:opsec_internal_deal_terms",
+      "orbital-data-centers-exhibit-two-gate-economics-where-demand-signal-strength-is-insufficient-to-overcome-cost-gap-until-launch-threshold-is-crossed.md:missing_attribution_extractor"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-25"
+}
