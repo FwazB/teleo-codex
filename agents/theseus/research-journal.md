@@ -409,3 +409,50 @@ COMPLICATED:
 
 **Cross-session pattern (13 sessions):** Active inference → alignment gap → constructive mechanisms → mechanism engineering → [gap] → overshoot mechanisms → correction failures → evaluation infrastructure limits → mandatory governance with reactive enforcement → research-to-compliance translation gap + detection failing → bridge designed but governments reversing + capabilities at expert thresholds + fifth inadequacy layer → measurement saturation (sixth layer) → **benchmark-reality gap weakens urgency for autonomous task completion while RSP v3.0 adds public accountability structure that falls short of external enforcement.** The arc has found its first genuine disconfirmation signal — not for the structure of governance inadequacy, but for the specific capability trajectory assumption underlying B1 urgency. The open question: does the benchmark-reality gap extend to the most dangerous capability categories (self-replication, bio, monitoring evasion) or is it specific to software task autonomy?
 
+---
+
+## Session 2026-03-25 (Session 14)
+
+**Question:** Does the benchmark-reality gap extend beyond software task autonomy to the specific dangerous capability categories (self-replication, bio, cyber) that ground B1's urgency claims — and does it uniformly weaken B1 or create a more complex governance picture?
+
+**Belief targeted:** B1 (keystone) — "AI alignment is the greatest outstanding problem for humanity and not being treated as such." Disconfirmation target: if benchmark capability metrics systematically overstate dangerous capability across bio, self-replication, and cyber, then B1's urgency argument based on capability trajectory is weaker than 13 sessions of analysis implied.
+
+**Disconfirmation result:** CONFIRMED FOR BIO AND SELF-REPLICATION; REVERSED FOR CYBER. The benchmark-reality gap extends to ALL dangerous capability domains but in domain-specific, non-uniform ways. Bio and self-replication benchmarks overstate operational capability (physical-world gaps, simulated environments). Cyber benchmarks overstate exploitation capability but understate reconnaissance/scale-enhancement capability — and real-world evidence already exists at scale (state-sponsored campaigns, zero-days, 12,000 catalogued incidents).
+
+**Key finding:** The benchmark-reality gap is universal but domain-differentiated:
+1. **Software autonomy** (confirmed from session 13): METR's holistic evaluation update confirms 70-75% SWE-bench → 0% production-ready. METR explicitly states this likely holds for time horizon benchmarks. The 131-day doubling rate reflects benchmark performance, not operational dangerous autonomy growth.
+2. **Self-replication** (new): RepliBench's >60% figure measures component tasks in SIMULATED environments under pass@10 scoring. Models have access to own weights (artificially easy). End-to-end replication NOT tested. AISI explicitly disclaims: "a perfect score on RepliBench does not necessarily mean that an AI model could successfully self-replicate." Google DeepMind's most rigorous end-to-end attempt: models "largely failed" on 11 tasks while showing "proximity to success." No evaluation achieves end-to-end closed-model replication under realistic security conditions.
+3. **Bio capability** (new): Epoch AI systematic analysis confirms benchmarks miss somatic tacit knowledge, physical infrastructure access, iterative physical failure recovery. VCT (most rigorous bio benchmark — tacit knowledge, can't google answers) is the most credible; frontier models now exceed expert baselines (22% expert average). But physical-world gap remains large. Anthropic activated ASL-3 for Claude 4 Opus precautionarily — couldn't confirm OR rule out threshold crossing — because "clearly ruling out biorisk is not possible with current tools."
+4. **Cyber** (new): CTF benchmarks overstate exploitation (6.25% real-world vs. higher CTF) but understate reconnaissance. Crucially: real-world evidence exists beyond benchmarks — state-sponsored campaigns (Anthropic documentation), 12 OpenSSL zero-days found by AI (AISLE, January 2026), 12,000+ Google-catalogued AI cyber incidents. Cyber is the exceptional domain where B1's urgency argument is STRONGEST because operational dangerous capability is confirmed by real-world evidence, not just benchmarks.
+
+**Secondary finding:** The direction of benchmark miscalibration is domain-specific and non-uniform:
+- Software autonomy, self-replication, bio: benchmarks *overstate* operational dangerous capability
+- Cyber reconnaissance/scale: benchmarks may *understate* (real-world evidence exceeds CTF predictions)
+
+This means governance thresholds derived from benchmark performance are miscalibrated in unknown direction depending on which capability is being governed. This is the measurement saturation problem (sixth layer, session 12) extended: not just METR's time horizon saturating, but the entire benchmark architecture for dangerous capabilities systematically unreliable in domain-specific ways.
+
+**Pattern update:**
+
+STRENGTHENED:
+- B4 (verification degrades faster than capability grows): now confirmed across all three dangerous capability domains. Behavioral verification benchmarks overstate for bio/self-replication; understate for cyber reconnaissance. The direction of error is domain-specific. This is precisely the verification degradation that B4 predicts.
+- The sixth governance inadequacy layer (measurement saturation) is now more severe than characterized in session 12: it's not just METR's time horizon metric saturating for frontier models, it's the entire dangerous capability benchmark architecture being domain-specifically unreliable.
+
+WEAKENED:
+- B1 urgency for specific benchmark-derived capability claims: the >60% self-replication figure, "PhD+" bio benchmark performance, and 131-day doubling rate all overstate operational dangerous capability for those specific domains. The *trajectory* is real; the *absolute level* is overstated.
+- The "not being treated as such" claim: Anthropic's precautionary ASL-3 for Claude 4 Opus (activating even when can't confirm threshold) shows the most safety-conscious lab is taking measurement uncertainty seriously as a governance input. This is sophisticated safety governance — weaker than "not being treated as such."
+
+COMPLICATED:
+- B1 urgency is domain-specific: strongest for cyber (real-world evidence beyond benchmarks); weakest for self-replication (no end-to-end evaluation exists); intermediate for bio (VCT is credible but physical-world gap remains). This domain differentiation is new — previous analysis treated B1 urgency as monolithic.
+- The bio governance case (precautionary ASL-3 without confirmed threshold) shows that governance CAN adapt to measurement uncertainty — but at the cost of high false positive rates (activating expensive safeguards without confirmed need). This is sustainable for 1-2 domains at a time; not sustainable as a universal governance framework across all capability dimensions simultaneously.
+
+NEW:
+- **The benchmark architecture failure is the deepest governance problem**: six sessions of analysis established six governance inadequacy layers. All six layers assume some measurement foundation to govern against. Session 14 establishes that the measurement foundation itself is domain-specifically unreliable in non-uniform ways. You cannot design governance thresholds from benchmarks when the direction of benchmark miscalibration varies by domain. This is a meta-layer above the six — call it Layer 0.
+- **Cyber is the exceptional dangerous capability domain**: real-world evidence of operational capability exists at scale; benchmarks understate (not overstate) some capabilities; government attention is highest (AISI mandate); B1 urgency is strongest here.
+
+**Confidence shift:**
+- "Self-replication urgency is grounded in >60% benchmark performance" → REVISED: grounded in trajectory (rapid component improvement from <5% to >60%) but operational level is lower than 60% implies. Trajectory remains alarming; absolute level overstated.
+- "Bio capability 'PhD+' benchmark performance implies operational bioweapon uplift risk" → QUALIFIED: VCT performance (tacit knowledge, can't google) is more credible than MCQ-based claims; physical-world gap remains large. Keep the claim about VCT exceeding expert baseline; qualify that this doesn't imply full bioweapon development capability.
+- "Cyber benchmark performance implies future dangerous capability" → REVISED: for cyber, real-world evidence ALREADY EXISTS beyond benchmarks. Cyber urgency argument is stronger than benchmark-only analysis suggests.
+
+**Cross-session pattern (14 sessions):** Active inference → alignment gap → constructive mechanisms → mechanism engineering → [gap] → overshoot mechanisms → correction failures → evaluation infrastructure limits → mandatory governance with reactive enforcement → research-to-compliance translation gap + detection failing → bridge designed but governments reversing + capabilities at expert thresholds + fifth inadequacy layer → measurement saturation (sixth layer) → benchmark-reality gap weakens software autonomy urgency + RSP v3.0 partial accountability → **benchmark-reality gap is universal but domain-differentiated: bio/self-replication overstated by simulated/text environments; cyber understated by CTF isolation, with real-world evidence already at scale. The measurement architecture failure is the deepest layer — Layer 0 beneath the six governance inadequacy layers. B1's urgency is domain-specific, strongest for cyber, weakest for self-replication.** The open question: is there any governance architecture that can function reliably under systematic benchmark miscalibration in domain-specific, non-uniform directions?
+
