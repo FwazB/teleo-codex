@@ -7,9 +7,13 @@ date: 2026-02-25
 domain: space-development
 secondary_domains: [energy, manufacturing]
 format: article
-status: unprocessed
+status: null-result
 priority: high
 tags: [orbital-data-centers, critique, economics, Gartner, space-grade-hardware, carbon-analysis]
+processed_by: astra
+processed_date: 2026-03-25
+extraction_model: "anthropic/claude-sonnet-4.5"
+extraction_notes: "LLM returned 1 claims, 1 rejected by validator"
 ---
 
 ## Content
@@ -62,3 +66,15 @@ PRIMARY CONNECTION: [[launch cost reduction is the keystone variable that unlock
 WHY ARCHIVED: Most credible independent critique of ODC economics from AI, analyst, and financial perspectives simultaneously — strongest challenge evidence against the ODC demand thesis; also surfaces the 1,000x hardware cost premium gap in Starcloud's published economics
 
 EXTRACTION HINT: The 1,000x solar panel premium calculation is the key extraction target — it's the factual basis for why "10x cheaper energy costs" claims by Starcloud are incomplete. Extract as challenge evidence against the ODC viability claim.
+
+
+## Key Facts
+- Gartner VP Bill Ray called orbital data centers 'peak insanity'
+- Sam Altman called orbital data centers 'ridiculous with the current landscape'
+- Jim Chanos called orbital data centers 'AI Snake Oil'
+- Space-grade solar panels cost 1,000x terrestrial models according to Gartner
+- Starcloud whitepaper advertises 95% solar capacity factor vs 24% terrestrial
+- NTU Singapore peer-reviewed study claims ODC can become carbon-neutral within years
+- Saarland University peer-reviewed study calculates ODC effective carbon intensity at 800-1,500 gCO₂e/kWh
+- Hyperscalers projected to spend $400B on terrestrial data centers in 2026
+- Gartner formal analysis states 'Companies are wasting money by pouring funds into the orbital datacenter bubble because the economics do not work'
