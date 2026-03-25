@@ -1,0 +1,25 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "orbital-data-center-governance-gap-activated-before-commercial-operations.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 1,
+    "kept": 0,
+    "fixed": 2,
+    "rejected": 1,
+    "fixes_applied": [
+      "orbital-data-center-governance-gap-activated-before-commercial-operations.md:set_created:2026-03-25",
+      "orbital-data-center-governance-gap-activated-before-commercial-operations.md:stripped_wiki_link:space-governance-gaps-are-widening-not-narrowing-because-tec"
+    ],
+    "rejections": [
+      "orbital-data-center-governance-gap-activated-before-commercial-operations.md:missing_attribution_extractor"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-25"
+}
