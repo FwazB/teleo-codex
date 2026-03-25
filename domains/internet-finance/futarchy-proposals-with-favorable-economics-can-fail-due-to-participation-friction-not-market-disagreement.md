@@ -10,3 +10,8 @@ Seyf's near-zero traction ($200 raised) suggests that while participation fricti
 
 Proposals 7, 8, and 9 all failed despite being OTC purchases at below-market prices. Proposal 7 (Ben Hawkins, $50k at $33.33/META) failed when spot was ~$97. Proposal 8 (Pantera, $50k at min(TWAP, $100)) failed when spot was $695. Proposal 9 (Ben Hawkins v2, $100k at max(TWAP, $200)) failed when spot was $695. These weren't rejected for bad economics—they were rejected despite offering sellers massive premiums. This suggests participation friction (market creation costs, liquidity requirements, complexity) dominated economic evaluation.
 
+### Additional Evidence (confirm)
+*Source: [[2026-03-25-futardio-capital-concentration-live-data]] | Added: 2026-03-25*
+
+Nvision raised $99 of $50K (0.2% of goal) despite being a futarchy-adjacent prediction market product, demonstrating that even conceptually aligned projects fail when participation friction exceeds community attention threshold
+

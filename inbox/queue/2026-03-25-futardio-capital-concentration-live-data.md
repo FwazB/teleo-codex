@@ -7,9 +7,13 @@ date: 2026-03-25
 domain: internet-finance
 secondary_domains: []
 format: tweet
-status: unprocessed
+status: enrichment
 priority: medium
 tags: [futardio, permissionless-capital, capital-concentration, meta-bets, futarchy, launchpad]
+processed_by: rio
+processed_date: 2026-03-25
+enrichments_applied: ["futarchy-governed-meme-coins-attract-speculative-capital-at-scale.md", "metadao-ico-platform-demonstrates-15x-oversubscription-validating-futarchy-governed-capital-formation.md", "futarchy-proposals-with-favorable-economics-can-fail-due-to-participation-friction-not-market-disagreement.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -68,3 +72,15 @@ Live data from the Futardio homepage, captured March 25, 2026.
 PRIMARY CONNECTION: Session 6 "permissionless capital concentrates in meta-bets" observation — this is the second independent data point
 WHY ARCHIVED: Quantified evidence for the capital concentration pattern; Nvision failure adds textural detail
 EXTRACTION HINT: Frame as a challenge to the "permissionless = democratized" assumption in the ownership capital thesis; connect to Belief #2 scope qualifier
+
+
+## Key Facts
+- Futardio total committed capital: $17.9M as of March 25, 2026
+- Futardio total funders: 1,030
+- Futardio total launches: 52
+- Futardio Cult raised $11.4M (63.7% of platform total)
+- Superclaw raised $6M (33.5% of platform total)
+- Average ticket size across Futardio: ~$17.4K ($17.9M / 1,030 funders)
+- Nvision active launch: $99 of $50K goal with 18 hours remaining (March 25, 2026)
+- Futardio Cult oversubscription: 22,806%
+- Superclaw oversubscription: 11,902%
