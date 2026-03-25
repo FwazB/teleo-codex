@@ -150,6 +150,7 @@ The futarchy governance protocol on Solana. Implements decision markets through 
 - **2026-03-22** — [[metadao-umbra-privacy-proposal]] Active at 84% likelihood: Umbra Privacy proposal with $408K conditional market volume, resolution pending
 - **2026-03-21** — [[metadao-meta036-hanson-futarchy-research]] Active: $80K GMU research proposal with Robin Hanson at 50% likelihood, $42K volume
 - **2026-03-21** — [[metadao-meta036-hanson-futarchy-research]] Active: $80K GMU research proposal by Robin Hanson at 50% likelihood
+- **2026-03-21** — [[metadao-meta036-hanson-futarchy-research]] Active: $80K academic research proposal by Robin Hanson at 50% likelihood, $42K volume
 ## Key Decisions
 | Date | Proposal | Proposer | Category | Outcome |
 |------|----------|----------|----------|---------|
