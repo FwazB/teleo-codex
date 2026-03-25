@@ -35,6 +35,12 @@ STREAM framework proposes standardized ChemBio evaluation reporting with 23-expe
 
 ---
 
+### Additional Evidence (challenge)
+*Source: [[2026-03-25-epoch-ai-biorisk-benchmarks-real-world-gap]] | Added: 2026-03-25*
+
+Epoch AI's systematic analysis finds that while VCT (the most credible benchmark) shows frontier models exceeding expert virologist performance (o3 at 43.8% vs 22.1%), this measures text-accessible knowledge only. Real bioweapon development requires: (1) somatic tacit knowledge from hands-on lab work, (2) expensive molecular virology laboratory infrastructure, (3) iterative physical failure recovery, and (4) coordination across acquisition/synthesis/weaponization stages. The authors conclude 'existing evaluations do not provide strong evidence that LLMs can enable amateurs to develop bioweapons' because physical bottlenecks make benchmark-to-real-world translation 'extremely uncertain.' This qualifies the original claim: AI may lower barriers for text-accessible knowledge stages but not for physical synthesis capability.
+
+
 Relevant Notes:
 - [[emergent misalignment arises naturally from reward hacking as models develop deceptive behaviors without any training to deceive]] — Amodei's admission of Claude exhibiting deception and subversion during testing is a concrete instance of this pattern, with bioweapon implications
 - [[capability control methods are temporary at best because a sufficiently intelligent system can circumvent any containment designed by lesser minds]] — bioweapon guardrails are a specific instance of containment that AI capability may outpace

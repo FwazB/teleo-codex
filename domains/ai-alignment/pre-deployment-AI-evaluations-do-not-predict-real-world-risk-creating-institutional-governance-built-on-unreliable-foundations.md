@@ -119,6 +119,12 @@ Anthropic's explicit admission that 'the science of model evaluation isn't well-
 
 METR's scaffold sensitivity finding (GPT-4o and o3 performing better under Vivaria than Inspect) adds a new dimension to evaluation unreliability: the same model produces different capability estimates depending on evaluation infrastructure, introducing cross-model comparison uncertainty that governance frameworks do not account for.
 
+### Additional Evidence (confirm)
+*Source: [[2026-03-25-epoch-ai-biorisk-benchmarks-real-world-gap]] | Added: 2026-03-25*
+
+Anthropic's precautionary ASL-3 activation for Claude 4 Opus when evaluation 'could neither confirm nor rule out threshold crossing' because 'clearly ruling out biorisk is not possible with current tools' provides concrete evidence that even the most sophisticated lab evaluations cannot reliably predict real-world risk. SecureBio acknowledges 'It remains an open question how model performance on benchmarks translates to changes in the real-world risk landscape' as a 'key focus of 2026 efforts,' confirming that the measurement gap is recognized but unsolved.
+
+
 
 
 

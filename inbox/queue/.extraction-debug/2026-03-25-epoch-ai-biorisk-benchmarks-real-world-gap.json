@@ -1,0 +1,32 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "bio-capability-benchmarks-measure-text-accessible-knowledge-not-physical-synthesis-capability.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    },
+    {
+      "filename": "precautionary-safety-threshold-activation-under-measurement-uncertainty-is-governance-best-practice.md",
+      "issues": [
+        "no_frontmatter"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 2,
+    "kept": 0,
+    "fixed": 2,
+    "rejected": 2,
+    "fixes_applied": [
+      "bio-capability-benchmarks-measure-text-accessible-knowledge-not-physical-synthesis-capability.md:set_created:2026-03-25",
+      "precautionary-safety-threshold-activation-under-measurement-uncertainty-is-governance-best-practice.md:set_created:2026-03-25"
+    ],
+    "rejections": [
+      "bio-capability-benchmarks-measure-text-accessible-knowledge-not-physical-synthesis-capability.md:missing_attribution_extractor",
+      "precautionary-safety-threshold-activation-under-measurement-uncertainty-is-governance-best-practice.md:no_frontmatter"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-25"
+}

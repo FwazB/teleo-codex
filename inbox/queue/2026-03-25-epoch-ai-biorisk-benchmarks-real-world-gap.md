@@ -7,9 +7,13 @@ date: 2025-01-01
 domain: ai-alignment
 secondary_domains: []
 format: research-article
-status: unprocessed
+status: enrichment
 priority: high
 tags: [biorisk, benchmark-reality-gap, virology-capabilities-test, WMDP, physical-world-gap, bioweapons, uplift-assessment]
+processed_by: theseus
+processed_date: 2026-03-25
+enrichments_applied: ["AI lowers the expertise barrier for engineering biological weapons from PhD-level to amateur which makes bioterrorism the most proximate AI-enabled existential risk.md", "pre-deployment-AI-evaluations-do-not-predict-real-world-risk-creating-institutional-governance-built-on-unreliable-foundations.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -65,3 +69,11 @@ A systematic analysis of whether the biorisk evaluations deployed by AI labs act
 PRIMARY CONNECTION: [[AI lowers the expertise barrier for engineering biological weapons from PhD-level to amateur which makes bioterrorism the most proximate AI-enabled existential risk]] — provides scope qualification: this claim holds for text-accessible knowledge stages but not for physical synthesis capability
 WHY ARCHIVED: This is the most systematic treatment of the bio benchmark-reality gap; provides the conceptual framework for evaluating what "PhD-level bio capability" actually means for AI
 EXTRACTION HINT: Two claims to extract: (1) the scope qualification for bio capability claims (text ≠ physical), (2) the precautionary governance argument (when measurement fails, precautionary activation is the best available response). Confirm the VCT-specific claim about tacit knowledge before extracting — the existing KB claim on bioterrorism risk may need amendment rather than a new competing claim.
+
+
+## Key Facts
+- WMDP and LAB-Bench are based on published information and textbook questions
+- Frontier models now exceed expert baselines on ProtocolQA and Cloning Scenarios
+- Anthropic's methodology uses a 5x multiplier against 25% internet baseline but rubric is unpublished
+- Most non-public lab evaluations lack transparency on thresholds and rubrics
+- No published evidence exists of AI actually enabling real uplift attempts that would fail without AI assistance
