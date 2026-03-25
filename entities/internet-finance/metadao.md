@@ -156,6 +156,7 @@ The futarchy governance protocol on Solana. Implements decision markets through 
 - **2026-03-21** — [[metadao-meta036-hanson-futarchy-research]] Active: $80K GMU futarchy research proposal by Robin Hanson, 50% market likelihood
 - **2026-03-23** — [[metadao-gmu-futarchy-research-funding]] Proposed: funding for futarchy research at George Mason University with Robin Hanson
 - **2026-03-23** — [[metadao-george-mason-futarchy-research-funding]] Active: Proposal to fund six-month futarchy research program at George Mason University
+- **2024-03-31** — [[metadao-appoint-nallok-proph3t-benevolent-dictators]] Passed: Appointed Proph3t and Nallok as BDF3M with 1015 META + 100,000 USDC compensation for 7 months to address execution bottlenecks
 ## Key Decisions
 | Date | Proposal | Proposer | Category | Outcome |
 |------|----------|----------|----------|---------|
