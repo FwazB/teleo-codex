@@ -7,9 +7,13 @@ date: 2026-03-19
 domain: space-development
 secondary_domains: []
 format: article
-status: unprocessed
+status: enrichment
 priority: low
 tags: [starship, flight-12, booster-19, raptor-3, static-fire, V3, pattern-2]
+processed_by: astra
+processed_date: 2026-03-25
+enrichments_applied: ["Starship achieving routine operations at sub-100 dollars per kg is the single largest enabling condition for the entire space industrial economy.md", "reusability without rapid turnaround and minimal refurbishment does not reduce launch costs as the Space Shuttle proved over 30 years.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -58,3 +62,14 @@ PRIMARY CONNECTION: [[Starship achieving routine operations at sub-100 dollars p
 WHY ARCHIVED: Pattern 2 confirmation — V3 static fire started but 33-engine full test still pending as of March 19; tracks the April launch target
 
 EXTRACTION HINT: Low extraction priority — primarily updates Starship V3 flight timeline. No new claims; use to update existing Starship claims if qualification progresses.
+
+
+## Key Facts
+- Starship Booster 19 is the first V3 configuration booster with Raptor 3 engines
+- Booster 19 paired with Ship 39 for Flight 12
+- March 16, 2026: 10-engine partial static fire at Pad 2, Starbase
+- Static fire ended early due to ground-side issue (GSE), not engine issue
+- 23 additional Raptor 3 engines still need installation on Booster 19
+- V3 upgrade targets 100+ tonne payload class
+- April mid-to-late 2026 launch target for Flight 12 maintained as of March 19
+- First-ever Raptor 3 engine static fire test

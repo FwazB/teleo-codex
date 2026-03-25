@@ -55,6 +55,12 @@ Starlab's entire architecture depends on single-flight Starship deployment in 20
 
 First V3 Starship static fire completed March 19, 2026 with 10 Raptor 3 engines on Booster 19. Test ended early due to GSE issue. 23 additional engines still require installation before full 33-engine qualification test. V3 represents the vehicle generation designed to achieve 100+ tonne LEO payload capacity, up from 20-100t on V2. Flight 12 target moved from April 9 to mid-to-late April 2026.
 
+### Additional Evidence (extend)
+*Source: [[2026-03-19-spacex-starship-b19-partial-static-fire-10-engines]] | Added: 2026-03-25*
+
+Starship V3 (Booster 19 + Ship 39) completed first-ever Raptor 3 static fire on March 16, 2026 with 10 engines. SpaceX confirmed 'successful startup on all installed Raptor 3 engines.' Test ended early due to ground-side issue (GSE at Pad 2), not engine failure. 23 additional Raptor 3 engines await installation for 33-engine full static fire. V3 targets 100+ tonne payload class with full Raptor 3 upgrade. April mid-to-late 2026 launch target maintained but dependent on completing 33-engine qualification.
+
+
 
 
 Relevant Notes:
