@@ -151,6 +151,7 @@ The futarchy governance protocol on Solana. Implements decision markets through 
 - **2026-03-21** — [[metadao-meta036-hanson-futarchy-research]] Active: $80K GMU research proposal with Robin Hanson at 50% likelihood, $42K volume
 - **2026-03-21** — [[metadao-meta036-hanson-futarchy-research]] Active: $80K GMU research proposal by Robin Hanson at 50% likelihood
 - **2026-03-21** — [[metadao-meta036-hanson-futarchy-research]] Active: $80K academic research proposal by Robin Hanson at 50% likelihood, $42K volume
+- **2026-03-21** — [[metadao-meta036-hanson-futarchy-research]] Active: $80K proposal to fund Robin Hanson's GMU futarchy research with 500 student participants, 50% likelihood
 ## Key Decisions
 | Date | Proposal | Proposer | Category | Outcome |
 |------|----------|----------|----------|---------|
