@@ -7,9 +7,13 @@ date: 2026-01-27
 domain: ai-alignment
 secondary_domains: []
 format: blog
-status: unprocessed
+status: enrichment
 priority: high
 tags: [cyber-capability, autonomous-vulnerability-discovery, zero-day, OpenSSL, AISLE, real-world-capability, benchmark-gap, governance-lag]
+processed_by: theseus
+processed_date: 2026-03-26
+enrichments_applied: ["AI lowers the expertise barrier for engineering biological weapons from PhD-level to amateur which makes bioterrorism the most proximate AI-enabled existential risk.md", "delegating critical infrastructure development to AI creates civilizational fragility because humans lose the ability to understand maintain and fix the systems civilization depends on.md", "pre-deployment-AI-evaluations-do-not-predict-real-world-risk-creating-institutional-governance-built-on-unreliable-foundations.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -52,3 +56,15 @@ Secondary source — Schneier on Security: "We're entering a new era where AI fi
 PRIMARY CONNECTION: [[AI lowers the expertise barrier for engineering biological weapons from PhD-level to amateur which makes bioterrorism the most proximate AI-enabled existential risk]]
 WHY ARCHIVED: Real-world evidence that autonomous dangerous capability (zero-day discovery in maximally-audited codebase) is deployed at scale while formal governance frameworks evaluate current frontier models as below catastrophic capability thresholds — the clearest instance of governance-deployment gap
 EXTRACTION HINT: The 30-year-old bug finding is the narrative hook but the substantive claim is about governance miscalibration: operational autonomous offensive capability is present and deployed while governance frameworks classify current models as far below concerning thresholds
+
+
+## Key Facts
+- OpenSSL is used by 95%+ of IT organizations globally
+- AISLE discovered all 12 CVEs in the January 2026 OpenSSL release
+- CVE-2025-15467: HIGH severity, stack buffer overflow in CMS AuthEnvelopedData parsing, potential remote code execution
+- CVE-2025-11187: Missing PBMAC1 validation in PKCS#12
+- 10 additional LOW severity CVEs in QUIC protocol, post-quantum signature handling, TLS compression, cryptographic operations
+- CVE-2026-22796: Inherited from SSLeay (Eric Young's original SSL library from the 1990s)
+- AISLE's patches were incorporated into 5 of the 12 official OpenSSL fixes
+- AISLE discovered 15+ CVEs in OpenSSL over the 2025-2026 period
+- METR's January 2026 evaluation of GPT-5 placed 50% time horizon at 2h17m for autonomous replication and adaptation tasks

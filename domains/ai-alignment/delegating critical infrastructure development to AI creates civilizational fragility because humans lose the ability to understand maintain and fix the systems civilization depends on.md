@@ -27,6 +27,12 @@ Catalini's framework shows this fragility emerges from economic incentives, not 
 
 ---
 
+### Additional Evidence (extend)
+*Source: [[2026-03-26-aisle-openssl-zero-days]] | Added: 2026-03-26*
+
+AISLE's patch generation for AI-discovered vulnerabilities creates a dependency loop: 5 of 12 official OpenSSL patches incorporated AISLE's proposed fixes, meaning we are increasingly relying on AI to patch vulnerabilities that only AI can find. This creates a specific instance of civilizational fragility where the security of critical infrastructure (OpenSSL is used by 95%+ of IT organizations) depends on AI systems both finding and fixing vulnerabilities that human review systematically misses.
+
+
 Relevant Notes:
 - [[recursive self-improvement creates explosive intelligence gains because the system that improves is itself improving]] — the Machine Stops risk is the inverse: recursive delegation creates explosive fragility as the systems that maintain civilization are themselves maintained by AI
 - [[technology advances exponentially but coordination mechanisms evolve linearly creating a widening gap]] — infrastructure fragility is a specific instance of this gap: capability advances faster than resilience
