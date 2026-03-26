@@ -1,0 +1,44 @@
+---
+type: claim
+domain: internet-finance
+secondary_domains: [mechanisms, grand-strategy]
+description: "Kalshi's CFTC-regulated status and Polymarket's QCX acquisition normalize conditional markets, but regulatory backlash against sports/entertainment prediction markets could collaterally destroy decision market potential — Hanson's explicit concern"
+confidence: experimental
+source: "Robin Hanson 'Prediction Markets Now' (Dec 2025), CFTC regulatory actions, Kalshi $22B raise (Mar 2026), D&O liability analysis"
+created: 2026-03-26
+---
+
+# Prediction market regulatory legitimacy creates both opportunity and existential risk for decision markets
+
+The regulatory trajectory of prediction markets creates a fork that determines whether decision markets (futarchy) thrive or die as collateral damage.
+
+**The opportunity path:** Kalshi operates as a CFTC-regulated exchange. Polymarket achieved regulatory legitimacy through the QCX acquisition. CFTC Chairman Selig (sworn in December 2025) withdrew the proposed ban on political/sports event contracts, drafting new "clear standards" instead. This normalization creates regulatory precedent for all conditional market mechanisms — including futarchy. If regulators classify conditional markets as legitimate financial infrastructure, decision markets inherit that legitimacy.
+
+**The risk path:** Robin Hanson explicitly warns that a "prudish temperance movement may shut them down, and as a side effect shut down the more promising markets that I've envisioned." The risk is not hypothetical — prediction markets' growth is driven primarily by sports gambling (37-78% of volume), which triggers the same regulatory instincts as traditional gambling. If regulators decide prediction markets are gambling rather than information infrastructure, the crackdown would likely not distinguish between sports betting on Kalshi and governance markets on MetaDAO.
+
+**The D&O liability vector:** A new risk is emerging where prediction market prices create legal exposure for corporate officers. If Polymarket prices in a CEO departure that the company hasn't disclosed, plaintiffs may use market prices as evidence of failure to disclose material information. This could trigger corporate pushback against prediction markets generally, including governance applications.
+
+**The structural tension:** Decision markets need prediction markets to succeed enough to normalize conditional market mechanics, but not so much that the sports gambling association triggers a regulatory backlash. The optimal regulatory outcome for futarchy would be classification of conditional markets as governance/decision infrastructure rather than gambling — but the volume composition (dominated by sports/entertainment) makes this classification harder to argue.
+
+## Evidence
+
+- CFTC Chairman Selig withdrew proposed ban on political/sports event contracts (late 2025)
+- Kalshi: CFTC-regulated, $22B valuation, primarily sports volume
+- Polymarket: regulatory legitimacy via QCX acquisition, seeking $20B valuation
+- Hanson: "a prudish temperance movement may shut them down, and as a side effect shut down the more promising markets" (Overcoming Bias, Dec 2025)
+- D&O liability: plaintiffs using prediction market prices as evidence of failure to disclose (emerging legal theory, 2026)
+- CertiK: 3 platforms control 95%+ of volume — regulatory action against any one platform affects the entire sector
+
+---
+
+Relevant Notes:
+- [[polymarket-achieved-us-regulatory-legitimacy-through-qcx-acquisition-establishing-prediction-markets-as-cftc-regulated-derivatives]] — the legitimacy pathway
+- [[polymarket-kalshi-duopoly-emerging-as-dominant-us-prediction-market-structure-with-complementary-regulatory-models]] — duopoly concentrates regulatory risk
+- [[the SEC frameworks silence on prediction markets and conditional tokens leaves futarchy governance mechanisms in a regulatory gap neither explicitly covered nor excluded from the token taxonomy]] — futarchy's regulatory gap
+- [[futarchy-governed entities are structurally not securities because prediction market participation replaces the concentrated promoter effort that the Howey test requires]] — futarchy's Howey defense depends on conditional markets being legal
+- [[prediction-market-growth-builds-infrastructure-for-decision-markets-but-conversion-is-not-happening]] — the infrastructure argument
+- [[prediction-market-boom-is-primarily-a-sports-gambling-boom-which-weakens-the-information-aggregation-narrative]] — sports composition drives regulatory risk
+
+Topics:
+- domains/internet-finance/_map
+- core/mechanisms/_map

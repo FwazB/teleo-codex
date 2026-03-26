@@ -38,6 +38,11 @@ Relevant Notes:
 - [[MetaDAOs futarchy implementation shows limited trading volume in uncontested decisions]]
 - [[futarchy adoption faces friction from token price psychology proposal complexity and liquidity requirements]]
 
+### Additional Evidence (extend — scale gap widening)
+*Source: Messari @0xWeiler thread (Mar 2026), Pine Analytics MetaDAO Q4 2025, CertiK 2025 report | Added: 2026-03-26*
+
+The scale gap has widened dramatically since the original claim. February 2026 combined prediction market volume was $23.2B (1,218% YoY), with Polymarket at $7.9B and Kalshi capturing the remainder. Annualized run rate now exceeds $200B, surpassing total US sportsbook volume ($166.9B in 2025). Meanwhile MetaDAO's ecosystem marketcap reached $219M with $2.51M Q4 2025 fee revenue and daily revenue of ~$4,825/day as of March 9, 2026. The gap has widened from the original ~100x estimate to ~1,000x by volume. Full year 2025: prediction markets did $63.5B (CertiK) versus MetaDAO's $3.6M in Q4 proposal volume — a 4,400x gap in the most favorable MetaDAO quarter. Note: Paradigm found Polymarket volume is double-counted on dashboards due to NegRisk market structures; real Polymarket figure may be ~50% of reported.
+
 Topics:
 - domains/internet-finance/_map
 - core/mechanisms/_map
