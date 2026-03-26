@@ -7,9 +7,13 @@ date: 2026-03-15
 domain: internet-finance
 secondary_domains: []
 format: article
-status: unprocessed
+status: enrichment
 priority: high
 tags: [p2p-protocol, metadao, ico, tokenomics, ownership-alignment, vesting, valuation]
+processed_by: rio
+processed_date: 2026-03-26
+enrichments_applied: ["metadao-ico-platform-demonstrates-15x-oversubscription-validating-futarchy-governed-capital-formation.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -107,3 +111,24 @@ PRIMARY CONNECTION: performance-gated team vesting is the most aligned team ince
 WHY ARCHIVED: Provides the detailed mechanism design data for the performance-gated vesting claim AND the valuation framework (182x gross profit) for understanding what MetaDAO ICO pricing really represents. These are two distinct extractable claims.
 
 EXTRACTION HINT: Extract BOTH claims. (1) Mechanism design claim: performance-gated vesting structure — title, specific price targets, TWAP methodology. (2) Valuation framing claim: 182x gross profit multiple as "optionality pricing not fundamental valuation." The second claim has implications for how to evaluate all MetaDAO ICOs, not just P2P.me.
+
+
+## Key Facts
+- P2P Protocol peak monthly volume: $3.95M (February 2026)
+- P2P Protocol cumulative revenue: $327.4K
+- P2P Protocol annual run rate: $578K
+- P2P Protocol monthly revenue range: $34K-$47K
+- P2P Protocol burn rate: $175K/month with 25 staff
+- P2P Protocol registered users: 23,000+ (78% India)
+- P2P Protocol fraud rate: <1 in 1,000 transactions
+- P2P Protocol ICO: 10M tokens at $0.60 = $6M target
+- P2P Protocol FDV: $15.5M
+- P2P Protocol total supply: 25.8M tokens
+- P2P Protocol liquid at TGE: 12.9M tokens (50% of supply)
+- P2P Protocol team allocation: 7.74M tokens (30% supply)
+- P2P Protocol investor allocation: 5.16M tokens (20% supply)
+- P2P Protocol institutional pre-investment: $2.23M total
+- Reclaim Protocol investment: $80K for 3.45% (March 2023)
+- Alliance DAO investment: $350K for 4.66% (March 2024)
+- Multicoin Capital investment: $1.4M for 9.33% at $15M FDV (January 2025)
+- Coinbase Ventures investment: $500K for 2.56% at $19.5M FDV (February 2025)

@@ -136,6 +136,12 @@ P2P.me ICO on MetaDAO described as 'one of the most compelling public sale oppor
 
 Futardio's parallel permissionless platform shows even more extreme oversubscription patterns: Superclaw achieved 11,902% oversubscription ($6M raised) and Futardio Cult 22,806% ($11.4M), suggesting permissionless mode may amplify rather than dampen oversubscription dynamics
 
+### Additional Evidence (extend)
+*Source: [[2026-03-26-pine-analytics-p2p-protocol-ico-analysis]] | Added: 2026-03-26*
+
+P2P.me ICO targets $6M raise (10M tokens at $0.60) with 50% float at TGE (12.9M tokens liquid), the highest initial float in MetaDAO ICO history. Prior institutional investment totaled $2.23M (Reclaim Protocol $80K March 2023, Alliance DAO $350K March 2024, Multicoin $1.4M January 2025, Coinbase Ventures $500K February 2025). Pine Analytics rates the project CAUTIOUS due to 182x gross profit multiple and 50% float creating structural headwind (Delphi Digital predicts 30-40% passive/flipper behavior).
+
+
 
 
 
