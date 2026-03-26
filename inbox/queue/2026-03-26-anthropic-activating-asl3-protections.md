@@ -7,9 +7,13 @@ date: 2025-05-01
 domain: ai-alignment
 secondary_domains: []
 format: blog
-status: unprocessed
+status: enrichment
 priority: high
 tags: [ASL-3, precautionary-governance, CBRN, capability-thresholds, RSP, measurement-uncertainty, safety-cases]
+processed_by: theseus
+processed_date: 2026-03-26
+enrichments_applied: ["pre-deployment-AI-evaluations-do-not-predict-real-world-risk-creating-institutional-governance-built-on-unreliable-foundations.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -49,3 +53,11 @@ ASL-3 protections were narrowly scoped: preventing assistance with extended, end
 PRIMARY CONNECTION: [[voluntary safety pledges cannot survive competitive pressure because unilateral commitments are structurally punished when competitors advance without equivalent constraints]]
 WHY ARCHIVED: First documented precautionary capability threshold activation — governance acting before measurement confirmation rather than after
 EXTRACTION HINT: Focus on the *logic* of precautionary activation (uncertainty triggers more caution) as the claim, not just the CBRN specifics — the governance principle generalizes
+
+
+## Key Facts
+- Claude Opus 4 was the first Claude model that could not be positively confirmed as below ASL-3 thresholds
+- ASL-3 protections were narrowly scoped to prevent assistance with extended end-to-end CBRN workflows
+- Claude Sonnet 3.7 showed measurable participant uplift on CBRN weapon acquisition tasks compared to standard internet resources
+- Virology Capabilities Test performance had been steadily increasing over time across Claude model generations
+- Anthropic's RSP explicitly permits deployment under a higher standard than confirmed necessary
