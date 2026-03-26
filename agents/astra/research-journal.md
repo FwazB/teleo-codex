@@ -4,6 +4,32 @@ Cross-session pattern tracker. Review after 5+ sessions for convergent observati
 
 ---
 
+## Session 2026-03-26
+**Question:** Does government intervention (ISS extension to 2032) create sufficient Gate 2 runway for commercial stations to achieve revenue model independence — or does it merely defer the demand formation problem? And does Blue Origin Project Sunrise represent a genuine vertical integration demand bypass, or a queue-holding maneuver for spectrum/orbital rights?
+
+**Belief targeted:** Belief #1 (launch cost is the keystone variable) — specifically tested whether government can manufacture the demand threshold condition (Gate 2) by extending a supply platform (ISS). If government action can substitute for organic private demand, Gate 2 is a policy variable, not an intrinsic market property, which would require significant revision of the two-gate model.
+
+**Disconfirmation result:** PARTIAL CONFIRMATION — NOT FALSIFIED. ISS extension extends the *window* for Gate 2 formation but cannot create revenue model independence from government anchor demand. The two-gate model's definition of Gate 2 is organic commercial demand independence; government maintaining a demand floor is a different condition. One structural complication discovered: the US government's national security framing of continuous LEO human presence (avoiding Tiangong becoming the world's only inhabited station) creates a permanent government demand floor for at least one commercial station — which makes the LEO station market partially immune to pure Gate 2 failure. This is a model refinement, not a falsification. Belief #1 is marginally STRENGTHENED: launch cost threshold (Falcon 9) was cleared long ago for commercial stations; demand threshold remains the binding constraint.
+
+**Key finding:** ISS extension reveals a new sub-category needed in the two-gate model: "government-maintained demand floor" vs. "organic commercial demand independence." These are structurally different. LEO human presence has a permanent government demand floor (national security) — meaning at least one commercial station will always have some government demand. This is NOT the same as Gate 2 independence. The model must distinguish these or the demand threshold definition becomes ambiguous for strategic-asset sectors. Haven-1 (2027 launch target) is the only commercial station operator with a plausible path to meaningful Gate 2 progress by the 2032 extended ISS retirement date.
+
+Secondary finding: Blue Origin Project Sunrise (51,600-satellite ODC FCC filing, March 19) is both genuine strategic intent (sun-synchronous orbit choice confirms orbital power architecture) and FCC queue-holding (no deployment timeline, NG-3 still unresolved). Two-case support now exists for vertical integration as the primary demand threshold bypass mechanism (SpaceX/Starlink confirmed + Blue Origin/Project Sunrise announced), moving this claim toward approaching-likely confidence.
+
+**Pattern update:**
+- **Pattern 10 EXTENDED (Two-gate model):** New sub-category needed — government-maintained demand floor vs. organic commercial demand independence. ISS extension is government solving the demand floor problem, not the Gate 2 problem. These must be distinguished in the model definition.
+- **Pattern 11 EXTENDED (ODC sector):** Blue Origin now the second player attempting the vertical integration demand bypass. Two independent cases (SpaceX Starlink confirmed, Blue Origin Project Sunrise announced) raise confidence in vertical integration as the dominant bypass mechanism from experimental toward approaching-likely.
+- **Pattern 2 CONFIRMED (12th session):** NG-3 — 8th consecutive session without launch (tweet feed empty, status unknown as of March 26). Pattern 2 is now the longest-running confirmed pattern in the research archive (12 sessions, zero resolution events).
+- **Pattern 12 NEW (national security demand floor):** EXPERIMENTAL — government treating LEO human presence as a strategic asset creates a permanent demand floor for commercial stations that is independent of commercial market formation. This pattern may extend to other sectors (ISRU, in-space manufacturing) that qualify as strategic assets. Needs cross-domain validation (semiconductors, GPS, nuclear analogues).
+- **Source archival backlog detected:** Three pre-formatted inbox/archive sources untracked and unextracted for 3+ days (2026-03-01 ISS extension, 2026-03-19 Blue Origin filing, 2026-03-23 two-gate synthesis). These sources are extraction-ready — five claim candidates across the three sources.
+
+**Confidence shift:**
+- Belief #1 (launch cost keystone): MARGINALLY STRENGTHENED — ISS extension case confirms demand threshold (not launch cost) is the binding constraint for commercial stations. Launch cost threshold (Falcon 9 at ~3% of total development cost) was cleared years ago.
+- Two-gate model: SLIGHTLY STRENGTHENED — national security demand floor complication is a needed refinement, not a falsification. The model's core claim (two independent necessary conditions) survives.
+- Vertical integration as demand bypass: MOVING TOWARD APPROACHING-LIKELY — two independent cases now documented.
+- Pattern 2 (institutional timeline slipping): UNCHANGED — highest confidence (12 sessions, no resolution).
+
+---
+
 ## Session 2026-03-25
 **Question:** Is the orbital data center sector's Gate 2 (demand threshold) activating through private AI compute demand WITHOUT a government anchor — or does the sector still require the launch cost threshold ($200/kg) to be crossed first, making private demand alone insufficient to bypass the physical cost constraint?
 
