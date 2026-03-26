@@ -14,6 +14,10 @@ processed_by: theseus
 processed_date: 2026-03-26
 enrichments_applied: ["pre-deployment-AI-evaluations-do-not-predict-real-world-risk-creating-institutional-governance-built-on-unreliable-foundations.md"]
 extraction_model: "anthropic/claude-sonnet-4.5"
+processed_by: theseus
+processed_date: 2026-03-26
+enrichments_applied: ["pre-deployment-AI-evaluations-do-not-predict-real-world-risk-creating-institutional-governance-built-on-unreliable-foundations.md", "voluntary safety pledges cannot survive competitive pressure because unilateral commitments are structurally punished when competitors advance without equivalent constraints.md", "AI lowers the expertise barrier for engineering biological weapons from PhD-level to amateur which makes bioterrorism the most proximate AI-enabled existential risk.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -61,3 +65,11 @@ EXTRACTION HINT: Focus on the *logic* of precautionary activation (uncertainty t
 - Claude Sonnet 3.7 showed measurable participant uplift on CBRN weapon acquisition tasks compared to standard internet resources
 - Virology Capabilities Test performance had been steadily increasing over time across Claude model generations
 - Anthropic's RSP explicitly permits deployment under a higher standard than confirmed necessary
+
+
+## Key Facts
+- Claude Opus 4 was deployed with ASL-3 protections in May 2025
+- Claude Sonnet 3.7 showed measurable uplift on CBRN weapon acquisition tasks compared to internet resources
+- Virology Capabilities Test performance increased steadily across Claude model generations
+- ASL-3 protections were scoped to prevent assistance with extended end-to-end CBRN workflows
+- Anthropic's RSP explicitly permits deployment under higher standards than confirmed necessary
