@@ -1,0 +1,38 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "cftc-anprm-creates-default-gaming-classification-risk-for-futarchy-governance-markets-through-regulatory-silence.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    },
+    {
+      "filename": "futarchy-governance-markets-differ-structurally-from-prediction-markets-through-endogenous-resolution-and-joint-ownership-coordination.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 2,
+    "kept": 0,
+    "fixed": 8,
+    "rejected": 2,
+    "fixes_applied": [
+      "cftc-anprm-creates-default-gaming-classification-risk-for-futarchy-governance-markets-through-regulatory-silence.md:set_created:2026-03-26",
+      "cftc-anprm-creates-default-gaming-classification-risk-for-futarchy-governance-markets-through-regulatory-silence.md:stripped_wiki_link:the DAO Reports rejection of voting as active management is ",
+      "cftc-anprm-creates-default-gaming-classification-risk-for-futarchy-governance-markets-through-regulatory-silence.md:stripped_wiki_link:Ooki DAO proved that DAOs without legal wrappers face genera",
+      "cftc-anprm-creates-default-gaming-classification-risk-for-futarchy-governance-markets-through-regulatory-silence.md:stripped_wiki_link:the SECs framework treats meme coins as digital collectibles",
+      "futarchy-governance-markets-differ-structurally-from-prediction-markets-through-endogenous-resolution-and-joint-ownership-coordination.md:set_created:2026-03-26",
+      "futarchy-governance-markets-differ-structurally-from-prediction-markets-through-endogenous-resolution-and-joint-ownership-coordination.md:stripped_wiki_link:the DAO Reports rejection of voting as active management is ",
+      "futarchy-governance-markets-differ-structurally-from-prediction-markets-through-endogenous-resolution-and-joint-ownership-coordination.md:stripped_wiki_link:futarchy-governed entities are structurally not securities b",
+      "futarchy-governance-markets-differ-structurally-from-prediction-markets-through-endogenous-resolution-and-joint-ownership-coordination.md:stripped_wiki_link:Living Capital vehicles likely fail the Howey test for secur"
+    ],
+    "rejections": [
+      "cftc-anprm-creates-default-gaming-classification-risk-for-futarchy-governance-markets-through-regulatory-silence.md:missing_attribution_extractor",
+      "futarchy-governance-markets-differ-structurally-from-prediction-markets-through-endogenous-resolution-and-joint-ownership-coordination.md:missing_attribution_extractor"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-26"
+}

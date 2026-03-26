@@ -31,6 +31,12 @@ The regulatory trajectory of prediction markets creates a fork that determines w
 
 ---
 
+### Additional Evidence (extend)
+*Source: [[2026-03-26-cftc-anprm-prediction-markets-federal-register]] | Added: 2026-03-26*
+
+The CFTC ANPRM (March 2026) represents the first comprehensive federal rulemaking on prediction markets post-Polymarket legitimacy, but contains zero questions about governance decision markets versus event prediction markets. The 45-day comment window (deadline April 30, 2026) is the only near-term opportunity to establish regulatory distinction before default classification occurs. Institutional prediction market operators (5c(c) Capital backed by Polymarket/Kalshi CEOs, Truth Predict from Trump Media) have strong comment incentive but divergent interests from futarchy governance applications.
+
+
 Relevant Notes:
 - [[polymarket-achieved-us-regulatory-legitimacy-through-qcx-acquisition-establishing-prediction-markets-as-cftc-regulated-derivatives]] — the legitimacy pathway
 - [[polymarket-kalshi-duopoly-emerging-as-dominant-us-prediction-market-structure-with-complementary-regulatory-models]] — duopoly concentrates regulatory risk

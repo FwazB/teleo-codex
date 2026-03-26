@@ -53,6 +53,12 @@ The SEC's March 2026 Token Taxonomy framework partially obsoletes the 2017 DAO R
 
 ---
 
+### Additional Evidence (extend)
+*Source: [[2026-03-26-cftc-anprm-prediction-markets-federal-register]] | Added: 2026-03-26*
+
+The CFTC ANPRM creates a parallel regulatory hurdle: futarchy must prove it is categorically different not just from token voting (SEC framework) but also from event prediction markets (CFTC framework). The structural distinction argument—that governance markets resolve endogenous organizational decisions rather than exogenous events—is the mechanism that could satisfy both regulatory frameworks, but has not been articulated in any CFTC filing as of March 26, 2026.
+
+
 Relevant Notes:
 - [[Living Capital vehicles likely fail the Howey test for securities classification because the structural separation of capital raise from investment decision eliminates the efforts of others prong]] — the Living Capital-specific Howey analysis; this note addresses the broader metaDAO question
 - [[the SECs investment contract termination doctrine creates a formal regulatory off-ramp where crypto assets can transition from securities to commodities by demonstrating fulfilled promises or sufficient decentralization]] — the new framework that lowers the bar

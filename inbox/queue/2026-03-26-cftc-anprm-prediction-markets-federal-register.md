@@ -7,9 +7,13 @@ date: 2026-03-12
 domain: internet-finance
 secondary_domains: []
 format: regulatory
-status: unprocessed
+status: enrichment
 priority: high
 tags: [cftc, regulation, prediction-markets, futarchy, governance, anprm, legal, dcm]
+processed_by: rio
+processed_date: 2026-03-26
+enrichments_applied: ["prediction-market-regulatory-legitimacy-creates-both-opportunity-and-existential-risk-for-decision-markets.md", "Ooki DAO proved that DAOs without legal wrappers face general partnership liability making entity structure a prerequisite for any futarchy-governed vehicle.md", "the DAO Reports rejection of voting as active management is the central legal hurdle for futarchy because prediction market trading must prove fundamentally more meaningful than token voting.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -88,3 +92,14 @@ PRIMARY CONNECTION: DAO Reports rejected voting as active management — predict
 WHY ARCHIVED: The CFTC ANPRM is the primary regulatory threat to futarchy governance markets. The comment deadline creates urgency. Three extractable claims: (1) default classification risk, (2) structural distinction argument, (3) advocacy gap.
 
 EXTRACTION HINT: Extract claim #1 (default classification risk) as highest priority — it's a time-sensitive factual claim that the KB should carry. Claim #2 (structural distinction) is more analytical and supports the regulatory positioning claims in the Living Capital domain. Claim #3 (advocacy gap) is tactical intelligence — relevant to Living Capital regulatory strategy.
+
+
+## Key Facts
+- CFTC ANPRM published in Federal Register March 16, 2026
+- CFTC ANPRM comment deadline: April 30, 2026 (45 days from Federal Register publication)
+- CFTC ANPRM contains 40+ questions covering prediction markets
+- CFTC Chairman Michael Selig framed ANPRM as 'promoting responsible innovation'
+- Four major law firms analyzed ANPRM: Sidley Austin, Norton Rose Fulbright, Davis Wright Tremaine, Prokopiev Law
+- Zero futarchy advocates filed CFTC ANPRM comments as of March 26, 2026 (36 days post-publication)
+- 5c(c) Capital announced March 23, 2026
+- Truth Predict (Trump Media) entered prediction markets March 2026

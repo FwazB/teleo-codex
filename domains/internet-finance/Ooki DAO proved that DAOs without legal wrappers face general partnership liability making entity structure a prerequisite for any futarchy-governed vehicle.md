@@ -44,6 +44,12 @@ Since [[futarchy solves trustless joint ownership not just better decision-makin
 
 ---
 
+### Additional Evidence (extend)
+*Source: [[2026-03-26-cftc-anprm-prediction-markets-federal-register]] | Added: 2026-03-26*
+
+The CFTC ANPRM regulatory context compounds the entity structure requirement identified in Ooki DAO: without futarchy-specific comments distinguishing governance markets from gaming/entertainment prediction markets, the default CFTC classification will likely treat DAO governance mechanisms as gaming products. This means futarchy DAOs need both (1) legal entity wrapping to avoid general partnership liability and (2) affirmative regulatory positioning to avoid gaming classification—entity structure alone is necessary but insufficient.
+
+
 Relevant Notes:
 - [[MetaDAOs Cayman SPC houses all launched projects as ring-fenced SegCos under a single entity with MetaDAO LLC as sole Director]] — how MetaDAO addresses the entity wrapper requirement
 - [[two legal paths through MetaDAO create a governance binding spectrum from commercially reasonable efforts to legally binding and determinative]] — the spectrum of legal binding that Ooki DAO makes critical
