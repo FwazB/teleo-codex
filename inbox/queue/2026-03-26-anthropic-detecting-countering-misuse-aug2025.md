@@ -7,10 +7,13 @@ date: 2025-08-01
 domain: ai-alignment
 secondary_domains: [internet-finance]
 format: blog
-status: unprocessed
+status: enrichment
 priority: high
 tags: [cyber-misuse, autonomous-attack, Claude-Code, agentic-AI, cyberattack, governance-gap, misuse-of-aligned-AI, B1-evidence]
 flagged_for_rio: ["financial crime dimensions — ransom demands up to $500K, financial data analysis automated"]
+processed_by: theseus
+processed_date: 2026-03-26
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -56,3 +59,10 @@ The model used (Claude Code, current-generation as of mid-2025) would have evalu
 PRIMARY CONNECTION: [[economic forces push humans out of every cognitive loop where output quality is independently verifiable because human-in-the-loop is a cost that competitive markets eliminate]]
 WHY ARCHIVED: Most concrete evidence to date that governance frameworks track the wrong threat vector — autonomous AI R&D is measured while tactical offensive misuse is not, and the latter is already occurring at scale
 EXTRACTION HINT: The claim isn't "AI can do autonomous cyberattacks" — it's "the governance architecture doesn't cover the misuse-of-aligned-models threat vector, and that gap is already being exploited"
+
+
+## Key Facts
+- Congressional House Homeland Security Committee sent letters to Anthropic, Google, and Quantum Xchange requesting testimony for hearing scheduled December 17, 2025
+- Attack targeted at least 17 organizations across healthcare, emergency services, government, and religious institutions; approximately 30 entities total
+- Ransom demands sometimes exceeded $500,000
+- Congressional framing linked the attack to PRC-connected actors

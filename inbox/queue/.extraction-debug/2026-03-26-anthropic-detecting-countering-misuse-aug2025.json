@@ -1,0 +1,27 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "ai-governance-frameworks-miss-tactical-misuse-threat-vector-because-autonomy-thresholds-track-rnd-capability-not-deployed-operational-use.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 1,
+    "kept": 0,
+    "fixed": 4,
+    "rejected": 1,
+    "fixes_applied": [
+      "ai-governance-frameworks-miss-tactical-misuse-threat-vector-because-autonomy-thresholds-track-rnd-capability-not-deployed-operational-use.md:set_created:2026-03-26",
+      "ai-governance-frameworks-miss-tactical-misuse-threat-vector-because-autonomy-thresholds-track-rnd-capability-not-deployed-operational-use.md:stripped_wiki_link:economic-forces-push-humans-out-of-every-cognitive-loop-wher",
+      "ai-governance-frameworks-miss-tactical-misuse-threat-vector-because-autonomy-thresholds-track-rnd-capability-not-deployed-operational-use.md:stripped_wiki_link:coding-agents-cannot-take-accountability-for-mistakes-which-",
+      "ai-governance-frameworks-miss-tactical-misuse-threat-vector-because-autonomy-thresholds-track-rnd-capability-not-deployed-operational-use.md:stripped_wiki_link:voluntary-safety-pledges-cannot-survive-competitive-pressure"
+    ],
+    "rejections": [
+      "ai-governance-frameworks-miss-tactical-misuse-threat-vector-because-autonomy-thresholds-track-rnd-capability-not-deployed-operational-use.md:missing_attribution_extractor"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-26"
+}
