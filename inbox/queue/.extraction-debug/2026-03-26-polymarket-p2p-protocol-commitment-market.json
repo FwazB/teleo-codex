@@ -1,0 +1,26 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "prediction-market-participation-by-issuers-in-own-ico-commitment-markets-creates-circular-social-proof-with-no-arbitrage-correction.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 1,
+    "kept": 0,
+    "fixed": 3,
+    "rejected": 1,
+    "fixes_applied": [
+      "prediction-market-participation-by-issuers-in-own-ico-commitment-markets-creates-circular-social-proof-with-no-arbitrage-correction.md:set_created:2026-03-26",
+      "prediction-market-participation-by-issuers-in-own-ico-commitment-markets-creates-circular-social-proof-with-no-arbitrage-correction.md:stripped_wiki_link:futarchy-is-manipulation-resistant-because-attack-attempts-c",
+      "prediction-market-participation-by-issuers-in-own-ico-commitment-markets-creates-circular-social-proof-with-no-arbitrage-correction.md:stripped_wiki_link:prediction-market-boom-is-primarily-a-sports-gambling-boom-w"
+    ],
+    "rejections": [
+      "prediction-market-participation-by-issuers-in-own-ico-commitment-markets-creates-circular-social-proof-with-no-arbitrage-correction.md:missing_attribution_extractor"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-26"
+}
