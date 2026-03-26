@@ -185,6 +185,8 @@ The futarchy governance protocol on Solana. Implements decision markets through 
 - **2024-03-31** — [[metadao-appoint-nallok-proph3t-benevolent-dictators]] Passed: Appointed Proph3t and Nallok as BDF3M with 1015 META + 100k USDC compensation for 7 months to address execution bottlenecks
 - **2026-03-23** — [[metadao-omnibus-migration-proposal]] Active at 84% pass probability with $408K traded: Proposal to migrate DAO program to new version and update legal documents, includes Squads v4.0 multisig integration
 - **2026-03-23** — [[metadao-omnibus-migration-proposal]] Active at 84% pass probability with $408K traded: Proposal to migrate DAO program with Squads integration and update legal documents
+- **2026-03-23** — Omnibus proposal to migrate DAO program and update legal documents reached 84% pass probability with $408K governance market volume
+- **2026-03-23** — [[metadao-omnibus-migration-2026]] Active: DAO program migration with Squads multisig integration reached 84% pass probability, $408K volume
 ## Key Decisions
 | Date | Proposal | Proposer | Category | Outcome |
 |------|----------|----------|----------|---------|
