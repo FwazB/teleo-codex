@@ -4,9 +4,13 @@ source_type: x-research
 title: "X research: WSJ AI sentiment"
 date: 2026-03-26
 domain: internet-finance
-status: unprocessed
+status: null-result
 proposed_by: "@m3taversal"
 contribution_type: research-direction
+processed_by: rio
+processed_date: 2026-03-26
+extraction_model: "anthropic/claude-sonnet-4.5"
+extraction_notes: "LLM returned 0 claims, 0 rejected by validator"
 ---
 
 @TheDuranReal: WSJ: Trump's AI and Crypto Czar
@@ -57,3 +61,15 @@ Implications for key players $A
 - $ANTHROPIC, $QCOM, $META face scrutiny over "always-on" devices.
 - WSJ details rising public &amp; regulatory pushback.
 - Risk managemen
+
+
+## Key Facts
+- WSJ reported New Mexico case imposing $375M penalty on Meta tied to claims of child harm
+- Mark Zuckerberg creating AI agent to streamline Meta management per WSJ
+- CFOs confirmed AI payoff at WSJ CFO Summit in March 2026
+- Japanese stocks fell sharply due to Hormuz Strait tensions driving risk-off sentiment
+- Gold fell below $4,350/oz
+- WSJ issued correction for 'AI Learns to Smell' article (misspelled name: Lu vs. Liu)
+- David Sacks called for end to Iran war, seeking 'offramp'
+- WSJ reported thousands of U.S. Marines arriving in Middle East on Friday
+- WSJ reported backlash against always-watching AI surveillance tech
