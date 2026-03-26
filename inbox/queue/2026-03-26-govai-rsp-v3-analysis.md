@@ -7,9 +7,12 @@ date: 2026-02-24
 domain: ai-alignment
 secondary_domains: []
 format: blog
-status: unprocessed
+status: enrichment
 priority: high
 tags: [RSP-v3, Anthropic, governance-weakening, pause-commitment, RAND-Level-4, cyber-ops-removed, interpretability-assessment, frontier-safety-roadmap, self-reporting]
+processed_by: theseus
+processed_date: 2026-03-26
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -62,3 +65,13 @@ RSP v3.0 introduced language allowing Anthropic to proceed when uncertainty exis
 PRIMARY CONNECTION: [[voluntary safety pledges cannot survive competitive pressure because unilateral commitments are structurally punished when competitors advance without equivalent constraints]]
 WHY ARCHIVED: Provides specific documented changes in RSP v3.0 that quantify governance weakening — the pause commitment removal and cyber ops removal are the most concrete evidence of the structural weakening thesis
 EXTRACTION HINT: Don't extract as a single claim — the weakening and the innovation (interpretability commitment) should be separate claims, since they pull in opposite directions for B1's "not being treated as such" assessment
+
+
+## Key Facts
+- RSP v3.0 effective date: February 24, 2026
+- RSP v3.0 specifies only the next capability threshold, not a ladder of future thresholds
+- Frontier Safety Roadmap covers Security / Alignment / Safeguards / Policy domains
+- Periodic Risk Reports scheduled every 3-6 months
+- October 2026 target date for interpretability-informed alignment assessment
+- Independent review triggered only under narrow conditions in RSP v3.0
+- RSP v3.0 explicitly separates unilateral commitments vs. industry recommendations
