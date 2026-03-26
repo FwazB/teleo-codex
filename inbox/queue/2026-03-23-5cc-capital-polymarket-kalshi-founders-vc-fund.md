@@ -7,9 +7,13 @@ date: 2026-03-23
 domain: internet-finance
 secondary_domains: []
 format: announcement
-status: unprocessed
+status: enrichment
 priority: medium
 tags: [prediction-markets, polymarket, kalshi, venture-capital, institutional-adoption, cftc, regulation]
+processed_by: rio
+processed_date: 2026-03-26
+enrichments_applied: ["polymarket-achieved-us-regulatory-legitimacy-through-qcx-acquisition-establishing-prediction-markets-as-cftc-regulated-derivatives.md", "polymarket-kalshi-duopoly-emerging-as-dominant-us-prediction-market-structure-with-complementary-regulatory-models.md", "prediction-market-regulatory-legitimacy-creates-both-opportunity-and-existential-risk-for-decision-markets.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -64,3 +68,11 @@ PRIMARY CONNECTION: CFTC ANPRM regulatory risk — 5c(c) Capital's formation exp
 WHY ARCHIVED: Context for the advocacy gap claim. Also strengthens the institutional adoption pattern that underlies Belief #1's legitimacy layer. Medium priority — this is context, not primary evidence.
 
 EXTRACTION HINT: Don't extract independently. Use as supporting evidence for the CFTC ANPRM claims and the institutional adoption pattern. The key insight is the divergence between event prediction adoption and governance market adoption.
+
+
+## Key Facts
+- 5c(c) Capital announced March 23, 2026
+- 5c(c) Capital founders: Shayne Coplan (Polymarket CEO) and Tarek Mansour (Kalshi CEO)
+- 5c(c) Capital focus: prediction market companies and infrastructure
+- Truth Predict announced March 2026 by Trump Media & Technology Group
+- 5c(c) Capital announcement occurred 10 days before CFTC ANPRM comment deadline

@@ -93,6 +93,12 @@ Polymarket CFTC approval occurred in 2025 via QCX acquisition with $112M valuati
 
 Polymarket reportedly seeking $20 billion valuation as of March 7, 2026, with confirmed token and airdrop plans. This represents significant institutional validation of the prediction market model beyond just regulatory legitimacy.
 
+### Additional Evidence (extend)
+*Source: [[2026-03-23-5cc-capital-polymarket-kalshi-founders-vc-fund]] | Added: 2026-03-26*
+
+5c(c) Capital formation (March 2026) by Polymarket CEO Shayne Coplan and Kalshi CEO Tarek Mansour represents sector maturation beyond regulatory approval to self-sustaining capital formation. The founders of the two largest US prediction market platforms creating a dedicated VC fund signals institutional legitimacy has progressed from regulatory permission to ecosystem investment.
+
+
 
 
 

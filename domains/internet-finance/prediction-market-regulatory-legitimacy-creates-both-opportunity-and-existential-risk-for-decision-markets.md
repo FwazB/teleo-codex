@@ -36,6 +36,12 @@ The regulatory trajectory of prediction markets creates a fork that determines w
 
 The CFTC ANPRM (March 2026) represents the first comprehensive federal rulemaking on prediction markets post-Polymarket legitimacy, but contains zero questions about governance decision markets versus event prediction markets. The 45-day comment window (deadline April 30, 2026) is the only near-term opportunity to establish regulatory distinction before default classification occurs. Institutional prediction market operators (5c(c) Capital backed by Polymarket/Kalshi CEOs, Truth Predict from Trump Media) have strong comment incentive but divergent interests from futarchy governance applications.
 
+### Additional Evidence (extend)
+*Source: [[2026-03-23-5cc-capital-polymarket-kalshi-founders-vc-fund]] | Added: 2026-03-26*
+
+5c(c) Capital's formation 10 days before CFTC ANPRM comment deadline creates advocacy gap for futarchy. Coplan and Mansour have maximum incentive and credibility to shape CFTC rulemaking, but their focus on event prediction markets (elections, sports, economic indicators) means governance market use cases have no institutional advocates in the regulatory process. The pathway to legitimacy that event prediction markets are building may crowd out futarchy's distinct narrative.
+
+
 
 Relevant Notes:
 - [[polymarket-achieved-us-regulatory-legitimacy-through-qcx-acquisition-establishing-prediction-markets-as-cftc-regulated-derivatives]] — the legitimacy pathway
