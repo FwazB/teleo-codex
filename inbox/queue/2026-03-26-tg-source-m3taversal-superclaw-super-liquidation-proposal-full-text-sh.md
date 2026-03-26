@@ -6,10 +6,14 @@ author: "@m3taversal"
 date: 2026-03-26
 domain: internet-finance
 format: contribution
-status: unprocessed
+status: null-result
 proposed_by: "@m3taversal"
 contribution_type: source-submission
 tags: ['telegram-contribution', 'inline-source', 'futarchy', 'ownership-coins', 'defi', 'governance', 'market-analysis', 'crypto-infra']
+processed_by: rio
+processed_date: 2026-03-26
+extraction_model: "anthropic/claude-sonnet-4.5"
+extraction_notes: "LLM returned 0 claims, 0 rejected by validator"
 ---
 
 # Source: Superclaw $SUPER liquidation proposal full text shared by @m3taversal. Summary: Team-initiated order
@@ -48,3 +52,10 @@ This proposal is not based on allegations of misconduct, fraud, or bad faith. Ra
 ## Rio's Context
 
 Superclaw $SUPER liquidation proposal full text shared by @m3taversal. Summary: Team-initiated orderly liquidation. SUPER trading below NAV, 11% monthly NAV burn, limited traction, catalysts haven't moved the needle. Proposal would remove AMM liquidity, send treasury USDC to liquidation contract for pro-rata redemption (excluding unissued and protocol-owned tokens), wind down treasury, return IP to original contributors. Not based on misconduct allegations, framed as value preservation. Proposal account: FZNt29qdEhvnJWswpoWvvAFV5TBhnpBzUaFced3ZFx1X on metadao.fi.
+
+
+## Key Facts
+- Superclaw $SUPER trading below NAV as of March 2026
+- Superclaw monthly operating spend reduces NAV by approximately 11%
+- Superclaw liquidation proposal account: FZNt29qdEhvnJWswpoWvvAFV5TBhnpBzUaFced3ZFx1X
+- Proposal would exclude unissued and protocol-owned tokens from pro-rata redemption
