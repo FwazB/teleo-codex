@@ -13,7 +13,7 @@ The Autocrat v0.1 upgrade introduces configurable slots per proposal with a defa
 
 
 ### Additional Evidence (confirm)
-*Source: [[2025-10-15-futardio-proposal-lets-get-futarded]] | Added: 2026-03-15*
+*Source: 2025-10-15-futardio-proposal-lets-get-futarded | Added: 2026-03-15*
 
 Coal's v0.6 parameters set proposal length at 3 days with 1-day TWAP delay, confirming this as the standard configuration for Autocrat v0.6 implementations. The combination of 1-day TWAP delay plus 3-day proposal window creates a 4-day total decision cycle.
 
