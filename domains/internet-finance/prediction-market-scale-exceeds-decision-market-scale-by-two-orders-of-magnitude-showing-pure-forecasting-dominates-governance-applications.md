@@ -32,6 +32,12 @@ This does not mean decision markets are failing — MetaDAO's $57.3M AUF and gro
 
 ---
 
+### Additional Evidence (confirm)
+*Source: [[2026-03-26-tg-source-m3taversal-jussy-world-thread-on-polymarket-projected-revenu]] | Added: 2026-03-26*
+
+Polymarket projected at $172M/month revenue at 0.80% fees versus metaDAO's demonstrated ~$11.4M single-day fundraise for Futardio. Kalshi at $110M/month and $18.6B pre-IPO valuation. This represents 15-40x monthly revenue scale difference between prediction markets (Polymarket/Kalshi) and decision market implementations.
+
+
 Relevant Notes:
 - [[Polymarket vindicated prediction markets over polling in 2024 US election]]
 - [[MetaDAO is the futarchy launchpad on Solana where projects raise capital through unruggable ICOs governed by conditional markets creating the first platform for ownership coins at scale]]

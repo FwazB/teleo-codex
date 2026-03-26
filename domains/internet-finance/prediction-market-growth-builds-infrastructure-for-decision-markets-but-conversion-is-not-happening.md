@@ -40,6 +40,12 @@ Three structural barriers prevent conversion:
 
 ---
 
+### Additional Evidence (confirm)
+*Source: [[2026-03-26-tg-source-m3taversal-jussy-world-thread-on-polymarket-projected-revenu]] | Added: 2026-03-26*
+
+Polymarket's projected revenue jump from $4.26M to $172M/month demonstrates massive prediction market scaling, but this growth is in sports betting and political forecasting verticals, not governance applications. The infrastructure exists at scale but decision market adoption remains minimal.
+
+
 Relevant Notes:
 - [[prediction-market-scale-exceeds-decision-market-scale-by-two-orders-of-magnitude-showing-pure-forecasting-dominates-governance-applications]] — this claim updates and extends with 2026 data; gap is now ~1000x not ~100x
 - [[Polymarket vindicated prediction markets over polling in 2024 US election]] — the validation event that catalyzed growth
