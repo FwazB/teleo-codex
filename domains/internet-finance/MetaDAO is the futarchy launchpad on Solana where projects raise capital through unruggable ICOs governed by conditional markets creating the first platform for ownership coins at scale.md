@@ -232,6 +232,12 @@ MetaDAO proposed funding six months of futarchy research at George Mason Univers
 
 Proposal 1 demonstrates MetaDAO's product strategy: building profit-turning products under the Meta-DAO umbrella to gain legitimacy. The LST bribe platform proposal shows the organization pursuing revenue-generating applications beyond pure governance infrastructure, treating product development as a legitimacy-building mechanism.
 
+### Additional Evidence (extend)
+*Source: [[2026-03-23-telegram-m3taversal-ok-look-for-the-metadao-robin-hanson-governance-pr]] | Added: 2026-03-26*
+
+MetaDAO proposed allocating funds to support academic futarchy research at George Mason University with Robin Hanson. This represents strategic investment in the academic foundation underlying their production implementation, functioning as both public goods funding and moat-building through theoretical development.
+
+
 
 
 
