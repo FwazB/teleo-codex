@@ -201,6 +201,7 @@ The futarchy governance protocol on Solana. Implements decision markets through 
 - **2026-03-23** — [[metadao-gmu-futarchy-research-funding]] Active: Proposed funding for futarchy research at GMU with Robin Hanson
 - **2026-03-23** — [[metadao-gmu-futarchy-research-funding]] Proposed: Research funding for GMU futarchy program with Robin Hanson
 - **2026-03** — [[metadao-gmu-futarchy-research-funding]] Active: Proposed funding for futarchy research at George Mason University with Robin Hanson
+- **2024-03-31** — [[metadao-appoint-nallok-proph3t-benevolent-dictators]] Passed: Appointed Proph3t and Nallok as Benevolent Dictators for 3 months with authority over compensation, operations, and security (1015 META + 100k USDC for 7 months)
 ## Key Decisions
 | Date | Proposal | Proposer | Category | Outcome |
 |------|----------|----------|----------|---------|
