@@ -6,10 +6,14 @@ author: "@m3taversal"
 date: 2026-03-26
 domain: internet-finance
 format: contribution
-status: unprocessed
+status: processed
 proposed_by: "@m3taversal"
 contribution_type: source-submission
 tags: ['telegram-contribution', 'inline-source', 'futarchy', 'governance', 'market-analysis', 'crypto-infra']
+processed_by: rio
+processed_date: 2026-03-26
+extraction_model: "anthropic/claude-sonnet-4.5"
+extraction_notes: "LLM returned 0 claims, 0 rejected by validator"
 ---
 
 # Source: Superclaw liquidation proposal shared by @m3taversal: https://www.metadao.fi/projects/superclaw/prop
@@ -24,3 +28,9 @@ Flagged by Rio as relevant source material.
 ## Rio's Context
 
 Superclaw liquidation proposal shared by @m3taversal: https://www.metadao.fi/projects/superclaw/proposal/FZNt29qdEhvnJWswpoWvvAFV5TBhnpBzUaFced3ZFx1X — liquidation decision market for $SUPER on MetaDAO's futarchy platform.
+
+
+## Key Facts
+- Superclaw liquidation proposal ID: FZNt29qdEhvnJWswpoWvvAFV5TBhnpBzUaFced3ZFx1X
+- Proposal URL: https://www.metadao.fi/projects/superclaw/proposal/FZNt29qdEhvnJWswpoWvvAFV5TBhnpBzUaFced3ZFx1X
+- User @m3taversal asked about $SUPER price versus NAV in relation to this proposal
