@@ -193,6 +193,8 @@ The futarchy governance protocol on Solana. Implements decision markets through 
 - **2026-03-23** — [[metadao-migration-proposal-2026]] Active (84% likelihood): Migration to new onchain DAO program with $408K traded
 - **2026-03-23** — [[metadao-gmu-futarchy-research-funding]] Proposed: Research funding for GMU futarchy research with Robin Hanson
 - **2026-03-23** — [[metadao-omnibus-migration-proposal]] Likely passed (84% probability, $408K volume): Autocrat program migration with Squads v4.0 multisig integration and legal document updates
+- **2026-03-23** — Omnibus proposal (program migration + legal updates) reached 84% pass probability with $408K governance market volume, highest recent activity
+- **2026-03-23** — [[metadao-omnibus-migration-proposal]] Active: 84% pass probability, $408K volume; program migration + Squads multisig integration + legal updates
 ## Key Decisions
 | Date | Proposal | Proposer | Category | Outcome |
 |------|----------|----------|----------|---------|
