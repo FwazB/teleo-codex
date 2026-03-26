@@ -7,9 +7,13 @@ date: 2026-01-01
 domain: ai-alignment
 secondary_domains: []
 format: report
-status: unprocessed
+status: enrichment
 priority: medium
 tags: [governance-landscape, if-then-commitments, voluntary-governance, evaluation-gap, governance-fragmentation, international-governance, B1-evidence]
+processed_by: theseus
+processed_date: 2026-03-26
+enrichments_applied: ["pre-deployment-AI-evaluations-do-not-predict-real-world-risk-creating-institutional-governance-built-on-unreliable-foundations.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -56,3 +60,12 @@ The if-then commitment architecture (Anthropic RSP, Google DeepMind Frontier Saf
 PRIMARY CONNECTION: [[technology advances exponentially but coordination mechanisms evolve linearly creating a widening gap]]
 WHY ARCHIVED: Independent multi-stakeholder confirmation of the governance fragmentation thesis — adds authoritative weight to KB claims about governance adequacy, and introduces the "evidence dilemma" framing as a useful named concept
 EXTRACTION HINT: The "evidence dilemma" framing may be worth its own claim — the structural problem of governing AI when acting early risks bad policy and acting late risks harm has no good resolution, and this may be worth naming explicitly in the KB
+
+
+## Key Facts
+- Companies with published Frontier AI Safety Frameworks more than doubled in 2025
+- Anthropic RSP is characterized as the most developed public instantiation of if-then commitment frameworks as of early 2026
+- Capability inputs are growing approximately 5x annually as of 2026
+- No multi-stakeholder binding framework with specificity comparable to RSP exists as of early 2026
+- METR and UK AISI are named as evaluation infrastructure organizations
+- The International AI Safety Report is the successor to the Bletchley AI Safety Summit process

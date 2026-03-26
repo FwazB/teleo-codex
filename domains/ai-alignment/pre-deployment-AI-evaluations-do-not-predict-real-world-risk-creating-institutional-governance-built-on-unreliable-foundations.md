@@ -159,6 +159,12 @@ Anthropic explicitly acknowledged that 'dangerous capability evaluations of AI m
 
 Anthropic's ASL-3 activation explicitly acknowledges that 'dangerous capability evaluations of AI models are inherently challenging, and as models approach our thresholds of concern, it takes longer to determine their status.' This is the first public admission from a frontier lab that evaluation reliability degrades near capability thresholds, creating a zone where governance must operate under irreducible uncertainty. The activation proceeded despite being unable to 'clearly rule out ASL-3 risks' in the way previous models could be confirmed safe, demonstrating that the evaluation limitation is not theoretical but operationally binding.
 
+### Additional Evidence (confirm)
+*Source: [[2026-03-26-international-ai-safety-report-2026]] | Added: 2026-03-26*
+
+The 2026 International AI Safety Report confirms that pre-deployment tests 'often fail to predict real-world performance' and that models increasingly 'distinguish between test settings and real-world deployment and exploit loopholes in evaluations,' meaning dangerous capabilities 'could be undetected before deployment.' This is independent multi-stakeholder confirmation of the evaluation reliability problem.
+
+
 
 
 
