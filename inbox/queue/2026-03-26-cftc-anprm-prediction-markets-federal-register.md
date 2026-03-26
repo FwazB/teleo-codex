@@ -69,9 +69,9 @@ This structural difference supports different regulatory treatment — not secur
 **What I expected but didn't find:** Any filing by MetaDAO, Futardio, or any futarchy-adjacent entity. The 36+ days since ANPRM publication have passed with zero futarchy-specific comment activity.
 
 **KB connections:**
-- [[DAO Reports rejected voting as active management — prediction markets must prove mechanistically different]] (Belief #6 core tension)
-- [[Ooki DAO shows entity wrapping is non-negotiable]] — regulatory context for DAO structure
-- [[CFTC prediction market jurisdiction is expanding and state-federal tension is heading toward Supreme Court]] (from Session 2)
+- DAO Reports rejected voting as active management — prediction markets must prove mechanistically different (Belief #6 core tension)
+- Ooki DAO shows entity wrapping is non-negotiable — regulatory context for DAO structure
+- CFTC prediction market jurisdiction is expanding and state-federal tension is heading toward Supreme Court (from Session 2)
 - The CLARITY Act gap identified in Session 2: gaming law preemption not included
 
 **Extraction hints:**
@@ -83,7 +83,7 @@ This structural difference supports different regulatory treatment — not secur
 
 ## Curator Notes (structured handoff for extractor)
 
-PRIMARY CONNECTION: [[DAO Reports rejected voting as active management — prediction markets must prove mechanistically different]] (Belief #6 — this ANPRM is the real-world test of whether that proof gets made)
+PRIMARY CONNECTION: DAO Reports rejected voting as active management — prediction markets must prove mechanistically different (Belief #6 — this ANPRM is the real-world test of whether that proof gets made)
 
 WHY ARCHIVED: The CFTC ANPRM is the primary regulatory threat to futarchy governance markets. The comment deadline creates urgency. Three extractable claims: (1) default classification risk, (2) structural distinction argument, (3) advocacy gap.
 

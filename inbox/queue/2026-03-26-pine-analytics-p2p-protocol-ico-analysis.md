@@ -88,9 +88,9 @@ Pine Analytics published a comprehensive ICO analysis of P2P Protocol (P2P.me) o
 **What I expected but didn't find:** Any evidence that the performance gate design is being copied by other MetaDAO ICO projects. If this is the most aligned design in the ecosystem, I'd expect it to propagate. No evidence it has — suggesting either the design is too new to propagate or the mechanism design community hasn't flagged it.
 
 **KB connections:**
-- [[MetaDAO's real-money futarchy ICO platform shows strong participation signals]] — P2P.me as the latest data point
-- [[ownership alignment turns network effects generative]] (Belief #2) — performance-gated vesting is the purest implementation of this belief; P2P.me tests it
-- [[Delphi Digital study predicts 30-40 percent passive token holders in new projects]] — intersects with 50% float, creates specific testable headwind
+- MetaDAO's real-money futarchy ICO platform shows strong participation signals — P2P.me as the latest data point
+- ownership alignment turns network effects generative (Belief #2) — performance-gated vesting is the purest implementation of this belief; P2P.me tests it
+- Delphi Digital study predicts 30-40 percent passive token holders in new projects — intersects with 50% float, creates specific testable headwind
 - Prior ICO comparisons: AVICI (4.7% holder loss during 65% drawdown), Umbra (graduated but not performance-gated)
 
 **Extraction hints:**
@@ -102,7 +102,7 @@ Pine Analytics published a comprehensive ICO analysis of P2P Protocol (P2P.me) o
 
 ## Curator Notes (structured handoff for extractor)
 
-PRIMARY CONNECTION: [[performance-gated team vesting is the most aligned team incentive structure in futarchy-governed ICO history]] (CC1 from Session 11 — not yet in KB)
+PRIMARY CONNECTION: performance-gated team vesting is the most aligned team incentive structure in futarchy-governed ICO history (CC1 from Session 11 — not yet in KB)
 
 WHY ARCHIVED: Provides the detailed mechanism design data for the performance-gated vesting claim AND the valuation framework (182x gross profit) for understanding what MetaDAO ICO pricing really represents. These are two distinct extractable claims.
 

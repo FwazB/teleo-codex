@@ -58,8 +58,8 @@ Session 11 (March 25) documented: traders in the Polymarket comment section alle
 **What I expected but didn't find:** Evidence that the team's alleged Polymarket participation has been confirmed or denied by Polymarket. The platform hasn't issued a public statement. The market continues operating normally despite the controversy.
 
 **KB connections:**
-- [[prediction markets show superior accuracy over polls and expert forecasts]] (Belief #1 evidence — is this market showing superior accuracy or being manipulated?)
-- [[FairScale's manipulation attempt by team demonstrates futarchy's self-correcting mechanism]] (contrast case — FairScale governance market had an arbitrage correction; Polymarket social proof doesn't)
+- prediction markets show superior accuracy over polls and expert forecasts (Belief #1 evidence — is this market showing superior accuracy or being manipulated?)
+- FairScale's manipulation attempt by team demonstrates futarchy's self-correcting mechanism (contrast case — FairScale governance market had an arbitrage correction; Polymarket social proof doesn't)
 - Session 11 CC2: Prediction market participation by issuers in own ICO commitment markets creates circular social proof with no arbitrage correction
 
 **Extraction hints:**

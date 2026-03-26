@@ -47,8 +47,8 @@ Institutional prediction market adoption (Polymarket, Kalshi, 5c(c) Capital) str
 **What I expected but didn't find:** Any statement from 5c(c) Capital or Truth Predict about DAO governance applications or futarchy. Complete silence on governance market use cases.
 
 **KB connections:**
-- [[prediction markets show superior accuracy over polls and expert forecasts]] — Polymarket/Kalshi empirical track record underpins this claim; 5c(c) Capital's formation is a secondary legitimacy signal
-- [[legacy financial intermediation is the rent-extraction incumbent]] (Belief #5) — prediction market VC formation is a capital formation attractor state
+- prediction markets show superior accuracy over polls and expert forecasts — Polymarket/Kalshi empirical track record underpins this claim; 5c(c) Capital's formation is a secondary legitimacy signal
+- legacy financial intermediation is the rent-extraction incumbent (Belief #5) — prediction market VC formation is a capital formation attractor state
 - CFTC ANPRM (this session) — 5c(c) Capital + Truth Predict are the key players who could shape the rulemaking
 
 **Extraction hints:**
