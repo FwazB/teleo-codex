@@ -17,6 +17,15 @@ The Autocrat v0.1 upgrade introduces configurable slots per proposal with a defa
 
 Coal's v0.6 parameters set proposal length at 3 days with 1-day TWAP delay, confirming this as the standard configuration for Autocrat v0.6 implementations. The combination of 1-day TWAP delay plus 3-day proposal window creates a 4-day total decision cycle.
 
+
+### Auto-enrichment (near-duplicate conversion, similarity=1.00)
+*Source: PR #1922 — "metadao autocrat v01 reduces proposal duration to three days enabling faster governance iteration"*
+*Auto-converted by substantive fixer. Review: revert if this evidence doesn't belong here.*
+
+```json
+{"action": "flag_duplicate", "candidates": ["decisions/internet-finance/metadao-governance-migration-2026-03.md", "domains/internet-finance/metadao-autocrat-migration-accepted-counterparty-risk-from-unverifiable-builds-prioritizing-iteration-speed-over-security-guarantees.md", "domains/internet-finance/futarchy-governed-daos-converge-on-traditional-corporate-governance-scaffolding-for-treasury-operations-because-market-mechanisms-alone-cannot-provide-operational-security-and-legal-compliance.md"], "reasoning": "The reviewer explicitly states that the new decision record duplicates `decisions/internet-finance/metadao-governance-migration-2026-03.md`. The reviewer also suggests that the claim addition is a stretch for the v0.1 claim and would be more defensible for `metadao-autocrat-migration-accepted-counterparty-risk-from-unverifiable-builds-prioritizing-iteration-speed-over-security-guarantees.md`. Finally, the reviewer notes that the Squads multisig integration connects directly to `futarchy-governed-daos-converge-on-traditional-corporate-governance-scaffolding-for-treasury-operations-because-market-mechanisms-alone-cannot-provide-operational-security-and-legal-compliance.md`."}
+```
+
 ---
 
 Relevant Notes:
