@@ -200,6 +200,7 @@ The futarchy governance protocol on Solana. Implements decision markets through 
 - **2026-03-23** — [[metadao-migration-proposal-2026]] Active at 84% likelihood: Migration to new onchain DAO program and legal document updates, $408K traded
 - **2026-03-23** — [[metadao-gmu-futarchy-research-funding]] Active: Proposed funding for futarchy research at GMU with Robin Hanson
 - **2026-03-23** — [[metadao-gmu-futarchy-research-funding]] Proposed: Research funding for GMU futarchy program with Robin Hanson
+- **2026-03** — [[metadao-gmu-futarchy-research-funding]] Active: Proposed funding for futarchy research at George Mason University with Robin Hanson
 ## Key Decisions
 | Date | Proposal | Proposer | Category | Outcome |
 |------|----------|----------|----------|---------|
