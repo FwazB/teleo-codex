@@ -381,3 +381,43 @@ Note: Tweet feeds empty for twelfth consecutive session. MetaDAO governance inte
 2. *Belief #2 arc* (Session 12, early): First systematic disconfirmation search. Found mechanism design support (performance-gated vesting) + execution-context challenge (transparency gap + Polymarket controversy). Arc beginning.
 3. *Capital concentration pattern* (Sessions 6 + 12): Two independent data points now confirm "permissionless capital concentrates in meta-bets." Claim extraction ready.
 4. *CFTC advocacy gap* (Sessions 9, 12): Confirmed uncontested. April 30 deadline is the action trigger — not a research trigger, an advocacy trigger.
+
+---
+
+## Session 2026-03-26 (Session 13)
+
+**Question:** What does the Superclaw liquidation proposal combined with Nvision's $99 failure and P2P.me's launch-day gap ($6,852 committed vs. $6M target vs. Polymarket at 99.8% confidence) reveal about the stages at which futarchy-governed capital formation succeeds vs. fails — and does the mechanism's reactive proposal structure limit its ability to recover capital in time?
+
+**Belief targeted:** Belief #1 (markets beat votes for information aggregation). Searched for: evidence that futarchy governance markets fail at continuous operational monitoring — specifically whether the Superclaw decline reached below-NAV before any futarchy market signal triggered intervention, which would reveal a proactive monitoring gap.
+
+**Disconfirmation result:** SCOPE CONFIRMED, BELIEF SURVIVES. Futarchy governance markets are reactive decision systems (require a proposer) not proactive monitoring systems (don't autonomously detect and respond to operational decline). Superclaw's team detected below-NAV status and manually submitted a liquidation proposal — the market didn't autonomously trigger governance. This is a structural feature of proposal-based futarchy, not a defect. It is consistent with the Mechanism A/B framework (Session 8) and with the mechanism's design. Belief #1 is not threatened; it gains a scope qualifier: markets beat votes at discrete governance decision quality, not at continuous operational performance monitoring.
+
+**Key finding:** Superclaw (Futardio's only non-meta-bet success, $6M raised) filed Proposal 3: orderly liquidation at below-NAV, 11% monthly burn rate. "This proposal is not based on allegations of misconduct, fraud, or bad faith." This is the FIRST DIRECT TEST of futarchy's exit rights — can token holders recover capital pro-rata from a failing investment without team discretion? If Proposal 3 passes and executes correctly, it is strong evidence for Belief #3 (futarchy solves trustless joint ownership) at the exit stage.
+
+**Second key finding:** The updated Futardio success distribution is more striking than Session 11 data suggested: 50/52 launches REFUNDING, 1/52 succeeded then filed for liquidation (Superclaw), 1/52 durable (Futardio Cult governance meta-bet). Of 52 permissionless capital formation launches, the only durable success is the platform's own governance token. This is the strongest evidence yet for the capital concentration / meta-bet attractor claim.
+
+**Third key finding:** P2P.me's Futardio archive reveals full institutional backing: Multicoin Capital ($1.4M), Coinbase Ventures ($500K), Alliance DAO, Reclaim Protocol. The "team transparency gap" from Session 12 doesn't exist for institutional investors who KYC'd the team. Comparison with Nvision ($99 raised, zero institutional backing) generates the institutional backing hypothesis: futarchy-governed capital formation on Futardio ratifies prior VC judgments rather than discovering new investment-worthy projects. This is a challenge to Belief #3's "strangers can co-own without trust" claim — in practice, community participants NEED the VC trust signal to coordinate.
+
+**Fourth finding (Polymarket):** P2P.me Polymarket market moved to 99.8% for >$6M with $1.7M trading volume, while actual launch-day commitments on Futardio were only $6,852. The 4-day test (March 26-30): H1: commitments surge late and Polymarket was right; H2: prior VC allocations ($2.3M) were being counted, and only $3.7M net new needed; H3: Polymarket was manipulated and will be wrong at >$6M.
+
+**Pattern update:**
+- NEW PATTERN: *Futarchy capital formation durability = meta-bet only.* Sessions 6 and 12 documented capital concentration in meta-bets (64%). Session 13 adds the temporal dimension: of all non-meta-bet successes, only Superclaw raised meaningful capital — and it's now seeking liquidation. The pattern has crystallized from "concentrated" to "exclusively meta-bet durable."
+- EVOLVING: *Institutional backing as futarchy trust proxy.* Three data points now: P2P.me (strong backing → likely to succeed), Nvision (no backing → $99), Superclaw (unclear backing history → succeeded then failed). Requires more data before claim extraction, but the pattern is emerging.
+- CLOSING: *Superclaw as Belief #3 exit test.* Watch Proposal 3 resolution for the most important Belief #3 data point in 13 sessions.
+
+**Confidence shift:**
+- Belief #1 (markets beat votes): **STABLE with new scope qualifier added.** Futarchy markets are reactive decision systems, not proactive monitoring systems. This doesn't challenge the core claim (markets beat votes for discrete decision quality) but adds precision about what "information aggregation" means in a proposal-based governance context.
+- Belief #3 (futarchy solves trustless joint ownership): **UNDER ACTIVE TEST.** Superclaw Proposal 3 is the first real test of exit rights. If it passes and executes correctly: STRENGTHENED. If it fails: SIGNIFICANTLY CHALLENGED. Check next session.
+- Belief #2 (ownership alignment → generative network effects): **MECHANISM VISIBLE, OUTCOME PENDING.** P2P.me's institutional backing resolves the team transparency concern from Session 12. But the "generative" part requires post-TGE performance data. First Belief #2 test with full mechanism information.
+- Belief #6 (regulatory defensibility): **UNCHANGED, URGENCY INCREASING.** 35 days to CFTC ANPRM deadline. No advocates have filed. The Superclaw liquidation story is now the strongest available narrative for a governance market regulatory comment — it demonstrates exactly what trustless exit rights look like, which is the argument that "efforts of others" prong fails when governance is futarchic.
+
+**Sources archived this session:** 6 (Polymarket P2P.me commitment market data, Pine Analytics P2P.me ICO analysis, CFTC ANPRM Federal Register, 5c(c) Capital VC fund announcement; Agent Notes added to: Superclaw Proposal 3 archive, Nvision archive, P2P.me Futardio launch archive)
+
+Note: Tweet feeds empty for thirteenth consecutive session. Futardio live site accessible (3 key archives enriched with Agent Notes). Web research confirmed: P2P.me launched today, Polymarket at 99.8% for >$6M, Nvision REFUNDED at $99, META-036 not indexed.
+
+**Cross-session pattern (now 13 sessions):**
+1. *Belief #1 arc* (Sessions 1-11, revisited S13): Fully specified. Six scope qualifiers, Mechanism A/B distinction, Optimism confirmation, Session 13 reactive/proactive monitoring qualifier. READY FOR CLAIM EXTRACTION on multiple fronts.
+2. *Belief #2 arc* (Sessions 12-13): Mechanism design evidence strong (P2P.me performance-gated vesting). Execution context resolved (institutional backing as trust proxy). Outcome pending (P2P.me TGE). Arc in progress.
+3. *Belief #3 arc* (Sessions 1-13, first direct test S13): Superclaw Proposal 3 is the first real-world futarchy exit rights test. Outcome will be a major belief update either direction.
+4. *Capital durability arc* (Sessions 6, 12, 13): Meta-bet only. Pattern complete enough for claim extraction. Nvision + Superclaw liquidation = the negative cases that make the pattern a proper claim.
+5. *CFTC regulatory arc* (Sessions 2, 9, 12, 13): Advocacy gap confirmed and closing. April 30 is the action trigger.
