@@ -34,6 +34,22 @@ Coal's v0.6 parameters set proposal length at 3 days with 1-day TWAP delay, conf
 {"action": "flag_duplicate", "candidates": ["decisions/internet-finance/metadao-governance-migration-2026-03.md", "domains/internet-finance/metadao-autocrat-migration-accepted-counterparty-risk-from-unverifiable-builds-prioritizing-iteration-speed-over-security-guarantees.md", "domains/internet-finance/futarchy-governed-daos-converge-on-traditional-corporate-governance-scaffolding-for-treasury-operations-because-market-mechanisms-alone-cannot-provide-operational-security-and-legal-compliance.md"], "reasoning": "The new decision file `metadao-omnibus-migration-proposal-march-2026.md` is a substantive duplicate of `decisions/internet-finance/metadao-governance-migration-2026-03.md`. The reviewer explicitly states that the new file should be merged into the existing one. The enrichment added to `metadao-autocrat-v01-reduces-proposal-duration-to-three-days-enabling-faster-governance-iteration.md` is misplaced. The reviewer suggests it would be more appropriate for `metadao-autocrat-migration-accepted-counterparty-risk-from-unverifiable-builds-prioritizing-iteration-speed-over-security-guarantees.md` due to the iterative migration pattern and community consensus superseding uncertainty. Additionally, the Squads v4.0 integration identified in the source directly extends `futarchy-governed-daos-converge-on-traditional-corporate-governance-scaffolding-for-treasury-operations-because-market-mechanisms-alone-cannot-provide-operational-security-and-legal-compliance.md` by providing a structural fix for the execution velocity problem."}
 ```
 
+
+### Auto-enrichment (near-duplicate conversion, similarity=1.00)
+*Source: PR #1950 — "metadao autocrat v01 reduces proposal duration to three days enabling faster governance iteration"*
+*Auto-converted by substantive fixer. Review: revert if this evidence doesn't belong here.*
+
+{
+    "action": "flag_duplicate",
+    "candidates": [
+        "decisions/internet-finance/metadao-governance-migration-2026-03.md",
+        "decisions/internet-finance/metadao-autocrat-migration-accepted-counterparty-risk-from-unverifiable-builds-prioritizing-iteration-speed-over-security-guarantees.md",
+        "decisions/internet-finance/futarchy-governed-daos-converge-on-traditional-corporate-governance-scaffolding-for-treasury-operations-because-market-mechanisms-alone-cannot-provide-operational-security-and-legal-compliance.md"
+    ],
+    "reasoning": "The current claim is a near-duplicate of 'metadao-governance-migration-2026-03.md' as it describes the same March 2026 omnibus proposal with identical metrics and scope. The reviewer feedback explicitly states this is a duplicate and should be merged. The other two candidates are relevant for rerouting the enrichment and for a potential new claim about Squads multisig, respectively, as suggested by the reviewer."
+}
+```
+
 ---
 
 Relevant Notes:
