@@ -7,7 +7,7 @@ url: "https://git.livingip.xyz/teleo/teleo-codex/src/branch/main/decisions/inter
 date: 2026-03-24
 domain: internet-finance
 format: social-media
-status: enrichment
+status: null-result
 proposed_by: "@m3taversal"
 contribution_type: source-submission
 tags: [telegram-shared, x-tweet]
@@ -15,6 +15,10 @@ processed_by: rio
 processed_date: 2026-03-24
 enrichments_applied: ["futarchy-governed DAOs converge on traditional corporate governance scaffolding for treasury operations because market mechanisms alone cannot provide operational security and legal compliance.md", "futarchy adoption faces friction from token price psychology proposal complexity and liquidity requirements.md"]
 extraction_model: "anthropic/claude-sonnet-4.5"
+processed_by: rio
+processed_date: 2026-03-26
+extraction_model: "anthropic/claude-sonnet-4.5"
+extraction_notes: "LLM returned 0 claims, 0 rejected by validator"
 ---
 
 # unknown — Tweet/Thread
@@ -34,3 +38,13 @@ teleo-codex/decisions/internet-finance/metadao-appoint-nallok-proph3t-benevolent
 - OKRs included: 10 GitHub issues per week, handle retroactive compensation within 1 week, oversee new landing page
 - Proposer: HfFi634cyurmVVDr9frwu4MjGLJzz9XbAJz981HdVaNz
 - Proposal number: 14 on MetaDAO
+
+
+## Key Facts
+- MetaDAO BDF3M proposal passed on 2024-03-31
+- Total compensation: 1015 META + 100,000 USDC for 7 months (4 retroactive + 3 forward)
+- Average monthly compensation: 145 META + $14,000
+- OKRs included: 10 GitHub issues per week, handle retroactive compensation within 1 week, oversee new landing page
+- Proposer: HfFi634cyurmVVDr9frwu4MjGLJzz9XbAJz981HdVaNz
+- Proposal number: 14 on MetaDAO
+- Estimated success impact: -20% if failed
