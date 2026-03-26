@@ -46,6 +46,12 @@ The emerging circuit split (Fourth and Ninth Circuits pro-state, Third Circuit p
 
 ---
 
+### Additional Evidence (confirm)
+*Source: [[2026-03-26-tg-shared-0xweiler-2037189643037200456-s-46]] | Added: 2026-03-26*
+
+Kalshi raised at $22 billion valuation on March 19, 2026, just 12 days after Polymarket's reported $20 billion valuation target. The near-parity valuations confirm the duopoly structure with both platforms achieving similar market recognition.
+
+
 Relevant Notes:
 - [[Polymarket vindicated prediction markets over polling in 2024 US election]]
 - [[MetaDAO is the futarchy launchpad on Solana where projects raise capital through unruggable ICOs governed by conditional markets creating the first platform for ownership coins at scale]]
