@@ -88,6 +88,12 @@ CFTC ANPRM RIN 3038-AF65 (March 2026) reopens the regulatory framework question 
 
 Polymarket CFTC approval occurred in 2025 via QCX acquisition with $112M valuation. This established prediction markets as CFTC-regulated derivatives, but the March 2026 ANPRM shows the regulatory framework still treats all prediction markets uniformly without distinguishing governance applications.
 
+### Additional Evidence (extend)
+*Source: [[2026-03-26-tg-shared-0xweiler-2037189643037200456-s-46]] | Added: 2026-03-26*
+
+Polymarket reportedly seeking $20 billion valuation as of March 7, 2026, with confirmed token and airdrop plans. This represents significant institutional validation of the prediction market model beyond just regulatory legitimacy.
+
+
 
 
 Relevant Notes:
