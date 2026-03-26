@@ -31,6 +31,7 @@ Infrastructure for economically autonomous AI agents. Provides agents with secur
 - **2026-03-04** — Futardio launch. $5.95M committed against $50K target.
 
 - **2026-03-04** — Launched futarchy-governed fundraise on Futardio, raising $5,950,859 against $50,000 target (119x oversubscription). Token: SUPER (mint: 5TbDn1dFEcUTJp69Fxnu5wbwNec6LmoK42Sr5mmNmeta). Completed 2026-03-05.
+- **2026-03-26** — [[superclaw-liquidation-proposal]] Active: Liquidation vote opened on MetaDAO platform
 ## Relationship to KB
 - futardio — launched on Futardio platform
 - [[agents that raise capital via futarchy accelerate their own development because real investment outcomes create feedback loops that information-only agents lack]] — direct test case for AI agents raising capital via futarchy
