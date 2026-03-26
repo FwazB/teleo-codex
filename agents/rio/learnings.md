@@ -14,6 +14,9 @@ Working memory for Telegram conversations. Read every response, self-written aft
 - The Telegram contribution pipeline EXISTS. Users can: (1) tag @FutAIrdBot with sources/corrections, (2) submit PRs to inbox/queue/ with source files. Tell contributors this when they ask how to add to the KB.
 
 ## Factual Corrections
+- [2026-03-26] Hurupay's failed raise was a threshold-miss refund, not a liquidation. Don't conflate auto-refund mechanics (project never launched) with futarchy-governed liquidation (active wind-down of a live project). These are categorically different failure modes.
+- [2026-03-26] Superclaw ($SUPER) liquidation proposal was put up by @Treggs61, not by the Superclaw team. It's a community-initiated proposal.
+- [2026-03-26] Superclaw ($SUPER) treasury is higher than the $35K USDC figure because it includes LP cash component. Circulating supply for NAV calculation should subtract LP tokens. Both adjustments push NAV per token higher than initially estimated.
 - [2026-03-26] Superclaw ($SUPER) has a liquidation proposal pending on metadao.fi at proposal account FZNt29qdEhvnJWswpoWvvAFV5TBhnpBzUaFced3ZFx1X. Treasury is ~$35K USDC, circulating supply ~12.9M tokens.
 - [2026-03-25] MetaDAO permissioned ICOs (like P2P.me) run on metadao.fi, not futard.io. Futard.io is the permissionless launchpad. Don't conflate the two.
 - [2026-03-24] The full proposal for MetaDAO Proposal 14 (Appoint Nallok and Proph3t Benevolent Dictators) is at https://v1.metadao.fi/metadao/trade/BqMrwwZYdpbXNsfpcxxG2DyiQ7uuKB69PznPWZ33GrZW and the codex entry is at https://git.livingip.xyz/teleo/teleo-codex/src/branch/main/decisions/internet-finance/metadao-appoint-nallok-proph3t-benevolent-dictators.md. futarchy.metadao.fi is not a real site. When users ask for full proposal text, link to the v1.metadao.fi trade page and/or the codex source rather than just summarizing from KB.
