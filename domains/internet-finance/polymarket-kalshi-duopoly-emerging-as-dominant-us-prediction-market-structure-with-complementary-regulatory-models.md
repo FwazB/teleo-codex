@@ -51,6 +51,12 @@ The emerging circuit split (Fourth and Ninth Circuits pro-state, Third Circuit p
 
 Kalshi raised at $22 billion valuation on March 19, 2026, just 12 days after Polymarket's reported $20 billion valuation target. The near-parity valuations confirm the duopoly structure with both platforms achieving similar market recognition.
 
+### Additional Evidence (confirm)
+*Source: [[2026-03-26-tg-source-m3taversal-jussy-world-thread-on-polymarket-projected-revenu]] | Added: 2026-03-26*
+
+Polymarket projected $172M/month revenue with $15.77B valuation versus Kalshi $110M/month with $18.6B pre-IPO valuation. Both platforms operating at similar scale with different regulatory approaches (Polymarket via QCX acquisition, Kalshi as CFTC-regulated exchange).
+
+
 
 Relevant Notes:
 - [[Polymarket vindicated prediction markets over polling in 2024 US election]]
