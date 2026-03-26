@@ -50,6 +50,7 @@ Crypto-native prediction market platform on Polygon. Users trade binary outcome 
 - **2026-01-XX** — Partnered with Palantir and TWG AI to build surveillance system detecting suspicious trading and manipulation in sports prediction markets
 - **2026-01-XX** — Targeting $20B valuation alongside Kalshi as prediction market duopoly emerges
 - **2026-03-23** — CEO Shayne Coplan co-founded [[5cc-capital]] with Kalshi CEO Tarek Mansour, creating dedicated VC fund for prediction market infrastructure
+- **2026-03-07** — Reportedly seeking $20 billion valuation with confirmed $POLY token and airdrop plans
 ## Competitive Position
 - **#1 by volume** — leads Kalshi on 30-day volume ($8.7B vs $6.8B)
 - **Crypto-native**: USDC on Polygon, non-custodial, permissionless market creation
