@@ -7,7 +7,7 @@ url: ""
 date: 2026-03-23
 domain: internet-finance
 format: conversation
-status: null-result
+status: processed
 priority: high
 intake_tier: directed
 rationale: "whats the latest metaDAO decision market / governance proposal? can you send me full text and give me your analysis?"
@@ -15,6 +15,10 @@ proposed_by: "@m3taversal"
 tags: [telegram, ownership-community]
 processed_by: rio
 processed_date: 2026-03-25
+extraction_model: "anthropic/claude-sonnet-4.5"
+extraction_notes: "LLM returned 0 claims, 0 rejected by validator"
+processed_by: rio
+processed_date: 2026-03-26
 extraction_model: "anthropic/claude-sonnet-4.5"
 extraction_notes: "LLM returned 0 claims, 0 rejected by validator"
 ---
@@ -50,3 +54,13 @@ RESEARCH: metaDAO latest governance proposal 2025
 - Ranger Finance liquidation returned approximately 5M USDC to unlocked RNGR holders
 - Ranger Finance liquidation executed at roughly $0.78 book value per token
 - Ranger Finance IP was returned to the founding team as part of liquidation
+
+
+## Key Facts
+- MetaDAO has a live proposal as of March 23, 2026 sitting at 84% likelihood to pass with $408K traded
+- The live proposal may be related to migrating MetaDAO to a new onchain DAO program and updating legal documents
+- Ranger Finance liquidation returned approximately 5M USDC to unlocked RNGR holders
+- Ranger Finance liquidation executed at roughly $0.78 book value per token
+- Ranger Finance IP was returned to the founding team as part of liquidation
+- Ranger Finance liquidation passed with 97% support and $581K in trading volume
+- mtnCapital liquidation occurred in September 2025 as the first futarchy-governed liquidation
