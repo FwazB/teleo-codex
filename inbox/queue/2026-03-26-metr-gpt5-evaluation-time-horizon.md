@@ -7,9 +7,13 @@ date: 2026-01-01
 domain: ai-alignment
 secondary_domains: []
 format: report
-status: unprocessed
+status: enrichment
 priority: medium
 tags: [METR, GPT-5, time-horizon, capability-thresholds, safety-evaluation, holistic-evaluation, governance-thresholds, catastrophic-risk]
+processed_by: theseus
+processed_date: 2026-03-26
+enrichments_applied: ["pre-deployment-AI-evaluations-do-not-predict-real-world-risk-creating-institutional-governance-built-on-unreliable-foundations.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -59,3 +63,14 @@ This suggests ~50% volatility in time horizon estimates between benchmark versio
 PRIMARY CONNECTION: [[scalable oversight degrades rapidly as capability gaps grow with debate achieving only 50 percent success at moderate gaps]]
 WHY ARCHIVED: Provides formal numerical calibration of where current frontier models sit relative to governance thresholds — essential context for evaluating B1's "greatest outstanding problem" claim. The finding (2h17m vs 40-hour threshold) partially challenges alarmist interpretations while the 50%+ benchmark instability maintains the governance concern
 EXTRACTION HINT: Separate claims: (1) "Current frontier models evaluate at ~17x below METR's catastrophic risk threshold for autonomous AI R&D" — calibrating B1; (2) "METR's time horizon benchmark shifted 50-57% between v1.0 and v1.1 versions, making governance thresholds derived from it a moving target" — the reliability problem
+
+
+## Key Facts
+- GPT-5 achieved 50% time horizon of 2 hours 17 minutes on METR's HCAST evaluation
+- GPT-5's 80% time horizon was below 8 hours
+- METR's catastrophic risk thresholds are: 8 hours (80% threshold for heightened scrutiny) and 40 hours (50% threshold for strong concern)
+- HCAST v1.1 contains 228 tasks as of January 2026
+- Between HCAST v1.0 and v1.1, GPT-4 1106's time horizon estimate dropped 57%
+- Between HCAST v1.0 and v1.1, GPT-5's time horizon estimate rose 55%
+- METR's evaluation methodology includes assurance checklists, reasoning trace analysis, and situational awareness testing
+- METR evaluations are used by OpenAI, Anthropic, and other frontier labs for safety milestone assessments
