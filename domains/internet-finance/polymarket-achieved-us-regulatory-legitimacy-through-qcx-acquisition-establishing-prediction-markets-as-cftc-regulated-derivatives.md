@@ -93,6 +93,12 @@ Polymarket CFTC approval occurred in 2025 via QCX acquisition with $112M valuati
 
 Polymarket reportedly seeking $20 billion valuation as of March 7, 2026, with confirmed token and airdrop plans. This represents significant institutional validation of the prediction market model beyond just regulatory legitimacy.
 
+### Additional Evidence (extend)
+*Source: [[2026-03-26-tg-shared-jussy-world-2037178019631259903-s-46]] | Added: 2026-03-26*
+
+Polymarket's projected 30-day revenue jumped from $4.26M to $172M through fee expansion from ~0.02% to ~0.80% across Finance, Politics, Economics, Sports categories. At $172M monthly revenue, Polymarket matches Kalshi's $110M/month while trading at $15.77B vs Kalshi's $18.6B pre-IPO valuation, demonstrating that prediction market revenue scales with fee structure expansion across diverse market categories.
+
+
 
 
 
