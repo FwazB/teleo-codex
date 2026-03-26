@@ -57,6 +57,7 @@ CFTC-designated contract market for event-based trading. USD-denominated, KYC-re
 - **2026-03-19** — Raised funding at $22 billion valuation
 - **2026-03-26** — Trading at $110M monthly revenue with $18.6B pre-IPO valuation
 - **2026-03-26** — Operating at $110M/month revenue with $18.6B pre-IPO valuation, establishing benchmark for prediction market valuations.
+- **2026-03-23** — CEO Tarek Mansour co-founded [[5cc-capital]] with Polymarket CEO, creating first prediction market sector VC fund
 ## Competitive Position
 - **Regulation-first**: Only CFTC-designated prediction market exchange. Institutional credibility.
 - **vs Polymarket**: Different market — Kalshi targets mainstream/institutional users who won't touch crypto. Polymarket targets crypto-native users who want permissionless market creation. Both grew massively post-2024 election.

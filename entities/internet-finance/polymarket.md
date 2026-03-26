@@ -54,6 +54,7 @@ Crypto-native prediction market platform on Polygon. Users trade binary outcome 
 - **2026-03-26** — Projected 30-day revenue jumped from $4.26M to $172M through fee expansion from ~0.02% to ~0.80% across Finance, Politics, Economics, Sports markets
 - **2026-03-26** — Projected revenue jump from $4.26M to $172M/month at 0.80% fees across expanded verticals. Projected valuation at $15.77B based on revenue multiples comparable to Kalshi.
 - **2026-03-26** — Projected 30-day revenue jumped from $4.26M to $172M through fee expansion from ~0.02% to ~0.80% across Finance, Politics, Economics, Sports categories
+- **2026-03-23** — CEO Shayne Coplan co-founded [[5cc-capital]] with Kalshi CEO, creating first prediction market sector VC fund
 ## Competitive Position
 - **#1 by volume** — leads Kalshi on 30-day volume ($8.7B vs $6.8B)
 - **Crypto-native**: USDC on Polygon, non-custodial, permissionless market creation
