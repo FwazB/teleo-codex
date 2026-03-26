@@ -52,6 +52,12 @@ Coal's v0.6 parameters set proposal length at 3 days with 1-day TWAP delay, conf
 
 ---
 
+### Additional Evidence (extend)
+*Source: [[2026-03-25-metadao-omnibus-migration-proposal]] | Added: 2026-03-26*
+
+MetaDAO's March 2026 'Omnibus Proposal — Migrate and Update' reached 84% pass probability with $408K in governance market volume, representing the highest-activity recent governance event. The proposal includes migration to a new autocrat program version and Squads v4.0 multisig integration, continuing the pattern where every autocrat migration addresses operational issues discovered post-deployment.
+
+
 Relevant Notes:
 - MetaDAOs Autocrat program implements futarchy through conditional token markets where proposals create parallel pass and fail universes settled by time-weighted average price over a three-day window.md
 - futarchy adoption faces friction from token price psychology proposal complexity and liquidity requirements.md

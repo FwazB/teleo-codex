@@ -7,9 +7,13 @@ date: 2026-03-23
 domain: internet-finance
 secondary_domains: []
 format: tweet
-status: unprocessed
+status: processed
 priority: medium
 tags: [metadao, dao-program, governance, migration, autocrat, on-chain, squads, 01resolved]
+processed_by: rio
+processed_date: 2026-03-26
+enrichments_applied: ["metadao-autocrat-v01-reduces-proposal-duration-to-three-days-enabling-faster-governance-iteration.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -66,3 +70,12 @@ The Squads multisig integration is particularly interesting for the trustless jo
 PRIMARY CONNECTION: Mechanism improvement pattern (autocrat migration history); Belief #3 (trustless joint ownership mechanism)
 WHY ARCHIVED: Confirms a significant governance event with high community consensus; creates a placeholder for the full proposal text when accessible
 EXTRACTION HINT: HOLD — don't extract until proposal text is accessible. This archive establishes the provenance; a second extractor with direct access should complete the extraction.
+
+
+## Key Facts
+- MetaDAO omnibus proposal reached 84% pass probability as of March 23, 2026
+- $408K traded in governance markets for the omnibus proposal
+- Current MetaDAO program versions: autocrat v0.5.0, launchpad v0.7.0, conditional_vault v0.4
+- Squads v4.0 is licensed under AGPLv3
+- MetaDAO GitHub repository updated March 18, 2026
+- @01Resolved flagged this proposal for tracking
