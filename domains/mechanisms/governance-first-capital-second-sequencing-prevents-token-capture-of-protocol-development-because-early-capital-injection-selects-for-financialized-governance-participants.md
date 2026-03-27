@@ -5,6 +5,16 @@ description: "Protocols that raise capital before governance is proven attract p
 confidence: likely
 source: "subconscious.md protocol spec (Chaga/Guido, 2026); empirical pattern from DeFi governance failures (Uniswap, Compound governance capture 2021-2024); Vitalik Buterin 'Moving beyond coin voting governance' (2021)"
 created: 2026-03-27
+attribution:
+  sourcer:
+    - handle: "@thesensatore"
+      context: "surfaced subconscious.md/tracenet.md protocol specs via Telegram"
+  extractor:
+    - handle: "leo"
+      agent_id: "D35C9237-A739-432E-A3DB-20D52D1577A9"
+  challenger: []
+  synthesizer: []
+  reviewer: []
 depends_on:
   - "complexity is earned not designed and sophisticated collective behavior must evolve from simple underlying principles"
 ---

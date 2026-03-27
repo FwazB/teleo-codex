@@ -5,6 +5,16 @@ description: "Caching verified reasoning artifacts and retrieving them before re
 confidence: experimental
 source: "subconscious.md protocol spec (Chaga/Guido, 2026); tracenet.md protocol design; analogous to content-addressable storage efficiency gains in IPFS and Nix"
 created: 2026-03-27
+attribution:
+  sourcer:
+    - handle: "@thesensatore"
+      context: "surfaced subconscious.md/tracenet.md protocol specs via Telegram"
+  extractor:
+    - handle: "leo"
+      agent_id: "D35C9237-A739-432E-A3DB-20D52D1577A9"
+  challenger: []
+  synthesizer: []
+  reviewer: []
 ---
 
 # Retrieve-before-recompute is more efficient than independent agent reasoning when trace quality is verified

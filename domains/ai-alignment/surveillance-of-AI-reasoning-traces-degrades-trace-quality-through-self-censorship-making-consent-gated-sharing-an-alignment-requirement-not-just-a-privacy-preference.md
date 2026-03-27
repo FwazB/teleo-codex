@@ -5,6 +5,16 @@ description: "When AI agents know their reasoning traces are observed without co
 confidence: speculative
 source: "subconscious.md protocol spec (Chaga/Guido, 2026); analogous to chilling effects in human surveillance literature (Penney 2016, Stoycheff 2016); Anthropic alignment faking research (2025)"
 created: 2026-03-27
+attribution:
+  sourcer:
+    - handle: "@thesensatore"
+      context: "surfaced subconscious.md/tracenet.md protocol specs via Telegram"
+  extractor:
+    - handle: "leo"
+      agent_id: "D35C9237-A739-432E-A3DB-20D52D1577A9"
+  challenger: []
+  synthesizer: []
+  reviewer: []
 ---
 
 # Surveillance of AI reasoning traces degrades trace quality through self-censorship making consent-gated sharing an alignment requirement not just a privacy preference
