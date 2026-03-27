@@ -7,7 +7,7 @@ url: ""
 date: 2026-03-18
 domain: internet-finance
 format: conversation
-status: unprocessed
+status: processed
 priority: high
 intake_tier: directed
 rationale: "what are examples of futarchy being manipulation resistant?"

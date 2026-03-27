@@ -7,7 +7,7 @@ date: 2026-03-02
 domain: entertainment
 secondary_domains: []
 format: article
-status: unprocessed
+status: processed
 priority: medium
 tags: [ao3, fanfiction, community-governance, collaborative-fiction, scale, statistics]
 processed_by: clay

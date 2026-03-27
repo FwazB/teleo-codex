@@ -7,7 +7,7 @@ date: 2026-02-04
 domain: health
 secondary_domains: [ai-alignment]
 format: news
-status: unprocessed
+status: processed
 priority: high
 tags: [epic, ai-scribe, ambient-documentation, clinical-ai, abridge, microsoft, market-dynamics, ehr]
 flagged_for_theseus: ["Epic's AI Charting is a platform entrenchment move — the clinical AI safety question is whether EHR-native AI has different oversight properties than external tools"]

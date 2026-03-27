@@ -7,7 +7,7 @@ date: 2026-03-19
 domain: health
 secondary_domains: [internet-finance]
 format: synthesis
-status: unprocessed
+status: processed
 priority: high
 tags: [glp-1, generics, patent-cliff, price-trajectory, cost-effectiveness, kb-claim-challenge, scope-qualification]
 flagged_for_rio: ["GLP-1 price compression changes the investment economics for risk-bearing health plans — shorter time horizon to net savings under capitation"]

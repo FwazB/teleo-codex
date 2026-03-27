@@ -7,7 +7,7 @@ date: 2026-03-13
 domain: space-development
 secondary_domains: []
 format: article
-status: unprocessed
+status: processed
 priority: high
 tags: [helium-3, quantum-computing, cryogenics, interlune, demand-signal, efficiency]
 processed_by: astra

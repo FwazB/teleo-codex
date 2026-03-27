@@ -7,7 +7,7 @@ date: 2026-02-00
 domain: space-development
 secondary_domains: []
 format: article
-status: unprocessed
+status: processed
 priority: medium
 tags: [helium-3, adr, quantum-computing, china, materials-science, substitution-risk, rare-earth]
 flagged_for_leo: ["China's rare-earth advantages in He-3-free ADR materials — geopolitical strategic minerals angle"]

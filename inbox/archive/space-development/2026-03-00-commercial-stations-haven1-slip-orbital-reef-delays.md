@@ -7,7 +7,7 @@ date: 2026-03-00
 domain: space-development
 secondary_domains: []
 format: article
-status: unprocessed
+status: processed
 priority: medium
 tags: [commercial-stations, vast, haven-1, orbital-reef, blue-origin, axiom, iss-transition, timeline-slippage]
 processed_by: astra

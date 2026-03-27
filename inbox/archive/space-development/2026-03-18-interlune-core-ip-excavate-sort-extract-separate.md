@@ -7,7 +7,7 @@ date: 2026-03-18
 domain: space-development
 secondary_domains: []
 format: blog-post
-status: unprocessed
+status: processed
 priority: high
 tags: [helium-3, interlune, lunar-isru, extraction-technology, power-requirements]
 processed_by: astra

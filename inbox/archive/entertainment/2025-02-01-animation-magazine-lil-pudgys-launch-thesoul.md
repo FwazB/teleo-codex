@@ -7,7 +7,7 @@ date: 2025-02-01
 domain: entertainment
 secondary_domains: [internet-finance]
 format: article
-status: unprocessed
+status: processed
 priority: high
 tags: [pudgy-penguins, lil-pudgys, thesoul-publishing, animated-series, community-ip, youtube, narrative-quality]
 processed_by: clay

@@ -7,7 +7,7 @@ date: 2025-08-20
 domain: space-development
 secondary_domains: []
 format: press-release
-status: unprocessed
+status: processed
 priority: high
 tags: [lunar-power, lunagrid, astrobotic, infrastructure, isru-enabler, power-constraint]
 processed_by: astra

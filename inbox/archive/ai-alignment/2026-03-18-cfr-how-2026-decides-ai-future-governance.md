@@ -7,7 +7,7 @@ date: 2026-03-18
 domain: ai-alignment
 secondary_domains: []
 format: article
-status: unprocessed
+status: processed
 priority: medium
 tags: [governance, international-coordination, EU-AI-Act, enforcement, geopolitics, 2026-inflection]
 processed_by: theseus

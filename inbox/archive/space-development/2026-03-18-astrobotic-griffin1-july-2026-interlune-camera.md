@@ -7,7 +7,7 @@ date: 2025-10-28
 domain: space-development
 secondary_domains: []
 format: news
-status: unprocessed
+status: processed
 priority: high
 tags: [clps, griffin, astrobotic, interlune, lunar-landing, he3-mapping, viper-replacement, landing-reliability]
 processed_by: astra
