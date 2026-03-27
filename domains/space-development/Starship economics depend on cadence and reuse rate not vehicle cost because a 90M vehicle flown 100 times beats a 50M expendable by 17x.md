@@ -35,6 +35,12 @@ V3's 100+ tonne payload capacity changes the denominator in the $/kg calculation
 
 V3 Starship with Raptor 3 engines represents the hardware generation designed for high-cadence reuse. First static fire March 19, 2026 establishes physical existence of V3 paradigm. Flight 12 in April 2026 will be first operational test of the cadence-enabling vehicle configuration.
 
+### Additional Evidence (extend)
+*Source: [[2026-03-27-blueorigin-new-glenn-manufacturing-odc-ambitions]] | Added: 2026-03-27*
+
+Blue Origin's New Glenn manufacturing rate (1/month, targeting 12-24 launches in 2026) with only 2 actual launches in 2025 demonstrates that cadence is the hard part. The company has solved the manufacturing problem (7 second stages visible on factory floor) but not the operational cadence problem (NG-3 still delayed). This confirms that vehicle production rate does not equal launch rate—operational throughput is the binding constraint on economics.
+
+
 
 Relevant Notes:
 - [[reusability without rapid turnaround and minimal refurbishment does not reduce launch costs as the Space Shuttle proved over 30 years]] — Starship's design explicitly addresses every Shuttle failure mode

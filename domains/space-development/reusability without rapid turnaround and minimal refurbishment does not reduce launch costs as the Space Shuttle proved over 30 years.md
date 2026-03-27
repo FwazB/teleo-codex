@@ -36,6 +36,12 @@ Blue Origin's New Glenn NG-3 mission demonstrates a ~3-month booster turnaround 
 
 V3 qualification timeline shows the challenge of validating new engine generations at scale. The 10-engine partial static fire (March 16) to 33-engine full static fire sequence demonstrates that even with successful engine startup, ground systems integration (GSE at new Pad 2) creates qualification bottlenecks. Each delay in V3 validation extends the timeline to operational reusability with Raptor 3.
 
+### Additional Evidence (confirm)
+*Source: [[2026-03-27-blueorigin-new-glenn-manufacturing-odc-ambitions]] | Added: 2026-03-27*
+
+Blue Origin's New Glenn program shows manufacturing rate (1/month) significantly exceeding launch cadence (2 total launches in 2025), with NG-3 still delayed as of March 2026. This demonstrates that building reusable hardware does not automatically translate to high-cadence operations—the operational knowledge (pad turnaround, refurbishment processes, flight software maturity) lags behind manufacturing capability.
+
+
 
 Relevant Notes:
 - [[launch cost reduction is the keystone variable that unlocks every downstream space industry at specific price thresholds]] — the Shuttle's failure to reduce costs delayed downstream industries by decades

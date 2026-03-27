@@ -7,10 +7,14 @@ date: 2026-03-21
 domain: space-development
 secondary_domains: [energy]
 format: article
-status: unprocessed
+status: enrichment
 priority: high
 tags: [new-glenn, blue-origin, manufacturing-rate, launch-cadence, project-sunrise, odc, orbital-data-center, vertical-integration, be-4]
 flagged_for_astra: ["ODC sector update — Blue Origin manufacturing context for Project Sunrise deployment viability"]
+processed_by: astra
+processed_date: 2026-03-27
+enrichments_applied: ["SpaceX vertical integration across launch broadband and manufacturing creates compounding cost advantages that no competitor can replicate piecemeal.md", "reusability without rapid turnaround and minimal refurbishment does not reduce launch costs as the Space Shuttle proved over 30 years.md", "Starship economics depend on cadence and reuse rate not vehicle cost because a 90M vehicle flown 100 times beats a 50M expendable by 17x.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -44,3 +48,16 @@ NASASpaceFlight article (March 21, 2026) by Alcantarilla Romera and Bergin, repo
 PRIMARY CONNECTION: Project Sunrise ODC (2026-03-19-blue-origin-project-sunrise-fcc-orbital-datacenter.md) — provides the launch infrastructure context for that filing
 WHY ARCHIVED: Manufacturing rate data combined with NG-3 cadence gap tests the vertical integration thesis in a way that reveals knowledge embodiment lag at operational scale
 EXTRACTION HINT: The satellites-per-launch back-of-envelope is the key analytical move — what does 51,600 satellites actually require in launch cadence terms? Extractor should calculate and note whether this is plausible given Blue Origin's stated rate.
+
+
+## Key Facts
+- Blue Origin manufacturing rate: 1 complete New Glenn rocket per month as of March 2026
+- 7 New Glenn second stages visible across different production stages at Blue Origin Space Coast facility
+- BE-4 engine production: approximately 50/year currently, ramping to 100-150 by late 2026
+- At full BE-4 production rate: approximately 7-14 New Glenn boosters annually (7 BE-4s per New Glenn) plus supporting Vulcan (2 BE-4s per Vulcan)
+- Blue Origin 2025 launch record: 2 total (NG-1, NG-2)
+- NG-3 still not launched as of March 27, 2026
+- Dave Limp (Blue Origin CEO) projects 12-24 New Glenn launches in 2026
+- Project Sunrise: 51,600+ satellites, sun-synchronous orbit, solar-powered AI compute (per FCC filing)
+- Starlink deployment rate for comparison: 1,800+ satellites in 2023
+- Typical LEO constellation deployment: 50-200 satellites per launch

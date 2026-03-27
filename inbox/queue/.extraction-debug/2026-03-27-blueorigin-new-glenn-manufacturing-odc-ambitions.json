@@ -1,0 +1,36 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "manufacturing-rate-without-launch-cadence-reveals-knowledge-embodiment-lag-in-aerospace.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    },
+    {
+      "filename": "vertical-integration-requires-internal-demand-at-scale-to-justify-manufacturing-investment.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 2,
+    "kept": 0,
+    "fixed": 6,
+    "rejected": 2,
+    "fixes_applied": [
+      "manufacturing-rate-without-launch-cadence-reveals-knowledge-embodiment-lag-in-aerospace.md:set_created:2026-03-27",
+      "manufacturing-rate-without-launch-cadence-reveals-knowledge-embodiment-lag-in-aerospace.md:stripped_wiki_link:AI labor displacement follows knowledge embodiment lag phase",
+      "manufacturing-rate-without-launch-cadence-reveals-knowledge-embodiment-lag-in-aerospace.md:stripped_wiki_link:reusability without rapid turnaround and minimal refurbishme",
+      "vertical-integration-requires-internal-demand-at-scale-to-justify-manufacturing-investment.md:set_created:2026-03-27",
+      "vertical-integration-requires-internal-demand-at-scale-to-justify-manufacturing-investment.md:stripped_wiki_link:SpaceX vertical integration across launch broadband and manu",
+      "vertical-integration-requires-internal-demand-at-scale-to-justify-manufacturing-investment.md:stripped_wiki_link:Rocket Lab pivot to space systems reveals that vertical comp"
+    ],
+    "rejections": [
+      "manufacturing-rate-without-launch-cadence-reveals-knowledge-embodiment-lag-in-aerospace.md:missing_attribution_extractor",
+      "vertical-integration-requires-internal-demand-at-scale-to-justify-manufacturing-investment.md:missing_attribution_extractor"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-27"
+}
