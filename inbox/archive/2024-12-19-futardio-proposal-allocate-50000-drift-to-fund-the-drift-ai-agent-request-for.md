@@ -6,9 +6,11 @@ url: "https://www.futard.io/proposal/A74H61YqwsbwRczuErbUyh9kqG1A7ZbiE1W5hWZmT9f
 date: 2024-12-19
 domain: internet-finance
 format: data
-status: unprocessed
+status: processed
 tags: [futardio, metadao, futarchy, solana, governance]
 event_type: proposal
+derived_items:
+  - "decisions/internet-finance/drift-ai-agent-grants-program.md"
 ---
 
 ## Proposal Details

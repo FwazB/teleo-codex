@@ -14,6 +14,7 @@ category: "grants"
 summary: "Drift DAO approved 50,000 DRIFT allocation for AI Agents Grants program with decision committee to fund DeFi agent development"
 tracked_by: rio
 created: 2026-03-11
+source_archive: "inbox/archive/2024-12-19-futardio-proposal-allocate-50000-drift-to-fund-the-drift-ai-agent-request-for.md"
 ---
 
 # Drift: Allocate 50,000 DRIFT to fund the Drift AI Agent request for grant

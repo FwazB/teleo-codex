@@ -19,6 +19,7 @@ key_metrics:
   platform_version: "v0.7"
 tracked_by: rio
 created: 2026-03-11
+source_archive: "inbox/archive/2026-03-03-futardio-launch-the-meme-is-real.md"
 ---
 
 # The Meme Is Real

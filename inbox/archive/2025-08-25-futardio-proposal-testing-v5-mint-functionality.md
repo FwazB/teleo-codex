@@ -6,7 +6,7 @@ url: "https://www.metadao.fi/projects/test-dao/proposal/9b7CqqoM1My97Rozrr9B18s5
 date: 2025-08-25
 domain: internet-finance
 format: data
-status: unprocessed
+status: null-result
 tags: [futarchy, solana, governance, test-dao]
 event_type: proposal
 ---

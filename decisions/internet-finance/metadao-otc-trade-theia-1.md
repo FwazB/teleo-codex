@@ -25,6 +25,7 @@ key_metrics:
 tags: [metadao, otc, theia, institutional, failed]
 tracked_by: rio
 created: 2026-03-24
+source_archive: "inbox/archive/2025-01-03-futardio-proposal-engage-in-700000-otc-trade-with-theia.md"
 ---
 
 # MetaDAO: Engage in $700,000 OTC Trade with Theia?

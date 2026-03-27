@@ -6,9 +6,11 @@ url: "https://www.futard.io/proposal/C61vTUyxTq5SWwbrTFEyYeXpGQLKhRRvRrGsu6YUa6C
 date: 2025-08-20
 domain: internet-finance
 format: data
-status: unprocessed
+status: processed
 tags: [futardio, metadao, futarchy, solana, governance]
 event_type: proposal
+derived_items:
+  - "decisions/internet-finance/sanctum-offer-investors-early-unlocks-cloud.md"
 ---
 
 ## Proposal Details

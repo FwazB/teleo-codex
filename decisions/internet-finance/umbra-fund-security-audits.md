@@ -14,6 +14,7 @@ category: "operations"
 summary: "Fund Umbra security audits before mainnet launch"
 tracked_by: rio
 created: 2026-03-24
+source_archive: "inbox/archive/2025-11-12-futardio-proposal-umbra-001-fund-umbra-security-audits.md"
 ---
 
 # Umbra: UMBRA-001 — Fund Security Audits

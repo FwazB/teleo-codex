@@ -14,6 +14,7 @@ category: "grants"
 summary: "Proposal to establish community-run Drift Working Group with 50,000 DRIFT funding for 3-month trial period"
 tracked_by: rio
 created: 2026-03-11
+source_archive: "inbox/archive/2025-02-13-futardio-proposal-fund-the-drift-working-group.md"
 ---
 
 # Drift: Fund The Drift Working Group?

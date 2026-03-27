@@ -14,6 +14,7 @@ category: "fundraise"
 summary: "Proposal to create a spot market for $META tokens through a public token sale with $75K hard cap and $35K liquidity pool allocation"
 tracked_by: rio
 created: 2026-03-11
+source_archive: "inbox/archive/2024-01-12-futardio-proposal-create-spot-market-for-meta.md"
 ---
 
 # MetaDAO: Create Spot Market for META?

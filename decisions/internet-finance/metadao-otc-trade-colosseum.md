@@ -22,6 +22,7 @@ key_metrics:
   meta_spot_price: "$468.09 (2024-03-18)"
   meta_circulating_supply: "17,421 tokens"
   transfer_amount: "2,060 META (overallocated for price flexibility)"
+source_archive: "inbox/archive/2024-03-19-futardio-proposal-engage-in-250000-otc-trade-with-colosseum.md"
 ---
 
 # MetaDAO: Engage in $250,000 OTC Trade with Colosseum

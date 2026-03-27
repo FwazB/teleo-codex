@@ -12,6 +12,7 @@ last_updated: 2026-03-11
 role: "Founder, MetaDAO"
 affiliations: ["[[metadao]]", "[[futardio]]"]
 tags: ["futarchy", "mechanism-design", "solana", "metadao-ecosystem"]
+source_archive: "inbox/archive/2026-03-04-futardio-launch-proph3t.md"
 ---
 
 # Proph3t

@@ -6,9 +6,11 @@ url: "https://www.futard.io/proposal/8SwPfzKhaZ2SQfgfJYfeVRTXALZs2qyFj7kX1dEkd29
 date: 2024-10-10
 domain: internet-finance
 format: data
-status: unprocessed
+status: processed
 tags: [futardio, metadao, futarchy, solana, governance]
 event_type: proposal
+derived_items:
+  - "decisions/internet-finance/islanddao-treasury-proposal.md"
 ---
 
 ## Proposal Details

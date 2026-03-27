@@ -6,9 +6,12 @@ url: "https://www.futard.io/launch/9kx7UDFzFt7e2V4pFtawnupKKvRR3EhV7P1Pxmc5XCQj"
 date: 2025-10-06
 domain: internet-finance
 format: data
-status: unprocessed
+status: processed
 tags: [futardio, metadao, futarchy, solana]
 event_type: launch
+derived_items:
+  - "decisions/internet-finance/umbra-futardio-launch.md"
+  - "entities/internet-finance/umbra.md"
 ---
 
 ## Launch Details

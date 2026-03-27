@@ -14,6 +14,7 @@ category: "treasury"
 summary: "Proposal to allocate 4.2% of mining emissions to a development fund for protocol development, community rewards, and marketing"
 tracked_by: rio
 created: 2026-03-11
+source_archive: "inbox/archive/2024-12-05-futardio-proposal-establish-development-fund.md"
 ---
 
 # COAL: Establish Development Fund?

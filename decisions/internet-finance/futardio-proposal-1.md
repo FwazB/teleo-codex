@@ -14,6 +14,7 @@ category: "mechanism"
 summary: "First proposal on Futardio platform testing Autocrat v0.3 implementation"
 tracked_by: rio
 created: 2026-03-11
+source_archive: "inbox/archive/2024-05-27-futardio-proposal-proposal-1.md"
 ---
 
 # Futardio: Proposal #1

@@ -14,6 +14,7 @@ category: "operations"
 summary: "Authorize acquisition of SOLO tokens and establish restricted incentives reserve for ecosystem growth"
 tracked_by: rio
 created: 2026-03-24
+source_archive: "inbox/archive/2026-03-13-futardio-proposal-dp-00002-mem-solo-acquisition-and-restricted-incentives-rese.md"
 ---
 
 # Solomon: DP-00002 — SOLO Acquisition and Restricted Incentives Reserve

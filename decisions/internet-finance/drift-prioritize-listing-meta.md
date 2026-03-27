@@ -14,6 +14,7 @@ category: "strategy"
 summary: "Drift evaluated futarchy for token listing decisions, proposing to prioritize META token for Spot and Perp trading"
 tracked_by: rio
 created: 2026-03-11
+source_archive: "inbox/archive/2024-11-25-futardio-proposal-prioritize-listing-meta.md"
 ---
 
 # Drift: Prioritize Listing META?

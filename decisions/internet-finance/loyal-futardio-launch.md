@@ -14,6 +14,7 @@ category: "launch"
 summary: "Loyal raised via MetaDAO ICO for decentralized private intelligence protocol — $75.9M committed against $500K target"
 tracked_by: rio
 created: 2026-03-24
+source_archive: "inbox/archive/2025-10-18-futardio-launch-loyal.md"
 ---
 
 # Loyal: Futardio ICO Launch

@@ -14,6 +14,7 @@ category: "launch"
 summary: "Send Arcade raised $115K against $288K target (40% fill rate) for an on-chain casino on Solana — failed and refunded"
 tracked_by: rio
 created: 2026-03-24
+source_archive: "inbox/archive/2026-03-04-futardio-launch-send-arcade.md"
 ---
 
 # Send Arcade: Futardio ICO Launch

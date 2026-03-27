@@ -6,9 +6,12 @@ url: "https://www.futard.io/proposal/CFZzTU9YBc2ESa9jXeiYsq1sbN2vg346gUunA5NC3iC
 date: 2025-10-22
 domain: internet-finance
 format: data
-status: unprocessed
+status: processed
 tags: [futardio, metadao, futarchy, solana, governance]
 event_type: proposal
+derived_items:
+  - "decisions/internet-finance/sanctum-offer-defiance-capital-cloud-acquisition.md"
+  - "entities/internet-finance/defiance-capital.md"
 ---
 
 ## Proposal Details

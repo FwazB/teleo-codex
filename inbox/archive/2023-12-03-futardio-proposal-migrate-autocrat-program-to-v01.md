@@ -6,9 +6,11 @@ url: "https://www.futard.io/proposal/AkLsnieYpCU2UsSqUNrbMrQNi9bvdnjxx75mZbJns9z
 date: 2023-12-03
 domain: internet-finance
 format: data
-status: unprocessed
+status: processed
 tags: [futardio, metadao, futarchy, solana, governance]
 event_type: proposal
+derived_items:
+  - "decisions/internet-finance/migrate-autocrat-program-to-v01.md"
 ---
 
 ## Proposal Details

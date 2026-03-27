@@ -6,9 +6,11 @@ url: "https://www.metadao.fi/projects/umbra/proposal/3seyB3i5bLQcUReaQoLkgwkNbVH
 date: 2026-01-13
 domain: internet-finance
 format: data
-status: unprocessed
+status: processed
 tags: [futarchy, solana, governance, umbra]
 event_type: proposal
+derived_items:
+  - "decisions/internet-finance/umbra-road-to-mainnet.md"
 ---
 
 ## Proposal Details

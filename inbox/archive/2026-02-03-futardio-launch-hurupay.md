@@ -6,9 +6,12 @@ url: "https://www.futard.io/launch/HT3ScC7gyo3zTn95s9jR7J3ez5u8HrRfFwD33YjMHLy3"
 date: 2026-02-03
 domain: internet-finance
 format: data
-status: unprocessed
+status: processed
 tags: [futardio, metadao, futarchy, solana]
 event_type: launch
+derived_items:
+  - "decisions/internet-finance/hurupay-futardio-fundraise.md"
+  - "entities/internet-finance/hurupay.md"
 ---
 
 ## Launch Details

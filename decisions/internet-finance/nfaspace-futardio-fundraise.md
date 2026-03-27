@@ -14,6 +14,7 @@ category: "launch"
 summary: "NFA.space raised $1,363 of $125,000 target (1.1% fill rate) for an RWA marketplace for physical art on-chain"
 tracked_by: rio
 created: 2026-03-24
+source_archive: "inbox/archive/2026-03-14-futardio-launch-nfaspace.md"
 ---
 
 # NFA.space: Futardio ICO Launch

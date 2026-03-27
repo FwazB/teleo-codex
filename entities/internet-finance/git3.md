@@ -18,6 +18,7 @@ key_metrics:
   mvp_status: "live"
 tracked_by: rio
 created: 2026-03-11
+source_archive: "inbox/archive/2026-03-05-futardio-launch-git3.md"
 ---
 
 # Git3

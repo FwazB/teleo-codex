@@ -14,6 +14,7 @@ category: "treasury"
 summary: "Proposal to convert $150,000 USDC (6.8% of treasury) into ISC stablecoin to hedge against dollar devaluation"
 tracked_by: rio
 created: 2026-03-11
+source_archive: "inbox/archive/2024-10-30-futardio-proposal-swap-150000-into-isc.md"
 ---
 
 # MetaDAO: Swap $150,000 into ISC?

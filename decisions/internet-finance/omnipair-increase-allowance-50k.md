@@ -14,6 +14,7 @@ category: "operations"
 summary: "Increase Omnipair monthly spending limit from $10K to $50K to hire developers and designer for mainnet launch"
 tracked_by: rio
 created: 2026-03-24
+source_archive: "inbox/archive/2025-10-03-futardio-proposal-omfg-001-increase-allowance-to-50kmo.md"
 ---
 
 # Omnipair: OMFG-001 — Increase Allowance to $50K/mo

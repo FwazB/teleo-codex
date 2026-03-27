@@ -14,6 +14,7 @@ category: "strategy"
 summary: "Sanction adding JTO Vault to TipRouter NCN per JIP-10 specifications — Jito DAO's first use of futarchy for governance"
 tracked_by: rio
 created: 2026-03-24
+source_archive: "inbox/archive/2025-01-13-futardio-proposal-should-jto-vault-be-added-to-tiprouter-ncn.md"
 ---
 
 # Jito DAO: Should JTO Vault Be Added To TipRouter NCN?

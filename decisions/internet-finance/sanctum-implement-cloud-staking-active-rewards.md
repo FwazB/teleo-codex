@@ -15,6 +15,7 @@ category: "mechanism"
 summary: "Implement CLOUD staking with 30-day vesting lockup and allocate 30M CLOUD to active staking rewards for governance participation"
 tracked_by: rio
 created: 2026-03-11
+source_archive: "inbox/archive/2025-02-06-futardio-proposal-should-sanctum-implement-cloud-staking-and-active-staking-re.md"
 ---
 
 # Sanctum: Should Sanctum implement CLOUD staking and active staking rewards?

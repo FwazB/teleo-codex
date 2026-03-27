@@ -6,9 +6,11 @@ url: "https://www.metadao.fi/projects/zklsol/proposal/4P35jGwheMhNCk1UNfeTdMYUfr
 date: 2026-01-16
 domain: internet-finance
 format: data
-status: unprocessed
+status: processed
 tags: [futarchy, solana, governance, zklsol]
 event_type: proposal
+derived_items:
+  - "decisions/internet-finance/zklsol-200k-buyback.md"
 ---
 
 ## Proposal Details

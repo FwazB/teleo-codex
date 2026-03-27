@@ -18,6 +18,7 @@ key_metrics:
 pass_volume: "$42.16K total volume at time of filing"
 tracked_by: rio
 created: 2026-03-21
+source_archive: "inbox/archive/2026-03-20-futardio-proposal-fund-futarchy-applications-research-dr-robin-hanson-george-m.md"
 ---
 
 # MetaDAO: Fund Futarchy Applications Research — Dr. Robin Hanson, George Mason University

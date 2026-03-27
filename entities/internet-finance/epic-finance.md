@@ -13,6 +13,7 @@ key_metrics:
   launch_date: "2026-02-17"
   close_date: "2026-02-18"
   outcome: "refunding"
+source_archive: "inbox/archive/2026-02-17-futardio-launch-epic-finance.md"
 ---
 
 # Epic Finance

@@ -14,6 +14,7 @@ category: "liquidation"
 summary: "Tokenholders voted to liquidate Ranger Finance citing material misrepresentations about revenue and product-market fit — treasury USDC returned to holders, IP returned to team"
 tracked_by: rio
 created: 2026-03-24
+source_archive: "inbox/archive/2026-03-02-futardio-proposal-liquidate-ranger-finance.md"
 ---
 
 # Ranger: Liquidate Ranger Finance

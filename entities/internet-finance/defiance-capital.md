@@ -10,6 +10,7 @@ key_people: ["Arthur Cheong (@Arthur_0x)"]
 website: ""
 tracked_by: rio
 created: 2026-03-11
+source_archive: "inbox/archive/2025-10-22-futardio-proposal-defiance-capital-cloud-token-acquisition-proposal.md"
 ---
 
 # DeFiance Capital

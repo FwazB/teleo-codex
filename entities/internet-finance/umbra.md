@@ -15,6 +15,7 @@ stage: growth
 funding: "$3M raised via Futardio ICO"
 built_on: ["Solana", "Arcium"]
 tags: ["privacy", "futardio-launch", "ownership-coin"]
+source_archive: "inbox/archive/2025-10-06-futardio-launch-umbra.md"
 ---
 
 # Umbra

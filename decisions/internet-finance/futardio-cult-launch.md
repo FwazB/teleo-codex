@@ -14,6 +14,7 @@ category: "launch"
 summary: "Futardio cult raised via MetaDAO ICO — funds for fan merch, token listings, private events/parties for futards"
 tracked_by: rio
 created: 2026-03-24
+source_archive: "inbox/archive/2026-03-03-futardio-launch-futardio-cult.md"
 ---
 
 # Futardio Cult: Futardio Launch

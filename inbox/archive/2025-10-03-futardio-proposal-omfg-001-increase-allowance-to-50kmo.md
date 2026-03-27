@@ -6,9 +6,11 @@ url: "https://www.metadao.fi/projects/omnipair/proposal/8JqhQuZN52iiGirwrs6gamck
 date: 2025-10-03
 domain: internet-finance
 format: data
-status: unprocessed
+status: processed
 tags: [futarchy, solana, governance, omnipair]
 event_type: proposal
+derived_items:
+  - "decisions/internet-finance/omnipair-increase-allowance-50k.md"
 ---
 
 ## Proposal Details

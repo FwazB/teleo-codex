@@ -14,6 +14,7 @@ category: "launch"
 summary: "Open Music raised $27.5K against $250K target (11% fill rate) for an artist-first streaming platform on Solana — failed and refunded"
 tracked_by: rio
 created: 2026-03-24
+source_archive: "inbox/archive/2026-03-03-futardio-launch-open-music.md"
 ---
 
 # Open Music: Futardio ICO Launch

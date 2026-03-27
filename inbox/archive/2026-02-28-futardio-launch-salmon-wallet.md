@@ -6,9 +6,11 @@ url: "https://www.futard.io/launch/512ifHxPFoZa2GUHXi4mLUvJkFfBcZp4E7d1A7Y6EpGG"
 date: 2026-02-28
 domain: internet-finance
 format: data
-status: unprocessed
+status: processed
 tags: [futardio, metadao, futarchy, solana]
 event_type: launch
+derived_items:
+  - "entities/internet-finance/salmon-wallet.md"
 ---
 
 ## Launch Details

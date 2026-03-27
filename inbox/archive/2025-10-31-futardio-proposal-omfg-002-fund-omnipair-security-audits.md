@@ -6,9 +6,11 @@ url: "https://www.metadao.fi/projects/omnipair/proposal/Eo4WZMiU6UHwxDh3Tn6ygX5P
 date: 2025-10-31
 domain: internet-finance
 format: data
-status: unprocessed
+status: processed
 tags: [futarchy, solana, governance, omnipair]
 event_type: proposal
+derived_items:
+  - "decisions/internet-finance/omnipair-fund-security-audits.md"
 ---
 
 ## Proposal Details

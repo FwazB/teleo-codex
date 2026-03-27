@@ -14,6 +14,7 @@ category: "treasury"
 summary: "Allocate 1% of $FUTURE supply to Raydium liquidity farm to bootstrap trading liquidity"
 tracked_by: rio
 created: 2026-03-11
+source_archive: "inbox/archive/2024-11-08-futardio-proposal-initiate-liquidity-farming-for-future-on-raydium.md"
 ---
 
 # FutureDAO: Initiate Liquidity Farming for $FUTURE on Raydium

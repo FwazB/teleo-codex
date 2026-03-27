@@ -20,6 +20,7 @@ key_metrics:
   launch_address: "5BV8dmpaYz7Rj54EFisJiw2EjfgupqAELbjy5mV5sCrE"
 tracked_by: rio
 created: 2026-03-11
+source_archive: "inbox/archive/2026-03-04-futardio-launch-superclaw.md"
 ---
 
 # Superclaw: Futardio Fundraise

@@ -18,6 +18,7 @@ key_metrics:
   total_committed: "$3,600"
   commitment_ratio: "0.01"
   duration: "1 day"
+source_archive: "inbox/archive/2026-03-05-futardio-launch-runbookai.md"
 ---
 
 # RunBookAI: Futardio Fundraise

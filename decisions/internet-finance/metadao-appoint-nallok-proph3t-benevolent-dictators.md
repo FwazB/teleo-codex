@@ -20,6 +20,7 @@ key_metrics:
   estimated_success_impact: "-20% if failed"
 tracked_by: rio
 created: 2026-03-11
+source_archive: "inbox/archive/2024-03-26-futardio-proposal-appoint-nallok-and-proph3t-benevolent-dictators-for-three-mo.md"
 ---
 
 # MetaDAO: Appoint Nallok and Proph3t Benevolent Dictators for Three Months

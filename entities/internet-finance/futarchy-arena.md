@@ -13,6 +13,7 @@ key_metrics:
   outcome: "refunding"
 tracked_by: rio
 created: 2026-03-11
+source_archive: "inbox/archive/2026-03-04-futardio-launch-futarchy-arena.md"
 ---
 
 # Futarchy Arena

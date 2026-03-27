@@ -14,6 +14,7 @@ category: "treasury"
 summary: "Burn 4,421,077 unclaimed KYROS from initial airdrop (38.25% of airdrop allocation) — reduces total supply from 50M to 45.58M"
 tracked_by: rio
 created: 2026-03-24
+source_archive: "inbox/archive/2026-01-13-futardio-proposal-burn-442m-unclaimed-kyros-airdrop-allocation.md"
 ---
 
 # Kyros: Burn 4.42M Unclaimed KYROS Airdrop Allocation

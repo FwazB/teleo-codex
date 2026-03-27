@@ -16,6 +16,7 @@ key_metrics:
   buyback_mechanism: "0.5%-1% of each bet used for token buyback and burn"
 tracked_by: rio
 created: 2026-03-11
+source_archive: "inbox/archive/2026-03-03-futardio-launch-versus.md"
 ---
 
 # VERSUS

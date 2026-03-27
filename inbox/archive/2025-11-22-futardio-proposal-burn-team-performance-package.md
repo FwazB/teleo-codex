@@ -6,9 +6,11 @@ url: "https://www.metadao.fi/projects/zklsol/proposal/CYr2YPr7MEUHZrdRs6ZbHMKXVB
 date: 2025-11-22
 domain: internet-finance
 format: data
-status: unprocessed
+status: processed
 tags: [futarchy, solana, governance, zklsol]
 event_type: proposal
+derived_items:
+  - "decisions/internet-finance/zklsol-burn-team-performance-package.md"
 ---
 
 ## Proposal Details

@@ -16,6 +16,7 @@ resolution_date: 2024-05-31
 category: hiring
 summary: "Convex payout: 2% supply per $1B market cap increase (max 10% at $5B), $90K/yr salary each, 4-year vest starting April 2028"
 tags: ["futarchy", "compensation", "founder-incentives", "mechanism-design"]
+source_archive: "inbox/archive/2024-05-27-futardio-proposal-approve-performance-based-compensation-package-for-proph3t-a.md"
 ---
 
 # MetaDAO: Approve Performance-Based Compensation for Proph3t and Nallok

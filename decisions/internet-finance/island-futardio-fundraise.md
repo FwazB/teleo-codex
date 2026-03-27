@@ -20,6 +20,7 @@ key_metrics:
   token_symbol: "CGa"
   token_mint: "CGaDW7QYCNdVzivFabjWrpsqW7C4A3WSLjdkH84Pmeta"
   autocrat_version: "v0.7"
+source_archive: "inbox/archive/2026-03-04-futardio-launch-island.md"
 ---
 
 # Island: Futardio Fundraise

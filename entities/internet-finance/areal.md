@@ -19,6 +19,7 @@ key_metrics:
   futardio_status: "REFUNDING"
 tracked_by: rio
 created: 2026-03-11
+source_archive: "inbox/archive/2026-03-07-futardio-launch-areal.md"
 ---
 
 # Areal DAO

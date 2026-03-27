@@ -20,6 +20,7 @@ key_metrics:
 tags: [metadao, futardio, memecoin, launchpad, failed]
 tracked_by: rio
 created: 2026-03-24
+source_archive: "inbox/archive/2024-08-14-futardio-proposal-develop-memecoin-launchpad.md"
 ---
 
 # MetaDAO: Develop Memecoin Launchpad?

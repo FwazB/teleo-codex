@@ -15,6 +15,7 @@ key_metrics:
   close_date: "2026-03-06"
   outcome: "refunding"
   platform: "futardio"
+source_archive: "inbox/archive/2026-03-05-futardio-launch-seyf.md"
 ---
 
 # Seyf

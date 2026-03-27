@@ -14,6 +14,7 @@ category: "grants"
 summary: "Allocate 1M $DEAN tokens ($1,300 USDC equivalent) to University of Waterloo Blockchain Club to attract 200 student contributors with 5% FDV increase condition"
 tracked_by: rio
 created: 2026-03-11
+source_archive: "inbox/archive/2024-06-08-futardio-proposal-reward-the-university-of-waterloo-blockchain-club-with-1-mil.md"
 ---
 
 # IslandDAO: Reward the University of Waterloo Blockchain Club with 1 Million $DEAN Tokens

@@ -21,6 +21,7 @@ key_metrics:
   platform_version: "v0.6"
 tracked_by: rio
 created: 2026-03-11
+source_archive: "inbox/archive/2025-10-14-futardio-launch-avici.md"
 ---
 
 # Avici: Futardio Launch

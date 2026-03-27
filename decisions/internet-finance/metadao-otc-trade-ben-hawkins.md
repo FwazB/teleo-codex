@@ -14,6 +14,7 @@ category: "treasury"
 summary: "Proposal to mint 1,500 META tokens in exchange for $50,000 USDC to MetaDAO treasury at $33.33 per META"
 tracked_by: rio
 created: 2026-03-11
+source_archive: "inbox/archive/2024-02-13-futardio-proposal-engage-in-50000-otc-trade-with-ben-hawkins.md"
 ---
 
 # MetaDAO: Engage in $50,000 OTC Trade with Ben Hawkins

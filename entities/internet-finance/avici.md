@@ -15,6 +15,7 @@ stage: growth
 funding: "$3.5M raised via Futardio ICO"
 built_on: ["Solana"]
 tags: ["banking", "lending", "futardio-launch", "ownership-coin"]
+source_archive: "inbox/archive/2025-10-14-futardio-launch-avici.md"
 ---
 
 # Avici

@@ -6,6 +6,7 @@ domain: internet-finance
 status: active
 platform: Futard.io
 blockchain: Solana
+source_archive: "inbox/archive/2026-03-03-futardio-launch-futardio-cult.md"
 ---
 
 # Futardio cult

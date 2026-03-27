@@ -6,9 +6,11 @@ url: "https://www.futard.io/launch/316rXWmR84ppwS4FKfZQWPmwqQCQi4NRWCbeVwYqDPna"
 date: 2026-03-04
 domain: internet-finance
 format: data
-status: unprocessed
+status: processed
 tags: [futardio, metadao, futarchy, solana]
 event_type: launch
+derived_items:
+  - "entities/internet-finance/proph3t.md"
 ---
 
 ## Launch Details

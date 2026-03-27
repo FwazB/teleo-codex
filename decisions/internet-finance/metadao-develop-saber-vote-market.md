@@ -14,6 +14,7 @@ category: "mechanism"
 summary: "Proposal to build a Saber vote market platform funded by $150k consortium, with MetaDAO owning majority stake and earning 5-15% take rate on vote trading volume"
 tracked_by: rio
 created: 2026-03-11
+source_archive: "inbox/archive/2023-12-16-futardio-proposal-develop-a-saber-vote-market.md"
 ---
 
 # MetaDAO: Develop a Saber Vote Market?

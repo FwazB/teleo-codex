@@ -20,6 +20,7 @@ key_metrics:
   pricing_basis: "30-day TWAP at proposal submission"
 tracked_by: rio
 created: 2026-03-11
+source_archive: "inbox/archive/2025-10-22-futardio-proposal-defiance-capital-cloud-token-acquisition-proposal.md"
 ---
 
 # Sanctum: DeFiance Capital CLOUD Token Acquisition Proposal

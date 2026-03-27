@@ -6,9 +6,12 @@ url: "https://www.futard.io/launch/5whxoTjxW4oKeSN4C8yf5JUur7pcSChkPWgmhSZQ8oD5"
 date: 2026-03-03
 domain: internet-finance
 format: data
-status: unprocessed
+status: processed
 tags: [futardio, metadao, futarchy, solana]
 event_type: launch
+derived_items:
+  - "decisions/internet-finance/manna-finance-futardio-fundraise.md"
+  - "entities/internet-finance/manna-finance.md"
 ---
 
 ## Launch Details

@@ -15,6 +15,7 @@ stage: seed
 funding: "Raised via Futardio ICO (target $50K, $5.95M committed)"
 built_on: ["Solana"]
 tags: ["ai-agents", "infrastructure", "futardio-launch", "ownership-coin"]
+source_archive: "inbox/archive/2026-03-04-futardio-launch-superclaw.md"
 ---
 
 # Superclaw

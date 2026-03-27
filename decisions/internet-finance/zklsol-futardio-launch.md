@@ -14,6 +14,7 @@ category: "launch"
 summary: "ZKLSOL launched via MetaDAO futarchy-governed ICO"
 tracked_by: rio
 created: 2026-03-24
+source_archive: "inbox/archive/2025-10-20-futardio-launch-zklsol.md"
 ---
 
 # ZKLSOL: Futardio ICO Launch

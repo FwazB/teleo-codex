@@ -6,9 +6,12 @@ url: "https://www.metadao.fi/projects/umbra/proposal/71nYHjLpgY7evn9G4UaGCBd6cYH
 date: 2025-11-12
 domain: internet-finance
 format: data
-status: unprocessed
+status: processed
 tags: [futarchy, solana, governance, umbra]
 event_type: proposal
+derived_items:
+  - "decisions/internet-finance/umbra-fund-security-audits.md"
+  - "entities/internet-finance/umbra.md"
 ---
 
 ## Proposal Details

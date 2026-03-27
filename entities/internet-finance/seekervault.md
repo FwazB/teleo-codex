@@ -15,6 +15,7 @@ key_metrics:
   close_date: "2026-03-05"
   outcome: "refunding"
   oversubscription_ratio: 0.016
+source_archive: "inbox/archive/2026-03-04-futardio-launch-seekervault.md"
 ---
 
 # SeekerVault

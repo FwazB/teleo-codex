@@ -16,6 +16,7 @@ resolution_date: 2025-08-10
 category: mechanism
 summary: "1:1000 token split, mintable supply, new DAO v0.5 (Squads), LP fee reduction from 4% to 0.5%"
 tags: ["futarchy", "token-migration", "elastic-supply", "squads", "meta-token"]
+source_archive: "inbox/archive/2025-08-07-futardio-proposal-migrate-meta-token.md"
 ---
 
 # MetaDAO: Migrate META Token

@@ -23,6 +23,7 @@ key_metrics:
 tags: [metadao, otc, ben-hawkins, liquidity, failed]
 tracked_by: rio
 created: 2026-03-24
+source_archive: "inbox/archive/2024-02-18-futardio-proposal-engage-in-100000-otc-trade-with-ben-hawkins-2.md"
 ---
 
 # MetaDAO: Engage in $100,000 OTC Trade with Ben Hawkins? [2]

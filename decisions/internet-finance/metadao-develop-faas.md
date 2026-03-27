@@ -16,6 +16,7 @@ resolution_date: 2024-03-19
 category: strategy
 summary: "Fund $96K to build futarchy-as-a-service platform enabling other Solana DAOs to adopt futarchic governance"
 tags: ["futarchy", "faas", "product-development", "solana-daos"]
+source_archive: "inbox/archive/2024-03-13-futardio-proposal-develop-futarchy-as-a-service-faas.md"
 ---
 
 # MetaDAO: Develop Futarchy as a Service (FaaS)

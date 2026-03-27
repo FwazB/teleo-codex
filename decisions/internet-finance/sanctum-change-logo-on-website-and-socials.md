@@ -15,6 +15,7 @@ category: "community"
 summary: "Fun governance experiment — temporarily change Sanctum logo for one week to familiarize community with futarchy voting UI"
 tracked_by: rio
 created: 2026-03-24
+source_archive: "inbox/archive/2025-02-03-futardio-proposal-should-sanctum-change-its-logo-on-its-website-and-socials.md"
 ---
 
 # Sanctum: Should Sanctum change its logo on its website and socials?

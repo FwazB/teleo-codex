@@ -14,6 +14,7 @@ category: "launch"
 summary: "LobsterFutarchy raised $1,183 of $500,000 target (0.2% fill rate) for an agentic finance control plane on Solana"
 tracked_by: rio
 created: 2026-03-24
+source_archive: "inbox/archive/2026-03-06-futardio-launch-lobsterfutarchy.md"
 ---
 
 # LobsterFutarchy: Futardio ICO Launch

@@ -14,6 +14,7 @@ category: "treasury"
 summary: "Deploy 20,000 USDC to fund top 3 ideas built on Omnipair via Spark hackathon launchpad, with futarchy-based builder selection and automatic refund if no winner"
 tracked_by: rio
 created: 2026-03-24
+source_archive: "inbox/archive/2026-03-12-futardio-proposal-omfg-004-strategic-ecosystem-investment.md"
 ---
 
 # Omnipair: OMFG-004 — Strategic Ecosystem Investment

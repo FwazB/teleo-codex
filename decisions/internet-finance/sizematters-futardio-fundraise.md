@@ -14,6 +14,7 @@ category: "launch"
 summary: "SizeMatters raised $5K against $75K target (6.6% fill rate) for a privacy-first sexual health platform — failed and refunded"
 tracked_by: rio
 created: 2026-03-24
+source_archive: "inbox/archive/2026-03-04-futardio-launch-sizematters.md"
 ---
 
 # SizeMatters: Futardio ICO Launch

@@ -14,6 +14,7 @@ category: "grants"
 summary: "Artemis Labs proposed building comprehensive Drift protocol analytics dashboards for $50K in DRIFT tokens over 12 months — rejected by futarchy markets"
 tracked_by: rio
 created: 2026-03-24
+source_archive: "inbox/archive/2024-07-01-futardio-proposal-fund-artemis-labs-data-and-analytics-dashboards.md"
 ---
 
 # Drift: Fund Artemis Labs Data and Analytics Dashboards

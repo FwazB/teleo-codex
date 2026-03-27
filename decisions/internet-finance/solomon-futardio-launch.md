@@ -14,6 +14,7 @@ category: "launch"
 summary: "Solomon Labs raised $8M via MetaDAO ICO for composable yield-bearing stablecoin (USDv) — $102.9M committed against $2M minimum"
 tracked_by: rio
 created: 2026-03-24
+source_archive: "inbox/archive/2025-11-14-futardio-launch-solomon.md"
 ---
 
 # Solomon: Futardio ICO Launch

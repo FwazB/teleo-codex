@@ -6,9 +6,11 @@ url: "https://www.metadao.fi/projects/futardio-cult/proposal/HiihSh8H6D1JAPpDeD8
 date: 2026-03-17
 domain: internet-finance
 format: data
-status: unprocessed
+status: processed
 tags: [futarchy, solana, governance, futardio-cult]
 event_type: proposal
+derived_items:
+  - "decisions/internet-finance/futardio-cult-meteora-liquidity-pool.md"
 ---
 
 ## Proposal Details

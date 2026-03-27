@@ -6,9 +6,11 @@ url: "https://www.metadao.fi/projects/omnipair/proposal/8WcHZ6U5PPa98xwXwKJxNKAh
 date: 2026-03-12
 domain: internet-finance
 format: data
-status: unprocessed
+status: processed
 tags: [futarchy, solana, governance, omnipair]
 event_type: proposal
+derived_items:
+  - "decisions/internet-finance/omnipair-strategic-ecosystem-investment.md"
 ---
 
 ## Proposal Details

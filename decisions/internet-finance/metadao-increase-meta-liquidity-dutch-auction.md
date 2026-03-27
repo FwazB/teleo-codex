@@ -22,6 +22,7 @@ key_metrics:
   multisig_size: "3/5"
 tracked_by: rio
 created: 2026-03-11
+source_archive: "inbox/archive/2024-02-26-futardio-proposal-increase-meta-liquidity-via-a-dutch-auction.md"
 ---
 
 # MetaDAO: Increase META Liquidity via a Dutch Auction

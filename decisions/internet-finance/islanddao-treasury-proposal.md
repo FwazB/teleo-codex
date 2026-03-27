@@ -20,6 +20,7 @@ key_metrics:
   performance_fee: "5% of quarterly profit, 3-month vesting"
   twap_requirement: "3% increase (523k to 539k USDC MCAP)"
   target_dean_price: "0.005383 USDC (from 0.005227)"
+source_archive: "inbox/archive/2024-10-10-futardio-proposal-treasury-proposal-deans-list-proposal.md"
 ---
 
 # IslandDAO: Treasury Proposal (Dean's List Proposal)

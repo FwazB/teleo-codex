@@ -6,9 +6,11 @@ url: "https://www.metadao.fi/projects/omnipair/proposal/3zsLbaVTYkJb7a4ETyxLeede
 date: 2026-02-16
 domain: internet-finance
 format: data
-status: unprocessed
+status: processed
 tags: [futarchy, solana, governance, omnipair]
 event_type: proposal
+derived_items:
+  - "decisions/internet-finance/omnipair-migrate-to-v06.md"
 ---
 
 ## Proposal Details

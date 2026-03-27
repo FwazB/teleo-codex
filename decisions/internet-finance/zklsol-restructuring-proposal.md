@@ -14,6 +14,7 @@ category: "strategy"
 summary: "Restructure ZKLSOL operations and governance"
 tracked_by: rio
 created: 2026-03-24
+source_archive: "inbox/archive/2026-02-07-futardio-proposal-zkfg-restructuring-proposal.md"
 ---
 
 # ZKLSOL: Restructuring Proposal

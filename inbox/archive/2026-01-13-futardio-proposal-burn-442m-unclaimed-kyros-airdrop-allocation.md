@@ -6,9 +6,11 @@ url: "https://www.metadao.fi/projects/kyros/proposal/GH8DFQjiSd9VwCZxzb3kzU2Jpx5
 date: 2026-01-13
 domain: internet-finance
 format: data
-status: unprocessed
+status: processed
 tags: [futarchy, solana, governance, kyros]
 event_type: proposal
+derived_items:
+  - "decisions/internet-finance/kyros-burn-unclaimed-airdrop.md"
 ---
 
 ## Proposal Details

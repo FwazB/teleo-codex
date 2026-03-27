@@ -24,6 +24,7 @@ key_metrics:
 tags: [metadao, otc, theia, institutional, legal, treasury-exhaustion, token-migration]
 tracked_by: rio
 created: 2026-03-24
+source_archive: "inbox/archive/2025-07-21-futardio-proposal-engage-in-630000-otc-trade-with-theia.md"
 ---
 
 # MetaDAO: Engage in $630,000 OTC Trade with Theia?

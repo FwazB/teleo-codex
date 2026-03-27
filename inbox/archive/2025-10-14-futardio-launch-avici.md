@@ -6,9 +6,12 @@ url: "https://www.futard.io/launch/2rYvdtK8ovuSziJuy5gTTPtviY5CfTnW6Pps4pk7ehEq"
 date: 2025-10-14
 domain: internet-finance
 format: data
-status: unprocessed
+status: processed
 tags: [futardio, metadao, futarchy, solana]
 event_type: launch
+derived_items:
+  - "decisions/internet-finance/avici-futardio-launch.md"
+  - "entities/internet-finance/avici.md"
 ---
 
 ## Launch Details

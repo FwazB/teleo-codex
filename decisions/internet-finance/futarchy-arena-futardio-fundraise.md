@@ -14,6 +14,7 @@ category: "launch"
 summary: "Futarchy Arena raised $934 of $50,000 target (1.9% fill rate) for the first competitive futarchy game"
 tracked_by: rio
 created: 2026-03-24
+source_archive: "inbox/archive/2026-03-04-futardio-launch-futarchy-arena.md"
 ---
 
 # Futarchy Arena: Futardio ICO Launch

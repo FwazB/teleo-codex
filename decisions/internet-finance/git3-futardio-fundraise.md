@@ -19,6 +19,7 @@ key_metrics:
   token_mint: "6VTMeDtrtimh2988dhfYi2rMEDVdYzuHoSgERUmdmeta"
 tracked_by: rio
 created: 2026-03-11
+source_archive: "inbox/archive/2026-03-05-futardio-launch-git3.md"
 ---
 
 # Git3: Futardio Fundraise

@@ -14,6 +14,7 @@ category: "mechanism"
 summary: "Proposal to reduce Coal token emission rate from 15.625 to 7.8125 per minute and establish bi-monthly decision markets for future adjustments"
 tracked_by: rio
 created: 2026-03-11
+source_archive: "inbox/archive/2024-11-13-futardio-proposal-cut-emissions-by-50.md"
 ---
 
 # Coal: Cut emissions by 50%?

@@ -14,6 +14,7 @@ category: "grants"
 summary: "Proposal to fund RugBounty.xyz platform development with $5,000 USDC to help crypto communities recover from rug pulls through bounty-incentivized token migrations"
 tracked_by: rio
 created: 2026-03-11
+source_archive: "inbox/archive/2024-06-14-futardio-proposal-fund-the-rug-bounty-program.md"
 ---
 
 # FutureDAO: Fund the Rug Bounty Program

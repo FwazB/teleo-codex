@@ -14,6 +14,7 @@ category: "operations"
 summary: "Fund operational expansion for Umbra's path to mainnet deployment"
 tracked_by: rio
 created: 2026-03-24
+source_archive: "inbox/archive/2026-01-13-futardio-proposal-umbra-road-to-mainnet-operational-expansion.md"
 ---
 
 # Umbra: Road to Mainnet — Operational Expansion

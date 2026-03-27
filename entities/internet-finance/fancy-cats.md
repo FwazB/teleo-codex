@@ -15,6 +15,7 @@ key_metrics:
   close_date: "2026-02-25"
   platform: "Futardio"
   platform_version: "v0.7"
+source_archive: "inbox/archive/2026-02-25-futardio-launch-fancy-cats.md"
 ---
 
 # Fancy Cats

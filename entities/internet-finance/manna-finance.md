@@ -14,6 +14,7 @@ key_metrics:
   raise_outcome: "refunding"
   launch_date: "2026-03-03"
   close_date: "2026-03-04"
+source_archive: "inbox/archive/2026-03-03-futardio-launch-manna-finance.md"
 ---
 
 # Manna Finance

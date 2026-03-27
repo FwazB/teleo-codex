@@ -22,6 +22,7 @@ key_metrics:
   target_raise: "75,000 USDC"
 tracked_by: rio
 created: 2026-03-11
+source_archive: "inbox/archive/2024-02-05-futardio-proposal-execute-creation-of-spot-market-for-meta.md"
 ---
 
 # MetaDAO: Execute Creation of Spot Market for META?

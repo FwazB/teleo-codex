@@ -14,6 +14,7 @@ category: "treasury"
 summary: "Burn team performance package tokens to demonstrate alignment with community"
 tracked_by: rio
 created: 2026-03-24
+source_archive: "inbox/archive/2025-11-22-futardio-proposal-burn-team-performance-package.md"
 ---
 
 # ZKLSOL: Burn Team Performance Package

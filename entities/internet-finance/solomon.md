@@ -22,6 +22,7 @@ key_metrics:
 competitors: []
 built_on: ["Solana", "MetaDAO Autocrat"]
 tags: ["ownership-coins", "futarchy", "treasury-management", "metadao-ecosystem"]
+source_archive: "inbox/archive/2025-11-14-futardio-launch-solomon.md"
 ---
 
 # Solomon

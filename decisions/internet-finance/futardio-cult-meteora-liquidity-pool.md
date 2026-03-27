@@ -14,6 +14,7 @@ category: "treasury"
 summary: "Allocate $10K from treasury to create FUTARDIO-USDC Meteora DLMM pool: $7K for token purchases via Jupiter DCA, $3K USDC paired as liquidity"
 tracked_by: rio
 created: 2026-03-24
+source_archive: "inbox/archive/2026-03-17-futardio-proposal-allocate-10000-to-create-a-futardiousdc-meteora-dlmm-liquidi.md"
 ---
 
 # Futardio Cult: Allocate $10K for FUTARDIO-USDC Meteora DLMM Liquidity Pool

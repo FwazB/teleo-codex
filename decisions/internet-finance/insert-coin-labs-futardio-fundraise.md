@@ -22,6 +22,7 @@ key_metrics:
   allocation_liquidity_pct: 20
   monthly_burn: 4000
   runway_months: 10
+source_archive: "inbox/archive/2026-03-05-futardio-launch-insert-coin-labs.md"
 ---
 
 # Insert Coin Labs: Futardio Fundraise

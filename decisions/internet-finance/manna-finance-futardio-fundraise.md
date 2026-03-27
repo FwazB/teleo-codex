@@ -20,6 +20,7 @@ key_metrics:
   outcome: "refunding"
   duration: "1 day"
   oversubscription_ratio: 0.0017
+source_archive: "inbox/archive/2026-03-03-futardio-launch-manna-finance.md"
 ---
 
 # Manna Finance: Futardio Fundraise

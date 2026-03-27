@@ -14,6 +14,7 @@ category: "strategy"
 summary: "MetaDAO Q3 roadmap focusing on market-based grants product launch, SF team building, and UI performance improvements"
 tracked_by: rio
 created: 2026-03-11
+source_archive: "inbox/archive/2024-08-03-futardio-proposal-approve-q3-roadmap.md"
 ---
 
 # MetaDAO: Approve Q3 Roadmap?

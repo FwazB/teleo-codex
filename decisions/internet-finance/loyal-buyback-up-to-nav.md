@@ -14,6 +14,7 @@ category: "treasury"
 summary: "Allocate $1.5M USDC for LOYAL buyback at max $0.238/token to protect treasury against liquidation arbitrage"
 tracked_by: rio
 created: 2026-03-24
+source_archive: "inbox/archive/2025-11-26-futardio-proposal-buyback-loyal-up-to-nav.md"
 ---
 
 # Loyal: Buyback LOYAL Up To NAV

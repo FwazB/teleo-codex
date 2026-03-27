@@ -15,6 +15,7 @@ key_metrics:
   launch_status: "refunding"
   launch_date: "2026-03-03"
   platform: "futardio"
+source_archive: "inbox/archive/2026-03-03-futardio-launch-digifrens.md"
 ---
 
 # DigiFrens

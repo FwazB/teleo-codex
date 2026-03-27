@@ -6,9 +6,11 @@ url: "https://www.futard.io/launch/2n4GG73NrvpmZCeZ3SPSUwzfWv1MyLSDBc29tRwUccPP"
 date: 2026-02-17
 domain: internet-finance
 format: data
-status: unprocessed
+status: processed
 tags: [futardio, metadao, futarchy, solana]
 event_type: launch
+derived_items:
+  - "entities/internet-finance/epic-finance.md"
 ---
 
 ## Launch Details

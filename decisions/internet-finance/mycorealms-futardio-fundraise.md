@@ -14,6 +14,7 @@ category: "launch"
 summary: "MycoRealms attempted two ICO launches raising $158K then $82K against $200K and $125K targets respectively — both failed and refunded"
 tracked_by: rio
 created: 2026-03-24
+source_archive: "inbox/archive/2026-03-03-futardio-launch-mycorealms.md"
 ---
 
 # MycoRealms: Futardio ICO Launch

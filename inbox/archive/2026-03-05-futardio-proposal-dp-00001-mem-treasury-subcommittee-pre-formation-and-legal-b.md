@@ -6,9 +6,11 @@ url: "https://www.metadao.fi/projects/solomon/proposal/8c9sFZ5Z46ZLnhywkWuJ5BhJK
 date: 2026-03-05
 domain: internet-finance
 format: data
-status: unprocessed
+status: processed
 tags: [futarchy, solana, governance, solomon]
 event_type: proposal
+derived_items:
+  - "decisions/internet-finance/solomon-treasury-subcommittee.md"
 ---
 
 ## Proposal Details

@@ -19,6 +19,7 @@ key_metrics:
   duration_days: 1
 tracked_by: rio
 created: 2026-03-11
+source_archive: "inbox/archive/2026-03-03-futardio-launch-versus.md"
 ---
 
 # VERSUS: Futardio Fundraise

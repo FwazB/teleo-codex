@@ -15,6 +15,7 @@ stage: growth
 funding: "Raised via Futardio ICO (target $300K)"
 built_on: ["Solana"]
 tags: ["privacy", "lst", "defi", "futardio-launch", "ownership-coin"]
+source_archive: "inbox/archive/2025-10-20-futardio-launch-zklsol.md"
 ---
 
 # ZKLSOL

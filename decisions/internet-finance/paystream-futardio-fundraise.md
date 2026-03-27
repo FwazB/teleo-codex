@@ -19,6 +19,7 @@ key_metrics:
   token_mint: "PAYZP1W3UmdEsNLJwmH61TNqACYJTvhXy8SCN4Tmeta"
 tracked_by: rio
 created: 2026-03-11
+source_archive: "inbox/archive/2025-10-23-futardio-launch-paystream.md"
 ---
 
 # Paystream: Futardio Fundraise

@@ -14,6 +14,7 @@ category: "treasury"
 summary: "Deploy up to 2.5M CLOUD tokens to incentivize INF-SOL liquidity via Kamino vaults with 20% initial APY transitioning to 15%"
 tracked_by: rio
 created: 2026-03-11
+source_archive: "inbox/archive/2025-03-05-futardio-proposal-should-sanctum-use-up-to-25m-cloud-to-incentivise-inf-sol-li.md"
 ---
 
 # Sanctum: Should Sanctum use up to 2.5M CLOUD to incentivise INF-SOL liquidity via Kamino Vaults?

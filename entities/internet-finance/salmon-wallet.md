@@ -19,6 +19,7 @@ key_metrics:
   monthly_burn_rate: "$25,000"
 tracked_by: rio
 created: 2026-03-11
+source_archive: "inbox/archive/2026-02-22-futardio-launch-salmon-wallet.md"
 ---
 
 # Salmon Wallet

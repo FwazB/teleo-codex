@@ -15,6 +15,7 @@ category: "treasury"
 summary: "Proposal to allow investors immediate unlock of vested CLOUD by forfeiting 35% to Team Reserve"
 tracked_by: rio
 created: 2026-03-11
+source_archive: "inbox/archive/2025-08-20-futardio-proposal-should-sanctum-offer-investors-early-unlocks-of-their-cloud.md"
 ---
 
 # Sanctum: Should Sanctum offer investors early unlocks of their CLOUD?

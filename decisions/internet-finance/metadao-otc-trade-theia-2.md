@@ -14,6 +14,7 @@ category: "fundraise"
 summary: "Theia Research acquires 370.370 META tokens for $500,000 USDC at 14% premium to spot price with 12-month linear vesting"
 tracked_by: rio
 created: 2026-03-11
+source_archive: "inbox/archive/2025-01-27-futardio-proposal-engage-in-500000-otc-trade-with-theia-2.md"
 ---
 
 # MetaDAO: Engage in $500,000 OTC Trade with Theia? [2]

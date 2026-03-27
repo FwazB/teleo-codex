@@ -12,6 +12,7 @@ key_metrics:
   launch_date: "2026-03-04"
   close_date: "2026-03-04"
   outcome: "refunding"
+source_archive: "inbox/archive/2026-03-04-futardio-launch-futara.md"
 ---
 
 # FUTARA

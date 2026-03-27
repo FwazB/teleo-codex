@@ -14,6 +14,7 @@ category: "launch"
 summary: "Cloak raised $1,455 of $300,000 target (0.5% fill rate) for private DCA infrastructure on Solana"
 tracked_by: rio
 created: 2026-03-24
+source_archive: "inbox/archive/2026-03-03-futardio-launch-cloak.md"
 ---
 
 # Cloak: Futardio ICO Launch

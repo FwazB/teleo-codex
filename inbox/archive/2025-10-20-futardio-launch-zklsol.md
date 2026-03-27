@@ -6,9 +6,12 @@ url: "https://www.futard.io/launch/4h248CdXdeWtxWnHxEPqa5ruYZaEwXRZPyDFYnndbzpR"
 date: 2025-10-20
 domain: internet-finance
 format: data
-status: unprocessed
+status: processed
 tags: [futardio, metadao, futarchy, solana]
 event_type: launch
+derived_items:
+  - "decisions/internet-finance/zklsol-futardio-launch.md"
+  - "entities/internet-finance/zklsol.md"
 ---
 
 ## Launch Details

@@ -14,6 +14,7 @@ category: "treasury"
 summary: "Allocate $2M USDC for RNGR buyback at max $0.78/token (NAV) to protect treasury against liquidation arbitrage"
 tracked_by: rio
 created: 2026-03-24
+source_archive: "inbox/archive/2026-01-12-futardio-proposal-rngr-2m-buyback.md"
 ---
 
 # Ranger: RNGR $2M Buyback

@@ -6,9 +6,11 @@ url: "https://www.metadao.fi/projects/ranger/proposal/6cdhy4j6CAAJjE1z2iQDsFda2B
 date: 2026-01-12
 domain: internet-finance
 format: data
-status: unprocessed
+status: processed
 tags: [futarchy, solana, governance, ranger]
 event_type: proposal
+derived_items:
+  - "decisions/internet-finance/ranger-2m-buyback.md"
 ---
 
 ## Proposal Details

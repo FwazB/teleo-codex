@@ -19,6 +19,7 @@ key_metrics:
   total_committed: "$6,600"
   completion_rate: "3.3%"
   duration: "1 day"
+source_archive: "inbox/archive/2026-03-03-futardio-launch-digifrens.md"
 ---
 
 # DigiFrens: Futardio Fundraise

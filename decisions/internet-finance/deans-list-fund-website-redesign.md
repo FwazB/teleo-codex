@@ -23,6 +23,7 @@ key_metrics:
   projected_contract_growth: "30%-50%"
 tracked_by: rio
 created: 2026-03-11
+source_archive: "inbox/archive/2024-12-30-futardio-proposal-fund-deans-list-dao-website-redesign.md"
 ---
 
 # Dean's List: Fund Website Redesign

@@ -14,6 +14,7 @@ key_metrics:
   launch_status: "refunding"
   launch_date: "2026-03-05"
   close_date: "2026-03-06"
+source_archive: "inbox/archive/2026-03-05-futardio-launch-runbookai.md"
 ---
 
 # RunBookAI

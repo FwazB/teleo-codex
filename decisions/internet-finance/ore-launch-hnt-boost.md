@@ -13,6 +13,7 @@ category: "strategy"
 summary: "Proposal to launch liquidity boost for HNT-ORE pair and formalize three-tier boost multiplier system"
 tracked_by: rio
 created: 2026-03-11
+source_archive: "inbox/archive/2024-11-25-futardio-proposal-launch-a-boost-for-hnt-ore.md"
 ---
 
 # ORE: Launch a boost for HNT-ORE?

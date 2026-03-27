@@ -16,6 +16,7 @@ resolution_date: 2024-04-03
 category: mechanism
 summary: "Upgrade Autocrat to v0.2 with reclaimable rent, conditional token merging, improved metadata, and lower pass threshold (5% to 3%)"
 tags: ["futarchy", "autocrat", "mechanism-upgrade", "solana"]
+source_archive: "inbox/archive/2024-03-28-futardio-proposal-migrate-autocrat-program-to-v02.md"
 ---
 
 # MetaDAO: Migrate Autocrat Program to v0.2

@@ -14,6 +14,7 @@ category: "operations"
 summary: "Reduce team spending to $50/mo (X Premium only), burn 4.5M of 5M performance tokens, allocate $550 for Dexscreener/Jupiter verification"
 tracked_by: rio
 created: 2026-03-24
+source_archive: "inbox/archive/2026-03-04-futardio-proposal-futardio-001-omnibus-proposal.md"
 ---
 
 # Futardio Cult: FUTARDIO-001 — Omnibus Proposal

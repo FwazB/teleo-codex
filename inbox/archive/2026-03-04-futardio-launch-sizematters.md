@@ -6,9 +6,11 @@ url: "https://www.futard.io/launch/CtynMdGE4CwJuUSoYhRf4powwKwT8bWo5Dq2KiBVEiKm"
 date: 2026-03-04
 domain: internet-finance
 format: data
-status: unprocessed
+status: processed
 tags: [futardio, metadao, futarchy, solana]
 event_type: launch
+derived_items:
+  - "decisions/internet-finance/sizematters-futardio-fundraise.md"
 ---
 
 ## Launch Details

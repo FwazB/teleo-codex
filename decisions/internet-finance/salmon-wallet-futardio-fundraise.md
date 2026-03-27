@@ -24,6 +24,7 @@ token:
 launch_address: "Aakx1gdDoNQYqiv5uoqdXx56mGr6AbZh73SWpxHrk2qF"
 tracked_by: rio
 created: 2026-03-11
+source_archive: "inbox/archive/2026-03-03-futardio-launch-salmon-wallet.md"
 ---
 
 # Salmon Wallet: Futardio Fundraise

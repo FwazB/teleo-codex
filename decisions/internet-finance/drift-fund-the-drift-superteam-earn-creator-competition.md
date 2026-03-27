@@ -14,6 +14,7 @@ category: "grants"
 summary: "Proposal to fund $8,250 prize pool for Drift Protocol Creator Competition promoting B.E.T prediction market through Superteam Earn bounties"
 tracked_by: rio
 created: 2026-03-11
+source_archive: "inbox/archive/2024-08-27-futardio-proposal-fund-the-drift-superteam-earn-creator-competition.md"
 ---
 
 # Drift: Fund The Drift Superteam Earn Creator Competition

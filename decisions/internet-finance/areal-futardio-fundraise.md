@@ -14,6 +14,7 @@ category: "launch"
 summary: "Areal attempted two ICO launches raising $1.4K then $11.7K against $50K targets for an RWA DeFi hub — both failed and refunded"
 tracked_by: rio
 created: 2026-03-24
+source_archive: "inbox/archive/2026-03-05-futardio-launch-areal-finance.md"
 ---
 
 # Areal: Futardio ICO Launch

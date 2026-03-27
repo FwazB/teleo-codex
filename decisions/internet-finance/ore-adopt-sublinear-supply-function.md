@@ -14,6 +14,7 @@ category: "mechanism"
 summary: "Reduce ORE supply cap from 21M to 5M tokens and implement 10% annual emissions reduction, creating scarcer distribution than Bitcoin"
 tracked_by: rio
 created: 2026-03-24
+source_archive: "inbox/archive/2024-11-18-futardio-proposal-adopt-a-sublinear-supply-function.md"
 ---
 
 # ORE: Adopt a sublinear supply function?

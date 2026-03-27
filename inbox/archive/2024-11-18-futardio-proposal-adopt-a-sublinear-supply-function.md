@@ -6,9 +6,11 @@ url: "https://www.futard.io/proposal/5YA1NbUJWmGLorWtpTzBMfsMFLKa37oxb7pHwH7wSz9
 date: 2024-11-18
 domain: internet-finance
 format: data
-status: unprocessed
+status: processed
 tags: [futardio, metadao, futarchy, solana, governance]
 event_type: proposal
+derived_items:
+  - "decisions/internet-finance/ore-adopt-sublinear-supply-function.md"
 ---
 
 ## Proposal Details

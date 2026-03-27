@@ -6,9 +6,11 @@ url: "https://www.metadao.fi/projects/ranger/proposal/DPATwR2HLcGZCBZCTffzagV4r7
 date: 2026-03-02
 domain: internet-finance
 format: data
-status: unprocessed
+status: processed
 tags: [futarchy, solana, governance, ranger]
 event_type: proposal
+derived_items:
+  - "decisions/internet-finance/ranger-liquidation.md"
 ---
 
 ## Proposal Details

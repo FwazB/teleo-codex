@@ -14,6 +14,7 @@ category: "treasury"
 summary: "Transition from USDC payments to $DEAN token distributions funded by systematic USDC-to-DEAN buybacks"
 tracked_by: rio
 created: 2026-03-11
+source_archive: "inbox/archive/2024-07-18-futardio-proposal-enhancing-the-deans-list-dao-economic-model.md"
 ---
 
 # IslandDAO: Enhancing The Dean's List DAO Economic Model

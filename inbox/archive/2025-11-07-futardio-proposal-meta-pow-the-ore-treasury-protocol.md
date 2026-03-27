@@ -6,9 +6,11 @@ url: "https://www.futard.io/proposal/G33HJH2J2zRqqcHZKMggkQurvqe1cmaDtfBz3hgmuuA
 date: 2025-11-07
 domain: internet-finance
 format: data
-status: unprocessed
+status: processed
 tags: [futardio, metadao, futarchy, solana, governance]
 event_type: proposal
+derived_items:
+  - "decisions/internet-finance/coal-meta-pow-the-ore-treasury-protocol.md"
 ---
 
 ## Proposal Details

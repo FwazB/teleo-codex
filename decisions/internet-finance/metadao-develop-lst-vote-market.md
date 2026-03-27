@@ -20,6 +20,7 @@ key_metrics:
 tags: [metadao, lst, marinade, bribe-market, first-proposal]
 tracked_by: rio
 created: 2026-03-24
+source_archive: "inbox/archive/2023-11-18-futardio-proposal-develop-a-lst-vote-market.md"
 ---
 
 # MetaDAO: Develop a LST Vote Market?

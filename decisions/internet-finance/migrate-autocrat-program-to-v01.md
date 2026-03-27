@@ -26,6 +26,7 @@ tags:
 - solana
 - governance
 - metadao
+source_archive: "inbox/archive/2023-12-03-futardio-proposal-migrate-autocrat-program-to-v01.md"
 ---
 
 # MetaDAO: Migrate Autocrat Program to v0.1

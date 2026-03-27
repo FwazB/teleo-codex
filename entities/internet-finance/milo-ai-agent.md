@@ -14,6 +14,7 @@ key_metrics:
   launch_date: "2026-03-03"
   close_date: "2026-03-04"
   outcome: "refunding"
+source_archive: "inbox/archive/2026-03-03-futardio-launch-milo-ai-agent.md"
 ---
 
 # MILO AI Agent

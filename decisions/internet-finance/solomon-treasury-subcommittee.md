@@ -14,6 +14,7 @@ category: "operations"
 summary: "Fund $150K capped legal/compliance budget in segregated wallet and nominate pre-formation treasury subcommittee for readiness work"
 tracked_by: rio
 created: 2026-03-24
+source_archive: "inbox/archive/2026-03-05-futardio-proposal-dp-00001-mem-treasury-subcommittee-pre-formation-and-legal-b.md"
 ---
 
 # Solomon: DP-00001 — Treasury Subcommittee and Legal Budget

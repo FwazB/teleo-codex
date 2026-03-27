@@ -6,9 +6,11 @@ url: "https://www.futard.io/launch/9VHgNjV7Lg7t6o6QqSa3Jjj1TNXftxGHnLMQFtcqpK5J"
 date: 2026-03-03
 domain: internet-finance
 format: data
-status: unprocessed
+status: processed
 tags: [futardio, metadao, futarchy, solana]
 event_type: launch
+derived_items:
+  - "decisions/internet-finance/the-meme-is-real.md"
 ---
 
 ## Launch Details

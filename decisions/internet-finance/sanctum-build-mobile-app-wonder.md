@@ -14,6 +14,7 @@ category: "strategy"
 summary: "Sanctum proposed building mobile app 'Wonder' as crypto consumer onboarding product — team reserved discretion but put strategic direction to futarchy vote. Failed."
 tracked_by: rio
 created: 2026-03-24
+source_archive: "inbox/archive/2025-03-28-futardio-proposal-should-sanctum-build-a-sanctum-mobile-app-wonder.md"
 ---
 
 # Sanctum: Should Sanctum build a Sanctum Mobile App (Wonder)?

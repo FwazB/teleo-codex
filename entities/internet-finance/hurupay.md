@@ -22,6 +22,7 @@ key_metrics:
   team_size: 9
 tracked_by: rio
 created: 2026-03-11
+source_archive: "inbox/archive/2026-02-03-futardio-launch-hurupay.md"
 ---
 
 # Hurupay

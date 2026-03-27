@@ -6,9 +6,11 @@ url: "https://www.metadao.fi/projects/metadao/proposal/Dt6QxTtaPz87oEK4m95ztP36w
 date: 2026-03-20
 domain: internet-finance
 format: data
-status: unprocessed
+status: processed
 tags: [futarchy, solana, governance, metadao]
 event_type: proposal
+derived_items:
+  - "decisions/internet-finance/metadao-fund-futarchy-research-hanson-gmu.md"
 ---
 
 ## Proposal Details

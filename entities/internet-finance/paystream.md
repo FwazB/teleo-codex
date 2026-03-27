@@ -15,6 +15,7 @@ stage: growth
 funding: "$750K raised via Futardio ICO"
 built_on: ["Solana"]
 tags: ["defi", "lending", "liquidity", "futardio-launch", "ownership-coin"]
+source_archive: "inbox/archive/2025-10-23-futardio-launch-paystream.md"
 ---
 
 # Paystream

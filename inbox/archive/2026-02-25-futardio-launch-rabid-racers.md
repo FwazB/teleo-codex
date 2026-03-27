@@ -6,9 +6,11 @@ url: "https://www.futard.io/launch/5HXtfhuf71xSZTcqp8NVANosH68qnKKuDidkFTTFHpgb"
 date: 2026-02-25
 domain: internet-finance
 format: data
-status: unprocessed
+status: processed
 tags: [futardio, metadao, futarchy, solana]
 event_type: launch
+derived_items:
+  - "entities/internet-finance/rabid-racers.md"
 ---
 
 ## Launch Details

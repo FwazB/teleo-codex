@@ -6,9 +6,11 @@ url: "https://www.metadao.fi/projects/solomon/proposal/wwRoJYcur3EjnQCLodUhLqCs6
 date: 2026-03-13
 domain: internet-finance
 format: data
-status: unprocessed
+status: processed
 tags: [futarchy, solana, governance, solomon]
 event_type: proposal
+derived_items:
+  - "decisions/internet-finance/solomon-solo-acquisition.md"
 ---
 
 ## Proposal Details

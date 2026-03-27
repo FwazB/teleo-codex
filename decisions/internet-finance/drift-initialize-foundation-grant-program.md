@@ -14,6 +14,7 @@ category: "grants"
 summary: "Drift DAO approved 100,000 DRIFT to launch a two-month pilot grants program with Decision Council governance for small grants and futarchy markets for larger proposals"
 tracked_by: rio
 created: 2026-03-11
+source_archive: "inbox/archive/2024-07-09-futardio-proposal-initialize-the-drift-foundation-grant-program.md"
 ---
 
 # Drift: Initialize the Drift Foundation Grant Program

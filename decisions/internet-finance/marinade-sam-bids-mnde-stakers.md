@@ -14,6 +14,7 @@ category: "mechanism"
 summary: "Adopt performance fee routing from SAM bids to MNDE-Enhanced Stakers per MIP.5 — Marinade's first use of futarchy"
 tracked_by: rio
 created: 2026-03-24
+source_archive: "inbox/archive/2025-02-04-futardio-proposal-should-a-percentage-of-sam-bids-route-to-mnde-stakers.md"
 ---
 
 # Marinade: Should A Percentage of SAM Bids Route To MNDE Stakers?

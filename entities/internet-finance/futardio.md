@@ -22,6 +22,7 @@ key_metrics:
 competitors: ["pump.fun (memecoins)", "Doppler (liquidity bootstrapping)"]
 built_on: ["Solana", "MetaDAO Autocrat"]
 tags: ["launchpad", "ownership-coins", "futarchy", "unruggable-ico", "permissionless-launches"]
+source_archive: "inbox/archive/2026-03-04-futardio-proposal-futardio-001-omnibus-proposal.md"
 ---
 
 # Futardio

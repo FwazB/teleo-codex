@@ -14,6 +14,7 @@ category: "treasury"
 summary: "Withdraw 90% of tokens from single-sided Meteora DAMM v2 pool and burn them to reduce circulating supply and selling pressure"
 tracked_by: rio
 created: 2026-03-24
+source_archive: "inbox/archive/2025-12-23-futardio-proposal-liquidity-adjustment-proposal.md"
 ---
 
 # Loyal: Liquidity Adjustment — Withdraw and Burn Meteora Pool Tokens

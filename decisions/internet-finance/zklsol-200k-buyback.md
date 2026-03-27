@@ -14,6 +14,7 @@ category: "treasury"
 summary: "Allocate $200K USDC for ZKLSOL token buyback to defend NAV"
 tracked_by: rio
 created: 2026-03-24
+source_archive: "inbox/archive/2026-01-16-futardio-proposal-zkfg-200k-buyback.md"
 ---
 
 # ZKLSOL: $200K Buyback

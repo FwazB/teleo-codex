@@ -14,6 +14,7 @@ category: "launch"
 summary: "Valgrid raised $8.5K against $150K target (5.6% fill rate) for an automated grid trading platform on Solana — failed and refunded"
 tracked_by: rio
 created: 2026-03-24
+source_archive: "inbox/archive/2026-03-14-futardio-launch-valgrid.md"
 ---
 
 # Valgrid: Futardio ICO Launch

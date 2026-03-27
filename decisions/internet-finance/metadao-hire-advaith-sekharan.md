@@ -14,6 +14,7 @@ category: "hiring"
 summary: "Hire Advaith Sekharan as founding engineer with $180K salary and 237 META tokens (1% supply) vesting to $5B market cap"
 tracked_by: rio
 created: 2026-03-11
+source_archive: "inbox/archive/2024-10-22-futardio-proposal-hire-advaith-sekharan-as-founding-engineer.md"
 ---
 
 # MetaDAO: Hire Advaith Sekharan as Founding Engineer?

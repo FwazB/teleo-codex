@@ -6,9 +6,12 @@ url: "https://www.futard.io/launch/E7kXdSdZrjVFDkLb6V7S8VihKookPviRJ7tXVik9qbdu"
 date: 2025-10-18
 domain: internet-finance
 format: data
-status: unprocessed
+status: processed
 tags: [futardio, metadao, futarchy, solana]
 event_type: launch
+derived_items:
+  - "decisions/internet-finance/loyal-futardio-launch.md"
+  - "entities/internet-finance/loyal.md"
 ---
 
 ## Launch Details

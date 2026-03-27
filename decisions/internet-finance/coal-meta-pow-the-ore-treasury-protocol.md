@@ -14,6 +14,7 @@ category: "mechanism"
 summary: "Introduces Meta-PoW economic model moving mining power into pickaxes and establishing deterministic ORE treasury accumulation through INGOT smelting"
 tracked_by: rio
 created: 2026-03-11
+source_archive: "inbox/archive/2025-11-07-futardio-proposal-meta-pow-the-ore-treasury-protocol.md"
 ---
 
 # COAL: Meta-PoW: The ORE Treasury Protocol

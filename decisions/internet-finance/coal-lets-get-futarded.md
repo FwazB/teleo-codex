@@ -24,6 +24,7 @@ key_metrics:
     pass_threshold: "100 bps"
     coal_staked: "10,000"
     proposal_length: "3 days"
+source_archive: "inbox/archive/2025-10-15-futardio-proposal-lets-get-futarded.md"
 ---
 
 # coal: Let's get Futarded

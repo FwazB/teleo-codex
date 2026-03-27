@@ -16,6 +16,7 @@ stage: growth
 funding: "$2.5M raised via Futardio ICO"
 built_on: ["Solana", "MagicBlock", "Arcium"]
 tags: ["privacy", "ai", "futardio-launch", "ownership-coin"]
+source_archive: "inbox/archive/2025-10-18-futardio-launch-loyal.md"
 ---
 
 # Loyal

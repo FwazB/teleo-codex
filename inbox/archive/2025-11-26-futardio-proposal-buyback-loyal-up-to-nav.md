@@ -6,9 +6,11 @@ url: "https://www.metadao.fi/projects/loyal/proposal/2VjKHNQdkLfHtoH1GtPVseJv1kP
 date: 2025-11-26
 domain: internet-finance
 format: data
-status: unprocessed
+status: processed
 tags: [futarchy, solana, governance, loyal]
 event_type: proposal
+derived_items:
+  - "decisions/internet-finance/loyal-buyback-up-to-nav.md"
 ---
 
 ## Proposal Details

@@ -14,6 +14,7 @@ category: "operations"
 summary: "Allocate 64,000 USDC for two-part security audit: Offside Labs (manual review) + Ackee Blockchain Security (fuzzing)"
 tracked_by: rio
 created: 2026-03-24
+source_archive: "inbox/archive/2025-10-31-futardio-proposal-omfg-002-fund-omnipair-security-audits.md"
 ---
 
 # Omnipair: OMFG-002 — Fund Security Audits

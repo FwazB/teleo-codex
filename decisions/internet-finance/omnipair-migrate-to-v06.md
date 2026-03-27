@@ -14,6 +14,7 @@ category: "mechanism"
 summary: "Migrate Omnipair liquidity from Raydium CPMM to MetaDAO v0.6 futarchyAMM (90%) + Meteora DAMM V2 (10%), enabling optimistic governance"
 tracked_by: rio
 created: 2026-03-24
+source_archive: "inbox/archive/2026-02-16-futardio-proposal-omfg-003-migrate-to-v06.md"
 ---
 
 # Omnipair: OMFG-003 — Migrate to V0.6

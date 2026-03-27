@@ -13,6 +13,7 @@ key_metrics:
   total_committed: "$100.00"
   raise_status: "Complete"
   launch_date: "2026-02-25"
+source_archive: "inbox/archive/2026-02-25-futardio-launch-rabid-racers.md"
 ---
 
 # Rabid Racers

@@ -14,6 +14,7 @@ category: "mechanism"
 summary: "Increase ORE-SOL LP boost multiplier from 4x to 6x to enhance liquidity and gather data on boost mechanism impacts"
 tracked_by: rio
 created: 2026-03-11
+source_archive: "inbox/archive/2024-10-22-futardio-proposal-increase-ore-sol-lp-boost-multiplier-to-6x.md"
 ---
 
 # ORE: Increase ORE-SOL LP boost multiplier to 6x

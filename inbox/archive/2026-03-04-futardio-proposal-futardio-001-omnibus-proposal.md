@@ -6,9 +6,12 @@ url: "https://www.metadao.fi/projects/futardio-cult/proposal/Hw4KF6uZxdu8demt2z1
 date: 2026-03-04
 domain: internet-finance
 format: data
-status: unprocessed
+status: processed
 tags: [futarchy, solana, governance, futardio-cult]
 event_type: proposal
+derived_items:
+  - "decisions/internet-finance/futardio-cult-omnibus-proposal.md"
+  - "entities/internet-finance/futardio.md"
 ---
 
 ## Proposal Details

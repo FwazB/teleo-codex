@@ -14,6 +14,7 @@ category: "treasury"
 summary: "Convert DAO treasury from volatile SOL/SPL assets to stablecoins to reduce risk and extend operational runway"
 tracked_by: rio
 created: 2026-03-24
+source_archive: "inbox/archive/2024-12-02-futardio-proposal-approve-deans-list-treasury-management.md"
 ---
 
 # Dean's List: Approve Treasury De-Risking Strategy

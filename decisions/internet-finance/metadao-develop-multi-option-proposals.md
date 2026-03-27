@@ -14,6 +14,7 @@ category: "mechanism"
 summary: "Proposal to develop multi-modal proposal functionality allowing multiple mutually-exclusive outcomes beyond binary pass/fail, compensated at 200 META across four milestones"
 tracked_by: rio
 created: 2026-03-11
+source_archive: "inbox/archive/2024-02-20-futardio-proposal-develop-multi-option-proposals.md"
 ---
 
 # MetaDAO: Develop Multi-Option Proposals?

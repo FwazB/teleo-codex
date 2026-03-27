@@ -6,9 +6,11 @@ url: "https://www.metadao.fi/projects/zklsol/proposal/Gte4BCXKvQdzzN8sXMCXNwvKdr
 date: 2026-02-07
 domain: internet-finance
 format: data
-status: unprocessed
+status: processed
 tags: [futarchy, solana, governance, zklsol]
 event_type: proposal
+derived_items:
+  - "decisions/internet-finance/zklsol-restructuring-proposal.md"
 ---
 
 ## Proposal Details

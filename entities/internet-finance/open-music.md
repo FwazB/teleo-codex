@@ -15,6 +15,7 @@ key_metrics:
   launch_date: "2026-03-03"
   close_date: "2026-03-04"
   oversubscription_ratio: 0.11
+source_archive: "inbox/archive/2026-03-03-futardio-launch-open-music.md"
 ---
 
 # Open Music

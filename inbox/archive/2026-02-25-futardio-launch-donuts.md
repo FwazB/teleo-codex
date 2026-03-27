@@ -6,7 +6,7 @@ url: "https://www.futard.io/launch/DYKhWPc3fQTsMEg6xpKttiZFMRzr8EjkQzFPxQyVRUyt"
 date: 2026-02-25
 domain: internet-finance
 format: data
-status: unprocessed
+status: null-result
 tags: [futardio, metadao, futarchy, solana]
 event_type: launch
 ---

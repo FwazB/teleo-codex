@@ -6,9 +6,11 @@ url: "https://www.futard.io/proposal/vEMYm3RaJjyuxXbD6EasE9wZpFdCNPGZi1VXt5i8cUb
 date: 2025-07-21
 domain: internet-finance
 format: data
-status: unprocessed
+status: processed
 tags: [futardio, metadao, futarchy, solana, governance]
 event_type: proposal
+derived_items:
+  - "decisions/internet-finance/metadao-otc-trade-theia-3.md"
 ---
 
 ## Proposal Details

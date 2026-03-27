@@ -14,6 +14,7 @@ category: "launch"
 summary: "Ranger Finance raised via MetaDAO ICO — $86.4M committed against $6M minimum, first MetaDAO raise with existing investors and obligations"
 tracked_by: rio
 created: 2026-03-24
+source_archive: "inbox/archive/2026-01-06-futardio-launch-ranger.md"
 ---
 
 # Ranger: Futardio ICO Launch

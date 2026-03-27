@@ -14,6 +14,7 @@ category: "mechanism"
 summary: "Proposal to replace CLOB-based futarchy markets with AMM implementation to improve liquidity and reduce state rent costs"
 tracked_by: rio
 created: 2026-03-11
+source_archive: "inbox/archive/2024-01-24-futardio-proposal-develop-amm-program-for-futarchy.md"
 ---
 
 # MetaDAO: Develop AMM Program for Futarchy?

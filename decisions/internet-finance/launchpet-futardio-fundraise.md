@@ -14,6 +14,7 @@ category: "launch"
 summary: "Launchpet raised $2.1K against $60K target (3.5% fill rate) for a mobile pet token launchpad on Solana — failed and refunded"
 tracked_by: rio
 created: 2026-03-24
+source_archive: "inbox/archive/2026-03-05-futardio-launch-launchpet.md"
 ---
 
 # Launchpet: Futardio ICO Launch

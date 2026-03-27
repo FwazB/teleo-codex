@@ -6,7 +6,7 @@ url: "https://www.metadao.fi/projects/unknown/proposal/2vZBXXkN3aoM42DrFp7ochERw
 date: 2025-07-31
 domain: internet-finance
 format: data
-status: unprocessed
+status: null-result
 tags: [futarchy, solana, governance]
 event_type: proposal
 ---

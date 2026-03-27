@@ -22,6 +22,7 @@ key_metrics:
   baseline_mcap: "518,000 USDC"
 tracked_by: rio
 created: 2026-03-11
+source_archive: "inbox/archive/2024-12-16-futardio-proposal-implement-3-week-vesting-for-dao-payments-to-strengthen-ecos.md"
 ---
 
 # IslandDAO: Implement 3-Week Vesting for DAO Payments

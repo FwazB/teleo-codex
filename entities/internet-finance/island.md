@@ -12,6 +12,7 @@ key_metrics:
   funding_target: "$50,000"
   total_committed: "$250"
   outcome: "refunding"
+source_archive: "inbox/archive/2026-03-04-futardio-launch-island.md"
 ---
 
 # Island

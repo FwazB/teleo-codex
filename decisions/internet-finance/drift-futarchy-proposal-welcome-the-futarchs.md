@@ -14,6 +14,7 @@ category: "grants"
 summary: "50,000 DRIFT incentive program to reward early MetaDAO participants and bootstrap Drift Futarchy proposal quality through retroactive rewards and future proposal creator incentives"
 tracked_by: rio
 created: 2026-03-11
+source_archive: "inbox/archive/2024-05-30-futardio-proposal-drift-futarchy-proposal-welcome-the-futarchs.md"
 ---
 
 # Drift: Futarchy Proposal - Welcome the Futarchs

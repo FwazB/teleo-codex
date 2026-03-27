@@ -14,6 +14,7 @@ category: "treasury"
 summary: "Approve services agreement with US entity for paying MetaDAO contributors with $1.378M annualized burn"
 tracked_by: rio
 created: 2026-03-11
+source_archive: "inbox/archive/2024-08-31-futardio-proposal-enter-services-agreement-with-organization-technology-llc.md"
 ---
 
 # MetaDAO: Enter Services Agreement with Organization Technology LLC?

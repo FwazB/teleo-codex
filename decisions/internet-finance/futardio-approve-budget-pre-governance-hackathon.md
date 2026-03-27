@@ -14,6 +14,7 @@ category: "grants"
 summary: "Approved $25,000 budget for developing Pre-Governance Mandates tool and entering Solana Radar Hackathon"
 tracked_by: rio
 created: 2026-03-11
+source_archive: "inbox/archive/2024-08-30-futardio-proposal-approve-budget-for-pre-governance-hackathon-development.md"
 ---
 
 # Futardio: Approve Budget for Pre-Governance Hackathon Development

@@ -14,6 +14,7 @@ category: "mechanism"
 summary: "Launch USDC-ORE liquidity boost via Kamino vault at same multiplier as ORE-SOL, positioning USDC as strategic liquidity pair"
 tracked_by: rio
 created: 2026-03-24
+source_archive: "inbox/archive/2024-12-04-futardio-proposal-launch-a-boost-for-usdc-ore.md"
 ---
 
 # ORE: Launch a boost for USDC-ORE?

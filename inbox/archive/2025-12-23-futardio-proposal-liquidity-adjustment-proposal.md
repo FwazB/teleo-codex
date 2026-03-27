@@ -6,9 +6,11 @@ url: "https://www.metadao.fi/projects/loyal/proposal/GXdWao4Cy6EsvvS9atMb1kCPEAF
 date: 2025-12-23
 domain: internet-finance
 format: data
-status: unprocessed
+status: processed
 tags: [futarchy, solana, governance, loyal]
 event_type: proposal
+derived_items:
+  - "decisions/internet-finance/loyal-liquidity-adjustment.md"
 ---
 
 ## Proposal Details

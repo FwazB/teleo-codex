@@ -16,6 +16,7 @@ resolution_date: 2025-02-13
 category: hiring
 summary: "Hire Robin Hanson (inventor of futarchy) as advisor — 0.1% supply (20.9 META) vested over 2 years for mechanism design and strategy"
 tags: ["futarchy", "robin-hanson", "advisory", "mechanism-design"]
+source_archive: "inbox/archive/2025-02-10-futardio-proposal-should-metadao-hire-robin-hanson-as-an-advisor.md"
 ---
 
 # MetaDAO: Hire Robin Hanson as Advisor

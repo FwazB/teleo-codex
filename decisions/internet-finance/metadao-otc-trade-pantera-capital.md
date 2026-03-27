@@ -14,6 +14,7 @@ category: "fundraise"
 summary: "Pantera Capital proposed acquiring $50,000 USDC worth of META tokens through OTC trade with 20% immediate transfer and 80% vested over 12 months"
 tracked_by: rio
 created: 2026-03-11
+source_archive: "inbox/archive/2024-02-18-futardio-proposal-engage-in-50000-otc-trade-with-pantera-capital.md"
 ---
 
 # MetaDAO: Engage in $50,000 OTC Trade with Pantera Capital

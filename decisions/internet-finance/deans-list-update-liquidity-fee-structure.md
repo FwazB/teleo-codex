@@ -14,6 +14,7 @@ category: "mechanism"
 summary: "Increase swap liquidity fee from 0.25% to 5% DLMM base fee, switch quote token from mSOL to SOL, creating tiered market structure"
 tracked_by: rio
 created: 2026-03-24
+source_archive: "inbox/archive/2025-01-14-futardio-proposal-should-deans-list-dao-update-the-liquidity-fee-structure.md"
 ---
 
 # Dean's List: Update Liquidity Fee Structure

@@ -6,7 +6,7 @@ url: "https://www.metadao.fi/projects/superclaw/proposal/FZNt29qdEhvnJWswpoWvvAF
 date: 2026-03-25
 domain: internet-finance
 format: data
-status: unprocessed
+status: null-result
 tags: [futarchy, solana, governance, superclaw]
 event_type: proposal
 ---

@@ -16,6 +16,7 @@ resolution_date: 2024-06-30
 category: fundraise
 summary: "Raise $1.5M by selling up to 4,000 META to VCs and angels at minimum $375/META ($7.81M FDV), no discount, no lockup"
 tags: ["futarchy", "fundraise", "capital-formation", "venture-capital"]
+source_archive: "inbox/archive/2024-06-26-futardio-proposal-approve-metadao-fundraise-2.md"
 ---
 
 # MetaDAO: Approve Fundraise #2

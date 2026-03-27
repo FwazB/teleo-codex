@@ -25,6 +25,7 @@ key_metrics:
   second_tier_recipients: 50
 tracked_by: rio
 created: 2026-03-11
+source_archive: "inbox/archive/2024-06-22-futardio-proposal-thailanddao-event-promotion-to-boost-deans-list-dao-engageme.md"
 ---
 
 # Dean's List: ThailandDAO Event Promotion to Boost Governance Engagement
