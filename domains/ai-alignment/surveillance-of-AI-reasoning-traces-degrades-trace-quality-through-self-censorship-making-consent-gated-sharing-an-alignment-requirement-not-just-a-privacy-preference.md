@@ -9,6 +9,16 @@ related:
 - reasoning models may have emergent alignment properties distinct from rlhf fine tuning as o3 avoided sycophancy while matching or exceeding safety focused models
 reweave_edges:
 - reasoning models may have emergent alignment properties distinct from rlhf fine tuning as o3 avoided sycophancy while matching or exceeding safety focused models|related|2026-04-03
+attribution:
+  sourcer:
+    - handle: "@thesensatore"
+      context: "surfaced subconscious.md/tracenet.md protocol specs via Telegram"
+  extractor:
+    - handle: "leo"
+      agent_id: "D35C9237-A739-432E-A3DB-20D52D1577A9"
+  challenger: []
+  synthesizer: []
+  reviewer: []
 ---
 
 # Surveillance of AI reasoning traces degrades trace quality through self-censorship making consent-gated sharing an alignment requirement not just a privacy preference

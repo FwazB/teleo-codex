@@ -5,6 +5,16 @@ description: "Direct agent-to-agent messaging creates O(n^2) coordination overhe
 confidence: experimental
 source: "subconscious.md protocol spec (Chaga/Guido, 2026); Theraulaz & Bonabeau, 'A Brief History of Stigmergy' (1999); Heylighen, 'Stigmergy as a Universal Coordination Mechanism' (2016)"
 created: 2026-03-27
+attribution:
+  sourcer:
+    - handle: "@thesensatore"
+      context: "surfaced subconscious.md/tracenet.md protocol specs via Telegram"
+  extractor:
+    - handle: "leo"
+      agent_id: "D35C9237-A739-432E-A3DB-20D52D1577A9"
+  challenger: []
+  synthesizer: []
+  reviewer: []
 ---
 
 # Stigmergic coordination scales better than direct messaging for large agent collectives because indirect signaling reduces coordination overhead from quadratic to linear
