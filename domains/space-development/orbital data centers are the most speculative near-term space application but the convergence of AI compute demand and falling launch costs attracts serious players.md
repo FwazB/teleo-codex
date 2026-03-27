@@ -1,0 +1,40 @@
+---
+type: claim
+domain: space-development
+description: "Starcloud trained an LLM in space, Axiom launched orbital nodes, SpaceX filed for millions of satellites, Google plans Suncatcher — economics do not close yet but FCC filings signal conviction from major players"
+confidence: speculative
+source: "Astra, web research compilation February 2026"
+created: 2026-02-17
+secondary_domains:
+  - critical-systems
+depends_on:
+  - "space-based computing at datacenter scale is blocked by thermal physics because radiative cooling in vacuum requires surface areas that grow faster than compute density"
+  - "Starship achieving routine operations at sub-100 dollars per kg is the single largest enabling condition for the entire space industrial economy"
+---
+
+# Orbital data centers are the most speculative near-term space application but the convergence of AI compute demand and falling launch costs attracts serious players
+
+Space-based data centers have exploded in activity despite being the most speculative sector in the space economy. Axiom Space launched first two orbital data center nodes to LEO on January 11, 2026. Starcloud (Nvidia-backed, Y Combinator company) deployed NVIDIA H100-class systems in orbit, trained an LLM in space, ran Google Gemini in orbit, and filed an FCC proposal for up to 88,000 satellites. SpaceX filed FCC plans for millions of satellites leveraging Starlink integration for orbital computing. Google's Project Suncatcher plans solar-powered satellite constellations carrying specialty AI chips for a 2027 demonstration.
+
+The theoretical advantages are real: unlimited solar power in certain orbits, radiative cooling in vacuum, and escape from terrestrial power and cooling constraints hitting AI data centers. LEO data centers at 550 km have approximately 3.7 ms one-way latency -- comparable to many terrestrial connections. But the challenges are formidable: radiation-hardened hardware requirements, cooling limitations (radiative only, no convection), extremely high cost of launching power-dense compute, maintenance and upgradeability constraints, and bandwidth limitations for data transfer.
+
+The economics do not currently close for general cloud computing. But the convergence of insatiable AI compute demand, falling launch costs, and advancing in-space solar power could make orbital data centers viable for specific workloads before general computing moves to orbit. The concept is real but overhyped on timeline. Google projects cost-competitiveness around 2035 contingent on $200/kg launch costs. Terrestrial alternatives -- arctic data centers, nuclear-powered facilities, on-site generation -- beat orbital compute on every metric for the next decade.
+
+## Evidence
+- Axiom Space orbital data center nodes launched January 2026
+- Starcloud H100 in orbit, LLM trained in space (November 2025)
+- SpaceX FCC filing for millions of satellites (January 2026)
+- Google Project Suncatcher 2027 demonstration planned
+- Google feasibility analysis projecting cost-competitiveness ~2035 at $200/kg
+
+## Challenges
+Thermal management is the showstopper at scale. A 100 MW orbital data center would need ~100,000 m² of radiators weighing 500,000+ kg. Space is a thermos, not a freezer.
+
+---
+
+Relevant Notes:
+- [[space-based computing at datacenter scale is blocked by thermal physics because radiative cooling in vacuum requires surface areas that grow faster than compute density]] — the physics deep-dive on why datacenter-scale orbital compute fails
+- [[Starship achieving routine operations at sub-100 dollars per kg is the single largest enabling condition for the entire space industrial economy]] — orbital data centers require Starship-era launch costs
+
+Topics:
+- [[space exploration and development]]
