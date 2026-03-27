@@ -1,0 +1,35 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "multi-agent-clinical-ai-reduces-computational-cost-65x-while-maintaining-performance-under-workload.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    },
+    {
+      "filename": "multi-agent-clinical-ai-adoption-driven-by-efficiency-not-safety-creating-accidental-harm-reduction.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 2,
+    "kept": 0,
+    "fixed": 5,
+    "rejected": 2,
+    "fixes_applied": [
+      "multi-agent-clinical-ai-reduces-computational-cost-65x-while-maintaining-performance-under-workload.md:set_created:2026-03-27",
+      "multi-agent-clinical-ai-reduces-computational-cost-65x-while-maintaining-performance-under-workload.md:stripped_wiki_link:human-in-the-loop clinical AI degrades to worse-than-AI-alon",
+      "multi-agent-clinical-ai-adoption-driven-by-efficiency-not-safety-creating-accidental-harm-reduction.md:set_created:2026-03-27",
+      "multi-agent-clinical-ai-adoption-driven-by-efficiency-not-safety-creating-accidental-harm-reduction.md:stripped_wiki_link:human-in-the-loop clinical AI degrades to worse-than-AI-alon",
+      "multi-agent-clinical-ai-adoption-driven-by-efficiency-not-safety-creating-accidental-harm-reduction.md:stripped_wiki_link:healthcare AI regulation needs blank-sheet redesign because "
+    ],
+    "rejections": [
+      "multi-agent-clinical-ai-reduces-computational-cost-65x-while-maintaining-performance-under-workload.md:missing_attribution_extractor",
+      "multi-agent-clinical-ai-adoption-driven-by-efficiency-not-safety-creating-accidental-harm-reduction.md:missing_attribution_extractor"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-27"
+}

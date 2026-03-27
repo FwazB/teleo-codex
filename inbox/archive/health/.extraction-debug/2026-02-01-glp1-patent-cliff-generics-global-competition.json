@@ -1,0 +1,24 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "international-glp-1-generic-competition-beginning-2026-will-compress-global-prices-below-100-monthly-by-2030.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 1,
+    "kept": 0,
+    "fixed": 1,
+    "rejected": 1,
+    "fixes_applied": [
+      "international-glp-1-generic-competition-beginning-2026-will-compress-global-prices-below-100-monthly-by-2030.md:set_created:2026-03-27"
+    ],
+    "rejections": [
+      "international-glp-1-generic-competition-beginning-2026-will-compress-global-prices-below-100-monthly-by-2030.md:missing_attribution_extractor"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-27"
+}

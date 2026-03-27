@@ -1,0 +1,24 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "frontier-ai-autonomous-task-completion-doubles-every-six-months-making-safety-evaluations-structurally-obsolete-within-one-model-generation.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 1,
+    "kept": 0,
+    "fixed": 1,
+    "rejected": 1,
+    "fixes_applied": [
+      "frontier-ai-autonomous-task-completion-doubles-every-six-months-making-safety-evaluations-structurally-obsolete-within-one-model-generation.md:set_created:2026-03-27"
+    ],
+    "rejections": [
+      "frontier-ai-autonomous-task-completion-doubles-every-six-months-making-safety-evaluations-structurally-obsolete-within-one-model-generation.md:missing_attribution_extractor"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-27"
+}
