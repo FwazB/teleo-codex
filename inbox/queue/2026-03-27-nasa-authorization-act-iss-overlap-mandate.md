@@ -7,9 +7,13 @@ date: 2026-03-05
 domain: space-development
 secondary_domains: []
 format: article
-status: unprocessed
+status: enrichment
 priority: high
 tags: [iss-extension, nasa-authorization, commercial-space-station, congress, gate-2, policy, haven-1, overlap-mandate]
+processed_by: astra
+processed_date: 2026-03-27
+enrichments_applied: ["commercial space stations are the next infrastructure bet as ISS retirement creates a void that 4 companies are racing to fill by 2030.md", "governments are transitioning from space system builders to space service buyers which structurally advantages nimble commercial providers.md", "Vast is building the first commercial space station with Haven-1 launching 2027 funded by Jed McCaleb 1B personal commitment and targeting artificial gravity stations by the 2030s.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -43,3 +47,14 @@ Secondary sources confirming passage: Congress.gov (bill tracking), AIAA stateme
 PRIMARY CONNECTION: ISS 2032 extension gap risk (2026-03-01-congress-iss-2032-extension-gap-risk.md) — this is the "after" to that source's "before"
 WHY ARCHIVED: Overlap mandate is a new mechanism that substantially changes Gate 2 formation dynamics for commercial stations — not captured in any prior session
 EXTRACTION HINT: Extract the overlap mandate as its own claim, distinct from the simple extension. The transition condition (fully operational + 180 days concurrent crew) is the novel policy element. Flag potential divergence with prior claim about policy deferring but not manufacturing Gate 2.
+
+
+## Key Facts
+- NASA Authorization Act of 2026 passed Senate Commerce, Science & Transportation Committee on March 5, 2026
+- Bill sponsored by Sen. Ted Cruz (R-TX) with bipartisan support
+- ISS extension moves deorbit date from 2030 to September 30, 2032
+- Overlap mandate requires minimum one year of concurrent operation
+- Concurrent crew requirement specifies at least 180 days of full crews in space simultaneously
+- Bill cites 'Tiangong scenario' as strategic rationale
+- Legislative status: passed committee, requires full Senate vote, House passage, and Presidential signature
+- Secondary sources confirming: Congress.gov, AIAA statement (March 10, 2026), Space.com analysis, Slashdot

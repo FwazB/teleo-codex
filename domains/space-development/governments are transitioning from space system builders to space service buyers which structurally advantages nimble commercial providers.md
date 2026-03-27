@@ -58,6 +58,12 @@ NASA's Phase 2 CLD freeze demonstrates that the transition to service-buyer crea
 
 NASA's Phase 2 CLD requirement downgrade from 'permanently crewed' to 'crew-tended' (July 2025) shows the customer adjusting specifications to match supplier capability rather than suppliers meeting customer requirements. The January 2026 freeze demonstrates that commercial providers remain dependent on government anchor demand rather than operating as independent service providers with diversified customer bases.
 
+### Additional Evidence (confirm)
+*Source: [[2026-03-27-nasa-authorization-act-iss-overlap-mandate]] | Added: 2026-03-27*
+
+The ISS overlap mandate explicitly directs NASA to accelerate commercial LEO destinations development and creates a mandatory one-year anchor tenant relationship during the overlap period. This is the strongest policy mechanism yet for the builder-to-buyer transition, going beyond procurement preferences to mandating operational overlap before government infrastructure can be retired.
+
+
 
 
 
