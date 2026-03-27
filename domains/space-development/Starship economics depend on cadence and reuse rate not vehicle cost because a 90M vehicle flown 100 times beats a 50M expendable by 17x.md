@@ -40,6 +40,12 @@ V3 Starship with Raptor 3 engines represents the hardware generation designed fo
 
 Blue Origin's New Glenn manufacturing rate (1/month, targeting 12-24 launches in 2026) with only 2 actual launches in 2025 demonstrates that cadence is the hard part. The company has solved the manufacturing problem (7 second stages visible on factory floor) but not the operational cadence problem (NG-3 still delayed). This confirms that vehicle production rate does not equal launch rate—operational throughput is the binding constraint on economics.
 
+### Additional Evidence (confirm)
+*Source: [[2026-03-27-starship-falcon9-cost-2026-commercial-operations]] | Added: 2026-03-27*
+
+Current $1,600/kg cost reflects operational reusability achieved in testing. Near-term projection to $250-600/kg depends on achieving full reuse and high cadence. Long-term $100-150/kg target requires operating costs of $10M/launch or less, which in turn requires both full reuse and high flight rate to amortize fixed costs.
+
+
 
 
 Relevant Notes:

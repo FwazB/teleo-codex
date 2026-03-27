@@ -7,9 +7,13 @@ date: 2026-03-21
 domain: space-development
 secondary_domains: [energy]
 format: article
-status: unprocessed
+status: enrichment
 priority: medium
 tags: [starship, falcon-9, launch-cost, cost-per-kg, odc-threshold, isru-threshold, keystone-variable]
+processed_by: astra
+processed_date: 2026-03-27
+enrichments_applied: ["launch cost reduction is the keystone variable that unlocks every downstream space industry at specific price thresholds.md", "Starship achieving routine operations at sub-100 dollars per kg is the single largest enabling condition for the entire space industrial economy.md", "Starship economics depend on cadence and reuse rate not vehicle cost because a 90M vehicle flown 100 times beats a 50M expendable by 17x.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -48,3 +52,17 @@ Multiple sources converging on the following launch cost estimates as of March 2
 PRIMARY CONNECTION: ODC sector analysis from prior sessions (two-gate model, Pattern 11)
 WHY ARCHIVED: Provides current cost data anchoring Gate 1 threshold analysis across ODC, ISRU, and megastructure sectors — direct evidence for/against Belief #1
 EXTRACTION HINT: Focus on the threshold gap calculations ($200/kg ODC needed vs $1,600/kg current Starship; sub-$100/kg ISRU needed vs $1,600/kg current). These are specific, falsifiable claims about which sectors are Gate-1 blocked.
+
+
+## Key Facts
+- Falcon 9 advertised price: $67M/launch, ~$2,720/kg full capacity basis (March 2026)
+- Falcon 9 rideshare: $1.1M for first 200kg + $5,500/kg afterward
+- Falcon 9 SpaceX internal cost: ~$629/kg (approximately 25% of customer price)
+- Falcon 9 average customer price per kg: ~$20,770/kg (due to partial capacity usage)
+- Starship current estimated cost: ~$1,600/kg at demonstrated reusability levels
+- Starship near-term projection: $250-600/kg with full reuse and high cadence
+- Starship long-term target: $100-150/kg
+- Starship ultimate goal: $10/kg (Musk stated)
+- Starship near-term operating cost target: $10M or less per launch, eventually $2-3M
+- Starship has not yet conducted a commercial payload mission as of March 2026
+- Commercial Starship operations expected 2026-2027, no firm manifest public
