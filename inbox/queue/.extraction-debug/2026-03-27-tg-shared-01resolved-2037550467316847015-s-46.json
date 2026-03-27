@@ -1,0 +1,26 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "futarchy-governed-projects-require-proposal-timing-windows-and-class-restrictions-to-prevent-premature-treasury-attacks.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 1,
+    "kept": 0,
+    "fixed": 3,
+    "rejected": 1,
+    "fixes_applied": [
+      "futarchy-governed-projects-require-proposal-timing-windows-and-class-restrictions-to-prevent-premature-treasury-attacks.md:set_created:2026-03-27",
+      "futarchy-governed-projects-require-proposal-timing-windows-and-class-restrictions-to-prevent-premature-treasury-attacks.md:stripped_wiki_link:futarchy-is-manipulation-resistant-because-attack-attempts-c",
+      "futarchy-governed-projects-require-proposal-timing-windows-and-class-restrictions-to-prevent-premature-treasury-attacks.md:stripped_wiki_link:futarchy-governed-DAOs-converge-on-traditional-corporate-gov"
+    ],
+    "rejections": [
+      "futarchy-governed-projects-require-proposal-timing-windows-and-class-restrictions-to-prevent-premature-treasury-attacks.md:missing_attribution_extractor"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-27"
+}
