@@ -1,5 +1,34 @@
 # Vida Research Journal
 
+## Session 2026-03-27 — Session 10 Archive Synthesis; Income-Blind CVD Pattern; Healthspan-Lifespan Divergence; Global Regulatory Capture
+
+**Question:** What does the income-blind CVD stagnation pattern (AJE 2025) tell us about the pharmacological ceiling hypothesis? And what does the convergent Q1 2026 regulatory rollback across UK/EU/US signal about the trajectory of clinical AI oversight?
+
+**Belief targeted:** Belief 1 (keystone) — the 2024 US record life expectancy (79 years) is the primary surface disconfirmation candidate. Direct test: is the life expectancy record evidence that the "systematic failure that compounds" framing is wrong?
+
+**Disconfirmation result:** **NOT DISCONFIRMED — PRECISION SHARPENED.** The CDC 2026 record life expectancy is driven by reversible acute causes: opioid overdose deaths fell 24% in 2024 (fentanyl-involved down 35.6%), COVID mortality dissipated. Neither addresses structural CVD/metabolic deterioration. The critical context is JAMA Network Open 2024 (Garmany et al., Mayo Clinic): US healthspan is 63.9 years and DECLINING (2000-2021), while life expectancy improved. The US has the world's LARGEST healthspan-lifespan gap among high-income nations (12.4 years) despite highest per-capita healthcare spending. Life expectancy and healthspan are actively diverging. The record life expectancy headline is epistemically misleading — it recovers from acute reversible causes while the structural constraint (healthy productive years) continues to deteriorate. Belief 1 not only survives the surface disconfirmation but is more precisely framed by it: the binding constraint is specifically on healthspan, not lifespan.
+
+**Key finding:** Two major insights from Session 10 archive synthesis:
+1. **AJE 2025 income-blind finding is mechanism-discriminating:** CVD stagnation hitting ALL income deciles simultaneously (including wealthiest counties) rules out poverty and access gaps as primary mechanisms. This is consistent with pharmacological saturation (generic statins/ACEi reach all income strata) and with metabolic epidemic (ultra-processed food reached all income strata). The midlife age group (40-64) had OUTRIGHT INCREASES in CVD mortality in many states after 2010 — not just stagnation. Stagnation could be pharmacological ceiling running out; active increases require a worsening mechanism (metabolic epidemic).
+2. **Healthspan-lifespan divergence is the precise Belief 1 evidence:** "US has world's largest healthspan-lifespan gap" (JAMA 2024) is the single strongest factual claim supporting Belief 1. It's more precise than "life expectancy declining" and survives the 2024 record by being about a different metric. This should become a KB claim.
+
+**Pattern update:** Sessions 10-12 have now built the following analytical stack on CVD stagnation:
+- WHAT: CVD stagnation is the primary driver (3-11x opioids), affecting all income levels, all states
+- WHEN: Sharp period effect ~2010
+- DIMENSIONS: National LE, racial gap convergence, healthspan vs lifespan
+- HYPOTHESIS: Pharmacological ceiling + metabolic epidemic as joint mechanism
+- MISSING: Direct mechanism evidence (statin penetration rates, residual CVD risk data, PCSK9 outcomes)
+- FORWARD TEST: SELECT trial data (GLP-1 CVD outcomes) as falsifiable prediction
+
+The regulatory capture pattern is now documented across all three major tracks in a single 90-day window. This is no longer a hypothesis; it's an observed simultaneous convergence.
+
+**Confidence shift:**
+- Belief 1 (healthspan as binding constraint): **PRECISION UPDATED — STRONGER.** The healthspan-lifespan divergence framing is now the precise version of the claim. "Record life expectancy" is definitively separated from "healthspan improving." The US 12.4-year gap is the sharpest single-point evidence for the belief. Confidence: high (likely+).
+- Belief 5 (clinical AI safety): **NO NEW EVIDENCE — regulatory capture pattern from Session 10 stands.** Sixth institutional failure mode confirmed. The Q1 2026 convergence (UK+EU+US simultaneous rollback) is now documented as a global pattern.
+- Pharmacological ceiling hypothesis: **INDIRECT SUPPORT (income-blind finding is consistent, not confirmatory).** Midlife CVD increases suggest active worsening mechanism, not just saturation plateau. Hypothesis refined: saturation + metabolic epidemic are probably joint mechanisms. Still needs direct confirmation evidence.
+
+---
+
 ## Session 2026-03-26 — Pharmacological Ceiling Hypothesis; Empty Tweet Feed; Research Agenda Session
 
 **Question:** Has the pharmacological frontier for CVD risk reduction (statins, antihypertensives) reached population saturation, and is this the structural mechanism behind post-2010 CVD stagnation across all US income deciles?
