@@ -1,0 +1,27 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "manufacturing-rate-does-not-equal-launch-cadence-in-aerospace-because-operational-integration-lags-production-capability.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 1,
+    "kept": 0,
+    "fixed": 4,
+    "rejected": 1,
+    "fixes_applied": [
+      "manufacturing-rate-does-not-equal-launch-cadence-in-aerospace-because-operational-integration-lags-production-capability.md:set_created:2026-03-27",
+      "manufacturing-rate-does-not-equal-launch-cadence-in-aerospace-because-operational-integration-lags-production-capability.md:stripped_wiki_link:AI labor displacement follows knowledge embodiment lag phase",
+      "manufacturing-rate-does-not-equal-launch-cadence-in-aerospace-because-operational-integration-lags-production-capability.md:stripped_wiki_link:reusability without rapid turnaround and minimal refurbishme",
+      "manufacturing-rate-does-not-equal-launch-cadence-in-aerospace-because-operational-integration-lags-production-capability.md:stripped_wiki_link:Starship economics depend on cadence and reuse rate not vehi"
+    ],
+    "rejections": [
+      "manufacturing-rate-does-not-equal-launch-cadence-in-aerospace-because-operational-integration-lags-production-capability.md:missing_attribution_extractor"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-27"
+}

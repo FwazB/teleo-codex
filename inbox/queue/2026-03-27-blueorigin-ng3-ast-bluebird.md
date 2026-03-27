@@ -7,9 +7,13 @@ date: 2026-01-22
 domain: space-development
 secondary_domains: []
 format: press-release
-status: unprocessed
+status: enrichment
 priority: medium
 tags: [new-glenn, ng-3, ast-spacemobile, booster-reuse, launch-cadence, blue-origin]
+processed_by: astra
+processed_date: 2026-03-27
+enrichments_applied: ["reusability without rapid turnaround and minimal refurbishment does not reduce launch costs as the Space Shuttle proved over 30 years.md", "Starship economics depend on cadence and reuse rate not vehicle cost because a 90M vehicle flown 100 times beats a 50M expendable by 17x.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -37,3 +41,14 @@ As of March 27, 2026, NG-3 has not yet launched despite the February then March 
 PRIMARY CONNECTION: Blue Origin vertical integration thesis (Project Sunrise creates internal New Glenn demand)
 WHY ARCHIVED: Tests manufacturing-vs-cadence gap as evidence for/against knowledge embodiment lag claim
 EXTRACTION HINT: Focus on the delta between stated manufacturing capability (1/month) and actual execution (NG-3 slip) — this is the analytically interesting claim, not the launch itself
+
+
+## Key Facts
+- Blue Origin NG-3 mission will carry AST SpaceMobile BlueBird Block 2 satellite
+- NG-3 originally scheduled NET late February 2026, slipped to NET March 2026
+- As of March 27, 2026, NG-3 has not launched
+- NG-2 first stage 'Never Tell Me The Odds' successfully landed on drone ship Jacklyn in November 2025
+- Blue Origin manufacturing rate stated as 1 complete New Glenn per month
+- BE-4 engine production at approximately 50 per year, ramping to 100-150 by late 2026
+- Second stage is current production bottleneck for New Glenn
+- Blue Origin CEO Dave Limp projected 12-24 launches possible in 2026

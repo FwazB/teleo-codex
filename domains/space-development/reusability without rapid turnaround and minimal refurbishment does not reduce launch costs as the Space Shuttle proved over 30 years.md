@@ -36,6 +36,12 @@ Blue Origin's New Glenn NG-3 mission demonstrates a ~3-month booster turnaround 
 
 V3 qualification timeline shows the challenge of validating new engine generations at scale. The 10-engine partial static fire (March 16) to 33-engine full static fire sequence demonstrates that even with successful engine startup, ground systems integration (GSE at new Pad 2) creates qualification bottlenecks. Each delay in V3 validation extends the timeline to operational reusability with Raptor 3.
 
+### Additional Evidence (extend)
+*Source: [[2026-03-27-blueorigin-ng3-ast-bluebird]] | Added: 2026-03-27*
+
+Blue Origin's NG-3 mission will be the first New Glenn booster reuse (NG-2 first stage 'Never Tell Me The Odds' recovered November 2025, scheduled to refly in NG-3). The 4+ month gap between recovery and reflight, combined with the mission slipping from February to late March 2026, suggests turnaround time is a significant operational constraint even for a modern reusable system. This provides a contemporary data point on the refurbishment timeline challenge.
+
+
 
 Relevant Notes:
 - [[launch cost reduction is the keystone variable that unlocks every downstream space industry at specific price thresholds]] — the Shuttle's failure to reduce costs delayed downstream industries by decades
