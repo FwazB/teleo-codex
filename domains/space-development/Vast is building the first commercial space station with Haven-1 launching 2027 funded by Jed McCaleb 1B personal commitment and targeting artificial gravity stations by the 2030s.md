@@ -30,6 +30,12 @@ Financial sustainability beyond McCaleb's personal commitment is the key risk. V
 
 ---
 
+### Additional Evidence (extend)
+*Source: [[2026-03-27-nasa-authorization-act-iss-overlap-mandate]] | Added: 2026-03-27*
+
+Haven-1's 2027 launch timeline positions it as the most plausible candidate to meet the ISS overlap mandate's requirements for a fully operational commercial station with 180 days of concurrent crew operations by 2031-2032. The overlap mandate creates a government-guaranteed anchor tenant relationship during the transition year, significantly de-risking Haven-1's business model.
+
+
 Relevant Notes:
 - [[commercial space stations are the next infrastructure bet as ISS retirement creates a void that 4 companies are racing to fill by 2030]] — competitive landscape for Haven-1 and Haven-2
 - the self-sustaining space operations threshold requires closing three interdependent loops simultaneously -- power water and manufacturing — Haven-2's closed-loop ECLSS addresses the water and air loops

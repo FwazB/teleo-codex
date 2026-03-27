@@ -61,6 +61,12 @@ NASA's January 28, 2026 Phase 2 CLD freeze placed the entire commercial station 
 
 NASA Phase 2 CLD program frozen January 28, 2026 with no replacement timeline, converting $1-1.5B anticipated funding into indefinite risk. Requirements previously softened from 'permanently crewed' to 'crew-tended' in July 2025, suggesting original operational bar was unachievable. Phil McAlister characterized freeze as 'schedule risk' not 'safety risk,' implying programs can wait but cannot proceed without NASA anchor funding.
 
+### Additional Evidence (extend)
+*Source: [[2026-03-27-nasa-authorization-act-iss-overlap-mandate]] | Added: 2026-03-27*
+
+The NASA Authorization Act of 2026 overlap mandate creates a policy-engineered Gate 2 by requiring ISS to operate alongside a fully operational commercial station for one year with 180 days of concurrent crew operations. This transforms the 'void' from a market opportunity into a mandated transition condition with specific technical requirements and government anchor tenant guarantees.
+
+
 
 
 
