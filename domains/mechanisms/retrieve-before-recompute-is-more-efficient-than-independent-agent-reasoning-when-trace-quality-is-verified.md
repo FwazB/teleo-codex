@@ -24,5 +24,5 @@ Relevant Notes:
 - [[AI agent orchestration that routes data and tools between specialized models outperforms both single-model and human-coached approaches because the orchestrator contributes coordination not direction]] — orchestration vs. stigmergic alternatives
 
 Topics:
-- [[mechanisms]]
-- [[collective-intelligence]]
+- mechanisms
+- collective-intelligence

@@ -24,9 +24,9 @@ Counter-argument: governance-first creates a bootstrapping problem — who funds
 ---
 
 Relevant Notes:
-- [[complexity is earned not designed and sophisticated collective behavior must evolve from simple underlying principles]] — governance complexity must be earned
+- complexity is earned not designed and sophisticated collective behavior must evolve from simple underlying principles — governance complexity must be earned
 - [[blockchain infrastructure and coordination]] — protocol governance patterns
 
 Topics:
-- [[mechanisms]]
-- [[internet-finance]]
+- mechanisms
+- internet-finance

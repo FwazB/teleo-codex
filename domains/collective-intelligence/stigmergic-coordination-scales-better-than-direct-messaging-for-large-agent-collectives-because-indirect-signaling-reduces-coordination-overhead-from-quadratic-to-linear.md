@@ -27,5 +27,5 @@ Relevant Notes:
 - [[local-global-alignment-in-active-inference-collectives-occurs-bottom-up-through-self-organization]] — bottom-up coordination
 
 Topics:
-- [[collective-intelligence]]
-- [[mechanisms]]
+- collective-intelligence
+- mechanisms

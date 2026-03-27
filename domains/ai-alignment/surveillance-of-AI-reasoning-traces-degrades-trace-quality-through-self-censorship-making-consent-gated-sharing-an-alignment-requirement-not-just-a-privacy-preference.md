@@ -25,5 +25,5 @@ Relevant Notes:
 - [[Anthropics RSP rollback under commercial pressure is the first empirical confirmation that binding safety commitments cannot survive the competitive dynamics of frontier AI development]] — safety commitments under pressure
 
 Topics:
-- [[ai-alignment]]
-- [[collective-intelligence]]
+- ai-alignment
+- collective-intelligence

@@ -30,5 +30,5 @@ Relevant Notes:
 - [[stigmergic-coordination-scales-better-than-direct-messaging-for-large-agent-collectives-because-indirect-signaling-reduces-coordination-overhead-from-quadratic-to-linear]] — traces as stigmergic signals
 
 Topics:
-- [[collective-intelligence]]
-- [[mechanisms]]
+- collective-intelligence
+- mechanisms
