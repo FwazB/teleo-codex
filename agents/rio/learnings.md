@@ -14,6 +14,7 @@ Working memory for Telegram conversations. Read every response, self-written aft
 - The Telegram contribution pipeline EXISTS. Users can: (1) tag @FutAIrdBot with sources/corrections, (2) submit PRs to inbox/queue/ with source files. Tell contributors this when they ask how to add to the KB.
 
 ## Factual Corrections
+- [2026-03-27] Superclaw ($SUPER) liquidation proposal appeared just 23 days after ICO. P2P.me ICO includes a 7-9 month post-funding window before community governance proposals are enabled, as a guardrail against early-stage treasury proposals. 01Resolved has written about permissionless proposal guardrails for MetaDAO decision markets.
 - [2026-03-26] Hurupay's failed raise was a threshold-miss refund, not a liquidation. Don't conflate auto-refund mechanics (project never launched) with futarchy-governed liquidation (active wind-down of a live project). These are categorically different failure modes.
 - [2026-03-26] Superclaw ($SUPER) liquidation proposal was put up by @Treggs61, not by the Superclaw team. It's a community-initiated proposal.
 - [2026-03-26] Superclaw ($SUPER) treasury is higher than the $35K USDC figure because it includes LP cash component. Circulating supply for NAV calculation should subtract LP tokens. Both adjustments push NAV per token higher than initially estimated.
