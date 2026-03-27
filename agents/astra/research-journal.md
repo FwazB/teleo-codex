@@ -256,3 +256,31 @@ New finding: **Interlune's Prospect Moon 2027 targets equatorial near-side, not 
 - "Water is keystone cislunar resource" claim: MAINTAINED for in-space operations. He-3 demand is for terrestrial buyers only, which makes it a different market segment.
 
 **Sources archived:** 8 sources — Maybell ColdCloud 80% per-qubit He-3 reduction; DARPA urgent He-3-free cryocooler call; EuCo2Al9 China Nature ADR alloy; Kiutra €13M commercial deployment; ZPC PSR Spring 2026; Interlune Prospect Moon 2027 equatorial target; AKA Penn Energy temporal bound analysis; Starship Flight 12 V3 April 9; Commercial stations Haven-1/Orbital Reef slippage; Interlune $5M SAFE and milestone gate structure.
+
+---
+
+## Session 2026-03-27
+**Question:** Is launch cost still the keystone variable for commercial space sector activation, or have technical development and demand formation become co-equal binding constraints in sectors that have already cleared Gate 1?
+
+**Belief targeted:** Belief #1 — launch cost is the keystone variable. Disconfirmation target: commercial stations have cleared Gate 1 (Falcon 9 pricing) but are now stalled by technical readiness and demand formation, not by launch cost further declining. If true, the "keystone" framing overfit to Gate 1 dynamics. Searched for evidence that sectors fail to activate despite sufficient launch costs, or that non-cost constraints are now primary.
+
+**Disconfirmation result:** QUALIFIED — NOT FALSIFIED. Evidence confirmed that post-Gate-1 sectors (commercial stations) have rotated their binding constraint from launch cost to technical readiness (Haven-1 delay to Q1 2027 is technical, not cost-driven) and then to demand formation. Launch cost declining further would not accelerate Haven-1's timeline — Falcon 9 is already available and booked. This is genuine precision on Belief #1, not falsification. Pre-Gate-1 sectors (ODC, ISRU) confirm Belief #1 directly: Falcon 9 at $2,720/kg vs. ODC threshold ~$200/kg, Starship at ~$1,600/kg still 8x too expensive. No demand will form in these sectors until Gate 1 clears. Belief #1 is valid as the necessary first-order constraint; it determines which sectors CAN form, not which WILL form. The keystone framing is accurate for pre-Gate-1 sectors; post-Gate-1, the keystone rotates.
+
+**Key finding:** The NASA Authorization Act of 2026 (passed Senate Commerce Committee) contains an overlap mandate requiring ISS to operate alongside a commercial station for at least 1 full year with 180 days of concurrent crew before deorbit. This is qualitatively different from all prior ISS extension discussions. It creates a policy-engineered Gate 2 transition condition: the government is mandating commercial station operational maturity as a precondition for ISS retirement. Haven-1 (Q1 2027 launch) is the only operator with a plausible timeline to serve as the overlap partner by the 2031-2032 window. The bill is not yet law (committee passage only) but bipartisan support is strong.
+
+Secondary: Blue Origin manufacturing 1 New Glenn/month, CEO claiming 12-24 launches possible in 2026. NG-3 still not launched in late March (9th consecutive session unresolved). Manufacturing rate ≠ launch cadence; this instantiates knowledge embodiment lag at operational scale.
+
+**Pattern update:**
+- **Pattern 10 FURTHER EXTENDED (Two-gate model):** Overlap mandate is a new policy mechanism — "policy-engineered Gate 2 transition condition." The model now needs to distinguish: organic Gate 2 formation, government demand floor, and policy-mandated transition conditions. Three distinct mechanisms, not two.
+- **Pattern 2 CONFIRMED (13th session):** NG-3 still unresolved. Now confirmed: Blue Origin CEO claiming 12-24 launches in 2026 vs. NG-3 not flown in late March. The manufacturing-vs-cadence gap is the specific form of Pattern 2 operating at Blue Origin.
+- **New pattern candidate:** Technical readiness as post-Gate-1 binding constraint. Seen in Haven-1 delay (technical development), NG-3 slip (operational readiness), Starlab uncertainty. Distinct from Pattern 2 (timelines slipping) — this is specifically about hardware readiness as the operative constraint once cost is no longer the bottleneck.
+
+**Confidence shift:**
+- Belief #1 (launch cost keystone): SCOPE QUALIFIED — keystone for Gate 1 sectors; post-Gate-1 sectors rotate to technical readiness then demand formation. Belief survives but needs scope qualifier to be accurate.
+- Two-gate model: STRENGTHENED — overlap mandate confirms the model's structural insight; policy is now explicitly designed around the two-gate logic.
+- Pattern 2 (institutional timelines slipping): CONFIRMED AGAIN — 13th session.
+- Pattern 12 (national security demand floor): STRENGTHENED — bipartisan committee passage of overlap mandate is the strongest legislative confirmation yet.
+
+**Sources archived this session:** 4 sources — NG-3 status (Blue Origin press release + NSF forum); Haven-1 delay to Q1 2027 + $500M fundraise (Payload Space); NASA Authorization Act 2026 overlap mandate (SpaceNews/AIAA/Space.com); Starship/Falcon 9 cost data 2026 (Motley Fool/SpaceNexus/NextBigFuture).
+
+**Tweet feed status:** EMPTY — 9th consecutive session. Systemic data collection failure confirmed. Web search used as substitute.
