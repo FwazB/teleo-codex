@@ -65,3 +65,4 @@ Treasury controlled by token holders through futarchy-based governance. Team can
 - **2026-03-26** — [[p2p-me-metadao-ico]] Active: ICO scheduled on MetaDAO platform targeting $15.5M FDV
 - **2026-03-27** — ICO launches on MetaDAO with 7-9 month delay on community governance proposals as post-ICO guardrail
 - **2026-03-27** — ICO live on MetaDAO with 7-9 month delay before community governance proposals enabled
+- **2026-03-27** — ICO structure includes 7-9 month delay before community governance proposals become eligible
