@@ -60,6 +60,12 @@ First V3 Starship static fire completed March 19, 2026 with 10 Raptor 3 engines 
 
 Starship V3 (Booster 19 + Ship 39) completed first-ever Raptor 3 static fire on March 16, 2026 with 10 engines. SpaceX confirmed 'successful startup on all installed Raptor 3 engines.' Test ended early due to ground-side issue (GSE at Pad 2), not engine failure. 23 additional Raptor 3 engines await installation for 33-engine full static fire. V3 targets 100+ tonne payload class with full Raptor 3 upgrade. April mid-to-late 2026 launch target maintained but dependent on completing 33-engine qualification.
 
+### Additional Evidence (extend)
+*Source: [[2026-03-27-starship-falcon9-cost-2026-commercial-operations]] | Added: 2026-03-27*
+
+Current Starship cost of $1,600/kg is 16x above the sub-$100/kg threshold. Near-term projections of $250-600/kg are still 2.5-6x above threshold. Even with $10M/launch operating costs, commercial pricing will likely be $133/kg due to markup structure observed in Falcon 9 (4:1 internal cost to customer price).
+
+
 
 
 
