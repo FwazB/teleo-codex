@@ -15,3 +15,8 @@ Proposals 7, 8, and 9 all failed despite being OTC purchases at below-market pri
 
 Nvision raised $99 of $50K (0.2% of goal) despite being a futarchy-adjacent prediction market product, demonstrating that even conceptually aligned projects fail when participation friction exceeds community attention threshold
 
+### Additional Evidence (extend)
+*Source: [[2026-03-27-tg-shared-01resolved-2037550464188006477-s-46]] | Added: 2026-03-27*
+
+SuperClaw liquidation proposal shows market can reject liquidation even when token trades below NAV and operating spend destroys 11% NAV monthly. Fail side leads at 58.82% traders and 61.76% volume despite apparent economic case for returning capital, suggesting either participation friction or market belief in turnaround potential outweighs immediate NAV preservation.
+
