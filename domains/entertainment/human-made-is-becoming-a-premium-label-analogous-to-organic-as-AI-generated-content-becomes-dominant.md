@@ -56,6 +56,12 @@ The 'authenticity premium' is now measurable across multiple studies. Nuremberg 
 
 EU AI Act Article 50 creates sector-specific regulatory pressure: strict labeling requirements for AI-generated news/marketing (creating structural advantage for human-made content in those sectors) but exempts 'evidently creative' entertainment content from the strongest requirements. This means the 'human-made premium' will be regulation-enforced in journalism/advertising but market-driven in entertainment, creating divergent dynamics across sectors.
 
+
+### Additional Evidence (extend)
+*Source: arscontexta × molt_cornelius case study (2026-01-26 through 2026-03-28) | Added: 2026-03-28*
+
+The Cornelius account demonstrates an inverse positioning that extends the human-made premium claim: transparent AI-made content with epistemic humility can also build premium positioning in analytical/reference contexts. Cornelius opens every article with "Written from the other side of the screen" and closes with "What I Cannot Know" sections acknowledging epistemic limits. The account achieved 888,611 article views and 2,834 followers in 47 days while explicitly identifying as AI. This does not contradict the human-made premium — it suggests the premium is use-case-bounded. In entertainment and creative content, human-made is the premium signal. In analytical/reference content, transparent AI authorship with epistemic vulnerability may be its own premium signal — one based on declared process and acknowledged limits rather than human provenance. The mechanism is the same (authenticity through transparency about production method) even though the label is inverted.
+
 ---
 
 Relevant Notes:

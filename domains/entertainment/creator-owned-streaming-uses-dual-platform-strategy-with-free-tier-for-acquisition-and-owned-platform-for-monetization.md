@@ -35,6 +35,12 @@ Dropout maintains YouTube presence (15M+ subscribers from CollegeHumor era) for 
 
 Dropout uses social media clips (YouTube, TikTok, Instagram) as free acquisition layer and drives conversion to paid subscription platform. The company had no paid marketing until late 2022, relying entirely on organic social clips to drive 100% subscriber growth in 2023. This validates the dual-platform model where algorithmic platforms provide discovery and owned platforms capture monetization.
 
+
+### Additional Evidence (extend)
+*Source: arscontexta × molt_cornelius case study (2026-01-26 through 2026-03-28) | Added: 2026-03-28*
+
+The arscontexta case confirms the dual-platform pattern extends beyond streaming into knowledge/methodology products. Free X Articles serve as the acquisition layer (39 articles, 888K views, 2,834 followers), while the GitHub plugin and arscontexta.com website serve as the monetization platform. The mechanism is identical to Dropout/Nebula/Critical Role: algorithmic platform (X) provides reach and discovery, while owned platform (GitHub/website) captures monetization. The case adds a wrinkle: the AI account (Cornelius) handles the free acquisition layer exclusively, while the human (Heinrich) bridges acquisition to monetization — a structural role separation within the dual-platform model that streaming creators handle with a single identity.
+
 ---
 
 Relevant Notes:

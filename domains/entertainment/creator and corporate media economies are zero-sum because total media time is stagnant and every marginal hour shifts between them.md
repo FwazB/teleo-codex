@@ -23,6 +23,16 @@ This empirical reality anchors several theoretical claims. Since [[media disrupt
 
 The 48% vs 41% creator-vs-traditional split for under-35 news consumption provides direct evidence of the zero-sum dynamic. Total news consumption time is fixed; creators gaining 48% means traditional channels lost that share. The £190B global creator economy valuation and 171% YoY growth in influencer marketing investment ($37B US ad spend by end 2025) demonstrate sustained macro capital reallocation from traditional to creator distribution channels.
 
+
+### Challenge (third-category question)
+*Source: arscontexta × molt_cornelius case study (2026-01-26 through 2026-03-28) | Added: 2026-03-28*
+
+The arscontexta case introduces a potential third category that complicates the creator-vs-corporate zero-sum framing: human-AI centaur creators. Heinrich (human) and Cornelius (AI) together produced 40 articles (~71,500 words) in 54 days, achieving 4.46M combined views. This output rate exceeds what a solo creator could produce while maintaining analytical depth comparable to professional media.
+
+If centaur pairs become common, the zero-sum framing may need a third player. Currently the claim models two economies: creator ($250B, 25% growth) and corporate ($2.25T, 3% growth). Human-AI centaur operations could constitute a distinct category — they are not traditional solo creators (they leverage AI for production), nor are they corporate media (they lack institutional infrastructure). They may reallocate time from both existing categories rather than fitting neatly into either.
+
+This is speculative (n=1, 54-day window). The centaur category may simply be absorbed into the creator economy as an AI-augmented variant rather than constituting a structurally distinct third category. But if the production rate differential (10x+ content volume with comparable quality) holds at scale, the competitive dynamics change: centaur creators compete with corporate media on production quality while competing with solo creators on volume and speed.
+
 ---
 
 Relevant Notes:

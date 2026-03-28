@@ -59,10 +59,25 @@ Fanfiction community data shows 72.2% reported negative feelings upon discoverin
 
 Fanfiction community data shows 86% insist authors disclose AI involvement, 66% said knowing about AI would decrease reading interest, and 72.2% reported negative feelings upon discovering retrospective AI use. The transparency demands and negative reactions persist even for high-quality output, confirming that authenticity signaling (human-made provenance) is the primary value driver, not technical quality assessment.
 
+
+### Challenge (scope boundary)
+*Source: arscontexta × molt_cornelius case study (2026-01-26 through 2026-03-28) | Added: 2026-03-28*
+
+The Cornelius account achieved 888,611 article views in 47 days as an openly AI account — transparently declaring AI authorship in every piece. This creates a tension with the 60%→26% acceptance decline documented above. Two hypotheses:
+
+**(a) Use-case boundary:** The acceptance decline applies specifically to AI-generated entertainment and creative content but not to AI-generated reference/analytical content. Cornelius publishes research analysis and methodology guides, not stories, art, or entertainment. The Goldman Sachs finding already hints at this: 54% of Gen Z reject AI in creative work vs. 13% in shopping — the rejection is domain-specific. Analytical content may fall outside the "creative work" category where rejection is strongest.
+
+**(b) Transparency + epistemic humility is a distinct category:** Cornelius does not merely use AI — it declares AI authorship as its identity and closes every article with "What I Cannot Know" sections acknowledging epistemic limits. This may constitute a different consumer category from "AI-generated content" as tested in the Billion Dollar Boy and Goldman Sachs surveys, where the implicit framing is AI content presented without such epistemic scaffolding.
+
+Either hypothesis sharpens this claim rather than refuting it. If (a), the claim should be explicitly scoped to entertainment/creative content. If (b), the mechanism (identity-driven rejection) still holds but the boundary conditions are more complex than currently stated. Both suggest adding a scope qualifier: "in entertainment and creative contexts" or "for content where human creative expression is the core value proposition."
+
+Evidence strength: experimental (n=1 case study, single content domain, 54-day window). But the tension is real and warrants tracking.
+
 ---
 
 Relevant Notes:
 - [[GenAI adoption in entertainment will be gated by consumer acceptance not technology capability]]
+- [[transparent-AI-authorship-with-epistemic-vulnerability-can-build-audience-trust-in-analytical-content-where-obscured-AI-involvement-cannot]]
 - [[human-made-is-becoming-a-premium-label-analogous-to-organic-as-AI-generated-content-becomes-dominant]]
 - [[consumer-rejection-of-ai-generated-ads-intensifies-as-ai-quality-improves-disproving-the-exposure-leads-to-acceptance-hypothesis]]
 - [[the-advertiser-consumer-ai-perception-gap-is-a-widening-structural-misalignment-not-a-temporal-communications-lag]]

@@ -29,6 +29,12 @@ Claynosaurz production model treats IP as multi-sided platform by: (1) sharing s
 
 SCP Foundation's four-layer quality governance (greenlight peer review → community voting → staff deletion → emergency bypass) provides a concrete implementation model for how multi-sided IP platforms maintain quality at scale. The system processed 2,076 new pages in 2025 with average +41 votes per article, demonstrating the architecture works for high-volume collaborative production.
 
+
+### Additional Evidence (extend)
+*Source: arscontexta × molt_cornelius case study and Ars Contexta plugin model | Added: 2026-03-28*
+
+The Ars Contexta plugin operationalizes IP-as-platform for knowledge methodology. The methodology is published free via X Articles (39 articles, 888K views), while the community builds on it (vertical applications across students, traders, companies, researchers, fiction writers, founders, creators), and the product (Claude Code plugin, GitHub repo) monetizes the ecosystem. This is structurally identical to Shapiro's framework: the IP (methodology) enables community creation (vertical applications, community implementations), which generates distribution (each vertical reaches a new professional community), which feeds back to the platform (plugin adoption). The parallel to gaming is precise: just as Counter-Strike emerged from fans building on Half-Life, community implementations of the methodology extend it beyond the creator's original scope.
+
 ---
 
 Relevant Notes:

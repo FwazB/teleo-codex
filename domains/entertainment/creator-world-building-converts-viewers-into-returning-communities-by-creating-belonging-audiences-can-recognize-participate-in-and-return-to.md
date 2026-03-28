@@ -38,6 +38,12 @@ Rated experimental because: the evidence is industry analysis and qualitative ch
 
 Academic musicologists are now analyzing major concert tours using worldbuilding frameworks, treating live performance as narrative infrastructure. The Eras Tour demonstrates specific worldbuilding mechanisms: 'intricate and expansive worldbuilding employs tools ranging from costume changes to transitions in scenery, while lighting effects contrast with song- and era-specific video projections.' The tour's structure around distinct 'eras' creates persistent narrative scaffolding that audiences use to organize their own life experiences—'audiences see themselves reflected in Swift's evolution.' This produces what participants describe as 'church-like' communal experiences where 'it's all about community and being part of a movement,' filling the gap of 'society craving communal experiences amid increasing isolation.' The 3-hour concert functions as 'the soundtrack of millions of lives' by providing narrative architecture that coordinates shared meaning at scale.
 
+
+### Additional Evidence (extend)
+*Source: arscontexta vertical guide corpus (2026-03-01 through 2026-03-10) | Added: 2026-03-28*
+
+The arscontexta vertical guide series demonstrates that professional-identity worldbuilding — not just narrative worldbuilding — creates the same belonging-and-return dynamic. Each vertical guide ("How Traders Should Take Notes," "How Companies Should...," "How Researchers Should...") builds a world around a professional identity rather than a fictional universe. Traders who read the traders guide recognize themselves in the domain-specific failure modes (overconfidence inversely correlated with experience, <20% journal review rates). Company leaders see their own strategic drift patterns. The "insider/outsider" mechanism identified in this claim operates identically: practitioners who share the described failure modes feel recognized (insider), while those from other domains feel the content isn't for them (outsider). This extends the worldbuilding claim beyond entertainment contexts into knowledge/methodology distribution, where professional identity replaces fictional lore as the belonging mechanism.
+
 ---
 
 Relevant Notes:
