@@ -7,9 +7,13 @@ date: 2026-03-17
 domain: ai-alignment
 secondary_domains: []
 format: article
-status: unprocessed
+status: null-result
 priority: high
 tags: [AI-Guardrails-Act, Slotkin, Senate, use-based-governance, autonomous-weapons, mass-surveillance, nuclear-AI, legislative-response, voluntary-to-binding, DoD-AI]
+processed_by: theseus
+processed_date: 2026-03-28
+extraction_model: "anthropic/claude-sonnet-4.5"
+extraction_notes: "LLM returned 1 claims, 1 rejected by validator"
 ---
 
 ## Content
@@ -51,3 +55,12 @@ Senator Adam Schiff (D-CA) is drafting complementary legislation placing "common
 PRIMARY CONNECTION: institutional-gap — this bill is the direct legislative attempt to close it; voluntary-pledges-fail-under-competition — this is the proposed statutory remedy
 WHY ARCHIVED: First legislative conversion of voluntary corporate safety commitments into proposed binding law; its trajectory is the key test of whether use-based governance can emerge
 EXTRACTION HINT: Frame the claim around what the bill represents structurally (voluntary→binding conversion attempt), not its passage probability. The significance is in the framing, not the current political odds.
+
+
+## Key Facts
+- Senator Elissa Slotkin introduced the AI Guardrails Act on March 17, 2026
+- The bill would prohibit DoD from using autonomous weapons without human authorization, AI for domestic mass surveillance, and AI for nuclear launch decisions
+- Senator Adam Schiff is drafting complementary legislation on AI warfare and surveillance safeguards
+- UN Secretary-General Guterres has called for binding LAWS prohibition with 2026 target
+- Over 30 countries and organizations have contributed to international LAWS discussions
+- No binding international instrument on LAWS currently exists
