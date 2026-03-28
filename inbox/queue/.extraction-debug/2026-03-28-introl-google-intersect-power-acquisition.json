@@ -1,0 +1,29 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "demand-initiated-vertical-integration-occurs-when-market-procurement-fails-to-guarantee-supply-certainty-at-required-scale.md",
+      "issues": [
+        "invalid_domain:strategy",
+        "missing_attribution_extractor"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 1,
+    "kept": 0,
+    "fixed": 4,
+    "rejected": 1,
+    "fixes_applied": [
+      "demand-initiated-vertical-integration-occurs-when-market-procurement-fails-to-guarantee-supply-certainty-at-required-scale.md:set_created:2026-03-28",
+      "demand-initiated-vertical-integration-occurs-when-market-procurement-fails-to-guarantee-supply-certainty-at-required-scale.md:fixed_domain:strategy->strategy",
+      "demand-initiated-vertical-integration-occurs-when-market-procurement-fails-to-guarantee-supply-certainty-at-required-scale.md:stripped_wiki_link:purpose-built-full-stack-systems-outcompete-acquisition-base",
+      "demand-initiated-vertical-integration-occurs-when-market-procurement-fails-to-guarantee-supply-certainty-at-required-scale.md:stripped_wiki_link:AI-datacenter-power-demand-creates-a-5-10-year-infrastructur"
+    ],
+    "rejections": [
+      "demand-initiated-vertical-integration-occurs-when-market-procurement-fails-to-guarantee-supply-certainty-at-required-scale.md:invalid_domain:strategy",
+      "demand-initiated-vertical-integration-occurs-when-market-procurement-fails-to-guarantee-supply-certainty-at-required-scale.md:missing_attribution_extractor"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-28"
+}

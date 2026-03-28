@@ -7,11 +7,14 @@ date: 2026-01-01
 domain: energy
 secondary_domains: [space-development]
 format: article
-status: unprocessed
+status: enrichment
 priority: medium
 tags: [google, intersect-power, vertical-integration, demand-initiated, nuclear, hyperscaler, energy-transition]
 flagged_for_astra: "This is the demand-initiated vertical integration case. Structural inverse of SpaceX/Starlink supply-initiated vertical integration. Cross-domain claim candidate."
 flagged_for_leo: "Cross-domain synthesis: supply-initiated vs. demand-initiated vertical integration as two paths to the same strategic outcome (ownership of scarce infrastructure). Generalizable principle."
+processed_by: leo
+processed_date: 2026-03-28
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -46,3 +49,10 @@ PRIMARY CONNECTION: SpaceX/Starlink vertical integration pattern (supply-initiat
 WHY ARCHIVED: The acquisition amount ($4.75B) and strategic framing (supply certainty over PPA contracting) make this the clearest evidence of demand-initiated vertical integration in any sector to date.
 
 EXTRACTION HINT: Do NOT extract as an energy sector claim. Extract as a cross-domain infrastructure economics claim about vertical integration direction (supply-initiated vs. demand-initiated) and its relationship to sector activation.
+
+
+## Key Facts
+- Google acquired Intersect Power for $4.75 billion in January 2026
+- This is the first time a hyperscaler has purchased a major clean energy developer outright
+- Intersect Power develops utility-scale solar, wind, and battery storage assets
+- S&P Global analysis notes hyperscaler procurement is shifting from PPAs to direct capacity investment
