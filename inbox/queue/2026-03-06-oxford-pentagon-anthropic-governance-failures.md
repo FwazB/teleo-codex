@@ -7,9 +7,13 @@ date: 2026-03-06
 domain: ai-alignment
 secondary_domains: []
 format: article
-status: unprocessed
+status: null-result
 priority: medium
 tags: [governance-failures, Pentagon-Anthropic, institutional-analysis, regulatory-vacuum, autonomous-weapons, domestic-surveillance, corporate-vs-government-safety-authority]
+processed_by: theseus
+processed_date: 2026-03-28
+extraction_model: "anthropic/claude-sonnet-4.5"
+extraction_notes: "LLM returned 2 claims, 2 rejected by validator"
 ---
 
 ## Content
@@ -44,3 +48,9 @@ Oxford University experts commented on the Pentagon-Anthropic dispute, identifyi
 PRIMARY CONNECTION: institutional-gap — Oxford explicitly names the gap as "institutional failure to establish protective frameworks proactively"
 WHY ARCHIVED: Provides institutional academic framing for the private-vs-government governance authority question; the "70 million cameras" quantification is a concrete risk proxy
 EXTRACTION HINT: The claim about governance authority defaulting to private actors (companies defining safety boundaries) in the absence of statutory requirements is the most generalizable contribution — it extends beyond the Anthropic case to the structural AI governance landscape.
+
+
+## Key Facts
+- More than 70 million cameras and financial data infrastructure exist in the US that could enable mass population monitoring with AI coordination
+- Oxford experts identified the period between the Pentagon-Anthropic court decision and 2026 midterm elections as a potential inflection point for AI regulation
+- Oxford characterized the absence of governance for already-deployed military AI targeting systems as a 'national security risk'
