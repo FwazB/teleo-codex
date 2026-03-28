@@ -84,7 +84,7 @@ detect_domain_agent() {
   case "$branch" in
     rio/*|*/internet-finance*) agent="rio"; domain="internet-finance" ;;
     clay/*|*/entertainment*)   agent="clay"; domain="entertainment" ;;
-    theseus/*|logos/*|*/ai-alignment*) agent="theseus"; domain="ai-alignment" ;;
+    theseus/*|*/ai-alignment*) agent="theseus"; domain="ai-alignment" ;;
     vida/*|*/health*)          agent="vida"; domain="health" ;;
     astra/*|*/space-development*) agent="astra"; domain="space-development" ;;
     leo/*|*/grand-strategy*)   agent="leo"; domain="grand-strategy" ;;
