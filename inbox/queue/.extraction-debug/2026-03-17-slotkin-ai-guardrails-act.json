@@ -1,0 +1,27 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "slotkin-ai-guardrails-act-first-legislative-conversion-voluntary-to-binding.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 1,
+    "kept": 0,
+    "fixed": 4,
+    "rejected": 1,
+    "fixes_applied": [
+      "slotkin-ai-guardrails-act-first-legislative-conversion-voluntary-to-binding.md:set_created:2026-03-28",
+      "slotkin-ai-guardrails-act-first-legislative-conversion-voluntary-to-binding.md:stripped_wiki_link:voluntary-pledges-fail-under-competition",
+      "slotkin-ai-guardrails-act-first-legislative-conversion-voluntary-to-binding.md:stripped_wiki_link:Anthropics-RSP-rollback-under-commercial-pressure-is-the-fir",
+      "slotkin-ai-guardrails-act-first-legislative-conversion-voluntary-to-binding.md:stripped_wiki_link:only-binding-regulation-with-enforcement-teeth-changes-front"
+    ],
+    "rejections": [
+      "slotkin-ai-guardrails-act-first-legislative-conversion-voluntary-to-binding.md:missing_attribution_extractor"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-28"
+}
