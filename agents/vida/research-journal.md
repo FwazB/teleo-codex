@@ -324,3 +324,25 @@ On clinical AI: a two-track story is emerging. Documentation AI (Abridge territo
 
 **Sources archived:** 6 across four tracks (CHW RCT review, NASHP state policy, Lancet social prescribing, Tufts/JAMA food-as-medicine, CHIBE behavioral economics, Frontiers social prescribing economics)
 **Extraction candidates:** 6-8 claims: CHW programs as most RCT-validated non-clinical intervention, CHW reimbursement boundary parallels VBC payment stall, social prescribing scale-without-evidence paradox, food-as-medicine simulation-vs-RCT causal inference gap, EHR defaults as highest-leverage behavioral intervention, non-clinical interventions taxonomy (system modification vs. resource provision)
+
+## Session 2026-03-28
+
+**Question:** Does the SELECT trial CVD evidence, combined with March 2026 OBBBA coverage projections and GLP-1 patent/generics developments, support or challenge Belief 1's "systematic failure" framing — or does the GLP-1 CVD breakthrough suggest the pharmacological ceiling is cracking?
+
+**Belief targeted:** Belief 1 — "healthspan is civilization's binding constraint, and we are systematically failing at it in ways that compound." Disconfirmation target: SELECT trial's 20% MACE reduction suggests pharmacological breakthrough; does this mean the systematic failure narrative is obsolete?
+
+**Disconfirmation result:** NOT DISCONFIRMED — and more precisely characterized. The pharmacological ceiling is being cracked (SELECT) while the access ceiling is being reinforced (OBBBA + US patent protection). The drug class that could bend the CVD curve exists and works. The policy environment is structurally preventing it from reaching the population that most needs it.
+
+**Key finding:** The pharmacological ceiling for CVD is ACCESS-MEDIATED, not drug-class-limited. Evidence progression: (1) Statins bent the population CVD curve 2000-2010 through high penetration; (2) PCSK9 inhibitors (15% MACE reduction) didn't bend the population curve despite individual efficacy — <5% penetration due to cost; (3) GLP-1/SELECT (20% MACE reduction) faces the same access barrier in the US, amplified by OBBBA removing Medicaid coverage from exactly the population that needs it (October 2026: semi-annual redeterminations; December 2026: work requirements; 1.3M losing coverage in 2026). Additionally: ACA enhanced premium tax credits expired in 2026 — a SECOND simultaneous coverage compression pathway not captured in previous OBBBA analysis, affecting 138-400% FPL marketplace enrollees (51% report costs "a lot higher," KFF March 2026).
+
+**Pattern update:** Five sessions (10, 11, 12, 13, and prior GLP-1 sessions) now converge on a structural contradiction: the knowledge infrastructure for preventing CVD is advancing (SELECT, GLP-1 adherence interventions, pharmacological ceiling mechanism clarity) while the access infrastructure is deteriorating (OBBBA, APTC expiry, US patent protection, VBC enrollment fragmentation). This is not a knowledge failure — it's a distribution failure. Belief 1's "systematic failure" framing is confirmed, but the mechanism is now more precise: it's an INSTITUTIONAL DISTRIBUTION FAILURE, not a knowledge or technology failure.
+
+**NEW THREAD identified:** ACA premium tax credit expiration creates a second coverage compression pathway (marketplace, 138-400% FPL) simultaneous with OBBBA Medicaid cuts (<138% FPL). Together, these create a double-compression across the income distribution in 2026. This hasn't been captured in existing KB claims.
+
+**Confidence shift:**
+- Belief 1 (healthspan as binding constraint): **STRENGTHENED and REFINED** — confirmed by PNAS 2026 birth cohort analysis (multi-causal, structural, worsening); the "compounding" language is now more precisely supported. New mechanism: institutional distribution failure.
+- Belief 3 (structural misalignment): **FURTHER COMPLICATED** — OBBBA doesn't just slow VBC transition through payment misalignment; it breaks the enrollment stability precondition that VBC economics require. The attractor state exists but the transition path is being actively destroyed, not just slowed.
+- Belief 5 (clinical AI centaur safety): **CHALLENGED — new failure mode identified**: confidence reinforcement of incomplete plans. NOHARM (76.6% omission errors) + OE PMC study (reinforces plans) = clinical AI primarily helps physicians feel certain about plans that may be missing necessary actions. This is more dangerous than neutral non-use.
+
+**Sources archived:** 1 new (KFF ACA premium tax credit expiry, March 2026); 10+ existing March 20-23 archives read and integrated (OBBBA cluster, GLP-1 generics cluster, clinical AI research cluster, PNAS 2026 birth cohort)
+**Extraction candidates:** 6 claim candidates — access-mediated pharmacological ceiling, GLP-1 weight-independent CV benefit (~40%), OBBBA triple-compression of prevention infrastructure, clinical AI omission-confidence paradox, 2010 period-effect multi-factor convergence, ACA APTC + OBBBA double coverage compression
