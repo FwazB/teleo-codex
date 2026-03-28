@@ -52,6 +52,8 @@ The largest and most-valued AI laboratory. OpenAI pioneered the transformer-base
 - **2026-03** — Restructured to Public Benefit Corporation
 - **2026-03** — IPO expected H2 2026-2027
 - **2026-02-28** — Announced Pentagon deal allowing military use of OpenAI technology under 'any lawful purpose' language with aspirational constraints on autonomous weapons and domestic surveillance, hours after Anthropic blacklisting. CEO Sam Altman described initial rollout as 'opportunistic and sloppy.' Amended March 2, 2026 to add 'intentionally' qualifier and exclude non-US persons from surveillance protections.
+- **2026-03-02** — Amended Pentagon contract language to specify AI 'shall not be intentionally used for domestic surveillance of U.S. persons and nationals' with no external enforcement mechanism
+- **2026-03-08** — Sam Altman stated publicly that users 'are going to have to trust us' on surveillance and autonomous weapons questions, characterizing initial deal as 'opportunistic and sloppy'
 ## Competitive Position
 Highest valuation and strongest consumer brand, but losing enterprise share to Anthropic. The Microsoft partnership (exclusive API hosting) provides distribution but also dependency. Key vulnerability: the enterprise coding market — where Anthropic's Claude Code dominates — may prove more valuable than consumer chat.
 
