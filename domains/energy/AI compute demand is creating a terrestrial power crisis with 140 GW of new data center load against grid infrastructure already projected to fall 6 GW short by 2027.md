@@ -29,6 +29,12 @@ Demand projections may overshoot if AI efficiency improvements (quantization, di
 
 ---
 
+### Additional Evidence (extend)
+*Source: [[2026-03-28-mintz-nuclear-renaissance-tech-demand-smrs]] | Added: 2026-03-28*
+
+Hyperscaler response to power crisis is not waiting for grid expansion but directly contracting nuclear capacity: Microsoft $16B Three Mile Island PPA, Amazon 960 MW Susquehanna PPA, Meta Clinton Power Station agreement, Google $4.75B Intersect Power acquisition. These deals bypass utility markets entirely through behind-the-meter architecture and direct PPAs.
+
+
 Relevant Notes:
 - [[space-based computing at datacenter scale is blocked by thermal physics because radiative cooling in vacuum requires surface areas that grow faster than compute density]] — the physics case against the orbital solution
 - [[arctic and nuclear-powered data centers solve the same power and cooling constraints as orbital compute without launch costs radiation or bandwidth limitations]] — terrestrial alternatives that address the same crisis
