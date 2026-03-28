@@ -1,0 +1,27 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "voluntary-ai-safety-constraints-have-no-legal-standing-in-us-law.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 1,
+    "kept": 0,
+    "fixed": 4,
+    "rejected": 1,
+    "fixes_applied": [
+      "voluntary-ai-safety-constraints-have-no-legal-standing-in-us-law.md:set_created:2026-03-28",
+      "voluntary-ai-safety-constraints-have-no-legal-standing-in-us-law.md:stripped_wiki_link:voluntary-safety-pledges-cannot-survive-competitive-pressure",
+      "voluntary-ai-safety-constraints-have-no-legal-standing-in-us-law.md:stripped_wiki_link:only-binding-regulation-with-enforcement-teeth-changes-front",
+      "voluntary-ai-safety-constraints-have-no-legal-standing-in-us-law.md:stripped_wiki_link:government-designation-of-safety-conscious-AI-labs-as-supply"
+    ],
+    "rejections": [
+      "voluntary-ai-safety-constraints-have-no-legal-standing-in-us-law.md:missing_attribution_extractor"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-28"
+}
