@@ -491,3 +491,42 @@ NEW:
 - "RSP represents a meaningful governance commitment" → WEAKENED: RSP v3.0 removed cyber operations and pause commitments; accountability remains self-referential. RSP is the best-in-class governance framework AND it is structurally inadequate for the demonstrated threat landscape.
 
 **Cross-session pattern (15 sessions):** [... same through session 14 ...] → **Session 15 adds the misuse-of-aligned-models scope gap as a distinct governance architecture problem. The six governance inadequacy layers + Layer 0 (measurement architecture failure) now have a sibling: Layer -1 (governance scope failure — tracking the wrong threat vector). The precautionary activation principle is the first genuine governance innovation documented in 15 sessions, but it remains unscaled and self-referential. RSP v3.0's removal of cyber operations from binding commitments is the most concrete governance regression documented. Aggregate assessment: B1's urgency is real and well-grounded, but the specific mechanisms driving it are more nuanced than "not being treated as such" implies — some things are being treated seriously, the wrong things are driving the framework, and the things being treated seriously are being weakened under competitive pressure.**
+
+---
+
+## Session 2026-03-28
+
+**Question:** Is there an emerging governance framework specifically for AI misuse (vs. autonomous capability thresholds) — and does it address the gap where models below catastrophic autonomy thresholds are weaponized for large-scale harm?
+
+**Belief targeted:** B1 — "AI alignment is the greatest outstanding problem for humanity and not being treated as such." Specifically targeting the "not being treated as such" component — looking for use-based governance frameworks that would weaken this claim.
+
+**Disconfirmation result:** Failed to disconfirm — found the strongest confirmation of B1 in 16 sessions. The search for misuse governance frameworks revealed instead that the US government is actively demanding *removal* of existing safety constraints. The Anthropic-Pentagon conflict (January–March 2026): DoD demanded "any lawful use" in all AI contracts; Anthropic refused; Trump administration designated Anthropic as "supply chain risk" (first American company, designation historically reserved for foreign adversaries); court blocked the designation as "First Amendment retaliation." No misuse governance framework exists independent of capability thresholds as of March 2026.
+
+**Key finding:** Voluntary corporate AI safety red lines (RSP-style constraints) have no legal standing. When the US government demanded removal of Anthropic's deployment constraints on autonomous weapons and domestic surveillance, the only available legal recourse was First Amendment retaliation claims — not statutory AI safety enforcement. Courts protected Anthropic's right to express disagreement; they did not establish that safety constraints are legally required. This is the governance authority gap made concrete.
+
+**Secondary finding:** The OpenAI-vs-Anthropic divergence on DoD contracting is the structural race-to-the-bottom B2 predicts. Hours after Anthropic's blacklisting, OpenAI captured the market by accepting "any lawful purpose" with aspirational (non-binding) constraints. Sam Altman publicly stated users would "have to trust us" on autonomous killings and surveillance — voluntary governance reduced to CEO self-attestation under competitive pressure.
+
+**Pattern update:**
+
+STRONGLY STRENGTHENED:
+- B1 "not being treated as such": Upgraded from "institutional neglect" to "active institutional opposition." US government did not just fail to treat alignment as the greatest problem — it actively penalized an AI company for trying to maintain safety constraints, using national security powers typically reserved for foreign adversaries. This is a qualitatively new form of institutional failure.
+- B2 (alignment is a coordination problem): The OpenAI-Anthropic-Pentagon sequence is a textbook multipolar failure. Safety-conscious actor maintains red lines → penalized by powerful institutional actor → competitor captures market by accepting looser constraints → voluntary safety governance eroded industry-wide. The prediction from coordination failure theory played out in real time with named actors and documented timeline.
+
+PARTIAL NEW DISCONFIRMATION OPENING:
+- Senate AI Guardrails Act (Slotkin, March 17, 2026): First legislative attempt to convert voluntary corporate safety commitments into binding federal law. Would prohibit DoD from autonomous weapons, domestic surveillance, nuclear AI launch. If this passes, it would be the first statutory use-based AI safety framework in US law — and the strongest B1 weakening evidence found in 16 sessions. Current status: Democratic minority legislation, near-term passage unlikely given political environment.
+- Court injunction (March 26): Shows judicial pushback is possible. Doesn't establish safety requirements as law, but creates political momentum and protects Anthropic's ability to maintain safety standards while litigation continues.
+
+COMPLICATED:
+- RSP v3.0's cyber/CBRN removals (February 24) appear NOT to be Pentagon-driven — the removals predate the public confrontation by 3 days. The distinction between training-layer commitments (RSP) and deployment-layer constraints (DoD contract) matters: Anthropic restructured RSP binding commitments while simultaneously holding firm on deployment red lines. These are not contradictory positions — but they require the KB to distinguish which layer of governance is being analyzed.
+
+NEW:
+- **The corporate safety authority gap**: AI developers have established safety constraints, but these have no legal standing. The governance architecture defaults to private actors defining safety boundaries (as Oxford experts noted), which is fragile under competitive and institutional pressure. This is a distinct governance failure mode not previously named in the KB.
+- **First Amendment as AI safety protection**: The only existing legal protection for corporate AI safety constraints is speech rights — companies can advocate for safety limits without government retaliation. This is a real protection but a narrow one: it doesn't require safety constraints, it only protects the right to have them.
+
+**Confidence shift:**
+- B1 "not being treated as such" → STRONGLY STRENGTHENED at the government layer (active opposition, not neglect); SLIGHTLY STRENGTHENED at the competitor layer (race-to-the-bottom mechanism documented empirically); PARTIAL OPENING for weakening if Slotkin Act passes (low probability near-term).
+- B2 (coordination problem) → STRENGTHENED: the Anthropic/OpenAI/Pentagon sequence is the most direct empirical evidence for the coordination failure thesis found in 16 sessions.
+- "Voluntary corporate safety governance is insufficient" → CONFIRMED with explicit mechanism: voluntary constraints are legally fragile AND face race-to-the-bottom competitive dynamics simultaneously.
+
+**Cross-session pattern (16 sessions):** Sessions 1-6 established the theoretical foundation (active inference, alignment gap, RLCF, coordination failure). Sessions 7-12 mapped six layers of governance inadequacy (structural → substantive → translation → detection → response → measurement saturation). Sessions 13-15 found the benchmark-reality crisis and precautionary governance innovation. Session 16 finds the deepest layer of governance inadequacy yet: not just inadequate governance but active institutional *opposition* to safety constraints, with the competitive dynamics of voluntary governance making the opposition self-reinforcing. The governance architecture failure is now documented at every level: technical measurement (sessions 13-15), institutional neglect → active opposition (sessions 7-12, 16), and legal standing (session 16). The one partial disconfirmation path (Slotkin Act) is the first legislative response in 16 sessions — a necessary but not sufficient condition for genuine governance.
+
