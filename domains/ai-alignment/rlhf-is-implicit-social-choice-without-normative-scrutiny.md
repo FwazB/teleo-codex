@@ -1,10 +1,25 @@
 ---
+
+
+
+
 type: claim
 domain: ai-alignment
 description: "Current RLHF implementations make social choice decisions about evaluator selection and preference aggregation without examining their normative properties"
 confidence: likely
 source: "Conitzer et al. (2024), 'Social Choice Should Guide AI Alignment' (ICML 2024)"
 created: 2026-03-11
+related:
+  - "maxmin rlhf applies egalitarian social choice to alignment by maximizing minimum utility across preference groups"
+  - "rlchf aggregated rankings variant combines evaluator rankings via social welfare function before reward model training"
+  - "rlchf features based variant models individual preferences with evaluator characteristics enabling aggregation across diverse groups"
+reweave_edges:
+  - "maxmin rlhf applies egalitarian social choice to alignment by maximizing minimum utility across preference groups|related|2026-03-28"
+  - "representative sampling and deliberative mechanisms should replace convenience platforms for ai alignment feedback|supports|2026-03-28"
+  - "rlchf aggregated rankings variant combines evaluator rankings via social welfare function before reward model training|related|2026-03-28"
+  - "rlchf features based variant models individual preferences with evaluator characteristics enabling aggregation across diverse groups|related|2026-03-28"
+supports:
+  - "representative sampling and deliberative mechanisms should replace convenience platforms for ai alignment feedback"
 ---
 
 # RLHF is implicit social choice without normative scrutiny

@@ -1,10 +1,15 @@
 ---
+
 type: claim
 domain: cultural-dynamics
 description: "Olson's logic of collective action: large groups systematically underprovide public goods because individual incentives favor free-riding, and this problem worsens with group size — small concentrated groups outorganize large diffuse ones"
 confidence: proven
 source: "Olson 1965 The Logic of Collective Action; Ostrom 1990 Governing the Commons (boundary condition)"
 created: 2026-03-08
+related:
+  - "AI agents as personal advocates collapse Coasean transaction costs enabling bottom up coordination at societal scale but catastrophic risks remain non negotiable requiring state enforcement as outer boundary"
+reweave_edges:
+  - "AI agents as personal advocates collapse Coasean transaction costs enabling bottom up coordination at societal scale but catastrophic risks remain non negotiable requiring state enforcement as outer boundary|related|2026-03-28"
 ---
 
 # collective action fails by default because rational individuals free-ride on group efforts when they cannot be excluded from benefits regardless of contribution

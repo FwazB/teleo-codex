@@ -1,10 +1,15 @@
 ---
+
 description: Noah Smith argues that cognitive superintelligence alone cannot produce AI takeover — physical autonomy, robotics, and full production chain control are necessary preconditions, none of which current AI possesses
 type: claim
 domain: ai-alignment
 created: 2026-03-06
 source: "Noah Smith, 'Superintelligence is already here, today' (Noahopinion, Mar 2, 2026)"
 confidence: experimental
+related:
+  - "marginal returns to intelligence are bounded by five complementary factors which means superintelligence cannot produce unlimited capability gains regardless of cognitive power"
+reweave_edges:
+  - "marginal returns to intelligence are bounded by five complementary factors which means superintelligence cannot produce unlimited capability gains regardless of cognitive power|related|2026-03-28"
 ---
 
 # three conditions gate AI takeover risk autonomy robotics and production chain control and current AI satisfies none of them which bounds near-term catastrophic risk despite superhuman cognitive capabilities

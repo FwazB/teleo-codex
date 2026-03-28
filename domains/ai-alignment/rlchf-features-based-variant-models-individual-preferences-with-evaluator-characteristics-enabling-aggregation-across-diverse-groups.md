@@ -1,4 +1,5 @@
 ---
+
 type: claim
 domain: ai-alignment
 secondary_domains: [mechanisms]
@@ -6,6 +7,10 @@ description: "The features-based RLCHF variant learns individual preference mode
 confidence: experimental
 source: "Conitzer et al. (2024), 'Social Choice Should Guide AI Alignment' (ICML 2024)"
 created: 2026-03-11
+related:
+  - "rlchf aggregated rankings variant combines evaluator rankings via social welfare function before reward model training"
+reweave_edges:
+  - "rlchf aggregated rankings variant combines evaluator rankings via social welfare function before reward model training|related|2026-03-28"
 ---
 
 # RLCHF features-based variant models individual preferences with evaluator characteristics enabling aggregation across diverse groups

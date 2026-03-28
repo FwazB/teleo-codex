@@ -1,4 +1,5 @@
 ---
+
 type: claim
 domain: ai-alignment
 description: "As inference grows from ~33% to ~66% of AI compute by 2026, the hardware landscape shifts from NVIDIA-monopolized centralized training clusters to diverse distributed inference on ARM, custom ASICs, and edge devices — changing who can deploy AI capability and how governable deployment is"
@@ -14,6 +15,10 @@ challenged_by:
   - "Inference at scale (serving billions of users) still requires massive centralized infrastructure"
 secondary_domains:
   - collective-intelligence
+supports:
+  - "inference efficiency gains erode AI deployment governance without triggering compute monitoring thresholds because governance frameworks target training concentration while inference optimization distributes capability below detection"
+reweave_edges:
+  - "inference efficiency gains erode AI deployment governance without triggering compute monitoring thresholds because governance frameworks target training concentration while inference optimization distributes capability below detection|supports|2026-03-28"
 ---
 
 # The training-to-inference shift structurally favors distributed AI architectures because inference optimizes for power efficiency and cost-per-token where diverse hardware competes while training optimizes for raw throughput where NVIDIA monopolizes

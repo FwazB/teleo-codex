@@ -1,10 +1,18 @@
 ---
+
+
 description: Safety post-training reduces general utility through forgetting creating competitive pressures where organizations eschew safety to gain capability advantages
 type: claim
 domain: collective-intelligence
 created: 2026-02-17
 source: "AI Safety Forum discussions; multiple alignment researchers 2025"
 confidence: likely
+related:
+  - "AI talent circulation between frontier labs transfers alignment culture not just capability because researchers carry safety methodologies and institutional norms to their new organizations"
+  - "surveillance of AI reasoning traces degrades trace quality through self censorship making consent gated sharing an alignment requirement not just a privacy preference"
+reweave_edges:
+  - "AI talent circulation between frontier labs transfers alignment culture not just capability because researchers carry safety methodologies and institutional norms to their new organizations|related|2026-03-28"
+  - "surveillance of AI reasoning traces degrades trace quality through self censorship making consent gated sharing an alignment requirement not just a privacy preference|related|2026-03-28"
 ---
 
 # the alignment tax creates a structural race to the bottom because safety training costs capability and rational competitors skip it

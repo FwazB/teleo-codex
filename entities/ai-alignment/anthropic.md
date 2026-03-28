@@ -1,4 +1,6 @@
 ---
+
+
 type: entity
 entity_type: lab
 name: "Anthropic"
@@ -25,6 +27,13 @@ competitors: ["OpenAI", "Google DeepMind", "xAI"]
 tracked_by: theseus
 created: 2026-03-16
 last_updated: 2026-03-16
+supports:
+  - "Dario Amodei"
+reweave_edges:
+  - "Dario Amodei|supports|2026-03-28"
+  - "OpenAI|related|2026-03-28"
+related:
+  - "OpenAI"
 ---
 
 # Anthropic

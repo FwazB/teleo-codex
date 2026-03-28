@@ -1,4 +1,6 @@
 ---
+
+
 type: entity
 entity_type: lab
 name: "xAI"
@@ -20,6 +22,12 @@ competitors: ["OpenAI", "Anthropic", "Google DeepMind"]
 tracked_by: theseus
 created: 2026-03-16
 last_updated: 2026-03-16
+related:
+  - "Google DeepMind"
+  - "OpenAI"
+reweave_edges:
+  - "Google DeepMind|related|2026-03-28"
+  - "OpenAI|related|2026-03-28"
 ---
 
 # xAI

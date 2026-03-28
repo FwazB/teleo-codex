@@ -1,4 +1,10 @@
 ---
+
+
+
+
+
+
 type: entity
 entity_type: lab
 name: "OpenAI"
@@ -22,6 +28,21 @@ competitors: ["Anthropic", "Google DeepMind", "xAI"]
 tracked_by: theseus
 created: 2026-03-16
 last_updated: 2026-03-16
+related:
+  - "Anthropic"
+  - "Dario Amodei"
+  - "Google DeepMind"
+  - "Safe Superintelligence Inc."
+  - "xAI"
+reweave_edges:
+  - "Anthropic|related|2026-03-28"
+  - "Dario Amodei|related|2026-03-28"
+  - "Google DeepMind|related|2026-03-28"
+  - "Safe Superintelligence Inc.|related|2026-03-28"
+  - "Thinking Machines Lab|supports|2026-03-28"
+  - "xAI|related|2026-03-28"
+supports:
+  - "Thinking Machines Lab"
 ---
 
 # OpenAI

@@ -1,10 +1,18 @@
 ---
+
+
 type: claim
 domain: ai-alignment
 description: "MaxMin-RLHF's 33% minority improvement without majority loss suggests single-reward approach was suboptimal for all groups"
 confidence: experimental
 source: "Chakraborty et al., MaxMin-RLHF (ICML 2024)"
 created: 2026-03-11
+supports:
+  - "maxmin rlhf applies egalitarian social choice to alignment by maximizing minimum utility across preference groups"
+  - "single reward rlhf cannot align diverse preferences because alignment gap grows proportional to minority distinctiveness"
+reweave_edges:
+  - "maxmin rlhf applies egalitarian social choice to alignment by maximizing minimum utility across preference groups|supports|2026-03-28"
+  - "single reward rlhf cannot align diverse preferences because alignment gap grows proportional to minority distinctiveness|supports|2026-03-28"
 ---
 
 # Minority preference alignment improves 33% without majority compromise suggesting single-reward RLHF leaves value on table for all groups

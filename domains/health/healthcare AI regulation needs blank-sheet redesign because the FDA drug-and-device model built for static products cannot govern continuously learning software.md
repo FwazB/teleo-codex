@@ -1,10 +1,21 @@
 ---
+
+
+
 description: Wachter argues AI should be regulated more like physician licensing with competency exams and ongoing certification rather than the FDA approval model designed for drugs and devices that remain static forever
 type: claim
 domain: health
 created: 2026-02-18
 source: "DJ Patil interviewing Bob Wachter, Commonwealth Club, February 9 2026; Wachter 'A Giant Leap' (2026)"
 confidence: likely
+related:
+  - "CMS is creating AI specific reimbursement codes which will formalize a two speed adoption system where proven AI applications get payment parity while experimental ones remain in cash pay limbo"
+  - "FDA is replacing animal testing with AI models and organ on chip as the default preclinical pathway which will compress drug development timelines and reduce the 90 percent clinical failure rate"
+  - "consumer willingness to pay out of pocket for AI enhanced care is outpacing reimbursement creating a cash pay adoption pathway that bypasses traditional payer gatekeeping"
+reweave_edges:
+  - "CMS is creating AI specific reimbursement codes which will formalize a two speed adoption system where proven AI applications get payment parity while experimental ones remain in cash pay limbo|related|2026-03-28"
+  - "FDA is replacing animal testing with AI models and organ on chip as the default preclinical pathway which will compress drug development timelines and reduce the 90 percent clinical failure rate|related|2026-03-28"
+  - "consumer willingness to pay out of pocket for AI enhanced care is outpacing reimbursement creating a cash pay adoption pathway that bypasses traditional payer gatekeeping|related|2026-03-28"
 ---
 
 # healthcare AI regulation needs blank-sheet redesign because the FDA drug-and-device model built for static products cannot govern continuously learning software

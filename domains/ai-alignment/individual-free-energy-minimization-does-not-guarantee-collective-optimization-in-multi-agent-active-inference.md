@@ -1,4 +1,5 @@
 ---
+
 type: claim
 domain: ai-alignment
 secondary_domains: [collective-intelligence]
@@ -6,6 +7,10 @@ description: "Ensemble-level expected free energy characterizes basins of attrac
 confidence: experimental
 source: "Ruiz-Serra et al., 'Factorised Active Inference for Strategic Multi-Agent Interactions' (AAMAS 2025)"
 created: 2026-03-11
+related:
+  - "factorised generative models enable decentralized multi agent representation through individual level beliefs"
+reweave_edges:
+  - "factorised generative models enable decentralized multi agent representation through individual level beliefs|related|2026-03-28"
 ---
 
 # Individual free energy minimization does not guarantee collective optimization in multi-agent active inference systems

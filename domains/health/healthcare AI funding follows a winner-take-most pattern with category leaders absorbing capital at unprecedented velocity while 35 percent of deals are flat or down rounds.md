@@ -1,10 +1,15 @@
 ---
+
 description: Global healthcare venture financing reached 60.4 billion in 2025 but AI-native companies capture 54 percent of funding with a 19 percent deal premium while mega-deals over 100 million account for 42 percent of total and Agilon collapsed from 10 billion to 255 million
 type: claim
 domain: health
 created: 2026-02-17
 source: "Health tech VC landscape analysis February 2026; OpenEvidence Abridge Hippocratic AI fundraising disclosures; Agilon Health SEC filings; Rock Health digital health funding reports 2025; Bessemer Venture Partners State of Health AI 2026"
 confidence: likely
+related:
+  - "AI native health companies achieve 3 5x the revenue productivity of traditional health services because AI eliminates the linear scaling constraint between headcount and output"
+reweave_edges:
+  - "AI native health companies achieve 3 5x the revenue productivity of traditional health services because AI eliminates the linear scaling constraint between headcount and output|related|2026-03-28"
 ---
 
 # healthcare AI funding follows a winner-take-most pattern with category leaders absorbing capital at unprecedented velocity while 35 percent of deals are flat or down rounds

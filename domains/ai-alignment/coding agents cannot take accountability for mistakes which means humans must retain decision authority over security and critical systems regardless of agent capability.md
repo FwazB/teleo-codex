@@ -1,10 +1,15 @@
 ---
+
 type: claim
 domain: ai-alignment
 description: "AI coding agents produce output but cannot bear consequences for errors, creating a structural accountability gap that requires humans to maintain decision authority over security-critical and high-stakes decisions even as agents become more capable"
 confidence: likely
 source: "Simon Willison (@simonw), security analysis thread and Agentic Engineering Patterns, Mar 2026"
 created: 2026-03-09
+related:
+  - "multi agent deployment exposes emergent security vulnerabilities invisible to single agent evaluation because cross agent propagation identity spoofing and unauthorized compliance arise only in realistic multi party environments"
+reweave_edges:
+  - "multi agent deployment exposes emergent security vulnerabilities invisible to single agent evaluation because cross agent propagation identity spoofing and unauthorized compliance arise only in realistic multi party environments|related|2026-03-28"
 ---
 
 # Coding agents cannot take accountability for mistakes which means humans must retain decision authority over security and critical systems regardless of agent capability

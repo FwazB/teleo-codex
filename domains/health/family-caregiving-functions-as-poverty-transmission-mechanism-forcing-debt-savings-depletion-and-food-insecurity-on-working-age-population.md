@@ -1,10 +1,15 @@
 ---
+
 type: claim
 domain: health
 description: "Unpaid care responsibilities transfer elderly health costs to working-age families through financial sacrifice that compounds over decades"
 confidence: likely
 source: "AARP 2025 Caregiving Report"
 created: 2026-03-11
+supports:
+  - "caregiver workforce crisis shows all 50 states experiencing shortages with 43 states reporting facility closures signaling care infrastructure collapse"
+reweave_edges:
+  - "caregiver workforce crisis shows all 50 states experiencing shortages with 43 states reporting facility closures signaling care infrastructure collapse|supports|2026-03-28"
 ---
 
 # Family caregiving functions as poverty transmission mechanism forcing debt savings depletion and food insecurity on working-age population

@@ -1,10 +1,15 @@
 ---
+
 description: The market and state broke traditional power structures by offering people individuality but this severed the intimate social bonds that sustained human wellbeing for millennia creating alienation depression and meaning deficits that economic growth cannot address
 type: claim
 domain: health
 source: "Architectural Investing, Ch. Dark Side of Specialization; Harari (Sapiens); Perlmutter (Brainwash)"
 confidence: likely
 created: 2026-02-28
+related:
+  - "family caregiving functions as poverty transmission mechanism forcing debt savings depletion and food insecurity on working age population"
+reweave_edges:
+  - "family caregiving functions as poverty transmission mechanism forcing debt savings depletion and food insecurity on working age population|related|2026-03-28"
 ---
 
 # modernization dismantles family and community structures replacing them with market and state relationships that increase individual freedom but erode psychosocial foundations of wellbeing

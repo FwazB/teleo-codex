@@ -1,10 +1,15 @@
 ---
+
 description: Current gene therapies cost 2-4 million dollars per treatment using ex vivo editing but in vivo approaches like Verve's one-time PCSK9 base editing infusion showing 53 percent LDL reduction could reach 50-200K by 2035 making curative medicine scalable
 type: claim
 domain: health
 created: 2026-02-17
 source: "IGI CRISPR clinical trials update 2025; BioPharma Dive Verve PCSK9 data; BioInformant FDA-approved CGT database; GEN reimbursement outlook 2025; PMC gene therapy pipeline analysis"
 confidence: likely
+related:
+  - "FDA is replacing animal testing with AI models and organ on chip as the default preclinical pathway which will compress drug development timelines and reduce the 90 percent clinical failure rate"
+reweave_edges:
+  - "FDA is replacing animal testing with AI models and organ on chip as the default preclinical pathway which will compress drug development timelines and reduce the 90 percent clinical failure rate|related|2026-03-28"
 ---
 
 # gene editing is shifting from ex vivo to in vivo delivery via lipid nanoparticles which will reduce curative therapy costs from millions to hundreds of thousands per treatment

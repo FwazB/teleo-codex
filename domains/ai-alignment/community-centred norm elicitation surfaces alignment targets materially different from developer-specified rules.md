@@ -1,10 +1,15 @@
 ---
+
 description: STELA experiments with underrepresented communities empirically show that deliberative norm elicitation produces substantively different AI rules than developer teams create revealing whose values is an empirical question
 type: claim
 domain: ai-alignment
 created: 2026-02-17
 source: "Bergman et al, STELA (Scientific Reports, March 2024); includes DeepMind researchers"
 confidence: likely
+related:
+  - "representative sampling and deliberative mechanisms should replace convenience platforms for ai alignment feedback"
+reweave_edges:
+  - "representative sampling and deliberative mechanisms should replace convenience platforms for ai alignment feedback|related|2026-03-28"
 ---
 
 # community-centred norm elicitation surfaces alignment targets materially different from developer-specified rules

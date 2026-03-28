@@ -1,4 +1,5 @@
 ---
+
 type: claim
 domain: collective-intelligence
 description: "When agents share aspects of their generative models they can pursue collective goals without negotiating individual contributions"
@@ -7,6 +8,10 @@ source: "Albarracin et al., 'Shared Protentions in Multi-Agent Active Inference'
 created: 2026-03-11
 secondary_domains: [ai-alignment]
 depends_on: ["shared-anticipatory-structures-enable-decentralized-coordination"]
+supports:
+  - "factorised generative models enable decentralized multi agent representation through individual level beliefs"
+reweave_edges:
+  - "factorised generative models enable decentralized multi agent representation through individual level beliefs|supports|2026-03-28"
 ---
 
 # Shared generative models enable implicit coordination through shared predictions rather than explicit communication or hierarchy
