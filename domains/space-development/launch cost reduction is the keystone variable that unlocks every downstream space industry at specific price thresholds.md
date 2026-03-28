@@ -35,6 +35,12 @@ Haven-1's delay provides a boundary condition: once launch cost crosses below a 
 
 As of March 2026, Starship operational cost is $1,600/kg, creating an 8x gap to the $200/kg ODC threshold. No commercial ODC operations have materialized despite technical readiness, consistent with the thesis that specific cost thresholds gate sector emergence.
 
+### Additional Evidence (extend)
+*Source: [[2026-03-28-keeptrack-starship-v3-april-2026]] | Added: 2026-03-28*
+
+The gap between Starship entering commercial service (2027 with Superbird-9) and clearing specific price thresholds creates a multi-year lag between launch availability and sector activation. Current $1,600/kg operational cost vs. $200/kg ODC threshold demonstrates that vehicle availability does not equal threshold crossing—the cost reduction curve has its own timeline independent of commercial service debut.
+
+
 
 
 Relevant Notes:

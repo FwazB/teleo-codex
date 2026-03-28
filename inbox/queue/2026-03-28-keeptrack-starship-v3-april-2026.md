@@ -7,9 +7,13 @@ date: 2026-03-20
 domain: space-development
 secondary_domains: []
 format: article
-status: unprocessed
+status: enrichment
 priority: medium
 tags: [starship, commercial-service, gate-1, ODC, superbird-9, launch-cost]
+processed_by: astra
+processed_date: 2026-03-28
+enrichments_applied: ["Starship achieving routine operations at sub-100 dollars per kg is the single largest enabling condition for the entire space industrial economy.md", "launch cost reduction is the keystone variable that unlocks every downstream space industry at specific price thresholds.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -40,3 +44,14 @@ PRIMARY CONNECTION: ODC Gate 1 analysis — this source provides the current Sta
 WHY ARCHIVED: Establishes the specific timing constraint: no commercial Starship flights until 2027 at earliest, and first commercial payload is a conventional comsat (not ODC/ISRU). Critical for gating the ODC sector activation timeline.
 
 EXTRACTION HINT: Extract the gate status claim: Starship entering commercial service with a conventional comsat (2027) does not constitute crossing the ODC Gate 1 threshold, which requires sub-$200/kg pricing across a broad commercial market — not a single contracted payload.
+
+
+## Key Facts
+- Starship V3 targets April 2026 debut launch
+- Superbird-9 is Starship's first contracted commercial payload, expected flight-ready end of 2026
+- Superbird-9 launch likely occurs in 2027
+- Superbird-9 is a Japanese communication satellite operated by SKY Perfect JSAT
+- FAA approved up to 44 Starship launches from LC-39A as of January 2026
+- Current Starship operational cost with reusability: ~$1,600/kg
+- Starship long-term cost target: $100-150/kg
+- 2026 Starship test campaigns focus on orbital refueling and increased flight cadence
