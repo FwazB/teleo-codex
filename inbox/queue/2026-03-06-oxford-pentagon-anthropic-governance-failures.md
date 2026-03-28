@@ -14,6 +14,10 @@ processed_by: theseus
 processed_date: 2026-03-28
 extraction_model: "anthropic/claude-sonnet-4.5"
 extraction_notes: "LLM returned 2 claims, 2 rejected by validator"
+processed_by: theseus
+processed_date: 2026-03-28
+extraction_model: "anthropic/claude-sonnet-4.5"
+extraction_notes: "LLM returned 1 claims, 1 rejected by validator"
 ---
 
 ## Content
@@ -54,3 +58,9 @@ EXTRACTION HINT: The claim about governance authority defaulting to private acto
 - More than 70 million cameras and financial data infrastructure exist in the US that could enable mass population monitoring with AI coordination
 - Oxford experts identified the period between the Pentagon-Anthropic court decision and 2026 midterm elections as a potential inflection point for AI regulation
 - Oxford characterized the absence of governance for already-deployed military AI targeting systems as a 'national security risk'
+
+
+## Key Facts
+- More than 70 million cameras and financial data infrastructure exist in the US that could enable mass population monitoring with AI coordination
+- Oxford experts identified the period between the Pentagon-Anthropic court decision and 2026 midterm elections as a potential inflection point for AI regulation
+- US already deploys AI for targeting in active combat operations while lawmakers continue debating autonomous weapons restrictions

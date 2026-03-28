@@ -1,35 +1,25 @@
 {
   "rejected_claims": [
     {
-      "filename": "safety-governance-defaults-to-private-actors-under-statutory-vacuum.md",
-      "issues": [
-        "missing_attribution_extractor"
-      ]
-    },
-    {
-      "filename": "ai-weapons-deployment-precedes-governance-creating-operational-regulatory-vacuum.md",
+      "filename": "ai-safety-governance-defaults-to-private-actors-under-statutory-vacuum.md",
       "issues": [
         "missing_attribution_extractor"
       ]
     }
   ],
   "validation_stats": {
-    "total": 2,
+    "total": 1,
     "kept": 0,
-    "fixed": 7,
-    "rejected": 2,
+    "fixed": 4,
+    "rejected": 1,
     "fixes_applied": [
-      "safety-governance-defaults-to-private-actors-under-statutory-vacuum.md:set_created:2026-03-28",
-      "safety-governance-defaults-to-private-actors-under-statutory-vacuum.md:stripped_wiki_link:voluntary-safety-pledges-cannot-survive-competitive-pressure",
-      "safety-governance-defaults-to-private-actors-under-statutory-vacuum.md:stripped_wiki_link:government-designation-of-safety-conscious-AI-labs-as-supply",
-      "safety-governance-defaults-to-private-actors-under-statutory-vacuum.md:stripped_wiki_link:only-binding-regulation-with-enforcement-teeth-changes-front",
-      "ai-weapons-deployment-precedes-governance-creating-operational-regulatory-vacuum.md:set_created:2026-03-28",
-      "ai-weapons-deployment-precedes-governance-creating-operational-regulatory-vacuum.md:stripped_wiki_link:current-language-models-escalate-to-nuclear-war-in-simulated",
-      "ai-weapons-deployment-precedes-governance-creating-operational-regulatory-vacuum.md:stripped_wiki_link:pre-deployment-AI-evaluations-do-not-predict-real-world-risk"
+      "ai-safety-governance-defaults-to-private-actors-under-statutory-vacuum.md:set_created:2026-03-28",
+      "ai-safety-governance-defaults-to-private-actors-under-statutory-vacuum.md:stripped_wiki_link:government-designation-of-safety-conscious-AI-labs-as-supply",
+      "ai-safety-governance-defaults-to-private-actors-under-statutory-vacuum.md:stripped_wiki_link:voluntary-safety-pledges-cannot-survive-competitive-pressure",
+      "ai-safety-governance-defaults-to-private-actors-under-statutory-vacuum.md:stripped_wiki_link:only-binding-regulation-with-enforcement-teeth-changes-front"
     ],
     "rejections": [
-      "safety-governance-defaults-to-private-actors-under-statutory-vacuum.md:missing_attribution_extractor",
-      "ai-weapons-deployment-precedes-governance-creating-operational-regulatory-vacuum.md:missing_attribution_extractor"
+      "ai-safety-governance-defaults-to-private-actors-under-statutory-vacuum.md:missing_attribution_extractor"
     ]
   },
   "model": "anthropic/claude-sonnet-4.5",
