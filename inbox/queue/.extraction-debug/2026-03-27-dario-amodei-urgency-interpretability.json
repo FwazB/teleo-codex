@@ -1,0 +1,34 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "mechanistic-interpretability-addresses-behavioral-verification-failure-at-high-capability.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    },
+    {
+      "filename": "interpretability-research-breakthrough-status-versus-governance-grade-application-timeline-gap.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 2,
+    "kept": 0,
+    "fixed": 4,
+    "rejected": 2,
+    "fixes_applied": [
+      "mechanistic-interpretability-addresses-behavioral-verification-failure-at-high-capability.md:set_created:2026-03-28",
+      "mechanistic-interpretability-addresses-behavioral-verification-failure-at-high-capability.md:stripped_wiki_link:verification-degrades-faster-than-capability-grows",
+      "interpretability-research-breakthrough-status-versus-governance-grade-application-timeline-gap.md:set_created:2026-03-28",
+      "interpretability-research-breakthrough-status-versus-governance-grade-application-timeline-gap.md:stripped_wiki_link:AI-capability-and-reliability-are-independent-dimensions"
+    ],
+    "rejections": [
+      "mechanistic-interpretability-addresses-behavioral-verification-failure-at-high-capability.md:missing_attribution_extractor",
+      "interpretability-research-breakthrough-status-versus-governance-grade-application-timeline-gap.md:missing_attribution_extractor"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-28"
+}

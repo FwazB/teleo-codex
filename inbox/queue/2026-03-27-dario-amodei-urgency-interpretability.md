@@ -7,9 +7,12 @@ date: 2025-01-01
 domain: ai-alignment
 secondary_domains: []
 format: article
-status: unprocessed
+status: enrichment
 priority: medium
 tags: [interpretability, mechanistic-interpretability, alignment-verification, circuit-tracing, safety-evaluation, Anthropic, alignment-science, B1-evidence]
+processed_by: theseus
+processed_date: 2026-03-28
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -46,3 +49,9 @@ Key claims from the essay (based on search result excerpts and Anthropic's state
 PRIMARY CONNECTION: verification-degrades-faster-than-capability-grows — interpretability is the proposed technical solution; RSP v3.0 October 2026 timeline is the governance application
 WHY ARCHIVED: Grounds the interpretability urgency thesis in Anthropic's own intellectual framing; useful for evaluating whether October 2026 RSP commitment is achievable
 EXTRACTION HINT: The most useful claim is the gap between research progress (breakthrough technology designation) and governance-grade application (formal alignment threshold assessment by October 2026) — this may be a new form of benchmark-governance gap.
+
+
+## Key Facts
+- Anthropic released open-source attribution graph tools enabling circuit-level hypothesis testing
+- Anthropic stated goal to 'reliably detect most AI model problems by 2027' using interpretability tools
+- RSP v3.0 commits to 'systematic alignment assessments incorporating mechanistic interpretability' by October 2026
