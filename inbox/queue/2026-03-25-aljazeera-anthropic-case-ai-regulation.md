@@ -7,9 +7,13 @@ date: 2026-03-25
 domain: ai-alignment
 secondary_domains: []
 format: article
-status: unprocessed
+status: null-result
 priority: medium
 tags: [AI-regulation, Anthropic-Pentagon, regulatory-space, governance-precedent, autonomous-weapons, domestic-surveillance, companies-vs-governments, inflection-point]
+processed_by: theseus
+processed_date: 2026-03-28
+extraction_model: "anthropic/claude-sonnet-4.5"
+extraction_notes: "LLM returned 2 claims, 2 rejected by validator"
 ---
 
 ## Content
@@ -46,3 +50,10 @@ Al Jazeera analysis of the Anthropic-Pentagon case and its implications for AI r
 PRIMARY CONNECTION: institutional-gap — the "already deploying AI for targeting" observation makes the gap concrete and present-tense
 WHY ARCHIVED: The "companies vs. governments define safety boundaries" governance authority framing; the present-tense targeting deployment observation; international perspective on US governance failure
 EXTRACTION HINT: Use the "already deploying AI for targeting" observation to ground the institutional gap claim in current deployment reality, not just capability trajectory. The gap is not between current capability and future risk — it's between current deployment and current governance.
+
+
+## Key Facts
+- 70+ million cameras and financial data accessible in US could enable mass population monitoring with AI (domestic surveillance risk quantification)
+- Democratic legislation from Slotkin and Schiff provides vehicle for AI safety regulation
+- 2026 midterm elections identified as deadline for regulatory momentum from Anthropic case
+- Al Jazeera published analysis March 25, 2026, one day before preliminary injunction granted
