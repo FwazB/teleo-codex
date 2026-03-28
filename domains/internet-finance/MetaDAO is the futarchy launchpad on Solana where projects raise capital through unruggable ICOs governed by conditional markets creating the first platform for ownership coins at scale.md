@@ -232,6 +232,12 @@ MetaDAO proposed funding six months of futarchy research at George Mason Univers
 
 Proposal 1 demonstrates MetaDAO's product strategy: building profit-turning products under the Meta-DAO umbrella to gain legitimacy. The LST bribe platform proposal shows the organization pursuing revenue-generating applications beyond pure governance infrastructure, treating product development as a legitimacy-building mechanism.
 
+### Additional Evidence (confirm)
+*Source: [[2026-03-28-tg-shared-p2pdotfound-2037875031922078201-s-20]] | Added: 2026-03-28*
+
+P2P Foundation reached $6M fundraise target on MetaDAO, demonstrating successful capital formation through the platform. This validates the platform's ability to facilitate significant fundraising at scale.
+
+
 
 
 
