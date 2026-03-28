@@ -7,13 +7,18 @@ date: 2025-12-01
 domain: ai-alignment
 secondary_domains: [collective-intelligence]
 format: paper
-status: null-result
+status: processed
 last_attempted: 2026-03-11
+processed_date: 2026-03-28
 priority: high
 tags: [multi-agent, architecture-comparison, scaling, empirical, coordination, error-amplification]
 flagged_for_leo: ["Cross-domain implications of the baseline paradox — does coordination hurt above a performance threshold in knowledge work too?"]
 processed_by: theseus
 processed_date: 2025-12-01
+claims_extracted:
+  - "multi-agent coordination improves parallel task performance but degrades sequential reasoning because communication overhead fragments linear workflows"
+  - "AI integration follows an inverted-U where economic incentives systematically push organizations past the optimal human-AI ratio"
+  - "iterative agent self-improvement produces compounding capability gains when evaluation is structurally separated from generation"
 enrichments_applied: ["subagent hierarchies outperform peer multi-agent architectures in practice because deployed systems consistently converge on one primary agent controlling specialized helpers.md", "coordination protocol design produces larger capability gains than model scaling because the same AI model performed 6x better with structured exploration than with human coaching on the same problem.md", "AI agent orchestration that routes data and tools between specialized models outperforms both single-model and human-coached approaches because the orchestrator contributes coordination not direction.md", "multi-model collaboration solved problems that single models could not because different AI architectures contribute complementary capabilities as the even-case solution to Knuths Hamiltonian decomposition required GPT and Claude working together.md", "AGI may emerge as a patchwork of coordinating sub-AGI agents rather than a single monolithic system.md"]
 extraction_model: "anthropic/claude-sonnet-4.5"
 extraction_notes: "Extracted 3 novel claims addressing the baseline paradox (coordination hurts above 45% accuracy), architecture-task matching (130+ percentage point swings), and error amplification hierarchy (4.4× to 17.2×). Applied 5 enrichments challenging/extending existing claims about coordination value, hierarchy performance, and multi-agent collaboration. This source directly addresses the 'subagent vs peer' uncertainty flagged in _map.md with empirical evidence that neither wins universally — task structure determines optimal architecture. The baseline paradox is a genuine surprise that challenges implicit coordination-always-helps assumptions in the KB."

@@ -27,6 +27,11 @@ For the collective superintelligence thesis, this is important. If subagent hier
 
 Ruiz-Serra et al.'s factorised active inference framework demonstrates successful peer multi-agent coordination without hierarchical control. Each agent maintains individual-level beliefs about others' internal states and performs strategic planning in a joint context through decentralized representation. The framework successfully handles iterated normal-form games with 2-3 players without requiring a primary controller. However, the finding that ensemble-level expected free energy is not necessarily minimized at the aggregate level suggests that while peer architectures can function, they may require explicit coordination mechanisms (effectively reintroducing hierarchy) to achieve collective optimization. This partially challenges the claim while explaining why hierarchies emerge in practice.
 
+### Additional Evidence (challenge)
+*Source: [[2025-12-00-google-mit-scaling-agent-systems]] | Added: 2026-03-28 | Extractor: anthropic/claude-opus-4-6*
+
+Madaan et al. (Google DeepMind/MIT, 2025) provide the first rigorous empirical evidence that hierarchy does NOT universally outperform other architectures. Across 180 configurations (5 architectures x 3 LLM families x 4 benchmarks), they found that architecture-task match is 87% predictable — meaning the optimal architecture depends on task structure, not ideology. Centralized (hierarchical) architectures achieved +80.9% on parallelizable tasks but -50.4% on sequential tasks. The mechanism: centralized orchestrators absorb errors (logical contradictions reduced 36.4%, context omissions reduced 66.8%) which explains why hierarchy emerges in practice for complex multi-step workflows. But for tasks with strong sequential dependencies, the communication overhead of hierarchy fragments reasoning chains, and single-agent performance is strictly better above 45% baseline accuracy. This scopes the original claim: hierarchies win when error absorption value exceeds coordination cost, which is true for most deployed systems (explaining the practitioner observation) but not for all task types.
+
 ---
 
 Relevant Notes:
