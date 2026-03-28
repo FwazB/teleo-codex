@@ -60,6 +60,12 @@ P2P's XP-tiered allocation system creates process friction that filters for user
 
 P2P.me implements XP-based allocation multipliers (Tier 3: 1.5x, Tier 2: 2x, Tier 1: 3x) that reward prior participation across their dApp ecosystem during oversubscription, creating process friction that selects for existing users rather than capital-only participants. All users enter at the same valuation with no hidden discounts, meaning allocation differences are purely based on demonstrated prior engagement, not wealth.
 
+### Additional Evidence (challenge)
+*Source: [[2026-03-27-tg-source-m3taversal-jussy-world-thread-on-p2p-me-ico-concentration-1]] | Added: 2026-03-28*
+
+P2P.me ICO raised $5.3M with 336 contributors, but 10 wallets filled 93% of the raise. This extreme concentration suggests that access friction (if present) failed to filter for genuine believers and instead created plutocratic outcomes where wealthy participants dominated. The team's response calling this 'early conviction' frames concentration as a feature, but the data shows that process friction alone doesn't prevent whale dominance.
+
+
 
 
 Relevant Notes:
