@@ -68,6 +68,9 @@ Frontier AI safety laboratory founded by former OpenAI VP of Research Dario Amod
 - **2025-05-01** — Activated ASL-3 protections for Claude Opus 4 as precautionary measure without confirmed threshold crossing, first model that could not be positively ruled below ASL-3 thresholds
 - **2025-05-01** — Activated ASL-3 protections for Claude Opus 4 as precautionary measure without confirmed threshold crossing, first model that could not be positively ruled out as below ASL-3 capability levels
 - **2025-08-01** — Published persona vectors research demonstrating activation-based monitoring of behavioral traits (sycophancy, hallucination) in small open-source models, with 'preventative steering during training' reducing trait acquisition without capability loss
+- **2026-02-15** — Pentagon sets February 27 deadline for Anthropic to comply with 'any lawful use' requirement, threatening contract termination and national security penalties
+- **2026-02-24** — CEO Dario Amodei publicly refuses DoD demand, stating Anthropic cannot 'in good conscience' grant any-lawful-use authority for autonomous targeting and mass surveillance
+- **2026-02-27** — Designated as supply chain risk by Trump administration, effectively blacklisting the company from Pentagon contracts due to hard red lines on autonomous weapons and mass surveillance.
 ## Competitive Position
 Strongest position in enterprise AI and coding. Revenue growth (10x YoY) outpaces all competitors. The safety brand was the primary differentiator — the RSP rollback creates strategic ambiguity. CEO publicly uncomfortable with power concentration while racing to concentrate it.
 
