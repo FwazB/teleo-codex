@@ -24,6 +24,12 @@ The key risk is historically slow execution and total Bezos dependency. Two succ
 
 ---
 
+### Additional Evidence (challenge)
+*Source: [[2026-03-28-nasaspaceflight-new-glenn-manufacturing-odc-ambitions]] | Added: 2026-03-28*
+
+Blue Origin's Project Sunrise ambitions (51,600 orbital data center satellites) require Starlink-like launch cadence, but actual New Glenn operations show 1.6 launches/year versus 12/year manufacturing capacity. The AWS-mirroring strategy assumes operational execution will scale with manufacturing, but 15 months of New Glenn operations reveal a 6-8x execution gap that makes the comprehensive platform buildout timeline implausible.
+
+
 Relevant Notes:
 - [[the 30-year space economy attractor state is a cislunar industrial system with propellant networks lunar ISRU orbital manufacturing and partial life support closure]] — Blue Origin is the only company besides SpaceX building toward multiple layers of the attractor state
 - [[SpaceX vertical integration across launch broadband and manufacturing creates compounding cost advantages that no competitor can replicate piecemeal]] — Blue Origin is the primary competitor attempting comparably integrated approach, breadth-first rather than depth-first

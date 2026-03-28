@@ -41,6 +41,12 @@ V3 qualification timeline shows the challenge of validating new engine generatio
 
 Blue Origin's New Glenn program shows manufacturing rate (1/month) significantly exceeding launch cadence (2 total launches in 2025), with NG-3 still delayed as of March 2026. This demonstrates that building reusable hardware does not automatically translate to high-cadence operations—the operational knowledge (pad turnaround, refurbishment processes, flight software maturity) lags behind manufacturing capability.
 
+### Additional Evidence (extend)
+*Source: [[2026-03-28-nasaspaceflight-new-glenn-manufacturing-odc-ambitions]] | Added: 2026-03-28*
+
+New Glenn NG-3 mission will attempt first booster reuse (reflying 'Never Tell Me The Odds' from NG-1), but the 15-month gap between NG-1 and NG-3 demonstrates that achieving reuse is separate from achieving rapid reuse. Even with a reusable booster available since January 2025, operational tempo remains the binding constraint on cost reduction through reuse economics.
+
+
 
 
 Relevant Notes:
