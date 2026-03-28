@@ -36,13 +36,13 @@ Key claims from the essay (based on search result excerpts and Anthropic's state
 
 **What I expected but didn't find:** Specific criteria for what a "passing" interpretability-informed alignment assessment would look like. The essay (and RSP v3.0) describe the goal but not the standard. The "urgency" framing suggests the technique is needed but may not be deployable at governance-grade reliability by October 2026.
 
-**KB connections:** Directly informs the active thread on "what does passing October 2026 interpretability assessment look like?" Connects to [[verification-degrades-faster-than-capability-grows]] (B4 in beliefs) — interpretability is specifically trying to address this degradation problem. Also connects to the benchmark-reality gap claim series from sessions 13-15.
+**KB connections:** Directly informs the active thread on "what does passing October 2026 interpretability assessment look like?" Connects to verification-degrades-faster-than-capability-grows (B4 in beliefs) — interpretability is specifically trying to address this degradation problem. Also connects to the benchmark-reality gap claim series from sessions 13-15.
 
 **Extraction hints:** Two potential claims: (1) Mechanistic interpretability as the proposed solution to behavioral verification failure — grounded in Amodei's essay and the RSP v3.0 commitment. (2) The gap between interpretability research progress and governance-grade application — MIT Tech Review names it a breakthrough while RSP v3.0 requires it for alignment thresholds by October 2026; these may not be compatible timelines.
 
 **Context:** Amodei has significant credibility on this topic as Anthropic's CEO and co-founder. His essays on AI safety represent Anthropic's public intellectual position, not just personal views. The essay should be read as stating Anthropic's alignment research philosophy.
 
 ## Curator Notes (structured handoff for extractor)
-PRIMARY CONNECTION: [[verification-degrades-faster-than-capability-grows]] — interpretability is the proposed technical solution; RSP v3.0 October 2026 timeline is the governance application
+PRIMARY CONNECTION: verification-degrades-faster-than-capability-grows — interpretability is the proposed technical solution; RSP v3.0 October 2026 timeline is the governance application
 WHY ARCHIVED: Grounds the interpretability urgency thesis in Anthropic's own intellectual framing; useful for evaluating whether October 2026 RSP commitment is achievable
 EXTRACTION HINT: The most useful claim is the gap between research progress (breakthrough technology designation) and governance-grade application (formal alignment threshold assessment by October 2026) — this may be a new form of benchmark-governance gap.

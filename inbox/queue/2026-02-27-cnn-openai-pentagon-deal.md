@@ -40,13 +40,13 @@ The Intercept noted: OpenAI CEO Sam Altman stated publicly that users "are going
 
 **What I expected but didn't find:** Any OpenAI public statement arguing that their approach is genuinely safer than outright bans, or any technical/governance argument for why "any lawful purpose" with aspirational limits is preferable to hard contractual prohibitions. The stated rationale is implicitly competitive, not principled.
 
-**KB connections:** [[voluntary-pledges-fail-under-competition]] — this is the empirical case study. [[coordination-problem-reframe]] — the Anthropic/OpenAI divergence illustrates multipolar failure. [[institutional-gap]] — no external mechanism enforces either company's commitments.
+**KB connections:** voluntary-pledges-fail-under-competition — this is the empirical case study. coordination-problem-reframe — the Anthropic/OpenAI divergence illustrates multipolar failure. institutional-gap — no external mechanism enforces either company's commitments.
 
 **Extraction hints:** Two claim candidates: (1) The OpenAI-Anthropic-Pentagon sequence as direct evidence that voluntary safety governance is self-undermining under competitive dynamics — produces a race to looser constraints, not a race to higher safety. (2) The "trust us" governance model (Altman quote) as the logical endpoint of voluntary safety governance without legal standing — safety depends entirely on self-attestation with no external verification.
 
 **Context:** OpenAI announced its deal on February 28 — the same day as Anthropic's blacklisting. The timing is not coincidental; multiple sources describe OpenAI as moving quickly to capture the DoD market vacated by Anthropic. This is competitive dynamics in AI safety governance documented in real time.
 
 ## Curator Notes (structured handoff for extractor)
-PRIMARY CONNECTION: [[voluntary-pledges-fail-under-competition]] — direct empirical evidence for the mechanism this claim describes
+PRIMARY CONNECTION: voluntary-pledges-fail-under-competition — direct empirical evidence for the mechanism this claim describes
 WHY ARCHIVED: The explicit competitive timing (hours after Anthropic blacklisting) makes the race-to-the-bottom dynamic unusually visible; the Altman "trust us" quote captures the endpoint of voluntary governance
 EXTRACTION HINT: The contrast claim — not just that OpenAI accepted looser terms, but that the market mechanism rewarded them for doing so — is the core contribution. Connect to the B2 coordination failure thesis.

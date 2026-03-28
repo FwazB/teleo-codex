@@ -36,13 +36,13 @@ The AI strategy memo is described as reflecting the Trump administration's broad
 
 **What I expected but didn't find:** Any DoD legal or technical analysis justifying why autonomous weapons and mass surveillance prohibitions are incompatible with lawful use (i.e., an argument that these prohibitions are safety-unnecessary, not just politically inconvenient). The demand appears to be policy/ideological, not technical.
 
-**KB connections:** [[voluntary-pledges-fail-under-competition]] — this is the coercive mechanism; [[government-risk-designation-inverts-regulation]] — the supply chain risk designation is the inverted regulatory tool; [[coordination-problem-reframe]] — the DoD memo creates a coordination environment where safety-conscious actors are penalized.
+**KB connections:** voluntary-pledges-fail-under-competition — this is the coercive mechanism; government-risk-designation-inverts-regulation — the supply chain risk designation is the inverted regulatory tool; coordination-problem-reframe — the DoD memo creates a coordination environment where safety-conscious actors are penalized.
 
 **Extraction hints:** The DoD memo is a policy artifact that could ground a claim about government-AI safety governance inversion — not just "government isn't treating alignment as the greatest problem" but "government is actively establishing policy frameworks that punish AI companies for safety constraints." The January 2026 Hegseth AI strategy memo is the policy document to cite.
 
 **Context:** The Hegseth memo came one month after the Trump inauguration. It reflects the new administration's approach to AI: maximize capability deployment for national security uses, treat private company safety constraints as obstacles rather than appropriate governance. This is a sharp break from the Biden-era executive order on AI safety (October 2023) which encouraged responsible development.
 
 ## Curator Notes (structured handoff for extractor)
-PRIMARY CONNECTION: [[government-risk-designation-inverts-regulation]] — the Hegseth memo is the precipitating policy; [[voluntary-pledges-fail-under-competition]] — coercive mechanism made explicit
+PRIMARY CONNECTION: government-risk-designation-inverts-regulation — the Hegseth memo is the precipitating policy; voluntary-pledges-fail-under-competition — coercive mechanism made explicit
 WHY ARCHIVED: The memo is the policy document establishing that US government will actively penalize safety constraints in AI contracts — the clearest single document for B1's institutional inadequacy claim
 EXTRACTION HINT: The claim should be specific: the Hegseth "any lawful use" memo represents US government policy that AI safety constraints in deployment contracts are improper limitations on government authority — establishing active institutional opposition, not just neglect.

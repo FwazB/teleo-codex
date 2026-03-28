@@ -37,13 +37,13 @@ These are the exact three prohibitions Anthropic maintained in its DoD contract.
 
 **What I expected but didn't find:** Any Republican co-sponsorship or bipartisan response. The absence of Republican engagement suggests these prohibitions are politically contested (seen as constraints on military capabilities rather than safety requirements), not just lacking political attention.
 
-**KB connections:** [[institutional-gap]], [[voluntary-pledges-fail-under-competition]]. The Axios piece explicitly names the gap that the Slotkin bill is trying to fill.
+**KB connections:** institutional-gap, voluntary-pledges-fail-under-competition. The Axios piece explicitly names the gap that the Slotkin bill is trying to fill.
 
 **Extraction hints:** This source is primarily supporting evidence for the Slotkin AI Guardrails Act archive. The key contribution is confirming the three-category gap (autonomous weapons, domestic surveillance, nuclear AI) in existing US statutory law.
 
 **Context:** The March 2 Axios piece is the earliest documentation of the legislative response. The Slotkin bill (March 17) is the formal embodiment of what Axios described here. Archive together as a sequence.
 
 ## Curator Notes (structured handoff for extractor)
-PRIMARY CONNECTION: [[institutional-gap]] — confirms that the three core prohibitions Anthropic maintained have no statutory backing in US law
+PRIMARY CONNECTION: institutional-gap — confirms that the three core prohibitions Anthropic maintained have no statutory backing in US law
 WHY ARCHIVED: Documents the legislative response timeline and confirms the specific statutory gaps; useful context for the Slotkin bill archive
 EXTRACTION HINT: Use primarily as supporting evidence for the Slotkin AI Guardrails Act claim. The key observation: Anthropic was privately filling a public governance gap — private safety contracts were substituting for absent statute.

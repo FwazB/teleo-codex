@@ -41,13 +41,13 @@ Senator Adam Schiff (D-CA) is drafting complementary legislation placing "common
 
 **What I expected but didn't find:** Any Republican co-sponsors or bipartisan support. The legislation appears entirely partisan (Democratic minority), which significantly reduces its near-term passage prospects given the current political environment.
 
-**KB connections:** Directly extends [[voluntary-pledges-fail-under-competition]] — this legislation is the proposed solution to the governance failure that claim describes. Also connects to [[institutional-gap]] — the bill is trying to fill the exact gap this claim identifies. Relevant to [[government-risk-designation-inverts-regulation]] — the Senate response shows the inversion can be contested through legislative channels.
+**KB connections:** Directly extends voluntary-pledges-fail-under-competition — this legislation is the proposed solution to the governance failure that claim describes. Also connects to institutional-gap — the bill is trying to fill the exact gap this claim identifies. Relevant to government-risk-designation-inverts-regulation — the Senate response shows the inversion can be contested through legislative channels.
 
 **Extraction hints:** The primary claim is narrow but significant: this is the first legislative attempt to convert voluntary corporate AI safety commitments into binding federal law. This is a milestone, regardless of whether it passes. Secondary claim: the legislative response to the Anthropic-Pentagon conflict demonstrates that court injunctions alone cannot resolve the governance authority gap — statutory protection is required.
 
 **Context:** Slotkin is a former CIA officer and Defense Department official with national security credibility. Her framing (not a general AI safety bill, but a specific DoD-focused use prohibition) is strategically targeted to appeal to national security-focused legislators. The bill's specificity (autonomous weapons, domestic surveillance, nuclear) mirrors exactly the red lines Anthropic maintained.
 
 ## Curator Notes (structured handoff for extractor)
-PRIMARY CONNECTION: [[institutional-gap]] — this bill is the direct legislative attempt to close it; [[voluntary-pledges-fail-under-competition]] — this is the proposed statutory remedy
+PRIMARY CONNECTION: institutional-gap — this bill is the direct legislative attempt to close it; voluntary-pledges-fail-under-competition — this is the proposed statutory remedy
 WHY ARCHIVED: First legislative conversion of voluntary corporate safety commitments into proposed binding law; its trajectory is the key test of whether use-based governance can emerge
 EXTRACTION HINT: Frame the claim around what the bill represents structurally (voluntary→binding conversion attempt), not its passage probability. The significance is in the framing, not the current political odds.

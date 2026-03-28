@@ -47,13 +47,13 @@ GovAI's systematic analysis of what changed between RSP v2.2 and RSP v3.0 (effec
 
 **What I expected but didn't find:** Any Anthropic-published rationale for the specific removals. RSP v3.0 itself presumably contains language about scope, but GovAI's analysis suggests that language doesn't explain why these domains were removed from binding commitments specifically.
 
-**KB connections:** [[voluntary-pledges-fail-under-competition]] — the pause removal is direct evidence; [[institutional-gap]] — the binding→recommendation demotion widens the gap; [[verification-degrades-faster-than-capability-grows]] — the interpretability commitment is the proposed countermeasure.
+**KB connections:** voluntary-pledges-fail-under-competition — the pause removal is direct evidence; institutional-gap — the binding→recommendation demotion widens the gap; verification-degrades-faster-than-capability-grows — the interpretability commitment is the proposed countermeasure.
 
 **Extraction hints:** The most useful claim from this source is about the transparency-vs-binding tradeoff in RSP v3.0: transparency infrastructure (roadmap, reports) increased while binding commitments decreased. This is a specific governance architecture pattern — public accountability without enforcement. Whether transparency without binding constraints produces genuine accountability is an empirical question the KB could track.
 
 **Context:** GovAI is the leading academic organization analyzing frontier AI safety governance. Their analysis is authoritative and widely cited in the AI safety community. The "reflections" portion of their analysis represents considered institutional views, not just factual reporting.
 
 ## Curator Notes (structured handoff for extractor)
-PRIMARY CONNECTION: [[voluntary-pledges-fail-under-competition]] — pause removal is the clearest evidence; transparency-binding tradeoff is the new governance pattern to track
+PRIMARY CONNECTION: voluntary-pledges-fail-under-competition — pause removal is the clearest evidence; transparency-binding tradeoff is the new governance pattern to track
 WHY ARCHIVED: GovAI's analysis is the authoritative RSP v3.0 change log; the cyber/CBRN removal without explanation is the key unexplained governance fact
 EXTRACTION HINT: Focus on the transparency-without-binding-constraints pattern as a new KB claim — RSP v3.0 increases public accountability infrastructure (roadmaps, reports) while decreasing binding safety obligations, making it a test case for whether transparency without enforcement produces safety outcomes.

@@ -34,13 +34,13 @@ Oxford University experts commented on the Pentagon-Anthropic dispute, identifyi
 
 **What I expected but didn't find:** Any Oxford commentary specifically on the AI safety case for outright bans vs. aspirational constraints — the technical debate about whether "any lawful purpose" is more dangerous than contractual prohibitions. The expert commentary focuses on governance structure, not technical capability.
 
-**KB connections:** [[institutional-gap]], [[government-risk-designation-inverts-regulation]], [[coordination-problem-reframe]]. The "companies define safety boundaries" framing connects directly to the private governance architecture described in [[voluntary-pledges-fail-under-competition]].
+**KB connections:** institutional-gap, government-risk-designation-inverts-regulation, coordination-problem-reframe. The "companies define safety boundaries" framing connects directly to the private governance architecture described in voluntary-pledges-fail-under-competition.
 
 **Extraction hints:** The inflection point framing — "whether companies or governments will define safety boundaries" — could anchor a claim about the governance authority gap: in the absence of statutory AI safety requirements, safety governance defaults to private actors, who face competitive pressure to weaken constraints. This is a structural governance claim independent of the specific Anthropic case.
 
 **Context:** Oxford University has significant AI governance research presence (Future of Humanity Institute legacy, various AI ethics programs). The expert comment framing is authoritative institutional analysis, not advocacy.
 
 ## Curator Notes (structured handoff for extractor)
-PRIMARY CONNECTION: [[institutional-gap]] — Oxford explicitly names the gap as "institutional failure to establish protective frameworks proactively"
+PRIMARY CONNECTION: institutional-gap — Oxford explicitly names the gap as "institutional failure to establish protective frameworks proactively"
 WHY ARCHIVED: Provides institutional academic framing for the private-vs-government governance authority question; the "70 million cameras" quantification is a concrete risk proxy
 EXTRACTION HINT: The claim about governance authority defaulting to private actors (companies defining safety boundaries) in the absence of statutory requirements is the most generalizable contribution — it extends beyond the Anthropic case to the structural AI governance landscape.

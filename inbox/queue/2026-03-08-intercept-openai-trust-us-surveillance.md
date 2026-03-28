@@ -38,13 +38,13 @@ The Intercept framed the Anthropic/OpenAI divergence as: Anthropic pursued a mor
 
 **What I expected but didn't find:** Any technical argument from OpenAI about why outright bans are worse governance than "any lawful purpose" with aspirational limits. The public-facing argument is pragmatic ("if we don't do it, someone less safety-conscious will") not principled (outright bans are wrong). This is the same argument Anthropic explicitly rejected.
 
-**KB connections:** [[voluntary-pledges-fail-under-competition]] — Altman's "trust us" is the explicit admission that the governance architecture is self-attestation-only; [[coordination-problem-reframe]] — captures the multipolar dynamic where pragmatic safety creates competitive cover for abandoning principled safety.
+**KB connections:** voluntary-pledges-fail-under-competition — Altman's "trust us" is the explicit admission that the governance architecture is self-attestation-only; coordination-problem-reframe — captures the multipolar dynamic where pragmatic safety creates competitive cover for abandoning principled safety.
 
 **Extraction hints:** The "trust us" quote could anchor a claim about self-attestation as the governance endpoint of voluntary safety commitments — when external enforcement is absent, safety reduces to the CEO's public statements. This is a governance architecture claim, not a capability claim.
 
 **Context:** The Intercept piece appeared March 8, after OpenAI's March 2 amended contract. By that point, the comparison with Anthropic's blacklisting was fully visible. The piece reflects concern from AI safety observers that OpenAI's pragmatic approach creates a template that normalizes government override of safety constraints.
 
 ## Curator Notes (structured handoff for extractor)
-PRIMARY CONNECTION: [[voluntary-pledges-fail-under-competition]] — "trust us" is the endpoint this claim describes; [[institutional-gap]] — the absence of external verification is the gap
+PRIMARY CONNECTION: voluntary-pledges-fail-under-competition — "trust us" is the endpoint this claim describes; institutional-gap — the absence of external verification is the gap
 WHY ARCHIVED: Altman quote captures the self-attestation endpoint of voluntary governance; the Anthropic/OpenAI comparison is unusually explicit about the moral vs. pragmatic tradeoff
 EXTRACTION HINT: The claim should focus on governance architecture, not company ethics: voluntary safety commitments without external enforcement reduce to CEO public statements. The "trust us" quote is the evidence.

@@ -34,13 +34,13 @@ The preliminary injunction temporarily stays the supply chain risk designation �
 
 **What I expected but didn't find:** Any court reasoning grounded in AI safety principles, administrative law on dangerous technologies, or existing statutory frameworks that could be applied to AI deployment safety. The ruling is entirely about speech and retaliation, not about the substantive merits of AI safety constraints.
 
-**KB connections:** Directly supports [[voluntary-pledges-fail-under-competition]], [[institutional-gap]], [[coordination-problem-reframe]]. Extends B2 (alignment as coordination problem) — the Pentagon-Anthropic conflict is a real-world instance of voluntary safety governance failing under competitive/institutional pressure.
+**KB connections:** Directly supports voluntary-pledges-fail-under-competition, institutional-gap, coordination-problem-reframe. Extends B2 (alignment as coordination problem) — the Pentagon-Anthropic conflict is a real-world instance of voluntary safety governance failing under competitive/institutional pressure.
 
 **Extraction hints:** Primary claim: voluntary corporate AI safety constraints have no legal standing in US law — they are contractual aspirations that governments can demand the removal of, with courts protecting only speech rights, not safety requirements. Secondary claim: courts applying First Amendment retaliation analysis to AI safety governance creates a perverse incentive structure where safety commitments are protected only as expression, not as binding obligations.
 
 **Context:** Anthropic is the first American company ever designated a DoD supply chain risk — a designation historically used for Huawei, SMIC, and other Chinese tech firms. This context makes the designation's purpose (punishment for non-compliance rather than genuine security assessment) explicit.
 
 ## Curator Notes (structured handoff for extractor)
-PRIMARY CONNECTION: [[voluntary-pledges-fail-under-competition]] — this is the strongest real-world evidence for the claim that voluntary safety governance collapses under competitive/institutional pressure
+PRIMARY CONNECTION: voluntary-pledges-fail-under-competition — this is the strongest real-world evidence for the claim that voluntary safety governance collapses under competitive/institutional pressure
 WHY ARCHIVED: The clearest empirical case for the legal fragility of voluntary corporate AI safety constraints; the judicial reasoning creates no precedent for safety-based governance
 EXTRACTION HINT: Focus on the legal standing gap — the claim is not that courts were wrong, but that the legal framework available to protect safety constraints is First Amendment-based, not safety-based. That gap is the governance failure.

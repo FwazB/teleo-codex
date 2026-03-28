@@ -36,13 +36,13 @@ Al Jazeera analysis of the Anthropic-Pentagon case and its implications for AI r
 
 **What I expected but didn't find:** Any specific mechanism by which the court case would create regulatory space — the "could open space" framing is conditional. The article acknowledges this is a potential, not a certain, pathway.
 
-**KB connections:** [[institutional-gap]], [[government-risk-designation-inverts-regulation]]. The "companies vs. governments define safety boundaries" framing extends the institutional-gap claim to the governance authority question.
+**KB connections:** institutional-gap, government-risk-designation-inverts-regulation. The "companies vs. governments define safety boundaries" framing extends the institutional-gap claim to the governance authority question.
 
 **Extraction hints:** The most valuable contribution is the "already deploying AI for targeting" observation — this is a concrete deployment fact that grounds the governance urgency argument in present reality, not future projection. The 70 million cameras quantification is also useful as a concrete proxy for the domestic surveillance risk.
 
 **Context:** Al Jazeera provides international perspective on the US-specific conflict. The framing as an "inflection point" is consistent with Oxford experts' assessment (March 6). The convergence of multiple authoritative sources on the inflection point framing suggests genuine consensus that the Anthropic case has governance significance beyond the immediate litigation.
 
 ## Curator Notes (structured handoff for extractor)
-PRIMARY CONNECTION: [[institutional-gap]] — the "already deploying AI for targeting" observation makes the gap concrete and present-tense
+PRIMARY CONNECTION: institutional-gap — the "already deploying AI for targeting" observation makes the gap concrete and present-tense
 WHY ARCHIVED: The "companies vs. governments define safety boundaries" governance authority framing; the present-tense targeting deployment observation; international perspective on US governance failure
 EXTRACTION HINT: Use the "already deploying AI for targeting" observation to ground the institutional gap claim in current deployment reality, not just capability trajectory. The gap is not between current capability and future risk — it's between current deployment and current governance.
