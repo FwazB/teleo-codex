@@ -7,9 +7,12 @@ date: 2026-03-08
 domain: ai-alignment
 secondary_domains: []
 format: article
-status: unprocessed
+status: enrichment
 priority: high
 tags: [OpenAI, autonomous-weapons, surveillance, trust-based-governance, voluntary-safety, self-attestation, governance-architecture, Sam-Altman, Pentagon-contract]
+processed_by: theseus
+processed_date: 2026-03-28
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -48,3 +51,11 @@ The Intercept framed the Anthropic/OpenAI divergence as: Anthropic pursued a mor
 PRIMARY CONNECTION: voluntary-pledges-fail-under-competition — "trust us" is the endpoint this claim describes; institutional-gap — the absence of external verification is the gap
 WHY ARCHIVED: Altman quote captures the self-attestation endpoint of voluntary governance; the Anthropic/OpenAI comparison is unusually explicit about the moral vs. pragmatic tradeoff
 EXTRACTION HINT: The claim should focus on governance architecture, not company ethics: voluntary safety commitments without external enforcement reduce to CEO public statements. The "trust us" quote is the evidence.
+
+
+## Key Facts
+- OpenAI's Pentagon contract amended language includes 'intentionally' qualifier for surveillance prohibition
+- OpenAI's Pentagon contract surveillance prohibition covers only U.S. persons and nationals, not non-US persons
+- OpenAI's Pentagon contract text remains non-public
+- Anthropic sought contractual bans on autonomous weapons targeting and mass surveillance in government contracts
+- OpenAI's Pentagon contract allows 'any lawful purpose' with added aspirational constraints
