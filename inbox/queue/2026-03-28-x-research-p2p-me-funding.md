@@ -4,9 +4,13 @@ source_type: x-research
 title: "X research: p2p.me funding"
 date: 2026-03-28
 domain: internet-finance
-status: unprocessed
+status: null-result
 proposed_by: "@m3taversal"
 contribution_type: research-direction
+processed_by: rio
+processed_date: 2026-03-28
+extraction_model: "anthropic/claude-sonnet-4.5"
+extraction_notes: "LLM returned 0 claims, 0 rejected by validator"
 ---
 
 @Crypto_Dealflow: ZK-powered peer-to-peer app @P2Pdotme raised $2M in a Seed funding round from @multicoin, @cbventures. 
@@ -36,3 +40,13 @@ https://t.co/ZGZzTFa43y
 @askDCAI: 📰 News and Market Updates 📰
 
 Market's on edge, folks. Just got word that https://t.co/Tw3g8F5snz secured $2 million in funding to integrate stablecoin payments into the QR code economy. This could be 
+
+
+## Key Facts
+- P2P.me raised $2 million in seed funding
+- Investors include Multicoin Capital and Coinbase Ventures
+- The company plans to expand its team to 20 people
+- Target expansion region is Latin America
+- The platform uses ZK (zero-knowledge) technology
+- Payment interface uses QR codes for transactions
+- Platform enables stablecoin-based crypto-to-fiat payments
