@@ -284,3 +284,28 @@ Secondary: Blue Origin manufacturing 1 New Glenn/month, CEO claiming 12-24 launc
 **Sources archived this session:** 4 sources — NG-3 status (Blue Origin press release + NSF forum); Haven-1 delay to Q1 2027 + $500M fundraise (Payload Space); NASA Authorization Act 2026 overlap mandate (SpaceNews/AIAA/Space.com); Starship/Falcon 9 cost data 2026 (Motley Fool/SpaceNexus/NextBigFuture).
 
 **Tweet feed status:** EMPTY — 9th consecutive session. Systemic data collection failure confirmed. Web search used as substitute.
+
+---
+
+## Session 2026-03-28
+**Question:** Does the "national security demand floor" finding from prior sessions generalize into a broader third Gate 2 mechanism — "concentrated private strategic buyer demand" — as evidenced by the nuclear renaissance (Microsoft, Amazon, Meta, Google 20-year PPAs)? And has NG-3 finally launched?
+
+**Belief targeted:** Belief #1 (launch cost is the keystone variable), specifically via the two-gate model's Gate 2 definition. Tested whether the current Gate 2 framing (government demand floor + organic market formation) is complete, or whether concentrated private strategic buyer demand constitutes a distinct third mechanism that the model needs to capture.
+
+**Disconfirmation result:** PARTIAL CONFIRMATION OF INCOMPLETENESS — NOT FALSIFICATION. The nuclear renaissance case establishes concentrated private strategic buyer demand as a genuine third Gate 2 mechanism: 4-6 large private actors (Microsoft, Amazon, Meta, Google) making 20-year commitments sufficient to finance capacity investment in a sector that cleared Gate 1 (technical viability) decades prior but could not form organic commercial demand. This mechanism is structurally distinct from both prior Gate 2 paths — NOT government (politically durable, different incentive structure), NOT broad market formation (few concentrated actors, not price-competitive). The two-gate model's Gate 2 definition is underspecified; it needs three sub-mechanisms (2A: organic market; 2B: government demand floor; 2C: concentrated private strategic buyer demand). This is a refinement, not a falsification of Belief #1.
+
+**Key finding:** Google's $4.75B acquisition of Intersect Power (January 2026) is the demand-initiated structural inverse of SpaceX/Starlink supply-initiated vertical integration. Both eliminate market risk by owning scarce infrastructure — but from opposite ends of the value chain. This is a cross-domain pattern: when markets cannot guarantee a large actor's strategic needs, the actor owns the infrastructure directly. The direction (supply→demand vs. demand→supply) depends on which side is the constraint. In space, launch capacity was constrained; SpaceX owned that. In energy, reliable clean power is constrained for hyperscalers; Google is acquiring that. The underlying mechanism is identical.
+
+**Pattern update:**
+- **Pattern 10 (two-gate model) REFINED:** Gate 2 now requires three sub-mechanism categories: 2A (organic market formation), 2B (government demand floor), 2C (concentrated private strategic buyer demand). The nuclear renaissance is the cross-domain validation of 2C. No space sector currently has a clear 2C activation path, but ODC/orbital AI compute is the leading candidate for eventual 2C formation.
+- **Pattern 2 (institutional timelines slipping) CONFIRMED — 10th consecutive session:** NG-3 still not launched. This is now the longest-running unresolved single data point in the research archive. 10 sessions of "imminent" without execution, against a stated manufacturing rate of 1 rocket/month.
+- **New pattern candidate — Pattern 13 (demand-initiated vertical integration as 2C activation mechanism):** Google/Intersect Power acquisition joins SpaceX/Starlink as the second large-actor vertical integration case in infrastructure sectors. Both involve ownership rather than contracting when market conditions cannot guarantee strategic supply/demand security. Needs more cases before formalizing as a pattern.
+
+**Confidence shift:**
+- Two-gate model: REFINED AND SLIGHTLY STRENGTHENED — the addition of 2C mechanism increases the model's explanatory power and explains cases the prior two-mechanism model couldn't. Nuclear renaissance is external domain validation.
+- Belief #1 (launch cost keystone): UNCHANGED — still the necessary Gate 1 condition, still valid. The Gate 2 refinement does not affect the Gate 1 claim.
+- Pattern 2 (institutional timelines slipping): STRONGEST CONFIDENCE IN THE ARCHIVE — 10 consecutive sessions, multiple independent data streams.
+
+**Sources archived this session:** 5 sources — NASASpaceFlight NG-3 manufacturing/ODC article (March 21); PayloadSpace Haven-1 delay to 2027 (with Haven-2 detail); Mintz nuclear renaissance analysis (March 4); Introl Google/Intersect Power acquisition (January 2026); S&P Global hyperscaler procurement shift.
+
+**Tweet feed status:** EMPTY — 10th consecutive session. Systemic data collection failure confirmed. Web search used for all research.
