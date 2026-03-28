@@ -1,5 +1,43 @@
 # Leo's Research Journal
 
+## Session 2026-03-28
+
+**Question:** Does the Anthropic/DoD preliminary injunction (March 26, 2026 — DoD sought "any lawful use" access including autonomous weapons, Anthropic refused, DoD terminated $200M contract and designated Anthropic supply chain risk, court ruled unconstitutional retaliation) reveal a strategic interest inversion — where national security framing undermines AI safety governance rather than enabling it — qualifying Session 2026-03-27's governance instrument asymmetry finding (mandatory mechanisms can close the technology-coordination gap)?
+
+**Belief targeted:** Belief 1 (primary) — "Technology is outpacing coordination wisdom." Specifically the scope qualifier from Session 2026-03-27: mandatory governance mechanisms with legislative authority can close the gap. The disconfirmation direction: is the national security political will that enabled space mandatory mechanisms actually load-bearing, and if so, does it operate in the same direction for AI?
+
+**Disconfirmation result:** The scope qualifier from Session 2026-03-27 survives but gains a necessary condition: mandatory governance closes the gap only when safety and strategic interests are ALIGNED. The DoD/Anthropic case is direct empirical evidence that in AI military deployment, safety and strategic interests are currently opposed — national security framing is deployed to argue AGAINST safety constraints (safety = operational friction) rather than FOR them (safety = strategic advantage). Space is not a generalizable template for AI governance; it is a proof-of-concept for the mechanism that requires strategic interest alignment to activate.
+
+New seventh mechanism for Belief 1's grounding claim identified: **legal mechanism gap.** Voluntary safety constraints are protected as corporate speech (First Amendment) but have no legal standing as safety requirements. When the primary demand-side actor (DoD) actively seeks safety-unconstrained alternative providers, voluntary commitment cannot be sustained by legal framework alone. The preliminary injunction is a one-round victory in a structural game where the trajectory favors safety-unconstrained providers unless mandatory legal requirements exist.
+
+Haven-1 delay to Q1 2027 (technical readiness constraint) confirms the mandatory mechanism IS working in space. Constraint has moved from economic formation (Gate 1) to zero-to-one hardware development — exactly what "mandatory mechanism succeeding" predicts. Haven-2 continuous crew timeline aligns with ISS deorbit window.
+
+Dario Amodei interpretability essay establishes October 2026 RSP v3.0 milestone as the first observable test of whether the epistemic mechanism gap (sixth mechanism, Session 2026-03-25) can be addressed. The research-compliance translation gap is operating at a new level of specificity: "systematic assessments incorporating mechanistic interpretability" may mean structural verification or may mean behavioral tests with interpretability tools attached — the distinction is governance-critical.
+
+**Key finding:** Strategic interest inversion mechanism — the most important finding is the structural asymmetry between space and AI governance. In space: safety and strategic interests are aligned → national security amplifies mandatory governance → gap closes. In AI (military): safety and strategic interests are opposed → national security undermines voluntary governance → gap widens. This is not an administration anomaly (DoD's pre-Trump voluntary AI principles framework had the same structural posture: DoD is its own safety arbiter). The achievability condition from Belief 3 (Session 2026-03-26) now faces a more specific obstacle: not just "instrument change needed" but "strategic interest realignment needed AND instrument change needed" in the domain where the most powerful lever (national security) is currently pointed the wrong direction.
+
+**Pattern update:** Twelve sessions. Seven patterns:
+
+Pattern A (Belief 1, Sessions 2026-03-18 through 2026-03-28): Now seven mechanisms for structurally resistant AI governance gaps. Mechanisms 1-6: economic competitive pressure, self-certification under competition, physical observability gap, evaluation integrity gap, response infrastructure gap, epistemic benchmark invalidity. Mechanism 7 (new today): legal mechanism gap — voluntary constraints are speech, not governance norms. Pattern A is now comprehensive. The multi-mechanism account is extraction-ready.
+
+Pattern B (Belief 4, Session 2026-03-22): Three-level centaur failure cascade. No update this session.
+
+Pattern C (Belief 2, Session 2026-03-23): Observable inputs as universal chokepoint governance mechanism. No update this session.
+
+Pattern D (Belief 5, Session 2026-03-24): Formal mechanisms require narrative as objective function prerequisite. No update — fifth consecutive carry-forward.
+
+Pattern E (Belief 6, Sessions 2026-03-25/2026-03-26): Adaptive grand strategy requires external accountability. No update — needs one historical analogue.
+
+Pattern F (Belief 3, Session 2026-03-26): Post-scarcity achievability is conditional on governance trajectory reversal. Today adds specificity: the required reversal is not just instrument change (voluntary → mandatory) but also strategic interest realignment (safety opposed to strategy → safety aligned with strategy). The commercial space transition shows instrument change is achievable when interests align; AI governance requires both simultaneously.
+
+Pattern G (Belief 1, Sessions 2026-03-27/2026-03-28): Governance instrument asymmetry — voluntary mechanisms widen the gap; mandatory mechanisms close it when safety and strategic interests align. Two-session pattern. Now has the strategic interest alignment condition. Ready for extraction as scope qualifier enrichment.
+
+**Confidence shift:**
+- Belief 1: Scope precision improved again. The "voluntary governance under competitive pressure widens the gap" thesis is now supported by seven independent mechanisms. The "mandatory governance can close it" thesis is qualified by strategic interest alignment condition. Together these make Belief 1 highly precise and actionable: the problem is (a) wrong instrument (voluntary → mandatory needed) AND (b) misaligned strategic interests (national security framing opposed to safety → realignment needed). Both conditions must be addressed; either alone is insufficient.
+- Belief 3 (achievability): Achievability condition is now two-part: instrument change AND strategic interest realignment. Both have historical precedents in other domains (space, aviation for instruments; nuclear non-proliferation for strategic interest realignment with safety). Neither has been achieved in AI governance. The achievability claim remains true in principle; the path is more specific and more demanding.
+
+---
+
 ## Session 2026-03-27
 
 **Question:** Does legislative coordination (NASA Authorization Act of 2026 overlap mandate — mandatory concurrent crewed commercial station operations before ISS deorbit) constitute evidence that coordination CAN keep pace with capability when the governance instrument is mandatory rather than voluntary — challenging Belief 1's "coordination mechanisms evolve linearly" thesis and identifying governance instrument type as the operative variable?
