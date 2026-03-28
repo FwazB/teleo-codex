@@ -19,7 +19,7 @@ This empirical reality anchors several theoretical claims. Since [[media disrupt
 
 
 ### Additional Evidence (confirm)
-*Source: [[2025-12-16-exchangewire-creator-economy-2026-community-credibility]] | Added: 2026-03-11 | Extractor: anthropic/claude-sonnet-4.5*
+*Source: 2025-12-16-exchangewire-creator-economy-2026-community-credibility | Added: 2026-03-11 | Extractor: anthropic/claude-sonnet-4.5*
 
 The 48% vs 41% creator-vs-traditional split for under-35 news consumption provides direct evidence of the zero-sum dynamic. Total news consumption time is fixed; creators gaining 48% means traditional channels lost that share. The £190B global creator economy valuation and 171% YoY growth in influencer marketing investment ($37B US ad spend by end 2025) demonstrate sustained macro capital reallocation from traditional to creator distribution channels.
 
@@ -39,7 +39,7 @@ Relevant Notes:
 - [[media disruption follows two sequential phases as distribution moats fall first and creation moats fall second]] -- the $250B creator economy is empirical evidence that the second phase is already underway
 - [[social video is already 25 percent of all video consumption and growing because dopamine-optimized formats match generational attention patterns]] -- social video is the primary distribution channel for the creator economy
 - [[GenAI is simultaneously sustaining and disruptive depending on whether users pursue progressive syntheticization or progressive control]] -- AI tools disproportionately benefit the creator economy because they close the production quality gap
-- [[value flows to whichever resources are scarce and disruption shifts which resources are scarce making resource-scarcity analysis the core strategic framework]] -- the creator economy squanders production resources (abundant) to corner audience relationships (scarce)
+- value flows to whichever resources are scarce and disruption shifts which resources are scarce making resource-scarcity analysis the core strategic framework -- the creator economy squanders production resources (abundant) to corner audience relationships (scarce)
 - [[the TV industry needs diversified small bets like venture capital not concentrated large bets because power law returns dominate]] -- the creator economy IS the VC model operating at scale with millions of small bets
 
 Topics:

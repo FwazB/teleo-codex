@@ -29,7 +29,7 @@ This is a single case study (n=1). The 4.46M view total is heavily skewed by one
 Relevant Notes:
 - [[human-made-is-becoming-a-premium-label-analogous-to-organic-as-AI-generated-content-becomes-dominant]]
 - [[GenAI adoption in entertainment will be gated by consumer acceptance not technology capability]]
-- [[community-owned-IP-has-structural-advantage-in-human-made-premium-because-provenance-is-verifiable-and-community-co-creation-is-authentic]]
+- community-owned-IP-has-structural-advantage-in-human-made-premium-because-provenance-is-verifiable-and-community-co-creation-is-authentic
 
 Topics:
 - domains/entertainment/_map

@@ -25,7 +25,7 @@ The 312-post engagement analysis is presented as illustrative framework within t
 
 Relevant Notes:
 - [[social video is already 25 percent of all video consumption and growing because dopamine-optimized formats match generational attention patterns]]
-- [[information cascades create power law distributions in culture where small initial advantages compound through social proof into winner-take-most outcomes]]
+- information cascades create power law distributions in culture where small initial advantages compound through social proof into winner-take-most outcomes
 - [[consumer definition of quality is fluid and revealed through preference not fixed by production value]]
 
 Topics:

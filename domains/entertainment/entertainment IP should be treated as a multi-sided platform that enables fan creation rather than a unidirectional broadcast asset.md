@@ -13,19 +13,19 @@ Shapiro argues that the gaming industry provides the blueprint for entertainment
 
 The entertainment industry has historically treated IP as a broadcast asset -- one-directional flow from creator to consumer. But in a world of infinite content, the strongest IPs will be those that enable participation. Fan creation is not just engagement -- it is a defensive strategy. When anyone can produce decent content, the filtering mechanism shifts from institutional curation to community endorsement. IPs that enable fans to create within their universe build the community loyalty that becomes the scarcity filter. Shapiro suggests IP owners should provide digital asset packs in rendering engines, enabling fans to create within the canonical universe.
 
-This framework directly validates the community-owned IP model. When fans are not just consumers but creators, the relationship deepens from transactional to participatory. This connects to why since [[value flows to whichever resources are scarce and disruption shifts which resources are scarce making resource-scarcity analysis the core strategic framework]], fandom and community are among the new scarce resources. IP-as-platform is the mechanism through which fandom is cultivated -- not through passive consumption but through active creation. Since [[GenAI models are concept machines not answer machines because they generate novel combinations rather than retrieve correct answers]], AI tools become the enabler: fans can generate content within the IP universe at unprecedented quality and speed.
+This framework directly validates the community-owned IP model. When fans are not just consumers but creators, the relationship deepens from transactional to participatory. This connects to why since value flows to whichever resources are scarce and disruption shifts which resources are scarce making resource-scarcity analysis the core strategic framework, fandom and community are among the new scarce resources. IP-as-platform is the mechanism through which fandom is cultivated -- not through passive consumption but through active creation. Since GenAI models are concept machines not answer machines because they generate novel combinations rather than retrieve correct answers, AI tools become the enabler: fans can generate content within the IP universe at unprecedented quality and speed.
 
 The IP-as-platform model also illuminates why since [[information cascades create power law distributions in culture because consumers use popularity as a quality signal when choice is overwhelming]], community-driven content creation generates more cascade surface area. Every fan-created piece is a potential entry point for new audience members, and each piece carries the community's endorsement. Traditional IP generates cascades only through its official releases. Platform IP generates cascades continuously through its community.
 
 
 ### Additional Evidence (extend)
-*Source: [[2026-02-20-claynosaurz-mediawan-animated-series-update]] | Added: 2026-03-10 | Extractor: anthropic/claude-sonnet-4.5*
+*Source: 2026-02-20-claynosaurz-mediawan-animated-series-update | Added: 2026-03-10 | Extractor: anthropic/claude-sonnet-4.5*
 
 Claynosaurz production model treats IP as multi-sided platform by: (1) sharing storyboards and scripts with community during production (enabling creative input), (2) featuring community members' owned collectibles within episodes (enabling asset integration), and (3) explicitly framing approach as 'collaborate with emerging talent from the creator economy and develop original transmedia projects that expand the Claynosaurz universe beyond the screen.' This implements the platform model within a professional co-production with Mediawan, demonstrating that multi-sided platform approach is viable at scale with traditional studio partners, not just independent creator context.
 
 
 ### Additional Evidence (extend)
-*Source: [[2026-03-18-scp-wiki-governance-mechanisms]] | Added: 2026-03-18*
+*Source: 2026-03-18-scp-wiki-governance-mechanisms | Added: 2026-03-18*
 
 SCP Foundation's four-layer quality governance (greenlight peer review → community voting → staff deletion → emergency bypass) provides a concrete implementation model for how multi-sided IP platforms maintain quality at scale. The system processed 2,076 new pages in 2025 with average +41 votes per article, demonstrating the architecture works for high-volume collaborative production.
 
@@ -38,8 +38,8 @@ The Ars Contexta plugin operationalizes IP-as-platform for knowledge methodology
 ---
 
 Relevant Notes:
-- [[value flows to whichever resources are scarce and disruption shifts which resources are scarce making resource-scarcity analysis the core strategic framework]] -- IP-as-platform is the mechanism through which fandom scarcity is addressed
-- [[GenAI models are concept machines not answer machines because they generate novel combinations rather than retrieve correct answers]] -- AI tools enable fans to create within IP universes at unprecedented quality
+- value flows to whichever resources are scarce and disruption shifts which resources are scarce making resource-scarcity analysis the core strategic framework -- IP-as-platform is the mechanism through which fandom scarcity is addressed
+- GenAI models are concept machines not answer machines because they generate novel combinations rather than retrieve correct answers -- AI tools enable fans to create within IP universes at unprecedented quality
 - [[information cascades create power law distributions in culture because consumers use popularity as a quality signal when choice is overwhelming]] -- fan-created content generates more cascade surface area than official releases alone
 - [[social video is already 25 percent of all video consumption and growing because dopamine-optimized formats match generational attention patterns]] -- fan-created content naturally flows through social video distribution
 

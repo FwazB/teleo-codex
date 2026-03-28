@@ -52,7 +52,7 @@ The 'authenticity premium' is now measurable across multiple studies. Nuremberg 
 
 
 ### Additional Evidence (extend)
-*Source: [[2026-08-02-eu-ai-act-creative-content-labeling]] | Added: 2026-03-16*
+*Source: 2026-08-02-eu-ai-act-creative-content-labeling | Added: 2026-03-16*
 
 EU AI Act Article 50 creates sector-specific regulatory pressure: strict labeling requirements for AI-generated news/marketing (creating structural advantage for human-made content in those sectors) but exempts 'evidently creative' entertainment content from the strongest requirements. This means the 'human-made premium' will be regulation-enforced in journalism/advertising but market-driven in entertainment, creating divergent dynamics across sectors.
 

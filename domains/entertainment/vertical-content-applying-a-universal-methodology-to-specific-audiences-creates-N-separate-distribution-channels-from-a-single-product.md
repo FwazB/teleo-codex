@@ -15,16 +15,16 @@ The mechanism is professional-identity-based virality. "How Companies Should Tak
 
 This is not merely "write for different audiences." The structural insight is that each vertical creates a separate acquisition channel with its own sharing dynamics, its own influencers, and its own network topology — while the product being distributed remains identical. The cost of creating each new channel is one article (roughly 2,000-3,500 words of domain-specific application), making this an exceptionally efficient distribution strategy.
 
-The pattern has a direct parallel to IP-as-platform economics: just as [[entertainment IP should be treated as a multi-sided platform that enables creation across formats and audiences]], a methodology-as-platform enables community-specific applications that each generate independent distribution. The difference is that vertical content achieves this through format alone, without requiring separate products or experiences for each audience.
+The pattern has a direct parallel to IP-as-platform economics: just as entertainment IP should be treated as a multi-sided platform that enables creation across formats and audiences, a methodology-as-platform enables community-specific applications that each generate independent distribution. The difference is that vertical content achieves this through format alone, without requiring separate products or experiences for each audience.
 
 Evidence from the case study confirms the compounding effect: vertical guides (Phase 2, days 26-35) averaged 37,000 views per article compared to the daily series (Phase 1) average, because each article entered a professional community's sharing infrastructure rather than competing in a general-interest feed.
 
 ---
 
 Relevant Notes:
-- [[entertainment IP should be treated as a multi-sided platform that enables creation across formats and audiences]]
+- entertainment IP should be treated as a multi-sided platform that enables creation across formats and audiences
 - [[creator-world-building-converts-viewers-into-returning-communities-by-creating-belonging-audiences-can-recognize-participate-in-and-return-to]]
-- [[fanchise management is a stack of increasing fan engagement where each level converts casual consumers into deeper participants]]
+- fanchise management is a stack of increasing fan engagement where each level converts casual consumers into deeper participants
 
 Topics:
 - domains/entertainment/_map

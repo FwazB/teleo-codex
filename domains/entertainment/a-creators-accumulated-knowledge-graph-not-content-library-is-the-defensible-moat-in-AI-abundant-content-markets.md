@@ -27,7 +27,7 @@ This extends [[the media attractor state is community-filtered IP with AI-collap
 Relevant Notes:
 - [[the media attractor state is community-filtered IP with AI-collapsed production costs where content becomes a loss leader for the scarce complements of fandom community and ownership]]
 - [[beast-industries-5b-valuation-prices-content-as-loss-leader-model-at-enterprise-scale]]
-- [[entertainment IP should be treated as a multi-sided platform that enables creation across formats and audiences]]
+- entertainment IP should be treated as a multi-sided platform that enables creation across formats and audiences
 
 Topics:
 - domains/entertainment/_map

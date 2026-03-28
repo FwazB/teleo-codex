@@ -49,13 +49,13 @@ SCP Foundation—the most successful open-IP collaborative fiction project with 
 
 
 ### Additional Evidence (confirm)
-*Source: [[2025-06-23-arxiv-fanfiction-age-of-ai-community-perspectives]] | Added: 2026-03-18*
+*Source: 2025-06-23-arxiv-fanfiction-age-of-ai-community-perspectives | Added: 2026-03-18*
 
 Fanfiction community data shows 72.2% reported negative feelings upon discovering retrospective AI use, and 66% said AI disclosure would decrease reading interest. The transparency demand (86% insisted on disclosure) reveals that authenticity is about PROCESS not output—readers want to know if a human made it, regardless of quality. This confirms the authenticity signal mechanism: the value is in knowing a human created it, not in detecting quality differences.
 
 
 ### Additional Evidence (confirm)
-*Source: [[2025-06-23-arxiv-fanfiction-age-of-ai-community-perspectives]] | Added: 2026-03-19*
+*Source: 2025-06-23-arxiv-fanfiction-age-of-ai-community-perspectives | Added: 2026-03-19*
 
 Fanfiction community data shows 86% insist authors disclose AI involvement, 66% said knowing about AI would decrease reading interest, and 72.2% reported negative feelings upon discovering retrospective AI use. The transparency demands and negative reactions persist even for high-quality output, confirming that authenticity signaling (human-made provenance) is the primary value driver, not technical quality assessment.
 
