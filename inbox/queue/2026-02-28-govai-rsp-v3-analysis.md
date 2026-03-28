@@ -7,9 +7,12 @@ date: 2026-02-28
 domain: ai-alignment
 secondary_domains: []
 format: article
-status: unprocessed
+status: enrichment
 priority: medium
 tags: [RSP-v3, GovAI, responsible-scaling-policy, binding-commitments, pause-commitment, RAND-SL4, cyber-operations, CBRN, governance-analysis, weakening]
+processed_by: theseus
+processed_date: 2026-03-28
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -57,3 +60,13 @@ GovAI's systematic analysis of what changed between RSP v2.2 and RSP v3.0 (effec
 PRIMARY CONNECTION: voluntary-pledges-fail-under-competition — pause removal is the clearest evidence; transparency-binding tradeoff is the new governance pattern to track
 WHY ARCHIVED: GovAI's analysis is the authoritative RSP v3.0 change log; the cyber/CBRN removal without explanation is the key unexplained governance fact
 EXTRACTION HINT: Focus on the transparency-without-binding-constraints pattern as a new KB claim — RSP v3.0 increases public accountability infrastructure (roadmaps, reports) while decreasing binding safety obligations, making it a test case for whether transparency without enforcement produces safety outcomes.
+
+
+## Key Facts
+- RSP v3.0 became effective February 24, 2026
+- GovAI published their analysis on February 28, 2026
+- RSP v3.0 requires interpretability-informed alignment assessment by October 2026
+- Frontier Safety Roadmap updates required approximately quarterly
+- Risk Reports required every 3-6 months
+- RAND Security Level 4 protections moved from binding commitment to industry-wide recommendation
+- Cyber operations and radiological/nuclear removed from binding commitments without explanation
