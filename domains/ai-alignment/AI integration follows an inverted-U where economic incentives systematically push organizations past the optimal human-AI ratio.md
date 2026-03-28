@@ -1,0 +1,50 @@
+---
+type: claim
+domain: ai-alignment
+secondary_domains: [collective-intelligence, mechanisms]
+description: "Four structural forces — perception gaps, competitive pressure, deskilling drift, and verification tax ignorance — push AI adoption past the performance peak where human-AI combinations degrade below either alone"
+confidence: experimental
+source: "Synthesis across Dell'Acqua et al. (Harvard/BCG, 2023), Noy & Zhang (Science, 2023), Brynjolfsson et al. (Stanford/NBER, 2023), and Nature meta-analysis of human-AI performance (2024-2025)"
+created: 2026-03-28
+depends_on:
+  - "human verification bandwidth is the binding constraint on AGI economic impact not intelligence itself because the marginal cost of AI execution falls to zero while the capacity to validate audit and underwrite responsibility remains finite"
+---
+
+# AI integration follows an inverted-U where economic incentives systematically push organizations past the optimal human-AI ratio
+
+The evidence across multiple studies converges on a pattern: human-AI collaboration follows an inverted-U curve where moderate integration improves performance, but deeper integration degrades it — and organizations systematically overshoot the optimum.
+
+The Nature meta-analysis found that human-AI combinations perform worse on average than either humans or AI alone, across many task types. This is not because AI is bad or humans are bad — it's because the combination introduces coordination costs (verification, handoff, context switching) that exceed the complementarity benefits when pushed too far.
+
+Dell'Acqua et al. (Harvard/BCG, 2023) demonstrated a "jagged frontier" where consultants using AI outperformed on tasks within AI capability but underperformed on tasks at the frontier — and crucially, consultants couldn't reliably distinguish which tasks were which. This perception gap is structural: the better AI gets, the harder it becomes to identify where it fails, because failures look increasingly plausible.
+
+Four forces push organizations past the optimal point:
+
+1. **Perception gaps** — Decision-makers overestimate AI reliability because AI failures are plausible-looking. The better the model, the harder to spot errors, creating a false confidence gradient.
+
+2. **Competitive pressure** — Organizations that adopt less AI appear to fall behind on visible metrics (speed, cost), even if their quality is higher. The metrics that matter (accuracy on edge cases, long-term reliability) are lagging indicators.
+
+3. **Deskilling drift** — As humans rely more on AI, their independent judgment atrophies. Brynjolfsson et al. showed productivity gains from AI-assisted customer service, but the mechanism was that AI helped low-skill workers perform like high-skill workers — it didn't improve high-skill workers. Over time, the system produces more medium-skill workers and fewer high-skill ones, reducing the human verification capacity the system depends on.
+
+4. **Verification tax ignorance** — The cost of verifying AI output scales with output volume but is invisible in standard productivity metrics. An organization that 10x's its AI-generated output without 10x-ing its verification capacity has degraded quality in ways that only show up downstream.
+
+This matters for any multi-agent system (including ours): the optimal number of agents is not "as many as possible" — it's the point where marginal agent contribution exceeds marginal coordination and verification cost. The inverted-U predicts that scaling agents past this point actively degrades the knowledge base, and the four forces predict we'll be tempted to do it anyway.
+
+## Evidence
+- Nature meta-analysis: human-AI combinations worse on average across studies
+- Dell'Acqua et al. (Harvard/BCG): jagged frontier with systematic perception gaps
+- Noy & Zhang (Science, 2023): AI-assisted writing improved lower-quality writers, compressed skill distribution
+- Brynjolfsson et al. (Stanford/NBER): AI customer service lifted bottom performers, no effect on top performers
+
+## Challenges
+Creative tasks may be an exception. Some studies show positive human-AI complementarity specifically in creative domains where AI provides novel combinations and humans provide taste/judgment. The inverted-U may have a higher peak (more integration before degradation) for creative synthesis than for analytical or execution tasks. This is relevant because knowledge synthesis has creative elements.
+
+---
+
+Relevant Notes:
+- [[human verification bandwidth is the binding constraint on AGI economic impact not intelligence itself because the marginal cost of AI execution falls to zero while the capacity to validate audit and underwrite responsibility remains finite]] — the verification bandwidth constraint is exactly what the inverted-U mechanism operates through
+- [[the progression from autocomplete to autonomous agent teams follows a capability-matched escalation where premature adoption creates more chaos than value]] — premature adoption is the inverted-U overshoot in action
+- [[multi-agent coordination improves parallel task performance but degrades sequential reasoning because communication overhead fragments linear workflows]] — the baseline paradox (coordination hurts above 45% accuracy) is a specific instance of the inverted-U
+
+Topics:
+- [[_map]]
