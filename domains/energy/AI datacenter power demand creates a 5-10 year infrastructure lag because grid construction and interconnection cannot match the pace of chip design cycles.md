@@ -32,6 +32,12 @@ Nuclear SMRs (NuScale, X-Energy, Kairos) and modular gas turbines may provide fa
 
 ---
 
+### Additional Evidence (extend)
+*Source: [[2026-03-28-mintz-nuclear-renaissance-tech-demand-smrs]] | Added: 2026-03-28*
+
+Nuclear restart PPAs with 20-year commitments solve the infrastructure lag by creating revenue certainty sufficient for capital deployment, but only for actors with strategic necessity and balance sheets to make decade-plus commitments. This creates a two-tier market: hyperscalers get dedicated nuclear capacity while smaller players compete for constrained grid power.
+
+
 Relevant Notes:
 - [[power is the binding constraint on all space operations because every capability from ISRU to manufacturing to life support is power-limited]] — the same power constraint applies terrestrially for AI
 - [[physical infrastructure constraints on AI scaling create a natural governance window because packaging memory and power bottlenecks operate on 2-10 year timescales while capability research advances in months]] — power is the longest-horizon constraint in Theseus's governance window

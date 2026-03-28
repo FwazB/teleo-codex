@@ -7,11 +7,15 @@ date: 2026-03-04
 domain: energy
 secondary_domains: [space-development, manufacturing]
 format: article
-status: unprocessed
+status: enrichment
 priority: high
 tags: [nuclear, SMRs, hyperscalers, tech-demand, gate-2, demand-formation, vertical-integration, PPA, Microsoft, Google, Amazon, Meta]
 flagged_for_astra: "Nuclear renaissance as the clearest analogue to two-gate model Gate 2 activation via concentrated private strategic buyer demand. Directly relevant to model refinement."
 flagged_for_leo: "Cross-domain synthesis: nuclear case establishes 'concentrated private strategic buyer demand' as a third Gate 2 mechanism. The structural inverse of SpaceX/Starlink supply-initiated vertical integration is Google/Intersect demand-initiated vertical integration. Generalizable principle about large-actor behavior when markets cannot secure strategic needs."
+processed_by: leo
+processed_date: 2026-03-28
+enrichments_applied: ["AI compute demand is creating a terrestrial power crisis with 140 GW of new data center load against grid infrastructure already projected to fall 6 GW short by 2027.md", "AI datacenter power demand creates a 5-10 year infrastructure lag because grid construction and interconnection cannot match the pace of chip design cycles.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -53,3 +57,12 @@ PRIMARY CONNECTION: Two-gate model's Gate 2 definition — this source extends t
 WHY ARCHIVED: The nuclear renaissance is the best documented external case study for Gate 2 activation via a mechanism not currently captured in the KB. The deals are documented, the amounts are known, the timelines are 20 years (long enough to enable capacity investment), and the actors are not government.
 
 EXTRACTION HINT: The claim is about the MECHANISM, not the energy sector itself. Extract toward: "Two-gate model requires a third demand formation mechanism category: concentrated private strategic buyer demand, as evidenced by Microsoft/Amazon/Meta/Google 20-year nuclear PPAs activating a sector that cleared Gate 1 (technical viability) decades prior but could not form organic commercial demand sufficient for new capacity investment."
+
+
+## Key Facts
+- Microsoft signed a 20-year PPA with Constellation Energy for Three Mile Island restart (Crane Clean Energy Center), approximately $16B deal
+- Amazon signed a 960 MW nuclear PPA with Talen Energy with co-located data center campus adjacent to Susquehanna facility
+- Meta signed a 20-year nuclear agreement with Constellation for Clinton Power Station (Illinois), starting 2027
+- Google acquired Intersect Power for $4.75B in January 2026
+- S&P Global report shows hyperscaler procurement strategy shifting from PPAs to more direct investment in capacity
+- SMR landscape follows early auto industry pattern with ~1000 companies before consolidation to 3-4 dominant players
