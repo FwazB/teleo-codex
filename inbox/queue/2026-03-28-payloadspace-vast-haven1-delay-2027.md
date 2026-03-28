@@ -7,9 +7,12 @@ date: 2026-03-01
 domain: space-development
 secondary_domains: []
 format: article
-status: unprocessed
+status: enrichment
 priority: high
 tags: [vast, haven-1, haven-2, commercial-stations, gate-2, technical-readiness, iss-transition]
+processed_by: astra
+processed_date: 2026-03-28
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -40,3 +43,10 @@ PRIMARY CONNECTION: "Haven-1 delay reveals technical readiness as the post-Gate-
 WHY ARCHIVED: Confirms delay timing (Q1 2027) and adds Haven-2 sequencing detail that makes Vast the only plausible ISS transition partner across both 2030 and 2032 deorbit scenarios.
 
 EXTRACTION HINT: Extract both the delay claim AND the Haven-2 sequencing claim separately. They're two distinct propositions with different evidence requirements and confidence levels.
+
+
+## Key Facts
+- Haven-1 launch mass is approximately 14,000 kg, making it the heaviest Falcon 9 payload ever attempted
+- Haven-1 is currently in Phase 1 integration at Vast's Long Beach headquarters as of March 2026
+- Haven Demo successfully deorbited on February 4, 2026
+- Vast describes the delay as 'zero-to-one development' where 'gaining more data with each milestone enables progressively more precise timelines'

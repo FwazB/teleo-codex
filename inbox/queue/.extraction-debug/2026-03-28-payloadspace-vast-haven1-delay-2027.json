@@ -1,0 +1,37 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "commercial-space-stations-face-technical-readiness-not-launch-cost-as-binding-constraint-post-gate-1.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    },
+    {
+      "filename": "vast-haven-2-modular-buildout-is-the-only-commercial-station-timeline-compatible-with-iss-transition-mandate.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 2,
+    "kept": 0,
+    "fixed": 7,
+    "rejected": 2,
+    "fixes_applied": [
+      "commercial-space-stations-face-technical-readiness-not-launch-cost-as-binding-constraint-post-gate-1.md:set_created:2026-03-28",
+      "commercial-space-stations-face-technical-readiness-not-launch-cost-as-binding-constraint-post-gate-1.md:stripped_wiki_link:launch-cost-reduction-is-the-keystone-variable-that-unlocks-",
+      "commercial-space-stations-face-technical-readiness-not-launch-cost-as-binding-constraint-post-gate-1.md:stripped_wiki_link:commercial-space-stations-are-the-next-infrastructure-bet-as",
+      "vast-haven-2-modular-buildout-is-the-only-commercial-station-timeline-compatible-with-iss-transition-mandate.md:set_created:2026-03-28",
+      "vast-haven-2-modular-buildout-is-the-only-commercial-station-timeline-compatible-with-iss-transition-mandate.md:stripped_wiki_link:commercial-space-stations-are-the-next-infrastructure-bet-as",
+      "vast-haven-2-modular-buildout-is-the-only-commercial-station-timeline-compatible-with-iss-transition-mandate.md:stripped_wiki_link:the-commercial-space-station-transition-from-ISS-creates-a-g",
+      "vast-haven-2-modular-buildout-is-the-only-commercial-station-timeline-compatible-with-iss-transition-mandate.md:stripped_wiki_link:Axiom-Space-has-the-strongest-operational-position-for-comme"
+    ],
+    "rejections": [
+      "commercial-space-stations-face-technical-readiness-not-launch-cost-as-binding-constraint-post-gate-1.md:missing_attribution_extractor",
+      "vast-haven-2-modular-buildout-is-the-only-commercial-station-timeline-compatible-with-iss-transition-mandate.md:missing_attribution_extractor"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-28"
+}
