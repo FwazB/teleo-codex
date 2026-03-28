@@ -45,6 +45,12 @@ Blue Origin's New Glenn manufacturing rate (1/month, targeting 12-24 launches in
 
 Current $1,600/kg cost reflects operational reusability achieved in testing. Near-term projection to $250-600/kg depends on achieving full reuse and high cadence. Long-term $100-150/kg target requires operating costs of $10M/launch or less, which in turn requires both full reuse and high flight rate to amortize fixed costs.
 
+### Additional Evidence (confirm)
+*Source: [[2026-03-28-nasaspaceflight-new-glenn-manufacturing-odc-ambitions]] | Added: 2026-03-28*
+
+Blue Origin's manufacturing rate of 1 New Glenn/month theoretically enables 12-24 launches/year, but actual cadence of 1.6 launches/year over 15 months shows that vehicle availability does not automatically translate to launch economics. The gap between manufacturing capacity and operational execution demonstrates that cadence is the binding variable, not vehicle production rate.
+
+
 
 
 

@@ -7,9 +7,13 @@ date: 2026-03-21
 domain: space-development
 secondary_domains: [energy]
 format: article
-status: unprocessed
+status: enrichment
 priority: high
 tags: [blue-origin, new-glenn, NG-3, project-sunrise, orbital-data-center, manufacturing-cadence, knowledge-embodiment-lag]
+processed_by: astra
+processed_date: 2026-03-28
+enrichments_applied: ["Blue Origin cislunar infrastructure strategy mirrors AWS by building comprehensive platform layers while competitors optimize individual services.md", "reusability without rapid turnaround and minimal refurbishment does not reduce launch costs as the Space Shuttle proved over 30 years.md", "Starship economics depend on cadence and reuse rate not vehicle cost because a 90M vehicle flown 100 times beats a 50M expendable by 17x.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -40,3 +44,15 @@ PRIMARY CONNECTION: Knowledge embodiment lag claim — this is the most concrete
 WHY ARCHIVED: Provides the quantitative grounding for the manufacturing rate vs. cadence gap argument (1 rocket/month vs. 2 total launches in 15 months). Also provides the vertical integration strategic framing for Project Sunrise.
 
 EXTRACTION HINT: Focus on the manufacturing rate vs. execution cadence gap as the core extractable. The Project Sunrise framing is secondary — it's already partially captured in March 26 musing's claim candidates.
+
+
+## Key Facts
+- Blue Origin completes one full New Glenn rocket per month as of March 2026
+- Blue Origin CEO Dave Limp stated 12-24 launches are possible in 2026
+- New Glenn second stage is the current production bottleneck
+- BE-4 engine production ramping from approximately 50/year to 100-150/year by late 2026
+- NG-3 mission is NET March 2026, carrying AST SpaceMobile BlueBird Block 2 satellite
+- NG-3 will use reflown 'Never Tell Me The Odds' booster from NG-1, marking first New Glenn reuse milestone
+- NG-3 slipped from late February 2026 target to NET March 2026
+- New Glenn has flown 2 missions in 15 months: NG-1 (January 2025) and NG-2 (February 2025)
+- Project Sunrise FCC filing proposes 51,600 orbital data center satellites
