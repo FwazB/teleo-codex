@@ -7,9 +7,12 @@ date: 2026-02-27
 domain: ai-alignment
 secondary_domains: [internet-finance]
 format: article
-status: unprocessed
+status: enrichment
 priority: high
 tags: [OpenAI-DoD, Pentagon, voluntary-safety-constraints, race-to-the-bottom, coordination-failure, autonomous-weapons, surveillance, military-AI, competitive-dynamics]
+processed_by: theseus
+processed_date: 2026-03-28
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -50,3 +53,13 @@ The Intercept noted: OpenAI CEO Sam Altman stated publicly that users "are going
 PRIMARY CONNECTION: voluntary-pledges-fail-under-competition — direct empirical evidence for the mechanism this claim describes
 WHY ARCHIVED: The explicit competitive timing (hours after Anthropic blacklisting) makes the race-to-the-bottom dynamic unusually visible; the Altman "trust us" quote captures the endpoint of voluntary governance
 EXTRACTION HINT: The contrast claim — not just that OpenAI accepted looser terms, but that the market mechanism rewarded them for doing so — is the core contribution. Connect to the B2 coordination failure thesis.
+
+
+## Key Facts
+- OpenAI announced Pentagon deal on February 28, 2026
+- Anthropic designated as supply chain risk by Trump administration on February 27, 2026
+- OpenAI amended Pentagon contract language on March 2, 2026
+- OpenAI's aspirational constraints include no autonomous weapons direction and no mass domestic surveillance
+- Amended language states 'shall not be intentionally used for domestic surveillance of U.S. persons and nationals'
+- MIT Technology Review described OpenAI's approach as 'what Anthropic feared'
+- Sam Altman stated users 'are going to have to trust us' on surveillance and autonomous killings
