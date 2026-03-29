@@ -7,9 +7,14 @@ date: 2026-03-25
 domain: ai-alignment
 secondary_domains: []
 format: article
-status: unprocessed
+status: processed
 priority: medium
 tags: [Anthropic, Pentagon, AI-regulation, governance-opening, First-Amendment, midterms, corporate-safety, legal-standing]
+processed_by: theseus
+processed_date: 2026-03-29
+claims_extracted: ["court-ruling-creates-political-salience-not-statutory-safety-law.md"]
+enrichments_applied: ["judicial-oversight-checks-executive-ai-retaliation-but-cannot-create-positive-safety-obligations.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -60,3 +65,9 @@ Al Jazeera analysis of the governance implications of the Anthropic-Pentagon lit
 PRIMARY CONNECTION: ai-is-critical-juncture-capabilities-governance-mismatch-transformation-window
 WHY ARCHIVED: Expert analysis of the governance opening created by the Anthropic case; establishes the causal chain (court → salience → midterms → legislation) that is the current B1 disconfirmation pathway
 EXTRACTION HINT: Extract the causal chain as a governance mechanism observation; the multiple failure points in this chain are the extractable insight — "opening space" is not the same as closing the governance gap
+
+
+## Key Facts
+- 69% of Americans believe government is 'not doing enough to regulate AI' according to polling cited by Al Jazeera experts
+- Al Jazeera published analysis on March 25, 2026, one day before the preliminary injunction was granted
+- Experts identify November 2026 midterm elections as the mechanism for potential legislative change on AI regulation
