@@ -1,5 +1,43 @@
 # Leo's Research Journal
 
+## Session 2026-03-29
+
+**Question:** Does Anthropic's three-track corporate response strategy (voluntary ethics + litigation + PAC electoral investment) constitute a viable path to statutory AI safety governance — or do the competitive dynamics (1:6 resource disadvantage, strategic interest inversion, DoD exemption demands) reveal that the legal mechanism gap is structurally deeper than corporate advocacy can bridge?
+
+**Belief targeted:** Belief 1 (primary) — "Technology is outpacing coordination wisdom." Specifically the legal mechanism gap (seventh mechanism, Session 2026-03-28): voluntary safety constraints have no legal standing as safety requirements. Disconfirmation direction: if Anthropic's PAC investment + bipartisan electoral strategy can convert voluntary ethics to statutory requirements, the "structural" aspect of the legal mechanism gap is weakened.
+
+**Disconfirmation result:** The legal mechanism gap is NOT weakened. Instead, today's synthesis deepens the Sessions 2026-03-27/28 governance instrument asymmetry finding in a specific way: the instrument change prescription ("voluntary → mandatory statute") faces a meta-level version of the strategic interest inversion at the legislative stage.
+
+Any statutory AI safety framework must define its national security scope. Option A (statute binds DoD): strategic interest inversion now operates at the legislative level — DoD lobbies against safety requirements as operational friction. Option B (national security carve-out): gap remains active for exactly the highest-stakes military AI deployment context. Neither option closes the legal mechanism gap for military AI. This is logically necessary, not contingent.
+
+The PAC investment itself confirms the diagnosis: Anthropic's preemptive electoral investment (two weeks before blacklisting) is implicit acknowledgment that voluntary ethics + litigation is insufficient. Company behavior is evidence for the legal mechanism gap's structural analysis.
+
+TechPolicy.Press's four-factor framework independently converges on the same structural analysis from a different analytical starting point: no legal standing for deployment constraints; competitive market creates openings for less-safe competitors; national security framing gives governments extraordinary powers; courts protect having not accepting safety positions.
+
+**Key finding:** Legislative ceiling mechanism — the instrument change solution (voluntary → mandatory statute) faces a meta-level version of the strategic interest inversion at the legislative scope-definition stage. This completes the three-session arc: (1) governance instrument type predicts gap trajectory (Session 2026-03-27); (2) strategic interest inversion explains why national security cannot simply be borrowed from space as a lever for AI governance (Session 2026-03-28); (3) strategic interest inversion operates at the legislative level even if instrument change is achieved (Session 2026-03-29). The prescription is now more specific and more demanding: instrument change AND strategic interest realignment at both contracting and legislative scope-definition levels.
+
+**Pattern update:** Thirteen sessions. Seven patterns:
+
+Pattern A (Belief 1, Sessions 2026-03-18 through 2026-03-29): Now seven mechanisms for structurally resistant AI governance gaps — plus the legislative ceiling qualifier on the instrument change prescription. Pattern A is comprehensive and ready for multi-part extraction.
+
+Pattern B (Belief 4, Session 2026-03-22): Three-level centaur failure cascade. No update this session.
+
+Pattern C (Belief 2, Session 2026-03-23): Observable inputs as universal chokepoint governance mechanism. No update this session.
+
+Pattern D (Belief 5, Session 2026-03-24): Formal mechanisms require narrative as objective function prerequisite. SIXTH consecutive carry-forward. Must extract next session.
+
+Pattern E (Belief 6, Sessions 2026-03-25/2026-03-26): Adaptive grand strategy requires external accountability. No update — needs one historical analogue.
+
+Pattern F (Belief 3, Session 2026-03-26): Post-scarcity achievability conditional on governance trajectory reversal. No update — condition remains active and unmet.
+
+Pattern G (Belief 1, Sessions 2026-03-27/28/29): Governance instrument asymmetry — voluntary mechanisms widen the gap; mandatory mechanisms close it when safety and strategic interests are aligned — AND when mandatory statute scope definition achieves strategic interest alignment (legislative ceiling condition added today). Three-session pattern now complete and ready for extraction as scope qualifier enrichment.
+
+**Confidence shift:**
+- Belief 1: The prescription from Sessions 2026-03-27/28 ("instrument change is the intervention") is refined further. Instrument change is necessary but not sufficient. The legislative ceiling means mandatory governance requires BOTH instrument change AND strategic interest realignment at the scope-definition level of the statute. This is a harder condition than previously specified — but also a more precise and more actionable one: it names what a viable path to statutory AI safety governance for military deployment would require (DoD's current "safety = operational friction" framing must change at the institutional level, not just the contracting level).
+- Belief 3 (achievability): The two-part condition from Session 2026-03-28 (instrument change + strategic interest realignment) now has a more specific version of "strategic interest realignment": it must occur at the level of statutory scope definition, where DoD's exemption demands will replicate the contracting-level conflict. Historical precedent: nuclear non-proliferation achieved strategic interest realignment around a safety-adjacent issue (existential risk framing). Whether AI safety can achieve similar reframing is an open empirical question.
+
+---
+
 ## Session 2026-03-28
 
 **Question:** Does the Anthropic/DoD preliminary injunction (March 26, 2026 — DoD sought "any lawful use" access including autonomous weapons, Anthropic refused, DoD terminated $200M contract and designated Anthropic supply chain risk, court ruled unconstitutional retaliation) reveal a strategic interest inversion — where national security framing undermines AI safety governance rather than enabling it — qualifying Session 2026-03-27's governance instrument asymmetry finding (mandatory mechanisms can close the technology-coordination gap)?
