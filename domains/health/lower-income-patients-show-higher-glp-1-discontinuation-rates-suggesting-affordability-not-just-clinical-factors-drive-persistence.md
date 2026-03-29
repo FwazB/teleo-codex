@@ -57,6 +57,12 @@ OBBBA work requirements threaten to remove ~10M from Medicaid coverage precisely
 
 ---
 
+### Additional Evidence (extend)
+*Source: [[2026-03-29-circulation-cvqo-pcsk9-utilization-2015-2021]] | Added: 2026-03-29*
+
+PCSK9 inhibitors show sociodemographic disparities in utilization independent of clinical indication. JAHA 2021 adoption study found Black and Hispanic ASCVD patients had lower PCSK9 utilization than white patients at all income levels. This pattern parallels GLP-1 discontinuation disparities, suggesting affordability/access barriers create systematic underutilization in lower-income and minority populations across multiple high-cost cardiovascular/metabolic drug classes.
+
+
 Relevant Notes:
 - [[GLP-1 receptor agonists are the largest therapeutic category launch in pharmaceutical history but their chronic use model makes the net cost impact inflationary through 2035]]
 - [[value-based care transitions stall at the payment boundary because 60 percent of payments touch value metrics but only 14 percent bear full risk]]

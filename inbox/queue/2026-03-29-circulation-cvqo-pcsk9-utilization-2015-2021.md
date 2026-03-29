@@ -7,9 +7,13 @@ date: 2024-01-01
 domain: health
 secondary_domains: []
 format: research-paper
-status: unprocessed
+status: enrichment
 priority: high
 tags: [PCSK9, cardiovascular, access-barriers, pharmacological-ceiling, utilization, ASCVD, prior-authorization, belief-1]
+processed_by: vida
+processed_date: 2026-03-29
+enrichments_applied: ["pcsk9-inhibitors-achieved-only-1-to-2-5-percent-penetration-despite-proven-efficacy-demonstrating-access-mediated-pharmacological-ceiling.md", "lower-income-patients-show-higher-glp-1-discontinuation-rates-suggesting-affordability-not-just-clinical-factors-drive-persistence.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -44,3 +48,14 @@ Published in *Circulation: Cardiovascular Quality and Outcomes*, 2024. Large US 
 PRIMARY CONNECTION: [[Session 13 claim candidate: access-mediated pharmacological ceiling]]; GLP-1 access archives (India generic vs. US patent); OBBBA coverage loss
 WHY ARCHIVED: Quantitative anchor for access-mediated ceiling hypothesis — converts the "probably <5%" estimate from Session 13 into a documented 1–2.5% figure with specific primary source
 EXTRACTION HINT: Pair with SELECT trial CVD data and GLP-1 access barriers to build the complete "access-mediated pharmacological ceiling" claim. The pattern spans two drug generations (PCSK9 2015-2022, GLP-1 2024-present) — making it a structural pattern, not a one-time anomaly.
+
+
+## Key Facts
+- PCSK9 inhibitors achieved 15% MACE reduction in FOURIER (2017) and ODYSSEY OUTCOMES (2018) trials
+- PCSK9 inhibitor price reduced from ~$14,000/year to ~$5,800/year in 2018
+- Only 0.9% of ASCVD patients on statin/PCSK9 therapy filled a PCSK9 inhibitor prescription (126,419 patients in sample)
+- PCSK9 penetration rose from 0.05% in Q3 2015 to 2.5% by Q2 2019
+- 49.93% of PCSK9 prescriptions written were successfully filled (vs 68-84% for other branded cardiometabolic therapies)
+- Only 1.3% of hospitalized ASCVD patients (2020-2022) received PCSK9 inhibitors
+- 83% of PCSK9 prescription claims initially rejected; 57% ultimately rejected (Amgen 2017)
+- Commercial insurance final rejection: 69.5%; Medicare: 42.3%
