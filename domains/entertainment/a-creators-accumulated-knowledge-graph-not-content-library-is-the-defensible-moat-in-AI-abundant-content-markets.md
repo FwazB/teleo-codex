@@ -2,7 +2,7 @@
 type: claim
 domain: entertainment
 description: "In markets where AI collapses content production costs, the defensible asset shifts from the content library itself to the accumulated knowledge graph — the structured context, reasoning chains, and institutional memory that no foundation model can replicate because it was never public"
-confidence: likely
+confidence: experimental
 source: "Clay, from 'Your Notes Are the Moat' (2026-03-21) and arscontexta vertical guide corpus"
 created: 2026-03-28
 depends_on: ["the media attractor state is community-filtered IP with AI-collapsed production costs where content becomes a loss leader for the scarce complements of fandom community and ownership"]
