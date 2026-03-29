@@ -1,6 +1,4 @@
 ---
-
-
 type: entity
 entity_type: lab
 name: "xAI"

@@ -1,10 +1,4 @@
 ---
-
-
-
-
-
-
 type: entity
 entity_type: lab
 name: "OpenAI"
@@ -33,16 +27,15 @@ related:
   - "Dario Amodei"
   - "Google DeepMind"
   - "Safe Superintelligence Inc."
+  - "Thinking Machines Lab"
   - "xAI"
 reweave_edges:
   - "Anthropic|related|2026-03-28"
   - "Dario Amodei|related|2026-03-28"
   - "Google DeepMind|related|2026-03-28"
   - "Safe Superintelligence Inc.|related|2026-03-28"
-  - "Thinking Machines Lab|supports|2026-03-28"
+  - "Thinking Machines Lab|related|2026-03-28"
   - "xAI|related|2026-03-28"
-supports:
-  - "Thinking Machines Lab"
 ---
 
 # OpenAI
