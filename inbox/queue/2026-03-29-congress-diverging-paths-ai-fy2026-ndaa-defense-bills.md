@@ -7,9 +7,13 @@ date: 2025-07-01
 domain: ai-alignment
 secondary_domains: []
 format: article
-status: unprocessed
+status: processed
 priority: medium
 tags: [NDAA, FY2026, FY2027, Senate, House, AI-governance, autonomous-weapons, oversight-vs-capability, congressional-divergence, legislative-context]
+processed_by: theseus
+processed_date: 2026-03-29
+claims_extracted: ["house-senate-ai-defense-divergence-creates-structural-governance-chokepoint-at-conference.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -63,3 +67,12 @@ K&L Gates analysis: "Artificial Intelligence Provisions in the Fiscal Year 2026 
 PRIMARY CONNECTION: ai-is-critical-juncture-capabilities-governance-mismatch-transformation-window
 WHY ARCHIVED: Documents the structural House-Senate divergence on AI defense governance; the oversight-vs-capability tension is the legislative context for the AI Guardrails Act's NDAA pathway
 EXTRACTION HINT: Focus on the conference process as governance chokepoint; the House capability-expansion framing as the structural obstacle to Senate oversight provisions in FY2027 NDAA
+
+
+## Key Facts
+- FY2026 NDAA was signed into law December 2025
+- Senate FY2026 NDAA version included whole-of-government AI strategy, cross-functional oversight teams, AI security frameworks, and cyber-innovation sandboxes
+- House FY2026 NDAA version directed Secretary of Defense to survey AI capabilities for military targeting with full briefing due April 1, 2026
+- House FY2026 NDAA version included bar on spectrum allocation modifications essential for autonomous weapons and surveillance tools
+- Slotkin sits on Senate Armed Services Committee, which would be entry point for AI Guardrails Act provisions in FY2027 NDAA
+- K&L Gates published analysis titled 'Artificial Intelligence Provisions in the Fiscal Year 2026 House and Senate National Defense Authorization Acts'
