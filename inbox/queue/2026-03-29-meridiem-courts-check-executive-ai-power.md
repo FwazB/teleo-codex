@@ -7,9 +7,13 @@ date: 2026-03-27
 domain: ai-alignment
 secondary_domains: []
 format: article
-status: unprocessed
+status: processed
 priority: medium
 tags: [Anthropic, Pentagon, judicial-oversight, executive-power, AI-governance, three-branch, First-Amendment, APA, precedent-setting]
+processed_by: theseus
+processed_date: 2026-03-29
+claims_extracted: ["judicial-oversight-checks-executive-ai-retaliation-but-cannot-create-positive-safety-obligations.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -60,3 +64,11 @@ The Meridiem analysis of the broader governance implications of the Anthropic pr
 PRIMARY CONNECTION: ai-is-critical-juncture-capabilities-governance-mismatch-transformation-window
 WHY ARCHIVED: Three-branch governance architecture framing; establishes what courts can and cannot do for AI safety — the limits of judicial protection as a substitute for statutory law
 EXTRACTION HINT: Extract the courts-can/courts-cannot framework as a claim about the limits of judicial protection for AI safety constraints; the three-branch dynamic as a governance architecture observation
+
+
+## Key Facts
+- Federal judge issued preliminary injunction in Anthropic v. Pentagon case on March 26, 2026
+- This is the first time a federal judge has intervened between the executive branch and an AI company over defense technology access
+- The injunction was based on First Amendment and Administrative Procedure Act (APA) grounds
+- No statutory AI safety law currently exists in the US
+- House and Senate have diverging paths on AI legislation with only minority-party reform bills introduced
