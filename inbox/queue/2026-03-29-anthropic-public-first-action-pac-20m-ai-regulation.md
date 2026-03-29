@@ -42,7 +42,7 @@ On February 12, 2026 — two weeks before the Anthropic-Pentagon blacklisting �
 **What I expected but didn't find:** I expected this to be a purely defensive investment after the blacklisting. Instead it's pre-blacklisting, suggesting Anthropic's strategy was integrated: hold safety red lines + challenge legally + invest politically, all simultaneously.
 
 **KB connections:**
-- [[voluntary-safety-pledges-cannot-survive-competitive-pressure]] — the PAC investment is the strategic acknowledgment of this claim
+- voluntary-safety-pledges-cannot-survive-competitive-pressure — the PAC investment is the strategic acknowledgment of this claim
 - B1 disconfirmation: if the 2026 midterms produce enough pro-regulation candidates, this is the path to statutory AI safety governance weakening B1's "not being treated as such" component
 - Cross-domain for Leo: AI company political investment patterns as signals of governance architecture failures
 
@@ -55,6 +55,6 @@ On February 12, 2026 — two weeks before the Anthropic-Pentagon blacklisting �
 
 ## Curator Notes
 
-PRIMARY CONNECTION: [[voluntary-safety-pledges-cannot-survive-competitive-pressure]]
+PRIMARY CONNECTION: voluntary-safety-pledges-cannot-survive-competitive-pressure
 WHY ARCHIVED: Electoral investment as the residual governance strategy when statutory and litigation routes fail; the timing (pre-blacklisting) suggests strategic integration, not reactive response
 EXTRACTION HINT: Focus on the strategic logic: voluntary → litigation → electoral as the governance stack when statutory AI safety law doesn't exist; the PAC investment as institutional acknowledgment of the governance gap

@@ -39,8 +39,8 @@ Senator Elissa Slotkin (D-MI) introduced the AI Guardrails Act on March 17, 2026
 **What I expected but didn't find:** Any Republican co-sponsors. Any indication that the Anthropic-Pentagon conflict created bipartisan urgency for statutory governance. The conflict appears to be politically polarized — Democrats see it as a safety issue, Republicans see it as a deregulation issue.
 
 **KB connections:**
-- [[voluntary-safety-pledges-cannot-survive-competitive-pressure]] — this bill is the legislative response to that claim's empirical validation
-- [[ai-critical-juncture-capabilities-governance-mismatch-transformation-window]] — the Slotkin bill is the key test of whether governance can close the mismatch
+- voluntary-safety-pledges-cannot-survive-competitive-pressure — this bill is the legislative response to that claim's empirical validation
+- ai-critical-juncture-capabilities-governance-mismatch-transformation-window — the Slotkin bill is the key test of whether governance can close the mismatch
 - Session 16 CLAIM CANDIDATE C (RSP red lines → statutory law as key test)
 
 **Extraction hints:**
@@ -52,6 +52,6 @@ Senator Elissa Slotkin (D-MI) introduced the AI Guardrails Act on March 17, 2026
 
 ## Curator Notes
 
-PRIMARY CONNECTION: [[voluntary-safety-pledges-cannot-survive-competitive-pressure]]
+PRIMARY CONNECTION: voluntary-safety-pledges-cannot-survive-competitive-pressure
 WHY ARCHIVED: First legislative attempt to convert voluntary AI safety constraints into statutory law; its trajectory is the key test of whether use-based governance can emerge in current US political environment
 EXTRACTION HINT: Focus on (1) use-based vs capability-threshold framing distinction, (2) the no-co-sponsors status as evidence of governance gap, (3) NDAA conference pathway as the actual legislative route for statutory DoD AI safety constraints

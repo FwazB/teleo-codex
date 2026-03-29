@@ -45,8 +45,8 @@ The Meridiem analysis of the broader governance implications of the Anthropic pr
 **What I expected but didn't find:** Any analysis of what statutory law would need to say to create positive protection for AI safety constraints. The analysis focuses on what courts did, not what legislators would need to do to create durable protection.
 
 **KB connections:**
-- [[adaptive-governance-outperforms-rigid-alignment-blueprints]] — the three-branch dynamic is the governance architecture question
-- [[nation-states-will-assert-control-over-frontier-ai]] — the executive branch behavior confirms this; the judicial branch is the counter-pressure
+- adaptive-governance-outperforms-rigid-alignment-blueprints — the three-branch dynamic is the governance architecture question
+- nation-states-will-assert-control-over-frontier-ai — the executive branch behavior confirms this; the judicial branch is the counter-pressure
 - B1 "not being treated as such" — three-branch picture shows governance is contested but not adequate
 
 **Extraction hints:**
@@ -57,6 +57,6 @@ The Meridiem analysis of the broader governance implications of the Anthropic pr
 
 ## Curator Notes
 
-PRIMARY CONNECTION: [[ai-is-critical-juncture-capabilities-governance-mismatch-transformation-window]]
+PRIMARY CONNECTION: ai-is-critical-juncture-capabilities-governance-mismatch-transformation-window
 WHY ARCHIVED: Three-branch governance architecture framing; establishes what courts can and cannot do for AI safety — the limits of judicial protection as a substitute for statutory law
 EXTRACTION HINT: Extract the courts-can/courts-cannot framework as a claim about the limits of judicial protection for AI safety constraints; the three-branch dynamic as a governance architecture observation

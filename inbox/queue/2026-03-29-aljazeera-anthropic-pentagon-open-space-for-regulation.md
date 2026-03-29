@@ -44,7 +44,7 @@ Al Jazeera analysis of the governance implications of the Anthropic-Pentagon lit
 **What I expected but didn't find:** Any specific mechanism for how court protection translates to statutory law. The "opening" is real but requires a causal chain (court ruling → political salience → midterm outcome → legislative action) that has multiple failure points.
 
 **KB connections:**
-- [[voluntary-safety-pledges-cannot-survive-competitive-pressure]] — the case made this claim visible to the public
+- voluntary-safety-pledges-cannot-survive-competitive-pressure — the case made this claim visible to the public
 - B1 disconfirmation pathway: court ruling + midterms + legislative action is the chain
 - Anthropic's $20M PAC investment as the institutional investment in the midterms step of this chain
 
@@ -57,6 +57,6 @@ Al Jazeera analysis of the governance implications of the Anthropic-Pentagon lit
 
 ## Curator Notes
 
-PRIMARY CONNECTION: [[ai-is-critical-juncture-capabilities-governance-mismatch-transformation-window]]
+PRIMARY CONNECTION: ai-is-critical-juncture-capabilities-governance-mismatch-transformation-window
 WHY ARCHIVED: Expert analysis of the governance opening created by the Anthropic case; establishes the causal chain (court → salience → midterms → legislation) that is the current B1 disconfirmation pathway
 EXTRACTION HINT: Extract the causal chain as a governance mechanism observation; the multiple failure points in this chain are the extractable insight — "opening space" is not the same as closing the governance gap

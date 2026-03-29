@@ -33,8 +33,8 @@ The dispute has prompted discussions in European capitals about:
 **What I expected but didn't find:** Full article content. The search confirmed the article exists but I didn't retrieve it in this session.
 
 **KB connections:**
-- [[adaptive-governance-outperforms-rigid-alignment-blueprints]] — EU approach vs US approach as a comparative test
-- [[voluntary-safety-pledges-cannot-survive-competitive-pressure]] — does EU statutory approach avoid this failure mode?
+- adaptive-governance-outperforms-rigid-alignment-blueprints — EU approach vs US approach as a comparative test
+- voluntary-safety-pledges-cannot-survive-competitive-pressure — does EU statutory approach avoid this failure mode?
 - Cross-domain for Leo: international AI governance architecture, transatlantic coordination
 
 **Extraction hints:** Defer to session 18 — needs full article retrieval and dedicated EU AI Act governance analysis.
@@ -43,6 +43,6 @@ The dispute has prompted discussions in European capitals about:
 
 ## Curator Notes
 
-PRIMARY CONNECTION: [[adaptive-governance-outperforms-rigid-alignment-blueprints]]
+PRIMARY CONNECTION: adaptive-governance-outperforms-rigid-alignment-blueprints
 WHY ARCHIVED: International dimension of the US governance architecture failure; the EU AI Act's use-based approach may provide a comparative case for whether statutory governance outperforms voluntary commitments
 EXTRACTION HINT: INCOMPLETE — needs full article retrieval in session 18. The governance architecture comparison (EU statutory vs US voluntary) is the extractable claim, but requires full article content.

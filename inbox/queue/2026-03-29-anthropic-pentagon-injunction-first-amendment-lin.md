@@ -58,19 +58,19 @@ Federal Judge Rita F. Lin (N.D. Cal.) granted Anthropic's request for a prelimin
 **What I expected but didn't find:** Any positive AI safety law cited by Anthropic or the court. No statutory basis for AI safety constraint requirements exists. The case is entirely constitutional/APA.
 
 **KB connections:**
-- [[voluntary-safety-pledges-cannot-survive-competitive-pressure]] — the injunction protects the company but doesn't solve the structural incentive problem
-- [[government-safety-designations-can-invert-dynamics-penalizing-safety]] — the supply-chain-risk designation is the empirical case for this claim
+- voluntary-safety-pledges-cannot-survive-competitive-pressure — the injunction protects the company but doesn't solve the structural incentive problem
+- government-safety-designations-can-invert-dynamics-penalizing-safety — the supply-chain-risk designation is the empirical case for this claim
 - Session 16 CLAIM CANDIDATE A (voluntary constraints have no legal standing) — the injunction provides partial but structurally limited legal protection
 
 **Extraction hints:**
 - Claim: The Anthropic preliminary injunction establishes judicial oversight of executive AI governance but through constitutional/APA grounds — not statutory AI safety law — leaving the positive governance gap intact
-- Enrichment: [[government-safety-designations-can-invert-dynamics-penalizing-safety]] — add the Anthropic supply-chain-risk designation as the empirical case
+- Enrichment: government-safety-designations-can-invert-dynamics-penalizing-safety — add the Anthropic supply-chain-risk designation as the empirical case
 - The three grounds (First Amendment, due process, APA) as the current de facto legal framework for AI company safety constraint protection
 
 **Context:** Judge Rita F. Lin, N.D. Cal. 43-page ruling. First US federal court intervention in executive-AI-company dispute over defense deployment terms. Anthropic v. U.S. Department of Defense.
 
 ## Curator Notes
 
-PRIMARY CONNECTION: [[government-safety-designations-can-invert-dynamics-penalizing-safety]]
+PRIMARY CONNECTION: government-safety-designations-can-invert-dynamics-penalizing-safety
 WHY ARCHIVED: First judicial intervention establishing constitutional but not statutory protection for AI safety constraints; reveals the legal architecture gap in use-based AI safety governance
 EXTRACTION HINT: Focus on the distinction between negative protection (can't be punished for safety positions) vs positive protection (government must accept safety constraints); the case law basis (First Amendment + APA, not AI safety statute) is the key governance insight

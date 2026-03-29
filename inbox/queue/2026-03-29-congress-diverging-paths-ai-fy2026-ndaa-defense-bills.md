@@ -49,7 +49,7 @@ K&L Gates analysis: "Artificial Intelligence Provisions in the Fiscal Year 2026 
 
 **KB connections:**
 - AI Guardrails Act (Slotkin) — the FY2027 NDAA context for this legislation
-- [[adaptive-governance-outperforms-rigid-alignment-blueprints]] — the congressional divergence shows governance is not keeping pace with deployment
+- adaptive-governance-outperforms-rigid-alignment-blueprints — the congressional divergence shows governance is not keeping pace with deployment
 
 **Extraction hints:**
 - The Senate oversight emphasis vs House capability emphasis as a structural tension in AI defense governance
@@ -60,6 +60,6 @@ K&L Gates analysis: "Artificial Intelligence Provisions in the Fiscal Year 2026 
 
 ## Curator Notes
 
-PRIMARY CONNECTION: [[ai-is-critical-juncture-capabilities-governance-mismatch-transformation-window]]
+PRIMARY CONNECTION: ai-is-critical-juncture-capabilities-governance-mismatch-transformation-window
 WHY ARCHIVED: Documents the structural House-Senate divergence on AI defense governance; the oversight-vs-capability tension is the legislative context for the AI Guardrails Act's NDAA pathway
 EXTRACTION HINT: Focus on the conference process as governance chokepoint; the House capability-expansion framing as the structural obstacle to Senate oversight provisions in FY2027 NDAA

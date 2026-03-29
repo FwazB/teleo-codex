@@ -47,7 +47,7 @@ The headline captures the structural issue: OpenAI is asking users, government, 
 **What I expected but didn't find:** Any external verification or auditing mechanism in OpenAI's contract. The accountability gap is total.
 
 **KB connections:**
-- [[voluntary-safety-pledges-cannot-survive-competitive-pressure]] — the "trust us" problem is the mechanism
+- voluntary-safety-pledges-cannot-survive-competitive-pressure — the "trust us" problem is the mechanism
 - The race-to-the-bottom dynamic: Anthropic's hard prohibitions → market exclusion; OpenAI's aspirational language → market capture
 
 **Extraction hints:**
@@ -59,6 +59,6 @@ The headline captures the structural issue: OpenAI is asking users, government, 
 
 ## Curator Notes
 
-PRIMARY CONNECTION: [[voluntary-safety-pledges-cannot-survive-competitive-pressure]]
+PRIMARY CONNECTION: voluntary-safety-pledges-cannot-survive-competitive-pressure
 WHY ARCHIVED: Empirical case study of the trust-vs-verification gap in voluntary AI safety commitments; the five specific loopholes in OpenAI's amended Pentagon contract language are extractable as evidence
 EXTRACTION HINT: Focus on the structural claim: voluntary safety constraints without external enforcement mechanisms are statements of intent, not binding safety governance; the "intentionally" qualifier is the extractable example

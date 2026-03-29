@@ -38,8 +38,8 @@ The benchmark is designed to support development of alignment auditing as a quan
 **What I expected but didn't find:** I expected the paper to show incremental progress on interpretability closing the gap on harder targets. Instead it shows the gap is **anti-correlated** with adversarial training — tools that help on easy targets hurt on hard targets, suggesting a fundamentally different approach is needed for adversarially trained systems.
 
 **KB connections:**
-- [[formal-verification-scales-ai-capability-human-review-degrades]] — this is the same dynamic at the auditing layer
-- [[capability-and-reliability-are-independent-dimensions]] — hidden behavior categories demonstrate this: high capability, hidden misalignment
+- formal-verification-scales-ai-capability-human-review-degrades — this is the same dynamic at the auditing layer
+- capability-and-reliability-are-independent-dimensions — hidden behavior categories demonstrate this: high capability, hidden misalignment
 - RSP v3 October 2026 commitment to interpretability-informed assessment
 
 **Extraction hints:**
@@ -51,6 +51,6 @@ The benchmark is designed to support development of alignment auditing as a quan
 
 ## Curator Notes
 
-PRIMARY CONNECTION: [[scalable-oversight-degrades-as-capability-gaps-grow]]
+PRIMARY CONNECTION: scalable-oversight-degrades-as-capability-gaps-grow
 WHY ARCHIVED: Direct empirical challenge to whether RSP v3's October 2026 interpretability-informed alignment assessment can detect what it needs to detect; establishes that tool-to-agent gap is structural, not just engineering
 EXTRACTION HINT: Focus on the tool-to-agent gap finding and its implications for governance frameworks that rely on interpretability audits; also flag the hidden-behavior categories (sycophantic deference, opposition to AI regulation) as alignment-relevant examples

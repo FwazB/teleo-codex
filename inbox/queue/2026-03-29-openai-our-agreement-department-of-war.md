@@ -41,7 +41,7 @@ The post is titled "Our agreement with the Department of War" — deliberately u
 **What I expected but didn't find:** Any indication that OpenAI extracted substantive safety commitments in exchange for "any lawful purpose" language. The deal is structurally asymmetric: OpenAI conceded on the central issue (use restrictions) and received only aspirational language in return.
 
 **KB connections:**
-- [[voluntary-safety-pledges-cannot-survive-competitive-pressure]] — primary source for the OpenAI empirical case
+- voluntary-safety-pledges-cannot-survive-competitive-pressure — primary source for the OpenAI empirical case
 - B2 (alignment as coordination problem) — the "scary precedent" + immediate compliance is the behavioral evidence
 - The MIT Technology Review "what Anthropic feared" piece is the secondary analysis of this primary source
 
@@ -54,6 +54,6 @@ The post is titled "Our agreement with the Department of War" — deliberately u
 
 ## Curator Notes
 
-PRIMARY CONNECTION: [[voluntary-safety-pledges-cannot-survive-competitive-pressure]]
+PRIMARY CONNECTION: voluntary-safety-pledges-cannot-survive-competitive-pressure
 WHY ARCHIVED: Primary source for the OpenAI side of the race-to-the-bottom case; Altman's "scary precedent" quotes combined with immediate compliance are the behavioral evidence for the coordination failure mechanism
 EXTRACTION HINT: Quote the Altman statements directly; the "Department of War" title is the signal to note; the structural asymmetry of the deal (full use-restriction concession in exchange for aspirational language) is the extractable mechanism

@@ -43,8 +43,8 @@ Also covered: TechPolicy.Press "Why Congress Should Step Into the Anthropic-Pent
 **What I expected but didn't find:** Any counter-argument that corporate ethics could be structurally strengthened without statutory backing. The analysis uniformly concludes that voluntary commitments are insufficient.
 
 **KB connections:**
-- [[voluntary-safety-pledges-cannot-survive-competitive-pressure]] — "limits of corporate ethics" is the same thesis
-- [[ai-is-critical-juncture-capabilities-governance-mismatch]] — the standoff is the juncture made visible
+- voluntary-safety-pledges-cannot-survive-competitive-pressure — "limits of corporate ethics" is the same thesis
+- ai-is-critical-juncture-capabilities-governance-mismatch — the standoff is the juncture made visible
 - B1 "not being treated as such" — the standoff shows government is treating safety as an obstacle, not a priority
 
 **Extraction hints:**
@@ -55,6 +55,6 @@ Also covered: TechPolicy.Press "Why Congress Should Step Into the Anthropic-Pent
 
 ## Curator Notes
 
-PRIMARY CONNECTION: [[voluntary-safety-pledges-cannot-survive-competitive-pressure]]
+PRIMARY CONNECTION: voluntary-safety-pledges-cannot-survive-competitive-pressure
 WHY ARCHIVED: Systematic analysis of why corporate AI safety ethics have structural limits; four-factor framework for why voluntary constraints fail under government pressure is extractable as a claim
 EXTRACTION HINT: Extract the four-factor structural argument as a claim; also flag "European reverberations" piece as a separate archive target for the EU AI governance angle

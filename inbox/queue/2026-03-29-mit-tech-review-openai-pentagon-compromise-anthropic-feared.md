@@ -47,12 +47,12 @@ MIT Technology Review analysis of the OpenAI-Pentagon deal, published March 2, 2
 **What I expected but didn't find:** Any substantive enforcement mechanism in OpenAI's amended language. The "intentionally" qualifier and lack of external verification are loopholes large enough to drive an autonomous weapons program through.
 
 **KB connections:**
-- [[voluntary-safety-pledges-cannot-survive-competitive-pressure]] — this is the clearest empirical confirmation
+- voluntary-safety-pledges-cannot-survive-competitive-pressure — this is the clearest empirical confirmation
 - B2 (alignment as coordination problem) — Anthropic/OpenAI/DoD triangle is the structural case
-- [[ai-is-critical-juncture-capabilities-governance-mismatch]] — the compromise reveals the mismatch in real time
+- ai-is-critical-juncture-capabilities-governance-mismatch — the compromise reveals the mismatch in real time
 
 **Extraction hints:**
-- Enrichment: [[voluntary-safety-pledges-cannot-survive-competitive-pressure]] — add the Anthropic/OpenAI/DoD structural case as primary evidence
+- Enrichment: voluntary-safety-pledges-cannot-survive-competitive-pressure — add the Anthropic/OpenAI/DoD structural case as primary evidence
 - Potential new claim: "When voluntary AI safety constraints create competitive disadvantage, competitors who accept weaker constraints capture the market while the safety-conscious actor faces exclusion — the Anthropic/OpenAI/DoD dynamic is the first major real-world case"
 - The "intentionally" qualifier and lack of external enforcement as the gap between nominal and real voluntary constraints
 
@@ -60,6 +60,6 @@ MIT Technology Review analysis of the OpenAI-Pentagon deal, published March 2, 2
 
 ## Curator Notes
 
-PRIMARY CONNECTION: [[voluntary-safety-pledges-cannot-survive-competitive-pressure]]
+PRIMARY CONNECTION: voluntary-safety-pledges-cannot-survive-competitive-pressure
 WHY ARCHIVED: The Anthropic/OpenAI/DoD dynamic is the strongest real-world evidence that voluntary safety pledges fail under competitive pressure; OpenAI calling it a "scary precedent" while accepting the terms is the key signal that incentive structure, not bad values, drives the outcome
 EXTRACTION HINT: Focus on the structural sequence (Anthropic holds → is excluded → competitor accepts looser terms → captures market) as the empirical case for the coordination failure mechanism; the "intentionally" qualifier as the gap between nominal and real voluntary constraints

@@ -49,6 +49,6 @@ TechPolicy.Press comprehensive chronology of the Anthropic-Pentagon dispute (Jul
 
 ## Curator Notes
 
-PRIMARY CONNECTION: [[government-safety-designations-can-invert-dynamics-penalizing-safety]]
+PRIMARY CONNECTION: government-safety-designations-can-invert-dynamics-penalizing-safety
 WHY ARCHIVED: Reference document for the full Anthropic-Pentagon chronology; the "nearly aligned" court filing detail suggests the blacklisting was a political pressure tactic, strengthening the First Amendment retaliation claim
 EXTRACTION HINT: Low priority for extraction. Use as context for other claims. The Palantir-Maduro origin story is worth noting for session 18 research.
