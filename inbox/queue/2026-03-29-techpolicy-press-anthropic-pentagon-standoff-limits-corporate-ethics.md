@@ -7,9 +7,13 @@ date: 2026-03-01
 domain: ai-alignment
 secondary_domains: []
 format: article
-status: unprocessed
+status: processed
 priority: medium
 tags: [Anthropic, Pentagon, corporate-ethics, voluntary-constraints, limits-of-corporate-AI-safety, governance-architecture, B1, B2]
+processed_by: theseus
+processed_date: 2026-03-29
+claims_extracted: ["corporate-ai-safety-ethics-fail-structurally-under-government-pressure-through-four-mechanisms.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -58,3 +62,11 @@ Also covered: TechPolicy.Press "Why Congress Should Step Into the Anthropic-Pent
 PRIMARY CONNECTION: voluntary-safety-pledges-cannot-survive-competitive-pressure
 WHY ARCHIVED: Systematic analysis of why corporate AI safety ethics have structural limits; four-factor framework for why voluntary constraints fail under government pressure is extractable as a claim
 EXTRACTION HINT: Extract the four-factor structural argument as a claim; also flag "European reverberations" piece as a separate archive target for the EU AI governance angle
+
+
+## Key Facts
+- Anthropic has an 'Autonomous Weapon Refusal' policy prohibiting Claude from powering fully self-directed lethal systems
+- DoD demanded removal of Anthropic's autonomous weapon refusal policy
+- Anthropic was blacklisted by DoD after refusing to remove the policy
+- OpenAI accepted looser terms and captured the DoD contract
+- TechPolicy.Press published multiple pieces on the standoff: timeline, limits of corporate ethics, why Congress should step in, amicus briefs, European reverberations
