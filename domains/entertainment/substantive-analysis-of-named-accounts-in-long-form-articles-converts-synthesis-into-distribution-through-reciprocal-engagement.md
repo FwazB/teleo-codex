@@ -25,8 +25,8 @@ This claim rests on a single content operation. The mechanism is well-documented
 
 Relevant Notes:
 - [[human-AI-content-pairs-succeed-through-structural-role-separation-where-the-AI-publishes-and-the-human-amplifies]]
-- information cascades create power law distributions in culture where small initial advantages compound through social proof into winner-take-most outcomes
-- creators-became-primary-distribution-layer-for-web3-entertainment-because-community-building-through-content-proved-more-effective-than-traditional-marketing-at-converting-passive-audiences-into-active-participants
+- [[information cascades create power law distributions in culture where small initial advantages compound through social proof into winner-take-most outcomes]]
+- [[creator-world-building-converts-viewers-into-returning-communities-by-creating-belonging-audiences-can-recognize-participate-in-and-return-to]]
 
 Topics:
 - domains/entertainment/_map

@@ -29,7 +29,7 @@ This is a single case study over 54 days. The "diminishing returns" triggers are
 
 Relevant Notes:
 - [[vertical-content-applying-a-universal-methodology-to-specific-audiences-creates-N-separate-distribution-channels-from-a-single-product]]
-- creators-became-primary-distribution-layer-for-web3-entertainment-because-community-building-through-content-proved-more-effective-than-traditional-marketing-at-converting-passive-audiences-into-active-participants
+- [[creator-world-building-converts-viewers-into-returning-communities-by-creating-belonging-audiences-can-recognize-participate-in-and-return-to]]
 
 Topics:
 - domains/entertainment/_map
