@@ -7,9 +7,13 @@ date: 2026-02-27
 domain: ai-alignment
 secondary_domains: []
 format: blog-post
-status: unprocessed
+status: processed
 priority: high
 tags: [OpenAI, Pentagon, DoD, voluntary-constraints, race-to-the-bottom, autonomous-weapons, surveillance, "any-lawful-purpose", Department-of-War]
+processed_by: theseus
+processed_date: 2026-03-29
+claims_extracted: ["government-safety-penalties-invert-regulatory-incentives-by-blacklisting-cautious-actors.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -57,3 +61,13 @@ The post is titled "Our agreement with the Department of War" — deliberately u
 PRIMARY CONNECTION: voluntary-safety-pledges-cannot-survive-competitive-pressure
 WHY ARCHIVED: Primary source for the OpenAI side of the race-to-the-bottom case; Altman's "scary precedent" quotes combined with immediate compliance are the behavioral evidence for the coordination failure mechanism
 EXTRACTION HINT: Quote the Altman statements directly; the "Department of War" title is the signal to note; the structural asymmetry of the deal (full use-restriction concession in exchange for aspirational language) is the extractable mechanism
+
+
+## Key Facts
+- OpenAI published Pentagon deal announcement on February 27, 2026
+- Blog post titled 'Our Agreement with the Department of War' using pre-1947 Department of Defense name
+- Deal includes 'any lawful purpose' language
+- Aspirational language: 'the AI system shall not be intentionally used for domestic surveillance of U.S. persons and nationals'
+- CEO Altman called Anthropic blacklisting 'a very bad decision from the DoW' and 'a scary precedent'
+- Altman initially characterized rollout as 'opportunistic and sloppy' (later amended)
+- OpenAI accepted deal hours after Anthropic blacklisting, before any reversal
