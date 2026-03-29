@@ -7,10 +7,14 @@ date: 2026-03-01
 domain: ai-alignment
 secondary_domains: []
 format: article
-status: unprocessed
+status: null-result
 priority: medium
 tags: [Anthropic, Pentagon, EU-AI-Act, Europe, governance, international-reverberations, use-based-constraints, transatlantic]
 flagged_for_leo: ["cross-domain governance architecture: does EU AI Act provide stronger use-based safety constraints than US approach? Does the dispute create precedent for EU governments demanding similar constraint removals?"]
+processed_by: theseus
+processed_date: 2026-03-29
+extraction_model: "anthropic/claude-sonnet-4.5"
+extraction_notes: "LLM returned 0 claims, 0 rejected by validator"
 ---
 
 ## Content
@@ -46,3 +50,10 @@ The dispute has prompted discussions in European capitals about:
 PRIMARY CONNECTION: adaptive-governance-outperforms-rigid-alignment-blueprints
 WHY ARCHIVED: International dimension of the US governance architecture failure; the EU AI Act's use-based approach may provide a comparative case for whether statutory governance outperforms voluntary commitments
 EXTRACTION HINT: INCOMPLETE — needs full article retrieval in session 18. The governance architecture comparison (EU statutory vs US voluntary) is the extractable claim, but requires full article content.
+
+
+## Key Facts
+- TechPolicy.Press published analysis of how the Anthropic-Pentagon dispute is resonating in European capitals on 2026-03-01
+- European governments are discussing whether the EU AI Act's use-based regulatory framework provides stronger protection than US voluntary commitments
+- The dispute has raised questions about whether European governments might face similar pressure to demand constraint removal from AI companies
+- The EU AI Act uses binding use-based restrictions with high-risk AI categories and enforcement mechanisms
