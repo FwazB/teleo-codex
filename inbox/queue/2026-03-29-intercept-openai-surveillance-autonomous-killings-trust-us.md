@@ -7,9 +7,13 @@ date: 2026-03-08
 domain: ai-alignment
 secondary_domains: []
 format: article
-status: unprocessed
+status: processed
 priority: medium
 tags: [OpenAI, autonomous-weapons, domestic-surveillance, trust, voluntary-constraints, enforcement-gap, military-AI, accountability]
+processed_by: theseus
+processed_date: 2026-03-29
+claims_extracted: ["voluntary-safety-constraints-without-external-enforcement-are-statements-of-intent-not-binding-governance.md", "aspirational-safety-language-outcompetes-hard-prohibitions-in-government-procurement-because-flexibility-beats-constraint-in-contract-selection.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -62,3 +66,11 @@ The headline captures the structural issue: OpenAI is asking users, government, 
 PRIMARY CONNECTION: voluntary-safety-pledges-cannot-survive-competitive-pressure
 WHY ARCHIVED: Empirical case study of the trust-vs-verification gap in voluntary AI safety commitments; the five specific loopholes in OpenAI's amended Pentagon contract language are extractable as evidence
 EXTRACTION HINT: Focus on the structural claim: voluntary safety constraints without external enforcement mechanisms are statements of intent, not binding safety governance; the "intentionally" qualifier is the extractable example
+
+
+## Key Facts
+- OpenAI's amended Pentagon contract states AI 'shall not be intentionally used for domestic surveillance of U.S. persons and nationals'
+- The OpenAI Pentagon contract is not publicly available for independent review
+- Anthropic lost Pentagon contract competition over hard contractual prohibitions on specific uses
+- OpenAI won Pentagon contract with aspirational language and loopholes
+- The Intercept identified five specific loopholes in OpenAI's contract language: intentionality qualifier, US-persons-only scope, no external verification, non-public contract, lawful-purpose override
