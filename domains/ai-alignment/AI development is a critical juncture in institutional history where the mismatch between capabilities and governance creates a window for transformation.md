@@ -32,6 +32,12 @@ The HKS analysis shows the governance window is being used in a concerning direc
 
 IAISR 2026 documents a 'growing mismatch between AI capability advance speed and governance pace' as international scientific consensus, with frontier models now passing professional licensing exams and achieving PhD-level performance while governance frameworks show 'limited real-world evidence of effectiveness.' This confirms the capability-governance gap at the highest institutional level.
 
+### Additional Evidence (challenge)
+*Source: [[2026-03-29-slotkin-ai-guardrails-act-dod-autonomous-weapons]] | Added: 2026-03-29*
+
+The AI Guardrails Act's failure to attract any co-sponsors despite addressing nuclear weapons, autonomous lethal force, and mass surveillance suggests that the 'window for transformation' may be closing or already closed. Even when a major AI lab is blacklisted by the executive branch for safety commitments, Congress cannot quickly produce bipartisan legislation to convert those commitments into law. This challenges the claim that the capability-governance mismatch creates a transformation opportunity—it may instead create paralysis.
+
+
 
 Relevant Notes:
 - [[technology advances exponentially but coordination mechanisms evolve linearly creating a widening gap]] -- the specific dynamic creating this critical juncture
