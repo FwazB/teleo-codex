@@ -7,9 +7,13 @@ date: 2026-03-27
 domain: ai-alignment
 secondary_domains: []
 format: article
-status: unprocessed
+status: null-result
 priority: low
 tags: [Anthropic, Pentagon, timeline, chronology, dispute, supply-chain-risk, injunction, context]
+processed_by: theseus
+processed_date: 2026-03-29
+extraction_model: "anthropic/claude-sonnet-4.5"
+extraction_notes: "LLM returned 0 claims, 0 rejected by validator"
 ---
 
 ## Content
@@ -52,3 +56,19 @@ TechPolicy.Press comprehensive chronology of the Anthropic-Pentagon dispute (Jul
 PRIMARY CONNECTION: government-safety-designations-can-invert-dynamics-penalizing-safety
 WHY ARCHIVED: Reference document for the full Anthropic-Pentagon chronology; the "nearly aligned" court filing detail suggests the blacklisting was a political pressure tactic, strengthening the First Amendment retaliation claim
 EXTRACTION HINT: Low priority for extraction. Use as context for other claims. The Palantir-Maduro origin story is worth noting for session 18 research.
+
+
+## Key Facts
+- July 2025: DoD awarded Anthropic $200M contract
+- January 2026: Dispute began at SpaceX event with contentious exchange between Anthropic and Palantir officials over Claude's alleged role in capture of Venezuelan President Nicolas Maduro (Anthropic disputes this account)
+- February 24, 2026: Hegseth gave Amodei 5:01pm Friday deadline to accept 'all lawful purposes' language
+- February 26, 2026: Anthropic statement: we will not budge
+- February 27, 2026: Trump directed all agencies to stop using Anthropic; Hegseth designated supply chain risk
+- March 1-2, 2026: OpenAI announced Pentagon deal under 'any lawful purpose' language
+- March 4, 2026: FT reported Anthropic reopened talks; Washington Post reported Claude used in ongoing war against Iran
+- March 9, 2026: Anthropic sued in N.D. Cal.
+- March 17, 2026: DOJ filed legal brief; Slotkin introduced AI Guardrails Act
+- March 20, 2026: New court filing revealed Pentagon told Anthropic sides were 'nearly aligned' a week after Trump declared relationship kaput
+- March 24, 2026: Hearing before Judge Lin with 'troubling' and 'that seems a pretty low bar' comments
+- March 26, 2026: Preliminary injunction granted (43-page ruling)
+- The dispute origin story involves Palantir officials and a specific operational deployment (Maduro capture), suggesting the conflict began as a specific use-case refusal that escalated to policy confrontation
