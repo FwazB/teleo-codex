@@ -309,3 +309,28 @@ Secondary: Blue Origin manufacturing 1 New Glenn/month, CEO claiming 12-24 launc
 **Sources archived this session:** 5 sources — NASASpaceFlight NG-3 manufacturing/ODC article (March 21); PayloadSpace Haven-1 delay to 2027 (with Haven-2 detail); Mintz nuclear renaissance analysis (March 4); Introl Google/Intersect Power acquisition (January 2026); S&P Global hyperscaler procurement shift.
 
 **Tweet feed status:** EMPTY — 10th consecutive session. Systemic data collection failure confirmed. Web search used for all research.
+
+## Session 2026-03-29
+**Question:** Is the ISS 2032 extension a net positive or net negative for Gate 2 clearance in commercial stations — and what does this reveal about whether launch cost or demand structure is now the binding constraint?
+
+**Belief targeted:** Belief #1 (launch cost is the keystone variable). Disconfirmation search: does evidence exist that Starship-era price reductions would unlock organic commercial demand for human spaceflight, implying cost remains the binding constraint?
+
+**Disconfirmation result:** INFORMATIVE ABSENCE — no evidence found that lower launch costs would materially accelerate commercial station development. Starlab's funding gap, Haven-1's manufacturing pace, and the ISS extension discussion are all entirely demand-structure driven. Starship at $10/kg wouldn't change: program funding, ISS overlap timeline, demand structure question. Belief #1 is temporally scoped, not falsified: valid for sector ENTRY activation (Gate 1 phase) but NOT the current binding constraint for sectors that already cleared Gate 1. Commercial stations cleared Gate 1 ~2018; demand has been binding since. This is refinement, not falsification.
+
+**Key finding:** Congressional ISS extension to 2032 is a demand-side intervention in response to demand-side failure. Congress extending SUPPLY (ISS) because DEMAND cannot form is structural evidence that Gate 2 is the binding constraint. The geopolitical framing (Tiangong as world's only inhabited station) reveals why 2B (government demand floor) is the load-bearing Gate 2 mechanism here — neither 2A (organic market) nor 2C (concentrated private buyers) can guarantee LEO human presence continuity as a geopolitical imperative. Only government can. New claim candidate: government willingness to extend ISS reveals LEO human presence as a strategic continuity asset where geopolitical risk generates demand floor independent of commercial market formation.
+
+Secondary finding: extension (2032) vs. overlap mandate (urgency-creating deadline) are in structural tension — Congress softening the same deadline NASA is using to force commercial station development. Classic cross-branch coordination failure at the planning phase. Belief #2 (governance must be designed first) confirmed by pre-settlement governance incoherence.
+
+**Pattern update:**
+- **Pattern 10 (two-gate model) STRONGEST EVIDENCE YET:** ISS extension is direct structural evidence — demand-side government intervention in response to Gate 2 failure. Model is approaching "likely" from "experimental."
+- **Pattern 2 (institutional timelines slipping) — 11th session:** NG-3 still not confirmed launched (no tweet data). Pattern 2 now encompasses ISS extension as additional data point: institutional response to commercial timeline slippage is to extend the government timeline rather than accelerate commercial development.
+- **Pattern 3 (governance gap) CONFIRMED:** Extension/overlap mandate tension is governance incoherence at pre-settlement planning phase. Not falsification of Belief #2 — confirmation of it.
+
+**Confidence shift:**
+- Belief #1 (launch cost keystone): UNCHANGED IN MAGNITUDE, TEMPORALLY SCOPED — refined to "valid for sector entry activation; not the current binding constraint for Gate 1-cleared sectors." Not weakened; clarified.
+- Two-gate model: SLIGHTLY STRENGTHENED — ISS extension is clearest structural evidence yet. Approaching "likely" threshold but not there; needs theoretical grounding in infrastructure sector literature.
+- Belief #2 (governance must precede settlements): STRENGTHENED — pre-settlement governance incoherence (extension vs. overlap mandate tension) confirms the governance gap claim at an earlier phase than expected.
+
+**Sources archived this session:** 0 new sources (tweet feed empty; 3 pipeline-injected archives were already complete with Agent Notes and Curator Notes — no new annotation needed).
+
+**Tweet feed status:** EMPTY — 11th consecutive session.
