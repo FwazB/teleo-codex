@@ -19,6 +19,12 @@ The Anthropic preliminary injunction represents the first federal judicial inter
 
 ---
 
+### Additional Evidence (confirm)
+*Source: [[2026-03-29-aljazeera-anthropic-pentagon-open-space-for-regulation]] | Added: 2026-03-29*
+
+Al Jazeera analysis explicitly notes that the court ruling 'doesn't establish that safety constraints are legally required' and that 'opening space requires legislative follow-through, not just court protection.' This confirms the negative-rights-only nature of judicial oversight.
+
+
 Relevant Notes:
 - nation-states-will-assert-control-over-frontier-ai-development
 - government-designation-of-safety-conscious-AI-labs-as-supply-chain-risks-inverts-the-regulatory-dynamic
