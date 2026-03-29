@@ -36,6 +36,12 @@ The 2026 DoD/Anthropic confrontation provides a concrete example: the Department
 
 UK AISI's renaming from AI Safety Institute to AI Security Institute represents a softer version of the same dynamic: government body shifts institutional focus away from alignment-relevant control evaluations (which it had been systematically building) toward cybersecurity concerns, suggesting mandate drift under political or commercial pressure.
 
+### Additional Evidence (extend)
+*Source: [[2026-03-29-slotkin-ai-guardrails-act-dod-autonomous-weapons]] | Added: 2026-03-29*
+
+The Slotkin bill was introduced directly in response to the Anthropic-Pentagon blacklisting, attempting to make Anthropic's voluntary restrictions (no autonomous weapons, no mass surveillance, no nuclear launch) into binding federal law that would apply to all DoD contractors. This represents a legislative counter-move to the executive branch's inversion of the regulatory dynamic, but the bill's lack of co-sponsors suggests Congress cannot quickly reverse the penalty structure even when it creates high-profile conflicts.
+
+
 
 Relevant Notes:
 - [[AI alignment is a coordination problem not a technical problem]] -- government as coordination-breaker rather than coordinator is a new dimension of the coordination failure

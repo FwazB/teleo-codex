@@ -7,9 +7,14 @@ date: 2026-03-17
 domain: ai-alignment
 secondary_domains: []
 format: article
-status: unprocessed
+status: processed
 priority: high
 tags: [AI-Guardrails-Act, Slotkin, NDAA, autonomous-weapons, domestic-surveillance, nuclear, use-based-governance, DoD, Pentagon, legislative-pathway]
+processed_by: theseus
+processed_date: 2026-03-29
+claims_extracted: ["use-based-ai-governance-emerged-as-legislative-framework-through-slotkin-ai-guardrails-act.md", "voluntary-ai-safety-commitments-to-statutory-law-pathway-requires-bipartisan-support-which-slotkin-bill-lacks.md"]
+enrichments_applied: ["government designation of safety-conscious AI labs as supply chain risks inverts the regulatory dynamic by penalizing safety constraints rather than enforcing them.md", "AI development is a critical juncture in institutional history where the mismatch between capabilities and governance creates a window for transformation.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -55,3 +60,13 @@ Senator Elissa Slotkin (D-MI) introduced the AI Guardrails Act on March 17, 2026
 PRIMARY CONNECTION: voluntary-safety-pledges-cannot-survive-competitive-pressure
 WHY ARCHIVED: First legislative attempt to convert voluntary AI safety constraints into statutory law; its trajectory is the key test of whether use-based governance can emerge in current US political environment
 EXTRACTION HINT: Focus on (1) use-based vs capability-threshold framing distinction, (2) the no-co-sponsors status as evidence of governance gap, (3) NDAA conference pathway as the actual legislative route for statutory DoD AI safety constraints
+
+
+## Key Facts
+- AI Guardrails Act is five pages long
+- Bill introduced March 17, 2026
+- Senator Slotkin serves on Senate Armed Services Committee
+- FY2026 NDAA already signed December 2025
+- FY2027 NDAA process begins mid-2026
+- Senator Adam Schiff drafting complementary autonomous weapons and surveillance legislation
+- FY2026 NDAA conference process showed divergence: Senate emphasized whole-of-government AI oversight, House directed DoD to survey AI targeting capabilities
