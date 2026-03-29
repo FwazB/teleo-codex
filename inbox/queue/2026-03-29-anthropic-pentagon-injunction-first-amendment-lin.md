@@ -7,9 +7,13 @@ date: 2026-03-26
 domain: ai-alignment
 secondary_domains: []
 format: article
-status: unprocessed
+status: processed
 priority: high
 tags: [Anthropic, Pentagon, DoD, injunction, First-Amendment, APA, legal-standing, voluntary-constraints, use-based-governance, Judge-Lin, supply-chain-risk, judicial-precedent]
+processed_by: theseus
+processed_date: 2026-03-29
+claims_extracted: ["judicial-oversight-of-ai-governance-through-constitutional-grounds-not-statutory-safety-law.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -74,3 +78,15 @@ Federal Judge Rita F. Lin (N.D. Cal.) granted Anthropic's request for a prelimin
 PRIMARY CONNECTION: government-safety-designations-can-invert-dynamics-penalizing-safety
 WHY ARCHIVED: First judicial intervention establishing constitutional but not statutory protection for AI safety constraints; reveals the legal architecture gap in use-based AI safety governance
 EXTRACTION HINT: Focus on the distinction between negative protection (can't be punished for safety positions) vs positive protection (government must accept safety constraints); the case law basis (First Amendment + APA, not AI safety statute) is the key governance insight
+
+
+## Key Facts
+- Anthropic received a $200M DoD contract in July 2025
+- Contract talks stalled in September 2025 over DoD wanting 'all lawful purposes' language vs Anthropic wanting autonomous weapons/surveillance prohibition
+- Anthropic released RSP v3.0 on February 24, 2026
+- Trump administration blacklisted Anthropic as supply chain risk on February 27, 2026—first American company ever designated under this authority
+- Financial Times reported Anthropic reopened talks on March 4, 2026; Washington Post reported Claude used in Iran war same day
+- Anthropic sued in N.D. Cal. on March 9, 2026
+- DOJ filed legal brief on March 17, 2026
+- Hearing held March 24, 2026
+- Preliminary injunction granted March 26, 2026
