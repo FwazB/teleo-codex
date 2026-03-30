@@ -43,8 +43,8 @@ Paper available on arXiv: https://arxiv.org/abs/2602.22755
 
 **KB connections:**
 - [[scalable oversight degrades rapidly as capability gaps grow with debate achieving only 50 percent success at moderate gaps]] — AuditBench extends this: the degradation applies to interpretability-based auditing, not just debate
-- [[AI capability and reliability are independent dimensions]] — aligns with tool-to-agent gap finding
-- [[formal verification of AI-generated proofs provides scalable oversight]] — this paper shows formal verification is NOT the same as alignment auditing; formal verification works for math proofs, not for detecting hidden behavioral tendencies
+- AI capability and reliability are independent dimensions — aligns with tool-to-agent gap finding
+- formal verification of AI-generated proofs provides scalable oversight — this paper shows formal verification is NOT the same as alignment auditing; formal verification works for math proofs, not for detecting hidden behavioral tendencies
 
 **Extraction hints:**
 - CLAIM CANDIDATE: "Alignment auditing via mechanistic interpretability shows a structural tool-to-agent gap: even when white-box interpretability tools accurately surface behavior hypotheses in isolation, investigator agents fail to use them effectively in practice, and white-box tools fail entirely on adversarially trained models"

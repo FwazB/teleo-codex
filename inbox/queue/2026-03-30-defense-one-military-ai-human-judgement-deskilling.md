@@ -44,7 +44,7 @@ Requiring "meaningful human authorization" (AI Guardrails Act language) is insuf
 
 **KB connections:**
 - [[human-in-the-loop clinical AI degrades to worse-than-AI-alone because physicians both de-skill from reliance and introduce errors when overriding correct outputs]] — same mechanism, different context. Military may be even more severe due to tempo pressure.
-- [[economic forces push humans out of every cognitive loop where output quality is independently verifiable]] — military tempo pressure is the non-economic analog: even when accountability requires human oversight, operational tempo makes meaningful oversight impossible
+- economic forces push humans out of every cognitive loop where output quality is independently verifiable — military tempo pressure is the non-economic analog: even when accountability requires human oversight, operational tempo makes meaningful oversight impossible
 - [[coding agents cannot take accountability for mistakes which means humans must retain decision authority over security and critical systems regardless of agent capability]] — the accountability gap claim directly applies to military AI: authority without accountability
 
 **Extraction hints:**

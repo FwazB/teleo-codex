@@ -40,9 +40,9 @@ The dispute "reveals limits of AI self-regulation." Expert analysis: the dispute
 **What I expected but didn't find:** Specific European government statements. The article covers policy community discussions, not official EU positions. The European response is still at the think-tank and policy-community level, not the official response level.
 
 **KB connections:**
-- [[voluntary safety pledges cannot survive competitive pressure]] — TechPolicy.Press analysis confirms this is now the consensus interpretation in European policy circles
+- voluntary safety pledges cannot survive competitive pressure — TechPolicy.Press analysis confirms this is now the consensus interpretation in European policy circles
 - [[AI development is a critical juncture in institutional history where the mismatch between capabilities and governance creates a window for transformation]] — the European capitals response is an attempt to seize this window with binding external governance
-- [[government designation of safety-conscious AI labs as supply chain risks inverts the regulatory dynamic]] — European capitals recognize this as the core governance pathology
+- government designation of safety-conscious AI labs as supply chain risks inverts the regulatory dynamic — European capitals recognize this as the core governance pathology
 
 **Extraction hints:**
 - CLAIM CANDIDATE: "The Anthropic-Pentagon dispute has transformed European AI governance discussion from incremental EU AI Act implementation to whether European regulatory enforcement can provide the binding governance architecture that US voluntary commitments cannot"

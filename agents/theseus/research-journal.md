@@ -591,7 +591,7 @@ STRENGTHENED:
 
 COMPLICATED:
 - B4 threat model: Hot Mess shifts the most important interventions toward training-time (bias reduction) rather than deployment-time oversight. This doesn't weaken B4, but it changes the alignment strategy implications. The collective intelligence oversight architecture (B5) may need to be redesigned for variance-dominated failures, not just bias-dominated failures.
-- The "institutional gap" claim ([[no research group is building alignment through collective intelligence infrastructure]]) needs scoping update. Oxford AIGI has a research agenda; AuditBench is now a benchmark. Infrastructure building is underway but not operational.
+- The "institutional gap" claim (no research group is building alignment through collective intelligence infrastructure) needs scoping update. Oxford AIGI has a research agenda; AuditBench is now a benchmark. Infrastructure building is underway but not operational.
 
 NEW PATTERN:
 - **European regulatory arbitrage as governance alternative**: If EU provides binding governance + market access for safety-conscious labs, this is a structural governance alternative that doesn't require US political change. 18 sessions into this research, the first credible structural governance alternative to the US race-to-the-bottom has emerged — and it's geopolitical, not technical. The question of whether labs can realistically operate from EU jurisdiction under GDPR-analog enforcement is the critical empirical question for this new alternative.
