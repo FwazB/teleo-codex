@@ -78,6 +78,12 @@ RepliBench exists as a comprehensive self-replication evaluation tool but is not
 
 Anthropic maintained its ASL-3 commitment through precautionary activation despite commercial pressure to deploy Claude Opus 4 without additional constraints. This is a counter-example to the claim that voluntary commitments inevitably collapse under competition. However, the commitment was maintained through a narrow scoping of protections (only 'extended, end-to-end CBRN workflows') and the activation occurred in May 2025, before the RSP v3.0 rollback documented in February 2026. The temporal sequence suggests the commitment held temporarily but may have contributed to competitive pressure that later forced the RSP weakening.
 
+### Additional Evidence (confirm)
+*Source: [[2026-03-30-epc-pentagon-blacklisted-anthropic-europe-must-respond]] | Added: 2026-03-30*
+
+The Anthropic-Pentagon dispute provides empirical confirmation: when Anthropic refused to drop contractual prohibitions on autonomous killing and mass surveillance, the Pentagon branded it a national security threat and designated it a 'supply chain risk.' This is the predicted outcome—safety-conscious actors are structurally punished through government designation when competitors advance without equivalent constraints.
+
+
 
 
 

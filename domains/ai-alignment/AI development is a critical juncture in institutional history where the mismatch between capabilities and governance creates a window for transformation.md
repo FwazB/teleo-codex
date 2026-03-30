@@ -37,6 +37,12 @@ IAISR 2026 documents a 'growing mismatch between AI capability advance speed and
 
 The AI Guardrails Act's failure to attract any co-sponsors despite addressing nuclear weapons, autonomous lethal force, and mass surveillance suggests that the 'window for transformation' may be closing or already closed. Even when a major AI lab is blacklisted by the executive branch for safety commitments, Congress cannot quickly produce bipartisan legislation to convert those commitments into law. This challenges the claim that the capability-governance mismatch creates a transformation opportunity—it may instead create paralysis.
 
+### Additional Evidence (extend)
+*Source: [[2026-03-30-epc-pentagon-blacklisted-anthropic-europe-must-respond]] | Added: 2026-03-30*
+
+EPC argues that EU inaction at this juncture would cement voluntary-commitment failure as the governance norm. The Anthropic-Pentagon dispute is framed as a critical moment where Europe's response determines whether binding multilateral frameworks become viable or whether the US voluntary model (which has demonstrably failed) becomes the default. This is the critical juncture argument applied to international governance architecture.
+
+
 
 
 Relevant Notes:
