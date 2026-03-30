@@ -19,6 +19,12 @@ AuditBench evaluated 13 different tool configurations for uncovering hidden beha
 
 ---
 
+### Additional Evidence (extend)
+*Source: [[2026-03-30-oxford-aigi-automated-interpretability-model-auditing-research-agenda]] | Added: 2026-03-30*
+
+Oxford AIGI's January 2026 research agenda proposes agent-mediated correction as a solution: domain experts query model behavior, receive grounded explanations, and instruct targeted corrections through an interpretability pipeline optimized for actionability (can experts identify and fix errors) rather than technical accuracy. This is the constructive proposal to the problem AuditBench documented empirically, though it remains pre-empirical validation.
+
+
 Relevant Notes:
 - formal-verification-of-AI-generated-proofs-provides-scalable-oversight-that-human-review-cannot-match-because-machine-checked-correctness-scales-with-AI-capability-while-human-verification-degrades.md
 - human-verification-bandwidth-is-the-binding-constraint-on-AGI-economic-impact-not-intelligence-itself-because-the-marginal-cost-of-AI-execution-falls-to-zero-while-the-capacity-to-validate-audit-and-underwrite-responsibility-remains-finite.md

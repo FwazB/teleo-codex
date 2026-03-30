@@ -47,6 +47,12 @@ CMU researchers have built and validated a third-party AI assurance framework wi
 
 UK AISI has built systematic evaluation infrastructure for loss-of-control capabilities (monitoring, sandbagging, self-replication, cyber attack scenarios) across 11+ papers in 2025-2026. The infrastructure gap is not in evaluation research but in collective intelligence approaches and in the governance-research translation layer that would integrate these evaluations into binding compliance requirements.
 
+### Additional Evidence (challenge)
+*Source: [[2026-03-30-oxford-aigi-automated-interpretability-model-auditing-research-agenda]] | Added: 2026-03-30*
+
+Oxford Martin AI Governance Initiative is actively building the governance research agenda for interpretability-based auditing through domain experts. Their January 2026 research agenda proposes infrastructure where domain experts (not just alignment researchers) can query models and receive actionable explanations. However, this is a research agenda, not implemented infrastructure, so the institutional gap claim may still hold at the implementation level.
+
+
 
 Relevant Notes:
 - [[AI alignment is a coordination problem not a technical problem]] -- the gap in collective alignment validates the coordination framing
