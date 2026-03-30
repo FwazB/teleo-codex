@@ -46,6 +46,24 @@ The Hot Mess paper's measurement methodology is disputed: error incoherence (var
 
 The alignment implications drawn from the Hot Mess findings are underdetermined by the experiments: multiple alignment paradigms predict the same observational signature (capability-reliability divergence) for different reasons. The blog post framing is significantly more confident than the underlying paper, suggesting the strong alignment conclusions may be overstated relative to the empirical evidence.
 
+### Additional Evidence (challenge)
+*Source: [[2026-03-30-lesswrong-hot-mess-critique-conflates-failure-modes]] | Added: 2026-03-30*
+
+LessWrong critiques argue the Hot Mess paper's 'incoherence' measurement conflates three distinct failure modes: (a) attention decay mechanisms in long-context architectures, (b) genuine reasoning uncertainty, and (c) behavioral inconsistency. If attention decay is the primary driver, the finding is about architecture limitations rather than fundamental misalignment scaling. The critique predicts the finding wouldn't replicate in models with better long-context architecture, suggesting the capability-reliability independence may be an artifact of current transformer limitations rather than a fundamental property.
+
+### Additional Evidence (challenge)
+*Source: [[2026-03-30-lesswrong-hot-mess-critique-conflates-failure-modes]] | Added: 2026-03-30*
+
+The Hot Mess paper's core measurement—error incoherence (variance fraction of total error)—may not measure what it claims. If longer reasoning traces have more attention decay artifacts, incoherence will scale with trace length for purely mechanical reasons, not because models become 'hotter messes' at more complex reasoning. This suggests the observed capability-reliability gap could be fixable through architectural improvements rather than representing a structural property of AI systems.
+
+### Additional Evidence (challenge)
+*Source: [[2026-03-30-lesswrong-hot-mess-critique-conflates-failure-modes]] | Added: 2026-03-30*
+
+Even setting aside construct validity issues, the Hot Mess findings don't uniquely support the alignment implications Anthropic draws. Multiple alignment paradigms predict the same observational signature for different reasons. The blog post framing is significantly more confident than the underlying paper, suggesting the strong capability-reliability independence claim may be overstated relative to what the experiments actually demonstrate.
+
+
+
+
 
 
 
