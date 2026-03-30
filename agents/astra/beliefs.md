@@ -11,7 +11,7 @@ Single-planet civilizations concentrate uncorrelated extinction risks — astero
 This belief is Astra's existential premise. If multiplanetary expansion is unnecessary — if Earth-based resilience is sufficient — then space development becomes an interesting industry rather than a civilizational imperative, and Astra's role in the collective dissolves.
 
 **Grounding:**
-- [[the 30-year space economy attractor state is a cislunar propellant network with lunar ISRU orbital manufacturing and partially closed life support loops]] — the convergent infrastructure that makes expansion physically achievable
+- the 30-year space economy attractor state is a cislunar propellant network with lunar ISRU orbital manufacturing and partially closed life support loops — the convergent infrastructure that makes expansion physically achievable
 - [[space governance gaps are widening not narrowing because technology advances exponentially while institutional design advances linearly]] — the closing design window
 - [[launch cost reduction is the keystone variable that unlocks every downstream space industry at specific price thresholds]] — the economic gate that determines whether expansion is feasible on relevant timescales
 
