@@ -50,13 +50,13 @@ Multiple critical responses on LessWrong argue:
 
 **KB connections:**
 - [[AI capability and reliability are independent dimensions because Claude solved a 30-year open mathematical problem while simultaneously degrading at basic program execution during the same session]] — the hot mess finding is the MECHANISM for why capability ≠ reliability: incoherence at scale
-- [[scalable oversight degrades rapidly as capability gaps grow]] — incoherent failures compound oversight degradation: you can't build probes for random failures
+- scalable oversight degrades rapidly as capability gaps grow — incoherent failures compound oversight degradation: you can't build probes for random failures
 - [[instrumental convergence risks may be less imminent than originally argued because current AI architectures do not exhibit systematic power-seeking behavior]] — the hot mess finding is partial SUPPORT for this "less imminent" claim, but from a different angle: not because architectures don't power-seek, but because architectures may not coherently pursue ANY goal at sufficient task complexity
 
 **Extraction hints:**
 - CLAIM CANDIDATE: "As task complexity and reasoning length increase, frontier AI model failures shift from systematic misalignment (coherent bias) toward incoherent variance, making behavioral auditing and alignment oversight harder on precisely the tasks where it matters most"
 - CLAIM CANDIDATE: "More capable AI models show increasing error incoherence on difficult tasks, suggesting that capability gains in the relevant regime worsen rather than improve alignment auditability"
-- These claims tension against [[instrumental convergence risks may be less imminent]] — might be a divergence candidate
+- These claims tension against instrumental convergence risks may be less imminent — might be a divergence candidate
 - LessWrong critiques should be noted in a challenges section; the paper is well-designed but the blog post interpretation overstates claims
 
 **Context:** Anthropic internal research, published at ICLR 2026. Aligns with Bostrom's instrumental convergence revisit. Multiple LessWrong critiques — methodology disputed but core finding (incoherence grows with reasoning length) appears robust.

@@ -44,7 +44,7 @@ Separately, **Europeans are calling for Anthropic to move overseas** — to a ju
 **KB connections:**
 - [[voluntary safety pledges cannot survive competitive pressure because unilateral commitments are structurally punished when competitors advance without equivalent constraints]] — Anthropic-Pentagon dispute is the empirical confirmation; EPC piece is the European policy response
 - [[government designation of safety-conscious AI labs as supply chain risks inverts the regulatory dynamic by penalizing safety constraints rather than enforcing them]] — EPC frames this as the core governance failure requiring international response
-- [[AI development is a critical juncture in institutional history]] — EPC argues EU inaction at this juncture would cement voluntary-commitment failure as the governance norm
+- AI development is a critical juncture in institutional history — EPC argues EU inaction at this juncture would cement voluntary-commitment failure as the governance norm
 
 **Extraction hints:**
 - CLAIM CANDIDATE: "The Anthropic-Pentagon dispute demonstrates that US voluntary AI safety governance depends on unilateral corporate sacrifice rather than structural incentives, creating a governance gap that only binding multilateral verification mechanisms can close"

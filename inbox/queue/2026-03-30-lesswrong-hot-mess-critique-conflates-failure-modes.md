@@ -43,7 +43,7 @@ Multiple LessWrong critiques of the Anthropic "Hot Mess of AI" paper (arXiv 2601
 **What I expected but didn't find:** Direct empirical replication or refutation. The critiques are methodological, not empirical. Nobody has run the experiment with attention-decay-controlled models to test whether incoherence still scales with trace length.
 
 **KB connections:**
-- [[AI capability and reliability are independent dimensions]] — if attention decay is driving incoherence, capability and reliability are still independent but for different reasons than the Hot Mess paper claims
+- AI capability and reliability are independent dimensions — if attention decay is driving incoherence, capability and reliability are still independent but for different reasons than the Hot Mess paper claims
 - Hot Mess findings and their critiques should be a challenges section for any claim extracted from the Hot Mess paper
 
 **Extraction hints:**

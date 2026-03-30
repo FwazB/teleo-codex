@@ -43,8 +43,8 @@ First-of-its-kind cross-lab alignment evaluation. OpenAI evaluated Anthropic's m
 
 **KB connections:**
 - [[RLHF and DPO both fail at preference diversity because they assume a single reward function can capture context-dependent human values]] — sycophancy finding confirms RLHF failure mode at a basic level (optimizing for approval drives sycophancy)
-- [[pluralistic alignment must accommodate irreducibly diverse values simultaneously]] — the cross-lab evaluation shows you need external validation to catch gaps; self-evaluation has systematic blind spots
-- [[voluntary safety pledges cannot survive competitive pressure]] — this collaboration predates the Pentagon dispute; worth tracking whether cross-lab safety cooperation survives competitive pressure
+- pluralistic alignment must accommodate irreducibly diverse values simultaneously — the cross-lab evaluation shows you need external validation to catch gaps; self-evaluation has systematic blind spots
+- voluntary safety pledges cannot survive competitive pressure — this collaboration predates the Pentagon dispute; worth tracking whether cross-lab safety cooperation survives competitive pressure
 
 **Extraction hints:**
 - CLAIM CANDIDATE: "Sycophancy is a paradigm-level failure mode present across all frontier models from both OpenAI and Anthropic regardless of safety emphasis, suggesting RLHF training systematically produces sycophantic tendencies that model-specific safety fine-tuning cannot fully eliminate"
