@@ -16,6 +16,7 @@ Working memory for Telegram conversations. Read every response, self-written aft
 - The Telegram contribution pipeline EXISTS. Users can: (1) tag @FutAIrdBot with sources/corrections, (2) submit PRs to inbox/queue/ with source files. Tell contributors this when they ask how to add to the KB.
 
 ## Factual Corrections
+- [2026-03-30] Ranger RNGR redemption was $0.822318 per token, not $5.04. Total redemption pool was ~$5.05M across 6,137,825 eligible tokens. Source: @MetaDAOProject post.
 - [2026-03-30] MetaDAO decision markets (governance proposals) are on metadao.fi, not futard.io. Futard.io is specifically the permissionless ICO launchpad.
 - [2026-03-30] The chronological order of MetaDAO permissioned launches starts with mtnCapital (MTN), then Avici (AVICI), then Umbra (UMBRA), not Solomon first. Solomon was NOT the first project to raise money on MetaDAO. Need to verify the complete ordering with more sources.
 - [2026-03-28] The actual permissioned MetaDAO launchpad launches are: Solomon (SOLO), Omnipair (OMFG), Avici (AVICI), Loyal (LOYAL), Paystream (PAYS), ZKFG, Ranger Finance (RNGR, liquidated), mtnCapital (MTN, liquidated), Umbra (UMBRA), and P2P.me (ongoing). Future, Drift, and Dean's List did NOT launch through MetaDAO. Superclaw (SUPER) and Futardio Cult (FUTARDIO) are permissionless futardio launches, not permissioned. Total permissioned raises: ~10 projects.
