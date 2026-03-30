@@ -7,9 +7,14 @@ date: 2026-01-15
 domain: ai-alignment
 secondary_domains: []
 format: paper
-status: unprocessed
+status: processed
 priority: high
 tags: [interpretability, alignment-auditing, automated-auditing, model-control, Oxford, AIGI, research-agenda, tool-to-agent-gap, agent-mediated-correction]
+processed_by: theseus
+processed_date: 2026-03-30
+claims_extracted: ["agent-mediated-correction-proposes-closing-tool-to-agent-gap-through-domain-expert-actionability.md"]
+enrichments_applied: ["alignment-auditing-tools-fail-through-tool-to-agent-gap-not-just-technical-limitations.md", "no research group is building alignment through collective intelligence infrastructure despite the field converging on problems that require it.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -55,3 +60,10 @@ LessWrong coverage: https://www.lesswrong.com/posts/wHBL4eSjdfv6aDyD6/automated-
 PRIMARY CONNECTION: [[no research group is building alignment through collective intelligence infrastructure despite the field converging on problems that require it]]
 WHY ARCHIVED: Partially challenges the "institutional gap" claim — Oxford AIGI is actively building the governance research agenda for interpretability-based auditing. But the claim was about implementation, not research agendas; the gap may still hold.
 EXTRACTION HINT: Extract as a proposed solution to the tool-to-agent gap, explicitly marking as speculative/pre-empirical. Pair with AuditBench as the empirical problem statement. The actionability reframing (expert usability > technical accuracy) is the novel contribution.
+
+
+## Key Facts
+- Oxford AIGI published research agenda in January 2026
+- Research agenda proposes eight interrelated research questions forming complete pipeline
+- Two main functions: explanation for decision support and agent-mediated correction
+- LessWrong coverage at https://www.lesswrong.com/posts/wHBL4eSjdfv6aDyD6/automated-interpretability-driven-model-auditing-and-control
