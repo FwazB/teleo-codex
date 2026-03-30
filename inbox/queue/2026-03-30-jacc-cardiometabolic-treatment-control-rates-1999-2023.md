@@ -7,9 +7,13 @@ date: 2025-10-01
 domain: health
 secondary_domains: []
 format: journal-article
-status: unprocessed
+status: processed
 priority: high
 tags: [hypertension, treatment-adherence, control-rates, cardiometabolic, diabetes, hyperlipidemia, United-States, SDOH, behavioral-health, JACC]
+processed_by: vida
+processed_date: 2026-03-30
+claims_extracted: ["only-23-percent-of-treated-us-hypertensives-achieve-blood-pressure-control-demonstrating-pharmacological-availability-is-not-the-binding-constraint.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -55,3 +59,12 @@ Despite the availability of effective generic medications for all three conditio
 PRIMARY CONNECTION: [[medical care explains only 10-20 percent of health outcomes because behavioral social and genetic factors dominate as four independent methodologies confirm]]
 WHY ARCHIVED: Provides the clinical-operational evidence for Belief 2 — drugs that work are not achieving outcomes at population level. The 23.4% control rate is the single most striking number for the "medicine fails despite availability" argument.
 EXTRACTION HINT: Extract as a claim about cardiometabolic risk factor control failure, explicitly framing the 23.4% control rate as evidence that behavioral/SDOH barriers overwhelm pharmacological availability. Extract alongside the hypertension mortality doubling claim (queue/2026-03-30-jacc-cvd-mortality-trends-1999-2023.md) — they form a cause/effect pair.
+
+
+## Key Facts
+- Hypertension affects 1 in 2 US adults under 2017 ACC/AHA criteria
+- Hypertension prevalence: 23.4% ages 18-39, 52.5% ages 40-59, 71.6% ages 60+
+- Hypertension prevalence showed little change between 2009 and 2023
+- Among treated hypertensive patients, only 23.4% (95% CI: 21.5%-25.2%) achieved BP control in 2021-2023
+- Simultaneous control of hypertension, diabetes, and hyperlipidemia never exceeded 30% between 1999-2023
+- Treatment and control rates improved during 2000s but plateaued in subsequent years
