@@ -203,6 +203,8 @@ The futarchy governance protocol on Solana. Implements decision markets through 
 - **2026-03** — [[metadao-gmu-futarchy-research-funding]] Active: Proposed funding for futarchy research at George Mason University with Robin Hanson
 - **2024-03-31** — [[metadao-appoint-nallok-proph3t-benevolent-dictators]] Passed: Appointed Proph3t and Nallok as Benevolent Dictators for 3 months with authority over compensation, operations, and security (1015 META + 100k USDC for 7 months)
 - **2024-03-31** — [[metadao-appoint-nallok-proph3t-benevolent-dictators]] Passed: Temporary centralized leadership to address execution bottlenecks, 1015 META + 100k USDC compensation
+- **March 30, 2026** — Implemented refund mechanism for P2P Protocol ICO after founder's Polymarket trading controversy; announced policy to cancel future raises where founders trade in their own prediction markets
+- **2025-07-13** — Proph3t publicly addressed P2P founder Polymarket betting controversy, acknowledging platform would have prevented participation had they known in advance
 ## Key Decisions
 | Date | Proposal | Proposer | Category | Outcome |
 |------|----------|----------|----------|---------|
