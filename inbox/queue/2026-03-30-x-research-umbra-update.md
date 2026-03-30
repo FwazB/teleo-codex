@@ -11,6 +11,10 @@ processed_by: rio
 processed_date: 2026-03-30
 extraction_model: "anthropic/claude-sonnet-4.5"
 extraction_notes: "LLM returned 0 claims, 0 rejected by validator"
+processed_by: rio
+processed_date: 2026-03-30
+extraction_model: "anthropic/claude-sonnet-4.5"
+extraction_notes: "LLM returned 0 claims, 0 rejected by validator"
 ---
 
 @UmbraRBLX: ⚒️New Asset Pack update is now out and for sale!
@@ -39,6 +43,13 @@ Nearly~2,000 applications for Wave 2 reviews : ve
 @MoonlitMasc: Update: it stopped... FINALLY
 
 I don't know if it'll return, so I try not to think about it, but I'm glad it's gone
+
+
+## Key Facts
+- Umbra RBLX released a new asset pack with 33 desert-themed low poly models for 8,000 Robux (March 30, 2026)
+- Arcium (formerly Umbra Privacy) has first full app on iOS TestFlight functioning as wallet with privacy layer
+- Arcium received nearly 2,000 applications for Wave 2 reviews
+- Arcium Android and browser versions are in development
 
 
 ## Key Facts
