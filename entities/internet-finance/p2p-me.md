@@ -68,3 +68,4 @@ Treasury controlled by token holders through futarchy-based governance. Team can
 - **2026-03-27** — ICO structure includes 7-9 month delay before community governance proposals become eligible
 - **2026-03-27** — ICO launched on MetaDAO with 7-9 month delay before community governance proposals become enabled, implementing post-ICO timing guardrails
 - **2026-03-27** — ICO live on MetaDAO with 7-9 month delay on community governance proposals as post-ICO guardrail
+- **2026-03-30** — Transparency issues noted in market analysis; trading policies revised post-market involvement; potential trust rebuilding via MetaDAO integration discussed
