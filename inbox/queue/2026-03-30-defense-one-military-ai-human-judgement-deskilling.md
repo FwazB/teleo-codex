@@ -7,9 +7,14 @@ date: 2026-03-20
 domain: ai-alignment
 secondary_domains: []
 format: article
-status: unprocessed
+status: processed
 priority: medium
 tags: [military-AI, automation-bias, deskilling, human-judgement, decision-making, human-in-the-loop, autonomy, alignment-oversight]
+processed_by: theseus
+processed_date: 2026-03-30
+claims_extracted: ["military-ai-deskilling-and-tempo-mismatch-make-human-oversight-functionally-meaningless-despite-formal-authorization-requirements.md"]
+enrichments_applied: ["economic forces push humans out of every cognitive loop where output quality is independently verifiable because human-in-the-loop is a cost that competitive markets eliminate.md", "coding agents cannot take accountability for mistakes which means humans must retain decision authority over security and critical systems regardless of agent capability.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -59,3 +64,9 @@ Requiring "meaningful human authorization" (AI Guardrails Act language) is insuf
 PRIMARY CONNECTION: [[human-in-the-loop clinical AI degrades to worse-than-AI-alone because physicians both de-skill from reliance and introduce errors when overriding correct outputs]]
 WHY ARCHIVED: Extends deskilling/automation bias from medical to military context; introduces the "tempo mismatch" mechanism making formal human oversight functionally empty; references EU AI Act Article 14 competency requirements as governance solution
 EXTRACTION HINT: The tempo mismatch mechanism is novel — it's not in the KB. Extract as extension of human-in-the-loop degradation claim. Confidence experimental (mechanism is structural, empirical evidence from medical analog, no direct military RCT).
+
+
+## Key Facts
+- EU AI Act Article 14 requires that humans who oversee high-risk AI systems must have the competence, authority, and time to actually oversee the system
+- AI Guardrails Act uses 'meaningful human authorization' language for military AI oversight
+- Defense One published this analysis March 20, 2026, during the Anthropic-Pentagon dispute coverage period
