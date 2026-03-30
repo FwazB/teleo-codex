@@ -25,6 +25,12 @@ This has major implications: (1) the drug should benefit patients across the BMI
 
 ---
 
+### Additional Evidence (confirm)
+*Source: [[2026-03-30-eurheartj-select-mediation-analysis-esc-2024]] | Added: 2026-03-30*
+
+ESC 2024 mediation analysis quantifies specific mediator contributions: hsCRP (inflammation) accounts for 42.1% of CV benefit, body weight only 19.5%, waist circumference 64.0%. Joint mediation of ALL measured factors (weight, inflammation, HbA1c, waist) explains only 31.4% (95% CI: -30.1% to 143.6%), leaving ~68.6% unexplained. This confirms the weight-independence finding from the Lancet 2025 prespecified analysis and adds the specific breakdown showing inflammation mediates MORE than weight loss.
+
+
 Relevant Notes:
 - [[GLP-1 receptor agonists are the largest therapeutic category launch in pharmaceutical history but their chronic use model makes the net cost impact inflationary through 2035]]
 - [[medical care explains only 10-20 percent of health outcomes because behavioral social and genetic factors dominate as four independent methodologies confirm]]
