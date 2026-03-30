@@ -1,10 +1,25 @@
 ---
+
+
+
+
 description: Three forms of alignment pluralism -- Overton steerable and distributional -- are needed because standard alignment procedures actively reduce the diversity of model outputs
 type: claim
 domain: ai-alignment
 created: 2026-02-17
 source: "Sorensen et al, Roadmap to Pluralistic Alignment (arXiv 2402.05070, ICML 2024); Klassen et al, Pluralistic Alignment Over Time (arXiv 2411.10654, NeurIPS 2024); Harland et al, Adaptive Alignment (arXiv 2410.23630, NeurIPS 2024)"
 confidence: likely
+related:
+  - "minority preference alignment improves 33 percent without majority compromise suggesting single reward leaves value on table"
+  - "the variance of a learned preference sensitivity distribution diagnoses dataset heterogeneity and collapses to fixed parameter behavior when preferences are homogeneous"
+reweave_edges:
+  - "minority preference alignment improves 33 percent without majority compromise suggesting single reward leaves value on table|related|2026-03-28"
+  - "pluralistic ai alignment through multiple systems preserves value diversity better than forced consensus|supports|2026-03-28"
+  - "single reward rlhf cannot align diverse preferences because alignment gap grows proportional to minority distinctiveness|supports|2026-03-28"
+  - "the variance of a learned preference sensitivity distribution diagnoses dataset heterogeneity and collapses to fixed parameter behavior when preferences are homogeneous|related|2026-03-28"
+supports:
+  - "pluralistic ai alignment through multiple systems preserves value diversity better than forced consensus"
+  - "single reward rlhf cannot align diverse preferences because alignment gap grows proportional to minority distinctiveness"
 ---
 
 # pluralistic alignment must accommodate irreducibly diverse values simultaneously rather than converging on a single aligned state

@@ -1,10 +1,21 @@
 ---
+
+
+
 description: Current alignment approaches are all single-model focused while the hardest problems preference diversity scalable oversight and value evolution are inherently collective
 type: claim
 domain: ai-alignment
 created: 2026-02-17
 source: "Survey of alignment research landscape 2025-2026"
 confidence: likely
+related:
+  - "ai enhanced collective intelligence requires federated learning architectures to preserve data sovereignty at scale"
+  - "national scale collective intelligence infrastructure requires seven trust properties to achieve legitimacy"
+  - "transparent algorithmic governance where AI response rules are public and challengeable through the same epistemic process as the knowledge base is a structurally novel alignment approach"
+reweave_edges:
+  - "ai enhanced collective intelligence requires federated learning architectures to preserve data sovereignty at scale|related|2026-03-28"
+  - "national scale collective intelligence infrastructure requires seven trust properties to achieve legitimacy|related|2026-03-28"
+  - "transparent algorithmic governance where AI response rules are public and challengeable through the same epistemic process as the knowledge base is a structurally novel alignment approach|related|2026-03-28"
 ---
 
 # no research group is building alignment through collective intelligence infrastructure despite the field converging on problems that require it

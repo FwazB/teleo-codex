@@ -1,10 +1,19 @@
 ---
+
+
 description: The intelligence explosion dynamic occurs when an AI crosses the threshold where it can improve itself faster than humans can, creating a self-reinforcing feedback loop
 type: claim
 domain: ai-alignment
 created: 2026-02-16
 source: "Bostrom, Superintelligence: Paths, Dangers, Strategies (2014)"
 confidence: likely
+supports:
+  - "iterative agent self improvement produces compounding capability gains when evaluation is structurally separated from generation"
+reweave_edges:
+  - "iterative agent self improvement produces compounding capability gains when evaluation is structurally separated from generation|supports|2026-03-28"
+  - "marginal returns to intelligence are bounded by five complementary factors which means superintelligence cannot produce unlimited capability gains regardless of cognitive power|related|2026-03-28"
+related:
+  - "marginal returns to intelligence are bounded by five complementary factors which means superintelligence cannot produce unlimited capability gains regardless of cognitive power"
 ---
 
 Bostrom formalizes the dynamics of an intelligence explosion using two variables: optimization power (quality-weighted design effort applied to increase the system's intelligence) and recalcitrance (the inverse of the system's responsiveness to that effort). The rate of change in intelligence equals optimization power divided by recalcitrance. An intelligence explosion occurs when the system crosses a crossover point -- the threshold beyond which its further improvement is mainly driven by its own actions rather than by human work.

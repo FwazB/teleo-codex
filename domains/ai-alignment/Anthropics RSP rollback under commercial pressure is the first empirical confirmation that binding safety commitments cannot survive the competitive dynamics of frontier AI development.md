@@ -1,10 +1,18 @@
 ---
+
+
 type: claim
 domain: ai-alignment
 description: "Anthropic abandoned its binding Responsible Scaling Policy in February 2026, replacing it with a nonbinding framework — the strongest real-world evidence that voluntary safety commitments are structurally unstable"
 confidence: likely
 source: "CNN, Fortune, Anthropic announcements (Feb 2026); theseus AI industry landscape research (Mar 2026)"
 created: 2026-03-16
+supports:
+  - "Anthropic"
+  - "Dario Amodei"
+reweave_edges:
+  - "Anthropic|supports|2026-03-28"
+  - "Dario Amodei|supports|2026-03-28"
 ---
 
 # Anthropic's RSP rollback under commercial pressure is the first empirical confirmation that binding safety commitments cannot survive the competitive dynamics of frontier AI development

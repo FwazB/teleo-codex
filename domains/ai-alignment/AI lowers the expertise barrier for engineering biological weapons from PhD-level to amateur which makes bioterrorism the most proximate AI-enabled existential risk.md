@@ -1,10 +1,15 @@
 ---
+
 description: AI virology capabilities already exceed human PhD-level performance on practical tests, removing the expertise bottleneck that previously limited bioweapon development to state-level actors
 type: claim
 domain: ai-alignment
 created: 2026-03-06
 source: "Noah Smith, 'Updated thoughts on AI risk' (Noahopinion, Feb 16, 2026); 'If AI is a weapon, why don't we regulate it like one?' (Mar 6, 2026); Dario Amodei, Anthropic CEO statements (2026)"
 confidence: likely
+related:
+  - "AI generated persuasive content matches human effectiveness at belief change eliminating the authenticity premium"
+reweave_edges:
+  - "AI generated persuasive content matches human effectiveness at belief change eliminating the authenticity premium|related|2026-03-28"
 ---
 
 # AI lowers the expertise barrier for engineering biological weapons from PhD-level to amateur which makes bioterrorism the most proximate AI-enabled existential risk

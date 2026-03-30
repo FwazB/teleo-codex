@@ -1,4 +1,5 @@
 ---
+
 type: claim
 domain: ai-alignment
 description: "MaxMin-RLHF adapts Sen's Egalitarian principle to AI alignment through mixture-of-rewards and maxmin optimization"
@@ -6,6 +7,10 @@ confidence: experimental
 source: "Chakraborty et al., MaxMin-RLHF (ICML 2024)"
 created: 2026-03-11
 secondary_domains: [collective-intelligence]
+supports:
+  - "minority preference alignment improves 33 percent without majority compromise suggesting single reward leaves value on table"
+reweave_edges:
+  - "minority preference alignment improves 33 percent without majority compromise suggesting single reward leaves value on table|supports|2026-03-28"
 ---
 
 # MaxMin-RLHF applies egalitarian social choice to alignment by maximizing minimum utility across preference groups rather than averaging preferences

@@ -1,10 +1,15 @@
 ---
+
 type: claim
 domain: ai-alignment
 description: "Comprehensive review of AI governance mechanisms (2023-2026) shows only the EU AI Act, China's AI regulations, and US export controls produced verified behavioral change at frontier labs — all voluntary mechanisms failed"
 confidence: likely
 source: "Stanford FMTI (Dec 2025), EU enforcement actions (2025), TIME/CNN on Anthropic RSP (Feb 2026), TechCrunch on OpenAI Preparedness Framework (Apr 2025), Fortune on Seoul violations (Aug 2025), Brookings analysis, OECD reports; theseus AI coordination research (Mar 2026)"
 created: 2026-03-16
+related:
+  - "UK AI Safety Institute"
+reweave_edges:
+  - "UK AI Safety Institute|related|2026-03-28"
 ---
 
 # only binding regulation with enforcement teeth changes frontier AI lab behavior because every voluntary commitment has been eroded abandoned or made conditional on competitor behavior when commercially inconvenient

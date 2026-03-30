@@ -1,10 +1,15 @@
 ---
+
 description: Ashby's Law of Requisite Variety, Kauffman's adjacent possible, Page's diversity theorem, and Henrich's Tasmanian regression all prove diversity is a physical law of adaptive systems
 type: claim
 domain: collective-intelligence
 created: 2026-02-16
 confidence: proven
 source: "TeleoHumanity Manifesto, Chapter 4"
+supports:
+  - "human ideas naturally converge toward similarity over social learning chains making AI a net diversity injector rather than a homogenizer under high exposure conditions"
+reweave_edges:
+  - "human ideas naturally converge toward similarity over social learning chains making AI a net diversity injector rather than a homogenizer under high exposure conditions|supports|2026-03-28"
 ---
 
 # collective intelligence requires diversity as a structural precondition not a moral preference

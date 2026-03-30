@@ -1,10 +1,15 @@
 ---
+
 description: Google DeepMind researchers argue that AGI-level capability could emerge from coordinating specialized sub-AGI agents making single-system alignment research insufficient
 type: claim
 domain: ai-alignment
 created: 2026-02-17
 source: "Tomasev et al, Distributional AGI Safety (arXiv 2512.16856, December 2025); Pierucci et al, Institutional AI (arXiv 2601.10599, January 2026)"
 confidence: experimental
+related:
+  - "multi agent deployment exposes emergent security vulnerabilities invisible to single agent evaluation because cross agent propagation identity spoofing and unauthorized compliance arise only in realistic multi party environments"
+reweave_edges:
+  - "multi agent deployment exposes emergent security vulnerabilities invisible to single agent evaluation because cross agent propagation identity spoofing and unauthorized compliance arise only in realistic multi party environments|related|2026-03-28"
 ---
 
 # AGI may emerge as a patchwork of coordinating sub-AGI agents rather than a single monolithic system

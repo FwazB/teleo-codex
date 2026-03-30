@@ -21,6 +21,12 @@ competitors: ["OpenAI", "Anthropic", "xAI"]
 tracked_by: theseus
 created: 2026-03-16
 last_updated: 2026-03-16
+related:
+  - "OpenAI"
+  - "xAI"
+reweave_edges:
+  - "OpenAI|related|2026-03-28"
+  - "xAI|related|2026-03-28"
 ---
 
 # Google DeepMind

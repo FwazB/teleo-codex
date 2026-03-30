@@ -1,10 +1,19 @@
 ---
+
+
 type: claim
 domain: health
 description: "Unpaid family care represents 16% of total US health spending yet remains invisible to policy models and capacity planning"
 confidence: proven
 source: "AARP 2025 Caregiving Report"
 created: 2026-03-11
+related:
+  - "caregiver workforce crisis shows all 50 states experiencing shortages with 43 states reporting facility closures signaling care infrastructure collapse"
+reweave_edges:
+  - "caregiver workforce crisis shows all 50 states experiencing shortages with 43 states reporting facility closures signaling care infrastructure collapse|related|2026-03-28"
+  - "family caregiving functions as poverty transmission mechanism forcing debt savings depletion and food insecurity on working age population|supports|2026-03-28"
+supports:
+  - "family caregiving functions as poverty transmission mechanism forcing debt savings depletion and food insecurity on working age population"
 ---
 
 # Unpaid family caregiving provides 870 billion annually representing 16 percent of total US health economy invisible to policy models

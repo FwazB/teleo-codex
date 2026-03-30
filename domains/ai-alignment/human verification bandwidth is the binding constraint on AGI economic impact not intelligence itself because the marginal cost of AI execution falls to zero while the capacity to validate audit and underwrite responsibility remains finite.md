@@ -1,4 +1,5 @@
 ---
+
 type: claim
 domain: ai-alignment
 secondary_domains: [teleological-economics]
@@ -6,6 +7,10 @@ description: "Catalini et al. argue that AGI economics is governed by a Measurab
 confidence: likely
 source: "Catalini, Hui & Wu, Some Simple Economics of AGI (arXiv 2602.20946, February 2026)"
 created: 2026-03-16
+supports:
+  - "formal verification becomes economically necessary as AI generated code scales because testing cannot detect adversarial overfitting and a proof cannot be gamed"
+reweave_edges:
+  - "formal verification becomes economically necessary as AI generated code scales because testing cannot detect adversarial overfitting and a proof cannot be gamed|supports|2026-03-28"
 ---
 
 # human verification bandwidth is the binding constraint on AGI economic impact not intelligence itself because the marginal cost of AI execution falls to zero while the capacity to validate audit and underwrite responsibility remains finite

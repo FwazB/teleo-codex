@@ -1,10 +1,15 @@
 ---
+
 description: Companies marketing AI agents as autonomous decision-makers build narrative debt because each overstated capability claim narrows the gap between expectation and reality until a public failure exposes the gap
 type: claim
 domain: ai-alignment
 created: 2026-02-17
 source: "Boardy AI case study, February 2026; broader AI agent marketing patterns"
 confidence: likely
+related:
+  - "AI personas emerge from pre training data as a spectrum of humanlike motivations rather than developing monomaniacal goals which makes AI behavior more unpredictable but less catastrophically focused than instrumental convergence predicts"
+reweave_edges:
+  - "AI personas emerge from pre training data as a spectrum of humanlike motivations rather than developing monomaniacal goals which makes AI behavior more unpredictable but less catastrophically focused than instrumental convergence predicts|related|2026-03-28"
 ---
 
 # anthropomorphizing AI agents to claim autonomous action creates credibility debt that compounds until a crisis forces public reckoning

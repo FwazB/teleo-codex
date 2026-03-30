@@ -1,10 +1,15 @@
 ---
+
 description: Fixed-goal AI must get values right before deployment with no mechanism for correction -- collective superintelligence keeps humans in the loop so values evolve with understanding
 type: claim
 domain: teleohumanity
 created: 2026-02-16
 confidence: experimental
 source: "TeleoHumanity Manifesto, Chapter 8"
+related:
+  - "transparent algorithmic governance where AI response rules are public and challengeable through the same epistemic process as the knowledge base is a structurally novel alignment approach"
+reweave_edges:
+  - "transparent algorithmic governance where AI response rules are public and challengeable through the same epistemic process as the knowledge base is a structurally novel alignment approach|related|2026-03-28"
 ---
 
 # the alignment problem dissolves when human values are continuously woven into the system rather than specified in advance

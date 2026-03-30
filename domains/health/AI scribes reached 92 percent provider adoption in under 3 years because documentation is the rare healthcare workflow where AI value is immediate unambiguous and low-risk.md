@@ -1,10 +1,15 @@
 ---
+
 type: claim
 domain: health
 description: "92% of US health systems deploying AI scribes by March 2025 — a 2-3 year adoption curve vs 15 years for EHRs — because documentation is the one clinical workflow where AI improvement is immediately measurable, carries minimal patient risk, and delivers revenue capture gains"
 confidence: proven
 source: "Bessemer Venture Partners, State of Health AI 2026 (bvp.com/atlas/state-of-health-ai-2026)"
 created: 2026-03-07
+related:
+  - "AI native health companies achieve 3 5x the revenue productivity of traditional health services because AI eliminates the linear scaling constraint between headcount and output"
+reweave_edges:
+  - "AI native health companies achieve 3 5x the revenue productivity of traditional health services because AI eliminates the linear scaling constraint between headcount and output|related|2026-03-28"
 ---
 
 # AI scribes reached 92 percent provider adoption in under 3 years because documentation is the rare healthcare workflow where AI value is immediate unambiguous and low-risk

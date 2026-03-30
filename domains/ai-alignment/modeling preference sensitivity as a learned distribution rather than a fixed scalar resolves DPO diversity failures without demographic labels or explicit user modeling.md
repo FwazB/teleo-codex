@@ -1,4 +1,5 @@
 ---
+
 type: claim
 domain: ai-alignment
 description: "MixDPO shows distributional β earns +11.2 win rate points on heterogeneous data at 1.02–1.1× cost, without needing demographic labels or explicit mixture models"
@@ -8,6 +9,10 @@ created: 2026-03-11
 depends_on:
   - "RLHF and DPO both fail at preference diversity because they assume a single reward function can capture context-dependent human values"
   - "pluralistic alignment must accommodate irreducibly diverse values simultaneously rather than converging on a single aligned state"
+supports:
+  - "the variance of a learned preference sensitivity distribution diagnoses dataset heterogeneity and collapses to fixed parameter behavior when preferences are homogeneous"
+reweave_edges:
+  - "the variance of a learned preference sensitivity distribution diagnoses dataset heterogeneity and collapses to fixed parameter behavior when preferences are homogeneous|supports|2026-03-28"
 ---
 
 # modeling preference sensitivity as a learned distribution rather than a fixed scalar resolves DPO diversity failures without demographic labels or explicit user modeling

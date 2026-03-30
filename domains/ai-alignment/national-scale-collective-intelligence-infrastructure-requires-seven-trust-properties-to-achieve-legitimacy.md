@@ -1,4 +1,5 @@
 ---
+
 type: claim
 domain: ai-alignment
 description: "UK research strategy identifies human agency, security, privacy, transparency, fairness, value alignment, and accountability as necessary trust conditions"
@@ -6,6 +7,10 @@ confidence: experimental
 source: "UK AI for CI Research Network, Artificial Intelligence for Collective Intelligence: A National-Scale Research Strategy (2024)"
 created: 2026-03-11
 secondary_domains: [collective-intelligence, critical-systems]
+related:
+  - "ai enhanced collective intelligence requires federated learning architectures to preserve data sovereignty at scale"
+reweave_edges:
+  - "ai enhanced collective intelligence requires federated learning architectures to preserve data sovereignty at scale|related|2026-03-28"
 ---
 
 # National-scale collective intelligence infrastructure requires seven trust properties to achieve legitimacy

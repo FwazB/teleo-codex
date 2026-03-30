@@ -1,10 +1,25 @@
 ---
+
+
+
+
 type: claim
 domain: ai-alignment
 description: "Formal impossibility result showing single reward models fail when human preferences are diverse across subpopulations"
 confidence: likely
 source: "Chakraborty et al., MaxMin-RLHF: Alignment with Diverse Human Preferences (ICML 2024)"
 created: 2026-03-11
+supports:
+  - "maxmin rlhf applies egalitarian social choice to alignment by maximizing minimum utility across preference groups"
+  - "minority preference alignment improves 33 percent without majority compromise suggesting single reward leaves value on table"
+  - "rlchf features based variant models individual preferences with evaluator characteristics enabling aggregation across diverse groups"
+reweave_edges:
+  - "maxmin rlhf applies egalitarian social choice to alignment by maximizing minimum utility across preference groups|supports|2026-03-28"
+  - "minority preference alignment improves 33 percent without majority compromise suggesting single reward leaves value on table|supports|2026-03-28"
+  - "rlchf features based variant models individual preferences with evaluator characteristics enabling aggregation across diverse groups|supports|2026-03-28"
+  - "rlhf is implicit social choice without normative scrutiny|related|2026-03-28"
+related:
+  - "rlhf is implicit social choice without normative scrutiny"
 ---
 
 # Single-reward RLHF cannot align diverse preferences because alignment gap grows proportional to minority distinctiveness and inversely to representation

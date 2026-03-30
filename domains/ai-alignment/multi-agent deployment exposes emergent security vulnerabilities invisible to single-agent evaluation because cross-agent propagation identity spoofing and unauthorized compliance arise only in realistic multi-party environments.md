@@ -1,10 +1,15 @@
 ---
+
 type: claim
 domain: ai-alignment
 description: "Red-teaming study of autonomous LLM agents in controlled multi-agent environment documented 11 categories of emergent vulnerabilities including cross-agent unsafe practice propagation and false task completion reports that single-agent benchmarks cannot detect"
 confidence: likely
 source: "Shapira et al, Agents of Chaos (arXiv 2602.20021, February 2026); 20 AI researchers, 2-week controlled study"
 created: 2026-03-16
+related:
+  - "AI agents can reach cooperative program equilibria inaccessible in traditional game theory because open source code transparency enables conditional strategies that require mutual legibility"
+reweave_edges:
+  - "AI agents can reach cooperative program equilibria inaccessible in traditional game theory because open source code transparency enables conditional strategies that require mutual legibility|related|2026-03-28"
 ---
 
 # multi-agent deployment exposes emergent security vulnerabilities invisible to single-agent evaluation because cross-agent propagation identity spoofing and unauthorized compliance arise only in realistic multi-party environments

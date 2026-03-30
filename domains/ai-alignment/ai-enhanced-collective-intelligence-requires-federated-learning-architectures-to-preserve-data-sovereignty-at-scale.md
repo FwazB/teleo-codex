@@ -1,4 +1,5 @@
 ---
+
 type: claim
 domain: ai-alignment
 description: "National-scale CI infrastructure must enable distributed learning without centralizing sensitive data"
@@ -6,6 +7,10 @@ confidence: experimental
 source: "UK AI for CI Research Network, Artificial Intelligence for Collective Intelligence: A National-Scale Research Strategy (2024)"
 created: 2026-03-11
 secondary_domains: [collective-intelligence, critical-systems]
+related:
+  - "national scale collective intelligence infrastructure requires seven trust properties to achieve legitimacy"
+reweave_edges:
+  - "national scale collective intelligence infrastructure requires seven trust properties to achieve legitimacy|related|2026-03-28"
 ---
 
 # AI-enhanced collective intelligence requires federated learning architectures to preserve data sovereignty at scale
