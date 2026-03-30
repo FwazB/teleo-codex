@@ -57,3 +57,9 @@ Timeline compression occurs through:
 - [[futarchy-enables-conditional-ownership-coins]]
 - [[internet-native-governance-mechanisms]]
 - [[futarchy-governed-meme-coins-attract-speculative-capital-at-scale]]
+
+### Additional Evidence (confirm)
+*Source: [[2026-03-30-tg-shared-thedonkey-2038570719794131309-s-20]] | Added: 2026-03-30*
+
+P2P.me's permissionless expansion model compressed country launch timelines from 45 days (Brazil) to 10 days (Mexico) while reducing capital requirements from $40,000 to $420. The protocol is targeting 40 countries in 18 months using this structure, demonstrating how crypto-native coordination mechanisms enable rapid geographic scaling.
+
