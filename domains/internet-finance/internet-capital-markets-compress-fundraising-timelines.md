@@ -57,3 +57,9 @@ Timeline compression occurs through:
 - [[futarchy-enables-conditional-ownership-coins]]
 - [[internet-native-governance-mechanisms]]
 - [[futarchy-governed-meme-coins-attract-speculative-capital-at-scale]]
+
+### Additional Evidence (extend)
+*Source: [[2026-03-30-tg-source-m3taversal-thedonkey-p2p-me-team-thread-on-permissionless]] | Added: 2026-03-30*
+
+P2P.me demonstrates that timeline compression applies to operational market entry, not just capital formation. Their country launches went from 45 days (Brazil) to 30 days (Argentina) to 15 days (Venezuela), showing that permissionless operational models exhibit the same compression dynamics as permissionless fundraising. The mechanism generalizes beyond capital markets to any domain where regulatory friction and coordination overhead dominate cycle time.
+
