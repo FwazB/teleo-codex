@@ -49,6 +49,12 @@ UK AISI's renaming from AI Safety Institute to AI Security Institute represents 
 
 The Slotkin bill was introduced directly in response to the Anthropic-Pentagon blacklisting, attempting to make Anthropic's voluntary restrictions (no autonomous weapons, no mass surveillance, no nuclear launch) into binding federal law that would apply to all DoD contractors. This represents a legislative counter-move to the executive branch's inversion of the regulatory dynamic, but the bill's lack of co-sponsors suggests Congress cannot quickly reverse the penalty structure even when it creates high-profile conflicts.
 
+### Additional Evidence (confirm)
+*Source: [[2026-03-30-epc-pentagon-blacklisted-anthropic-europe-must-respond]] | Added: 2026-03-30*
+
+Secretary of Defense Pete Hegseth's designation of Anthropic as a supply chain risk for maintaining safety safeguards is the canonical example. The European policy community (EPC) frames this as the core governance failure requiring international response—when governments penalize safety rather than enforce it, voluntary domestic commitments structurally cannot work.
+
+
 
 
 Relevant Notes:

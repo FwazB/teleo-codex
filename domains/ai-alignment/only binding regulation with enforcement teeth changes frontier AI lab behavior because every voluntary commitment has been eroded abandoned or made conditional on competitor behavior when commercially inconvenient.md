@@ -60,6 +60,12 @@ Third-party pre-deployment audits are the top expert consensus priority (>60% ag
 
 Despite UK AISI building comprehensive control evaluation infrastructure (RepliBench, control monitoring frameworks, sandbagging detection, cyber attack scenarios), there is no evidence of regulatory adoption into EU AI Act Article 55 or other mandatory compliance frameworks. The research exists but governance does not pull it into enforceable standards, confirming that technical capability without binding requirements does not change deployment behavior.
 
+### Additional Evidence (extend)
+*Source: [[2026-03-30-epc-pentagon-blacklisted-anthropic-europe-must-respond]] | Added: 2026-03-30*
+
+The EU AI Act's binding requirements on high-risk military AI systems are proposed as the structural alternative to failed US voluntary commitments. Goutbeek argues that a combination of EU regulatory enforcement supplemented by UK-style multilateral evaluation could create the external enforcement structure that voluntary domestic commitments lack. This extends the claim by identifying a specific regulatory architecture as the alternative.
+
+
 
 Relevant Notes:
 - [[voluntary safety pledges cannot survive competitive pressure because unilateral commitments are structurally punished when competitors advance without equivalent constraints]] — confirmed with extensive evidence across multiple labs and governance mechanisms

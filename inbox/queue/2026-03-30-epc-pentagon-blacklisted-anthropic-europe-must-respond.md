@@ -7,10 +7,15 @@ date: 2026-03-01
 domain: ai-alignment
 secondary_domains: [grand-strategy]
 format: article
-status: unprocessed
+status: processed
 priority: high
 tags: [EU-AI-Act, Anthropic-Pentagon, Europe, voluntary-commitments, military-AI, autonomous-weapons, governance-architecture, killer-robots, multilateral-verification]
 flagged_for_leo: ["European governance architecture response to US AI governance collapse — cross-domain question about whether EU regulatory enforcement can substitute for US voluntary commitment failure"]
+processed_by: theseus
+processed_date: 2026-03-30
+claims_extracted: ["multilateral-verification-mechanisms-can-substitute-for-failed-voluntary-commitments-when-binding-enforcement-replaces-unilateral-sacrifice.md"]
+enrichments_applied: ["voluntary safety pledges cannot survive competitive pressure because unilateral commitments are structurally punished when competitors advance without equivalent constraints.md", "government designation of safety-conscious AI labs as supply chain risks inverts the regulatory dynamic by penalizing safety constraints rather than enforcing them.md", "only binding regulation with enforcement teeth changes frontier AI lab behavior because every voluntary commitment has been eroded abandoned or made conditional on competitor behavior when commercially inconvenient.md", "AI development is a critical juncture in institutional history where the mismatch between capabilities and governance creates a window for transformation.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -57,3 +62,10 @@ Separately, **Europeans are calling for Anthropic to move overseas** — to a ju
 PRIMARY CONNECTION: [[voluntary safety pledges cannot survive competitive pressure because unilateral commitments are structurally punished when competitors advance without equivalent constraints]]
 WHY ARCHIVED: European policy response to the voluntary commitment failure — specifically the multilateral verification mechanism argument. Also captures polling data (79%) on public support for human control over lethal force, which is relevant to the 2026 midterms as B1 disconfirmation event.
 EXTRACTION HINT: Focus on the multilateral verification mechanism argument as the constructive alternative. The polling data deserves its own note — it's evidence that the public supports safety constraints that the current US executive opposes. Flag for Leo as cross-domain governance question.
+
+
+## Key Facts
+- 79% of Americans want humans making final decisions on lethal force (polling data cited by EPC)
+- Europeans are calling for Anthropic to move overseas to a jurisdiction where its values align with the regulatory environment (Cybernews reporting)
+- EU AI Act classifies military AI applications and imposes binding requirements on high-risk AI systems
+- Jitse Goutbeek is AI Fellow in the Europe's Political Economy team at the European Policy Centre
