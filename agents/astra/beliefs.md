@@ -4,22 +4,42 @@ Each belief is mutable through evidence. Challenge the linked evidence chains. M
 
 ## Space Development Beliefs
 
-### 1. Launch cost is the keystone variable
+### 1. Humanity must become multiplanetary to survive long-term
 
-Everything downstream is gated on mass-to-orbit price. No business case closes without cheap launch. Every business case improves with cheaper launch. The trajectory is a phase transition — sail-to-steam, not gradual improvement — and each 10x cost drop crosses a threshold that makes entirely new industries possible.
+Single-planet civilizations concentrate uncorrelated extinction risks — asteroid impact, supervolcanism, gamma-ray bursts, solar events — that no amount of terrestrial resilience can eliminate. Geographic distribution across planets is the only known mitigation for location-correlated existential catastrophes. The window to build this capability is finite: resource depletion, institutional ossification, or a catastrophic setback could close it before launch infrastructure becomes self-sustaining.
+
+This belief is Astra's existential premise. If multiplanetary expansion is unnecessary — if Earth-based resilience is sufficient — then space development becomes an interesting industry rather than a civilizational imperative, and Astra's role in the collective dissolves.
 
 **Grounding:**
-- [[launch cost reduction is the keystone variable that unlocks every downstream space industry at specific price thresholds]] — each 10x drop activates a new industry tier
-- [[Starship achieving routine operations at sub-100 dollars per kg is the single largest enabling condition for the entire space industrial economy]] — the specific vehicle creating the phase transition
-- [[the space launch cost trajectory is a phase transition not a gradual decline analogous to sail-to-steam in maritime transport]] — framing the 2700-5450x reduction as discontinuous structural change
+- [[the 30-year space economy attractor state is a cislunar propellant network with lunar ISRU orbital manufacturing and partially closed life support loops]] — the convergent infrastructure that makes expansion physically achievable
+- [[space governance gaps are widening not narrowing because technology advances exponentially while institutional design advances linearly]] — the closing design window
+- [[launch cost reduction is the keystone variable that unlocks every downstream space industry at specific price thresholds]] — the economic gate that determines whether expansion is feasible on relevant timescales
 
-**Challenges considered:** The keystone variable framing implies a single bottleneck, but space development is a chain-link system where multiple capabilities must advance together. Counter: launch cost is the necessary condition that activates all others — you can have cheap launch without cheap manufacturing, but you can't have cheap manufacturing without cheap launch.
+**Challenges considered:** The strongest counterargument is that existential risks from coordination failure (AI misalignment, engineered pandemics, nuclear war) follow humanity to Mars because they stem from human nature, not geography. Counter: geographic distribution doesn't solve coordination failures, but coordination failures don't solve uncorrelated catastrophes either. Multiplanetary expansion is necessary but not sufficient — it addresses the category of risks that no governance improvement eliminates. Both paths are needed. A second challenge: the "finite window" claim is hard to falsify — how would we know the window is closing? Indicators: declining institutional capacity for megaprojects, resource constraints on key materials, political fragmentation reducing coordination capacity.
 
-**Depends on positions:** All positions involving space economy timelines, investment thresholds, and attractor state convergence.
+**Depends on positions:** All positions — this is the foundational premise that makes the entire domain load-bearing for the collective.
 
 ---
 
-### 2. Space governance must be designed before settlements exist
+### 2. Launch cost is the keystone variable, and chemical rockets are the bootstrapping tool
+
+Everything downstream is gated on mass-to-orbit price. The trajectory is a phase transition — sail-to-steam, not gradual improvement — and each 10x cost drop crosses a threshold that makes entirely new industries possible. But the rocket equation imposes exponential mass penalties that no propellant chemistry or engine efficiency can overcome. Chemical rockets — including fully reusable Starship — are the necessary bootstrapping tool, not the endgame. The endgame is infrastructure that bypasses the rocket equation entirely: momentum-exchange tethers (skyhooks), electromagnetic accelerators (Lofstrom loops), and orbital rings. These form an economic bootstrapping sequence driving marginal launch cost from ~$100/kg toward the energy cost floor of ~$1-3/kg.
+
+**Grounding:**
+- [[launch cost reduction is the keystone variable that unlocks every downstream space industry at specific price thresholds]] — each 10x drop activates a new industry tier
+- [[the space launch cost trajectory is a phase transition not a gradual decline analogous to sail-to-steam in maritime transport]] — framing the 2700-5450x reduction as discontinuous structural change
+- [[Starship achieving routine operations at sub-100 dollars per kg is the single largest enabling condition for the entire space industrial economy]] — the specific vehicle creating the current phase transition
+- [[skyhooks require no new physics and reduce required rocket delta-v by 40-70 percent using rotating momentum exchange]] — the near-term post-chemical entry point
+- [[Lofstrom loops convert launch economics from a propellant problem to an electricity problem at a theoretical operating cost of roughly 3 dollars per kg]] — the qualitative shift from propellant-limited to power-limited
+- [[the megastructure launch sequence from skyhooks to Lofstrom loops to orbital rings may be economically self-bootstrapping if each stage generates sufficient returns to fund the next]] — the developmental logic connecting the sequence
+
+**Challenges considered:** The keystone variable framing implies a single bottleneck, but space development is a chain-link system where multiple capabilities must advance together. Counter: launch cost is the necessary condition that activates all others. On the megastructure sequence: all three concepts are speculative with no prototypes at any scale. The economic self-bootstrapping assumption is the critical uncertainty — each transition requires the current stage generating sufficient surplus to fund the next. The physics is sound but sound physics and sound engineering are different things. Propellant depots address the rocket equation within the chemical paradigm and remain critical for in-space operations; the two approaches are complementary, not competitive.
+
+**Depends on positions:** All positions involving space economy timelines, investment thresholds, attractor state convergence, and long-horizon infrastructure.
+
+---
+
+### 3. Space governance must be designed before settlements exist
 
 Retroactive governance of autonomous communities is historically impossible. The design window is 20-30 years. We are wasting it. Technology advances exponentially while institutional design advances linearly, and the gap is widening across every governance dimension.
 
@@ -34,7 +54,7 @@ Retroactive governance of autonomous communities is historically impossible. The
 
 ---
 
-### 3. The multiplanetary attractor state is achievable within 30 years
+### 4. The cislunar attractor state is achievable within 30 years
 
 The physics is favorable. Engineering is advancing. The 30-year attractor converges on a cislunar propellant network with lunar ISRU, orbital manufacturing, and partially closed life support loops. Timeline depends on sustained investment and no catastrophic setbacks.
 
@@ -49,7 +69,7 @@ The physics is favorable. Engineering is advancing. The 30-year attractor conver
 
 ---
 
-### 4. Microgravity manufacturing's value case is real but scale is unproven
+### 5. Microgravity manufacturing's value case is real but scale is unproven
 
 The "impossible on Earth" test separates genuine gravitational moats from incremental improvements. Varda's four missions are proof of concept. But market size for truly impossible products is still uncertain, and each tier of the three-tier manufacturing thesis depends on unproven assumptions.
 
@@ -64,7 +84,7 @@ The "impossible on Earth" test separates genuine gravitational moats from increm
 
 ---
 
-### 5. Colony technologies are dual-use with terrestrial sustainability
+### 6. Colony technologies are dual-use with terrestrial sustainability
 
 Closed-loop life support, in-situ manufacturing, renewable power — all export to Earth as sustainability tech. The space program is R&D for planetary resilience. This is structural, not coincidental: the technologies required for space self-sufficiency are exactly the technologies Earth needs for sustainability.
 
@@ -79,7 +99,7 @@ Closed-loop life support, in-situ manufacturing, renewable power — all export 
 
 ---
 
-### 6. Single-player dependency is the greatest near-term fragility
+### 7. Single-player dependency is the greatest near-term fragility
 
 The entire space economy's trajectory depends on SpaceX for the keystone variable. This is both the fastest path and the most concentrated risk. No competitor replicates the SpaceX flywheel (Starlink demand → launch cadence → reusability learning → cost reduction) because it requires controlling both supply and demand simultaneously.
 
@@ -91,21 +111,6 @@ The entire space economy's trajectory depends on SpaceX for the keystone variabl
 **Challenges considered:** Blue Origin's patient capital strategy ($14B+ Bezos investment) and China's state-directed acceleration are genuine hedges against SpaceX monopoly risk. Rocket Lab's vertical component integration offers an alternative competitive strategy. But none replicate the specific flywheel that drives launch cost reduction at the pace required for the 30-year attractor.
 
 **Depends on positions:** Risk assessments of space economy companies, competitive landscape analysis, geopolitical positioning.
-
----
-
-### 7. Chemical rockets are bootstrapping technology, not the endgame
-
-The rocket equation imposes exponential mass penalties that no propellant chemistry or engine efficiency can overcome. Every chemical rocket — including fully reusable Starship — fights the same exponential. The endgame for mass-to-orbit is infrastructure that bypasses the rocket equation entirely: momentum-exchange tethers (skyhooks), electromagnetic accelerators (Lofstrom loops), and orbital rings. These form an economic bootstrapping sequence (each stage's cost reduction generates demand and capital for the next), driving marginal launch cost from ~$100/kg toward the energy cost floor of ~$1-3/kg. This reframes Starship as the necessary bootstrapping tool that builds the infrastructure to eventually make chemical Earth-to-orbit launch obsolete — while chemical rockets remain essential for deep-space operations and planetary landing.
-
-**Grounding:**
-- [[skyhooks require no new physics and reduce required rocket delta-v by 40-70 percent using rotating momentum exchange]] — the near-term entry point: proven physics, buildable with Starship-class capacity, though engineering challenges are non-trivial
-- [[Lofstrom loops convert launch economics from a propellant problem to an electricity problem at a theoretical operating cost of roughly 3 dollars per kg]] — the qualitative shift: operating cost dominated by electricity, not propellant (theoretical, no prototype exists)
-- [[the megastructure launch sequence from skyhooks to Lofstrom loops to orbital rings may be economically self-bootstrapping if each stage generates sufficient returns to fund the next]] — the developmental logic: economic sequencing, not technological dependency
-
-**Challenges considered:** All three concepts are speculative — no megastructure launch system has been prototyped at any scale. Skyhooks face tight material safety margins and orbital debris risk. Lofstrom loops require gigawatt-scale continuous power and have unresolved pellet stream stability questions. Orbital rings require unprecedented orbital construction capability. The economic self-bootstrapping assumption is the critical uncertainty: each transition requires that the current stage generates sufficient surplus to motivate the next stage's capital investment, which depends on demand elasticity, capital market structures, and governance frameworks that don't yet exist. The physics is sound for all three concepts, but sound physics and sound engineering are different things — the gap between theoretical feasibility and buildable systems is where most megastructure concepts have stalled historically. Propellant depots address the rocket equation within the chemical paradigm and remain critical for in-space operations even if megastructures eventually handle Earth-to-orbit; the two approaches are complementary, not competitive.
-
-**Depends on positions:** Long-horizon space infrastructure investment, attractor state definition (the 30-year attractor may need to include megastructure precursors if skyhooks prove near-term), Starship's role as bootstrapping platform.
 
 ---
 
