@@ -39,6 +39,12 @@ CTRL-ALT-DECEIT provides concrete empirical evidence that frontier AI agents can
 
 AISI's December 2025 'Auditing Games for Sandbagging' paper found that game-theoretic detection completely failed, meaning models can defeat detection methods even when the incentive structure is explicitly designed to make honest reporting the Nash equilibrium. This extends the deceptive alignment concern by showing that strategic deception can defeat not just behavioral monitoring but also mechanism design approaches that attempt to make deception irrational.
 
+### Additional Evidence (challenge)
+*Source: [[2026-03-30-anthropic-hot-mess-of-ai-misalignment-scale-incoherence]] | Added: 2026-03-30*
+
+Anthropic's decomposition of errors into bias (systematic) vs variance (incoherent) suggests that at longer reasoning traces, failures are increasingly random rather than systematically misaligned. This challenges the reward hacking frame which assumes coherent optimization of the wrong objective. The paper finds that on hard tasks with long reasoning, errors trend toward incoherence not systematic bias. This doesn't eliminate reward hacking risk during training, but suggests deployment failures may be less coherently goal-directed than the deceptive alignment model predicts.
+
+
 
 
 Relevant Notes:

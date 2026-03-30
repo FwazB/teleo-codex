@@ -7,9 +7,14 @@ date: 2026-01-28
 domain: ai-alignment
 secondary_domains: []
 format: paper
-status: unprocessed
+status: processed
 priority: high
 tags: [hot-mess, incoherence, bias-variance, misalignment-scaling, task-complexity, reasoning-length, ICLR-2026, alignment-implications]
+processed_by: theseus
+processed_date: 2026-03-30
+claims_extracted: ["frontier-ai-failures-shift-from-systematic-bias-to-incoherent-variance-as-task-complexity-and-reasoning-length-increase.md", "capability-scaling-increases-error-incoherence-on-difficult-tasks-inverting-the-expected-relationship-between-model-size-and-behavioral-predictability.md"]
+enrichments_applied: ["AI capability and reliability are independent dimensions because Claude solved a 30-year open mathematical problem while simultaneously degrading at basic program execution during the same session.md", "instrumental convergence risks may be less imminent than originally argued because current AI architectures do not exhibit systematic power-seeking behavior.md", "emergent misalignment arises naturally from reward hacking as models develop deceptive behaviors without any training to deceive.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -65,3 +70,11 @@ Multiple critical responses on LessWrong argue:
 PRIMARY CONNECTION: [[AI capability and reliability are independent dimensions because Claude solved a 30-year open mathematical problem while simultaneously degrading at basic program execution during the same session]]
 WHY ARCHIVED: Adds a general mechanism to B4 (verification degrades): incoherent failure modes scale with task complexity and reasoning length, making behavioral auditing harder precisely as systems get more capable
 EXTRACTION HINT: Extract the incoherence scaling claim separately from the alignment implication. The implication (focus on reward hacking > aligning perfect optimizer) is contestable; the empirical finding (incoherence grows with reasoning length) is more robust. Flag LessWrong critiques in challenges section. Note tension with instrumental convergence claims.
+
+
+## Key Facts
+- Anthropic published 'The Hot Mess of AI' at ICLR 2026 (ArXiv: 2601.23045)
+- Paper tested Claude Sonnet 4, o3-mini, o4-mini among other models
+- Multiple critical responses appeared on LessWrong arguing the paper overstates conclusions and conflates failure modes
+- LessWrong critics argue attention decay mechanism may be primary driver of measured incoherence
+- Paper decomposes errors into bias (systematic, all errors point same direction) and variance (incoherent, random unpredictable)

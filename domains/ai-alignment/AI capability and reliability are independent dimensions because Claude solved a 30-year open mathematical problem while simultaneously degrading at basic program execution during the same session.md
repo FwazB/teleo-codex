@@ -46,6 +46,12 @@ The Hot Mess paper's measurement methodology is disputed: error incoherence (var
 
 The alignment implications drawn from the Hot Mess findings are underdetermined by the experiments: multiple alignment paradigms predict the same observational signature (capability-reliability divergence) for different reasons. The blog post framing is significantly more confident than the underlying paper, suggesting the strong alignment conclusions may be overstated relative to the empirical evidence.
 
+### Additional Evidence (extend)
+*Source: [[2026-03-30-anthropic-hot-mess-of-ai-misalignment-scale-incoherence]] | Added: 2026-03-30*
+
+Anthropic's hot mess paper provides a general mechanism for the capability-reliability independence: as task complexity and reasoning length increase, model failures shift from systematic bias toward incoherent variance. This means the capability-reliability gap isn't just an empirical observation—it's a structural feature of how transformer models handle complex reasoning. The paper shows this pattern holds across multiple frontier models (Claude Sonnet 4, o3-mini, o4-mini) and that larger models are MORE incoherent on hard tasks.
+
+
 
 
 
