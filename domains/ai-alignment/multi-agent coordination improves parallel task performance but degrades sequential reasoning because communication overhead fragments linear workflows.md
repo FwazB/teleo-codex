@@ -34,6 +34,14 @@ A predictive model achieves R-squared=0.513 and correctly identifies the optimal
 - Error amplification measured at 4.4x (centralized) to 17.2x (independent)
 - Predictive model with 87% accuracy on unseen configurations
 
+## Design Principle (enrichment from Cornelius Field Reports, March 2026)
+
+The empirical findings above are not just descriptive — they are prescriptive design principles. Cornelius's field reports synthesize the DeepMind data with production deployments (Anthropic Code Review, LangChain GTM, Puppeteer NeurIPS 2025) to derive three conditions that must hold simultaneously for multi-agent coordination to outperform single-agent baselines: (1) natural parallelism, (2) context overflow, and (3) adversarial verification value. When any condition is missing, the -3.5% average degradation applies.
+
+The MAST study (1,642 execution traces, 7 production systems) explains *why* failures occur: 79% of multi-agent failures originate from specification and coordination issues, not implementation. The decomposition was wrong before any agent executed. The hardest inter-agent failures (information withholding, ignoring other agents' input) resist protocol-level fixes because they require social reasoning that communication protocols cannot provide.
+
+Practitioner convergence validates this: multiple independent teams discovered that keeping the orchestration pattern but replacing the automated orchestrator with a human (manually decomposing and dispatching) avoids the failure modes while preserving the parallelization benefits. The distinction between orchestration as a design principle and the orchestrator as an agent is where the field is moving.
+
 ## Challenges
 The benchmarks are all task-completion oriented (find answers, plan actions, use tools). Knowledge synthesis tasks — where the goal is to integrate diverse perspectives rather than execute a plan — may behave differently. The collective intelligence literature suggests that diversity provides more value in synthesis than in execution, which could shift the baseline paradox threshold upward for knowledge work. This remains untested.
 
