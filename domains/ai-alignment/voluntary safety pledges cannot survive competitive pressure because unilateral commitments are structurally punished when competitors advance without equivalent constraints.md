@@ -78,6 +78,12 @@ RepliBench exists as a comprehensive self-replication evaluation tool but is not
 
 Anthropic maintained its ASL-3 commitment through precautionary activation despite commercial pressure to deploy Claude Opus 4 without additional constraints. This is a counter-example to the claim that voluntary commitments inevitably collapse under competition. However, the commitment was maintained through a narrow scoping of protections (only 'extended, end-to-end CBRN workflows') and the activation occurred in May 2025, before the RSP v3.0 rollback documented in February 2026. The temporal sequence suggests the commitment held temporarily but may have contributed to competitive pressure that later forced the RSP weakening.
 
+### Additional Evidence (extend)
+*Source: [[2026-03-30-credible-commitment-problem-ai-safety-anthropic-pentagon]] | Added: 2026-03-30*
+
+Game theory's cheap talk formalization provides the formal mechanism: voluntary commitments are informationally empty because they're costless to make and break. The Anthropic-Pentagon standoff empirically demonstrates that even costly sacrifice (Pentagon blacklisting, contract loss) cannot shift equilibrium when competitor defection payoffs remain positive—OpenAI accepted 'any lawful purpose' terms immediately after Anthropic's costly refusal.
+
+
 
 
 

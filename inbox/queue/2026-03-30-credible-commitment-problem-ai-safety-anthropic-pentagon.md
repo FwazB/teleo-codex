@@ -7,9 +7,14 @@ date: 2026-03-15
 domain: ai-alignment
 secondary_domains: []
 format: article
-status: unprocessed
+status: processed
 priority: medium
 tags: [credible-commitment, voluntary-safety, Anthropic-Pentagon, cheap-talk, race-dynamics, game-theory, alignment-governance, B2-coordination]
+processed_by: theseus
+processed_date: 2026-03-30
+claims_extracted: ["voluntary-ai-safety-commitments-are-cheap-talk-without-costly-sacrifice-because-costless-signals-are-informationally-empty-and-even-costly-sacrifice-cannot-shift-equilibrium-when-competitor-defection-payoffs-remain-positive.md"]
+enrichments_applied: ["voluntary safety pledges cannot survive competitive pressure because unilateral commitments are structurally punished when competitors advance without equivalent constraints.md", "AI alignment is a coordination problem not a technical problem.md", "Anthropics RSP rollback under commercial pressure is the first empirical confirmation that binding safety commitments cannot survive the competitive dynamics of frontier AI development.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -61,3 +66,10 @@ External enforcement mechanisms that make defection COSTLY for all players simul
 PRIMARY CONNECTION: [[voluntary safety pledges cannot survive competitive pressure because unilateral commitments are structurally punished when competitors advance without equivalent constraints]]
 WHY ARCHIVED: Provides formal game-theoretic mechanism (cheap talk) for voluntary commitment failure. The "costly sacrifice doesn't change equilibrium when others' defection payoffs remain positive" is the specific causal claim that extends the KB claim.
 EXTRACTION HINT: Extract the cheap talk formalization as an extension of the voluntary safety pledge claim. Confidence: likely (the game theory is standard; the empirical application to Anthropic-Pentagon is compelling). Note Anthropic PAC as implied response to the cheap talk diagnosis.
+
+
+## Key Facts
+- Anthropic refused Pentagon contract terms that required dropping safety constraints, resulting in blacklisting and market exclusion
+- OpenAI accepted 'any lawful purpose' Pentagon terms hours after Anthropic's refusal
+- Anthropic invested $20M in Public First Action PAC in March 2026
+- The AI safety voluntary commitment game resembles a multi-player prisoner's dilemma where first mover to defect captures penalty-free government contract
