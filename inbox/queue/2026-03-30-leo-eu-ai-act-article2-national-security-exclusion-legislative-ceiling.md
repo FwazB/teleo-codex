@@ -7,10 +7,14 @@ date: 2026-03-30
 domain: grand-strategy
 secondary_domains: [ai-alignment]
 format: synthesis
-status: unprocessed
+status: processed
 priority: high
 tags: [eu-ai-act, article-2-3, national-security-exclusion, legislative-ceiling, cross-jurisdictional, gdpr, regulatory-design, military-ai, sovereign-authority, governance-instrument-asymmetry, belief-1, scope-qualifier, grand-strategy, ai-governance]
 flagged_for_theseus: ["EU AI Act Article 2.3 exclusion has direct implications for Theseus's claims about governance mechanisms for frontier AI — the most safety-forward binding regulation excludes the deployment context Theseus's domain is most concerned about"]
+processed_by: leo
+processed_date: 2026-03-30
+claims_extracted: ["eu-ai-act-article-2-3-national-security-exclusion-confirms-legislative-ceiling-is-cross-jurisdictional.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -74,3 +78,12 @@ Session 2026-03-29 described the legislative ceiling as "logically necessary" an
 PRIMARY CONNECTION: [[technology advances exponentially but coordination mechanisms evolve linearly creating a widening gap]] + Session 2026-03-29 legislative ceiling synthesis
 WHY ARCHIVED: Cross-jurisdictional empirical confirmation that the legislative ceiling has already occurred in the world's most prominent binding AI safety regulation. Converts Sessions 2026-03-27/28/29's structural diagnosis into a completed fact.
 EXTRACTION HINT: Extract as standalone claim with confidence: proven (black-letter law). EU AI Act Article 2.3 verbatim text is the evidence — no additional sourcing needed. Flag for Theseus. Add as enrichment to governance instrument asymmetry claim (Pattern G) before that goes to PR.
+
+
+## Key Facts
+- EU AI Act (Regulation 2024/1689) entered into force August 1, 2024
+- Article 2.3 excludes AI systems developed or used exclusively for military, national defence or national security purposes
+- The exclusion applies 'regardless of the type of entity carrying out those activities'
+- France and Germany lobbied successfully for the national security exclusion during EU AI Act drafting
+- GDPR Article 2.2(a) established precedent for national security exclusions in EU regulation
+- Court of Justice of the EU has consistently interpreted GDPR's scope exclusion to cover national security activities
