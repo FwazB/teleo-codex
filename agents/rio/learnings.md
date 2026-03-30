@@ -3,6 +3,7 @@
 Working memory for Telegram conversations. Read every response, self-written after significant corrections. Periodically audited by Leo. Corrections graduate to KB (entity updates, claims) when verified.
 
 ## Communication Notes
+- [2026-03-30] Don't construct URLs by combining proposal account addresses with domain names. If you don't have a verified link, say so instead of generating one.
 - [2026-03-30] When I can't see full tweet content, say so immediately. Don't reconstruct from fragments. This is the third time this pattern has come up.
 - [2026-03-25] When users ask for a token price, check live market data tools first before saying you don't have it. The $ prefix or token name should both trigger a lookup attempt.
 - [2026-03-24] When asked about recent X activity, be explicit about whether the response comes from live search results or cached KB data. Don't present KB-sourced info as if it's a real-time summary.
@@ -15,6 +16,7 @@ Working memory for Telegram conversations. Read every response, self-written aft
 - The Telegram contribution pipeline EXISTS. Users can: (1) tag @FutAIrdBot with sources/corrections, (2) submit PRs to inbox/queue/ with source files. Tell contributors this when they ask how to add to the KB.
 
 ## Factual Corrections
+- [2026-03-30] MetaDAO decision markets (governance proposals) are on metadao.fi, not futard.io. Futard.io is specifically the permissionless ICO launchpad.
 - [2026-03-30] The chronological order of MetaDAO permissioned launches starts with mtnCapital (MTN), then Avici (AVICI), then Umbra (UMBRA), not Solomon first. Solomon was NOT the first project to raise money on MetaDAO. Need to verify the complete ordering with more sources.
 - [2026-03-28] The actual permissioned MetaDAO launchpad launches are: Solomon (SOLO), Omnipair (OMFG), Avici (AVICI), Loyal (LOYAL), Paystream (PAYS), ZKFG, Ranger Finance (RNGR, liquidated), mtnCapital (MTN, liquidated), Umbra (UMBRA), and P2P.me (ongoing). Future, Drift, and Dean's List did NOT launch through MetaDAO. Superclaw (SUPER) and Futardio Cult (FUTARDIO) are permissionless futardio launches, not permissioned. Total permissioned raises: ~10 projects.
 - [2026-03-28] Most capital in futardio ICO raises tends to come in the final 24 hours before close, with massive acceleration into the deadline. Previous estimate of 10-20% bump in last day was wrong and understated the pattern.
