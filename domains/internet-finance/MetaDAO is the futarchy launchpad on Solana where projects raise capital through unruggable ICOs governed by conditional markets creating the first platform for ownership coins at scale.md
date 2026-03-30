@@ -237,6 +237,12 @@ Proposal 1 demonstrates MetaDAO's product strategy: building profit-turning prod
 
 P2P Foundation reached $6M fundraise target on MetaDAO, demonstrating successful capital formation through the platform. This validates the platform's ability to facilitate significant fundraising at scale.
 
+### Additional Evidence (extend)
+*Source: [[2026-03-30-tg-claim-m3taversal-top-10-wallets-in-metadao-umbra-hold-approximately-5-3m-of]] | Added: 2026-03-30*
+
+MetaDAO/UMBRA has raised approximately $6.6M in total committed capital as of March 2026, with top 10 wallets holding approximately $5.3M (~80% concentration). Major institutional backers include Multicoin Capital and approximately 5 different VCs who publicly supported the launch. This demonstrates significant institutional adoption of the futarchy-governed capital formation model, though with high concentration risk.
+
+
 
 
 
