@@ -205,6 +205,7 @@ The futarchy governance protocol on Solana. Implements decision markets through 
 - **2024-03-31** — [[metadao-appoint-nallok-proph3t-benevolent-dictators]] Passed: Temporary centralized leadership to address execution bottlenecks, 1015 META + 100k USDC compensation
 - **March 30, 2026** — Implemented refund mechanism for P2P Protocol ICO after founder's Polymarket trading controversy; announced policy to cancel future raises where founders trade in their own prediction markets
 - **2025-07-13** — Proph3t publicly addressed P2P founder Polymarket betting controversy, acknowledging platform would have prevented participation had they known in advance
+- **2026-03-30** — MetaDAO/UMBRA reported ~$6.6M total committed capital with ~80% held by top 10 wallets including Multicoin Capital and ~5 major VCs
 ## Key Decisions
 | Date | Proposal | Proposer | Category | Outcome |
 |------|----------|----------|----------|---------|
