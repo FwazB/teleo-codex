@@ -30,6 +30,12 @@ This is direct quantitative evidence that the 'pharmacological ceiling' in US ca
 
 Large US claims database (2015-2021) shows PCSK9 penetration rose from 0.05% in Q3 2015 to only 2.5% by Q2 2019 — four years post-FDA approval. Overall penetration: 0.9% of ASCVD patients on statin therapy filled a PCSK9 prescription (126,419 patients). Only 49.93% of written PCSK9 prescriptions were successfully filled (vs 68-84% for comparable branded cardiometabolic therapies). Hospitalized ASCVD patients (2020-2022) received PCSK9 inhibitors at only 1.3% rate despite hospitalization providing ideal prescribing opportunity. Commercial insurance rejection: 69.5%; Medicare: 42.3%. The 2018 price reduction (from ~$14,000/year to ~$5,800/year) improved adherence in commercially insured patients but did NOT produce population-level penetration increase.
 
+### Additional Evidence (extend)
+*Source: [[2026-03-30-jacc-cvd-mortality-trends-1999-2023]] | Added: 2026-03-30*
+
+The CVD stagnation mechanism has three distinct layers: (1) pharmacological saturation where statins succeeded in reducing ischemic disease, (2) access-mediated ceilings where PCSK9 inhibitors cannot reach patients despite efficacy, and (3) behavioral/SDOH treatment failure where hypertensive disease mortality doubled despite cheap, accessible medications. This third layer was previously missing from the CVD stagnation hypothesis.
+
+
 
 Relevant Notes:
 - [[GLP-1 receptor agonists are the largest therapeutic category launch in pharmaceutical history but their chronic use model makes the net cost impact inflationary through 2035]]

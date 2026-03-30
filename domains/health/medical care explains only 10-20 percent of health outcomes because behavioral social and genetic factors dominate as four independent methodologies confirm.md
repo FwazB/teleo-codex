@@ -72,6 +72,12 @@ Amodei's complementary factors framework explicitly identifies 'human constraint
 
 PNAS 2026 attributes US life expectancy stagnation to 'a complex convergence of rising chronic disease, shifting behavioral risks, and increases in certain cancers among younger adults' — explicitly identifying behavioral and social factors as the drivers of cohort-level mortality deterioration, not medical care quality.
 
+### Additional Evidence (confirm)
+*Source: [[2026-03-30-jacc-cvd-mortality-trends-1999-2023]] | Added: 2026-03-30*
+
+Hypertension-related CVD mortality doubled 2000-2023 (23→43 per 100,000) despite widespread availability of effective, cheap generic antihypertensives. This is the strongest single empirical case for the 80-90% non-clinical determinants thesis because the failure occurs despite pharmacological solutions being universally accessible, proving the constraint is behavioral/SDOH not medical.
+
+
 
 Relevant Notes:
 - [[social isolation costs Medicare 7 billion annually and carries mortality risk equivalent to smoking 15 cigarettes per day making loneliness a clinical condition not a personal problem]] -- loneliness is one of the most actionable SDOH factors with clear cost signature and robust evidence

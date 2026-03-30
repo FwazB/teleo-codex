@@ -7,9 +7,13 @@ date: 2025-06-01
 domain: health
 secondary_domains: []
 format: journal-article
-status: unprocessed
+status: enrichment
 priority: high
 tags: [CVD-mortality, hypertension, ischemic-heart-disease, trends, United-States, JACC, 2023, age-standardized, midlife]
+processed_by: vida
+processed_date: 2026-03-30
+enrichments_applied: ["medical care explains only 10-20 percent of health outcomes because behavioral social and genetic factors dominate as four independent methodologies confirm.md", "only-23-percent-of-treated-us-hypertensives-achieve-blood-pressure-control-demonstrating-pharmacological-availability-is-not-the-binding-constraint.md", "pcsk9-inhibitors-achieved-only-1-to-2-5-percent-penetration-despite-proven-efficacy-demonstrating-access-mediated-pharmacological-ceiling.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -62,3 +66,14 @@ These two trajectories coexisting reveals that the pharmacological ceiling story
 PRIMARY CONNECTION: [[Americas declining life expectancy is driven by deaths of despair concentrated in populations and regions most damaged by economic restructuring since the 1980s]] — parallel structural failure
 WHY ARCHIVED: The hypertension mortality doubling is the third layer of the CVD stagnation argument that was previously missing from the KB. It also directly evidences Belief 2 (80-90% non-clinical) because the failure occurs despite widely available, cheap, effective drugs.
 EXTRACTION HINT: Extract as a claim about hypertension-specific mortality trends, distinct from the general "US CVD stagnation" claim. The key argumentative move is: ischemic disease improved (medicine worked) + hypertensive disease doubled (medicine failed despite availability) = the failure is behavioral/SDOH, not pharmacological. This is the strongest direct evidence for Belief 2 in the health domain.
+
+
+## Key Facts
+- Ischemic heart disease age-standardized mortality rate declined 1999-2023 in the United States
+- Hypertensive disease contributed to approximately 664,000 deaths in 2023 as primary or contributing cause
+- Cardiomyopathy mortality declined 1999-2023
+- Arrhythmia mortality increased 1999-2023
+- Pulmonary heart disease mortality increased 1999-2023
+- CVD accounted for 915,973 deaths in 2023 with US age-adjusted mortality rate of 218.3 per 100,000
+- 2022 CVD AAMR (434.6) remains higher than pre-pandemic 2019 levels
+- 190,661 excess CVD deaths occurred 2020-2022
