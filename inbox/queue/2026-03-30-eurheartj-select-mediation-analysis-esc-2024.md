@@ -7,9 +7,13 @@ date: 2024-09-01
 domain: health
 secondary_domains: []
 format: conference-abstract
-status: unprocessed
+status: enrichment
 priority: medium
 tags: [GLP-1, semaglutide, SELECT-trial, cardiovascular, mediation-analysis, ESC-2024, inflammation, hsCRP, weight-independent]
+processed_by: vida
+processed_date: 2026-03-30
+enrichments_applied: ["semaglutide-cardiovascular-benefit-is-67-percent-independent-of-weight-loss-with-inflammation-as-primary-mediator.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -52,3 +56,13 @@ tags: [GLP-1, semaglutide, SELECT-trial, cardiovascular, mediation-analysis, ESC
 PRIMARY CONNECTION: [[GLP-1 receptor agonists are the largest therapeutic category launch in pharmaceutical history but their chronic use model makes the net cost impact inflationary through 2035]]
 WHY ARCHIVED: Complementary to Lancet 2025 prespecified analysis. Provides specific mediator percentages (hsCRP 42.1%, body weight 19.5%) that the Lancet analysis doesn't separately report.
 EXTRACTION HINT: Extract as SECONDARY EVIDENCE for the mechanism claim. The Lancet 2025 analysis (queue/2026-03-30-lancet-select-adiposity-independent-cv-outcomes-2025.md) is the primary source. Use this for the specific hsCRP/body weight percentage breakdown which the Lancet paper doesn't separately quantify. Wide CIs = flag for confidence calibration.
+
+
+## Key Facts
+- SELECT trial mediation analysis presented at ESC Congress 2024
+- hsCRP mediation estimate: 42.1%
+- Body weight mediation estimate: 19.5%
+- Waist circumference mediation estimate: 64.0% (widest confidence interval)
+- HbA1c mediation estimate: 29.0%
+- Joint mediation of all measured factors: 31.4% (95% CI: -30.1% to 143.6%)
+- All measured mediators showed statistically significant improvements with semaglutide
