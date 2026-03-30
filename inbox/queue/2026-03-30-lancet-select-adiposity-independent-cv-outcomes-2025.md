@@ -7,9 +7,14 @@ date: 2025-11-01
 domain: health
 secondary_domains: []
 format: journal-article
-status: unprocessed
+status: enrichment
 priority: high
 tags: [GLP-1, semaglutide, SELECT-trial, cardiovascular, weight-independent, mechanism, adiposity, MACE]
+processed_by: vida
+processed_date: 2026-03-30
+enrichments_applied: ["semaglutide-cardiovascular-benefit-is-67-percent-independent-of-weight-loss-with-inflammation-as-primary-mediator.md", "semaglutide-cardiovascular-benefit-is-67-percent-independent-of-weight-loss-with-inflammation-as-primary-mediator.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
+extraction_notes: "pre-screen: 1 prior art claims from 5 themes"
 ---
 
 ## Content
@@ -56,3 +61,13 @@ tags: [GLP-1, semaglutide, SELECT-trial, cardiovascular, weight-independent, mec
 PRIMARY CONNECTION: [[GLP-1 receptor agonists are the largest therapeutic category launch in pharmaceutical history but their chronic use model makes the net cost impact inflationary through 2035]]
 WHY ARCHIVED: Closes active thread on GLP-1 CV mechanism; establishes weight-independence as the primary clinical finding; connects GLP-1 benefit to SDOH-generated inflammatory pathways
 EXTRACTION HINT: Focus on the 67-69% weight-independence figure and the hsCRP mediation (42.1%) — together these establish the anti-inflammatory mechanism. Extract as mechanism claim, not just efficacy claim. Consider whether this should be a divergence with the existing GLP-1 claim that frames the drug primarily through metabolic/weight-loss lens.
+
+
+## Key Facts
+- SELECT trial enrolled 17,604 adults ≥45 with BMI ≥27, pre-existing CVD, no diabetes at baseline
+- Semaglutide 2.4mg weekly vs. placebo
+- Primary outcome: MACE (cardiovascular death, non-fatal MI, non-fatal stroke)
+- Approximately 33% of MACE reduction explained by early reductions in waist circumference
+- Study led by John Deanfield (UCL) and colleagues
+- Published in The Lancet, November 2025
+- ESC 2024 mediation analysis co-authored by Lincoff (Cleveland Clinic)
