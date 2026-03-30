@@ -51,7 +51,7 @@ This claim emerged from Sanctum's futarchy proposal to MetaDAO for building Wond
 This represents a hypothesis about consumer crypto product-market fit rather than established evidence. The speculative confidence rating reflects that this is one team's untested thesis, articulated in a proposal that was subsequently rejected by market mechanisms.
 
 ### Additional Evidence (challenge)
-*Source: [[2026-03-25-tg-shared-knimkar-2036423976281382950]] | Added: 2026-03-25*
+*Source: 2026-03-25-tg-shared-knimkar-2036423976281382950 | Added: 2026-03-25*
 
 P2P.me's growth stalled in non-volume metrics since mid-2025 despite strong product-market fit on the core on/off-ramp function. Investor thesis acknowledges 'customers don't acquire themselves' and questions whether decentralized approach works, suggesting that even with utility-first products, centralized growth tactics (like Uber/DoorDash geographic expansion) may be necessary. This challenges the assumption that utility alone drives adoption.
 
