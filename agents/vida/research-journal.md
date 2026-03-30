@@ -1,5 +1,42 @@
 # Vida Research Journal
 
+## Session 2026-03-30 — SELECT Mechanism Closed; Hypertension Mortality Doubling Opens New Thread; Belief 2 Confirmed via Strongest Evidence to Date
+
+**Question:** Does the hypertension treatment failure data (76.6% of treated hypertensives failing to achieve BP control despite generic drugs) and the SELECT trial adiposity-independence finding (67-69% of CV benefit unexplained by weight loss) together reconfigure the "access-mediated pharmacological ceiling" hypothesis into a broader "structural treatment failure" thesis implicating Belief 2's SDOH mechanisms?
+
+**Belief targeted:** Belief 2 (80-90% non-clinical determinants) — two disconfirmation tests: (1) precision medicine has updated the figure upward; (2) GLP-1 CV benefit primarily through weight loss would show medicine now reaching the 80-90% non-clinical layer.
+
+**Disconfirmation result:** **NOT DISCONFIRMED — BELIEF 2 CONFIRMED, mechanism sharpened.**
+1. Precision medicine literature explicitly preserves the 20% clinical contribution estimate; no 2024-2025 update found that increases it. SDOH is systematically excluded from precision medicine frameworks.
+2. GLP-1 weight-independence INVERTED the disconfirmation — SELECT Lancet 2025 confirms semaglutide's CV benefit is ~67-69% adiposity-independent; hsCRP (inflammation) mediates more of the benefit than weight loss. The drug works through SDOH-generated inflammatory mechanisms, not direct caloric/weight correction. Medicine is powerful here precisely because it's working in the territory that SDOH created.
+
+**Key finding 1 (expected — active thread closure):** SELECT active thread CLOSED. Lancet 2025 prespecified analysis (Deanfield et al.) confirms: no evidence of treatment effect mediation by weight loss; benefit consistent across ALL BMI categories; ~33% explained by waist circumference change; ~67% adiposity-independent. ESC 2024 mediation analysis (Colhoun/Lincoff) adds: body weight mediates only 19.5%; hsCRP mediates 42.1%; all measured factors jointly mediate 31.4%. GLP-1s are functionally anti-inflammatory cardiovascular drugs.
+
+**Key finding 2 (unexpected — new thread):** Hypertension-related CVD mortality nearly DOUBLED in the US 2000–2023 (23 → 43+ per 100,000), with midlife adults (35–64) showing the sharpest increases — despite generic antihypertensives having existed and been affordable for 30-40 years. JACC 2025 cardiometabolic treatment trends: only 23.4% of treated hypertensives achieve BP control; the proportion simultaneously controlling HTN + diabetes + hyperlipidemia never exceeded 30% in 1999-2023. This is not a pharmacological availability problem. It is behavioral/SDOH treatment failure occurring in parallel with the statin-era lipid success.
+
+**Key finding 3 (factual correction):** OBBBA work requirements begin January 1, 2027 — NOT October 2026. October 2026 is a separate provision (FMAP limits for emergency Medicaid for immigrants). The "triple compression" timeline shifts by ~3 months. States implementing via 1115 waivers could move earlier.
+
+**Key finding 4 (Lords inquiry update):** Ada Lovelace Institute already submitted evidence to Lords inquiry before April 20 deadline (GAI0086). Framing: governance challenges, not pure adoption. Moderates the "pure regulatory capture" claim from Session 14 — safety evidence IS entering the inquiry record. Full submission content not yet read. Priority after April 20.
+
+**Pattern update:** Sessions 10–15 have built a complete multi-layer account of US CVD stagnation:
+- MECHANISM (PNAS 2020): CVD stagnation 3-11x larger than drug deaths
+- GEOGRAPHY/INCOME (AJE 2025): Pervasive across ALL income/geography — not poverty story
+- EQUITY (Preventive Medicine 2025): Reversed Black-White LE convergence
+- METRIC PRECISION (JAMA 2024): Healthspan declining (63.9y) while LE records
+- PHARMACOLOGICAL LAYER 1 (statins): Saturated → lipid pathway ceiling
+- PHARMACOLOGICAL LAYER 2 (PCSK9/GLP-1): Access-mediated ceiling (1-2.5% penetration)
+- NEW THIS SESSION — PHARMACOLOGICAL LAYER 3 (antihypertensives): SDOH/behavioral ceiling (drugs available, only 23.4% achieve control, HTN mortality doubled)
+
+The three-layer ceiling now has empirical grounding for all three layers. This is the most complete CVD stagnation account in the knowledge base.
+
+**Confidence shift:**
+- Belief 1 (healthspan as binding constraint): **UNCHANGED — remains at strongest confirmation (multiple sessions)**. Hypertension mortality doubling is additive evidence.
+- Belief 2 (80-90% non-clinical): **STRENGTHENED — strongest evidence to date.** The 23.4% hypertension control rate is the single most striking number for Belief 2 in the KB: effective, cheap, widely prescribed drugs fail to achieve outcomes at population scale because non-clinical factors overwhelm the intervention.
+- SELECT mechanism (GLP-1 as anti-inflammatory): **NEW CLAIM, likely confidence.** Two complementary analyses converge on 67-69% weight-independence. The hsCRP pathway (42.1% mediation) is the dominant measured mechanism.
+- OBBBA timeline: **CORRECTED.** January 2027, not October 2026.
+
+---
+
 ## Session 2026-03-29 — CVD Stagnation Cluster Complete; PCSK9 Utilization Confirms Access-Mediated Ceiling; Regulatory Capture Pattern Documented
 
 **Question:** Does the complete CVD stagnation archival cluster (PNAS 2020, AJE 2025, Preventive Medicine 2025, JAMA Network Open 2024, CDC 2026, PNAS 2026 cohort) settle whether Belief 1's "compounding" dynamic is empirically supported? And does the PCSK9 utilization data confirm the access-mediated pharmacological ceiling hypothesis?
