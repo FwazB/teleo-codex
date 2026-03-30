@@ -7,10 +7,13 @@ date: 2026-03-01
 domain: health
 secondary_domains: [ai-alignment]
 format: policy-submission
-status: unprocessed
+status: enrichment
 priority: medium
 tags: [Lords-inquiry, NHS-AI, clinical-AI, governance, regulatory-capture, Ada-Lovelace-Institute, safety, UK, personalised-medicine]
 flagged_for_theseus: ["Clinical AI governance submission from major UK AI safety institute — may be relevant to AI alignment domain on regulatory capture patterns"]
+processed_by: vida
+processed_date: 2026-03-30
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -62,3 +65,11 @@ The Ada Lovelace Institute is the UK's leading independent research institute on
 PRIMARY CONNECTION: Session 14 claim candidate on "regulatory capture as sixth institutional failure mode"
 WHY ARCHIVED: First confirmed safety-oriented submission to the Lords inquiry, before April 20 deadline. Moderates the pure "regulatory capture" framing — safety evidence is entering the record.
 EXTRACTION HINT: Do not extract now. Read the full submission after April 20. The key question: does the ALI submission explicitly reference the clinical AI failure mode literature (automation bias, de-skilling, NOHARM)? If yes, that's a distinct extractable claim: "institutional acknowledgment of clinical AI failure modes reached Parliament via Lords inquiry." If no, the submission is less notable.
+
+
+## Key Facts
+- Ada Lovelace Institute submission reference number is GAI0086
+- Lords Science & Technology Committee NHS AI inquiry launched March 10, 2026
+- Submissions deadline is April 20, 2026 (21 days from March 30, 2026)
+- Ada Lovelace Institute was founded in 2018 with Nuffield Foundation funding
+- Full submission text is accessible at committees.parliament.uk but was not retrieved in this session

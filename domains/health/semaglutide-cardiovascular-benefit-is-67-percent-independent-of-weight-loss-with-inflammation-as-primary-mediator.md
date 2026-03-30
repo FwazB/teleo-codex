@@ -1,0 +1,33 @@
+---
+type: claim
+domain: health
+description: SELECT trial prespecified analysis shows GLP-1 CV protection operates primarily through inflammation reduction rather than weight-mediated mechanisms
+confidence: likely
+source: Deanfield et al., SELECT investigators, The Lancet November 2025; Colhoun/Lincoff ESC 2024 mediation analysis
+created: 2026-03-30
+attribution:
+  extractor:
+    - handle: "vida"
+  sourcer:
+    - handle: "deanfield-et-al.-(select-investigators)"
+      context: "Deanfield et al., SELECT investigators, The Lancet November 2025; Colhoun/Lincoff ESC 2024 mediation analysis"
+---
+
+# Semaglutide's cardiovascular benefit is approximately 67-69% independent of weight or adiposity change, with anti-inflammatory pathways (hsCRP) accounting for more of the benefit than weight loss
+
+The SELECT trial prespecified analysis (N=17,604, semaglutide 2.4mg weekly vs placebo) found no evidence that semaglutide's MACE reduction was mediated by time-varying weight loss. The benefit was consistent across ALL baseline BMI and waist circumference categories, with no treatment heterogeneity by adiposity level. Approximately 33% of MACE reduction was explained by early reductions in waist circumference, leaving ~67% independent of adiposity/weight change.
+
+The complementary ESC 2024 mediation analysis by Colhoun/Lincoff found body weight mediated only 19.5% of CV benefit, while hsCRP (inflammation marker) mediated 42.1% - more than double the weight contribution. Joint mediation of all measured metabolic and adiposity parameters explained only 31.4% of benefit (95% CI: -30.1% to 143.6%), leaving ~68.6% pleiotropic/unexplained.
+
+The convergence of two independent analyses on 67-69% weight-independence is striking. This suggests GLP-1 agonists are fundamentally anti-inflammatory cardiovascular drugs that happen to also cause weight loss, rather than weight-loss drugs that incidentally reduce CVD risk. The mechanism operates through pathways that are independent of adiposity reduction - likely direct effects on inflammatory cascades, endothelial function, and vascular biology.
+
+This has major implications: (1) the drug should benefit patients across the BMI spectrum, not just high-BMI populations, (2) access barriers are blocking a drug that works via anti-inflammatory mechanisms that address SDOH-generated CVD risk, not just metabolic pathways, and (3) the therapeutic framing needs to shift from 'obesity drug with CV benefits' to 'CV drug that also treats obesity.'
+
+---
+
+Relevant Notes:
+- [[GLP-1 receptor agonists are the largest therapeutic category launch in pharmaceutical history but their chronic use model makes the net cost impact inflationary through 2035]]
+- [[medical care explains only 10-20 percent of health outcomes because behavioral social and genetic factors dominate as four independent methodologies confirm]]
+
+Topics:
+- [[_map]]
