@@ -78,6 +78,12 @@ RepliBench exists as a comprehensive self-replication evaluation tool but is not
 
 Anthropic maintained its ASL-3 commitment through precautionary activation despite commercial pressure to deploy Claude Opus 4 without additional constraints. This is a counter-example to the claim that voluntary commitments inevitably collapse under competition. However, the commitment was maintained through a narrow scoping of protections (only 'extended, end-to-end CBRN workflows') and the activation occurred in May 2025, before the RSP v3.0 rollback documented in February 2026. The temporal sequence suggests the commitment held temporarily but may have contributed to competitive pressure that later forced the RSP weakening.
 
+### Additional Evidence (confirm)
+*Source: [[2026-03-30-techpolicy-press-anthropic-pentagon-european-capitals]] | Added: 2026-03-30*
+
+European policy community consensus now treats voluntary commitment failure as settled. TechPolicy.Press reports this is 'the consensus interpretation in European policy circles' following Anthropic-Pentagon dispute. Syracuse University expert analysis frames it as structural ('when safety commitments and competitive/government pressures conflict, competitive pressures win') not contingent.
+
+
 
 
 

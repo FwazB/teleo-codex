@@ -37,6 +37,12 @@ IAISR 2026 documents a 'growing mismatch between AI capability advance speed and
 
 The AI Guardrails Act's failure to attract any co-sponsors despite addressing nuclear weapons, autonomous lethal force, and mass surveillance suggests that the 'window for transformation' may be closing or already closed. Even when a major AI lab is blacklisted by the executive branch for safety commitments, Congress cannot quickly produce bipartisan legislation to convert those commitments into law. This challenges the claim that the capability-governance mismatch creates a transformation opportunity—it may instead create paralysis.
 
+### Additional Evidence (extend)
+*Source: [[2026-03-30-techpolicy-press-anthropic-pentagon-european-capitals]] | Added: 2026-03-30*
+
+European response to Anthropic-Pentagon dispute is an explicit attempt to seize this window. Policy discussions have shifted from 'incremental EU AI Act implementation' to 'whether European regulatory enforcement can provide the binding governance architecture that US voluntary commitments cannot.' This is institutional transformation in real-time—the window is being actively contested.
+
+
 
 
 Relevant Notes:
