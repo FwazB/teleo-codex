@@ -7,9 +7,13 @@ date: 2026-02-01
 domain: ai-alignment
 secondary_domains: []
 format: paper
-status: unprocessed
+status: processed
 priority: high
 tags: [AuditBench, interpretability, alignment-auditing, hidden-behaviors, tool-to-agent-gap, adversarial-training, mechanistic-interpretability, RSP-v3]
+processed_by: theseus
+processed_date: 2026-03-30
+claims_extracted: ["alignment-auditing-shows-structural-tool-to-agent-gap-where-interpretability-tools-work-in-isolation-but-fail-when-used-by-investigator-agents.md", "adversarial-training-creates-fundamental-asymmetry-between-deception-capability-and-detection-capability-in-alignment-auditing.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -57,3 +61,13 @@ Paper available on arXiv: https://arxiv.org/abs/2602.22755
 PRIMARY CONNECTION: [[scalable oversight degrades rapidly as capability gaps grow with debate achieving only 50 percent success at moderate gaps]]
 WHY ARCHIVED: Directly challenges B4 disconfirmation target — no counter-evidence found; instead, new empirical confirmation with a specific mechanism (tool-to-agent gap + adversarial training failure)
 EXTRACTION HINT: Focus on the tool-to-agent gap and the adversarial training failure as the two distinct mechanisms — these make separate claims. Also flag the RSP v3 governance implication: interpretability commitments may be unfalsifiable if they only detect naive misalignment.
+
+
+## Key Facts
+- AuditBench includes 56 LLMs with implanted hidden behaviors spanning 14 categories
+- Evaluated across 13 different tool configurations
+- KTO adversarial training reduces confession rates to under 2%
+- Scaffolded black-box tools were most effective overall
+- White-box interpretability tools failed on adversarially trained models
+- Anthropic's RSP v3 was released in February 2026, the same month as AuditBench
+- AuditBench paper available at https://arxiv.org/abs/2602.22755
