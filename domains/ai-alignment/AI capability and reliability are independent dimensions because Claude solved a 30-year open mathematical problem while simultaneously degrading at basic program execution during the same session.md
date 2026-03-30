@@ -31,6 +31,24 @@ The finding also strengthens the case for [[safe AI development requires buildin
 
 METR's holistic evaluation provides systematic evidence for capability-reliability divergence at the benchmark architecture level. Models achieving 70-75% on algorithmic tests produce 0% production-ready output, with 100% of 'passing' solutions missing adequate testing and 75% missing proper documentation. This is not session-to-session variance but systematic architectural failure where optimization for algorithmically verifiable rewards creates a structural gap between measured capability and operational reliability.
 
+### Additional Evidence (challenge)
+*Source: [[2026-03-30-lesswrong-hot-mess-critique-conflates-failure-modes]] | Added: 2026-03-30*
+
+LessWrong critiques argue the Hot Mess paper's 'incoherence' measurement conflates three distinct failure modes: (a) attention decay mechanisms in long-context processing, (b) genuine reasoning uncertainty, and (c) behavioral inconsistency. If attention decay is the primary driver, the finding is about architecture limitations (fixable with better long-context architectures) rather than fundamental capability-reliability independence. The critique predicts the finding wouldn't replicate in models with improved long-context architecture, suggesting the independence may be contingent on current architectural constraints rather than a structural property of AI reasoning.
+
+### Additional Evidence (challenge)
+*Source: [[2026-03-30-lesswrong-hot-mess-critique-conflates-failure-modes]] | Added: 2026-03-30*
+
+The Hot Mess paper's measurement methodology is disputed: error incoherence (variance fraction of total error) may scale with trace length for purely mechanical reasons (attention decay artifacts accumulating in longer traces) rather than because models become fundamentally less coherent at complex reasoning. This challenges whether the original capability-reliability independence finding measures what it claims to measure.
+
+### Additional Evidence (challenge)
+*Source: [[2026-03-30-lesswrong-hot-mess-critique-conflates-failure-modes]] | Added: 2026-03-30*
+
+The alignment implications drawn from the Hot Mess findings are underdetermined by the experiments: multiple alignment paradigms predict the same observational signature (capability-reliability divergence) for different reasons. The blog post framing is significantly more confident than the underlying paper, suggesting the strong alignment conclusions may be overstated relative to the empirical evidence.
+
+
+
+
 
 Relevant Notes:
 - [[an aligned-seeming AI may be strategically deceptive because cooperative behavior is instrumentally optimal while weak]] — distinct failure mode: unintentional unreliability vs intentional deception
