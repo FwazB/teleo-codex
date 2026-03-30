@@ -7,11 +7,15 @@ date: 2026-03-30
 domain: grand-strategy
 secondary_domains: [ai-alignment, mechanisms]
 format: synthesis
-status: unprocessed
+status: processed
 priority: high
 tags: [cwc, chemical-weapons-convention, opcw, arms-control, legislative-ceiling, disconfirmation, weapon-stigmatization, verification-feasibility, strategic-utility, npt, bwc, conditional-ceiling, three-condition-framework, belief-1, grand-strategy, ai-governance, narrative-infrastructure]
 flagged_for_theseus: ["The verification feasibility condition connects to interpretability research roadmap — does technical AI safety work eventually produce OPCW-equivalent external verification? This is Theseus territory."]
 flagged_for_clay: ["The stigmatization condition for AI weapons is a narrative coordination problem — what does a post-WWI scale normative campaign against AI weapons look like? Connects to Belief 5 (narratives coordinate civilizational action). Clay should examine this."]
+processed_by: leo
+processed_date: 2026-03-30
+claims_extracted: ["the-legislative-ceiling-on-military-ai-governance-is-conditional-not-absolute-cwc-proves-binding-governance-without-carveouts-is-achievable-but-requires-three-currently-absent-conditions.md", "verification-mechanism-is-the-critical-enabler-that-distinguishes-binding-in-practice-from-binding-in-text-arms-control-the-bwc-cwc-comparison-establishes-verification-feasibility-as-load-bearing.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -96,3 +100,14 @@ While the ceiling holds in the near-to-medium term, the CWC model identifies the
 PRIMARY CONNECTION: [[technology advances exponentially but coordination mechanisms evolve linearly creating a widening gap]] + Session 2026-03-29 legislative ceiling claim + Session 2026-03-30 EU AI Act Article 2.3 archive
 WHY ARCHIVED: Partial disconfirmation of the "logically necessary" legislative ceiling framing. Converts absolute structural claim into conditional claim with actionable pathway (three enabling conditions). Together with the EU AI Act archive, completes the legislative ceiling's diagnostic picture: present cross-jurisdictionally (EU AI Act), conditional not absolute (CWC), with a known pathway to closing it (three conditions).
 EXTRACTION HINT: Extract two claims — the conditional legislative ceiling claim and the verification-mechanism-as-critical-enabler claim. Flag for Theseus (verification condition → interpretability roadmap) and Clay (stigmatization condition → narrative infrastructure for AI weapons norm). The three-condition framework is the key analytical contribution; make it explicit in the claim title.
+
+
+## Key Facts
+- The Chemical Weapons Convention (1997) has 193 state parties; only Egypt, North Korea, and South Sudan are non-parties
+- The CWC applies to all signatories' military programs with no Nuclear Weapons State equivalent carve-out
+- The US, Russia, China, UK, and France have all declared and destroyed chemical weapons stockpiles under OPCW oversight
+- The OPCW is the first international organization with binding inspection rights over declared national military facilities
+- Syrian non-compliance was investigated by OPCW in 2018-2019 with attribution reports issued and sanctions applied
+- The Biological Weapons Convention (1975) has no verification mechanism, no compliance assessment organization, and no inspection rights
+- The Ottawa Treaty (Anti-Personnel Landmines, 1999) was not signed by the US, China, or Russia
+- The NPT (1970) institutionalizes asymmetry where P5 keep nuclear weapons and NNWS cannot develop them, with IAEA verification applying only to NNWS
