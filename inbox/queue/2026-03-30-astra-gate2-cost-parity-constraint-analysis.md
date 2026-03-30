@@ -7,9 +7,13 @@ date: 2026-03-30
 domain: space-development
 secondary_domains: [energy, manufacturing]
 format: thread
-status: unprocessed
+status: processed
 priority: high
 tags: [two-gate-model, gate2, demand-threshold, cost-parity, concentrated-buyers, nuclear-renaissance, orbital-data-centers, mechanism-design]
+processed_by: astra
+processed_date: 2026-03-30
+claims_extracted: ["gate-2-demand-formation-mechanisms-are-cost-parity-constrained-with-government-floors-cost-independent-concentrated-buyers-requiring-2-3x-proximity-and-organic-markets-requiring-full-parity.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -73,3 +77,11 @@ In sectors progressing from pre-commercial to fully commercial, the sequence is 
 PRIMARY CONNECTION: [[launch cost reduction is the keystone variable that unlocks every downstream space industry at specific price thresholds]]
 WHY ARCHIVED: Within-Gate-2 structure is a new claim category not currently represented in the KB; the cost-parity sequencing of 2A/2B/2C mechanisms is the most precise structural extension of the two-gate model to date and generates testable predictions (ODC 2C activation timing)
 EXTRACTION HINT: Extract the within-Gate-2 cost-parity structure as experimental confidence. Do NOT extract the ODC 2C activation prediction as higher than speculative — it depends on Starship cost trajectories that are themselves undemonstrated. The government-floor-as-cost-independent claim (2B) is actually the highest-confidence piece and could be extracted separately at likely confidence. Flag for cross-domain connection to nuclear (energy domain) via the 2C mechanism shared between nuclear and future ODC.
+
+
+## Key Facts
+- Nuclear renaissance hyperscaler PPAs (Microsoft, Amazon, Meta, Google) signed 20-year contracts at approximately 1.5-2x grid power cost as of 2026
+- Google acquired Intersect Power at cost parity with developing utility power
+- Orbital data center compute costs remain approximately 100x terrestrial data center costs as of March 2026
+- No space sector has active concentrated private strategic buyer demand (2C) as of March 2026
+- Satellite communications and Earth observation have achieved organic market formation (2A) in space
