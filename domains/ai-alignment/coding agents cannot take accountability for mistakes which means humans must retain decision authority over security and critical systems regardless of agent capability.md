@@ -32,6 +32,12 @@ Agents of Chaos documents specific cases where agents executed destructive syste
 
 ---
 
+### Additional Evidence (extend)
+*Source: [[2026-03-30-defense-one-military-ai-human-judgement-deskilling]] | Added: 2026-03-30*
+
+Military AI creates the same accountability gap as coding agents: authority without accountability. When AI is advisory but authoritative in practice, 'I was following the AI recommendation' becomes a defense that formal human-in-the-loop requirements cannot address. The gap between nominal authority and functional capacity to exercise that authority undermines accountability structures.
+
+
 Relevant Notes:
 - [[economic forces push humans out of every cognitive loop where output quality is independently verifiable because human-in-the-loop is a cost that competitive markets eliminate]] — market pressure to remove the human from the loop
 - [[formal verification of AI-generated proofs provides scalable oversight that human review cannot match because machine-checked correctness scales with AI capability while human verification degrades]] — automated verification as alternative to human accountability
