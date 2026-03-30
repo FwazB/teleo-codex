@@ -17,6 +17,12 @@ For LivingIP, this is relevant because the collective intelligence architecture 
 
 ---
 
+### Additional Evidence (extend)
+*Source: [[2026-03-30-anthropic-hot-mess-of-ai-misalignment-scale-incoherence]] | Added: 2026-03-30*
+
+The hot mess finding adds a different angle to the 'less imminent' argument: not just that architectures don't systematically power-seek, but that they may not systematically pursue ANY goal at sufficient task complexity. As reasoning length increases, failures become more random and incoherent rather than more coherently misaligned. This suggests the threat model may be less 'coherent optimizer of wrong goal' and more 'unpredictable industrial accidents.' However, this doesn't reduce risk—it may make it harder to defend against.
+
+
 Relevant Notes:
 - [[intelligence and goals are orthogonal so a superintelligence can be maximally competent while pursuing arbitrary or destructive ends]] -- orthogonality remains theoretically intact even if convergence is less imminent
 - [[collective superintelligence is the alternative to monolithic AI controlled by a few]] -- distributed architecture may structurally prevent the conditions for instrumental convergence
