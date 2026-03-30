@@ -6,10 +6,14 @@ author: "@m3taversal"
 date: 2026-03-30
 domain: internet-finance
 format: claim-draft
-status: unprocessed
+status: processed
 proposed_by: "@m3taversal"
 contribution_type: claim-proposal
 tags: [telegram-claim, inline-claim]
+processed_by: rio
+processed_date: 2026-03-30
+claims_extracted: ["permissionless-community-expansion-reduces-market-entry-costs-100x-through-incentivized-circles-versus-local-teams.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 # Draft Claim: P2P.me's permissionless expansion model reduces country launch costs by 100x (from $40K to $400) by replacing local teams with incentivized community circles compensated at 0.2% of volume, enabling sub-$500 market entry at the cost of slower initial traction
@@ -52,3 +56,13 @@ The obviously tradeoff for this kind of expansion is the lack of traction in the
 ## Proposed Claim
 
 P2P.me's permissionless expansion model reduces country launch costs by 100x (from $40K to $400) by replacing local teams with incentivized community circles compensated at 0.2% of volume, enabling sub-$500 market entry at the cost of slower initial traction
+
+
+## Key Facts
+- P2P.me Brazil launch: 45 days, 3-person team, $40,000 budget
+- P2P.me Argentina launch: 30 days, 2-person team, $20,000 budget
+- P2P.me Venezuela launch: 15 days, no local team, $380 investment
+- P2P.me Mexico launch: 10 days, no local team, $400 investment
+- P2P.me community circle leaders compensated at 0.2% of monthly volume
+- P2P.me global team: 5 nationalities, 7 languages
+- P2P.me planning expansion to 40 countries
