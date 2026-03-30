@@ -1,0 +1,27 @@
+---
+type: claim
+domain: health
+description: "Despite decades of effective generic antihypertensives, BP control rates among treated patients reached only 23.4% in 2021-2023, and simultaneous control of hypertension, diabetes, and hyperlipidemia never exceeded 30% from 1999-2023"
+confidence: proven
+source: JACC longitudinal study 1999-2023, NHANES nationally representative data
+created: 2026-03-30
+attribution:
+  extractor:
+    - handle: "vida"
+  sourcer:
+    - handle: "jacc-study-authors"
+      context: "JACC longitudinal study 1999-2023, NHANES nationally representative data"
+---
+
+# Only 23 percent of treated US hypertensives achieve blood pressure control demonstrating pharmacological availability is not the binding constraint in cardiometabolic disease management
+
+The JACC study tracking 1999-2023 NHANES data reveals a striking failure mode in US cardiometabolic disease management. Among patients already receiving treatment for hypertension, only 23.4% (95% CI: 21.5%-25.2%) achieved blood pressure control by 2021-2023 criteria. More dramatically, the proportion of individuals with all three conditions (hypertension, diabetes, hyperlipidemia) achieving simultaneous control never exceeded 30% at any point during the 24-year study period, despite all three conditions having effective, affordable generic medications available throughout this timeframe (antihypertensives since 1980s, statins since late 1990s, metformin since decades prior). The study explicitly notes that 'treatment and control of these conditions improved during the 2000s, but progress has plateaued in subsequent years,' indicating this is not a problem of insufficient time for diffusion. This 76.6% treatment failure rate among patients already prescribed medication demonstrates that the binding constraint is not drug availability, efficacy, or cost, but rather the behavioral, social, and structural factors that determine medication adherence, lifestyle modification, and care continuity. The plateau in control rates despite continued awareness campaigns and clinical guideline updates suggests these non-pharmacological barriers are not being addressed by the current healthcare delivery model.
+
+---
+
+Relevant Notes:
+- [[medical care explains only 10-20 percent of health outcomes because behavioral social and genetic factors dominate as four independent methodologies confirm]]
+- [[SDOH interventions show strong ROI but adoption stalls because Z-code documentation remains below 3 percent and no operational infrastructure connects screening to action]]
+
+Topics:
+- [[_map]]
