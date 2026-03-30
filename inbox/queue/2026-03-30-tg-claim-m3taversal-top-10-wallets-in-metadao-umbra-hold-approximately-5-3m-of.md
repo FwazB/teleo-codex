@@ -6,10 +6,14 @@ author: "@m3taversal"
 date: 2026-03-30
 domain: internet-finance
 format: claim-draft
-status: unprocessed
+status: null-result
 proposed_by: "@m3taversal"
 contribution_type: claim-proposal
 tags: [telegram-claim, inline-claim]
+processed_by: rio
+processed_date: 2026-03-30
+extraction_model: "anthropic/claude-sonnet-4.5"
+extraction_notes: "LLM returned 0 claims, 0 rejected by validator"
 ---
 
 # Draft Claim: Top 10 wallets in MetaDAO/UMBRA hold approximately $5.3M of $6.6M total committed capital, representing ~80% concentration with major institutional backers including Multicoin
@@ -24,3 +28,10 @@ But the polymarket stuff did raise a few judgement questions. Funds have long ma
 ## Proposed Claim
 
 Top 10 wallets in MetaDAO/UMBRA hold approximately $5.3M of $6.6M total committed capital, representing ~80% concentration with major institutional backers including Multicoin
+
+
+## Key Facts
+- MetaDAO/UMBRA has raised approximately $6.6M in total committed capital as of March 2026
+- Top 10 wallets in MetaDAO/UMBRA hold approximately $5.3M, representing ~80% concentration
+- Multicoin Capital is among the major institutional backers of MetaDAO/UMBRA
+- Approximately 5 different VCs or major investors have publicly supported MetaDAO's launch
