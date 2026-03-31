@@ -82,6 +82,7 @@ Frontier AI safety laboratory founded by former OpenAI VP of Research Dario Amod
 - **2026** — MIT Technology Review designated mechanistic interpretability a 2026 Breakthrough Technology, providing mainstream credibility for Anthropic's interpretability research direction
 - **2026-03** — Established Public First Action PAC with $20M investment, shifting from unilateral safety sacrifice to electoral strategy for changing AI governance game structure
 - **2026-03-01** — Pentagon designates Anthropic as 'supply chain risk' after company refuses to drop contractual prohibitions on autonomous killing and mass domestic surveillance. European Policy Centre calls for EU to back companies maintaining safety standards against government coercion.
+- **2026-02-12** — Donated $20M to Public First Action PAC supporting AI-regulation-friendly candidates in 2026 midterms
 ## Competitive Position
 Strongest position in enterprise AI and coding. Revenue growth (10x YoY) outpaces all competitors. The safety brand was the primary differentiator — the RSP rollback creates strategic ambiguity. CEO publicly uncomfortable with power concentration while racing to concentrate it.
 
