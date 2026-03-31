@@ -29,7 +29,7 @@ The atoms-to-bits conversion happens at the patient's home ([[healthcares defens
 
 
 ### Additional Evidence (confirm)
-*Source: [[2021-02-00-mckinsey-facility-to-home-265-billion-shift]] | Added: 2026-03-16*
+*Source: 2021-02-00-mckinsey-facility-to-home-265-billion-shift | Added: 2026-03-16*
 
 McKinsey identifies RPM as the fastest-growing home healthcare end-use segment at 25.3% CAGR, with home healthcare specifically as the fastest-growing RPM application. The technology stack enables dialysis, post-acute care, long-term care, and infusions to become 'stitchable capabilities' that can shift home. COVID catalyzed permanent shift in care delivery expectations through telehealth adoption.
 

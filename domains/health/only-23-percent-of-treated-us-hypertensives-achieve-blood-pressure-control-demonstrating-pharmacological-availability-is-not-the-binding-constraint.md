@@ -20,7 +20,7 @@ The JACC study tracking 1999-2023 NHANES data reveals a striking failure mode in
 ---
 
 ### Additional Evidence (extend)
-*Source: [[2026-03-30-jacc-cvd-mortality-trends-1999-2023]] | Added: 2026-03-30*
+*Source: 2026-03-30-jacc-cvd-mortality-trends-1999-2023 | Added: 2026-03-30*
 
 The population-level outcome of poor blood pressure control manifests as doubled hypertensive disease mortality 2000-2023, with 664,000 deaths in 2023 where hypertension was primary or contributing cause. Middle-aged adults (35-64) showed the most pronounced increases, indicating the treatment failure compounds over working-age years.
 
