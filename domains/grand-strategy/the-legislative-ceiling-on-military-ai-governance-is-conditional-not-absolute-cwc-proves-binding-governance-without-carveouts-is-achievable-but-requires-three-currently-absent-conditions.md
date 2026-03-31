@@ -33,6 +33,12 @@ The CWC pathway identifies what to work toward: (1) stigmatize specific AI weapo
 
 ---
 
+### Additional Evidence (extend)
+*Source: [[2026-03-31-leo-triggering-event-architecture-weapons-stigmatization-campaigns]] | Added: 2026-03-31*
+
+The triggering-event architecture adds specificity to the 'normative campaign' condition in the CWC pathway. The condition is not just 'have a campaign' but requires three sequential components: (1) normative infrastructure (present for CS-KR), (2) triggering event meeting attribution/visibility/resonance/asymmetry criteria (absent—no documented autonomous AI weapon killing civilians with clear 'AI decided' attribution), (3) champion moment with venue bypass (absent—Austria hasn't attempted procedural break). The Shahed drone case proves the triggering event threshold is high: Ukraine conflict produced massive drone casualties but failed attribution clarity (GPS pre-programming not real-time AI targeting) and normalization (both sides use drones). The legislative ceiling for AI weapons remains in place until a triggering event occurs that meets all four criteria.
+
+
 Relevant Notes:
 - technology-advances-exponentially-but-coordination-mechanisms-evolve-linearly-creating-a-widening-gap
 - grand-strategy-aligns-unlimited-aspirations-with-limited-capabilities-through-proximate-objectives

@@ -7,10 +7,15 @@ date: 2026-03-31
 domain: grand-strategy
 secondary_domains: [mechanisms, ai-alignment]
 format: synthesis
-status: unprocessed
+status: processed
 priority: high
 tags: [triggering-event, stigmatization, icbl, campaign-stop-killer-robots, weapons-ban-campaigns, normative-campaign, princess-diana, axworthy, shahed-drones, ukraine-conflict, autonomous-weapons, narrative-infrastructure, activation-mechanism, three-component-architecture, cwc-pathway, grand-strategy]
 flagged_for_clay: ["The triggering-event architecture has deep Clay implications: what visual and narrative infrastructure needs to exist PRE-EVENT for a weapons casualty event to generate ICBL-scale normative response? The Princess Diana Angola visit succeeded because the ICBL had 5 years of infrastructure AND the media was primed AND Diana had enormous cultural resonance. The AI weapons equivalent needs the same pre-event narrative preparation. This is a Clay/Leo joint problem — what IS the narrative infrastructure for AI weapons stigmatization?"]
+processed_by: leo
+processed_date: 2026-03-31
+claims_extracted: ["weapons-stigmatization-campaigns-require-three-sequential-components-normative-infrastructure-triggering-event-and-champion-moment-where-the-triggering-event-must-meet-attribution-visibility-resonance-and-asymmetry-criteria.md"]
+enrichments_applied: ["the-legislative-ceiling-on-military-ai-governance-is-conditional-not-absolute-cwc-proves-binding-governance-without-carveouts-is-achievable-but-requires-three-currently-absent-conditions.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -93,3 +98,12 @@ The Princess Diana Angola visit succeeded because the ICBL had pre-built the nar
 PRIMARY CONNECTION: [[narratives are infrastructure not just communication because they coordinate action at civilizational scale]] + legislative ceiling claim
 WHY ARCHIVED: The triggering-event architecture reveals the MECHANISM of stigmatization campaigns — not just that they work, but how. The three-component sequential model (infrastructure → event → champion) explains both ICBL success and CS-KR's current stall. This is load-bearing for the CWC pathway's narrative prerequisite condition.
 EXTRACTION HINT: Flag Clay before extraction — the narrative infrastructure pre-event preparation dimension needs Clay's domain input. Extract as joint claim or with Clay's enrichment added. The triggering event criteria (attribution clarity, visibility, resonance, asymmetry) are extractable as inline evidence without Clay's input, but the "what pre-event narrative preparation is needed" section should have Clay's voice.
+
+
+## Key Facts
+- ICBL normative infrastructure building period: 1992-1997 (5 years)
+- Princess Diana visited Angolan minefields in January 1997, 8 months before her death
+- Cambodia had estimated 4-6 million landmines post-Cold War; Mozambique 1+ million
+- Campaign to Stop Killer Robots has 13 years of operation and ~270 NGO members
+- Lloyd Axworthy invited states to finalize Ottawa Treaty outside Conference on Disarmament to bypass P5 consensus requirement
+- Shahed-136/131 drones use pre-programmed GPS targeting and loitering behavior, not real-time AI lethal decision-making
