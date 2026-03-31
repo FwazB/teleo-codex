@@ -27,6 +27,11 @@ For the collective superintelligence thesis, this is important. If subagent hier
 
 Ruiz-Serra et al.'s factorised active inference framework demonstrates successful peer multi-agent coordination without hierarchical control. Each agent maintains individual-level beliefs about others' internal states and performs strategic planning in a joint context through decentralized representation. The framework successfully handles iterated normal-form games with 2-3 players without requiring a primary controller. However, the finding that ensemble-level expected free energy is not necessarily minimized at the aggregate level suggests that while peer architectures can function, they may require explicit coordination mechanisms (effectively reintroducing hierarchy) to achieve collective optimization. This partially challenges the claim while explaining why hierarchies emerge in practice.
 
+### Additional Evidence (supporting)
+*Source: [[pan-2026-natural-language-agent-harnesses]] | Added: 2026-03-31 | Extractor: anthropic/claude-opus-4-6*
+
+Pan et al. (2026) provide quantitative token-split data from the TRAE NLAH harness on SWE-bench Verified. Table 4 shows that approximately 90% of all prompt tokens, completion tokens, tool calls, and LLM calls occur in delegated child agents rather than in the runtime-owned parent thread (parent: 8.5% prompt, 8.1% completion, 9.8% tool, 9.4% LLM; children: 91.5%, 91.9%, 90.2%, 90.6%). The parent thread is functionally an orchestrator — it reads the harness, dispatches work, and integrates results. This is the first controlled measurement of the delegation concentration in a production-grade harness, confirming the architectural observation that subagent hierarchies concentrate substantive work in children while the parent contributes coordination, not execution.
+
 ### Additional Evidence (challenge)
 *Source: [[2025-12-00-google-mit-scaling-agent-systems]] | Added: 2026-03-28 | Extractor: anthropic/claude-opus-4-6*
 
