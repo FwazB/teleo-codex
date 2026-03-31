@@ -21,6 +21,12 @@ Technology can partially close the gap through three mechanisms: task-shifting (
 
 ---
 
+### Additional Evidence (confirm)
+*Source: [[2024-09-xx-pmc-equity-digital-health-rpm-wearables-underserved-communities]] | Added: 2026-03-31*
+
+The same structural pattern appears in digital health for chronic disease management. Adepoju et al. (2024) found that despite high smart device ownership in underserved populations, digital health tool utilization remained significantly lower than in higher-income populations. Medical app usage was lower among those with income below $35,000, education below bachelor's degree, and males. The barriers were not device access but health literacy, navigation complexity, and connectivity costs—meaning digital health primarily reaches those already advantaged by education and income, paralleling the mental health technology pattern.
+
+
 Relevant Notes:
 - [[prescription digital therapeutics failed as a business model because FDA clearance creates regulatory cost without the pricing power that justifies it for near-zero marginal cost software]] -- DTx was supposed to scale access but the business model collapsed
 - [[social isolation costs Medicare 7 billion annually and carries mortality risk equivalent to smoking 15 cigarettes per day making loneliness a clinical condition not a personal problem]] -- loneliness compounds the mental health crisis, and social prescribing addresses what therapy alone cannot reach

@@ -24,6 +24,12 @@ The JACC study tracking 1999-2023 NHANES data reveals a striking failure mode in
 
 The population-level outcome of poor blood pressure control manifests as doubled hypertensive disease mortality 2000-2023, with 664,000 deaths in 2023 where hypertension was primary or contributing cause. Middle-aged adults (35-64) showed the most pronounced increases, indicating the treatment failure compounds over working-age years.
 
+### Additional Evidence (challenge)
+*Source: [[2024-09-xx-pmc-equity-digital-health-rpm-wearables-underserved-communities]] | Added: 2026-03-31*
+
+Digital health is frequently proposed as a solution to the hypertension control failure, but Adepoju et al. (2024) show that generic RPM deployment reproduces existing disparities. Despite high smartphone ownership in underserved populations, medical app usage was significantly lower among those with income below $35,000 and education below bachelor's degree. Barriers included data plan costs, poor connectivity, health literacy gaps, and transportation requirements for onboarding—meaning RPM requires the same access infrastructure it's supposed to bypass. The Affordability Connectivity Program that subsidized broadband for low-income households was discontinued June 2024, removing the primary federal mitigation.
+
+
 
 Relevant Notes:
 - [[medical care explains only 10-20 percent of health outcomes because behavioral social and genetic factors dominate as four independent methodologies confirm]]

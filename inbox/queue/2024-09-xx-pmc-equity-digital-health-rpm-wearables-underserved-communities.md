@@ -7,9 +7,14 @@ date: 2024-09-01
 domain: health
 secondary_domains: []
 format: article
-status: unprocessed
+status: processed
 priority: high
 tags: [digital-health, equity, remote-patient-monitoring, wearables, health-disparities, digital-divide, hypertension]
+processed_by: vida
+processed_date: 2026-03-31
+claims_extracted: ["generic-digital-health-deployment-reproduces-existing-disparities-by-disproportionately-benefiting-higher-income-users-despite-nominal-technology-access-equity.md"]
+enrichments_applied: ["only-23-percent-of-treated-us-hypertensives-achieve-blood-pressure-control-demonstrating-pharmacological-availability-is-not-the-binding-constraint.md", "the mental health supply gap is widening not closing because demand outpaces workforce growth and technology primarily serves the already-served rather than expanding access.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -65,3 +70,9 @@ PRIMARY CONNECTION: `only-23-percent-of-treated-us-hypertensives-achieve-blood-p
 WHY ARCHIVED: Creates a necessary tension with the JAMA meta-analysis — these two sources together define exactly what "digital health can and can't do" for hypertension equity. The extractor should treat them as a pair.
 
 EXTRACTION HINT: Extract the claim that generic vs. tailored is the key variable. Flag for potential divergence file with the JAMA meta-analysis source. The real claim is "digital health's equity value is design-dependent, not technology-dependent."
+
+
+## Key Facts
+- The Affordability Connectivity Program (ACP) was discontinued in June 2024, removing federal subsidies for low-income household broadband and devices
+- Medical app usage was significantly lower among individuals with income below $35,000, education below bachelor's degree, and males in the study population
+- Barriers to RPM equity included cost of technology (devices, data plans), poor internet connectivity, poor health literacy, and transportation barriers for onboarding
