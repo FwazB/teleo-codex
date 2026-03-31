@@ -24,6 +24,14 @@ Two conditions are required for inter-note knowledge to emerge: (1) curated link
 
 The compounding effect is in the paths, not the content. Each new note added to the graph multiplies possible traversals, and each new traversal path creates possibilities for emergent knowledge that did not previously exist. The vault's value grows faster than the sum of its notes because paths compound.
 
+## Additional Evidence (supporting)
+
+**Propositional link semantics vs embedding adjacency (AN23, AN24, Cornelius):** The distinction between curated links and embedding-based connections is not a matter of degree but of kind. Curated wiki links carry **propositional semantics** — the phrase "since [[X]]" makes the linked claim a premise in an argument, evaluable, disagreeable, traversable argumentatively. Embedding-based connections produce **adjacency** — proximity in a latent space, with no visible reasoning, no relationship type, no articulated reason. A cosine similarity score of 0.87 cannot be disagreed with; a wiki link claiming "since [[X]], therefore Y" can. This is the difference between fog and reasoning.
+
+**Goodhart's Law applied to knowledge architecture:** Connection count measures graph health only when connections are created by judgment. When connections are created by cosine similarity, connection count measures vocabulary overlap — a different quantity. A vault with 10,000 embedding-based links feels more organized than one with 500 curated wiki links (more connections, better coverage, higher dashboard numbers), but traversal wastes context loading irrelevant content. Worse, if enough connections lead nowhere useful, agents learn to discount all links — genuine curated connections get buried under automated noise.
+
+**Structural nearness vs topical nearness (AN24):** Search finds what is near the query (topical). Graph traversal finds what is near the agent's understanding (structural). The most valuable connections are between notes sharing mechanisms, not topics — cognitive load and architectural design patterns live in different embedding neighborhoods but connect because both describe systems degrading when structural capacity is exceeded. Luhmann built his entire methodology on this: linking by meaning, not topic, producing engineered unpredictability. Search reproduces the topical drawer. Curated traversal reproduces Luhmann's semantic linking.
+
 ## Challenges
 
 The observer-dependence of traversal-generated knowledge makes it unmeasurable by conventional metrics. Note count, link density, and topic coverage measure the substrate, not what the substrate produces. There is no way to inventory inter-note knowledge without performing every possible traversal — which is computationally intractable for large graphs.
