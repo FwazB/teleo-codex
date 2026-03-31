@@ -24,6 +24,12 @@ The P2P.me ICO raised capital from 336 contributors, but 93% of the capital came
 
 P2P.me ICO demonstrates extreme concentration: 10 wallets filled 93% of $5.3M raised across 336 contributors. This is ~$493K per whale wallet versus ~$1.6K average for remaining 326 contributors, showing 300x concentration ratio. Similar pattern observed in Avicii raise with coordinated Polymarket betting on ICO outcomes.
 
+### Additional Evidence (confirm)
+*Source: [[2026-03-27-tg-claim-m3taversal-p2p-me-ico-shows-93-capital-concentration-in-10-wallets-acr]] | Added: 2026-03-31*
+
+P2P.me ICO demonstrated 93% capital concentration in 10 wallets across 336 contributors, with concurrent Polymarket betting activity on the ICO outcome. This provides empirical validation of the whale concentration pattern in MetaDAO fixed-target fundraises, showing how small contributor counts (336) mask extreme capital distribution (93% in 10 wallets).
+
+
 Relevant Notes:
 - metadao-ico-platform-demonstrates-15x-oversubscription-validating-futarchy-governed-capital-formation.md
 - futarchy-is-manipulation-resistant-because-attack-attempts-create-profitable-opportunities-for-defenders.md

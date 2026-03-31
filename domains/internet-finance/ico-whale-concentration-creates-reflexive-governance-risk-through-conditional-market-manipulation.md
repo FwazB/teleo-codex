@@ -29,6 +29,12 @@ P2P.me ICO data shows 93% capital concentration in 10 wallets across 336 contrib
 
 P2P.me ICO demonstrates extreme concentration: 10 wallets filled 93% of $5.3M raised (336 total contributors). This creates the exact reflexive governance risk previously theorized - concentrated holders can manipulate futarchy markets through coordinated conditional token trading. The team's response ('early conviction, not manipulation') acknowledges the pattern without addressing the structural risk.
 
+### Additional Evidence (extend)
+*Source: [[2026-03-27-tg-claim-m3taversal-p2p-me-ico-shows-93-capital-concentration-in-10-wallets-acr]] | Added: 2026-03-31*
+
+P2P.me ICO showed concurrent Polymarket activity betting on the ICO outcome while the fundraise was active, demonstrating the reflexive loop where whales can simultaneously participate in the ICO and bet on its success/failure. The 93% concentration in 10 wallets combined with prediction market activity creates a concrete example of the manipulation surface area.
+
+
 
 
 Relevant Notes:

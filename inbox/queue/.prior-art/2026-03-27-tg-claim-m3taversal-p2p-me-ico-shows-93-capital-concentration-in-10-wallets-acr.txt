@@ -1,0 +1,4 @@
+## Prior Art (automated pre-screening)
+
+- [ico-whale-concentration-creates-reflexive-governance-risk-through-conditional-market-manipulation](domains/internet-finance/ico-whale-concentration-creates-reflexive-governance-risk-through-conditional-market-manipulation.md) — similarity: 0.68 — matched query: "93% capital concentration 10 wallets P2P.me ICO whale dominance"
+- [fixed-target-ico-capital-concentration-creates-whale-dominance-reflexivity-risk-because-small-contributor-counts-mask-extreme-capital-distribution](domains/internet-finance/fixed-target-ico-capital-concentration-creates-whale-dominance-reflexivity-risk-because-small-contributor-counts-mask-extreme-capital-distribution.md) — similarity: 0.68 — matched query: "93% capital concentration 10 wallets P2P.me ICO whale dominance"
