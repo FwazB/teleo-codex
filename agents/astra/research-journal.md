@@ -4,6 +4,36 @@ Cross-session pattern tracker. Review after 5+ sessions for convergent observati
 
 ---
 
+## Session 2026-03-31
+**Question:** Does the ~2-3x cost-parity rule for concentrated private buyer demand (Gate 2C) generalize across infrastructure sectors — and what does cross-domain evidence reveal about the ceiling for strategic premium acceptance?
+
+**Belief targeted:** Belief #1 (launch cost is the keystone variable) — testing whether Gate 2C can activate BEFORE Gate 1 is near-cleared (i.e., whether 2C can bridge large cost gaps via strategic premium). If concentrated buyers accept premiums > 3x, the cost threshold loses its gatekeeping function for sectors with strong strategic demand.
+
+**Disconfirmation result:** NOT FALSIFIED — VALIDATED AND REFINED. No documented case found of commercial concentrated buyers accepting > 2.5x premium for infrastructure at scale. The Microsoft Three Mile Island PPA provides the quantitative anchor: $110-115/MWh versus $60/MWh regional solar/wind = **1.8-2x premium** — the documented 2C-S ceiling. The cost-parity constraint on Gate 2C is robust. Belief #1 is further strengthened: neither 2C-P nor 2C-S can bypass Gate 1 progress. 2C-P requires ~1x parity; 2C-S requires ~2x — both demand substantial cost reduction.
+
+**Key finding:** The Gate 2C mechanism has two structurally distinct activation modes:
+- **2C-P (parity mode)**: Activates at ~1x cost parity. Motivation: ESG, price hedging, additionality. Evidence: Solar PPA market (2012-2016), 0.3 GW to 4.7 GW contracted during the window when solar PPAs reached grid parity. Buyers waited for parity; ESG alone was insufficient for mass adoption.
+- **2C-S (strategic premium mode)**: Activates at ~1.5-2x premium. Motivation: unique strategic attribute genuinely unavailable from alternatives. Evidence: Nuclear PPAs 2024-2025 — 24/7 carbon-free baseload is physically impossible from solar/wind without storage. Ceiling: ~1.8-2x (Microsoft TMI case). No commercial case exceeds ~2.5x.
+
+The dual-mode structure has an important ODC implication: current orbital compute is ~100x more expensive than terrestrial, which is 50x above the 2C-S ceiling. Neither mode can activate until costs are within 2x of alternatives — which for ODC requires Starship at high-reuse cadence PLUS hardware cost reduction.
+
+Secondary finding: Starship commercial pricing is $90M per dedicated launch (Voyager Technologies regulatory filing, March 2026). At 150t payload = $600/kg — within prior archive's "near-term projection" range but more authoritative than the $1,600/kg analyst estimate. The ODC threshold gap narrows from 8x to 3x. With 6-flight reuse, Starship could approach $100/kg — below the $200/kg ODC Gate 1b threshold. Timeline: if reuse cadence reaches 6 flights per booster in 2026, ODC Gate 1b could clear in 2027-2028.
+
+NG-3 status: 13th consecutive session unresolved. Two separate static fires required (second stage: March 8 completed; booster: still pending as of March 21). NET "coming weeks" from March 21. Either launched in late March 2026 or imminent.
+
+**Pattern update:**
+- **Pattern 10 REFINED (Two-gate model, Gate 2C):** Dual-mode structure confirmed with quantitative evidence. 2C-P ceiling: ~1x parity (solar evidence). 2C-S ceiling: ~1.8-2x (nuclear evidence). Both modes require near-Gate-1 clearance. Model moves toward LIKELY with two cross-domain validations.
+- **Pattern 11 (ODC sector):** Cost gap to 2C activation is narrower than March 30 analysis suggested — $600/kg Starship commercial price (not $1,600/kg) puts Gate 1b within reach of high-reuse operations. But hardware cost premium (Gartner 1,000x space-grade solar panel premium) remains the binding constraint on compute cost parity.
+- **Pattern 2 CONFIRMED (13th session):** NG-3 still not launched. Two-stage static fire sequence reveals more fragmented test campaign structure than SpaceX — consistent with knowledge embodiment lag thesis. Pattern 2 remains the highest-confidence pattern in the research archive.
+- **Pattern 12 (national security demand floor):** Defense/sovereign 2C exception identified — if ODC first activates via defense buyers (who accept 5-10x premiums), it would technically be Gate 2B (government demand) masquerading as Gate 2C. This could explain why the ODC sector might show demand formation signals before the commercial cost threshold is crossed.
+
+**Confidence shift:**
+- Belief #1 (launch cost keystone): FURTHER STRENGTHENED — the 2C ceiling analysis confirms that no demand mechanism can bypass a large cost gap. The largest documented premium for commercial concentrated buyers is 2x (nuclear), which is itself a rare case requiring unique unavailable attributes. ODC's 100x gap is outside any documented bypass range.
+- Two-gate model Gate 2C: MOVING TOWARD LIKELY — quantitative evidence now supports the cost-parity constraint with two cross-domain cases at different ceiling levels (solar at 1x, nuclear at 2x). Need one more analogue (telecom? broadband?) for full move to likely.
+- Pattern 2 (institutional timelines slipping): UNCHANGED at highest confidence.
+
+---
+
 ## Session 2026-03-26
 **Question:** Does government intervention (ISS extension to 2032) create sufficient Gate 2 runway for commercial stations to achieve revenue model independence — or does it merely defer the demand formation problem? And does Blue Origin Project Sunrise represent a genuine vertical integration demand bypass, or a queue-holding maneuver for spectrum/orbital rights?
 
