@@ -1,4 +1,3 @@
-```markdown
 ---
 type: claim
 domain: grand-strategy
@@ -36,4 +35,3 @@ Relevant Notes:
 
 Topics:
 - [[_map]]
-```
