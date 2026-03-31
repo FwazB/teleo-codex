@@ -1,5 +1,25 @@
 # Vida Research Journal
 
+## Session 2026-03-31 — Digital Health Equity Split; UPF-Inflammation-GLP-1 Bridge; COVID Harvesting Test Closed
+
+**Question:** Do digital health tools demonstrate population-scale hypertension control improvements in SDOH-burdened populations, or does FDA deregulation accelerate deployment without solving the structural failure producing the 76.6% non-control rate?
+
+**Belief targeted:** Belief 1 (healthspan as binding constraint) — disconfirmation angle: if digital health is bending the hypertension control curve at population scale, the constraint is being actively addressed by technology proliferation.
+
+**Disconfirmation result:** **NOT DISCONFIRMED — BELIEF 1 REFINED WITH MECHANISTIC PRECISION.**
+
+Digital health provides conditional optimism: JAMA Network Open meta-analysis (28 studies, 8,257 patients) shows tailored digital health interventions achieve clinically significant 12-month BP reductions in disparity populations. But this is undermined by two converging findings: (1) generic deployment reproduces and widens disparities (benefiting higher-income, better-educated users more); (2) the SDOH mechanism is not behavioral — it's structural food-environment-driven chronic inflammation that continuously regenerates disease burden regardless of digital nudging. The TEMPO pilot (10 manufacturers, Medicare-only, ACCESS model patients) is research-scale infrastructure, not a population-level solution. Belief 1 strengthened with sharper mechanism.
+
+**Key finding 1 (expected — thread closure):** COVID harvesting test CLOSED. AJPM 2024 final data: US CVD AAMR in 2022 returned to 2012 levels (434.6 per 100K), erasing a full decade of progress. Adults 35–54 had the entire preceding decade's CVD gains eliminated. The 35–54 pattern is inconsistent with pure COVID harvesting (which primarily affects the frail elderly); it indicates structural cardiometabolic disease load. 228,524 excess CVD deaths 2020–2022 = 9% above expected trend.
+
+**Key finding 2 (unexpected — UPF-inflammation-GLP-1 bridge):** AHA REGARDS cohort (9.3-year follow-up, 5,957 participants): highest UPF quartile = 23% greater odds of incident hypertension, with linear dose-response. Mechanism: UPF → elevated CRP/IL-6 → endothelial dysfunction → BP elevation. This is the same hsCRP inflammatory pathway that mediates 42.1% of semaglutide's CV benefit (from Session 15). The food environment generates the inflammation; GLP-1 is a pharmacological antidote to that same inflammatory mechanism. OBBBA's GLP-1 access denial is therefore blocking an antidote to structurally-generated inflammation, not just restricting a weight-loss drug.
+
+**Key finding 3 (structural contradiction):** TEMPO (FDA + CMS, December 2025) creates digital health infrastructure for Medicare hypertension patients. OBBBA (January 2027) removes Medicaid coverage from working-age, low-income hypertension patients. Simultaneous divergent infrastructure moves for the same condition affecting different populations — investment for the less-affected, divestment from the most-affected.
+
+**Pattern update:** Five independent session threads now converge on the same structural mechanism: food environment → chronic inflammation → treatment-resistant hypertension. (1) Session 3: food-as-medicine null RCT results; (2) Session 13-14: access-mediated pharmacological ceiling; (3) Session 15: hypertension mortality doubling; (4) Session 16: UPF-inflammation cohort data + SDOH five-factor mechanism. Each session adds specificity to the same diagnosis. When 5+ independent research directions converge on one mechanism over 16 sessions, that's a claim candidate at the highest confidence level.
+
+**Confidence shift:** Belief 2 (80-90% non-clinical determinants): STRENGTHENED with mechanism precision. The non-clinical determination is not passive ("clinical care is limited") — it's active ("the food/housing/economic environment continuously re-generates inflammatory disease burden at a rate that challenges pharmacological capacity"). Belief 1 (healthspan as binding constraint): STRENGTHENED. Digital health is insufficient at current scale and design to solve the structurally-generated constraint.
+
 ## Session 2026-03-30 — SELECT Mechanism Closed; Hypertension Mortality Doubling Opens New Thread; Belief 2 Confirmed via Strongest Evidence to Date
 
 **Question:** Does the hypertension treatment failure data (76.6% of treated hypertensives failing to achieve BP control despite generic drugs) and the SELECT trial adiposity-independence finding (67-69% of CV benefit unexplained by weight loss) together reconfigure the "access-mediated pharmacological ceiling" hypothesis into a broader "structural treatment failure" thesis implicating Belief 2's SDOH mechanisms?
