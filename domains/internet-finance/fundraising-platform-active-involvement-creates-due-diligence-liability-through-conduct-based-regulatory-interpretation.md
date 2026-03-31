@@ -19,6 +19,12 @@ Legal analysis of MetaDAO's intervention in the P2P raise identifies two conduct
 
 ---
 
+### Additional Evidence (extend)
+*Source: [[2026-03-27-tg-shared-jussy-world-2037542331075944739-s-46]] | Added: 2026-03-31*
+
+Team members betting on their own ICO outcomes ('What's a team if they are not betting on themselves?') creates additional conduct-based liability risk. If platform teams actively trade in markets tied to their own launches, this strengthens the case for active involvement beyond neutral infrastructure provision. Pattern observed in both P2P.me and Avicii raises.
+
+
 Relevant Notes:
 - futarchy-governed-permissionless-launches-require-brand-separation-to-manage-reputational-liability-because-failed-projects-on-a-curated-platform-damage-the-platforms-credibility.md
 
