@@ -25,6 +25,12 @@ This provides the strongest single empirical case for the claim that medical car
 
 ---
 
+### Additional Evidence (extend)
+*Source: [[2024-xx-ajpm-cvd-mortality-trends-2010-2022-update-final-data]] | Added: 2026-03-31*
+
+US CVD age-adjusted mortality rate in 2022 returned to 2012 levels (434.6 per 100,000 for adults ≥35), erasing a decade of progress. Adults aged 35-54 experienced elimination of the preceding decade's CVD gains from 2019-2022, with 228,524 excess CVD deaths 2020-2022 (9% above expected). The midlife pattern is inconsistent with COVID harvesting (which primarily affects the frail elderly) and suggests structural disease load.
+
+
 Relevant Notes:
 - [[medical care explains only 10-20 percent of health outcomes because behavioral social and genetic factors dominate as four independent methodologies confirm]]
 - [[Americas declining life expectancy is driven by deaths of despair concentrated in populations and regions most damaged by economic restructuring since the 1980s]]
