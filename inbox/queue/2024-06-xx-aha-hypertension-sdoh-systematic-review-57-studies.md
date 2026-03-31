@@ -7,9 +7,14 @@ date: 2024-06-01
 domain: health
 secondary_domains: []
 format: article
-status: unprocessed
+status: processed
 priority: high
 tags: [hypertension, SDOH, food-insecurity, blood-pressure-control, systematic-review, equity, cardiovascular]
+processed_by: vida
+processed_date: 2026-03-31
+claims_extracted: ["five-adverse-sdoh-independently-predict-hypertension-risk-food-insecurity-unemployment-poverty-low-education-inadequate-insurance.md", "racial-disparities-in-hypertension-persist-after-controlling-for-income-and-neighborhood-indicating-structural-racism-operates-through-unmeasured-mechanisms.md"]
+enrichments_applied: ["hypertension-related-cvd-mortality-doubled-2000-2023-despite-available-treatment-indicating-behavioral-sdoh-failure.md", "only-23-percent-of-treated-us-hypertensives-achieve-blood-pressure-control-demonstrating-pharmacological-availability-is-not-the-binding-constraint.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -69,3 +74,11 @@ PRIMARY CONNECTION: `hypertension-related-cvd-mortality-doubled-2000-2023-despit
 WHY ARCHIVED: Provides mechanistic grounding for the hypertension claims already in KB. The existing claims establish "what" (doubled mortality, low control rates); this source establishes "why" (five SDOH factors, multilevel mechanisms). Critical to extracting the SDOH-hypertension mechanism chain.
 
 EXTRACTION HINT: Extract as a mechanism claim linking SDOH factors to hypertension non-control. The five-factor list is specific enough to be a standalone claim. The racial disparity finding is a separate claim candidate. Don't conflate the two — they're different causal mechanisms.
+
+
+## Key Facts
+- Systematic review analyzed 10,608 unique records and included 57 studies meeting PRISMA criteria
+- Published in Hypertension (American Heart Association journal), June 2024
+- PMC full text available: PMC12166636
+- Review identifies seven SDOH domains affecting hypertension: education, insurance, income, neighborhood, food security, housing, transportation
+- CMS HRSN screening tool includes housing instability, food insecurity, transportation, utility needs, and safety
