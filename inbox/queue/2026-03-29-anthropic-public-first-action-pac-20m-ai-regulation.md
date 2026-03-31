@@ -7,9 +7,15 @@ date: 2026-02-12
 domain: ai-alignment
 secondary_domains: []
 format: article
-status: unprocessed
+status: processed
 priority: high
 tags: [Anthropic, PAC, Public-First-Action, AI-regulation, 2026-midterms, electoral-strategy, voluntary-constraints, governance-gap, political-investment]
+processed_by: theseus
+processed_date: 2026-03-31
+claims_extracted: ["electoral-investment-becomes-residual-ai-governance-strategy-when-voluntary-and-litigation-routes-insufficient.md"]
+enrichments_applied: ["court-protection-plus-electoral-outcomes-create-legislative-windows-for-ai-governance.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
+extraction_notes: "pre-screen: 1 prior art claims from 5 themes"
 ---
 
 ## Content
@@ -58,3 +64,13 @@ On February 12, 2026 — two weeks before the Anthropic-Pentagon blacklisting �
 PRIMARY CONNECTION: voluntary-safety-pledges-cannot-survive-competitive-pressure
 WHY ARCHIVED: Electoral investment as the residual governance strategy when statutory and litigation routes fail; the timing (pre-blacklisting) suggests strategic integration, not reactive response
 EXTRACTION HINT: Focus on the strategic logic: voluntary → litigation → electoral as the governance stack when statutory AI safety law doesn't exist; the PAC investment as institutional acknowledgment of the governance gap
+
+
+## Key Facts
+- Anthropic donated $20M to Public First Action on February 12, 2026
+- Public First Action targets 30-50 candidates in state and federal races
+- Leading the Future (pro-deregulation PAC) raised $125M, backed by a16z, Greg Brockman, Joe Lonsdale, Ron Conway, and Perplexity
+- 69% of Americans think government is 'not doing enough to regulate AI' (polling data cited by Anthropic)
+- OpenAI abstained from PAC investment
+- Public First Action has separate Democratic and Republican super PACs
+- The donation occurred two weeks before the Anthropic-Pentagon blacklisting

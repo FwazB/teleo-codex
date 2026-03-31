@@ -32,6 +32,12 @@ Al Jazeera's analysis of the Anthropic-Pentagon case identifies a specific causa
 
 ---
 
+### Additional Evidence (extend)
+*Source: [[2026-03-29-anthropic-public-first-action-pac-20m-ai-regulation]] | Added: 2026-03-31*
+
+The timing reveals the strategic integration: Anthropic invested $20M in pro-regulation candidates two weeks BEFORE the Pentagon blacklisting, suggesting this was not reactive but part of an integrated strategy where litigation provides defensive protection while electoral investment builds the path to statutory law. The bipartisan PAC structure (separate Democratic and Republican super PACs) indicates a strategy to shift the legislative environment across party lines rather than betting on single-party control.
+
+
 Relevant Notes:
 - AI development is a critical juncture in institutional history where the mismatch between capabilities and governance creates a window for transformation.md
 - only binding regulation with enforcement teeth changes frontier AI lab behavior because every voluntary commitment has been eroded abandoned or made conditional on competitor behavior when commercially inconvenient.md
