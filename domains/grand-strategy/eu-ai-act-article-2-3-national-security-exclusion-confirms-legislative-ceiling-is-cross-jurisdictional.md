@@ -35,8 +35,8 @@ This source IS the primary claim file itself - it documents EU AI Act Article 2.
 
 Relevant Notes:
 - [[technology advances exponentially but coordination mechanisms evolve linearly creating a widening gap]]
-- [[government designation of safety-conscious AI labs as supply chain risks inverts the regulatory dynamic...]]
-- [[only binding regulation with enforcement teeth changes frontier AI lab behavior...]]
+- government designation of safety-conscious AI labs as supply chain risks inverts the regulatory dynamic...
+- only binding regulation with enforcement teeth changes frontier AI lab behavior...
 - [[military-ai-deskilling-and-tempo-mismatch-make-human-oversight-functionally-meaningless-despite-formal-authorization-requirements]]
 
 Topics:
