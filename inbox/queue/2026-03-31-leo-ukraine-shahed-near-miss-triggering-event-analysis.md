@@ -7,9 +7,13 @@ date: 2026-03-31
 domain: grand-strategy
 secondary_domains: [ai-alignment, mechanisms]
 format: synthesis
-status: unprocessed
+status: null-result
 priority: medium
 tags: [ukraine, shahed-drones, loitering-munitions, triggering-event, near-miss, normative-shift, attribution-problem, civilian-casualties, weapons-stigmatization, autonomous-weapons, icbl-analog, narrative-infrastructure, normalization, ai-weapons-governance]
+processed_by: leo
+processed_date: 2026-03-31
+extraction_model: "anthropic/claude-sonnet-4.5"
+extraction_notes: "LLM returned 0 claims, 0 rejected by validator"
 ---
 
 ## Content
@@ -86,3 +90,12 @@ The Shahed campaign is evidence that even large-scale drone warfare against civi
 PRIMARY CONNECTION: Triggering-event architecture archive (today's third archive) — provides the empirical content for the abstract criteria
 WHY ARCHIVED: Ukraine/Shahed is the most important recent near-miss test case for the triggering event hypothesis. The five failure modes are analytically precise and inform what to watch for as next-generation AI weapons are deployed.
 EXTRACTION HINT: Extract as ENRICHMENT to the triggering-event architecture claim, not standalone. The five failure modes belong in the body of that claim as inline evidence.
+
+
+## Key Facts
+- Shahed-136 is a delta-wing loitering munition with ~2.5 kg warhead using GPS/INS navigation
+- Russia deployed Shahed drones against Ukrainian civilian infrastructure from September 2022
+- Ukraine Ministry of Defense reports intercepting 6,000+ Shahed drones between 2022-2024
+- UN OHCHR documented hundreds of civilian deaths directly attributed to Shahed strikes
+- Shahed strikes targeted power grid, water infrastructure, and apartment buildings in Kyiv, Odessa, Kharkiv
+- Most Shahed civilian casualties are indirect through infrastructure failure rather than direct physical harm
