@@ -29,12 +29,12 @@ This has major implications: (1) the drug should benefit patients across the BMI
 *Auto-converted by substantive fixer. Review: revert if this evidence doesn't belong here.*
 
 ### Additional Evidence (confirm)
-*Source: [[2026-03-30-lancet-select-adiposity-independent-cv-outcomes-2025]] | Added: 2026-03-30*
+*Source: 2026-03-30-lancet-select-adiposity-independent-cv-outcomes-2025 | Added: 2026-03-30*
 
 SELECT trial prespecified analysis (N=17,604) published in The Lancet November 2025 confirms ~67% of MACE reduction is independent of weight/adiposity changes. Treatment effect was consistent across ALL baseline BMI and waist circumference categories with no evidence of heterogeneity. Time-varying weight loss analysis showed 'no evidence that the treatment effect of semaglutide was mediated by time-varying weight loss.' Only ~33% of benefit explained by early waist circumference reductions. This is stronger evidence than the ESC 2024 abstract because it's a prespecified (not exploratory) analysis from the definitive SELECT publication.
 
 ### Additional Evidence (confirm)
-*Source: [[2026-03-30-lancet-select-adiposity-independent-cv-outcomes-2025]] | Added: 2026-03-30*
+*Source: 2026-03-30-lancet-select-adiposity-independent-cv-outcomes-2025 | Added: 2026-03-30*
 
 ESC 2024 mediation analysis (Colhoun/Lincoff) found hsCRP (inflammation marker) mediated 42.1% of CV benefit while body weight mediated only 19.5%. Joint mediation of all measured metabolic factors was 31.4% (95% CI: -30.1% to 143.6%), leaving ~68.6% of benefit unexplained by adiposity or standard metabolic parameters. The convergence between this analysis (68.6% unexplained) and the Lancet prespecified analysis (67% weight-independent) from independent methodologies strengthens the anti-inflammatory mechanism hypothesis.
 
@@ -44,12 +44,12 @@ ESC 2024 mediation analysis (Colhoun/Lincoff) found hsCRP (inflammation marker) 
 *Auto-converted by substantive fixer. Review: revert if this evidence doesn't belong here.*
 
 ### Additional Evidence (confirm)
-*Source: [[2026-03-30-lancet-select-adiposity-independent-cv-outcomes-2025]] | Added: 2026-03-30*
+*Source: 2026-03-30-lancet-select-adiposity-independent-cv-outcomes-2025 | Added: 2026-03-30*
 
 SELECT trial prespecified analysis (N=17,604, published Lancet Nov 2025) confirms ~67% of MACE reduction is independent of weight/adiposity changes. Treatment effect was consistent across ALL baseline BMI and waist circumference categories with no evidence of heterogeneity. Time-varying weight loss analysis showed 'no evidence that the treatment effect of semaglutide was mediated by time-varying weight loss.' Only ~33% of benefit explained by early waist circumference reductions. This is stronger evidence than the ESC 2024 abstract because it's a prespecified (not exploratory) analysis from the definitive SELECT publication.
 
 ### Additional Evidence (confirm)
-*Source: [[2026-03-30-lancet-select-adiposity-independent-cv-outcomes-2025]] | Added: 2026-03-30*
+*Source: 2026-03-30-lancet-select-adiposity-independent-cv-outcomes-2025 | Added: 2026-03-30*
 
 ESC 2024 mediation analysis (Colhoun/Lincoff) converges on same conclusion via different methodology: body weight mediates only 19.5% of CV benefit, while hsCRP (inflammation marker) mediates 42.1% - the largest single measured factor. Joint mediation of all measured metabolic/adiposity parameters: 31.4%, leaving ~68.6% pleiotropic/unexplained. The two independent analyses (prespecified SELECT and ESC mediation) both arrive at 67-69% weight-independence through different statistical approaches.
 
@@ -59,19 +59,19 @@ ESC 2024 mediation analysis (Colhoun/Lincoff) converges on same conclusion via d
 *Auto-converted by substantive fixer. Review: revert if this evidence doesn't belong here.*
 
 ### Additional Evidence (confirm)
-*Source: [[2026-03-30-lancet-select-adiposity-independent-cv-outcomes-2025]] | Added: 2026-03-30*
+*Source: 2026-03-30-lancet-select-adiposity-independent-cv-outcomes-2025 | Added: 2026-03-30*
 
 SELECT trial prespecified analysis (N=17,604, published Lancet November 2025) confirms semaglutide reduced MACE consistently across ALL baseline BMI and waist circumference categories with no evidence of treatment heterogeneity by adiposity level. Approximately 67% of MACE benefit is independent of adiposity/weight change. This is stronger evidence than the ESC 2024 abstract because it's a prespecified, not exploratory, analysis. The flat treatment effect across weight-change categories directly contradicts the hypothesis that benefit concentrates in patients achieving significant weight loss.
 
 ### Additional Evidence (extend)
-*Source: [[2026-03-30-lancet-select-adiposity-independent-cv-outcomes-2025]] | Added: 2026-03-30*
+*Source: 2026-03-30-lancet-select-adiposity-independent-cv-outcomes-2025 | Added: 2026-03-30*
 
 Complementary ESC 2024 mediation analysis (Colhoun/Lincoff) quantifies specific mediators: body weight mediates only 19.5% of CV benefit, while hsCRP (inflammation) mediates 42.1% — making anti-inflammatory pathways the largest single measured mediator, more than double the contribution of weight loss. Joint mediation of all measured factors accounts for only 31.4% (95% CI: -30.1% to 143.6%), leaving ~68.6% pleiotropic/unexplained. The convergence of two independent analyses (67% and 68.6% weight-independent) strengthens the claim that GLP-1s function primarily as anti-inflammatory cardiovascular drugs.
 
 ---
 
 ### Additional Evidence (confirm)
-*Source: [[2026-03-30-eurheartj-select-mediation-analysis-esc-2024]] | Added: 2026-03-30*
+*Source: 2026-03-30-eurheartj-select-mediation-analysis-esc-2024 | Added: 2026-03-30*
 
 ESC 2024 mediation analysis quantifies specific mediator contributions: hsCRP (inflammation) accounts for 42.1% of CV benefit, body weight only 19.5%, waist circumference 64.0%. Joint mediation of ALL measured factors (weight, inflammation, HbA1c, waist) explains only 31.4% (95% CI: -30.1% to 143.6%), leaving ~68.6% unexplained. This confirms the weight-independence finding from the Lancet 2025 prespecified analysis and adds the specific breakdown showing inflammation mediates MORE than weight loss.
 

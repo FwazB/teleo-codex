@@ -27,13 +27,13 @@ Since specialization and value form an autocatalytic feedback loop where each am
 
 
 ### Additional Evidence (confirm)
-*Source: [[2024-09-19-commonwealth-fund-mirror-mirror-2024]] | Added: 2026-03-12 | Extractor: anthropic/claude-sonnet-4.5*
+*Source: 2024-09-19-commonwealth-fund-mirror-mirror-2024 | Added: 2026-03-12 | Extractor: anthropic/claude-sonnet-4.5*
 
 The Commonwealth Fund's 2024 international comparison demonstrates this transition empirically across 10 developed nations. All countries compared (Australia, Canada, France, Germany, Netherlands, New Zealand, Sweden, Switzerland, UK, US) have eliminated material scarcity in healthcare — all possess advanced clinical capabilities and universal or near-universal access infrastructure. Yet health outcomes vary dramatically. The US spends >16% of GDP (highest by far) with worst outcomes, while top performers (Australia, Netherlands) spend the lowest percentage of GDP. The differentiator is not clinical capability (US ranks 2nd in care process quality) but access structures and equity — social determinants. This proves that among developed nations with sufficient material resources, social disadvantage (who gets care, discrimination, equity barriers) drives outcomes more powerfully than clinical quality or spending volume.
 
 
 ### Additional Evidence (extend)
-*Source: [[2025-06-01-cell-med-glp1-societal-implications-obesity]] | Added: 2026-03-15*
+*Source: 2025-06-01-cell-med-glp1-societal-implications-obesity | Added: 2026-03-15*
 
 GLP-1 access inequality demonstrates the epidemiological transition in action: the intervention addresses metabolic disease (post-transition health problem) but access stratifies by wealth and insurance status (social disadvantage), potentially widening health inequalities even as population-level outcomes improve. The WHO's emphasis on 'multisectoral action' and 'healthier environments' acknowledges that pharmaceutical solutions alone cannot address socially-determined health outcomes.
 
