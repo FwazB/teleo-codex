@@ -33,6 +33,12 @@ The CWC pathway identifies what to work toward: (1) stigmatize specific AI weapo
 
 ---
 
+### Additional Evidence (extend)
+*Source: [[2026-03-31-leo-campaign-stop-killer-robots-ai-weapons-stigmatization-trajectory]] | Added: 2026-03-31*
+
+CS-KR's 13-year trajectory provides empirical grounding for the three-condition framework. The campaign has Component 1 (normative infrastructure: 270 NGOs, CCW GGE formal process, 'meaningful human control' threshold) but lacks Component 2 (triggering event: Shahed drones failed because attribution was unclear and deployment was mutual) and Component 3 (middle-power champion: Austria active but no Axworthy-style procedural break attempted). This is the 'infrastructure present, activation absent' phase—comparable to ICBL circa 1994-1995, three years before Ottawa Treaty.
+
+
 Relevant Notes:
 - technology-advances-exponentially-but-coordination-mechanisms-evolve-linearly-creating-a-widening-gap
 - grand-strategy-aligns-unlimited-aspirations-with-limited-capabilities-through-proximate-objectives

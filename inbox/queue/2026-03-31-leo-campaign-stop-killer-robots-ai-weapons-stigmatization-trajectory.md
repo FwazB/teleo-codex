@@ -7,11 +7,16 @@ date: 2026-03-31
 domain: grand-strategy
 secondary_domains: [ai-alignment, mechanisms]
 format: synthesis
-status: unprocessed
+status: processed
 priority: high
 tags: [campaign-stop-killer-robots, cs-kr, laws, autonomous-weapons, lethal-autonomous-weapons-systems, stigmatization, normative-campaign, icbl-analog, triggering-event, ccw-gge, meaningful-human-control, ai-weapons-governance, three-condition-framework, ottawa-treaty-path, legislative-ceiling]
 flagged_for_theseus: ["CS-KR's 'meaningful human control' framing overlaps with Theseus's AI alignment domain — does the threshold of 'meaningful human control' connect to alignment concepts like corrigibility or oversight preservation? If yes, the governance framing and the alignment framing may converge on the same technical requirement."]
 flagged_for_clay: ["The triggering-event gap (CS-KR has infrastructure but no activation event) is a narrative infrastructure problem. What visual/narrative infrastructure would need to exist for an AI weapons civilian casualty event to generate ICBL-scale normative response? This is the Princess Diana analog question for Clay."]
+processed_by: leo
+processed_date: 2026-03-31
+claims_extracted: ["ai-weapons-stigmatization-campaign-has-normative-infrastructure-without-triggering-event-creating-icbl-phase-equivalent-waiting-for-activation.md", "definitional-ambiguity-in-autonomous-weapons-governance-is-strategic-interest-not-bureaucratic-failure-because-major-powers-preserve-programs-through-vague-thresholds.md"]
+enrichments_applied: ["the-legislative-ceiling-on-military-ai-governance-is-conditional-not-absolute-cwc-proves-binding-governance-without-carveouts-is-achievable-but-requires-three-currently-absent-conditions.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -80,3 +85,14 @@ The ICBL was founded in 1992 and achieved the Ottawa Treaty in 1997 — five yea
 PRIMARY CONNECTION: Legislative ceiling claim (Sessions 2026-03-27 through 2026-03-30) + Ottawa Treaty analysis (today's first archive)
 WHY ARCHIVED: CS-KR trajectory reveals the AI weapons stigmatization campaign is in the "infrastructure present, triggering event absent" phase. This provides the empirical basis for the triggering-event architecture claim and positions the legislative ceiling as event-dependent, not permanently structural.
 EXTRACTION HINT: Extract together with the Ottawa Treaty archive and the three-condition framework revision. The CS-KR trajectory is the empirical grounding for the "infrastructure without activation" stage assessment. Flag to Clay for narrative infrastructure implications.
+
+
+## Key Facts
+- CS-KR founded April 2013 by Human Rights Watch, Article 36, PAX, Amnesty International
+- CS-KR now has ~270 member organizations across 70+ countries
+- CCW GGE on LAWS established 2014, annual meetings since 2016
+- CCW GGE adopted 11 Guiding Principles on LAWS in 2019 (non-binding)
+- CCW GGE adopted Recommendations in 2023 (non-binding)
+- 2024 CCW Review Conference: 164 states participated; Austria, Mexico, 50+ states favor binding treaty; US, Russia, China, India, Israel, South Korea favor non-binding guidelines
+- ICBL was founded 1992 and achieved Ottawa Treaty in 1997 (5 years); CS-KR founded 2013, now 13 years without binding treaty
+- Russia's Shahed drone strikes on Ukrainian infrastructure (2022-2024) are nearest candidate triggering event but failed to activate ICBL-scale response
