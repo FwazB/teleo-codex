@@ -33,6 +33,12 @@ The CWC pathway identifies what to work toward: (1) stigmatize specific AI weapo
 
 ---
 
+### Additional Evidence (extend)
+*Source: [[2026-03-31-leo-three-condition-framework-arms-control-generalization-test]] | Added: 2026-03-31*
+
+Five-case generalization test (NPT, BWC, Ottawa Treaty, TPNW, CWC) confirms the three-condition framework with 5/5 predictive validity. Critical refinement: 'compliance demonstrability' (self-reportable credible compliance) is more precise than 'verification feasibility' (external inspection). BWC vs Ottawa Treaty comparison: both have LOW verification feasibility and LOW strategic utility, but Ottawa succeeded because landmine stockpile destruction is self-demonstrable while bioweapons production infrastructure is inherently dual-use. For AI weapons: high-utility AI faces BWC-minus trajectory (HIGH strategic utility + LOW compliance demonstrability); lower-utility AI faces Ottawa-path possibility IF stigmatization occurs.
+
+
 Relevant Notes:
 - technology-advances-exponentially-but-coordination-mechanisms-evolve-linearly-creating-a-widening-gap
 - grand-strategy-aligns-unlimited-aspirations-with-limited-capabilities-through-proximate-objectives

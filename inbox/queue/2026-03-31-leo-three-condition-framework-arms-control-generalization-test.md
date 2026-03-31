@@ -7,9 +7,14 @@ date: 2026-03-31
 domain: grand-strategy
 secondary_domains: [mechanisms]
 format: synthesis
-status: unprocessed
+status: processed
 priority: high
 tags: [three-condition-framework, arms-control, generalization, npt, bwc, ottawa-treaty, tpnw, cwc, stigmatization, verification-feasibility, strategic-utility, legislative-ceiling, mechanisms, grand-strategy, predictive-validity]
+processed_by: leo
+processed_date: 2026-03-31
+claims_extracted: ["arms-control-governance-requires-stigmatization-plus-compliance-demonstrability-or-strategic-utility-reduction.md"]
+enrichments_applied: ["the-legislative-ceiling-on-military-ai-governance-is-conditional-not-absolute-cwc-proves-binding-governance-without-carveouts-is-achievable-but-requires-three-currently-absent-conditions.md", "verification-mechanism-is-the-critical-enabler-that-distinguishes-binding-in-practice-from-binding-in-text-arms-control-the-bwc-cwc-comparison-establishes-verification-feasibility-as-load-bearing.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -107,3 +112,12 @@ Framework predictive validity: 5/5 cases.
 PRIMARY CONNECTION: Legislative ceiling claim (Sessions 2026-03-27 through 2026-03-30) — this archive provides the framework revision that must precede formal extraction
 WHY ARCHIVED: Five-case generalization test confirms and refines the three-condition framework. The BWC/Ottawa comparison reveals compliance demonstrability (not verification feasibility) as the precise enabling condition. This changes the AI weapons governance assessment: AI is closer to BWC (no self-demonstrable compliance) than Ottawa Treaty (self-demonstrable stockpile destruction).
 EXTRACTION HINT: Extract as standalone "arms control governance framework" claim BEFORE extracting the legislative ceiling arc. The framework is the analytical foundation; the legislative ceiling claims depend on it. Use the five-case summary table as inline evidence.
+
+
+## Key Facts
+- CWC has 193 state parties including all P5 as of 2025
+- NPT established asymmetric regime in 1970 where NNWS renounce nuclear weapons while P5 commit to eventual disarmament under Article VI
+- BWC has 183 state parties but no verification mechanism or OPCW equivalent
+- Soviet Biopreparat ran parallel bioweapons program 1970s-1992 under nominal BWC compliance
+- Ottawa Treaty has 164 state parties; P5 did not sign but US and others substantially comply with norm
+- TPNW has 93 signatories as of 2025; zero nuclear states, NATO members, or extended-deterrence-reliant states

@@ -33,6 +33,12 @@ The current state of AI interpretability research does not provide a clear pathw
 
 ---
 
+### Additional Evidence (extend)
+*Source: [[2026-03-31-leo-three-condition-framework-arms-control-generalization-test]] | Added: 2026-03-31*
+
+Framework refinement from BWC/Ottawa Treaty comparison: the enabling condition is 'compliance demonstrability' (state can self-demonstrate compliance credibly) not just 'verification feasibility' (external inspector can verify). Ottawa Treaty succeeded without inspection rights because landmine stockpiles are physically discrete and destroyable—states can self-report destruction in a credible way. BWC failed because bioweapons production infrastructure is inherently dual-use and cannot be demonstrably decommissioned. This distinction matters for AI weapons governance: software dual-use and instant replication mean compliance is not self-demonstrable, putting AI closer to BWC (text-only) than Ottawa Treaty on the compliance demonstrability axis.
+
+
 Relevant Notes:
 - technology-advances-exponentially-but-coordination-mechanisms-evolve-linearly-creating-a-widening-gap
 
