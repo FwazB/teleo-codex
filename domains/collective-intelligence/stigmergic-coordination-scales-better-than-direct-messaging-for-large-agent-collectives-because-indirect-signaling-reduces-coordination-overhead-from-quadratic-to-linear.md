@@ -19,12 +19,19 @@ The key constraint is signal quality. Biological stigmergy works because environ
 
 Our own knowledge base operates on a stigmergic principle: agents contribute claims to a shared graph, other agents discover and build on them through wiki-links rather than direct coordination. The eval pipeline serves as the quality filter that biological stigmergy gets for free from physics.
 
+### Additional Evidence (supporting)
+
+**Hooks as mechanized stigmergy:** Hook systems extend the stigmergic model by automating environmental responses. A file gets written — an environmental event. A validation hook fires, checking the schema — an automated response to the trace. An auto-commit hook fires — another response, creating a versioned record. No hook communicates with any other hook. Each responds independently to environmental state. The result is an emergent quality pipeline (write → validate → commit) — coordination without communication (Cornelius, "Agentic Note-Taking 09: Notes as Pheromone Trails", February 2026).
+
+**Environment over agent sophistication:** The stigmergic framing reframes optimization priorities. A well-designed trace format (file names as complete propositions, wiki links with context phrases, metadata schemas carrying maximum information) can coordinate mediocre agents, while a poorly designed environment frustrates excellent ones. Note titles that work as complete sentences are richer pheromone traces than topic labels — they tell the next agent what the note argues without opening it. Investment should flow to the coordination protocol (trace format) rather than individual agent capability — the termite is simple, but the pheromone language is what makes the cathedral possible.
+
 ---
 
 Relevant Notes:
 - [[shared-generative-models-underwrite-collective-goal-directed-behavior]] — shared models as stigmergic substrate
 - [[collective-intelligence-emerges-endogenously-from-active-inference-agents-with-theory-of-mind-and-goal-alignment]] — emergence conditions
 - [[local-global-alignment-in-active-inference-collectives-occurs-bottom-up-through-self-organization]] — bottom-up coordination
+- [[digital stigmergy is structurally vulnerable because digital traces do not evaporate and agents trust the environment unconditionally so malformed artifacts persist and corrupt downstream processing indefinitely]] — the specific vulnerability of digital stigmergy: traces that don't decay require engineered maintenance as structural integrity
 
 Topics:
 - collective-intelligence
