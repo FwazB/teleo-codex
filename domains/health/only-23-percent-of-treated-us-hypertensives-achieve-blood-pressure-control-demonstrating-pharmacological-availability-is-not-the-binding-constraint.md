@@ -11,6 +11,10 @@ attribution:
   sourcer:
     - handle: "jacc-study-authors"
       context: "JACC longitudinal study 1999-2023, NHANES nationally representative data"
+supports:
+  - "hypertension related cvd mortality doubled 2000 2023 despite available treatment indicating behavioral sdoh failure"
+reweave_edges:
+  - "hypertension related cvd mortality doubled 2000 2023 despite available treatment indicating behavioral sdoh failure|supports|2026-03-31"
 ---
 
 # Only 23 percent of treated US hypertensives achieve blood pressure control demonstrating pharmacological availability is not the binding constraint in cardiometabolic disease management

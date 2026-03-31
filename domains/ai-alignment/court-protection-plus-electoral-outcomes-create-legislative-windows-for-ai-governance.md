@@ -11,6 +11,19 @@ attribution:
   sourcer:
     - handle: "al-jazeera"
       context: "Al Jazeera expert analysis, March 2026"
+related:
+  - "court protection plus electoral outcomes create statutory ai regulation pathway"
+  - "court ruling plus midterm elections create legislative pathway for ai regulation"
+  - "judicial oversight checks executive ai retaliation but cannot create positive safety obligations"
+  - "judicial oversight of ai governance through constitutional grounds not statutory safety law"
+reweave_edges:
+  - "court protection plus electoral outcomes create statutory ai regulation pathway|related|2026-03-31"
+  - "court ruling creates political salience not statutory safety law|supports|2026-03-31"
+  - "court ruling plus midterm elections create legislative pathway for ai regulation|related|2026-03-31"
+  - "judicial oversight checks executive ai retaliation but cannot create positive safety obligations|related|2026-03-31"
+  - "judicial oversight of ai governance through constitutional grounds not statutory safety law|related|2026-03-31"
+supports:
+  - "court ruling creates political salience not statutory safety law"
 ---
 
 # Court protection of safety-conscious AI labs combined with electoral outcomes creates legislative windows for AI governance through a multi-step causal chain where each link is a potential failure point

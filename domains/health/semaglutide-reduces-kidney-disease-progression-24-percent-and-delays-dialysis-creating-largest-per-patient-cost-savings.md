@@ -5,6 +5,10 @@ description: "FLOW trial shows semaglutide slows kidney decline by 1.16 mL/min/1
 confidence: proven
 source: "NEJM FLOW Trial (N=3,533, stopped early for efficacy), FDA indication expansion 2024"
 created: 2026-03-11
+supports:
+  - "glp 1 multi organ protection creates compounding value across kidney cardiovascular and metabolic endpoints"
+reweave_edges:
+  - "glp 1 multi organ protection creates compounding value across kidney cardiovascular and metabolic endpoints|supports|2026-03-31"
 ---
 
 # Semaglutide reduces kidney disease progression by 24 percent and delays dialysis onset creating the largest per-patient cost savings of any GLP-1 indication because dialysis costs $90K+ per year

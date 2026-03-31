@@ -11,6 +11,10 @@ attribution:
   sourcer:
     - handle: "biometric-update-/-k&l-gates"
       context: "Biometric Update / K&L Gates analysis of FY2026 NDAA House and Senate versions"
+related:
+  - "ndaa conference process is viable pathway for statutory ai safety constraints"
+reweave_edges:
+  - "ndaa conference process is viable pathway for statutory ai safety constraints|related|2026-03-31"
 ---
 
 # House-Senate divergence on AI defense governance creates a structural chokepoint at conference reconciliation where capability-expansion provisions systematically defeat oversight constraints

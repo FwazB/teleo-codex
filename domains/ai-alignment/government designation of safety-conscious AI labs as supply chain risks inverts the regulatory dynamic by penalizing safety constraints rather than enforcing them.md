@@ -1,6 +1,4 @@
 ---
-
-
 description: The Pentagon's March 2026 supply chain risk designation of Anthropic — previously reserved for foreign adversaries — punishes an AI lab for insisting on use restrictions, signaling that government power can accelerate rather than check the alignment race
 type: claim
 domain: ai-alignment
@@ -13,6 +11,9 @@ related:
 reweave_edges:
   - "AI investment concentration where 58 percent of funding flows to megarounds and two companies capture 14 percent of all global venture capital creates a structural oligopoly that alignment governance must account for|related|2026-03-28"
   - "UK AI Safety Institute|related|2026-03-28"
+  - "government safety penalties invert regulatory incentives by blacklisting cautious actors|supports|2026-03-31"
+supports:
+  - "government safety penalties invert regulatory incentives by blacklisting cautious actors"
 ---
 
 # government designation of safety-conscious AI labs as supply chain risks inverts the regulatory dynamic by penalizing safety constraints rather than enforcing them

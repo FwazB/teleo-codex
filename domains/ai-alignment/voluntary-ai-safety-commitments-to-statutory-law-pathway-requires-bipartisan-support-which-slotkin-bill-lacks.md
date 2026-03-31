@@ -11,6 +11,15 @@ attribution:
   sourcer:
     - handle: "senator-elissa-slotkin"
       context: "Senator Elissa Slotkin / The Hill, AI Guardrails Act status March 17, 2026"
+related:
+  - "ndaa conference process is viable pathway for statutory ai safety constraints"
+  - "use based ai governance emerged as legislative framework through slotkin ai guardrails act"
+reweave_edges:
+  - "ndaa conference process is viable pathway for statutory ai safety constraints|related|2026-03-31"
+  - "use based ai governance emerged as legislative framework but lacks bipartisan support|supports|2026-03-31"
+  - "use based ai governance emerged as legislative framework through slotkin ai guardrails act|related|2026-03-31"
+supports:
+  - "use based ai governance emerged as legislative framework but lacks bipartisan support"
 ---
 
 # The pathway from voluntary AI safety commitments to statutory law requires bipartisan support which the AI Guardrails Act lacks as evidenced by zero co-sponsors at introduction

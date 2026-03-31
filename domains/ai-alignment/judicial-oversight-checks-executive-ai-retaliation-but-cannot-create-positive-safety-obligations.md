@@ -11,6 +11,10 @@ attribution:
   sourcer:
     - handle: "the-meridiem"
       context: "The Meridiem, Anthropic v. Pentagon preliminary injunction analysis (March 2026)"
+related:
+  - "judicial oversight of ai governance through constitutional grounds not statutory safety law"
+reweave_edges:
+  - "judicial oversight of ai governance through constitutional grounds not statutory safety law|related|2026-03-31"
 ---
 
 # Judicial oversight can block executive retaliation against safety-conscious AI labs but cannot create positive safety obligations because courts protect negative liberty while statutory law is required for affirmative rights

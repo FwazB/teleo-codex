@@ -11,6 +11,10 @@ attribution:
   sourcer:
     - handle: "anthropic-fellows-/-alignment-science-team"
       context: "Anthropic Fellows / Alignment Science Team, AuditBench benchmark with 56 models and 13 tool configurations"
+related:
+  - "scaffolded black box prompting outperforms white box interpretability for alignment auditing"
+reweave_edges:
+  - "scaffolded black box prompting outperforms white box interpretability for alignment auditing|related|2026-03-31"
 ---
 
 # Alignment auditing via interpretability shows a structural tool-to-agent gap where tools that accurately surface evidence in isolation fail when used by investigator agents in practice

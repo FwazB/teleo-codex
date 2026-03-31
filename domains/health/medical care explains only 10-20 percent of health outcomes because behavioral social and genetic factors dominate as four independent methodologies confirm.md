@@ -5,6 +5,10 @@ domain: health
 created: 2026-02-20
 source: "Braveman & Egerter 2019, Schroeder 2007, County Health Rankings, Dever 1976"
 confidence: proven
+supports:
+  - "hypertension related cvd mortality doubled 2000 2023 despite available treatment indicating behavioral sdoh failure"
+reweave_edges:
+  - "hypertension related cvd mortality doubled 2000 2023 despite available treatment indicating behavioral sdoh failure|supports|2026-03-31"
 ---
 
 # medical care explains only 10-20 percent of health outcomes because behavioral social and genetic factors dominate as four independent methodologies confirm

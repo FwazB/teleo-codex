@@ -5,6 +5,10 @@ domain: health
 created: 2026-03-06
 source: "Devoted Health membership data 2025-2026; CMS 2027 Advance Notice February 2026; UnitedHealth 2026 guidance; Humana star ratings impact analysis; TSB Series F and F-Prime due diligence"
 confidence: likely
+related:
+  - "medicare advantage market is an oligopoly with unitedhealthgroup and humana controlling 46 percent despite nominal plan choice"
+reweave_edges:
+  - "medicare advantage market is an oligopoly with unitedhealthgroup and humana controlling 46 percent despite nominal plan choice|related|2026-03-31"
 ---
 
 # Devoted is the fastest-growing MA plan at 121 percent growth because purpose-built technology outperforms acquisition-based vertical integration during CMS tightening

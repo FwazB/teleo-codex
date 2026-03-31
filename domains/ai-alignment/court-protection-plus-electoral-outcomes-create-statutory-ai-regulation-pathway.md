@@ -11,6 +11,10 @@ attribution:
   sourcer:
     - handle: "al-jazeera"
       context: "Al Jazeera expert analysis, March 25, 2026"
+related:
+  - "court protection plus electoral outcomes create legislative windows for ai governance"
+reweave_edges:
+  - "court protection plus electoral outcomes create legislative windows for ai governance|related|2026-03-31"
 ---
 
 # Court protection of safety-conscious AI labs combined with favorable midterm election outcomes creates a viable pathway to statutory AI regulation through a four-step causal chain

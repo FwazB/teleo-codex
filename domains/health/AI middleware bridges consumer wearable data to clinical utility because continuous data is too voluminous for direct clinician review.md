@@ -5,6 +5,10 @@ domain: health
 created: 2026-02-17
 source: "Mayo Clinic Apple Watch ECG integration; FHIR R6 interoperability standards; AI middleware architecture analysis (February 2026)"
 confidence: likely
+supports:
+  - "rpm technology stack enables facility to home care migration through ai middleware that converts continuous data into clinical utility"
+reweave_edges:
+  - "rpm technology stack enables facility to home care migration through ai middleware that converts continuous data into clinical utility|supports|2026-03-31"
 ---
 
 # AI middleware bridges consumer wearable data to clinical utility because continuous data is too voluminous for direct clinician review

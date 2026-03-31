@@ -5,6 +5,14 @@ description: "Income level correlates with GLP-1 discontinuation rates in commer
 confidence: experimental
 source: "Journal of Managed Care & Specialty Pharmacy, Real-world Persistence and Adherence to GLP-1 RAs Among Obese Commercially Insured Adults Without Diabetes, 2024-08-01"
 created: 2026-03-11
+related:
+  - "federal budget scoring methodology systematically undervalues preventive interventions because 10 year window excludes long term savings"
+  - "glp 1 multi organ protection creates compounding value across kidney cardiovascular and metabolic endpoints"
+  - "pcsk9 inhibitors achieved only 1 to 2 5 percent penetration despite proven efficacy demonstrating access mediated pharmacological ceiling"
+reweave_edges:
+  - "federal budget scoring methodology systematically undervalues preventive interventions because 10 year window excludes long term savings|related|2026-03-31"
+  - "glp 1 multi organ protection creates compounding value across kidney cardiovascular and metabolic endpoints|related|2026-03-31"
+  - "pcsk9 inhibitors achieved only 1 to 2 5 percent penetration despite proven efficacy demonstrating access mediated pharmacological ceiling|related|2026-03-31"
 ---
 
 # Lower-income patients show higher GLP-1 discontinuation rates suggesting affordability not just clinical factors drive persistence

@@ -1,5 +1,4 @@
 ---
-
 description: AI accelerates biotech risk, climate destabilizes politics, political dysfunction reduces AI governance capacity -- pull any thread and the whole web moves
 type: claim
 domain: teleohumanity
@@ -8,8 +7,10 @@ confidence: likely
 source: "TeleoHumanity Manifesto, Chapter 6"
 related:
   - "delegating critical infrastructure development to AI creates civilizational fragility because humans lose the ability to understand maintain and fix the systems civilization depends on"
+  - "famine disease and war are products of the agricultural revolution not immutable features of human existence and specialization has converted all three from unforeseeable catastrophes into preventable problems"
 reweave_edges:
   - "delegating critical infrastructure development to AI creates civilizational fragility because humans lose the ability to understand maintain and fix the systems civilization depends on|related|2026-03-28"
+  - "famine disease and war are products of the agricultural revolution not immutable features of human existence and specialization has converted all three from unforeseeable catastrophes into preventable problems|related|2026-03-31"
 ---
 
 # existential risks interact as a system of amplifying feedback loops not independent threats

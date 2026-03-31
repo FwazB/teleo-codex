@@ -5,6 +5,10 @@ description: "McKinsey projects 25% of Medicare cost of care could migrate from 
 confidence: likely
 source: "McKinsey & Company, From Facility to Home: How Healthcare Could Shift by 2025 (2021)"
 created: 2026-03-11
+supports:
+  - "rpm technology stack enables facility to home care migration through ai middleware that converts continuous data into clinical utility"
+reweave_edges:
+  - "rpm technology stack enables facility to home care migration through ai middleware that converts continuous data into clinical utility|supports|2026-03-31"
 ---
 
 # Home-based care could capture $265 billion in Medicare spending by 2025 through hospital-at-home remote monitoring and post-acute shift

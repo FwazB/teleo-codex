@@ -11,6 +11,15 @@ attribution:
   sourcer:
     - handle: "anthropic-fellows-/-alignment-science-team"
       context: "Anthropic Fellows / Alignment Science Team, AuditBench comparative evaluation of 13 tool configurations"
+related:
+  - "alignment auditing tools fail through tool to agent gap not tool quality"
+reweave_edges:
+  - "alignment auditing tools fail through tool to agent gap not tool quality|related|2026-03-31"
+  - "interpretability effectiveness anti correlates with adversarial training making tools hurt performance on sophisticated misalignment|challenges|2026-03-31"
+  - "white box interpretability fails on adversarially trained models creating anti correlation with threat model|challenges|2026-03-31"
+challenges:
+  - "interpretability effectiveness anti correlates with adversarial training making tools hurt performance on sophisticated misalignment"
+  - "white box interpretability fails on adversarially trained models creating anti correlation with threat model"
 ---
 
 # Scaffolded black-box tools where an auxiliary model generates diverse prompts for the target are most effective at uncovering hidden behaviors, outperforming white-box interpretability approaches

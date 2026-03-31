@@ -5,6 +5,10 @@ description: "The technology layer enabling $265B facility-to-home shift consist
 confidence: likely
 source: "McKinsey & Company, From Facility to Home report (2021); market data on RPM and AI middleware growth"
 created: 2026-03-11
+supports:
+  - "home based care could capture 265 billion in medicare spending by 2025 through hospital at home remote monitoring and post acute shift"
+reweave_edges:
+  - "home based care could capture 265 billion in medicare spending by 2025 through hospital at home remote monitoring and post acute shift|supports|2026-03-31"
 ---
 
 # RPM technology stack enables facility-to-home care migration through AI middleware that converts continuous data into clinical utility
