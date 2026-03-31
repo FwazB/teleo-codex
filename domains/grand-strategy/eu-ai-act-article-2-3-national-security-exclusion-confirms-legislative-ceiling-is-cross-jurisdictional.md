@@ -27,6 +27,12 @@ This converts the structural diagnosis from Sessions 2026-03-27/28/29 (developed
 
 ---
 
+### Additional Evidence (confirm)
+*Source: [[2026-03-30-leo-eu-ai-act-article2-national-security-exclusion-legislative-ceiling]] | Added: 2026-03-31*
+
+This source IS the primary claim file itself - it documents EU AI Act Article 2.3's blanket national security exclusion ('This Regulation shall not apply to AI systems developed or used exclusively for military, national defence or national security purposes, regardless of the type of entity carrying out those activities'). The exclusion was present in early drafts and confirmed through co-decision process after France/Germany lobbying. GDPR Article 2.2(a) established precedent for national security exclusions in EU regulation, with CJEU consistently interpreting it to exclude national security activities. This converts Sessions 2026-03-27/28/29's structural diagnosis into black-letter law.
+
+
 Relevant Notes:
 - [[technology advances exponentially but coordination mechanisms evolve linearly creating a widening gap]]
 - [[government designation of safety-conscious AI labs as supply chain risks inverts the regulatory dynamic...]]

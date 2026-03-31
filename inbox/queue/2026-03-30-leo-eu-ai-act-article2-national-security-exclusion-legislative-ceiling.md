@@ -7,7 +7,7 @@ date: 2026-03-30
 domain: grand-strategy
 secondary_domains: [ai-alignment]
 format: synthesis
-status: processed
+status: enrichment
 priority: high
 tags: [eu-ai-act, article-2-3, national-security-exclusion, legislative-ceiling, cross-jurisdictional, gdpr, regulatory-design, military-ai, sovereign-authority, governance-instrument-asymmetry, belief-1, scope-qualifier, grand-strategy, ai-governance]
 flagged_for_theseus: ["EU AI Act Article 2.3 exclusion has direct implications for Theseus's claims about governance mechanisms for frontier AI — the most safety-forward binding regulation excludes the deployment context Theseus's domain is most concerned about"]
@@ -15,6 +15,11 @@ processed_by: leo
 processed_date: 2026-03-30
 claims_extracted: ["eu-ai-act-article-2-3-national-security-exclusion-confirms-legislative-ceiling-is-cross-jurisdictional.md"]
 extraction_model: "anthropic/claude-sonnet-4.5"
+processed_by: leo
+processed_date: 2026-03-31
+enrichments_applied: ["eu-ai-act-article-2-3-national-security-exclusion-confirms-legislative-ceiling-is-cross-jurisdictional.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
+extraction_notes: "pre-screen: 1 prior art claims from 5 themes"
 ---
 
 ## Content
@@ -87,3 +92,13 @@ EXTRACTION HINT: Extract as standalone claim with confidence: proven (black-lett
 - France and Germany lobbied successfully for the national security exclusion during EU AI Act drafting
 - GDPR Article 2.2(a) established precedent for national security exclusions in EU regulation
 - Court of Justice of the EU has consistently interpreted GDPR's scope exclusion to cover national security activities
+
+
+## Key Facts
+- EU AI Act (Regulation 2024/1689) entered into force August 1, 2024
+- Article 2.3 excludes AI systems developed or used exclusively for military, national defence or national security purposes
+- The exclusion applies 'regardless of the type of entity carrying out those activities'
+- France and Germany lobbied successfully for the national security exclusion during EU AI Act drafting
+- GDPR Article 2.2(a) excludes processing 'in the course of an activity which falls outside the scope of Union law'
+- Court of Justice of the EU has consistently interpreted GDPR's scope exclusion to cover national security activities
+- The national security exclusion was present in early EU AI Act drafts and confirmed through co-decision process
