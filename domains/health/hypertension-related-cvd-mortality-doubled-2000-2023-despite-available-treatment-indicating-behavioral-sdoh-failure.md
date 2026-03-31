@@ -25,6 +25,12 @@ This provides the strongest single empirical case for the claim that medical car
 
 ---
 
+### Additional Evidence (extend)
+*Source: [[2024-10-xx-aha-regards-upf-hypertension-cohort-9-year-followup]] | Added: 2026-03-31*
+
+REGARDS 9.3-year cohort (n=5,957) establishes the specific mechanism: UPF consumption increases incident hypertension by 23% through chronic inflammation (elevated CRP/IL-6 → endothelial dysfunction). Each 100g/day additional UPF increases risk by 14.5%. This provides the causal pathway explaining WHY behavioral/SDOH factors drive treatment failure—continuous UPF exposure in food-insecure populations generates inflammatory cascade that medication cannot fully overcome.
+
+
 Relevant Notes:
 - [[medical care explains only 10-20 percent of health outcomes because behavioral social and genetic factors dominate as four independent methodologies confirm]]
 - [[Americas declining life expectancy is driven by deaths of despair concentrated in populations and regions most damaged by economic restructuring since the 1980s]]

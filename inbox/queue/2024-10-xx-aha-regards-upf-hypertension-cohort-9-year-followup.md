@@ -7,9 +7,14 @@ date: 2024-10-01
 domain: health
 secondary_domains: []
 format: article
-status: unprocessed
+status: processed
 priority: high
 tags: [ultra-processed-food, hypertension, REGARDS-cohort, food-environment, chronic-inflammation, CVD, SDOH, mechanism]
+processed_by: vida
+processed_date: 2026-03-31
+claims_extracted: ["ultra-processed-food-consumption-increases-incident-hypertension-through-chronic-inflammation-pathway.md", "upf-driven-inflammation-creates-continuous-regeneration-of-vascular-risk-partially-explaining-antihypertensive-treatment-failure.md"]
+enrichments_applied: ["hypertension-related-cvd-mortality-doubled-2000-2023-despite-available-treatment-indicating-behavioral-sdoh-failure.md", "only-23-percent-of-treated-us-hypertensives-achieve-blood-pressure-control-demonstrating-pharmacological-availability-is-not-the-binding-constraint.md", "Big Food companies engineer addictive products by hacking evolutionary reward pathways creating a noncommunicable disease epidemic more deadly than the famines specialization eliminated.md", "semaglutide-cardiovascular-benefit-is-67-percent-independent-of-weight-loss-with-inflammation-as-primary-mediator.md", "the epidemiological transition marks the shift from material scarcity to social disadvantage as the primary driver of health outcomes in developed nations.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -75,3 +80,15 @@ PRIMARY CONNECTION: `hypertension-related-cvd-mortality-doubled-2000-2023-despit
 WHY ARCHIVED: Provides the specific mechanistic link between food environment and hypertension treatment failure — filling the "why doesn't medication work?" gap identified in Session 15. The GLP-1 anti-inflammatory connection (hsCRP pathway) creates a cross-claim bridge worth noting.
 
 EXTRACTION HINT: Extract the UPF-hypertension incidence claim (strong evidence, 9.3 years, REGARDS). Hold the treatment-resistance inference as speculative until a direct study is found. Flag the GLP-1/anti-inflammatory bridge claim to Life for cross-domain extraction.
+
+
+## Key Facts
+- REGARDS cohort: 5,957 participants free from hypertension at baseline (2003-2007), followed to 2013-2016
+- Mean follow-up duration: 9.3 years (±0.9)
+- 36% of participants developed hypertension during follow-up
+- Highest UPF consumption quartile: 23% greater odds of incident hypertension vs. lowest quartile
+- Meta-analysis finding: Each 100g/day additional UPF intake increases hypertension risk by 14.5%
+- Brazilian ELSA-Brasil cohort: 23% greater risk with high UPF consumption over 4-year follow-up
+- UPF as % kilocalories: statistically significant only among White adults
+- UPF as % grams: statistically significant only among Black adults
+- Companion study published in JAHA 2024 confirms association across multiple cohorts

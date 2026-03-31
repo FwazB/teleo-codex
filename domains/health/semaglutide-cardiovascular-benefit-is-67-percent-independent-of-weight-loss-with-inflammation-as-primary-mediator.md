@@ -75,6 +75,12 @@ Complementary ESC 2024 mediation analysis (Colhoun/Lincoff) quantifies specific 
 
 ESC 2024 mediation analysis quantifies specific mediator contributions: hsCRP (inflammation) accounts for 42.1% of CV benefit, body weight only 19.5%, waist circumference 64.0%. Joint mediation of ALL measured factors (weight, inflammation, HbA1c, waist) explains only 31.4% (95% CI: -30.1% to 143.6%), leaving ~68.6% unexplained. This confirms the weight-independence finding from the Lancet 2025 prespecified analysis and adds the specific breakdown showing inflammation mediates MORE than weight loss.
 
+### Additional Evidence (extend)
+*Source: [[2024-10-xx-aha-regards-upf-hypertension-cohort-9-year-followup]] | Added: 2026-03-31*
+
+UPF consumption drives hypertension through the same inflammatory pathway (CRP, IL-6 elevation) that GLP-1 agonists suppress. This creates a complementary therapeutic/preventive pair: semaglutide reduces inflammation pharmacologically while UPF reduction addresses the dietary source. The shared hsCRP mechanism suggests GLP-1s may be particularly effective in populations with high UPF consumption because they directly counteract the inflammatory cascade that UPF generates.
+
+
 
 Relevant Notes:
 - [[GLP-1 receptor agonists are the largest therapeutic category launch in pharmaceutical history but their chronic use model makes the net cost impact inflationary through 2035]]

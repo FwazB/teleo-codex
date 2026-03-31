@@ -39,6 +39,12 @@ GLP-1 access inequality demonstrates the epidemiological transition in action: t
 
 ---
 
+### Additional Evidence (extend)
+*Source: [[2024-10-xx-aha-regards-upf-hypertension-cohort-9-year-followup]] | Added: 2026-03-31*
+
+UPF economics exemplifies this transition: food is materially abundant and cheap, but the accessible food in low-income areas is engineered to be hyperpalatable and inflammatory. The REGARDS racial disparity (UPF % kilocalories significant in White adults, % grams significant in Black adults) reveals how the same biological mechanism operates through different food access patterns shaped by structural disadvantage. This is material abundance creating health harm through social stratification of food quality.
+
+
 Relevant Notes:
 - specialization and value form an autocatalytic feedback loop where each amplifies the other exponentially -- specialization drives both the wealth that triggers the transition and the inequality that makes it pathological
 - healthcare costs threaten to crowd out investment in humanitys future if the system is not restructured -- the epidemiological transition explains why healthcare spending grows faster than GDP in developed nations

@@ -35,6 +35,12 @@ GLP-1s may function as a pharmacological counter to engineered food addiction. T
 
 ---
 
+### Additional Evidence (extend)
+*Source: [[2024-10-xx-aha-regards-upf-hypertension-cohort-9-year-followup]] | Added: 2026-03-31*
+
+REGARDS cohort provides specific hypertension quantification: 23% increased incident hypertension risk in highest UPF consumption quartile over 9.3 years, with 36% of initially healthy adults developing hypertension. The dose-response relationship (14.5% risk increase per 100g/day UPF) confirms this is not threshold effect but continuous harm. Refined sugars, unhealthy fats, and chemical additives trigger inflammatory processes (CRP, IL-6) that damage vessel walls independently of caloric intake.
+
+
 Relevant Notes:
 - [[the epidemiological transition marks the shift from material scarcity to social disadvantage as the primary driver of health outcomes in developed nations]] -- the transition created the conditions under which noncommunicable diseases could eclipse infectious ones
 - [[Americas declining life expectancy is driven by deaths of despair concentrated in populations and regions most damaged by economic restructuring since the 1980s]] -- deaths of despair and diet-driven chronic disease are parallel products of the same economic forces

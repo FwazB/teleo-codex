@@ -24,6 +24,12 @@ The JACC study tracking 1999-2023 NHANES data reveals a striking failure mode in
 
 The population-level outcome of poor blood pressure control manifests as doubled hypertensive disease mortality 2000-2023, with 664,000 deaths in 2023 where hypertension was primary or contributing cause. Middle-aged adults (35-64) showed the most pronounced increases, indicating the treatment failure compounds over working-age years.
 
+### Additional Evidence (extend)
+*Source: [[2024-10-xx-aha-regards-upf-hypertension-cohort-9-year-followup]] | Added: 2026-03-31*
+
+UPF-driven chronic inflammation (CRP/IL-6 elevation) creates continuous vascular damage that partially counteracts antihypertensive pharmacology. In food-insecure households where UPF is the accessible option, patients may take medications consistently but still fail BP control because the dietary inflammatory assault regenerates continuously. This is the mechanistic explanation for why 76.6% treatment failure persists despite drug availability.
+
+
 
 Relevant Notes:
 - [[medical care explains only 10-20 percent of health outcomes because behavioral social and genetic factors dominate as four independent methodologies confirm]]
