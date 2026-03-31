@@ -1,0 +1,3 @@
+## Prior Art (automated pre-screening)
+
+- [house-senate-ai-defense-divergence-creates-structural-governance-chokepoint-at-conference](domains/ai-alignment/house-senate-ai-defense-divergence-creates-structural-governance-chokepoint-at-conference.md) — similarity: 0.65 — matched query: "Legislative ceiling mechanism confirms cross-jurisdictional governance gaps in f"
