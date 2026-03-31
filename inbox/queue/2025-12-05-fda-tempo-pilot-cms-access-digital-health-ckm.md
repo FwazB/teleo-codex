@@ -7,9 +7,14 @@ date: 2025-12-05
 domain: health
 secondary_domains: []
 format: article
-status: unprocessed
+status: processed
 priority: high
 tags: [FDA, TEMPO, digital-health, enforcement-discretion, CMS-ACCESS, hypertension, cardio-kidney-metabolic, regulation, reimbursement]
+processed_by: vida
+processed_date: 2026-03-31
+claims_extracted: ["tempo-pilot-creates-medicare-digital-health-pathway-while-medicaid-coverage-contracts.md"]
+enrichments_applied: ["the FDA now separates wellness devices from medical devices based on claims not sensor technology enabling health insights without full medical device classification.md", "CMS is creating AI-specific reimbursement codes which will formalize a two-speed adoption system where proven AI applications get payment parity while experimental ones remain in cash-pay limbo.md", "rpm-technology-stack-enables-facility-to-home-care-migration-through-ai-middleware-that-converts-continuous-data-into-clinical-utility.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -72,3 +77,15 @@ PRIMARY CONNECTION: `the FDA now separates wellness devices from medical devices
 WHY ARCHIVED: Represents a structural escalation of FDA's January 2026 digital health deregulation — from general CDS guidance to a specific real-world evidence collection pathway targeting hypertension. The Medicare/Medicaid structural contradiction with OBBBA is a high-value claim candidate.
 
 EXTRACTION HINT: Extract the TEMPO + OBBBA structural contradiction as a compound claim. Note the Medicare (TEMPO) vs. Medicaid (OBBBA) split — different populations, diverging infrastructure. The extractor should flag this for the broader "access infrastructure deteriorating while delivery infrastructure improves" pattern.
+
+
+## Key Facts
+- TEMPO pilot announced December 5, 2025 via Federal Register notice
+- Statements of interest opened January 2, 2026
+- Up to 10 manufacturers per clinical use area will be selected
+- Four clinical use areas: early CKM, CKM, musculoskeletal, behavioral health
+- Hypertension explicitly included in early CKM category
+- ACP (Affordability Connectivity Program) subsidy discontinued June 2024
+- National scale for hypertension: ~73 million affected US adults
+- CMS ACCESS model includes rural patient adjustment
+- Legal analysis sources: Wilson Sonsini, Manatt, ArentFox, McDermott
