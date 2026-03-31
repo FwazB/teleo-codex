@@ -25,6 +25,12 @@ This provides the strongest single empirical case for the claim that medical car
 
 ---
 
+### Additional Evidence (extend)
+*Source: [[2024-02-05-jama-network-open-digital-health-hypertension-disparities-meta-analysis]] | Added: 2026-03-31*
+
+Digital health interventions specifically tailored for disparity populations (racial/ethnic minorities, low-income, underinsured) achieved significant BP reductions at 12 months across 28 studies, demonstrating that technology CAN address behavioral/SDOH barriers when designed for the populations experiencing them—but generic deployment remains unproven.
+
+
 Relevant Notes:
 - [[medical care explains only 10-20 percent of health outcomes because behavioral social and genetic factors dominate as four independent methodologies confirm]]
 - [[Americas declining life expectancy is driven by deaths of despair concentrated in populations and regions most damaged by economic restructuring since the 1980s]]

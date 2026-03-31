@@ -35,6 +35,12 @@ McKinsey identifies RPM as the fastest-growing home healthcare end-use segment a
 
 ---
 
+### Additional Evidence (confirm)
+*Source: [[2024-02-05-jama-network-open-digital-health-hypertension-disparities-meta-analysis]] | Added: 2026-03-31*
+
+Meta-analysis confirms that remote patient monitoring technology can deliver clinical utility (BP reduction) in disparity populations when properly implemented, validating the technical feasibility of the RPM stack. However, the 'tailored' qualifier suggests generic RPM deployment may not achieve the same outcomes.
+
+
 Relevant Notes:
 - [[continuous health monitoring is converging on a multi-layer sensor stack of ambient wearables periodic patches and environmental sensors processed through AI middleware]]
 - [[AI middleware bridges consumer wearable data to clinical utility because continuous data is too voluminous for direct clinician review]]

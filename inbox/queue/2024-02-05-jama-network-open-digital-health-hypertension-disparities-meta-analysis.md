@@ -7,9 +7,14 @@ date: 2024-02-05
 domain: health
 secondary_domains: []
 format: article
-status: unprocessed
+status: processed
 priority: high
 tags: [hypertension, digital-health, health-disparities, blood-pressure, remote-patient-monitoring, equity, meta-analysis]
+processed_by: vida
+processed_date: 2026-03-31
+claims_extracted: ["tailored-digital-health-interventions-achieve-clinically-significant-bp-reductions-in-disparity-populations-but-effect-depends-on-design-specificity-not-generic-deployment.md"]
+enrichments_applied: ["only-23-percent-of-treated-us-hypertensives-achieve-blood-pressure-control-demonstrating-pharmacological-availability-is-not-the-binding-constraint.md", "hypertension-related-cvd-mortality-doubled-2000-2023-despite-available-treatment-indicating-behavioral-sdoh-failure.md", "rpm-technology-stack-enables-facility-to-home-care-migration-through-ai-middleware-that-converts-continuous-data-into-clinical-utility.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -57,3 +62,12 @@ PRIMARY CONNECTION: `only-23-percent-of-treated-us-hypertensives-achieve-blood-p
 WHY ARCHIVED: Provides conditional optimism that digital health can reach disparity populations — but the "tailored" qualifier is critical and unresolved by current commercial deployment scale
 
 EXTRACTION HINT: Extract as a claim with explicit scope: "tailored digital health interventions" (not generic wearable deployment). The tailoring qualifier prevents overgeneralization. Pair with the equity-widening source (PMC 2024) to create a divergence or a scoped claim set.
+
+
+## Key Facts
+- JAMA Network Open published systematic review February 5, 2024 (Volume 7, Issue 2, e2356070)
+- Meta-analysis included 28 studies with 8,257 patients total
+- Studies searched from inception to October 30, 2023 across Cochrane Library, Ovid Embase, Google Scholar, Ovid MEDLINE, PubMed, Scopus, and Web of Science
+- BP reductions were statistically significant at both 6 months and 12 months
+- Study populations: racial/ethnic minorities, low-income adults, underinsured or uninsured
+- Published before FDA TEMPO pilot and CMS ACCESS model announcements (December 2025)

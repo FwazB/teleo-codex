@@ -24,6 +24,12 @@ The JACC study tracking 1999-2023 NHANES data reveals a striking failure mode in
 
 The population-level outcome of poor blood pressure control manifests as doubled hypertensive disease mortality 2000-2023, with 664,000 deaths in 2023 where hypertension was primary or contributing cause. Middle-aged adults (35-64) showed the most pronounced increases, indicating the treatment failure compounds over working-age years.
 
+### Additional Evidence (extend)
+*Source: [[2024-02-05-jama-network-open-digital-health-hypertension-disparities-meta-analysis]] | Added: 2026-03-31*
+
+Meta-analysis of 28 studies (8,257 patients) shows tailored digital health interventions achieve clinically significant BP reductions at 12 months in disparity populations, suggesting the binding constraint may be intervention design specificity rather than technology availability. Effect persists at 12 months, which is longer than typical digital health RCT effect decay.
+
+
 
 Relevant Notes:
 - [[medical care explains only 10-20 percent of health outcomes because behavioral social and genetic factors dominate as four independent methodologies confirm]]
