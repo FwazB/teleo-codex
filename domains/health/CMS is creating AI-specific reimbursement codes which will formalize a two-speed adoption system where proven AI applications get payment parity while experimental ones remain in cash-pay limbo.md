@@ -30,6 +30,12 @@ The investment implication: companies positioned at the category I boundary — 
 
 ---
 
+### Additional Evidence (extend)
+*Source: [[2025-12-05-fda-tempo-pilot-cms-access-digital-health-ckm]] | Added: 2026-03-31*
+
+TEMPO + CMS ACCESS model formalizes a two-speed system at an earlier stage: pre-clearance devices get Medicare reimbursement through ACCESS while collecting evidence, versus cleared devices with standard coverage. This creates a research-to-reimbursement pathway that didn't exist before January 2026, but scale is limited to ~10 manufacturers per clinical area.
+
+
 Relevant Notes:
 - [[healthcare AI regulation needs blank-sheet redesign because the FDA drug-and-device model built for static products cannot govern continuously learning software]] — the static-code problem applies to CMS as well as FDA
 - [[value-based care transitions stall at the payment boundary because 60 percent of payments touch value metrics but only 14 percent bear full risk]] — AI codes could bridge the payment gap

@@ -35,6 +35,12 @@ McKinsey identifies RPM as the fastest-growing home healthcare end-use segment a
 
 ---
 
+### Additional Evidence (extend)
+*Source: [[2025-12-05-fda-tempo-pilot-cms-access-digital-health-ckm]] | Added: 2026-03-31*
+
+TEMPO enables RPM deployment at the infrastructure level by providing both FDA enforcement discretion and CMS reimbursement for digital health devices targeting hypertension. However, this infrastructure is Medicare-only and research-scale (10 manufacturers), not a population-level deployment mechanism.
+
+
 Relevant Notes:
 - [[continuous health monitoring is converging on a multi-layer sensor stack of ambient wearables periodic patches and environmental sensors processed through AI middleware]]
 - [[AI middleware bridges consumer wearable data to clinical utility because continuous data is too voluminous for direct clinician review]]
