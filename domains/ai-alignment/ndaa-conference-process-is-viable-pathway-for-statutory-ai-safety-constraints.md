@@ -11,6 +11,17 @@ attribution:
   sourcer:
     - handle: "senator-elissa-slotkin-/-the-hill"
       context: "Senator Slotkin AI Guardrails Act introduction strategy, March 2026"
+supports:
+  - "house senate ai defense divergence creates structural governance chokepoint at conference"
+  - "use based ai governance emerged as legislative framework through slotkin ai guardrails act"
+reweave_edges:
+  - "house senate ai defense divergence creates structural governance chokepoint at conference|supports|2026-03-31"
+  - "use based ai governance emerged as legislative framework but lacks bipartisan support|related|2026-03-31"
+  - "use based ai governance emerged as legislative framework through slotkin ai guardrails act|supports|2026-03-31"
+  - "voluntary ai safety commitments to statutory law pathway requires bipartisan support which slotkin bill lacks|related|2026-03-31"
+related:
+  - "use based ai governance emerged as legislative framework but lacks bipartisan support"
+  - "voluntary ai safety commitments to statutory law pathway requires bipartisan support which slotkin bill lacks"
 ---
 
 # NDAA conference process is the viable pathway for statutory DoD AI safety constraints because standalone bills lack traction but NDAA amendments can survive through committee negotiation

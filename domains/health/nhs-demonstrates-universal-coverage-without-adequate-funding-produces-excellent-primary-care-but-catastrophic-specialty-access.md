@@ -5,6 +5,10 @@ description: "The NHS ranks 3rd overall in Commonwealth Fund rankings while havi
 confidence: likely
 source: "UK Parliament Public Accounts Committee, BMA, NHS England (2024-2025)"
 created: 2025-01-15
+supports:
+  - "gatekeeping systems optimize primary care at the expense of specialty access creating structural bottlenecks"
+reweave_edges:
+  - "gatekeeping systems optimize primary care at the expense of specialty access creating structural bottlenecks|supports|2026-03-31"
 ---
 
 # NHS demonstrates universal coverage without adequate funding produces excellent primary care but catastrophic specialty access

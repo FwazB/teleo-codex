@@ -5,6 +5,10 @@ description: "25 years of operation covering 5+ million beneficiaries demonstrat
 confidence: proven
 source: "PMC/JMA Journal, 'The Long-Term Care Insurance System in Japan: Past, Present, and Future' (2021)"
 created: 2026-03-11
+supports:
+  - "japan demographic trajectory provides 20 year preview of us long term care challenge"
+reweave_edges:
+  - "japan demographic trajectory provides 20 year preview of us long term care challenge|supports|2026-03-31"
 ---
 
 # Japan's LTCI proves mandatory universal long-term care insurance is viable at national scale

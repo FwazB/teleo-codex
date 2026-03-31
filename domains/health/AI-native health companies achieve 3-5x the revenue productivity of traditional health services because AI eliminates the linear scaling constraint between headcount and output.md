@@ -5,6 +5,10 @@ description: "AI-native healthcare companies generate $500K-1M+ ARR per FTE comp
 confidence: likely
 source: "Bessemer Venture Partners, State of Health AI 2026 (bvp.com/atlas/state-of-health-ai-2026)"
 created: 2026-03-07
+related:
+  - "home based care could capture 265 billion in medicare spending by 2025 through hospital at home remote monitoring and post acute shift"
+reweave_edges:
+  - "home based care could capture 265 billion in medicare spending by 2025 through hospital at home remote monitoring and post acute shift|related|2026-03-31"
 ---
 
 # AI-native health companies achieve 3-5x the revenue productivity of traditional health services because AI eliminates the linear scaling constraint between headcount and output

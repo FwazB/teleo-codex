@@ -5,6 +5,10 @@ domain: health
 source: "Architectural Investing, Ch. Epidemiological Transition; JAMA 2019"
 confidence: proven
 created: 2026-02-28
+related:
+  - "hypertension related cvd mortality doubled 2000 2023 despite available treatment indicating behavioral sdoh failure"
+reweave_edges:
+  - "hypertension related cvd mortality doubled 2000 2023 despite available treatment indicating behavioral sdoh failure|related|2026-03-31"
 ---
 
 # Americas declining life expectancy is driven by deaths of despair concentrated in populations and regions most damaged by economic restructuring since the 1980s

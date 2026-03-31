@@ -11,6 +11,14 @@ attribution:
   sourcer:
     - handle: "al-jazeera"
       context: "Al Jazeera expert analysis, March 25, 2026"
+supports:
+  - "court protection plus electoral outcomes create legislative windows for ai governance"
+  - "judicial oversight checks executive ai retaliation but cannot create positive safety obligations"
+  - "judicial oversight of ai governance through constitutional grounds not statutory safety law"
+reweave_edges:
+  - "court protection plus electoral outcomes create legislative windows for ai governance|supports|2026-03-31"
+  - "judicial oversight checks executive ai retaliation but cannot create positive safety obligations|supports|2026-03-31"
+  - "judicial oversight of ai governance through constitutional grounds not statutory safety law|supports|2026-03-31"
 ---
 
 # Court protection against executive AI retaliation creates political salience for regulation but requires electoral and legislative follow-through to produce statutory safety law

@@ -5,6 +5,10 @@ domain: health
 source: "Architectural Investing, Ch. Dark Side of Specialization; Moss (Salt Sugar Fat); Perlmutter (Brainwash)"
 confidence: proven
 created: 2026-02-28
+related:
+  - "famine disease and war are products of the agricultural revolution not immutable features of human existence and specialization has converted all three from unforeseeable catastrophes into preventable problems"
+reweave_edges:
+  - "famine disease and war are products of the agricultural revolution not immutable features of human existence and specialization has converted all three from unforeseeable catastrophes into preventable problems|related|2026-03-31"
 ---
 
 # Big Food companies engineer addictive products by hacking evolutionary reward pathways creating a noncommunicable disease epidemic more deadly than the famines specialization eliminated

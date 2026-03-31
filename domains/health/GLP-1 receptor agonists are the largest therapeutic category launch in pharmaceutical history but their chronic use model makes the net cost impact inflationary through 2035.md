@@ -5,6 +5,15 @@ domain: health
 created: 2026-02-17
 source: "Grand View Research GLP-1 market analysis 2025; CNBC Lilly/Novo earnings reports; PMC weight regain meta-analyses 2025; KFF Medicare GLP-1 cost modeling; Epic Research discontinuation data"
 confidence: likely
+related:
+  - "federal budget scoring methodology systematically undervalues preventive interventions because 10 year window excludes long term savings"
+  - "glp 1 multi organ protection creates compounding value across kidney cardiovascular and metabolic endpoints"
+reweave_edges:
+  - "federal budget scoring methodology systematically undervalues preventive interventions because 10 year window excludes long term savings|related|2026-03-31"
+  - "glp 1 multi organ protection creates compounding value across kidney cardiovascular and metabolic endpoints|related|2026-03-31"
+  - "glp 1 persistence drops to 15 percent at two years for non diabetic obesity patients undermining chronic use economics|supports|2026-03-31"
+supports:
+  - "glp 1 persistence drops to 15 percent at two years for non diabetic obesity patients undermining chronic use economics"
 ---
 
 # GLP-1 receptor agonists are the largest therapeutic category launch in pharmaceutical history but their chronic use model makes the net cost impact inflationary through 2035

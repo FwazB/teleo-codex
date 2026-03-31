@@ -11,6 +11,10 @@ attribution:
   sourcer:
     - handle: "cnbc-/-washington-post"
       context: "Judge Rita F. Lin, N.D. Cal., March 26, 2026, 43-page ruling in Anthropic v. U.S. Department of Defense"
+supports:
+  - "judicial oversight checks executive ai retaliation but cannot create positive safety obligations"
+reweave_edges:
+  - "judicial oversight checks executive ai retaliation but cannot create positive safety obligations|supports|2026-03-31"
 ---
 
 # Judicial oversight of AI governance operates through constitutional and administrative law grounds rather than statutory AI safety frameworks creating negative liberty protection without positive safety obligations

@@ -11,6 +11,10 @@ attribution:
   sourcer:
     - handle: "openai"
       context: "OpenAI blog post (Feb 27, 2026), CEO Altman public statements"
+related:
+  - "voluntary safety constraints without external enforcement are statements of intent not binding governance"
+reweave_edges:
+  - "voluntary safety constraints without external enforcement are statements of intent not binding governance|related|2026-03-31"
 ---
 
 # Government designation of safety-conscious AI labs as supply chain risks inverts the regulatory dynamic by penalizing safety constraints rather than enforcing them

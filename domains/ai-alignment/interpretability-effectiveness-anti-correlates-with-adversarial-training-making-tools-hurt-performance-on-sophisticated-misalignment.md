@@ -11,6 +11,10 @@ attribution:
   sourcer:
     - handle: "anthropic-fellows-/-alignment-science-team"
       context: "Anthropic Fellows/Alignment Science Team, AuditBench evaluation across 56 models with varying adversarial training"
+supports:
+  - "white box interpretability fails on adversarially trained models creating anti correlation with threat model"
+reweave_edges:
+  - "white box interpretability fails on adversarially trained models creating anti correlation with threat model|supports|2026-03-31"
 ---
 
 # White-box interpretability tools show anti-correlated effectiveness with adversarial training where tools that help detect hidden behaviors in easier targets actively hurt performance on adversarially trained models

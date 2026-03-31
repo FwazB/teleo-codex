@@ -11,6 +11,15 @@ attribution:
   sourcer:
     - handle: "senator-elissa-slotkin"
       context: "Senator Elissa Slotkin / The Hill, AI Guardrails Act introduced March 17, 2026"
+related:
+  - "house senate ai defense divergence creates structural governance chokepoint at conference"
+  - "voluntary ai safety commitments to statutory law pathway requires bipartisan support which slotkin bill lacks"
+reweave_edges:
+  - "house senate ai defense divergence creates structural governance chokepoint at conference|related|2026-03-31"
+  - "use based ai governance emerged as legislative framework but lacks bipartisan support|supports|2026-03-31"
+  - "voluntary ai safety commitments to statutory law pathway requires bipartisan support which slotkin bill lacks|related|2026-03-31"
+supports:
+  - "use based ai governance emerged as legislative framework but lacks bipartisan support"
 ---
 
 # Use-based AI governance emerged as a legislative framework through the AI Guardrails Act which prohibits specific DoD AI applications rather than capability thresholds
