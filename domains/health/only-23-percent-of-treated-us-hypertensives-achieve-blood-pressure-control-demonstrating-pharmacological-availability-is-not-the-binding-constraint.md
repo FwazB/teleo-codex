@@ -33,6 +33,12 @@ The population-level outcome of poor blood pressure control manifests as doubled
 
 Digital health is frequently proposed as a solution to the hypertension control failure, but Adepoju et al. (2024) show that generic RPM deployment reproduces existing disparities. Despite high smartphone ownership in underserved populations, medical app usage was significantly lower among those with income below $35,000 and education below bachelor's degree. Barriers included data plan costs, poor connectivity, health literacy gaps, and transportation requirements for onboarding—meaning RPM requires the same access infrastructure it's supposed to bypass. The Affordability Connectivity Program that subsidized broadband for low-income households was discontinued June 2024, removing the primary federal mitigation.
 
+### Additional Evidence (extend)
+*Source: [[2024-06-xx-aha-hypertension-sdoh-systematic-review-57-studies]] | Added: 2026-03-31*
+
+The systematic review establishes that the binding constraints are SDOH-mediated: housing instability affects treatment adherence, transportation barriers prevent care access, food insecurity directly increases hypertension prevalence, and insurance gaps reduce BP control. The review endorses CMS's HRSN screening tool (housing, food, transportation, utilities, safety) as a necessary hypertension care component.
+
+
 
 
 Relevant Notes:
