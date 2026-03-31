@@ -33,6 +33,12 @@ The current state of AI interpretability research does not provide a clear pathw
 
 ---
 
+### Additional Evidence (challenge)
+*Source: [[2026-03-31-leo-ottawa-treaty-mine-ban-stigmatization-model-arms-control]] | Added: 2026-03-31*
+
+The Ottawa Treaty directly challenges the claim that verification is THE critical enabler. Ottawa succeeded with stigmatization + low strategic utility but NO verification mechanism (only self-reporting, no OPCW equivalent). The US has not deployed anti-personnel mines since 1991 despite non-signature, demonstrating norm constraint without verification. This suggests verification is load-bearing ONLY when strategic utility is high — when utility is low, stigmatization alone can bind behavior. The BWC-CWC comparison remains valid, but the causal claim needs qualification: verification distinguishes binding-in-practice from binding-in-text WHEN strategic utility creates incentive to cheat.
+
+
 Relevant Notes:
 - technology-advances-exponentially-but-coordination-mechanisms-evolve-linearly-creating-a-widening-gap
 

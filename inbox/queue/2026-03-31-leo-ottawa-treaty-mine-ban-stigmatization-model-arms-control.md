@@ -7,9 +7,14 @@ date: 2026-03-31
 domain: grand-strategy
 secondary_domains: [mechanisms]
 format: synthesis
-status: unprocessed
+status: processed
 priority: high
 tags: [ottawa-treaty, mine-ban-treaty, icbl, arms-control, stigmatization, strategic-utility, verification-substitutability, normative-campaign, lloyd-axworthy, princess-diana, civilian-casualties, three-condition-framework, cwc-pathway, legislative-ceiling, grand-strategy]
+processed_by: leo
+processed_date: 2026-03-31
+claims_extracted: ["arms-control-stigmatization-is-necessary-verification-and-strategic-utility-reduction-are-substitutable-enabling-conditions.md", "venue-bypass-through-procedural-innovation-enables-middle-power-led-norm-formation-outside-great-power-veto-machinery.md"]
+enrichments_applied: ["the-legislative-ceiling-on-military-ai-governance-is-conditional-not-absolute-cwc-proves-binding-governance-without-carveouts-is-achievable-but-requires-three-currently-absent-conditions.md", "verification-mechanism-is-the-critical-enabler-that-distinguishes-binding-in-practice-from-binding-in-text-arms-control-the-bwc-cwc-comparison-establishes-verification-feasibility-as-load-bearing.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -72,3 +77,16 @@ The Ottawa Convention on the Prohibition of the Use, Stockpiling, Production and
 PRIMARY CONNECTION: Legislative ceiling claim (Sessions 2026-03-27 through 2026-03-30) + [[narratives are infrastructure not just communication because they coordinate action at civilizational scale]]
 WHY ARCHIVED: Ottawa Treaty proves the three-condition framework needs revision — verification is not required if strategic utility is low. This modifies the conditional legislative ceiling finding from Session 2026-03-30 before formal extraction.
 EXTRACTION HINT: Two actions: (1) revise three-condition framework claim before formal extraction — restate as stigmatization (necessary) + at least one of [verification feasibility, strategic utility reduction] (enabling, substitutable); (2) add Ottawa Treaty as second track in the legislative ceiling claim's pathway section. These should be extracted AS PART OF the Session 2026-03-27/28/29/30 arc, not separately.
+
+
+## Key Facts
+- Ottawa Convention signed December 3-4, 1997 in Ottawa; entered into force March 1, 1999
+- 164 state parties as of 2025 (representing ~80% of world nations)
+- Non-signatories: United States, Russia, China, India, Pakistan, South Korea, Israel
+- Treaty requires stockpile destruction within 4 years of entry into force (with 10-year extension available for mined areas)
+- No independent inspection rights; only self-reporting and voluntary transparency
+- ICBL founded 1992; 13-country campaign in first year, grew to ~1,300 NGOs by 1997
+- Princess Diana visited Angolan minefields in January 1997 (5 months before her death)
+- ICBL + Jody Williams received Nobel Peace Prize in October 1997
+- Oslo Process negotiations: June-September 1997 (14 months from start to treaty signing)
+- US has not deployed anti-personnel mines since 1991 Gulf War despite non-signature

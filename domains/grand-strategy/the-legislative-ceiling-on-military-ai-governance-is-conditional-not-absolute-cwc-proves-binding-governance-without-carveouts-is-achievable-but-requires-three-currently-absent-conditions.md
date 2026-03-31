@@ -33,6 +33,12 @@ The CWC pathway identifies what to work toward: (1) stigmatize specific AI weapo
 
 ---
 
+### Additional Evidence (extend)
+*Source: [[2026-03-31-leo-ottawa-treaty-mine-ban-stigmatization-model-arms-control]] | Added: 2026-03-31*
+
+The Ottawa Treaty provides a second pathway for closing the legislative ceiling that the CWC analysis missed: stigmatization + strategic utility reduction WITHOUT verification feasibility. This matters for AI weapons governance because it suggests lower-strategic-utility AI weapons categories (e.g., autonomous systems where human oversight is militarily superior) could be governed through an Ottawa-style process rather than requiring CWC-level verification infrastructure. The conditional ceiling claim should be revised to acknowledge TWO pathways: (1) CWC pathway requiring all three conditions, (2) Ottawa pathway requiring stigmatization + demonstrated low strategic utility.
+
+
 Relevant Notes:
 - technology-advances-exponentially-but-coordination-mechanisms-evolve-linearly-creating-a-widening-gap
 - grand-strategy-aligns-unlimited-aspirations-with-limited-capabilities-through-proximate-objectives
