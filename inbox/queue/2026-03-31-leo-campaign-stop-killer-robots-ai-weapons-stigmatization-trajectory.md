@@ -67,7 +67,7 @@ The ICBL was founded in 1992 and achieved the Ottawa Treaty in 1997 — five yea
 
 **KB connections:**
 - [[narratives are infrastructure not just communication because they coordinate action at civilizational scale]] — CS-KR IS the narrative infrastructure; the missing component is the triggering event that activates it
-- [[the meaning crisis is a narrative infrastructure failure not a personal psychological problem]] — the "who decides when AI kills" question is a narrative infrastructure problem at civilizational scale
+- the meaning crisis is a narrative infrastructure failure not a personal psychological problem — the "who decides when AI kills" question is a narrative infrastructure problem at civilizational scale
 - Ottawa Treaty analysis (today's first archive) — CS-KR has Component 1 (infrastructure) but lacks Components 2 and 3
 
 **Extraction hints:**

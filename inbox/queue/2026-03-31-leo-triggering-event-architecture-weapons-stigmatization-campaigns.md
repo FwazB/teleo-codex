@@ -81,7 +81,7 @@ The Princess Diana Angola visit succeeded because the ICBL had pre-built the nar
 - [[narratives are infrastructure not just communication because they coordinate action at civilizational scale]] — pre-event narrative infrastructure is load-bearing for whether the triggering event activates at scale
 - CS-KR analysis (today's second archive) — Component 1 assessment
 - Ottawa Treaty analysis (today's first archive) — Component 2 and 3 detail
-- [[the meaning crisis is a narrative infrastructure failure not a personal psychological problem]] — the AI weapons "meaning" gap (sci-fi vs. documented harm) is a narrative infrastructure problem
+- the meaning crisis is a narrative infrastructure failure not a personal psychological problem — the AI weapons "meaning" gap (sci-fi vs. documented harm) is a narrative infrastructure problem
 
 **Extraction hints:**
 1. STANDALONE CLAIM (Candidate 3 from research-2026-03-31.md): Triggering-event architecture as three-component sequential mechanism — infrastructure → triggering event → champion moment. Grand-strategy/mechanisms. Confidence: experimental (single strong case + CS-KR trajectory assessment; mechanism is clear but transfer is judgment).
