@@ -25,6 +25,12 @@ This provides the strongest single empirical case for the claim that medical car
 
 ---
 
+### Additional Evidence (extend)
+*Source: [[2025-01-xx-bmc-food-insecurity-cvd-risk-factors-us-adults]] | Added: 2026-03-31*
+
+Food insecurity affects 42+ million people in the US and is associated with 40% higher hypertension prevalence. The mechanism operates through forced reliance on ultra-processed foods: food-insecure households show lower fruits/vegetables intake and higher consumption of energy-dense processed foods with high sodium and low potassium content, directly elevating blood pressure. This provides the population-scale epidemiology for the SDOH → hypertension chain.
+
+
 Relevant Notes:
 - [[medical care explains only 10-20 percent of health outcomes because behavioral social and genetic factors dominate as four independent methodologies confirm]]
 - [[Americas declining life expectancy is driven by deaths of despair concentrated in populations and regions most damaged by economic restructuring since the 1980s]]

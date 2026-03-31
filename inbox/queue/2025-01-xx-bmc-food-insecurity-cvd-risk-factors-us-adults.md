@@ -7,9 +7,14 @@ date: 2025-01-01
 domain: health
 secondary_domains: []
 format: article
-status: unprocessed
+status: processed
 priority: medium
 tags: [food-insecurity, cardiovascular, hypertension, SDOH, diet, ultra-processed-food, CVD-risk]
+processed_by: vida
+processed_date: 2026-03-31
+claims_extracted: ["food-insecurity-creates-bidirectional-reinforcing-loop-with-cvd-through-medical-costs-and-dietary-quality.md"]
+enrichments_applied: ["hypertension-related-cvd-mortality-doubled-2000-2023-despite-available-treatment-indicating-behavioral-sdoh-failure.md", "Big Food companies engineer addictive products by hacking evolutionary reward pathways creating a noncommunicable disease epidemic more deadly than the famines specialization eliminated.md", "SDOH interventions show strong ROI but adoption stalls because Z-code documentation remains below 3 percent and no operational infrastructure connects screening to action.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -61,3 +66,11 @@ PRIMARY CONNECTION: `hypertension-related-cvd-mortality-doubled-2000-2023-despit
 WHY ARCHIVED: Provides the epidemiological anchor (40% higher HTN prevalence, 40% of CVD patients food-insecure) for the SDOH mechanism claims. Paired with REGARDS UPF cohort and AHA SDOH systematic review, this triples the evidence base for the food environment → hypertension treatment failure chain.
 
 EXTRACTION HINT: Use as supporting evidence for SDOH mechanism claims rather than a standalone. The 40%/40% epidemiological facts are the useful extractables. The bidirectional loop (CVD → food insecurity → CVD) is a claim worth extracting separately.
+
+
+## Key Facts
+- 42+ million people in the US lived in food-insecure households as of the study period
+- 40% of individuals with cardiovascular disease experience food insecurity—twice the rate among those without CVD
+- Food-insecure adults show 40% higher hypertension prevalence compared to food-secure adults
+- Food-insecure adults showed higher systolic blood pressure overall
+- Hispanic-specific companion paper (ScienceDirect 2024) found food insecurity associated with mortality risk among Hispanics with hypertension

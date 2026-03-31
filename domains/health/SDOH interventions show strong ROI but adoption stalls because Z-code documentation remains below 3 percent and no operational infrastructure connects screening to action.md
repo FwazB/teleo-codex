@@ -55,6 +55,12 @@ The RSC's second reconciliation bill proposes site-neutral payments that would e
 
 ---
 
+### Additional Evidence (extend)
+*Source: [[2025-01-xx-bmc-food-insecurity-cvd-risk-factors-us-adults]] | Added: 2026-03-31*
+
+Food insecurity screening is one of the Z-codes, and this analysis shows why it matters for CVD outcomes: 40% of CVD patients experience food insecurity, and food-insecure adults show 40% higher hypertension prevalence. The companion Hispanic-specific study (ScienceDirect 2024) found food insecurity associated with mortality risk among Hispanics with hypertension, demonstrating racial/ethnic disparities in the food insecurity → CVD mechanism.
+
+
 Relevant Notes:
 - [[value-based care transitions stall at the payment boundary because 60 percent of payments touch value metrics but only 14 percent bear full risk]] -- SDOH is the most acute case of the VBC implementation gap
 - [[social isolation costs Medicare 7 billion annually and carries mortality risk equivalent to smoking 15 cigarettes per day making loneliness a clinical condition not a personal problem]] -- loneliness as the most dramatic SDOH factor

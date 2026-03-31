@@ -35,6 +35,12 @@ GLP-1s may function as a pharmacological counter to engineered food addiction. T
 
 ---
 
+### Additional Evidence (extend)
+*Source: [[2025-01-xx-bmc-food-insecurity-cvd-risk-factors-us-adults]] | Added: 2026-03-31*
+
+Food insecurity forces reliance on engineered ultra-processed products because they offer maximum calories per dollar during scarcity. In impoverished neighborhoods, unfavorable trade policies make fresh produce unaffordable, creating a food environment where the engineered products are not just preferred but economically necessary. This demonstrates how food insecurity converts the availability of engineered foods into a binding constraint rather than a choice.
+
+
 Relevant Notes:
 - [[the epidemiological transition marks the shift from material scarcity to social disadvantage as the primary driver of health outcomes in developed nations]] -- the transition created the conditions under which noncommunicable diseases could eclipse infectious ones
 - [[Americas declining life expectancy is driven by deaths of despair concentrated in populations and regions most damaged by economic restructuring since the 1980s]] -- deaths of despair and diet-driven chronic disease are parallel products of the same economic forces
