@@ -33,6 +33,12 @@ The current state of AI interpretability research does not provide a clear pathw
 
 ---
 
+### Additional Evidence (extend)
+*Source: [[2026-03-31-leo-ai-weapons-strategic-utility-differentiation-governance-pathway]] | Added: 2026-03-31*
+
+Physical compliance demonstrability for AI weapons varies by category. High-utility AI (targeting, ISR) has near-zero demonstrability (software-defined, classified infrastructure, no external assessment possible). Medium-utility AI (loitering munitions, autonomous naval mines) has MEDIUM demonstrability because they are discrete physical objects with manageable stockpile inventories — analogous to landmines under Ottawa Treaty. This creates substitutability: low strategic utility plus physical compliance demonstrability can enable binding instruments even without sophisticated verification technology. The Ottawa Treaty succeeded with stockpile destruction reporting, not OPCW-equivalent inspections.
+
+
 Relevant Notes:
 - technology-advances-exponentially-but-coordination-mechanisms-evolve-linearly-creating-a-widening-gap
 

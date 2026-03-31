@@ -19,6 +19,12 @@ The CCW Group of Governmental Experts on LAWS has met for 11 years (2014-2025) w
 
 ---
 
+### Additional Evidence (extend)
+*Source: [[2026-03-31-leo-ai-weapons-strategic-utility-differentiation-governance-pathway]] | Added: 2026-03-31*
+
+The CCW GGE's 'meaningful human control' framing covers all LAWS without distinguishing by category, which is politically problematic because major powers correctly point out that applying it to targeting AI means unacceptable operational friction. The definitional debate has been deadlocked because the framing doesn't discriminate between tractable and intractable cases. A stratified approach would apply 'meaningful human control' only to the lethal targeting decision (not entire autonomous operation) and start with medium-utility categories where P5 resistance is weakest. The CCW GGE appears to work exclusively on general standards rather than category-differentiated approaches — this may reflect strategic actors' preference to keep debate at the level where blocking is easiest.
+
+
 Relevant Notes:
 - [[the-legislative-ceiling-on-military-ai-governance-is-conditional-not-absolute-cwc-proves-binding-governance-without-carveouts-is-achievable-but-requires-three-currently-absent-conditions]]
 - [[verification-mechanism-is-the-critical-enabler-that-distinguishes-binding-in-practice-from-binding-in-text-arms-control-the-bwc-cwc-comparison-establishes-verification-feasibility-as-load-bearing]]

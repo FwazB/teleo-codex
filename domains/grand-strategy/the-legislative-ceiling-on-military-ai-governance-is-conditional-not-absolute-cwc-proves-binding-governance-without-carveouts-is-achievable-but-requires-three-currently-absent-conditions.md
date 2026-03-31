@@ -38,6 +38,12 @@ The CWC pathway identifies what to work toward: (1) stigmatize specific AI weapo
 
 CS-KR's 13-year trajectory provides empirical grounding for the three-condition framework. The campaign has Component 1 (normative infrastructure: 270 NGOs, CCW GGE formal process, 'meaningful human control' threshold) but lacks Component 2 (triggering event: Shahed drones failed because attribution was unclear and deployment was mutual) and Component 3 (middle-power champion: Austria active but no Axworthy-style procedural break attempted). This is the 'infrastructure present, activation absent' phase—comparable to ICBL circa 1994-1995, three years before Ottawa Treaty.
 
+### Additional Evidence (extend)
+*Source: [[2026-03-31-leo-ai-weapons-strategic-utility-differentiation-governance-pathway]] | Added: 2026-03-31*
+
+The legislative ceiling holds uniformly only if all military AI applications have equivalent strategic utility. Strategic utility stratification reveals the 'all three conditions absent' assessment applies to high-utility AI (targeting, ISR, C2) but NOT to medium-utility categories (loitering munitions, autonomous naval mines, counter-UAS). Medium-utility categories have declining strategic exclusivity (non-state actors already possess loitering munition technology) and physical compliance demonstrability (stockpile-countable discrete objects), placing them on Ottawa Treaty path rather than CWC/BWC path. The ceiling is stratified, not uniform.
+
+
 
 Relevant Notes:
 - technology-advances-exponentially-but-coordination-mechanisms-evolve-linearly-creating-a-widening-gap

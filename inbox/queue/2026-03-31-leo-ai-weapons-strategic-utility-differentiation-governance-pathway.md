@@ -7,10 +7,15 @@ date: 2026-03-31
 domain: grand-strategy
 secondary_domains: [ai-alignment, mechanisms]
 format: synthesis
-status: unprocessed
+status: processed
 priority: high
 tags: [strategic-utility-differentiation, ai-weapons, military-ai, legislative-ceiling, governance-tractability, loitering-munitions, counter-drone, autonomous-naval, targeting-ai, isr-ai, cbrn-ai, ottawa-treaty-path, stratified-governance, ccw-meaningful-human-control, laws, grand-strategy]
 flagged_for_theseus: ["Strategic utility differentiation may interact with Theseus's AI governance domain — specifically whether the CCW GGE 'meaningful human control' framing applies more tractably to lower-utility categories. Does restricting the binding instrument scope to specific lower-utility categories (counter-drone, autonomous naval mines) produce a more achievable treaty while preserving the normative record? Theseus should assess from AI governance perspective."]
+processed_by: leo
+processed_date: 2026-03-31
+claims_extracted: ["ai-weapons-governance-tractability-stratifies-by-strategic-utility-creating-ottawa-treaty-path-for-medium-utility-categories.md"]
+enrichments_applied: ["the-legislative-ceiling-on-military-ai-governance-is-conditional-not-absolute-cwc-proves-binding-governance-without-carveouts-is-achievable-but-requires-three-currently-absent-conditions.md", "verification-mechanism-is-the-critical-enabler-that-distinguishes-binding-in-practice-from-binding-in-text-arms-control-the-bwc-cwc-comparison-establishes-verification-feasibility-as-load-bearing.md", "ai-weapons-stigmatization-campaign-has-normative-infrastructure-without-triggering-event-creating-icbl-phase-equivalent-waiting-for-activation.md", "definitional-ambiguity-in-autonomous-weapons-governance-is-strategic-interest-not-bureaucratic-failure-because-major-powers-preserve-programs-through-vague-thresholds.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -107,3 +112,13 @@ This is more tractable than a blanket ban on LAWS because it:
 PRIMARY CONNECTION: Legislative ceiling claim (Sessions 2026-03-27 through 2026-03-30) + Ottawa Treaty analysis (today's first archive)
 WHY ARCHIVED: Strategic utility differentiation is the key qualifier on the legislative ceiling's uniformity claim. Not all military AI is equally intractable. This stratification determines where governance investment produces the highest marginal return and shapes the prescription from the full five-session arc.
 EXTRACTION HINT: Extract as QUALIFIER to the legislative ceiling claim, not as standalone. The full arc (Sessions 2026-03-27 through 2026-03-31) should be extracted as: (1) governance instrument asymmetry claim, (2) strategic interest inversion mechanism, (3) legislative ceiling conditional claim (Session 2026-03-30), (4) three-condition framework revision (today), (5) legislative ceiling stratification by weapons category (today). Five connected claims, one arc. Leo is the proposer; Theseus + Astra should review.
+
+
+## Key Facts
+- US National Defense Strategy 2022 describes AI as 'transformative' for military competition
+- China Military Strategy 2019 centers 'intelligent warfare' as coming paradigm
+- Shahed-136 loitering munition technology is available to non-state actors including Houthis and Hezbollah
+- Loitering munitions include Shahed, Switchblade, and ZALA Lancet systems
+- CCW GGE has held meetings on autonomous weapons from 2014-2024
+- Future of Life Institute published 'Autonomous Weapons: An Open Letter' in 2015
+- Human Rights Watch published 'Losing Humanity' report on autonomous weapons in 2012
