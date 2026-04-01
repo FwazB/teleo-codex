@@ -7,9 +7,12 @@ date: 2025-07-09
 domain: health
 secondary_domains: []
 format: journal article
-status: unprocessed
+status: processed
+processed_by: vida
+processed_date: 2026-04-01
 priority: high
 tags: [medically-tailored-meals, food-is-medicine, hypertension, blood-pressure, SDOH, rural-health, food-insecurity, Kentucky, clinical-trial]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
