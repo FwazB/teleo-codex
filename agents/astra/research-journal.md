@@ -395,3 +395,49 @@ Secondary: NG-3 non-launch enters 12th consecutive session. No new data. Pattern
 **Sources archived this session:** 1 new archive — `inbox/queue/2026-03-30-astra-gate2-cost-parity-constraint-analysis.md` (internal analytical synthesis, claim candidates at experimental confidence).
 
 **Tweet feed status:** EMPTY — 12th consecutive session.
+
+---
+
+## Session 2026-04-01
+
+**Question:** How is the orbital data center sector actually activating in 2025-2026 — and does the evidence confirm, challenge, or require refinement of the Two-Gate Model's prediction that commercial ODC requires Starship-class launch economics?
+
+**Belief targeted:** Belief #1 (launch cost is the keystone variable) — the Two-Gate Model (March 23) predicted ODC Gate 1 would require Starship-class economics (~$200/kg) to activate. If ODC is activating at Falcon 9 rideshare economics, that prediction is wrong, which would weaken Belief #1's predictive power.
+
+**Disconfirmation result:** BELIEF #1 REFINED, NOT FALSIFIED. ODC IS activating — but at the small-satellite proof-of-concept tier, where Falcon 9 rideshare economics already cleared Gate 1 years ago. The Two-Gate Model was miscalibrated to the megastructure tier (Blue Origin Project Sunrise: 51,600 satellites) and missed that the sector was already clearing Gate 1 tier-by-tier from small satellite scale upward. The keystone variable is real; the "one threshold per sector" model was underspecified.
+
+**Key finding:** The ODC sector has crossed multiple activation milestones in the past 5 months:
+- **November 2, 2025:** Starcloud-1 (60 kg, SpaceX rideshare) — first H100 GPU in orbit, first AI model trained in space. Proof-of-concept tier Gate 1 CLEARED at rideshare economics.
+- **January 11, 2026:** Axiom Space + Kepler Communications first two ODC nodes operational in LEO. Embedded in commercial relay network (2.5 GB/s OISL). AI inferencing as commercial service.
+- **March 16, 2026:** NVIDIA announces Vera Rubin Space-1 module at GTC (25x H100 for orbital compute). Six named ODC operator partners. Hardware supply chain committing to sector.
+- **March 30, 2026:** Starcloud raises $170M at $1.1B valuation. Market projections: $1.77B by 2029, $39B by 2035 at 67.4% CAGR.
+
+**Parallel finding — Direction B CONFIRMED:** Defense/sovereign demand IS forming for ODC independent of commercial pricing:
+- Space Force: $500M for orbital computing research through 2027
+- ESA ASCEND: €300M through 2027 (data sovereignty + CO2 reduction framing)
+- This is Gate 0 (government R&D), not 2C-S procurement — but it validates technology and de-risks commercial investment
+
+**Voyager/$90M pricing resolved:** Confirmed as dedicated full-manifest launch for complete Starlab station, 2029, ~$600/kg list price. Not current operating cost; not rideshare rate. The gap from $600/kg to ODC megaconstellation threshold ($100-200/kg) remains real and requires sustained reuse improvement. Closes the March 31 branching point.
+
+**NG-3 status:** 14th consecutive session. As of late March 2026, booster static fire still pending. Pattern 2 continues.
+
+**Pattern update:**
+- **Pattern 10 (Two-gate model) — STRUCTURALLY REFINED:** Gate 1 is tier-specific within each sector, not sector-wide. ODC activating bottom-up at small-satellite scale. Correct formulation: each order-of-magnitude scale increase within a sector requires a new cost gate to clear. Adding Gate 0 (government R&D validation) as a structural precursor to the two-gate sequence.
+- **Pattern 11 (ODC sector) — ACCELERATING:** Sector activation is significantly ahead of March 30-31 predictions. Proof-of-concept Gate 1 cleared Nov 2025. NVIDIA hardware commitment (March 2026) is the hardware ecosystem formation threshold. Defense/ESA demand creating Gate 0 catalyst. ODC is not waiting for Starship.
+- **Pattern 2 (institutional timelines) — 14th session:** NG-3 still unflown. Blue Origin simultaneously filing for 51,600-satellite constellation (Project Sunrise) while unable to refly a single booster in 14 sessions. The ambition-execution gap is now documented across a full quarter of sessions.
+- **NEW — Pattern 14 (dual-use ODC/SBSP architecture):** Aetherflux's Galactic Brain reveals that ODC and space-based solar power require IDENTICAL orbital infrastructure (sun-synchronous orbit, continuous solar exposure). ODC near-term revenue cross-subsidizes SBSP long-term development. Same architecture as Project Sunrise (Blue Origin). This dual-use convergence was not predicted by the KB — it emerges from independent engineering constraints.
+
+**Confidence shift:**
+- Belief #1 (launch cost keystone): STRENGTHENED IN MECHANISM, PREDICTION REFINED. The tier-specific Gate 1 model is a more precise version of Belief #1, not a challenge to it. The underlying claim (cost thresholds gate industries) is more confirmed, with the model made more precise.
+- Two-gate model: REFINED — Gate 0 added as precursor; Gate 1 made tier-specific; the model is now a three-stage sequential framework (Gate 0 → Gate 1 tiers → Gate 2). Previous claim candidates at experimental confidence need annotation about tier-specificity.
+- Belief #6 (colony technologies dual-use): SIGNIFICANTLY STRENGTHENED — Aetherflux's ODC/SBSP convergence is the most concrete evidence yet that space technologies are structurally dual-use. The same satellite network serves AI compute (terrestrial demand) and SBSP (energy supply). This is exactly the dual-use thesis, with commercial logic driving it rather than design intent.
+
+**Sources archived this session:** 5 new archives:
+1. `2025-11-02-starcloud-h100-first-ai-workload-orbit.md`
+2. `2026-03-16-nvidia-vera-rubin-space1-orbital-ai-hardware.md`
+3. `2026-01-11-axiom-kepler-first-odc-nodes-leo.md`
+4. `2025-12-10-aetherflux-galactic-brain-orbital-solar-compute.md`
+5. `2026-04-01-defense-sovereign-odc-demand-formation.md`
+6. `2026-04-01-voyager-starship-90m-pricing-verification.md`
+
+**Tweet feed status:** EMPTY — 14th consecutive session.
