@@ -4,153 +4,89 @@ entity_type: product
 name: "Futardio"
 domain: internet-finance
 handles: ["@futarddotio"]
-website: https://futardio.com
+website: https://futard.io
 status: active
 tracked_by: rio
 created: 2026-03-11
-last_updated: 2026-03-11
+last_updated: 2026-04-01
 launched: 2025-10-01
 parent: "[[metadao]]"
-category: "Futarchy-governed token launchpad (Solana)"
+category: "Permissionless futarchy-governed token launchpad (Solana)"
 stage: growth
 key_metrics:
-  total_launches: "65"
-  successful_raises: "8 (12.3%)"
-  total_committed_successful: "$481.2M"
-  total_raised_targets: "$12.15M"
-  mechanism: "Unruggable ICO — futarchy-governed launches with treasury return guarantees"
-competitors: ["pump.fun (memecoins)", "Doppler (liquidity bootstrapping)"]
+  total_launches: "65+"
+  successful_raises: "2 (FUTARDIO, SUPER)"
+  mechanism: "Unruggable ICO — permissionless launches with futarchy-governed treasury return guarantees"
+competitors: ["pump.fun", "Doppler"]
 built_on: ["Solana", "MetaDAO Autocrat"]
 tags: ["launchpad", "ownership-coins", "futarchy", "unruggable-ico", "permissionless-launches"]
-source_archive: "inbox/archive/2026-03-04-futardio-proposal-futardio-001-omnibus-proposal.md"
 ---
 
 # Futardio
 
 ## Overview
-MetaDAO's permissionless token launch platform for smaller raises ($50K-$500K). Implements "unruggable ICOs" — permissionless launches where investors can force full treasury return through futarchy-governed liquidation if teams materially misrepresent. This is a separate tier from MetaDAO's curated ICOs (Umbra, Solomon, Ranger, P2P.me) — Futardio is the permissionless infrastructure that lets anyone launch, while the curated ICOs go through MetaDAO's selection process. ~$90 to launch, enabling rapid iteration.
 
-## Current State
-- **Launches**: 45 total (verified from platform data, March 2026). Many projects show "REFUNDING" status (failed to meet raise targets). Total commits: $17.8M across 1,010 funders.
-- **Mechanism**: Unruggable ICO. Projects raise capital, treasury is held onchain, futarchy proposals govern project direction. If community votes for liquidation, treasury returns to token holders.
-- **Quality signal**: The platform is permissionless — anyone can launch. Brand separation between Futardio platform and individual project quality is an active design challenge.
-- **Key test case**: Ranger Finance liquidation proposal (March 2026) — first major futarchy-governed enforcement action. Liquidation IS the enforcement mechanism — system working as designed.
-- **Low relaunch cost**: ~$90 to launch, enabling rapid iteration (MycoRealms launched, failed, relaunched)
+MetaDAO's permissionless token launch platform, branded and operated separately from the curated MetaDAO ICO track. Anyone can launch for ~$90. Projects get the same futarchy governance mechanism — treasury held on-chain, futarchy-governed liquidation rights for investors — but without MetaDAO's curation or selection process.
 
-## Timeline
-- **2024-06** — [[futardio-fund-rug-bounty-program]] passed: $5K USDC for RugBounty.xyz development
-- **2024-08** — MetaDAO proposal to develop futardio as memecoin launchpad failed (reputational risk outweighed adoption benefits)
-- **2025-10** — Futardio launches. Umbra is first launch (~$155M committed). Curated ICOs begin.
-- **2025-11** — Solomon launch ($103M committed, $2M raised)
-- **2026-01** — Ranger ICO ($86M committed, $6M raised). MycoRealms, VaultGuard initialize.
-- **2026-02** — Mechanism updated to unruggable ICO. Hurupay fails ($2M of $3M minimum — first ICO failure). Permissionless launch wave begins.
-- **2026-02/03** — Launch explosion: 50+ permissionless launches in ~4 weeks. Most fail to reach targets. Superclaw ($5.95M) is the standout success.
-- **2026-03** — Ranger Finance liquidation — first futarchy-governed enforcement action, $5.04M returned to holders
-- **2026-03-25** — Platform totals: $17.9M committed across 52 launches from 1,030 funders; 97.2% of capital concentrated in top 2 projects (Futardio Cult $11.4M, Superclaw $6M)
+## The Permissionless Move
+
+MetaDAO originally rejected the idea of a permissionless launchpad. In August 2024, a proposal to develop Futardio as a memecoin launchpad failed via futarchy — the market correctly identified reputational risk. A one-line "should MetaDAO create Futardio?" proposal also failed in November 2024 for lack of specification.
+
+The breakthrough was brand separation. In February 2025, Proph3t and Kollan proposed releasing a launchpad with a separate brand identity — Futardio — so that permissionless launch failures wouldn't damage MetaDAO's curated reputation. This proposal passed. The mechanism is the same (unruggable ICO, futarchy governance), but the brand, curation level, and risk profile are distinct.
+
+This is the core design insight: permissionless launches need their own brand because a single platform can't simultaneously signal "we curate quality" and "anyone can launch." MetaDAO handles the curated ownership coin track (10 launches to date). Futardio handles the permissionless tier.
+
+## Successful Raises
+
+Two projects have successfully raised through Futardio's permissionless track:
+
+| Project | Ticker | Target | Committed | Oversubscription | Entity |
+|---------|--------|--------|-----------|------------------|--------|
+| Futardio Cult | $FUTARDIO | — | $11.4M | — | [[futardio-cult]] |
+| Superclaw | $SUPER | $50K | $5.95M | 119x | [[superclaw]] |
+
+**Futardio Cult** ($11.4M raised) is the platform's own governance token — the largest single capital raise on the permissionless tier. 228x oversubscription. However, this is a weak test of futarchy's value because the raise is confounded with meme coin speculation dynamics.
+
+**Superclaw** ($5.95M committed against $50K target) is AI agent infrastructure. Highest oversubscription ratio of any post-v0.6 launch. This is the strongest evidence that the permissionless tier can surface legitimate projects.
+
+## The Permissionless Launch Log
+
+The vast majority of permissionless launches fail to reach their targets. This is the filtering function working as designed — the market says no to projects that can't attract capital.
+
+As of March 2026: 65+ total launches, 2 successful raises, 50+ refunding/failed, several trivial/test launches. Total capital committed across all launches: ~$17.9M, with 97.2% concentrated in the top 2 projects (Futardio Cult and Superclaw).
+
+Notable failures and what they reveal:
+- **Seyf** — raised $200 against a $300K target. AI-native wallet concept with near-zero market traction. Launched the same week as Futardio Cult's $11.4M raise, showing the market discriminates sharply even within the permissionless tier.
+- **MycoRealms** — launched, failed, relaunched (v2 reached $158K of $200K target, still short). The ~$90 relaunch cost enables rapid iteration, which is a feature.
+- **Salmon Wallet** — three attempts (v1, v2, v3 reaching $97.5K of $375K). Persistent effort, persistent market rejection.
+
 ## Competitive Position
-- **Unique mechanism**: Only launch platform with futarchy-governed accountability and treasury return guarantees
-- **vs pump.fun**: pump.fun is memecoin launch (zero accountability, pure speculation). Futardio is ownership coin launch (futarchy governance, treasury enforcement). Different categories despite both being "launch platforms."
-- **vs Doppler**: Doppler does liquidity bootstrapping pools (Dutch auction price discovery). Different mechanism, no governance layer.
-- **Structural advantage**: The futarchy enforcement mechanism is novel — no competitor offers investor protection through market-governed liquidation
-- **Structural weakness**: Permissionless launches mean quality varies wildly. Platform reputation tied to worst-case projects despite brand separation efforts.
+
+**vs Pump.fun**: Both permissionless, anyone can launch. Pump.fun is a memecoin casino — zero accountability, bonding curve mechanics, massive throughput ($billions). Futardio adds the futarchy layer: treasury held on-chain, futarchy-governed liquidation if teams misrepresent. The question is whether that protection is worth the friction. Pump.fun has orders of magnitude more volume; Futardio has 2 successful raises vs Pump.fun's thousands. But Futardio's successes have real treasuries and real governance — Pump.fun's do not.
+
+**vs Doppler**: Liquidity bootstrapping pools (Dutch auction price discovery). Different mechanism, no governance layer. Doppler solves initial pricing; Futardio solves ongoing accountability.
+
+**Structural advantage**: Only permissionless launch platform with futarchy-governed accountability and treasury return guarantees. The enforcement mechanism has been proven twice at the MetaDAO level (mtnCapital, Ranger liquidations).
+
+**Structural weakness**: The 97% capital concentration in 2 projects (out of 65+ launches) means the platform's success story is extremely thin. If Superclaw fails, the permissionless tier's track record outside of the platform's own token is zero.
 
 ## Investment Thesis
-Futardio is the test of whether futarchy can govern capital formation at scale. If unruggable ICOs produce better investor outcomes than unregulated token launches (pump.fun) while maintaining permissionless access, Futardio creates a new category: accountable permissionless fundraising. The Ranger liquidation is the first live test of the enforcement mechanism.
+
+Futardio tests whether futarchy can govern capital formation at the permissionless tier. If the filtering function continues to work (bad projects fail fast, good projects get funded) and the enforcement mechanism proves out on the permissionless tier (not just the curated MetaDAO track), then Futardio creates a new category: accountable permissionless fundraising. The data so far is early — 2 successes out of 65+ attempts is a strong filter but a thin track record.
 
 **Thesis status:** ACTIVE
-
-## Launch Activity Log
-
-All permissionless launches on the Futardio platform. Successfully raised projects graduate to their own entity files. Data sourced from futard.io platform.
-
-| Date | Project | Target | Committed | Status | Entity |
-|------|---------|--------|-----------|--------|--------|
-| 2025-10-06 | Umbra | $750K | $154.9M | Complete | [[umbra]] |
-| 2025-10-14 | Avici | $2M | $34.2M | Complete | [[avici]] |
-| 2025-10-18 | Loyal | $500K | $75.9M | Complete | [[loyal]] |
-| 2025-10-20 | ZKLSOL | $300K | $14.9M | Complete | [[zklsol]] |
-| 2025-10-23 | Paystream | $550K | $6.1M | Complete | [[paystream]] |
-| 2025-11-14 | Solomon | $2M | $102.9M | Complete | [[solomon]] |
-| 2026-01-01 | MycoRealms | $125K | N/A | Initialized | — |
-| 2026-01-01 | VaultGuard | $10 | N/A | Initialized | — |
-| 2026-01-06 | Ranger | $6M | $86.4M | Complete | [[ranger-finance]] |
-| 2026-02-03 | HuruPay | $3M | $2M | Refunding | — |
-| 2026-02-17 | Epic Finance | $50K | $2 | Refunding | — |
-| 2026-02-21 | ForeverNow | $50K | $10 | Refunding | — |
-| 2026-02-22 | Salmon Wallet | $350K | N/A | Refunding | — |
-| 2026-02-25 | Donuts | $500K | N/A | Refunding | — |
-| 2026-02-25 | Fancy Cats | $100 | N/A | Refunding | — |
-| 2026-02-25 | Rabid Racers | $100 | $100 | Complete (trivial) | — |
-| 2026-02-25 | Rock Game | $10 | $272 | Complete (trivial) | — |
-| 2026-02-25 | Turtle Cove | $69.4K | $3 | Refunding | — |
-| 2026-02-26 | Fitbyte | $500K | $23 | Refunding | — |
-| 2026-02-28 | Salmon Wallet (v2) | $375K | N/A | Refunding | — |
-| 2026-03-02 | Reddit | $50K | N/A | Refunding | — |
-| 2026-03-03 | Cloak | $300K | $1.5K | Refunding | — |
-| 2026-03-03 | DigiFrens | $200K | $6.6K | Refunding | — |
-| 2026-03-03 | Manna Finance | $120K | $205 | Refunding | — |
-| 2026-03-03 | Milo AI Agent | $250K | $200 | Refunding | — |
-| 2026-03-03 | MycoRealms (v2) | $200K | $158K | Refunding | — |
-| 2026-03-03 | Open Music | $250K | $27.5K | Refunding | — |
-| 2026-03-03 | Salmon Wallet (v3) | $375K | $97.5K | Refunding | — |
-| 2026-03-03 | The Meme is Real | $55K | N/A | Refunding | — |
-| 2026-03-03 | Versus | $500K | $5.3K | Refunding | — |
-| 2026-03-03 | VervePay | $200K | $100 | Refunding | — |
-| 2026-03-03 | Superclaw | $50K | $5.95M | Complete | [[superclaw]] |
-| 2026-03-04 | Futara | $50K | N/A | Refunding | — |
-| 2026-03-04 | Futarchy Arena | $50K | $934 | Refunding | — |
-| 2026-03-04 | iRich | $100K | $255 | Refunding | — |
-| 2026-03-04 | Island | $50K | $250 | Refunding | — |
-| 2026-03-04 | LososDAO | $50K | $1 | Refunding | — |
-| 2026-03-04 | Money for Steak | $50K | N/A | Refunding | — |
-| 2026-03-04 | One of Sick Token | $50K | $50 | Refunding | — |
-| 2026-03-04 | PLI Crêperie | $350K | N/A | Refunding | — |
-| 2026-03-04 | Proph3t | $50K | N/A | Refunding | — |
-| 2026-03-04 | SeekerVault | $75K | $1.2K | Refunding | — |
-| 2026-03-04 | Send Arcade | $288K | $114.9K | Refunding | — |
-| 2026-03-04 | SizeMatters | $75K | $5K | Refunding | — |
-| 2026-03-04 | Test | $100K | $9 | Refunding | — |
-| 2026-03-04 | Xorrabet | $410K | N/A | Refunding | — |
-| 2026-03-05 | Areal Finance | $50K | $1.4K | Refunding | — |
-| 2026-03-05 | BitFutard | $100K | $100 | Refunding | — |
-| 2026-03-05 | BlockRock | $500K | $100 | Refunding | — |
-| 2026-03-05 | Futardio Boat | $150K | N/A | Refunding | — |
-| 2026-03-05 | Git3 | $100K | $28.3K | Refunding | — |
-| 2026-03-05 | Insert Coin Labs | $50K | $2.5K | Refunding | — |
-| 2026-03-05 | LaunchPet | $60K | $2.1K | Refunding | — |
-| 2026-03-05 | Ludex AI | $500K | N/A | Refunding | — |
-| 2026-03-05 | Phonon Studio AI | $88.9K | N/A | Refunding | — |
-| 2026-03-05 | RunbookAI | $350K | $3.6K | Refunding | — |
-| 2026-03-05 | Seyf | $300K | $200 | Refunding | — |
-| 2026-03-05 | Torch Market | $75K | N/A | Refunding | — |
-| 2026-03-05 | Tridash | $50K | $1.7K | Refunding | — |
-| 2026-03-05 | You Get Nothing | $69.1K | N/A | Refunding | — |
-| 2026-03-06 | LobsterFutarchy | $500K | $1.2K | Refunding | — |
-| 2026-03-07 | Areal (v2) | $50K | $11.7K | Refunding | — |
-| 2026-03-07 | NexID | $50K | N/A | Refunding | — |
-| 2026-03-08 | Seeker Vault (v2) | $50K | $2.1K | Refunding | — |
-| 2026-03-09 | Etnlio | $500K | $96 | Refunding | — |
-
-**Summary (as of 2026-03-11):**
-- Total launches: 65
-- Successfully raised: 8 (12.3%)
-- Refunding/failed: 53
-- Initialized: 2
-- Trivial/test: 2
-- Total capital committed (successful): ~$481.2M
-- Total capital raised (targets met): ~$12.15M
 
 ## Relationship to KB
 - [[MetaDAO is the futarchy launchpad on Solana where projects raise capital through unruggable ICOs governed by conditional markets creating the first platform for ownership coins at scale]] — parent claim
 - [[futarchy-governed liquidation is the enforcement mechanism that makes unruggable ICOs credible because investors can force full treasury return when teams materially misrepresent]] — enforcement mechanism
-- [[futarchy-governed permissionless launches require brand separation to manage reputational liability because failed projects on a curated platform damage the platforms credibility]] — active design challenge
+- [[futarchy-governed permissionless launches require brand separation to manage reputational liability because failed projects on a curated platform damage the platforms credibility]] — the rationale for Futardio's existence as a separate brand
 
 ---
 
 Relevant Entities:
-- [[metadao]] — parent protocol
-- [[solomon]] — notable launch
-- [[omnipair]] — ecosystem infrastructure
+- [[metadao]] — parent protocol and curated ICO track
+- [[futardio-cult]] — platform governance token ($FUTARDIO)
+- [[superclaw]] — strongest permissionless raise ($SUPER)
 
 Topics:
 - [[internet finance and decision markets]]
