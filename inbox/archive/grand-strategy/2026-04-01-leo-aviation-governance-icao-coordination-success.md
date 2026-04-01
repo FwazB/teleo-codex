@@ -7,9 +7,13 @@ date: 2026-04-01
 domain: grand-strategy
 secondary_domains: [mechanisms]
 format: synthesis
-status: unprocessed
+status: processed
 priority: high
 tags: [aviation, icao, paris-convention, chicago-convention, technology-coordination-gap, enabling-conditions, triggering-event, airspace-sovereignty, belief-1, disconfirmation]
+processed_by: leo
+processed_date: 2026-04-01
+claims_extracted: ["aviation-governance-succeeded-through-five-enabling-conditions-all-absent-for-ai.md", "governance-speed-scales-with-number-of-enabling-conditions-present.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -91,3 +95,17 @@ PRIMARY CONNECTION: [[technology advances exponentially but coordination mechani
 WHY ARCHIVED: Documents the most important counter-example to Belief 1's grounding claim; analysis reveals the enabling conditions that make coordination possible; all five conditions are absent for AI
 
 EXTRACTION HINT: Extract as evidence for the "enabling conditions for technology-governance coupling" claim (Claim Candidate 1 in research-2026-04-01.md); do NOT extract as "aviation proves coordination can succeed" without the conditions analysis
+
+
+## Key Facts
+- Wright Brothers' first powered flight: 1903, Kitty Hawk, 17 seconds, 120 feet
+- Louis Blériot crossed the English Channel in 1909, first transnational flight
+- Paris International Air Navigation Convention signed 1919 with 19 states
+- Chicago Convention signed 1944 with 52 states at Chicago conference
+- ICAO became UN specialized agency in 1947
+- ICAO currently has 193 member states
+- Aviation fatality rate: approximately 0.07 per billion passenger-km (present)
+- Paris Convention Article 1 established 'complete and exclusive sovereignty of each state over its air space'
+- Douglas DC-3 introduced 1936, enabling commercial aviation expansion
+- Warsaw Convention (1929) established liability regime for international air carriage
+- Havana Convention (1928) was Pan-American aviation governance equivalent
