@@ -48,6 +48,12 @@ The legislative ceiling holds uniformly only if all military AI applications hav
 
 The three CWC conditions (stigmatization, verification, strategic utility) map onto the general enabling conditions framework: stigmatization is Condition 1 (visible triggering events—Halabja attack plus WWI historical memory), verification is Condition 4 (physical manifestation—chemical stockpiles and forensic evidence enable inspection), and reduced strategic utility is Condition 3 (low competitive stakes—chemical weapons were militarily devalued post-Cold War, reducing resistance to prohibition). The CWC succeeded because it had three of four enabling conditions present. AI weapons governance currently has zero of four conditions present, explaining why the legislative ceiling persists.
 
+### Additional Evidence (extend)
+*Source: [[2026-04-01-leo-nuclear-npt-partial-coordination-success-limits]] | Added: 2026-04-01*
+
+Nuclear case provides additional evidence that security domain governance can succeed without carveouts when enabling conditions align. NPT achieved 191 state parties with binding commitments despite high national security stakes. Key difference from AI: nuclear governance had security architecture (extended deterrence) that removed proliferation incentives for allied states. AI lacks analogous mechanism—no 'AI security umbrella' exists where dominant power can credibly substitute for competitive advantage. This suggests the legislative ceiling for AI may be higher than for nuclear weapons absent a similar substitution mechanism.
+
+
 
 
 
