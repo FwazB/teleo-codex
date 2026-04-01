@@ -56,6 +56,12 @@ Kalshi raised at $22 billion valuation on March 19, 2026, just 12 days after Pol
 
 Polymarket projected $172M/month revenue with $15.77B valuation versus Kalshi $110M/month with $18.6B pre-IPO valuation. Both platforms operating at similar scale with different regulatory approaches (Polymarket via QCX acquisition, Kalshi as CFTC-regulated exchange).
 
+### Additional Evidence (confirm)
+*Source: [[2026-03-26-tg-shared-jussy-world-2037178019631259903-s-46]] | Added: 2026-03-26*
+
+Polymarket at $172M projected monthly revenue vs Kalshi at $110M/month shows Polymarket overtaking Kalshi in revenue scale while maintaining comparable valuation ($15.77B vs $18.6B), confirming the duopoly structure with Polymarket gaining market share through broader category expansion.
+
+
 
 
 Relevant Notes:
