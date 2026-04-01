@@ -7,9 +7,13 @@ date: 2026-04-01
 domain: grand-strategy
 secondary_domains: [mechanisms, collective-intelligence]
 format: synthesis
-status: unprocessed
+status: processed
 priority: high
 tags: [internet-governance, ietf, icann, w3c, tcp-ip, gdpr, platform-regulation, network-effects, technology-coordination-gap, enabling-conditions, belief-1, disconfirmation]
+processed_by: leo
+processed_date: 2026-04-01
+claims_extracted: ["internet-technical-governance-succeeded-through-network-effects-and-low-commercial-stakes-at-inception-creating-non-replicable-conditions.md", "internet-social-governance-failed-because-abstract-harms-high-competitive-stakes-and-sovereignty-conflicts-prevent-binding-coordination.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -111,3 +115,19 @@ PRIMARY CONNECTION: [[technology advances exponentially but coordination mechani
 WHY ARCHIVED: Resolves the "internet governance proves coordination can succeed" counter-argument by separating two structurally different problems; establishes that AI governance maps to the failure case, not the success case
 
 EXTRACTION HINT: Extract as evidence for the enabling conditions framework claim; note that network effects (internet technical) and low competitive stakes at inception are absent for AI; do NOT extract the technical layer success as a simple counter-example without the conditions analysis
+
+
+## Key Facts
+- ARPANET launched 1969 as first packet-switched network
+- TCP/IP published 1974 by Vint Cerf and Bob Kahn
+- TCP/IP became mandatory for ARPANET in 1983
+- IETF founded 1986 as consensus-based technical standardization body
+- Tim Berners-Lee published first web page 1991 at CERN
+- NCSA Mosaic browser released 1993 as first graphical browser
+- W3C founded 1994 for web standards governance
+- ICANN founded 1998 for domain name and IP address governance
+- Communications Decency Act struck down 1997 as unconstitutional
+- GDPR implemented 2018, 27 years after WWW launch
+- Facebook had $300-400B market cap during GDPR design period (2012-2016)
+- Google had $400B market cap during GDPR design period
+- US has no comprehensive social media governance as of 2023
