@@ -24,6 +24,12 @@ The Campaign to Stop Killer Robots (CS-KR) was founded in April 2013 with ~270 m
 
 Loitering munitions specifically show declining strategic exclusivity (non-state actors already have Shahed-136 technology) and increasing civilian casualty documentation (Ukraine, Gaza), creating conditions for stigmatization — though not yet generating ICBL-scale response. The barrier is the triggering event, not permanent structural impossibility. Autonomous naval mines provide even clearer stigmatization path because civilian shipping harm is direct analog to civilian populations in mined territory under Ottawa Treaty.
 
+### Additional Evidence (extend)
+*Source: [[2026-04-01-leo-fda-pharmaceutical-triggering-event-governance-cycles]] | Added: 2026-04-01*
+
+The pharmaceutical case confirms the same infrastructure-waiting-for-triggering-event pattern in an independent domain. Kefauver's three years of legislative preparation (1959-1962) created ready infrastructure that enabled rapid response when thalidomide occurred. Current AI governance (RSPs, AI Safety Summits, EU AI Act baseline) maps to the pre-disaster pharmaceutical phase. The pharmaceutical history predicts: without a triggering event, incremental AI governance advances will continue to be blocked by competitive interests, just as Kefauver's efforts were blocked for three years.
+
+
 
 Relevant Notes:
 - [[the-legislative-ceiling-on-military-ai-governance-is-conditional-not-absolute-cwc-proves-binding-governance-without-carveouts-is-achievable-but-requires-three-currently-absent-conditions]]
