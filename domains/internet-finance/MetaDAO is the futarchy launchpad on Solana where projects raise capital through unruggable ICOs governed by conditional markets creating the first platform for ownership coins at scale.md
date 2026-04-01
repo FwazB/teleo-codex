@@ -244,6 +244,10 @@ P2P Foundation reached $6M fundraise target on MetaDAO, demonstrating successful
 P2P token sale on MetaDAO attracted three public venture investors (Multicoin's Shayon Sengupta, Moonrock's sjdedic, and Kuleen Nimkar ex-Solana Foundation) who announced their participation theses publicly. The post notes 'More funds are rolling in to compete for an allocation alongside retail' suggesting institutional validation of the MetaDAO ICO mechanism.
 
 
+*Source: [[2026-03-25-tg-shared-shayonsengupta-2033923393095881205-s-20]] | Added: 2026-03-25*
+
+p2p.me is launching via MetaDAO's platform, with Shayon Sengupta (Multicoin partner) stating: 'Of all the ways to bring a token into this world today, the MetaDAO launch is among the most compelling paths I have seen. Tokenholder rights, fair auctions, and the opportunity to go direct, onchain, without the presence of centralized middlemen is very much in line with the ethos and principles with which the p2p.me team built the protocol.' This represents institutional validation of MetaDAO as a serious capital formation venue.
+
 
 
 
