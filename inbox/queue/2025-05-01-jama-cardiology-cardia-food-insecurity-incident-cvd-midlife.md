@@ -41,9 +41,9 @@ Published: JAMA Cardiology 10(5):456-462, May 2025 (released online March 2025).
 
 **KB connections:**
 - [[Americas declining life expectancy is driven by deaths of despair concentrated in populations and regions most damaged by economic restructuring since the 1980s]] — food insecurity as co-mechanism
-- [[Big Food companies engineer addictive products by hacking evolutionary reward pathways creating a noncommunicable disease epidemic]] — UPF as the specific food insecurity mechanism
-- [[medical care explains only 10-20 percent of health outcomes because behavioral social and genetic factors dominate]] — food insecurity here is a SDOH, not a medical factor
-- [[SDOH interventions show strong ROI but adoption stalls because Z-code documentation remains below 3 percent]] — clinical integration gap
+- Big Food companies engineer addictive products by hacking evolutionary reward pathways creating a noncommunicable disease epidemic — UPF as the specific food insecurity mechanism
+- medical care explains only 10-20 percent of health outcomes because behavioral social and genetic factors dominate — food insecurity here is a SDOH, not a medical factor
+- SDOH interventions show strong ROI but adoption stalls because Z-code documentation remains below 3 percent — clinical integration gap
 - From Session 16: UPF → inflammation → hypertension (AHA REGARDS cohort) + five SDOH factors for hypertension non-control
 
 **Extraction hints:**

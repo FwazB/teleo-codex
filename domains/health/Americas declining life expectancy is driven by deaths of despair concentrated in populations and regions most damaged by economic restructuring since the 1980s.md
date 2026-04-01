@@ -34,14 +34,14 @@ This data powerfully validates [[the epidemiological transition marks the shift 
 
 
 ### Additional Evidence (extend)
-*Source: [[2026-03-20-annals-internal-medicine-obbba-health-outcomes]] | Added: 2026-03-20*
+*Source: 2026-03-20-annals-internal-medicine-obbba-health-outcomes | Added: 2026-03-20*
 
 OBBBA adds a second mechanism for US life expectancy decline: policy-driven coverage loss (16,000+ preventable deaths annually, per Annals of Internal Medicine peer-reviewed study). This mechanism compounds deaths of despair because the populations losing Medicaid coverage heavily overlap with deaths-of-despair populations (rural, economically restructured regions). The mortality signal will appear in 2028-2030 data as a distinct but interacting pathway.
 
 ---
 
 ### Additional Evidence (extend)
-*Source: [[2026-03-10-abrams-bramajo-pnas-birth-cohort-mortality-us-life-expectancy]] | Added: 2026-03-24*
+*Source: 2026-03-10-abrams-bramajo-pnas-birth-cohort-mortality-us-life-expectancy | Added: 2026-03-24*
 
 PNAS 2026 cohort analysis shows the deaths-of-despair framing is incomplete: post-1970 US birth cohorts show mortality deterioration not just in external causes (overdoses, suicide) but also in cardiovascular disease and cancer simultaneously. The problem is multi-causal across all three major cause categories, not primarily driven by external causes.
 
