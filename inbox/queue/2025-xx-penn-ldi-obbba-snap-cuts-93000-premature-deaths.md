@@ -7,9 +7,14 @@ date: 2025-01-01
 domain: health
 secondary_domains: []
 format: thread
-status: unprocessed
+status: processed
 priority: high
 tags: [SNAP, OBBBA, Medicaid, food-insecurity, mortality, policy, One-Big-Beautiful-Bill, food-cuts]
+processed_by: vida
+processed_date: 2026-04-01
+claims_extracted: ["snap-benefit-loss-projects-93000-premature-deaths-through-2039-from-obbba-cuts.md"]
+enrichments_applied: ["food-insecurity-independently-predicts-41-percent-higher-cvd-incidence-establishing-temporality-for-sdoh-cardiovascular-pathway.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -58,3 +63,14 @@ PRIMARY CONNECTION: Session 13 OBBBA Medicaid thread + Session 16 TEMPO/OBBBA st
 WHY ARCHIVED: Quantifies the mortality stakes of the SNAP cut in a transparent, methodology-clear way. Allows a concrete claim about projected harms, not just mechanism evidence.
 
 EXTRACTION HINT: This is a policy projection, not empirical research. Extract as "experimental" confidence. The transparency of the methodology (CBO headcount × peer-reviewed mortality rate) is the source of whatever credibility it has. Note uncertainty: the 14-year projection is long; policy could change; mortality rates could differ from the base research population. But the direction is well-supported.
+
+
+## Key Facts
+- OBBBA SNAP cuts total $186-187 billion, representing roughly 20% of the program
+- CBO projects 3.2 million people under age 65 will lose SNAP benefits under OBBBA
+- 4 million people including 1 million children will lose SNAP benefits substantially or entirely in an average month
+- Nearly 3 million young adults ages 18-24 are specifically vulnerable to losing SNAP assistance
+- OBBBA SNAP provisions include work requirement expansions similar to those applied to Medicaid
+- 93,000 projected deaths over 14 years equals approximately 6,600 additional deaths per year
+- Penn LDI's prior research shows SNAP associations with lower diabetes prevalence and fewer heart disease deaths
+- The 14-year projection window matches the observation period in the underlying mortality research

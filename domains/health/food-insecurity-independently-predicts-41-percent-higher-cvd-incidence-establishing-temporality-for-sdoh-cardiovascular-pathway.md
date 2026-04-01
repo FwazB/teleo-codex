@@ -19,6 +19,12 @@ The CARDIA prospective cohort study followed 3,616 US adults without preexisting
 
 ---
 
+### Additional Evidence (extend)
+*Source: [[2025-xx-penn-ldi-obbba-snap-cuts-93000-premature-deaths]] | Added: 2026-04-01*
+
+OBBBA SNAP cuts affecting 3.2 million people are projected to cause 93,000 premature deaths through 2039, with Penn LDI citing their own research showing SNAP's protective effects include fewer deaths from heart disease. This suggests a significant portion of the 93,000 projected deaths operate through the cardiovascular pathway established in CARDIA.
+
+
 Relevant Notes:
 - [[Americas declining life expectancy is driven by deaths of despair concentrated in populations and regions most damaged by economic restructuring since the 1980s]]
 - [[Big Food companies engineer addictive products by hacking evolutionary reward pathways creating a noncommunicable disease epidemic more deadly than the famines specialization eliminated]]
