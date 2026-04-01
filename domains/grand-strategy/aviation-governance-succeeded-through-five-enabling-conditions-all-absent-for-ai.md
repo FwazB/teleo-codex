@@ -31,6 +31,12 @@ The 16-year timeline from first flight to international convention is explained 
 
 ---
 
+### Additional Evidence (extend)
+*Source: [[2026-04-01-leo-internet-governance-technical-social-layer-split]] | Added: 2026-04-01*
+
+Internet technical governance (IETF) succeeded through a sixth enabling condition not present in aviation: network effects as self-enforcing coordination mechanism. TCP/IP adoption was commercially mandatory because non-adoption meant exclusion from the network. This is stronger than aviation's visible harm trigger because it doesn't require a disaster to activate. However, this condition is also absent for AI governance - safety compliance imposes costs without commercial advantage and doesn't create network exclusion for non-compliant systems.
+
+
 Relevant Notes:
 - [[technology advances exponentially but coordination mechanisms evolve linearly creating a widening gap]]
 

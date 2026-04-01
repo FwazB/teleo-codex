@@ -7,9 +7,14 @@ date: 2026-04-01
 domain: grand-strategy
 secondary_domains: [mechanisms, collective-intelligence]
 format: synthesis
-status: unprocessed
+status: processed
 priority: high
 tags: [internet-governance, ietf, icann, w3c, tcp-ip, gdpr, platform-regulation, network-effects, technology-coordination-gap, enabling-conditions, belief-1, disconfirmation]
+processed_by: leo
+processed_date: 2026-04-01
+claims_extracted: ["internet-technical-governance-succeeded-through-network-effects-and-low-commercial-stakes-at-inception-creating-self-enforcing-coordination-impossible-to-replicate-for-ai.md", "internet-social-governance-failed-because-harms-are-abstract-and-non-attributable-commercial-stakes-were-peak-at-governance-attempt-and-sovereignty-conflicts-prevent-consensus.md"]
+enrichments_applied: ["aviation-governance-succeeded-through-five-enabling-conditions-all-absent-for-ai.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -111,3 +116,15 @@ PRIMARY CONNECTION: [[technology advances exponentially but coordination mechani
 WHY ARCHIVED: Resolves the "internet governance proves coordination can succeed" counter-argument by separating two structurally different problems; establishes that AI governance maps to the failure case, not the success case
 
 EXTRACTION HINT: Extract as evidence for the enabling conditions framework claim; note that network effects (internet technical) and low competitive stakes at inception are absent for AI; do NOT extract the technical layer success as a simple counter-example without the conditions analysis
+
+
+## Key Facts
+- IETF founded 1986 when internet was exclusively academic/military with zero commercial industry
+- TCP/IP became mandatory for ARPANET in 1983, 9 years after 1974 specification publication
+- Commercial internet didn't exist until 1991 NSFNET commercialization and didn't generate significant revenue until 1994-1995
+- Tim Berners-Lee explicitly chose not to patent HTTP/HTML
+- GDPR designed 2012-2016 when Facebook had $300-400B market cap and Google had $400B market cap
+- GDPR implemented 2018, 27 years after WWW launch in 1991
+- US Communications Decency Act 1996 struck down by Supreme Court 1997 as unconstitutional under First Amendment
+- Cambridge Analytica election interference 2016 was triggering event for GDPR but produced no global governance framework
+- As of 2023, US has no comprehensive social media governance despite Congressional hearings
