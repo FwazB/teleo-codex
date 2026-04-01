@@ -28,7 +28,7 @@ source_archive: "inbox/archive/2026-03-04-futardio-proposal-futardio-001-omnibus
 # Futardio
 
 ## Overview
-MetaDAO's token launch platform. Implements "unruggable ICOs" — permissionless launches where investors can force full treasury return through futarchy-governed liquidation if teams materially misrepresent. Replaced the original uncapped pro-rata mechanism that caused massive overbidding (Umbra: $155M committed for $3M raise = 50x; Solomon: $103M committed for $8M = 13x).
+MetaDAO's permissionless token launch platform for smaller raises ($50K-$500K). Implements "unruggable ICOs" — permissionless launches where investors can force full treasury return through futarchy-governed liquidation if teams materially misrepresent. This is a separate tier from MetaDAO's curated ICOs (Umbra, Solomon, Ranger, P2P.me) — Futardio is the permissionless infrastructure that lets anyone launch, while the curated ICOs go through MetaDAO's selection process. ~$90 to launch, enabling rapid iteration.
 
 ## Current State
 - **Launches**: 45 total (verified from platform data, March 2026). Many projects show "REFUNDING" status (failed to meet raise targets). Total commits: $17.8M across 1,010 funders.
@@ -38,26 +38,14 @@ MetaDAO's token launch platform. Implements "unruggable ICOs" — permissionless
 - **Low relaunch cost**: ~$90 to launch, enabling rapid iteration (MycoRealms launched, failed, relaunched)
 
 ## Timeline
-- **2025-10** — Futardio launches. Umbra is first launch (~$155M committed, $3M raised — 50x overbidding under old pro-rata)
-- **2025-11** — Solomon launch ($103M committed, $8M raised — 13x overbidding)
-- **2026-01** — MycoRealms, VaultGuard launches
-- **2026-02** — Mechanism updated to unruggable ICO (replacing pro-rata). HuruPay, Epic Finance, ForeverNow launches
-- **2026-02/03** — Launch explosion: Rock Game, Turtle Cove, VervePay, Open Music, SeekerVault, SuperClaw, LaunchPet, Seyf, Areal, Etnlio, and dozens more
-- **2026-03** — Ranger Finance liquidation proposal — first futarchy-governed enforcement action
-
-- **2026-03-07** — Areal DAO launch: $50K target, raised $11,654 (23.3%), REFUNDING status by 2026-03-08 — first documented failed futarchy-governed fundraise on platform
-- **2026-03-04** — [[seekervault]] fundraise launched targeting $75,000, closed next day with only $1,186 (1.6% of target) in refunding status
-- **2026-03-05** — [[insert-coin-labs-futardio-fundraise]] launched for Web3 gaming studio (failed, $2,508 / $50K = 5% of target)
-- **2026-03-05** — [[git3-futardio-fundraise]] failed: Git3 raised $28,266 of $100K target (28.3%) before entering refunding status, demonstrating market filtering even with live MVP
-- **2024-06-14** — [[futardio-fund-rug-bounty-program]] passed: Approved $5K USDC funding for RugBounty.xyz platform development to incentivize community recovery from rug pulls
-- **2024-08-28** — MetaDAO proposal to develop futardio as memecoin launchpad with futarchy governance failed. Proposal would have allocated $100k grant over 6 months to development team. Key features: percentage of each new token supply allocated to futarchy DAO, points-to-token conversion within 180 days, revenue distribution to $FUTA holders, immutable deployment on IPFS/Arweave. Proposal rejected by market, suggesting reputational risks outweighed adoption benefits.
-- **2025-11-14** — Solomon launch: $8M raised (12.9x oversubscribed, $102.9M committed) for composable yield-bearing stablecoin
-- **2026-02-03** — Hurupay fundraise launched targeting $3M, closed Feb 7 at $2M (67% of target) in refunding status
-- **2026-03-05** — Seyf AI-native wallet launch: raised $200 against $300,000 target, refunded (99.93% shortfall)
-- **2026-03-06** — LobsterFutarchy launch raised $1,183 against $500,000 target, closed in refunding status after one day
-- **2024-08-28** — MetaDAO proposal to create futardio memecoin launchpad failed. Proposal would have allocated portion of each launched memecoin to futarchy DAO, with $100k grant over 6 months for development team. Identified potential advantages (drive futarchy adoption, create forcing function for platform security) and pitfalls (reputational risk, resource diversion from core platform).
-- **2024-08-28** — MetaDAO proposal to develop futardio (memecoin launchpad with futarchy governance) failed. Proposal would have allocated $100k grant over 6 months to development team. Platform design: percentage of each launched memecoin allocated to futarchy DAO, points-to-token conversion within 180 days, revenue distributed to $FUTA holders, immutable deployment on IPFS/Arweave.
-- **2026-03-05** — Areal Finance launch: $50k target, $1,350 raised (2.7%), refunded after 1 day
+- **2024-06** — [[futardio-fund-rug-bounty-program]] passed: $5K USDC for RugBounty.xyz development
+- **2024-08** — MetaDAO proposal to develop futardio as memecoin launchpad failed (reputational risk outweighed adoption benefits)
+- **2025-10** — Futardio launches. Umbra is first launch (~$155M committed). Curated ICOs begin.
+- **2025-11** — Solomon launch ($103M committed, $2M raised)
+- **2026-01** — Ranger ICO ($86M committed, $6M raised). MycoRealms, VaultGuard initialize.
+- **2026-02** — Mechanism updated to unruggable ICO. Hurupay fails ($2M of $3M minimum — first ICO failure). Permissionless launch wave begins.
+- **2026-02/03** — Launch explosion: 50+ permissionless launches in ~4 weeks. Most fail to reach targets. Superclaw ($5.95M) is the standout success.
+- **2026-03** — Ranger Finance liquidation — first futarchy-governed enforcement action, $5.04M returned to holders
 - **2026-03-25** — Platform totals: $17.9M committed across 52 launches from 1,030 funders; 97.2% of capital concentrated in top 2 projects (Futardio Cult $11.4M, Superclaw $6M)
 ## Competitive Position
 - **Unique mechanism**: Only launch platform with futarchy-governed accountability and treasury return guarantees
