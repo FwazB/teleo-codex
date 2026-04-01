@@ -45,6 +45,12 @@ OBBBA adds a second mechanism for US life expectancy decline: policy-driven cove
 
 PNAS 2026 cohort analysis shows the deaths-of-despair framing is incomplete: post-1970 US birth cohorts show mortality deterioration not just in external causes (overdoses, suicide) but also in cardiovascular disease and cancer simultaneously. The problem is multi-causal across all three major cause categories, not primarily driven by external causes.
 
+### Additional Evidence (extend)
+*Source: [[2025-05-01-jama-cardiology-cardia-food-insecurity-incident-cvd-midlife]] | Added: 2026-04-01*
+
+Food insecurity functions as a co-mechanism in the deaths of despair pathway. CARDIA study shows 41% elevated CVD risk from food insecurity in young adulthood, independent of income/education, suggesting nutritional pathways (not just economic deprivation) drive cardiovascular mortality in economically damaged populations.
+
+
 
 Relevant Notes:
 - [[the epidemiological transition marks the shift from material scarcity to social disadvantage as the primary driver of health outcomes in developed nations]] -- the US life expectancy reversal is the most dramatic empirical confirmation of this claim

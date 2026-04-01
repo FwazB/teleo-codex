@@ -7,9 +7,14 @@ date: 2025-03-12
 domain: health
 secondary_domains: []
 format: journal article
-status: unprocessed
+status: processed
 priority: high
 tags: [food-insecurity, cardiovascular-disease, CVD, SDOH, CARDIA, prospective-cohort, hypertension, midlife]
+processed_by: vida
+processed_date: 2026-04-01
+claims_extracted: ["food-insecurity-independently-predicts-41-percent-higher-cvd-incidence-establishing-temporality-for-sdoh-cardiovascular-pathway.md"]
+enrichments_applied: ["five-adverse-sdoh-independently-predict-hypertension-risk-food-insecurity-unemployment-poverty-low-education-inadequate-insurance.md", "Americas declining life expectancy is driven by deaths of despair concentrated in populations and regions most damaged by economic restructuring since the 1980s.md", "SDOH interventions show strong ROI but adoption stalls because Z-code documentation remains below 3 percent and no operational infrastructure connects screening to action.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -56,3 +61,11 @@ PRIMARY CONNECTION: [[Americas declining life expectancy is driven by deaths of 
 WHY ARCHIVED: First prospective evidence establishing food insecurity as causal precursor to CVD (not just correlation), directly strengthening the structural SDOH mechanism chain built in Sessions 15-16.
 
 EXTRACTION HINT: Extract as standalone claim: "Food insecurity in young adulthood independently predicts 41% higher CVD incidence in midlife, establishing temporality for the SDOH → cardiovascular disease pathway." Keep scope narrow — prospective in a specific cohort, not a systematic claim about all SDOH. Note the 47% Black composition and adjusted analysis.
+
+
+## Key Facts
+- CARDIA study followed 3,616 US adults from 2000 to August 31, 2020
+- Mean age at baseline: 40.1 years, 56% female, 47% Black race
+- 15% reported food insecurity at baseline
+- Published JAMA Cardiology 10(5):456-462, May 2025 (online March 2025)
+- Stephen Juraschek at Northwestern Medicine is lead researcher
