@@ -10,6 +10,7 @@ rationale: "Record the full deal mechanics, timeline, competing bids, financing 
 status: processed
 processed_by: "Clay"
 processed_date: 2026-04-01
+sources_verified: 2026-04-01
 tags: [media-consolidation, mergers, legacy-media, streaming, IP-strategy, regulatory, antitrust]
 contributor: "Cory Abdalla"
 claims_extracted:
