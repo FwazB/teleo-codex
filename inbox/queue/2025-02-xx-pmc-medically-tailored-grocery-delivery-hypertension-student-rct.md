@@ -7,9 +7,13 @@ date: 2025-02-01
 domain: health
 secondary_domains: []
 format: journal article
-status: unprocessed
+status: null-result
 priority: medium
 tags: [medically-tailored-meals, food-is-medicine, hypertension, blood-pressure, SDOH, food-insecurity, RCT, underserved]
+processed_by: vida
+processed_date: 2026-04-01
+extraction_model: "anthropic/claude-sonnet-4.5"
+extraction_notes: "LLM returned 0 claims, 0 rejected by validator"
 ---
 
 ## Content
@@ -48,3 +52,11 @@ PRIMARY CONNECTION: Kentucky MTM pilot (Session 17 archive)
 WHY ARCHIVED: Part of the 2024-2025 wave of food-as-medicine hypertension RCTs. Needs full results before extraction. Archive as a placeholder for follow-up.
 
 EXTRACTION HINT: **Follow-up needed before extraction.** Retrieve from PMC (open access) and add results to this file. The study is open-access on PMC so full text is available without paywall.
+
+
+## Key Facts
+- Student-run pilot RCT examining medically tailored grocery deliveries for hypertension in underserved populations
+- Published in Healthcare (MDPI), February 2025, PMC11817985
+- Study design: randomized controlled trial (pilot scale)
+- Intervention: medically tailored grocery deliveries aligned with dietary guidelines for hypertensive patients
+- Full results not yet obtained - requires follow-up retrieval from PMC
