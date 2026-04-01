@@ -7,9 +7,15 @@ date: 2024-02-23
 domain: health
 secondary_domains: []
 format: journal article
-status: unprocessed
+status: processed
 priority: high
 tags: [SNAP, hypertension, medication-adherence, food-insecurity, SDOH, antihypertensive]
+processed_by: vida
+processed_date: 2026-04-01
+claims_extracted: ["snap-reduces-antihypertensive-nonadherence-13-6-pp-in-food-insecure-patients-through-food-medication-trade-off-relief.md"]
+enrichments_applied: ["five-adverse-sdoh-independently-predict-hypertension-risk-food-insecurity-unemployment-poverty-low-education-inadequate-insurance.md", "food-as-medicine-interventions-produce-clinically-significant-improvements-during-active-delivery-but-benefits-fully-revert-when-structural-food-environment-support-is-removed.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
+extraction_notes: "pre-screen: 2 prior art claims from 5 themes"
 ---
 
 ## Content
@@ -53,3 +59,11 @@ PRIMARY CONNECTION: [[SDOH interventions show strong ROI but adoption stalls bec
 WHY ARCHIVED: Provides specific mechanism evidence for SNAP improving hypertension outcomes — via medication adherence pathway, not dietary change. Adds a second mechanistic pathway to the food-environment → hypertension thread.
 
 EXTRACTION HINT: Extract the mechanism finding precisely — "food insecurity creates food-medication trade-off; SNAP relieves the trade-off; this is the pathway to medication adherence improvement." Be careful to note this is adherence, not direct BP outcome. The clinical implication for BP is strong but indirect.
+
+
+## Key Facts
+- Study used linked MEPS-NHIS dataset for 2016-2017 with 6,692 hypertensive participants
+- SNAP recipients who were food-insecure showed 8.17 percentage point difference in nonadherence compared to non-recipients
+- The 13.6 percentage point reduction represents the food-insecure-specific effect
+- Published in JAMA Network Open, February 23, 2024
+- Study design was retrospective cohort

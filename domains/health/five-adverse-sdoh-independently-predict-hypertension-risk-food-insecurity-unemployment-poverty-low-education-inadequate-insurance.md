@@ -25,6 +25,12 @@ A systematic review published in *Hypertension* (AHA journal) analyzed 10,608 re
 
 CARDIA prospective cohort (N=3,616, 20-year follow-up) shows food insecurity at age 40 predicts 41% higher CVD incidence by age 60, with effect persisting after adjustment for income and education. This establishes temporality: food insecurity → CVD, not just correlation. The mechanism likely operates through the UPF-inflammation-hypertension pathway since the effect is independent of general socioeconomic status.
 
+### Additional Evidence (extend)
+*Source: [[2024-02-23-jama-network-open-snap-antihypertensive-adherence-food-insecure]] | Added: 2026-04-01*
+
+SNAP receipt reduces medication nonadherence by 13.6 percentage points specifically in food-insecure hypertensive patients (zero effect in food-secure patients), establishing that food insecurity operates through a medication adherence mechanism—the food-medication budget trade-off—not just through dietary pathways. MEPS-NHIS 2016-2017, n=6,692.
+
+
 
 Relevant Notes:
 - hypertension-related-cvd-mortality-doubled-2000-2023-despite-available-treatment-indicating-behavioral-sdoh-failure.md

@@ -23,6 +23,12 @@ This is mechanistic confirmation that the food environment doesn't just generate
 
 ---
 
+### Additional Evidence (extend)
+*Source: [[2024-02-23-jama-network-open-snap-antihypertensive-adherence-food-insecure]] | Added: 2026-04-01*
+
+SNAP operates through a different mechanism than Food is Medicine programs—rather than changing diet composition, SNAP relieves the financial trade-off that forces patients to choose between food and medications. This medication adherence pathway is specific to food-insecure patients (13.6 pp improvement) with zero effect in food-secure populations, suggesting SNAP addresses structural budget constraints rather than dietary knowledge or access to healthy foods.
+
+
 Relevant Notes:
 - [[five-adverse-sdoh-independently-predict-hypertension-risk-food-insecurity-unemployment-poverty-low-education-inadequate-insurance]]
 - [[food-insecurity-independently-predicts-41-percent-higher-cvd-incidence-establishing-temporality-for-sdoh-cardiovascular-pathway]]

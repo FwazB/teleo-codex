@@ -1,0 +1,4 @@
+## Prior Art (automated pre-screening)
+
+- [food-insecurity-independently-predicts-41-percent-higher-cvd-incidence-establishing-temporality-for-sdoh-cardiovascular-pathway](domains/health/food-insecurity-independently-predicts-41-percent-higher-cvd-incidence-establishing-temporality-for-sdoh-cardiovascular-pathway.md) — similarity: 0.57 — matched query: "food insecurity hypertension"
+- [five-adverse-sdoh-independently-predict-hypertension-risk-food-insecurity-unemployment-poverty-low-education-inadequate-insurance](domains/health/five-adverse-sdoh-independently-predict-hypertension-risk-food-insecurity-unemployment-poverty-low-education-inadequate-insurance.md) — similarity: 0.56 — matched query: "food insecurity hypertension"
