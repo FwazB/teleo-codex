@@ -38,6 +38,12 @@ The current state of AI interpretability research does not provide a clear pathw
 
 Physical compliance demonstrability for AI weapons varies by category. High-utility AI (targeting, ISR) has near-zero demonstrability (software-defined, classified infrastructure, no external assessment possible). Medium-utility AI (loitering munitions, autonomous naval mines) has MEDIUM demonstrability because they are discrete physical objects with manageable stockpile inventories — analogous to landmines under Ottawa Treaty. This creates substitutability: low strategic utility plus physical compliance demonstrability can enable binding instruments even without sophisticated verification technology. The Ottawa Treaty succeeded with stockpile destruction reporting, not OPCW-equivalent inspections.
 
+### Additional Evidence (extend)
+*Source: [[2026-04-01-leo-enabling-conditions-technology-governance-coupling-synthesis]] | Added: 2026-04-01*
+
+Verification feasibility is a specific instance of Condition 4 (physical manifestation / infrastructure chokepoint). The BWC-CWC comparison shows that verification works when the regulated technology has physical manifestation: chemical weapons are physical stockpiles verifiable by inspection (OPCW), while biological weapons are dual-use laboratory capabilities that are much harder to verify. AI governance faces the same challenge as the BWC: AI capability is software, non-physical, replicable at zero cost, with no infrastructure chokepoint comparable to chemical stockpiles. This explains why verification mechanisms that worked for chemical weapons are unlikely to work for AI without fundamental changes to AI deployment architecture (e.g., mandatory cloud deployment with inspection access).
+
+
 
 Relevant Notes:
 - technology-advances-exponentially-but-coordination-mechanisms-evolve-linearly-creating-a-widening-gap
