@@ -12,6 +12,7 @@ priority: high
 tags: [fda, pharmaceutical, triggering-event, sulfanilamide, thalidomide, regulatory-reform, kefauver-harris, technology-coordination-gap, enabling-conditions, belief-1, disconfirmation]
 processed_by: leo
 processed_date: 2026-04-01
+<<<<<<< HEAD:inbox/archive/grand-strategy/2026-04-01-leo-fda-pharmaceutical-triggering-event-governance-cycles.md
 claims_extracted: ["pharmaceutical-governance-advances-required-triggering-events-not-incremental-advocacy-because-kefauver-three-year-blockage-proves-technical-expertise-insufficient.md", "triggering-event-architecture-requires-three-components-infrastructure-disaster-champion-as-confirmed-by-pharmaceutical-and-arms-control-cases.md"]
 enrichments_applied: ["ai-weapons-stigmatization-campaign-has-normative-infrastructure-without-triggering-event-creating-icbl-phase-equivalent-waiting-for-activation.md"]
 extraction_model: "anthropic/claude-sonnet-4.5"
@@ -109,6 +110,7 @@ EXTRACTION HINT: Extract as evidence for the "triggering-event architecture as c
 
 ## Key Facts
 - 1906 Pure Food and Drug Act prohibited adulterated or misbranded food and drugs but required no pre-market safety approval
+<<<<<<< HEAD:inbox/archive/grand-strategy/2026-04-01-leo-fda-pharmaceutical-triggering-event-governance-cycles.md
 - 1937 Massengill Sulfanilamide disaster killed 107 people, primarily children, when company used toxic diethylene glycol as solvent without safety testing
 - 1938 Food, Drug, and Cosmetic Act passed within one year of sulfanilamide disaster, requiring pre-market safety testing
 - Senator Estes Kefauver attempted drug reform legislation from 1959-1962, blocked by industry lobbying for three years
