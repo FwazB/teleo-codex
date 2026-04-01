@@ -7,9 +7,13 @@ date: 2026-04-01
 domain: health
 secondary_domains: []
 format: thread
-status: unprocessed
+status: enrichment
 priority: medium
 tags: [TEMPO, FDA, CMS, ACCESS-model, digital-health, hypertension, CKM, reimbursement, regulatory]
+processed_by: vida
+processed_date: 2026-04-01
+enrichments_applied: ["tempo-pilot-creates-medicare-digital-health-pathway-while-medicaid-coverage-contracts.md", "CMS is creating AI-specific reimbursement codes which will formalize a two-speed adoption system where proven AI applications get payment parity while experimental ones remain in cash-pay limbo.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -66,3 +70,11 @@ PRIMARY CONNECTION: Session 16 TEMPO archives + [[CMS is creating AI-specific re
 WHY ARCHIVED: Status update on TEMPO — selection still pending as of April 1, 2026. ACCESS applications due today. Sets up next session's follow-up.
 
 EXTRACTION HINT: Not extractable as a standalone claim yet. Wait for TEMPO selection announcement. The structural contradiction (TEMPO + OBBBA divergence) is extractable once TEMPO participants are known — it needs specific examples to be credible.
+
+
+## Key Facts
+- TEMPO accepts up to 10 manufacturers per clinical area across four categories: (1) Early CKM (hypertension, dyslipidemia, obesity/overweight, prediabetes), (2) CKM (diabetes, chronic kidney disease, atherosclerotic CVD), (3) Musculoskeletal (chronic pain), (4) Behavioral health (depression/anxiety)
+- ACCESS model applications were due April 1, 2026
+- ACCESS model first performance period begins July 1, 2026
+- TEMPO manufacturer selection was still pending as of April 1, 2026, two months after statements of interest opened
+- ACCESS model serves Traditional Medicare patients only, excluding Medicaid, uninsured, and commercial insurance populations

@@ -35,6 +35,12 @@ The investment implication: companies positioned at the category I boundary — 
 
 TEMPO + CMS ACCESS model formalizes a two-speed system at an earlier stage: pre-clearance devices get Medicare reimbursement through ACCESS while collecting evidence, versus cleared devices with standard coverage. This creates a research-to-reimbursement pathway that didn't exist before January 2026, but scale is limited to ~10 manufacturers per clinical area.
 
+### Additional Evidence (extend)
+*Source: [[2026-04-01-fda-tempo-cms-access-selection-pending-july-performance-period]] | Added: 2026-04-01*
+
+TEMPO + ACCESS coordination demonstrates the two-speed system in practice: Medicare beneficiaries (65+) gain access to FDA-approved digital health devices through TEMPO while Medicaid populations face coverage contraction. The ACCESS model's July 1, 2026 performance period start creates a defined timeline for when Medicare digital health infrastructure becomes operational, while no equivalent pathway exists for Medicaid populations.
+
+
 
 Relevant Notes:
 - [[healthcare AI regulation needs blank-sheet redesign because the FDA drug-and-device model built for static products cannot govern continuously learning software]] — the static-code problem applies to CMS as well as FDA
