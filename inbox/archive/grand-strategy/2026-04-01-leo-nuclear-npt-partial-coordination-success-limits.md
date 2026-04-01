@@ -12,6 +12,7 @@ priority: medium
 tags: [nuclear, npt, deterrence, proliferation, coordination-success, partial-governance, arms-control, enabling-conditions, belief-1, disconfirmation]
 processed_by: leo
 processed_date: 2026-04-01
+<<<<<<< HEAD:inbox/archive/grand-strategy/2026-04-01-leo-nuclear-npt-partial-coordination-success-limits.md
 claims_extracted: ["nuclear-governance-succeeded-through-security-architecture-as-fifth-enabling-condition-where-extended-deterrence-substituted-for-proliferation-incentives.md", "nuclear-near-miss-frequency-qualifies-npt-coordination-success-as-luck-dependent-because-80-years-of-non-use-with-0-5-1-percent-annual-risk-represents-improbable-survival-not-stable-governance.md"]
 enrichments_applied: ["technology-governance-coordination-gaps-close-when-four-enabling-conditions-are-present-visible-triggering-events-commercial-network-effects-low-competitive-stakes-at-inception-or-physical-manifestation.md", "governance-coordination-speed-scales-with-number-of-enabling-conditions-present-creating-predictable-timeline-variation-from-5-years-with-three-conditions-to-56-years-with-one-condition.md", "the-legislative-ceiling-on-military-ai-governance-is-conditional-not-absolute-cwc-proves-binding-governance-without-carveouts-is-achievable-but-requires-three-currently-absent-conditions.md"]
 extraction_model: "anthropic/claude-sonnet-4.5"
@@ -102,6 +103,7 @@ EXTRACTION HINT: Extract as an addendum to the enabling conditions framework —
 
 
 ## Key Facts
+<<<<<<< HEAD:inbox/archive/grand-strategy/2026-04-01-leo-nuclear-npt-partial-coordination-success-limits.md
 - NPT entered into force 1968 with 191 state parties by 2026; only 4 non-signatories (India, Pakistan, Israel, North Sudan)
 - Nine states have nuclear weapons as of 2026 despite ~30+ states having technical capability
 - P5 have modernized rather than eliminated arsenals, completely unfulfilling Article VI disarmament commitment
