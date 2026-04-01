@@ -38,6 +38,12 @@ Digital health is frequently proposed as a solution to the hypertension control 
 
 The systematic review establishes that the binding constraints are SDOH-mediated: housing instability affects treatment adherence, transportation barriers prevent care access, food insecurity directly increases hypertension prevalence, and insurance gaps reduce BP control. The review endorses CMS's HRSN screening tool (housing, food, transportation, utilities, safety) as a necessary hypertension care component.
 
+### Additional Evidence (extend)
+*Source: [[2025-08-xx-aha-acc-hypertension-guideline-2025-lifestyle-dietary-recommendations]] | Added: 2026-04-01*
+
+2025 AHA/ACC guidelines maintained aggressive <130/80 mmHg treatment targets and encouraged <120/80 mmHg achievement, expanding the treated population substantially. The guideline's emphasis on DASH dietary patterns as first-line intervention validates food-as-medicine approaches clinically, but the absence of food access infrastructure guidance means the expanded treatment population faces the same behavioral/SDOH barriers that produce the current 23% control rate.
+
+
 
 
 

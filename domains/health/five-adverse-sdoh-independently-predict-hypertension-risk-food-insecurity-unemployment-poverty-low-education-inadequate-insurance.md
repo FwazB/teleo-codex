@@ -20,6 +20,12 @@ A systematic review published in *Hypertension* (AHA journal) analyzed 10,608 re
 
 ---
 
+### Additional Evidence (extend)
+*Source: [[2025-08-xx-aha-acc-hypertension-guideline-2025-lifestyle-dietary-recommendations]] | Added: 2026-04-01*
+
+2025 AHA/ACC hypertension guidelines reaffirmed ≥130/80 mmHg threshold and endorsed DASH dietary patterns as primary lifestyle intervention, but contain no structural guidance for food-insecure patients. The guideline prescribes DASH diet implementation without addressing the food access barriers that the 57-study SDOH review identified as independent predictors of hypertension non-control. This creates a clinical guideline-SDOH gap where best-practice dietary advice is disconnected from food environment reality.
+
+
 Relevant Notes:
 - hypertension-related-cvd-mortality-doubled-2000-2023-despite-available-treatment-indicating-behavioral-sdoh-failure.md
 - only-23-percent-of-treated-us-hypertensives-achieve-blood-pressure-control-demonstrating-pharmacological-availability-is-not-the-binding-constraint.md

@@ -7,9 +7,13 @@ date: 2025-08-01
 domain: health
 secondary_domains: []
 format: journal article
-status: unprocessed
+status: enrichment
 priority: medium
 tags: [hypertension, blood-pressure, guidelines, DASH, lifestyle, AHA, ACC, 2025-guideline]
+processed_by: vida
+processed_date: 2026-04-01
+enrichments_applied: ["five-adverse-sdoh-independently-predict-hypertension-risk-food-insecurity-unemployment-poverty-low-education-inadequate-insurance.md", "only-23-percent-of-treated-us-hypertensives-achieve-blood-pressure-control-demonstrating-pharmacological-availability-is-not-the-binding-constraint.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -62,3 +66,12 @@ PRIMARY CONNECTION: [[value-based care transitions stall at the payment boundary
 WHY ARCHIVED: Establishes the clinical reference point — what the guideline says is best practice for hypertension — against which the food-as-medicine evidence and SDOH gap can be measured.
 
 EXTRACTION HINT: This is a landmark guideline, not a study. The extractable claim is the tension: "2025 hypertension guidelines recommend DASH dietary patterns as primary lifestyle intervention but contain no structural guidance for food-insecure patients who lack DASH-accessible food environments." Medium priority for extraction — the guideline content itself is background; the gap is the claim.
+
+
+## Key Facts
+- 2025 AHA/ACC guidelines reaffirmed ≥130/80 mmHg threshold for Stage 1 hypertension (did not revert to JNC-7 140/90 definition)
+- Treatment goal: <130/80 mmHg for most adults, with encouragement to achieve <120/80 mmHg
+- US threshold remains more aggressive than 2018 ESC guidelines (which use 140/90)
+- DASH diet listed as primary lifestyle recommendation before or alongside pharmacotherapy
+- Published in Circulation (AHA) and JACC companion publication, summer 2025
+- 14 co-authoring organizations: AHA, ACC, AANP, AAPA, ABC, ACCP, ACPM, AGS, AMA, ASPC, NMA, PCNA, SGIM
