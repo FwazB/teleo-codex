@@ -61,6 +61,11 @@ Fanfiction communities demonstrate the provenance premium empirically: 86% deman
 
 Fanfiction communities demonstrate the provenance premium through transparency demands: 86% insisted authors disclose AI involvement, and 66% said knowing about AI would decrease reading interest. The 72.2% who reported negative feelings upon discovering retrospective AI use shows that provenance verification is a core value driver. Community-owned IP with inherent provenance legibility (knowing the creator is a community member) has structural advantage over platforms where provenance must be actively signaled and verified.
 
+### Additional Evidence (extend)
+*Source: 2026-04-01 Paramount/Skydance/WBD merger research | Added: 2026-04-01*
+
+The Warner-Paramount merger crystallizes legacy media into three corporate entities (Disney, Netflix, Warner-Paramount), sharpening the contrast with community-owned alternatives. As corporate consolidation increases, the provenance gap widens: merged entities become more opaque (which studio greenlit this? which legacy team produced it? how much was AI-assisted across a combined operation spanning dozens of sub-brands?), while community-owned IP maintains structural legibility regardless of scale. The three-body oligopoly also reduces the diversity of institutional creative vision, making community-driven content more visibly differentiated — not just on provenance but on creative range. The consolidation narrative itself becomes a distribution advantage for community-owned IP: "not made by a conglomerate" becomes a legible, marketable signal as fewer conglomerates control more output.
+
 ---
 
 Relevant Notes:

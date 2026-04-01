@@ -1,0 +1,50 @@
+---
+type: claim
+domain: entertainment
+secondary_domains: [teleological-economics]
+description: "Post-merger, legacy media resolves into Disney, Netflix, and Warner-Paramount — everyone else is niche, acquired, or dead, creating a three-body oligopoly with distinct structural profiles"
+confidence: likely
+source: "Clay — multi-source synthesis of Paramount/Skydance acquisition and WBD merger (2024-2026)"
+created: 2026-04-01
+depends_on:
+  - "media disruption follows two sequential phases as distribution moats fall first and creation moats fall second"
+  - "streaming churn may be permanently uneconomic because maintenance marketing consumes up to half of average revenue per user"
+challenged_by: []
+---
+
+# Legacy media is consolidating into three surviving entities because the Warner-Paramount merger eliminates the fourth independent major and forecloses alternative industry structures
+
+The March 2026 definitive agreement between Skydance-Paramount and Warner Bros Discovery creates the largest combined entertainment entity by IP library size and subscriber base (~200M combined streaming subscribers from Max + Paramount+). This merger eliminates the fourth independent major studio and crystallizes legacy media into three structurally distinct survivors:
+
+1. **Disney** — vertically integrated (theme parks, cruise lines, streaming, theatrical, merchandise) with the deepest franchise portfolio (Marvel, Star Wars, Pixar, ESPN).
+2. **Netflix** — pure-play streaming, cash-rich, 400M+ subscribers, no legacy infrastructure costs, global-first content strategy.
+3. **Warner-Paramount** — the largest IP library in entertainment history (Harry Potter, DC, Game of Thrones, Mission: Impossible, Top Gun, Star Trek, SpongeBob, Yellowstone, HBO prestige catalog) but carrying the largest debt load of any media company.
+
+Everyone else — Comcast/NBCUniversal, Lionsgate, Sony Pictures, AMC Networks — is either niche, acquisition fodder, or structurally dependent on licensing to the Big Three. Sony's failure to acquire Paramount (antitrust risk from combining two major studios) and Netflix's decision not to match Paramount's tender offer for WBD both confirm the gravitational pull toward this three-body structure.
+
+## Evidence
+
+- Skydance acquired Paramount from National Amusements (Q1 2025), ending Redstone family control after competitive bidding eliminated Apollo and Sony/Apollo alternatives
+- WBD board declared Paramount's offer superior over Netflix's competing bid (February 26, 2026)
+- Definitive merger agreement signed March 5, 2026, creating the largest media merger in history by enterprise value
+- Combined streaming platform (~200M subscribers) positions as credible third force behind Netflix and Disney+
+- Regulatory gauntlet (DOJ subpoenas, FCC foreign investment review, California AG investigation) is active but most antitrust experts do not expect a block
+
+## Why This Matters
+
+Three-body oligopoly is a fundamentally different market structure than the five-to-six major studio system that existed since the 1990s. Fewer buyers means reduced bargaining power for talent, accelerated vertical integration pressure, and higher barriers to entry for new studio-scale competitors. The structure also creates clearer contrast cases for alternative models — community-owned IP, creator-direct distribution, and AI-native production all become more legible as "not that" options against consolidated legacy media.
+
+## Challenges
+
+The merger requires regulatory approval (expected Q3 2026) and could face structural remedies that alter the combined entity. The three-body framing also depends on Comcast/NBCUniversal not making a counter-move — a Comcast acquisition of Lionsgate or another player could create a fourth survivor.
+
+---
+
+Relevant Notes:
+- [[media disruption follows two sequential phases as distribution moats fall first and creation moats fall second]] — consolidation is the incumbent response to distribution moat collapse
+- [[streaming churn may be permanently uneconomic because maintenance marketing consumes up to half of average revenue per user]] — scale through merger is the attempted solution to churn economics
+- [[the media attractor state is community-filtered IP with AI-collapsed production costs where content becomes a loss leader for the scarce complements of fandom community and ownership]] — oligopoly structure sharpens the contrast with community-filtered alternatives
+
+Topics:
+- [[web3 entertainment and creator economy]]
+- entertainment
