@@ -33,6 +33,12 @@ The pattern suggests the conditions are individually sufficient pathways but joi
 
 ---
 
+### Additional Evidence (extend)
+*Source: [[2026-04-01-leo-nuclear-npt-partial-coordination-success-limits]] | Added: 2026-04-01*
+
+Nuclear case (NPT 1968, 23 years after Hiroshima) had Condition 1 (triggering event: Hiroshima/Nagasaki), partial Condition 4 (physical manifestation: seismic testing signatures, IAEA inspections), and novel Condition 5 (security architecture: US extended deterrence). Condition 2 (commercial network effects) was ABSENT and Condition 3 (low competitive stakes) was ABSENT—national security stakes were extremely high. Timeline of 23 years with 2.5 conditions present fits the framework's prediction that fewer conditions → longer coordination time.
+
+
 Relevant Notes:
 - [[technology-governance-coordination-gaps-close-when-four-enabling-conditions-are-present-visible-triggering-events-commercial-network-effects-low-competitive-stakes-at-inception-or-physical-manifestation]]
 
