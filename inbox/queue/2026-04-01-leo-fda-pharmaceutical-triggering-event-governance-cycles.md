@@ -7,9 +7,14 @@ date: 2026-04-01
 domain: grand-strategy
 secondary_domains: [mechanisms]
 format: synthesis
-status: unprocessed
+status: processed
 priority: high
 tags: [fda, pharmaceutical, triggering-event, sulfanilamide, thalidomide, regulatory-reform, kefauver-harris, technology-coordination-gap, enabling-conditions, belief-1, disconfirmation]
+processed_by: leo
+processed_date: 2026-04-01
+claims_extracted: ["pharmaceutical-governance-advances-required-triggering-events-not-incremental-advocacy-because-kefauver-three-year-blockage-proves-technical-expertise-insufficient.md", "triggering-event-architecture-requires-three-components-infrastructure-disaster-champion-as-confirmed-by-pharmaceutical-and-arms-control-cases.md"]
+enrichments_applied: ["ai-weapons-stigmatization-campaign-has-normative-infrastructure-without-triggering-event-creating-icbl-phase-equivalent-waiting-for-activation.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -100,3 +105,14 @@ PRIMARY CONNECTION: [[the triggering-event architecture claim from research-2026
 WHY ARCHIVED: Provides the strongest empirical evidence that triggering events are necessary (not just sufficient) for technology-governance coupling; also confirms three-component mechanism across an independent domain
 
 EXTRACTION HINT: Extract as evidence for the "triggering-event architecture as cross-domain mechanism" claim (Candidate 2 in research-2026-04-01.md); pair with the arms control triggering-event evidence for a high-confidence cross-domain claim
+
+
+## Key Facts
+- 1906 Pure Food and Drug Act prohibited adulterated or misbranded food and drugs but required no pre-market safety approval
+- 1937 Massengill Sulfanilamide disaster killed 107 people, primarily children, when company used toxic diethylene glycol as solvent without safety testing
+- 1938 Food, Drug, and Cosmetic Act passed within one year of sulfanilamide disaster, requiring pre-market safety testing
+- Senator Estes Kefauver attempted drug reform legislation from 1959-1962, blocked by industry lobbying for three years
+- Thalidomide caused approximately 8,000-12,000 birth defects in Europe, Canada, Australia (1959-1962)
+- Frances Kelsey at FDA blocked US thalidomide approval 1960-1961 despite industry pressure
+- 1962 Kefauver-Harris Drug Amendments required proof of efficacy (not just safety) and established modern clinical trial framework
+- 1992 Prescription Drug User Fee Act (PDUFA) created in response to HIV/AIDS epidemic and activist pressure for faster approvals
