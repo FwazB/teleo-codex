@@ -7,9 +7,14 @@ date: 2026-04-01
 domain: grand-strategy
 secondary_domains: [mechanisms]
 format: synthesis
-status: unprocessed
+status: processed
 priority: high
 tags: [enabling-conditions, technology-coordination-gap, aviation, pharmaceutical, internet, arms-control, triggering-event, network-effects, governance-coupling, belief-1, scope-qualification, claim-candidate]
+processed_by: leo
+processed_date: 2026-04-01
+claims_extracted: ["technology-governance-coordination-gaps-close-when-four-enabling-conditions-are-present-visible-triggering-events-commercial-network-effects-low-competitive-stakes-at-inception-or-physical-manifestation.md", "governance-coordination-speed-scales-with-number-of-enabling-conditions-present-creating-predictable-timeline-variation-from-5-years-with-three-conditions-to-56-years-with-one-condition.md"]
+enrichments_applied: ["the-legislative-ceiling-on-military-ai-governance-is-conditional-not-absolute-cwc-proves-binding-governance-without-carveouts-is-achievable-but-requires-three-currently-absent-conditions.md", "verification-mechanism-is-the-critical-enabler-that-distinguishes-binding-in-practice-from-binding-in-text-arms-control-the-bwc-cwc-comparison-establishes-verification-feasibility-as-load-bearing.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -133,3 +138,15 @@ PRIMARY CONNECTION: [[technology advances exponentially but coordination mechani
 WHY ARCHIVED: Central synthesis of the disconfirmation search from today's session; the four enabling conditions framework is the primary new mechanism claim from Session 2026-04-01
 
 EXTRACTION HINT: Extract as the "enabling conditions for technology-governance coupling" claim; ensure it's positioned as a scope qualification enriching Belief 1 rather than a challenge to it; connect explicitly to the legislative ceiling arc claims from Sessions 2026-03-27 through 2026-03-31
+
+
+## Key Facts
+- The International Air Navigation Convention was established in 1919, before commercial aviation had significant revenue or lobbying power
+- The IETF was founded in 1986, before commercial internet existed (commercialization 1991-1995)
+- The sulfanilamide disaster killed 107 people in 1937, leading to the FD&C Act 1938
+- The Pure Food and Drug Act was passed in 1906; comprehensive pharmaceutical regulation required the FD&C Act 1938 and Kefauver-Harris Amendment 1962—a 56-year timeline
+- The Halabja chemical attack occurred in 1988 (Kurdish civilians); the CWC was signed in 1993
+- The International Campaign to Ban Landmines (ICBL) was founded in 1992; the Ottawa Treaty was signed in 1997
+- Princess Diana's landmine advocacy in Angola and Cambodia contributed to the Ottawa Treaty's political momentum
+- TCP/IP adoption was commercially self-enforcing because non-adoption meant inability to use the internet
+- The CWC gained chemical industry support because legitimate manufacturers wanted enforceable prohibition to prevent being undercut by non-compliant competitors

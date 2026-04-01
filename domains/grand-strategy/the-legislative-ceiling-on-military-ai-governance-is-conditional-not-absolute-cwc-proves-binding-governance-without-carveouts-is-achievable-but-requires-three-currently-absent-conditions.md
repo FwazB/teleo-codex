@@ -43,6 +43,12 @@ CS-KR's 13-year trajectory provides empirical grounding for the three-condition 
 
 The legislative ceiling holds uniformly only if all military AI applications have equivalent strategic utility. Strategic utility stratification reveals the 'all three conditions absent' assessment applies to high-utility AI (targeting, ISR, C2) but NOT to medium-utility categories (loitering munitions, autonomous naval mines, counter-UAS). Medium-utility categories have declining strategic exclusivity (non-state actors already possess loitering munition technology) and physical compliance demonstrability (stockpile-countable discrete objects), placing them on Ottawa Treaty path rather than CWC/BWC path. The ceiling is stratified, not uniform.
 
+### Additional Evidence (extend)
+*Source: [[2026-04-01-leo-enabling-conditions-technology-governance-coupling-synthesis]] | Added: 2026-04-01*
+
+The three CWC conditions (stigmatization, verification, strategic utility) map onto the general enabling conditions framework: stigmatization is Condition 1 (visible triggering events—Halabja attack plus WWI historical memory), verification is Condition 4 (physical manifestation—chemical stockpiles and forensic evidence enable inspection), and reduced strategic utility is Condition 3 (low competitive stakes—chemical weapons were militarily devalued post-Cold War, reducing resistance to prohibition). The CWC succeeded because it had three of four enabling conditions present. AI weapons governance currently has zero of four conditions present, explaining why the legislative ceiling persists.
+
+
 
 
 Relevant Notes:
