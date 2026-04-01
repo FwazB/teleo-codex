@@ -26,6 +26,12 @@ The equity dimension is revealing: CMS ACCESS includes rural patient adjustments
 
 ---
 
+### Additional Evidence (extend)
+*Source: [[2026-04-01-fda-tempo-cms-access-selection-pending-july-performance-period]] | Added: 2026-04-01*
+
+TEMPO manufacturer selection remains pending as of April 1, 2026, two months after statements of interest closed. CMS ACCESS model applications were due April 1, 2026 with first performance period July 1, 2026. This creates a chicken-and-egg problem: healthcare systems applying to ACCESS must do so without knowing which TEMPO-approved devices they can deploy. The July 1 start date creates operational urgency for TEMPO selection in April/May 2026.
+
+
 Relevant Notes:
 - only-23-percent-of-treated-us-hypertensives-achieve-blood-pressure-control-demonstrating-pharmacological-availability-is-not-the-binding-constraint.md
 - hypertension-related-cvd-mortality-doubled-2000-2023-despite-available-treatment-indicating-behavioral-sdoh-failure.md
