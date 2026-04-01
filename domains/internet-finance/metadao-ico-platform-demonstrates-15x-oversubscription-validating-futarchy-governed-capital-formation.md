@@ -141,6 +141,10 @@ Futardio's parallel permissionless platform shows even more extreme oversubscrip
 
 P2P.me ICO targets $6M raise (10M tokens at $0.60) with 50% float at TGE (12.9M tokens liquid), the highest initial float in MetaDAO ICO history. Prior institutional investment totaled $2.23M (Reclaim Protocol $80K March 2023, Alliance DAO $350K March 2024, Multicoin $1.4M January 2025, Coinbase Ventures $500K February 2025). Pine Analytics rates the project CAUTIOUS due to 182x gross profit multiple and 50% float creating structural headwind (Delphi Digital predicts 30-40% passive/flipper behavior).
 
+### Additional Evidence (confirm)
+*Source: [[2026-03-25-tg-shared-p2pdotme-2036713898309525835-s-20]] | Added: 2026-03-25*
+
+P2P sale attracted competitive interest from multiple venture funds publicly announcing participation, with the post noting 'More funds are rolling in to compete for an allocation alongside retail' 16 hours before the ICO, indicating strong demand signal.
 
 
 
