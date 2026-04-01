@@ -20,6 +20,12 @@ A systematic review published in *Hypertension* (AHA journal) analyzed 10,608 re
 
 ---
 
+### Additional Evidence (extend)
+*Source: [[2025-05-01-jama-cardiology-cardia-food-insecurity-incident-cvd-midlife]] | Added: 2026-04-01*
+
+CARDIA prospective cohort (N=3,616, 20-year follow-up) shows food insecurity at age 40 predicts 41% higher CVD incidence by age 60, with effect persisting after adjustment for income and education. This establishes temporality: food insecurity → CVD, not just correlation. The mechanism likely operates through the UPF-inflammation-hypertension pathway since the effect is independent of general socioeconomic status.
+
+
 Relevant Notes:
 - hypertension-related-cvd-mortality-doubled-2000-2023-despite-available-treatment-indicating-behavioral-sdoh-failure.md
 - only-23-percent-of-treated-us-hypertensives-achieve-blood-pressure-control-demonstrating-pharmacological-availability-is-not-the-binding-constraint.md

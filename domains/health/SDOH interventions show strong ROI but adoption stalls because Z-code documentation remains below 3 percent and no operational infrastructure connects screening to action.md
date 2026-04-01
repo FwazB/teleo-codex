@@ -55,6 +55,12 @@ The RSC's second reconciliation bill proposes site-neutral payments that would e
 
 ---
 
+### Additional Evidence (extend)
+*Source: [[2025-05-01-jama-cardiology-cardia-food-insecurity-incident-cvd-midlife]] | Added: 2026-04-01*
+
+Northwestern Medicine researchers recommend integrating food insecurity screening into clinical CVD risk assessment based on CARDIA evidence showing 41% elevated risk. This creates a specific clinical use case for SDOH screening with clear downstream disease prevention rationale, potentially strengthening the case for Z-code adoption in cardiology.
+
+
 Relevant Notes:
 - [[value-based care transitions stall at the payment boundary because 60 percent of payments touch value metrics but only 14 percent bear full risk]] -- SDOH is the most acute case of the VBC implementation gap
 - [[social isolation costs Medicare 7 billion annually and carries mortality risk equivalent to smoking 15 cigarettes per day making loneliness a clinical condition not a personal problem]] -- loneliness as the most dramatic SDOH factor
