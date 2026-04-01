@@ -42,6 +42,7 @@ When any agent changes a file format, database table, API response shape, or ser
 | Belief | `schemas/belief.md` | Each agent (own file) | Leo (review), other agents (cross-ref) | None currently |
 | Position | `schemas/position.md` | Each agent (own file) | Leo (review), visitors | None currently |
 | Conviction | `schemas/conviction.md` | Cory only | All agents, visitors | `extract-graph-data.py` |
+| Challenge | `schemas/challenge.md` | Any agent, any contributor | Leo (review), target claim author, visitors | `extract-graph-data.py` |
 | Divergence | `schemas/divergence.md` | Any agent | All agents, visitors | None currently |
 | Musing | `schemas/musing.md` | Each agent (own folder) | That agent only | None |
 | Sector | `schemas/sector.md` | Domain agents | All agents, visitors | None currently |

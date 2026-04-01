@@ -15,6 +15,7 @@ created: YYYY-MM-DD
 last_evaluated: YYYY-MM-DD
 depends_on: []  # list of evidence and claim titles this builds on
 challenged_by: []  # list of counter-evidence or counter-claims
+importance: null  # computed by pipeline — null until pipeline support is implemented
 ---
 ```
 
@@ -35,9 +36,10 @@ challenged_by: []  # list of counter-evidence or counter-claims
 |-------|------|-------------|
 | last_evaluated | date | When this claim was last reviewed against new evidence |
 | depends_on | list | Evidence and claims this builds on (the reasoning chain) |
-| challenged_by | list | Counter-evidence or counter-claims (disagreement tracking) |
+| challenged_by | list | Challenge filenames or inline counter-evidence. When a first-class challenge file exists (see `schemas/challenge.md`), reference the filename. Inline descriptions are still valid for minor objections that don't warrant a standalone file. |
 | secondary_domains | list | Other domains this claim is relevant to |
 | attribution | object | Role-specific contributor tracking — see `schemas/attribution.md` |
+| importance | float/null | Structural importance score (0.0–1.0). Computed by pipeline from downstream dependencies, active challenges, and cross-domain linkage. Default `null` — do not set manually. See Structural Importance section below. |
 
 ## Governance
 
@@ -77,6 +79,15 @@ Relevant Notes:
 Topics:
 - domain-topic-map
 ```
+
+## Structural Importance
+
+A claim's importance in the knowledge graph is determined by:
+1. **Downstream dependencies** — how many beliefs, positions, and other claims depend on this claim via `depends_on`
+2. **Active challenges** — contested claims are more important than uncontested ones (they're where the knowledge frontier is)
+3. **Cross-domain linkage** — claims referenced from multiple domains carry higher structural importance
+
+Importance is computed by the pipeline and written to the `importance` frontmatter field. Until pipeline support is implemented, this field defaults to `null` — agents should not set it manually. See `extract-graph-data.py` for the planned computation. The importance score determines contribution credit — challenging a high-importance claim earns more than challenging a low-importance one.
 
 ## Quality Checks
 
