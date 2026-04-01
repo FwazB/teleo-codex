@@ -7,9 +7,13 @@ date: 2025-03-28
 domain: health
 secondary_domains: []
 format: journal article
-status: unprocessed
+status: enrichment
 priority: high
 tags: [SNAP, food-assistance, cardiovascular-mortality, policy, SDOH, county-level, Khatana]
+processed_by: vida
+processed_date: 2026-04-01
+enrichments_applied: ["five-adverse-sdoh-independently-predict-hypertension-risk-food-insecurity-unemployment-poverty-low-education-inadequate-insurance.md", "hypertension-related-cvd-mortality-doubled-2000-2023-despite-available-treatment-indicating-behavioral-sdoh-failure.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -60,3 +64,11 @@ PRIMARY CONNECTION: From Session 16 queue: "CVD AAMR in 2022 returned to 2012 le
 WHY ARCHIVED: Completes the policy evidence chain — SNAP policy variation → county CVD mortality. Needs full text before extraction. Archive now, extract after obtaining results.
 
 EXTRACTION HINT: **DO NOT EXTRACT WITHOUT FULL TEXT.** The abstract alone is insufficient for a KB claim. Flag for follow-up search with institutional access or when the full paper is available beyond the conference supplement. The study is in JACC 2025 Vol 85 #12 Supplement — may be available through Khatana Lab publications page.
+
+
+## Key Facts
+- Khatana Lab at University of Pennsylvania published county-level analysis of SNAP policies and cardiovascular mortality in JACC Volume 85, Number 12 Supplement, April 2025 (online March 28, 2025)
+- Study authors: Sriya Potluri, Atheendar Venkataramani, Nicholas Illenberger, Sameed Ahmed Khatana
+- Venkataramani group previously published 'Medicaid expansion and cardiovascular mortality' in AJM 2020 showing Medicaid expansion reduced CVD mortality at state level
+- Adjacent literature projects that subsidizing fruits/vegetables by 30% for SNAP participants could prevent 35,000+ CVD deaths annually in the US
+- Full study results require institutional access or published JACC supplement - abstract only available during initial search

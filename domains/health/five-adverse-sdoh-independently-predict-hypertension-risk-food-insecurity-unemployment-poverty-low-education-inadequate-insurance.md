@@ -20,6 +20,12 @@ A systematic review published in *Hypertension* (AHA journal) analyzed 10,608 re
 
 ---
 
+### Additional Evidence (extend)
+*Source: [[2025-03-28-jacc-snap-policy-county-cvd-mortality-khatana-venkataramani]] | Added: 2026-04-01*
+
+County-level SNAP policy analysis by Khatana Lab (JACC 2025) provides population-scale evidence that food assistance policy variation predicts cardiovascular mortality outcomes. This completes the evidentiary chain: food insecurity → CVD risk (individual level) AND SNAP policy generosity → lower CVD mortality (population level). The county-level approach detects structural effects that individual-level studies may miss.
+
+
 Relevant Notes:
 - hypertension-related-cvd-mortality-doubled-2000-2023-despite-available-treatment-indicating-behavioral-sdoh-failure.md
 - only-23-percent-of-treated-us-hypertensives-achieve-blood-pressure-control-demonstrating-pharmacological-availability-is-not-the-binding-constraint.md

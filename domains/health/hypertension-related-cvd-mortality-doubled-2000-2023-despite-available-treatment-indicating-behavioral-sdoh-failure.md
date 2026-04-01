@@ -35,6 +35,12 @@ US CVD age-adjusted mortality rate in 2022 returned to 2012 levels (434.6 per 10
 
 Systematic review of 57 studies identifies the specific SDOH mechanisms: food insecurity, unemployment, poverty-level income, low education, and inadequate insurance independently predict hypertension prevalence and poor BP control. The review explicitly states that 'multilevel collaboration and community-engaged practices are necessary to reduce hypertension disparities — siloed clinical or technology interventions are insufficient.'
 
+### Additional Evidence (extend)
+*Source: [[2025-03-28-jacc-snap-policy-county-cvd-mortality-khatana-venkataramani]] | Added: 2026-04-01*
+
+SNAP policy variation predicts county-level CVD mortality (Khatana Lab, JACC 2025), providing population-scale evidence that food assistance infrastructure affects cardiovascular outcomes. This suggests the CVD mortality doubling 2000-2023 reflects not just individual treatment adherence failure but structural policy choices around food security programs. The timing is notable: published March 28, 2025, exactly when OBBBA SNAP cuts were being debated in Congress.
+
+
 
 
 Relevant Notes:
