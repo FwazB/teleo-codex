@@ -7,9 +7,12 @@ date: 2025-01-01
 domain: health
 secondary_domains: []
 format: thread
-status: unprocessed
+status: processed
+processed_by: vida
+processed_date: 2026-04-01
 priority: high
 tags: [SNAP, OBBBA, Medicaid, food-insecurity, mortality, policy, One-Big-Beautiful-Bill, food-cuts]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
