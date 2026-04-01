@@ -12,6 +12,7 @@ processed_by: "Clay"
 processed_date: 2026-04-01
 tags: [media-consolidation, mergers, legacy-media, streaming, IP-strategy, regulatory, antitrust]
 contributor: "Cory Abdalla"
+sources_verified: 2026-04-01
 claims_extracted:
   - "legacy media is consolidating into three surviving entities because the Warner-Paramount merger eliminates the fourth independent major and forecloses alternative industry structures"
   - "Warner-Paramount combined debt exceeding annual revenue creates structural fragility against cash-rich tech competitors regardless of IP library scale"
