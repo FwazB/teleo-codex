@@ -23,6 +23,12 @@ This is mechanistic confirmation that the food environment doesn't just generate
 
 ---
 
+### Additional Evidence (extend)
+*Source: [[2025-07-09-medrxiv-kentucky-mtm-grocery-prescription-bp-reduction-9mmhg]] | Added: 2026-04-01*
+
+Kentucky MTM pilot provides the quantitative BP reduction evidence (-9.67 mmHg MTM, -6.89 mmHg grocery prescription) that was missing from the durability literature. However, this is a 12-week pilot without 6-month follow-up data, so it cannot test the reversion hypothesis. The effect size during active delivery is now well-established across multiple studies; the durability question remains the critical gap.
+
+
 Relevant Notes:
 - [[five-adverse-sdoh-independently-predict-hypertension-risk-food-insecurity-unemployment-poverty-low-education-inadequate-insurance]]
 - [[food-insecurity-independently-predicts-41-percent-higher-cvd-incidence-establishing-temporality-for-sdoh-cardiovascular-pathway]]

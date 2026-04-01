@@ -7,9 +7,15 @@ date: 2025-07-09
 domain: health
 secondary_domains: []
 format: journal article
-status: unprocessed
+status: processed
 priority: high
 tags: [medically-tailored-meals, food-is-medicine, hypertension, blood-pressure, SDOH, rural-health, food-insecurity, Kentucky, clinical-trial]
+processed_by: vida
+processed_date: 2026-04-01
+claims_extracted: ["medically-tailored-meals-produce-9mmhg-systolic-bp-reduction-comparable-to-first-line-pharmacotherapy-in-food-insecure-hypertensive-patients.md", "rural-food-insecure-populations-show-higher-food-assistance-intervention-enrollment-81-percent-versus-53-percent-urban-suggesting-greater-receptivity-where-food-access-is-most-constrained.md"]
+enrichments_applied: ["food-as-medicine-interventions-produce-clinically-significant-improvements-during-active-delivery-but-benefits-fully-revert-when-structural-food-environment-support-is-removed.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
+extraction_notes: "pre-screen: 1 prior art claims from 5 themes"
 ---
 
 ## Content
@@ -62,3 +68,13 @@ PRIMARY CONNECTION: From Session 16 queue: "Five SDOH factors independently pred
 WHY ARCHIVED: Provides the quantitative BP reduction evidence that was missing from the food-as-medicine literature. -9.67 mmHg MTM, -6.89 mmHg grocery prescription. Both clinically significant, both comparable to pharmacotherapy. This is what closes the gap between "food insecurity is bad for BP" and "addressing food access is good for BP."
 
 EXTRACTION HINT: The preprint status requires a confidence level of "experimental" or "likely." The core finding is the effect size comparison: food-as-medicine achieves pharmacotherapy-scale BP reduction in food-insecure patients. Pair with AHA Boston study for the durability caveat. Also flag the rural enrollment rate surprise — this may be a claim about rural populations' high receptivity.
+
+
+## Key Facts
+- UK HealthCare (Lexington, urban) received 92 referrals, enrolled 21 in MTM and 28 in grocery prescription (53% enrollment rate)
+- Appalachian Regional Healthcare (rural) received 32 referrals, enrolled 26 in meal kits (81% enrollment rate)
+- MTM intervention: 5 meals per week for 12 weeks
+- Grocery prescription intervention: $100/month for 3 months
+- Study population: adults ages 18-64 with hypertension who screened positive for food insecurity
+- Preprint posted July 9, 2025 on medRxiv, not yet peer-reviewed
+- First-line antihypertensive medications typically produce -5 to -10 mmHg systolic BP reductions
