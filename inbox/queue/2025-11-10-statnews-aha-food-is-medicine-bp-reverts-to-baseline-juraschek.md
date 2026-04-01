@@ -7,9 +7,14 @@ date: 2025-11-10
 domain: health
 secondary_domains: []
 format: thread
-status: unprocessed
+status: processed
 priority: high
 tags: [food-is-medicine, hypertension, blood-pressure, DASH, food-insecurity, durability, structural-SDOH, AHA-2025]
+processed_by: vida
+processed_date: 2026-04-01
+claims_extracted: ["food-as-medicine-interventions-produce-clinically-significant-improvements-during-active-delivery-but-benefits-fully-revert-when-structural-food-environment-support-is-removed.md"]
+enrichments_applied: ["food-insecurity-independently-predicts-41-percent-higher-cvd-incidence-establishing-temporality-for-sdoh-cardiovascular-pathway.md", "only-23-percent-of-treated-us-hypertensives-achieve-blood-pressure-control-demonstrating-pharmacological-availability-is-not-the-binding-constraint.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -64,3 +69,15 @@ PRIMARY CONNECTION: From Session 16: "UPF consumption causes hypertension throug
 WHY ARCHIVED: Provides experimental confirmation (RCT level) that dietary intervention works during active delivery but fails structurally when the program ends. This is the evidence that bridges mechanism (food environment causes BP) to policy prescription (structural change required, not episodic programs).
 
 EXTRACTION HINT: The key claim is in the DURABILITY FAILURE, not the positive result. The positive result (BP improved during program) is expected and not novel. The reversion to baseline is the surprising, claim-worthy finding. Extract: "active food-as-medicine programs improve BP but don't create durable change without structural food environment transformation." Connect to the continuous inflammation mechanism.
+
+
+## Key Facts
+- AHA 2025 Boston food-as-medicine RCT studied Black adults in food-insecure neighborhoods
+- Study compared DASH groceries + dietitian support vs. $500 monthly stipends
+- 12-week active intervention period
+- Groceries + dietitian arm showed statistically greater BP improvement and LDL reduction vs. stipend-only at 12 weeks
+- No significant changes in blood sugar or BMI in either arm
+- 6 months after program ended, BP and LDL had returned to baseline in intervention arm
+- Stephen Juraschek is at Beth Israel Deaconess Medical Center, Boston
+- Study preprint available on medRxiv (August 2025)
+- STAT News coverage by Ron Winslow

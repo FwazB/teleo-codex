@@ -19,6 +19,12 @@ The CARDIA prospective cohort study followed 3,616 US adults without preexisting
 
 ---
 
+### Additional Evidence (extend)
+*Source: [[2025-11-10-statnews-aha-food-is-medicine-bp-reverts-to-baseline-juraschek]] | Added: 2026-04-01*
+
+AHA 2025 RCT showed that eliminating food insecurity through DASH grocery delivery + dietitian support produced significant BP and LDL improvements during 12-week intervention, but both reverted completely to baseline 6 months after program ended. This extends the observational food insecurity → CVD pathway with experimental evidence showing the mechanism is reversible during active intervention but requires continuous structural support.
+
+
 Relevant Notes:
 - [[Americas declining life expectancy is driven by deaths of despair concentrated in populations and regions most damaged by economic restructuring since the 1980s]]
 - [[Big Food companies engineer addictive products by hacking evolutionary reward pathways creating a noncommunicable disease epidemic more deadly than the famines specialization eliminated]]

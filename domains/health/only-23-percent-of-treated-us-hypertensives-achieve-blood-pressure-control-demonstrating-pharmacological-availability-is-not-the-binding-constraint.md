@@ -38,6 +38,12 @@ Digital health is frequently proposed as a solution to the hypertension control 
 
 The systematic review establishes that the binding constraints are SDOH-mediated: housing instability affects treatment adherence, transportation barriers prevent care access, food insecurity directly increases hypertension prevalence, and insurance gaps reduce BP control. The review endorses CMS's HRSN screening tool (housing, food, transportation, utilities, safety) as a necessary hypertension care component.
 
+### Additional Evidence (confirm)
+*Source: [[2025-11-10-statnews-aha-food-is-medicine-bp-reverts-to-baseline-juraschek]] | Added: 2026-04-01*
+
+Boston food-as-medicine RCT achieved BP improvement during active 12-week intervention but complete reversion to baseline 6 months post-program, confirming that the binding constraint is structural food environment, not medication availability or patient knowledge. Even when dietary intervention works during active delivery, unchanged food environment regenerates disease.
+
+
 
 
 
