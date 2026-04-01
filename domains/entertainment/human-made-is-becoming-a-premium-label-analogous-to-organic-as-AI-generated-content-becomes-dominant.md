@@ -64,6 +64,12 @@ The Cornelius account demonstrates an inverse positioning that extends the human
 
 ---
 
+### Additional Evidence (extend)
+*Source: [[2026-03-30-tg-shared-p2pdotfound-2038631308956692643-s-20]] | Added: 2026-04-01*
+
+P2P Protocol's positioning as 'real volume on real payment rails' with 'real users' suggests that authenticity signaling is extending beyond creative content into financial infrastructure. The emphasis on 'operated for over two years across six countries' and 'the product works and the users are real' indicates that human-operated, proven systems are being marketed as premium versus theoretical or automated alternatives in fintech.
+
+
 Relevant Notes:
 - [[consumer definition of quality is fluid and revealed through preference not fixed by production value]]
 - [[GenAI adoption in entertainment will be gated by consumer acceptance not technology capability]]
