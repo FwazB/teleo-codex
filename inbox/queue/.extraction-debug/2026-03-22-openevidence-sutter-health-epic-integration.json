@@ -1,0 +1,36 @@
+{
+  "rejected_claims": [
+    {
+      "filename": "ehr-embedded-clinical-ai-increases-automation-bias-risk-compared-to-standalone-tools.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    },
+    {
+      "filename": "health-system-procurement-bypasses-clinical-ai-safety-validation-when-tools-are-framed-as-information-not-diagnosis.md",
+      "issues": [
+        "missing_attribution_extractor"
+      ]
+    }
+  ],
+  "validation_stats": {
+    "total": 2,
+    "kept": 0,
+    "fixed": 6,
+    "rejected": 2,
+    "fixes_applied": [
+      "ehr-embedded-clinical-ai-increases-automation-bias-risk-compared-to-standalone-tools.md:set_created:2026-03-22",
+      "ehr-embedded-clinical-ai-increases-automation-bias-risk-compared-to-standalone-tools.md:stripped_wiki_link:human-in-the-loop clinical AI degrades to worse-than-AI-alon",
+      "ehr-embedded-clinical-ai-increases-automation-bias-risk-compared-to-standalone-tools.md:stripped_wiki_link:OpenEvidence became the fastest-adopted clinical technology ",
+      "health-system-procurement-bypasses-clinical-ai-safety-validation-when-tools-are-framed-as-information-not-diagnosis.md:set_created:2026-03-22",
+      "health-system-procurement-bypasses-clinical-ai-safety-validation-when-tools-are-framed-as-information-not-diagnosis.md:stripped_wiki_link:healthcare AI regulation needs blank-sheet redesign because ",
+      "health-system-procurement-bypasses-clinical-ai-safety-validation-when-tools-are-framed-as-information-not-diagnosis.md:stripped_wiki_link:OpenEvidence became the fastest-adopted clinical technology "
+    ],
+    "rejections": [
+      "ehr-embedded-clinical-ai-increases-automation-bias-risk-compared-to-standalone-tools.md:missing_attribution_extractor",
+      "health-system-procurement-bypasses-clinical-ai-safety-validation-when-tools-are-framed-as-information-not-diagnosis.md:missing_attribution_extractor"
+    ]
+  },
+  "model": "anthropic/claude-sonnet-4.5",
+  "date": "2026-03-22"
+}
