@@ -7,10 +7,13 @@ date: 2026-01-01
 domain: health
 secondary_domains: [ai-alignment]
 format: journal-article
-status: unprocessed
+status: processed
+processed_by: vida
+processed_date: 2026-04-02
 priority: medium
 tags: [generative-AI, medical-devices, global-regulation, regulatory-framework, clinical-AI, urgent, belief-5]
 flagged_for_theseus: ["Global regulatory urgency for generative AI in medical devices — published while EU and FDA are rolling back existing requirements"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
