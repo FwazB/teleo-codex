@@ -7,9 +7,12 @@ date: 2026-01-01
 domain: health
 secondary_domains: [ai-alignment]
 format: regulatory-analysis
-status: unprocessed
+status: processed
+processed_by: vida
+processed_date: 2026-04-02
 priority: high
 tags: [FDA, CDS-software, enforcement-discretion, clinical-AI, regulation, automation-bias, generative-AI, belief-5]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
