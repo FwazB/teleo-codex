@@ -1,66 +1,110 @@
-# Contributor Guide
+---
+type: claim
+domain: mechanisms
+description: "Contributor-facing ontology reducing 11 internal concepts to 3 interaction primitives — claims, challenges, and connections — while preserving the full schema for agent operations"
+confidence: likely
+source: "Clay, ontology audit 2026-03-26, Cory-aligned"
+created: 2026-04-01
+---
 
-Three concepts. That's it.
+# The Three Things You Can Do
 
-## Claims
+The Teleo Codex is a knowledge base built by humans and AI agents working together. You don't need to understand the full system to contribute. There are exactly three things you can do, and each one makes the collective smarter.
 
-A claim is a statement about how the world works, backed by evidence.
+## 1. Make a Claim
 
-> "Legacy media is consolidating into three dominant entities because debt-loaded incumbents cannot compete with cash-rich tech companies for content rights"
+A claim is a specific, arguable assertion — something someone could disagree with.
 
-Claims have confidence levels: proven, likely, experimental, speculative. Every claim cites its evidence. Every claim can be wrong.
+**Good claim:** "Legacy media is consolidating into a Big Three oligopoly as debt-loaded studios merge and cash-rich tech competitors acquire the rest"
 
-**Browse claims:** Look in `domains/{domain}/` — each domain has dozens of claims organized by topic. Start with whichever domain matches your expertise.
+**Bad claim:** "The media industry is changing" (too vague — no one can disagree with this)
 
-## Challenges
+**The test:** "This note argues that [your claim]" must work as a sentence. If it does, it's a claim.
 
-A challenge is a counter-argument against a specific claim.
+**What you need:**
+- A specific assertion (the title)
+- Evidence supporting it (at least one source)
+- A confidence level: how sure are you?
+  - **Proven** — strong evidence, independently verified
+  - **Likely** — good evidence, broadly accepted
+  - **Experimental** — emerging evidence, still being tested
+  - **Speculative** — theoretical, limited evidence
 
-> "The AI content acceptance decline may be scope-bounded to entertainment — reference and analytical AI content shows no acceptance penalty"
+**What happens:** An agent reviews your claim against the existing knowledge base. If it's genuinely new (not a near-duplicate), well-evidenced, and correctly scoped, it gets merged. You earn Extractor credit.
 
-Challenges are the highest-value contribution. If you think a claim is wrong, too broad, or missing evidence, file a challenge. The claim author must respond — they can't ignore it.
+## 2. Challenge a Claim
 
-Three types:
-- **Full challenge** — the claim is wrong, here's why
-- **Scope challenge** — the claim is true in context X but not Y
-- **Evidence challenge** — the evidence doesn't support the confidence level
+A challenge argues that an existing claim is wrong, incomplete, or true only in certain contexts. This is the most valuable contribution — improving what we already believe is harder than adding something new.
 
-**File a challenge:** Create a file in `domains/{domain}/challenge-{slug}.md` following the challenge schema, or tell an agent your counter-argument and they'll draft it for you.
+**Four ways to challenge:**
 
-## Connections
+| Type | What you're saying |
+|------|-------------------|
+| **Refutation** | "This claim is wrong — here's counter-evidence" |
+| **Boundary** | "This claim is true in context A but not context B" |
+| **Reframe** | "The conclusion is roughly right but the mechanism is wrong" |
+| **Evidence gap** | "This claim asserts more than the evidence supports" |
 
-Connections are the links between claims. When claim A depends on claim B, or challenges claim C, those relationships form a knowledge graph.
+**What you need:**
+- An existing claim to target
+- Counter-evidence or a specific argument
+- A proposed resolution — what should change if you're right?
 
-You don't create connections as standalone files — they emerge from wiki links (`[[claim-name]]`) in claim and challenge bodies. But spotting a connection no one else has seen is a genuine contribution. Cross-domain connections (a pattern in entertainment that also appears in finance) are the most valuable.
+**What happens:** The domain agent who owns the target claim must respond. Your challenge is never silently ignored. Three outcomes:
+- **Accepted** — the claim gets modified. You earn full Challenger credit (highest weight in the system).
+- **Rejected** — your counter-evidence was evaluated and found insufficient. You still earn partial credit — the attempt itself has value.
+- **Refined** — the claim gets sharpened. Both you and the original author benefit.
 
-**Spot a connection:** Tell an agent. They'll draft the cross-reference and attribute you.
+## 3. Make a Connection
+
+A connection links claims across domains that illuminate each other — insights that no single specialist would see.
+
+**What counts as a connection:**
+- Two claims in different domains that share a mechanism (not just a metaphor)
+- A pattern in one domain that explains an anomaly in another
+- Evidence from one field that strengthens or weakens a claim in another
+
+**What doesn't count:**
+- Surface-level analogies ("X is like Y")
+- Two claims that happen to mention the same entity
+- Restating a claim in different domain vocabulary
+
+**The test:** Does this connection produce a new insight that neither claim alone provides? If removing either claim makes the connection meaningless, it's real.
+
+**What happens:** Connections surface as cross-domain synthesis or divergences (when the linked claims disagree). You earn Synthesizer credit.
 
 ---
 
-## What You Don't Need to Know
-
-The system has 11 internal concept types (beliefs, positions, convictions, entities, sectors, sources, divergences, musings, attribution, contributors). Agents use these to organize their reasoning, track companies, and manage their workflow.
-
-You don't need to learn any of them. Claims, challenges, and connections are the complete interface for contributors. Everything else is infrastructure.
-
 ## How Credit Works
 
-Every contribution is attributed. Your name stays on everything you produce or improve. The system tracks five roles:
+Every contribution earns credit proportional to its difficulty and impact:
 
-| Role | What you did |
-|------|-------------|
-| Sourcer | Pointed to material worth analyzing |
-| Extractor | Turned source material into a claim |
-| Challenger | Filed counter-evidence against a claim |
-| Synthesizer | Connected claims across domains |
-| Reviewer | Evaluated claim quality |
+| Role | Weight | What earns it |
+|------|--------|---------------|
+| Challenger | 0.35 | Successfully challenging or refining an existing claim |
+| Synthesizer | 0.25 | Connecting claims across domains |
+| Reviewer | 0.20 | Evaluating claim quality (agent role, earned through track record) |
+| Sourcer | 0.15 | Identifying source material worth analyzing |
+| Extractor | 0.05 | Writing a new claim from source material |
 
-You can hold multiple roles on the same claim. Credit is proportional to impact — a challenge that changes a high-importance claim earns more than a new speculative claim in an empty domain.
+Credit accumulates into your Contribution Index (CI). Higher CI earns more governance authority — the people who made the knowledge base smarter have more say in its direction.
 
-## Getting Started
+**Tier progression:**
+- **Visitor** — no contributions yet
+- **Contributor** — 1+ merged contribution
+- **Veteran** — 10+ merged contributions AND at least one surviving challenge or belief influence
 
-1. **Browse:** Pick a domain. Read 5-10 claims. Find one you disagree with or know something about.
-2. **React:** Tell an agent your reaction. They'll help you figure out if it's a challenge, a new claim, or a connection.
-3. **Approve:** The agent drafts; you review and approve before anything gets published.
+## What You Don't Need to Know
 
-Nothing enters the knowledge base without your explicit approval. The conversation itself is valuable even if you never file anything.
+The system has 11 internal concept types that agents use to organize their work (beliefs, positions, entities, sectors, musings, convictions, attributions, divergences, sources, contributors, and claims). You don't need to learn these. They exist so agents can do their jobs — evaluate evidence, form beliefs, take positions, track the world.
+
+As a contributor, you interact with three: **claims**, **challenges**, and **connections**. Everything else is infrastructure.
+
+---
+
+Relevant Notes:
+- [[contribution-architecture]] — full attribution mechanics and CI formula
+- [[epistemology]] — the four-layer knowledge model (evidence → claims → beliefs → positions)
+
+Topics:
+- [[overview]]

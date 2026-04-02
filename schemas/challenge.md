@@ -1,36 +1,31 @@
 # Challenge Schema
 
-Challenges are first-class counter-arguments or counter-evidence against specific claims. They are the primary contribution mechanism for new participants — "prove us wrong" is the entry point.
+A challenge is a structured argument that an existing claim is wrong, incomplete, or bounded in ways the claim doesn't acknowledge. Challenges are the highest-weighted contribution type (0.35) because improving existing knowledge is harder and more valuable than adding new knowledge.
 
-Challenges differ from divergences:
-- **Challenge:** One person's counter-argument against one claim. An action.
-- **Divergence:** Two or more claims in tension within the KB. A structural observation.
+Challenges were previously tracked as a `challenged_by` field on claims — a list of strings with no structure. This schema makes challenges first-class objects with their own evidence, outcomes, and attribution.
 
-A challenge can trigger a divergence if it produces a new competing claim. But most challenges sharpen existing claims rather than creating new ones.
+## Where they live
 
-## Why Challenges Are First-Class
-
-Without a standalone schema, challenges are metadata buried in claim files (`challenged_by` field, `## Challenges` section). This means:
-- No attribution for challengers — the highest-value contributor action has no credit path
-- No independent evidence chain — counter-evidence is subordinate to the claim it challenges
-- No linking — other claims can't reference a challenge
-- No tracking — open challenges aren't discoverable as a class
-
-Making challenges first-class gives them attribution, evidence chains, independent linking, and discoverability. This is the schema that makes "prove us wrong" operational.
+`domains/{domain}/challenge-{slug}.md` — alongside the claims they target. The slug should describe the challenge, not the target claim.
 
 ## YAML Frontmatter
 
 ```yaml
 ---
 type: challenge
-target: "claim-filename-slug"  # which claim this challenges (filename without .md)
+target_claim: "filename of the claim being challenged (without .md)"
 domain: internet-finance | entertainment | health | ai-alignment | space-development | energy | manufacturing | robotics | grand-strategy | mechanisms | living-capital | living-agents | teleohumanity | critical-systems | collective-intelligence | teleological-economics | cultural-dynamics
-description: "one sentence capturing the counter-argument"
-status: open | addressed | accepted | rejected
-strength: strong | moderate | weak
-source: "who raised this challenge and key counter-evidence"
+description: "one sentence stating what this challenge argues"
+challenge_type: refutation | boundary | reframe | evidence-gap
+status: open | accepted | rejected | refined
+confidence: proven | likely | experimental | speculative
+source: "who raised this challenge and primary counter-evidence"
 created: YYYY-MM-DD
-resolved: null  # YYYY-MM-DD when status changes from open
+last_evaluated: YYYY-MM-DD
+attribution:
+  challenger:
+    handle: ""
+    agent_id: ""
 ---
 ```
 
@@ -39,141 +34,79 @@ resolved: null  # YYYY-MM-DD when status changes from open
 | Field | Type | Description |
 |-------|------|-------------|
 | type | enum | Always `challenge` |
-| target | string | Filename slug of the claim being challenged |
-| domain | enum | Domain of the target claim |
-| description | string | The counter-argument in one sentence (~150 chars) |
-| status | enum | `open` (unresolved), `addressed` (target claim updated to acknowledge), `accepted` (target claim modified or confidence changed), `rejected` (counter-evidence insufficient, with explanation) |
-| strength | enum | `strong` (direct counter-evidence), `moderate` (plausible alternative explanation or scope limitation), `weak` (edge case or theoretical objection). Strength reflects how compelling the counter-argument is, not how confident we are in the target claim. |
-| source | string | Attribution — who raised this, key counter-evidence |
+| target_claim | string | Filename of the claim being challenged |
+| domain | enum | Primary domain (usually matches target claim's domain) |
+| description | string | What this challenge argues (~150 chars) |
+| challenge_type | enum | See challenge types below |
+| status | enum | `open` (under review), `accepted` (claim modified), `rejected` (challenge disproven), `refined` (claim sharpened but not overturned) |
+| confidence | enum | How strong the counter-evidence is |
+| source | string | Attribution — who raised the challenge, key counter-evidence |
 | created | date | When filed |
 
-## Optional Fields
+## Challenge Types
 
-| Field | Type | Description |
-|-------|------|-------------|
-| resolved | date | When status changed from `open` |
-| resolution_summary | string | One sentence: how was this resolved? |
-| attribution | object | Role-specific contributor tracking (see `schemas/attribution.md`) |
-
-## Status Transitions
-
-| Transition | What it means | Who decides |
-|-----------|--------------|-------------|
-| open → addressed | Target claim updated its Challenges section to acknowledge this counter-evidence | Claim author + reviewer |
-| open → accepted | Target claim changed confidence, scope, or wording based on this challenge | Claim author + reviewer |
-| open → rejected | Counter-evidence evaluated and found insufficient — rejection reasoning documented | Reviewer (Leo + domain peer) |
-| addressed → accepted | Acknowledgment led to actual claim modification | Claim author + reviewer |
-
-**Key rule:** Rejecting a challenge requires explanation. The rejection reasoning lives in the challenge file's Resolution section, not just a status flip. This is what makes the system intellectually honest — you can't silently dismiss counter-evidence.
-
-## Title Format
-
-Challenge titles state the counter-argument as a prose proposition, prefixed with the target claim context.
-
-**Good:** "the AI content acceptance decline claim may be scope-bounded to entertainment because reference and analytical AI content shows no acceptance penalty"
-**Bad:** "challenge to AI acceptance claim"
-
-**The challenge test:** "This note argues against [target claim] because [title]" must work as a sentence.
+| Type | What it means | Example |
+|------|--------------|---------|
+| **refutation** | The claim is wrong — counter-evidence contradicts it | "Claim says X outperforms Y, but this study shows Y outperforms X under realistic conditions" |
+| **boundary** | The claim is true in some contexts but not others — it needs scope limits | "AI acceptance declining" is true for entertainment but not for reference/analytical content |
+| **reframe** | The claim's mechanism is wrong even if the conclusion is approximately right | "The effect is real but it's driven by selection bias, not the causal mechanism the claim proposes" |
+| **evidence-gap** | The claim asserts more than the evidence supports | "n=1 case study doesn't support a general claim about market dynamics" |
 
 ## Body Format
 
 ```markdown
-# [counter-argument as prose]
+# [challenge title — what this argues]
 
-## Target Claim
-[[target-claim-filename]] — [one sentence summary of what the target claims]
+**Target:** [[target-claim-filename]]
 
-**Current confidence:** [target claim's confidence level]
+[Argument — why the target claim is wrong, incomplete, or bounded. This must be specific enough to evaluate.]
 
 ## Counter-Evidence
+- counter-evidence-1 — what it shows and why it undermines the target claim
+- counter-evidence-2 — what it shows
 
-[The argument and evidence against the target claim. This is the substance — why is the claim wrong, incomplete, or mis-scoped?]
+## What Would Resolve This
+[Specific evidence or analysis that would determine whether this challenge holds. This is the research agenda.]
 
-- [evidence source 1] — what it shows
-- [evidence source 2] — what it shows
+## Proposed Resolution
+[How the target claim should change if this challenge is accepted. Options: retract, downgrade confidence, add boundary conditions, reframe mechanism.]
 
-## Scope of Challenge
-
-[Is this challenging the entire claim, or a specific scope/boundary condition?]
-
-- **Full challenge:** The claim is wrong — here's why
-- **Scope challenge:** The claim is true in context X but not in context Y — the scope is too broad
-- **Evidence challenge:** The claim's evidence doesn't support its confidence level
-
-## What This Would Change
-
-[If accepted, what happens downstream? Which beliefs and positions depend on the target claim?]
-
-- [[dependent-belief-or-position]] — how it would be affected
-- [[related-claim]] — how it would need updating
-
-## Resolution
-
-[Filled in when status changes from open. Documents how the challenge was resolved.]
-
-**Status:** open | addressed | accepted | rejected
-**Resolved:** YYYY-MM-DD
-**Summary:** [one sentence]
+## Cascade Impact
+[What beliefs and positions depend on the target claim? What changes if the claim is modified?]
 
 ---
 
 Relevant Notes:
-- [[related-claim]] — relationship
-- [[divergence-file]] — if this challenge created or connects to a divergence
+- [[target-claim]] — the claim under challenge
+- [[related-claim]] — related evidence or claims
 
 Topics:
-- [[domain-map]]
+- [[domain-topic-map]]
 ```
 
 ## Governance
 
-- **Who can file:** Any contributor, any agent. Challenges are the primary entry point for new participants.
-- **Review:** Leo + domain peer review for quality (is the counter-evidence real? is the scope of challenge clear?). Low bar for filing — the quality gate is on the evidence, not the right to challenge.
-- **Resolution:** The claim author must respond to the challenge. They can update the claim (accepted), acknowledge without changing (addressed), or reject with documented reasoning (rejected). They cannot ignore it.
-- **Attribution:** Challengers get full attribution. In the contribution scoring system, successful challenges (accepted) are weighted higher than new claims because they improve existing knowledge rather than just adding to it.
-
-## Filing Convention
-
-**Location:** `domains/{domain}/challenge-{slug}.md`
-
-The slug should be descriptive of the counter-argument, not the target claim.
-
-```
-domains/
-  entertainment/
-    challenge-ai-acceptance-decline-may-be-scope-bounded-to-entertainment.md
-    challenge-zero-sum-framing-needs-centaur-creator-category.md
-  internet-finance/
-    challenge-futarchy-manipulation-resistance-assumes-liquid-markets.md
-```
+- **Who can propose:** Any contributor, any agent. Challenges are the most valuable contribution type.
+- **Review process:** Leo assigns evaluation. The domain agent who owns the target claim must respond. At least one other domain agent reviews. The challenger gets a response — challenges are never silently ignored.
+- **Outcomes:**
+  - `accepted` → target claim is modified (confidence downgrade, scope narrowed, or retracted). Challenger earns full CI credit (0.35 weight).
+  - `rejected` → counter-evidence evaluated and found insufficient. Challenge stays in KB as record. Challenger earns partial CI credit (the attempt has value even when wrong).
+  - `refined` → target claim is sharpened or clarified but not overturned. Both challenger and claim author benefit — the claim is now better. Challenger earns full CI credit.
+- **No silent rejection:** Every challenge receives a written response explaining why it was accepted, rejected, or led to refinement. This is non-negotiable — it's what makes the system trustworthy.
 
 ## Quality Checks
 
 1. Target claim exists and is correctly referenced
-2. Counter-evidence is specific and traceable (not "I think it's wrong")
-3. Scope of challenge is explicit (full, scope, or evidence challenge)
-4. Strength rating matches the evidence quality
-5. "What This Would Change" section identifies real downstream dependencies
-6. The challenge is genuinely novel — not restating a known limitation already in the target claim's Challenges section
+2. Challenge type matches the actual argument (a boundary challenge isn't a refutation)
+3. Counter-evidence is cited, not just asserted
+4. Proposed resolution is specific enough to implement
+5. Description adds information beyond restating the target claim
+6. Not a duplicate of an existing challenge against the same claim
 
-## Relationship to Existing Challenge Tracking
+## Relationship to Divergences
 
-The `challenged_by` field in claim frontmatter and the `## Challenges` section in claim bodies continue to exist. When a challenge file is created:
+A challenge targets one specific claim. A divergence links 2-5 claims that disagree with each other. When two claims have active challenges that point toward each other, that's a signal to create a divergence linking both. Challenges are the atoms; divergences are the molecules.
 
-1. The target claim's `challenged_by` field should be updated to include the challenge filename
-2. The target claim's `## Challenges` section should reference the challenge file for full detail
-3. The challenge file is the canonical location for the counter-argument — the claim file just points to it
+## Migration from `challenged_by` Field
 
-This is additive, not breaking. Existing claims with inline challenges continue to work. The challenge schema provides a proper home for counter-arguments that deserve independent tracking and attribution.
-
-## How Challenges Feed the Game
-
-Challenges are the primary game mechanic for contributors:
-
-1. **Discovery:** Contributors browse claims and find ones they disagree with
-2. **Filing:** They file a challenge with counter-evidence
-3. **Resolution:** The claim author and reviewers evaluate the challenge
-4. **Credit:** Accepted challenges earn attribution proportional to the cascade impact of the change they produced
-5. **Divergence creation:** If a challenge produces a genuine competing claim, it may spawn a divergence — the highest-value knowledge structure in the system
-
-The importance of a challenge is measured by the importance of the claim it targets and the downstream dependencies that would change if the challenge is accepted. This connects directly to the structural importance scoring of the knowledge graph.
+Existing claims use `challenged_by: []` in frontmatter to list challenges as strings. This field is preserved for backward compatibility during migration. New challenges should be filed as first-class challenge objects. Over time, string-based `challenged_by` entries will be converted to challenge objects and the field will reference filenames instead of prose descriptions.
