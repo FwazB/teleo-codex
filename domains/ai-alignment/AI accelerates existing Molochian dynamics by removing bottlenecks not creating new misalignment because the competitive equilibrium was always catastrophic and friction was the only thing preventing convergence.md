@@ -10,10 +10,6 @@ depends_on:
   - "the alignment tax creates a structural race to the bottom because safety training costs capability and rational competitors skip it"
 challenged_by:
   - "physical infrastructure constraints on AI development create a natural governance window of 2 to 10 years because hardware bottlenecks are not software-solvable"
-related:
-  - "AI makes authoritarian lock in dramatically easier by solving the information processing constraint that historically caused centralized control to fail"
-reweave_edges:
-  - "AI makes authoritarian lock in dramatically easier by solving the information processing constraint that historically caused centralized control to fail|related|2026-04-03"
 ---
 
 # AI accelerates existing Molochian dynamics by removing bottlenecks not creating new misalignment because the competitive equilibrium was always catastrophic and friction was the only thing preventing convergence

@@ -8,10 +8,6 @@ created: 2026-04-02
 depends_on:
   - "AI accelerates existing Molochian dynamics by removing bottlenecks not creating new misalignment because the competitive equilibrium was always catastrophic and friction was the only thing preventing convergence"
   - "technology advances exponentially but coordination mechanisms evolve linearly creating a widening gap"
-supports:
-  - "AI makes authoritarian lock in dramatically easier by solving the information processing constraint that historically caused centralized control to fail"
-reweave_edges:
-  - "AI makes authoritarian lock in dramatically easier by solving the information processing constraint that historically caused centralized control to fail|supports|2026-04-03"
 ---
 
 # four restraints prevent competitive dynamics from reaching catastrophic equilibrium and AI specifically erodes physical limitations and bounded rationality leaving only coordination as defense
