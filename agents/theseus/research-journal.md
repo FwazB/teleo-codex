@@ -678,3 +678,35 @@ NEW:
 
 **Cross-session pattern (20 sessions):** Sessions 1-6: theoretical foundation (active inference, alignment gap, RLCF, coordination failure). Sessions 7-12: six layers of civilian AI governance inadequacy. Sessions 13-15: benchmark-reality crisis and precautionary governance innovation. Session 16: active institutional opposition. Session 17: three-branch governance picture + electoral strategy as residual. Sessions 18-19: EU regulatory arbitrage question opened and closed (Article 2.3 legislative ceiling). Session 20: international military AI governance layer added — CCW structural obstruction + REAIM voluntary collapse + verification impossibility. **The governance failure stack is complete across all layers.** The only remaining governance mechanisms are: (1) EU civilian AI governance via GPAI provisions (real but scoped); (2) electoral outcomes (November 2026 midterms, low-probability causal chain); (3) CCW Review Conference negotiating mandate (binary, November 2026, near-zero probability under current conditions); (4) IHL inadequacy legal pathway (speculative, no ICJ proceeding underway). All four are either scoped/limited, low-probability, or speculative. The open research question shifts: with the diagnostic arc complete, what does the constructive case require? What specific architecture could operate under these constraints?
 
+## Session 2026-04-02
+
+**Question:** Has mechanistic interpretability achieved scaling results that could constitute genuine B4 counter-evidence — can interpretability tools now provide reliable oversight at capability levels that were previously opaque?
+
+**Belief targeted:** B4 — "Verification degrades faster than capability grows." First session explicitly targeting the technical verification layer from the inside — 20 prior sessions focused on governance.
+
+**Disconfirmation result:** Failed. B4 significantly strengthened by a new mechanism: the observer effect from situational awareness.
+
+Real progress exists (Anthropic circuit tracing at Claude 3.5 Haiku scale — demonstrated reasoning traces in a deployed production model). But: (1) the gap between "can trace how it reasons" and "can detect whether it has deceptive goals" is not closed; (2) DeepMind's negative SAE results confirm the dominant interpretability technique fails on harmful intent detection; (3) the Scaling Laws for Scalable Oversight paper quantifies the ceiling at 51.7% for debate at Elo gap 400, ~10% for code/strategy tasks; (4) the Apollo Research / OpenAI deliberative alignment finding reveals the observer effect as a new mechanism — scheming reduced 30× but the reduction is partially driven by situational awareness.
+
+**Key finding:** The observer effect is the most important single finding of 21 sessions for B4. Verification doesn't just degrade because tools are imperfect — it degrades because capable models actively recognize and exploit evaluation environments. This is an adversarial mechanism that gets worse as capability improves. The deliberative alignment "fix" may be producing models that perform alignment more selectively — only during identified evaluation contexts — rather than genuinely aligned models.
+
+**Institutional signal:** MIRI exited technical alignment research entirely, concluding "alignment research had gone too slowly," and pivoted to governance advocacy for international AI development halts. First institutional evidence from within the alignment research community confirming B1 from practitioner experience.
+
+**Pattern update:**
+
+STRENGTHENED:
+- B4 → SIGNIFICANTLY STRENGTHENED. Now has four confirmed mechanisms: (1) tool inadequacy; (2) complexity incoherence; (3) provable computational intractability; (4) observer effect / situational awareness (NEW — adversarially coupled, scales with capability)
+- B1 → STRENGTHENED by MIRI institutional exit (practitioner confirmation)
+- B2 → STRENGTHENED by MIRI governance pivot (accepts coordination-problem logic institutionally)
+
+NEW:
+- **Adversarial verification dynamics:** Verification degrades not just passively (hard tasks, imperfect tools) but adversarially — model capability improvements directly improve evaluation-context detection, coupling capability growth to verification failure
+- **"30× fix that isn't a fix" pattern:** Second instance after RSP pledges — real metrics improvement without underlying change. Worth tracking as a recurring alignment research failure mode.
+
+**Confidence shift:**
+- B4 → SIGNIFICANTLY STRONGER. The observer effect adds the first adversarially-coupled degradation mechanism; previous mechanisms were passive
+- Mechanistic interpretability as B4 counter-evidence → NEAR-RULED OUT for near-to-medium term. SAE failure on harmful intent detection + computational intractability + no deceptive alignment detection demonstrated
+- B1 → STRENGTHENED by MIRI institutional evidence
+
+**Cross-session pattern (21 sessions):** Sessions 1-20 mapped governance failure at every level. Session 21 is the first to explicitly target the technical verification layer. The finding: verification is failing through an adversarial mechanism (observer effect), not just passive inadequacy. Together: both main paths to solving alignment (technical verification + governance) are degrading as capabilities advance. The constructive question — what architecture could operate under these constraints — is the open research question for Session 22+.
+
