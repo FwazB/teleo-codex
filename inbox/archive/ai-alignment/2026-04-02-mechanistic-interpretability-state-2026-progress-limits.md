@@ -7,9 +7,12 @@ date: 2026-01-12
 domain: ai-alignment
 secondary_domains: []
 format: synthesis
-status: unprocessed
+status: processed
+processed_by: theseus
+processed_date: 2026-04-02
 priority: high
 tags: [mechanistic-interpretability, sparse-autoencoders, circuit-tracing, deepmind, anthropic, scalable-oversight, interpretability-limits]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
