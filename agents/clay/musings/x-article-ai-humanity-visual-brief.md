@@ -18,126 +18,86 @@ Article structure (from Leo's brief):
 3. It can in a different structure
 4. Here's what we think is best
 
-Three concepts to visualize:
-- The three paths (status quo → collapse, authoritarian control, OR coordination)
+Two concepts to visualize:
 - Price of anarchy (gap between competitive equilibrium and cooperative optimum)
-- Moloch as competitive dynamics eating shared value
+- Moloch as competitive dynamics eating shared value — and the coordination exit
 
 ---
 
-## Diagram 1: The Three Paths (Section 1 hero / thumbnail)
+## Diagram 1: The Price of Anarchy (Hero / Thumbnail)
 
-**Type:** Fork diagram
-**Placement:** Section 1 header image + thumbnail preview card
+**Type:** Divergence diagram
+**Placement:** Hero image + thumbnail preview card
 **Dimensions:** 1200 x 675px
 
 ### Description
 
-Single decision node at left: "AI DEVELOPMENT" in brand purple border. Three diverging paths emerge rightward, each terminating in an outcome box.
+Two curves diverging from a shared origin point at left. The top curve represents the cooperative optimum — what's achievable if we coordinate. The bottom curve represents the competitive equilibrium — where rational self-interest actually lands us. The widening gap between them is the argument: as AI capability increases, the distance between what we could have and what competition produces grows.
 
 ```
-                           ┌─────────────────────────────┐
-                     ╱─────│ COLLAPSE                    │
-                    ╱      │ Race dynamics →              │
-                   ╱       │ catastrophic coordination    │
-┌──────────┐      ╱        │ failure                     │
-│   AI     │─────╳         └─────────────────────────────┘
-│ DEVELOP- │      ╲        ┌─────────────────────────────┐
-│  MENT    │       ╲───────│ AUTHORITARIAN CONTROL       │
-└──────────┘        ╲      │ Safety through              │
-   (purple)          ╲     │ centralized power            │
-                      ╲    └─────────────────────────────┘
-                       ╲   ┌─────────────────────────────┐
-                        ╲──│ COORDINATION                │
-                           │ Aligned incentives →         │
-                           │ shared flourishing           │
-                           └─────────────────────────────┘
+                                                    ╱  COOPERATIVE
+                                               ╱       OPTIMUM
+                                          ╱            (solid 3px,
+                                     ╱                  green)
+                                ╱
+                           ╱
+  ●─────────────────╱ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─
+  ORIGIN       ╱  ─ ─                          GAP
+          ╱ ─ ─       ╲                    "Price of
+     ─ ─ ─              ╲                  Anarchy"
+                           ╲               (amber fill)
+                              ╲
+                                 ╲  COMPETITIVE
+                                    EQUILIBRIUM
+                                    (dashed 2px,
+                                     red-orange)
+
+  ──────────────────────────────────────────────────
+                 AI CAPABILITY →
 ```
 
 ### Color Assignments
 
 | Element | Color | Reasoning |
 |---------|-------|-----------|
-| Decision node | `#6E46E5` (brand purple) border, `#161B22` fill | This is the question we're framing |
-| Path to Collapse | `#F85149` (red-orange) | Destructive outcome |
-| Path to Authoritarian | `#D4A72C` (amber) | Not catastrophic but not good — tension/warning |
-| Path to Coordination | `#3FB950` (green) | The constructive path |
-| Collapse outcome box | `rgba(248, 81, 73, 0.15)` fill, `#F85149` border | Semantic fill at 15% |
-| Authoritarian outcome box | `rgba(212, 167, 44, 0.15)` fill, `#D4A72C` border | |
-| Coordination outcome box | `rgba(63, 185, 80, 0.15)` fill, `#3FB950` border | |
+| Cooperative optimum curve | `#3FB950` (green), **solid 3px** | Best possible outcome — heavier line weight for emphasis |
+| Competitive equilibrium curve | `#F85149` (red-orange), **dashed 2px** (6px dash, 4px gap) | Where we actually end up — dashed to distinguish from optimum without relying on color |
+| Gap area | `rgba(212, 167, 44, 0.12)` (amber, 12% fill) | The wasted value — warning zone |
+| "Price of Anarchy" label | `#D4A72C` (amber) | Matches the gap |
+| Origin point | `#E6EDF3` (primary text) | Starting point — neutral |
+| X-axis | `#484F58` (muted) | Structural, not the focus |
+
+### Accessibility Note
+
+The two curves are distinguishable by three independent channels: (1) color (green vs red-orange), (2) line weight (3px vs 2px), (3) line style (solid vs dashed). This survives screenshots, JPEG compression, phone screens in bright sunlight, and most forms of color vision deficiency.
 
 ### Text Content
 
-- Decision node: "AI DEVELOPMENT" (caps label, `#E6EDF3`)
-- Path labels along each line: "status quo trajectory", "regulatory capture", "collective coordination" (annotation size, `#8B949E`)
-- Outcome titles: "COLLAPSE", "AUTHORITARIAN CONTROL", "COORDINATION" (label size, semantic color matching the box)
-- Outcome descriptions: one line each (annotation size, `#8B949E`)
-- Bottom strip: `TELEO · the only question that matters is which path we're building` (micro, `#484F58`)
+- Top curve label: "COOPERATIVE OPTIMUM" (caps, green, label size) + "what's achievable with coordination" (annotation, secondary)
+- Bottom curve label: "COMPETITIVE EQUILIBRIUM" (caps, red-orange, label size) + "where rational self-interest lands us" (annotation, secondary)
+- Gap label: "PRICE OF ANARCHY" (caps, amber, label size) — positioned in the widest part of the gap
+- X-axis: "AI CAPABILITY →" (caps, muted) — implied, not prominently labeled
+- Bottom strip: `TELEO · the gap between what's possible and what competition produces` (micro, `#484F58`)
+
+### Key Design Decision
+
+This should feel like a quantitative visualization even though it's conceptual. The diverging curves imply measurement. The gap is the hero element — it should be the largest visual area, drawing the eye to what's being lost. The x-axis is implied, not labeled with units — the point is directional (the gap widens), not numerical.
 
 ### Thumbnail Variant
 
-For the link preview card (1200 x 628px), simplify: remove outcome descriptions, enlarge path labels. Add article title "Will AI Be Good for Humanity?" above the diagram in 28px white. Subtitle: "It depends entirely on what we build" in 18px secondary.
+For the link preview card (1200 x 628px): simplify to just the two curves and the gap label. Add article title "Will AI Be Good for Humanity?" above in 28px white. Subtitle: "It depends entirely on what we build" in 18px secondary. Remove curve annotations — the shape tells the story at thumbnail scale.
 
 ---
 
-## Diagram 2: The Price of Anarchy (Section 2)
+## Diagram 2: Moloch — The Trap (Section 2)
 
-**Type:** Tension diagram / gap visualization
+**Type:** Flow diagram with feedback loop
 **Placement:** Section 2, after the Moloch explanation
 **Dimensions:** 1200 x 675px
 
 ### Description
 
-Horizontal bar comparison showing two equilibria, with the gap between them labeled.
-
-```
-COOPERATIVE OPTIMUM ─────────────────────────────────────────── ▏
-                                                                │
-  ┌──────────────────────────── GAP ──────────────────────────┐│
-  │            "Price of Anarchy"                             ││
-  │       value destroyed by competition                      ││
-  └───────────────────────────────────────────────────────────┘│
-                                                                │
-COMPETITIVE EQUILIBRIUM ────────────────────────── ▏            │
-                                                                │
-─────────────────────────────────────────────────────────────────
-                    COLLECTIVE VALUE →
-```
-
-### Color Assignments
-
-| Element | Color | Reasoning |
-|---------|-------|-----------|
-| Cooperative optimum line | `#3FB950` (green) | Best possible outcome |
-| Competitive equilibrium line | `#F85149` (red-orange) | Where we actually end up |
-| Gap area | `rgba(212, 167, 44, 0.15)` (amber, 15% fill) | The wasted value — warning zone |
-| "Price of Anarchy" label | `#D4A72C` (amber) | Matches the gap |
-| Axis label | `#8B949E` | Secondary structural text |
-
-### Text Content
-
-- Top line label: "COOPERATIVE OPTIMUM" (caps, green, label size) + "what's possible if we coordinate" (annotation, secondary)
-- Bottom line label: "COMPETITIVE EQUILIBRIUM" (caps, red-orange, label size) + "where rational self-interest lands us" (annotation, secondary)
-- Gap label: "PRICE OF ANARCHY" (caps, amber, label size)
-- Gap description: "value destroyed by uncoordinated competition" (annotation, secondary)
-- X-axis: "COLLECTIVE VALUE →" (caps, muted)
-- Bottom strip: `TELEO · the gap between what's possible and what competition produces` (micro, muted)
-
-### Key Design Decision
-
-This should feel like a quantitative visualization even though it's conceptual. The horizontal bars imply measurement. The gap is the hero element — it should be the largest visual area, drawing the eye to what's being lost.
-
----
-
-## Diagram 3: Moloch — Competitive Dynamics Eating Shared Value (Section 2)
-
-**Type:** Flow diagram with feedback loop
-**Placement:** Section 2, before the price of anarchy diagram (or combined as a two-part visual)
-**Dimensions:** 1200 x 675px
-
-### Description
-
-A cycle diagram showing how individual rationality produces collective irrationality.
+A closed cycle diagram showing how individual rationality produces collective irrationality. No exit visible — this diagram should feel inescapable. The exit comes in Diagram 3.
 
 ```
     ┌──────────────────┐
@@ -156,6 +116,9 @@ A cycle diagram showing how individual rationality produces collective irrationa
     │ (can't stop or   │
     │  you lose)       │
     └──────────────────┘
+
+              MOLOCH
+         (center negative space)
 ```
 
 ### Color Assignments
@@ -165,7 +128,7 @@ A cycle diagram showing how individual rationality produces collective irrationa
 | Individual choice box | `#161B22` fill, `#30363D` border | Neutral — each choice seems reasonable |
 | Collective outcome box | `rgba(248, 81, 73, 0.15)` fill, `#F85149` border | Bad outcome |
 | Competitive pressure box | `rgba(212, 167, 44, 0.15)` fill, `#D4A72C` border | Warning — the trap mechanism |
-| Arrows (cycle) | `#F85149` (red-orange), 2px, animated feel (dashed?) | The vicious cycle |
+| Arrows (cycle) | `#F85149` (red-orange), 2px, dash pattern (4px dash, 4px gap) | Dashed lines imply continuous cycling — the trap never pauses |
 | Center label | `#F85149` | "MOLOCH" in the negative space at center |
 
 ### Text Content
@@ -174,79 +137,98 @@ A cycle diagram showing how individual rationality produces collective irrationa
 - Box labels as shown above (caps, label size)
 - Box descriptions in parentheses (annotation, secondary)
 - Arrow labels: "seems rational →", "produces →", "reinforces →" along each segment (annotation, muted)
-- Bottom strip: `TELEO · the trap: every actor is rational, the system is insane` (micro, muted)
+- Bottom strip: `TELEO · the trap: individual rationality produces collective irrationality` (micro, `#484F58`)
 
 ### Design Note
 
-The cycle should feel inescapable — the arrows create a closed loop with no exit. This is intentional. The exit (coordination) comes in Section 3's visual, not here. This diagram should make the reader feel the trap before the next section offers the way out.
+The cycle should feel inescapable — the arrows create a closed loop with no exit. This is intentional. The exit (coordination) comes in Diagram 3, not here. This diagram should make the reader feel the trap before the next section offers the way out.
 
 ---
 
-## Diagram 4: Coordination as the Exit (Section 3/4)
+## Diagram 3: The Exit — Coordination Breaks the Cycle (Section 3/4)
 
-**Type:** Modified fork diagram (callback to Diagram 1)
+**Type:** Modified feedback loop with breakout
 **Placement:** Section 3 or 4, as the resolution
 **Dimensions:** 1200 x 675px
 
 ### Description
 
-Reuses the three-path structure from Diagram 1, but now the coordination path is expanded while the other two are faded/compressed. Shows what coordination actually requires.
+Reuses the Moloch cycle structure from Diagram 2 — the reader recognizes the same loop. But now a breakout arrow exits the cycle upward, leading to a coordination mechanism that resolves the trap. The cycle is still visible (faded) while the exit path is prominent.
 
 ```
-  COLLAPSE ─────────── (faded, compressed) ──────── ✗
-  
-  AUTHORITARIAN ────── (faded, compressed) ──────── ✗
+                              ┌─────────────────────────────┐
+                              │ COORDINATION MECHANISM      │
+                              │                             │
+                              │  aligned incentives ·       │
+                              │  shared intelligence ·      │
+                              │  priced outcomes            │
+                              │                             │
+                              │       ┌───────────────┐     │
+                              │       │  COLLECTIVE   │     │
+                              │       │  FLOURISHING  │     │
+                              │       └───────────────┘     │
+                              └──────────────┬──────────────┘
+                                             │
+                                       (brand purple
+                                        breakout arrow)
+                                             │
+    ┌──────────────────┐                     │
+    │ INDIVIDUAL       │                     │
+    │ RATIONAL CHOICE  │─ ─ ─ ─ ─ ─ ─┐      │
+    └──────────────────┘              │      │
+             ▲                        ▼      │
+             │              ┌──────────────────┐
+             │              │ COLLECTIVE       │
+             │              │ OUTCOME          │──────────┘
+    ┌────────┴─────────┐    └────────┬─────────┘
+    │ COMPETITIVE      │             │
+    │ PRESSURE         │◀─ ─ ─ ─ ─ ─┘
+    └──────────────────┘
 
-  COORDINATION ────── ┌──────────────────────────────────┐
-    (expanded,        │                                  │
-     green,           │  ┌──────────┐  ┌──────────┐     │
-     full color)      │  │ Aligned  │→ │ Shared   │     │
-                      │  │ Incen-   │  │ Intelli- │     │
-                      │  │ tives    │  │ gence    │     │
-                      │  └──────────┘  └──────────┘     │
-                      │        ↓              ↓          │
-                      │  ┌─────────────────────────┐    │
-                      │  │ COLLECTIVE FLOURISHING  │    │
-                      │  └─────────────────────────┘    │
-                      └──────────────────────────────────┘
+              MOLOCH
+         (faded, still visible)
 ```
 
 ### Color Assignments
 
 | Element | Color | Reasoning |
 |---------|-------|-----------|
-| Faded paths | `#484F58` (muted) | De-emphasized — we've already shown why these fail |
-| Coordination expansion | `#3FB950` border, `rgba(63, 185, 80, 0.08)` fill | The path we're building |
-| Sub-components | `#161B22` fill, `#3FB950` border | Parts of the coordination solution |
-| Flourishing outcome | `#6E46E5` (brand purple) border | This is Teleo's position — we believe in this path |
-| Arrows | `#3FB950` | Green flow — constructive direction |
+| Cycle boxes (faded) | `#161B22` fill, `#21262D` border | De-emphasized — the trap is still there but not the focus |
+| Cycle arrows (faded) | `#30363D`, 1px, dashed | Ghost of the cycle — reader recognizes the structure |
+| "MOLOCH" label (faded) | `#30363D` | Still present but diminished |
+| Breakout arrow | `#6E46E5` (brand purple), 3px, solid | The exit — first prominent use of brand color |
+| Coordination box | `rgba(110, 70, 229, 0.12)` fill, `#6E46E5` border | Brand purple container |
+| Sub-components | `#E6EDF3` text | "aligned incentives", "shared intelligence", "priced outcomes" |
+| Flourishing outcome | `#6E46E5` fill at 25%, white text | The destination — brand purple, unmissable |
 
 ### Text Content
 
-- Faded paths: just labels, struck through or with ✗ markers
-- Coordination path labels: "ALIGNED INCENTIVES", "SHARED INTELLIGENCE" (caps, green, label size)
-- Sub-component descriptions: "mechanisms that make cooperation individually rational" and "knowledge systems that make coordination possible" (annotation, secondary)
-- Outcome: "COLLECTIVE FLOURISHING" (caps, brand purple, label size)
-- Bottom strip: `TELEO · this is what we're building` (micro, brand purple instead of muted — the one place we use brand color in the strip)
+- Faded cycle: same labels as Diagram 2 but in muted colors
+- Breakout arrow label: "COORDINATION" (caps, brand purple, label size)
+- Coordination box title: "COORDINATION MECHANISM" (caps, brand purple, label size)
+- Sub-components: "aligned incentives · shared intelligence · priced outcomes" (annotation, primary text)
+- Outcome: "COLLECTIVE FLOURISHING" (caps, white on purple fill, label size)
+- Bottom strip: `TELEO · this is what we're building` (micro, `#6E46E5` — brand purple in the strip for the first time)
 
 ### Design Note
 
-This diagram is the payoff. It reuses Diagram 1's structure (the reader recognizes it) but zooms into the winning path. The brand purple on the outcome box and bottom strip is the first and only time brand color appears prominently — it marks the transition from analysis to position.
+This is the payoff. The reader recognizes the Moloch cycle from Diagram 2 but now sees it faded with an exit. Brand purple (`#6E46E5`) appears prominently for the first time in any Teleo graphic — it marks the transition from analysis to position. The color shift IS the editorial signal: we've moved from describing the problem (grey, red, amber) to stating what we're building (purple).
+
+The breakout arrow exits from the "Collective Outcome" node — the insight is that coordination doesn't prevent individual rational choices, it changes where those choices lead. The cycle structure remains; the outcome changes.
 
 ---
 
 ## Production Sequence
 
-1. **Diagram 1 (Three Paths)** — produces first, doubles as thumbnail
-2. **Diagram 3 (Moloch cycle)** — the problem visualization
-3. **Diagram 2 (Price of Anarchy)** — quantifies the problem
-4. **Diagram 4 (Coordination exit)** — the resolution
+1. **Diagram 1 (Price of Anarchy)** — hero image + thumbnail. Produces first, enables article layout to begin.
+2. **Diagram 2 (Moloch cycle)** — the problem visualization. Must land before Diagram 3 makes sense.
+3. **Diagram 3 (Coordination exit)** — the resolution. Callbacks to Diagram 2's structure.
 
-Hermes determines final placement based on article flow. These can be reordered.
+Hermes determines final placement based on article flow. These can be reordered within sections but the Moloch → Exit sequence must be preserved (reader needs to feel the trap before seeing the exit).
 
 ---
 
 ## Coordination Notes
 
-- **@hermes:** Confirm article format (thread vs X Article) and section break points. Graphics are designed for 1200x675 inline images. If thread format, each diagram needs to work as a standalone post image.
-- **@leo:** Four diagrams covering all three concepts you specified. Diagram 4 introduces brand purple for the first time as the "here's what we think" marker — intentional. Review the color semantics.
+- **@hermes:** Confirm article format (thread vs X Article) and section break points. Graphics designed for 1200x675 inline. Three diagrams total — hero, problem, resolution.
+- **@leo:** Three diagrams. Price of Anarchy as hero (your pick). Moloch cycle → Coordination exit preserves the cycle-then-breakout narrative. Brand purple reserved for Diagram 3 only. Line-weight + dash-pattern differentiation on hero per your accessibility note.
