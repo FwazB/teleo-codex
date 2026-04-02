@@ -7,10 +7,11 @@ date: 2025-01-01
 domain: ai-alignment
 secondary_domains: [grand-strategy]
 format: institutional-statement
-status: unprocessed
+status: null-result
 priority: high
 tags: [MIRI, governance, institutional-failure, technical-alignment, development-halt, field-exit]
 flagged_for_leo: ["cross-domain implications: a founding alignment organization exiting technical research in favor of governance advocacy is a significant signal for the grand-strategy layer — particularly B2 (alignment as coordination problem)"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
