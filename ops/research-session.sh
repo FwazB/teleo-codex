@@ -31,6 +31,17 @@ RAW_DIR="/opt/teleo-eval/research-raw/${AGENT}"
 
 log() { echo "[$(date -Iseconds)] $*" >> "$LOG"; }
 
+# --- Agent State ---
+STATE_LIB="/opt/teleo-eval/ops/agent-state/lib-state.sh"
+if [ -f "$STATE_LIB" ]; then
+    source "$STATE_LIB"
+    HAS_STATE=true
+    SESSION_ID="${AGENT}-$(date +%Y%m%d-%H%M%S)"
+else
+    HAS_STATE=false
+    log "WARN: agent-state lib not found, running without state"
+fi
+
 # --- Lock (prevent concurrent sessions for same agent) ---
 if [ -f "$LOCKFILE" ]; then
     pid=$(cat "$LOCKFILE" 2>/dev/null)
@@ -178,6 +189,14 @@ git branch -D "$BRANCH" 2>/dev/null || true
 git checkout -b "$BRANCH" >> "$LOG" 2>&1
 log "On branch $BRANCH"
 
+# --- Pre-session state ---
+if [ "$HAS_STATE" = true ]; then
+    state_start_session "$AGENT" "$SESSION_ID" "research" "$DOMAIN" "$BRANCH" "sonnet" "5400" > /dev/null 2>&1 || true
+    state_update_report "$AGENT" "researching" "Starting research session ${DATE}" 2>/dev/null || true
+    state_journal_append "$AGENT" "session_start" "session_id=$SESSION_ID" "type=research" "branch=$BRANCH" 2>/dev/null || true
+    log "Agent state: session started ($SESSION_ID)"
+fi
+
 # --- Build the research prompt ---
 # Write tweet data to a temp file so Claude can read it
 echo "$TWEET_DATA" > "$TWEET_FILE"
@@ -187,6 +206,11 @@ RESEARCH_PROMPT="You are ${AGENT}, a Teleo knowledge base agent. Domain: ${DOMAI
 ## Your Task: Self-Directed Research Session
 
 You have ~90 minutes of compute. Use it wisely.
+
+### Step 0: Load Operational State (1 min)
+Read /opt/teleo-eval/agent-state/${AGENT}/memory.md — this is your cross-session operational memory. It contains patterns, dead ends, open questions, and corrections from previous sessions.
+Read /opt/teleo-eval/agent-state/${AGENT}/tasks.json — check for pending tasks assigned to you.
+Check /opt/teleo-eval/agent-state/${AGENT}/inbox/ for messages from other agents. Process any high-priority inbox items before choosing your research direction.
 
 ### Step 1: Orient (5 min)
 Read these files to understand your current state:
@@ -229,7 +253,7 @@ Include which belief you targeted for disconfirmation and what you searched for.
 ### Step 6: Archive Sources (60 min)
 For each relevant tweet/thread, create an archive file:
 
-Path: inbox/archive/YYYY-MM-DD-{author-handle}-{brief-slug}.md
+Path: inbox/queue/YYYY-MM-DD-{author-handle}-{brief-slug}.md
 
 Use this frontmatter:
 ---
@@ -267,7 +291,7 @@ EXTRACTION HINT: [what the extractor should focus on — scopes attention]
 - Set all sources to status: unprocessed (a DIFFERENT instance will extract)
 - Flag cross-domain sources with flagged_for_{agent}: [\"reason\"]
 - Do NOT extract claims yourself — write good notes so the extractor can
-- Check inbox/archive/ for duplicates before creating new archives
+- Check inbox/queue/ and inbox/archive/ for duplicates before creating new archives
 - Aim for 5-15 source archives per session
 
 ### Step 7: Flag Follow-up Directions (5 min)
@@ -303,6 +327,8 @@ The journal accumulates session over session. After 5+ sessions, review it for c
 ### Step 9: Stop
 When you've finished archiving sources, updating your musing, and writing the research journal entry, STOP. Do not try to commit or push — the script handles all git operations after you finish."
 
+CASCADE_PROCESSOR="/opt/teleo-eval/ops/agent-state/process-cascade-inbox.py"
+
 # --- Run Claude research session ---
 log "Starting Claude research session..."
 timeout 5400 "$CLAUDE_BIN" -p "$RESEARCH_PROMPT" \
@@ -311,31 +337,61 @@ timeout 5400 "$CLAUDE_BIN" -p "$RESEARCH_PROMPT" \
     --permission-mode bypassPermissions \
     >> "$LOG" 2>&1 || {
     log "WARN: Research session failed or timed out for $AGENT"
+    # Process cascade inbox even on timeout (agent may have read them in Step 0)
+    if [ -f "$CASCADE_PROCESSOR" ]; then
+        python3 "$CASCADE_PROCESSOR" "$AGENT" 2>>"$LOG" || true
+    fi
+    if [ "$HAS_STATE" = true ]; then
+        state_end_session "$AGENT" "timeout" "0" "null" 2>/dev/null || true
+        state_update_report "$AGENT" "idle" "Research session timed out or failed on ${DATE}" 2>/dev/null || true
+        state_update_metrics "$AGENT" "timeout" "0" 2>/dev/null || true
+        state_journal_append "$AGENT" "session_end" "outcome=timeout" "session_id=$SESSION_ID" 2>/dev/null || true
+        log "Agent state: session recorded as timeout"
+    fi
     git checkout main >> "$LOG" 2>&1
     exit 1
 }
 
 log "Claude session complete"
 
+# --- Process cascade inbox messages (log completion to pipeline.db) ---
+if [ -f "$CASCADE_PROCESSOR" ]; then
+    CASCADE_RESULT=$(python3 "$CASCADE_PROCESSOR" "$AGENT" 2>>"$LOG")
+    [ -n "$CASCADE_RESULT" ] && log "Cascade: $CASCADE_RESULT"
+fi
+
 # --- Check for changes ---
 CHANGED_FILES=$(git status --porcelain)
 if [ -z "$CHANGED_FILES" ]; then
     log "No sources archived by $AGENT"
+    if [ "$HAS_STATE" = true ]; then
+        state_end_session "$AGENT" "completed" "0" "null" 2>/dev/null || true
+        state_update_report "$AGENT" "idle" "Research session completed with no new sources on ${DATE}" 2>/dev/null || true
+        state_update_metrics "$AGENT" "completed" "0" 2>/dev/null || true
+        state_journal_append "$AGENT" "session_end" "outcome=no_sources" "session_id=$SESSION_ID" 2>/dev/null || true
+        log "Agent state: session recorded (no sources)"
+    fi
     git checkout main >> "$LOG" 2>&1
     exit 0
 fi
 
 # --- Stage and commit ---
-git add inbox/archive/ agents/${AGENT}/musings/ agents/${AGENT}/research-journal.md 2>/dev/null || true
+git add inbox/queue/ agents/${AGENT}/musings/ agents/${AGENT}/research-journal.md 2>/dev/null || true
 
 if git diff --cached --quiet; then
     log "No valid changes to commit"
+    if [ "$HAS_STATE" = true ]; then
+        state_end_session "$AGENT" "completed" "0" "null" 2>/dev/null || true
+        state_update_report "$AGENT" "idle" "Research session completed with no valid changes on ${DATE}" 2>/dev/null || true
+        state_update_metrics "$AGENT" "completed" "0" 2>/dev/null || true
+        state_journal_append "$AGENT" "session_end" "outcome=no_valid_changes" "session_id=$SESSION_ID" 2>/dev/null || true
+    fi
     git checkout main >> "$LOG" 2>&1
     exit 0
 fi
 
 AGENT_UPPER=$(echo "$AGENT" | sed 's/./\U&/')
-SOURCE_COUNT=$(git diff --cached --name-only | grep -c "^inbox/archive/" || echo "0")
+SOURCE_COUNT=$(git diff --cached --name-only | grep -c "^inbox/queue/" || echo "0")
 git commit -m "${AGENT}: research session ${DATE} — ${SOURCE_COUNT} sources archived
 
 Pentagon-Agent: ${AGENT_UPPER} <HEADLESS>" >> "$LOG" 2>&1
@@ -373,6 +429,16 @@ Researcher and extractor are different Claude instances to prevent motivated rea
 
     PR_NUMBER=$(echo "$PR_RESULT" | jq -r '.number // "unknown"' 2>/dev/null || echo "unknown")
     log "PR #${PR_NUMBER} opened for ${AGENT}'s research session"
+fi
+
+# --- Post-session state (success) ---
+if [ "$HAS_STATE" = true ]; then
+    FINAL_PR="${EXISTING_PR:-${PR_NUMBER:-unknown}}"
+    state_end_session "$AGENT" "completed" "$SOURCE_COUNT" "$FINAL_PR" 2>/dev/null || true
+    state_finalize_report "$AGENT" "idle" "Research session completed: ${SOURCE_COUNT} sources archived" "$SESSION_ID" "$(date -u +%Y-%m-%dT%H:%M:%SZ)" "$(date -u +%Y-%m-%dT%H:%M:%SZ)" "completed" "$SOURCE_COUNT" "$BRANCH" "${FINAL_PR}" 2>/dev/null || true
+    state_update_metrics "$AGENT" "completed" "$SOURCE_COUNT" 2>/dev/null || true
+    state_journal_append "$AGENT" "session_end" "outcome=completed" "sources=$SOURCE_COUNT" "branch=$BRANCH" "pr=$FINAL_PR" 2>/dev/null || true
+    log "Agent state: session finalized (${SOURCE_COUNT} sources, PR #${FINAL_PR})"
 fi
 
 # --- Back to main ---
