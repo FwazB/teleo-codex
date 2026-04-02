@@ -7,9 +7,12 @@ date: 2026-03-17
 domain: space-development
 secondary_domains: []
 format: article
-status: unprocessed
+status: processed
+processed_by: astra
+processed_date: 2026-04-02
 priority: high
 tags: [orbital-data-center, thermal-management, cooling, physics-constraint, scaling]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
