@@ -7,9 +7,10 @@ date: 2026-03-01
 domain: energy
 secondary_domains: [space-development]
 format: article
-status: unprocessed
+status: null-result
 priority: medium
 tags: [SBSP, space-based-solar-power, orbital-data-center, convergence, aetherflux, niche-markets]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
