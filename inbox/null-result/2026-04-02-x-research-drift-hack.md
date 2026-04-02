@@ -4,9 +4,10 @@ source_type: x-research
 title: "X research: Drift hack"
 date: 2026-04-02
 domain: internet-finance
-status: unprocessed
+status: null-result
 proposed_by: "@m3taversal"
 contribution_type: research-direction
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 @Justin_Bons: @NftonElrond Unfortunately, an on-chain 2FA would not have made any difference
