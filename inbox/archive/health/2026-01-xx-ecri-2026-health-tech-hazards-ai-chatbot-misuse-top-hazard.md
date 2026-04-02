@@ -7,10 +7,13 @@ date: 2026-01-26
 domain: health
 secondary_domains: [ai-alignment]
 format: report
-status: unprocessed
+status: processed
+processed_by: vida
+processed_date: 2026-04-02
 priority: high
 tags: [clinical-AI, AI-chatbots, patient-safety, ECRI, harm-incidents, automation-bias, belief-5, regulatory-capture]
 flagged_for_theseus: ["ECRI patient safety org documenting real-world AI harm: chatbot misuse #1 health tech hazard for second consecutive year (2025 and 2026)"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
