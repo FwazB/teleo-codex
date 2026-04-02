@@ -7,10 +7,13 @@ date: 2026-01-01
 domain: health
 secondary_domains: [ai-alignment]
 format: journal-article
-status: unprocessed
+status: processed
+processed_by: vida
+processed_date: 2026-04-02
 priority: medium
 tags: [FDA, clinical-AI, regulatory-databases, post-market-surveillance, MAUDE, global-regulation, belief-5]
 flagged_for_theseus: ["Global regulatory database inadequacy for AI medical devices — same surveillance vacuum in US, EU, UK simultaneously"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
