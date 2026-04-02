@@ -1,71 +1,107 @@
 ---
 type: entity
 entity_type: company
-name: P2P.me
+name: "P2P.me"
 domain: internet-finance
+handles: []
+website: https://p2p.me
 status: active
+tracked_by: rio
+created: 2026-03-20
+last_updated: 2026-04-02
+parent: "[[metadao]]"
+launch_platform: metadao-curated
+launch_order: 10
+category: "Non-custodial fiat-to-stablecoin on/off ramp"
+stage: growth
+token_symbol: "$P2P"
+token_mint: "P2PXup1ZvMpCDkJn3PQxtBYgxeCSfH39SFeurGSmeta"
 founded: 2024
 headquarters: India
+built_on: ["Base", "Solana"]
+tags: [metadao-curated-launch, ownership-coin, payments, on-off-ramp, emerging-markets]
+competitors: ["MoonPay", "Transak", "Local Bitcoins successors"]
+source_archive: "inbox/archive/2026-01-01-futardio-launch-p2p-protocol.md"
 ---
 
 # P2P.me
 
 ## Overview
 
-Non-custodial USDC-to-fiat on/off ramp built on Base, targeting emerging markets with peer-to-peer crypto-to-fiat conversion.
+Non-custodial peer-to-peer USDC-to-fiat on/off ramp targeting emerging markets. Users convert between stablecoins and local fiat currencies without centralized custody. Live for 2 years on Base, expanding to Solana. Uses a Proof-of-Credibility system with zk-KYC to prevent fraud (<1 in 1,000 transactions).
 
-## Key Metrics (as of March 2026)
+## Investment Rationale (from raise)
 
-- **Users:** 23,000+ registered
-- **Geography:** India (78%), Brazil (15%), Argentina, Indonesia
-- **Volume:** Peaked $3.95M monthly (February 2026)
-- **Revenue:** ~$500K annualized
-- **Gross Profit:** ~$82K annually (after costs)
-- **Team Size:** 25 staff
-- **Monthly Burn:** $175K ($75K salaries, $50K marketing, $35K legal, $15K infrastructure)
+The most recent MetaDAO curated launch and the first with a live, revenue-generating product and institutional backing. The bull case: P2P.me solves a real problem in emerging markets (India, Brazil, Argentina, Indonesia) where traditional on/off ramps are expensive, slow, or blocked by banking infrastructure. In India specifically, zk-KYC addresses the bank-freeze problem that plagues centralized crypto services. VC backing from Multicoin Capital ($1.4M), Coinbase Ventures ($500K), and Alliance DAO ($350K) provides validation and distribution.
 
 ## ICO Details
 
-- **Platform:** MetaDAO
-- **Raise Target:** $6M
-- **FDV:** ~$15.5M
-- **Token Price:** $0.60
-- **Tokens Sold:** 10M
-- **Total Supply:** 25.8M
-- **Liquid at Launch:** 50%
-- **Team Unlock:** Performance-based, no benefit below 2x ICO price
-- **Scheduled Date:** March 26, 2026
+- **Platform:** MetaDAO curated launchpad (10th launch — most recent)
+- **Date:** March 26-30, 2026
+- **Target:** $6M at $15.5M FDV ($0.60/token, later adjusted to $0.01/token)
+- **Total bids:** $7.15M (above target)
+- **Final raise:** $5.2M
+- **Total supply:** 25.8M tokens
+- **Liquid at launch:** 50% (highest in MetaDAO history)
+- **Team tokens (30%):** 12-month cliff, performance-based unlocks at 2x/4x/8x/16x/32x ICO price
+- **Investor tokens (20%):** 12-month full lockup, then 5 equal unlocks over 12 months
 
-## Business Model
+## Current State (as of March 2026)
 
-- B2B SDK deployment potential
-- Circles of Trust merchant onboarding for geographic expansion
-- On-chain P2P with futarchy governance
+**Product metrics:**
+- **Users:** 23,000+ registered
+- **Geography:** India (78%), Brazil (15%), Argentina, Indonesia
+- **Volume:** Peaked $3.95M monthly (February 2026)
+- **Weekly actives:** 2,000-2,500 (~10-11% of base)
+- **Revenue:** ~$578K annualized (2-6% spread on transactions)
+- **Gross profit:** $4.5K-$13.3K/month (inconsistent)
+- **NPS:** 80; 65% would be "very disappointed" without the product
+- **Fraud rate:** <1 in 1,000 transactions (Proof-of-Credibility)
 
-## Governance
+**Financial reality:**
+- Monthly burn: $175K ($75K salaries, $50K marketing, $35K legal, $15K infrastructure)
+- Runway: ~34 months at current burn
+- Self-sustainability threshold: ~$875K/month revenue (currently ~$48K/month)
+- Targeting $500M monthly volume over next 18 months
 
-Treasury controlled by token holders through futarchy-based governance. Team cannot unilaterally spend raised capital.
+**Prior funding:**
+- Multicoin Capital: $1.4M (Jan 2025, 9.33% supply)
+- Coinbase Ventures: $500K (Feb 2025, 2.56% supply)
+- Alliance DAO: $350K (2024, 4.66% supply)
+- Reclaim Protocol: $80K angel (2023, 3.45% supply)
+
+## The Polymarket Incident
+
+In March 2026, the P2P.me team placed bets on Polymarket that their own ICO would reach the $6M target, using the pseudonym "P2PTeam." They had a verbal $3M commitment from Multicoin at the time. They netted ~$14,700 in profit. The team publicly apologized, sent profits to the MetaDAO treasury, and adopted a formal policy against future prediction market trades on their own activities. Covered by CoinTelegraph, BeInCrypto, Unchained.
+
+This incident is noteworthy because it highlights the tension between prediction market participation and insider information — the same issue that recurs in futarchy design (see MetaDAO decision market analysis).
+
+## Analyst Concerns
+
+Pine Analytics characterized the valuation as "stretched relative to fundamentals" — the ~182x price-to-gross-profit multiple requires significant growth acceleration that recent data does not support. User growth has stalled for ~6 months with weekly actives plateauing. Delphi Digital found 30-40% of MetaDAO ICO participants are passives/flippers, creating structural post-TGE selling pressure independent of project quality.
+
+## Roadmap
+
+- Q2 2026: B2B SDK launch, treasury allocation, multi-currency expansion
+- Q3 2026: Solana deployment, governance Phase 1 (insurance/disputes)
+- Q4 2026: Phase 2 governance (token-holder voting for non-critical parameters)
+- Q1 2027: Operating profitability target
 
 ## Timeline
 
-- **2024** — Founded
-- **Mid-2025** — Active user growth plateaus
-- **February 2026** — Peak monthly volume of $3.95M
-- **March 15, 2026** — Pine Analytics publishes pre-ICO analysis identifying 182x gross profit multiple concern
-- **March 26, 2026** — ICO scheduled on MetaDAO
+- **2024** — Founded, initial angel round from Reclaim Protocol
+- **2025-01** — Multicoin Capital $1.4M
+- **2025-02** — Coinbase Ventures $500K
+- **2026-01-01** — MetaDAO ICO initialized
+- **2026-03-16** — Polymarket incident (team bets on own ICO)
+- **2026-03-26** — MetaDAO curated ICO goes live
+- **2026-03-30** — ICO closes. $5.2M raised.
 
-- **2026-03-26** — [[p2p-me-metadao-ico]] Active: ICO scheduled, targeting $6M raise at $15.5M FDV with Pine Analytics identifying 182x gross profit multiple concerns
-- **2026-03-26** — [[p2p-me-ico-march-2026]] Active: $6M ICO at $15.5M FDV scheduled on MetaDAO
-- **2026-03-26** — [[metadao-p2p-me-ico]] Active: ICO launch targeting $15.5M FDV at 182x gross profit multiple
-- **2026-03-26** — [[p2p-me-metadao-ico-march-2026]] Active: ICO scheduled, targeting $6M at $15.5M FDV
-- **2026-03-26** — [[p2p-me-metadao-ico-march-2026]] Status pending: ICO vote scheduled
-- **2026-03-26** — [[p2p-me-ico-launch]] Active: ICO launch on MetaDAO with $6M minimum fundraising target
-- **2026-03-24** — MetaDAO launch allocation structure announced: XP holders receive priority allocation with pro-rata distribution and bonus multipliers for P2P points holders
-- **2026-03-25** — Announced $P2P token sale on MetaDAO with participation from Multicoin Capital, Moonrock Capital, and ex-Solana Foundation investors. Multiple VCs published public investment theses ahead of the ICO.
-- **2026-03-26** — [[p2p-me-metadao-ico]] Active: ICO scheduled on MetaDAO platform targeting $15.5M FDV
-- **2026-03-27** — ICO launches on MetaDAO with 7-9 month delay on community governance proposals as post-ICO guardrail
-- **2026-03-27** — ICO live on MetaDAO with 7-9 month delay before community governance proposals enabled
-- **2026-03-27** — ICO structure includes 7-9 month delay before community governance proposals become eligible
-- **2026-03-27** — ICO launched on MetaDAO with 7-9 month delay before community governance proposals become enabled, implementing post-ICO timing guardrails
-- **2026-03-27** — ICO live on MetaDAO with 7-9 month delay on community governance proposals as post-ICO guardrail
-- **2026-03-30** — Transparency issues noted in market analysis; trading policies revised post-market involvement; potential trust rebuilding via MetaDAO integration discussed
+---
+
+Relevant Notes:
+- [[metadao]] — launch platform (curated ICO #10, most recent)
+- [[omnipair]] — earlier MetaDAO launch with different token structure
+
+Topics:
+- [[internet finance and decision markets]]
