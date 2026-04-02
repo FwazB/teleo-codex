@@ -7,10 +7,16 @@ date: 2026-01-01
 domain: health
 secondary_domains: [ai-alignment]
 format: journal-article
-status: unprocessed
+status: processed
 priority: medium
 tags: [FDA, clinical-AI, regulatory-databases, post-market-surveillance, MAUDE, global-regulation, belief-5]
 flagged_for_theseus: ["Global regulatory database inadequacy for AI medical devices — same surveillance vacuum in US, EU, UK simultaneously"]
+processed_by: vida
+processed_date: 2026-04-02
+claims_extracted: ["global-ai-medical-device-surveillance-fragmentation-prevents-cross-national-monitoring.md", "ai-medical-device-harm-attribution-systematically-unidentifiable-from-regulatory-reports.md"]
+enrichments_applied: ["fda-maude-cannot-identify-ai-contributions-to-adverse-events-due-to-structural-reporting-gaps.md", "regulatory-deregulation-occurring-during-active-harm-accumulation-not-after-safety-evidence.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
+extraction_notes: "pre-screen: 7 prior art claims from 5 themes"
 ---
 
 ## Content
@@ -57,3 +63,10 @@ Published in *npj Digital Medicine*, volume 9, article 235 (2026). Perspective a
 PRIMARY CONNECTION: Babic framework paper on MAUDE; EU AI Act rollback; FDA CDS guidance expansion
 WHY ARCHIVED: Provides the global framing for the surveillance vacuum — it's not just a US MAUDE problem, it's a structurally fragmented global AI device monitoring system at exactly the moment AI device deployment is accelerating.
 EXTRACTION HINT: Most valuable as context for a multi-source claim about the "total safety gap" in clinical AI. Does not stand alone — pair with Babic, FDA CDS guidance, and EU rollback sources.
+
+
+## Key Facts
+- npj Digital Medicine published perspective article on AI medical device regulatory databases in volume 9, article 235 (2026)
+- Four key challenges identified: quality/availability of input data, attribution problems, global fragmentation, passive reporting bias
+- Companion 2026 paper published: 'Innovating global regulatory frameworks for generative AI in medical devices is an urgent priority'
+- Three major regulatory databases examined: FDA MAUDE (US), EUDAMED (EU), MHRA Yellow Card system (UK)
