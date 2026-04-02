@@ -7,9 +7,10 @@ date: 2026-04-01
 domain: space-development
 secondary_domains: []
 format: article
-status: unprocessed
+status: null-result
 priority: medium
 tags: [new-glenn, NG-3, Blue-Origin, AST-SpaceMobile, BlueBird, schedule-slip, execution-gap]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
