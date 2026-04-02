@@ -6,10 +6,13 @@ author: "@m3taversal"
 date: 2026-04-02
 domain: internet-finance
 format: contribution
-status: unprocessed
+status: processed
+processed_by: rio
+processed_date: 2026-04-02
 proposed_by: "@m3taversal"
 contribution_type: source-submission
 tags: ['telegram-contribution', 'inline-source', 'defi', 'market-analysis', 'crypto-infra']
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 # Source: Drift Protocol $280M hack details from @FabianoSolana and multiple X sources. Drift had a 2/5 multis
