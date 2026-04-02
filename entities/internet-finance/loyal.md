@@ -17,7 +17,8 @@ category: "Decentralized private AI intelligence protocol (Solana)"
 stage: early
 token_symbol: "$LOYAL"
 token_mint: "LYLikzBQtpa9ZgVrJsqYGQpR3cC1WMJrBHaXGrQmeta"
-founded_by: "unknown"
+founded_by: "Eden, Chris, Basil, Vasiliy"
+headquarters: "San Francisco, CA"
 built_on: ["Solana", "MagicBlock", "Arcium"]
 tags: [metadao-curated-launch, ownership-coin, privacy, ai, confidential-computing]
 competitors: ["Venice.ai", "private AI chat alternatives"]
@@ -49,7 +50,16 @@ The pitch is existential: as AI becomes a primary interface for knowledge work, 
 
 - **Treasury:** $260K USDC remaining (after $1.5M buyback)
 - **Monthly allowance:** $60K
-- **Product status:** In development. Private AI chat protocol powered by MagicBlock + Arcium confidential computing stack.
+- **Market cap:** ~$5.0M
+- **Token supply:** 20,976,923 LOYAL total (10M ICO pro-rata, 2M primary liquidity, 3M single-sided Meteora)
+- **Product status:** Active development. Positioned as "privacy-first AI oracle on Solana" — described as "Chainlink but for confidential data." Uses TEE (Intel TDX, AMD SEV-SNP) + Nvidia confidential computing for end-to-end encryption. Product capabilities include summarizing Telegram chats, running branded agents, processing sensitive documents, and on-chain workflows (payments, invoicing, asset management).
+- **Ecosystem recognition:** Listed by Solana as one of 12 official privacy ecosystem projects
+- **GitHub:** Active commits through Feb/March 2026 (github.com/loyal-labs)
+- **Roadmap:** Core B2B features targeting Q2 2026. Broader roadmap through Q4 2026 / H1 2027 targeting finance, healthcare, and law verticals.
+
+## Team
+
+SF-based team of 4 — Eden, Chris, Basil, and Vasiliy — working together ~3 years on anti-surveillance solutions. One member is a Colgate University Applied Math/CS grad with 3 peer-reviewed AI publications.
 
 ## Governance Activity — Active Treasury Defense
 

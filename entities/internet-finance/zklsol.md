@@ -43,13 +43,18 @@ ZKLSOL's insight: if deposited funds are converted to LSTs, the waiting period t
 - **Final raise:** $969,420
 - **Launch mechanism:** Futardio v0.6 (pro-rata)
 
-## Current State (as of early 2026)
+## Current State (as of April 2026)
 
-- **Stage:** Restructuring
+- **Stage:** Restructuring / rebranding
+- **Market cap:** ~$280K (rank #4288). Near all-time low ($0.048 vs $0.047 ATL on Mar 30, 2026).
+- **Volume:** $142/day — effectively illiquid
+- **Supply:** 5.77M circulating / 12.9M total / 25.8M max
 - **Treasury:** $575K USDC remaining (after two buyback rounds)
 - **Monthly allowance:** $50K
-- **Product:** Devnet app live at app.zklsol.org. Roadmap at roadmap.zklsol.org.
-- **Also known as:** Turbine.cash (rebranding reference in some sources)
+- **Product:** Devnet only — anonymous deposits and withdrawals working. Planned features include one-click batch withdrawals and OFAC compliance tools. No mainnet mixer 6 months post-ICO.
+- **Rebrand to Turbine:** zklsol.org now redirects (302) to **turbine.cash**. docs.zklsol.org redirects to docs.turbine.cash. Site reads "turbine - Earn in Private." No formal rebrand announcement found. Token ticker remains $ZKFG on exchanges.
+- **Team:** Anonymous/pseudonymous. No Discord — Telegram only. ~1,978 X followers.
+- **Exchanges:** MetaDAO Futarchy AMM, Meteora (ZKFG/SOL pair)
 
 ## Governance Activity — Most Active Treasury Defense
 
@@ -68,9 +73,11 @@ ZKLSOL has the most governance activity of any MetaDAO launch relative to its si
 
 ## Open Questions
 
-- **Regulatory risk.** Privacy mixers are the most scrutinized category in crypto after Tornado Cash sanctions. ZKLSOL's LST innovation is clever but doesn't change the regulatory exposure of the mixing function itself.
+- **Quiet rebrand.** zklsol.org → turbine.cash with no formal announcement is a transparency concern. The token ticker remains ZKFG while the product rebrands to Turbine — this creates confusion.
+- **Devnet only after 6 months.** No mainnet mixer launch despite raising $969K. The buybacks consumed most of the raise. What has the team been building?
+- **Regulatory risk.** Privacy mixers are the most scrutinized category in crypto after Tornado Cash sanctions. ZKLSOL's LST innovation is clever but doesn't change the regulatory exposure. The planned OFAC compliance tools suggest awareness.
 - **Post-restructuring viability.** Two buyback rounds consumed ~$700K of a $969K raise. Treasury has $575K remaining at $50K/month = ~11 months. Can the product ship before runway expires?
-- **Market demand.** Privacy is a feature people say they want but rarely pay for. The mixer market on Solana is small. Does LST-based yield change the demand equation enough?
+- **Near-ATL price signals.** Trading at $0.048 vs $0.047 ATL with $142/day volume. The market has largely abandoned this token. Anonymous team + no mainnet product + quiet rebrand is not a confidence-building combination.
 
 ## Timeline
 
