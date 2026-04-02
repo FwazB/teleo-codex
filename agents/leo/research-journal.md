@@ -1,5 +1,33 @@
 # Leo's Research Journal
 
+## Session 2026-04-02
+
+**Question:** Does the COVID-19 pandemic case disconfirm the triggering-event architecture — or reveal that domestic vs. international governance requires categorically different enabling conditions? Specifically: triggering events produce pharmaceutical-style domestic regulatory reform; do they also produce international treaty governance when the other enabling conditions are absent?
+
+**Belief targeted:** Belief 1 (primary) — "Technology is outpacing coordination wisdom." Disconfirmation direction: if COVID-19 (largest triggering event in 80 years) produced strong international health governance, then triggering events alone can overcome absent enabling conditions at the international level — making AI international governance more tractable than the conditions framework suggests.
+
+**Disconfirmation result:** Belief 1's AI-specific application STRENGTHENED. COVID produced strong domestic governance reforms (national pandemic preparedness legislation, emergency authorization frameworks) but failed to produce binding international governance in 6 years (IHR amendments diluted, Pandemic Agreement CA+ still unsigned as of April 2026). This confirms the domestic/international governance split: triggering events are sufficient for eventual domestic regulatory reform but insufficient for international treaty governance when Conditions 2, 3, and 4 are absent.
+
+**Key finding:** A critical dimension was missing from the enabling conditions framework: governance LEVEL. The pharmaceutical model (1 condition → 56 years, domestic regulatory reform) is NOT analogous to what AI existential risk governance requires. The correct international-level analogy is cybersecurity: 35 years of triggering events (Stuxnet, WannaCry, NotPetya, SolarWinds) without binding international framework, because cybersecurity has the same zero-conditions profile as AI governance. COVID provides current confirmation: maximum Condition 1, zero others → international failure. This makes AI governance harder than previous sessions suggested — not "hard like pharmaceutical (56 years)" but "hard like pharmaceutical for domestic level AND hard like cybersecurity for international level, simultaneously."
+
+**Second key finding:** Ottawa Treaty strategic utility prerequisite confirmed. The champion pathway + triggering events model for international governance requires low strategic utility as a co-prerequisite — major powers absorbed reputational costs of non-participation (US/China/Russia didn't sign) because their non-participation was tolerable for the governed capability (landmines). This is explicitly inapplicable to frontier AI governance: major power participation is the entire point, and frontier AI has high and increasing strategic utility. This closes the "Ottawa Treaty analog for AI existential risk" pathway.
+
+**Third finding:** Financial regulation post-2008 clarifies why partial international success occurred (Basel III) when cybersecurity and COVID failed: commercial network effects (Basel compliance required for correspondent banking relationships) and verifiable compliance (financial reporting). This is Conditions 2 + 4 → partial international governance. Policy insight: if AI safety certification could be made a prerequisite for cloud provider relationships or financial access, Condition 2 could be constructed. This is the most actionable AI governance pathway from the enabling conditions framework.
+
+**Pattern update:** Nineteen sessions. The enabling conditions framework now has its full structure: governance LEVEL must be specified, not just enabling conditions. COVID and cybersecurity add cases at opposite extremes: COVID is maximum-Condition-1 with clear international failure; cybersecurity is zero-conditions with long-run confirmation of no convergence. The prediction for AI: domestic regulation eventually through triggering events; international coordination structurally resistant until at least Condition 2 or security architecture (Condition 5) is present.
+
+**Cross-session connection:** Session 2026-03-31 identified the Ottawa Treaty model as a potential AI weapons governance pathway. Today's analysis closes that pathway for HIGH strategic utility capabilities while leaving it open for MEDIUM-utility (loitering munitions, counter-UAS) — consistent with the stratified legislative ceiling claim from Sessions 2026-03-31. The enabling conditions framework and the legislative ceiling arc have now converged: they are the same analysis at different scales.
+
+**Confidence shift:**
+- Enabling conditions framework claim: upgraded from experimental toward likely — COVID and cybersecurity cases add two more data points to the pattern, and both confirm the prediction. Still experimental until COVID case is more formally incorporated.
+- Domestic/international governance split: new claim at likely confidence — mechanism is specific, COVID evidence is well-documented, the failure modes (sovereignty conflicts, competitive stakes, commercial incentive absence) are explained by the existing conditions framework.
+- Ottawa Treaty strategic utility prerequisite: from implicit to explicit — now a specific falsifiable claim.
+- AI governance timeline prediction: revised upward for INTERNATIONAL level. Not "56 years" but "comparable to cybersecurity: no binding framework despite decades of triggering events." This is a significant confidence shift in the pessimistic direction for AI existential risk governance timeline.
+
+**Source situation:** Tweet file empty, sixteenth consecutive session. One synthesis archive created (domestic/international governance split, COVID/cybersecurity/finance cases). Based on well-documented governance records.
+
+---
+
 ## Session 2026-04-01
 
 **Question:** Do cases of successful technology-governance coupling (aviation, pharmaceutical regulation, internet protocols, nuclear non-proliferation) reveal specific enabling conditions whose absence explains why AI governance is structurally different — or do they genuinely challenge the universality of Belief 1?
