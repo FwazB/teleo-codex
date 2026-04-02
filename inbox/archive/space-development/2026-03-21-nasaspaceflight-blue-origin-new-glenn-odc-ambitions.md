@@ -7,9 +7,12 @@ date: 2026-03-21
 domain: space-development
 secondary_domains: []
 format: article
-status: unprocessed
+status: processed
+processed_by: astra
+processed_date: 2026-04-02
 priority: high
 tags: [blue-origin, new-glenn, NG-3, orbital-data-center, manufacturing, project-sunrise, execution-gap]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
