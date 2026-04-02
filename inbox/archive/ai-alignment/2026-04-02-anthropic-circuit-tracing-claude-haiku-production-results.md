@@ -7,9 +7,12 @@ date: 2025-03-01
 domain: ai-alignment
 secondary_domains: []
 format: research-paper
-status: unprocessed
+status: processed
+processed_by: theseus
+processed_date: 2026-04-02
 priority: medium
 tags: [mechanistic-interpretability, circuit-tracing, anthropic, claude-haiku, cross-layer-transcoders, attribution-graphs, production-scale]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
