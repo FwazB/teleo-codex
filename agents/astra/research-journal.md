@@ -441,3 +441,43 @@ Secondary: NG-3 non-launch enters 12th consecutive session. No new data. Pattern
 6. `2026-04-01-voyager-starship-90m-pricing-verification.md`
 
 **Tweet feed status:** EMPTY — 14th consecutive session.
+
+---
+
+## Session 2026-04-02
+
+**Question:** Does thermal management (not launch cost) become the binding constraint for orbital data center scaling — and does this challenge or refine the tier-specific keystone variable model?
+
+**Belief targeted:** Belief #1 (launch cost is the keystone variable, tier-specific formulation) — testing whether thermal physics (radiative cooling constraints at megawatt scale) gates ODC independently of launch economics. If thermal is the true binding constraint, the keystone variable is misassigned.
+
+**Disconfirmation result:** BELIEF #1 SURVIVES WITH THERMAL AS PARALLEL CONSTRAINT. The "physics wall" framing (SatNews, March 17) is real but misscoped. Thermal management is:
+- **Already solved** at CubeSat/proof-of-concept scale (Starcloud-1 H100 in orbit, passive cooling)
+- **Engineering tractable** at 100 kW-1 MW per satellite (Mach33 Research: radiators = 10-20% of mass at that scale, not dominant; Sophia Space TILE, Liquid Droplet Radiators)
+- **Addressed via constellation distribution** at GW scale (many satellites, each managing 10-100 kW)
+
+The spacecomputer.io cooling landscape analysis concludes: "thermal management is solvable at current physics understanding; launch economics may be the actual scaling bottleneck between now and 2030." Belief #1 is not falsified. Thermal is a parallel engineering constraint that must be solved tier-by-tier alongside launch cost, but it does not replace launch cost as the primary economic gate.
+
+**Key finding:** Starcloud's three-tier roadmap (Starcloud-1 Falcon 9 rideshare → Starcloud-2 Falcon 9 dedicated → Starcloud-3 Starship) is the strongest available evidence for the tier-specific activation model. A single company built its architecture around three distinct vehicle classes and three distinct compute scales, independently arriving at the same structure I derived analytically from the April 1 session. This moves the tier-specific claim from experimental toward likely.
+
+**Secondary finding — Aetherflux ODC/SBSP bridge:** Aetherflux raised at $2B valuation (Series B, March 27) driven by ODC narrative, but its 2026 SBSP demo satellite is still planned (Apex bus, Falcon 9 rideshare). The DCD "deemphasizing power beaming" framing contrasts with the Payload Space "expansion not pivot" framing. Best interpretation: ODC is the investor-facing near-term value proposition; SBSP is the long-term technology path. The dual-use architecture (same satellites serve both) makes this a bridge strategy, not a pivot.
+
+**NG-3 status:** 15th consecutive session. Now NET April 10, 2026 — slipped ~6 weeks from original February schedule. Blue Origin announced Project Sunrise (51,600 satellites) and New Glenn manufacturing ramp simultaneously with NG-3 slip. Pattern 2 at its sharpest.
+
+**Pattern update:**
+- **Pattern 2 (execution gap) — 15th session, SHARPEST EVIDENCE YET:** NG-3 6-week slip concurrent with Project Sunrise and manufacturing ramp announcements. The pattern is now documented across a full quarter. The ambition-execution gap is not narrowing.
+- **Pattern 14 (ODC/SBSP dual-use) — CONFIRMED WITH MECHANISM:** Aetherflux's strategic positioning confirms that the same physical infrastructure (continuous solar, radiative cooling, laser pointing) serves both ODC and SBSP. This is not coincidence — it's physics. The first ODC revenue provides capital that closes the remaining cost gap for SBSP.
+- **NEW — Pattern 15 (thermal-as-parallel-constraint):** Orbital compute faces dual binding constraints at different scales. Thermal is the per-satellite engineering constraint; launch economics is the constellation-scale economic constraint. These are complementary, not competing. Companies solving thermal at scale (Starcloud-2 "largest commercial deployable radiator") are clearing the per-satellite gate; Starship solves the constellation gate.
+
+**Confidence shift:**
+- Belief #1 (tier-specific keystone variable): STRENGTHENED. Starcloud's three-tier roadmap provides direct company-level evidence for the tier-specific formulation. Previous confidence: experimental (derived from sector observation). New confidence: approaching likely (confirmed by single-company roadmap spanning all three tiers).
+- Belief #6 (dual-use colony technologies): FURTHER STRENGTHENED. Aetherflux's ODC-as-SBSP-bridge is the clearest example yet of commercial logic driving dual-use architectural convergence.
+
+**Sources archived this session:** 6 new archives in inbox/queue/:
+1. `2026-03-17-satnews-orbital-datacenter-physics-wall-cooling.md`
+2. `2026-03-XX-spacecomputer-orbital-cooling-landscape-analysis.md`
+3. `2026-03-27-techcrunch-aetherflux-series-b-2b-valuation.md`
+4. `2026-03-30-techstartups-starcloud-170m-series-a-tier-roadmap.md`
+5. `2026-03-21-nasaspaceflight-blue-origin-new-glenn-odc-ambitions.md`
+6. `2026-04-XX-ng3-april-launch-target-slip.md`
+
+**Tweet feed status:** EMPTY — 15th consecutive session.
