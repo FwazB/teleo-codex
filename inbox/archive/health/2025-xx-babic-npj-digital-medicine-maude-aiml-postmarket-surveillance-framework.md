@@ -7,10 +7,13 @@ date: 2025-01-01
 domain: health
 secondary_domains: [ai-alignment]
 format: journal-article
-status: unprocessed
+status: processed
+processed_by: vida
+processed_date: 2026-04-02
 priority: high
 tags: [FDA, MAUDE, AI-medical-devices, post-market-surveillance, governance, belief-5, regulatory-capture, clinical-AI]
 flagged_for_theseus: ["MAUDE post-market surveillance gap for AI/ML devices — same failure mode as pre-deployment safety gap in EU/FDA rollback — documents surveillance vacuum from both ends"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
