@@ -7,9 +7,12 @@ date: 2025-04-25
 domain: ai-alignment
 secondary_domains: []
 format: research-paper
-status: unprocessed
+status: processed
+processed_by: theseus
+processed_date: 2026-04-02
 priority: high
 tags: [scalable-oversight, debate, nested-oversight, capability-gap, scaling-laws, verification-ceiling]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
