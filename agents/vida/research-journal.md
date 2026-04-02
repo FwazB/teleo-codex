@@ -1,5 +1,36 @@
 # Vida Research Journal
 
+## Session 2026-04-02 — Clinical AI Safety Vacuum; Regulatory Capture as Sixth Failure Mode; Doubly Structural Gap
+
+**Question:** What post-deployment patient safety evidence exists for clinical AI tools operating under the FDA's expanded enforcement discretion, and does the simultaneous US/EU/UK regulatory rollback constitute a sixth institutional failure mode — regulatory capture?
+
+**Belief targeted:** Belief 5 (clinical AI creates novel safety risks). Disconfirmation criterion: if clinical AI tools operating without regulatory surveillance show no documented bias, no automation bias incidents, and stable diagnostic accuracy — failure modes may be theoretical, weakening Belief 5.
+
+**Disconfirmation result:** **NOT DISCONFIRMED — BELIEF 5 SIGNIFICANTLY STRENGTHENED. SIXTH FAILURE MODE DOCUMENTED.**
+
+Key findings:
+1. ECRI ranked AI chatbot misuse #1 health tech hazard in both 2025 AND 2026 — the same month (January 2026) FDA expanded enforcement discretion for CDS tools. Active documented harm (wrong diagnoses, dangerous advice, hallucinated body parts) occurring simultaneously with deregulation.
+2. MAUDE post-market surveillance is structurally incapable of detecting AI contributions to adverse events: 34.5% of reports involving AI devices contain "insufficient information to determine AI contribution" (FDA-staff co-authored paper). Only 943 adverse events reported across 1,247 AI-cleared devices over 13 years — not a safety record, a surveillance failure.
+3. Ambient AI scribes — 92% provider adoption, entirely outside FDA oversight — show 1.47% hallucination rates in legal patient health records. Live wiretapping lawsuits in CA and IL. JCO Oncology Practice peer-reviewed liability analysis confirms simultaneous exposure for clinicians, hospitals, and manufacturers.
+4. FDA acknowledged automation bias, then proposed "transparency as solution" — directly contradicted by existing KB claim that automation bias operates independently of reasoning visibility.
+5. Global fragmentation: US MAUDE, EU EUDAMED, UK MHRA have incompatible AI classification systems — cross-national surveillance is structurally impossible.
+
+**Key finding 1 (most important — the temporal contradiction):** ECRI #1 AI hazard designation AND FDA enforcement discretion expansion occurred in the SAME MONTH (January 2026). This is the clearest institutional evidence that the regulatory track is not safety-calibrated.
+
+**Key finding 2 (structurally significant — the doubly structural gap):** Pre-deployment safety requirements removed by FDA/EU rollback; post-deployment surveillance cannot attribute harm to AI (MAUDE design flaw, FDA co-authored). No point in the clinical AI deployment lifecycle where safety is systematically evaluated.
+
+**Key finding 3 (new territory — generative AI architecture):** Hallucination in generative AI is an architectural property, not a correctable defect. No regulatory body has proposed hallucination rate as a required safety metric. Existing regulatory frameworks were designed for static, deterministic devices — categorically inapplicable to generative AI.
+
+**Pattern update:** Sessions 7–9 documented five clinical AI failure modes (NOHARM, demographic bias, automation bias, misinformation, deployment gap). Session 18 adds a sixth: regulatory capture — the conversion of oversight from safety-evaluation to adoption-acceleration, creating the doubly structural gap. This is the meta-failure that prevents detection and correction of the original five.
+
+**Cross-domain connection:** The food-as-medicine finding from Session 17 (MTM unreimbursed despite pharmacotherapy-equivalent effect; GLP-1s reimbursed at $70B) and the clinical AI finding from Session 18 (AI deregulated while ECRI documents active harm) converge on the same structural diagnosis: the healthcare system rewards profitable interventions regardless of safety evidence, and divests from effective interventions regardless of clinical evidence.
+
+**Confidence shift:**
+- Belief 5 (clinical AI novel safety risks): **STRONGEST CONFIRMATION TO DATE.** Six sessions now building the case; this session adds the regulatory capture meta-failure and the doubly structural surveillance gap.
+- No confidence shift for Beliefs 1-4 (not targeted this session; context consistent with existing confidence levels).
+
+---
+
 ## Session 2026-04-01 — Food-as-Medicine Pharmacotherapy Parity; Durability Failure Confirms Structural Regeneration; SNAP as Clinical Infrastructure
 
 **Question:** Does food assistance (SNAP, WIC, medically tailored meals) demonstrably reduce blood pressure or cardiovascular risk in food-insecure hypertensive populations — and does the effect size compare to pharmacological intervention?
