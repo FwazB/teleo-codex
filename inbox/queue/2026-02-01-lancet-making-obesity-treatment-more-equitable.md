@@ -7,9 +7,14 @@ date: 2026-02-01
 domain: health
 secondary_domains: []
 format: editorial-analysis
-status: unprocessed
+status: enrichment
 priority: medium
 tags: [obesity, equity, GLP-1, access, affordability, structural-barriers, population-health, belief-1, belief-2, belief-3]
+processed_by: vida
+processed_date: 2026-04-03
+enrichments_applied: ["glp1-access-inverted-by-cardiovascular-risk-creating-efficacy-translation-barrier.md", "lower-income-patients-show-higher-glp-1-discontinuation-rates-suggesting-affordability-not-just-clinical-factors-drive-persistence.md", "medical care explains only 10-20 percent of health outcomes because behavioral social and genetic factors dominate as four independent methodologies confirm.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
+extraction_notes: "pre-screen: 10 prior art claims from 5 themes"
 ---
 
 ## Content
@@ -46,3 +51,11 @@ The populations most likely to benefit from GLP-1 drugs (high cardiometabolic ri
 PRIMARY CONNECTION: ICER access gap; RGA timeline; Belief 2; Belief 3
 WHY ARCHIVED: Provides institutional framing (highest-prestige journal) for the GLP-1 equity problem. Pairs with ICER report for a high-credibility evidence base for the access inversion claim.
 EXTRACTION HINT: The access inversion claim (highest need = lowest access) gains from Lancet framing. Extractor should note the simultaneous CDC life expectancy record + Lancet equity concern as a telling juxtaposition for structural analysis.
+
+
+## Key Facts
+- The Lancet published equity-focused GLP-1 editorial in February 2026, same month CDC announced life expectancy record
+- WHO issued global GLP-1 guidelines December 2025 acknowledging equity and adherence concerns
+- Generic semaglutide competition expanding in India and parts of Europe (Dr. Reddy's launch)
+- US Medicare Part D maintains weight-loss exclusion for GLP-1 drugs
+- Obesity affects 40%+ of US adults

@@ -70,6 +70,12 @@ OBBBA work requirements threaten to remove ~10M from Medicaid coverage precisely
 
 PCSK9 inhibitors show sociodemographic disparities in utilization independent of clinical indication. JAHA 2021 adoption study found Black and Hispanic ASCVD patients had lower PCSK9 utilization than white patients at all income levels. This pattern parallels GLP-1 discontinuation disparities, suggesting affordability/access barriers create systematic underutilization in lower-income and minority populations across multiple high-cost cardiovascular/metabolic drug classes.
 
+### Additional Evidence (extend)
+*Source: [[2026-02-01-lancet-making-obesity-treatment-more-equitable]] | Added: 2026-04-03*
+
+The Lancet connects discontinuation patterns to structural access barriers: Medicare Part D exclusion and Medicaid coverage gaps create affordability constraints that drive persistence differences. The equity-efficacy paradox means cardiovascular mortality benefits will 'disproportionately accrue to already-advantaged populations' because access structure is inverted relative to need.
+
+
 
 Relevant Notes:
 - [[GLP-1 receptor agonists are the largest therapeutic category launch in pharmaceutical history but their chronic use model makes the net cost impact inflationary through 2035]]

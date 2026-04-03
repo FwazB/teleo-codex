@@ -81,6 +81,12 @@ PNAS 2026 attributes US life expectancy stagnation to 'a complex convergence of 
 
 Hypertension-related CVD mortality doubled 2000-2023 (23→43 per 100,000) despite widespread availability of effective, cheap generic antihypertensives. This is the strongest single empirical case for the 80-90% non-clinical determinants thesis because the failure occurs despite pharmacological solutions being universally accessible, proving the constraint is behavioral/SDOH not medical.
 
+### Additional Evidence (extend)
+*Source: [[2026-02-01-lancet-making-obesity-treatment-more-equitable]] | Added: 2026-04-03*
+
+The Lancet frames GLP-1 access gap as exemplifying Belief 2 (health outcomes determined by social/economic factors): the most effective cardiovascular intervention of the decade has an access structure that will perpetuate rather than reduce health disparities. Structural policy changes required include insurance mandates, generic competition, global procurement frameworks—none imminent in US context.
+
+
 
 
 Relevant Notes:
