@@ -7,9 +7,12 @@ date: 2025-04-02
 domain: space-development
 secondary_domains: [energy]
 format: thread
-status: unprocessed
+status: processed
+processed_by: astra
+processed_date: 2026-04-03
 priority: medium
 tags: [Aetherflux, SBSP, space-based-solar-power, DoD-funding, Falcon9, Apex-bus, ODC, Galactic-Brain, dual-use, defense-demand]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
