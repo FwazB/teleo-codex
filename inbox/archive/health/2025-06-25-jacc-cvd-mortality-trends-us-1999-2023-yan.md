@@ -7,9 +7,12 @@ date: 2025-06-25
 domain: health
 secondary_domains: []
 format: research-paper
-status: unprocessed
+status: processed
+processed_by: vida
+processed_date: 2026-04-03
 priority: high
 tags: [cardiovascular-disease, mortality-trends, hypertension, heart-failure, ischemic-heart-disease, US-population, 1999-2023, belief-1, CVD-bifurcation]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
