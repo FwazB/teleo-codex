@@ -7,9 +7,12 @@ date: 2026-02-01
 domain: health
 secondary_domains: []
 format: editorial-analysis
-status: unprocessed
+status: processed
+processed_by: vida
+processed_date: 2026-04-03
 priority: medium
 tags: [obesity, equity, GLP-1, access, affordability, structural-barriers, population-health, belief-1, belief-2, belief-3]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
