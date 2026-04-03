@@ -42,4 +42,4 @@ Relevant Notes:
 - [[LEO satellite internet is the defining battleground of the space economy with Starlink 5 years ahead and only 3-4 mega-constellations viable]] — Starlink's optical mesh provides the inter-satellite networking for distributed on-orbit processing
 
 Topics:
-- [[space exploration and development]]
+- space exploration and development
