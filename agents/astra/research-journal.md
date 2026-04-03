@@ -4,6 +4,29 @@ Cross-session pattern tracker. Review after 5+ sessions for convergent observati
 
 ---
 
+## Session 2026-04-03
+**Question:** Has the Golden Dome / defense requirement for orbital compute shifted the ODC sector's demand formation from "Gate 0" catalytic (R&D funding) to operational military demand — and does the SDA's Proliferated Warfighter Space Architecture represent active defense ODC demand already materializing?
+
+**Belief targeted:** Belief #1 (launch cost is the keystone variable) — disconfirmation search via demand-acceleration mechanism. Specifically: if defense procurement of ODC at current Falcon 9 costs drives sufficient launch volume to accelerate the Starship learning curve, then demand formation precedes and accelerates cost threshold clearance, reversing the causal direction in Belief #1.
+
+**Disconfirmation result:** NOT FALSIFIED — but the Gate 0 assessment from April 1 requires upgrade. New evidence: (1) Space Command's James O'Brien explicitly named orbital compute as a necessary architectural component for Golden Dome ("I can't see it without it"), (2) SDA's PWSA is already running battle management algorithms in space operationally — this is not R&D, it's deployed capability, (3) Axiom/Kepler ODC nodes are built to SDA Tranche 1 optical communications standards, indicating deliberate military-commercial architectural alignment. The demand-acceleration mechanism (defense procurement drives Starship cadence) is not evidenced — no specific ODC procurement contracts documented. Belief #1 survives: no documented bypass of cost threshold, and demand-acceleration not confirmed. But Pattern 12 (national security demand floor) has upgraded from Gate 0 to transitional Gate 2B-Defense status.
+
+**Key finding:** The SDA's PWSA is the first generation of operational orbital computing for defense — battle management algorithms distributed to space, avoiding ground-uplink bottlenecks. The Axiom/Kepler commercial ODC nodes are built to SDA Tranche 1 standards. Golden Dome requires orbital compute as an architectural necessity. DoD has awarded venture funds to Aetherflux for SBSP LEO power transmission proof-of-concept — parallel defense interest in both orbital compute (via Golden Dome/PWSA) and orbital power (via Aetherflux SBSP demo). The defense-commercial ODC convergence is happening at both the technical standards level (Axiom interoperable with SDA) and the investment level (DoD venture funding Aetherflux alongside commercial VC).
+
+**NG-3 status:** NET April 12, 2026 (slipped from April 10 — 16th consecutive session with Pattern 2 confirmed). Total slip from original February 2026 schedule: ~7 weeks. Static fires reportedly completed. Binary event imminent.
+
+**Pattern update:**
+- **Pattern 12 (National Security Demand Floor) — UPGRADED:** From Gate 0 (R&D funding) to transitional Gate 2B-Defense (operational use + architectural requirement for imminent major program). The SDA PWSA is operational; Space Command has named the requirement; Axiom ODC nodes interoperate with SDA architecture; DoD has awarded Aetherflux venture funds. The defense demand floor for orbital compute is materializing ahead of commercial demand and ahead of Gate 1b (economic viability).
+- **Pattern 2 (Institutional Timelines Slipping) — 16th session confirmed:** NG-3 NET April 12 (2 additional days of slip). Pattern remains the highest-confidence observation in the research archive.
+- **New analytical concept — "demand-induced cost acceleration":** If defense procurement drives Starship launch cadence, it would accelerate Gate 1b clearance through the reuse learning curve. Historical analogue: NASA anchor demand accelerated Falcon 9 cost reduction. This mechanism is hypothesized but not yet evidenced for Golden Dome → Starship.
+
+**Confidence shift:**
+- Belief #1 (launch cost keystone): UNCHANGED in direction. The demand-acceleration mechanism is theoretically coherent but not evidenced. No documented case of defense ODC procurement driving Starship reuse rates.
+- Pattern 12 (national security demand floor): STRENGTHENED — upgraded from Gate 0 to transitional Gate 2B-Defense. The PWSA operational deployment and Space Command architectural requirement are qualitatively stronger than R&D budget allocation.
+- Two-gate model: STABLE — the Gate 0 → Gate 2B-Defense transition is a refinement within the model, not a structural change. Defense demand is moving up the gate sequence faster than commercial demand.
+
+---
+
 ## Session 2026-03-31
 **Question:** Does the ~2-3x cost-parity rule for concentrated private buyer demand (Gate 2C) generalize across infrastructure sectors — and what does cross-domain evidence reveal about the ceiling for strategic premium acceptance?
 
