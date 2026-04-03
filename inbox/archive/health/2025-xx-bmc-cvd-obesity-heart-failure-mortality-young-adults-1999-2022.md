@@ -7,9 +7,12 @@ date: 2025-01-01
 domain: health
 secondary_domains: []
 format: research-paper
-status: unprocessed
+status: processed
+processed_by: vida
+processed_date: 2026-04-03
 priority: medium
 tags: [obesity, heart-failure, mortality, young-adults, middle-aged, racial-disparity, geography, Southern-US, cardiometabolic, belief-1, belief-2]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
