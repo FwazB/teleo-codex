@@ -13,13 +13,26 @@ The defining asymmetry of the current moment: cognitive AI capability has outrun
 
 The current frontier. Tesla Optimus, Figure, Apptronik, and others racing to general-purpose manipulation at consumer price points ($20-50K). The threshold crossing that matters: human-comparable dexterity in unstructured environments at a cost below the annual wage of the tasks being automated. No humanoid robot is close to this threshold today — current demos are tightly controlled.
 
-*Claims to be added — domain is new.*
+- [[humanoid robots will cross the mass-market threshold when unit costs fall below 20000 dollars because that price point makes labor arbitrage viable across warehouse manufacturing and logistics sectors]] — BOM cost trajectory from $50-60K toward $13-17K by 2030 follows solar/battery learning curves
+- [[humanoid robot labor substitution will follow a predictable sector sequence from warehouse picking to elder care determined by the ratio of task structuredness to hourly labor cost]] — the threshold economics lens applied to robotics: each sector flip requires new capability thresholds
 
 ## Industrial Automation
 
 Industrial robots have saturated structured environments for simple repetitive tasks. The frontier is complex manipulation, mixed-product lines, and semi-structured environments. Collaborative robots (cobots) represent the current growth edge. The industrial automation market is mature but plateau'd at ~$50B — the next growth phase requires capability breakthroughs in unstructured manipulation and perception.
 
-*Claims to be added.*
+- [[industrial automation has plateaued at approximately 50 percent of manufacturing operations because the remaining tasks require unstructured manipulation exception handling and multi-system integration that current fixed-automation cannot address]] — the brownfield integration problem: 70% of manufacturers stuck at ≤50% automation
+
+## Manipulation and Dexterity
+
+The binding constraint on physical AI deployment. Grasping benchmarks look strong (95.6% transformer-based) but general-purpose manipulation in unstructured environments remains far below human reliability. The gap is integration: vision + force + tactile + compliance must solve simultaneously.
+
+- [[general-purpose robotic manipulation remains the binding constraint on physical AI deployment because sensor fusion compliant control and tactile feedback must solve simultaneously]] — individual subsystems advancing but the combinatorial integration challenge remains unsolved
+
+## AI-Robotics Co-Development
+
+Foundation models are crossing from language to physical action. The data flywheel pattern from internet AI is beginning to replicate in physical robotics — but requires fleet scale to compound.
+
+- [[foundation models and physical robots are entering a co-development loop where deployed robots generate training data that improves models which improve robot capabilities creating a flywheel that accelerates nonlinearly past fleet-size thresholds]] — RT-2, RT-X, sim-to-real transfer creating the structural conditions for a robotics data flywheel
 
 ## Autonomous Systems for Space
 
