@@ -7,9 +7,12 @@ date: 2026-03-25
 domain: space-development
 secondary_domains: []
 format: thread
-status: unprocessed
+status: processed
+processed_by: astra
+processed_date: 2026-04-03
 priority: high
 tags: [SDA, PWSA, battle-management, orbital-compute, defense-demand, Golden-Dome, Kratos-Defense, SATShow, operational-ODC]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
