@@ -1,47 +1,82 @@
+---
+type: entity
+entity_type: company
+name: Aetherflux
+founded: ~2023
+headquarters: United States
+founders: [Baiju Bhatt]
+status: active
+domain: space-development
+secondary_domains: [energy]
+tags: [SBSP, space-based-solar-power, orbital-data-center, infrared-laser, LEO, dual-use, defense]
+---
+
 # Aetherflux
 
-**Type:** Space infrastructure company (SBSP + ODC dual-use)
-**Founded:** 2024
-**Founder:** Baiju Bhatt (Robinhood co-founder)
-**Status:** Series B fundraising (2026)
-**Domain:** Space development, energy
+**Type:** Space infrastructure company  
+**Focus:** Space-based solar power (SBSP) and orbital data centers (ODC) using shared LEO satellite infrastructure  
+**Founded:** ~2023  
+**Founders:** Baiju Bhatt (co-founder of Robinhood)  
 
 ## Overview
 
-Aetherflux develops dual-use satellite infrastructure serving both orbital data centers (ODC) and space-based solar power (SBSP) applications. The company's LEO satellite constellation collects solar energy and transmits it via infrared lasers to ground stations or orbital facilities, while also hosting compute infrastructure for AI workloads.
+Aetherflux develops LEO satellite infrastructure for power generation and transmission using infrared laser technology. The company's architecture serves three use cases with the same physical hardware: (1) powering orbital AI compute workloads (ODC), (2) beaming power to Earth (SBSP), and (3) military logistics applications (forward operating location power delivery).
 
-## Technology Architecture
+## Technology Approach
 
-- **Constellation:** LEO satellites with solar collection, laser transmission, and compute capability
-- **Power transmission:** Infrared lasers (not microwaves) for smaller ground footprint and higher power density
-- **Ground stations:** 5-10m diameter, portable
-- **Dual-use platform:** Same physical infrastructure serves ODC compute (near-term) and SBSP power-beaming (long-term)
+- **Orbit:** Low Earth Orbit (LEO) with continuous solar exposure, not GEO megastructures
+- **Transmission:** Infrared laser with 10-meter spot size at ground receiver, not microwave
+- **Architecture:** Shared infrastructure serving ODC (near-term) and SBSP (long-term) use cases
+- **Bus:** Apex Space satellite bus platform
 
 ## Business Model
 
-- **Near-term (2026-2028):** ODC—AI compute in orbit with continuous solar power and radiative cooling
-- **Long-term (2029+):** SBSP—beam excess power to Earth or orbital/surface facilities
-- **Defense:** U.S. Department of Defense as first customer for remote power and/or orbital compute
+Sequential monetization of the same satellite infrastructure:
+1. **Near-term (2027):** Orbital data center services (Galactic Brain project)
+2. **Mid-term:** Defense power transmission to forward operating locations
+3. **Long-term:** Space-based solar power to terrestrial grid
 
-## Funding
+## Strategic Rationale
 
-- **Total raised:** $60-80M (Series A and earlier)
-- **Series B (2026):** $250-350M at $2B valuation, led by Index Ventures
-- **Investors:** Index Ventures, a16z, Breakthrough Energy
+CEO Baiju Bhatt stated that circa late 2024, the team realized "powering AI workloads by placing compute in orbit and feeding via space-based solar power is more economically attractive than transmitting energy to terrestrial facilities." This insight led to ODC as the near-term revenue case while maintaining SBSP as the long-term value proposition.
 
 ## Timeline
 
-- **2024** — Company founded by Baiju Bhatt
-- **2026-03-27** — Series B fundraising reported at $2B valuation, $250-350M round led by Index Ventures
-- **2026 (planned)** — First SBSP demonstration satellite launch (rideshare on SpaceX Falcon 9, Apex Space bus)
-- **Q1 2027 (targeted)** — First ODC node (Galactic Brain) deployment
+- **2023** — Company founded by Baiju Bhatt
+- **2025-04** — Series A funding round (~$50M cumulative raised)
+- **2025-04** — DoD awards venture funds for LEO power transmission proof-of-concept
+- **2025-04** — Falcon 9 Transporter rideshare booked for 2026 demonstration mission
+- **2025-12** — Orbital data center project (Galactic Brain) publicly announced
+- **2026** — Planned demonstration mission: kilowatt-class spacecraft with infrared laser power transmission from LEO to ground
+- **2026-04** — Series B negotiation ($250-350M at $2B valuation, led by Index Ventures)
+- **2027-Q1** — Target date for Galactic Brain commercial operation
 
-## Strategic Positioning
+## Funding
 
-Aetherflux's market positioning evolved from pure SBSP (2024) to dual-use SBSP/ODC emphasis (2026). The company frames this as expansion rather than pivot: using ODC revenue to fund SBSP infrastructure development while regulatory frameworks and power-beaming economics mature. The $2B valuation on <$100M raised reflects investor premium on near-term AI compute demand over long-term energy transmission applications.
+- **Total raised (as of April 2026):** ~$80 million
+- **Series B (in negotiation):** $250-350M at $2B valuation, led by Index Ventures
+- **DoD venture funding:** Awarded for proof-of-concept demonstration (amount undisclosed)
+
+## Key Projects
+
+### 2026 Demonstration Mission
+- **Launch:** SpaceX Falcon 9 Transporter rideshare
+- **Bus:** Apex Space satellite platform
+- **Payload:** Kilowatt-class power transmission system
+- **Objective:** Demonstrate wireless power transmission from LEO to ground using infrared laser
+- **Funding:** Series A capital + DoD venture funds
+
+### Galactic Brain (Orbital Data Center)
+- **Target launch:** Q1 2027
+- **Use case:** AI compute workloads powered by space-based solar
+- **Revenue model:** Commercial compute services
+
+## Related Entities
+
+- [[apex-space]] — Satellite bus manufacturer
+- [[spacex]] — Launch provider (Falcon 9 Transporter rideshare)
 
 ## Sources
 
-- TechCrunch (2026-03-27): Series B fundraising report
-- Data Center Dynamics: Strategic positioning analysis
-- Payload Space: COO interview on dual-use architecture
+- TechCrunch Series A coverage, April 2025
+- Company statements and program documentation, 2025-2026
