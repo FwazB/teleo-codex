@@ -2,7 +2,7 @@
 type: claim
 domain: collective-intelligence
 description: "Climate, nuclear, bioweapons, AI, epistemic collapse, and institutional decay are not independent problems — they share a single generator function (rivalrous dynamics on exponential tech within finite substrate) and solving any one without addressing the generator pushes failure into another domain"
-confidence: experimental
+confidence: speculative
 source: "Schmachtenberger & Boeree 'Win-Win or Lose-Lose' podcast (2024), Schmachtenberger 'Bend Not Break' series (2022-2023)"
 created: 2026-04-03
 related:
@@ -25,13 +25,14 @@ The generator function operates through three components:
 
 The critical implication: solving any single crisis without addressing the generator function just pushes the failure into another domain. Regulate AI, and the competitive pressure moves to biotech. Regulate biotech, and it moves to cyber. Decarbonize energy, and the growth imperative finds another substrate to exhaust. The only solution class that works is one that addresses the generator itself — coordination mechanisms that make defection more expensive than cooperation across ALL domains simultaneously.
 
-This is the strongest argument for why TeleoHumanity cannot be domain-specific. If the metacrisis is one generator, the solution must address the generator, not the symptoms. Decision markets, futarchy, and CI scoring are solutions at the generator-function level because they create incentive structures for coordination that operate across domains rather than within them.
+**Falsification criterion:** If a major civilizational crisis can be shown to originate from a mechanism that is NOT competitive dynamics on exponential technology — for example, a purely natural catastrophe (asteroid impact, supervolcano) or a crisis driven by cooperation rather than competition (coordinated but misguided geoengineering) — the "single generator" claim weakens. More precisely: if addressing coordination failures in one domain demonstrably fails to reduce risk in adjacent domains, the generator-function model is wrong and the crises are genuinely independent. The claim predicts that solving coordination in any one domain will produce measurable spillover benefits to others.
 
 ## Challenges
 
-- "Single generator function" may overfit diverse phenomena. Climate change has specific physical mechanisms (greenhouse gases), nuclear risk has specific political mechanisms (deterrence theory), and AI risk has specific technical mechanisms (capability overhang). Subsuming all under "rivalrous dynamics + exponential tech + finite substrate" may lose crucial specificity needed for domain-appropriate governance.
+- "Single generator function" may overfit diverse phenomena. Climate change has specific physical mechanisms (greenhouse gases), nuclear risk has specific political mechanisms (deterrence theory), and AI risk has specific technical mechanisms (capability overhang). Subsuming all under "rivalrous dynamics + exponential tech + finite substrate" may lose crucial specificity needed for domain-appropriate governance. The framework's explanatory power may come at the cost of actionable precision.
 - If the generator function is truly single, the solution must be civilizational-scale coordination — which is precisely what Schmachtenberger acknowledges doesn't exist and may be impossible. The diagnosis may be correct but the implied prescription intractable.
 - The three-component model doesn't distinguish between risks of different character. Existential risks (human extinction), catastrophic risks (civilizational collapse), and chronic risks (biodiversity loss) may require different response architectures even if they share a common generator.
+- The claim is structurally similar to "everything is connected" — true at a high enough level of abstraction, but potentially unfalsifiable in practice. The falsification criterion above is necessary but may be too narrow to test in a meaningful timeframe.
 
 ---
 

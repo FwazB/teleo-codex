@@ -1,8 +1,8 @@
 ---
 type: claim
 domain: ai-alignment
-description: "Every major AI lab leader publicly acknowledges AI may kill everyone then continues building — even safety-focused organizations accelerate risk, making this the superlative case of motivated reasoning in human history"
-confidence: likely
+description: "Every major AI lab leader publicly acknowledges AI may kill everyone then continues building — structural selection pressure ensures the most informed voices are also the most conflicted, corrupting the information channel that should carry warnings"
+confidence: experimental
 source: "Schmachtenberger on Great Simplification #132 (Nate Hagens, 2025), documented statements from Altman, Amodei, Hassabis, Hinton"
 created: 2026-04-03
 related:
@@ -13,7 +13,7 @@ related:
 
 # Motivated reasoning among AI lab leaders is itself a primary risk vector because those with most capability to slow down have most incentive to accelerate
 
-Schmachtenberger identifies a specific structural irony in AI development: the individuals with the most technical understanding of AI risk, the most institutional power to slow development, and the most public acknowledgment of catastrophic potential are precisely those who continue accelerating.
+Schmachtenberger identifies a specific structural irony in AI development: the individuals with the most technical understanding of AI risk, the most institutional power to slow development, and the most public acknowledgment of catastrophic potential are precisely those who continue accelerating. This is a contributing risk factor — not necessarily the primary one compared to competitive dynamics, technical difficulty, or governance gaps — but it's distinctive because it corrupts the specific information channel (expert warnings) that should produce course correction.
 
 The documented pattern:
 
@@ -26,7 +26,7 @@ Schmachtenberger calls this "the superlative case of motivated reasoning in huma
 
 The structural mechanism is not individual moral failure but systemic selection pressure. Lab leaders who genuinely slow down lose competitive position (see Anthropic RSP rollback). Lab leaders who leave are replaced by those willing to continue (see OpenAI board reconstitution). The system selects for motivated reasoning — those who can maintain belief in the safety of their own acceleration despite evidence to the contrary.
 
-This is a primary risk vector specifically because it neutralizes the constituency most likely to sound alarms. If the people who understand the technology best are structurally incentivized to rationalize continuation, the information channel that should carry warnings is systematically corrupted.
+This contributes to risk specifically because it neutralizes the constituency most likely to sound alarms. If the people who understand the technology best are structurally incentivized to rationalize continuation, the information channel that should carry warnings is systematically corrupted. Whether this is the PRIMARY risk vector or merely an amplifier of deeper competitive dynamics (which would exist regardless of any individual's reasoning) is an open question.
 
 ## Challenges
 
