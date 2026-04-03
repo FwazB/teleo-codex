@@ -1,0 +1,4 @@
+## Prior Art (automated pre-screening)
+
+- [reusability without rapid turnaround and minimal refurbishment does not reduce launch costs as the Space Shuttle proved over 30 years](domains/space-development/reusability without rapid turnaround and minimal refurbishment does not reduce launch costs as the Space Shuttle proved over 30 years.md) — similarity: 0.57 — matched query: "New Glenn booster reuse"
+- [Blue Origin cislunar infrastructure strategy mirrors AWS by building comprehensive platform layers while competitors optimize individual services](domains/space-development/Blue Origin cislunar infrastructure strategy mirrors AWS by building comprehensive platform layers while competitors optimize individual services.md) — similarity: 0.57 — matched query: "Blue Origin launch delays"
