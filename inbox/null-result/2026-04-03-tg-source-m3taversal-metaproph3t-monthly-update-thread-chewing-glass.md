@@ -6,10 +6,11 @@ author: "@m3taversal"
 date: 2026-04-03
 domain: internet-finance
 format: contribution
-status: unprocessed
+status: null-result
 proposed_by: "@m3taversal"
 contribution_type: source-submission
 tags: ['telegram-contribution', 'inline-source', 'futarchy', 'ownership-coins', 'governance', 'market-analysis']
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 # Source: metaproph3t monthly update thread - "Chewing Glass and Staring Into the Abyss" - $33M treasury value
