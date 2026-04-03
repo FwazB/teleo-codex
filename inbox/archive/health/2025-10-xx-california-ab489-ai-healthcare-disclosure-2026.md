@@ -7,9 +7,12 @@ date: 2025-10-23
 domain: health
 secondary_domains: [ai-alignment]
 format: legal-analysis
-status: unprocessed
+status: processed
+processed_by: vida
+processed_date: 2026-04-03
 priority: medium
 tags: [California, AB-3030, AB-489, clinical-AI, disclosure, regulation, state-legislation, federal-model, belief-5]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
