@@ -7,9 +7,14 @@ date: 2026-01-21
 domain: health
 secondary_domains: []
 format: research-paper
-status: unprocessed
+status: processed
 priority: high
 tags: [cardiovascular-disease, mortality-trends, heart-failure, hypertension, ischemic-heart-disease, US-statistics, belief-1, belief-3, CVD-stagnation, bifurcation]
+processed_by: vida
+processed_date: 2026-04-03
+claims_extracted: ["us-cvd-mortality-bifurcating-ischemic-declining-heart-failure-hypertension-worsening.md"]
+enrichments_applied: ["hypertensive-disease-mortality-doubled-1999-2023-becoming-leading-contributing-cvd-cause.md", "us-heart-failure-mortality-reversed-1999-2023-exceeding-baseline-despite-acute-care-improvements.md", "only-23-percent-of-treated-us-hypertensives-achieve-blood-pressure-control-demonstrating-pharmacological-availability-is-not-the-binding-constraint.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -64,3 +69,13 @@ The 2026 report covers data through 2023 — before the 2024 life expectancy rec
 PRIMARY CONNECTION: Abrams AJE 2025 (CVD stagnation pervasive); CDC 2026 life expectancy record; PNAS Shiels 2020 (CVD primary driver)
 WHY ARCHIVED: Confirms and extends CVD stagnation pattern with 2023 data; reveals HF at all-time high (new finding not in KB); establishes bifurcation pattern (ischemic declining, HF/HTN worsening) that explains why aggregate life expectancy improvement masks structural deterioration
 EXTRACTION HINT: The bifurcation finding is the novel claim: US CVD mortality is diverging by subtype in a way that masks structural worsening behind aggregate improvement. This is not in the existing KB and directly informs Belief 1's "binding constraint" mechanism.
+
+
+## Key Facts
+- 915,973 CVD deaths in 2023, down from 941,652 in 2022
+- Age-adjusted CVD mortality rate: 218.3 per 100,000 in 2023 vs 224.3 in 2022 (~2.7% decline)
+- 33.5% overall decline in age-adjusted CVD mortality since 1999 (350.8 → 218.3 per 100,000)
+- 2021 pandemic spike: CVD mortality rate rose to 233.3 before resuming decline
+- 48 million Americans have cardiovascular disease
+- Heart disease remains the leading cause of death in the US; stroke moved to #4
+- CVD claims more lives annually than causes #2 and #3 combined (cancer and accidents)

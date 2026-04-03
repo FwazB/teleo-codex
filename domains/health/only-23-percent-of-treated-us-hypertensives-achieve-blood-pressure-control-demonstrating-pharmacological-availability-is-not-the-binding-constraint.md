@@ -48,6 +48,12 @@ The systematic review establishes that the binding constraints are SDOH-mediated
 
 Boston food-as-medicine RCT achieved BP improvement during active 12-week intervention but complete reversion to baseline 6 months post-program, confirming that the binding constraint is structural food environment, not medication availability or patient knowledge. Even when dietary intervention works during active delivery, unchanged food environment regenerates disease.
 
+### Additional Evidence (confirm)
+*Source: [[2026-01-21-aha-2026-heart-disease-stroke-statistics-update]] | Added: 2026-04-03*
+
+The AHA 2026 report notes that 1 in 3 US adults has hypertension and hypertension control rates have worsened since 2015, occurring simultaneously with hypertensive disease mortality doubling. This confirms that treatment availability is not the limiting factor—control rates are declining despite available pharmacotherapy.
+
+
 
 
 
