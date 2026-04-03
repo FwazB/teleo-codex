@@ -70,6 +70,11 @@ Krier provides institutional mechanism: personal AI agents enable Coasean bargai
 Mengesha provides a fifth layer of coordination failure beyond the four established in sessions 7-10: the response gap. Even if we solve the translation gap (research to compliance), detection gap (sandbagging/monitoring), and commitment gap (voluntary pledges), institutions still lack the standing coordination infrastructure to respond when prevention fails. This is structural — it requires precommitment frameworks, shared incident protocols, and permanent coordination venues analogous to IAEA, WHO, and ISACs.
 
 
+### Additional Evidence (extend)
+*Source: Schmachtenberger & Boeree 'Win-Win or Lose-Lose' podcast (2024), Schmachtenberger on Great Simplification #71 | Added: 2026-04-03 | Extractor: Leo*
+
+Schmachtenberger extends this claim to its logical conclusion: a misaligned context cannot develop aligned AI. Even if technical alignment research succeeds at making individual AI systems safe, honest, and helpful, the system deploying them (global capitalism as misaligned autopoietic SI) selects for AIs that serve its optimization target. "Aligning AI with human intent would not be great because human intent is not awesome so far" — human preferences shaped by a broken information ecology and competitive consumption patterns are themselves misaligned. RLHF trained on preferences shaped by advertising, social media engagement optimization, and status competition inherits those distortions. This means alignment is not just coordination between actors (the framing in this claim) but coordination of the CONTEXT — the incentive structures, information ecology, and governance mechanisms that determine how aligned AI is deployed. System alignment is prerequisite for AI alignment.
+
 Relevant Notes:
 - [[the internet enabled global communication but not global cognition]] -- the coordination infrastructure gap that makes this problem unsolvable with existing tools
 - [[the alignment problem dissolves when human values are continuously woven into the system rather than specified in advance]] -- the structural solution to this coordination failure

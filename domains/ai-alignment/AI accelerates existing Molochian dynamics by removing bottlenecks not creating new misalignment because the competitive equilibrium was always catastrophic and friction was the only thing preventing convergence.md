@@ -31,6 +31,11 @@ This reframing has direct implications for governance strategy. If AI's primary 
 
 The structural implication: alignment work that focuses exclusively on making individual AI systems safe addresses only one symptom. The deeper problem is civilizational — competitive dynamics that were always catastrophic in principle are becoming catastrophic in practice as AI removes the friction that kept them bounded.
 
+### Additional Evidence (confirm)
+*Source: Schmachtenberger & Boeree 'Win-Win or Lose-Lose' podcast (2024), Schmachtenberger on Great Simplification #71 and #132 | Added: 2026-04-03 | Extractor: Leo*
+
+Schmachtenberger's full corpus provides the most developed articulation of this mechanism. His formulation: global capitalism IS already a misaligned autopoietic superintelligence running on human GI as substrate, and AI doesn't create a new misaligned SI — it accelerates the existing one. Three specific acceleration vectors: (1) AI is omni-use, not dual-use — it improves ALL capabilities simultaneously, meaning anything it can optimize it can break. (2) Even "beneficial" AI accelerates externalities via Jevons paradox — efficiency gains increase total usage rather than reducing impact. (3) AI increases inscrutability beyond human adjudication capacity — the only thing that can audit an AI is a more powerful AI, creating recursive complexity. His sharpest formulation: "Rather than build AI to change Moloch, AI is being built by Moloch in its service." The Jevons paradox point is particularly important — it means that AI acceleration of Moloch occurs even in the BEST case (beneficial deployment), not just in adversarial scenarios.
+
 ## Challenges
 
 - This framing risks minimizing genuinely novel AI risks (deceptive alignment, mesa-optimization, power-seeking) by subsuming them under "existing dynamics." Novel failure modes may exist alongside accelerated existing dynamics.
@@ -44,6 +49,8 @@ Relevant Notes:
 - [[the alignment tax creates a structural race to the bottom because safety training costs capability and rational competitors skip it]] — the AI-domain instance of Molochian dynamics
 - [[physical infrastructure constraints on AI development create a natural governance window of 2 to 10 years because hardware bottlenecks are not software-solvable]] — the governance window this claim argues is degrading
 - [[AI alignment is a coordination problem not a technical problem]] — this claim provides the mechanism for why coordination matters more than technical safety
+- [[AI is omni-use technology categorically different from dual-use because it improves all capabilities simultaneously meaning anything AI can optimize it can break]] — the omni-use nature is the mechanism by which AI accelerates ALL Molochian dynamics simultaneously
+- [[global capitalism functions as a misaligned autopoietic superintelligence running on human general intelligence as substrate with convert everything into capital as its objective function]] — the misaligned SI that AI accelerates
 
 Topics:
 - [[_map]]

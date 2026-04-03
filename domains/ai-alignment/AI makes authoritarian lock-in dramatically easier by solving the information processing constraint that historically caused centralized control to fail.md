@@ -42,6 +42,11 @@ If all three capabilities develop sufficiently:
 
 This doesn't mean authoritarian lock-in is inevitable — it means the cost of achieving and maintaining it drops dramatically, making it accessible to actors who previously lacked the institutional capacity for sustained centralized control.
 
+### Additional Evidence (extend)
+*Source: Schmachtenberger on Great Simplification #132 (Nate Hagens, 2025) | Added: 2026-04-03 | Extractor: Leo*
+
+Schmachtenberger identifies an enabling mechanism for lock-in that operates BEFORE any authoritarian actor achieves control: the motivated reasoning singularity among AI lab leaders. Every major lab leader publicly acknowledges AI may cause human extinction, then continues accelerating. Even safety-focused organizations (Anthropic) weaken commitments under competitive pressure. The structural irony: those with the most capability to prevent lock-in scenarios have the most incentive to accelerate toward them. This motivated reasoning doesn't require authoritarian intent — it creates the capability overhang that an authoritarian actor could later exploit. The pathway is: competitive AI race → capability concentration in a few labs/nations → motivated reasoning prevents voluntary slowdown → whoever achieves decisive capability advantage first has lock-in option. The pathway to lock-in runs through competitive dynamics and motivated reasoning, not through authoritarian planning.
+
 ## Challenges
 
 - The claim that AI "solves" Hayek's knowledge problem overstates current and near-term AI capability. Processing distributed information at civilization-scale in real time is far beyond current systems. The claim is about trajectory, not current state.
