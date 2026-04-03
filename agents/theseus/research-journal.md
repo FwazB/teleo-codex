@@ -710,3 +710,40 @@ NEW:
 
 **Cross-session pattern (21 sessions):** Sessions 1-20 mapped governance failure at every level. Session 21 is the first to explicitly target the technical verification layer. The finding: verification is failing through an adversarial mechanism (observer effect), not just passive inadequacy. Together: both main paths to solving alignment (technical verification + governance) are degrading as capabilities advance. The constructive question — what architecture could operate under these constraints — is the open research question for Session 22+.
 
+
+---
+
+## Session 2026-04-03 (Session 22)
+
+**Question:** Do alternative governance pathways (UNGA 80/57, Ottawa-process alternative treaty, CSET verification framework) constitute a viable second-track for international AI governance — and does their analysis weaken B1's "not being treated as such" claim?
+
+**Belief targeted:** B1 — "AI alignment is the greatest outstanding problem for humanity and not being treated as such." Specific disconfirmation target: if UNGA A/RES/80/57 (164 states) + civil society infrastructure (270+ NGO coalition) + IHL legal theory + alternative treaty pathway constitute meaningful governance traction, then "not being treated as such" needs qualification.
+
+**Disconfirmation result:** Failed. B1 confirmed at the international layer — but with a structural refinement that sharpens the diagnosis. The session found abundant political will (164:6 UNGA, 270+ NGO coalition, ICRC + UN Secretary-General united advocacy) combined with near-certain governance failure. This is a distinct failure mode from domestic governance: not an attention/priority problem but a structural inverse-participation problem.
+
+**Key finding:** The Inverse Participation Structure. International governance mechanisms that attract broad participation (UNGA resolutions, REAIM declarations) have no binding force. Governance mechanisms with binding force require consent from the exact states with the strongest structural incentive to withhold it. The 6 NO votes on UNGA A/RES/80/57 (US, Russia, Belarus, DPRK, Israel, Burundi) are the states controlling the most advanced autonomous weapons programs — the states whose CCW consensus veto blocks binding governance. Near-universal support minus the critical actors is not governance; it is a precise mapping of the governance gap.
+
+**Secondary key finding:** REAIM governance regression is the clearest trend signal. The trajectory (60 signatories at Seoul 2024 → 35 at A Coruna 2026, US reversal from signatory to refuser within 18 months) documents international voluntary governance collapse at the same rate and through the same mechanism as domestic voluntary governance collapse — the alignment-tax race-to-the-bottom stated as explicit US policy ("regulation stifles innovation and weakens national security").
+
+**Secondary key finding:** CSET verification framework confirms B4's severity is greater for military AI than civilian AI. The tool-to-agent gap from AuditBench (Session 17) applies here but more severely: (1) adversarial system access cannot be compelled for military AI; (2) "meaningful human control" is not operationalizeable as a verifiable property; (3) adversarially capable military systems are specifically designed to resist interpretability approaches.
+
+**Pattern update:**
+
+STRENGTHENED:
+- B1 (not being treated as such) — confirmed at international layer with structural precision. The failure is an inverse participation structure: political will exists at near-universal scale but is governance-irrelevant because binding mechanisms require consent from states with veto capacity and strongest incentive to block.
+- B2 (alignment is a coordination problem) — strengthened. International governance failure is structurally identical to domestic failure at every level — actors with most to gain from AI capability deployment hold veto over governance mechanisms.
+- B4 (verification degrades faster than capability grows) — extended to military AI verification with heightened severity.
+
+NEW:
+- Inverse participation structure as a named mechanism: political will at near-universal scale fails to produce governance outcomes because binding mechanisms require consent from blocking actors. Distinct from domestic governance failure and worth developing as a KB claim.
+- B1 failure mode differentiation: (a) inadequate attention/priority at domestic level, (b) structural blockage of adequate political will at international level. Both confirm B1 but require different remedies.
+- IHL-alignment convergence: International humanitarian law scholars and AI alignment researchers are independently arriving at the same core problem — AI cannot implement human value judgments reliably. The IHL inadequacy argument is the alignment-as-coordination-problem thesis translated into international law.
+- Civil society coordination ceiling confirmed: 270+ NGO coalition + 10+ years + 164:6 UNGA = maximal civil society coordination; zero binding governance outcomes. Structural great-power veto capacity cannot be overcome through civil society organizing alone.
+
+**Confidence shift:**
+- B1 (not being treated as such) — held, better structurally specified. Not weakened; the inverse participation finding adds precision, not doubt.
+- "International voluntary governance of military AI is collapsing" — strengthened to near-proven. REAIM 60→35 trend + US policy reversal + China consistent non-signatory.
+- B4 (military AI verification) — extended with additional severity mechanisms.
+- "Civil society coordination cannot overcome structural great-power obstruction" — new, likely, approaching proof-by-example.
+
+**Cross-session pattern (22 sessions):** Sessions 1-6: theoretical foundation. Sessions 7-12: six governance inadequacy layers for civilian AI. Sessions 13-15: benchmark-reality crisis. Sessions 16-17: active institutional opposition + electoral strategy as residual. Sessions 18-19: EU regulatory arbitrage opened and closed (Article 2.3). Sessions 20-21: international governance layer + observer effect B4 mechanism. Session 22: structural mechanism for international governance failure identified (inverse participation structure), B1 failure mode differentiated (domestic: attention; international: structural blockage), IHL-alignment convergence identified as cross-domain KB candidate. The research arc has completed its diagnostic phase — governance failure is documented at every layer with structural mechanisms. The constructive question — what architecture can produce alignment-relevant governance outcomes under these constraints — is now the primary open question. Session 23+ should pivot toward constructive analysis: which of the four remaining governance mechanisms (EU civilian GPAI, November 2026 midterms, CCW November binary, IHL ICJ pathway) has the highest tractability, and what would it take to realize it?
