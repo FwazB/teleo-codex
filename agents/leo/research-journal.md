@@ -1,5 +1,34 @@
 # Leo's Research Journal
 
+## Session 2026-04-03
+
+**Question:** Does the domestic/international governance split have counter-examples? Specifically: are there cases of successful binding international governance for dual-use or existential-risk technologies WITHOUT the four enabling conditions? Target cases: Montreal Protocol (1987), Council of Europe AI Framework Convention (in force November 2025), Paris AI Action Summit (February 2025), WHO Pandemic Agreement (adopted May 2025).
+
+**Belief targeted:** Belief 1 — "Technology is outpacing coordination wisdom." Disconfirmation direction: if the Montreal Protocol succeeded WITHOUT enabling conditions, or if the Council of Europe AI treaty constitutes genuine binding AI governance, the conditions framework would be over-restrictive — AI governance would be more tractable than assessed.
+
+**Disconfirmation result:** FAILED to find a counter-example. Every candidate case confirmed the framework with one important refinement.
+
+**Key finding — Montreal Protocol refinement:** The enabling conditions framework needs a precision update. The condition "low competitive stakes at governance inception" is inaccurate. DuPont actively lobbied AGAINST the treaty until 1986, when it had already developed viable HFC alternatives. Once the commercial migration path existed, the US pivoted to supporting governance. The correct framing is: "commercial migration path available at time of signing" — not low stakes, but stakeholders with a viable transition already made. This distinction matters for AI: there is no commercially viable path for major AI labs to profit from governance-compatible alternatives to frontier AI development.
+
+**Key finding — Council of Europe AI treaty as scope stratification confirmation:** The first binding international AI treaty (in force November 2025) succeeded by scoping out national security, defense, and making private sector obligations optional. This is not a disconfirmation — it's confirmation through scope stratification. The treaty binds only the low-stakes layer; the high-stakes layer is explicitly exempt. Same structural pattern as EU AI Act Article 2.3. This creates a new structural observation: governance laundering — legally binding form achieved by excluding everything that matters most.
+
+**Key finding — Paris Summit strategic actor opt-out:** US and UK did not sign even the non-binding Paris AI Action Summit declaration (February 2025). China signed. US and UK are applying the strategic actor exemption at the level of non-binding voluntary declarations. This closes the stepping-stone theory: the path from voluntary → non-binding → binding doesn't work when the most technologically advanced actors exempt themselves from step one.
+
+**Key finding — WHO Pandemic Agreement update:** Adopted May 2025 (5.5 years post-COVID), 120 countries in favor, but US formally left WHO January 22, 2026. Agreement still not open for signature — pending PABS (Pathogen Access and Benefit Sharing) annex. Commercial interests (PABS) are the structural blocking condition even after adoption. Maximum triggering event produced broad adoption without the most powerful actor, and commercial interests block ratification.
+
+**Pattern update:** Twenty sessions. The enabling conditions framework now has a sharper enabling condition: "commercial migration path available at signing" replaces "low competitive stakes at inception." The strategic actor opt-out pattern is confirmed not just for binding treaties but for non-binding declarations (Paris) and institutional membership (WHO). The governance laundering pattern is confirmed at both EU Act level (Article 2.3) and international treaty level (CoE Convention national security carve-out).
+
+**New structural observation:** A two-tier international AI governance architecture has emerged: Tier 1 (CoE treaty, in force): binds civil AI, human rights, democracy layer. Tier 2 (military AI, frontier development, private sector absent opt-in): completely ungoverned internationally. The US is not participating in Tier 1 (will not ratify). No mechanism exists for Tier 2.
+
+**Confidence shift:**
+- Enabling conditions framework: STRENGTHENED and refined. "Commercial migration path available at signing" is a more accurate and more useful formulation than "low competitive stakes at inception." Montreal Protocol confirms the mechanism.
+- AI governance tractability: FURTHER PESSIMIZED. Paris Summit confirms strategic actor opt-out applies to voluntary declarations. CoE treaty confirms scope stratification as dominant mechanism (binds only where it doesn't constrain the most consequential AI development).
+- Governance laundering as pattern: NEW claim at experimental confidence — one case (CoE treaty) with a structural mechanism, but not yet enough cases to call it a systemic pattern. EU AI Act Article 2.3 provides partial support.
+
+**Source situation:** Tweet file empty, seventeenth consecutive session. Used WebSearch for live research. Four source archives created from web search results.
+
+---
+
 ## Session 2026-04-02
 
 **Question:** Does the COVID-19 pandemic case disconfirm the triggering-event architecture — or reveal that domestic vs. international governance requires categorically different enabling conditions? Specifically: triggering events produce pharmaceutical-style domestic regulatory reform; do they also produce international treaty governance when the other enabling conditions are absent?
