@@ -7,9 +7,14 @@ date: 2026-04-03
 domain: grand-strategy
 secondary_domains: []
 format: research-synthesis
-status: unprocessed
+status: processed
 priority: high
 tags: [montreal-protocol, ozone, enabling-conditions, commercial-interests, governance, dupont]
+processed_by: leo
+processed_date: 2026-04-03
+claims_extracted: ["binding-international-governance-requires-commercial-migration-paths-at-signing-not-low-competitive-stakes-at-inception.md", "governance-bootstrap-pattern-enables-narrow-initial-scope-to-scale-as-commercial-migration-deepens.md"]
+enrichments_applied: ["technology-governance-coordination-gaps-close-when-four-enabling-conditions-are-present-visible-triggering-events-commercial-network-effects-low-competitive-stakes-at-inception-or-physical-manifestation.md", "aviation-governance-succeeded-through-five-enabling-conditions-all-absent-for-ai.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -48,3 +53,12 @@ Sources consulted:
 PRIMARY CONNECTION: The four enabling conditions framework claims (from Sessions 03-31 through 04-01 in grand-strategy domain)
 WHY ARCHIVED: Key refinement evidence for enabling conditions framework — the "low competitive stakes" condition needs reframing as "commercial migration path available at signing"
 EXTRACTION HINT: Check whether this warrants enrichment of the existing enabling conditions claim or a standalone claim about the commercial migration path mechanism. The timing detail (DuPont 1986 alternatives → 1987 treaty) is the key evidence.
+
+
+## Key Facts
+- DuPont developed viable HFC alternatives in 1986
+- Montreal Protocol was signed in 1987
+- DuPont testified to US Congress in 1987 that 'there is no imminent crisis that demands unilateral regulation'
+- Initial Montreal Protocol implemented 50% phasedown, not full phaseout
+- Kigali Amendment addressing HFCs as greenhouse gases was adopted in 2016
+- DuPont and CFC industry operated through Alliance for Responsible CFC Policy

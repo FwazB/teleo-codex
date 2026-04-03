@@ -36,6 +36,12 @@ The 16-year timeline from first flight to international convention is explained 
 
 Internet technical governance (IETF) succeeded through a sixth enabling condition not present in aviation: network effects as self-enforcing coordination mechanism. TCP/IP adoption was commercially mandatory because non-adoption meant exclusion from the network. This is stronger than aviation's visible harm trigger because it doesn't require a disaster to activate. However, this condition is also absent for AI governance - safety compliance imposes costs without commercial advantage and doesn't create network exclusion for non-compliant systems.
 
+### Additional Evidence (extend)
+*Source: [[2026-04-03-montreal-protocol-commercial-pivot-enabling-conditions]] | Added: 2026-04-03*
+
+Montreal Protocol adds nuance to the enabling conditions framework: governance can succeed even when incumbents have high stakes and actively oppose regulation, IF a commercial migration path exists at signing. DuPont's 1986 HFC development preceded the 1987 treaty by only one year, showing that migration path timing is critical. The treaty started narrow (50% phasedown) and scaled as alternatives became more cost-effective, suggesting governance can bootstrap if designed to expand with commercial readiness.
+
+
 
 Relevant Notes:
 - [[technology advances exponentially but coordination mechanisms evolve linearly creating a widening gap]]
