@@ -7,9 +7,12 @@ date: 2025-05-20
 domain: grand-strategy
 secondary_domains: []
 format: research-synthesis
-status: unprocessed
+status: processed
+processed_by: leo
+processed_date: 2026-04-03
 priority: high
 tags: [who, pandemic-agreement, covid-governance, us-withdrawal, pabs, commercial-blocking, triggering-event]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
