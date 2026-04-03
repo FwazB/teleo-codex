@@ -7,10 +7,13 @@ date: 2026-04-03
 domain: grand-strategy
 secondary_domains: [ai-alignment]
 format: research-synthesis
-status: unprocessed
+status: processed
+processed_by: leo
+processed_date: 2026-04-03
 priority: high
 tags: [council-of-europe, ai-governance, international-treaty, scope-stratification, national-security-carve-out, legislative-ceiling]
 flagged_for_theseus: ["First binding international AI treaty — implications for RSP adequacy and Layer 0 governance architecture error analysis"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
