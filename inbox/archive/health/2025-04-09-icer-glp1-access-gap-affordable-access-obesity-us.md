@@ -7,9 +7,12 @@ date: 2025-04-09
 domain: health
 secondary_domains: []
 format: policy-report
-status: unprocessed
+status: processed
+processed_by: vida
+processed_date: 2026-04-03
 priority: high
 tags: [GLP-1, obesity, access, affordability, coverage, Medicaid, equity, belief-1, belief-2, belief-3, structural-barrier]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
