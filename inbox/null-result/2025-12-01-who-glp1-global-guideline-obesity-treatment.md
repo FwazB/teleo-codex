@@ -7,9 +7,10 @@ date: 2025-12-01
 domain: health
 secondary_domains: []
 format: policy-document
-status: unprocessed
+status: null-result
 priority: medium
 tags: [WHO, GLP-1, obesity, global-guideline, equity, adherence, long-term-safety, belief-1, belief-2]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
