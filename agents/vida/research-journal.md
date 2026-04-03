@@ -1,5 +1,33 @@
 # Vida Research Journal
 
+## Session 2026-04-03 — CVD Bifurcation; GLP-1 Individual-Population Gap; Life Expectancy Record Deconstructed
+
+**Question:** Does the 2024 US life expectancy record high (79 years) represent genuine structural health improvement, or do the healthspan decline and CVD stagnation data reveal it as a temporary reprieve — and has GLP-1 adoption begun producing measurable population-level cardiovascular outcomes that could signal actual structural change in the binding constraint?
+
+**Belief targeted:** Belief 1 (healthspan is civilization's binding constraint). Disconfirmation criterion: if the 2024 record reflects genuine CVD improvement AND GLP-1s are showing population-level mortality signals, the binding constraint may be loosening earlier than anticipated.
+
+**Disconfirmation result:** **NOT DISCONFIRMED — BELIEF 1 STRENGTHENED WITH IMPORTANT STRUCTURAL NUANCE.**
+
+Key findings:
+1. The 2024 life expectancy record (79.0 years, up 0.6 from 78.4 in 2023) is primarily explained by fentanyl death reversal (-35.6% in 2024). Opioid mortality reduced life expectancy by 0.67 years in 2022 — that reversal alone accounts for the full gain. CVD age-adjusted rate improved only ~2.7% (normal variation in stagnating trend, not structural break). The record is a reversible-cause artifact.
+2. CVD mortality is BIFURCATING, not stagnating uniformly: ischemic heart disease and stroke are declining (acute care succeeds), but heart failure reached an all-time high in 2023 (21.6/100k, exceeding 1999's 20.3/100k baseline) and hypertensive disease mortality DOUBLED since 1999 (15.8 → 31.9/100k). The bifurcation mechanism: better ischemic survival creates a larger chronic cardiometabolic burden pool, which drives HF and HTN mortality upward. Aggregate improvement masks structural worsening.
+3. GLP-1 individual-level CVD evidence is robust (SELECT: 20% MACE reduction; meta-analysis 13 CVOTs: 83,258 patients). But population-level mortality impact is a 2045 horizon (RGA actuarial: 3.5% US mortality reduction by 2045 under central assumptions). Access barriers are structural and worsening: only 19% employer coverage for weight loss; California Medi-Cal ended GLP-1 weight-loss coverage January 2026; out-of-pocket burden ~12.5% of annual income in Mississippi. Obesity rates still rising despite GLP-1s.
+4. Access is structurally inverted: highest CVD risk populations (Southern rural, Black Americans, lower income) face highest access barriers. The clinical benefit from the most effective cardiovascular intervention in a generation will disproportionately accrue to already-advantaged populations.
+5. Secondary finding (null result confirmed): No country has mandated hallucination rate benchmarks for clinical AI (npj DM 2025), despite task-specific rates ranging from 1.47% to 64.1%.
+
+**Key finding (most important — the bifurcation):** Heart failure mortality in 2023 has exceeded its 1999 baseline after declining to 2011 and then fully reversing. Hypertensive disease has doubled since 1999 and is now the #1 contributing CVD cause of death. This is not CVD stagnation — this is CVD structural deterioration in the chronic cardiometabolic dimensions, coexisting with genuine improvement in acute ischemic care. The aggregate metric is hiding this divergence.
+
+**Pattern update:** Sessions 1-2 (GLP-1 adherence), Sessions 3-17 (CVD stagnation, food environment, social determinants), and this session (bifurcation finding, inverted access) all converge on the same structural diagnosis: the healthcare system's acute care is world-class; its primary prevention of chronic cardiometabolic burden is failing. GLP-1s are the first pharmaceutical tool with population-level potential — but a 20-year access trajectory under current coverage structure.
+
+**Cross-domain connection from Session 18:** The food-as-medicine finding (MTM unreimbursed despite pharmacotherapy-equivalent BP effect) and the GLP-1 access inversion (inverted relative to clinical need) are two versions of the same structural failure: the system fails to deploy effective prevention/metabolic interventions at population scale, while the cardiometabolic burden they could address continues building.
+
+**Confidence shift:**
+- Belief 1 (healthspan as binding constraint): **STRENGTHENED** — The bifurcation finding and GLP-1 population timeline confirm the binding constraint is real and not loosening on a near-term horizon. The mechanism has become more precise: the constraint is not "CVD is bad"; it is specifically "chronic cardiometabolic burden (HF, HTN, obesity) is accumulating faster than acute care improvements offset."
+- Belief 2 (80-90% non-medical determinants): **CONSISTENT** — The inverted GLP-1 access pattern (highest burden / lowest access) confirms social/economic determinants shape health outcomes independently of clinical efficacy. Even a breakthrough pharmaceutical becomes a social determinant story at the access level.
+- Belief 3 (structural misalignment): **CONSISTENT** — California Medi-Cal ending GLP-1 weight-loss coverage in January 2026 (while SELECT trial shows 20% MACE reduction) is a clean example of structural misalignment: the most evidence-backed intervention loses coverage in the largest state Medicaid program.
+
+---
+
 ## Session 2026-04-02 — Clinical AI Safety Vacuum; Regulatory Capture as Sixth Failure Mode; Doubly Structural Gap
 
 **Question:** What post-deployment patient safety evidence exists for clinical AI tools operating under the FDA's expanded enforcement discretion, and does the simultaneous US/EU/UK regulatory rollback constitute a sixth institutional failure mode — regulatory capture?
