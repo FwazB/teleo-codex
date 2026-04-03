@@ -7,11 +7,14 @@ date: 2026-03-27
 domain: space-development
 secondary_domains: [energy]
 format: thread
-status: unprocessed
+status: processed
+processed_by: astra
+processed_date: 2026-04-03
 priority: high
 tags: [Golden-Dome, orbital-data-center, ODC, defense-demand, Space-Command, missile-defense, Gate-2B-Defense, national-security]
 flagged_for_leo: ["Golden Dome → orbital compute → SBSP nexus: national defense megaprogram creating demand for civilian commercial infrastructure — is this a generalizable pattern (defense megaprojects catalyze commercial infrastructure)?"]
 flagged_for_theseus: ["AI battle management for Golden Dome requires orbital compute for latency reasons — the missile defense use case for in-orbit AI is distinct from commercial AI inference. Implications for AI in strategic defense contexts."]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
