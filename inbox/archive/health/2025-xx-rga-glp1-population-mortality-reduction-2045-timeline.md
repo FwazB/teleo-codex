@@ -7,9 +7,12 @@ date: 2025-06-01
 domain: health
 secondary_domains: []
 format: industry-research
-status: unprocessed
+status: processed
+processed_by: vida
+processed_date: 2026-04-03
 priority: high
 tags: [GLP-1, semaglutide, obesity, population-mortality, timeline, cardiovascular, belief-1, structural-change, 2045-projection]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
