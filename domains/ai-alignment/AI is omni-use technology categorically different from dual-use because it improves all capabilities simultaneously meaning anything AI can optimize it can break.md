@@ -1,7 +1,7 @@
 ---
 type: claim
 domain: ai-alignment
-description: "Unlike nuclear (energy vs weapons) or biotech (medicine vs bioweapons) which are dual-use in specific domains, AI improves ALL other capabilities — making it an unprecedented governance challenge because containment strategies that work for domain-specific technologies fail for omni-use ones"
+description: "Unlike nuclear or biotech which are dual-use in specific domains, AI improves capabilities across nearly all domains simultaneously — extending the omni-use pattern of computing and electricity but at a pace and scope that may overwhelm governance frameworks designed for domain-specific technologies"
 confidence: likely
 source: "Schmachtenberger & Boeree 'Win-Win or Lose-Lose' podcast (2024), Schmachtenberger on Great Simplification #71 and #132"
 created: 2026-04-03
@@ -14,7 +14,9 @@ related:
 
 The standard framing for dangerous technologies is "dual-use" — nuclear technology produces both energy and weapons, biotechnology produces both medicine and bioweapons, chemistry produces both fertilizer and explosives. Governance frameworks for dual-use technologies restrict specific dangerous applications while permitting beneficial ones.
 
-Schmachtenberger argues AI is categorically different: it is omni-use. AI doesn't improve one capability with a dangerous dual — it improves ALL capabilities simultaneously. Drug discovery AI run in reverse produces novel chemical weapons. Protein-folding AI applied to pathogens produces enhanced bioweapons. Cybersecurity AI identifies vulnerabilities for both defenders and attackers. Persuasion optimization works identically for education and propaganda.
+Schmachtenberger argues AI is omni-use — it improves capabilities across nearly all domains simultaneously rather than having a specific beneficial/harmful dual. Drug discovery AI run in reverse produces novel chemical weapons. Protein-folding AI applied to pathogens produces enhanced bioweapons. Cybersecurity AI identifies vulnerabilities for both defenders and attackers. Persuasion optimization works identically for education and propaganda.
+
+AI is not the first omni-use technology — computing, electricity, and the printing press all improved capabilities across multiple domains. But AI may represent an extreme on the omni-use spectrum: it is meta-cognitive (improves the process of improving things), it operates at the speed of software (not physical infrastructure), and its capabilities compound as models improve. The question is whether this is a difference in degree that existing governance can absorb or a difference in kind that breaks governance frameworks designed for domain-specific technologies.
 
 This distinction matters for governance because:
 
