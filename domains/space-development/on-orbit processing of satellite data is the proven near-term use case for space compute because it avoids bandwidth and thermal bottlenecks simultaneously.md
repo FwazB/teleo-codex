@@ -31,6 +31,12 @@ Improved ground station networks and higher-bandwidth satellite-to-ground links 
 
 ---
 
+### Additional Evidence (extend)
+*Source: [[2026-03-xx-breakingdefense-space-data-network-golden-dome]] | Added: 2026-04-03*
+
+The SDN architecture demonstrates that military applications face the same bandwidth constraints as commercial satellite data processing. Sensor-to-shooter missile defense requires processing near the sensors because ground relay introduces unacceptable latency, making this a hard requirement rather than an optimization.
+
+
 Relevant Notes:
 - [[space-based computing at datacenter scale is blocked by thermal physics because radiative cooling in vacuum requires surface areas that grow faster than compute density]] — on-orbit processing sidesteps this because compute loads per satellite are kilowatts not megawatts
 - [[LEO satellite internet is the defining battleground of the space economy with Starlink 5 years ahead and only 3-4 mega-constellations viable]] — Starlink's optical mesh provides the inter-satellite networking for distributed on-orbit processing

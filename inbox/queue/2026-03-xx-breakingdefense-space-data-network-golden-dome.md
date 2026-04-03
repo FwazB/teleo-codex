@@ -7,9 +7,15 @@ date: 2026-03-01
 domain: space-development
 secondary_domains: []
 format: thread
-status: unprocessed
+status: processed
 priority: medium
 tags: [Golden-Dome, Space-Data-Network, SDN, PWSA, SDA, defense-demand, AI-battle-management, orbital-compute, Space-Force]
+processed_by: astra
+processed_date: 2026-04-03
+claims_extracted: ["space-data-network-hybrid-architecture-requires-distributed-orbital-processing-for-missile-defense-latency.md", "military-commercial-orbital-architecture-convergence-creates-dual-use-governance-challenge.md"]
+enrichments_applied: ["defense spending is the new catalyst for space investment with US Space Force budget jumping 39 percent in one year to 40 billion.md", "golden-dome-missile-defense-requires-orbital-compute-for-latency-critical-interception-windows.md", "on-orbit processing of satellite data is the proven near-term use case for space compute because it avoids bandwidth and thermal bottlenecks simultaneously.md"]
+extraction_model: "anthropic/claude-sonnet-4.5"
+extraction_notes: "pre-screen: 5 prior art claims from 5 themes"
 ---
 
 ## Content
@@ -61,3 +67,11 @@ tags: [Golden-Dome, Space-Data-Network, SDN, PWSA, SDA, defense-demand, AI-battl
 PRIMARY CONNECTION: [[defense spending is the new catalyst for space investment with US Space Force budget jumping 39 percent in one year to 40 billion]]
 WHY ARCHIVED: The SDN architecture description is the clearest technical specification of why Golden Dome requires orbital compute — it's not preference, it's the latency constraint of missile defense (sensor-to-shooter in seconds requires processing near the sensors, not on the ground). Complements Air & Space Forces (demand signal) and National Defense Magazine (PWSA operational evidence) archived in this session.
 EXTRACTION HINT: Extract the SDN latency-constraint argument as the strongest technical basis for defense ODC demand. The Aalyria AFRL contract should be flagged as evidence of procurement pipeline forming. The "space-based internet" framing is useful for a synthesis claim about military-commercial convergence in orbital compute architecture.
+
+
+## Key Facts
+- Golden Dome official cost estimate: $185 billion (after $10B increase in March 2026)
+- Golden Dome independent cost estimates: $3.6 trillion over 20 years
+- Space Data Network comprises: interlinked classified military and unclassified commercial communications satellites, missile warning/tracking satellites, and GPS satellites
+- AFRL is funding Aalyria for SDN network orchestration AI capabilities
+- SDA PWSA described as 'sensor-to-shooter' infrastructure and 'prerequisite for modern Golden Dome program'

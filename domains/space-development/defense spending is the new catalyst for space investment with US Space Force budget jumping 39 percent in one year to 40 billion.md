@@ -19,6 +19,12 @@ The defense spending surge is not a temporary stimulus but a structural shift in
 
 ---
 
+### Additional Evidence (extend)
+*Source: [[2026-03-xx-breakingdefense-space-data-network-golden-dome]] | Added: 2026-04-03*
+
+Golden Dome official estimate increased to $185 billion (after $10B increase in March 2026 for expanded space-based sensors and data systems), with independent estimates reaching $3.6 trillion over 20 years. The Space Data Network is the specific technical architecture receiving this funding, creating the procurement pipeline for orbital compute capabilities.
+
+
 Relevant Notes:
 - [[governments are transitioning from space system builders to space service buyers which structurally advantages nimble commercial providers]] — defense spending flows through commercial channels, accelerating the procurement transition
 - [[the space economy reached 613 billion in 2024 and is converging on 1 trillion by 2032 making it a major global industry not a speculative frontier]] — defense is the fastest-growing demand driver within the $613B economy
