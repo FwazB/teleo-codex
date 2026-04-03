@@ -74,7 +74,7 @@ CEO Baiju Bhatt stated that circa late 2024, the team realized "powering AI work
 ## Related Entities
 
 - [[apex-space]] — Satellite bus manufacturer
-- [[spacex]] — Launch provider (Falcon 9 Transporter rideshare)
+- spacex — Launch provider (Falcon 9 Transporter rideshare)
 
 ## Sources
 
