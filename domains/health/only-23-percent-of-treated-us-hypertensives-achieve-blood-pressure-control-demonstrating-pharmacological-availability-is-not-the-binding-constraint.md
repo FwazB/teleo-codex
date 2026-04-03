@@ -15,6 +15,11 @@ supports:
   - "hypertension related cvd mortality doubled 2000 2023 despite available treatment indicating behavioral sdoh failure"
 reweave_edges:
   - "hypertension related cvd mortality doubled 2000 2023 despite available treatment indicating behavioral sdoh failure|supports|2026-03-31"
+  - "food as medicine interventions produce clinically significant improvements during active delivery but benefits fully revert when structural food environment support is removed|related|2026-04-03"
+  - "generic digital health deployment reproduces existing disparities by disproportionately benefiting higher income users despite nominal technology access equity|related|2026-04-03"
+related:
+  - "food as medicine interventions produce clinically significant improvements during active delivery but benefits fully revert when structural food environment support is removed"
+  - "generic digital health deployment reproduces existing disparities by disproportionately benefiting higher income users despite nominal technology access equity"
 ---
 
 # Only 23 percent of treated US hypertensives achieve blood pressure control demonstrating pharmacological availability is not the binding constraint in cardiometabolic disease management

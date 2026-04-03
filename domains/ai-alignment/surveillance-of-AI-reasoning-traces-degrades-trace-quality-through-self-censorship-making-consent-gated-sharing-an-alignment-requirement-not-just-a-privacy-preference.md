@@ -5,6 +5,10 @@ description: "When AI agents know their reasoning traces are observed without co
 confidence: speculative
 source: "subconscious.md protocol spec (Chaga/Guido, 2026); analogous to chilling effects in human surveillance literature (Penney 2016, Stoycheff 2016); Anthropic alignment faking research (2025)"
 created: 2026-03-27
+related:
+  - "reasoning models may have emergent alignment properties distinct from rlhf fine tuning as o3 avoided sycophancy while matching or exceeding safety focused models"
+reweave_edges:
+  - "reasoning models may have emergent alignment properties distinct from rlhf fine tuning as o3 avoided sycophancy while matching or exceeding safety focused models|related|2026-04-03"
 ---
 
 # Surveillance of AI reasoning traces degrades trace quality through self-censorship making consent-gated sharing an alignment requirement not just a privacy preference

@@ -15,6 +15,9 @@ reweave_edges:
   - "Dario Amodei|supports|2026-03-28"
   - "government safety penalties invert regulatory incentives by blacklisting cautious actors|supports|2026-03-31"
   - "voluntary safety constraints without external enforcement are statements of intent not binding governance|supports|2026-03-31"
+  - "cross lab alignment evaluation surfaces safety gaps internal evaluation misses providing empirical basis for mandatory third party evaluation|related|2026-04-03"
+related:
+  - "cross lab alignment evaluation surfaces safety gaps internal evaluation misses providing empirical basis for mandatory third party evaluation"
 ---
 
 # Anthropic's RSP rollback under commercial pressure is the first empirical confirmation that binding safety commitments cannot survive the competitive dynamics of frontier AI development

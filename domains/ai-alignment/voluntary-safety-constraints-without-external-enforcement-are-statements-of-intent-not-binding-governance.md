@@ -15,6 +15,11 @@ related:
   - "government safety penalties invert regulatory incentives by blacklisting cautious actors"
 reweave_edges:
   - "government safety penalties invert regulatory incentives by blacklisting cautious actors|related|2026-03-31"
+  - "cross lab alignment evaluation surfaces safety gaps internal evaluation misses providing empirical basis for mandatory third party evaluation|supports|2026-04-03"
+  - "multilateral verification mechanisms can substitute for failed voluntary commitments when binding enforcement replaces unilateral sacrifice|supports|2026-04-03"
+supports:
+  - "cross lab alignment evaluation surfaces safety gaps internal evaluation misses providing empirical basis for mandatory third party evaluation"
+  - "multilateral verification mechanisms can substitute for failed voluntary commitments when binding enforcement replaces unilateral sacrifice"
 ---
 
 # Voluntary safety constraints without external enforcement mechanisms are statements of intent not binding governance because aspirational language with loopholes enables compliance theater while permitting prohibited uses

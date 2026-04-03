@@ -5,6 +5,12 @@ description: "Knuth's Claude's Cycles documents peak mathematical capability co-
 confidence: experimental
 source: "Knuth 2026, 'Claude's Cycles' (Stanford CS, Feb 28 2026 rev. Mar 6)"
 created: 2026-03-07
+related:
+  - "capability scaling increases error incoherence on difficult tasks inverting the expected relationship between model size and behavioral predictability"
+  - "frontier ai failures shift from systematic bias to incoherent variance as task complexity and reasoning length increase"
+reweave_edges:
+  - "capability scaling increases error incoherence on difficult tasks inverting the expected relationship between model size and behavioral predictability|related|2026-04-03"
+  - "frontier ai failures shift from systematic bias to incoherent variance as task complexity and reasoning length increase|related|2026-04-03"
 ---
 
 # AI capability and reliability are independent dimensions because Claude solved a 30-year open mathematical problem while simultaneously degrading at basic program execution during the same session
@@ -35,16 +41,6 @@ METR's holistic evaluation provides systematic evidence for capability-reliabili
 *Source: [[2026-03-30-lesswrong-hot-mess-critique-conflates-failure-modes]] | Added: 2026-03-30*
 
 LessWrong critiques argue the Hot Mess paper's 'incoherence' measurement conflates three distinct failure modes: (a) attention decay mechanisms in long-context processing, (b) genuine reasoning uncertainty, and (c) behavioral inconsistency. If attention decay is the primary driver, the finding is about architecture limitations (fixable with better long-context architectures) rather than fundamental capability-reliability independence. The critique predicts the finding wouldn't replicate in models with improved long-context architecture, suggesting the independence may be contingent on current architectural constraints rather than a structural property of AI reasoning.
-
-### Additional Evidence (challenge)
-*Source: [[2026-03-30-lesswrong-hot-mess-critique-conflates-failure-modes]] | Added: 2026-03-30*
-
-The Hot Mess paper's measurement methodology is disputed: error incoherence (variance fraction of total error) may scale with trace length for purely mechanical reasons (attention decay artifacts accumulating in longer traces) rather than because models become fundamentally less coherent at complex reasoning. This challenges whether the original capability-reliability independence finding measures what it claims to measure.
-
-### Additional Evidence (challenge)
-*Source: [[2026-03-30-lesswrong-hot-mess-critique-conflates-failure-modes]] | Added: 2026-03-30*
-
-The alignment implications drawn from the Hot Mess findings are underdetermined by the experiments: multiple alignment paradigms predict the same observational signature (capability-reliability divergence) for different reasons. The blog post framing is significantly more confident than the underlying paper, suggesting the strong alignment conclusions may be overstated relative to the empirical evidence.
 
 ### Additional Evidence (extend)
 *Source: [[2026-03-30-anthropic-hot-mess-of-ai-misalignment-scale-incoherence]] | Added: 2026-03-30*

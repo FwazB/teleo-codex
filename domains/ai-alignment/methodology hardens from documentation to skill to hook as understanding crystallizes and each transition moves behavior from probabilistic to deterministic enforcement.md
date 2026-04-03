@@ -9,6 +9,10 @@ created: 2026-03-30
 depends_on:
   - "the determinism boundary separates guaranteed agent behavior from probabilistic compliance because hooks enforce structurally while instructions degrade under context load"
   - "context files function as agent operating systems through self-referential self-extension where the file teaches modification of the file that contains the teaching"
+supports:
+  - "trust asymmetry between agent and enforcement system is an irreducible structural feature not a solvable problem because the mechanism that creates the asymmetry is the same mechanism that makes enforcement necessary"
+reweave_edges:
+  - "trust asymmetry between agent and enforcement system is an irreducible structural feature not a solvable problem because the mechanism that creates the asymmetry is the same mechanism that makes enforcement necessary|supports|2026-04-03"
 ---
 
 # Methodology hardens from documentation to skill to hook as understanding crystallizes and each transition moves behavior from probabilistic to deterministic enforcement

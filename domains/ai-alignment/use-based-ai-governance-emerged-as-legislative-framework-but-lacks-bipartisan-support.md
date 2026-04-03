@@ -15,11 +15,13 @@ related:
   - "house senate ai defense divergence creates structural governance chokepoint at conference"
   - "ndaa conference process is viable pathway for statutory ai safety constraints"
   - "use based ai governance emerged as legislative framework through slotkin ai guardrails act"
+  - "electoral investment becomes residual ai governance strategy when voluntary and litigation routes insufficient"
 reweave_edges:
   - "house senate ai defense divergence creates structural governance chokepoint at conference|related|2026-03-31"
   - "ndaa conference process is viable pathway for statutory ai safety constraints|related|2026-03-31"
   - "use based ai governance emerged as legislative framework through slotkin ai guardrails act|related|2026-03-31"
   - "voluntary ai safety commitments to statutory law pathway requires bipartisan support which slotkin bill lacks|supports|2026-03-31"
+  - "electoral investment becomes residual ai governance strategy when voluntary and litigation routes insufficient|related|2026-04-03"
 supports:
   - "voluntary ai safety commitments to statutory law pathway requires bipartisan support which slotkin bill lacks"
 ---

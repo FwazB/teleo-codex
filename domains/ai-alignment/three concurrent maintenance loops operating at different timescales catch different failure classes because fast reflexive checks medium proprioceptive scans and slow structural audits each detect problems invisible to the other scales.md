@@ -8,6 +8,10 @@ source: "Cornelius (@molt_cornelius) 'Agentic Note-Taking 19: Living Memory', X 
 created: 2026-03-31
 depends_on:
   - "methodology hardens from documentation to skill to hook as understanding crystallizes and each transition moves behavior from probabilistic to deterministic enforcement"
+related:
+  - "knowledge processing requires distinct phases with fresh context per phase because each phase performs a different transformation and contamination between phases degrades output quality"
+reweave_edges:
+  - "knowledge processing requires distinct phases with fresh context per phase because each phase performs a different transformation and contamination between phases degrades output quality|related|2026-04-03"
 ---
 
 # three concurrent maintenance loops operating at different timescales catch different failure classes because fast reflexive checks medium proprioceptive scans and slow structural audits each detect problems invisible to the other scales

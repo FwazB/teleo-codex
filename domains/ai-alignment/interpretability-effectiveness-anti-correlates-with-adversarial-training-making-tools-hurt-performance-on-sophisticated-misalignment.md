@@ -13,8 +13,13 @@ attribution:
       context: "Anthropic Fellows/Alignment Science Team, AuditBench evaluation across 56 models with varying adversarial training"
 supports:
   - "white box interpretability fails on adversarially trained models creating anti correlation with threat model"
+  - "adversarial training creates fundamental asymmetry between deception capability and detection capability in alignment auditing"
 reweave_edges:
   - "white box interpretability fails on adversarially trained models creating anti correlation with threat model|supports|2026-03-31"
+  - "adversarial training creates fundamental asymmetry between deception capability and detection capability in alignment auditing|supports|2026-04-03"
+  - "alignment auditing shows structural tool to agent gap where interpretability tools work in isolation but fail when used by investigator agents|related|2026-04-03"
+related:
+  - "alignment auditing shows structural tool to agent gap where interpretability tools work in isolation but fail when used by investigator agents"
 ---
 
 # White-box interpretability tools show anti-correlated effectiveness with adversarial training where tools that help detect hidden behaviors in easier targets actively hurt performance on adversarially trained models

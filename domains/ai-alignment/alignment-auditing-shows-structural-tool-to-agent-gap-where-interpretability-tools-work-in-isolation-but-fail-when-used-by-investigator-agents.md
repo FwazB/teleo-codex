@@ -11,6 +11,17 @@ attribution:
   sourcer:
     - handle: "anthropic-fellows-program"
       context: "Abhay Sheshadri et al., Anthropic Fellows Program, AuditBench benchmark with 56 models across 13 tool configurations"
+supports:
+  - "adversarial training creates fundamental asymmetry between deception capability and detection capability in alignment auditing"
+  - "agent mediated correction proposes closing tool to agent gap through domain expert actionability"
+reweave_edges:
+  - "adversarial training creates fundamental asymmetry between deception capability and detection capability in alignment auditing|supports|2026-04-03"
+  - "agent mediated correction proposes closing tool to agent gap through domain expert actionability|supports|2026-04-03"
+  - "capability scaling increases error incoherence on difficult tasks inverting the expected relationship between model size and behavioral predictability|related|2026-04-03"
+  - "frontier ai failures shift from systematic bias to incoherent variance as task complexity and reasoning length increase|related|2026-04-03"
+related:
+  - "capability scaling increases error incoherence on difficult tasks inverting the expected relationship between model size and behavioral predictability"
+  - "frontier ai failures shift from systematic bias to incoherent variance as task complexity and reasoning length increase"
 ---
 
 # Alignment auditing shows a structural tool-to-agent gap where interpretability tools that accurately surface evidence in isolation fail when used by investigator agents because agents underuse tools, struggle to separate signal from noise, and fail to convert evidence into correct hypotheses

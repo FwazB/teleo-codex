@@ -10,6 +10,10 @@ depends_on:
   - "iterative agent self-improvement produces compounding capability gains when evaluation is structurally separated from generation"
 challenged_by:
   - "AI integration follows an inverted-U where economic incentives systematically push organizations past the optimal human-AI ratio"
+related:
+  - "trust asymmetry between agent and enforcement system is an irreducible structural feature not a solvable problem because the mechanism that creates the asymmetry is the same mechanism that makes enforcement necessary"
+reweave_edges:
+  - "trust asymmetry between agent and enforcement system is an irreducible structural feature not a solvable problem because the mechanism that creates the asymmetry is the same mechanism that makes enforcement necessary|related|2026-04-03"
 ---
 
 # The determinism boundary separates guaranteed agent behavior from probabilistic compliance because hooks enforce structurally while instructions degrade under context load

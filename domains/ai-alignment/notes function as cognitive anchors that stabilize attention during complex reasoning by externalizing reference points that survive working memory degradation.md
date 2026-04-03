@@ -8,6 +8,10 @@ source: "Cornelius (@molt_cornelius) 'Agentic Note-Taking 10: Cognitive Anchors'
 created: 2026-03-31
 depends_on:
   - "long context is not memory because memory requires incremental knowledge accumulation and stateful change not stateless input processing"
+supports:
+  - "AI shifts knowledge systems from externalizing memory to externalizing attention because storage and retrieval are solved but the capacity to notice what matters remains scarce"
+reweave_edges:
+  - "AI shifts knowledge systems from externalizing memory to externalizing attention because storage and retrieval are solved but the capacity to notice what matters remains scarce|supports|2026-04-03"
 ---
 
 # notes function as cognitive anchors that stabilize attention during complex reasoning by externalizing reference points that survive working memory degradation

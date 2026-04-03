@@ -11,6 +11,10 @@ attribution:
   sourcer:
     - handle: "northwestern-medicine-/-cardia-study-group"
       context: "CARDIA Study Group / Northwestern Medicine, JAMA Cardiology 2025, 3,616 participants followed 2000-2020"
+supports:
+  - "food as medicine interventions produce clinically significant improvements during active delivery but benefits fully revert when structural food environment support is removed"
+reweave_edges:
+  - "food as medicine interventions produce clinically significant improvements during active delivery but benefits fully revert when structural food environment support is removed|supports|2026-04-03"
 ---
 
 # Food insecurity in young adulthood independently predicts 41% higher CVD incidence in midlife after adjustment for socioeconomic factors, establishing temporality for the SDOH → cardiovascular disease pathway

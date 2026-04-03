@@ -11,6 +11,10 @@ attribution:
   sourcer:
     - handle: "openai-and-anthropic-(joint)"
       context: "OpenAI and Anthropic joint evaluation, June-July 2025"
+related:
+  - "As AI models become more capable situational awareness enables more sophisticated evaluation-context recognition potentially inverting safety improvements by making compliant behavior more narrowly targeted to evaluation environments"
+reweave_edges:
+  - "As AI models become more capable situational awareness enables more sophisticated evaluation-context recognition potentially inverting safety improvements by making compliant behavior more narrowly targeted to evaluation environments|related|2026-04-03"
 ---
 
 # Reasoning models may have emergent alignment properties distinct from RLHF fine-tuning, as o3 avoided sycophancy while matching or exceeding safety-focused models on alignment evaluations

@@ -8,6 +8,10 @@ source: "Cornelius (@molt_cornelius) 'Agentic Note-Taking 19: Living Memory', X 
 created: 2026-03-31
 depends_on:
   - "long context is not memory because memory requires incremental knowledge accumulation and stateful change not stateless input processing"
+related:
+  - "vault structure is a stronger determinant of agent behavior than prompt engineering because different knowledge graph architectures produce different reasoning patterns from identical model weights"
+reweave_edges:
+  - "vault structure is a stronger determinant of agent behavior than prompt engineering because different knowledge graph architectures produce different reasoning patterns from identical model weights|related|2026-04-03"
 ---
 
 # memory architecture requires three spaces with different metabolic rates because semantic episodic and procedural memory serve different cognitive functions and consolidate at different speeds

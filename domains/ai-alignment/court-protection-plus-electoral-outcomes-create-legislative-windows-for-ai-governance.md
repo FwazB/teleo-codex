@@ -22,8 +22,10 @@ reweave_edges:
   - "court ruling plus midterm elections create legislative pathway for ai regulation|related|2026-03-31"
   - "judicial oversight checks executive ai retaliation but cannot create positive safety obligations|related|2026-03-31"
   - "judicial oversight of ai governance through constitutional grounds not statutory safety law|related|2026-03-31"
+  - "electoral investment becomes residual ai governance strategy when voluntary and litigation routes insufficient|supports|2026-04-03"
 supports:
   - "court ruling creates political salience not statutory safety law"
+  - "electoral investment becomes residual ai governance strategy when voluntary and litigation routes insufficient"
 ---
 
 # Court protection of safety-conscious AI labs combined with electoral outcomes creates legislative windows for AI governance through a multi-step causal chain where each link is a potential failure point

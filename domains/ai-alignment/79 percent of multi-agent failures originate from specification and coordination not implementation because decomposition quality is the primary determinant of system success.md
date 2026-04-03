@@ -9,6 +9,10 @@ created: 2026-03-30
 depends_on:
   - "multi-agent coordination improves parallel task performance but degrades sequential reasoning because communication overhead fragments linear workflows"
   - "subagent hierarchies outperform peer multi-agent architectures in practice because deployed systems consistently converge on one primary agent controlling specialized helpers"
+supports:
+  - "multi agent coordination delivers value only when three conditions hold simultaneously natural parallelism context overflow and adversarial verification value"
+reweave_edges:
+  - "multi agent coordination delivers value only when three conditions hold simultaneously natural parallelism context overflow and adversarial verification value|supports|2026-04-03"
 ---
 
 # 79 percent of multi-agent failures originate from specification and coordination not implementation because decomposition quality is the primary determinant of system success

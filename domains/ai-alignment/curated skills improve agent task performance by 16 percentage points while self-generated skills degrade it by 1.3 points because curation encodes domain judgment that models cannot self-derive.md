@@ -10,6 +10,10 @@ depends_on:
   - "iterative agent self-improvement produces compounding capability gains when evaluation is structurally separated from generation"
 challenged_by:
   - "iterative agent self-improvement produces compounding capability gains when evaluation is structurally separated from generation"
+related:
+  - "self evolution improves agent performance through acceptance gated retry not expanded search because disciplined attempt loops with explicit failure reflection outperform open ended exploration"
+reweave_edges:
+  - "self evolution improves agent performance through acceptance gated retry not expanded search because disciplined attempt loops with explicit failure reflection outperform open ended exploration|related|2026-04-03"
 ---
 
 # Curated skills improve agent task performance by 16 percentage points while self-generated skills degrade it by 1.3 points because curation encodes domain judgment that models cannot self-derive

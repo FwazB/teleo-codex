@@ -11,6 +11,10 @@ attribution:
   sourcer:
     - handle: "jacc-data-report-authors"
       context: "JACC Data Report 2025, JACC Cardiovascular Statistics 2026, Hypertension journal 2000-2019 analysis"
+related:
+  - "racial disparities in hypertension persist after controlling for income and neighborhood indicating structural racism operates through unmeasured mechanisms"
+reweave_edges:
+  - "racial disparities in hypertension persist after controlling for income and neighborhood indicating structural racism operates through unmeasured mechanisms|related|2026-04-03"
 ---
 
 # Hypertension-related cardiovascular mortality nearly doubled in the United States 2000–2023 despite the availability of effective affordable generic antihypertensives indicating that hypertension management failure is a behavioral and social determinants problem not a pharmacological availability problem

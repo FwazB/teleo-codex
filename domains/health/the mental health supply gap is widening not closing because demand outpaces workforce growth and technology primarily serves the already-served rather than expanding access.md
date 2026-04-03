@@ -5,6 +5,10 @@ domain: health
 created: 2026-02-17
 source: "SAMHSA workforce projections 2025; KFF mental health HPSA data; PNAS Nexus telehealth equity analysis 2025; National Council workforce survey; Motivo Health licensure gap data 2025"
 confidence: likely
+supports:
+  - "generic digital health deployment reproduces existing disparities by disproportionately benefiting higher income users despite nominal technology access equity"
+reweave_edges:
+  - "generic digital health deployment reproduces existing disparities by disproportionately benefiting higher income users despite nominal technology access equity|supports|2026-04-03"
 ---
 
 # the mental health supply gap is widening not closing because demand outpaces workforce growth and technology primarily serves the already-served rather than expanding access

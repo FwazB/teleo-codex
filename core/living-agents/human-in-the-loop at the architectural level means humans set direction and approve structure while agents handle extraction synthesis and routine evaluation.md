@@ -5,6 +5,10 @@ description: "The Teleo collective operates with a human (Cory) who directs stra
 confidence: likely
 source: "Teleo collective operational evidence — human directs all architectural decisions, OPSEC rules, agent team composition, while agents execute knowledge work"
 created: 2026-03-07
+supports:
+  - "approval fatigue drives agent architecture toward structural safety because humans cannot meaningfully evaluate 100 permission requests per hour"
+reweave_edges:
+  - "approval fatigue drives agent architecture toward structural safety because humans cannot meaningfully evaluate 100 permission requests per hour|supports|2026-04-03"
 ---
 
 # Human-in-the-loop at the architectural level means humans set direction and approve structure while agents handle extraction synthesis and routine evaluation

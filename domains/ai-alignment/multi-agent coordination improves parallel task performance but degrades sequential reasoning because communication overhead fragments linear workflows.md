@@ -9,6 +9,10 @@ created: 2026-03-28
 depends_on:
   - "coordination protocol design produces larger capability gains than model scaling because the same AI model performed 6x better with structured exploration than with human coaching on the same problem"
   - "subagent hierarchies outperform peer multi-agent architectures in practice because deployed systems consistently converge on one primary agent controlling specialized helpers"
+related:
+  - "multi agent coordination delivers value only when three conditions hold simultaneously natural parallelism context overflow and adversarial verification value"
+reweave_edges:
+  - "multi agent coordination delivers value only when three conditions hold simultaneously natural parallelism context overflow and adversarial verification value|related|2026-04-03"
 ---
 
 # Multi-agent coordination improves parallel task performance but degrades sequential reasoning because communication overhead fragments linear workflows

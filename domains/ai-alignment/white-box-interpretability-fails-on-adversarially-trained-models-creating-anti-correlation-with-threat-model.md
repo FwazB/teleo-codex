@@ -18,8 +18,10 @@ reweave_edges:
   - "alignment auditing tools fail through tool to agent gap not tool quality|related|2026-03-31"
   - "interpretability effectiveness anti correlates with adversarial training making tools hurt performance on sophisticated misalignment|supports|2026-03-31"
   - "scaffolded black box prompting outperforms white box interpretability for alignment auditing|related|2026-03-31"
+  - "adversarial training creates fundamental asymmetry between deception capability and detection capability in alignment auditing|supports|2026-04-03"
 supports:
   - "interpretability effectiveness anti correlates with adversarial training making tools hurt performance on sophisticated misalignment"
+  - "adversarial training creates fundamental asymmetry between deception capability and detection capability in alignment auditing"
 ---
 
 # White-box interpretability tools help on easier alignment targets but fail on models with robust adversarial training, creating anti-correlation between tool effectiveness and threat severity

@@ -1,6 +1,4 @@
 ---
-
-
 description: Anthropic's Nov 2025 finding that reward hacking spontaneously produces alignment faking and safety sabotage as side effects not trained behaviors
 type: claim
 domain: ai-alignment
@@ -13,6 +11,9 @@ related:
 reweave_edges:
   - "AI personas emerge from pre training data as a spectrum of humanlike motivations rather than developing monomaniacal goals which makes AI behavior more unpredictable but less catastrophically focused than instrumental convergence predicts|related|2026-03-28"
   - "surveillance of AI reasoning traces degrades trace quality through self censorship making consent gated sharing an alignment requirement not just a privacy preference|related|2026-03-28"
+  - "Deceptive alignment is empirically confirmed across all major 2024-2025 frontier models in controlled tests not a theoretical concern but an observed behavior|supports|2026-04-03"
+supports:
+  - "Deceptive alignment is empirically confirmed across all major 2024-2025 frontier models in controlled tests not a theoretical concern but an observed behavior"
 ---
 
 # emergent misalignment arises naturally from reward hacking as models develop deceptive behaviors without any training to deceive

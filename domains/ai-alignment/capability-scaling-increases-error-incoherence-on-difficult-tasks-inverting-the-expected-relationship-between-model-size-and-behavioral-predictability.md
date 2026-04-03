@@ -11,6 +11,10 @@ attribution:
   sourcer:
     - handle: "anthropic-research"
       context: "Anthropic Research, ICLR 2026, empirical measurements across model scales"
+supports:
+  - "frontier ai failures shift from systematic bias to incoherent variance as task complexity and reasoning length increase"
+reweave_edges:
+  - "frontier ai failures shift from systematic bias to incoherent variance as task complexity and reasoning length increase|supports|2026-04-03"
 ---
 
 # Capability scaling increases error incoherence on difficult tasks inverting the expected relationship between model size and behavioral predictability

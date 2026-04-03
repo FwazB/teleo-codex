@@ -21,6 +21,11 @@ reweave_edges:
   - "interpretability effectiveness anti correlates with adversarial training making tools hurt performance on sophisticated misalignment|related|2026-03-31"
   - "scaffolded black box prompting outperforms white box interpretability for alignment auditing|related|2026-03-31"
   - "white box interpretability fails on adversarially trained models creating anti correlation with threat model|related|2026-03-31"
+  - "agent mediated correction proposes closing tool to agent gap through domain expert actionability|supports|2026-04-03"
+  - "alignment auditing shows structural tool to agent gap where interpretability tools work in isolation but fail when used by investigator agents|supports|2026-04-03"
+supports:
+  - "agent mediated correction proposes closing tool to agent gap through domain expert actionability"
+  - "alignment auditing shows structural tool to agent gap where interpretability tools work in isolation but fail when used by investigator agents"
 ---
 
 # Alignment auditing tools fail through a tool-to-agent gap where interpretability methods that surface evidence in isolation fail when used by investigator agents because agents underuse tools struggle to separate signal from noise and cannot convert evidence into correct hypotheses

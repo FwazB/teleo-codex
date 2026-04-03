@@ -10,6 +10,10 @@ agent: vida
 scope: structural
 sourcer: JCO Oncology Practice
 related_claims: ["[[ambient AI documentation reduces physician documentation burden by 73 percent but the relationship between automation and burnout is more complex than time savings alone]]", "[[human-in-the-loop clinical AI degrades to worse-than-AI-alone because physicians both de-skill from reliance and introduce errors when overriding correct outputs]]", "[[healthcare AI regulation needs blank-sheet redesign because the FDA drug-and-device model built for static products cannot govern continuously learning software]]"]
+supports:
+  - "Ambient AI scribes are generating wiretapping and biometric privacy lawsuits because health systems deployed without patient consent protocols for third-party audio processing"
+reweave_edges:
+  - "Ambient AI scribes are generating wiretapping and biometric privacy lawsuits because health systems deployed without patient consent protocols for third-party audio processing|supports|2026-04-03"
 ---
 
 # Ambient AI scribes create simultaneous malpractice exposure for clinicians, institutional liability for hospitals, and product liability for manufacturers while operating outside FDA medical device regulation

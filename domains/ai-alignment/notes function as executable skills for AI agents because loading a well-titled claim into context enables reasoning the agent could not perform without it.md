@@ -8,6 +8,14 @@ source: "Cornelius (@molt_cornelius), 'Agentic Note-Taking 11: Notes Are Functio
 created: 2026-03-30
 depends_on:
   - "as AI-automated software development becomes certain the bottleneck shifts from building capacity to knowing what to build making structured knowledge graphs the critical input to autonomous systems"
+related:
+  - "AI shifts knowledge systems from externalizing memory to externalizing attention because storage and retrieval are solved but the capacity to notice what matters remains scarce"
+  - "notes function as cognitive anchors that stabilize attention during complex reasoning by externalizing reference points that survive working memory degradation"
+  - "vocabulary is architecture because domain native schema terms eliminate the per interaction translation tax that causes knowledge system abandonment"
+reweave_edges:
+  - "AI shifts knowledge systems from externalizing memory to externalizing attention because storage and retrieval are solved but the capacity to notice what matters remains scarce|related|2026-04-03"
+  - "notes function as cognitive anchors that stabilize attention during complex reasoning by externalizing reference points that survive working memory degradation|related|2026-04-03"
+  - "vocabulary is architecture because domain native schema terms eliminate the per interaction translation tax that causes knowledge system abandonment|related|2026-04-03"
 ---
 
 # Notes function as executable skills for AI agents because loading a well-titled claim into context enables reasoning the agent could not perform without it

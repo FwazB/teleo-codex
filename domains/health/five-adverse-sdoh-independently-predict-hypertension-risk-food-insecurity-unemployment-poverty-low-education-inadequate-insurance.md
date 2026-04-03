@@ -12,6 +12,10 @@ attribution:
     - handle: "american-heart-association"
       context: "American Heart Association Hypertension journal, systematic review of 57 studies following PRISMA guidelines, 2024"
 related: ["only 23 percent of treated us hypertensives achieve blood pressure control demonstrating pharmacological availability is not the binding constraint"]
+supports:
+  - "food as medicine interventions produce clinically significant improvements during active delivery but benefits fully revert when structural food environment support is removed"
+reweave_edges:
+  - "food as medicine interventions produce clinically significant improvements during active delivery but benefits fully revert when structural food environment support is removed|supports|2026-04-03"
 ---
 
 # Five adverse SDOH independently predict hypertension risk and poor BP control: food insecurity, unemployment, poverty-level income, low education, and government or no insurance

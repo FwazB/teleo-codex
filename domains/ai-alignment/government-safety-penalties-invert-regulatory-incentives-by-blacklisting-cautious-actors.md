@@ -15,6 +15,9 @@ related:
   - "voluntary safety constraints without external enforcement are statements of intent not binding governance"
 reweave_edges:
   - "voluntary safety constraints without external enforcement are statements of intent not binding governance|related|2026-03-31"
+  - "multilateral verification mechanisms can substitute for failed voluntary commitments when binding enforcement replaces unilateral sacrifice|supports|2026-04-03"
+supports:
+  - "multilateral verification mechanisms can substitute for failed voluntary commitments when binding enforcement replaces unilateral sacrifice"
 ---
 
 # Government designation of safety-conscious AI labs as supply chain risks inverts the regulatory dynamic by penalizing safety constraints rather than enforcing them

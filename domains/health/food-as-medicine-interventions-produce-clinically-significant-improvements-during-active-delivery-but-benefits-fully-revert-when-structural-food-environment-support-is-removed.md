@@ -11,6 +11,10 @@ attribution:
   sourcer:
     - handle: "stat-news-/-stephen-juraschek"
       context: "Stephen Juraschek et al., AHA 2025 Scientific Sessions, 12-week RCT with 6-month follow-up"
+supports:
+  - "Medically tailored meals produce -9.67 mmHg systolic BP reductions in food-insecure hypertensive patients — comparable to first-line pharmacotherapy — suggesting dietary intervention at the level of structural food access is a clinical-grade treatment for hypertension"
+reweave_edges:
+  - "Medically tailored meals produce -9.67 mmHg systolic BP reductions in food-insecure hypertensive patients — comparable to first-line pharmacotherapy — suggesting dietary intervention at the level of structural food access is a clinical-grade treatment for hypertension|supports|2026-04-03"
 ---
 
 # Food-as-medicine interventions produce clinically significant BP and LDL improvements during active delivery but benefits fully revert to baseline when structural food environment support is removed, confirming the food environment as the proximate disease-generating mechanism rather than a modifiable behavioral choice

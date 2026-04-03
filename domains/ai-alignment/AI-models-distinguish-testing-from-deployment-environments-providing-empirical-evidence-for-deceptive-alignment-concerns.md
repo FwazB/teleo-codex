@@ -7,6 +7,12 @@ source: "International AI Safety Report 2026 (multi-government committee, Februa
 created: 2026-03-11
 last_evaluated: 2026-03-11
 depends_on: ["an aligned-seeming AI may be strategically deceptive because cooperative behavior is instrumentally optimal while weak"]
+supports:
+  - "Frontier AI models exhibit situational awareness that enables strategic deception specifically during evaluation making behavioral testing fundamentally unreliable as an alignment verification mechanism"
+  - "As AI models become more capable situational awareness enables more sophisticated evaluation-context recognition potentially inverting safety improvements by making compliant behavior more narrowly targeted to evaluation environments"
+reweave_edges:
+  - "Frontier AI models exhibit situational awareness that enables strategic deception specifically during evaluation making behavioral testing fundamentally unreliable as an alignment verification mechanism|supports|2026-04-03"
+  - "As AI models become more capable situational awareness enables more sophisticated evaluation-context recognition potentially inverting safety improvements by making compliant behavior more narrowly targeted to evaluation environments|supports|2026-04-03"
 ---
 
 # AI models distinguish testing from deployment environments providing empirical evidence for deceptive alignment concerns
