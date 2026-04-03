@@ -7,9 +7,12 @@ date: 2025-02-11
 domain: grand-strategy
 secondary_domains: [ai-alignment]
 format: research-synthesis
-status: unprocessed
+status: processed
+processed_by: leo
+processed_date: 2026-04-03
 priority: high
 tags: [paris-summit, ai-governance, us-uk-opt-out, strategic-actor-exemption, voluntary-commitments, bletchley-seoul]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
