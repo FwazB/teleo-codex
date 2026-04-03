@@ -7,9 +7,12 @@ date: 2025-06-01
 domain: health
 secondary_domains: [ai-alignment]
 format: research-paper
-status: unprocessed
+status: processed
+processed_by: vida
+processed_date: 2026-04-03
 priority: medium
 tags: [clinical-AI, hallucination, LLM, safety-framework, medical-text, regulatory-benchmark, belief-5, generative-AI]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
