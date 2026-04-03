@@ -7,9 +7,12 @@ date: 2026-04-03
 domain: grand-strategy
 secondary_domains: []
 format: research-synthesis
-status: unprocessed
+status: processed
+processed_by: leo
+processed_date: 2026-04-03
 priority: high
 tags: [montreal-protocol, ozone, enabling-conditions, commercial-interests, governance, dupont]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
