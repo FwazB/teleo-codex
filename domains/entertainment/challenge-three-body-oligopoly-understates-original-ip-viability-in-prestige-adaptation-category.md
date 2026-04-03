@@ -3,11 +3,11 @@ type: challenge
 target: "legacy media is consolidating into three surviving entities because the Warner-Paramount merger eliminates the fourth independent major and forecloses alternative industry structures"
 domain: entertainment
 description: "The three-body oligopoly thesis implies franchise IP dominates creative strategy, but the largest non-franchise opening of 2026 suggests prestige adaptations remain viable tentpole investments"
-status: open
+status: accepted
 strength: moderate
 source: "Clay — analysis of Project Hail Mary theatrical performance vs consolidation thesis predictions"
 created: 2026-04-01
-resolved: null
+resolved: 2026-04-03
 ---
 
 # The three-body oligopoly thesis understates original IP viability in the prestige adaptation category
@@ -54,9 +54,9 @@ Downstream effects:
 
 ## Resolution
 
-**Status:** open
-**Resolved:** null
-**Summary:** null
+**Status:** accepted (scope refinement)
+**Resolved:** 2026-04-03
+**Summary:** Target claim enriched with Creative Strategy Scope section distinguishing mid-budget original IP (constrained) from franchise tentpoles and prestige adaptations (surviving). The "forecloses" language softened to "constrains" in the new section. Challenge accepted as scope refinement, not full claim revision — the structural analysis (three-body consolidation) stands unchanged.
 
 ---
 
