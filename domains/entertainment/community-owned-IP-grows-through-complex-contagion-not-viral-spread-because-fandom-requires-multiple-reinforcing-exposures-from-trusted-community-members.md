@@ -1,0 +1,47 @@
+---
+type: claim
+domain: entertainment
+secondary_domains: [cultural-dynamics]
+description: "Community-owned IP grows through complex contagion dynamics (multiple reinforcing exposures from trusted sources) not simple viral spread, which is why community infrastructure outperforms marketing spend for IP development"
+confidence: experimental
+source: "Clay — synthesis of Centola's complex contagion theory (2018) with Claynosaurz progressive validation data and fanchise management framework"
+created: 2026-04-03
+depends_on:
+  - "progressive validation through community building reduces development risk by proving audience demand before production investment"
+  - "fanchise management is a stack of increasing fan engagement from content extensions through co-creation and co-ownership"
+---
+
+# Community-owned IP grows through complex contagion not viral spread because fandom requires multiple reinforcing exposures from trusted community members
+
+Damon Centola's work on complex contagion (2018) demonstrates that behavioral adoption — joining a community, changing a practice, committing to an identity — requires multiple independent exposures from different trusted sources. This is structurally different from simple contagion (information spread), where a single exposure through a weak tie is sufficient. A tweet can go viral through weak ties. A fandom cannot.
+
+This distinction explains why community-owned IP development (the Claynosaurz model) produces qualitatively different growth than marketing-driven IP launches:
+
+**Simple contagion (marketing model):** Studio spends on awareness. Each exposure is independent. Conversion is probabilistic and low. The funnel leaks at every stage because awareness alone doesn't create commitment. One trailer view doesn't make someone a fan.
+
+**Complex contagion (community model):** Each interaction within the community — seeing an NFT holder's enthusiasm, reading a Discord discussion, watching a co-created short, hearing a friend explain why they care — is a reinforcing exposure from a trusted source. The fanchise stack (content → engagement → co-creation → co-ownership) maps directly to increasing contagion complexity: each level requires more social reinforcement to adopt, but produces deeper commitment.
+
+Claynosaurz's progression from 14 animators → NFT community → 450M+ views → 530K subscribers → Mediawan co-production deal follows complex contagion dynamics: growth was slow initially (building the trust network), then accelerated as the community became dense enough for multiple-exposure effects to compound. This is why "building the IP directly with fans" works — it's not just a business strategy, it's the only propagation mechanism that produces genuine fandom rather than transient awareness.
+
+The implication for IP strategy: marketing budgets that optimize for reach (simple contagion) systematically underperform community investment that optimizes for density and trust (complex contagion). The progressive validation model isn't just cheaper — it's using the correct propagation mechanism for the desired outcome.
+
+## Evidence
+- Centola (2018): Complex contagion requires ~25% adoption threshold within a social cluster before spreading, vs simple contagion which spreads through any single weak tie
+- Claynosaurz: Community-first development over 2+ years before traditional media partnership, consistent with slow-then-fast complex contagion curve
+- Fanchise stack: Six levels of increasing engagement map to increasing contagion complexity — each level requires more social reinforcement
+- Information cascades claim: Popularity-as-quality-signal (simple contagion) produces power-law hits but not committed fandoms — cascades create viewers, complex contagion creates communities
+
+## Challenges
+This bridge claim is theoretical synthesis, not empirical measurement. No study has directly measured contagion dynamics within a community-owned IP project. The Claynosaurz case is consistent with complex contagion but doesn't prove it — alternative explanations (NFT financial incentive, quality of animation talent) could account for community growth without invoking contagion theory. The claim would strengthen substantially if community growth curves were analyzed against Centola's threshold models.
+
+---
+
+Relevant Notes:
+- [[progressive validation through community building reduces development risk by proving audience demand before production investment]] — the applied case this theory explains
+- [[fanchise management is a stack of increasing fan engagement from content extensions through co-creation and co-ownership]] — the engagement stack maps to contagion complexity levels
+- [[information cascades create power law distributions in culture because consumers use popularity as a quality signal when choice is overwhelming]] — contrasts: cascades (simple contagion) produce hits; complex contagion produces communities
+- [[community-owned-IP-has-structural-advantage-in-human-made-premium-because-provenance-is-inherent-and-legible]] — provenance acts as a trust signal that facilitates complex contagion
+
+Topics:
+- domains/entertainment/_map
+- foundations/cultural-dynamics/_map
