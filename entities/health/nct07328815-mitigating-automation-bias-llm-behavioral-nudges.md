@@ -26,7 +26,7 @@ Represents formal recognition that automation bias in clinical AI is a significa
 
 ## Related Research
 
-- [[nct06963957-automation-bias-rct]] — Earlier RCT confirming automation bias in clinical AI
+- nct06963957-automation-bias-rct — Earlier RCT confirming automation bias in clinical AI
 - Cognitive bias taxonomy in medical LLMs (npj Digital Medicine 2025, PMC12246145)
 
 ## Sources
