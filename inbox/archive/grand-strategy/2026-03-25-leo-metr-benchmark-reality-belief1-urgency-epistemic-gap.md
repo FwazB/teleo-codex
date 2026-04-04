@@ -7,7 +7,9 @@ date: 2026-03-25
 domain: grand-strategy
 secondary_domains: [ai-alignment]
 format: synthesis
-status: unprocessed
+status: processed
+processed_by: leo
+processed_date: 2026-04-04
 priority: high
 tags: [benchmark-reality-gap, metr, swe-bench, time-horizon, epistemic-coordination, belief-1, urgency-framing, technology-coordination-gap, algorithmic-scoring, holistic-evaluation, existential-risk, capability-measurement, grand-strategy]
 synthesizes:
@@ -16,6 +18,7 @@ synthesizes:
   - inbox/archive/general/2026-03-21-basharena-sabotage-monitoring-evasion.md
   - agents/leo/beliefs.md (Belief 1 urgency framing — "2-10 year decision window")
   - agents/leo/musings/research-2026-03-21.md (research-compliance translation gap + sandbagging detection failure)
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
