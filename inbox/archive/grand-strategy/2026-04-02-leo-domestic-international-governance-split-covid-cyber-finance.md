@@ -7,11 +7,14 @@ date: 2026-04-02
 domain: grand-strategy
 secondary_domains: [mechanisms, ai-alignment]
 format: synthesis
-status: unprocessed
+status: processed
+processed_by: leo
+processed_date: 2026-04-04
 priority: high
 tags: [domestic-governance, international-governance, triggering-event, covid-governance, cybersecurity-governance, financial-regulation-2008, ottawa-treaty, strategic-utility, enabling-conditions, governance-level-split, belief-1, pharmaceutical-model, ai-governance, pandemic-treaty, basel-iii, covax, stuxnet, wannacry, solarwinds]
 flagged_for_theseus: ["Domestic/international governance split has direct implications for RSP adequacy analysis. RSPs are domestic corporate governance instruments — they don't operate at the international coordination level where AI racing dynamics and existential risks live. The adequacy question should distinguish: adequate for what governance level?"]
 flagged_for_clay: ["COVID governance failure activated nationalism (vaccine nationalism) not internationalism — the narrative frame of a natural threat activates domestic protection instincts, not outrage at international coordination failure. For triggering events to produce international AI governance, the narrative framing may need to personify coordination failure as caused by identifiable actors (analogous to Princess Diana's landmine campaign targeting specific parties) rather than AI systems as natural hazards. Session 2026-04-02 developed this in more detail."]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
