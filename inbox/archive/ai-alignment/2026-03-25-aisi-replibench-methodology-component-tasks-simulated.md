@@ -7,9 +7,12 @@ date: 2025-04-22
 domain: ai-alignment
 secondary_domains: []
 format: blog-post
-status: unprocessed
+status: processed
+processed_by: theseus
+processed_date: 2026-04-04
 priority: high
 tags: [replibench, self-replication, benchmark-methodology, simulated-environments, evaluation-awareness, component-tasks, AISI]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
