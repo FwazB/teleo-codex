@@ -51,5 +51,10 @@ Relevant Notes:
 - [[the progression from autocomplete to autonomous agent teams follows a capability-matched escalation where premature adoption creates more chaos than value]] — premature adoption is the inverted-U overshoot in action
 - [[multi-agent coordination improves parallel task performance but degrades sequential reasoning because communication overhead fragments linear workflows]] — the baseline paradox (coordination hurts above 45% accuracy) is a specific instance of the inverted-U
 
+### Additional Evidence (supporting)
+*Source: California Management Review "Seven Myths" meta-analysis (2025), BetterUp/Stanford workslop research, METR RCT | Added: 2026-04-04 | Extractor: Theseus*
+
+The inverted-U mechanism now has aggregate-level confirmation. The California Management Review "Seven Myths of AI and Employment" meta-analysis (2025) synthesized 371 individual estimates of AI's labor-market effects and found no robust, statistically significant relationship between AI adoption and aggregate labor-market outcomes once publication bias is controlled. This null aggregate result despite clear micro-level benefits is exactly what the inverted-U mechanism predicts: individual-level productivity gains are absorbed by coordination costs, verification tax, and workslop before reaching aggregate measures. The BetterUp/Stanford workslop research quantifies the absorption: approximately 40% of AI productivity gains are consumed by downstream rework — fixing errors, checking outputs, and managing plausible-looking mistakes. Additionally, a meta-analysis of 74 automation-bias studies found a 12% increase in commission errors (accepting incorrect AI suggestions) across domains. The METR randomized controlled trial of AI coding tools revealed a 39-percentage-point perception-reality gap: developers reported feeling 20% more productive but were objectively 19% slower. These findings suggest that micro-level productivity surveys systematically overestimate real gains, explaining how the inverted-U operates invisibly at scale.
+
 Topics:
 - [[_map]]
