@@ -15,6 +15,12 @@ summary: "Proposal to replace CLOB-based futarchy markets with AMM implementatio
 tracked_by: rio
 created: 2026-03-11
 source_archive: "inbox/archive/2024-01-24-futardio-proposal-develop-amm-program-for-futarchy.md"
+supports:
+  - "amm futarchy reduces state rent costs by 99 percent versus clob by eliminating orderbook storage requirements"
+  - "amm futarchy reduces state rent costs from 135 225 sol annually to near zero by replacing clob market pairs"
+reweave_edges:
+  - "amm futarchy reduces state rent costs by 99 percent versus clob by eliminating orderbook storage requirements|supports|2026-04-04"
+  - "amm futarchy reduces state rent costs from 135 225 sol annually to near zero by replacing clob market pairs|supports|2026-04-04"
 ---
 
 # MetaDAO: Develop AMM Program for Futarchy?

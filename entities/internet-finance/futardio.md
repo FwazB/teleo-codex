@@ -20,6 +20,10 @@ key_metrics:
 competitors: ["pump.fun", "Doppler"]
 built_on: ["Solana", "MetaDAO Autocrat"]
 tags: ["launchpad", "ownership-coins", "futarchy", "unruggable-ico", "permissionless-launches"]
+related:
+  - "algorithm driven social feeds create attention to liquidity conversion in meme token markets"
+reweave_edges:
+  - "algorithm driven social feeds create attention to liquidity conversion in meme token markets|related|2026-04-04"
 ---
 
 # Futardio

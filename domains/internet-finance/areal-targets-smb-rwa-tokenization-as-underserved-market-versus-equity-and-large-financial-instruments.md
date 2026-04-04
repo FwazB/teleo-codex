@@ -5,6 +5,10 @@ description: "Small and medium businesses lack RWA tokenization infrastructure w
 confidence: plausible
 source: "Areal DAO, Futardio launch documentation, 2026-03-07"
 created: 2026-03-11
+related:
+  - "Areal: Futardio ICO Launch"
+reweave_edges:
+  - "Areal: Futardio ICO Launch|related|2026-04-04"
 ---
 
 # Areal targets SMB RWA tokenization as underserved market versus equity and large financial instruments

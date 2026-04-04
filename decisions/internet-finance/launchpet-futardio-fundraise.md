@@ -15,6 +15,10 @@ summary: "Launchpet raised $2.1K against $60K target (3.5% fill rate) for a mobi
 tracked_by: rio
 created: 2026-03-24
 source_archive: "inbox/archive/2026-03-05-futardio-launch-launchpet.md"
+related:
+  - "algorithm driven social feeds create attention to liquidity conversion in meme token markets"
+reweave_edges:
+  - "algorithm driven social feeds create attention to liquidity conversion in meme token markets|related|2026-04-04"
 ---
 
 # Launchpet: Futardio ICO Launch

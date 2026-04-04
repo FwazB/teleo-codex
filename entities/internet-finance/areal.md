@@ -20,6 +20,16 @@ key_metrics:
 tracked_by: rio
 created: 2026-03-11
 source_archive: "inbox/archive/2026-03-07-futardio-launch-areal.md"
+supports:
+  - "areal demonstrates rwa tokenization with vehicle pilot achieving 26 percent apy through carsharing revenue"
+  - "Areal: Futardio ICO Launch"
+  - "areal proposes unified rwa liquidity through index token aggregating yield across project tokens"
+  - "areal targets smb rwa tokenization as underserved market versus equity and large financial instruments"
+reweave_edges:
+  - "areal demonstrates rwa tokenization with vehicle pilot achieving 26 percent apy through carsharing revenue|supports|2026-04-04"
+  - "Areal: Futardio ICO Launch|supports|2026-04-04"
+  - "areal proposes unified rwa liquidity through index token aggregating yield across project tokens|supports|2026-04-04"
+  - "areal targets smb rwa tokenization as underserved market versus equity and large financial instruments|supports|2026-04-04"
 ---
 
 # Areal DAO

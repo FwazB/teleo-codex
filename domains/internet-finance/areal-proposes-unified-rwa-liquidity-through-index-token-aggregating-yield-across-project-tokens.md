@@ -5,6 +5,10 @@ description: "RWT index token design aggregates yield from multiple RWA project 
 confidence: speculative
 source: "Areal DAO, Futardio launch documentation, 2026-03-07"
 created: 2026-03-11
+related:
+  - "Areal: Futardio ICO Launch"
+reweave_edges:
+  - "Areal: Futardio ICO Launch|related|2026-04-04"
 ---
 
 # Areal proposes unified RWA liquidity through index token aggregating yield across project tokens

@@ -5,6 +5,10 @@ description: "Proposer-locked initial liquidity plus 3-5% LP fees create incenti
 confidence: experimental
 source: "MetaDAO AMM proposal by joebuild, 2024-01-24"
 created: 2024-01-24
+related:
+  - "amm futarchy reduces state rent costs from 135 225 sol annually to near zero by replacing clob market pairs"
+reweave_edges:
+  - "amm futarchy reduces state rent costs from 135 225 sol annually to near zero by replacing clob market pairs|related|2026-04-04"
 ---
 
 # AMM futarchy bootstraps liquidity through high fee incentives and required proposer initial liquidity creating self-reinforcing depth

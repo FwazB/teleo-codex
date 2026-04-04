@@ -5,6 +5,10 @@ description: "AMM architecture eliminates the 3.75 SOL per market pair cost that
 confidence: likely
 source: "MetaDAO proposal CF9QUBS251FnNGZHLJ4WbB2CVRi5BtqJbCqMi47NX1PG, 2024-01-24"
 created: 2026-03-11
+supports:
+  - "amm futarchy reduces state rent costs from 135 225 sol annually to near zero by replacing clob market pairs"
+reweave_edges:
+  - "amm futarchy reduces state rent costs from 135 225 sol annually to near zero by replacing clob market pairs|supports|2026-04-04"
 ---
 
 # AMM futarchy reduces state rent costs by 99 percent versus CLOB by eliminating orderbook storage requirements

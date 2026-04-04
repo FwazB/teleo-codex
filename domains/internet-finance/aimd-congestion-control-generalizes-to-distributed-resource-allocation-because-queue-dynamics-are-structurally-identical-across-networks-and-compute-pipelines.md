@@ -5,6 +5,13 @@ description: "TCP's AIMD algorithm applies to worker scaling in distributed syst
 confidence: likely
 source: "Vlahakis, Athanasopoulos et al., AIMD Scheduling and Resource Allocation in Distributed Computing Systems (2021)"
 created: 2026-03-11
+supports:
+  - "aimd scaling solves variable load expensive compute coordination without prediction"
+reweave_edges:
+  - "aimd scaling solves variable load expensive compute coordination without prediction|supports|2026-04-04"
+  - "aimd worker scaling requires only queue state observation not load prediction making it simpler than ml based autoscaling|related|2026-04-04"
+related:
+  - "aimd worker scaling requires only queue state observation not load prediction making it simpler than ml based autoscaling"
 ---
 
 # AIMD congestion control generalizes to distributed resource allocation because queue dynamics are structurally identical across networks and compute pipelines

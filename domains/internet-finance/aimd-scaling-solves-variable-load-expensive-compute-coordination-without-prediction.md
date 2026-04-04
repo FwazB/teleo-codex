@@ -8,8 +8,10 @@ created: 2026-03-11
 secondary_domains: [mechanisms, critical-systems]
 supports:
   - "aimd congestion control generalizes to distributed resource allocation because queue dynamics are structurally identical across networks and compute pipelines"
+  - "aimd worker scaling requires only queue state observation not load prediction making it simpler than ml based autoscaling"
 reweave_edges:
   - "aimd congestion control generalizes to distributed resource allocation because queue dynamics are structurally identical across networks and compute pipelines|supports|2026-04-04"
+  - "aimd worker scaling requires only queue state observation not load prediction making it simpler than ml based autoscaling|supports|2026-04-04"
 ---
 
 # AIMD scaling solves variable-load expensive-compute coordination without prediction
