@@ -6,9 +6,12 @@ url: "https://www.futard.io/launch/4Wm4NFVy9MKgSJe3ZT8aKwbL3dc5XxvnWdPhvC4Sinow"
 date: 2026-03-30
 domain: internet-finance
 format: data
-status: unprocessed
+status: processed
+processed_by: rio
+processed_date: 2026-04-04
 tags: [futardio, metadao, futarchy, solana]
 event_type: launch
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Launch Details
