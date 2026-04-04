@@ -7,11 +7,14 @@ date: 2025-11-02
 domain: space-development
 secondary_domains: [energy, manufacturing]
 format: thread
-status: unprocessed
+status: processed
+processed_by: astra
+processed_date: 2026-04-04
 priority: high
 tags: [orbital-data-center, ODC, AI-compute, H100, Starcloud, SpaceX, rideshare, small-satellite, proof-of-concept, NVIDIA]
 flagged_for_theseus: ["First AI model trained in orbit: does orbital compute change AI scaling economics or constraints? Is this the start of a new infrastructure paradigm?"]
 flagged_for_rio: ["Starcloud $1.1B valuation (March 2026): new space economy asset class forming. What is the investment thesis for orbital AI compute companies at this stage?"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
