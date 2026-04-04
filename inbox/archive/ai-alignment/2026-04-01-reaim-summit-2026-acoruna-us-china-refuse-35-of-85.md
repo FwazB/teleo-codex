@@ -7,10 +7,13 @@ date: 2026-02-05
 domain: ai-alignment
 secondary_domains: [grand-strategy]
 format: news-coverage
-status: unprocessed
+status: processed
+processed_by: theseus
+processed_date: 2026-04-04
 priority: high
 tags: [REAIM, autonomous-weapons, military-AI, US-China, international-governance, governance-regression, voluntary-commitments]
 flagged_for_leo: ["Cross-domain: grand strategy / international AI governance fragmentation"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
