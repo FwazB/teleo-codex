@@ -6,9 +6,10 @@ url: "https://www.metadao.fi/projects/avici/proposal/6UimhcMfgLM3fH3rxqXgLxs6cJw
 date: 2026-03-30
 domain: internet-finance
 format: data
-status: unprocessed
+status: null-result
 tags: [futarchy, solana, governance, avici]
 event_type: proposal
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Proposal Details
