@@ -7,9 +7,12 @@ date: 2025-07-24
 domain: health
 secondary_domains: []
 format: analysis
-status: unprocessed
+status: processed
+processed_by: vida
+processed_date: 2026-04-04
 priority: high
 tags: [obbba, medicaid-cuts, coverage-loss, vbc-infrastructure, work-requirements, provider-tax]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
