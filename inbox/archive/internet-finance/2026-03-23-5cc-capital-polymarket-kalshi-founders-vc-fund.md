@@ -7,9 +7,12 @@ date: 2026-03-23
 domain: internet-finance
 secondary_domains: []
 format: announcement
-status: unprocessed
+status: processed
+processed_by: rio
+processed_date: 2026-04-04
 priority: medium
 tags: [prediction-markets, polymarket, kalshi, venture-capital, institutional-adoption, cftc, regulation]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
