@@ -7,9 +7,10 @@ date: 2026-02-01
 domain: health
 secondary_domains: [internet-finance]
 format: article
-status: unprocessed
+status: null-result
 priority: medium
 tags: [glp-1, generics, patent-cliff, global-competition, drug-pricing, market-structure]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
