@@ -7,9 +7,10 @@ date: 2025-11-01
 domain: health
 secondary_domains: []
 format: government-data
-status: unprocessed
+status: null-result
 priority: medium
 tags: [life-expectancy, deaths-of-despair, mortality-trends, belief-1, healthspan, cdc, public-health]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
