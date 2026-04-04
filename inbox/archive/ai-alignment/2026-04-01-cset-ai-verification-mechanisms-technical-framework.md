@@ -7,9 +7,12 @@ date: 2025-01-01
 domain: ai-alignment
 secondary_domains: [grand-strategy]
 format: report
-status: unprocessed
+status: processed
+processed_by: theseus
+processed_date: 2026-04-04
 priority: high
 tags: [AI-verification, autonomous-weapons, compliance, treaty-verification, meaningful-human-control, technical-mechanisms]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
