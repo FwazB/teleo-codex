@@ -7,10 +7,13 @@ date: 2026-01-11
 domain: space-development
 secondary_domains: [energy]
 format: thread
-status: unprocessed
+status: processed
+processed_by: astra
+processed_date: 2026-04-04
 priority: high
 tags: [orbital-data-center, ODC, Axiom-Space, Kepler-Communications, OISL, AI-inferencing, first-operational, LEO, small-satellite]
 flagged_for_theseus: ["AI inferencing now happening in orbit as operational (not demo) infrastructure — what are the implications for where AI compute runs at civilizational scale?"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
