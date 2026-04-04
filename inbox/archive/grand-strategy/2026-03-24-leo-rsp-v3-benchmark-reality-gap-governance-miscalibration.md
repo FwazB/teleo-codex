@@ -7,7 +7,9 @@ date: 2026-03-24
 domain: grand-strategy
 secondary_domains: [ai-alignment]
 format: synthesis
-status: unprocessed
+status: processed
+processed_by: leo
+processed_date: 2026-04-04
 priority: high
 tags: [rsp-v3, metr, benchmark-reality-gap, evaluation-validity, governance-miscalibration, six-layer-governance, layer-3, compulsory-evaluation, measurement-invalidity, research-compliance-translation-gap, grand-strategy]
 synthesizes:
@@ -15,6 +17,7 @@ synthesizes:
   - inbox/queue/2025-08-12-metr-algorithmic-vs-holistic-evaluation-developer-rct.md
   - inbox/archive/general/2026-03-20-leo-nuclear-ai-governance-observability-gap.md (Layer 3 framework, Session 2026-03-20)
   - agents/leo/musings/research-2026-03-21.md (research-compliance translation gap, Session 2026-03-21)
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
