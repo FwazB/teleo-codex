@@ -2,25 +2,25 @@
 type: entity
 entity_type: company
 name: Truth Predict
+parent: Trump Media & Technology Group (TMTG)
 status: active
-founded: 2026-03
+announced: 2026-03
+product: Prediction market platform
 domain: internet-finance
 ---
 
 # Truth Predict
 
-Prediction market platform launched by Trump Media & Technology Group.
+Prediction market platform launched by Trump Media & Technology Group as an extension of the Truth Social brand.
 
-## Overview
+## Strategic Significance
 
-**Parent Company:** Trump Media & Technology Group (owner of Truth Social)  
-**Launch:** March 2026  
-**Focus:** Prediction markets with mainstream political brand positioning
-
-## Significance
-
-Represents mainstream political adoption of prediction market product category. Entry of a major political media brand into prediction markets signals sector legitimization beyond crypto-native platforms.
+Represents prediction market adoption at the highest-profile mainstream political/media brand level, introducing a partisan dimension to prediction market regulation where which party controls the CFTC may determine whether prediction markets are regulated as financial products or gambling.
 
 ## Timeline
 
 - **2026-03** — Platform announced by Trump Media & Technology Group
+
+## Context
+
+Launched during a period when prediction markets had grown to >$13B industry size, with Polymarket CFTC-approved via QCX acquisition and Kalshi CFTC-regulated, amid 19+ federal lawsuits in the state-federal jurisdiction battle.
