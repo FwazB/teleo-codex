@@ -7,9 +7,11 @@ source: "Clay, from Variety exclusive on Mediawan Kids & Family / Claynosaurz an
 created: 2026-03-06
 supports:
   - "Claynosaurz"
+  - "youtube first distribution for major studio coproductions signals platform primacy over traditional broadcast windowing"
 reweave_edges:
   - "Claynosaurz|supports|2026-04-04"
   - "community co creation in animation production includes storyboard sharing script collaboration and collectible integration as specific mechanisms|related|2026-04-04"
+  - "youtube first distribution for major studio coproductions signals platform primacy over traditional broadcast windowing|supports|2026-04-04"
 related:
   - "community co creation in animation production includes storyboard sharing script collaboration and collectible integration as specific mechanisms"
 ---

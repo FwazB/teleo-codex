@@ -6,6 +6,10 @@ confidence: likely
 source: "Goldman Sachs survey (August 2025) via eMarketer; Billion Dollar Boy survey (July 2025); CivicScience survey (July 2025)"
 created: 2026-03-11
 secondary_domains: ["cultural-dynamics"]
+supports:
+  - "gen z hostility to ai generated advertising is stronger than millennials and widening making gen z a negative leading indicator for ai content acceptance"
+reweave_edges:
+  - "gen z hostility to ai generated advertising is stronger than millennials and widening making gen z a negative leading indicator for ai content acceptance|supports|2026-04-04"
 ---
 
 # Consumer AI acceptance diverges by use case with creative work facing 4x higher rejection than functional applications

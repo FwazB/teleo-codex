@@ -5,6 +5,10 @@ description: "Established Hollywood creatives will adopt AI tools not primarily 
 confidence: likely
 source: "Clay, from Doug Shapiro's 'Why Hollywood Talent Will Embrace AI' (The Mediator, March 2025)"
 created: 2026-03-06
+related:
+  - "non ATL production costs will converge with the cost of compute as AI replaces labor across the production chain"
+reweave_edges:
+  - "non ATL production costs will converge with the cost of compute as AI replaces labor across the production chain|related|2026-04-04"
 ---
 
 # Hollywood talent will embrace AI because narrowing creative paths within the studio system leave few alternatives

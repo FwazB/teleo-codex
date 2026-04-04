@@ -7,6 +7,10 @@ source: "Clay, extracted from ExchangeWire, 'The Creator Economy in 2026: Tappin
 created: 2026-03-11
 secondary_domains:
   - cultural-dynamics
+related:
+  - "worldbuilding as narrative infrastructure creates communal meaning through transmedia coordination of audience experience"
+reweave_edges:
+  - "worldbuilding as narrative infrastructure creates communal meaning through transmedia coordination of audience experience|related|2026-04-04"
 ---
 
 # creator world-building converts viewers into returning communities by creating belonging audiences can recognize, participate in, and return to

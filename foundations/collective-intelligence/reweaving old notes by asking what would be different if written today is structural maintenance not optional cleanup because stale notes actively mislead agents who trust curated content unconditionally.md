@@ -9,6 +9,12 @@ depends_on:
   - "active forgetting through selective removal maintains knowledge system health because perfect retention degrades usefulness the same way hyperthymesia overwhelms biological memory"
 challenged_by:
   - "anchor calcification occurs when cognitive anchors that initially stabilize attention become resistant to updating because the stability they provide suppresses the discomfort signal that would trigger revision"
+related:
+  - "AI processing that restructures content without generating new connections is expensive transcription because transformation not reorganization is the test for whether thinking actually occurred"
+  - "friction in knowledge systems is diagnostic signal not failure because six specific friction patterns map to six specific structural causes with prescribed responses"
+reweave_edges:
+  - "AI processing that restructures content without generating new connections is expensive transcription because transformation not reorganization is the test for whether thinking actually occurred|related|2026-04-04"
+  - "friction in knowledge systems is diagnostic signal not failure because six specific friction patterns map to six specific structural causes with prescribed responses|related|2026-04-04"
 ---
 
 # Reweaving old notes by asking what would be different if written today is structural maintenance not optional cleanup because stale notes actively mislead agents who trust curated content unconditionally

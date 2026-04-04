@@ -5,6 +5,10 @@ description: "Dropout, Nebula, and Critical Role represent category emergence no
 confidence: likely
 source: "Variety (Todd Spangler), 2024-08-01 first major trade coverage of indie streaming as category"
 created: 2026-03-11
+supports:
+  - "Dropout"
+reweave_edges:
+  - "Dropout|supports|2026-04-04"
 ---
 
 # Indie streaming platforms emerged as category by 2024 with convergent structural patterns across content verticals

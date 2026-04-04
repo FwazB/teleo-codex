@@ -11,6 +11,10 @@ attribution:
   sourcer:
     - handle: "thedonkey"
       context: "@Thedonkey, P2P.me expansion data across Brazil, Argentina, Venezuela, Mexico"
+supports:
+  - "Permissionless operator networks scale geographic expansion quadratically by removing human bottlenecks from market entry"
+reweave_edges:
+  - "Permissionless operator networks scale geographic expansion quadratically by removing human bottlenecks from market entry|supports|2026-04-04"
 ---
 
 # Permissionless geographic expansion achieves 100x cost reduction through community leader revenue share replacing local teams

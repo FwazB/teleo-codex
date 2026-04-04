@@ -5,6 +5,10 @@ description: "Studios use GenAI to make existing workflows cheaper (sustaining/p
 confidence: likely
 source: "Clay, synthesized from Doug Shapiro's 'How Far Will AI Video Go?' and 'AI Use Cases in Hollywood' (The Mediator, 2023-2025)"
 created: 2026-03-06
+related:
+  - "non ATL production costs will converge with the cost of compute as AI replaces labor across the production chain"
+reweave_edges:
+  - "non ATL production costs will converge with the cost of compute as AI replaces labor across the production chain|related|2026-04-04"
 ---
 
 # GenAI is simultaneously sustaining and disruptive depending on whether users pursue progressive syntheticization or progressive control

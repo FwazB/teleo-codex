@@ -12,6 +12,10 @@ depends_on:
   - "media disruption follows two sequential phases as distribution moats fall first and creation moats fall second"
   - "creator-owned-streaming-infrastructure-has-reached-commercial-scale-with-430M-annual-creator-revenue-across-13M-subscribers"
 challenged_by: []
+supports:
+  - "studio consolidation shrinks the cultural collective brain while creator economy expansion grows it predicting accelerating innovation asymmetry"
+reweave_edges:
+  - "studio consolidation shrinks the cultural collective brain while creator economy expansion grows it predicting accelerating innovation asymmetry|supports|2026-04-04"
 ---
 
 # Media consolidation reducing buyer competition for talent accelerates creator economy growth as an escape valve for displaced creative labor

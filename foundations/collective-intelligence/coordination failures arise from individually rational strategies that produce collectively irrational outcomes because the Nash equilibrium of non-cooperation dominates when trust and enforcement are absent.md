@@ -5,6 +5,10 @@ description: "Game theory's core insight applied to coordination design: rationa
 confidence: proven
 source: "Nash (1950); Axelrod, The Evolution of Cooperation (1984); Ostrom, Governing the Commons (1990)"
 created: 2026-03-07
+supports:
+  - "multipolar traps are the thermodynamic default because competition requires no infrastructure while coordination requires trust enforcement and shared information all of which are expensive and fragile"
+reweave_edges:
+  - "multipolar traps are the thermodynamic default because competition requires no infrastructure while coordination requires trust enforcement and shared information all of which are expensive and fragile|supports|2026-04-04"
 ---
 
 # coordination failures arise from individually rational strategies that produce collectively irrational outcomes because the Nash equilibrium of non-cooperation dominates when trust and enforcement are absent

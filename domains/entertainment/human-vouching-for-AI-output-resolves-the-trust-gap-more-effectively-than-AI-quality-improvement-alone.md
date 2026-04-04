@@ -6,6 +6,10 @@ confidence: experimental
 source: "Clay, from arscontexta × molt_cornelius case study (Heinrich's vouching pattern)"
 created: 2026-03-28
 depends_on: ["GenAI adoption in entertainment will be gated by consumer acceptance not technology capability", "human-made-is-becoming-a-premium-label-analogous-to-organic-as-AI-generated-content-becomes-dominant"]
+related:
+  - "transparent AI content succeeds through metaphor reframing not quality improvement because changing the frame changes which conclusions feel natural"
+reweave_edges:
+  - "transparent AI content succeeds through metaphor reframing not quality improvement because changing the frame changes which conclusions feel natural|related|2026-04-04"
 ---
 
 # Human vouching for AI output resolves the trust gap more effectively than AI quality improvement alone

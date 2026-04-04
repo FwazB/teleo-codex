@@ -5,6 +5,10 @@ description: "Direct-to-theater distribution can bypass studio intermediaries wh
 confidence: experimental
 source: "AInvest analysis of Taylor Swift Eras Tour concert film distribution (2025-05-01)"
 created: 2026-03-11
+supports:
+  - "Taylor Swift"
+reweave_edges:
+  - "Taylor Swift|supports|2026-04-04"
 ---
 
 # Direct-to-theater distribution bypasses studio intermediaries when creators control sufficient audience scale

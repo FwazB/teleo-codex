@@ -7,8 +7,14 @@ source: "Doug Shapiro, 'The Relentless, Inevitable March of the Creator Economy'
 created: 2026-03-01
 related:
   - "creators became primary distribution layer for under 35 news consumption by 2025 surpassing traditional channels"
+  - "in game creators represent alternative distribution ecosystems outside traditional media and platform creator models"
+  - "studio consolidation shrinks the cultural collective brain while creator economy expansion grows it predicting accelerating innovation asymmetry"
+  - "unnatural brand creator narratives damage audience trust by signaling commercial capture rather than genuine creative collaboration"
 reweave_edges:
   - "creators became primary distribution layer for under 35 news consumption by 2025 surpassing traditional channels|related|2026-04-04"
+  - "in game creators represent alternative distribution ecosystems outside traditional media and platform creator models|related|2026-04-04"
+  - "studio consolidation shrinks the cultural collective brain while creator economy expansion grows it predicting accelerating innovation asymmetry|related|2026-04-04"
+  - "unnatural brand creator narratives damage audience trust by signaling commercial capture rather than genuine creative collaboration|related|2026-04-04"
 ---
 
 # creator and corporate media economies are zero-sum because total media time is stagnant and every marginal hour shifts between them

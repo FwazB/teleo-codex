@@ -14,8 +14,10 @@ tracked_by: clay
 created: 2026-03-11
 supports:
   - "community co creation in animation production includes storyboard sharing script collaboration and collectible integration as specific mechanisms"
+  - "youtube first distribution for major studio coproductions signals platform primacy over traditional broadcast windowing"
 reweave_edges:
   - "community co creation in animation production includes storyboard sharing script collaboration and collectible integration as specific mechanisms|supports|2026-04-04"
+  - "youtube first distribution for major studio coproductions signals platform primacy over traditional broadcast windowing|supports|2026-04-04"
 ---
 
 # Claynosaurz

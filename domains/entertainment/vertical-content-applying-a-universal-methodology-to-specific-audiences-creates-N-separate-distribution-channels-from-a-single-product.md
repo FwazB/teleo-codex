@@ -5,6 +5,10 @@ description: "Each vertical guide targeting a professional community (traders, c
 confidence: likely
 source: "Clay, from arscontexta × molt_cornelius case study and vertical guide corpus (2026-02-16 through 2026-03-21)"
 created: 2026-03-28
+related:
+  - "daily content cadence with diminishing returns triggered format pivots compounds attention more effectively than static formats"
+reweave_edges:
+  - "daily content cadence with diminishing returns triggered format pivots compounds attention more effectively than static formats|related|2026-04-04"
 ---
 
 # Vertical content applying a universal methodology to specific audiences creates N separate distribution channels from a single product

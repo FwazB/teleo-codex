@@ -10,6 +10,9 @@ supports:
   - "consumer ai acceptance diverges by use case with creative work facing 4x higher rejection than functional applications"
 reweave_edges:
   - "consumer ai acceptance diverges by use case with creative work facing 4x higher rejection than functional applications|supports|2026-04-04"
+  - "transparent AI content succeeds through metaphor reframing not quality improvement because changing the frame changes which conclusions feel natural|related|2026-04-04"
+related:
+  - "transparent AI content succeeds through metaphor reframing not quality improvement because changing the frame changes which conclusions feel natural"
 ---
 
 # Consumer acceptance of AI creative content is declining despite improving quality because the authenticity signal itself becomes more valuable as AI-human distinction erodes

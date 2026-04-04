@@ -9,6 +9,10 @@ depends_on:
   - "creator-owned streaming infrastructure has reached commercial scale with $430M annual creator revenue across 13M subscribers"
 challenged_by:
   - "Dropout is an unusually strong brand with exceptional subscriber loyalty — most creators cannot replicate this revenue mix"
+supports:
+  - "Dropout"
+reweave_edges:
+  - "Dropout|supports|2026-04-04"
 ---
 
 # established creators generate more revenue from owned streaming subscriptions than from equivalent social platform ad revenue

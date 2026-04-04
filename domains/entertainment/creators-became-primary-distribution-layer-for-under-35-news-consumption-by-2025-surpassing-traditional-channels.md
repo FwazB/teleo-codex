@@ -8,6 +8,10 @@ created: 2025-12-16
 depends_on:
   - "creator and corporate media economies are zero-sum because total media time is stagnant and every marginal hour shifts between them"
   - "social video is already 25 percent of all video consumption and growing because dopamine-optimized formats match generational attention patterns"
+related:
+  - "in game creators represent alternative distribution ecosystems outside traditional media and platform creator models"
+reweave_edges:
+  - "in game creators represent alternative distribution ecosystems outside traditional media and platform creator models|related|2026-04-04"
 ---
 
 # Creators became primary distribution layer for under-35 news consumption by 2025, surpassing traditional channels

@@ -5,6 +5,10 @@ description: "Shapiro's disruption speed framework identifies five factors — q
 confidence: likely
 source: "Clay, from Doug Shapiro's 'How Will the Disruption of Hollywood Play Out?' (The Mediator, July 2023)"
 created: 2026-03-06
+related:
+  - "non ATL production costs will converge with the cost of compute as AI replaces labor across the production chain"
+reweave_edges:
+  - "non ATL production costs will converge with the cost of compute as AI replaces labor across the production chain|related|2026-04-04"
 ---
 
 # Five factors determine the speed and extent of disruption including quality definition change and ease of incumbent replication

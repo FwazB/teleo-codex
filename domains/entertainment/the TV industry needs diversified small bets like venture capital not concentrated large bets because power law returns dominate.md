@@ -7,8 +7,10 @@ source: "Doug Shapiro, 'You Can't Just Make the Hits', The Mediator (Substack)"
 created: 2026-03-01
 related:
   - "cost plus deals shifted economic risk from talent to streamers while misaligning creative incentives"
+  - "studio consolidation shrinks the cultural collective brain while creator economy expansion grows it predicting accelerating innovation asymmetry"
 reweave_edges:
   - "cost plus deals shifted economic risk from talent to streamers while misaligning creative incentives|related|2026-04-04"
+  - "studio consolidation shrinks the cultural collective brain while creator economy expansion grows it predicting accelerating innovation asymmetry|related|2026-04-04"
 ---
 
 # the TV industry needs diversified small bets like venture capital not concentrated large bets because power law returns dominate
