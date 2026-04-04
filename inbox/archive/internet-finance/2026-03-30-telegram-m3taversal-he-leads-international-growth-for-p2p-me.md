@@ -6,10 +6,13 @@ author: "m3taversal"
 date: 2026-03-30
 domain: internet-finance
 format: conversation
-status: unprocessed
+status: processed
+processed_by: rio
+processed_date: 2026-04-04
 priority: medium
 triage_tag: entity
 tags: [telegram, ownership-community]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Conversation (2 messages, 1 participants)
