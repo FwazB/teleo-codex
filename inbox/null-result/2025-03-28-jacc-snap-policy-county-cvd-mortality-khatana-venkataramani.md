@@ -7,9 +7,10 @@ date: 2025-03-28
 domain: health
 secondary_domains: []
 format: journal article
-status: unprocessed
+status: null-result
 priority: high
 tags: [SNAP, food-assistance, cardiovascular-mortality, policy, SDOH, county-level, Khatana]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
