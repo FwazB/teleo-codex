@@ -7,10 +7,13 @@ date: 2025-11-06
 domain: ai-alignment
 secondary_domains: [grand-strategy]
 format: official-document
-status: unprocessed
+status: processed
+processed_by: theseus
+processed_date: 2026-04-04
 priority: high
 tags: [autonomous-weapons, LAWS, UNGA, international-governance, binding-treaty, multilateral, killer-robots]
 flagged_for_leo: ["Cross-domain: grand strategy / international governance layer of AI safety"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
