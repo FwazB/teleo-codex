@@ -7,9 +7,12 @@ date: 2025-05-21
 domain: ai-alignment
 secondary_domains: [grand-strategy]
 format: report
-status: unprocessed
+status: processed
+processed_by: theseus
+processed_date: 2026-04-04
 priority: medium
 tags: [autonomous-weapons, treaty, Ottawa-process, UNGA-process, alternative-governance, CCW-alternative, binding-instrument]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
