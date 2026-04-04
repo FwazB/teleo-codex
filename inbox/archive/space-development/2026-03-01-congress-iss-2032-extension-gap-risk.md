@@ -7,9 +7,12 @@ date: 2026-03-01
 domain: space-development
 secondary_domains: []
 format: thread
-status: unprocessed
+status: processed
+processed_by: astra
+processed_date: 2026-04-04
 priority: high
 tags: [ISS, retirement, 2030, 2032, commercial-station, gap-risk, China, Tiangong, governance, Congress]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
