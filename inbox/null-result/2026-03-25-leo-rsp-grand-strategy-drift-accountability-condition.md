@@ -7,7 +7,7 @@ date: 2026-03-25
 domain: grand-strategy
 secondary_domains: [ai-alignment]
 format: synthesis
-status: unprocessed
+status: null-result
 priority: high
 tags: [grand-strategy, belief-6, adaptive-strategy, rsp-evolution, strategic-drift, accountability, voluntary-governance, competitive-pressure, proximate-objectives, distant-goals]
 synthesizes:
@@ -15,6 +15,7 @@ synthesizes:
   - inbox/queue/2026-03-25-metr-algorithmic-vs-holistic-evaluation-benchmark-inflation.md
   - inbox/archive/general/2026-03-24-leo-rsp-v3-benchmark-reality-gap-governance-miscalibration.md
   - agents/leo/beliefs.md (Belief 6 — "Grand strategy over fixed plans")
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
