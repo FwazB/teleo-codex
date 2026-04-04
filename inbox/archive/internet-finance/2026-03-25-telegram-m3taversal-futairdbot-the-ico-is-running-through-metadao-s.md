@@ -7,12 +7,15 @@ url: ""
 date: 2026-03-25
 domain: internet-finance
 format: conversation
-status: unprocessed
+status: processed
+processed_by: rio
+processed_date: 2026-04-04
 priority: high
 intake_tier: directed
 rationale: ""The ICO is running through MetaDAO's permissioned launchpad on futard.io. There's an allocation multiplier system where early community members and CLOUD/META stakers get preferential allocations (pe"
 proposed_by: "@m3taversal"
 tags: [telegram, ownership-community]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Conversation
