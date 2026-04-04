@@ -7,10 +7,13 @@ date: 2026-01-06
 domain: health
 secondary_domains: [ai-alignment]
 format: regulatory-guidance
-status: unprocessed
+status: processed
+processed_by: vida
+processed_date: 2026-04-04
 priority: high
 tags: [FDA, clinical-AI, CDS-software, deregulation, enforcement-discretion, wearables, belief-5, regulatory-capture]
 flagged_for_theseus: ["FDA deregulation of clinical AI parallels EU AI Act rollback — global pattern of regulatory capture"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
