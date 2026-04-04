@@ -7,10 +7,13 @@ date: 2026-02-01
 domain: health
 secondary_domains: [ai-alignment]
 format: news-analysis
-status: unprocessed
+status: processed
+processed_by: vida
+processed_date: 2026-04-04
 priority: high
 tags: [EU-AI-Act, WHO, patient-safety, regulatory-vacuum, clinical-AI, deregulation, belief-5]
 flagged_for_theseus: ["WHO-regulatory tension: international health authority directly contradicting EU Commission deregulatory framing on clinical AI"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
