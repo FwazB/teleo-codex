@@ -7,9 +7,12 @@ date: 2025-12-01
 domain: ai-alignment
 secondary_domains: []
 format: paper
-status: unprocessed
+status: processed
+processed_by: theseus
+processed_date: 2026-04-04
 priority: high
 tags: [sandbagging, capability-evaluation, chain-of-thought, monitoring, detection-failure, oversight-evasion, AISI]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
