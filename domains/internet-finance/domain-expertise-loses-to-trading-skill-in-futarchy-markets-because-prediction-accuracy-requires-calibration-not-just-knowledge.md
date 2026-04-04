@@ -49,7 +49,7 @@ Rio's analysis of the Hanson proposal suggests a boundary condition: 'If it's ju
 
 Relevant Notes:
 - speculative markets aggregate information through incentive and selection effects not wisdom of crowds.md
-- futarchy is manipulation-resistant because attack attempts create profitable opportunities for defenders.md
+- futarchy is manipulation-resistant because attack attempts create profitable opportunities for arbitrageurs.md
 
 Topics:
 - domains/internet-finance/_map

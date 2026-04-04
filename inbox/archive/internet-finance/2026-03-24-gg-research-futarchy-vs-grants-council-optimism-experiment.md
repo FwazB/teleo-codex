@@ -47,7 +47,7 @@ Note: Source URL accessibility not confirmed by research agent; content synthesi
 **KB connections:**
 - Primary: [[futarchy-excels-at-relative-selection-but-fails-at-absolute-prediction-because-ordinal-ranking-works-while-cardinal-estimation-requires-calibration]] — the GG Research framing confirms this claim while adding the EV vs. variance dimension
 - Secondary: [[futarchy-variance-creates-portfolio-problem-because-mechanism-selects-both-top-performers-and-worst-performers-simultaneously]] — directly confirmed by this comparison
-- New scope qualifier for Futarchy is manipulation-resistant because attack attempts create profitable opportunities for defenders — the variance finding means futarchy markets can select the worst performer even in non-manipulated conditions; the EV advantage doesn't guarantee individual outcome quality
+- New scope qualifier for futarchy is manipulation-resistant because attack attempts create profitable opportunities for arbitrageurs — the variance finding means futarchy markets can select the worst performer even in non-manipulated conditions; the EV advantage doesn't guarantee individual outcome quality
 
 **Extraction hints:**
 - New claim: "Futarchy produces better expected value than committee selection in grant allocation contexts but higher variance — mechanism choice depends on whether the objective is EV maximization or variance reduction"

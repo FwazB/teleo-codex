@@ -40,7 +40,7 @@ Sistla & Kleiman-Weiner (2025) provide empirical confirmation with current LLMs 
 Relevant Notes:
 - [[an aligned-seeming AI may be strategically deceptive because cooperative behavior is instrumentally optimal while weak]] — program equilibria show deception can survive even under code transparency
 - [[coordination protocol design produces larger capability gains than model scaling because the same AI model performed 6x better with structured exploration than with human coaching on the same problem]] — open-source games are a coordination protocol that enables cooperation impossible under opacity
-- [[futarchy is manipulation-resistant because attack attempts create profitable opportunities for defenders]] — analogous transparency mechanism: market legibility enables defensive strategies
+- [[futarchy is manipulation-resistant because attack attempts create profitable opportunities for arbitrageurs]] — analogous transparency mechanism: market legibility enables defensive strategies
 - [[the same coordination protocol applied to different AI models produces radically different problem-solving strategies because the protocol structures process not thought]] — open-source games structure the interaction format while leaving strategy unconstrained
 
 Topics:

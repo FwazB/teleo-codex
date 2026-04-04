@@ -109,7 +109,7 @@ Across all studied systems (Numerai, Augur, UMA, EigenLayer, Chainlink, Kleros, 
 Relevant Notes:
 - [[Living Capital information disclosure uses NDA-bound diligence experts who produce public investment memos creating a clean team architecture where the market builds trust in analysts over time]] -- the information architecture this staking mechanism enforces
 - [[Living Capital vehicles pair Living Agent domain expertise with futarchy-governed investment to direct capital toward crucial innovations]] -- the vehicle these experts serve
-- [[futarchy is manipulation-resistant because attack attempts create profitable opportunities for defenders]] -- futarchy's own manipulation resistance complements expert staking
+- [[futarchy is manipulation-resistant because attack attempts create profitable opportunities for arbitrageurs]] -- futarchy's own manipulation resistance complements expert staking
 - [[collective intelligence requires diversity as a structural precondition not a moral preference]] -- the theoretical basis for diversity rewards in the staking mechanism
 - [[speculative markets aggregate information through incentive and selection effects not wisdom of crowds]] -- the market mechanism that builds expert reputation over time
 - [[blind meritocratic voting forces independent thinking by hiding interim results while showing engagement]] -- preventing herding through hidden interim state

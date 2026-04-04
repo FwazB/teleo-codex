@@ -50,7 +50,7 @@ This demonstrates the mechanism described in [[decision markets make majority th
 - [[mtncapital]] — parent entity
 - [[decision markets make majority theft unprofitable through conditional token arbitrage]] — NAV arbitrage is empirical confirmation
 - [[futarchy-governed liquidation is the enforcement mechanism that makes unruggable ICOs credible because investors can force full treasury return when teams materially misrepresent]] — first live test
-- [[futarchy is manipulation-resistant because attack attempts create profitable opportunities for defenders]] — manipulation concerns test this claim
+- [[futarchy is manipulation-resistant because attack attempts create profitable opportunities for arbitrageurs]] — manipulation concerns test this claim
 
 ## Full Proposal Text
 

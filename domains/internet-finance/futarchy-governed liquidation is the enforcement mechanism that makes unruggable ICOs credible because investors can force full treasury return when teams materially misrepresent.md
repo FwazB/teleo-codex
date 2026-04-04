@@ -70,7 +70,7 @@ Relevant Notes:
 - [[decision markets make majority theft unprofitable through conditional token arbitrage]] — Ranger shows the mechanism works bidirectionally, protecting investors from team extraction
 - [[futarchy solves trustless joint ownership not just better decision-making]] — strongest real-world evidence: investors exercising ownership rights to liquidate without courts
 - [[MetaDAO is the futarchy launchpad on Solana where projects raise capital through unruggable ICOs governed by conditional markets creating the first platform for ownership coins at scale]] — Ranger liquidation is the "unruggable" mechanism operating in production
-- [[futarchy is manipulation-resistant because attack attempts create profitable opportunities for defenders]] — the team had no viable path to prevent liquidation through market manipulation
+- [[futarchy is manipulation-resistant because attack attempts create profitable opportunities for arbitrageurs]] — the team had no viable path to prevent liquidation through market manipulation
 
 Topics:
 - [[internet finance and decision markets]]

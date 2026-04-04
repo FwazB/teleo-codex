@@ -95,7 +95,7 @@ Case citations:
 **Extraction hints:** Focus on the structural distinction between sports prediction markets and governance/decision markets. The extractor should analyze whether futarchy markets (which resolve based on token price, not sporting events) would survive the "gaming" classification that states are using against sports contracts.
 
 ## Curator Notes
-PRIMARY CONNECTION: [[Futarchy is manipulation-resistant because attack attempts create profitable opportunities for defenders]] — but manipulation resistance doesn't matter if the mechanism is classified as gaming
+PRIMARY CONNECTION: [[futarchy is manipulation-resistant because attack attempts create profitable opportunities for arbitrageurs]] — but manipulation resistance doesn't matter if the mechanism is classified as gaming
 WHY ARCHIVED: The most comprehensive legal mapping of the prediction market jurisdiction crisis, with case citations enabling claim-level specificity about the SCOTUS path
 
 

@@ -18,4 +18,4 @@ TWG AI is an analytics company specializing in AI-powered pattern detection. In 
 
 ## Relationship to KB
 
-TWG AI's role in prediction market surveillance demonstrates the application of AI analytics to market integrity monitoring, relevant to discussions of manipulation resistance in [[futarchy is manipulation-resistant because attack attempts create profitable opportunities for defenders]].
+TWG AI's role in prediction market surveillance demonstrates the application of AI analytics to market integrity monitoring, relevant to discussions of manipulation resistance in [[futarchy is manipulation-resistant because attack attempts create profitable opportunities for arbitrageurs]].

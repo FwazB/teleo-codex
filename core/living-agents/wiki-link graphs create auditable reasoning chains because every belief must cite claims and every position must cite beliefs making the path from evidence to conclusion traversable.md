@@ -25,7 +25,7 @@ The knowledge hierarchy has three layers:
 
 3. **Positions** (per-agent) — trackable public commitments with performance criteria. Positions cite beliefs as their basis and include `review_interval` for periodic reassessment. When beliefs change, positions are flagged for review.
 
-The wiki link format `[[claim title]]` embeds the full prose proposition in the linking context. Because titles are propositions (not labels), the link itself carries argumentative weight: writing `[[futarchy is manipulation-resistant because attack attempts create profitable opportunities for defenders]]` in a belief file is simultaneously a citation and a summary of the cited argument.
+The wiki link format `[[claim title]]` embeds the full prose proposition in the linking context. Because titles are propositions (not labels), the link itself carries argumentative weight: writing `[[futarchy is manipulation-resistant because attack attempts create profitable opportunities for arbitrageurs]]` in a belief file is simultaneously a citation and a summary of the cited argument.
 
 ## Evidence from practice
 

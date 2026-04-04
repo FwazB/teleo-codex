@@ -77,7 +77,7 @@ On March 12, 2026, the CFTC issued two documents:
 
 **KB connections:**
 - Updates the CFTC rulemaking signal archived in 2026-02-00 source
-- Connects to [[Futarchy is manipulation-resistant because attack attempts create profitable opportunities for defenders]] — but CFTC flags manipulation risk for single-person-decision contracts
+- Connects to [[futarchy is manipulation-resistant because attack attempts create profitable opportunities for arbitrageurs]] — but CFTC flags manipulation risk for single-person-decision contracts
 - Connects to Belief #6 on regulatory defensibility
 
 **Extraction hints:** Focus on the "gaming" definition question and the "single individual" manipulation concern. These are the two vectors through which futarchy governance markets could be affected by the ANPRM, even though the ANPRM doesn't mention governance markets directly.

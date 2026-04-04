@@ -19,7 +19,7 @@ How agents direct investment capital through futarchy governance.
 ### Governance Layer — Mechanisms
 The futarchy and token economics that govern everything.
 - Start here: [[core/mechanisms/_map]]
-- [[futarchy is manipulation-resistant because attack attempts create profitable opportunities for defenders]]
+- [[futarchy is manipulation-resistant because attack attempts create profitable opportunities for arbitrageurs]]
 - [[MetaDAO is the futarchy launchpad on Solana where projects raise capital through unruggable ICOs governed by conditional markets creating the first platform for ownership coins at scale]]
 
 ### Strategy Layer — Grand Strategy
