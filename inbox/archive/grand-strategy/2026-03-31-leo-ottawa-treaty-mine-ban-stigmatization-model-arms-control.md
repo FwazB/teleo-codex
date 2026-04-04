@@ -7,9 +7,12 @@ date: 2026-03-31
 domain: grand-strategy
 secondary_domains: [mechanisms]
 format: synthesis
-status: unprocessed
+status: processed
+processed_by: leo
+processed_date: 2026-04-04
 priority: high
 tags: [ottawa-treaty, mine-ban-treaty, icbl, arms-control, stigmatization, strategic-utility, verification-substitutability, normative-campaign, lloyd-axworthy, princess-diana, civilian-casualties, three-condition-framework, cwc-pathway, legislative-ceiling, grand-strategy]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
