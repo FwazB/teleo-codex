@@ -7,9 +7,12 @@ date: 2025-01-01
 domain: ai-alignment
 secondary_domains: []
 format: research-article
-status: unprocessed
+status: processed
+processed_by: theseus
+processed_date: 2026-04-04
 priority: high
 tags: [biorisk, benchmark-reality-gap, virology-capabilities-test, WMDP, physical-world-gap, bioweapons, uplift-assessment]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
