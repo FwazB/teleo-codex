@@ -7,9 +7,10 @@ date: 2025-08-01
 domain: health
 secondary_domains: []
 format: journal article
-status: unprocessed
+status: null-result
 priority: medium
 tags: [hypertension, blood-pressure, guidelines, DASH, lifestyle, AHA, ACC, 2025-guideline]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
