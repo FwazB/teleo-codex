@@ -15,6 +15,10 @@ challenged_by:
 secondary_domains:
   - collective-intelligence
   - critical-systems
+supports:
+  - "HBM memory supply concentration creates a three vendor chokepoint where all production is sold out through 2026 gating every AI training system regardless of processor architecture"
+reweave_edges:
+  - "HBM memory supply concentration creates a three vendor chokepoint where all production is sold out through 2026 gating every AI training system regardless of processor architecture|supports|2026-04-04"
 ---
 
 # Compute supply chain concentration is simultaneously the strongest AI governance lever and the largest systemic fragility because the same chokepoints that enable oversight create single points of failure

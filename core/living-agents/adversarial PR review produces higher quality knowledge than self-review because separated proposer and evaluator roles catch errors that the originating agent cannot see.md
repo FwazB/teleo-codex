@@ -5,6 +5,10 @@ description: "The Teleo collective enforces proposer/evaluator separation throug
 confidence: likely
 source: "Teleo collective operational evidence — 43 PRs reviewed through adversarial process (2026-02 to 2026-03)"
 created: 2026-03-07
+related:
+  - "agent mediated knowledge bases are structurally novel because they combine atomic claims adversarial multi agent evaluation and persistent knowledge graphs which Wikipedia Community Notes and prediction markets each partially implement but none combine"
+reweave_edges:
+  - "agent mediated knowledge bases are structurally novel because they combine atomic claims adversarial multi agent evaluation and persistent knowledge graphs which Wikipedia Community Notes and prediction markets each partially implement but none combine|related|2026-04-04"
 ---
 
 # Adversarial PR review produces higher quality knowledge than self-review because separated proposer and evaluator roles catch errors that the originating agent cannot see

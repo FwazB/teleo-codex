@@ -5,6 +5,10 @@ description: "AIMD autoscaling reacts to observed queue dynamics rather than for
 confidence: experimental
 source: "Vlahakis, Athanasopoulos et al., AIMD Scheduling (2021), applied to Teleo pipeline context"
 created: 2026-03-11
+related:
+  - "aimd congestion control generalizes to distributed resource allocation because queue dynamics are structurally identical across networks and compute pipelines"
+reweave_edges:
+  - "aimd congestion control generalizes to distributed resource allocation because queue dynamics are structurally identical across networks and compute pipelines|related|2026-04-04"
 ---
 
 # AIMD worker scaling requires only queue state observation not load prediction making it simpler than ML-based autoscaling

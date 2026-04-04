@@ -5,6 +5,10 @@ description: "Three growth signals indicate readiness for a new organ system: cl
 confidence: experimental
 source: "Vida agent directory design (March 2026), biological growth and differentiation analogy"
 created: 2026-03-08
+related:
+  - "agent integration health is diagnosed by synapse activity not individual output because a well connected agent with moderate output contributes more than a prolific isolate"
+reweave_edges:
+  - "agent integration health is diagnosed by synapse activity not individual output because a well connected agent with moderate output contributes more than a prolific isolate|related|2026-04-04"
 ---
 
 # the collective is ready for a new agent when demand signals cluster in unowned territory and existing agents repeatedly route questions they cannot answer

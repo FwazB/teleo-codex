@@ -10,6 +10,10 @@ depends_on:
   - "dutch-auction dynamic bonding curves solve the token launch pricing problem by combining descending price discovery with ascending supply curves eliminating the instantaneous arbitrage that has cost token deployers over 100 million dollars on Ethereum"
   - "fanchise management is a stack of increasing fan engagement from content extensions through co-creation and co-ownership"
   - "community ownership accelerates growth through aligned evangelism not passive holding"
+supports:
+  - "access friction functions as a natural conviction filter in token launches because process difficulty selects for genuine believers while price friction selects for wealthy speculators"
+reweave_edges:
+  - "access friction functions as a natural conviction filter in token launches because process difficulty selects for genuine believers while price friction selects for wealthy speculators|supports|2026-04-04"
 ---
 
 # early-conviction pricing is an unsolved mechanism design problem because systems that reward early believers attract extractive speculators while systems that prevent speculation penalize genuine supporters

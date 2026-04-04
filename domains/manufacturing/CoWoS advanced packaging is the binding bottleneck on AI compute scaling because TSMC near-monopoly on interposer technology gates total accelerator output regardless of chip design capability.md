@@ -11,6 +11,13 @@ depends_on:
 challenged_by:
   - "Intel EMIB and other alternatives may break the TSMC CoWoS monopoly by 2027-2028"
   - "chiplet architectures with smaller interposers could reduce packaging constraints"
+related:
+  - "ASML EUV lithography monopoly is the deepest chokepoint in semiconductor manufacturing because 30 years of co developed precision optics created an unreplicable ecosystem that gates all leading edge chip production"
+reweave_edges:
+  - "ASML EUV lithography monopoly is the deepest chokepoint in semiconductor manufacturing because 30 years of co developed precision optics created an unreplicable ecosystem that gates all leading edge chip production|related|2026-04-04"
+  - "HBM memory supply concentration creates a three vendor chokepoint where all production is sold out through 2026 gating every AI training system regardless of processor architecture|supports|2026-04-04"
+supports:
+  - "HBM memory supply concentration creates a three vendor chokepoint where all production is sold out through 2026 gating every AI training system regardless of processor architecture"
 ---
 
 # CoWoS advanced packaging is the binding bottleneck on AI compute scaling because TSMC near-monopoly on interposer technology gates total accelerator output regardless of chip design capability

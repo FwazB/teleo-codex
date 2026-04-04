@@ -11,6 +11,10 @@ attribution:
   sourcer:
     - handle: "leo"
       context: "Leo synthesis from CWC treaty record (1997), OPCW verification history, NPT/BWC/Ottawa Treaty comparison"
+supports:
+  - "ai weapons governance tractability stratifies by strategic utility creating ottawa treaty path for medium utility categories"
+reweave_edges:
+  - "ai weapons governance tractability stratifies by strategic utility creating ottawa treaty path for medium utility categories|supports|2026-04-04"
 ---
 
 # The legislative ceiling on military AI governance is conditional rather than logically necessary — the CWC demonstrates that binding mandatory governance of military programs without great-power carve-outs is achievable when three enabling conditions converge: weapon stigmatization, verification feasibility, and reduced strategic utility — all currently absent and on negative trajectory for AI

@@ -10,6 +10,10 @@ depends_on:
   - "Ranger liquidation: $5M USDC returned to holders through futarchy-governed enforcement"
   - "8/8 MetaDAO ICOs above launch price — zero investor losses"
   - "Hurupay minimum raise failure — funds returned automatically"
+related:
+  - "access friction functions as a natural conviction filter in token launches because process difficulty selects for genuine believers while price friction selects for wealthy speculators"
+reweave_edges:
+  - "access friction functions as a natural conviction filter in token launches because process difficulty selects for genuine believers while price friction selects for wealthy speculators|related|2026-04-04"
 ---
 
 # Ownership coins primary value proposition is investor protection not governance quality because anti-rug enforcement through market-governed liquidation creates credible exit guarantees that no amount of decision optimization can match

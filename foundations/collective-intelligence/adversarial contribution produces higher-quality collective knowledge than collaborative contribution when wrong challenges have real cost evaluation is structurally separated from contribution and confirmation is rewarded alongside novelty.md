@@ -5,6 +5,10 @@ description: "Identifies three necessary conditions under which adversarial know
 confidence: experimental
 source: "Theseus, original analysis drawing on prediction market evidence, scientific peer review, and mechanism design theory"
 created: 2026-03-11
+supports:
+  - "agent mediated knowledge bases are structurally novel because they combine atomic claims adversarial multi agent evaluation and persistent knowledge graphs which Wikipedia Community Notes and prediction markets each partially implement but none combine"
+reweave_edges:
+  - "agent mediated knowledge bases are structurally novel because they combine atomic claims adversarial multi agent evaluation and persistent knowledge graphs which Wikipedia Community Notes and prediction markets each partially implement but none combine|supports|2026-04-04"
 ---
 
 # Adversarial contribution produces higher-quality collective knowledge than collaborative contribution when wrong challenges have real cost evaluation is structurally separated from contribution and confirmation is rewarded alongside novelty

@@ -5,6 +5,10 @@ description: "Five measurable indicators — cross-domain linkage density, evide
 confidence: experimental
 source: "Vida foundations audit (March 2026), collective-intelligence research (Woolley 2010, Pentland 2014)"
 created: 2026-03-08
+supports:
+  - "agent integration health is diagnosed by synapse activity not individual output because a well connected agent with moderate output contributes more than a prolific isolate"
+reweave_edges:
+  - "agent integration health is diagnosed by synapse activity not individual output because a well connected agent with moderate output contributes more than a prolific isolate|supports|2026-04-04"
 ---
 
 # collective knowledge health is measurable through five vital signs that detect degradation before it becomes visible in output quality

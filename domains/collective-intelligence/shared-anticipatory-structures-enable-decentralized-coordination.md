@@ -7,6 +7,10 @@ source: "Albarracin et al., 'Shared Protentions in Multi-Agent Active Inference'
 created: 2026-03-11
 secondary_domains: [ai-alignment, critical-systems]
 depends_on: ["designing coordination rules is categorically different from designing coordination outcomes"]
+related:
+  - "theory of mind is measurable cognitive capability producing collective intelligence gains"
+reweave_edges:
+  - "theory of mind is measurable cognitive capability producing collective intelligence gains|related|2026-04-04"
 ---
 
 # Shared anticipatory structures in multi-agent generative models enable goal-directed collective behavior without centralized coordination

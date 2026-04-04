@@ -5,6 +5,10 @@ description: "The Teleo collective assigns each agent a domain territory for ext
 confidence: experimental
 source: "Teleo collective operational evidence — 5 domain agents, 1 synthesizer, 4 synthesis batches across 43 PRs"
 created: 2026-03-07
+related:
+  - "agent integration health is diagnosed by synapse activity not individual output because a well connected agent with moderate output contributes more than a prolific isolate"
+reweave_edges:
+  - "agent integration health is diagnosed by synapse activity not individual output because a well connected agent with moderate output contributes more than a prolific isolate|related|2026-04-04"
 ---
 
 # Domain specialization with cross-domain synthesis produces better collective intelligence than generalist agents because specialists build deeper knowledge while a dedicated synthesizer finds connections they cannot see from within their territory

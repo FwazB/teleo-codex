@@ -10,6 +10,10 @@ depends_on:
   - "value in industry transitions accrues to bottleneck positions in the emerging architecture not to pioneers or to the largest incumbents"
 challenged_by:
   - "China's domestic EUV efforts have achieved laboratory-scale wavelength generation by 2024-2025 though the gap from lab to production tool is measured in years"
+supports:
+  - "HBM memory supply concentration creates a three vendor chokepoint where all production is sold out through 2026 gating every AI training system regardless of processor architecture"
+reweave_edges:
+  - "HBM memory supply concentration creates a three vendor chokepoint where all production is sold out through 2026 gating every AI training system regardless of processor architecture|supports|2026-04-04"
 ---
 
 # ASML EUV lithography monopoly is the deepest chokepoint in semiconductor manufacturing because 30 years of co-developed precision optics created an unreplicable ecosystem that gates all leading-edge chip production

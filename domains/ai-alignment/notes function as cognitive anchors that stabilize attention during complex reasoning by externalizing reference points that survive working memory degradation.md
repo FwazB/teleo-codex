@@ -12,6 +12,9 @@ supports:
   - "AI shifts knowledge systems from externalizing memory to externalizing attention because storage and retrieval are solved but the capacity to notice what matters remains scarce"
 reweave_edges:
   - "AI shifts knowledge systems from externalizing memory to externalizing attention because storage and retrieval are solved but the capacity to notice what matters remains scarce|supports|2026-04-03"
+  - "reweaving old notes by asking what would be different if written today is structural maintenance not optional cleanup because stale notes actively mislead agents who trust curated content unconditionally|related|2026-04-04"
+related:
+  - "reweaving old notes by asking what would be different if written today is structural maintenance not optional cleanup because stale notes actively mislead agents who trust curated content unconditionally"
 ---
 
 # notes function as cognitive anchors that stabilize attention during complex reasoning by externalizing reference points that survive working memory degradation

@@ -11,6 +11,10 @@ attribution:
   sourcer:
     - handle: "leo"
       context: "CCW GGE deliberations 2014-2025, US LOAC compliance standards"
+related:
+  - "ai weapons governance tractability stratifies by strategic utility creating ottawa treaty path for medium utility categories"
+reweave_edges:
+  - "ai weapons governance tractability stratifies by strategic utility creating ottawa treaty path for medium utility categories|related|2026-04-04"
 ---
 
 # Definitional ambiguity in autonomous weapons governance is strategic interest not bureaucratic failure because major powers preserve programs through vague thresholds

@@ -1,5 +1,4 @@
 ---
-
 type: claim
 domain: ai-alignment
 description: "CoWoS packaging, HBM memory, and datacenter power each gate AI compute scaling on timescales (2-10 years) much longer than algorithmic or architectural advances (months) — this mismatch creates a window where alignment research can outpace deployment even without deliberate slowdown"
@@ -19,6 +18,9 @@ related:
   - "inference efficiency gains erode AI deployment governance without triggering compute monitoring thresholds because governance frameworks target training concentration while inference optimization distributes capability below detection"
 reweave_edges:
   - "inference efficiency gains erode AI deployment governance without triggering compute monitoring thresholds because governance frameworks target training concentration while inference optimization distributes capability below detection|related|2026-03-28"
+  - "AI datacenter power demand creates a 5 10 year infrastructure lag because grid construction and interconnection cannot match the pace of chip design cycles|supports|2026-04-04"
+supports:
+  - "AI datacenter power demand creates a 5 10 year infrastructure lag because grid construction and interconnection cannot match the pace of chip design cycles"
 ---
 
 # Physical infrastructure constraints on AI scaling create a natural governance window because packaging memory and power bottlenecks operate on 2-10 year timescales while capability research advances in months

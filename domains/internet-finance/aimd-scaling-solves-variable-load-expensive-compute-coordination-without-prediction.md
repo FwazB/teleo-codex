@@ -6,6 +6,10 @@ confidence: experimental
 source: "Corless et al. (SIAM 2016) applied to Teleo pipeline architecture"
 created: 2026-03-11
 secondary_domains: [mechanisms, critical-systems]
+supports:
+  - "aimd congestion control generalizes to distributed resource allocation because queue dynamics are structurally identical across networks and compute pipelines"
+reweave_edges:
+  - "aimd congestion control generalizes to distributed resource allocation because queue dynamics are structurally identical across networks and compute pipelines|supports|2026-04-04"
 ---
 
 # AIMD scaling solves variable-load expensive-compute coordination without prediction

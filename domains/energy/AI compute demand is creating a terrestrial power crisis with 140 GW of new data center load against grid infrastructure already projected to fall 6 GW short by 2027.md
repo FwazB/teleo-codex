@@ -8,6 +8,10 @@ created: 2026-02-17
 secondary_domains:
   - space-development
   - critical-systems
+supports:
+  - "AI datacenter power demand creates a 5 10 year infrastructure lag because grid construction and interconnection cannot match the pace of chip design cycles"
+reweave_edges:
+  - "AI datacenter power demand creates a 5 10 year infrastructure lag because grid construction and interconnection cannot match the pace of chip design cycles|supports|2026-04-04"
 ---
 
 # AI compute demand is creating a terrestrial power crisis with 140 GW of new data center load against grid infrastructure already projected to fall 6 GW short by 2027
