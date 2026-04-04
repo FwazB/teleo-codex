@@ -7,9 +7,12 @@ date: 2024-02-05
 domain: health
 secondary_domains: []
 format: article
-status: unprocessed
+status: processed
+processed_by: vida
+processed_date: 2026-04-04
 priority: high
 tags: [hypertension, digital-health, health-disparities, blood-pressure, remote-patient-monitoring, equity, meta-analysis]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
