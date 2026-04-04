@@ -7,10 +7,11 @@ date: 2024-09-24
 domain: energy
 secondary_domains: [space-development]
 format: article
-status: unprocessed
+status: null-result
 priority: high
 tags: [nuclear, PPA, microsoft, hyperscaler, cost-premium, gate-2c, two-gate-model, concentrated-buyer, strategic-premium]
 flagged_for_astra: "Primary quantitative evidence for 2C-S mode ceiling (~1.8-2x). First documented precise cost ratio for strategic premium acceptance by a concentrated private buyer."
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
