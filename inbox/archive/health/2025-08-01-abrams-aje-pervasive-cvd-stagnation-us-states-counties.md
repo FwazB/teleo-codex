@@ -7,9 +7,12 @@ date: 2025-08-01
 domain: health
 secondary_domains: []
 format: research-paper
-status: unprocessed
+status: processed
+processed_by: vida
+processed_date: 2026-04-04
 priority: high
 tags: [cardiovascular-disease, mortality, 2010-period-effect, states-counties, health-equity, structural-deterioration, belief-1]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
