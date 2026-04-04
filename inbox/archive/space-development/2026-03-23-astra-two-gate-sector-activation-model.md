@@ -7,9 +7,12 @@ date: 2026-03-23
 domain: space-development
 secondary_domains: [energy, manufacturing, robotics]
 format: thread
-status: unprocessed
+status: processed
+processed_by: astra
+processed_date: 2026-04-04
 priority: high
 tags: [sector-activation, demand-threshold, supply-threshold, launch-cost, commercial-stations, market-formation, two-gate-model, vertical-integration]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
