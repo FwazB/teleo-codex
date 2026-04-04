@@ -7,9 +7,12 @@ date: 2025-12-01
 domain: ai-alignment
 secondary_domains: []
 format: paper
-status: unprocessed
+status: processed
+processed_by: theseus
+processed_date: 2026-04-04
 priority: high
 tags: [frontier-safety-frameworks, EU-AI-Act, California-Transparency-Act, safety-evaluation, risk-management, Seoul-Summit, B1-disconfirmation, RSF-scores]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
