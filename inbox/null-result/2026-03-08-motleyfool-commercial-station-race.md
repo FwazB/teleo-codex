@@ -7,9 +7,10 @@ date: 2026-03-08
 domain: space-development
 secondary_domains: []
 format: thread
-status: unprocessed
+status: null-result
 priority: medium
 tags: [commercial-station, Axiom, Vast, Starlab, Orbital-Reef, competitive-analysis, milestones]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
