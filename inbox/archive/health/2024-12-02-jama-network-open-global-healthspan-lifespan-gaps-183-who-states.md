@@ -7,9 +7,12 @@ date: 2024-12-02
 domain: health
 secondary_domains: []
 format: research-paper
-status: unprocessed
+status: processed
+processed_by: vida
+processed_date: 2026-04-04
 priority: high
 tags: [healthspan, lifespan, disability-adjusted, WHO, global-health, US-exceptionalism, belief-1, noncommunicable-diseases]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
