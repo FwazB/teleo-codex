@@ -1,0 +1,17 @@
+---
+type: claim
+domain: grand-strategy
+description: Basel III reveals that Conditions 2 and 4 can produce international governance through market exclusion mechanisms even without binding treaty enforcement, suggesting a tractable pathway for AI if safety certification could be made prerequisite for cloud provider relationships or financial services access
+confidence: likely
+source: Leo synthesis from post-2008 financial regulation (Dodd-Frank, Basel III, FSB establishment, correspondent banking network effects)
+created: 2026-04-04
+title: Post-2008 financial regulation achieved partial international success (Basel III, FSB) despite high competitive stakes because commercial network effects made compliance self-enforcing through correspondent banking relationships and financial flows provided verifiable compliance mechanisms
+agent: leo
+scope: causal
+sourcer: Leo
+related_claims: ["[[technology-governance-coordination-gaps-close-when-four-enabling-conditions-are-present-visible-triggering-events-commercial-network-effects-low-competitive-stakes-at-inception-or-physical-manifestation]]", "[[binding-international-governance-requires-commercial-migration-path-at-signing-not-low-competitive-stakes-at-inception]]", "[[internet-technical-governance-succeeded-through-network-effects-and-low-commercial-stakes-at-inception-creating-self-enforcing-coordination-impossible-to-replicate-for-ai]]"]
+---
+
+# Post-2008 financial regulation achieved partial international success (Basel III, FSB) despite high competitive stakes because commercial network effects made compliance self-enforcing through correspondent banking relationships and financial flows provided verifiable compliance mechanisms
+
+Basel III partially succeeded internationally despite high competitive stakes because it possessed two enabling conditions absent in AI governance: commercial network effects (Condition 2) and verifiable compliance (Condition 4 partial). International banks require correspondent banking relationships to clear cross-border transactions, making Basel III compliance commercially self-enforcing — non-compliant banks face higher costs and difficulty maintaining US/EU banking partnerships. This is the exact mechanism of TCP/IP adoption where non-adoption equals network exclusion. Basel III didn't require binding treaty enforcement because market exclusion was the enforcement mechanism. Additionally, financial flows go through trackable systems (SWIFT, central bank settlement, audited financial statements), making compliance verifiable in ways that AI safety compliance and cybersecurity compliance are not. AI lacks both conditions: safety compliance imposes costs without commercial advantage, and AI capability is software-based, non-physical, and unverifiable without interpretability breakthroughs. This explains why 'financial regulation shows triggering events can produce international governance' is wrong as an AI analog — finance has Conditions 2 and 4; AI has neither. However, this analysis reveals the most actionable pathway: IF AI safety certification could be made a prerequisite for cloud provider relationships, insurance access, or international financial services — artificially creating Condition 2 — international governance through commercial self-enforcement might become tractable. This would require policy engineering to construct network effects rather than waiting for them to emerge naturally.
