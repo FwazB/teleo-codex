@@ -7,9 +7,10 @@ date: 2026-01-29
 domain: health
 secondary_domains: []
 format: government-data
-status: unprocessed
+status: null-result
 priority: medium
 tags: [life-expectancy, CDC, 2024-data, opioid-deaths, COVID, cardiovascular, headline-metric, belief-1]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
