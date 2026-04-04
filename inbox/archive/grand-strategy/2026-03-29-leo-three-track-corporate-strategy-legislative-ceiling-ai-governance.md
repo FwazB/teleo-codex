@@ -7,10 +7,13 @@ date: 2026-03-29
 domain: grand-strategy
 secondary_domains: [ai-alignment]
 format: synthesis
-status: unprocessed
+status: processed
+processed_by: leo
+processed_date: 2026-04-04
 priority: high
 tags: [three-track-corporate-strategy, legislative-ceiling, strategic-interest-inversion, voluntary-governance, mandatory-governance, legal-mechanism-gap, pac-investment, corporate-ethics-limits, statutory-governance, anthropic-pac, dod-exemption, governance-instrument-asymmetry, belief-1, scope-qualifier, cross-domain-synthesis]
 flagged_for_theseus: ["corporate ethics structural limits claim may belong in ai-alignment domain — the four-factor TechPolicy.Press framework maps to Theseus territory; check domain placement before extraction"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
