@@ -7,11 +7,14 @@ date: 2026-03-16
 domain: space-development
 secondary_domains: [manufacturing, energy]
 format: thread
-status: unprocessed
+status: processed
+processed_by: astra
+processed_date: 2026-04-04
 priority: high
 tags: [NVIDIA, Vera-Rubin, Space-1, orbital-data-center, ODC, AI-compute, hardware, GTC-2026, commercial-ecosystem]
 flagged_for_theseus: ["NVIDIA building orbital-grade AI hardware: does this change the AI scaling constraint picture? If inferencing happens in orbit, what are the implications for AI architecture and data sovereignty?"]
 flagged_for_rio: ["NVIDIA's entry into the orbital compute hardware market validates sector viability — what is the investment signal from a hardware supplier of NVIDIA's scale making this commitment?"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
