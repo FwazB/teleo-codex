@@ -1,23 +1,37 @@
 ---
 type: entity
 entity_type: company
-name: "Organization Technology LLC"
-domain: internet-finance
+name: Organization Technology LLC
 status: active
-tracked_by: rio
-created: 2026-03-11
+founded: 2024-08
+domain: internet-finance
+parent_org: MetaDAO LLC
 ---
 
 # Organization Technology LLC
 
-## Overview
-Organization Technology LLC is a US entity created as a payment vehicle for MetaDAO contributors. The entity does not own intellectual property (all IP remains with MetaDAO LLC) and operates under a services agreement approved through futarchy governance. The agreement establishes an annualized burn rate of $1.378M for MetaDAO operations.
+US services entity created by MetaDAO to handle contributor payments and operational expenses.
+
+## Structure
+
+- Does not own intellectual property (all IP owned by MetaDAO LLC)
+- Responsible for costs of services and development
+- No authority to encumber MetaDAO LLC
+- Can be canceled by MetaDAO with 30-day notice or immediately for material breach
+
+## Operations
+
+- Expected annualized burn: $1.378M
+- Handles payroll for MetaDAO contributors
+- Manages administrative expenses
+- Receives monthly disbursements from MetaDAO LLC treasury
+
+## Governance
+
+- Significant material expenses require MetaDAO governance approval
+- Services agreement executed via memo instruction on MetaDAO proposal
+- First disbursement: September 1, 2024
 
 ## Timeline
-- **2024-08-31** — Services agreement proposed to MetaDAO through futarchy governance
-- **2024-09-03** — Services agreement approved by MetaDAO (Proposal 6)
-- **2024-09-01** — First disbursement from MetaDAO LLC scheduled (or when passed, whichever later)
 
-## Relationship to KB
-- [[metadao]] — payment vehicle for contributor compensation
-- Part of MetaDAO's operational infrastructure following strategic partnership (Proposal 19)
+- **2024-08-31** — [[metadao-services-agreement-org-tech]] Passed: Services agreement approved, $1.378M annual burn authorized
