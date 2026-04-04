@@ -5,6 +5,10 @@ description: "The binding constraint on GenAI's disruption of Hollywood is not w
 confidence: likely
 source: "Clay, from Doug Shapiro's 'AI Use Cases in Hollywood' (The Mediator, September 2023) and 'How Far Will AI Video Go?' (The Mediator, February 2025)"
 created: 2026-03-06
+supports:
+  - "consumer ai acceptance diverges by use case with creative work facing 4x higher rejection than functional applications"
+reweave_edges:
+  - "consumer ai acceptance diverges by use case with creative work facing 4x higher rejection than functional applications|supports|2026-04-04"
 ---
 
 # GenAI adoption in entertainment will be gated by consumer acceptance not technology capability

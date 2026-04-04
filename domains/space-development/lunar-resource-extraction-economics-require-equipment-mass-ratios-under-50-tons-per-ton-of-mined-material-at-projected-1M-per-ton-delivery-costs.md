@@ -6,6 +6,10 @@ confidence: experimental
 source: "Astra, Space Ambition / Beyond Earth 'Lunar Resources: Is the Industry Ready for VC?' February 2025"
 created: 2026-03-23
 challenged_by: ["$1M/ton delivery cost assumes Starship achieves full reuse and high lunar cadence which remains speculative; current CLPS costs are $1.2-1.5M per kg — 1000x higher"]
+related:
+  - "the asteroid precious metals price paradox means mining success at scale collapses the prices that justify the mining"
+reweave_edges:
+  - "the asteroid precious metals price paradox means mining success at scale collapses the prices that justify the mining|related|2026-04-04"
 ---
 
 # Lunar resource extraction economics require equipment mass ratios under 50 tons per ton of mined material at projected 1M per ton delivery costs

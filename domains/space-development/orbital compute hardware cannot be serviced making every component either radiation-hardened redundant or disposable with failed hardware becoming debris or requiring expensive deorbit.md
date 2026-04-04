@@ -8,6 +8,10 @@ created: 2026-02-17
 depends_on:
   - "space-based computing at datacenter scale is blocked by thermal physics because radiative cooling in vacuum requires surface areas that grow faster than compute density"
   - "orbital debris is a classic commons tragedy where individual launch incentives are private but collision risk is externalized to all operators"
+supports:
+  - "space debris removal is becoming a required infrastructure service as every new constellation increases collision risk toward Kessler syndrome"
+reweave_edges:
+  - "space debris removal is becoming a required infrastructure service as every new constellation increases collision risk toward Kessler syndrome|supports|2026-04-04"
 ---
 
 # Orbital compute hardware cannot be serviced making every component either radiation-hardened redundant or disposable with failed hardware becoming debris or requiring expensive deorbit

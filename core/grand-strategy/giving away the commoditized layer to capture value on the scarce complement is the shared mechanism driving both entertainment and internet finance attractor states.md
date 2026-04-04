@@ -13,6 +13,12 @@ depends_on:
   - "[[giving away the intelligence layer to capture value on capital flow is the business model because domain expertise is the distribution mechanism not the revenue source]]"
   - "[[when profits disappear at one layer of a value chain they emerge at an adjacent layer through the conservation of attractive profits]]"
   - "[[LLMs shift investment management from economies of scale to economies of edge because AI collapses the analyst labor cost that forced funds to accumulate AUM rather than generate alpha]]"
+related:
+  - "a creators accumulated knowledge graph not content library is the defensible moat in AI abundant content markets"
+  - "content serving commercial functions can simultaneously serve meaning functions when revenue model rewards relationship depth"
+reweave_edges:
+  - "a creators accumulated knowledge graph not content library is the defensible moat in AI abundant content markets|related|2026-04-04"
+  - "content serving commercial functions can simultaneously serve meaning functions when revenue model rewards relationship depth|related|2026-04-04"
 ---
 
 # giving away the commoditized layer to capture value on the scarce complement is the shared mechanism driving both entertainment and internet finance attractor states

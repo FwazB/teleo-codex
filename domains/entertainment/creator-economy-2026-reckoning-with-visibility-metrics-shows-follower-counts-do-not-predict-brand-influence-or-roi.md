@@ -7,6 +7,10 @@ source: "Clay, extracted from ExchangeWire, 'The Creator Economy in 2026: Tappin
 created: 2026-03-11
 secondary_domains:
   - cultural-dynamics
+related:
+  - "creators became primary distribution layer for under 35 news consumption by 2025 surpassing traditional channels"
+reweave_edges:
+  - "creators became primary distribution layer for under 35 news consumption by 2025 surpassing traditional channels|related|2026-04-04"
 ---
 
 # creator economy's 2026 reckoning with visibility metrics shows that follower counts and surface-level engagement do not predict brand influence or ROI

@@ -12,8 +12,12 @@ depends_on:
   - "power is the binding constraint on all space operations because every capability from ISRU to manufacturing to life support is power-limited"
 related:
   - "Orbital data center thermal management is a scale-dependent engineering challenge not a hard physics constraint with passive cooling sufficient at CubeSat scale and tractable solutions at megawatt scale"
+  - "Radiative cooling in space is a cost advantage over terrestrial data centers, not merely a constraint to overcome, with claimed cooling costs of $0.002-0.005/kWh versus terrestrial active cooling"
+  - "solar irradiance in LEO delivers 8 10x ground based solar power with near continuous availability in sun synchronous orbits making orbital compute power abundant where terrestrial facilities are power starved"
 reweave_edges:
   - "Orbital data center thermal management is a scale-dependent engineering challenge not a hard physics constraint with passive cooling sufficient at CubeSat scale and tractable solutions at megawatt scale|related|2026-04-04"
+  - "Radiative cooling in space is a cost advantage over terrestrial data centers, not merely a constraint to overcome, with claimed cooling costs of $0.002-0.005/kWh versus terrestrial active cooling|related|2026-04-04"
+  - "solar irradiance in LEO delivers 8 10x ground based solar power with near continuous availability in sun synchronous orbits making orbital compute power abundant where terrestrial facilities are power starved|related|2026-04-04"
 ---
 
 # Space-based computing at datacenter scale is blocked by thermal physics because radiative cooling in vacuum requires surface areas that grow faster than compute density

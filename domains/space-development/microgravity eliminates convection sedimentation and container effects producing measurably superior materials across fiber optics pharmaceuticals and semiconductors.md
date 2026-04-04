@@ -7,6 +7,10 @@ source: "Astra, web research compilation February 2026"
 created: 2026-02-17
 depends_on:
   - "the space manufacturing killer app sequence is pharmaceuticals now ZBLAN fiber in 3-5 years and bioprinted organs in 15-25 years each catalyzing the next tier of orbital infrastructure"
+supports:
+  - "varda space biologics development blurs three tier manufacturing sequence"
+reweave_edges:
+  - "varda space biologics development blurs three tier manufacturing sequence|supports|2026-04-04"
 ---
 
 # Microgravity eliminates convection sedimentation and container effects producing measurably superior materials across fiber optics pharmaceuticals and semiconductors

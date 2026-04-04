@@ -8,6 +8,10 @@ created: 2026-02-20
 depends_on:
   - "fanchise management is a stack of increasing fan engagement from content extensions through co-creation and co-ownership"
   - "entertainment IP should be treated as a multi-sided platform that enables fan creation rather than a unidirectional broadcast asset"
+supports:
+  - "Claynosaurz"
+reweave_edges:
+  - "Claynosaurz|supports|2026-04-04"
 ---
 
 # Community co-creation in animation production includes storyboard sharing, script collaboration, and collectible integration as specific mechanisms

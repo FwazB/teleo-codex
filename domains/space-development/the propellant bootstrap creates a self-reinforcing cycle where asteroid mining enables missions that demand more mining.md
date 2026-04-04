@@ -8,6 +8,10 @@ created: 2026-02-17
 depends_on:
   - "orbital propellant depots are the enabling infrastructure for all deep-space operations because they break the tyranny of the rocket equation"
   - "water is the strategic keystone resource of the cislunar economy because it simultaneously serves as propellant life support radiation shielding and thermal management"
+related:
+  - "the megastructure launch sequence from skyhooks to Lofstrom loops to orbital rings may be economically self bootstrapping if each stage generates sufficient returns to fund the next"
+reweave_edges:
+  - "the megastructure launch sequence from skyhooks to Lofstrom loops to orbital rings may be economically self bootstrapping if each stage generates sufficient returns to fund the next|related|2026-04-04"
 ---
 
 # The propellant bootstrap creates a self-reinforcing cycle where asteroid mining enables missions that demand more mining

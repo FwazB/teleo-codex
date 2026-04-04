@@ -7,6 +7,10 @@ source: "ExchangeWire analysis of creator economy trends, December 16, 2025"
 created: 2025-12-16
 secondary_domains:
   - internet-finance
+related:
+  - "creators became primary distribution layer for under 35 news consumption by 2025 surpassing traditional channels"
+reweave_edges:
+  - "creators became primary distribution layer for under 35 news consumption by 2025 surpassing traditional channels|related|2026-04-04"
 ---
 
 # Creator-brand partnerships are shifting from transactional campaigns toward long-term joint ventures with shared formats, audiences, and revenue

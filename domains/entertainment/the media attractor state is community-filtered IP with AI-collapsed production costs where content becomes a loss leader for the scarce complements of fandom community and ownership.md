@@ -5,6 +5,10 @@ description: "Derived using the 8-component template -- two keystone variables (
 confidence: likely
 source: "Media attractor state derivation using vault knowledge (16 Shapiro notes, community ownership notes, memetics notes) + 2026 industry research; Rumelt Good Strategy Bad Strategy; Shapiro The Mediator; Christensen disruption theory"
 created: 2026-03-01
+related:
+  - "cost plus deals shifted economic risk from talent to streamers while misaligning creative incentives"
+reweave_edges:
+  - "cost plus deals shifted economic risk from talent to streamers while misaligning creative incentives|related|2026-04-04"
 ---
 
 # the media attractor state is community-filtered IP with AI-collapsed production costs where content becomes a loss leader for the scarce complements of fandom community and ownership

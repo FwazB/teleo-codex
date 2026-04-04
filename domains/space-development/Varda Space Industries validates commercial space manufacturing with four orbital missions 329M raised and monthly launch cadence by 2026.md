@@ -9,6 +9,13 @@ depends_on:
   - "space-based pharmaceutical manufacturing produces clinically superior drug formulations that cannot be replicated on Earth"
   - "microgravity-discovered pharmaceutical polymorphs are a novel IP mechanism because new crystal forms enable patent extension reformulation and new delivery methods"
   - "launch cost reduction is the keystone variable that unlocks every downstream space industry at specific price thresholds"
+supports:
+  - "varda space biologics development blurs three tier manufacturing sequence"
+reweave_edges:
+  - "varda space biologics development blurs three tier manufacturing sequence|supports|2026-04-04"
+  - "varda vertical integration reduces space manufacturing access costs|related|2026-04-04"
+related:
+  - "varda vertical integration reduces space manufacturing access costs"
 ---
 
 # Varda Space Industries validates commercial space manufacturing with four orbital missions 329M raised and monthly launch cadence by 2026

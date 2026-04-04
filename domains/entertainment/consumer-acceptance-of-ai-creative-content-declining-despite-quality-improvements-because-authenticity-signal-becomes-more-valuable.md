@@ -6,6 +6,10 @@ confidence: likely
 source: "Billion Dollar Boy survey (July 2025, 4,000 consumers ages 16+ in US and UK); Goldman Sachs survey (August 2025); CivicScience survey (July 2025)"
 created: 2026-03-11
 depends_on: ["GenAI adoption in entertainment will be gated by consumer acceptance not technology capability"]
+supports:
+  - "consumer ai acceptance diverges by use case with creative work facing 4x higher rejection than functional applications"
+reweave_edges:
+  - "consumer ai acceptance diverges by use case with creative work facing 4x higher rejection than functional applications|supports|2026-04-04"
 ---
 
 # Consumer acceptance of AI creative content is declining despite improving quality because the authenticity signal itself becomes more valuable as AI-human distinction erodes

@@ -5,6 +5,10 @@ description: "The 1967 OST with 118 state parties prohibits sovereignty claims o
 confidence: proven
 source: "Outer Space Treaty (1967) text, Moon Agreement (1979) ratification record (17 states, no major space power), UNCOPUOS proceedings, legal scholarship on OST Article II interpretation"
 created: 2026-03-08
+related:
+  - "the Artemis Accords create a de facto legal framework for space resource extraction signed by 61 countries but contested by China and Russia"
+reweave_edges:
+  - "the Artemis Accords create a de facto legal framework for space resource extraction signed by 61 countries but contested by China and Russia|related|2026-04-04"
 ---
 
 # the Outer Space Treaty created a constitutional framework for space but left resource rights property and settlement governance deliberately ambiguous

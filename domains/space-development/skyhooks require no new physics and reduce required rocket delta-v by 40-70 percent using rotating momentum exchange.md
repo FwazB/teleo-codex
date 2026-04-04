@@ -5,6 +5,10 @@ description: "Rotating momentum-exchange tethers in LEO catch suborbital payload
 confidence: speculative
 source: "Astra, synthesized from Moravec (1977) rotating skyhook concept, subsequent NASA/NIAC studies on momentum-exchange electrodynamic reboost (MXER) tethers, and the MXER program cancellation record"
 created: 2026-03-10
+supports:
+  - "the megastructure launch sequence from skyhooks to Lofstrom loops to orbital rings may be economically self bootstrapping if each stage generates sufficient returns to fund the next"
+reweave_edges:
+  - "the megastructure launch sequence from skyhooks to Lofstrom loops to orbital rings may be economically self bootstrapping if each stage generates sufficient returns to fund the next|supports|2026-04-04"
 ---
 
 # skyhooks require no new physics and reduce required rocket delta-v by 40-70 percent using rotating momentum exchange

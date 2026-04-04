@@ -6,6 +6,10 @@ created: 2026-02-17
 source: "Centola 2010 Science, Centola 2018 Science, web research compilation February 2026"
 confidence: likely
 tradition: "network science, complex contagion, diffusion theory"
+supports:
+  - "community owned IP grows through complex contagion not viral spread because fandom requires multiple reinforcing exposures from trusted community members"
+reweave_edges:
+  - "community owned IP grows through complex contagion not viral spread because fandom requires multiple reinforcing exposures from trusted community members|supports|2026-04-04"
 ---
 
 Damon Centola's research distinguishes two types of social contagion with fundamentally different diffusion dynamics. Simple contagion (information, disease) requires only one contact for transmission and spreads best through weak ties and small-world networks. Complex contagion (behavioral change, ideology adoption) requires multiple sources of reinforcement before adoption. Counterintuitively, weak ties and small-world networks can actually slow complex contagion because a signal traveling across a weak tie arrives alone, without social reinforcement.

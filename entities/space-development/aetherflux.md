@@ -9,6 +9,10 @@ status: active
 domain: space-development
 secondary_domains: [energy]
 tags: [SBSP, space-based-solar-power, orbital-data-center, infrared-laser, LEO, dual-use, defense]
+supports:
+  - "Space-based solar power and orbital data centers share infrastructure making ODC the near-term revenue bridge to long-term SBSP"
+reweave_edges:
+  - "Space-based solar power and orbital data centers share infrastructure making ODC the near-term revenue bridge to long-term SBSP|supports|2026-04-04"
 ---
 
 # Aetherflux

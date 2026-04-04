@@ -11,6 +11,10 @@ depends_on:
 secondary_domains:
   - collective-intelligence
   - grand-strategy
+related:
+  - "spacetech series a funding gap is the structural bottleneck because specialized vcs concentrate at seed while generalists lack domain expertise for hardware companies"
+reweave_edges:
+  - "spacetech series a funding gap is the structural bottleneck because specialized vcs concentrate at seed while generalists lack domain expertise for hardware companies|related|2026-04-04"
 ---
 
 # space governance gaps are widening not narrowing because technology advances exponentially while institutional design advances linearly

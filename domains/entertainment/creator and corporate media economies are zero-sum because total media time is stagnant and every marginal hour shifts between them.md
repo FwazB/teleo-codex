@@ -5,6 +5,10 @@ description: "The creator media economy is roughly 250 billion dollars globally 
 confidence: likely
 source: "Doug Shapiro, 'The Relentless, Inevitable March of the Creator Economy', The Mediator (Substack)"
 created: 2026-03-01
+related:
+  - "creators became primary distribution layer for under 35 news consumption by 2025 surpassing traditional channels"
+reweave_edges:
+  - "creators became primary distribution layer for under 35 news consumption by 2025 surpassing traditional channels|related|2026-04-04"
 ---
 
 # creator and corporate media economies are zero-sum because total media time is stagnant and every marginal hour shifts between them

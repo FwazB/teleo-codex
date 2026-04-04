@@ -8,6 +8,10 @@ source: "Clay, from IAB 'The AI Ad Gap Widens' report, 2026"
 created: 2026-03-12
 depends_on: ["GenAI adoption in entertainment will be gated by consumer acceptance not technology capability"]
 challenged_by: []
+related:
+  - "consumer ai acceptance diverges by use case with creative work facing 4x higher rejection than functional applications"
+reweave_edges:
+  - "consumer ai acceptance diverges by use case with creative work facing 4x higher rejection than functional applications|related|2026-04-04"
 ---
 
 # Consumer rejection of AI-generated ads intensifies as AI quality improves, disproving the exposure-leads-to-acceptance hypothesis

@@ -5,6 +5,15 @@ description: "Web3-native entertainment brands like Claynosaurz demonstrate a 'l
 confidence: experimental
 source: "Clay, from Claynosaurz entertainment industry analysis and Variety exclusive on Mediawan animated series partnership (June 2025)"
 created: 2026-03-06
+supports:
+  - "Claynosaurz"
+  - "community owned IP grows through complex contagion not viral spread because fandom requires multiple reinforcing exposures from trusted community members"
+reweave_edges:
+  - "Claynosaurz|supports|2026-04-04"
+  - "community co creation in animation production includes storyboard sharing script collaboration and collectible integration as specific mechanisms|related|2026-04-04"
+  - "community owned IP grows through complex contagion not viral spread because fandom requires multiple reinforcing exposures from trusted community members|supports|2026-04-04"
+related:
+  - "community co creation in animation production includes storyboard sharing script collaboration and collectible integration as specific mechanisms"
 ---
 
 # Progressive validation through community building reduces development risk by proving audience demand before production investment
