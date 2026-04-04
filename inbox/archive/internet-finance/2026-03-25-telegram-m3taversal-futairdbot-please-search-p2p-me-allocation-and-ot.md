@@ -7,12 +7,15 @@ url: ""
 date: 2026-03-25
 domain: internet-finance
 format: conversation
-status: unprocessed
+status: processed
+processed_by: rio
+processed_date: 2026-04-04
 priority: high
 intake_tier: directed
 rationale: "please search P2p.me allocation and other similar searches and read the posts. I want to understand how p2p.me is thinking about allocating their fundraise if it is massively oversubscribed"
 proposed_by: "@m3taversal"
 tags: [telegram, ownership-community]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Conversation
