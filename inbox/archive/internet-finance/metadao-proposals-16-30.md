@@ -5,10 +5,13 @@ title: "MetaDAO Proposals 16-30 — Full Proposal Text"
 date: 2026-03-23
 domain: internet-finance
 format: governance-document
-status: unprocessed
+status: processed
+processed_by: rio
+processed_date: 2026-04-04
 proposed_by: "@m3taversal"
 contribution_type: research-direction
 tags: [metadao, governance, proposals, decision-markets]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 # MetaDAO Proposals 16-30
