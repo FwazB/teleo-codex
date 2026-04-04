@@ -7,9 +7,10 @@ date: 2026-03-26
 domain: grand-strategy
 secondary_domains: [ai-alignment]
 format: synthesis
-status: unprocessed
+status: null-result
 priority: high
 tags: [belief-6, grand-strategy, accountability-condition, rsp-v3, govai, pause-commitment-removed, cyber-ops-removed, voluntary-governance, self-reporting, adaptive-strategy-vs-drift, B6-evidence]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
