@@ -6,6 +6,10 @@ confidence: experimental
 source: "rio, derived from Milgrom & Weber (1982) on common vs private value auctions, Wilson (1977) on winner's curse, applied to token launch mechanisms"
 created: 2026-03-07
 secondary_domains: [mechanisms]
+related:
+  - "auction theory reveals that allocation mechanism design determines price discovery efficiency and revenue because different auction formats produce different outcomes depending on bidder information structure and risk preferences"
+reweave_edges:
+  - "auction theory reveals that allocation mechanism design determines price discovery efficiency and revenue because different auction formats produce different outcomes depending on bidder information structure and risk preferences|related|2026-04-04"
 ---
 
 # Token launches are hybrid-value auctions where common-value price discovery and private-value community alignment require different mechanisms because auction theory optimized for one degrades the other
