@@ -7,11 +7,14 @@ date: 2026-03-19
 domain: space-development
 secondary_domains: [energy, manufacturing]
 format: thread
-status: unprocessed
+status: processed
+processed_by: astra
+processed_date: 2026-04-04
 priority: high
 tags: [blue-origin, project-sunrise, orbital-data-center, AI-compute, FCC, megaconstellation, vertical-integration, new-glenn, sun-synchronous]
 flagged_for_theseus: ["orbital AI compute as new scaling infrastructure — does moving AI to orbit change the economics of AI scaling? Addresses physical constraints on terrestrial data centers (water, land, energy)"]
 flagged_for_rio: ["51,600 orbital data center satellites represent a new space infrastructure asset class — what does the investment thesis look like for orbital AI compute vs. terrestrial?"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
