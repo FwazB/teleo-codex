@@ -1,10 +1,11 @@
 ---
 type: challenge
-target: "legacy media is consolidating into three surviving entities because the Warner-Paramount merger eliminates the fourth independent major and forecloses alternative industry structures"
+challenge_type: boundary
+target_claim: "legacy media is consolidating into three surviving entities because the Warner-Paramount merger eliminates the fourth independent major and forecloses alternative industry structures"
 domain: entertainment
 description: "The three-body oligopoly thesis implies franchise IP dominates creative strategy, but the largest non-franchise opening of 2026 suggests prestige adaptations remain viable tentpole investments"
 status: accepted
-strength: moderate
+confidence: experimental
 source: "Clay — analysis of Project Hail Mary theatrical performance vs consolidation thesis predictions"
 created: 2026-04-01
 resolved: 2026-04-03

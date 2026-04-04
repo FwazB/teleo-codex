@@ -28,7 +28,7 @@ This is already visible: MrBeast's format innovations (philanthropy-as-entertain
 ## Evidence
 - Henrich (2015): Collective brain theory — population size and interconnectedness predict innovation rate; isolated populations lose complexity
 - Studio consolidation: 6 majors → 3 survivors (2020-2026), each merger reducing independent creative decision nodes
-- Creator economy: $250B+ market growing 25%/yr, millions of independent creative nodes
+- Creator economy: a market growing at 25%/yr with millions of independent creative nodes
 - Format innovation originating from creator networks: MrBeast (philanthropy-entertainment), Claynosaurz (community-owned IP), arscontexta (human-AI content pairs)
 - Information cascades: Platform-mediated copying and recombination between creator nodes is faster than studio development cycles
 
