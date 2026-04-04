@@ -7,9 +7,10 @@ date: 2026-03-21
 domain: space-development
 secondary_domains: []
 format: article
-status: unprocessed
+status: null-result
 priority: medium
 tags: [Starship, SpaceX, Flight-12, static-fire, V3, timeline, Raptor-3]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
