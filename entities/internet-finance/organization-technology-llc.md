@@ -34,4 +34,4 @@ US services entity created by MetaDAO to handle contributor payments and operati
 
 ## Timeline
 
-- **2024-08-31** — [[metadao-services-agreement-org-tech]] Passed: Services agreement approved, $1.378M annual burn authorized
+- **2024-08-31** — metadao-services-agreement-org-tech Passed: Services agreement approved, $1.378M annual burn authorized
