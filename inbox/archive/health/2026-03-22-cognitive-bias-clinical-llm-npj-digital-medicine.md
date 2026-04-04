@@ -7,9 +7,12 @@ date: 2025-01-01
 domain: health
 secondary_domains: [ai-alignment]
 format: research paper
-status: unprocessed
+status: processed
+processed_by: vida
+processed_date: 2026-04-04
 priority: medium
 tags: [cognitive-bias, llm, clinical-ai, anchoring-bias, framing-bias, automation-bias, confirmation-bias, npj-digital-medicine]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
