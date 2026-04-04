@@ -7,9 +7,12 @@ date: 2026-01-01
 domain: ai-alignment
 secondary_domains: [grand-strategy]
 format: legal-analysis
-status: unprocessed
+status: processed
+processed_by: theseus
+processed_date: 2026-04-04
 priority: medium
 tags: [LAWS, autonomous-weapons, international-law, IHL, treaty, SIPRI, ASIL, meaningful-human-control]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
