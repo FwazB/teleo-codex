@@ -6,6 +6,10 @@ confidence: experimental
 source: "German Aerospace Center (DLR) assessment via Phys.org, March 2026"
 created: 2026-03-11
 secondary_domains: [grand-strategy]
+related:
+  - "China is the only credible peer competitor in space with comprehensive capabilities and state directed acceleration closing the reusability gap in 5 8 years"
+reweave_edges:
+  - "China is the only credible peer competitor in space with comprehensive capabilities and state directed acceleration closing the reusability gap in 5 8 years|related|2026-04-04"
 ---
 
 # European aerospace institutions assess that Starship-class capability is strategically necessary, not merely advantageous

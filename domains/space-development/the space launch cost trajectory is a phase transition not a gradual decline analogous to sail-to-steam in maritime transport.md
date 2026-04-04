@@ -11,6 +11,10 @@ depends_on:
 secondary_domains:
   - teleological-economics
   - critical-systems
+supports:
+  - "europe space launch strategic irrelevance without starship class capability"
+reweave_edges:
+  - "europe space launch strategic irrelevance without starship class capability|supports|2026-04-04"
 ---
 
 # the space launch cost trajectory is a phase transition not a gradual decline analogous to sail-to-steam in maritime transport

@@ -5,6 +5,10 @@ description: "Within the GLP-1 class, semaglutide shows 2.5x better one-year per
 confidence: likely
 source: "Journal of Managed Care & Specialty Pharmacy, Real-world Persistence and Adherence to GLP-1 RAs Among Obese Commercially Insured Adults Without Diabetes, 2024-08-01"
 created: 2026-03-11
+related:
+  - "semaglutide reduces kidney disease progression 24 percent and delays dialysis creating largest per patient cost savings"
+reweave_edges:
+  - "semaglutide reduces kidney disease progression 24 percent and delays dialysis creating largest per patient cost savings|related|2026-04-04"
 ---
 
 # Semaglutide achieves 47 percent one-year persistence versus 19 percent for liraglutide showing drug-specific adherence variation of 2.5x

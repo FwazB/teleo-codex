@@ -6,6 +6,12 @@ confidence: likely
 source: "Astra, web research compilation February 2026"
 created: 2026-03-20
 challenged_by: ["falling launch costs may undercut Model A economics if Earth-launched water becomes cheaper than asteroid-derived water"]
+related:
+  - "asteroid mining and orbital habitats should be prioritized over planetary colonization because gravity wells are the binding constraint on opening the solar system to humanity"
+  - "lunar resource extraction economics require equipment mass ratios under 50 tons per ton of mined material at projected 1M per ton delivery costs"
+reweave_edges:
+  - "asteroid mining and orbital habitats should be prioritized over planetary colonization because gravity wells are the binding constraint on opening the solar system to humanity|related|2026-04-04"
+  - "lunar resource extraction economics require equipment mass ratios under 50 tons per ton of mined material at projected 1M per ton delivery costs|related|2026-04-04"
 ---
 
 # Asteroid mining economics split into three distinct business models with water-for-propellant viable near-term and metals-for-Earth-return decades away

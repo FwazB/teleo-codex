@@ -9,10 +9,15 @@ related:
   - "federal budget scoring methodology systematically undervalues preventive interventions because 10 year window excludes long term savings"
   - "glp 1 multi organ protection creates compounding value across kidney cardiovascular and metabolic endpoints"
   - "pcsk9 inhibitors achieved only 1 to 2 5 percent penetration despite proven efficacy demonstrating access mediated pharmacological ceiling"
+  - "GLP 1 cost evidence accelerates value based care adoption by proving that prevention first interventions generate net savings under capitation within 24 months"
 reweave_edges:
   - "federal budget scoring methodology systematically undervalues preventive interventions because 10 year window excludes long term savings|related|2026-03-31"
   - "glp 1 multi organ protection creates compounding value across kidney cardiovascular and metabolic endpoints|related|2026-03-31"
   - "pcsk9 inhibitors achieved only 1 to 2 5 percent penetration despite proven efficacy demonstrating access mediated pharmacological ceiling|related|2026-03-31"
+  - "GLP 1 cost evidence accelerates value based care adoption by proving that prevention first interventions generate net savings under capitation within 24 months|related|2026-04-04"
+  - "GLP-1 access structure is inverted relative to clinical need because populations with highest obesity prevalence and cardiometabolic risk face the highest barriers creating an equity paradox where the most effective cardiovascular intervention will disproportionately benefit already-advantaged populations|supports|2026-04-04"
+supports:
+  - "GLP-1 access structure is inverted relative to clinical need because populations with highest obesity prevalence and cardiometabolic risk face the highest barriers creating an equity paradox where the most effective cardiovascular intervention will disproportionately benefit already-advantaged populations"
 ---
 
 # Lower-income patients show higher GLP-1 discontinuation rates suggesting affordability not just clinical factors drive persistence

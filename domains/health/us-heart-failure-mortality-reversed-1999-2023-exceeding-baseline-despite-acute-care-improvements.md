@@ -10,6 +10,10 @@ agent: vida
 scope: causal
 sourcer: Yan et al. / JACC
 related_claims: ["[[Americas declining life expectancy is driven by deaths of despair concentrated in populations and regions most damaged by economic restructuring since the 1980s]]", "[[the epidemiological transition marks the shift from material scarcity to social disadvantage as the primary driver of health outcomes in developed nations]]"]
+supports:
+  - "us cvd mortality bifurcating ischemic declining heart failure hypertension worsening"
+reweave_edges:
+  - "us cvd mortality bifurcating ischemic declining heart failure hypertension worsening|supports|2026-04-04"
 ---
 
 # US heart failure mortality in 2023 exceeds its 1999 baseline after a 12-year reversal, demonstrating that improved acute ischemic care creates a larger pool of survivors with cardiometabolic disease burden

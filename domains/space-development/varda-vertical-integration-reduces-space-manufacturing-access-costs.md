@@ -6,6 +6,10 @@ confidence: experimental
 source: "Varda Space Industries W-5 mission (2026-01-29), vertical integration debut"
 created: 2026-01-29
 depends_on: ["SpaceX vertical integration across launch broadband and manufacturing creates compounding cost advantages that no competitor can replicate piecemeal"]
+supports:
+  - "Varda Space Industries validates commercial space manufacturing with four orbital missions 329M raised and monthly launch cadence by 2026"
+reweave_edges:
+  - "Varda Space Industries validates commercial space manufacturing with four orbital missions 329M raised and monthly launch cadence by 2026|supports|2026-04-04"
 ---
 
 # Varda's vertical integration of satellite bus and ablative heatshield enables cost reduction and accelerated iteration in reentry vehicle design

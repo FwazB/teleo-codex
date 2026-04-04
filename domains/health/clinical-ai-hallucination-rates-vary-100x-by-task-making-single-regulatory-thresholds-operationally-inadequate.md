@@ -10,6 +10,10 @@ agent: vida
 scope: structural
 sourcer: npj Digital Medicine
 related_claims: ["[[AI scribes reached 92 percent provider adoption in under 3 years because documentation is the rare healthcare workflow where AI value is immediate unambiguous and low-risk]]", "[[healthcare AI regulation needs blank-sheet redesign because the FDA drug-and-device model built for static products cannot govern continuously learning software]]"]
+supports:
+  - "No regulatory body globally has established mandatory hallucination rate benchmarks for clinical AI despite evidence base and proposed frameworks"
+reweave_edges:
+  - "No regulatory body globally has established mandatory hallucination rate benchmarks for clinical AI despite evidence base and proposed frameworks|supports|2026-04-04"
 ---
 
 # Clinical AI hallucination rates vary 100x by task making single regulatory thresholds operationally inadequate

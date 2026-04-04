@@ -6,6 +6,10 @@ confidence: likely
 source: "Astra, SpaceX announcements and web research February 2026"
 created: 2026-03-20
 challenged_by: ["lunar environment differs fundamentally from Mars — 1/6g vs 1/3g, no atmosphere, different regolith chemistry — so lunar-proven systems may need significant redesign for Mars"]
+related:
+  - "lunar resource extraction economics require equipment mass ratios under 50 tons per ton of mined material at projected 1M per ton delivery costs"
+reweave_edges:
+  - "lunar resource extraction economics require equipment mass ratios under 50 tons per ton of mined material at projected 1M per ton delivery costs|related|2026-04-04"
 ---
 
 # The Moon serves as a proving ground for Mars settlement because 2-day transit enables 180x faster iteration cycles than the 6-month Mars journey

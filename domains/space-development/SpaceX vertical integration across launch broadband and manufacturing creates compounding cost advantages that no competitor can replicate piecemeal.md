@@ -6,6 +6,10 @@ confidence: likely
 source: "Astra synthesis from SpaceX 2025 financials ($19B revenue, ~$2B net income), Starlink subscriber data (10M), launch cadence data (170 launches in 2025), Falcon 9 booster reuse records (32 flights on single first stage)"
 created: 2026-03-07
 challenged_by: "The flywheel thesis assumes Starlink revenue growth continues and that the broadband market sustains the cadence needed for reusability learning. Starlink faces regulatory barriers in several countries, spectrum allocation conflicts, and potential competition from non-LEO broadband (5G/6G terrestrial expansion). If Starlink growth plateaus, the flywheel loses its demand driver. Also, the xAI merger introduces execution complexity that could distract from launch operations."
+related:
+  - "Blue Origin's concurrent announcement of Project Sunrise (51,600 satellites) and New Glenn production ramp while NG-3 slips 6 weeks illustrates the gap between ambitious strategic vision and operational execution capability"
+reweave_edges:
+  - "Blue Origin's concurrent announcement of Project Sunrise (51,600 satellites) and New Glenn production ramp while NG-3 slips 6 weeks illustrates the gap between ambitious strategic vision and operational execution capability|related|2026-04-04"
 ---
 
 # SpaceX vertical integration across launch broadband and manufacturing creates compounding cost advantages that no competitor can replicate piecemeal

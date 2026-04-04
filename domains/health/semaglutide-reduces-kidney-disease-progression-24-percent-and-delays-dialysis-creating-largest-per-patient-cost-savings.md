@@ -9,6 +9,9 @@ supports:
   - "glp 1 multi organ protection creates compounding value across kidney cardiovascular and metabolic endpoints"
 reweave_edges:
   - "glp 1 multi organ protection creates compounding value across kidney cardiovascular and metabolic endpoints|supports|2026-03-31"
+  - "semaglutide achieves 47 percent one year persistence versus 19 percent for liraglutide showing drug specific adherence variation of 2 5x|related|2026-04-04"
+related:
+  - "semaglutide achieves 47 percent one year persistence versus 19 percent for liraglutide showing drug specific adherence variation of 2 5x"
 ---
 
 # Semaglutide reduces kidney disease progression by 24 percent and delays dialysis onset creating the largest per-patient cost savings of any GLP-1 indication because dialysis costs $90K+ per year

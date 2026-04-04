@@ -8,9 +8,11 @@ confidence: likely
 related:
   - "federal budget scoring methodology systematically undervalues preventive interventions because 10 year window excludes long term savings"
   - "home based care could capture 265 billion in medicare spending by 2025 through hospital at home remote monitoring and post acute shift"
+  - "GLP 1 cost evidence accelerates value based care adoption by proving that prevention first interventions generate net savings under capitation within 24 months"
 reweave_edges:
   - "federal budget scoring methodology systematically undervalues preventive interventions because 10 year window excludes long term savings|related|2026-03-31"
   - "home based care could capture 265 billion in medicare spending by 2025 through hospital at home remote monitoring and post acute shift|related|2026-03-31"
+  - "GLP 1 cost evidence accelerates value based care adoption by proving that prevention first interventions generate net savings under capitation within 24 months|related|2026-04-04"
 ---
 
 # value-based care transitions stall at the payment boundary because 60 percent of payments touch value metrics but only 14 percent bear full risk

@@ -10,6 +10,10 @@ secondary_domains:
 depends_on:
   - "Starship achieving routine operations at sub-100 dollars per kg is the single largest enabling condition for the entire space industrial economy"
   - "power is the binding constraint on all space operations because every capability from ISRU to manufacturing to life support is power-limited"
+related:
+  - "Orbital data center thermal management is a scale-dependent engineering challenge not a hard physics constraint with passive cooling sufficient at CubeSat scale and tractable solutions at megawatt scale"
+reweave_edges:
+  - "Orbital data center thermal management is a scale-dependent engineering challenge not a hard physics constraint with passive cooling sufficient at CubeSat scale and tractable solutions at megawatt scale|related|2026-04-04"
 ---
 
 # Space-based computing at datacenter scale is blocked by thermal physics because radiative cooling in vacuum requires surface areas that grow faster than compute density

@@ -6,6 +6,10 @@ confidence: likely
 source: "Journal of Managed Care & Specialty Pharmacy, Real-world Persistence and Adherence to GLP-1 RAs Among Obese Commercially Insured Adults Without Diabetes, 2024-08-01"
 created: 2026-03-11
 depends_on: ["GLP-1 receptor agonists are the largest therapeutic category launch in pharmaceutical history but their chronic use model makes the net cost impact inflationary through 2035"]
+challenges:
+  - "GLP-1 receptor agonists show 20% individual-level mortality reduction but are projected to reduce US population mortality by only 3.5% by 2045 because access barriers and adherence constraints create a 20-year lag between clinical efficacy and population-level detectability"
+reweave_edges:
+  - "GLP-1 receptor agonists show 20% individual-level mortality reduction but are projected to reduce US population mortality by only 3.5% by 2045 because access barriers and adherence constraints create a 20-year lag between clinical efficacy and population-level detectability|challenges|2026-04-04"
 ---
 
 # GLP-1 persistence drops to 15 percent at two years for non-diabetic obesity patients undermining chronic use economics

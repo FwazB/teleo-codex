@@ -9,6 +9,10 @@ depends_on:
   - "attractor states provide gravitational reference points for capital allocation during structural industry change"
 secondary_domains:
   - teleological-economics
+related:
+  - "gate 2 demand formation mechanisms are cost parity constrained with government floors cost independent concentrated buyers requiring 2 3x proximity and organic markets requiring full parity"
+reweave_edges:
+  - "gate 2 demand formation mechanisms are cost parity constrained with government floors cost independent concentrated buyers requiring 2 3x proximity and organic markets requiring full parity|related|2026-04-04"
 ---
 
 # launch cost reduction is the keystone variable that unlocks every downstream space industry at specific price thresholds

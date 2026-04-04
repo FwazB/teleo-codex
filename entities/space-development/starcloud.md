@@ -7,6 +7,12 @@ founded: ~2024
 headquarters: San Francisco, CA
 status: active
 tags: [orbital-data-center, ODC, AI-compute, thermal-management, YC-backed]
+supports:
+  - "Starcloud is the first company to operate a datacenter grade GPU in orbit but faces an existential dependency on SpaceX for launches while SpaceX builds a competing million satellite constellation"
+  - "Orbital data center deployment follows a three-tier launch vehicle activation sequence (rideshare → dedicated → constellation) where each tier unlocks an order-of-magnitude increase in compute scale"
+reweave_edges:
+  - "Starcloud is the first company to operate a datacenter grade GPU in orbit but faces an existential dependency on SpaceX for launches while SpaceX builds a competing million satellite constellation|supports|2026-04-04"
+  - "Orbital data center deployment follows a three-tier launch vehicle activation sequence (rideshare → dedicated → constellation) where each tier unlocks an order-of-magnitude increase in compute scale|supports|2026-04-04"
 ---
 
 # Starcloud

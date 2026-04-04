@@ -1,5 +1,4 @@
 ---
-
 type: claim
 domain: health
 description: "CMS adding category I CPT codes for AI-assisted diagnosis (diabetic retinopathy, coronary plaque) and testing category III codes for AI ECG, echocardiograms, and ultrasound — creating the first formal reimbursement pathway for clinical AI"
@@ -10,6 +9,9 @@ supports:
   - "consumer willingness to pay out of pocket for AI enhanced care is outpacing reimbursement creating a cash pay adoption pathway that bypasses traditional payer gatekeeping"
 reweave_edges:
   - "consumer willingness to pay out of pocket for AI enhanced care is outpacing reimbursement creating a cash pay adoption pathway that bypasses traditional payer gatekeeping|supports|2026-03-28"
+  - "tempo pilot creates medicare digital health pathway while medicaid coverage contracts|related|2026-04-04"
+related:
+  - "tempo pilot creates medicare digital health pathway while medicaid coverage contracts"
 ---
 
 # CMS is creating AI-specific reimbursement codes which will formalize a two-speed adoption system where proven AI applications get payment parity while experimental ones remain in cash-pay limbo

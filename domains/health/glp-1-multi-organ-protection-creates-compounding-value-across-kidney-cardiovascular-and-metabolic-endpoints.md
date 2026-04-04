@@ -5,6 +5,15 @@ description: "Semaglutide shows simultaneous benefits across kidney (24% risk re
 confidence: likely
 source: "NEJM FLOW Trial kidney outcomes, Nature Medicine SGLT2 combination analysis"
 created: 2026-03-11
+related:
+  - "GLP-1 receptor agonists show 20% individual-level mortality reduction but are projected to reduce US population mortality by only 3.5% by 2045 because access barriers and adherence constraints create a 20-year lag between clinical efficacy and population-level detectability"
+  - "semaglutide cardiovascular benefit is 67 percent independent of weight loss with inflammation as primary mediator"
+reweave_edges:
+  - "GLP-1 receptor agonists show 20% individual-level mortality reduction but are projected to reduce US population mortality by only 3.5% by 2045 because access barriers and adherence constraints create a 20-year lag between clinical efficacy and population-level detectability|related|2026-04-04"
+  - "semaglutide cardiovascular benefit is 67 percent independent of weight loss with inflammation as primary mediator|related|2026-04-04"
+  - "semaglutide reduces kidney disease progression 24 percent and delays dialysis creating largest per patient cost savings|supports|2026-04-04"
+supports:
+  - "semaglutide reduces kidney disease progression 24 percent and delays dialysis creating largest per patient cost savings"
 ---
 
 # GLP-1 multi-organ protection creates compounding value across kidney cardiovascular and metabolic endpoints simultaneously rather than treating conditions in isolation

@@ -10,6 +10,10 @@ agent: vida
 scope: causal
 sourcer: Yan et al. / JACC
 related_claims: ["[[Big Food companies engineer addictive products by hacking evolutionary reward pathways creating a noncommunicable disease epidemic more deadly than the famines specialization eliminated]]", "[[GLP-1 receptor agonists are the largest therapeutic category launch in pharmaceutical history but their chronic use model makes the net cost impact inflationary through 2035]]"]
+supports:
+  - "us cvd mortality bifurcating ischemic declining heart failure hypertension worsening"
+reweave_edges:
+  - "us cvd mortality bifurcating ischemic declining heart failure hypertension worsening|supports|2026-04-04"
 ---
 
 # Hypertensive disease mortality doubled in the US from 1999 to 2023, becoming the leading contributing cause of cardiovascular death by 2022 because obesity and sedentary behavior create treatment-resistant metabolic burden

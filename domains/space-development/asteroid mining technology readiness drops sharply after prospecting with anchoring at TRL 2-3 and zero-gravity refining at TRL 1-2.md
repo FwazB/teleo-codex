@@ -7,6 +7,10 @@ source: "Astra, web research compilation February 2026; NASA TRL assessments"
 created: 2026-02-17
 depends_on:
   - "asteroid mining second wave succeeds where the first failed because launch costs fell 10x spacecraft costs fell 30x and real customers now exist"
+related:
+  - "asteroid mining and orbital habitats should be prioritized over planetary colonization because gravity wells are the binding constraint on opening the solar system to humanity"
+reweave_edges:
+  - "asteroid mining and orbital habitats should be prioritized over planetary colonization because gravity wells are the binding constraint on opening the solar system to humanity|related|2026-04-04"
 ---
 
 # Asteroid mining technology readiness drops sharply after prospecting with anchoring at TRL 2-3 and zero-gravity refining at TRL 1-2

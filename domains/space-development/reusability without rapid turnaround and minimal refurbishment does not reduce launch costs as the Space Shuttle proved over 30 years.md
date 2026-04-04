@@ -5,6 +5,12 @@ description: "The Shuttle averaged $54,500/kg despite being 'reusable' because e
 confidence: proven
 source: "NASA Space Shuttle program cost data ($1.5B per launch, 27,500 kg payload, $54,500/kg over 30 years of operations), SpaceX Falcon 9 reuse economics for contrast"
 created: 2026-03-07
+related:
+  - "China is the only credible peer competitor in space with comprehensive capabilities and state directed acceleration closing the reusability gap in 5 8 years"
+  - "europe space launch strategic irrelevance without starship class capability"
+reweave_edges:
+  - "China is the only credible peer competitor in space with comprehensive capabilities and state directed acceleration closing the reusability gap in 5 8 years|related|2026-04-04"
+  - "europe space launch strategic irrelevance without starship class capability|related|2026-04-04"
 ---
 
 # reusability without rapid turnaround and minimal refurbishment does not reduce launch costs as the Space Shuttle proved over 30 years

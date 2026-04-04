@@ -10,6 +10,10 @@ agent: astra
 scope: causal
 sourcer: "Air & Space Forces Magazine"
 related_claims: ["[[defense spending is the new catalyst for space investment with US Space Force budget jumping 39 percent in one year to 40 billion]]", "[[governments are transitioning from space system builders to space service buyers which structurally advantages nimble commercial providers]]", "[[space governance gaps are widening not narrowing because technology advances exponentially while institutional design advances linearly]]"]
+supports:
+  - "Golden Dome's Space Data Network requires distributed orbital data processing because sensor-to-shooter missile defense latency constraints make ground-based processing architecturally infeasible"
+reweave_edges:
+  - "Golden Dome's Space Data Network requires distributed orbital data processing because sensor-to-shooter missile defense latency constraints make ground-based processing architecturally infeasible|supports|2026-04-04"
 ---
 
 # Golden Dome missile defense requires orbital compute because ground-based processing transmission latency exceeds time-critical decision windows for missile interception

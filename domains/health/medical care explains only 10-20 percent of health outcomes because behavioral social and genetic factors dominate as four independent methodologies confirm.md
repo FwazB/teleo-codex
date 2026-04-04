@@ -9,6 +9,9 @@ supports:
   - "hypertension related cvd mortality doubled 2000 2023 despite available treatment indicating behavioral sdoh failure"
 reweave_edges:
   - "hypertension related cvd mortality doubled 2000 2023 despite available treatment indicating behavioral sdoh failure|supports|2026-03-31"
+  - "us healthcare ranks last among peer nations despite highest spending because access and equity failures override clinical quality|related|2026-04-04"
+related:
+  - "us healthcare ranks last among peer nations despite highest spending because access and equity failures override clinical quality"
 ---
 
 # medical care explains only 10-20 percent of health outcomes because behavioral social and genetic factors dominate as four independent methodologies confirm
