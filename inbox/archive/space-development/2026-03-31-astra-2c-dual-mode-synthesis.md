@@ -7,9 +7,12 @@ date: 2026-03-31
 domain: space-development
 secondary_domains: [energy]
 format: analysis
-status: unprocessed
+status: processed
+processed_by: astra
+processed_date: 2026-04-04
 priority: high
 tags: [gate-2c, two-gate-model, ppa, cost-parity, concentrated-buyers, odc, nuclear, solar, activation-threshold]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
