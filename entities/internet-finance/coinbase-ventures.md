@@ -4,19 +4,14 @@ entity_type: company
 name: Coinbase Ventures
 domain: internet-finance
 status: active
-tags: [venture-capital, crypto-vc]
+parent: Coinbase
+website: https://ventures.coinbase.com
 ---
 
 # Coinbase Ventures
 
-**Type:** Venture capital (crypto-focused)  
-**Status:** Active  
-**Parent:** Coinbase
-
 ## Overview
-
-Coinbase Ventures is the venture capital arm of Coinbase, investing in early-stage crypto and blockchain companies.
+Venture capital arm of Coinbase, investing in early-stage crypto and blockchain companies.
 
 ## Timeline
-
-- **February 2025** — Invested $500K in P2P.me at $19.5M FDV
+- **April 2025** — Invested in P2P.me $2M seed round (with Multicoin Capital, Alliance DAO)
