@@ -7,9 +7,10 @@ date: 2018-07-01
 domain: energy
 secondary_domains: [space-development]
 format: report
-status: unprocessed
+status: null-result
 priority: medium
 tags: [solar, PPA, corporate-buyers, parity-mode, gate-2c, demand-formation, history, esgs, hedging]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
