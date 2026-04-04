@@ -4,9 +4,12 @@ source_type: x-research
 title: "X research: P2P.me ICO"
 date: 2026-03-23
 domain: internet-finance
-status: unprocessed
+status: processed
+processed_by: rio
+processed_date: 2026-04-04
 proposed_by: "@m3taversal"
 contribution_type: research-direction
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 @ZoNaveen: $P2P ICO on MetaDAO opens March 26-30-2026. @P2Pdotme https://t.co/08W5J2WT21 delivers the first truly decentralized, non-custodial fiat-to-USDC infrastructure for global markets. Instant local-curren
