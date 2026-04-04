@@ -7,9 +7,12 @@ date: 2024-10-01
 domain: ai-alignment
 secondary_domains: []
 format: paper
-status: unprocessed
+status: processed
+processed_by: theseus
+processed_date: 2026-04-04
 priority: high
 tags: [sabotage-evaluation, oversight-evasion, METR, Anthropic, Claude, capability-evaluation, monitoring, baseline]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
