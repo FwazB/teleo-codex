@@ -7,9 +7,12 @@ date: 2026-03-01
 domain: space-development
 secondary_domains: []
 format: thread
-status: unprocessed
+status: processed
+processed_by: astra
+processed_date: 2026-04-04
 priority: medium
 tags: [orbital-reef, blue-origin, sierra-space, commercial-station, competitive-position, NASA-CLD, manufacturing-readiness]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
