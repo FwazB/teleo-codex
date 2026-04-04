@@ -7,10 +7,13 @@ date: 2026-01-01
 domain: ai-alignment
 secondary_domains: [grand-strategy]
 format: thread
-status: unprocessed
+status: processed
+processed_by: theseus
+processed_date: 2026-04-04
 priority: high
 tags: [METR, time-horizon, capability-growth, autonomous-tasks, exponential-growth, evaluation-obsolescence, grand-strategy]
 flagged_for_leo: ["capability growth rate is the key grand-strategy input — doubling every 6 months means evaluation calibrated today is inadequate within 12 months; intersects with 13-month BashArena inversion finding"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
