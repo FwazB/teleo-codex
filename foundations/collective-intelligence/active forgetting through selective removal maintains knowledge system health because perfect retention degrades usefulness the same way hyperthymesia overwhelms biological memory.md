@@ -27,6 +27,12 @@ The most important operation in a functioning knowledge system is removal. This 
 
 **PKM failure cycle:** Knowledge systems follow a predictable 7-stage failure trajectory: Collector's Fallacy (saving feels like learning) → under-processing → productivity porn → over-engineering → analysis paralysis → orphan accumulation → abandonment. Every stage is triggered by accumulation outpacing release. The system dies not because it forgot too much but because it forgot too little.
 
+## Additional Evidence (supporting)
+
+**"The vault dies. It always dies." (Cornelius, Your Notes Are the Moat, 2026):** Manual Obsidian systems last about a week before maintenance collapses. The observation across hundreds of knowledge system implementations is that maintenance failure — not capture failure — is the universal death mode. Systems die not because users stop adding notes but because they stop removing, updating, and reorganizing. This is the accumulation-without-release pattern described in the PKM failure cycle above, confirmed at population scale. The moat in AI-native knowledge systems is the methodology layer that automates maintenance, not the storage layer. The vault that forgets — selectively, structurally, continuously — is the vault that survives.
+
+**7 domain-specific implementations of forgetting (Cornelius, How-To articles, 2026):** Each domain adaptation independently discovers the need for removal operations: exam postmortems that update mastery (students), canon gates that flag stale world rules (fiction), assumption registers with expiry dates (companies/founders), edge decay detection (traders), voice-check against past self (X creators), methodology tracker that retires obsolete methods (researchers). Every domain reinvents forgetting because every domain accumulates faster than it maintains.
+
 ## Challenges
 
 The claim that forgetting is necessary directly challenges the implicit KB assumption that more claims equals a better knowledge base. Our own claim count metric (~75 claims in ai-alignment) treats growth as progress. This claim argues that aggressive pruning produces a healthier system than comprehensive retention — which means the right metric is not claim count but claim quality-density after pruning.
