@@ -7,9 +7,12 @@ date: 2026-03-31
 domain: grand-strategy
 secondary_domains: [mechanisms]
 format: synthesis
-status: unprocessed
+status: processed
+processed_by: leo
+processed_date: 2026-04-04
 priority: high
 tags: [three-condition-framework, arms-control, generalization, npt, bwc, ottawa-treaty, tpnw, cwc, stigmatization, verification-feasibility, strategic-utility, legislative-ceiling, mechanisms, grand-strategy, predictive-validity]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
