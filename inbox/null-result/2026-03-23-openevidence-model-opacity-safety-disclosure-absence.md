@@ -7,9 +7,10 @@ date: 2026-03-23
 domain: health
 secondary_domains: [ai-alignment]
 format: meta-finding
-status: unprocessed
+status: null-result
 priority: high
 tags: [openevidence, transparency, model-opacity, safety-disclosure, noharm, clinical-ai-safety, sutter-health, belief-5, regulatory-pressure]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
