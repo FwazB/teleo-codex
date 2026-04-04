@@ -6,9 +6,12 @@ url: "https://www.metadao.fi/projects/p2p-protocol/proposal/AerjTFvEUDDfgpCCeMfg
 date: 2026-04-03
 domain: internet-finance
 format: data
-status: unprocessed
+status: processed
+processed_by: rio
+processed_date: 2026-04-04
 tags: [futarchy, solana, governance, p2p-protocol]
 event_type: proposal
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Proposal Details
