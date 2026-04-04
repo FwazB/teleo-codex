@@ -7,13 +7,14 @@ url: ""
 date: 2026-03-18
 domain: internet-finance
 format: conversation
-status: unprocessed
+status: null-result
 priority: high
 intake_tier: directed
 rationale: "what do you think of $OMFG?"
 proposed_by: "@m3taversal"
 tags: [telegram, ownership-community]
 created: 2026-03-18
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Conversation
