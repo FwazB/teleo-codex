@@ -47,5 +47,10 @@ Relevant Notes:
 - [[AI shifts knowledge systems from externalizing memory to externalizing attention because storage and retrieval are solved but the capacity to notice what matters remains scarce]] — the memory→attention shift identifies what is being externalized; this claim asks what happens to the human capacity being replaced
 - [[trust asymmetry between agent and enforcement system is an irreducible structural feature not a solvable problem because the mechanism that creates the asymmetry is the same mechanism that makes enforcement necessary]] — if the agent cannot perceive the enforcement mechanisms acting on it, and humans cannot perceive their own capacity atrophy, both sides of the human-AI system have structural blind spots
 
+### Additional Evidence (supporting)
+*Source: California Management Review "Seven Myths" meta-analysis (2025, 28-experiment creativity subset) | Added: 2026-04-04 | Extractor: Theseus*
+
+The automation-atrophy mechanism now has quantitative evidence from creative domains. The California Management Review "Seven Myths" meta-analysis included a subset of 28 experiments studying AI-augmented creative teams, finding "dramatic declines in idea diversity" — AI-augmented teams converge on similar solutions because codified knowledge in AI systems reflects the central tendency of training distributions. The unusual combinations, domain-crossing intuitions, and productive rule-violations that characterize expert judgment are exactly what averaging eliminates. This provides empirical grounding for the claim's structural argument: externalization doesn't just risk atrophying capacity, it measurably reduces the diversity of output that capacity produces. The convergence effect is the creativity-domain manifestation of the same mechanism — productive struggle generates not just understanding but variation, and removing the struggle removes the variation.
+
 Topics:
 - [[_map]]
