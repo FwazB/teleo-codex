@@ -4,18 +4,13 @@ entity_type: organization
 name: Alliance DAO
 domain: internet-finance
 status: active
-tags: [accelerator, dao, web3]
+website: https://alliance.xyz
 ---
 
 # Alliance DAO
 
-**Type:** Web3 accelerator and investment DAO  
-**Status:** Active
-
 ## Overview
-
-Alliance DAO is a web3-focused accelerator program and investment organization supporting early-stage crypto projects.
+Accelerator and investment DAO for Web3 founders.
 
 ## Timeline
-
-- **March 2024** — Invested $350K in P2P.me
+- **April 2025** — Invested in P2P.me $2M seed round (with Multicoin Capital, Coinbase Ventures)

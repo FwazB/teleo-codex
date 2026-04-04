@@ -5,64 +5,81 @@ name: P2P.me
 domain: internet-finance
 status: active
 founded: 2024
-headquarters: India/Brazil focus
+headquarters: Unknown
 website: https://p2p.me
-tags: [p2p-exchange, zk-kyc, metadao-ico, india, brazil]
 ---
 
 # P2P.me
 
-**Type:** Fiat P2P crypto exchange  
-**Status:** Active (ICO launching March 26, 2026)  
-**Core Value Proposition:** zk-KYC solving India's bank-freeze problem for crypto users
-
 ## Overview
+Non-custodial USDC-to-fiat on/off-ramp built on Base. Uses zk-KYC (zero-knowledge identity verification) with on-chain settlement. Operates local payment rails: UPI (India), PIX (Brazil), QRIS (Indonesia), ARS (Argentina).
 
-P2P.me is a fiat-to-crypto peer-to-peer exchange primarily serving India (78% of users) and Brazil (15% of users). The platform uses zero-knowledge KYC to address regulatory friction in markets where traditional banking infrastructure creates barriers to crypto access.
+## Product
+- **Architecture**: Non-custodial, Base-native
+- **KYC**: Zero-knowledge identity verification
+- **Settlement**: On-chain
+- **Payment Rails**: UPI (India), PIX (Brazil), QRIS (Indonesia), ARS (Argentina)
+- **Countries**: Live in 4 countries (India, Brazil, Indonesia, Argentina)
+
+## Traction (as of March 2026)
+- **Registered Users**: 23,000+
+  - 78% India (18,071 users)
+  - 15% Brazil
+- **Weekly Active Users**: 2,000-2,500 (10-11% of registered base)
+- **Monthly Volume**: Peaked at $3.95M (February 2026)
+- **Cumulative Revenue**: $327.4K through mid-March 2026
+- **Monthly Revenue**: $34K-$47K
+- **Annual Gross Profit**: ~$82K
+- **Volume Growth**: 27% average MoM over 16 months
 
 ## Funding
+- **Seed Round**: $2M (April 2025)
+  - Multicoin Capital
+  - Coinbase Ventures
+  - Alliance DAO
+- **ICO Target**: $6M (March 26, 2026)
+- **Total Target**: $8.33M
 
-- **Alliance DAO:** $350K (March 2024)
-- **Multicoin Capital:** $1.4M at $15M FDV (January 2025)
-- **Coinbase Ventures:** $500K at $19.5M FDV (February 2025)
-- **MetaDAO ICO:** $6M target public sale (March 26, 2026)
-- **Total pre-ICO:** ~$2.33M
-- **ICO FDV:** ~$15.5M at $0.60/token
+## ICO Structure (March 26, 2026)
+- **Total Supply**: 25.8M tokens
+- **ICO Price**: $0.60/token
+- **Tokens for Sale**: 10M ($6M target)
+- **FDV**: ~$15.5M
+- **Float at TGE**: 50% (highest in MetaDAO ICO history)
 
-## Product Metrics (as of March 2026)
+## Token Distribution
+- **Team**: 30% (7.74M tokens)
+  - Performance-gated: Zero benefit below 2x ICO price
+  - Five tranches at 2x/4x/8x/16x/32x ICO price (3-month TWAP)
+- **Investors**: 20% allocation
+  - 12-month lock
+  - Five equal tranches post-lock
+- **ICO**: 10M tokens (38.8%)
 
-- **Registered users:** 23,000+
-- **Geographic distribution:** 78% India, 15% Brazil
-- **Monthly volume peak:** ~$3.95M (February 2026)
-- **Weekly active users:** 2,000-2,500
-- **Cumulative revenue (through mid-March 2026):** ~$327K
-- **Monthly gross profit:** $4.5K–$13.3K (inconsistent)
-- **Monthly burn:** $175K
-- **Annualized revenue:** ~$500K
-- **Annual gross profit:** ~$82K
-- **Self-sustainability threshold:** ~$875K/month revenue
+## Operations
+- **Team Size**: 25 staff
+- **Burn Rate**: $175K/month
+  - Salaries: $75K
+  - Growth/Marketing: $50K
+  - Legal/Operations: $35K
+  - Infrastructure: $15K
+- **Runway**: ~34 months (from $6M raise)
 
-## Token Structure
+## Roadmap
+- **B2B SDK**: Launching June 2026
+- **Circles of Trust**: Local operators stake tokens to onboard merchants
+- **Expansion**: 20+ countries planned
 
-- **Total supply:** 25.8M tokens
-- **Liquid at TGE:** 50%
-- **Vesting:** 100% unlocked at TGE
-- **Allocation system:** Multi-tier with preferential multipliers (1x, 3x, etc.)
+## Risk Factors
+- **Valuation**: 182x multiple on annual gross profit
+- **User Acquisition**: Stalled for six months
+- **Team Transparency**: No publicly available founder backgrounds
+- **Geographic Focus**: Expansion may dilute India/Brazil penetration
 
-## Analysis Context
-
-- **Pine Analytics rating:** CAUTIOUS (March 2026)
-- **Valuation multiple:** 182x gross profit (per Pine Analytics)
-- **Team acknowledgment:** Called fundamental critiques "completely valid" while proceeding with ICO
-- **Comparable failure:** Hurupay (similar fintech profile) failed on MetaDAO ICO in recent cycle
-
-## Strategic Significance
-
-P2P.me represents the first major test of MetaDAO's ICO selection quality following the Trove/Hurupay/Ranger failure sequence. The outcome will provide empirical data on whether futarchy-governed launches can filter for project quality or whether structural passive-base selling (30-40% of participants per Delphi Digital) dominates post-TGE performance independent of fundamentals.
+## Analysis
+Pine Analytics verdict: CAUTIOUS. "Real product, on-chain verifiable traction, but valuation appears stretched."
 
 ## Timeline
-
-- **March 2024** — Raised $350K from Alliance DAO
-- **January 2025** — Raised $1.4M from Multicoin Capital at $15M FDV
-- **February 2025** — Raised $500K from Coinbase Ventures at $19.5M FDV
-- **March 26, 2026** — MetaDAO ICO launch ($6M public sale target)
+- **2024** — Founded
+- **April 2025** — Raised $2M seed from Multicoin Capital, Coinbase Ventures, Alliance DAO
+- **March 26, 2026** — [[p2p-me-ico]] ICO launch ($6M target, $0.60/token, 50% float at TGE)
