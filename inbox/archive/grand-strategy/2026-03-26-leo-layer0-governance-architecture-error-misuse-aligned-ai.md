@@ -7,9 +7,12 @@ date: 2026-03-26
 domain: grand-strategy
 secondary_domains: [ai-alignment]
 format: synthesis
-status: unprocessed
+status: processed
+processed_by: leo
+processed_date: 2026-04-04
 priority: high
 tags: [governance-architecture, layer-0-error, aligned-ai-misuse, cyberattack, below-threshold, anthropic-august-2025, belief-3, belief-1, five-layer-governance-failure, B1-evidence]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
