@@ -7,9 +7,12 @@ date: 2026-03-24
 domain: internet-finance
 secondary_domains: []
 format: synthesis
-status: unprocessed
+status: processed
+processed_by: rio
+processed_date: 2026-04-04
 priority: high
 tags: [p2p-me, ico, metadao, valuation, vc-backing, delphi, pre-launch]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
