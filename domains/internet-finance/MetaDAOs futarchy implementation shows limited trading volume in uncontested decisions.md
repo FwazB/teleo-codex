@@ -9,7 +9,7 @@ source: "Governance - Meritocratic Voting + Futarchy"
 
 # MetaDAOs futarchy implementation shows limited trading volume in uncontested decisions
 
-MetaDAO provides the most significant real-world test of futarchy governance to date. Their conditional prediction markets have proven remarkably resistant to manipulation attempts, validating the theoretical claim that [[futarchy is manipulation-resistant because attack attempts create profitable opportunities for defenders]]. However, the implementation also reveals important limitations that theory alone does not predict.
+MetaDAO provides the most significant real-world test of futarchy governance to date. Their conditional prediction markets have proven remarkably resistant to manipulation attempts, validating the theoretical claim that [[futarchy is manipulation-resistant because attack attempts create profitable opportunities for arbitrageurs]]. However, the implementation also reveals important limitations that theory alone does not predict.
 
 In uncontested decisions -- where the community broadly agrees on the right outcome -- trading volume drops to minimal levels. Without genuine disagreement, there are few natural counterparties. Trading these markets in any size becomes a negative expected value proposition because there is no one on the other side to trade against profitably. The system tends to be dominated by a small group of sophisticated traders who actively monitor for manipulation attempts, with broader participation remaining low.
 
@@ -68,7 +68,7 @@ Proposal 5 noted that 'most reasonable estimates will have a wide range' for fut
 
 
 Relevant Notes:
-- [[futarchy is manipulation-resistant because attack attempts create profitable opportunities for defenders]] -- MetaDAO confirms the manipulation resistance claim empirically
+- [[futarchy is manipulation-resistant because attack attempts create profitable opportunities for arbitrageurs]] -- MetaDAO confirms the manipulation resistance claim empirically
 - [[optimal governance requires mixing mechanisms because different decisions have different manipulation risk profiles]] -- MetaDAO evidence supports reserving futarchy for contested, high-stakes decisions
 - [[trial and error is the only coordination strategy humanity has ever used]] -- MetaDAO is a live experiment in deliberate governance design, breaking the trial-and-error pattern
 

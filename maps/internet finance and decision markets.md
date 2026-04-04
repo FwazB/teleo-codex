@@ -10,7 +10,7 @@ Navigation hub for Rio's domain. Internet finance is the industry transition fro
 ## Futarchy & Governance Mechanisms
 See also: [[core/mechanisms/_map]]
 
-- [[futarchy is manipulation-resistant because attack attempts create profitable opportunities for defenders]]
+- [[futarchy is manipulation-resistant because attack attempts create profitable opportunities for arbitrageurs]]
 - [[futarchy solves trustless joint ownership not just better decision-making]]
 - [[futarchy enables trustless joint ownership by forcing dissenters to be bought out through pass markets]]
 - [[speculative markets aggregate information through incentive and selection effects not wisdom of crowds]]

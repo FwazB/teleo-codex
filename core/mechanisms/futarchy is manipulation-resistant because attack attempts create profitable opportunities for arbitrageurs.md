@@ -7,11 +7,11 @@ confidence: likely
 source: "Governance - Meritocratic Voting + Futarchy"
 ---
 
-# futarchy is manipulation-resistant because attack attempts create profitable opportunities for defenders
+# futarchy is manipulation-resistant because attack attempts create profitable opportunities for arbitrageurs
 
 Futarchy uses conditional prediction markets to make organizational decisions. Participants trade tokens conditional on decision outcomes, with time-weighted average prices determining the result. The mechanism's core security property is self-correction: when an attacker tries to manipulate the market by distorting prices, the distortion itself becomes a profit opportunity for other traders who can buy the undervalued side and sell the overvalued side.
 
-Consider a concrete scenario. If an attacker pushes conditional PASS tokens above their true value, sophisticated traders can sell those overvalued PASS tokens, buy undervalued FAIL tokens, and profit from the differential. The attacker must continuously spend capital to maintain the distortion while defenders profit from correcting it. This asymmetry means sustained manipulation is economically unsustainable -- the attacker bleeds money while defenders accumulate it.
+Consider a concrete scenario. If an attacker pushes conditional PASS tokens above their true value, sophisticated traders can sell those overvalued PASS tokens, buy undervalued FAIL tokens, and profit from the differential. The attacker must continuously spend capital to maintain the distortion while arbitrageurs profit from correcting it. This asymmetry means sustained manipulation is economically unsustainable -- the attacker bleeds money while arbitrageurs accumulate it.
 
 This self-correcting property distinguishes futarchy from simpler governance mechanisms like token voting, where wealthy actors can buy outcomes directly. Since [[ownership alignment turns network effects from extractive to generative]], the futarchy mechanism extends this alignment principle to decision-making itself: those who improve decision quality profit, those who distort it lose. Since [[the alignment problem dissolves when human values are continuously woven into the system rather than specified in advance]], futarchy provides one concrete mechanism for continuous value-weaving through market-based truth-seeking.
 

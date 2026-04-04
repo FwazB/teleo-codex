@@ -4,7 +4,7 @@ Navigation hub for claims about how groups coordinate — from governance mechan
 
 ## Market Mechanisms
 - [[speculative markets aggregate information through incentive and selection effects not wisdom of crowds]]
-- [[futarchy is manipulation-resistant because attack attempts create profitable opportunities for defenders]]
+- [[futarchy is manipulation-resistant because attack attempts create profitable opportunities for arbitrageurs]]
 - [[governance mechanism diversity compounds organizational learning because disagreement between mechanisms reveals information no single mechanism can produce]]
 - [[optimal governance requires mixing mechanisms because different decisions have different manipulation risk profiles]]
 - See also: [[core/mechanisms/_map]]

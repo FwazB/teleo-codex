@@ -12,14 +12,14 @@ Futarchy creates fundamentally different ownership dynamics than token-voting by
 
 The contrast with token-voting is stark. Traditional DAO governance allows 51 percent of supply (often much less due to voter apathy) to do whatever they want with the treasury. Minority holders have no recourse except exit. In futarchy, there is no threshold where control becomes absolute. Every proposal requires supporters to put capital at risk by buying tokens from opponents who disagree.
 
-This creates very different incentives for treasury management. Legacy ICOs failed because teams could extract value once they controlled governance. [[futarchy is manipulation-resistant because attack attempts create profitable opportunities for defenders]] applies to internal extraction as well as external attacks. Soft rugs become expensive because they trigger liquidation proposals that force defenders to buy out the extractors at favorable prices.
+This creates very different incentives for treasury management. Legacy ICOs failed because teams could extract value once they controlled governance. [[futarchy is manipulation-resistant because attack attempts create profitable opportunities for arbitrageurs]] applies to internal extraction as well as external attacks. Soft rugs become expensive because they trigger liquidation proposals that force defenders to buy out the extractors at favorable prices.
 
 The mechanism enables genuine joint ownership because [[ownership alignment turns network effects from extractive to generative]]. When extraction attempts face economic opposition through conditional markets, growing the pie becomes more profitable than capturing existing value.
 
 ---
 
 Relevant Notes:
-- [[futarchy is manipulation-resistant because attack attempts create profitable opportunities for defenders]] -- same defensive economic structure applies to internal governance
+- [[futarchy is manipulation-resistant because attack attempts create profitable opportunities for arbitrageurs]] -- same defensive economic structure applies to internal governance
 - [[ownership alignment turns network effects from extractive to generative]] -- buyout requirement enforces alignment
 - [[Living Capital vehicles pair Living Agent domain expertise with futarchy-governed investment to direct capital toward crucial innovations]] -- uses this trustless ownership model
 

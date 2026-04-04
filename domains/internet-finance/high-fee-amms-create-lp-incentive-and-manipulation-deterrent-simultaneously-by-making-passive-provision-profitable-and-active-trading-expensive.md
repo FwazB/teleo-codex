@@ -52,7 +52,7 @@ Dean's List DAO increased swap fees from 0.25% to 5% base (up to 10%) specifical
 
 Relevant Notes:
 - [[liquidity-weighted-price-over-time-solves-futarchy-manipulation-through-capital-commitment-not-vote-counting]] <!-- claim pending -->
-- [[futarchy is manipulation-resistant because attack attempts create profitable opportunities for defenders]]
+- [[futarchy is manipulation-resistant because attack attempts create profitable opportunities for arbitrageurs]]
 - metadao.md
 
 Topics:

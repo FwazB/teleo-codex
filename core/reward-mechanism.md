@@ -207,7 +207,7 @@ Relevant Notes:
 - [[usage-based value attribution rewards contributions for actual utility not popularity]]
 - [[gamified contribution with ownership stakes aligns individual sharing with collective intelligence growth]]
 - [[expert staking in Living Capital uses Numerai-style bounded burns for performance and escalating dispute bonds for fraud creating accountability without deterring participation]]
-- [[futarchy is manipulation-resistant because attack attempts create profitable opportunities for defenders]]
+- [[futarchy is manipulation-resistant because attack attempts create profitable opportunities for arbitrageurs]]
 - [[token economics replacing management fees and carried interest creates natural meritocracy in investment governance]]
 
 Topics:

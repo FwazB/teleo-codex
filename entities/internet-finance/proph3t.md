@@ -34,7 +34,7 @@ Founder of MetaDAO and architect of the Autocrat futarchy implementation on Sola
 
 ## Relationship to KB
 - [[MetaDAOs Autocrat program implements futarchy through conditional token markets where proposals create parallel pass and fail universes settled by time-weighted average price over a three-day window]] — designed this
-- [[futarchy is manipulation-resistant because attack attempts create profitable opportunities for defenders]] — implemented this
+- [[futarchy is manipulation-resistant because attack attempts create profitable opportunities for arbitrageurs]] — implemented this
 - [[MetaDAOs futarchy implementation shows limited trading volume in uncontested decisions]] — acknowledged this limitation
 
 ---

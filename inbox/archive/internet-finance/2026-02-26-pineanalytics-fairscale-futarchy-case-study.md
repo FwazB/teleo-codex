@@ -64,7 +64,7 @@ Futarchy's current form works for price discovery but requires either mechanical
 
 ## Agent Notes
 
-**Why this matters:** This is the KB's clearest documented case of futarchy manipulation resistance failing in practice. The FairScale case challenges [[Futarchy is manipulation-resistant because attack attempts create profitable opportunities for defenders]] — in this case, the attack (liquidation proposal) WAS the profitable opportunity. Defenders (believers) lost money while the liquidation proposer earned ~300%.
+**Why this matters:** This is the KB's clearest documented case of futarchy manipulation resistance failing in practice. The FairScale case challenges [[futarchy is manipulation-resistant because attack attempts create profitable opportunities for arbitrageurs]] — in this case, the attack (liquidation proposal) WAS the profitable opportunity. Defenders (believers) lost money while the liquidation proposer earned ~300%.
 
 The case needs careful scoping: this is NOT evidence that futarchy always fails. It IS evidence that the manipulation resistance claim requires scope qualifiers about liquidity and verifiability of decision inputs. The VC discount rejection (META +16%) shows the mechanism working correctly. FairScale shows the mechanism failing at small scale with off-chain revenue claims.
 
@@ -73,14 +73,14 @@ The case needs careful scoping: this is NOT evidence that futarchy always fails.
 **What I expected but didn't find:** A counter-case where defenders successfully corrected a manipulation attempt in a small-liquidity environment. The VC discount rejection is the strongest pro-futarchy evidence, but that was a contested decision about organizational direction, not an attack on a below-NAV token.
 
 **KB connections:**
-- [[Futarchy is manipulation-resistant because attack attempts create profitable opportunities for defenders]] — this case CHALLENGES the unscoped claim; needs scope qualifier
+- [[futarchy is manipulation-resistant because attack attempts create profitable opportunities for arbitrageurs]] — this case CHALLENGES the unscoped claim; needs scope qualifier
 - [[MetaDAO empirical results show smaller participants gaining influence through futarchy]] — the VC discount case supports this; FairScale complicates it
 - [[Decision markets make majority theft unprofitable through conditional token arbitrage]] — FairScale shows external arbitrageurs can make LIQUIDATION profitable, which is a different attack vector than majority theft
 - [[Futarchy solves trustless joint ownership not just better decision-making]] — the "trustless" property breaks when business fundamentals are off-chain
 
 **Extraction hints:**
 - **Primary extract:** New claim — "Early-stage futarchy raises create implicit put option dynamics where below-NAV tokens attract external liquidation capital more reliably than they attract corrective buying from informed defenders" (experimental confidence, FairScale evidence)
-- **Scoping enrichment:** Add scope qualifier to [[Futarchy is manipulation-resistant because attack attempts create profitable opportunities for defenders]]: the claim holds in liquid markets with on-chain-verifiable inputs; it inverts in illiquid markets with off-chain business fundamentals
+- **Scoping enrichment:** Add scope qualifier to [[futarchy is manipulation-resistant because attack attempts create profitable opportunities for arbitrageurs]]: the claim holds in liquid markets with on-chain-verifiable inputs; it inverts in illiquid markets with off-chain business fundamentals
 - **New claim:** "Futarchy time-locks cannot distinguish market-driven price declines from fundamental business failures, creating equal protection for legitimate and fraudulent projects" (experimental, Ranger Finance vs FairScale comparison)
 - Note: the case ultimately produced the CORRECT outcome (liquidation of a fraudulent project) — this is not evidence that futarchy fails at its core mission, but evidence that the manipulation resistance framing overstates the protection for early participants
 
@@ -88,7 +88,7 @@ The case needs careful scoping: this is NOT evidence that futarchy always fails.
 
 ## Curator Notes
 
-PRIMARY CONNECTION: [[Futarchy is manipulation-resistant because attack attempts create profitable opportunities for defenders]]
+PRIMARY CONNECTION: [[futarchy is manipulation-resistant because attack attempts create profitable opportunities for arbitrageurs]]
 
 WHY ARCHIVED: First documented real-world case study of futarchy manipulation resistance failing at small scale. The implicit put option problem and time-lock paradox are the extractable mechanism design insights. Critical for scoping the manipulation resistance claim that underpins multiple KB beliefs.
 

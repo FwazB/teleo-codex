@@ -53,7 +53,7 @@ When evaluating governance or coordination mechanisms:
    - [[Ostrom proved communities self-govern shared resources when eight design principles are met without requiring state control or privatization]]
 
 2. **What happens when someone tries to game it?** — Every mechanism gets tested. The question is whether gaming attempts make the system stronger or weaker.
-   - [[futarchy is manipulation-resistant because attack attempts create profitable opportunities for defenders]]
+   - [[futarchy is manipulation-resistant because attack attempts create profitable opportunities for arbitrageurs]]
    - [[speculative markets aggregate information through incentive and selection effects not wisdom of crowds]]
 
 3. **Does it improve with more people or degrade?** — Some systems get smarter as they grow. Others get noisier.

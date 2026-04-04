@@ -238,7 +238,7 @@ created: YYYY-MM-DD
 
 **Title format:** Prose propositions, not labels. The title IS the claim.
 
-- Good: "futarchy is manipulation-resistant because attack attempts create profitable opportunities for defenders"
+- Good: "futarchy is manipulation-resistant because attack attempts create profitable opportunities for arbitrageurs"
 - Bad: "futarchy manipulation resistance"
 
 **The claim test:** "This note argues that [title]" must work as a sentence.

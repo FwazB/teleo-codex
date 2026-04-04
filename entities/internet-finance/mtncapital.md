@@ -71,7 +71,7 @@ mtnCapital is the **first empirical test of the unruggable ICO enforcement mecha
 Relevant Notes:
 - [[metadao]] — launch platform (curated ICO #1)
 - [[ranger-finance]] — second project to be liquidated via futarchy
-- [[futarchy is manipulation-resistant because attack attempts create profitable opportunities for defenders]] — mtnCapital NAV arbitrage supports this claim
+- [[futarchy is manipulation-resistant because attack attempts create profitable opportunities for arbitrageurs]] — mtnCapital NAV arbitrage supports this claim
 
 Topics:
 - [[internet finance and decision markets]]

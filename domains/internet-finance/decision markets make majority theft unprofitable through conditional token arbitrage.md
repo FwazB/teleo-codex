@@ -33,7 +33,7 @@ The VC discount rejection case shows the mechanism working in practice: the mark
 ---
 
 Relevant Notes:
-- [[futarchy is manipulation-resistant because attack attempts create profitable opportunities for defenders]] — general principle this mechanism implements
+- [[futarchy is manipulation-resistant because attack attempts create profitable opportunities for arbitrageurs]] — general principle this mechanism implements
 - [[optimal governance requires mixing mechanisms because different decisions have different manipulation risk profiles]] — explains when this protection is most valuable
 - [[token economics replacing management fees and carried interest creates natural meritocracy in investment governance]] — shows how mechanism-enforced fairness enables new organizational forms
 - [[mechanism design changes the game itself to produce better equilibria rather than expecting players to find optimal strategies]] -- conditional token arbitrage IS mechanism design: the market structure transforms a game where majority theft is rational into one where it is unprofitable

@@ -20,7 +20,7 @@ The bridge matters: Moloch names the problem (Scott Alexander), Schmachtenberger
 Relevant Notes:
 - [[attractor-molochian-exhaustion]] — Molochian Exhaustion is the basin where the price of anarchy is highest
 - [[multipolar traps are the thermodynamic default]] — the structural reason the price of anarchy is positive
-- [[futarchy is manipulation-resistant because attack attempts create profitable opportunities for defenders]] — the mechanism that reduces the gap
+- [[futarchy is manipulation-resistant because attack attempts create profitable opportunities for arbitrageurs]] — the mechanism that reduces the gap
 - [[optimization for efficiency without regard for resilience creates systemic fragility]] — a specific manifestation of high price of anarchy
 
 Topics:
