@@ -1,28 +1,20 @@
----
-type: entity
-entity_type: company
-name: Sophia Space
-domain: space-development
-focus: orbital compute thermal management
-status: active
----
-
 # Sophia Space
 
-**Focus:** Orbital compute thermal management solutions
+**Type:** Company  
+**Domain:** Space Development  
+**Focus:** Modular orbital AI inference platform
 
 ## Overview
-
-Sophia Space develops thermal management technology for orbital data centers, including the TILE system.
-
-## Products
-
-**TILE System:**
-- Flat 1-meter-square modules
-- Integrated passive heat spreaders
-- 92% power-to-compute efficiency
-- Designed for orbital data center applications
+Sophia Space develops the TILE platform for AI inference in orbit, using NVIDIA hardware. The company raised a $10M seed round and is part of NVIDIA's orbital data center partner ecosystem.
 
 ## Timeline
+- **2026-03-16** — Named as NVIDIA partner at GTC 2026, deploying modular TILE platform for orbital AI inference. $10M seed round completed.
 
-- **2026-03-01** — TILE system referenced in Space Computer Blog analysis as emerging approach to orbital thermal management
+## Products
+- **TILE Platform** — Modular system for AI inference in orbit
+
+## Partnerships
+- NVIDIA (hardware supplier)
+
+## Funding
+- Seed: $10M (date not specified, disclosed March 2026)
