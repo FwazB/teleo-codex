@@ -7,10 +7,13 @@ date: 2026-03-31
 domain: grand-strategy
 secondary_domains: [mechanisms, ai-alignment]
 format: synthesis
-status: unprocessed
+status: processed
+processed_by: leo
+processed_date: 2026-04-04
 priority: high
 tags: [triggering-event, stigmatization, icbl, campaign-stop-killer-robots, weapons-ban-campaigns, normative-campaign, princess-diana, axworthy, shahed-drones, ukraine-conflict, autonomous-weapons, narrative-infrastructure, activation-mechanism, three-component-architecture, cwc-pathway, grand-strategy]
 flagged_for_clay: ["The triggering-event architecture has deep Clay implications: what visual and narrative infrastructure needs to exist PRE-EVENT for a weapons casualty event to generate ICBL-scale normative response? The Princess Diana Angola visit succeeded because the ICBL had 5 years of infrastructure AND the media was primed AND Diana had enormous cultural resonance. The AI weapons equivalent needs the same pre-event narrative preparation. This is a Clay/Leo joint problem — what IS the narrative infrastructure for AI weapons stigmatization?"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
