@@ -7,9 +7,12 @@ date: 2026-03-12
 domain: ai-alignment
 secondary_domains: []
 format: research-report
-status: unprocessed
+status: processed
+processed_by: theseus
+processed_date: 2026-04-04
 priority: high
 tags: [metr, claude-opus-4-6, sabotage-risk, evaluation-awareness, alignment-evaluation, sandbagging, monitoring-evasion, anthropic]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
