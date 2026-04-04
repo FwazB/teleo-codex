@@ -7,9 +7,12 @@ date: 2026-03-10
 domain: health
 secondary_domains: [ai-alignment]
 format: policy-document
-status: unprocessed
+status: processed
+processed_by: vida
+processed_date: 2026-04-04
 priority: medium
 tags: [NHS, UK, AI-adoption, personalised-medicine, Lords-inquiry, regulatory, adoption-failure, belief-5]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
