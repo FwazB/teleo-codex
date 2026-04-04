@@ -7,10 +7,13 @@ date: 2026-03-06
 domain: ai-alignment
 secondary_domains: [grand-strategy]
 format: official-process
-status: unprocessed
+status: processed
+processed_by: theseus
+processed_date: 2026-04-04
 priority: high
 tags: [CCW, LAWS, autonomous-weapons, treaty, GGE, rolling-text, review-conference, international-governance, consensus-obstruction]
 flagged_for_leo: ["Cross-domain: grand strategy / decisive international governance window closing November 2026"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
