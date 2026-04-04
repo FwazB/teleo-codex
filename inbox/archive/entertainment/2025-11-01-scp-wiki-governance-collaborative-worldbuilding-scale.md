@@ -7,10 +7,13 @@ date: 2025-11-01
 domain: entertainment
 secondary_domains: [ai-alignment]
 format: article
-status: unprocessed
+status: processed
+processed_by: clay
+processed_date: 2026-04-04
 priority: high
 tags: [SCP-Foundation, collaborative-fiction, governance, worldbuilding, narrative-protocol, quality-control, community-authorship, CC-BY-SA]
 flagged_for_theseus: ["SCP Foundation's 18-year protocol-based governance without central authority is a collective intelligence case study — standardized interfaces enabling distributed coordination"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
