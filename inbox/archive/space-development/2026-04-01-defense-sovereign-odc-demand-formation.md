@@ -7,11 +7,14 @@ date: 2026-04-01
 domain: space-development
 secondary_domains: [energy]
 format: thread
-status: unprocessed
+status: processed
+processed_by: astra
+processed_date: 2026-04-04
 priority: high
 tags: [Space-Force, ESA, ASCEND, government-demand, defense, ODC, orbital-data-center, AI-compute, data-sovereignty, Gate-0]
 flagged_for_theseus: ["DoD AI acceleration strategy + Space Force orbital computing: is defense adopting orbital AI compute for reasons that go beyond typical procurement? Does geopolitically-neutral orbital jurisdiction matter to defense?"]
 flagged_for_rio: ["ESA ASCEND data sovereignty framing: European governments creating demand for orbital compute as sovereign infrastructure — is this a new mechanism for state-funded space sector activation?"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
