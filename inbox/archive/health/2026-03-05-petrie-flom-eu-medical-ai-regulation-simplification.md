@@ -7,10 +7,13 @@ date: 2026-03-05
 domain: health
 secondary_domains: [ai-alignment]
 format: policy-analysis
-status: unprocessed
+status: processed
+processed_by: vida
+processed_date: 2026-04-04
 priority: high
 tags: [EU-AI-Act, clinical-AI, medical-devices, regulatory-rollback, patient-safety, MDR, IVDR, belief-5, regulatory-capture]
 flagged_for_theseus: ["EU AI Act high-risk classification rollback affects AI safety regulatory landscape globally"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
