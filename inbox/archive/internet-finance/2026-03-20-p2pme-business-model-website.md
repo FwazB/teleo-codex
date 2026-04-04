@@ -7,9 +7,12 @@ date: 2026-03-20
 domain: internet-finance
 secondary_domains: []
 format: website
-status: unprocessed
+status: processed
+processed_by: rio
+processed_date: 2026-04-04
 priority: high
 tags: [p2p-ico, metadao, stablecoin, on-ramp, india, brazil, indonesia, vc-backed, community-ownership, quality-filter]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
