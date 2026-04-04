@@ -147,6 +147,39 @@ Infrastructure as critical as this should not remain under the control of a sing
 - Twitter: https://x.com/P2Pdotme
 - Telegram: https://t.me/P2Pdotme
 
+## Agent Notes
+
+**Why this matters:** P2P.me is the most sophisticated ownership alignment tokenomics in the MetaDAO ICO ecosystem. The performance-gated team vesting (zero benefit below 2x ICO price, then five tranches at 2x/4x/8x/16x/32x via 3-month TWAP) is a genuine mechanism design innovation. This is the primary live test of Belief #2 (ownership alignment turns network effects generative). It launches into a psychologically and economically challenged Futardio context (Superclaw below NAV, 50/52 refunds).
+
+**What surprised me:** The institutional backing depth: Multicoin Capital ($1.4M), Coinbase Ventures ($500K), Alliance DAO, Reclaim Protocol — prior investors of real credibility. The "team transparency gap" documented in Session 11 doesn't exist at the level that matters: the principals are pseudonymous publicly but have been KYC'd by institutional investors who staked capital. The community can use the institutional backing as a trust proxy.
+
+**What I expected but didn't find:** Evidence that $6M minimum is within reach. Launch-day commitment of $6,852 with 4 days remaining is very low relative to target. Polymarket says 99.8% for >$6M — this tension is the core research question for March 26.
+
+**Critical revenue number discrepancy:** Pine Analytics says $327.4K cumulative revenue. Futardio archive says $578K annual revenue run rate. Resolution: cumulative ≠ annual. If the business accelerated, recent months could annualize to $578K even with lower historical cumulative total. Or Pine's "cumulative" is earlier data. Watch for clarification in pitch docs.
+
+**Structural context:** P2P.me launches the day after Superclaw filed a liquidation proposal. Any sophisticated participant is aware that (a) the only non-meta-bet success on Futardio is seeking wind-down, and (b) 50 other launches REFUNDED. P2P.me needs to demonstrate it's categorically different — the institutional backing and 2 years of live traction attempt to do exactly this.
+
+**KB connections:**
+- [[ownership alignment turns network effects generative]] (Belief #2 — this is the primary test case)
+- [[Delphi Digital study predicts 30-40 percent passive token holders in new projects]] — 50% TGE float + Delphi prediction = specific structural headwind to watch
+- [[performance-gated team vesting eliminates early insider selling]] (CC1 from Session 11 — not yet in KB)
+- Circles of Trust model connects to [[living capital vehicles as community-owned investment infrastructure]] via the staked capital → revenue share → aligned growth pattern
+
+**Extraction hints:**
+1. **Performance-gated vesting mechanism** (most extract-ready claim): The 2x/4x/8x/16x/32x TWAP structure with 12-month cliff before any performance gate triggers. Cite both Pine Analytics and Futardio archive for cross-validation.
+2. **Institutional backing as futarchy trust proxy**: P2P.me's prior investors (Multicoin, Coinbase Ventures) function as trust signals in a futarchy governance market because community participants lack independent due diligence capacity — futarchy ratifies VC judgments rather than replacing them.
+3. **Revenue trajectory**: $578K annualized with 27% MoM growth and a B2B SDK pipeline is the bull case — extract as a conditional claim: "P2P.me's B2B SDK + Circles of Trust model represents a plausible 10-100x volume growth path IF B2B adoption materializes in Q2-Q3 2026"
+
+**Context:** P2P.me (P2P Protocol) is a non-custodial stablecoin on/off-ramp serving emerging markets (India, Brazil, Indonesia, Argentina). Built on Base, expanding to Solana. ICO runs March 26-30 via MetaDAO futarchy platform. $6M target at $0.60/token, $15.5M FDV.
+
+## Curator Notes (structured handoff for extractor)
+
+PRIMARY CONNECTION: [[ownership alignment turns network effects generative]] (Belief #2 — performance-gated vesting is the mechanism implementation; B2B SDK + Circles of Trust are the network effect channels)
+
+WHY ARCHIVED: This is the most mechanism-design-sophisticated ICO in MetaDAO history. The performance-gated team vesting claim (CC1 from Session 11) needs this source for extraction. ALSO: the institutional backing contrast with Nvision ($99 raised) is essential for the futarchy capital formation hypothesis.
+
+EXTRACTION HINT: Three extractions: (1) performance-gated vesting mechanism claim (extract now, experimental); (2) P2P.me business fundamentals snapshot (extract after ICO closes + 30 days of trading data); (3) institutional backing as futarchy trust proxy (extract after comparison with Nvision failure is documented). Update archive status to processed after extraction.
+
 ## Raw Data
 
 - Launch address: `H5ng9t1tPRvGx8QoLFjjuXKdkUjicNXiADFdqB6t8ifJ`
