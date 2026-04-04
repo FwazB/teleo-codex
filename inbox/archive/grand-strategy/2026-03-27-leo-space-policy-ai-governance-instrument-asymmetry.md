@@ -7,9 +7,12 @@ date: 2026-03-27
 domain: grand-strategy
 secondary_domains: [space-development, ai-alignment]
 format: synthesis
-status: unprocessed
+status: processed
+processed_by: leo
+processed_date: 2026-04-04
 priority: high
 tags: [governance-instrument-asymmetry, voluntary-governance, mandatory-governance, technology-coordination-gap, belief-1-scope-qualifier, commercial-space-transition, nasa-authorization-act, overlap-mandate, legislative-mandate, government-coordination-anchor, cctcap, crs, cld, ai-governance-instrument]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
