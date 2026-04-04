@@ -7,12 +7,15 @@ url: "https://x.com/sjdedic/status/2037143546256384412?s=46"
 date: 2026-03-26
 domain: internet-finance
 format: conversation
-status: unprocessed
+status: processed
+processed_by: rio
+processed_date: 2026-04-04
 priority: high
 intake_tier: directed
 rationale: "I really want to develop dashboards for all metaDAO ownership coins w revenue. How would we do that"
 proposed_by: "@m3taversal"
 tags: [telegram, ownership-community]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Conversation
