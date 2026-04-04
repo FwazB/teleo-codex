@@ -6,10 +6,13 @@ author: "@m3taversal"
 date: 2026-03-30
 domain: internet-finance
 format: contribution
-status: unprocessed
+status: processed
+processed_by: rio
+processed_date: 2026-04-04
 proposed_by: "@m3taversal"
 contribution_type: source-submission
 tags: ['telegram-contribution', 'inline-source', 'ownership-coins']
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 # Source: @Thedonkey (P2P.me team) thread on permissionless country expansion strategy. Launched Mexico and Ve
