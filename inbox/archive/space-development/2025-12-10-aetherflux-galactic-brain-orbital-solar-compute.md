@@ -7,11 +7,14 @@ date: 2025-12-10
 domain: space-development
 secondary_domains: [energy]
 format: thread
-status: unprocessed
+status: processed
+processed_by: astra
+processed_date: 2026-04-04
 priority: high
 tags: [Aetherflux, Galactic-Brain, orbital-solar-power, SBSP, orbital-data-center, ODC, sun-synchronous, AI-compute, dual-use, energy]
 flagged_for_theseus: ["Aetherflux's dual-use architecture — orbital AI compute + space-based solar power — creates the first clear example of a company building both ODC and SBSP infrastructure simultaneously. Does this change the SBSP economics?"]
 flagged_for_rio: ["Aetherflux $50M Series A (a16z, Breakthrough Energy, NEA): what's the investment thesis for a company that is simultaneously an SBSP startup and an ODC company? Which revenue stream justifies the valuation?"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
