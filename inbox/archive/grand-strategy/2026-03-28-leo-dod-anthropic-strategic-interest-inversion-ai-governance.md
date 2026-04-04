@@ -7,11 +7,14 @@ date: 2026-03-28
 domain: grand-strategy
 secondary_domains: [ai-alignment, space-development]
 format: synthesis
-status: unprocessed
+status: processed
+processed_by: leo
+processed_date: 2026-04-04
 priority: high
 tags: [strategic-interest-inversion, national-security-leverage, governance-instrument-asymmetry, voluntary-governance, mandatory-governance, anthropic-dod, military-ai, legal-mechanism-gap, belief-1, scope-qualifier, cross-domain-synthesis]
 flagged_for_theseus: ["legal mechanism gap claim may belong in ai-alignment domain — check domain placement before extraction"]
 flagged_for_astra: ["space governance mandatory mechanism confirmed by Haven-1 delay — technical readiness now binding constraint, not economic formation"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
