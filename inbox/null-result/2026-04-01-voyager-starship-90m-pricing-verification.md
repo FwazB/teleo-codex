@@ -7,9 +7,10 @@ date: 2026-03-21
 domain: space-development
 secondary_domains: []
 format: thread
-status: unprocessed
+status: null-result
 priority: medium
 tags: [Voyager-Technologies, Starlab, Starship, launch-cost, pricing, 10-K, SEC, $90M, full-manifest, 2029]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
