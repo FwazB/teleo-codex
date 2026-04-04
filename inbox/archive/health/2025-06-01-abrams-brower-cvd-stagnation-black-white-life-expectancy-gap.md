@@ -7,9 +7,12 @@ date: 2025-06-01
 domain: health
 secondary_domains: []
 format: research-paper
-status: unprocessed
+status: processed
+processed_by: vida
+processed_date: 2026-04-04
 priority: medium
 tags: [cardiovascular-disease, racial-disparity, life-expectancy, Black-White-gap, 2010-period-effect, health-equity, belief-1, belief-3]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
