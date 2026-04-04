@@ -7,9 +7,12 @@ date: 2025-08-01
 domain: ai-alignment
 secondary_domains: []
 format: research-paper
-status: unprocessed
+status: processed
+processed_by: theseus
+processed_date: 2026-04-04
 priority: medium
 tags: [anthropic, interpretability, persona-vectors, sycophancy, hallucination, activation-steering, mechanistic-interpretability, safety-applications]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
