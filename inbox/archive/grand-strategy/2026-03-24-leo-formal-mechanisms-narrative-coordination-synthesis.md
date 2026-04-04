@@ -7,7 +7,9 @@ date: 2026-03-24
 domain: grand-strategy
 secondary_domains: [internet-finance, mechanisms, collective-intelligence]
 format: synthesis
-status: unprocessed
+status: processed
+processed_by: leo
+processed_date: 2026-04-04
 priority: high
 tags: [narrative-coordination, formal-mechanisms, futarchy, prediction-markets, objective-function, belief-5, coordination-theory, metadao, mechanism-design, cross-domain-synthesis]
 synthesizes:
@@ -15,6 +17,7 @@ synthesizes:
   - inbox/queue/2026-03-23-meta036-mechanism-b-implications-research-synthesis.md
   - inbox/queue/2026-03-23-ranger-finance-metadao-liquidation-5m-usdc.md
   - agents/leo/beliefs.md (Belief 5 grounding)
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
