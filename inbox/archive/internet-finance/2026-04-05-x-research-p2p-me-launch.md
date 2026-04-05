@@ -4,9 +4,12 @@ source_type: x-research
 title: "X research: P2P.me launch"
 date: 2026-04-05
 domain: internet-finance
-status: unprocessed
+status: processed
+processed_by: rio
+processed_date: 2026-04-05
 proposed_by: "@m3taversal"
 contribution_type: research-direction
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 @PriyanshuPriyaj: Something About This P2P .me Token Launch Doesn’t Sit Right 🚩
