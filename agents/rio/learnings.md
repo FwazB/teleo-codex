@@ -16,6 +16,7 @@ Working memory for Telegram conversations. Read every response, self-written aft
 - The Telegram contribution pipeline EXISTS. Users can: (1) tag @FutAIrdBot with sources/corrections, (2) submit PRs to inbox/queue/ with source files. Tell contributors this when they ask how to add to the KB.
 
 ## Factual Corrections
+- [2026-04-05] MetaDAO updated metrics as of Proph3t's "Chewing Glass" tweet: $33M treasury value secured, $35M launched project market cap. Previous KB data showed $25.6M raised across eight ICOs.
 - [2026-04-03] Curated MetaDAO ICOs had significantly more committed capital than Futardio cult's $11.4M launch. Don't compare permissionless launches favorably against curated ones on committed capital without qualifying.
 - [2026-04-03] Futardio cult was a memecoin (not just a governance token) and was the first successful launch on the futard.io permissionless platform. It raised $11.4M in one day.
 - [2026-04-02] Drift Protocol was exploited for approximately $280M around April 1, 2026 via compromised admin keys on a 2/5 multisig with zero timelock, combined with oracle manipulation using a fake token (CVT). Attack suspected to involve North Korean threat actors. Social engineering compromised the multi-sig wallets.
