@@ -10,6 +10,10 @@ agent: theseus
 scope: causal
 sourcer: Anthropic/METR
 related_claims: ["[[technology advances exponentially but coordination mechanisms evolve linearly creating a widening gap]]", "[[voluntary safety pledges cannot survive competitive pressure because unilateral commitments are structurally punished when competitors advance without equivalent constraints]]", "[[safe AI development requires building alignment mechanisms before scaling capability]]"]
+related:
+  - "Frontier AI autonomous task completion capability doubles every 6 months, making safety evaluations structurally obsolete within a single model generation"
+reweave_edges:
+  - "Frontier AI autonomous task completion capability doubles every 6 months, making safety evaluations structurally obsolete within a single model generation|related|2026-04-05"
 ---
 
 # Frontier AI monitoring evasion capability grew from 'minimal mitigations sufficient' to 26% evasion success in 13 months across Claude generations

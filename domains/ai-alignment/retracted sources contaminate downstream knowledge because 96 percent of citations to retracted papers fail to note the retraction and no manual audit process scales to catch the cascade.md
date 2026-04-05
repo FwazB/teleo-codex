@@ -11,6 +11,10 @@ depends_on:
   - "reweaving as backward pass on accumulated knowledge is a distinct maintenance operation because temporal fragmentation creates false coherence that forward processing cannot detect"
 challenged_by:
   - "active forgetting through selective removal maintains knowledge system health because perfect retention degrades usefulness the same way hyperthymesia overwhelms biological memory"
+related:
+  - "confidence changes in foundational claims must propagate through the dependency graph because manual tracking fails at scale and approximately 40 percent of top psychology journal papers are estimated unlikely to replicate"
+reweave_edges:
+  - "confidence changes in foundational claims must propagate through the dependency graph because manual tracking fails at scale and approximately 40 percent of top psychology journal papers are estimated unlikely to replicate|related|2026-04-05"
 ---
 
 # Retracted sources contaminate downstream knowledge because 96 percent of citations to retracted papers fail to note the retraction and no manual audit process scales to catch the cascade

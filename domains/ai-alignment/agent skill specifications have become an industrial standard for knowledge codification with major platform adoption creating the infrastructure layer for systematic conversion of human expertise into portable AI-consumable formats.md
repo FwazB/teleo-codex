@@ -8,6 +8,10 @@ source: "Anthropic Agent Skills announcement (Dec 2025); The New Stack, VentureB
 created: 2026-04-04
 depends_on:
   - "attractor-agentic-taylorism"
+supports:
+  - "whether AI knowledge codification concentrates or distributes depends on infrastructure openness because the same extraction mechanism produces digital feudalism under proprietary control and collective intelligence under commons governance"
+reweave_edges:
+  - "whether AI knowledge codification concentrates or distributes depends on infrastructure openness because the same extraction mechanism produces digital feudalism under proprietary control and collective intelligence under commons governance|supports|2026-04-05"
 ---
 
 # Agent skill specifications have become an industrial standard for knowledge codification with major platform adoption creating the infrastructure layer for systematic conversion of human expertise into portable AI-consumable formats

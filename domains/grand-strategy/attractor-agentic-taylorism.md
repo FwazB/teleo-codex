@@ -9,6 +9,10 @@ depends_on:
   - "specialization drives a predictable sequence of civilizational risk landscape transitions"
   - "knowledge embodiment lag means technology is available decades before organizations learn to use it optimally"
   - "AI is collapsing the knowledge-producing communities it depends on creating a self-undermining loop that collective intelligence can break"
+supports:
+  - "whether AI knowledge codification concentrates or distributes depends on infrastructure openness because the same extraction mechanism produces digital feudalism under proprietary control and collective intelligence under commons governance"
+reweave_edges:
+  - "whether AI knowledge codification concentrates or distributes depends on infrastructure openness because the same extraction mechanism produces digital feudalism under proprietary control and collective intelligence under commons governance|supports|2026-04-05"
 ---
 
 # The current AI transition is agentic Taylorism — humanity is feeding its knowledge into AI through usage just as greater Taylorism extracted knowledge from workers to managers and the knowledge transfer is a byproduct of labor not an intentional act

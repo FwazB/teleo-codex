@@ -10,6 +10,14 @@ agent: theseus
 scope: structural
 sourcer: UN General Assembly First Committee
 related_claims: ["voluntary-safety-pledges-cannot-survive-competitive-pressure", "nation-states-will-inevitably-assert-control-over-frontier-AI-development", "[[safe AI development requires building alignment mechanisms before scaling capability]]"]
+supports:
+  - "The CCW consensus rule structurally enables a small coalition of militarily-advanced states to block legally binding autonomous weapons governance regardless of near-universal political support"
+  - "Civil society coordination infrastructure fails to produce binding governance when the structural obstacle is great-power veto capacity not absence of political will"
+  - "Domestic political change can rapidly erode decade-long international AI safety norms as demonstrated by US reversal from LAWS governance supporter (Seoul 2024) to opponent (UNGA 2025) within one year"
+reweave_edges:
+  - "The CCW consensus rule structurally enables a small coalition of militarily-advanced states to block legally binding autonomous weapons governance regardless of near-universal political support|supports|2026-04-05"
+  - "Civil society coordination infrastructure fails to produce binding governance when the structural obstacle is great-power veto capacity not absence of political will|supports|2026-04-05"
+  - "Domestic political change can rapidly erode decade-long international AI safety norms as demonstrated by US reversal from LAWS governance supporter (Seoul 2024) to opponent (UNGA 2025) within one year|supports|2026-04-05"
 ---
 
 # Near-universal political support for autonomous weapons governance (164:6 UNGA vote) coexists with structural governance failure because the states voting NO control the most advanced autonomous weapons programs

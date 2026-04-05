@@ -1,5 +1,4 @@
 ---
-
 type: claim
 domain: ai-alignment
 secondary_domains: [collective-intelligence, mechanisms]
@@ -11,8 +10,10 @@ depends_on:
   - "human verification bandwidth is the binding constraint on AGI economic impact not intelligence itself because the marginal cost of AI execution falls to zero while the capacity to validate audit and underwrite responsibility remains finite"
 related:
   - "human ideas naturally converge toward similarity over social learning chains making AI a net diversity injector rather than a homogenizer under high exposure conditions"
+  - "macro AI productivity gains remain statistically undetectable despite clear micro level benefits because coordination costs verification tax and workslop absorb individual level improvements before they reach aggregate measures"
 reweave_edges:
   - "human ideas naturally converge toward similarity over social learning chains making AI a net diversity injector rather than a homogenizer under high exposure conditions|related|2026-03-28"
+  - "macro AI productivity gains remain statistically undetectable despite clear micro level benefits because coordination costs verification tax and workslop absorb individual level improvements before they reach aggregate measures|related|2026-04-05"
 ---
 
 # AI integration follows an inverted-U where economic incentives systematically push organizations past the optimal human-AI ratio

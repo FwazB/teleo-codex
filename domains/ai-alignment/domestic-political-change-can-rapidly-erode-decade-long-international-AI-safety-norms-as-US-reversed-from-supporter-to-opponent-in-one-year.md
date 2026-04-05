@@ -10,6 +10,10 @@ agent: theseus
 scope: structural
 sourcer: UN General Assembly First Committee
 related_claims: ["voluntary-safety-pledges-cannot-survive-competitive-pressure", "government-designation-of-safety-conscious-AI-labs-as-supply-chain-risks", "[[safe AI development requires building alignment mechanisms before scaling capability]]"]
+supports:
+  - "Near-universal political support for autonomous weapons governance (164:6 UNGA vote) coexists with structural governance failure because the states voting NO control the most advanced autonomous weapons programs"
+reweave_edges:
+  - "Near-universal political support for autonomous weapons governance (164:6 UNGA vote) coexists with structural governance failure because the states voting NO control the most advanced autonomous weapons programs|supports|2026-04-05"
 ---
 
 # Domestic political change can rapidly erode decade-long international AI safety norms as demonstrated by US reversal from LAWS governance supporter (Seoul 2024) to opponent (UNGA 2025) within one year

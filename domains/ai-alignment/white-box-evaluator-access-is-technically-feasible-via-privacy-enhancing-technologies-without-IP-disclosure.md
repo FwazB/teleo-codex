@@ -10,6 +10,10 @@ agent: theseus
 scope: functional
 sourcer: Charnock et al.
 related_claims: ["[[pre-deployment-AI-evaluations-do-not-predict-real-world-risk-creating-institutional-governance-built-on-unreliable-foundations]]"]
+supports:
+  - "External evaluators of frontier AI models predominantly have black-box access which creates systematic false negatives in dangerous capability detection"
+reweave_edges:
+  - "External evaluators of frontier AI models predominantly have black-box access which creates systematic false negatives in dangerous capability detection|supports|2026-04-05"
 ---
 
 # White-box access to frontier AI models for external evaluators is technically feasible via privacy-enhancing technologies without requiring IP disclosure

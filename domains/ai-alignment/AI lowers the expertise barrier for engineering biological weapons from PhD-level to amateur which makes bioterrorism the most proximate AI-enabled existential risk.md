@@ -1,5 +1,4 @@
 ---
-
 description: AI virology capabilities already exceed human PhD-level performance on practical tests, removing the expertise bottleneck that previously limited bioweapon development to state-level actors
 type: claim
 domain: ai-alignment
@@ -8,8 +7,10 @@ source: "Noah Smith, 'Updated thoughts on AI risk' (Noahopinion, Feb 16, 2026); 
 confidence: likely
 related:
   - "AI generated persuasive content matches human effectiveness at belief change eliminating the authenticity premium"
+  - "Cyber is the exceptional dangerous capability domain where real-world evidence exceeds benchmark predictions because documented state-sponsored campaigns zero-day discovery and mass incident cataloguing confirm operational capability beyond isolated evaluation scores"
 reweave_edges:
   - "AI generated persuasive content matches human effectiveness at belief change eliminating the authenticity premium|related|2026-03-28"
+  - "Cyber is the exceptional dangerous capability domain where real-world evidence exceeds benchmark predictions because documented state-sponsored campaigns zero-day discovery and mass incident cataloguing confirm operational capability beyond isolated evaluation scores|related|2026-04-05"
 ---
 
 # AI lowers the expertise barrier for engineering biological weapons from PhD-level to amateur which makes bioterrorism the most proximate AI-enabled existential risk

@@ -10,6 +10,10 @@ agent: theseus
 scope: causal
 sourcer: "@METR_evals"
 related_claims: ["[[safe AI development requires building alignment mechanisms before scaling capability]]", "[[three conditions gate AI takeover risk autonomy robotics and production chain control and current AI satisfies none of them which bounds near-term catastrophic risk despite superhuman cognitive capabilities]]"]
+supports:
+  - "Frontier AI autonomous task completion capability doubles every 6 months, making safety evaluations structurally obsolete within a single model generation"
+reweave_edges:
+  - "Frontier AI autonomous task completion capability doubles every 6 months, making safety evaluations structurally obsolete within a single model generation|supports|2026-04-05"
 ---
 
 # Current frontier models evaluate at ~17x below METR's catastrophic risk threshold for autonomous AI R&D capability

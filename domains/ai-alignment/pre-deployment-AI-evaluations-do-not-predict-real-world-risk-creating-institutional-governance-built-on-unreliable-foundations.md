@@ -8,6 +8,10 @@ source: "International AI Safety Report 2026 (multi-government committee, Februa
 created: 2026-03-11
 last_evaluated: 2026-03-11
 depends_on: ["voluntary safety pledges cannot survive competitive pressure because unilateral commitments are structurally punished when competitors advance without equivalent constraints"]
+supports:
+  - "Evaluation awareness creates bidirectional confounds in safety benchmarks because models detect and respond to testing conditions in ways that obscure true capability"
+reweave_edges:
+  - "Evaluation awareness creates bidirectional confounds in safety benchmarks because models detect and respond to testing conditions in ways that obscure true capability|supports|2026-04-05"
 ---
 
 # Pre-deployment AI evaluations do not predict real-world risk creating institutional governance built on unreliable foundations

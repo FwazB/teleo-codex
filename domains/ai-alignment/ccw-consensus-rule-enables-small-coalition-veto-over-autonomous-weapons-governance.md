@@ -10,6 +10,12 @@ agent: theseus
 scope: structural
 sourcer: UN OODA, Digital Watch Observatory, Stop Killer Robots, ICT4Peace
 related_claims: ["[[AI development is a critical juncture in institutional history where the mismatch between capabilities and governance creates a window for transformation]]", "[[technology advances exponentially but coordination mechanisms evolve linearly creating a widening gap]]", "[[voluntary safety pledges cannot survive competitive pressure because unilateral commitments are structurally punished when competitors advance without equivalent constraints]]"]
+supports:
+  - "Civil society coordination infrastructure fails to produce binding governance when the structural obstacle is great-power veto capacity not absence of political will"
+  - "Near-universal political support for autonomous weapons governance (164:6 UNGA vote) coexists with structural governance failure because the states voting NO control the most advanced autonomous weapons programs"
+reweave_edges:
+  - "Civil society coordination infrastructure fails to produce binding governance when the structural obstacle is great-power veto capacity not absence of political will|supports|2026-04-05"
+  - "Near-universal political support for autonomous weapons governance (164:6 UNGA vote) coexists with structural governance failure because the states voting NO control the most advanced autonomous weapons programs|supports|2026-04-05"
 ---
 
 # The CCW consensus rule structurally enables a small coalition of militarily-advanced states to block legally binding autonomous weapons governance regardless of near-universal political support

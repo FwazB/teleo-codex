@@ -5,6 +5,10 @@ description: "The Teleo knowledge base uses four confidence levels (proven/likel
 confidence: likely
 source: "Teleo collective operational evidence — confidence calibration developed through PR reviews, codified in schemas/claim.md and core/epistemology.md"
 created: 2026-03-07
+related:
+  - "confidence changes in foundational claims must propagate through the dependency graph because manual tracking fails at scale and approximately 40 percent of top psychology journal papers are estimated unlikely to replicate"
+reweave_edges:
+  - "confidence changes in foundational claims must propagate through the dependency graph because manual tracking fails at scale and approximately 40 percent of top psychology journal papers are estimated unlikely to replicate|related|2026-04-05"
 ---
 
 # Confidence calibration with four levels enforces honest uncertainty because proven requires strong evidence while speculative explicitly signals theoretical status

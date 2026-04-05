@@ -10,6 +10,13 @@ agent: theseus
 scope: structural
 sourcer: Human Rights Watch / Stop Killer Robots
 related_claims: ["[[AI alignment is a coordination problem not a technical problem]]", "[[voluntary safety pledges cannot survive competitive pressure because unilateral commitments are structurally punished when competitors advance without equivalent constraints]]"]
+supports:
+  - "The CCW consensus rule structurally enables a small coalition of militarily-advanced states to block legally binding autonomous weapons governance regardless of near-universal political support"
+reweave_edges:
+  - "The CCW consensus rule structurally enables a small coalition of militarily-advanced states to block legally binding autonomous weapons governance regardless of near-universal political support|supports|2026-04-05"
+  - "Near-universal political support for autonomous weapons governance (164:6 UNGA vote) coexists with structural governance failure because the states voting NO control the most advanced autonomous weapons programs|related|2026-04-05"
+related:
+  - "Near-universal political support for autonomous weapons governance (164:6 UNGA vote) coexists with structural governance failure because the states voting NO control the most advanced autonomous weapons programs"
 ---
 
 # Civil society coordination infrastructure fails to produce binding governance when the structural obstacle is great-power veto capacity not absence of political will

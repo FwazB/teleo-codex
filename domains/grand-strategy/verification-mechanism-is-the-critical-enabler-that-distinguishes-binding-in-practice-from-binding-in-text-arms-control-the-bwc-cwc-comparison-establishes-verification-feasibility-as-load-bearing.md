@@ -13,8 +13,13 @@ attribution:
       context: "BWC (1975) and CWC (1997) treaty comparison, OPCW verification history, documented arms control literature"
 related:
   - "ai weapons governance tractability stratifies by strategic utility creating ottawa treaty path for medium utility categories"
+  - "Verification of meaningful human control over autonomous weapons is technically infeasible because AI decision-making opacity and adversarial resistance defeat external audit mechanisms"
 reweave_edges:
   - "ai weapons governance tractability stratifies by strategic utility creating ottawa treaty path for medium utility categories|related|2026-04-04"
+  - "Multilateral AI governance verification mechanisms remain at proposal stage because the technical infrastructure for deployment-scale verification does not exist|supports|2026-04-05"
+  - "Verification of meaningful human control over autonomous weapons is technically infeasible because AI decision-making opacity and adversarial resistance defeat external audit mechanisms|related|2026-04-05"
+supports:
+  - "Multilateral AI governance verification mechanisms remain at proposal stage because the technical infrastructure for deployment-scale verification does not exist"
 ---
 
 # The verification mechanism is the critical enabler that distinguishes binding-in-practice from binding-in-text arms control — the BWC banned biological weapons without verification and is effectively voluntary while the CWC with OPCW inspections achieves compliance — establishing verification feasibility as the load-bearing condition for any future AI weapons governance regime
