@@ -177,7 +177,7 @@ Current evidence: the enforcement mechanism works (two successful liquidations),
 - [[MetaDAOs futarchy implementation shows limited trading volume in uncontested decisions]] — known limitation
 - [[futarchy-governed liquidation is the enforcement mechanism that makes unruggable ICOs credible because investors can force full treasury return when teams materially misrepresent]] — enforcement
 - [[futarchy-governed permissionless launches require brand separation to manage reputational liability because failed projects on a curated platform damage the platforms credibility]] — brand separation rationale
-- [[metadao-ico-platform-demonstrates-15x-oversubscription-validating-futarchy-governed-capital-formation]] — demand validation
+- [[MetaDAO oversubscription is rational capital cycling under pro-rata not governance validation]] — oversubscription mechanics
 - [[Living Capital vehicles likely fail the Howey test for securities classification because the structural separation of capital raise from investment decision eliminates the efforts of others prong]] — legal structure
 
 ---
