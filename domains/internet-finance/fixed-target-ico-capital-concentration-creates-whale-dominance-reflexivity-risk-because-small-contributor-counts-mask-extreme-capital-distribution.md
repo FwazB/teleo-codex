@@ -32,7 +32,7 @@ P2P.me ICO demonstrated 93% capital concentration in 10 wallets across 336 contr
 
 Relevant Notes:
 - metadao-ico-platform-demonstrates-15x-oversubscription-validating-futarchy-governed-capital-formation.md
-- futarchy-is-manipulation-resistant-because-attack-attempts-create-profitable-opportunities-for-defenders.md
+- futarchy-is-manipulation-resistant-because-attack-attempts-create-profitable-opportunities-for-arbitrageurs.md
 - pro-rata-ico-allocation-creates-capital-inefficiency-through-massive-oversubscription-refunds.md
 
 Topics:
