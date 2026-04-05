@@ -6,10 +6,11 @@ author: "@m3taversal"
 date: 2026-04-05
 domain: internet-finance
 format: contribution
-status: unprocessed
+status: null-result
 proposed_by: "@m3taversal"
 contribution_type: source-submission
 tags: ['telegram-contribution', 'inline-source', 'ownership-coins', 'governance', 'market-analysis', 'crypto-infra']
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 # Source: Tweet by @metaproph3t (2026) "Chewing Glass and Staring Into the Abyss" — Key metrics update for Met
