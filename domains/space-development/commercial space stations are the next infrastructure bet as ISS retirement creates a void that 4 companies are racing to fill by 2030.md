@@ -5,11 +5,12 @@ description: "Axiom (PPTM launching 2027), Vast (Haven-1 slipped to Q1 2027), St
 confidence: likely
 source: "Astra synthesis from NASA Commercial LEO Destinations program, Axiom Space funding ($605M+), Vast Haven-1 timeline, ISS Deorbit Vehicle contract ($843M to SpaceX), MIT Technology Review 2026 Breakthrough Technologies"
 created: 2026-03-08
-challenged_by: "Timeline slippage threatens a gap in continuous human orbital presence (unbroken since November 2000). Axiom's September 2024 cash crisis and down round shows how fragile commercial station timelines are. If none of the four achieve operational capability before ISS deorbits in 2031, the US could face its first period without permanent crewed LEO presence in 25 years."
+challenged_by:
+- Timeline slippage threatens a gap in continuous human orbital presence (unbroken since November 2000). Axiom's September 2024 cash crisis and down round shows how fragile commercial station timelines are. If none of the four achieve operational capability before ISS deorbits in 2031, the US could face its first period without permanent crewed LEO presence in 25 years.
 supports:
-  - "Vast is building the first commercial space station with Haven 1 launching 2027 funded by Jed McCaleb 1B personal commitment and targeting artificial gravity stations by the 2030s"
+- Vast is building the first commercial space station with Haven 1 launching 2027 funded by Jed McCaleb 1B personal commitment and targeting artificial gravity stations by the 2030s
 reweave_edges:
-  - "Vast is building the first commercial space station with Haven 1 launching 2027 funded by Jed McCaleb 1B personal commitment and targeting artificial gravity stations by the 2030s|supports|2026-04-04"
+- Vast is building the first commercial space station with Haven 1 launching 2027 funded by Jed McCaleb 1B personal commitment and targeting artificial gravity stations by the 2030s|supports|2026-04-04
 ---
 
 # commercial space stations are the next infrastructure bet as ISS retirement creates a void that 4 companies are racing to fill by 2030

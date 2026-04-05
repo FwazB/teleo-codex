@@ -6,16 +6,16 @@ confidence: experimental
 source: "Astra, web research compilation including CNBC, GeekWire, DCD, IEEE Spectrum, TechCrunch February 2026"
 created: 2026-02-17
 depends_on:
-  - "orbital data centers are the most speculative near-term space application but the convergence of AI compute demand and falling launch costs attracts serious players"
-  - "on-orbit processing of satellite data is the proven near-term use case for space compute because it avoids bandwidth and thermal bottlenecks simultaneously"
-  - "SpaceX vertical integration across launch broadband and manufacturing creates compounding cost advantages that no competitor can replicate piecemeal"
+- orbital data centers are the most speculative near-term space application but the convergence of AI compute demand and falling launch costs attracts serious players
+- on-orbit processing of satellite data is the proven near-term use case for space compute because it avoids bandwidth and thermal bottlenecks simultaneously
+- SpaceX vertical integration across launch broadband and manufacturing creates compounding cost advantages that no competitor can replicate piecemeal
 related:
-  - "Orbital data center deployment follows a three-tier launch vehicle activation sequence (rideshare → dedicated → constellation) where each tier unlocks an order-of-magnitude increase in compute scale"
+- Orbital data center deployment follows a three-tier launch vehicle activation sequence (rideshare → dedicated → constellation) where each tier unlocks an order-of-magnitude increase in compute scale
 reweave_edges:
-  - "Orbital data center deployment follows a three-tier launch vehicle activation sequence (rideshare → dedicated → constellation) where each tier unlocks an order-of-magnitude increase in compute scale|related|2026-04-04"
-  - "Starcloud|supports|2026-04-04"
+- Orbital data center deployment follows a three-tier launch vehicle activation sequence (rideshare → dedicated → constellation) where each tier unlocks an order-of-magnitude increase in compute scale|related|2026-04-04
+- Starcloud|supports|2026-04-04
 supports:
-  - "Starcloud"
+- Starcloud
 ---
 
 # Starcloud is the first company to operate a datacenter-grade GPU in orbit but faces an existential dependency on SpaceX for launches while SpaceX builds a competing million-satellite constellation

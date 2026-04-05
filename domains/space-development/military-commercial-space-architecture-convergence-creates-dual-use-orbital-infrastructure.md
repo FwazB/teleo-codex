@@ -11,11 +11,11 @@ scope: structural
 sourcer: Breaking Defense
 related_claims: ["[[defense spending is the new catalyst for space investment with US Space Force budget jumping 39 percent in one year to 40 billion]]", "[[governments are transitioning from space system builders to space service buyers which structurally advantages nimble commercial providers]]"]
 supports:
-  - "Commercial orbital data center interoperability with SDA Tranche 1 optical communications standards reflects deliberate architectural alignment between commercial ODC and operational defense space computing"
-  - "Golden Dome's Space Data Network requires distributed orbital data processing because sensor-to-shooter missile defense latency constraints make ground-based processing architecturally infeasible"
+- Commercial orbital data center interoperability with SDA Tranche 1 optical communications standards reflects deliberate architectural alignment between commercial ODC and operational defense space computing
+- Golden Dome's Space Data Network requires distributed orbital data processing because sensor-to-shooter missile defense latency constraints make ground-based processing architecturally infeasible
 reweave_edges:
-  - "Commercial orbital data center interoperability with SDA Tranche 1 optical communications standards reflects deliberate architectural alignment between commercial ODC and operational defense space computing|supports|2026-04-04"
-  - "Golden Dome's Space Data Network requires distributed orbital data processing because sensor-to-shooter missile defense latency constraints make ground-based processing architecturally infeasible|supports|2026-04-04"
+- Commercial orbital data center interoperability with SDA Tranche 1 optical communications standards reflects deliberate architectural alignment between commercial ODC and operational defense space computing|supports|2026-04-04
+- Golden Dome's Space Data Network requires distributed orbital data processing because sensor-to-shooter missile defense latency constraints make ground-based processing architecturally infeasible|supports|2026-04-04
 ---
 
 # Military and commercial space architectures are converging on the same distributed orbital compute design because both require low-latency data processing across multi-orbit satellite networks

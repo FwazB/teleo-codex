@@ -11,9 +11,9 @@ scope: causal
 sourcer: Yan et al. / JACC
 related_claims: ["[[Big Food companies engineer addictive products by hacking evolutionary reward pathways creating a noncommunicable disease epidemic more deadly than the famines specialization eliminated]]", "[[GLP-1 receptor agonists are the largest therapeutic category launch in pharmaceutical history but their chronic use model makes the net cost impact inflationary through 2035]]"]
 supports:
-  - "us cvd mortality bifurcating ischemic declining heart failure hypertension worsening"
+- us cvd mortality bifurcating ischemic declining heart failure hypertension worsening
 reweave_edges:
-  - "us cvd mortality bifurcating ischemic declining heart failure hypertension worsening|supports|2026-04-04"
+- us cvd mortality bifurcating ischemic declining heart failure hypertension worsening|supports|2026-04-04
 ---
 
 # Hypertensive disease mortality doubled in the US from 1999 to 2023, becoming the leading contributing cause of cardiovascular death by 2022 because obesity and sedentary behavior create treatment-resistant metabolic burden
@@ -24,4 +24,3 @@ The JACC Data Report shows hypertensive disease age-adjusted mortality rate (AAM
 *Source: [[2026-01-21-aha-2026-heart-disease-stroke-statistics-update]] | Added: 2026-04-03*
 
 AHA 2026 statistics confirm hypertensive disease mortality doubled from 15.8 to 31.9 per 100,000 (1999-2023) and became the #1 contributing cardiovascular cause of death since 2022, surpassing ischemic heart disease. This is the definitive annual data source confirming the trend.
-

@@ -6,15 +6,15 @@ confidence: likely
 source: "Astra, space data centers feasibility analysis February 2026; Google Project Suncatcher analysis"
 created: 2026-02-17
 depends_on:
-  - "space-based computing at datacenter scale is blocked by thermal physics because radiative cooling in vacuum requires surface areas that grow faster than compute density"
-  - "Starship achieving routine operations at sub-100 dollars per kg is the single largest enabling condition for the entire space industrial economy"
+- space-based computing at datacenter scale is blocked by thermal physics because radiative cooling in vacuum requires surface areas that grow faster than compute density
+- Starship achieving routine operations at sub-100 dollars per kg is the single largest enabling condition for the entire space industrial economy
 challenges:
-  - "Starcloud is the first company to operate a datacenter grade GPU in orbit but faces an existential dependency on SpaceX for launches while SpaceX builds a competing million satellite constellation"
+- Starcloud is the first company to operate a datacenter grade GPU in orbit but faces an existential dependency on SpaceX for launches while SpaceX builds a competing million satellite constellation
 reweave_edges:
-  - "Starcloud is the first company to operate a datacenter grade GPU in orbit but faces an existential dependency on SpaceX for launches while SpaceX builds a competing million satellite constellation|challenges|2026-04-04"
-  - "orbital compute hardware cannot be serviced making every component either radiation hardened redundant or disposable with failed hardware becoming debris or requiring expensive deorbit|related|2026-04-04"
+- Starcloud is the first company to operate a datacenter grade GPU in orbit but faces an existential dependency on SpaceX for launches while SpaceX builds a competing million satellite constellation|challenges|2026-04-04
+- orbital compute hardware cannot be serviced making every component either radiation hardened redundant or disposable with failed hardware becoming debris or requiring expensive deorbit|related|2026-04-04
 related:
-  - "orbital compute hardware cannot be serviced making every component either radiation hardened redundant or disposable with failed hardware becoming debris or requiring expensive deorbit"
+- orbital compute hardware cannot be serviced making every component either radiation hardened redundant or disposable with failed hardware becoming debris or requiring expensive deorbit
 ---
 
 # Orbital data centers require five enabling technologies to mature simultaneously and none currently exist at required readiness

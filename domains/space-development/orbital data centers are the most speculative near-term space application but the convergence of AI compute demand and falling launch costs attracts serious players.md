@@ -8,23 +8,23 @@ created: 2026-02-17
 secondary_domains:
   - critical-systems
 depends_on:
-  - "space-based computing at datacenter scale is blocked by thermal physics because radiative cooling in vacuum requires surface areas that grow faster than compute density"
-  - "Starship achieving routine operations at sub-100 dollars per kg is the single largest enabling condition for the entire space industrial economy"
+- space-based computing at datacenter scale is blocked by thermal physics because radiative cooling in vacuum requires surface areas that grow faster than compute density
+- Starship achieving routine operations at sub-100 dollars per kg is the single largest enabling condition for the entire space industrial economy
 supports:
-  - "Starcloud is the first company to operate a datacenter grade GPU in orbit but faces an existential dependency on SpaceX for launches while SpaceX builds a competing million satellite constellation"
-  - "orbital compute hardware cannot be serviced making every component either radiation hardened redundant or disposable with failed hardware becoming debris or requiring expensive deorbit"
-  - "Orbital data center deployment follows a three-tier launch vehicle activation sequence (rideshare → dedicated → constellation) where each tier unlocks an order-of-magnitude increase in compute scale"
-  - "solar irradiance in LEO delivers 8 10x ground based solar power with near continuous availability in sun synchronous orbits making orbital compute power abundant where terrestrial facilities are power starved"
-  - "Starcloud"
+- Starcloud is the first company to operate a datacenter grade GPU in orbit but faces an existential dependency on SpaceX for launches while SpaceX builds a competing million satellite constellation
+- orbital compute hardware cannot be serviced making every component either radiation hardened redundant or disposable with failed hardware becoming debris or requiring expensive deorbit
+- Orbital data center deployment follows a three-tier launch vehicle activation sequence (rideshare → dedicated → constellation) where each tier unlocks an order-of-magnitude increase in compute scale
+- solar irradiance in LEO delivers 8 10x ground based solar power with near continuous availability in sun synchronous orbits making orbital compute power abundant where terrestrial facilities are power starved
+- Starcloud
 reweave_edges:
-  - "Starcloud is the first company to operate a datacenter grade GPU in orbit but faces an existential dependency on SpaceX for launches while SpaceX builds a competing million satellite constellation|supports|2026-04-04"
-  - "orbital compute hardware cannot be serviced making every component either radiation hardened redundant or disposable with failed hardware becoming debris or requiring expensive deorbit|supports|2026-04-04"
-  - "Orbital data center deployment follows a three-tier launch vehicle activation sequence (rideshare → dedicated → constellation) where each tier unlocks an order-of-magnitude increase in compute scale|supports|2026-04-04"
-  - "Radiative cooling in space is a cost advantage over terrestrial data centers, not merely a constraint to overcome, with claimed cooling costs of $0.002-0.005/kWh versus terrestrial active cooling|related|2026-04-04"
-  - "solar irradiance in LEO delivers 8 10x ground based solar power with near continuous availability in sun synchronous orbits making orbital compute power abundant where terrestrial facilities are power starved|supports|2026-04-04"
-  - "Starcloud|supports|2026-04-04"
+- Starcloud is the first company to operate a datacenter grade GPU in orbit but faces an existential dependency on SpaceX for launches while SpaceX builds a competing million satellite constellation|supports|2026-04-04
+- orbital compute hardware cannot be serviced making every component either radiation hardened redundant or disposable with failed hardware becoming debris or requiring expensive deorbit|supports|2026-04-04
+- Orbital data center deployment follows a three-tier launch vehicle activation sequence (rideshare → dedicated → constellation) where each tier unlocks an order-of-magnitude increase in compute scale|supports|2026-04-04
+- Radiative cooling in space is a cost advantage over terrestrial data centers, not merely a constraint to overcome, with claimed cooling costs of $0.002-0.005/kWh versus terrestrial active cooling|related|2026-04-04
+- solar irradiance in LEO delivers 8 10x ground based solar power with near continuous availability in sun synchronous orbits making orbital compute power abundant where terrestrial facilities are power starved|supports|2026-04-04
+- Starcloud|supports|2026-04-04
 related:
-  - "Radiative cooling in space is a cost advantage over terrestrial data centers, not merely a constraint to overcome, with claimed cooling costs of $0.002-0.005/kWh versus terrestrial active cooling"
+- Radiative cooling in space is a cost advantage over terrestrial data centers, not merely a constraint to overcome, with claimed cooling costs of $0.002-0.005/kWh versus terrestrial active cooling
 ---
 
 # Orbital data centers are the most speculative near-term space application but the convergence of AI compute demand and falling launch costs attracts serious players
