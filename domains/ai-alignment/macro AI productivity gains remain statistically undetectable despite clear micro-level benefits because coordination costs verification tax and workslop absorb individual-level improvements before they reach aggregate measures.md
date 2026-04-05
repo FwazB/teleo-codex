@@ -42,6 +42,11 @@ The capability-deployment gap claim offers a temporal explanation: aggregate eff
 
 Publication bias correction is itself contested — different correction methods yield different estimates, and the choice of correction method can swing results from null to significant.
 
+### Additional Evidence (extend)
+*Source: Hyunjin Kim (INSEAD), working papers on AI and strategic decision-making (2025-2026); 'From Problems to Solutions in Strategic Decision-Making' with Nety Wu and Chengyi Lin (SSRN 5456494) | Added: 2026-04-05 | Extractor: Rio*
+
+Kim's research identifies a fourth absorption mechanism not captured in the original three: the **mapping problem**. Individual AI task improvements don't automatically improve firm performance because organizations must first discover WHERE AI creates value in their specific production process. The gap between "AI improves task X in a lab study" and "AI improves our firm's bottom line" requires solving a non-trivial optimization problem: which tasks in which workflows benefit from AI integration, and how do those task-level improvements compose (or fail to compose) into firm-level gains? Kim's work at INSEAD on how data and AI impact firm decisions suggests this mapping problem is itself a significant source of the aggregate null result — even when individual task improvements are real and measurable, organizations that deploy AI to the wrong tasks or in the wrong sequence may see zero or negative aggregate effects. This complements the three existing absorption mechanisms (workslop, verification tax, perception-reality gap) with a structural explanation: the productivity gains exist but are being deployed to the wrong targets.
+
 ---
 
 Relevant Notes:

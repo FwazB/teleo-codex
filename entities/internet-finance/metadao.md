@@ -8,7 +8,7 @@ website: https://metadao.fi
 status: active
 tracked_by: rio
 created: 2026-03-11
-last_updated: 2026-04-01
+last_updated: 2026-04-05
 founded: 2023-01-01
 founders: ["[[proph3t]]"]
 category: "Capital formation platform using futarchy (Solana)"
@@ -17,6 +17,7 @@ key_metrics:
   meta_price: "~$3.78 (March 2026)"
   market_cap: "~$85.7M"
   ecosystem_market_cap: "$219M total ($69M non-META)"
+  total_raised: "$33M+ across 10 curated ICOs (~$390M committed, 95% refunded via pro-rata)"
   total_revenue: "$3.1M+ (Q4 2025: $2.51M — 54% Futarchy AMM, 46% Meteora LP)"
   total_equity: "$16.5M (up from $4M in Q3 2025)"
   runway: "15+ quarters at ~$783K/quarter burn"
