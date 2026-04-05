@@ -6,16 +6,16 @@ confidence: likely
 source: "Astra, web research compilation February 2026"
 created: 2026-02-17
 depends_on:
-  - "attractor states provide gravitational reference points for capital allocation during structural industry change"
+- attractor states provide gravitational reference points for capital allocation during structural industry change
 secondary_domains:
   - teleological-economics
 related:
-  - "gate 2 demand formation mechanisms are cost parity constrained with government floors cost independent concentrated buyers requiring 2 3x proximity and organic markets requiring full parity"
+- gate 2 demand formation mechanisms are cost parity constrained with government floors cost independent concentrated buyers requiring 2 3x proximity and organic markets requiring full parity
 reweave_edges:
-  - "gate 2 demand formation mechanisms are cost parity constrained with government floors cost independent concentrated buyers requiring 2 3x proximity and organic markets requiring full parity|related|2026-04-04"
-  - "the megastructure launch sequence from skyhooks to Lofstrom loops to orbital rings may be economically self bootstrapping if each stage generates sufficient returns to fund the next|supports|2026-04-04"
+- gate 2 demand formation mechanisms are cost parity constrained with government floors cost independent concentrated buyers requiring 2 3x proximity and organic markets requiring full parity|related|2026-04-04
+- the megastructure launch sequence from skyhooks to Lofstrom loops to orbital rings may be economically self bootstrapping if each stage generates sufficient returns to fund the next|supports|2026-04-04
 supports:
-  - "the megastructure launch sequence from skyhooks to Lofstrom loops to orbital rings may be economically self bootstrapping if each stage generates sufficient returns to fund the next"
+- the megastructure launch sequence from skyhooks to Lofstrom loops to orbital rings may be economically self bootstrapping if each stage generates sufficient returns to fund the next
 ---
 
 # launch cost reduction is the keystone variable that unlocks every downstream space industry at specific price thresholds

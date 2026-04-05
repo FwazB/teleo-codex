@@ -11,11 +11,11 @@ scope: structural
 sourcer: npj Digital Medicine
 related_claims: ["[[AI scribes reached 92 percent provider adoption in under 3 years because documentation is the rare healthcare workflow where AI value is immediate unambiguous and low-risk]]", "[[healthcare AI regulation needs blank-sheet redesign because the FDA drug-and-device model built for static products cannot govern continuously learning software]]"]
 supports:
-  - "Clinical AI hallucination rates vary 100x by task making single regulatory thresholds operationally inadequate"
-  - "Generative AI in medical devices requires categorically different regulatory frameworks than narrow AI because non-deterministic outputs, continuous model updates, and inherent hallucination are architectural properties not correctable defects"
+- Clinical AI hallucination rates vary 100x by task making single regulatory thresholds operationally inadequate
+- Generative AI in medical devices requires categorically different regulatory frameworks than narrow AI because non-deterministic outputs, continuous model updates, and inherent hallucination are architectural properties not correctable defects
 reweave_edges:
-  - "Clinical AI hallucination rates vary 100x by task making single regulatory thresholds operationally inadequate|supports|2026-04-04"
-  - "Generative AI in medical devices requires categorically different regulatory frameworks than narrow AI because non-deterministic outputs, continuous model updates, and inherent hallucination are architectural properties not correctable defects|supports|2026-04-04"
+- Clinical AI hallucination rates vary 100x by task making single regulatory thresholds operationally inadequate|supports|2026-04-04
+- Generative AI in medical devices requires categorically different regulatory frameworks than narrow AI because non-deterministic outputs, continuous model updates, and inherent hallucination are architectural properties not correctable defects|supports|2026-04-04
 ---
 
 # No regulatory body globally has established mandatory hallucination rate benchmarks for clinical AI despite evidence base and proposed frameworks

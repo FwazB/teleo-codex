@@ -11,11 +11,11 @@ scope: structural
 sourcer: Breaking Defense
 related_claims: ["[[defense spending is the new catalyst for space investment with US Space Force budget jumping 39 percent in one year to 40 billion]]"]
 supports:
-  - "Golden Dome missile defense requires orbital compute because ground-based processing transmission latency exceeds time-critical decision windows for missile interception"
-  - "Military and commercial space architectures are converging on the same distributed orbital compute design because both require low-latency data processing across multi-orbit satellite networks"
+- Golden Dome missile defense requires orbital compute because ground-based processing transmission latency exceeds time-critical decision windows for missile interception
+- Military and commercial space architectures are converging on the same distributed orbital compute design because both require low-latency data processing across multi-orbit satellite networks
 reweave_edges:
-  - "Golden Dome missile defense requires orbital compute because ground-based processing transmission latency exceeds time-critical decision windows for missile interception|supports|2026-04-04"
-  - "Military and commercial space architectures are converging on the same distributed orbital compute design because both require low-latency data processing across multi-orbit satellite networks|supports|2026-04-04"
+- Golden Dome missile defense requires orbital compute because ground-based processing transmission latency exceeds time-critical decision windows for missile interception|supports|2026-04-04
+- Military and commercial space architectures are converging on the same distributed orbital compute design because both require low-latency data processing across multi-orbit satellite networks|supports|2026-04-04
 ---
 
 # Golden Dome's Space Data Network requires distributed orbital data processing because sensor-to-shooter missile defense latency constraints make ground-based processing architecturally infeasible

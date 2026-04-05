@@ -5,11 +5,12 @@ description: "61 nations signed bilateral accords establishing resource extracti
 confidence: likely
 source: "Artemis Accords text (2020), signatory count (61 as of January 2026), US State Department bilateral framework, comparison with Moon Agreement ratification failure"
 created: 2026-03-08
-challenged_by: "The Accords may be less durable than treaties because they lack binding enforcement. If a signatory violates safety zone norms or resource extraction principles, no mechanism compels compliance. The bilateral structure also means each agreement is slightly different, creating potential inconsistencies that multilateral treaties avoid. And the China/Russia exclusion creates a bifurcated governance regime that could escalate into resource conflicts at contested sites like the lunar south pole."
+challenged_by:
+- The Accords may be less durable than treaties because they lack binding enforcement. If a signatory violates safety zone norms or resource extraction principles, no mechanism compels compliance. The bilateral structure also means each agreement is slightly different, creating potential inconsistencies that multilateral treaties avoid. And the China/Russia exclusion creates a bifurcated governance regime that could escalate into resource conflicts at contested sites like the lunar south pole.
 supports:
-  - "lunar development is bifurcating into two competing governance blocs that mirror terrestrial geopolitical alignment"
+- lunar development is bifurcating into two competing governance blocs that mirror terrestrial geopolitical alignment
 reweave_edges:
-  - "lunar development is bifurcating into two competing governance blocs that mirror terrestrial geopolitical alignment|supports|2026-04-04"
+- lunar development is bifurcating into two competing governance blocs that mirror terrestrial geopolitical alignment|supports|2026-04-04
 ---
 
 # the Artemis Accords replace multilateral treaty-making with bilateral norm-setting to create governance through coalition practice rather than universal consensus

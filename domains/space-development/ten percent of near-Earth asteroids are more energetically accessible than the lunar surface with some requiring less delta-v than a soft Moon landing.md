@@ -6,11 +6,11 @@ confidence: likely
 source: "Astra, web research compilation February 2026; orbital mechanics literature"
 created: 2026-02-17
 depends_on:
-  - "asteroid mining economics split into three distinct business models with water-for-propellant viable near-term and metals-for-Earth-return decades away"
+- asteroid mining economics split into three distinct business models with water-for-propellant viable near-term and metals-for-Earth-return decades away
 supports:
-  - "asteroid mining and orbital habitats should be prioritized over planetary colonization because gravity wells are the binding constraint on opening the solar system to humanity"
+- asteroid mining and orbital habitats should be prioritized over planetary colonization because gravity wells are the binding constraint on opening the solar system to humanity
 reweave_edges:
-  - "asteroid mining and orbital habitats should be prioritized over planetary colonization because gravity wells are the binding constraint on opening the solar system to humanity|supports|2026-04-04"
+- asteroid mining and orbital habitats should be prioritized over planetary colonization because gravity wells are the binding constraint on opening the solar system to humanity|supports|2026-04-04
 ---
 
 # Ten percent of near-Earth asteroids are more energetically accessible than the lunar surface with some requiring less delta-v than a soft Moon landing

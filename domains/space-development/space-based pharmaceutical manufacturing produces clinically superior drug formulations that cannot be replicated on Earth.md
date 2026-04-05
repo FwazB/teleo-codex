@@ -8,12 +8,12 @@ created: 2026-02-17
 secondary_domains:
   - health
 depends_on:
-  - "microgravity eliminates convection sedimentation and container effects producing measurably superior materials across fiber optics pharmaceuticals and semiconductors"
-  - "microgravity-discovered pharmaceutical polymorphs are a novel IP mechanism because new crystal forms enable patent extension reformulation and new delivery methods"
+- microgravity eliminates convection sedimentation and container effects producing measurably superior materials across fiber optics pharmaceuticals and semiconductors
+- microgravity-discovered pharmaceutical polymorphs are a novel IP mechanism because new crystal forms enable patent extension reformulation and new delivery methods
 supports:
-  - "Varda Space Industries validates commercial space manufacturing with four orbital missions 329M raised and monthly launch cadence by 2026"
+- Varda Space Industries validates commercial space manufacturing with four orbital missions 329M raised and monthly launch cadence by 2026
 reweave_edges:
-  - "Varda Space Industries validates commercial space manufacturing with four orbital missions 329M raised and monthly launch cadence by 2026|supports|2026-04-04"
+- Varda Space Industries validates commercial space manufacturing with four orbital missions 329M raised and monthly launch cadence by 2026|supports|2026-04-04
 ---
 
 # Space-based pharmaceutical manufacturing produces clinically superior drug formulations that cannot be replicated on Earth

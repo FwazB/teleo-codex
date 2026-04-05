@@ -6,13 +6,14 @@ description: "Varda's monoclonal antibody processing starting in 2026 suggests c
 confidence: experimental
 source: "Varda Space Industries PR (2026-01-29), new biologics lab opening"
 created: 2026-01-29
-depends_on: ["the space manufacturing killer app sequence is pharmaceuticals now ZBLAN fiber in 3-5 years and bioprinted organs in 15-25 years each catalyzing the next tier of orbital infrastructure"]
+depends_on:
+- the space manufacturing killer app sequence is pharmaceuticals now ZBLAN fiber in 3-5 years and bioprinted organs in 15-25 years each catalyzing the next tier of orbital infrastructure
 related:
-  - "Varda Space Industries validates commercial space manufacturing with four orbital missions 329M raised and monthly launch cadence by 2026"
-  - "varda vertical integration reduces space manufacturing access costs"
+- Varda Space Industries validates commercial space manufacturing with four orbital missions 329M raised and monthly launch cadence by 2026
+- varda vertical integration reduces space manufacturing access costs
 reweave_edges:
-  - "Varda Space Industries validates commercial space manufacturing with four orbital missions 329M raised and monthly launch cadence by 2026|related|2026-04-04"
-  - "varda vertical integration reduces space manufacturing access costs|related|2026-04-04"
+- Varda Space Industries validates commercial space manufacturing with four orbital missions 329M raised and monthly launch cadence by 2026|related|2026-04-04
+- varda vertical integration reduces space manufacturing access costs|related|2026-04-04
 ---
 
 # Varda's biologics development suggests companies may pursue parallel tier development in space manufacturing

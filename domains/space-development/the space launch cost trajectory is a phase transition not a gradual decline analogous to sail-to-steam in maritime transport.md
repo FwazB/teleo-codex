@@ -6,15 +6,15 @@ confidence: likely
 source: "Astra, web research compilation February 2026"
 created: 2026-02-17
 depends_on:
-  - "launch cost reduction is the keystone variable that unlocks every downstream space industry at specific price thresholds"
-  - "good management causes disruption because rational resource allocation systematically favors sustaining innovation over disruptive opportunities"
+- launch cost reduction is the keystone variable that unlocks every downstream space industry at specific price thresholds
+- good management causes disruption because rational resource allocation systematically favors sustaining innovation over disruptive opportunities
 secondary_domains:
   - teleological-economics
   - critical-systems
 supports:
-  - "europe space launch strategic irrelevance without starship class capability"
+- europe space launch strategic irrelevance without starship class capability
 reweave_edges:
-  - "europe space launch strategic irrelevance without starship class capability|supports|2026-04-04"
+- europe space launch strategic irrelevance without starship class capability|supports|2026-04-04
 ---
 
 # the space launch cost trajectory is a phase transition not a gradual decline analogous to sail-to-steam in maritime transport

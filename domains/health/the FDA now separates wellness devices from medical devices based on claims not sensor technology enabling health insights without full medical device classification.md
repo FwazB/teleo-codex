@@ -6,9 +6,9 @@ created: 2026-02-17
 source: "FDA January 2026 guidance update on CDS and general wellness; TEMPO pilot (Federal Register December 2025); Faegre Drinker analysis"
 confidence: likely
 related:
-  - "tempo pilot creates medicare digital health pathway while medicaid coverage contracts"
+- tempo pilot creates medicare digital health pathway while medicaid coverage contracts
 reweave_edges:
-  - "tempo pilot creates medicare digital health pathway while medicaid coverage contracts|related|2026-04-04"
+- tempo pilot creates medicare digital health pathway while medicaid coverage contracts|related|2026-04-04
 ---
 
 # the FDA now separates wellness devices from medical devices based on claims not sensor technology enabling health insights without full medical device classification

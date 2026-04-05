@@ -5,11 +5,12 @@ description: "Starship at $10-100/kg makes ISRU prospecting missions viable but 
 confidence: likely
 source: "Astra synthesis from Falcon 9 vs Starship cost trajectories, orbital mechanics delta-v budgets, ISRU cost modeling"
 created: 2026-03-07
-challenged_by: "The geographic resolution may be too clean. Even at lunar distances, if Starship achieves the low end of cost projections ($10-30/kg to LEO), the additional delta-v cost to deliver water to the lunar surface from Earth may be competitive with extracting it locally — especially if lunar ISRU requires heavy upfront infrastructure investment that amortizes slowly."
+challenged_by:
+- The geographic resolution may be too clean. Even at lunar distances, if Starship achieves the low end of cost projections ($10-30/kg to LEO), the additional delta-v cost to deliver water to the lunar surface from Earth may be competitive with extracting it locally — especially if lunar ISRU requires heavy upfront infrastructure investment that amortizes slowly.
 related:
-  - "lunar resource extraction economics require equipment mass ratios under 50 tons per ton of mined material at projected 1M per ton delivery costs"
+- lunar resource extraction economics require equipment mass ratios under 50 tons per ton of mined material at projected 1M per ton delivery costs
 reweave_edges:
-  - "lunar resource extraction economics require equipment mass ratios under 50 tons per ton of mined material at projected 1M per ton delivery costs|related|2026-04-04"
+- lunar resource extraction economics require equipment mass ratios under 50 tons per ton of mined material at projected 1M per ton delivery costs|related|2026-04-04
 ---
 
 # falling launch costs paradoxically both enable and threaten in-space resource utilization by making infrastructure affordable while competing with the end product

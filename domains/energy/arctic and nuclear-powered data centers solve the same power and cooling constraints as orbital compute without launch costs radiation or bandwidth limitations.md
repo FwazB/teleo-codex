@@ -9,14 +9,14 @@ secondary_domains:
   - space-development
   - critical-systems
 depends_on:
-  - "AI compute demand is creating a terrestrial power crisis with 140 GW of new data center load against grid infrastructure already projected to fall 6 GW short by 2027"
-  - "space-based computing at datacenter scale is blocked by thermal physics because radiative cooling in vacuum requires surface areas that grow faster than compute density"
+- AI compute demand is creating a terrestrial power crisis with 140 GW of new data center load against grid infrastructure already projected to fall 6 GW short by 2027
+- space-based computing at datacenter scale is blocked by thermal physics because radiative cooling in vacuum requires surface areas that grow faster than compute density
 related:
-  - "orbital compute hardware cannot be serviced making every component either radiation hardened redundant or disposable with failed hardware becoming debris or requiring expensive deorbit"
-  - "AI datacenter power demand creates a 5 10 year infrastructure lag because grid construction and interconnection cannot match the pace of chip design cycles"
+- orbital compute hardware cannot be serviced making every component either radiation hardened redundant or disposable with failed hardware becoming debris or requiring expensive deorbit
+- AI datacenter power demand creates a 5 10 year infrastructure lag because grid construction and interconnection cannot match the pace of chip design cycles
 reweave_edges:
-  - "orbital compute hardware cannot be serviced making every component either radiation hardened redundant or disposable with failed hardware becoming debris or requiring expensive deorbit|related|2026-04-04"
-  - "AI datacenter power demand creates a 5 10 year infrastructure lag because grid construction and interconnection cannot match the pace of chip design cycles|related|2026-04-04"
+- orbital compute hardware cannot be serviced making every component either radiation hardened redundant or disposable with failed hardware becoming debris or requiring expensive deorbit|related|2026-04-04
+- AI datacenter power demand creates a 5 10 year infrastructure lag because grid construction and interconnection cannot match the pace of chip design cycles|related|2026-04-04
 ---
 
 # Arctic and nuclear-powered data centers solve the same power and cooling constraints as orbital compute without launch costs radiation or bandwidth limitations

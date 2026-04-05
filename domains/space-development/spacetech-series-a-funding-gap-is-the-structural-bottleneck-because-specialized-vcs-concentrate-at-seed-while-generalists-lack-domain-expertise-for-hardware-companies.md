@@ -6,11 +6,12 @@ confidence: likely
 source: "Astra, Space Ambition / Beyond Earth Technologies 2024 deal analysis (65 deals >$5M)"
 created: 2026-03-23
 secondary_domains: ["manufacturing"]
-challenged_by: ["growing institutional interest (Axiom $350M, CesiumAstro $270M in early 2026) may be closing the gap as the sector matures"]
+challenged_by:
+- growing institutional interest (Axiom $350M, CesiumAstro $270M in early 2026) may be closing the gap as the sector matures
 related:
-  - "aesthetic futurism in deeptech vc kills companies through narrative shifts not technology failure because investors skip engineering arithmetic for vision driven bets"
+- aesthetic futurism in deeptech vc kills companies through narrative shifts not technology failure because investors skip engineering arithmetic for vision driven bets
 reweave_edges:
-  - "aesthetic futurism in deeptech vc kills companies through narrative shifts not technology failure because investors skip engineering arithmetic for vision driven bets|related|2026-04-04"
+- aesthetic futurism in deeptech vc kills companies through narrative shifts not technology failure because investors skip engineering arithmetic for vision driven bets|related|2026-04-04
 ---
 
 # SpaceTech Series A+ funding gap is the structural bottleneck because specialized VCs concentrate at seed while generalists lack domain expertise for hardware companies

@@ -5,11 +5,12 @@ description: "Bezos funds $14B+ to build launch, landers, stations, and comms co
 confidence: experimental
 source: "Astra, Blue Origin research profile February 2026"
 created: 2026-03-20
-challenged_by: ["historically slow execution and total Bezos dependency — two successful New Glenn flights is a start not a pattern"]
+challenged_by:
+- historically slow execution and total Bezos dependency — two successful New Glenn flights is a start not a pattern
 related:
-  - "Blue Origin's concurrent announcement of Project Sunrise (51,600 satellites) and New Glenn production ramp while NG-3 slips 6 weeks illustrates the gap between ambitious strategic vision and operational execution capability"
+- Blue Origin's concurrent announcement of Project Sunrise (51,600 satellites) and New Glenn production ramp while NG-3 slips 6 weeks illustrates the gap between ambitious strategic vision and operational execution capability
 reweave_edges:
-  - "Blue Origin's concurrent announcement of Project Sunrise (51,600 satellites) and New Glenn production ramp while NG-3 slips 6 weeks illustrates the gap between ambitious strategic vision and operational execution capability|related|2026-04-04"
+- Blue Origin's concurrent announcement of Project Sunrise (51,600 satellites) and New Glenn production ramp while NG-3 slips 6 weeks illustrates the gap between ambitious strategic vision and operational execution capability|related|2026-04-04
 ---
 
 # Blue Origin cislunar infrastructure strategy mirrors AWS by building comprehensive platform layers while competitors optimize individual services

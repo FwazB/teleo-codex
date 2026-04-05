@@ -6,11 +6,11 @@ confidence: likely
 source: "Astra, web research compilation February 2026"
 created: 2026-02-17
 depends_on:
-  - "commercial space stations are the next infrastructure bet as ISS retirement creates a void that 4 companies are racing to fill by 2030"
+- commercial space stations are the next infrastructure bet as ISS retirement creates a void that 4 companies are racing to fill by 2030
 related:
-  - "Vast is building the first commercial space station with Haven 1 launching 2027 funded by Jed McCaleb 1B personal commitment and targeting artificial gravity stations by the 2030s"
+- Vast is building the first commercial space station with Haven 1 launching 2027 funded by Jed McCaleb 1B personal commitment and targeting artificial gravity stations by the 2030s
 reweave_edges:
-  - "Vast is building the first commercial space station with Haven 1 launching 2027 funded by Jed McCaleb 1B personal commitment and targeting artificial gravity stations by the 2030s|related|2026-04-04"
+- Vast is building the first commercial space station with Haven 1 launching 2027 funded by Jed McCaleb 1B personal commitment and targeting artificial gravity stations by the 2030s|related|2026-04-04
 ---
 
 # The commercial space station transition from ISS creates a gap risk that could end 25 years of continuous human presence in low Earth orbit
