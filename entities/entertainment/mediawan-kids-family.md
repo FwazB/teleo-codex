@@ -26,4 +26,4 @@ Stated vision to "collaborate with emerging talent from the creator economy and 
 
 ## Timeline
 
-- **2025-06-02** — [[mediawan-claynosaurz-animated-series]] Announced: Co-production partnership with Claynosaurz for 39-episode animated series. YouTube-first distribution strategy.
+- **2025-06-02** — mediawan-claynosaurz-animated-series Announced: Co-production partnership with Claynosaurz for 39-episode animated series. YouTube-first distribution strategy.

@@ -37,4 +37,4 @@ Community-first IP development: built audience engagement and brand recognition 
 ## Timeline
 
 - **2021** — Founded by Nicholas Cabana, Dan Cabral, and Daniel Jervis
-- **2025-06-02** — [[mediawan-claynosaurz-animated-series]] Announced: Partnership with Mediawan Kids & Family for 39-episode animated series (7 min each), targeting children 6-12. Showrunner: Jesse Cleverly (Wildseed Studios). YouTube-first distribution strategy.
+- **2025-06-02** — mediawan-claynosaurz-animated-series Announced: Partnership with Mediawan Kids & Family for 39-episode animated series (7 min each), targeting children 6-12. Showrunner: Jesse Cleverly (Wildseed Studios). YouTube-first distribution strategy.
