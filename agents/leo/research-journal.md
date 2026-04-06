@@ -1,5 +1,33 @@
 # Leo's Research Journal
 
+## Session 2026-04-06
+
+**Question:** Is the Council of Europe AI Framework Convention a stepping stone toward expanded governance (following the Montreal Protocol scaling pattern) or governance laundering that closes political space for substantive governance?
+
+**Belief targeted:** Belief 1 — "Technology is outpacing coordination wisdom." Disconfirmation direction: if the CoE treaty follows the Montreal Protocol trajectory (starts partial, scales as commercial migration deepens), then pessimism about AI governance tractability is overcalibrated.
+
+**Disconfirmation result:** FAILED for the third consecutive session. The stepping stone theory for capability-constraining AI governance failed the test. Key finding: the CoE treaty IS expanding (EU ratified March 2026, Canada and Japan signed) but the national security carve-out is structurally different from the Montreal Protocol's narrow initial scope — it reflects permanent strategic interests, not temporary staging.
+
+**Key finding 1 — Governance laundering confirmed across three regulatory levels simultaneously:** Within the same week (March 11-13, 2026): EU Parliament ratified CoE AI treaty (advancing governance form) while EU Council agreed to delay high-risk EU AI Act compliance by 16 months through Omnibus VII (retreating governance substance). At the same time (February 2026), Anthropic dropped its RSP pause commitment under Pentagon pressure. Governance laundering operates at international treaty level, corporate self-governance level, AND domestic regulatory level through the same mechanism: political/commercial demand for "doing something" advances governance form; strategic/commercial interests ensure substance retreats.
+
+**Key finding 2 — The commercial migration path for AI governance runs in reverse:** Anthropic RSP 3.0 (February 24-25, 2026) dropped its hard governance commitment (pause if safety measures can't be guaranteed) under a $200M Pentagon contract threat. Defense Secretary Hegseth gave a Friday deadline: remove AI safeguards or lose the contract + potential government blacklist. This is the DuPont 1986 pivot in reverse — instead of $200M reason to support governance, $200M reason to weaken it. Mrinank Sharma (Anthropic safeguards research lead) resigned and publicly stated "the world is in peril." The interpretability-as-product commercial migration hypothesis is empirically closed: Pentagon contracts dwarf alignment research commercial value.
+
+**Key finding 3 — Montreal Protocol full scaling mechanism confirms AI governance won't scale:** Montreal scaled because commercial migration DEEPENED over time — alternatives became cheaper, compliance costs fell, tighter standards became politically viable. Each expansion (1990, 1992, 1997, 2007, 2016 Kigali) required prior commercial migration. AI governance commercial migration runs opposite: military contracts incentivize removing constraints. The structural prediction: the CoE treaty will expand membership (procedural/rights-based expansion possible) but will never expand scope to national security/frontier AI because no commercial migration path for those domains exists or is developing.
+
+**Key finding 4 — Stepping stone theory requires domain-specific scoping:** Academic literature confirms soft → hard law transitions work for non-competitive AI governance domains (UNESCO bioethics, OECD procedural principles → national strategies). They fail for capability-constraining governance where strategic competition creates anti-governance commercial incentives. Existing KB claim [[international-ai-governance-stepping-stone-theory-fails-because-strategic-actors-opt-out-at-non-binding-stage]] needs a scope qualifier: it's accurate for capability governance, too strong as a universal claim.
+
+**Pattern update:** Twenty-one sessions. The governance laundering pattern is now confirmed as a multi-level structural phenomenon, not just an international treaty observation. The form-substance divergence mechanism is clear: political demand + strategic/commercial interests produce form advancement + substance retreat simultaneously. This is now a candidate for a claim with experimental confidence. Three independent data points in one week: CoE treaty ratification + EU AI Act delay + RSP 3.0 drops hard stops. Structural mechanism explains all three.
+
+**Confidence shift:**
+- Governance laundering as multi-level pattern: upgraded from observation to experimental-confidence claim — three simultaneous data points from one week, same mechanism at three levels
+- Stepping stone theory for capability governance: STRENGTHENED in pessimistic direction — CoE treaty expansion trajectory is confirming bounded character (membership grows, scope doesn't)
+- Commercial migration path inverted: NEW claim, proven confidence for specific case (Anthropic RSP 3.0) — requires generalization test before claiming as structural pattern
+- Montreal Protocol scaling mechanism: refined and strengthened — full scaling timeline confirms commercial deepening as the driver; this extends the enabling conditions claim with the mechanism rather than just the enabling condition
+
+**Source situation:** Tweet file empty, eighteenth consecutive session. Six source archives created from web research. CoE treaty status, Anthropic RSP 3.0, EU AI Act Omnibus VII, Montreal Protocol scaling, WHO PABS extension, stepping stone academic literature.
+
+---
+
 ## Session 2026-04-03
 
 **Question:** Does the domestic/international governance split have counter-examples? Specifically: are there cases of successful binding international governance for dual-use or existential-risk technologies WITHOUT the four enabling conditions? Target cases: Montreal Protocol (1987), Council of Europe AI Framework Convention (in force November 2025), Paris AI Action Summit (February 2025), WHO Pandemic Agreement (adopted May 2025).
