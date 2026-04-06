@@ -4,3 +4,4 @@ ops/sessions/
 ops/__pycache__/
 **/.extraction-debug/
 pipeline.db
+*.excalidraw
