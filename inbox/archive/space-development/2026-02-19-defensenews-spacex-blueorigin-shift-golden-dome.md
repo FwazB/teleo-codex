@@ -7,9 +7,12 @@ date: 2026-02-19
 domain: space-development
 secondary_domains: []
 format: thread
-status: unprocessed
+status: processed
+processed_by: astra
+processed_date: 2026-04-06
 priority: medium
 tags: [Blue-Origin, SpaceX, Golden-Dome, Tory-Bruno, New-Shepard, national-security, SHIELD, Blue-Ring, NSSL, reorientation]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
