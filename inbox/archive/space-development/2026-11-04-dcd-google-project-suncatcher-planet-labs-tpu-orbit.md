@@ -7,9 +7,12 @@ date: 2025-11-04
 domain: space-development
 secondary_domains: [energy]
 format: thread
-status: unprocessed
+status: processed
+processed_by: astra
+processed_date: 2026-04-06
 priority: high
 tags: [Google, Project-Suncatcher, Planet-Labs, TPU, orbital-data-center, ODC, sun-synchronous, solar-power, launch-cost, tier-specific-model, Sundar-Pichai, 2027]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
