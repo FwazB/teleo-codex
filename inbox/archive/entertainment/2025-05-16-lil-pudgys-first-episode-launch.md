@@ -7,9 +7,12 @@ date: 2025-05-16
 domain: entertainment
 secondary_domains: []
 format: tweet
-status: unprocessed
+status: processed
+processed_by: clay
+processed_date: 2026-04-06
 priority: medium
 tags: [pudgy-penguins, lil-pudgys, animated-series, youtube-launch, community-ip, thesoul-publishing, tier-1-governance]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
