@@ -504,3 +504,42 @@ The spacecomputer.io cooling landscape analysis concludes: "thermal management i
 6. `2026-04-XX-ng3-april-launch-target-slip.md`
 
 **Tweet feed status:** EMPTY — 15th consecutive session.
+
+## Session 2026-04-06
+
+**Session number:** 25
+**Question:** Does the Golden Dome/$185B national defense mandate create direct ODC procurement contracts before commercial cost thresholds are crossed — and does this represent a demand-formation pathway that bypasses the cost-threshold gating model?
+
+**Belief targeted:** Belief #1 — Launch cost is the keystone variable; tier-specific cost thresholds gate each scale increase. Disconfirmation target: can national security demand (Golden Dome) activate ODC BEFORE commercial cost thresholds clear?
+
+**Disconfirmation result:** BELIEF SURVIVES — with three scope qualifications. Key finding: Air & Space Forces Magazine confirmed "With No Golden Dome Requirements, Firms Bet on Dual-Use Tech" — Golden Dome has no published ODC specifications. SHIELD IDIQ ($151B, 2,440 awardees) is a hunting license, not procurement. Pattern 12 remains at Gate 0 (budget intent + IDIQ pre-qualification) for the compute layer, even though the sensing layer (AMTI, SpaceX $2B contract) has moved to Gate 2B-Defense. The cost-threshold model for ODC specifically has NOT been bypassed by defense demand. Defense procurement follows a sensing → transport → compute sequence; compute is last.
+
+Three scope qualifications:
+1. SpaceX exception: SpaceX's vertical integration means it doesn't face the external cost-threshold gate (they own the launch vehicle). The model applies to operators who pay market rates.
+2. Defense demand layers: sensing is at Gate 2B-Defense; compute remains at Gate 0.
+3. Google validation: Google's Project Suncatcher paper explicitly states $200/kg as the threshold for gigawatt-scale ODC — directly corroborating the tier-specific model.
+
+**Key finding:** SpaceX/xAI merger (February 2, 2026, $1.25T combined) is the largest structural event in the ODC sector this year, and it wasn't in the previous 24 sessions. SpaceX is now vertically integrated (AI model demand + Starlink backhaul + Falcon 9/Starship + FCC filing for 1M satellite ODC constellation + Starshield defense). SpaceX is the dominant ODC player — not just a launch provider. This changes Pattern 11 (ODC sector) fundamentally: the market leader is not a pure-play ODC startup (Starcloud), it's the vertically integrated SpaceX entity.
+
+**Pattern update:**
+- Pattern 11 (ODC sector): MAJOR UPDATE — SpaceX/xAI vertical integration changes market structure. SpaceX is now the dominant ODC player. Startups (Starcloud, Aetherflux, Axiom) are playing around SpaceX, not against independent market structure.
+- Pattern 12 (National Security Demand Floor): DISAGGREGATED — Sensing layer at Gate 2B-Defense (SpaceX AMTI contract); Transport operational (PWSA); Compute at Gate 0 (no procurement specs). Previous single-gate assessment was too coarse.
+- Pattern 2 (institutional timeline slipping): 17th session — NG-3 still NET April 12. Pre-launch trajectory clean. 6 days to binary event.
+- NEW — Pattern 16 (sensing-transport-compute sequence): Defense procurement of orbital capabilities follows a layered sequence: sensing first (AMTI/HBTSS), transport second (PWSA/Space Data Network), compute last (ODC). Each layer takes 2-4 years from specification to operational. ODC compute layer is 2-4 years behind the sensing layer in procurement maturity.
+
+**Confidence shift:**
+- Belief #1 (tier-specific cost threshold): STRONGER — Google Project Suncatcher explicitly validates the $200/kg threshold for gigawatt-scale ODC. Most direct external validation from a credible technical source (Google research paper). Previous confidence: approaching likely (Session 23). New confidence: likely.
+- Pattern 12 (National Security Demand Floor): REFINED — Gate classification disaggregated by layer. Not "stronger" or "weaker" as a whole; more precise. Sensing is stronger evidence (SpaceX AMTI contract); compute is weaker (no specs published).
+
+**Sources archived:** 7 new archives in inbox/queue/:
+1. `2026-02-02-spacenews-spacex-acquires-xai-orbital-data-centers.md`
+2. `2026-01-16-businesswire-ast-spacemobile-shield-idiq-prime.md`
+3. `2026-03-XX-airandspaceforces-no-golden-dome-requirements-dual-use.md`
+4. `2026-11-04-dcd-google-project-suncatcher-planet-labs-tpu-orbit.md`
+5. `2026-03-17-airandspaceforces-golden-dome-c2-consortium-live-demo.md`
+6. `2025-12-17-airandspaceforces-apex-project-shadow-golden-dome-interceptor.md`
+7. `2026-02-19-defensenews-spacex-blueorigin-shift-golden-dome.md`
+8. `2026-03-17-defensescoop-golden-dome-10b-plusup-space-capabilities.md`
+9. `2026-04-06-blueorigin-ng3-april12-booster-reuse-status.md`
+
+**Tweet feed status:** EMPTY — 17th consecutive session.
