@@ -7,9 +7,10 @@ date: 2026-03-17
 domain: space-development
 secondary_domains: []
 format: thread
-status: unprocessed
+status: null-result
 priority: medium
 tags: [Golden-Dome, budget, Guetlein, AMTI, HBTSS, Space-Data-Network, space-capabilities, $185B, acceleration, McAleese]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
