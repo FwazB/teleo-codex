@@ -7,9 +7,12 @@ date: 2026-04-06
 domain: grand-strategy
 secondary_domains: []
 format: thread
-status: unprocessed
+status: processed
+processed_by: leo
+processed_date: 2026-04-06
 priority: low
 tags: [soft-law, hard-law, stepping-stone, governance-theory, academic, international-relations]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
