@@ -7,9 +7,10 @@ date: 2026-02-20
 domain: entertainment
 secondary_domains: []
 format: article
-status: unprocessed
+status: null-result
 priority: high
 tags: [ai-production, indie-filmmaking, production-cost-collapse, community, creative-collaboration, loneliness, creator-economy]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
