@@ -31,7 +31,7 @@ The title contains three distinct claims:
 
 **What I expected but didn't find:** Could not access full article text. The specific evidence or examples Cabana cited are unknown.
 
-**KB connections:** Connects to [[the media attractor state is community-filtered IP with AI-collapsed production costs]] and Session 6's fundamental tradeoff (distributed authorship → worldbuilding; editorial authority → linear narrative). If Cabana is arguing for nonlinear, he may be choosing the worldbuilding path rather than the linear narrative path.
+**KB connections:** Connects to the media attractor state is community-filtered IP with AI-collapsed production costs and Session 6's fundamental tradeoff (distributed authorship → worldbuilding; editorial authority → linear narrative). If Cabana is arguing for nonlinear, he may be choosing the worldbuilding path rather than the linear narrative path.
 
 **Extraction hints:** Need to determine: does Cabana provide specific metrics for the creator-led model's success? Does he define "nonlinear"? Does he address the quality problem (can nonlinear community IP produce meaningful stories)?
 
