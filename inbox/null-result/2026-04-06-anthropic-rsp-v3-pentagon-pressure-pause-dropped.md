@@ -7,10 +7,11 @@ date: 2026-02-25
 domain: grand-strategy
 secondary_domains: [ai-alignment]
 format: thread
-status: unprocessed
+status: null-result
 priority: high
 tags: [anthropic, rsp, pentagon, commercial-migration-path, governance, ai-safety, voluntary-governance]
 flagged_for_theseus: ["Anthropic RSP 3.0 drops pause commitment under Pentagon pressure — implications for voluntary corporate AI governance and the three-track safety stack claim"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
