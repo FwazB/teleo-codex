@@ -9,6 +9,10 @@ created: 2026-03-30
 depends_on:
   - "long context is not memory because memory requires incremental knowledge accumulation and stateful change not stateless input processing"
   - "context files function as agent operating systems through self-referential self-extension where the file teaches modification of the file that contains the teaching"
+related:
+  - "progressive disclosure of procedural knowledge produces flat token scaling regardless of knowledge base size because tiered loading with relevance gated expansion avoids the linear cost of full context loading"
+reweave_edges:
+  - "progressive disclosure of procedural knowledge produces flat token scaling regardless of knowledge base size because tiered loading with relevance gated expansion avoids the linear cost of full context loading|related|2026-04-06"
 ---
 
 # Production agent memory infrastructure consumed 24 percent of codebase in one tracked system suggesting memory requires dedicated engineering not a single configuration file

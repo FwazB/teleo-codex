@@ -9,6 +9,10 @@ depends_on:
   - "iterative agent self-improvement produces compounding capability gains when evaluation is structurally separated from generation"
 challenged_by:
   - "curated skills improve agent task performance by 16 percentage points while self-generated skills degrade it by 1.3 points because curation encodes domain judgment that models cannot self-derive"
+related:
+  - "evolutionary trace based optimization submits improvements as pull requests for human review creating a governance gated self improvement loop distinct from acceptance gating or metric driven iteration"
+reweave_edges:
+  - "evolutionary trace based optimization submits improvements as pull requests for human review creating a governance gated self improvement loop distinct from acceptance gating or metric driven iteration|related|2026-04-06"
 ---
 
 # Self-evolution improves agent performance through acceptance-gated retry not expanded search because disciplined attempt loops with explicit failure reflection outperform open-ended exploration

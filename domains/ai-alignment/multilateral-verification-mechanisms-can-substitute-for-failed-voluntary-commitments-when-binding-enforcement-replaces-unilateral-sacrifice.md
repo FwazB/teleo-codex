@@ -11,6 +11,10 @@ attribution:
   sourcer:
     - handle: "jitse-goutbeek,-european-policy-centre"
       context: "Jitse Goutbeek (European Policy Centre), March 2026 analysis of Anthropic blacklisting"
+related:
+  - "EU AI Act extraterritorial enforcement can create binding governance constraints on US AI labs through market access requirements when domestic voluntary commitments fail"
+reweave_edges:
+  - "EU AI Act extraterritorial enforcement can create binding governance constraints on US AI labs through market access requirements when domestic voluntary commitments fail|related|2026-04-06"
 ---
 
 # Multilateral verification mechanisms can substitute for failed voluntary commitments when binding enforcement replaces unilateral sacrifice

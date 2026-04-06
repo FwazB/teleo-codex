@@ -12,8 +12,10 @@ challenged_by:
   - "AI integration follows an inverted-U where economic incentives systematically push organizations past the optimal human-AI ratio"
 supports:
   - "self evolution improves agent performance through acceptance gated retry not expanded search because disciplined attempt loops with explicit failure reflection outperform open ended exploration"
+  - "evolutionary trace based optimization submits improvements as pull requests for human review creating a governance gated self improvement loop distinct from acceptance gating or metric driven iteration"
 reweave_edges:
   - "self evolution improves agent performance through acceptance gated retry not expanded search because disciplined attempt loops with explicit failure reflection outperform open ended exploration|supports|2026-04-03"
+  - "evolutionary trace based optimization submits improvements as pull requests for human review creating a governance gated self improvement loop distinct from acceptance gating or metric driven iteration|supports|2026-04-06"
 ---
 
 # Iterative agent self-improvement produces compounding capability gains when evaluation is structurally separated from generation
