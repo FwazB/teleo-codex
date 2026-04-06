@@ -7,9 +7,10 @@ date: 2026-04-06
 domain: space-development
 secondary_domains: []
 format: thread
-status: unprocessed
+status: null-result
 priority: high
 tags: [New-Glenn, NG-3, Blue-Origin, booster-reuse, AST-SpaceMobile, BlueBird-7, NSSL, SHIELD, April-2026, Pattern-2, binary-event]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
