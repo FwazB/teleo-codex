@@ -7,9 +7,12 @@ date: 2025-12-17
 domain: space-development
 secondary_domains: []
 format: thread
-status: unprocessed
+status: processed
+processed_by: astra
+processed_date: 2026-04-06
 priority: medium
 tags: [Apex-Space, Project-Shadow, Golden-Dome, interceptor, space-based-interceptor, dual-use, Aetherflux, Nova-bus, self-funded, demonstration, Space-Force, June-2026]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
