@@ -43,7 +43,7 @@ echo "=== Pre-deploy syntax check ==="
 ERRORS=0
 for f in "$REPO_ROOT/ops/pipeline-v2/lib/"*.py "$REPO_ROOT/ops/pipeline-v2/"*.py "$REPO_ROOT/ops/diagnostics/"*.py; do
   [ -f "$f" ] || continue
-  if ! python3 -c "import ast; ast.parse(open('$f').read())" 2>/dev/null; then
+  if ! python3 -c "import ast, sys; ast.parse(open(sys.argv[1]).read())" "$f" 2>/dev/null; then
     echo "SYNTAX ERROR: $f"
     ERRORS=$((ERRORS + 1))
   fi

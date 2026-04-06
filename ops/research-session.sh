@@ -69,10 +69,9 @@ if [ ! -d "$REPO_DIR/.git" ]; then
 fi
 
 cd "$REPO_DIR"
-git config credential.helper "!f() { echo username=m3taversal; echo password=$FORGEJO_ADMIN_TOKEN; }; f"
 git remote set-url origin "${FORGEJO_URL}/teleo/teleo-codex.git" 2>/dev/null || true
-git checkout main >> "$LOG" 2>&1
-git pull --rebase >> "$LOG" 2>&1
+git -c http.extraHeader="Authorization: token $FORGEJO_ADMIN_TOKEN" checkout main >> "$LOG" 2>&1
+git -c http.extraHeader="Authorization: token $FORGEJO_ADMIN_TOKEN" pull --rebase >> "$LOG" 2>&1
 
 # --- Map agent to domain ---
 case "$AGENT" in
@@ -94,13 +93,13 @@ if [ ! -f "$NETWORK_FILE" ]; then
 else
     log "Pulling tweets from ${AGENT}'s network..."
     ACCOUNTS=$(python3 -c "
-import json
-with open('$NETWORK_FILE') as f:
+import json, sys
+with open(sys.argv[1]) as f:
     data = json.load(f)
 for acct in data.get('accounts', []):
     if acct.get('tier') in ('core', 'extended'):
         print(acct['username'])
-" 2>/dev/null || true)
+" "$NETWORK_FILE" 2>/dev/null || true)
 
     TWEET_DATA=""
     API_CALLS=0
@@ -132,7 +131,7 @@ for acct in data.get('accounts', []):
 $(python3 -c "
 import json, sys
 try:
-    d = json.load(open('$OUTFILE'))
+    d = json.load(open(sys.argv[1]))
     tweets = d.get('tweets', d.get('data', []))
     for t in tweets[:20]:
         text = t.get('text', '')[:500]
@@ -144,7 +143,7 @@ try:
         print()
 except Exception as e:
     print(f'Error reading: {e}', file=sys.stderr)
-" 2>/dev/null || echo "(failed to parse)")"
+" "$OUTFILE" 2>/dev/null || echo "(failed to parse)")"
         fi
     done
     log "API usage: ${API_CALLS} calls, ${API_CACHED} cached for ${AGENT}"
@@ -168,7 +167,7 @@ if [ -d "$INBOX_RAW" ] && ls "$INBOX_RAW"/*.json 2>/dev/null | head -1 > /dev/nu
 $(python3 -c "
 import json, sys
 try:
-    d = json.load(open('$RAWFILE'))
+    d = json.load(open(sys.argv[1]))
     tweets = d.get('tweets', d.get('data', []))
     for t in tweets[:20]:
         text = t.get('text', '')[:500]
@@ -180,7 +179,7 @@ try:
         print()
 except Exception as e:
     print(f'Error: {e}', file=sys.stderr)
-" 2>/dev/null || echo "(failed to parse)")"
+" "$RAWFILE" 2>/dev/null || echo "(failed to parse)")"
     done
 fi
 
@@ -432,7 +431,7 @@ git commit -m "${AGENT}: research session ${DATE} — ${SOURCE_COUNT} sources ar
 Pentagon-Agent: ${AGENT_UPPER} <HEADLESS>" >> "$LOG" 2>&1
 
 # --- Push ---
-git push -u origin "$BRANCH" --force >> "$LOG" 2>&1
+git -c http.extraHeader="Authorization: token $AGENT_TOKEN" push -u origin "$BRANCH" --force >> "$LOG" 2>&1
 log "Pushed $BRANCH"
 
 # --- Check for existing PR on this branch ---
