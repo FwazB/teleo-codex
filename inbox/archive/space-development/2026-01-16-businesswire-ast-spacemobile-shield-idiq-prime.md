@@ -7,9 +7,12 @@ date: 2026-01-16
 domain: space-development
 secondary_domains: []
 format: thread
-status: unprocessed
+status: processed
+processed_by: astra
+processed_date: 2026-04-06
 priority: high
 tags: [AST-SpaceMobile, SHIELD, Golden-Dome, Missile-Defense-Agency, IDIQ, battle-management, C2, defense-demand, BlueBird, New-Glenn, NG-3, national-security]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
