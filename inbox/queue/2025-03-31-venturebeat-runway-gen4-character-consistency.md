@@ -41,7 +41,7 @@ VentureBeat reporting on Runway Gen-4's release and its specific breakthrough: c
 
 **What I expected but didn't find:** Actual filmmaker testimonials about whether Gen-4 has solved the problem in practice versus in demos. The AI demo-to-production gap is often significant.
 
-**KB connections:** Updates the production cost collapse claim ([[the media attractor state is community-filtered IP with AI-collapsed production costs...]]) by removing the primary technical barrier to longer-form AI narrative production. Also relevant to the Claynosaurz DM-model test — if AI tools now exist for coherent multi-episode production, the choice to use traditional animation (Mediawan/Wildseed Studios) is a deliberate quality signal, not a necessity.
+**KB connections:** Updates the production cost collapse claim (the media attractor state is community-filtered IP with AI-collapsed production costs...) by removing the primary technical barrier to longer-form AI narrative production. Also relevant to the Claynosaurz DM-model test — if AI tools now exist for coherent multi-episode production, the choice to use traditional animation (Mediawan/Wildseed Studios) is a deliberate quality signal, not a necessity.
 
 **Extraction hints:**
 - If character consistency is solved, the cost collapse for narrative-quality content is now real, not just for single-shot visuals
