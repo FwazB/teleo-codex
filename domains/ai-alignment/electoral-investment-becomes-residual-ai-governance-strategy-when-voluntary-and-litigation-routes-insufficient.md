@@ -11,7 +11,16 @@ attribution:
   sourcer:
     - handle: "cnbc"
       context: "Anthropic/CNBC, $20M Public First Action donation, Feb 2026"
-related: ["court protection plus electoral outcomes create legislative windows for ai governance", "use based ai governance emerged as legislative framework but lacks bipartisan support", "judicial oversight of ai governance through constitutional grounds not statutory safety law", "judicial oversight checks executive ai retaliation but cannot create positive safety obligations", "use based ai governance emerged as legislative framework through slotkin ai guardrails act"]
+related:
+- court protection plus electoral outcomes create legislative windows for ai governance
+- use based ai governance emerged as legislative framework but lacks bipartisan support
+- judicial oversight of ai governance through constitutional grounds not statutory safety law
+- judicial oversight checks executive ai retaliation but cannot create positive safety obligations
+- use based ai governance emerged as legislative framework through slotkin ai guardrails act
+supports:
+- Public First Action
+reweave_edges:
+- Public First Action|supports|2026-04-06
 ---
 
 # Electoral investment becomes the residual AI governance strategy when voluntary commitments fail and litigation provides only negative protection
