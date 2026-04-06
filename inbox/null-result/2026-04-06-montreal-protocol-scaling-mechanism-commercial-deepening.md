@@ -7,9 +7,10 @@ date: 2026-04-06
 domain: grand-strategy
 secondary_domains: []
 format: thread
-status: unprocessed
+status: null-result
 priority: medium
 tags: [montreal-protocol, commercial-migration, governance-scaling, enabling-conditions, environmental-governance]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
