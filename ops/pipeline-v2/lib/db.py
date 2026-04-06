@@ -9,7 +9,7 @@ from . import config
 
 logger = logging.getLogger("pipeline.db")
 
-SCHEMA_VERSION = 12
+SCHEMA_VERSION = 17
 
 SCHEMA_SQL = """
 CREATE TABLE IF NOT EXISTS schema_version (
@@ -69,6 +69,7 @@ CREATE TABLE IF NOT EXISTS prs (
     last_error TEXT,
     last_attempt TEXT,
     cost_usd REAL DEFAULT 0,
+    auto_merge INTEGER DEFAULT 0,
     created_at TEXT DEFAULT (datetime('now')),
     merged_at TEXT
 );
@@ -468,58 +469,28 @@ def migrate(conn: sqlite3.Connection):
         conn.commit()
         logger.info("Migration v10: added eval pipeline columns to response_audit")
 
-
     if current < 11:
-        # Phase 11: compute tracking — extended costs table columns
-        # (May already exist on VPS from manual deploy — idempotent ALTERs)
-        for col_def in [
-            ("duration_ms", "INTEGER DEFAULT 0"),
-            ("cache_read_tokens", "INTEGER DEFAULT 0"),
-            ("cache_write_tokens", "INTEGER DEFAULT 0"),
-            ("cost_estimate_usd", "REAL DEFAULT 0"),
+        # Add auto_merge flag for agent PR auto-merge (eval-approved agent branches)
+        try:
+            conn.execute("ALTER TABLE prs ADD COLUMN auto_merge INTEGER DEFAULT 0")
+        except sqlite3.OperationalError:
+            pass  # Column already exists (VPS may be ahead of repo schema)
+        conn.commit()
+        logger.info("Migration v11: added auto_merge column to prs table")
+
+
+    if current < 17:
+        # Add prompt/pipeline version tracking per PR
+        for col, default in [
+            ("prompt_version", None),
+            ("pipeline_version", None),
         ]:
             try:
-                conn.execute(f"ALTER TABLE costs ADD COLUMN {col_def[0]} {col_def[1]}")
+                conn.execute(f"ALTER TABLE prs ADD COLUMN {col} TEXT")
             except sqlite3.OperationalError:
                 pass  # Column already exists
         conn.commit()
-        logger.info("Migration v11: added compute tracking columns to costs")
-
-    if current < 12:
-        # Phase 12: structured review records — captures all evaluation outcomes
-        # including rejections, disagreements, and approved-with-changes.
-        # Schema locked with Leo (2026-04-01).
-        conn.executescript("""
-            CREATE TABLE IF NOT EXISTS review_records (
-                id INTEGER PRIMARY KEY AUTOINCREMENT,
-                pr_number INTEGER NOT NULL,
-                claim_path TEXT,
-                domain TEXT,
-                agent TEXT,
-                reviewer TEXT NOT NULL,
-                reviewer_model TEXT,
-                outcome TEXT NOT NULL
-                    CHECK (outcome IN ('approved', 'approved-with-changes', 'rejected')),
-                rejection_reason TEXT
-                    CHECK (rejection_reason IS NULL OR rejection_reason IN (
-                        'fails-standalone-test', 'duplicate', 'scope-mismatch',
-                        'evidence-insufficient', 'framing-poor', 'other'
-                    )),
-                disagreement_type TEXT
-                    CHECK (disagreement_type IS NULL OR disagreement_type IN (
-                        'factual', 'scope', 'framing', 'evidence'
-                    )),
-                notes TEXT,
-                batch_id TEXT,
-                claims_in_batch INTEGER DEFAULT 1,
-                reviewed_at TEXT DEFAULT (datetime('now'))
-            );
-            CREATE INDEX IF NOT EXISTS idx_review_records_pr ON review_records(pr_number);
-            CREATE INDEX IF NOT EXISTS idx_review_records_outcome ON review_records(outcome);
-            CREATE INDEX IF NOT EXISTS idx_review_records_domain ON review_records(domain);
-            CREATE INDEX IF NOT EXISTS idx_review_records_reviewer ON review_records(reviewer);
-        """)
-        logger.info("Migration v12: created review_records table")
+        logger.info("Migration v17: added prompt_version, pipeline_version to prs table")
 
     if current < SCHEMA_VERSION:
         conn.execute(
@@ -539,30 +510,6 @@ def audit(conn: sqlite3.Connection, stage: str, event: str, detail: str = None):
         (stage, event, detail),
     )
 
-
-
-
-def record_review(conn, pr_number: int, reviewer: str, outcome: str, *,
-                  claim_path: str = None, domain: str = None, agent: str = None,
-                  reviewer_model: str = None, rejection_reason: str = None,
-                  disagreement_type: str = None, notes: str = None,
-                  claims_in_batch: int = 1):
-    """Record a structured review outcome.
-
-    Called from evaluate stage after Leo/domain reviewer returns a verdict.
-    outcome must be: approved, approved-with-changes, or rejected.
-    """
-    batch_id = str(pr_number)
-    conn.execute(
-        """INSERT INTO review_records
-           (pr_number, claim_path, domain, agent, reviewer, reviewer_model,
-            outcome, rejection_reason, disagreement_type, notes,
-            batch_id, claims_in_batch)
-           VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)""",
-        (pr_number, claim_path, domain, agent, reviewer, reviewer_model,
-         outcome, rejection_reason, disagreement_type, notes,
-         batch_id, claims_in_batch),
-    )
 
 def append_priority_log(conn: sqlite3.Connection, path: str, stage: str, priority: str, reasoning: str):
     """Append a priority assessment to a source's priority_log.

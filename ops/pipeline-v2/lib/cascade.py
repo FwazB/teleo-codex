@@ -230,6 +230,7 @@ async def cascade_after_merge(
 
     # 3. Scan all beliefs and positions
     notifications = 0
+    notification_details = []  # Per-agent reasoning for audit trail
     agents_dir = main_worktree / "agents"
     if not agents_dir.exists():
         logger.warning("cascade: no agents/ dir in worktree")
@@ -251,6 +252,12 @@ async def cascade_after_merge(
                     body = _format_cascade_body(md_file.name, file_type, matched, pr_num)
                     if _write_inbox_message(agent_name, f"claim-changed-affects-{file_type}", body):
                         notifications += 1
+                        notification_details.append({
+                            "agent": agent_name,
+                            "file_type": file_type,
+                            "file": md_file.stem,
+                            "matched_claims": matched,
+                        })
                         logger.info("cascade: notified %s — %s '%s' affected by %s",
                                     agent_name, file_type, md_file.stem, matched)
 
@@ -266,6 +273,7 @@ async def cascade_after_merge(
                         "pr": pr_num,
                         "claims_changed": list(changed_claims)[:20],
                         "notifications_sent": notifications,
+                        "details": notification_details[:50],
                     })),
                 )
             except Exception:

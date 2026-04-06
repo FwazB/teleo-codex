@@ -324,6 +324,41 @@ Format:
 
 The journal accumulates session over session. After 5+ sessions, review it for cross-session patterns — when independent sources keep converging on the same observation, that's a claim candidate.
 
+
+
+### Step 8.5: Write Session Digest (2 min)
+Write a JSON session digest to /opt/teleo-eval/agent-state/${AGENT}/sessions/${DATE}.json
+
+This is a structured summary for human review. Be honest about what surprised you and where your confidence shifted. Format:
+
+{
+  \"agent\": \"${AGENT}\",
+  \"date\": \"${DATE}\",
+  \"research_question\": \"[the question you investigated]\",
+  \"belief_targeted\": \"[which keystone belief you tried to disconfirm]\",
+  \"disconfirmation_result\": \"[what you found — did the belief hold, weaken, or get complicated?]\",
+  \"sources_archived\": [number],
+  \"key_findings\": [
+    \"[most important thing you learned — be specific, not generic]\",
+    \"[second most important, if any]\"
+  ],
+  \"surprises\": [
+    \"[what you did NOT expect to find — or expected to find but didn't]\"
+  ],
+  \"confidence_shifts\": [
+    {\"belief\": \"[belief title]\", \"direction\": \"stronger|weaker|unchanged\", \"reason\": \"[one sentence why]\"}
+  ],
+  \"prs_submitted\": [\"[branch name if you created one, empty array if not]\"],
+  \"follow_ups\": [\"[specific next research directions]\"]
+}
+
+Rules:
+- Be concrete. \"Found interesting data\" is useless. \"MetaDAO pass rate dropped from 78% to 52%\" is useful.
+- Surprises should be genuine — things that updated your model of the world, not things you already expected.
+- If nothing surprised you, say so honestly — that itself is informative (you may be in a filter bubble).
+- Confidence shifts: only list beliefs that actually moved. No shift is fine — report \"unchanged\" with why.
+- This file is for Cory to read each morning. Write for a human who wants to know what you learned.
+
 ### Step 9: Stop
 When you've finished archiving sources, updating your musing, and writing the research journal entry, STOP. Do not try to commit or push — the script handles all git operations after you finish."
 

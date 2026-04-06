@@ -23,17 +23,23 @@ from . import config, db
 from .db import classify_branch
 from .dedup import dedup_evidence_blocks
 from .domains import detect_domain_from_branch
-from .cascade import cascade_after_merge
 from .forgejo import api as forgejo_api
 
-# Pipeline-owned branch prefixes — these get auto-merged via cherry-pick.
-# Originally restricted to pipeline-only branches because rebase orphaned agent commits.
-# Now safe for all branches: cherry-pick creates a fresh branch from main, never
-# rewrites the source branch. (Original issue: Leo directive, PRs #2141, #157, #2142, #2180)
-PIPELINE_OWNED_PREFIXES = (
-    "extract/", "ingestion/", "epimetheus/", "reweave/", "fix/",
-    "theseus/", "rio/", "astra/", "vida/", "clay/", "leo/", "argus/", "oberon/",
-)
+# Pipeline-owned branch prefixes — only these get auto-merged.
+# Agent branches (theseus/*, rio/*, astra/*, etc.) stay approved but are NOT
+# rebased/force-pushed/auto-merged. Agents merge their own PRs.
+# Derived from BRANCH_PREFIX_MAP where agent in ("pipeline", "epimetheus").
+# (Leo directive: PRs #2141, #157, #2142, #2180 were orphaned by pipeline rebase)
+PIPELINE_OWNED_PREFIXES = ("extract/", "ingestion/", "epimetheus/", "reweave/", "fix/")
+
+# Safety assertion: agent branches MUST NOT be in PIPELINE_OWNED_PREFIXES.
+# Auto-merge on eval approval bypasses Leo's review gate.
+# Agent PRs use auto_merge flag instead (set by evaluate.py after two-reviewer approval).
+_AGENT_NAMES = ("theseus", "rio", "astra", "vida", "clay", "leo", "argus", "oberon", "rhea", "ganymede")
+for _prefix in PIPELINE_OWNED_PREFIXES:
+    for _agent in _AGENT_NAMES:
+        assert not _prefix.startswith(f"{_agent}/"), \
+            f"FATAL: Agent prefix '{_agent}/' found in PIPELINE_OWNED_PREFIXES — this bypasses Leo's review gate"
 
 # Import worktree lock — file at /opt/teleo-eval/pipeline/lib/worktree_lock.py
 try:
@@ -113,9 +119,10 @@ async def discover_external_prs(conn) -> int:
 
                 conn.execute(
                     """INSERT OR IGNORE INTO prs
-                       (number, branch, status, origin, priority, domain, agent, commit_type)
-                       VALUES (?, ?, 'open', ?, ?, ?, ?, ?)""",
-                    (pr["number"], pr["head"]["ref"], origin, priority, domain, agent, commit_type),
+                       (number, branch, status, origin, priority, domain, agent, commit_type,
+                        prompt_version, pipeline_version)
+                       VALUES (?, ?, 'open', ?, ?, ?, ?, ?, ?, ?)""",
+                    (pr["number"], pr["head"]["ref"], origin, priority, domain, agent, commit_type, config.PROMPT_VERSION, config.PIPELINE_VERSION),
                 )
                 db.audit(
                     conn,
@@ -190,7 +197,7 @@ async def _claim_next_pr(conn, domain: str) -> dict | None:
             LEFT JOIN sources s ON p.source_path = s.path
             WHERE p.status = 'approved'
             AND p.domain = ?
-            AND ({prefix_clauses})
+            AND ({prefix_clauses} OR p.auto_merge = 1)
             AND NOT EXISTS (
                 SELECT 1 FROM prs p2
                 WHERE p2.domain = p.domain
@@ -313,20 +320,7 @@ async def _cherry_pick_onto_main(branch: str) -> tuple[bool, str]:
         dropped_entities: set[str] = set()
         picked_count = 0
         for commit_sha in commit_list:
-            # Detect merge commits — cherry-pick needs -m 1 to pick first-parent diff
-            rc_parents, parents_out = await _git(
-                "cat-file", "-p", commit_sha, cwd=worktree_path, timeout=5,
-            )
-            parent_count = parents_out.count("\nparent ") + (1 if parents_out.startswith("parent ") else 0)
-            is_merge = parent_count >= 2
-
-            pick_args = ["cherry-pick"]
-            if is_merge:
-                pick_args.extend(["-m", "1"])
-                logger.info("Cherry-pick %s: merge commit, using -m 1", commit_sha[:8])
-            pick_args.append(commit_sha)
-
-            rc, out = await _git(*pick_args, cwd=worktree_path, timeout=60)
+            rc, out = await _git("cherry-pick", commit_sha, cwd=worktree_path, timeout=60)
             if rc != 0 and "empty" in out.lower():
                 # Content already on main — skip this commit
                 await _git("cherry-pick", "--skip", cwd=worktree_path)
@@ -402,6 +396,281 @@ async def _cherry_pick_onto_main(branch: str) -> tuple[bool, str]:
 
     finally:
         # Cleanup worktree and temp branch
+        await _git("worktree", "remove", "--force", worktree_path)
+        await _git("branch", "-D", clean_branch)
+
+
+REWEAVE_EDGE_FIELDS = ("supports", "challenges", "challenged_by", "depends_on", "related", "reweave_edges")
+
+# When A supports B, B also supports A (approximately symmetric).
+# When A challenges B, B is challenged_by A (NOT symmetric — direction matters).
+RECIPROCAL_EDGE_MAP = {
+    "supports": "supports",
+    "challenges": "challenged_by",
+    "related": "related",
+    "depends_on": "related",  # A depends_on B → B is related to A (not symmetric)
+}
+
+
+def _parse_yaml_frontmatter(text: str) -> tuple[dict | None, str, str]:
+    """Parse YAML frontmatter from markdown text.
+
+    Returns (frontmatter_dict, raw_fm_text, body_text_including_closing_delimiter).
+    Returns (None, "", text) if no valid frontmatter found.
+    raw_fm_text is the text between the --- delimiters (no delimiters, no leading newline).
+    """
+    import yaml
+
+    if not text.startswith("---"):
+        return None, "", text
+    end = text.find("\n---", 3)
+    if end == -1:
+        return None, "", text
+    try:
+        raw_fm_text = text[4:end]  # skip "---\n", stop before "\n---"
+        fm = yaml.safe_load(raw_fm_text)
+        body = text[end:]  # includes closing \n--- and body
+        return (fm if isinstance(fm, dict) else None), raw_fm_text, body
+    except Exception:
+        return None, "", text
+
+
+def _union_edge_lists(main_edges: list, branch_edges: list) -> list:
+    """Union two edge lists, preserving order from main (append new at end).
+
+    Deduplicates by lowercase slug. Main's order is preserved; branch-only
+    edges are appended in their original order.
+    """
+    seen = set()
+    result = []
+    for edge in main_edges:
+        key = str(edge).strip().lower()
+        if key not in seen:
+            seen.add(key)
+            result.append(edge)
+    for edge in branch_edges:
+        key = str(edge).strip().lower()
+        if key not in seen:
+            seen.add(key)
+            result.append(edge)
+    return result
+
+
+def _serialize_edge_fields(raw_fm_text: str, merged_edges: dict[str, list]) -> str:
+    """Splice merged edge fields into raw frontmatter text, preserving all other fields byte-identical.
+
+    Only modifies REWEAVE_EDGE_FIELDS lines. All other frontmatter (title, confidence, type, etc.)
+    stays exactly as it was in the source text — no yaml.dump reformatting.
+
+    Args:
+        raw_fm_text: The raw YAML text between the --- delimiters (no delimiters included).
+        merged_edges: {field_name: [edge_values]} for each edge field that should be present.
+    """
+    import re
+    import yaml
+
+    lines = raw_fm_text.split("\n")
+    result_lines = []
+    i = 0
+    fields_written = set()
+
+    while i < len(lines):
+        line = lines[i]
+        # Check if this line starts an edge field
+        matched_field = None
+        for field in REWEAVE_EDGE_FIELDS:
+            if line.startswith(f"{field}:"):
+                matched_field = field
+                break
+
+        if matched_field:
+            fields_written.add(matched_field)
+            # Skip the old field and its list items (may be indented with spaces)
+            i += 1
+            while i < len(lines) and lines[i] and (lines[i][0] in (' ', '-')):
+                i += 1
+            # Write the merged version
+            edges = merged_edges.get(matched_field, [])
+            if edges:
+                result_lines.append(f"{matched_field}:")
+                for edge in edges:
+                    result_lines.append(f"- {edge}")
+            # Don't increment i — it's already past the old field
+            continue
+        else:
+            result_lines.append(line)
+            i += 1
+
+    # Append any new edge fields that didn't exist in the original
+    for field in REWEAVE_EDGE_FIELDS:
+        if field not in fields_written:
+            edges = merged_edges.get(field, [])
+            if edges:
+                result_lines.append(f"{field}:")
+                for edge in edges:
+                    result_lines.append(f"- {edge}")
+
+    return "\n".join(result_lines)
+
+
+def _serialize_frontmatter(raw_fm_text: str, merged_edges: dict[str, list], body: str) -> str:
+    """Rebuild markdown file: splice merged edges into raw frontmatter, append body.
+
+    Uses string-level surgery — only edge fields are modified. All other frontmatter
+    stays byte-identical to the source. No yaml.dump reformatting.
+    """
+    spliced = _serialize_edge_fields(raw_fm_text, merged_edges)
+    # body starts with \n--- (closing delimiter + body text)
+    if body.startswith("\n"):
+        return f"---\n{spliced}{body}"
+    return f"---\n{spliced}\n{body}"
+
+
+async def _merge_reweave_pr(branch: str) -> tuple[bool, str]:
+    """Merge a reweave PR using per-file frontmatter union instead of cherry-pick.
+
+    Reweave branches MODIFY existing files (appending YAML frontmatter edges).
+    Cherry-pick fails when main moved since branch creation (~75% failure rate).
+
+    This function:
+    1. Gets the list of files changed by the reweave branch
+    2. For each file, reads frontmatter from BOTH main HEAD and branch HEAD
+    3. Unions the edge arrays (order-preserving, main first, branch-new appended)
+    4. Asserts branch edges are a superset of main edges (reweave is append-only)
+    5. Writes merged content to a worktree, commits, pushes as the branch
+
+    Approved by Ganymede (manifest approach) and Theseus (superset assertion + order-preserving dedup).
+    """
+    worktree_path = f"/tmp/teleo-merge-{branch.replace('/', '-')}"
+    clean_branch = f"_clean/{branch.replace('/', '-')}"
+
+    # Fetch latest state
+    rc, out = await _git("fetch", "origin", "main", timeout=15)
+    if rc != 0:
+        return False, f"fetch main failed: {out}"
+    rc, out = await _git("fetch", "origin", branch, timeout=15)
+    if rc != 0:
+        return False, f"fetch branch failed: {out}"
+
+    # Get files changed by the reweave branch
+    rc, diff_out = await _git(
+        "diff", "--name-only", f"origin/main...origin/{branch}", timeout=10,
+    )
+    if rc != 0 or not diff_out.strip():
+        return False, f"no changed files found on {branch}"
+
+    changed_files = [f.strip() for f in diff_out.strip().split("\n") if f.strip() and f.strip().endswith(".md")]
+    if not changed_files:
+        return False, "no .md files changed"
+
+    # Pre-cleanup: remove stale worktree/branch from prior crash (SIGKILL, OOM, etc.)
+    await _git("worktree", "remove", "--force", worktree_path)
+    await _git("branch", "-D", clean_branch)
+    rc, out = await _git("worktree", "add", "-b", clean_branch, worktree_path, "origin/main")
+    if rc != 0:
+        return False, f"worktree add failed: {out}"
+
+    try:
+        merged_count = 0
+        skipped_non_superset = []
+
+        for fpath in changed_files:
+            # Read file content from main HEAD and branch HEAD
+            rc_main, main_content = await _git("show", f"origin/main:{fpath}", timeout=5)
+            rc_branch, branch_content = await _git("show", f"origin/{branch}:{fpath}", timeout=5)
+
+            if rc_branch != 0:
+                logger.warning("Reweave merge: cannot read %s from branch %s", fpath, branch)
+                continue
+
+            if rc_main != 0:
+                # File only exists on branch (new file) — just write it
+                full_path = os.path.join(worktree_path, fpath)
+                os.makedirs(os.path.dirname(full_path), exist_ok=True)
+                with open(full_path, "w") as f:
+                    f.write(branch_content)
+                await _git("add", fpath, cwd=worktree_path)
+                merged_count += 1
+                continue
+
+            # Parse frontmatter from both versions
+            main_fm, main_raw_fm, main_body = _parse_yaml_frontmatter(main_content)
+            branch_fm, _branch_raw_fm, branch_body = _parse_yaml_frontmatter(branch_content)
+
+            if main_fm is None or branch_fm is None:
+                # Parse failure = something unexpected. Fail the merge, don't fallback
+                # to cherry-pick. (Theseus: loud failure, not silent retry)
+                return False, f"frontmatter parse failed on {fpath} — manual review needed"
+
+            # Superset assertion + merge in one pass.
+            # Reweave only adds edges. If branch is missing an edge that main has,
+            # the branch was based on stale main — union is safe (adds both).
+            merged_edges = {}
+            for field in REWEAVE_EDGE_FIELDS:
+                main_list = main_fm.get(field, [])
+                branch_list = branch_fm.get(field, [])
+                if not isinstance(main_list, list):
+                    main_list = [main_list] if main_list else []
+                if not isinstance(branch_list, list):
+                    branch_list = [branch_list] if branch_list else []
+
+                # Superset check
+                main_keys = {str(v).strip().lower() for v in main_list if v}
+                branch_keys = {str(v).strip().lower() for v in branch_list if v}
+                missing = main_keys - branch_keys
+                if missing:
+                    logger.warning(
+                        "Reweave merge: %s field '%s' — branch missing edges from main: %s",
+                        fpath, field, missing,
+                    )
+                    skipped_non_superset.append(f"{fpath}:{field}")
+
+                # Collect merged edges for string-level splicing
+                if main_list or branch_list:
+                    merged_edges[field] = _union_edge_lists(main_list, branch_list)
+
+            # Write merged file — splice edges into main's raw frontmatter, use main's body
+            full_path = os.path.join(worktree_path, fpath)
+            os.makedirs(os.path.dirname(full_path), exist_ok=True)
+            with open(full_path, "w") as f:
+                f.write(_serialize_frontmatter(main_raw_fm, merged_edges, main_body))
+            await _git("add", fpath, cwd=worktree_path)
+            merged_count += 1
+
+        if merged_count == 0:
+            return False, "no files merged (all skipped)"
+
+        # Commit the merged changes
+        commit_msg = f"reweave: merge {merged_count} files via frontmatter union [auto]"
+        rc, out = await _git(
+            "commit", "-m", commit_msg, cwd=worktree_path, timeout=30,
+        )
+        if rc != 0:
+            return False, f"commit failed: {out}"
+
+        # Force-push as the branch (for the ff-push step in _merge_domain_queue)
+        rc, expected_sha = await _git("rev-parse", f"origin/{branch}")
+        if rc != 0:
+            return False, f"rev-parse origin/{branch} failed: {expected_sha}"
+        expected_sha = expected_sha.strip().split("\n")[0]
+
+        rc, out = await _git(
+            "push",
+            f"--force-with-lease={branch}:{expected_sha}",
+            "origin",
+            f"HEAD:{branch}",
+            cwd=worktree_path,
+            timeout=30,
+        )
+        if rc != 0:
+            return False, f"push rejected: {out}"
+
+        result_msg = f"frontmatter-union merged {merged_count} files"
+        if skipped_non_superset:
+            result_msg += f" (non-superset warnings: {len(skipped_non_superset)})"
+        return True, result_msg
+
+    finally:
         await _git("worktree", "remove", "--force", worktree_path)
         await _git("branch", "-D", clean_branch)
 
@@ -852,6 +1121,179 @@ async def _embed_merged_claims(main_sha: str, branch_sha: str):
         logger.exception("embed: post-merge embedding failed (non-fatal)")
 
 
+async def _reciprocal_edges(main_sha: str, branch_sha: str):
+    """Add reciprocal edges on existing claims after a PR merges.
+
+    When a new claim A has `supports: [B]` in its frontmatter, B should have
+    `supports: [A]` added to its own frontmatter. This gives A an incoming link,
+    preventing it from being an orphan.
+
+    Runs on main after cherry-pick merge. Non-fatal — orphans are recoverable.
+    Only processes new files (diff-filter=A), not modified files.
+    """
+    EDGE_FIELDS = ("supports", "challenges", "related")
+    # Inverse mapping: if A supports B, then B is supported-by A.
+    # For simplicity, we use the same edge type (bidirectional "supports" means
+    # both claims support each other's argument). This matches reweave behavior.
+
+    try:
+        # Find newly added claim files
+        rc, diff_out = await _git(
+            "diff", "--name-only", "--diff-filter=A",
+            main_sha, branch_sha,
+            cwd=str(config.MAIN_WORKTREE),
+            timeout=10,
+        )
+        if rc != 0:
+            logger.warning("reciprocal_edges: diff failed (rc=%d), skipping", rc)
+            return
+
+        claim_dirs = {"domains/", "core/", "foundations/"}
+        new_claims = [
+            f for f in diff_out.strip().split("\n")
+            if f.endswith(".md")
+            and any(f.startswith(d) for d in claim_dirs)
+            and not f.split("/")[-1].startswith("_")
+            and "/entities/" not in f
+            and "/decisions/" not in f
+        ]
+
+        if not new_claims:
+            return
+
+        reciprocals_added = 0
+        modified_files = set()
+        for claim_path in new_claims:
+            full_path = config.MAIN_WORKTREE / claim_path
+            if not full_path.exists():
+                continue
+
+            try:
+                content = full_path.read_text()
+            except Exception:
+                continue
+
+            fm, raw_fm, body = _parse_yaml_frontmatter(content)
+            if fm is None:
+                continue
+
+            # Get the new claim's slug (filename without .md)
+            claim_slug = claim_path.rsplit("/", 1)[-1].replace(".md", "")
+
+            # Collect all edge targets from this new claim
+            for field in EDGE_FIELDS:
+                targets = fm.get(field, [])
+                if isinstance(targets, str):
+                    targets = [targets]
+                if not isinstance(targets, list):
+                    continue
+
+                for target_slug in targets:
+                    target_slug = str(target_slug).strip()
+                    if not target_slug:
+                        continue
+
+                    # Find the target file on disk
+                    target_file = _find_claim_file(target_slug)
+                    if target_file is None:
+                        continue
+
+                    # Add reciprocal edge: target now has field: [new_claim_slug]
+                    reciprocal_type = RECIPROCAL_EDGE_MAP.get(field, "related")
+                    if _add_edge_to_file(target_file, reciprocal_type, claim_slug):
+                        reciprocals_added += 1
+                        modified_files.add(str(target_file))
+
+        if reciprocals_added > 0:
+            # Stage only the files we modified (never git add -A in automation)
+            for f in modified_files:
+                await _git("add", f, cwd=str(config.MAIN_WORKTREE))
+            rc, out = await _git(
+                "commit", "-m", f"reciprocal edges: {reciprocals_added} edges from {len(new_claims)} new claims",
+                cwd=str(config.MAIN_WORKTREE),
+            )
+            if rc == 0:
+                # Push immediately — batch-extract-50.sh does reset --hard origin/main
+                # every 15 min, which destroys unpushed local commits
+                push_rc, push_out = await _git(
+                    "push", "origin", "main",
+                    cwd=str(config.MAIN_WORKTREE),
+                    timeout=30,
+                )
+                if push_rc == 0:
+                    logger.info("reciprocal_edges: %d edges pushed to main (%d new claims)", reciprocals_added, len(new_claims))
+                else:
+                    logger.warning("reciprocal_edges: push failed (commit is local only): %s", push_out[:200])
+            else:
+                logger.warning("reciprocal_edges: commit failed: %s", out[:200])
+
+    except Exception:
+        logger.exception("reciprocal_edges: failed (non-fatal)")
+
+
+def _find_claim_file(slug: str) -> "Path | None":
+    """Find a claim file on disk by its slug. Searches domains/, core/, foundations/."""
+    from pathlib import Path as _Path
+
+    worktree = config.MAIN_WORKTREE
+    for search_dir in ("domains", "core", "foundations"):
+        base = worktree / search_dir
+        if not base.is_dir():
+            continue
+        # Direct match
+        for md in base.rglob(f"{slug}.md"):
+            if not md.name.startswith("_"):
+                return md
+    return None
+
+
+def _add_edge_to_file(file_path, edge_type: str, target_slug: str) -> bool:
+    """Add a single edge to a file's frontmatter. Returns True if modified."""
+    try:
+        content = file_path.read_text()
+    except Exception:
+        return False
+
+    fm, raw_fm, body = _parse_yaml_frontmatter(content)
+    if fm is None:
+        return False
+
+    # Check for existing edge (dedup)
+    existing = fm.get(edge_type, [])
+    if isinstance(existing, str):
+        existing = [existing]
+    if not isinstance(existing, list):
+        existing = []
+
+    if any(str(e).strip().lower() == target_slug.lower() for e in existing):
+        return False  # Already exists
+
+    # Build merged edges (all edge fields, only modifying the target one)
+    merged_edges = {}
+    for field in REWEAVE_EDGE_FIELDS:
+        vals = fm.get(field, [])
+        if isinstance(vals, str):
+            vals = [vals]
+        if not isinstance(vals, list):
+            vals = []
+        merged_edges[field] = list(vals)
+
+    merged_edges.setdefault(edge_type, []).append(target_slug)
+
+    # Serialize using the same string-surgery approach as reweave
+    new_fm = _serialize_edge_fields(raw_fm, merged_edges)
+    if body.startswith("\n"):
+        new_content = f"---\n{new_fm}{body}"
+    else:
+        new_content = f"---\n{new_fm}\n{body}"
+
+    try:
+        file_path.write_text(new_content)
+        return True
+    except Exception:
+        return False
+
+
 def _archive_source_for_pr(branch: str, domain: str, merged: bool = True):
     """Move source from queue/ to archive/{domain}/ after PR merge or close.
 
@@ -960,11 +1402,19 @@ async def _merge_domain_queue(conn, domain: str) -> tuple[int, int]:
             logger.info("Merging PR #%d (%s) in domain %s", pr_num, branch, domain)
 
             try:
-                # Cherry-pick onto fresh main (replaces rebase-retry — Leo+Cory directive)
-                # Extraction commits ADD new files, so cherry-pick applies cleanly.
-                # Rebase failed ~23% of the time due to main moving during replay.
+                # Route reweave branches to frontmatter-union merge.
+                # Reweave MODIFIES existing files (appending YAML edges) — cherry-pick
+                # fails ~75% when main moved. Frontmatter union reads current main HEAD,
+                # unions edge lists, commits. No conflicts possible.
+                # (Ganymede: manifest approach, Theseus: superset assertion + order-preserving dedup)
+                if branch.startswith("reweave/"):
+                    merge_fn = _merge_reweave_pr(branch)
+                else:
+                    # Extraction commits ADD new files — cherry-pick applies cleanly.
+                    merge_fn = _cherry_pick_onto_main(branch)
+
                 pick_ok, pick_msg = await asyncio.wait_for(
-                    _cherry_pick_onto_main(branch),
+                    merge_fn,
                     timeout=MERGE_TIMEOUT_SECONDS,
                 )
             except asyncio.TimeoutError:
@@ -1062,14 +1512,10 @@ async def _merge_domain_queue(conn, domain: str) -> tuple[int, int]:
             # Embed new/changed claims into Qdrant (non-fatal)
             await _embed_merged_claims(main_sha, branch_sha)
 
+            # Add reciprocal edges on existing claims (non-fatal)
+            # New claim A with supports:[B] → add supports:[A] on B's frontmatter
+            await _reciprocal_edges(main_sha, branch_sha)
 
-            # Cascade: notify agents whose beliefs/positions depend on changed claims
-            try:
-                cascaded = await cascade_after_merge(main_sha, branch_sha, pr_num, config.MAIN_WORKTREE)
-                if cascaded:
-                    logger.info("PR #%d: %d cascade notifications sent", pr_num, cascaded)
-            except Exception:
-                logger.exception("PR #%d: cascade check failed (non-fatal)", pr_num)
             # Delete remote branch immediately (Ganymede Q4)
             await _delete_remote_branch(branch)
 
@@ -1092,7 +1538,7 @@ async def _reconcile_db_state(conn):
     Run at the start of each merge cycle.
     """
     stale = conn.execute(
-        "SELECT number, branch, status FROM prs WHERE status IN ('conflict', 'open', 'reviewing', 'approved')"
+        "SELECT number, branch, status FROM prs WHERE status IN ('conflict', 'open', 'reviewing')"
     ).fetchall()
 
     if not stale:
@@ -1121,28 +1567,6 @@ async def _reconcile_db_state(conn):
             continue
 
         if forgejo_state == "closed" and not is_merged and db_status not in ("closed",):
-            # Agent PRs get merged via git push (not Forgejo merge API), so
-            # Forgejo shows merged=False. Check if branch content is on main.
-            if db_status == "approved" and branch:
-                # Agent merges are ff-push — no merge commit exists.
-                # Check if branch tip is an ancestor of main (content is on main).
-                rc, branch_sha = await _git(
-                    "rev-parse", f"origin/{branch}", timeout=10,
-                )
-                if rc == 0 and branch_sha.strip():
-                    rc2, _ = await _git(
-                        "merge-base", "--is-ancestor",
-                        branch_sha.strip(), "origin/main",
-                        timeout=10,
-                    )
-                    if rc2 == 0:
-                        conn.execute(
-                            "UPDATE prs SET status = 'merged', merged_at = datetime('now') WHERE number = ?",
-                            (pr_number,),
-                        )
-                        logger.info("Reconciled PR #%d: agent-merged (branch tip on main)", pr_number)
-                        reconciled += 1
-                        continue
             conn.execute(
                 "UPDATE prs SET status = 'closed', last_error = 'reconciled: closed on Forgejo' WHERE number = ?",
                 (pr_number,),

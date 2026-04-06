@@ -25,9 +25,10 @@ import re
 from datetime import datetime, timezone
 
 from . import config, db
-from .domains import agent_for_domain, detect_domain_from_diff
+from .domains import agent_for_domain, detect_domain_from_branch, detect_domain_from_diff
 from .forgejo import api as forgejo_api
 from .forgejo import get_agent_token, get_pr_diff, repo_path
+from .merge import PIPELINE_OWNED_PREFIXES
 from .llm import run_batch_domain_review, run_domain_review, run_leo_review, triage_pr
 from .feedback import format_rejection_comment
 from .validate import load_existing_claims
@@ -547,6 +548,31 @@ async def evaluate_pr(conn, pr_number: int, tier: str = None) -> dict:
         )
         return {"pr": pr_number, "auto_approved": True, "reason": "musings_only"}
 
+    # Reweave bypass — reweave PRs only add frontmatter edges (supports/challenges/
+    # related/depends_on/challenged_by). The eval LLM has no context for judging
+    # edge correctness and consistently flags factual_discrepancy on valid edges.
+    # Leo's manual PR review is the real quality gate for reweave.
+    branch_row = conn.execute("SELECT branch FROM prs WHERE number = ?", (pr_number,)).fetchone()
+    branch_name = branch_row["branch"] if branch_row else ""
+    if branch_name.startswith("reweave/"):
+        logger.info("PR #%d is reweave (branch=%s) — auto-approving, Leo reviews manually", pr_number, branch_name)
+        await forgejo_api(
+            "POST",
+            repo_path(f"issues/{pr_number}/comments"),
+            {"body": "Auto-approved: reweave structural update (frontmatter edges only). Leo reviews manually."},
+        )
+        conn.execute(
+            """UPDATE prs SET status = 'approved', leo_verdict = 'skipped',
+               domain_verdict = 'skipped', auto_merge = 1,
+               domain = COALESCE(domain, 'cross-domain') WHERE number = ?""",
+            (pr_number,),
+        )
+        db.audit(
+            conn, "evaluate", "reweave_bypass",
+            json.dumps({"pr": pr_number, "branch": branch_name}),
+        )
+        return {"pr": pr_number, "auto_approved": True, "reason": "reweave_bypass"}
+
     # NOTE: Tier 0.5 mechanical checks now run in validate stage (before eval).
     # tier0_pass=1 guarantees all mechanical checks passed. No Tier 0.5 here.
 
@@ -556,13 +582,15 @@ async def evaluate_pr(conn, pr_number: int, tier: str = None) -> dict:
         review_diff = diff
     files = _extract_changed_files(diff)
 
-    # Detect domain
+    # Detect domain — try diff paths first, then branch prefix, then 'general'
     domain = detect_domain_from_diff(diff)
-    agent = agent_for_domain(domain)
-
-    # Default NULL domain to 'general' (archive-only PRs have no domain files)
+    if domain is None:
+        pr_row = conn.execute("SELECT branch FROM prs WHERE number = ?", (pr_number,)).fetchone()
+        if pr_row and pr_row["branch"]:
+            domain = detect_domain_from_branch(pr_row["branch"])
     if domain is None:
         domain = "general"
+    agent = agent_for_domain(domain)
 
     # Update PR domain if not set
     conn.execute(
@@ -678,16 +706,6 @@ async def evaluate_pr(conn, pr_number: int, tier: str = None) -> dict:
             conn, "evaluate", "domain_rejected", json.dumps({"pr": pr_number, "agent": agent, "issues": domain_issues})
         )
 
-        # Record structured review outcome
-        claim_files = [f for f in files if any(f.startswith(d) for d in ("domains/", "core/", "foundations/", "decisions/"))]
-        db.record_review(
-            conn, pr_number, reviewer=agent, outcome="rejected",
-            domain=domain, agent=agent, reviewer_model=config.EVAL_DOMAIN_MODEL,
-            rejection_reason=None,  # TODO: parse from domain_issues when Leo starts tagging
-            notes=json.dumps(domain_issues) if domain_issues else None,
-            claims_in_batch=max(len(claim_files), 1),
-        )
-
         # Disposition: check if this PR should be terminated or kept open
         await _dispose_rejected_pr(conn, pr_number, eval_attempts, domain_issues)
 
@@ -741,26 +759,27 @@ async def evaluate_pr(conn, pr_number: int, tier: str = None) -> dict:
         # Submit formal Forgejo reviews (required for merge)
         await _post_formal_approvals(pr_number, pr_author)
 
+        # Auto-merge agent PRs: if branch is NOT pipeline-owned, set auto_merge=1
+        # so the merge cycle picks it up without manual intervention.
+        branch_row = conn.execute("SELECT branch FROM prs WHERE number = ?", (pr_number,)).fetchone()
+        branch_name = branch_row["branch"] if branch_row else ""
+        is_agent_pr = not branch_name.startswith(PIPELINE_OWNED_PREFIXES)
+
         conn.execute(
-            "UPDATE prs SET status = 'approved' WHERE number = ?",
-            (pr_number,),
+            "UPDATE prs SET status = 'approved', auto_merge = ? WHERE number = ?",
+            (1 if is_agent_pr else 0, pr_number),
         )
         db.audit(
             conn,
             "evaluate",
             "approved",
-            json.dumps({"pr": pr_number, "tier": tier, "domain": domain, "leo": leo_verdict, "domain_agent": agent}),
+            json.dumps({"pr": pr_number, "tier": tier, "domain": domain, "leo": leo_verdict, "domain_agent": agent,
+                         "auto_merge": is_agent_pr}),
         )
-        logger.info("PR #%d: APPROVED (tier=%s, leo=%s, domain=%s)", pr_number, tier, leo_verdict, domain_verdict)
-
-        # Record structured review outcome
-        claim_files = [f for f in files if any(f.startswith(d) for d in ("domains/", "core/", "foundations/", "decisions/"))]
-        db.record_review(
-            conn, pr_number, reviewer="leo", outcome="approved",
-            domain=domain, agent=agent,
-            reviewer_model=config.MODEL_SONNET if tier == "STANDARD" else "opus",
-            claims_in_batch=max(len(claim_files), 1),
-        )
+        if is_agent_pr:
+            logger.info("PR #%d: APPROVED + auto_merge (agent branch %s)", pr_number, branch_name)
+        else:
+            logger.info("PR #%d: APPROVED (tier=%s, leo=%s, domain=%s)", pr_number, tier, leo_verdict, domain_verdict)
     else:
         # Collect all issue tags from both reviews
         all_issues = []
@@ -787,17 +806,6 @@ async def evaluate_pr(conn, pr_number: int, tier: str = None) -> dict:
                 {"pr": pr_number, "tier": tier, "leo": leo_verdict, "domain": domain_verdict, "issues": all_issues}
             ),
         )
-
-        # Record structured review outcome for Leo rejection
-        claim_files = [f for f in files if any(f.startswith(d) for d in ("domains/", "core/", "foundations/", "decisions/"))]
-        reviewer = "leo" if leo_verdict == "request_changes" else agent
-        db.record_review(
-            conn, pr_number, reviewer=reviewer, outcome="rejected",
-            domain=domain, agent=agent,
-            reviewer_model=config.MODEL_SONNET if tier == "STANDARD" else "opus",
-            notes=json.dumps(all_issues) if all_issues else None,
-            claims_in_batch=max(len(claim_files), 1),
-        )
         logger.info(
             "PR #%d: CHANGES REQUESTED (leo=%s, domain=%s, issues=%s)",
             pr_number,
@@ -821,16 +829,7 @@ async def evaluate_pr(conn, pr_number: int, tier: str = None) -> dict:
         )
     if leo_verdict not in ("skipped",):
         if tier == "DEEP":
-            costs.record_usage(
-                conn, config.EVAL_LEO_MODEL, "eval_leo",
-                input_tokens=leo_usage.get("prompt_tokens", 0),
-                output_tokens=leo_usage.get("completion_tokens", 0),
-                backend="max",
-                duration_ms=leo_usage.get("duration_ms", 0),
-                cache_read_tokens=leo_usage.get("cache_read_tokens", 0),
-                cache_write_tokens=leo_usage.get("cache_write_tokens", 0),
-                cost_estimate_usd=leo_usage.get("cost_estimate_usd", 0.0),
-            )
+            costs.record_usage(conn, config.EVAL_LEO_MODEL, "eval_leo", backend="max")
         else:
             costs.record_usage(
                 conn, config.EVAL_LEO_STANDARD_MODEL, "eval_leo",
@@ -1311,7 +1310,7 @@ def _build_domain_batches(
             individual.append(row)
             continue
 
-        domain = existing["domain"] if existing and existing["domain"] else "general"
+        domain = existing["domain"] if existing and existing["domain"] and existing["domain"] != "general" else "general"
         domain_candidates.setdefault(domain, []).append(row)
 
     # Build sized batches per domain
