@@ -7,9 +7,12 @@ date: 2025-06-02
 domain: entertainment
 secondary_domains: []
 format: article
-status: unprocessed
+status: processed
+processed_by: clay
+processed_date: 2026-04-06
 priority: high
 tags: [claynosaurz, animated-series, community-ip, mediawan, transmedia, creator-economy, youtube-first]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content

@@ -7,9 +7,10 @@ date: 2026-01-01
 domain: entertainment
 secondary_domains: []
 format: article
-status: unprocessed
+status: null-result
 priority: low
 tags: [nft, community-ip, creator-economy, utility-nft, dao-governance, community-ownership, web3]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content

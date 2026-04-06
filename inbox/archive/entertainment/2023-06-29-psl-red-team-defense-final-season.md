@@ -7,10 +7,13 @@ date: 2023-06-29
 domain: entertainment
 secondary_domains: [grand-strategy]
 format: article
-status: unprocessed
+status: processed
+processed_by: clay
+processed_date: 2026-04-06
 priority: high
 tags: [french-defense, red-team, science-fiction, institutionalized-pipeline, narrative-strategy, military-futures]
 flagged_for_leo: ["Cross-domain: narrative infrastructure as institutional strategic tool — strongest empirical evidence for the institutionalized fiction-to-strategy pipeline"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content

@@ -7,9 +7,12 @@ date: 2026-03-13
 domain: grand-strategy
 secondary_domains: []
 format: thread
-status: unprocessed
+status: processed
+processed_by: leo
+processed_date: 2026-04-06
 priority: medium
 tags: [eu-ai-act, domestic-governance, compliance-delay, omnibus, governance-laundering]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content

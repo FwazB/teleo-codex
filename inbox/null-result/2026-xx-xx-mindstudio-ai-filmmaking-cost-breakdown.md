@@ -7,9 +7,10 @@ date: 2026-01-01
 domain: entertainment
 secondary_domains: []
 format: article
-status: unprocessed
+status: null-result
 priority: medium
 tags: [ai-production, production-cost-collapse, indie-filmmaking, runway, kling-ai, veo3, cost-data]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content

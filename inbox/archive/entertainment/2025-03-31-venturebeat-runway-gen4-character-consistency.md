@@ -7,9 +7,12 @@ date: 2025-03-31
 domain: entertainment
 secondary_domains: []
 format: article
-status: unprocessed
+status: processed
+processed_by: clay
+processed_date: 2026-04-06
 priority: medium
 tags: [runway, gen-4, ai-video, character-consistency, production-cost-collapse, narrative-filmmaking, ai-tools]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content

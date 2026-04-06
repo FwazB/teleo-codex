@@ -7,9 +7,12 @@ date: 2026-03-11
 domain: grand-strategy
 secondary_domains: []
 format: thread
-status: unprocessed
+status: processed
+processed_by: leo
+processed_date: 2026-04-06
 priority: high
 tags: [ai-governance, international-treaty, council-of-europe, ratification, stepping-stone]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content

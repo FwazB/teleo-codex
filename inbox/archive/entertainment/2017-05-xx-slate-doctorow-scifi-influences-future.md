@@ -7,9 +7,12 @@ date: 2017-05-01
 domain: entertainment
 secondary_domains: [grand-strategy]
 format: article
-status: unprocessed
+status: processed
+processed_by: clay
+processed_date: 2026-04-06
 priority: high
 tags: [fiction-to-reality, narrative-infrastructure, influence-mechanism, frankenstein, cultural-resonance, disconfirmation-adjacent]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content

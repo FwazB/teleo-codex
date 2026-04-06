@@ -7,9 +7,10 @@ date: 2026-03-28
 domain: grand-strategy
 secondary_domains: []
 format: thread
-status: unprocessed
+status: null-result
 priority: medium
 tags: [who, pandemic-agreement, pabs, commercial-blocking, international-governance]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
