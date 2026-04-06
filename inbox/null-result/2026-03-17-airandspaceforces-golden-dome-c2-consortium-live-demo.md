@@ -7,9 +7,10 @@ date: 2026-03-17
 domain: space-development
 secondary_domains: []
 format: thread
-status: unprocessed
+status: null-result
 priority: medium
 tags: [Golden-Dome, C2, command-and-control, Guetlein, Lockheed-Martin, RTX, Northrop-Grumman, consortium, battle-management, 2028, orbital-compute, AI]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
