@@ -7,9 +7,12 @@ date: 2026-02-02
 domain: space-development
 secondary_domains: [energy]
 format: thread
-status: unprocessed
+status: processed
+processed_by: astra
+processed_date: 2026-04-06
 priority: high
 tags: [SpaceX, xAI, orbital-data-center, ODC, vertical-integration, Elon-Musk, Starlink, Project-Sentient-Sun, IPO, structural-market-event]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
