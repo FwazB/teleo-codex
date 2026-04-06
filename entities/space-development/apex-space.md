@@ -1,32 +1,49 @@
----
-type: entity
-entity_type: company
-name: Apex Space
-founded: ~2021
-headquarters: Los Angeles, California
-status: active
-domain: space-development
-tags: [satellite-bus, spacecraft-manufacturing, LEO]
----
-
 # Apex Space
 
-**Type:** Satellite bus manufacturer  
+**Type:** Satellite manufacturing startup  
 **Location:** Los Angeles, California  
-**Focus:** Commercial satellite bus platforms for LEO missions  
+**Founded:** [Date not specified in source]  
+**Key Product:** Nova satellite bus platform  
 
 ## Overview
 
-Apex Space manufactures satellite bus platforms for commercial and government customers. The company provides standardized spacecraft buses that serve as the foundation for various LEO missions.
+Apex Space is a satellite bus manufacturer serving both commercial and defense markets. The company's Nova platform is architecturally agnostic, supporting both commercial space-based solar power (SBSP) missions and defense interceptor applications.
+
+## Key Products & Services
+
+**Nova Satellite Bus:**
+- Modular platform providing communications, power, thermal management, and environmental support
+- Software-defined radio for communications
+- Serves as "Orbital Magazine" host platform for Project Shadow interceptors
+- Used by Aetherflux for SBSP demonstration mission
+
+## Strategic Positioning
+
+**Dual-Use Business Model:**
+- Commercial customers: Aetherflux (SBSP demonstration)
+- Defense positioning: Project Shadow self-funded interceptor demo targeting Golden Dome contracts
+- Same Nova bus platform serves both markets with minimal modification
+
+**Defense Market Strategy:**
+- Self-funding capability demonstrations before government requirements are published
+- Investing $15M in Project Shadow to demonstrate interceptor host platform capability
+- Positioning for Space Force Golden Dome space-based interceptor contracts
+
+## Leadership
+
+**Ian Cinnamon** — CEO
+- Describes Project Shadow as "less about the interceptors" and more about proving enabling technology
 
 ## Timeline
 
-- **2025** — Aetherflux purchases Apex satellite bus for 2026 SBSP demonstration mission
-
-## Customers
-
-- [[aetherflux]] — 2026 demonstration mission
+- **2025-12-17** — Announced Project Shadow: $15M self-funded space-based interceptor demonstration mission
+- **2026-06** (planned) — Project Shadow launch on Falcon 9, demonstrating two inert interceptors with solid rocket motors
+- **[Date not specified]** — Aetherflux purchased Nova satellite bus for SBSP demonstration mission
 
 ## Sources
 
-- TechCrunch coverage of Aetherflux Series A, April 2025
+- Air & Space Forces Magazine (December 17, 2025)
+- Axios exclusive coverage
+- Aviation Week
+- defence-industry.eu
+- Apex Space official blog
