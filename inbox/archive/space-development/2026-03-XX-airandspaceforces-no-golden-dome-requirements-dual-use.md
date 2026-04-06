@@ -7,9 +7,12 @@ date: 2026-03-01
 domain: space-development
 secondary_domains: []
 format: thread
-status: unprocessed
+status: processed
+processed_by: astra
+processed_date: 2026-04-06
 priority: high
 tags: [Golden-Dome, SHIELD, dual-use, requirements, procurement, national-security, space-firms, demand-formation, Gate-0]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
