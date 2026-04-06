@@ -7,10 +7,13 @@ date: 2019-07-01
 domain: entertainment
 secondary_domains: [grand-strategy]
 format: article
-status: unprocessed
+status: processed
+processed_by: clay
+processed_date: 2026-04-06
 priority: medium
 tags: [french-defense, red-team, science-fiction, institutionalized-pipeline, military-strategy, futures-thinking]
 flagged_for_leo: ["Cross-domain: institutionalized narrative as strategic planning — canonical example of narrative-as-infrastructure in practice"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
