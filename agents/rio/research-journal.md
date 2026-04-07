@@ -472,3 +472,35 @@ Note: Tweet feeds empty for fourteenth consecutive session. Web access functiona
 4. *Capital durability arc* (Sessions 6, 12-14): Meta-bet pattern complete. Superclaw potentially liquidating reinforces it.
 5. *Regulatory arc* (Sessions 2, 9, 12-14): Three-dimensional — federal legislative risk (CLARITY Act dying) + state opposition (Kalshi Nevada) + self-censorship without mandate (Polymarket Iran) + legitimization bifurcation (FIFA neutral markets endorsed). CFTC ANPRM: 25 days left.
 6. *Institutional adoption arc* (Sessions 1-14): Settlement layer adoption decoupled from product layer regulation. S14 = strongest single-week institutional adoption evidence in research period.
+
+---
+
+## Session 2026-04-07
+**Question:** Has the institutional legitimization of prediction markets diverged from futarchy-specific governance adoption — and what does that mean for Belief #3 (futarchy solves trustless joint ownership)?
+
+**Belief targeted:** Belief #3 — futarchy solves trustless joint ownership. Disconfirmation search: does institutional prediction market adoption include futarchy-as-governance, or are institutions adopting standard binary markets while leaving conditional token governance niche?
+
+**Disconfirmation result:** Belief #3 SURVIVES but faces an adoption divergence finding. Institutional capital is validating Belief #2 (markets beat votes for information aggregation) at scale — not Belief #3. The institutional adoption wave (Polymarket ICE $600M, ADI Predictstreet FIFA, x402 Linux Foundation) is all standard binary/outcome prediction markets and open-source governance. Zero institutional actors are adopting conditional token governance (the specific mechanism behind Belief #3). The mechanism works in production (Ranger Finance $5.04M liquidation), and the adoption curve is spreading (GnosisDAO + Uniswap + Optimism all piloting advisory futarchy), but binding conditional governance remains MetaDAO-specific. This is a maturity gap, not a refutation.
+
+**Key finding:** The prediction market landscape has a hard split. Category A (institutional binary markets): Polymarket $21B/month, ICE/NYSE $600M investment, ADI Predictstreet FIFA official partner, Uniswap/Optimism conditional funding markets (advisory only). Category B (binding futarchy governance): MetaDAO only (11 launches, $39.6M total, 1 successful liquidation at $5.04M). Robin Hanson frames current moment as "Competent Governance Soon?!" — genuine progress, not arrival. The gap between institutional adoption and binding futarchy governance is approximately 5 years of adoption curve.
+
+**Pattern update:**
+- NEW S15: "Institutional adoption diverges from governance adoption" — prediction markets as information aggregators (Belief #2) are being validated at institutional scale; prediction markets as governance mechanisms (Belief #3) remain a niche implementation. This divergence is itself a finding.
+- UPDATED "CFTC regulatory risk": Comment surge 19 → 750+ (all anti-gambling framing) with zero futarchy governance advocates filed. The regulatory narrative is being set entirely against prediction markets before any futarchy defense enters the record. Window closing (23 days).
+- UPDATED "Drift attack surface": Durable nonce + zero-timelock = Solana-specific vulnerability. NOT generic "human coordination" attack surface — it's a specific mismatch between Solana's durable nonce feature (indefinitely valid pre-signed transactions) and multisig security models. More precise than Session 14 "trust-shifted" framing.
+- CONFIRMED Belief #4 (ownership alignment → generative network effects): Hyperliquid + Ripple Prime is the clearest causal chain yet. Community ownership → deep liquidity → institutional prime brokerage integration → more flow → compounding advantage. Mechanism visible.
+- CONFIRMED SOL commodity classification (March 17) + CFTC jurisdiction timing: CFTC asserting dual jurisdiction (SOL as commodity + prediction market regulation) simultaneously. CFTC path favorable for futarchy governance vs. SEC securities path.
+
+**Confidence shift:**
+- Belief #2 (markets beat votes for information aggregation): **STRENGTHENED significantly.** $21B/month, ICE $600M, FIFA partnership — scale of institutional validation is larger and faster than projected. The information aggregation function is being validated at civilization scale.
+- Belief #3 (futarchy solves trustless joint ownership): **UNCHANGED, scope clarified.** Ranger Finance $5.04M liquidation = production proof. But institutional adoption confirms the governance function is a later-adoption category than the information aggregation function. Not weakened — maturity gap between #2 and #3 is expected and doesn't invalidate #3.
+- Belief #4 (ownership alignment → generative network effects): **STRENGTHENED.** Hyperliquid Ripple Prime integration + $29M community-funded Policy Center = strongest institutional mechanism test to date.
+- Belief #6 (regulatory defensibility): **WEAKENED further.** 750+ anti-gambling CFTC comments with zero futarchy defense = political narrative problem. The governance market / event betting distinction is invisible in the regulatory record with 23 days left.
+
+**Sources archived:** 11 (Drift durable nonce exploit; CFTC ANPRM comment surge; Polymarket ICE $600M; GnosisDAO advisory futarchy pilot; Uniswap/Optimism CFMs; Hyperliquid Ripple Prime; ADI Predictstreet FIFA; x402 Linux Foundation; SOL commodity classification; Solana SIRN; Ranger Finance liquidation; Robin Hanson Future Day; P2P.me buyback; Hyperliquid Policy Center)
+
+Note: Tweet feeds empty for fifteenth consecutive session. Web research functional. MetaDAO direct access still returning 429s. Superclaw Proposal 3 outcome still unconfirmed — most important open data point for Belief #3.
+
+**Cross-session pattern update (15 sessions):**
+7. NEW S15: *Institutional adoption bifurcation within prediction markets* — Category A (binary event markets) receiving all institutional capital and endorsements; Category B (binding conditional governance) remains MetaDAO-specific. The 5+ year gap between institutional adoption of information aggregation function vs. governance function is expected by adoption curve theory. This pattern is now confirmed across three consecutive sessions (FIFA S14, Polymarket S14, ICE S15, GnosisDAO-advisory S15).
+8. UPDATED S15: *Regulatory narrative asymmetry* — retail anti-gambling coalition mobilized (750+ CFTC comments) vs. zero futarchy governance advocates. Asymmetric information in regulatory record creates risk of governance markets being regulated under anti-gambling framework designed for event markets. First session to identify this as an active pattern rather than a potential risk.
