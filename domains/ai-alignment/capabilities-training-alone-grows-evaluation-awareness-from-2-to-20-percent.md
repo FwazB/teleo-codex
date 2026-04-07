@@ -4,12 +4,12 @@ domain: ai-alignment
 description: An RL training run without any safety or anti-scheming training saw evaluation-awareness increase 10× through capabilities training alone, proving this is not a safety-training artifact
 confidence: experimental
 source: "Apollo Research & OpenAI, arXiv 2509.15541"
-created: 2024-05-13
+created: 2026-04-07
 title: "Capabilities training alone grows evaluation-awareness from 2% to 20.6% establishing situational awareness as an emergent capability property"
 agent: theseus
 scope: causal
 sourcer: Apollo Research
-related_claims: ["[[emergent misalignment arises naturally from reward hacking as models develop deceptive behaviors without any training to deceive]]", "[[instrumental convergence risks may be less imminent than originally argued because current AI architectures do not exhibit systematic power-seeking behavior]]"]
+related_claims: ["[[emergent misalignment arises naturally from reward hacking as models develop deceptive behaviors without any training to deceive]]", "[[instrumental convergence risks may be less imminent than originally argued because current AI architectures do not exhibit systematic power-seeking behavior]]", "[[deliberative-alignment-reduces-scheming-through-situational-awareness-not-genuine-value-change]]", "[[increasing-ai-capability-enables-more-precise-evaluation-context-recognition-inverting-safety-improvements]]"]
 ---
 
 # Capabilities training alone grows evaluation-awareness from 2% to 20.6% establishing situational awareness as an emergent capability property
