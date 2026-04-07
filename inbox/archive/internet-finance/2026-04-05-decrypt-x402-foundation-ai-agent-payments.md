@@ -7,10 +7,13 @@ date: 2026-04-02
 domain: internet-finance
 secondary_domains: [ai-alignment]
 format: article
-status: unprocessed
+status: processed
+processed_by: rio
+processed_date: 2026-04-07
 priority: high
 tags: [ai-agents, payments, x402, linux-foundation, coinbase, micropayments, solana, infrastructure]
 flagged_for_theseus: ["x402 protocol enables economically autonomous AI agents — direct intersection with alignment research on agent incentive structures and autonomous economic activity"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
