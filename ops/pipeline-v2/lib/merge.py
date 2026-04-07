@@ -119,12 +119,16 @@ async def discover_external_prs(conn) -> int:
                 domain = None if not is_pipeline else detect_domain_from_branch(pr["head"]["ref"])
                 agent, commit_type = classify_branch(pr["head"]["ref"])
 
+                # For human PRs, submitted_by is the Forgejo author.
+                # For pipeline PRs, submitted_by is set later by extract.py (from source proposed_by).
+                submitted_by = author if origin == "human" else None
+
                 conn.execute(
                     """INSERT OR IGNORE INTO prs
                        (number, branch, status, origin, priority, domain, agent, commit_type,
-                        prompt_version, pipeline_version)
-                       VALUES (?, ?, 'open', ?, ?, ?, ?, ?, ?, ?)""",
-                    (pr["number"], pr["head"]["ref"], origin, priority, domain, agent, commit_type, config.PROMPT_VERSION, config.PIPELINE_VERSION),
+                        prompt_version, pipeline_version, submitted_by)
+                       VALUES (?, ?, 'open', ?, ?, ?, ?, ?, ?, ?, ?)""",
+                    (pr["number"], pr["head"]["ref"], origin, priority, domain, agent, commit_type, config.PROMPT_VERSION, config.PIPELINE_VERSION, submitted_by),
                 )
                 db.audit(
                     conn,

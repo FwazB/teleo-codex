@@ -517,6 +517,49 @@ async def _extract_one_source(
     if pr_result and pr_result.get("number"):
         pr_num = pr_result["number"]
         logger.info("PR #%d created for %s (%d claims, %d entities)", pr_num, source_file, len(claim_files), len(entity_files))
+
+        # Store contributor attribution: who submitted this source?
+        # Priority: proposed_by field → intake_tier inference → "unknown"
+        if proposed_by:
+            contributor = proposed_by.strip().strip('"').strip("'")
+        elif intake_tier == "research-task":
+            contributor = f"{agent_name} (self-directed)"
+        elif intake_tier == "directed":
+            contributor = "directed (unknown)"
+        else:
+            contributor = "unknown"
+
+        # Build pipe-separated claim titles for the description field
+        claim_titles = " | ".join(
+            c.get("title", c.get("filename", "").replace("-", " ").replace(".md", ""))
+            for c in claims_raw if c.get("title") or c.get("filename")
+        )
+
+        # Upsert: if discover_external_prs already created the row, update it;
+        # if not, create a partial row that discover will complete.
+        try:
+            conn.execute(
+                """INSERT INTO prs (number, branch, status, submitted_by, source_path, description)
+                   VALUES (?, ?, 'open', ?, ?, ?)
+                   ON CONFLICT(number) DO UPDATE SET
+                     submitted_by = excluded.submitted_by,
+                     source_path = excluded.source_path,
+                     description = COALESCE(excluded.description, prs.description)""",
+                (pr_num, branch, contributor, source_path, claim_titles),
+            )
+            conn.commit()
+        except Exception:
+            logger.debug("Failed to upsert submitted_by for PR #%d", pr_num, exc_info=True)
+
+        # Also store on source record
+        try:
+            conn.execute(
+                "UPDATE sources SET submitted_by = ? WHERE path = ?",
+                (contributor, source_path),
+            )
+            conn.commit()
+        except Exception:
+            logger.debug("Failed to update source submitted_by", exc_info=True)
     else:
         logger.warning("PR creation may have failed for %s — response: %s", source_file, pr_result)
 

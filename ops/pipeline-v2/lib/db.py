@@ -9,7 +9,7 @@ from . import config
 
 logger = logging.getLogger("pipeline.db")
 
-SCHEMA_VERSION = 18
+SCHEMA_VERSION = 19
 
 SCHEMA_SQL = """
 CREATE TABLE IF NOT EXISTS schema_version (
@@ -515,6 +515,20 @@ def migrate(conn: sqlite3.Connection):
         """)
         conn.commit()
         logger.info("Migration v18: created review_records table")
+
+    if current < 19:
+        # Add submitted_by for contributor attribution tracing.
+        # Tracks who submitted the source: human handle, agent name, or "self-directed".
+        try:
+            conn.execute("ALTER TABLE prs ADD COLUMN submitted_by TEXT")
+        except sqlite3.OperationalError:
+            pass  # Column already exists
+        try:
+            conn.execute("ALTER TABLE sources ADD COLUMN submitted_by TEXT")
+        except sqlite3.OperationalError:
+            pass
+        conn.commit()
+        logger.info("Migration v19: added submitted_by to prs and sources tables")
 
     if current < SCHEMA_VERSION:
         conn.execute(

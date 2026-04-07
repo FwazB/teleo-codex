@@ -732,7 +732,8 @@ async def handle_pr_lifecycle(request):
     pr_rows = conn.execute(
         f"""SELECT p.number, p.agent, p.domain, p.tier, p.status,
                    p.created_at, p.merged_at, p.leo_verdict, p.description,
-                   p.domain_agent, p.domain_model, p.branch
+                   p.domain_agent, p.domain_model, p.branch, p.submitted_by,
+                   p.source_path
             FROM prs p
             WHERE 1=1 {day_clause}
             ORDER BY p.number DESC""",
@@ -879,6 +880,8 @@ async def handle_pr_lifecycle(request):
             "summary": summary,
             "description": desc if desc.strip() else None,
             "review_snippet": snippet_map.get(pr_num),
+            "submitted_by": r["submitted_by"],
+            "source_path": r["source_path"],
         })
 
     # Summary KPIs
