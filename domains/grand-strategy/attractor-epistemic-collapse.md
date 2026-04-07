@@ -28,7 +28,7 @@ The manuscript's analysis of fragility from efficiency applies directly. Just as
 1. **Attention optimization selects for emotional resonance over accuracy** — platforms that maximize engagement systematically amplify content that triggers strong reactions, regardless of truth value
 2. **AI collapses production costs asymmetrically** — producing misinformation is now nearly free while verification remains expensive. This is the epistemic equivalent of the manuscript's observation that efficiency gains create fragility
 3. **Trust erosion compounds** — as people encounter more synthetic content, trust in all information declines, including accurate information. This is a self-reinforcing cycle: less trust → less engagement with quality information → less investment in quality information → less quality information → less trust
-4. **Institutional credibility erodes from both sides** — AI enables both more sophisticated propaganda AND more tools to detect propaganda, but the detection tools are always one step behind, and their existence further erodes trust ("how do I know THIS fact-check isn't AI-generated?")
+4. **Institutional credibility erodes from both sides** — AI enables both more sophisticated propaganda AND more tools to detect propaganda, but the detection tools are always one step behind, and their existence further erodes trust ("what guarantees THIS fact-check isn't AI-generated?")
 
 ## Evidence it's forming
 
