@@ -7,9 +7,12 @@ date: 2026-01-01
 domain: ai-alignment
 secondary_domains: []
 format: article
-status: unprocessed
+status: processed
+processed_by: theseus
+processed_date: 2026-04-07
 priority: medium
 tags: [mechanistic-interpretability, circuit-tracing, production-safety, attribution-graphs, SAE, sandbagging-probes]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
