@@ -8,9 +8,9 @@ source: "UK AI for CI Research Network, Artificial Intelligence for Collective I
 created: 2026-03-11
 secondary_domains: [collective-intelligence, critical-systems]
 related:
-  - "ai enhanced collective intelligence requires federated learning architectures to preserve data sovereignty at scale"
+- ai enhanced collective intelligence requires federated learning architectures to preserve data sovereignty at scale
 reweave_edges:
-  - "ai enhanced collective intelligence requires federated learning architectures to preserve data sovereignty at scale|related|2026-03-28"
+- ai enhanced collective intelligence requires federated learning architectures to preserve data sovereignty at scale|related|2026-03-28
 ---
 
 # National-scale collective intelligence infrastructure requires seven trust properties to achieve legitimacy

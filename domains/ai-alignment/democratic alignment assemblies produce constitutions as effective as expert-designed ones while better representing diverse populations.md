@@ -7,9 +7,9 @@ created: 2026-02-17
 source: "Anthropic/CIP, Collective Constitutional AI (arXiv 2406.07814, FAccT 2024); CIP Alignment Assemblies (cip.org, 2023-2025); STELA (Bergman et al, Scientific Reports, March 2024)"
 confidence: likely
 supports:
-  - "representative sampling and deliberative mechanisms should replace convenience platforms for ai alignment feedback"
+- representative sampling and deliberative mechanisms should replace convenience platforms for ai alignment feedback
 reweave_edges:
-  - "representative sampling and deliberative mechanisms should replace convenience platforms for ai alignment feedback|supports|2026-03-28"
+- representative sampling and deliberative mechanisms should replace convenience platforms for ai alignment feedback|supports|2026-03-28
 ---
 
 # democratic alignment assemblies produce constitutions as effective as expert-designed ones while better representing diverse populations

@@ -7,11 +7,11 @@ source: "Astra synthesis from ESA Space Debris Office tracking data, SpaceX Star
 created: 2026-03-07
 challenged_by: "SpaceX's Starlink demonstrates that the largest constellation operator has the strongest private incentive to solve debris (collision avoidance costs them directly), suggesting market incentives may partially self-correct without binding international frameworks. Active debris removal technology could also change the calculus if economically viable."
 supports:
-  - "space debris removal is becoming a required infrastructure service as every new constellation increases collision risk toward Kessler syndrome"
-  - "space traffic management is the most urgent governance gap because no authority has binding power to coordinate collision avoidance among thousands of operators"
+- space debris removal is becoming a required infrastructure service as every new constellation increases collision risk toward Kessler syndrome
+- space traffic management is the most urgent governance gap because no authority has binding power to coordinate collision avoidance among thousands of operators
 reweave_edges:
-  - "space debris removal is becoming a required infrastructure service as every new constellation increases collision risk toward Kessler syndrome|supports|2026-04-04"
-  - "space traffic management is the most urgent governance gap because no authority has binding power to coordinate collision avoidance among thousands of operators|supports|2026-04-04"
+- space debris removal is becoming a required infrastructure service as every new constellation increases collision risk toward Kessler syndrome|supports|2026-04-04
+- space traffic management is the most urgent governance gap because no authority has binding power to coordinate collision avoidance among thousands of operators|supports|2026-04-04
 ---
 
 # orbital debris is a classic commons tragedy where individual launch incentives are private but collision risk is externalized to all operators

@@ -7,9 +7,9 @@ source: "Clay, from arscontexta × molt_cornelius case study (54 days, 4.46M com
 created: 2026-03-28
 depends_on: ["human-made-is-becoming-a-premium-label-analogous-to-organic-as-AI-generated-content-becomes-dominant"]
 related:
-  - "substantive analysis of named accounts in long form articles converts synthesis into distribution through reciprocal engagement"
+- substantive analysis of named accounts in long form articles converts synthesis into distribution through reciprocal engagement
 reweave_edges:
-  - "substantive analysis of named accounts in long form articles converts synthesis into distribution through reciprocal engagement|related|2026-04-04"
+- substantive analysis of named accounts in long form articles converts synthesis into distribution through reciprocal engagement|related|2026-04-04
 ---
 
 # Human-AI content pairs succeed through structural role separation where the AI publishes and the human amplifies

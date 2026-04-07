@@ -6,19 +6,19 @@ confidence: likely
 source: "Heim et al. 2024 compute governance framework, Chris Miller 'Chip War', CSET Georgetown chokepoint analysis, TSMC market share data, RAND semiconductor supply chain reports"
 created: 2026-03-24
 depends_on:
-  - "compute export controls are the most impactful AI governance mechanism but target geopolitical competition not safety leaving capability development unconstrained"
-  - "technology advances exponentially but coordination mechanisms evolve linearly creating a widening gap"
-  - "optimization for efficiency without regard for resilience creates systemic fragility because interconnected systems transmit and amplify local failures into cascading breakdowns"
+- compute export controls are the most impactful AI governance mechanism but target geopolitical competition not safety leaving capability development unconstrained
+- technology advances exponentially but coordination mechanisms evolve linearly creating a widening gap
+- optimization for efficiency without regard for resilience creates systemic fragility because interconnected systems transmit and amplify local failures into cascading breakdowns
 challenged_by:
-  - "Geographic diversification (TSMC Arizona, Samsung, Intel Foundry) is actively reducing concentration"
-  - "The concentration is an artifact of economics not design — multiple viable fabs could exist if subsidized"
+- Geographic diversification (TSMC Arizona, Samsung, Intel Foundry) is actively reducing concentration
+- The concentration is an artifact of economics not design — multiple viable fabs could exist if subsidized
 secondary_domains:
   - collective-intelligence
   - critical-systems
 supports:
-  - "HBM memory supply concentration creates a three vendor chokepoint where all production is sold out through 2026 gating every AI training system regardless of processor architecture"
+- HBM memory supply concentration creates a three vendor chokepoint where all production is sold out through 2026 gating every AI training system regardless of processor architecture
 reweave_edges:
-  - "HBM memory supply concentration creates a three vendor chokepoint where all production is sold out through 2026 gating every AI training system regardless of processor architecture|supports|2026-04-04"
+- HBM memory supply concentration creates a three vendor chokepoint where all production is sold out through 2026 gating every AI training system regardless of processor architecture|supports|2026-04-04
 ---
 
 # Compute supply chain concentration is simultaneously the strongest AI governance lever and the largest systemic fragility because the same chokepoints that enable oversight create single points of failure

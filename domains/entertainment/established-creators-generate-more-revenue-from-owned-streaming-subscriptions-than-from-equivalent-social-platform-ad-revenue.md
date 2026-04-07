@@ -6,13 +6,13 @@ confidence: experimental
 source: "Tubefilter, 'Creators are building their own streaming services via Vimeo Streaming', April 25, 2025; Sam Reich (Dropout CEO) statement"
 created: 2026-03-11
 depends_on:
-  - "creator-owned streaming infrastructure has reached commercial scale with $430M annual creator revenue across 13M subscribers"
+- creator-owned streaming infrastructure has reached commercial scale with $430M annual creator revenue across 13M subscribers
 challenged_by:
-  - "Dropout is an unusually strong brand with exceptional subscriber loyalty — most creators cannot replicate this revenue mix"
+- Dropout is an unusually strong brand with exceptional subscriber loyalty — most creators cannot replicate this revenue mix
 supports:
-  - "Dropout"
+- Dropout
 reweave_edges:
-  - "Dropout|supports|2026-04-04"
+- Dropout|supports|2026-04-04
 ---
 
 # established creators generate more revenue from owned streaming subscriptions than from equivalent social platform ad revenue

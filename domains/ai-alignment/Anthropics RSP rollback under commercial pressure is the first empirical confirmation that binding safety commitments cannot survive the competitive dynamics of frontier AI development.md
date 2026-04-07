@@ -6,18 +6,18 @@ confidence: likely
 source: "CNN, Fortune, Anthropic announcements (Feb 2026); theseus AI industry landscape research (Mar 2026)"
 created: 2026-03-16
 supports:
-  - "Anthropic"
-  - "Dario Amodei"
-  - "government safety penalties invert regulatory incentives by blacklisting cautious actors"
-  - "voluntary safety constraints without external enforcement are statements of intent not binding governance"
+- Anthropic
+- Dario Amodei
+- government safety penalties invert regulatory incentives by blacklisting cautious actors
+- voluntary safety constraints without external enforcement are statements of intent not binding governance
 reweave_edges:
-  - "Anthropic|supports|2026-03-28"
-  - "Dario Amodei|supports|2026-03-28"
-  - "government safety penalties invert regulatory incentives by blacklisting cautious actors|supports|2026-03-31"
-  - "voluntary safety constraints without external enforcement are statements of intent not binding governance|supports|2026-03-31"
-  - "cross lab alignment evaluation surfaces safety gaps internal evaluation misses providing empirical basis for mandatory third party evaluation|related|2026-04-03"
+- Anthropic|supports|2026-03-28
+- Dario Amodei|supports|2026-03-28
+- government safety penalties invert regulatory incentives by blacklisting cautious actors|supports|2026-03-31
+- voluntary safety constraints without external enforcement are statements of intent not binding governance|supports|2026-03-31
+- cross lab alignment evaluation surfaces safety gaps internal evaluation misses providing empirical basis for mandatory third party evaluation|related|2026-04-03
 related:
-  - "cross lab alignment evaluation surfaces safety gaps internal evaluation misses providing empirical basis for mandatory third party evaluation"
+- cross lab alignment evaluation surfaces safety gaps internal evaluation misses providing empirical basis for mandatory third party evaluation
 ---
 
 # Anthropic's RSP rollback under commercial pressure is the first empirical confirmation that binding safety commitments cannot survive the competitive dynamics of frontier AI development

@@ -12,9 +12,9 @@ attribution:
     - handle: "anthropic-research"
       context: "Anthropic Research, ICLR 2026, tested on Claude Sonnet 4, o3-mini, o4-mini"
 supports:
-  - "capability scaling increases error incoherence on difficult tasks inverting the expected relationship between model size and behavioral predictability"
+- capability scaling increases error incoherence on difficult tasks inverting the expected relationship between model size and behavioral predictability
 reweave_edges:
-  - "capability scaling increases error incoherence on difficult tasks inverting the expected relationship between model size and behavioral predictability|supports|2026-04-03"
+- capability scaling increases error incoherence on difficult tasks inverting the expected relationship between model size and behavioral predictability|supports|2026-04-03
 ---
 
 # Frontier AI failures shift from systematic bias to incoherent variance as task complexity and reasoning length increase making behavioral auditing harder on precisely the tasks where it matters most

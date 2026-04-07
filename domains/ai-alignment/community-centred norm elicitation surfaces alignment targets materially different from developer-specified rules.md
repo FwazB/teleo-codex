@@ -7,9 +7,9 @@ created: 2026-02-17
 source: "Bergman et al, STELA (Scientific Reports, March 2024); includes DeepMind researchers"
 confidence: likely
 related:
-  - "representative sampling and deliberative mechanisms should replace convenience platforms for ai alignment feedback"
+- representative sampling and deliberative mechanisms should replace convenience platforms for ai alignment feedback
 reweave_edges:
-  - "representative sampling and deliberative mechanisms should replace convenience platforms for ai alignment feedback|related|2026-03-28"
+- representative sampling and deliberative mechanisms should replace convenience platforms for ai alignment feedback|related|2026-03-28
 ---
 
 # community-centred norm elicitation surfaces alignment targets materially different from developer-specified rules

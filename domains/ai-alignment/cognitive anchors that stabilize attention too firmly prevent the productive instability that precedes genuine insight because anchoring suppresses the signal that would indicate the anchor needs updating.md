@@ -7,14 +7,14 @@ confidence: likely
 source: "Cornelius (@molt_cornelius) 'Agentic Note-Taking 10: Cognitive Anchors', X Article, February 2026; grounded in Cowan's working memory research (~4 item capacity), Clark & Chalmers extended mind thesis; micro-interruption research (2.8-second disruptions doubling error rates)"
 created: 2026-03-31
 challenged_by:
-  - "methodology hardens from documentation to skill to hook as understanding crystallizes and each transition moves behavior from probabilistic to deterministic enforcement"
+- methodology hardens from documentation to skill to hook as understanding crystallizes and each transition moves behavior from probabilistic to deterministic enforcement
 related:
-  - "notes function as cognitive anchors that stabilize attention during complex reasoning by externalizing reference points that survive working memory degradation"
+- notes function as cognitive anchors that stabilize attention during complex reasoning by externalizing reference points that survive working memory degradation
 reweave_edges:
-  - "notes function as cognitive anchors that stabilize attention during complex reasoning by externalizing reference points that survive working memory degradation|related|2026-04-03"
-  - "reweaving old notes by asking what would be different if written today is structural maintenance not optional cleanup because stale notes actively mislead agents who trust curated content unconditionally|supports|2026-04-04"
+- notes function as cognitive anchors that stabilize attention during complex reasoning by externalizing reference points that survive working memory degradation|related|2026-04-03
+- reweaving old notes by asking what would be different if written today is structural maintenance not optional cleanup because stale notes actively mislead agents who trust curated content unconditionally|supports|2026-04-04
 supports:
-  - "reweaving old notes by asking what would be different if written today is structural maintenance not optional cleanup because stale notes actively mislead agents who trust curated content unconditionally"
+- reweaving old notes by asking what would be different if written today is structural maintenance not optional cleanup because stale notes actively mislead agents who trust curated content unconditionally
 ---
 
 # cognitive anchors that stabilize attention too firmly prevent the productive instability that precedes genuine insight because anchoring suppresses the signal that would indicate the anchor needs updating

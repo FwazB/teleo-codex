@@ -7,18 +7,18 @@ confidence: experimental
 source: "Deloitte 2026 inference projections, Epoch AI compute trends, ARM Neoverse inference benchmarks, industry analysis of training vs inference economics"
 created: 2026-03-24
 depends_on:
-  - "three paths to superintelligence exist but only collective superintelligence preserves human agency"
-  - "collective superintelligence is the alternative to monolithic AI controlled by a few"
+- three paths to superintelligence exist but only collective superintelligence preserves human agency
+- collective superintelligence is the alternative to monolithic AI controlled by a few
 challenged_by:
-  - "NVIDIA's inference optimization (TensorRT, Blackwell transformer engine) may maintain GPU dominance even for inference"
-  - "Open-weight model proliferation is a greater driver of distribution than hardware diversity"
-  - "Inference at scale (serving billions of users) still requires massive centralized infrastructure"
+- NVIDIA's inference optimization (TensorRT, Blackwell transformer engine) may maintain GPU dominance even for inference
+- Open-weight model proliferation is a greater driver of distribution than hardware diversity
+- Inference at scale (serving billions of users) still requires massive centralized infrastructure
 secondary_domains:
   - collective-intelligence
 supports:
-  - "inference efficiency gains erode AI deployment governance without triggering compute monitoring thresholds because governance frameworks target training concentration while inference optimization distributes capability below detection"
+- inference efficiency gains erode AI deployment governance without triggering compute monitoring thresholds because governance frameworks target training concentration while inference optimization distributes capability below detection
 reweave_edges:
-  - "inference efficiency gains erode AI deployment governance without triggering compute monitoring thresholds because governance frameworks target training concentration while inference optimization distributes capability below detection|supports|2026-03-28"
+- inference efficiency gains erode AI deployment governance without triggering compute monitoring thresholds because governance frameworks target training concentration while inference optimization distributes capability below detection|supports|2026-03-28
 ---
 
 # The training-to-inference shift structurally favors distributed AI architectures because inference optimizes for power efficiency and cost-per-token where diverse hardware competes while training optimizes for raw throughput where NVIDIA monopolizes

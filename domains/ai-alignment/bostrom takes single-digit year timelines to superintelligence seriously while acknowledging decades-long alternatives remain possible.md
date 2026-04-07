@@ -7,9 +7,9 @@ created: 2026-02-17
 source: "Bostrom interview with Adam Ford (2025)"
 confidence: experimental
 related:
-  - "marginal returns to intelligence are bounded by five complementary factors which means superintelligence cannot produce unlimited capability gains regardless of cognitive power"
+- marginal returns to intelligence are bounded by five complementary factors which means superintelligence cannot produce unlimited capability gains regardless of cognitive power
 reweave_edges:
-  - "marginal returns to intelligence are bounded by five complementary factors which means superintelligence cannot produce unlimited capability gains regardless of cognitive power|related|2026-03-28"
+- marginal returns to intelligence are bounded by five complementary factors which means superintelligence cannot produce unlimited capability gains regardless of cognitive power|related|2026-03-28
 ---
 
 "Progress has been rapid. I think we are now in a position where we can't be confident that it couldn't happen within some very short timeframe, like a year or two." Bostrom's 2025 timeline assessment represents a dramatic compression from his 2014 position, where he was largely agnostic about timing and considered multi-decade timelines fully plausible. Now he explicitly takes single-digit year timelines seriously while maintaining wide uncertainty bands that include 10-20+ year possibilities.

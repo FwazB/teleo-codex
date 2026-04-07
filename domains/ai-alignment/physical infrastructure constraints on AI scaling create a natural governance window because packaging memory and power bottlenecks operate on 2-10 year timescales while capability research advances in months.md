@@ -6,21 +6,21 @@ confidence: experimental
 source: "TSMC CoWoS capacity constraints (CEO public statements), HBM vendor sell-out confirmations (SK Hynix, Micron CFOs), IEA/Goldman Sachs datacenter power projections, Epoch AI compute doubling trends, Heim et al. 2024 compute governance framework"
 created: 2026-03-24
 depends_on:
-  - "technology advances exponentially but coordination mechanisms evolve linearly creating a widening gap"
-  - "safe AI development requires building alignment mechanisms before scaling capability"
+- technology advances exponentially but coordination mechanisms evolve linearly creating a widening gap
+- safe AI development requires building alignment mechanisms before scaling capability
 challenged_by:
-  - "Algorithmic efficiency gains may outpace physical constraints — Epoch AI finds algorithms halve required compute every 8-9 months"
-  - "Physical constraints are temporary — CoWoS alternatives by 2027, HBM4 increases capacity, nuclear can eventually meet power demand"
-  - "If the US self-limits via infrastructure lag, compute migrates to jurisdictions with fewer safety norms"
+- Algorithmic efficiency gains may outpace physical constraints — Epoch AI finds algorithms halve required compute every 8-9 months
+- Physical constraints are temporary — CoWoS alternatives by 2027, HBM4 increases capacity, nuclear can eventually meet power demand
+- If the US self-limits via infrastructure lag, compute migrates to jurisdictions with fewer safety norms
 secondary_domains:
   - collective-intelligence
 related:
-  - "inference efficiency gains erode AI deployment governance without triggering compute monitoring thresholds because governance frameworks target training concentration while inference optimization distributes capability below detection"
+- inference efficiency gains erode AI deployment governance without triggering compute monitoring thresholds because governance frameworks target training concentration while inference optimization distributes capability below detection
 reweave_edges:
-  - "inference efficiency gains erode AI deployment governance without triggering compute monitoring thresholds because governance frameworks target training concentration while inference optimization distributes capability below detection|related|2026-03-28"
-  - "AI datacenter power demand creates a 5 10 year infrastructure lag because grid construction and interconnection cannot match the pace of chip design cycles|supports|2026-04-04"
+- inference efficiency gains erode AI deployment governance without triggering compute monitoring thresholds because governance frameworks target training concentration while inference optimization distributes capability below detection|related|2026-03-28
+- AI datacenter power demand creates a 5 10 year infrastructure lag because grid construction and interconnection cannot match the pace of chip design cycles|supports|2026-04-04
 supports:
-  - "AI datacenter power demand creates a 5 10 year infrastructure lag because grid construction and interconnection cannot match the pace of chip design cycles"
+- AI datacenter power demand creates a 5 10 year infrastructure lag because grid construction and interconnection cannot match the pace of chip design cycles
 ---
 
 # Physical infrastructure constraints on AI scaling create a natural governance window because packaging memory and power bottlenecks operate on 2-10 year timescales while capability research advances in months

@@ -6,9 +6,9 @@ confidence: experimental
 source: "Dhrumil (@mmdhrumil), Archer Exchange co-founder, X archive 2026-03-09"
 created: 2026-03-11
 supports:
-  - "Archer Exchange"
+- Archer Exchange
 reweave_edges:
-  - "Archer Exchange|supports|2026-04-04"
+- Archer Exchange|supports|2026-04-04
 ---
 
 # Archer Exchange implements dedicated writable-only-by-you order books per market maker enabling permissionless on-chain matching

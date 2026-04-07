@@ -6,14 +6,14 @@ confidence: likely
 source: "Synthesis of Scott Alexander 'Meditations on Moloch' (2014), Abdalla manuscript 'Architectural Investing' price-of-anarchy framework, Schmachtenberger metacrisis generator function concept, Leo attractor-molochian-exhaustion musing"
 created: 2026-04-02
 depends_on:
-  - "voluntary safety pledges cannot survive competitive pressure because unilateral commitments are structurally punished when competitors advance without equivalent constraints"
-  - "the alignment tax creates a structural race to the bottom because safety training costs capability and rational competitors skip it"
+- voluntary safety pledges cannot survive competitive pressure because unilateral commitments are structurally punished when competitors advance without equivalent constraints
+- the alignment tax creates a structural race to the bottom because safety training costs capability and rational competitors skip it
 challenged_by:
-  - "physical infrastructure constraints on AI development create a natural governance window of 2 to 10 years because hardware bottlenecks are not software-solvable"
+- physical infrastructure constraints on AI development create a natural governance window of 2 to 10 years because hardware bottlenecks are not software-solvable
 related:
-  - "multipolar traps are the thermodynamic default because competition requires no infrastructure while coordination requires trust enforcement and shared information all of which are expensive and fragile"
+- multipolar traps are the thermodynamic default because competition requires no infrastructure while coordination requires trust enforcement and shared information all of which are expensive and fragile
 reweave_edges:
-  - "multipolar traps are the thermodynamic default because competition requires no infrastructure while coordination requires trust enforcement and shared information all of which are expensive and fragile|related|2026-04-04"
+- multipolar traps are the thermodynamic default because competition requires no infrastructure while coordination requires trust enforcement and shared information all of which are expensive and fragile|related|2026-04-04
 ---
 
 # AI accelerates existing Molochian dynamics by removing bottlenecks not creating new misalignment because the competitive equilibrium was always catastrophic and friction was the only thing preventing convergence

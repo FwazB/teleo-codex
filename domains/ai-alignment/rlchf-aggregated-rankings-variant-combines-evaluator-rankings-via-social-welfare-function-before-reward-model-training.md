@@ -9,12 +9,12 @@ confidence: experimental
 source: "Conitzer et al. (2024), 'Social Choice Should Guide AI Alignment' (ICML 2024)"
 created: 2026-03-11
 related:
-  - "rlchf features based variant models individual preferences with evaluator characteristics enabling aggregation across diverse groups"
+- rlchf features based variant models individual preferences with evaluator characteristics enabling aggregation across diverse groups
 reweave_edges:
-  - "rlchf features based variant models individual preferences with evaluator characteristics enabling aggregation across diverse groups|related|2026-03-28"
-  - "rlhf is implicit social choice without normative scrutiny|supports|2026-03-28"
+- rlchf features based variant models individual preferences with evaluator characteristics enabling aggregation across diverse groups|related|2026-03-28
+- rlhf is implicit social choice without normative scrutiny|supports|2026-03-28
 supports:
-  - "rlhf is implicit social choice without normative scrutiny"
+- rlhf is implicit social choice without normative scrutiny
 ---
 
 # RLCHF aggregated rankings variant combines evaluator rankings via social welfare function before reward model training

@@ -7,9 +7,9 @@ created: 2026-02-17
 source: "AI drug discovery pipeline data 2026; Insilico Medicine rentosertib Phase IIa; Isomorphic Labs $3B partnerships; WEF drug discovery analysis January 2026"
 confidence: likely
 related:
-  - "FDA is replacing animal testing with AI models and organ on chip as the default preclinical pathway which will compress drug development timelines and reduce the 90 percent clinical failure rate"
+- FDA is replacing animal testing with AI models and organ on chip as the default preclinical pathway which will compress drug development timelines and reduce the 90 percent clinical failure rate
 reweave_edges:
-  - "FDA is replacing animal testing with AI models and organ on chip as the default preclinical pathway which will compress drug development timelines and reduce the 90 percent clinical failure rate|related|2026-03-28"
+- FDA is replacing animal testing with AI models and organ on chip as the default preclinical pathway which will compress drug development timelines and reduce the 90 percent clinical failure rate|related|2026-03-28
 ---
 
 # AI compresses drug discovery timelines by 30-40 percent but has not yet improved the 90 percent clinical failure rate that determines industry economics

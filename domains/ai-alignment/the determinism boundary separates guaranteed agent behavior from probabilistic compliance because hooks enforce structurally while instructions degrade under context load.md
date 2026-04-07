@@ -7,13 +7,13 @@ confidence: likely
 source: "Cornelius (@molt_cornelius), 'Agentic Systems: The Determinism Boundary' + 'AI Field Report 1' + 'AI Field Report 3', X Articles, March 2026; corroborated by BharukaShraddha (70% vs 100% measurement), HumanLayer (150-instruction ceiling), ETH Zurich AGENTbench, NIST agent safety framework"
 created: 2026-03-30
 depends_on:
-  - "iterative agent self-improvement produces compounding capability gains when evaluation is structurally separated from generation"
+- iterative agent self-improvement produces compounding capability gains when evaluation is structurally separated from generation
 challenged_by:
-  - "AI integration follows an inverted-U where economic incentives systematically push organizations past the optimal human-AI ratio"
+- AI integration follows an inverted-U where economic incentives systematically push organizations past the optimal human-AI ratio
 related:
-  - "trust asymmetry between agent and enforcement system is an irreducible structural feature not a solvable problem because the mechanism that creates the asymmetry is the same mechanism that makes enforcement necessary"
+- trust asymmetry between agent and enforcement system is an irreducible structural feature not a solvable problem because the mechanism that creates the asymmetry is the same mechanism that makes enforcement necessary
 reweave_edges:
-  - "trust asymmetry between agent and enforcement system is an irreducible structural feature not a solvable problem because the mechanism that creates the asymmetry is the same mechanism that makes enforcement necessary|related|2026-04-03"
+- trust asymmetry between agent and enforcement system is an irreducible structural feature not a solvable problem because the mechanism that creates the asymmetry is the same mechanism that makes enforcement necessary|related|2026-04-03
 ---
 
 # The determinism boundary separates guaranteed agent behavior from probabilistic compliance because hooks enforce structurally while instructions degrade under context load

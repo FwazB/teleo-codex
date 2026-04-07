@@ -7,9 +7,9 @@ created: 2026-02-16
 confidence: likely
 source: "TeleoHumanity Manifesto, Fermi Paradox & Great Filter"
 related:
-  - "delegating critical infrastructure development to AI creates civilizational fragility because humans lose the ability to understand maintain and fix the systems civilization depends on"
+- delegating critical infrastructure development to AI creates civilizational fragility because humans lose the ability to understand maintain and fix the systems civilization depends on
 reweave_edges:
-  - "delegating critical infrastructure development to AI creates civilizational fragility because humans lose the ability to understand maintain and fix the systems civilization depends on|related|2026-03-28"
+- delegating critical infrastructure development to AI creates civilizational fragility because humans lose the ability to understand maintain and fix the systems civilization depends on|related|2026-03-28
 ---
 
 # technology advances exponentially but coordination mechanisms evolve linearly creating a widening gap

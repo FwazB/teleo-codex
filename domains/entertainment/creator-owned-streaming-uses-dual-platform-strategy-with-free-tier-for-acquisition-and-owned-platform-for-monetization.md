@@ -6,11 +6,11 @@ confidence: likely
 source: "Variety (Todd Spangler), 2024-08-01 analysis of indie streaming platforms"
 created: 2026-03-11
 supports:
-  - "Dropout"
-  - "Nebula"
+- Dropout
+- Nebula
 reweave_edges:
-  - "Dropout|supports|2026-04-04"
-  - "Nebula|supports|2026-04-04"
+- Dropout|supports|2026-04-04
+- Nebula|supports|2026-04-04
 ---
 
 # Creator-owned streaming uses dual-platform strategy with free tier for acquisition and owned platform for monetization

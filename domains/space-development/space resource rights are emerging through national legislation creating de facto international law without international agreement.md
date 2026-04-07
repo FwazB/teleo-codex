@@ -7,9 +7,9 @@ source: "US Commercial Space Launch Competitiveness Act Title IV (2015), Luxembo
 created: 2026-03-08
 challenged_by: "The 'fishing in international waters' analogy may not hold — celestial bodies are finite and geographically concentrated (lunar south pole ice deposits), unlike open ocean fisheries. As extraction becomes material, non-spacefaring nations excluded from benefit-sharing may contest these norms through the UN or ICJ. The UNCOPUOS 2025 draft principles are non-binding, leaving the legal framework untested in any actual dispute."
 supports:
-  - "the Artemis Accords create a de facto legal framework for space resource extraction signed by 61 countries but contested by China and Russia"
+- the Artemis Accords create a de facto legal framework for space resource extraction signed by 61 countries but contested by China and Russia
 reweave_edges:
-  - "the Artemis Accords create a de facto legal framework for space resource extraction signed by 61 countries but contested by China and Russia|supports|2026-04-04"
+- the Artemis Accords create a de facto legal framework for space resource extraction signed by 61 countries but contested by China and Russia|supports|2026-04-04
 ---
 
 # space resource rights are emerging through national legislation creating de facto international law without international agreement

@@ -6,9 +6,9 @@ confidence: proven
 source: "MetaDAO proposal by joebuild, 2024-01-24"
 created: 2024-01-24
 supports:
-  - "amm futarchy reduces state rent costs by 99 percent versus clob by eliminating orderbook storage requirements"
+- amm futarchy reduces state rent costs by 99 percent versus clob by eliminating orderbook storage requirements
 reweave_edges:
-  - "amm futarchy reduces state rent costs by 99 percent versus clob by eliminating orderbook storage requirements|supports|2026-04-04"
+- amm futarchy reduces state rent costs by 99 percent versus clob by eliminating orderbook storage requirements|supports|2026-04-04
 ---
 
 # AMM futarchy reduces state rent costs from 135-225 SOL annually to near-zero by replacing CLOB market pairs

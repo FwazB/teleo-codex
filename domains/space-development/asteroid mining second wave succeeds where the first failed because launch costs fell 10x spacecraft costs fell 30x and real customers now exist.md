@@ -6,11 +6,11 @@ confidence: likely
 source: "Astra, web research compilation February 2026; AstroForge, TransAstra, Karman+ company data"
 created: 2026-02-17
 depends_on:
-  - "launch cost reduction is the keystone variable that unlocks every downstream space industry at specific price thresholds"
+- launch cost reduction is the keystone variable that unlocks every downstream space industry at specific price thresholds
 related:
-  - "the asteroid precious metals price paradox means mining success at scale collapses the prices that justify the mining"
+- the asteroid precious metals price paradox means mining success at scale collapses the prices that justify the mining
 reweave_edges:
-  - "the asteroid precious metals price paradox means mining success at scale collapses the prices that justify the mining|related|2026-04-04"
+- the asteroid precious metals price paradox means mining success at scale collapses the prices that justify the mining|related|2026-04-04
 ---
 
 # Asteroid mining second wave succeeds where the first failed because launch costs fell 10x spacecraft costs fell 30x and real customers now exist

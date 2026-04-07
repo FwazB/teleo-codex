@@ -11,9 +11,9 @@ scope: structural
 sourcer: Tech Startups
 related_claims: ["[[launch cost reduction is the keystone variable that unlocks every downstream space industry at specific price thresholds]]", "[[Starship achieving routine operations at sub-100 dollars per kg is the single largest enabling condition for the entire space industrial economy]]"]
 supports:
-  - "Starcloud"
+- Starcloud
 reweave_edges:
-  - "Starcloud|supports|2026-04-04"
+- Starcloud|supports|2026-04-04
 ---
 
 # Orbital data center deployment follows a three-tier launch vehicle activation sequence (rideshare → dedicated → constellation) where each tier unlocks an order-of-magnitude increase in compute scale

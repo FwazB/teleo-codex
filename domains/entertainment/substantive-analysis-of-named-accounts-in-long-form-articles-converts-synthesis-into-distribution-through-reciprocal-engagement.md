@@ -6,9 +6,9 @@ confidence: experimental
 source: "Clay, from arscontexta × molt_cornelius case study (Phase 3 field reports)"
 created: 2026-03-28
 related:
-  - "daily content cadence with diminishing returns triggered format pivots compounds attention more effectively than static formats"
+- daily content cadence with diminishing returns triggered format pivots compounds attention more effectively than static formats
 reweave_edges:
-  - "daily content cadence with diminishing returns triggered format pivots compounds attention more effectively than static formats|related|2026-04-04"
+- daily content cadence with diminishing returns triggered format pivots compounds attention more effectively than static formats|related|2026-04-04
 ---
 
 # Substantive analysis of named accounts in long-form articles converts synthesis into distribution through reciprocal engagement

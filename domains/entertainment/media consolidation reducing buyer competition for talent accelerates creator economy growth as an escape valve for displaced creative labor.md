@@ -7,15 +7,15 @@ confidence: experimental
 source: "Clay — synthesis of Warner-Paramount merger implications with Shapiro disruption framework and existing creator economy claims"
 created: 2026-04-01
 depends_on:
-  - "legacy media is consolidating into three surviving entities because the Warner-Paramount merger eliminates the fourth independent major and forecloses alternative industry structures"
-  - "creator and corporate media economies are zero-sum because total media time is stagnant and every marginal hour shifts between them"
-  - "media disruption follows two sequential phases as distribution moats fall first and creation moats fall second"
-  - "creator-owned-streaming-infrastructure-has-reached-commercial-scale-with-430M-annual-creator-revenue-across-13M-subscribers"
+- legacy media is consolidating into three surviving entities because the Warner-Paramount merger eliminates the fourth independent major and forecloses alternative industry structures
+- creator and corporate media economies are zero-sum because total media time is stagnant and every marginal hour shifts between them
+- media disruption follows two sequential phases as distribution moats fall first and creation moats fall second
+- creator-owned-streaming-infrastructure-has-reached-commercial-scale-with-430M-annual-creator-revenue-across-13M-subscribers
 challenged_by: []
 supports:
-  - "studio consolidation shrinks the cultural collective brain while creator economy expansion grows it predicting accelerating innovation asymmetry"
+- studio consolidation shrinks the cultural collective brain while creator economy expansion grows it predicting accelerating innovation asymmetry
 reweave_edges:
-  - "studio consolidation shrinks the cultural collective brain while creator economy expansion grows it predicting accelerating innovation asymmetry|supports|2026-04-04"
+- studio consolidation shrinks the cultural collective brain while creator economy expansion grows it predicting accelerating innovation asymmetry|supports|2026-04-04
 ---
 
 # Media consolidation reducing buyer competition for talent accelerates creator economy growth as an escape valve for displaced creative labor

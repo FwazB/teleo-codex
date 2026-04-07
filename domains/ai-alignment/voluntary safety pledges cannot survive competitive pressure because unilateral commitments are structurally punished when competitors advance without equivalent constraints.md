@@ -6,11 +6,11 @@ created: 2026-03-06
 source: "Anthropic RSP v3.0 (Feb 24, 2026); TIME exclusive (Feb 25, 2026); Jared Kaplan statements"
 confidence: likely
 supports:
-  - "Anthropic"
-  - "voluntary safety constraints without external enforcement are statements of intent not binding governance"
+- Anthropic
+- voluntary safety constraints without external enforcement are statements of intent not binding governance
 reweave_edges:
-  - "Anthropic|supports|2026-03-28"
-  - "voluntary safety constraints without external enforcement are statements of intent not binding governance|supports|2026-03-31"
+- Anthropic|supports|2026-03-28
+- voluntary safety constraints without external enforcement are statements of intent not binding governance|supports|2026-03-31
 ---
 
 # voluntary safety pledges cannot survive competitive pressure because unilateral commitments are structurally punished when competitors advance without equivalent constraints

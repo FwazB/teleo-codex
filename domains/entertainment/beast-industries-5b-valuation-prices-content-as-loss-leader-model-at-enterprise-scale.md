@@ -7,9 +7,9 @@ confidence: likely
 source: "Fortune, MrBeast Beast Industries fundraise coverage, 2025-02-27"
 created: 2026-03-11
 supports:
-  - "Beast Industries"
+- Beast Industries
 reweave_edges:
-  - "Beast Industries|supports|2026-04-04"
+- Beast Industries|supports|2026-04-04
 ---
 
 # Beast Industries $5B valuation validates content-as-loss-leader model at enterprise scale

@@ -6,9 +6,9 @@ created: 2026-02-16
 confidence: proven
 source: "Understanding Markov Blankets: The Mathematics of Biological Organization"
 supports:
-  - "active inference operates at every scale of biological organization from cells to societies"
+- active inference operates at every scale of biological organization from cells to societies
 reweave_edges:
-  - "active inference operates at every scale of biological organization from cells to societies|supports|2026-04-04"
+- active inference operates at every scale of biological organization from cells to societies|supports|2026-04-04
 ---
 
 # Markov blankets enable complex systems to maintain identity while interacting with environment through nested statistical boundaries

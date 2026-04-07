@@ -6,9 +6,9 @@ confidence: likely
 source: "Doug Shapiro, 'What is Scarce When Quality is Abundant?', The Mediator (Substack)"
 created: 2026-03-01
 related:
-  - "community owned IP grows through complex contagion not viral spread because fandom requires multiple reinforcing exposures from trusted community members"
+- community owned IP grows through complex contagion not viral spread because fandom requires multiple reinforcing exposures from trusted community members
 reweave_edges:
-  - "community owned IP grows through complex contagion not viral spread because fandom requires multiple reinforcing exposures from trusted community members|related|2026-04-04"
+- community owned IP grows through complex contagion not viral spread because fandom requires multiple reinforcing exposures from trusted community members|related|2026-04-04
 ---
 
 # fanchise management is a stack of increasing fan engagement from content extensions through co-creation and co-ownership

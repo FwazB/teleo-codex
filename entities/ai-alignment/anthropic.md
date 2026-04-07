@@ -26,11 +26,11 @@ tracked_by: theseus
 created: 2026-03-16
 last_updated: 2026-03-16
 related:
-  - "Dario Amodei"
-  - "OpenAI"
+- Dario Amodei
+- OpenAI
 reweave_edges:
-  - "Dario Amodei|related|2026-03-28"
-  - "OpenAI|related|2026-03-28"
+- Dario Amodei|related|2026-03-28
+- OpenAI|related|2026-03-28
 ---
 
 # Anthropic

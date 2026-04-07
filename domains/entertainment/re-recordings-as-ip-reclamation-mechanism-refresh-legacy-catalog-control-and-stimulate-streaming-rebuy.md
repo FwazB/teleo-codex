@@ -6,9 +6,9 @@ confidence: likely
 source: "AInvest analysis of Taylor Swift catalog re-recordings (2025-05-01); WIPO recognition of Swift trademark strategy"
 created: 2026-03-11
 supports:
-  - "Taylor Swift"
+- Taylor Swift
 reweave_edges:
-  - "Taylor Swift|supports|2026-04-04"
+- Taylor Swift|supports|2026-04-04
 ---
 
 # Re-recordings as IP reclamation mechanism refresh legacy catalog control and stimulate streaming rebuy
