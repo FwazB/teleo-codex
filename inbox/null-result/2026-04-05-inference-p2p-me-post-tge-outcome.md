@@ -7,9 +7,10 @@ date: 2026-04-05
 domain: internet-finance
 secondary_domains: []
 format: data
-status: unprocessed
+status: null-result
 priority: medium
 tags: [p2p-protocol, metadao, futarchy, ico, tge, ownership-alignment, tokenomics, buyback]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
