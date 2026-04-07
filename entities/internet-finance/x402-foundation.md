@@ -1,27 +1,53 @@
+---
+type: entity
+entity_type: organization
+name: x402 Foundation
+status: active
+founded: 2026-04-02
+parent_organization: Linux Foundation
+domain: internet-finance
+---
+
 # x402 Foundation
 
-**Type:** Organization  
-**Status:** Active  
-**Domain:** internet-finance  
-**Founded:** April 2026  
-**Governance:** Linux Foundation  
+**Type:** Open-source foundation  
+**Founded:** April 2, 2026  
+**Parent:** Linux Foundation  
+**Governance:** Traditional open-source foundation model (vendor-neutral, community-driven)
 
 ## Overview
 
-The x402 Foundation governs the x402 protocol — an HTTP payment standard (named for HTTP status code 402 "Payment Required") designed to enable AI agents to autonomously transact for resources including compute, API calls, data access, and tools. The protocol enables AI agents to pay for web services on a per-request basis without human authorization.
+The x402 Foundation governs the x402 protocol — a payment standard enabling AI agents, APIs, and websites to negotiate and settle payments over HTTP without card networks. The protocol converts the dormant HTTP 402 "Payment Required" status code into a machine-readable payment handshake.
 
-## Governance Structure
+## Protocol Function
 
-The Linux Foundation was chosen as the governance body specifically to prevent corporate capture of the standard. The Linux Foundation only governs standards with broad industry adoption potential, making its involvement a legitimacy signal for x402 as foundational infrastructure.
+- Enables autonomous AI agents to transact for resources (API calls, compute, data) without human intermediation
+- Machine-readable payment negotiation over HTTP
+- Originally developed by Coinbase, Cloudflare, and Stripe
+- Coinbase contributed the protocol to Linux Foundation at launch
 
-## Backing
+## Governance Model
 
-Coinbase funded the initial x402 implementation. The protocol is positioned to become infrastructure-layer standard for AI-native micropayments.
+- Standard Linux Foundation open-source governance
+- NOT futarchy, NOT token voting
+- Explicitly designed to prevent corporate capture (including by Coinbase)
+- No steering committee details disclosed at launch
+
+## Founding Members (22)
+
+Adyen, AWS, American Express, Base, Circle, Cloudflare, Coinbase, Fiserv, Google, KakaoPay, Mastercard, Microsoft, Polygon Labs, Shopify, Solana Foundation, Stripe, thirdweb, Visa, and others
 
 ## Market Position
 
-Solana has 49% market share of x402 micropayment infrastructure based on onchain data (SolanaFloor, April 2026), though questions exist about whether growth reflects organic demand or artificially stimulated activity.
+- 49% of emerging x402 micropayment infrastructure runs on Solana (as of April 2026)
+- Circle (USDC issuer) is a founding member, creating centralized trust dependency at payment layer
+
+## Sources
+
+- Linux Foundation: https://www.linuxfoundation.org/press/linux-foundation-is-launching-the-x402-foundation-and-welcoming-the-contribution-of-the-x402-protocol
+- Decrypt: https://decrypt.co/363173/coinbase-linux-foundation-launch-x402-foundation
+- The Block: https://www.theblock.co/post/396155/tech-crypto-giants-to-help-steward-coinbases-neutral-x402-payments-protocol-under-linux-foundation
 
 ## Timeline
 
-- **2026-04-02** — Linux Foundation establishes x402 Foundation to govern AI agent payment protocol backed by Coinbase
+- **2026-04-02** — x402 Foundation launched under Linux Foundation with 22 institutional founding members including Google, AWS, Microsoft, Visa, Mastercard, Stripe, Coinbase, and Circle
