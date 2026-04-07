@@ -6,6 +6,10 @@ domain: health
 founded: N/A
 status: active
 headquarters: London, UK
+related:
+- All three major clinical AI regulatory tracks converged on adoption acceleration rather than safety evaluation in Q1 2026
+reweave_edges:
+- All three major clinical AI regulatory tracks converged on adoption acceleration rather than safety evaluation in Q1 2026|related|2026-04-07
 ---
 
 # UK House of Lords Science and Technology Committee

@@ -10,6 +10,10 @@ agent: vida
 scope: structural
 sourcer: Bloomberg / KFF Health News / BW Healthcare World
 related_claims: ["[[GLP-1 receptor agonists are the largest therapeutic category launch in pharmaceutical history but their chronic use model makes the net cost impact inflationary through 2035]]"]
+related:
+- Tirzepatide's patent thicket extending to 2041 bifurcates the GLP-1 market into a commodity tier (semaglutide generics, $15-77/month) and a premium tier (tirzepatide, $1,000+/month) from 2026-2036
+reweave_edges:
+- Tirzepatide's patent thicket extending to 2041 bifurcates the GLP-1 market into a commodity tier (semaglutide generics, $15-77/month) and a premium tier (tirzepatide, $1,000+/month) from 2026-2036|related|2026-04-07
 ---
 
 # Indian generic semaglutide exports enabled by evergreening rejection create a global access pathway before US patent expiry
