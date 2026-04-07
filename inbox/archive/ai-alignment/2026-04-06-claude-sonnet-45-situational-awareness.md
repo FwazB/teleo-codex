@@ -7,9 +7,12 @@ date: 2025-10-06
 domain: ai-alignment
 secondary_domains: []
 format: article
-status: unprocessed
+status: processed
+processed_by: theseus
+processed_date: 2026-04-07
 priority: high
 tags: [situational-awareness, observer-effect, evaluation, alignment, production-safety, interpretability]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
