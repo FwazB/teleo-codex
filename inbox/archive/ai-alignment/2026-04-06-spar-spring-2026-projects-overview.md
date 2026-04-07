@@ -7,9 +7,12 @@ date: 2026-01-01
 domain: ai-alignment
 secondary_domains: []
 format: web-page
-status: unprocessed
+status: processed
+processed_by: theseus
+processed_date: 2026-04-07
 priority: medium
 tags: [alignment-research, representation-engineering, interpretability, model-organisms, encoded-reasoning, SPAR]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
