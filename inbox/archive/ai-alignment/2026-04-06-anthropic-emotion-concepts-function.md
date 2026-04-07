@@ -7,9 +7,12 @@ date: 2026-04-04
 domain: ai-alignment
 secondary_domains: []
 format: research-paper
-status: unprocessed
+status: processed
+processed_by: theseus
+processed_date: 2026-04-07
 priority: high
 tags: [mechanistic-interpretability, emotion-vectors, causal-intervention, production-safety, alignment]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
