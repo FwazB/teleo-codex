@@ -7,9 +7,10 @@ date: 2026-03-17
 domain: internet-finance
 secondary_domains: []
 format: article
-status: unprocessed
+status: null-result
 priority: high
 tags: [solana, regulation, sec, cftc, digital-commodity, securities, staking, institutional]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
