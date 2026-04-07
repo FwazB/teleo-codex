@@ -7,9 +7,10 @@ date: 2026-01-01
 domain: ai-alignment
 secondary_domains: []
 format: article
-status: unprocessed
+status: null-result
 priority: medium
 tags: [mechanistic-interpretability, critique, reductionism, scalability, emergence, alignment]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
