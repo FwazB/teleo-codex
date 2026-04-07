@@ -48,6 +48,8 @@ except ImportError:
     import sys
     sys.path.insert(0, os.path.dirname(__file__))
     from worktree_lock import async_main_worktree_lock
+from .cascade import cascade_after_merge
+from .cross_domain import cross_domain_after_merge
 from .forgejo import get_agent_token, get_pr_diff, repo_path
 
 logger = logging.getLogger("pipeline.merge")
@@ -1515,6 +1517,20 @@ async def _merge_domain_queue(conn, domain: str) -> tuple[int, int]:
             # Add reciprocal edges on existing claims (non-fatal)
             # New claim A with supports:[B] → add supports:[A] on B's frontmatter
             await _reciprocal_edges(main_sha, branch_sha)
+
+            # Cascade: notify agents whose beliefs/positions depend on changed claims
+            try:
+                await cascade_after_merge(main_sha, branch_sha, pr_num, config.MAIN_WORKTREE, conn=conn)
+            except Exception:
+                logger.exception("PR #%d: cascade failed (non-fatal)", pr_num)
+
+            # Cross-domain citation index: log entity-based connections between domains
+            try:
+                await cross_domain_after_merge(main_sha, branch_sha, pr_num, config.MAIN_WORKTREE, conn=conn)
+            except Exception:
+                logger.exception("PR #%d: cross_domain failed (non-fatal)", pr_num)
+
+            conn.commit()  # Commit DB writes before slow branch deletion
 
             # Delete remote branch immediately (Ganymede Q4)
             await _delete_remote_branch(branch)

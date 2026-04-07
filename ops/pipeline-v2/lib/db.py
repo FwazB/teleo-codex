@@ -9,7 +9,7 @@ from . import config
 
 logger = logging.getLogger("pipeline.db")
 
-SCHEMA_VERSION = 17
+SCHEMA_VERSION = 18
 
 SCHEMA_SQL = """
 CREATE TABLE IF NOT EXISTS schema_version (
@@ -492,6 +492,30 @@ def migrate(conn: sqlite3.Connection):
         conn.commit()
         logger.info("Migration v17: added prompt_version, pipeline_version to prs table")
 
+    if current < 18:
+        conn.executescript("""
+            CREATE TABLE IF NOT EXISTS review_records (
+                id INTEGER PRIMARY KEY AUTOINCREMENT,
+                pr_number INTEGER NOT NULL,
+                claim_path TEXT,
+                domain TEXT,
+                agent TEXT,
+                reviewer TEXT,
+                reviewer_model TEXT,
+                outcome TEXT NOT NULL,
+                rejection_reason TEXT,
+                disagreement_type TEXT,
+                notes TEXT,
+                batch_id TEXT,
+                claims_in_batch INTEGER,
+                reviewed_at TEXT DEFAULT (datetime('now'))
+            );
+            CREATE INDEX IF NOT EXISTS idx_review_records_pr ON review_records(pr_number);
+            CREATE INDEX IF NOT EXISTS idx_review_records_agent ON review_records(agent);
+        """)
+        conn.commit()
+        logger.info("Migration v18: created review_records table")
+
     if current < SCHEMA_VERSION:
         conn.execute(
             "INSERT OR REPLACE INTO schema_version (version) VALUES (?)",
@@ -508,6 +532,36 @@ def audit(conn: sqlite3.Connection, stage: str, event: str, detail: str = None):
     conn.execute(
         "INSERT INTO audit_log (stage, event, detail) VALUES (?, ?, ?)",
         (stage, event, detail),
+    )
+
+
+def record_review(
+    conn: sqlite3.Connection,
+    pr_number: int,
+    outcome: str,
+    *,
+    domain: str = None,
+    agent: str = None,
+    reviewer: str = None,
+    reviewer_model: str = None,
+    rejection_reason: str = None,
+    disagreement_type: str = None,
+    notes: str = None,
+    claims_in_batch: int = None,
+):
+    """Write a review record. Called at each eval verdict point."""
+    conn.execute(
+        """INSERT INTO review_records
+           (pr_number, domain, agent, reviewer, reviewer_model, outcome,
+            rejection_reason, disagreement_type, notes, batch_id, claims_in_batch)
+           VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)""",
+        (
+            pr_number, domain, agent, reviewer, reviewer_model, outcome,
+            rejection_reason, disagreement_type,
+            notes[:4000] if notes else None,
+            str(pr_number),  # batch_id = PR number
+            claims_in_batch,
+        ),
     )
 
 

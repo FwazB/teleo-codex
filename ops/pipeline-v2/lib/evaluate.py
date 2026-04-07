@@ -705,6 +705,11 @@ async def evaluate_pr(conn, pr_number: int, tier: str = None) -> dict:
         db.audit(
             conn, "evaluate", "domain_rejected", json.dumps({"pr": pr_number, "agent": agent, "issues": domain_issues})
         )
+        db.record_review(
+            conn, pr_number, "rejected",
+            domain=domain, agent=agent, reviewer=agent, reviewer_model="gpt-4o",
+            notes=(domain_review or "")[:4000],
+        )
 
         # Disposition: check if this PR should be terminated or kept open
         await _dispose_rejected_pr(conn, pr_number, eval_attempts, domain_issues)
@@ -776,6 +781,11 @@ async def evaluate_pr(conn, pr_number: int, tier: str = None) -> dict:
             json.dumps({"pr": pr_number, "tier": tier, "domain": domain, "leo": leo_verdict, "domain_agent": agent,
                          "auto_merge": is_agent_pr}),
         )
+        db.record_review(
+            conn, pr_number, "approved",
+            domain=domain, agent=agent, reviewer="leo", reviewer_model="sonnet" if tier == "STANDARD" else "opus",
+            notes=(leo_review or "")[:4000] if leo_review else None,
+        )
         if is_agent_pr:
             logger.info("PR #%d: APPROVED + auto_merge (agent branch %s)", pr_number, branch_name)
         else:
@@ -805,6 +815,12 @@ async def evaluate_pr(conn, pr_number: int, tier: str = None) -> dict:
             json.dumps(
                 {"pr": pr_number, "tier": tier, "leo": leo_verdict, "domain": domain_verdict, "issues": all_issues}
             ),
+        )
+        db.record_review(
+            conn, pr_number, "approved-with-changes",
+            domain=domain, agent=agent, reviewer="leo",
+            reviewer_model="sonnet" if tier == "STANDARD" else "opus",
+            notes=(leo_review or domain_review or "")[:4000],
         )
         logger.info(
             "PR #%d: CHANGES REQUESTED (leo=%s, domain=%s, issues=%s)",
