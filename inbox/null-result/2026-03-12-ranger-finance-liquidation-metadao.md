@@ -7,9 +7,10 @@ date: 2026-03-12
 domain: internet-finance
 secondary_domains: []
 format: article
-status: unprocessed
+status: null-result
 priority: high
 tags: [metadao, ranger-finance, futarchy, liquidation, exit-rights, misrepresentation, proof-of-mechanism]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
