@@ -7,10 +7,13 @@ date: 2026-04-02
 domain: internet-finance
 secondary_domains: []
 format: article
-status: unprocessed
+status: processed
+processed_by: rio
+processed_date: 2026-04-07
 priority: medium
 tags: [x402, ai-agents, payments, coinbase, linux-foundation, governance, stablecoin, circle]
 flagged_for_theseus: ["AI agents needing economic infrastructure — x402 provides payment rails for autonomous AI agents; governance model for AI agent economic infrastructure is relevant to alignment research"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
