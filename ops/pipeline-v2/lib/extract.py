@@ -525,9 +525,10 @@ async def _extract_one_source(
         elif intake_tier == "research-task":
             contributor = f"{agent_name} (self-directed)"
         elif intake_tier == "directed":
-            contributor = "directed (unknown)"
+            contributor = "@m3taversal"
         else:
-            contributor = "unknown"
+            # Default: if no proposed_by and not a research task, Cory submitted it
+            contributor = "@m3taversal"
 
         # Build pipe-separated claim titles for the description field
         claim_titles = " | ".join(

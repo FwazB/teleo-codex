@@ -316,12 +316,18 @@ def render_prs_page(now: datetime) -> str:
           contribClass = 'contributor-self';
         }
 
-        // Evaluator: domain agent + model tags
+        // Evaluator: domain agent + model tag
         var evaluator = '';
         if (p.domain_agent) {
-          evaluator = esc(p.domain_agent);
-        } else if (p.agent && p.agent !== 'pipeline') {
-          evaluator = esc(p.agent);
+          var modelShort = '';
+          if (p.domain_model) {
+            var m = p.domain_model;
+            if (m.indexOf('gemini') >= 0) modelShort = 'Gemini Flash';
+            else if (m.indexOf('gpt-4o') >= 0) modelShort = 'GPT-4o';
+            else if (m.indexOf('sonnet') >= 0) modelShort = 'Sonnet';
+            else modelShort = m.split('/').pop();
+          }
+          evaluator = esc(p.domain_agent) + (modelShort ? ' <span class="model-tag">' + esc(modelShort) + '</span>' : '');
         }
 
         rows.push(

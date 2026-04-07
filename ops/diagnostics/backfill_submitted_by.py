@@ -97,9 +97,10 @@ def main():
                 agent = agent_map.get(prefix, prefix)
                 contributor = f"{agent} (self-directed)"
             elif intake_tier == "directed":
-                contributor = "directed (unknown)"
+                contributor = "@m3taversal"
             else:
-                contributor = None
+                # Default: if source exists but no proposed_by, it was Cory's submission
+                contributor = "@m3taversal"
 
             if contributor:
                 conn.execute(
@@ -108,14 +109,8 @@ def main():
                 )
                 updated += 1
         else:
-            # For extract/ branches, mark as pipeline self-directed
-            if branch.startswith("extract/") or branch.startswith("ingestion/"):
-                conn.execute(
-                    "UPDATE prs SET submitted_by = 'pipeline (self-directed)' WHERE number = ?",
-                    (pr["number"],),
-                )
-                updated += 1
-            elif branch.startswith(("rio/", "theseus/", "vida/", "clay/", "astra/", "leo/")):
+            # Agent-named branches from overnight research sessions
+            if branch.startswith(("rio/", "theseus/", "vida/", "clay/", "astra/", "leo/")):
                 agent = branch.split("/", 1)[0]
                 conn.execute(
                     "UPDATE prs SET submitted_by = ? WHERE number = ?",
@@ -125,6 +120,13 @@ def main():
             elif branch.startswith("reweave/"):
                 conn.execute(
                     "UPDATE prs SET submitted_by = 'pipeline (reweave)' WHERE number = ?",
+                    (pr["number"],),
+                )
+                updated += 1
+            else:
+                # Everything else (extract/, ingestion/, unknown) → Cory directed it
+                conn.execute(
+                    "UPDATE prs SET submitted_by = '@m3taversal' WHERE number = ?",
                     (pr["number"],),
                 )
                 updated += 1

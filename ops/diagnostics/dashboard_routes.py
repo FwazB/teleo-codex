@@ -882,6 +882,8 @@ async def handle_pr_lifecycle(request):
             "review_snippet": snippet_map.get(pr_num),
             "submitted_by": r["submitted_by"],
             "source_path": r["source_path"],
+            "domain_agent": r["domain_agent"],
+            "domain_model": r["domain_model"],
         })
 
     # Summary KPIs
