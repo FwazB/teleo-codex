@@ -7,9 +7,12 @@ date: 2025-09-22
 domain: ai-alignment
 secondary_domains: []
 format: research-paper
-status: unprocessed
+status: processed
+processed_by: theseus
+processed_date: 2026-04-07
 priority: high
 tags: [scheming, deliberative-alignment, observer-effect, situational-awareness, anti-scheming, verification]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
