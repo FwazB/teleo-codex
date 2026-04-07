@@ -7,9 +7,12 @@ date: 2026-02-01
 domain: internet-finance
 secondary_domains: []
 format: article
-status: unprocessed
+status: processed
+processed_by: rio
+processed_date: 2026-04-07
 priority: high
 tags: [futarchy, gnosisdao, gnosis, prediction-markets, governance, conditional-tokens, ethereum]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
