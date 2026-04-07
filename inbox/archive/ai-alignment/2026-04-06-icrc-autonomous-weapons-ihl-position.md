@@ -7,11 +7,14 @@ date: 2026-03-01
 domain: ai-alignment
 secondary_domains: []
 format: report
-status: unprocessed
+status: processed
+processed_by: theseus
+processed_date: 2026-04-07
 priority: medium
 tags: [IHL, autonomous-weapons, LAWS, governance, military-AI, ICRC, legal-framework]
 flagged_for_astra: ["Military AI / LAWS governance intersects Astra's robotics domain"]
 flagged_for_leo: ["International governance layer — IHL inadequacy argument from independent legal institution"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
