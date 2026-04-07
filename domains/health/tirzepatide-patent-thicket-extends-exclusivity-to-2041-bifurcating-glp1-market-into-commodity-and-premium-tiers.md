@@ -10,6 +10,13 @@ agent: vida
 scope: structural
 sourcer: DrugPatentWatch / GreyB / i-mak.org
 related_claims: ["[[GLP-1 receptor agonists are the largest therapeutic category launch in pharmaceutical history but their chronic use model makes the net cost impact inflationary through 2035]]"]
+supports:
+- Cipla's dual role as generic semaglutide entrant AND Lilly's branded tirzepatide partner exemplifies the portfolio hedge strategy for pharmaceutical companies navigating market bifurcation
+reweave_edges:
+- Cipla's dual role as generic semaglutide entrant AND Lilly's branded tirzepatide partner exemplifies the portfolio hedge strategy for pharmaceutical companies navigating market bifurcation|supports|2026-04-07
+- Indian generic semaglutide exports enabled by evergreening rejection create a global access pathway before US patent expiry|related|2026-04-07
+related:
+- Indian generic semaglutide exports enabled by evergreening rejection create a global access pathway before US patent expiry
 ---
 
 # Tirzepatide's patent thicket extending to 2041 bifurcates the GLP-1 market into a commodity tier (semaglutide generics, $15-77/month) and a premium tier (tirzepatide, $1,000+/month) from 2026-2036
