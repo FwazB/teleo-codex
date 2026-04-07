@@ -7,9 +7,12 @@ date: 2026-02-04
 domain: internet-finance
 secondary_domains: []
 format: article
-status: unprocessed
+status: processed
+processed_by: rio
+processed_date: 2026-04-07
 priority: high
 tags: [hyperliquid, ripple, institutional-adoption, defi, ownership-alignment, prime-brokerage, perps]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
