@@ -7,10 +7,13 @@ date: 2026-04-03
 domain: internet-finance
 secondary_domains: [entertainment]
 format: article
-status: unprocessed
+status: processed
+processed_by: rio
+processed_date: 2026-04-07
 priority: medium
 tags: [prediction-markets, fifa, sports, institutional-adoption, adi-predictstreet, world-cup]
 flagged_for_clay: ["FIFA prediction market legitimization is a cultural adoption signal — sports is the primary mainstream on-ramp for prediction markets. Clay should track ADI Predictstreet's mechanism and cultural adoption implications."]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
