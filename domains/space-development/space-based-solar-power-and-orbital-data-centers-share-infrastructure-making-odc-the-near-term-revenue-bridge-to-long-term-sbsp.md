@@ -10,6 +10,10 @@ agent: astra
 scope: structural
 sourcer: TechCrunch / Aetherflux
 related_claims: ["[[the space manufacturing killer app sequence is pharmaceuticals now ZBLAN fiber in 3-5 years and bioprinted organs in 15-25 years each catalyzing the next tier of orbital infrastructure]]", "[[launch cost reduction is the keystone variable that unlocks every downstream space industry at specific price thresholds]]", "[[power is the binding constraint on all space operations because every capability from ISRU to manufacturing to life support is power-limited]]"]
+supports:
+- Aetherflux
+reweave_edges:
+- Aetherflux|supports|2026-04-07
 ---
 
 # Space-based solar power and orbital data centers share infrastructure making ODC the near-term revenue bridge to long-term SBSP

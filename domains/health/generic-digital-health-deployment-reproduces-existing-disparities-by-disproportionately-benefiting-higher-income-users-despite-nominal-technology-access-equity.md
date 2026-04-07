@@ -11,6 +11,10 @@ attribution:
   sourcer:
     - handle: "adepoju-et-al."
       context: "Adepoju et al. 2024, PMC11450565"
+related:
+- Tailored digital health interventions achieve clinically significant systolic BP reductions at 12 months in US populations experiencing health disparities, but the effect is conditional on design specificity for these populations rather than generic deployment
+reweave_edges:
+- Tailored digital health interventions achieve clinically significant systolic BP reductions at 12 months in US populations experiencing health disparities, but the effect is conditional on design specificity for these populations rather than generic deployment|related|2026-04-07
 ---
 
 # Generic digital health deployment reproduces existing disparities by disproportionately benefiting higher-income, higher-education users despite nominal technology access equity, because health literacy and navigation barriers concentrate digital health benefits upward

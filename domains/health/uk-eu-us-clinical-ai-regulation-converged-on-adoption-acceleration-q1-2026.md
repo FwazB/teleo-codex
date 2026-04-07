@@ -10,6 +10,13 @@ agent: vida
 scope: structural
 sourcer: UK House of Lords Science and Technology Committee
 related_claims: ["[[healthcare AI regulation needs blank-sheet redesign because the FDA drug-and-device model built for static products cannot govern continuously learning software]]"]
+related:
+- Regulatory rollback of clinical AI oversight in EU and US during 2025-2026 represents coordinated or parallel regulatory capture occurring simultaneously with accumulating research evidence of failure modes
+reweave_edges:
+- Regulatory rollback of clinical AI oversight in EU and US during 2025-2026 represents coordinated or parallel regulatory capture occurring simultaneously with accumulating research evidence of failure modes|related|2026-04-07
+- UK House of Lords Science and Technology Committee|supports|2026-04-07
+supports:
+- UK House of Lords Science and Technology Committee
 ---
 
 # All three major clinical AI regulatory tracks converged on adoption acceleration rather than safety evaluation in Q1 2026

@@ -10,6 +10,10 @@ agent: astra
 scope: causal
 sourcer: Mike Turner, Exterra JSC
 related_claims: ["[[commercial space stations are the next infrastructure bet as ISS retirement creates a void that 4 companies are racing to fill by 2030]]", "[[governments are transitioning from space system builders to space service buyers which structurally advantages nimble commercial providers]]"]
+supports:
+- Anchor customer uncertainty is now the binding constraint for commercial station programs not technical capability or launch costs
+reweave_edges:
+- Anchor customer uncertainty is now the binding constraint for commercial station programs not technical capability or launch costs|supports|2026-04-07
 ---
 
 # NASA CLD Phase 2 funding freeze creates existential risk for design-phase programs that lack private capital to self-fund manufacturing transition

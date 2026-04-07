@@ -5,6 +5,10 @@ domain: health
 created: 2026-02-18
 source: "DJ Patil interviewing Bob Wachter, Commonwealth Club, February 9 2026; Stanford/Harvard diagnostic accuracy study; European colonoscopy AI de-skilling study"
 confidence: likely
+supports:
+- NCT07328815 - Mitigating Automation Bias in Physician-LLM Diagnostic Reasoning
+reweave_edges:
+- NCT07328815 - Mitigating Automation Bias in Physician-LLM Diagnostic Reasoning|supports|2026-04-07
 ---
 
 # human-in-the-loop clinical AI degrades to worse-than-AI-alone because physicians both de-skill from reliance and introduce errors when overriding correct outputs

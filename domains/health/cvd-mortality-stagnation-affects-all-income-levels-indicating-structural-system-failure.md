@@ -10,6 +10,10 @@ agent: vida
 scope: structural
 sourcer: Leah Abrams, Neil Mehta
 related_claims: ["[[Americas declining life expectancy is driven by deaths of despair concentrated in populations and regions most damaged by economic restructuring since the 1980s]]", "[[Big Food companies engineer addictive products by hacking evolutionary reward pathways creating a noncommunicable disease epidemic more deadly than the famines specialization eliminated]]", "[[medical care explains only 10-20 percent of health outcomes because behavioral social and genetic factors dominate as four independent methodologies confirm]]"]
+related:
+- Midlife CVD mortality (ages 40-64) increased in many US states after 2010 representing a reversal not merely stagnation
+reweave_edges:
+- Midlife CVD mortality (ages 40-64) increased in many US states after 2010 representing a reversal not merely stagnation|related|2026-04-07
 ---
 
 # CVD mortality stagnation after 2010 affects all income levels including the wealthiest counties indicating structural system failure not poverty correlation

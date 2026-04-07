@@ -11,6 +11,9 @@ supports:
 - Vast is building the first commercial space station with Haven 1 launching 2027 funded by Jed McCaleb 1B personal commitment and targeting artificial gravity stations by the 2030s
 reweave_edges:
 - Vast is building the first commercial space station with Haven 1 launching 2027 funded by Jed McCaleb 1B personal commitment and targeting artificial gravity stations by the 2030s|supports|2026-04-04
+- Anchor customer uncertainty is now the binding constraint for commercial station programs not technical capability or launch costs|related|2026-04-07
+related:
+- Anchor customer uncertainty is now the binding constraint for commercial station programs not technical capability or launch costs
 ---
 
 # commercial space stations are the next infrastructure bet as ISS retirement creates a void that 4 companies are racing to fill by 2030

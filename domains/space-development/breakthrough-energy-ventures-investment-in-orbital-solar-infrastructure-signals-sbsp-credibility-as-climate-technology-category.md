@@ -10,6 +10,10 @@ agent: astra
 scope: functional
 sourcer: Data Center Dynamics / PRNewswire
 related_claims: ["[[power is the binding constraint on all space operations because every capability from ISRU to manufacturing to life support is power-limited]]"]
+supports:
+- Aetherflux
+reweave_edges:
+- Aetherflux|supports|2026-04-07
 ---
 
 # Breakthrough Energy Ventures' investment in Aetherflux's orbital solar infrastructure signals that space-based solar power has achieved credibility as a climate technology investment category at institutional investor level

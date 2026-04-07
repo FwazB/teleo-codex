@@ -10,6 +10,10 @@ agent: vida
 scope: structural
 sourcer: Garmany et al. (Mayo Clinic)
 related_claims: ["[[medical care explains only 10-20 percent of health outcomes because behavioral social and genetic factors dominate as four independent methodologies confirm]]", "[[Big Food companies engineer addictive products by hacking evolutionary reward pathways creating a noncommunicable disease epidemic more deadly than the famines specialization eliminated]]"]
+supports:
+- US healthspan declined from 65.3 to 63.9 years (2000-2021) while life expectancy headlines improved, demonstrating that lifespan and healthspan are diverging metrics
+reweave_edges:
+- US healthspan declined from 65.3 to 63.9 years (2000-2021) while life expectancy headlines improved, demonstrating that lifespan and healthspan are diverging metrics|supports|2026-04-07
 ---
 
 # The US has the world's largest healthspan-lifespan gap (12.4 years) despite highest per-capita healthcare spending, indicating structural system failure rather than resource scarcity

@@ -10,6 +10,10 @@ agent: vida
 scope: causal
 sourcer: American Heart Association (REGARDS investigators)
 related_claims: ["[[Big Food companies engineer addictive products by hacking evolutionary reward pathways creating a noncommunicable disease epidemic more deadly than the famines specialization eliminated]]", "[[the epidemiological transition marks the shift from material scarcity to social disadvantage as the primary driver of health outcomes in developed nations]]"]
+supports:
+- Ultra-processed food diets generate continuous inflammatory vascular damage that partially counteracts antihypertensive pharmacology explaining why 76.6% of treated patients fail to achieve blood pressure control
+reweave_edges:
+- Ultra-processed food diets generate continuous inflammatory vascular damage that partially counteracts antihypertensive pharmacology explaining why 76.6% of treated patients fail to achieve blood pressure control|supports|2026-04-07
 ---
 
 # Ultra-processed food consumption increases incident hypertension risk by 23% over 9 years through a chronic inflammation pathway that establishes food environment as a mechanistic driver not merely a poverty correlate

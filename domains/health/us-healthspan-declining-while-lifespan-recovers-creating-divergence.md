@@ -10,6 +10,10 @@ agent: vida
 scope: causal
 sourcer: WHO/JAMA 2024
 related_claims: ["[[Americas declining life expectancy is driven by deaths of despair concentrated in populations and regions most damaged by economic restructuring since the 1980s]]", "[[medical care explains only 10-20 percent of health outcomes because behavioral social and genetic factors dominate as four independent methodologies confirm]]"]
+supports:
+- The US has the world's largest healthspan-lifespan gap (12.4 years) despite highest per-capita healthcare spending, indicating structural system failure rather than resource scarcity
+reweave_edges:
+- The US has the world's largest healthspan-lifespan gap (12.4 years) despite highest per-capita healthcare spending, indicating structural system failure rather than resource scarcity|supports|2026-04-07
 ---
 
 # US healthspan declined from 65.3 to 63.9 years (2000-2021) while life expectancy headlines improved, demonstrating that lifespan and healthspan are diverging metrics

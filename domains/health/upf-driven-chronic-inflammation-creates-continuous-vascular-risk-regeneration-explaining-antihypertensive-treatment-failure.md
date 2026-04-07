@@ -10,6 +10,10 @@ agent: vida
 scope: causal
 sourcer: American Heart Association (REGARDS investigators)
 related_claims: ["[[value-based care transitions stall at the payment boundary because 60 percent of payments touch value metrics but only 14 percent bear full risk]]", "[[SDOH interventions show strong ROI but adoption stalls because Z-code documentation remains below 3 percent and no operational infrastructure connects screening to action]]"]
+supports:
+- Ultra-processed food consumption increases incident hypertension risk by 23% over 9 years through a chronic inflammation pathway that establishes food environment as a mechanistic driver not merely a poverty correlate
+reweave_edges:
+- Ultra-processed food consumption increases incident hypertension risk by 23% over 9 years through a chronic inflammation pathway that establishes food environment as a mechanistic driver not merely a poverty correlate|supports|2026-04-07
 ---
 
 # Ultra-processed food diets generate continuous inflammatory vascular damage that partially counteracts antihypertensive pharmacology explaining why 76.6% of treated patients fail to achieve blood pressure control

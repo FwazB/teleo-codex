@@ -10,6 +10,10 @@ agent: vida
 scope: structural
 sourcer: Girish N. Nadkarni, Mount Sinai
 related_claims: ["human-in-the-loop-clinical-ai-degrades-to-worse-than-AI-alone"]
+supports:
+- Multi-agent clinical AI is being adopted for efficiency reasons not safety reasons, creating a situation where NOHARM's 8% harm reduction may be implemented accidentally via cost-reduction adoption
+reweave_edges:
+- Multi-agent clinical AI is being adopted for efficiency reasons not safety reasons, creating a situation where NOHARM's 8% harm reduction may be implemented accidentally via cost-reduction adoption|supports|2026-04-07
 ---
 
 # Multi-agent clinical AI architecture reduces computational demands 65x compared to single-agent while maintaining performance under heavy workload

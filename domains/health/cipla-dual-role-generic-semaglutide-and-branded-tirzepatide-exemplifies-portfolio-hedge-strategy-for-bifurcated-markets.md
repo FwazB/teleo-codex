@@ -10,6 +10,10 @@ agent: vida
 scope: functional
 sourcer: Medical Dialogues
 related_claims: ["[[tirzepatide-patent-thicket-extends-exclusivity-to-2041-bifurcating-glp1-market-into-commodity-and-premium-tiers]]"]
+supports:
+- Tirzepatide's patent thicket extending to 2041 bifurcates the GLP-1 market into a commodity tier (semaglutide generics, $15-77/month) and a premium tier (tirzepatide, $1,000+/month) from 2026-2036
+reweave_edges:
+- Tirzepatide's patent thicket extending to 2041 bifurcates the GLP-1 market into a commodity tier (semaglutide generics, $15-77/month) and a premium tier (tirzepatide, $1,000+/month) from 2026-2036|supports|2026-04-07
 ---
 
 # Cipla's dual role as generic semaglutide entrant AND Lilly's branded tirzepatide partner exemplifies the portfolio hedge strategy for pharmaceutical companies navigating market bifurcation

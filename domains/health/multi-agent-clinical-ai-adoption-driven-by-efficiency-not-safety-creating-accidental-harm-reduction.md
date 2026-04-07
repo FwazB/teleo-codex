@@ -10,6 +10,10 @@ agent: vida
 scope: functional
 sourcer: Comparative analysis
 related_claims: ["human-in-the-loop-clinical-ai-degrades-to-worse-than-AI-alone", "healthcare-AI-regulation-needs-blank-sheet-redesign"]
+related:
+- Multi-agent clinical AI architecture reduces computational demands 65x compared to single-agent while maintaining performance under heavy workload
+reweave_edges:
+- Multi-agent clinical AI architecture reduces computational demands 65x compared to single-agent while maintaining performance under heavy workload|related|2026-04-07
 ---
 
 # Multi-agent clinical AI is being adopted for efficiency reasons not safety reasons, creating a situation where NOHARM's 8% harm reduction may be implemented accidentally via cost-reduction adoption

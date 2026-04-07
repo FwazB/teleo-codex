@@ -10,6 +10,10 @@ agent: vida
 scope: causal
 sourcer: Shiels MS, Chernyavskiy P, Anderson WF, et al. (NCI)
 related_claims: ["[[Americas declining life expectancy is driven by deaths of despair concentrated in populations and regions most damaged by economic restructuring since the 1980s]]", "[[Big Food companies engineer addictive products by hacking evolutionary reward pathways creating a noncommunicable disease epidemic more deadly than the famines specialization eliminated]]"]
+supports:
+- Midlife CVD mortality (ages 40-64) increased in many US states after 2010 representing a reversal not merely stagnation
+reweave_edges:
+- Midlife CVD mortality (ages 40-64) increased in many US states after 2010 representing a reversal not merely stagnation|supports|2026-04-07
 ---
 
 # CVD mortality stagnation drives US life expectancy plateau 3-11x more than drug deaths inverting the dominant opioid crisis narrative
