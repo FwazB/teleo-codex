@@ -7,9 +7,10 @@ date: 2026-02-01
 domain: internet-finance
 secondary_domains: []
 format: article
-status: unprocessed
+status: null-result
 priority: low
 tags: [futarchy, robin-hanson, governance, mechanism-design, adoption-curve]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
