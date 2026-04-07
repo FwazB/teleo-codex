@@ -7,9 +7,12 @@ date: 2026-04-05
 domain: internet-finance
 secondary_domains: []
 format: article
-status: unprocessed
+status: processed
+processed_by: rio
+processed_date: 2026-04-07
 priority: high
 tags: [regulation, clarity-act, stablecoins, coinbase, trust-charter, securities, tokenized-assets]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
