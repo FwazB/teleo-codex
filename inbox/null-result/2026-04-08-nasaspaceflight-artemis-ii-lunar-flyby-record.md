@@ -7,9 +7,10 @@ date: 2026-04-07
 domain: space-development
 secondary_domains: []
 format: article
-status: unprocessed
+status: null-result
 priority: high
 tags: [artemis, cislunar, crewed-spaceflight, orion, sls, lunar-flyby]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
