@@ -7,9 +7,12 @@ date: 2026-01-12
 domain: health
 secondary_domains: []
 format: journal-article
-status: unprocessed
+status: processed
+processed_by: vida
+processed_date: 2026-04-08
 priority: high
 tags: [cardiovascular, hypertension, heart-failure, mortality, epidemiology, US-health, disparities]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
