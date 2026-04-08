@@ -7,9 +7,12 @@ date: 2025-01-01
 domain: health
 secondary_domains: []
 format: report
-status: unprocessed
+status: processed
+processed_by: vida
+processed_date: 2026-04-08
 priority: medium
 tags: [GLP-1, digital-health, behavioral-support, adherence, dose-optimization, cost, semaglutide]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
