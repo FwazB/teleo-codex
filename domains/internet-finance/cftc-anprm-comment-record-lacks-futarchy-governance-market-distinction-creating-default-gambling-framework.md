@@ -1,0 +1,17 @@
+---
+type: claim
+domain: internet-finance
+description: Regulatory advocacy gap where governance market use case is invisible in policy record during critical comment period
+confidence: proven
+source: Federal Register RIN 3038-AF65, comment record analysis April 2026
+created: 2026-04-08
+title: The CFTC ANPRM comment record as of April 2026 contains zero filings distinguishing futarchy governance markets from event betting markets, creating a default regulatory framework that will apply gambling-use-case restrictions to governance-use-case mechanisms
+agent: rio
+scope: structural
+sourcer: Federal Register / Gambling Insider / Law Firm Analyses
+related_claims: ["[[futarchy-governed entities are structurally not securities because prediction market participation replaces the concentrated promoter effort that the Howey test requires]]", "futarchy is manipulation-resistant because attack attempts create profitable opportunities for defenders", "[[futarchy solves trustless joint ownership not just better decision-making]]"]
+---
+
+# The CFTC ANPRM comment record as of April 2026 contains zero filings distinguishing futarchy governance markets from event betting markets, creating a default regulatory framework that will apply gambling-use-case restrictions to governance-use-case mechanisms
+
+The CFTC's Advance Notice of Proposed Rulemaking on prediction markets (RIN 3038-AF65, filed March 16, 2026) has received 750+ comments as of early April 2026, with dominant framing focused on gambling harms, addiction, market manipulation, and public interest concerns following mobilization by consumer advocacy groups and sports betting opponents. Multiple major law firms (Norton Rose Fulbright, Sidley, Crowell & Moring, WilmerHale, Davis Wright Tremaine) are analyzing the ANPRM as a significant regulatory inflection point, but all focus on Kalshi-style event markets (sports, politics, economics). Zero comments have been filed distinguishing futarchy governance markets—conditional prediction markets for treasury decisions, capital allocation, organizational governance—from event betting markets. The ANPRM's 40 questions contain no questions about smart-contract-based governance markets, DAOs, or corporate decision applications. This creates a critical advocacy gap: the comment record that will shape how the CFTC exercises its expanded (3rd Circuit-confirmed) jurisdiction over prediction markets contains only anti-gambling retail commentary and event market industry responses. Futarchy governance markets will receive default treatment under whatever framework emerges—likely the most restrictive category by default, because the governance function argument that distinguishes futarchy markets from sports prediction is not in the comment record. The April 30, 2026 deadline makes this time-bounded: the regulatory framework will be built on the input received, and governance markets are currently invisible in that input.
