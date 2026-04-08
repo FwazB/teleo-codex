@@ -7,9 +7,12 @@ date: 2026-02-11
 domain: ai-alignment
 secondary_domains: []
 format: paper
-status: unprocessed
+status: processed
+processed_by: theseus
+processed_date: 2026-04-08
 priority: medium
 tags: [steering-vectors, weight-editing, interpretability, safety-utility-tradeoff, training-free, continuous-alignment]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
