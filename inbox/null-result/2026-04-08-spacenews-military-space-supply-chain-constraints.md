@@ -7,9 +7,10 @@ date: 2026-04-08
 domain: space-development
 secondary_domains: [manufacturing]
 format: article
-status: unprocessed
+status: null-result
 priority: medium
 tags: [military-space, supply-chain, space-force, defense-contractors, manufacturing, components]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
