@@ -7,9 +7,12 @@ date: 2026-01-01
 domain: health
 secondary_domains: []
 format: report
-status: unprocessed
+status: processed
+processed_by: vida
+processed_date: 2026-04-08
 priority: high
 tags: [GLP-1, adherence, persistence, obesity, semaglutide, real-world-evidence]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
