@@ -1,5 +1,36 @@
 # Leo's Research Journal
 
+## Session 2026-04-08
+
+**Question:** Does form-substance divergence in technology governance tend to self-reinforce or reverse? And: does the US-China trade war (April 2026 tariff escalation) affect AI governance tractability?
+
+**Belief targeted:** Belief 1 — "Technology is outpacing coordination wisdom." Disconfirmation direction: find evidence that governance form-substance divergence reverses (courts, state-level venues) rather than self-reinforces. Also: find evidence that US-China economic conflict creates governance convergence pressure rather than fragmentation.
+
+**Disconfirmation result:** PARTIAL — found genuine counter-examples to governance laundering thesis, but pessimistic reading remains dominant. Key disconfirmation candidates: (1) platform design liability verdicts producing substantive convergence via mandatory judicial enforcement; (2) Anthropic RSP trajectory showing First Amendment floor on voluntary constraint capitulation.
+
+**ACCURACY CORRECTION — Session 04-06 error:** The session characterized RSP 3.0 as "Anthropic dropped its pause commitment under Pentagon pressure." This is significantly inaccurate. The actual sequence: RSP 3.0 (Feb 24, 2026) restructured evaluation framework without abandoning hard stops. DoD retaliated with "supply chain risk" designation. Federal judge Rita Lin granted Anthropic preliminary injunction (March 26, 2026) blocking DoD designation as unconstitutional retaliation. RSP 3.1 (April 2, 2026) explicitly reaffirmed: "free to take measures such as pausing development in any circumstances we deem appropriate." The Session 04-06 characterization appears based on inaccurate external reporting. This correction is HIGH PRIORITY before any claim is extracted based on Session 04-06 RSP characterization.
+
+**Key finding 1 — AI warfare governance lag quantified:** Operation Epic Fury (US/Israel, Iran) hit 4,000 targets in 4 days — more than 6 months of ISIS bombing. Goal: 1,000 strikes/hour. School bombing in Minab killed ~200 children. DoD acknowledges inability to determine if AI involved in specific strikes. Human operators spending "mere seconds per strike verification." This is the most concrete empirical quantification of the capability-governance gap. The accountability gap is PRESENT-TENSE, not hypothetical.
+
+**Key finding 2 — Governance laundering extends to non-AI governance frameworks:** AI Now Institute (November 2025) documented the White House using the AI arms race narrative to dismantle nuclear safety regulatory frameworks (LNT, ALARA, NRC independence) for AI data center expansion. Governance laundering now has a FOURTH level: infrastructure regulatory capture via arms race narrative. The pattern radiates outward from AI governance into adjacent safety frameworks.
+
+**Key finding 3 — Form-substance convergence via mandatory judicial enforcement:** Platform design liability verdicts (March 2026) — $375M against Meta (New Mexico), $6M against Meta/Google (LA) — produced substantive governance: courts requiring design changes, not just policy. Design-based liability circumvents Section 230 content immunity. 50 states have consumer protection statutes enabling similar enforcement. This is genuine form-substance convergence via mandatory mechanism. The Trump AI Framework's counteroffensive against "ambiguous content liability standards" (March 2026) implicitly acknowledges courts are producing real governance outcomes.
+
+**Key finding 4 — Federal preemption as domestic governance laundering:** Trump National AI Policy Framework (March 2026) preempts state AI laws while claiming to protect children, artists, communities. Specifically avoids "duty of care" standard underlying design liability. Converts binding state mandatory governance into non-binding federal pledges. This is the domestic-level version of international treaty governance laundering.
+
+**Key finding 5 — Summit circuit governance laundering as fifth level:** India AI Impact Summit (2026) excluded civil society while claiming 600,000 participants. Industry captured governance terminology: "sovereignty" redefined as "national AI champions." The deliberative process itself is a fifth governance laundering level — governance language is captured before entering treaty texts.
+
+**Pattern update:** The governance laundering pattern now has FIVE confirmed levels: (1) international treaty national security carve-outs; (2) corporate self-governance restructuring (RSP 3.0 — CORRECTED: not capitulation, but restructuring); (3) domestic regulatory level (EU AI Act delays, US federal preemption); (4) infrastructure regulatory capture (nuclear safety); (5) deliberative process capture (summit civil society exclusion). The pattern is more pervasive than previously assessed. However, mandatory judicial enforcement (design liability) provides a convergence mechanism that is structurally resistant to governance laundering because it does not require political will — only a plaintiff and a court.
+
+**The US-China trade war question remains open:** All major news sources (Reuters, FT, Bloomberg) were inaccessible. The White House April 2, 2026 actions mentioned pharmaceutical and metal tariffs but no AI-specific semiconductor context was retrieved. This remains the highest-priority unresearched question.
+
+**Confidence shifts:**
+- Belief 1 (technology outpacing coordination): MARGINALLY WEAKER in pessimistic direction. The platform design liability convergence counter-example and the Anthropic preliminary injunction are genuine challenges to the pure governance laundering thesis. Belief 1 remains strongly supported, but the mechanism for potential convergence (mandatory judicial enforcement) is now empirically present.
+- RSP/voluntary governance claim: NEEDS CORRECTION. Session 04-06 characterization was inaccurate. Voluntary constraints have First Amendment protection floor — weaker than mandatory law but stronger than "no enforcement mechanism."
+- Governance laundering as structural pattern: STRENGTHENED — five levels now confirmed. But the mandatory judicial mechanism is its structural limit.
+
+---
+
 ## Session 2026-04-06
 
 **Question:** Is the Council of Europe AI Framework Convention a stepping stone toward expanded governance (following the Montreal Protocol scaling pattern) or governance laundering that closes political space for substantive governance?
