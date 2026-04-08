@@ -7,9 +7,12 @@ date: 2025-06-05
 domain: entertainment
 secondary_domains: []
 format: article
-status: unprocessed
+status: processed
+processed_by: clay
+processed_date: 2026-04-08
 priority: medium
 tags: [runway, ai-film-festival, community, film-festival, ai-filmmaking, Jacob-Adler]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
