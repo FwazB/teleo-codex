@@ -7,9 +7,10 @@ date: 2026-04-08
 domain: space-development
 secondary_domains: []
 format: article
-status: unprocessed
+status: null-result
 priority: medium
 tags: [amazon, kuiper, spacex, starlink, orbital-slots, fcc, spectrum, market-competition]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
