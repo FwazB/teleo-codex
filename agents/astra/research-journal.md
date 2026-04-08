@@ -4,6 +4,30 @@ Cross-session pattern tracker. Review after 5+ sessions for convergent observati
 
 ---
 
+## Session 2026-04-08
+
+**Question:** How does the Artemis II cislunar mission confirm or complicate the 30-year attractor state thesis, and what does NASA's Gateway pivot signal about architectural confidence in direct lunar access?
+
+**Belief targeted:** Belief 4 — "Cislunar attractor state achievable within 30 years." Disconfirmation target: evidence that sustained cislunar operations face structural barriers beyond launch cost — political unsustainability, NASA architecture incoherence, or demand gaps that cost reduction alone cannot close.
+
+**Disconfirmation result:** NOT FALSIFIED — STRENGTHENED ON ONE AXIS, COMPLICATED ON ANOTHER. Artemis II launched April 2 and conducted successful lunar flyby April 7, breaking Apollo 13's 1970 distance record. This is direct empirical validation that modern systems can execute cislunar round trips. The thesis is strengthened: technical feasibility is confirmed, not just theoretical. But the complication: NASA is pivoting FROM Gateway (the cislunar orbital waystation) TOWARD direct lunar surface operations with nuclear power (Fission Surface Power). If Gateway is cancelled, the "orbital manufacturing/propellant depot" layer of the attractor state loses its anchor customer. The three-tier cislunar architecture (Earth orbit → cislunar orbit → lunar surface) may compress to two tiers. This doesn't falsify the attractor state — it changes its geometry. Commercial stations (Vast, Axiom) could replace Gateway as the orbital node, but that's a different path.
+
+**Key finding:** NASA launched Artemis II (April 2, 2026) with four crew — first crewed cislunar mission since Apollo 17. They broke Apollo 13's distance record during lunar flyby over the far side (April 7). Simultaneously, NASA announced a "Moon Base" pivot away from Gateway, featuring nuclear surface power systems. The combination suggests NASA is betting on direct-to-surface operations rather than a staged cislunar waystation. Meanwhile: NG-3 scheduled April 10 carrying AST SpaceMobile BlueBird 7 (commercial payload, 5 months after NG-2 which landed its booster); Starfish Space raised $100M+ for orbital servicing; Tianlong-3 (Chinese commercial) failed on debut; Isar Aerospace scrubbed second Spectrum launch; military space programs facing hidden supply chain constraints.
+
+**NG-3 status:** Spaceflight Now launch schedule (retrieved today) shows NG-3 NET April 10, 2026 — two days earlier than the April 12 date tracked in Session 2026-04-03. Possible the window reverted. Binary event is within 48 hours; result will be known by next session.
+
+**Pattern update:**
+- **Pattern 2 (Institutional Timelines Slipping) — Ambiguous this session:** NG-3 shows April 10 on Spaceflight Now (vs April 12 in April 3 research). Either the window shifted back to April 10 or there's a scheduling discrepancy. Artemis II DID launch (April 2, 2026 — roughly consistent with the late-March/early-April window). The session's primary finding is a government program SUCCEEDING, which is unusual for Pattern 2.
+- **New pattern candidate — "Architectural compression":** The Gateway pivot suggests that when orbital waystation infrastructure proves politically and financially expensive, programs jump directly to surface operations. This may be a general pattern: Moon base instead of cislunar station; Mars direct instead of L2 waystation; surface ISRU instead of asteroid mining for propellant. If so, the attractor state architecture may be systematically more surface-centric than the KB's three-tier description.
+- **Pattern 12 (National Security Demand Floor) — Holding:** Supply chain constraint reporting adds a new wrinkle: defense demand is real but industrial base may be the binding constraint, not demand itself.
+
+**Confidence shift:**
+- Belief 4 (cislunar attractor achievable in 30 years): STRONGER on technical feasibility (Artemis II flew and worked), COMPLICATED on architecture (Gateway pivot changes the three-tier thesis)
+- Belief 7 (single-player SpaceX dependency as fragility): SLIGHTLY WEAKER hedge — Tianlong-3 failure further demonstrates that Chinese commercial launch is not a reliable structural alternative to SpaceX. The hedge narrative is overstated.
+- Belief 2 (launch cost as keystone): UNCHANGED. Artemis II is government-funded, not cost-threshold activated. Doesn't change the keystone claim.
+
+---
+
 ## Session 2026-04-03
 **Question:** Has the Golden Dome / defense requirement for orbital compute shifted the ODC sector's demand formation from "Gate 0" catalytic (R&D funding) to operational military demand — and does the SDA's Proliferated Warfighter Space Architecture represent active defense ODC demand already materializing?
 
