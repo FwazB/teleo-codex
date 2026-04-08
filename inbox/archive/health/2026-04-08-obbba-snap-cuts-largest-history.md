@@ -7,9 +7,12 @@ date: 2026-01-01
 domain: health
 secondary_domains: []
 format: report
-status: unprocessed
+status: processed
+processed_by: vida
+processed_date: 2026-04-08
 priority: high
 tags: [SNAP, OBBBA, food-insecurity, food-assistance, work-requirements, health-outcomes, Medicaid, policy]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
