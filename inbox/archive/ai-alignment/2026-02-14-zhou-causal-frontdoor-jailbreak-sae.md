@@ -7,9 +7,12 @@ date: 2026-02-14
 domain: ai-alignment
 secondary_domains: []
 format: paper
-status: unprocessed
+status: processed
+processed_by: theseus
+processed_date: 2026-04-08
 priority: high
 tags: [interpretability, dual-use, sparse-autoencoders, jailbreak, safety-features, causal-inference, B4]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
