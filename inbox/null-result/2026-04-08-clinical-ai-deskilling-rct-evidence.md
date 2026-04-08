@@ -7,9 +7,10 @@ date: 2025-08-01
 domain: health
 secondary_domains: [ai-alignment]
 format: journal-article
-status: unprocessed
+status: null-result
 priority: high
 tags: [clinical-AI, deskilling, automation-bias, physician-outcomes, safety, centaur-model, evidence]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
