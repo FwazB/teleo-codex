@@ -516,3 +516,33 @@ On clinical AI: a two-track story is emerging. Documentation AI (Abridge territo
 
 **Sources archived:** 1 new (KFF ACA premium tax credit expiry, March 2026); 10+ existing March 20-23 archives read and integrated (OBBBA cluster, GLP-1 generics cluster, clinical AI research cluster, PNAS 2026 birth cohort)
 **Extraction candidates:** 6 claim candidates — access-mediated pharmacological ceiling, GLP-1 weight-independent CV benefit (~40%), OBBBA triple-compression of prevention infrastructure, clinical AI omission-confidence paradox, 2010 period-effect multi-factor convergence, ACA APTC + OBBBA double coverage compression
+
+---
+
+## Session 2026-04-08 — GLP-1 Adherence Trajectory & The Continuous-Treatment Paradox
+
+**Question:** Is GLP-1 adherence failing at the predicted rate (20-30% annual dropout), and what interventions are changing the trajectory? Does new real-world cardiovascular data show earlier-than-expected population-level signal?
+
+**Belief targeted:** Belief 1 (healthspan is civilization's binding constraint — "systematically failing" clause). Disconfirmation criterion: if GLP-1 year-1 adherence is improving substantially AND real-world CV signal is appearing earlier than projected, the systematic failure may be self-correcting.
+
+**Disconfirmation result:** NOT DISCONFIRMED. Year-1 persistence nearly doubled (33% → 63%), but year-2 persistence is only 14% — the improvement is real but narrow. Metabolic rebound occurs within 28 weeks of stopping. Real-world CV signal exists but only in high-access, high-risk ASCVD patients, not general population. The failure is structural: interventions that work require continuous support; political system is cutting continuous support (OBBBA SNAP + Medicaid simultaneously).
+
+**Key finding:** GLP-1 pharmacotherapy follows a continuous-treatment dependency structurally identical to food-as-medicine: benefits require uninterrupted delivery and reverse within 6-12 months of cessation. This is the second time I've identified this pattern (Session 17: food-as-medicine BP gains reverted 6 months after program ended). Two independent intervention types (food, pharmacology) showing the same structural pattern — this is a claim candidate about the nature of behavioral/metabolic interventions, not just a GLP-1 fact.
+
+**Pattern update:** THREE independent sessions now confirm the "continuous-support required, continuous support being removed" meta-pattern: Session 17 (food-as-medicine reversion), Session 20 (GLP-1 metabolic rebound + OBBBA SNAP/Medicaid cuts). The OBBBA is removing the two primary continuous-support mechanisms at the same time the evidence is proving continuous support is required. This is the structural failure mechanism in its most precise form.
+
+**Second major finding:** CVD bifurcation confirmed by two new authoritative sources — JACC Stats 2026 (inaugural report, January 2026) shows hypertension deaths nearly doubled 2000-2019 (23→43/100k) and "long-term gains slowing or reversing" across all major CV conditions. HFSA 2024/2025 shows HF mortality rising since 2012, 3% above 25-year-ago levels, projected to 11.4M cases by 2050. Heart failure — driven by metabolic syndrome + improved survival from acute MI — is now 45% of cardiovascular deaths in 2020-2021.
+
+**Third finding — genuine surprise:** Semaglutide outperforms tirzepatide for cardiovascular outcomes despite tirzepatide's superior weight loss (STEER 2026, 29-57% lower MACE for semaglutide). If confirmed, this suggests a GLP-1 receptor-specific cardiac mechanism independent of weight loss — reframing the GLP-1 story from "weight drug with CV benefits" to "direct cardiac therapeutic that also causes weight loss."
+
+**Fourth finding — new safety signal:** GLP-1 nutritional deficiencies at 12.7% at 6 months, vitamin D at 13.6% by 12 months (n=461,382 users). Five major medical societies issued joint advisory. This is a public health signal at population scale that the current prescribing infrastructure is not equipped to monitor or correct.
+
+**Fifth finding — clinical AI deskilling now has RCT evidence:** Colonoscopy ADR dropped 28.4%→22.4% when endoscopists returned to non-AI practice after extended AI use (multicenter RCT). Radiology false positives +12% from erroneous AI prompts. 30%+ diagnosis reversals in pathology under time pressure with incorrect AI suggestions. The human-in-the-loop degradation claim moves from mechanism-based to empirically-validated.
+
+**Confidence shifts:**
+- Belief 1 (healthspan binding constraint): **STRENGTHENED further** — the continuous-treatment pattern generalizing across intervention types provides the mechanistic basis for why the failure compounds: every policy removing continuous support (SNAP, Medicaid GLP-1) reverses accumulated benefit.
+- Belief 5 (clinical AI centaur safety): **STRENGTHENED** — deskilling moved from theoretical to RCT-demonstrated. Colonoscopy ADR drop is a measurable patient outcome, not just a task metric.
+- Belief 3 (structural misalignment): **UNCHANGED** — OBBBA Medicaid work requirement December 2026 mandatory national deadline is the most concrete expression of structural misalignment yet.
+
+**Sources archived this session:** 8 (BCBS/Prime GLP-1 adherence doubling, Lancet metabolic rebound, SCORE/STEER real-world CV, JACC Stats 2026, HFSA 2024/2025, Danish digital GLP-1 program, GLP-1 nutritional deficiency, OBBBA SNAP cuts, OBBBA Medicaid work requirements, STEER semaglutide vs tirzepatide cardiac mechanism)
+**Extraction candidates:** GLP-1 continuous-treatment dependency claim (generalization from two intervention types); CVD bifurcation updated with JACC/HFSA data; clinical AI deskilling confidence upgrade; semaglutide GLP-1R cardiac mechanism (speculative); GLP-1 nutritional deficiency as population-level safety signal
