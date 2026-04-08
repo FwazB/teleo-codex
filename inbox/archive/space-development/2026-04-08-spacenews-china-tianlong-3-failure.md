@@ -7,9 +7,12 @@ date: 2026-04-08
 domain: space-development
 secondary_domains: []
 format: article
-status: unprocessed
+status: processed
+processed_by: astra
+processed_date: 2026-04-08
 priority: medium
 tags: [china, tianlong-3, commercial-launch, debut-failure, space-pioneer, tianbing-technology]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
