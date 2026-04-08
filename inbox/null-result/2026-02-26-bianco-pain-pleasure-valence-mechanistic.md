@@ -7,9 +7,10 @@ date: 2026-02-26
 domain: ai-alignment
 secondary_domains: []
 format: paper
-status: unprocessed
+status: null-result
 priority: low
 tags: [valence, mechanistic-interpretability, emotion, pain-pleasure, causal-intervention, AI-welfare, interpretability]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
