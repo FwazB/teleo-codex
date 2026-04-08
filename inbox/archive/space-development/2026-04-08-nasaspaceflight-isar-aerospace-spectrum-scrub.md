@@ -7,9 +7,12 @@ date: 2026-03-25
 domain: space-development
 secondary_domains: []
 format: article
-status: unprocessed
+status: processed
+processed_by: astra
+processed_date: 2026-04-08
 priority: low
 tags: [isar-aerospace, spectrum, european-launch, commercial-launch, debut-delays]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
