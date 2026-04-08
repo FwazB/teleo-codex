@@ -7,9 +7,12 @@ date: 2026-01-01
 domain: health
 secondary_domains: []
 format: journal-article
-status: unprocessed
+status: processed
+processed_by: vida
+processed_date: 2026-04-08
 priority: high
 tags: [GLP-1, semaglutide, tirzepatide, cardiovascular, MACE, real-world-evidence, ASCVD, heart-failure]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
