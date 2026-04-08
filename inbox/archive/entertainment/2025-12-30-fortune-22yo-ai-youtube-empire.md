@@ -7,9 +7,12 @@ date: 2025-12-30
 domain: entertainment
 secondary_domains: [internet-finance]
 format: article
-status: unprocessed
+status: processed
+processed_by: clay
+processed_date: 2026-04-08
 priority: medium
 tags: [ai-slop, faceless-channels, youtube, monetization, solo-creator, no-community, pre-enforcement]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
