@@ -7,9 +7,10 @@ date: 2026-04-08
 domain: internet-finance
 secondary_domains: []
 format: article
-status: unprocessed
+status: null-result
 priority: medium
 tags: [metadao, superclaw, futarchy, liquidation, governance, belief-3-test, thin-markets]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
