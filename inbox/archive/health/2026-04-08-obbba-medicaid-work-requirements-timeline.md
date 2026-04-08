@@ -7,9 +7,12 @@ date: 2026-01-23
 domain: health
 secondary_domains: []
 format: report
-status: unprocessed
+status: processed
+processed_by: vida
+processed_date: 2026-04-08
 priority: high
 tags: [OBBBA, Medicaid, work-requirements, coverage-loss, access, implementation, VBC, policy]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
