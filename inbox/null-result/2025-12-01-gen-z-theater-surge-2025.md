@@ -7,9 +7,10 @@ date: 2025-12-26
 domain: entertainment
 secondary_domains: []
 format: article
-status: unprocessed
+status: null-result
 priority: medium
 tags: [gen-z, theater, experiential, community, human-content, authenticity, box-office]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
