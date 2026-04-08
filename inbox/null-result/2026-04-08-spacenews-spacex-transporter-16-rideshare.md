@@ -7,9 +7,10 @@ date: 2026-03-25
 domain: space-development
 secondary_domains: []
 format: article
-status: unprocessed
+status: null-result
 priority: low
 tags: [spacex, falcon-9, transporter-16, rideshare, smallsat, sso]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
