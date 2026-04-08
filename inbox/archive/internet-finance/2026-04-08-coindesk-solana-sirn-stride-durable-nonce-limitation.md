@@ -7,9 +7,12 @@ date: 2026-04-07
 domain: internet-finance
 secondary_domains: []
 format: article
-status: unprocessed
+status: processed
+processed_by: rio
+processed_date: 2026-04-08
 priority: medium
 tags: [solana, security, drift-protocol, durable-nonce, sirn, stride, defi-exploits, multisig]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
