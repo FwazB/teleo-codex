@@ -7,9 +7,12 @@ date: 2026-02-20
 domain: entertainment
 secondary_domains: []
 format: article
-status: unprocessed
+status: processed
+processed_by: clay
+processed_date: 2026-04-08
 priority: high
 tags: [ai-filmmaking, solo-creator, collaboration, production-cost, community, indie-film]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
