@@ -36,7 +36,7 @@ The CFTC's Advance Notice of Proposed Rulemaking (ANPRM) on prediction markets (
 
 **KB connections:**
 - [[futarchy is manipulation-resistant because attack attempts create profitable opportunities for arbitrageurs]] — this is the governance function argument that distinguishes futarchy markets from sports prediction; it's not in the comment record
-- [[Futarchy solves trustless joint ownership not just better decision-making]] — the joint ownership/governance function is what makes futarchy markets categorically different from sports betting; this distinction is the core of the comment that hasn't been filed
+- Futarchy solves trustless joint ownership not just better decision-making — the joint ownership/governance function is what makes futarchy markets categorically different from sports betting; this distinction is the core of the comment that hasn't been filed
 - Session 9 (March 22) finding: Five major law firms analyzed the ANPRM; none mentioned the governance use case. Pattern confirmed and persists.
 
 **Extraction hints:**

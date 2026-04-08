@@ -44,8 +44,8 @@ Based on a single aggregated source (MetaDAO governance tracking, low confidence
 
 **KB connections:**
 - [[MetaDAOs futarchy implementation shows limited trading volume in uncontested decisions]] — thin volume is an established pattern; Superclaw is an extreme case
-- [[Futarchy solves trustless joint ownership not just better decision-making]] — the "trustless exit rights" property is what's being tested here
-- [[Decision markets make majority theft unprofitable through conditional token arbitrage]] — this mechanism requires sufficient liquidity for arbitrage to operate; at $682/day, the mechanism may not activate
+- Futarchy solves trustless joint ownership not just better decision-making — the "trustless exit rights" property is what's being tested here
+- Decision markets make majority theft unprofitable through conditional token arbitrage — this mechanism requires sufficient liquidity for arbitrage to operate; at $682/day, the mechanism may not activate
 
 **Extraction hints:**
 1. Do NOT extract a claim on this source alone — confirmation needed
@@ -56,7 +56,7 @@ Based on a single aggregated source (MetaDAO governance tracking, low confidence
 
 ## Curator Notes (structured handoff for extractor)
 
-PRIMARY CONNECTION: [[Futarchy solves trustless joint ownership not just better decision-making]] — the exit rights mechanism is the specific property of Belief #3 that Superclaw would test.
+PRIMARY CONNECTION: Futarchy solves trustless joint ownership not just better decision-making — the exit rights mechanism is the specific property of Belief #3 that Superclaw would test.
 
 WHY ARCHIVED: Flags a potential important data point for Belief #3 — but confirmation is needed before this source can support any claim. Archive it as a research prompt for the next session to verify via chain-level data.
 

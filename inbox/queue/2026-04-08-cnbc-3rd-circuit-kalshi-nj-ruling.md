@@ -35,7 +35,7 @@ The CFTC ANPRM comment period (RIN 3038-AF65) remains open through April 30, 202
 **KB connections:**
 - [[the DAO Reports rejection of voting as active management is the central legal hurdle for futarchy because prediction market trading must prove fundamentally more meaningful than token voting]] — the 3rd Circuit ruling is about centralized prediction markets; the DAO Report's challenge is still live for decentralized governance markets
 - [[futarchy-governed entities are structurally not securities because prediction market participation replaces the concentrated promoter effort that the Howey test requires]] — this ruling is about gaming classification, not securities classification; two separate regulatory vectors
-- [[Living Capital vehicles likely fail the Howey test for securities classification...]] — the Howey defense is now arguably LESS critical; gaming classification preemption from the 3rd Circuit may be more protective
+- Living Capital vehicles likely fail the Howey test for securities classification... — the Howey defense is now arguably LESS critical; gaming classification preemption from the 3rd Circuit may be more protective
 
 **Extraction hints:**
 1. Claim: "The 3rd Circuit's April 2026 Kalshi ruling creates federal preemption of state gambling law for CFTC-licensed prediction market DCMs but leaves decentralized governance markets in legal ambiguity because they cannot access the DCM licensing pathway"

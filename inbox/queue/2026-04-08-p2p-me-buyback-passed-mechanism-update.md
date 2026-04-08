@@ -39,7 +39,7 @@ P2P.me's $500K USDC buyback proposal passed MetaDAO futarchy governance on appro
 **What I expected but didn't find:** $P2P price data before and after the buyback approval. DEX tracking (Birdeye, DexScreener) inaccessible. Pine Analytics may have a follow-up piece — check pineanalytics.substack.com in the next session specifically for P2P.me post-TGE analysis.
 
 **KB connections:**
-- [[MetaDAO empirical results show smaller participants gaining influence through futarchy]] — this specific proposal is relevant as an example of post-TGE futarchy governance
+- MetaDAO empirical results show smaller participants gaining influence through futarchy — this specific proposal is relevant as an example of post-TGE futarchy governance
 - Performance-gated vesting (Belief #4 scope qualifier from Sessions 12-14) — the buyback is consistent with the performance alignment mechanism working as designed
 
 **Extraction hints:**
@@ -51,7 +51,7 @@ P2P.me's $500K USDC buyback proposal passed MetaDAO futarchy governance on appro
 
 ## Curator Notes (structured handoff for extractor)
 
-PRIMARY CONNECTION: [[MetaDAO empirical results show smaller participants gaining influence through futarchy]] — post-TGE buyback is an extension of the futarchy governance evidence chain.
+PRIMARY CONNECTION: MetaDAO empirical results show smaller participants gaining influence through futarchy — post-TGE buyback is an extension of the futarchy governance evidence chain.
 
 WHY ARCHIVED: Documents the post-TGE phase of P2P.me's governance lifecycle. Low-priority extraction — primarily enriches existing claims rather than generating new ones. The missing price impact data is the actual KB-relevant finding.
 

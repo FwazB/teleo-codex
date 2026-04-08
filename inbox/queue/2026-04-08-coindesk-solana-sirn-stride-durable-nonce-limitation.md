@@ -34,7 +34,7 @@ The Solana Foundation launched two security programs on April 7, 2026, in direct
 
 **KB connections:**
 - The "trust-shifted not trust-eliminated" framing from Session 14 is directly supported: SIRN/STRIDE improve human coordination response (the trust layer that was attacked) but cannot eliminate the attack surface because the attack surface is human coordination itself.
-- [[The blockchain coordination attractor state is programmable trust infrastructure...]] — the Drift case is the strongest evidence that the "programmable trust" framing requires qualification: the trust in coordinator identity remains, even if the trust in code execution is removed.
+- The blockchain coordination attractor state is programmable trust infrastructure... — the Drift case is the strongest evidence that the "programmable trust" framing requires qualification: the trust in coordinator identity remains, even if the trust in code execution is removed.
 
 **Extraction hints:**
 1. Claim: "Solana's durable nonce feature creates an indefinite pre-signed transaction validity window that standard multisig security models were not designed to handle, and the Solana Foundation's April 2026 SIRN/STRIDE response does not address this architectural gap"

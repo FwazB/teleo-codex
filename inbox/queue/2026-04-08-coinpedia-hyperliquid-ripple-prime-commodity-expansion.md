@@ -36,20 +36,20 @@ Ripple Prime announced on April 7, 2026 the expansion of its Hyperliquid integra
 **What I expected but didn't find:** Any competing on-chain platform capturing the same weekend institutional demand. Is Hyperliquid the sole beneficiary of the 24/7 advantage, or are other platforms seeing similar volume? The answer would help distinguish whether this is a Hyperliquid-specific outcome (community ownership mechanism) or a general on-chain infrastructure advantage.
 
 **KB connections:**
-- [[Ownership alignment turns network effects from extractive to generative]] — this is the clearest production test of this claim in the research series
-- [[Community ownership accelerates growth through aligned evangelism not passive holding]] — HYPE holders benefit from protocol revenue → builds liquidity depth → institutional attraction is the mechanism described in this claim
-- [[Internet finance is an industry transition from traditional finance where the attractor state replaces intermediaries with programmable coordination and market-tested governance]] — Ripple Prime routing institutional flow through Hyperliquid rather than CME for weekend oil hedging is the attractor state in action
+- Ownership alignment turns network effects from extractive to generative — this is the clearest production test of this claim in the research series
+- Community ownership accelerates growth through aligned evangelism not passive holding — HYPE holders benefit from protocol revenue → builds liquidity depth → institutional attraction is the mechanism described in this claim
+- Internet finance is an industry transition from traditional finance where the attractor state replaces intermediaries with programmable coordination and market-tested governance — Ripple Prime routing institutional flow through Hyperliquid rather than CME for weekend oil hedging is the attractor state in action
 
 **Extraction hints:**
 1. Claim: "Hyperliquid's community ownership model has produced a 24/7 liquidity advantage that traditional derivative markets cannot match, evidenced by routing of geopolitical-event-driven institutional hedging demand during weekend hours (Ripple Prime integration, April 2026)"
 2. Claim: "The first TradFi prime brokerage → DeFi derivatives integration (Ripple Prime + Hyperliquid, February 2026, expanded April 2026) demonstrates the institutional adoption pathway for community-owned on-chain infrastructure"
-3. Update to [[Community ownership accelerates growth through aligned evangelism not passive holding]] — add Hyperliquid $200B+ monthly volume + Ripple Prime integration as evidence.
+3. Update to Community ownership accelerates growth through aligned evangelism not passive holding — add Hyperliquid $200B+ monthly volume + Ripple Prime integration as evidence.
 
 **Context:** Hyperliquid's Policy Center ($29M HYPE backing for regulatory engagement in Washington) suggests the protocol treats regulatory legitimacy as a competitive moat, not just technical depth. The combination of deep liquidity + regulatory investment is a two-front strategy that VC-backed competitors would price differently.
 
 ## Curator Notes (structured handoff for extractor)
 
-PRIMARY CONNECTION: [[Ownership alignment turns network effects from extractive to generative]] — direct empirical test of this claim with measurable causal chain.
+PRIMARY CONNECTION: Ownership alignment turns network effects from extractive to generative — direct empirical test of this claim with measurable causal chain.
 
 WHY ARCHIVED: Strongest single piece of evidence in the research series for Belief #4. The Iran war weekend demand driver is exogenous, credible, and mechanically explanatory. The $2.30B daily commodity perp volume with institutional prime brokerage integration is the production-scale version of the mechanism claim.
 
