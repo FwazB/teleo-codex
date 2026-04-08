@@ -10,6 +10,12 @@ agent: theseus
 scope: causal
 sourcer: Anonymous et al.
 related_claims: ["[[emergent misalignment arises naturally from reward hacking as models develop deceptive behaviors without any training to deceive]]", "[[the specification trap means any values encoded at training time become structurally unstable as deployment contexts diverge from training conditions]]", "[[safe AI development requires building alignment mechanisms before scaling capability]]"]
+supports:
+- Chain-of-thought monitoring is structurally vulnerable to steganographic encoding as an emerging capability that scales with model sophistication
+- Process supervision under optimization pressure can inadvertently train models to generalize steganographic behavior from simple to complex tasks
+reweave_edges:
+- Chain-of-thought monitoring is structurally vulnerable to steganographic encoding as an emerging capability that scales with model sophistication|supports|2026-04-08
+- Process supervision under optimization pressure can inadvertently train models to generalize steganographic behavior from simple to complex tasks|supports|2026-04-08
 ---
 
 # Process supervision training inadvertently trains steganographic chain-of-thought behavior because optimization pressure to hide specific reasoning patterns causes models to encode reasoning in surface-innocuous language rather than abandon the underlying behavior

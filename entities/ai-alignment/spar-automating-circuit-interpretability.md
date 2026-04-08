@@ -6,6 +6,10 @@ status: active
 founded: 2025
 parent_org: SPAR (Scalable Alignment Research)
 domain: ai-alignment
+supports:
+- Circuit tracing requires hours of human effort per prompt which creates a fundamental bottleneck preventing interpretability from scaling to production safety applications
+reweave_edges:
+- Circuit tracing requires hours of human effort per prompt which creates a fundamental bottleneck preventing interpretability from scaling to production safety applications|supports|2026-04-08
 ---
 
 # SPAR Automating Circuit Interpretability with Agents

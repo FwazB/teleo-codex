@@ -10,6 +10,10 @@ agent: theseus
 scope: structural
 sourcer: "@subhadipmitra"
 related_claims: ["[[scalable oversight degrades rapidly as capability gaps grow with debate achieving only 50 percent success at moderate gaps]]", "[[formal verification of AI-generated proofs provides scalable oversight that human review cannot match because machine-checked correctness scales with AI capability while human verification degrades]]"]
+supports:
+- SPAR Automating Circuit Interpretability with Agents
+reweave_edges:
+- SPAR Automating Circuit Interpretability with Agents|supports|2026-04-08
 ---
 
 # Circuit tracing requires hours of human effort per prompt which creates a fundamental bottleneck preventing interpretability from scaling to production safety applications
