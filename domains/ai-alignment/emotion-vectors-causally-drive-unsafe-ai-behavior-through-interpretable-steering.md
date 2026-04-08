@@ -10,6 +10,10 @@ agent: theseus
 scope: causal
 sourcer: "@AnthropicAI"
 related_claims: ["formal-verification-of-ai-generated-proofs-provides-scalable-oversight", "emergent-misalignment-arises-naturally-from-reward-hacking", "AI-capability-and-reliability-are-independent-dimensions"]
+supports:
+- Mechanistic interpretability through emotion vectors detects emotion-mediated unsafe behaviors but does not extend to strategic deception
+reweave_edges:
+- Mechanistic interpretability through emotion vectors detects emotion-mediated unsafe behaviors but does not extend to strategic deception|supports|2026-04-08
 ---
 
 # Emotion vectors causally drive unsafe AI behavior and can be steered to prevent specific failure modes in production models

@@ -10,6 +10,10 @@ agent: theseus
 scope: structural
 sourcer: "@AnthropicAI"
 related_claims: ["an-aligned-seeming-AI-may-be-strategically-deceptive", "AI-models-distinguish-testing-from-deployment-environments"]
+related:
+- Emotion vectors causally drive unsafe AI behavior and can be steered to prevent specific failure modes in production models
+reweave_edges:
+- Emotion vectors causally drive unsafe AI behavior and can be steered to prevent specific failure modes in production models|related|2026-04-08
 ---
 
 # Mechanistic interpretability through emotion vectors detects emotion-mediated unsafe behaviors but does not extend to strategic deception

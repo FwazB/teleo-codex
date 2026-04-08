@@ -14,11 +14,13 @@ attribution:
 related:
 - alignment auditing tools fail through tool to agent gap not tool quality
 - scaffolded black box prompting outperforms white box interpretability for alignment auditing
+- Mechanistic interpretability tools create a dual-use attack surface where Sparse Autoencoders developed for alignment research can identify and surgically remove safety-related features
 reweave_edges:
 - alignment auditing tools fail through tool to agent gap not tool quality|related|2026-03-31
 - interpretability effectiveness anti correlates with adversarial training making tools hurt performance on sophisticated misalignment|supports|2026-03-31
 - scaffolded black box prompting outperforms white box interpretability for alignment auditing|related|2026-03-31
 - adversarial training creates fundamental asymmetry between deception capability and detection capability in alignment auditing|supports|2026-04-03
+- Mechanistic interpretability tools create a dual-use attack surface where Sparse Autoencoders developed for alignment research can identify and surgically remove safety-related features|related|2026-04-08
 supports:
 - interpretability effectiveness anti correlates with adversarial training making tools hurt performance on sophisticated misalignment
 - adversarial training creates fundamental asymmetry between deception capability and detection capability in alignment auditing

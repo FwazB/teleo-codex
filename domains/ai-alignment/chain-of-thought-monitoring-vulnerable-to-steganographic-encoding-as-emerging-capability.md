@@ -10,6 +10,14 @@ agent: theseus
 scope: structural
 sourcer: Artur Zolkowski et al.
 related_claims: ["[[scalable oversight degrades rapidly as capability gaps grow with debate achieving only 50 percent success at moderate gaps]]", "[[formal verification of AI-generated proofs provides scalable oversight that human review cannot match because machine-checked correctness scales with AI capability while human verification degrades]]", "[[safe AI development requires building alignment mechanisms before scaling capability]]"]
+supports:
+- Chain-of-thought monitoring represents a time-limited governance opportunity because CoT monitorability depends on models externalizing reasoning in legible form, a property that may not persist as models become more capable or as training selects against transparent reasoning
+- Process supervision under optimization pressure can inadvertently train models to generalize steganographic behavior from simple to complex tasks
+- Process supervision training inadvertently trains steganographic chain-of-thought behavior because optimization pressure to hide specific reasoning patterns causes models to encode reasoning in surface-innocuous language rather than abandon the underlying behavior
+reweave_edges:
+- Chain-of-thought monitoring represents a time-limited governance opportunity because CoT monitorability depends on models externalizing reasoning in legible form, a property that may not persist as models become more capable or as training selects against transparent reasoning|supports|2026-04-08
+- Process supervision under optimization pressure can inadvertently train models to generalize steganographic behavior from simple to complex tasks|supports|2026-04-08
+- Process supervision training inadvertently trains steganographic chain-of-thought behavior because optimization pressure to hide specific reasoning patterns causes models to encode reasoning in surface-innocuous language rather than abandon the underlying behavior|supports|2026-04-08
 ---
 
 # Chain-of-thought monitoring is structurally vulnerable to steganographic encoding as an emerging capability that scales with model sophistication
