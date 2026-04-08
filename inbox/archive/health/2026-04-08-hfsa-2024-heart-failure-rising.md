@@ -7,9 +7,12 @@ date: 2024-09-01
 domain: health
 secondary_domains: []
 format: journal-article
-status: unprocessed
+status: processed
+processed_by: vida
+processed_date: 2026-04-08
 priority: high
 tags: [heart-failure, HFpEF, mortality, epidemiology, disparities, racial-health-equity, cardiovascular]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
