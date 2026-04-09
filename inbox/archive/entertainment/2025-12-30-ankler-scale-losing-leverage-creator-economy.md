@@ -7,9 +7,12 @@ date: 2025-12-30
 domain: entertainment
 secondary_domains: []
 format: article
-status: unprocessed
+status: processed
+processed_by: clay
+processed_date: 2026-04-09
 priority: high
 tags: [creator-economy, scale, discovery, ai-flood, community, leverage, predictions]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
