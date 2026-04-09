@@ -7,10 +7,13 @@ date: 2024-01-01
 domain: entertainment
 secondary_domains: [grand-strategy]
 format: article
-status: unprocessed
+status: processed
+processed_by: clay
+processed_date: 2026-04-09
 priority: high
 tags: [narrative-infrastructure, narrative-failure, propagation, institutional-infrastructure, belief-1, disconfirmation, cultural-change]
 flagged_for_leo: ["The narrative-without-institutional-infrastructure failure case has implications for how TeleoHumanity's own narrative strategy should be designed. If narrative alone doesn't work, what institutional infrastructure does the collective need to propagate its narrative? This is Leo's territory."]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
