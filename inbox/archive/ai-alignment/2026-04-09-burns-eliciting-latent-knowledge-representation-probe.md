@@ -7,9 +7,12 @@ date: 2022-12-07
 domain: ai-alignment
 secondary_domains: []
 format: paper
-status: unprocessed
+status: processed
+processed_by: theseus
+processed_date: 2026-04-09
 priority: medium
 tags: [eliciting-latent-knowledge, elk, representation-probing, consistency-probing, contrast-consistent-search, CCS, B4]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
