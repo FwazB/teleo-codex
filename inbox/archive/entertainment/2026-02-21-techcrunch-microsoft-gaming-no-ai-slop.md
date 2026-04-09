@@ -7,10 +7,13 @@ date: 2026-02-21
 domain: entertainment
 secondary_domains: []
 format: article
-status: unprocessed
+status: processed
+processed_by: clay
+processed_date: 2026-04-09
 priority: medium
 tags: [microsoft, xbox, gaming, ai-slop, human-creativity, institutional-signal, phil-spencer, asha-sharma]
 flagged_for_theseus: ["'Soulless AI slop' is a proxy for an alignment question: what makes AI-generated content soulless? Is it lack of intentionality, lack of human perspective, lack of authentic authorship? The philosophical question embedded in Microsoft Gaming's commercial pledge deserves Theseus's analysis."]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
