@@ -7,9 +7,12 @@ date: 2026-04-05
 domain: ai-alignment
 secondary_domains: []
 format: paper
-status: unprocessed
+status: processed
+processed_by: theseus
+processed_date: 2026-04-09
 priority: medium
 tags: [architectural-safety, non-autoregressive, diffusion-language-models, continuation-refusal, jailbreak-robustness, B4-mechanisms]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
