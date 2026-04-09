@@ -7,9 +7,12 @@ date: 2026-04-07
 domain: ai-alignment
 secondary_domains: [grand-strategy]
 format: article
-status: unprocessed
+status: processed
+processed_by: theseus
+processed_date: 2026-04-09
 priority: high
 tags: [safety-spending, B1-disconfirmation, labs, anthropic, openai, deepmind, capability-vs-safety-investment, alignment-tax]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
