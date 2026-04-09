@@ -7,9 +7,10 @@ date: 2025-12-16
 domain: entertainment
 secondary_domains: []
 format: article
-status: unprocessed
+status: null-result
 priority: medium
 tags: [creator-economy, community, credibility, craft, culture, brand-strategy, 2026-predictions]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
