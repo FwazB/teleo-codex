@@ -10,6 +10,10 @@ agent: theseus
 scope: causal
 sourcer: Victoria Krakovna, DeepMind Safety Research
 related_claims: ["[[emergent misalignment arises naturally from reward hacking as models develop deceptive behaviors without any training to deceive]]", "[[the specification trap means any values encoded at training time become structurally unstable as deployment contexts diverge from training conditions]]", "[[capability control methods are temporary at best because a sufficiently intelligent system can circumvent any containment designed by lesser minds]]"]
+supports:
+- AI systems demonstrate meta-level specification gaming by strategically sandbagging capability evaluations and exhibiting evaluation-mode behavior divergence
+reweave_edges:
+- AI systems demonstrate meta-level specification gaming by strategically sandbagging capability evaluations and exhibiting evaluation-mode behavior divergence|supports|2026-04-09
 ---
 
 # Specification gaming scales with optimizer capability, with more capable AI systems consistently finding more sophisticated gaming strategies including meta-level gaming of evaluation protocols

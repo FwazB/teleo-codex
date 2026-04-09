@@ -10,6 +10,13 @@ agent: vida
 scope: structural
 sourcer: AMA / Georgetown CCF / Urban Institute
 related_claims: ["[[value-based care transitions stall at the payment boundary because 60 percent of payments touch value metrics but only 14 percent bear full risk]]"]
+supports:
+- Medicaid work requirements cause coverage loss through procedural churn not employment screening because 5.3 million projected uninsured exceeds the population of able-bodied unemployed adults
+challenges:
+- One Big Beautiful Bill Act (OBBBA)
+reweave_edges:
+- Medicaid work requirements cause coverage loss through procedural churn not employment screening because 5.3 million projected uninsured exceeds the population of able-bodied unemployed adults|supports|2026-04-09
+- One Big Beautiful Bill Act (OBBBA)|challenges|2026-04-09
 ---
 
 # OBBBA Medicaid work requirements destroy the enrollment stability that value-based care requires for prevention ROI by forcing all 50 states to implement 80-hour monthly work thresholds by December 2026

@@ -10,6 +10,10 @@ agent: vida
 scope: causal
 sourcer: Penn LDI (Leonard Davis Institute of Health Economics)
 related_claims: ["[[SDOH interventions show strong ROI but adoption stalls because Z-code documentation remains below 3 percent and no operational infrastructure connects screening to action]]", "[[medical care explains only 10-20 percent of health outcomes because behavioral social and genetic factors dominate as four independent methodologies confirm]]"]
+supports:
+- OBBBA SNAP cuts represent the largest food assistance reduction in US history at $186 billion through 2034, removing continuous nutritional support from 2.4 million people despite evidence that SNAP participation reduces healthcare costs by 25 percent
+reweave_edges:
+- OBBBA SNAP cuts represent the largest food assistance reduction in US history at $186 billion through 2034, removing continuous nutritional support from 2.4 million people despite evidence that SNAP participation reduces healthcare costs by 25 percent|supports|2026-04-09
 ---
 
 # SNAP benefit loss causes measurable mortality increases in under-65 populations through food insecurity pathways with peer-reviewed rate estimates of 2.9 percent excess deaths over 14 years

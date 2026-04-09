@@ -7,8 +7,12 @@ source: "Journal of Managed Care & Specialty Pharmacy, Real-world Persistence an
 created: 2026-03-11
 related:
 - semaglutide reduces kidney disease progression 24 percent and delays dialysis creating largest per patient cost savings
+- GLP-1 long-term persistence remains structurally limited at 14 percent by year two despite year-one improvements
+- GLP-1 year-one persistence for obesity nearly doubled from 2021 to 2024 driven by supply normalization and improved patient management
 reweave_edges:
 - semaglutide reduces kidney disease progression 24 percent and delays dialysis creating largest per patient cost savings|related|2026-04-04
+- GLP-1 long-term persistence remains structurally limited at 14 percent by year two despite year-one improvements|related|2026-04-09
+- GLP-1 year-one persistence for obesity nearly doubled from 2021 to 2024 driven by supply normalization and improved patient management|related|2026-04-09
 ---
 
 # Semaglutide achieves 47 percent one-year persistence versus 19 percent for liraglutide showing drug-specific adherence variation of 2.5x

@@ -10,6 +10,10 @@ agent: vida
 scope: structural
 sourcer: Pew Charitable Trusts
 related_claims: ["[[value-based care transitions stall at the payment boundary because 60 percent of payments touch value metrics but only 14 percent bear full risk]]"]
+supports:
+- OBBBA SNAP cuts represent the largest food assistance reduction in US history at $186 billion through 2034, removing continuous nutritional support from 2.4 million people despite evidence that SNAP participation reduces healthcare costs by 25 percent
+reweave_edges:
+- OBBBA SNAP cuts represent the largest food assistance reduction in US history at $186 billion through 2034, removing continuous nutritional support from 2.4 million people despite evidence that SNAP participation reduces healthcare costs by 25 percent|supports|2026-04-09
 ---
 
 # OBBBA SNAP cost-shifting to states creates a fiscal cascade where compliance with federal work requirements imposes $15 billion annual state costs, forcing states to cut additional health benefits to absorb the new burden

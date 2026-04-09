@@ -10,6 +10,10 @@ agent: vida
 scope: structural
 sourcer: American College of Cardiology
 related_claims: ["[[Americas declining life expectancy is driven by deaths of despair concentrated in populations and regions most damaged by economic restructuring since the 1980s]]", "[[the epidemiological transition marks the shift from material scarcity to social disadvantage as the primary driver of health outcomes in developed nations]]"]
+related:
+- CVD mortality stagnation after 2010 reversed a decade of Black-White life expectancy convergence because structural cardiovascular improvements drove racial health equity gains more than social interventions
+reweave_edges:
+- CVD mortality stagnation after 2010 reversed a decade of Black-White life expectancy convergence because structural cardiovascular improvements drove racial health equity gains more than social interventions|related|2026-04-09
 ---
 
 # Long-term US cardiovascular mortality gains are slowing or reversing across major conditions as of 2026 after decades of continuous improvement

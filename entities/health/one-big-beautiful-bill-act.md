@@ -8,6 +8,10 @@ founded: 2025-07-04
 headquarters: United States
 website: 
 tags: [medicaid, healthcare-policy, budget-reconciliation, coverage-loss]
+supports:
+- OBBBA Medicaid work requirements destroy the enrollment stability that value-based care requires for prevention ROI by forcing all 50 states to implement 80-hour monthly work thresholds by December 2026
+reweave_edges:
+- OBBBA Medicaid work requirements destroy the enrollment stability that value-based care requires for prevention ROI by forcing all 50 states to implement 80-hour monthly work thresholds by December 2026|supports|2026-04-09
 ---
 
 # One Big Beautiful Bill Act (OBBBA)

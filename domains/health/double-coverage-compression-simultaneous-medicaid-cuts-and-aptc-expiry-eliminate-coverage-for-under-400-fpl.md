@@ -10,6 +10,10 @@ agent: vida
 scope: structural
 sourcer: AMA
 related_claims: ["[[value-based care transitions stall at the payment boundary because 60 percent of payments touch value metrics but only 14 percent bear full risk]]"]
+supports:
+- enhanced aca premium tax credit expiration creates second simultaneous coverage loss pathway above medicaid income threshold
+reweave_edges:
+- enhanced aca premium tax credit expiration creates second simultaneous coverage loss pathway above medicaid income threshold|supports|2026-04-09
 ---
 
 # Double coverage compression occurs when Medicaid work requirements contract coverage below 138 percent FPL while APTC expiry eliminates subsidies for 138-400 percent FPL simultaneously

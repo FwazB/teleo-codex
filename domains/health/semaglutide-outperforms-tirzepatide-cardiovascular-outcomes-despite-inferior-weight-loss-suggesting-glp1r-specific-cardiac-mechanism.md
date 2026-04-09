@@ -10,6 +10,10 @@ agent: vida
 scope: causal
 sourcer: STEER investigators / Nature Medicine
 related_claims: ["[[GLP-1 receptor agonists are the largest therapeutic category launch in pharmaceutical history but their chronic use model makes the net cost impact inflationary through 2035]]"]
+supports:
+- Real-world semaglutide use in ASCVD patients shows 43-57% MACE reduction compared to 20% in SELECT trial because treated populations have better adherence and access creating positive selection bias
+reweave_edges:
+- Real-world semaglutide use in ASCVD patients shows 43-57% MACE reduction compared to 20% in SELECT trial because treated populations have better adherence and access creating positive selection bias|supports|2026-04-09
 ---
 
 # Semaglutide achieves 29-43 percent lower major adverse cardiovascular event rates compared to tirzepatide despite tirzepatide's superior weight loss suggesting a GLP-1 receptor-specific cardioprotective mechanism independent of weight reduction

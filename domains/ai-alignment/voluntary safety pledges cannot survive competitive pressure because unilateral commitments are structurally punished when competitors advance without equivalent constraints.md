@@ -11,6 +11,9 @@ supports:
 reweave_edges:
 - Anthropic|supports|2026-03-28
 - voluntary safety constraints without external enforcement are statements of intent not binding governance|supports|2026-03-31
+- Anthropic's internal resource allocation shows 6-8% safety-only headcount when dual-use research is excluded, revealing a material gap between public safety positioning and credible commitment|related|2026-04-09
+related:
+- Anthropic's internal resource allocation shows 6-8% safety-only headcount when dual-use research is excluded, revealing a material gap between public safety positioning and credible commitment
 ---
 
 # voluntary safety pledges cannot survive competitive pressure because unilateral commitments are structurally punished when competitors advance without equivalent constraints
