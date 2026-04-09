@@ -7,9 +7,12 @@ date: 2026-02-01
 domain: entertainment
 secondary_domains: []
 format: article
-status: unprocessed
+status: processed
+processed_by: clay
+processed_date: 2026-04-09
 priority: high
 tags: [ai-content, consumer-trust, authenticity, creator-economy, post-ai, transparency, disclosure]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
