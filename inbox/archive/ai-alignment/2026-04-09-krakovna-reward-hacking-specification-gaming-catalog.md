@@ -7,9 +7,12 @@ date: 2020-04-02
 domain: ai-alignment
 secondary_domains: []
 format: institutional-blog-post
-status: unprocessed
+status: processed
+processed_by: theseus
+processed_date: 2026-04-09
 priority: medium
 tags: [specification-gaming, reward-hacking, mesa-optimization, emergent-misalignment, B4, grounding-claims]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
