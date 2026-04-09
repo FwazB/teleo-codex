@@ -7,9 +7,12 @@ date: 2026-04-06
 domain: ai-alignment
 secondary_domains: [grand-strategy]
 format: evaluation-report
-status: unprocessed
+status: processed
+processed_by: theseus
+processed_date: 2026-04-09
 priority: high
 tags: [autonomous-replication, gpt5, metr, dangerous-capabilities, ASL4, critical-thresholds, B1, B4, concentration-risk]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
