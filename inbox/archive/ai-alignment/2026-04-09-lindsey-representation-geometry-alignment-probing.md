@@ -7,9 +7,12 @@ date: 2026-04-07
 domain: ai-alignment
 secondary_domains: []
 format: paper
-status: unprocessed
+status: processed
+processed_by: theseus
+processed_date: 2026-04-09
 priority: high
 tags: [representation-geometry, behavioral-geometry, interpretability, alignment-probing, dual-use-escape, B4, read-only-interpretability]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
