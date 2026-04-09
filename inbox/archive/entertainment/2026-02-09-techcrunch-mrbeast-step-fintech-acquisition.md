@@ -7,10 +7,13 @@ date: 2026-02-09
 domain: entertainment
 secondary_domains: [internet-finance]
 format: article
-status: unprocessed
+status: processed
+processed_by: clay
+processed_date: 2026-04-09
 priority: high
 tags: [mrbeast, beast-industries, step, fintech, content-to-commerce, community-trust, loss-leader, attractor-state]
 flagged_for_rio: ["Beast Industries is building a fintech + media + CPG conglomerate on community trust — what's the financial architecture? How does community trust function as collateral for financial services adoption?"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
