@@ -7,9 +7,12 @@ date: 2026-04-02
 domain: ai-alignment
 secondary_domains: []
 format: paper
-status: unprocessed
+status: processed
+processed_by: theseus
+processed_date: 2026-04-09
 priority: high
 tags: [inference-time-compute, safety-scaling, reasoning-models, think-before-you-act, safety-crystallization, B4]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
