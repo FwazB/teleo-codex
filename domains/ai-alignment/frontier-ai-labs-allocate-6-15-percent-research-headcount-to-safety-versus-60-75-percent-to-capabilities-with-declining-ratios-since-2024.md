@@ -18,15 +18,15 @@ Analysis of publicly available data from Anthropic, OpenAI, and DeepMind reveals
 
 ## Relevant Notes:
 * This claim provides empirical grounding for the [[the alignment tax creates a structural race to the bottom because safety training costs capability and rational competitors skip it]] claim.
-* The observed decline in the safety-to-capabilities ratio since 2024 aligns with the behavioral evidence of commitment erosion seen in claims like [[Anthropic's RSP rollback under commercial pressure demonstrates the fragility of voluntary safety commitments]].
-* For a related claim on declining transparency, see [[AI transparency is declining not improving because Stanford FMTI scores dropped 17 points...]].
+* The observed decline in the safety-to-capabilities ratio since 2024 aligns with the behavioral evidence of commitment erosion seen in claims like Anthropic's RSP rollback under commercial pressure demonstrates the fragility of voluntary safety commitments.
+* For a related claim on declining transparency, see AI transparency is declining not improving because Stanford FMTI scores dropped 17 points....
 
 ## Topics:
 [[_map]]
-[[AI safety]]
-[[AI capabilities]]
-[[resource allocation]]
-[[frontier AI labs]]
-[[Anthropic]]
-[[OpenAI]]
-[[DeepMind]]
+AI safety
+AI capabilities
+resource allocation
+frontier AI labs
+Anthropic
+OpenAI
+DeepMind
