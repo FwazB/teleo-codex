@@ -26,7 +26,7 @@ GnosisDAO governs the Gnosis ecosystem, including the Gnosis Chain and Condition
 ## Timeline
 
 - **2020** — GnosisDAO established to govern Gnosis ecosystem
-- **2026-02-07** — [[gnosisdao-gip145-advisory-futarchy-pilot]] Passed: 9-month advisory futarchy pilot with $100k liquidity, partnering with Futarchy Labs
+- **2026-02-07** — gnosisdao-gip145-advisory-futarchy-pilot Passed: 9-month advisory futarchy pilot with $100k liquidity, partnering with Futarchy Labs
 - **2026-02** — GIP-146 (Net Asset Value Transparency) passed with 87% support, requiring quarterly NAV per GNO reports
 - **2026-02** — GIP-147 (Ranked Choice Voting) passed for complex multi-option decisions
 - **2026-02** — Treasury management RFP attracted 22 applicants, selected via ranked choice voting

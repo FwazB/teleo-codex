@@ -30,7 +30,7 @@ Futarchy Labs builds futarchy tooling and infrastructure for DAOs, distinct from
 
 ## Timeline
 
-- **2026-02-07** — [[gnosisdao-gip145-advisory-futarchy-pilot]] Partnership announced: 9-month advisory futarchy pilot with GnosisDAO, $100k liquidity allocation
+- **2026-02-07** — gnosisdao-gip145-advisory-futarchy-pilot Partnership announced: 9-month advisory futarchy pilot with GnosisDAO, $100k liquidity allocation
 
 ## Strategic Position
 
