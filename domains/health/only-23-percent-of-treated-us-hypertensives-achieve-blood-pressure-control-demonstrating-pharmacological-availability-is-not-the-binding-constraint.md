@@ -13,10 +13,12 @@ attribution:
       context: "JACC longitudinal study 1999-2023, NHANES nationally representative data"
 supports:
 - hypertension related cvd mortality doubled 2000 2023 despite available treatment indicating behavioral sdoh failure
+- US hypertension-related cardiovascular mortality nearly doubled from 2000 to 2019 while treatment and control rates stagnated for 15 years demonstrating structural access failure not drug unavailability
 reweave_edges:
 - hypertension related cvd mortality doubled 2000 2023 despite available treatment indicating behavioral sdoh failure|supports|2026-03-31
 - food as medicine interventions produce clinically significant improvements during active delivery but benefits fully revert when structural food environment support is removed|related|2026-04-03
 - generic digital health deployment reproduces existing disparities by disproportionately benefiting higher income users despite nominal technology access equity|related|2026-04-03
+- US hypertension-related cardiovascular mortality nearly doubled from 2000 to 2019 while treatment and control rates stagnated for 15 years demonstrating structural access failure not drug unavailability|supports|2026-04-10
 related:
 - food as medicine interventions produce clinically significant improvements during active delivery but benefits fully revert when structural food environment support is removed
 - generic digital health deployment reproduces existing disparities by disproportionately benefiting higher income users despite nominal technology access equity

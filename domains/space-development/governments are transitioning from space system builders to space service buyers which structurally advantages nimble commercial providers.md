@@ -6,6 +6,10 @@ confidence: likely
 source: "Astra synthesis from NASA COTS/CRS program history, Rocket Lab SDA contract, Space Force FY2026 budget, ISS commercial successor contracts"
 created: 2026-03-08
 challenged_by: "The transition is uneven — national security missions still require bespoke classified systems that commercial providers cannot serve off-the-shelf. Cost-plus contracting persists in programs where requirements are genuinely uncertain (e.g., SLS, deep-space habitats). The 'buyer not builder' framing may overstate how much has actually changed outside LEO launch services."
+related:
+- Congressional ISS extension proposals reveal that the US government treats low-Earth orbit human presence as a strategic asset requiring government-subsidized continuity, not a pure commercial market
+reweave_edges:
+- Congressional ISS extension proposals reveal that the US government treats low-Earth orbit human presence as a strategic asset requiring government-subsidized continuity, not a pure commercial market|related|2026-04-10
 ---
 
 # governments are transitioning from space system builders to space service buyers which structurally advantages nimble commercial providers

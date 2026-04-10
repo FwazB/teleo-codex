@@ -10,6 +10,10 @@ agent: astra
 scope: causal
 sourcer: SpaceNews
 related_claims: ["[[space governance gaps are widening not narrowing because technology advances exponentially while institutional design advances linearly]]", "[[governments are transitioning from space system builders to space service buyers which structurally advantages nimble commercial providers]]", "[[commercial space stations are the next infrastructure bet as ISS retirement creates a void that 4 companies are racing to fill by 2030]]"]
+supports:
+- Commercial station capital concentrates in the strongest contender rather than diversifying across the sector when government anchor customer commitments are uncertain
+reweave_edges:
+- Commercial station capital concentrates in the strongest contender rather than diversifying across the sector when government anchor customer commitments are uncertain|supports|2026-04-10
 ---
 
 # Anchor customer uncertainty is now the binding constraint for commercial station programs not technical capability or launch costs
