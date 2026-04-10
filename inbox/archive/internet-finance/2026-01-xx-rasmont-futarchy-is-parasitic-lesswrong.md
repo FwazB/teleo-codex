@@ -7,10 +7,13 @@ date: 2025-12-01
 domain: internet-finance
 secondary_domains: [ai-alignment]
 format: article
-status: unprocessed
+status: processed
+processed_by: rio
+processed_date: 2026-04-10
 priority: high
 tags: [futarchy, mechanism-design, causal-inference, prediction-markets, criticism, structural-flaw]
 flagged_for_theseus: ["causal inference / evidential vs causal decision theory angle — Rasmont's argument is essentially that futarchy implements evidential decision theory when it needs causal decision theory"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
