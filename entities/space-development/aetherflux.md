@@ -9,6 +9,10 @@ status: active
 industry: [space-based solar power, orbital data centers, space infrastructure]
 website: 
 domain: space-development
+supports:
+- Breakthrough Energy Ventures' investment in Aetherflux's orbital solar infrastructure signals that space-based solar power has achieved credibility as a climate technology investment category at institutional investor level
+reweave_edges:
+- Breakthrough Energy Ventures' investment in Aetherflux's orbital solar infrastructure signals that space-based solar power has achieved credibility as a climate technology investment category at institutional investor level|supports|2026-04-10
 ---
 
 # Aetherflux

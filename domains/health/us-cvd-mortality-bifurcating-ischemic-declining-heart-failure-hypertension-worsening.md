@@ -14,10 +14,12 @@ supports:
 - Hypertensive disease mortality doubled in the US from 1999 to 2023, becoming the leading contributing cause of cardiovascular death by 2022 because obesity and sedentary behavior create treatment-resistant metabolic burden
 - Midlife CVD mortality (ages 40-64) increased in many US states after 2010 representing a reversal not merely stagnation
 - US heart failure mortality in 2023 exceeds its 1999 baseline after a 12-year reversal, demonstrating that improved acute ischemic care creates a larger pool of survivors with cardiometabolic disease burden
+- Long-term US cardiovascular mortality gains are slowing or reversing across major conditions as of 2026 after decades of continuous improvement
 reweave_edges:
 - Hypertensive disease mortality doubled in the US from 1999 to 2023, becoming the leading contributing cause of cardiovascular death by 2022 because obesity and sedentary behavior create treatment-resistant metabolic burden|supports|2026-04-07
 - Midlife CVD mortality (ages 40-64) increased in many US states after 2010 representing a reversal not merely stagnation|supports|2026-04-07
 - US heart failure mortality in 2023 exceeds its 1999 baseline after a 12-year reversal, demonstrating that improved acute ischemic care creates a larger pool of survivors with cardiometabolic disease burden|supports|2026-04-07
+- Long-term US cardiovascular mortality gains are slowing or reversing across major conditions as of 2026 after decades of continuous improvement|supports|2026-04-10
 ---
 
 # US CVD mortality is bifurcating with ischemic heart disease declining while heart failure and hypertensive disease reach all-time highs revealing that aggregate improvement masks structural deterioration in cardiometabolic health

@@ -13,9 +13,11 @@ related_claims: ["[[Big Food companies engineer addictive products by hacking ev
 supports:
 - us cvd mortality bifurcating ischemic declining heart failure hypertension worsening
 - Hypertension became the primary contributing cardiovascular cause of death in the US since 2022 marking a shift from acute ischemia to chronic metabolic disease as the dominant CVD mortality driver
+- US hypertension-related cardiovascular mortality nearly doubled from 2000 to 2019 while treatment and control rates stagnated for 15 years demonstrating structural access failure not drug unavailability
 reweave_edges:
 - us cvd mortality bifurcating ischemic declining heart failure hypertension worsening|supports|2026-04-04
 - Hypertension became the primary contributing cardiovascular cause of death in the US since 2022 marking a shift from acute ischemia to chronic metabolic disease as the dominant CVD mortality driver|supports|2026-04-07
+- US hypertension-related cardiovascular mortality nearly doubled from 2000 to 2019 while treatment and control rates stagnated for 15 years demonstrating structural access failure not drug unavailability|supports|2026-04-10
 ---
 
 # Hypertensive disease mortality doubled in the US from 1999 to 2023, becoming the leading contributing cause of cardiovascular death by 2022 because obesity and sedentary behavior create treatment-resistant metabolic burden

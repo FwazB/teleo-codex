@@ -14,6 +14,9 @@ related:
 - Real-world semaglutide use in ASCVD patients shows 43-57% MACE reduction compared to 20% in SELECT trial because treated populations have better adherence and access creating positive selection bias
 reweave_edges:
 - Real-world semaglutide use in ASCVD patients shows 43-57% MACE reduction compared to 20% in SELECT trial because treated populations have better adherence and access creating positive selection bias|related|2026-04-09
+- Semaglutide achieves 29-43 percent lower major adverse cardiovascular event rates compared to tirzepatide despite tirzepatide's superior weight loss suggesting a GLP-1 receptor-specific cardioprotective mechanism independent of weight reduction|supports|2026-04-10
+supports:
+- Semaglutide achieves 29-43 percent lower major adverse cardiovascular event rates compared to tirzepatide despite tirzepatide's superior weight loss suggesting a GLP-1 receptor-specific cardioprotective mechanism independent of weight reduction
 ---
 
 # Semaglutide produces superior cardiovascular outcomes compared to tirzepatide despite achieving less weight loss because GLP-1 receptor-specific cardiac mechanisms operate independently of weight reduction

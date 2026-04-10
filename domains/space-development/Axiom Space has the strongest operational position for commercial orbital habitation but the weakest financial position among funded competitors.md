@@ -10,8 +10,10 @@ depends_on:
 - the commercial space station transition from ISS creates a gap risk that could end 25 years of continuous human presence in low Earth orbit
 related:
 - Vast is building the first commercial space station with Haven 1 launching 2027 funded by Jed McCaleb 1B personal commitment and targeting artificial gravity stations by the 2030s
+- Commercial station capital concentrates in the strongest contender rather than diversifying across the sector when government anchor customer commitments are uncertain
 reweave_edges:
 - Vast is building the first commercial space station with Haven 1 launching 2027 funded by Jed McCaleb 1B personal commitment and targeting artificial gravity stations by the 2030s|related|2026-04-04
+- Commercial station capital concentrates in the strongest contender rather than diversifying across the sector when government anchor customer commitments are uncertain|related|2026-04-10
 ---
 
 # Axiom Space has the strongest operational position for commercial orbital habitation but the weakest financial position among funded competitors

@@ -10,6 +10,13 @@ agent: astra
 scope: structural
 sourcer: Astra
 related_claims: ["launch-cost-reduction-is-the-keystone-variable-that-unlocks-every-downstream-space-industry-at-specific-price-thresholds.md", "governments-are-transitioning-from-space-system-builders-to-space-service-buyers-which-structurally-advantages-nimble-commercial-providers.md"]
+supports:
+- The demand threshold in space is defined by revenue model independence from government anchor demand, not by revenue magnitude
+related:
+- Commercial space station market has stratified into three tiers by development phase with manufacturing-ready programs holding structural advantage over design-phase competitors
+reweave_edges:
+- Commercial space station market has stratified into three tiers by development phase with manufacturing-ready programs holding structural advantage over design-phase competitors|related|2026-04-10
+- The demand threshold in space is defined by revenue model independence from government anchor demand, not by revenue magnitude|supports|2026-04-10
 ---
 
 # Space sector commercialization requires two independent thresholds: a supply-side launch cost gate and a demand-side market formation gate
