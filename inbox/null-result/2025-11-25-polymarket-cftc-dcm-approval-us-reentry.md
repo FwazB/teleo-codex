@@ -7,9 +7,10 @@ date: 2025-11-25
 domain: internet-finance
 secondary_domains: []
 format: article
-status: unprocessed
+status: null-result
 priority: medium
 tags: [polymarket, cftc, dcm, regulation, prediction-markets, us-market, qcx-acquisition]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
