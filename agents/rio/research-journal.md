@@ -539,3 +539,30 @@ Note: Tweet feeds empty for sixteenth consecutive session. Web research function
 **Cross-session pattern update (16 sessions):**
 9. NEW S16: *Federal preemption confirmed, decentralized governance exposed* — 3rd Circuit ruling creates a fork in the regulatory road: CFTC-licensed centralized platforms are protected; decentralized on-chain governance markets face a preemption asymmetry where the DCM license path is inaccessible. This is a structural scoping of Belief #6 that previous sessions didn't have enough legal precedent to make.
 10. UPDATED S16: *Hyperliquid as Belief #4 production test* — Iran war weekend demand routing to Hyperliquid completes the causal chain: community ownership → liquidity depth → institutional integration → real-world demand capture → compounding advantage. This is the cleanest mechanism test in the research series.
+
+## Session 2026-04-10
+
+**Question:** What is the post-3rd Circuit regulatory landscape for prediction markets, and is the DOJ's active litigation against states creating a DCM-license-first regulatory template that futarchy protocols can exploit?
+
+**Belief targeted:** Belief #3 (futarchy solves trustless joint ownership) — specifically, the claim that conditional prediction markets reliably identify value-improving policies. Searched for structural arguments that conditional markets cannot distinguish causal policy effects from selection effects.
+
+**Disconfirmation result:** Found it — Nicolas Rasmont's LessWrong post "Futarchy is Parasitic on What It Tries to Govern" makes a structural impossibility argument: conditional markets reward exploiting non-causal correlations (selection effects) rather than causal policy effects. The "Bronze Bull" example (wasteful policy approved because approval worlds correlate with prosperity) and "Bailout inversion" (beneficial emergency policy rejected because approval signals crisis) are formally stated. Post-hoc randomization fixes require implausibly high randomization rates (50%+) to work. This is the strongest structural critique I've encountered — distinct from manipulation failures or fraud cases in that it claims even perfect implementation fails. Partial rebuttal: MetaDAO's coin-price objective function partially resolves the welfare-futarchy version of this critique, but selection effects still apply. Belief #3 is slightly weaker.
+
+**Key finding:** DOJ escalated to affirmative suits against 3 states (April 2) + 3rd Circuit confirmed CFTC preemption (April 7) in the same week. This is the densest positive regulatory week for prediction markets since CLARITY Act passed the House. The pattern is confirmed: DOJ is now an active litigant defending CFTC-licensed prediction markets. This is stronger than any previous signal in the research series. However, the protection applies ONLY to DCM-licensed operators — decentralized on-chain protocols remain fully exposed and are invisible in the litigation.
+
+**Pattern update:**
+- Pattern 9 (federal preemption confirmed, decentralized governance exposed) — EXTENDED AND CONFIRMED. The 3rd Circuit ruling is the appellate-level confirmation; DOJ suits are the executive-level enforcement. Preemption asymmetry is now structural reality, not just legal theory.
+- Pattern NEW: "Advisory vs. binding futarchy is the key design distinction." GnosisDAO's advisory pilot (non-binding) potentially sidesteps Rasmont's structural critique because non-binding approval cannot create the selection/causation distortion. This suggests advisory futarchy may be epistemically superior to binding futarchy for information gathering, even if less operationally decisive.
+
+**Confidence shift:**
+- Belief #3 (futarchy solves trustless joint ownership): **SLIGHTLY WEAKER.** Rasmont's structural argument is the first formally stated impossibility claim I haven't been able to fully rebut. MetaDAO's coin-price objective partially addresses it; the advisory/binding distinction partially addresses it. But the core selection/causation problem is real and documented. Need to construct a formal rebuttal or acknowledge a scope limitation.
+- Belief #6 (regulatory defensibility): **STRONGER.** DOJ affirmative suits + 3rd Circuit ruling are stronger-than-expected executive+judicial alignment for DCM-licensed platforms. But the scope limitation from Session 16 (decentralized mechanism design is defensible in securities dimension, not necessarily in gaming classification dimension) is confirmed and sharpened.
+- Belief #4 (ownership alignment turns network effects generative): **STRONGER.** Hyperliquid Q1 2026: 29.7% perp market share, $5.6B peak, Ripple Prime institutional integration. The ownership-aligned production evidence is accumulating.
+
+**Sources archived:** 6 (3rd Circuit Kalshi ruling; DOJ affirmative suits 3 states; Rasmont futarchy parasitic; GnosisDAO advisory futarchy pilot; Frontiers DeSci futarchy paper; Torres Public Integrity Act; Hyperliquid HIP-4/institutional; Polymarket DCM re-entry) — actually 8.
+
+**Tweet feeds:** Empty 17th consecutive session. Web search functional. All findings via search/fetch.
+
+**Cross-session pattern update (17 sessions):**
+11. NEW S17: *Advisory futarchy may sidestep binding futarchy's structural information problem* — GnosisDAO's non-binding pilot, combined with Rasmont's structural critique of binding futarchy, suggests advisory prediction markets may provide cleaner causal signal than binding ones. This is a significant design implication: use binding futarchy for decision execution and advisory futarchy for information gathering.
+12. NEW S17: *Futarchy's structural critique (Rasmont) is the most important unresolved theoretical question in the domain* — stronger than manipulation concerns (session 4), stronger than liquidity thresholds (session 5), stronger than fraud cases (session 8). Needs formal KB treatment before Belief #3 can be considered robust.
