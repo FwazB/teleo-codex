@@ -7,9 +7,12 @@ date: 2026-04-08
 domain: internet-finance
 secondary_domains: []
 format: article
-status: unprocessed
+status: processed
+processed_by: rio
+processed_date: 2026-04-10
 priority: medium
 tags: [hyperliquid, prediction-markets, institutional, derivatives, hype, hip4, perps, market-share]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
