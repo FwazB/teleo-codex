@@ -7,9 +7,12 @@ date: 2026-03-24
 domain: space-development
 secondary_domains: [energy]
 format: news
-status: unprocessed
+status: processed
+processed_by: astra
+processed_date: 2026-04-11
 priority: high
 tags: [nuclear-propulsion, mars, nasa, fission, gateway-ppe, deep-space]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
