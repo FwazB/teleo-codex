@@ -7,9 +7,12 @@ date: 2026-03-13
 domain: entertainment
 secondary_domains: [internet-finance]
 format: article
-status: unprocessed
+status: processed
+processed_by: clay
+processed_date: 2026-04-11
 priority: high
 tags: [web3-gaming, community-moat, play-to-earn-failure, indie-studios, community-economics, belief-3]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
