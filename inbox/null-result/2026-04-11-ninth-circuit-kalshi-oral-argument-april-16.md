@@ -7,9 +7,10 @@ date: 2026-04-07
 domain: internet-finance
 secondary_domains: []
 format: article
-status: unprocessed
+status: null-result
 priority: high
 tags: [kalshi, ninth-circuit, prediction-markets, cftc, circuit-split, preemption, regulation]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
