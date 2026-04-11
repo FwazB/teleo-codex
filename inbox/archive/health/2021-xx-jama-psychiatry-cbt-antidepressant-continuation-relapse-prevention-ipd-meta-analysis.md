@@ -7,9 +7,12 @@ date: 2021-08-01
 domain: health
 secondary_domains: []
 format: research-paper
-status: unprocessed
+status: processed
+processed_by: vida
+processed_date: 2026-04-11
 priority: medium
 tags: [CBT, antidepressant, depression, relapse, psychotherapy, durability, sequential-therapy, behavioral-intervention]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
