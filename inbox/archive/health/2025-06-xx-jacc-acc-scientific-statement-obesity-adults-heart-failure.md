@@ -7,9 +7,12 @@ date: 2025-06-13
 domain: health
 secondary_domains: []
 format: scientific-statement
-status: unprocessed
+status: processed
+processed_by: vida
+processed_date: 2026-04-11
 priority: high
 tags: [ACC, heart-failure, HFpEF, obesity, GLP-1, semaglutide, tirzepatide, sarcopenia, clinical-guidance, 2025]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
