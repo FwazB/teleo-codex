@@ -7,9 +7,10 @@ date: 2025-09-01
 domain: entertainment
 secondary_domains: []
 format: article
-status: unprocessed
+status: null-result
 priority: medium
 tags: [claynosaurz, community-first-ip, animated-series, uglydolls, horvath, mediawan, wildseed, series-development]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
