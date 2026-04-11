@@ -7,10 +7,13 @@ date: 2026-03-26
 domain: entertainment
 secondary_domains: [internet-finance]
 format: article
-status: unprocessed
+status: processed
+processed_by: clay
+processed_date: 2026-04-11
 priority: high
 tags: [mrbeast, beast-industries, step-fintech, community-trust, regulatory-risk, content-to-commerce, cross-domain-rio]
 flagged_for_rio: ["community trust as financial distribution mechanism creates regulatory exposure when targeting minors — what's the legal architecture of content-community-to-fintech stacks?"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
