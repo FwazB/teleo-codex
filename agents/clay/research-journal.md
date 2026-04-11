@@ -275,3 +275,44 @@ The META-PATTERN is now even clearer: **Narrative shapes material outcomes not t
 1. "Narrative produces material outcomes only when coupled with institutional propagation infrastructure — without it, narrative shifts sentiment but fails to overcome institutionalized opposition"
 2. "Content-to-community-to-commerce stack generates ~6:1 revenue multiplier at top creator scale, with community trust replacing advertising costs"
 3. "Three independent platform institutions converged on human-creativity-as-quality-floor in 60 days (Jan-Feb 2026), confirming AI-only content has reached the commoditization floor"
+
+---
+
+## Session 2026-04-11 (Session 11)
+**Question:** What are the specific conditions under which narrative succeeds vs. fails to produce material outcomes — what's the variable that distinguishes Foundation→SpaceX (success despite no "mass adoption" required) from Google Glass (failure despite massive institutional support)?
+
+**Belief targeted:** Belief 1 (narrative as civilizational infrastructure) — targeted disconfirmation: find cases where narrative + institutional support BOTH existed but material outcomes still failed. If common, Session 10's "institutional propagation" refinement needs a third variable.
+
+**Disconfirmation result:** Found the SPECIFIC MECHANISM variable — not falsification but precision. "Institutional support" isn't the key variable. The key variable is whether the pipeline runs through CONCENTRATED ACTORS (who can make unilateral decisions with their own resources) or requires DISTRIBUTED CONSUMER ADOPTION (where millions of independent decisions are needed). Three case studies confirm the pattern:
+
+- Google Glass (2013-2014): Google's full resources + massive narrative → required each consumer to decide independently to wear a computer on their face → FAILED. Internal institutional support eroded when key people (Parviz, Wong) departed — showing "institutional support" is people-anchored, not structure-anchored.
+- VR Wave 1 (2016-2017): Facebook's $2B Oculus investment + massive narrative → required millions of consumer decisions at $400-1200 adoption cost → FAILED. Same narrative succeeded in Wave 2 when hardware dropped to $299 — confirming the barrier is ADOPTION COST THRESHOLD, not narrative quality.
+- 3D Printing consumer revolution: Billions in investment, "Makers" narrative → required distributed household decisions → FAILED consumer adoption. Same technology SUCCEEDED in industrial settings where concentrated actors made unilateral internal decisions.
+
+**The model:** Fiction-to-reality pipeline produces material outcomes reliably through concentrated actors (founders, executives, institutions) who make unilateral decisions from narrative-derived philosophical architecture. It fails when requiring distributed consumer adoption as the final mechanism. The threshold insight: distributed adoption isn't binary — below adoption-cost threshold, it works (VR Wave 2); above threshold, only concentrated actors can act.
+
+**Key finding:** The concentrated-actor model explains the full pattern across 11 sessions: Foundation→SpaceX works (Musk = concentrated actor), French Red Team works (Defense Innovation Agency = concentrated institutional actor), LGB media change took decades (required distributed political adoption), Google Glass failed (required distributed consumer adoption). One model explains all the cases. This is the most structurally significant finding of the entire research arc.
+
+**Secondary finding:** Web3 gaming great reset confirms Belief 3 with a critical refinement. 90%+ of TGEs failed (play-to-earn = speculation-anchored community). Indie studios (5-20 people, <$500K budgets) now account for 70% of active Web3 players (genuine-engagement community). The community moat is real, but only when anchored in genuine engagement — not financial speculation. This is the Claynosaurz vs. BAYC distinction, now validated at industry scale.
+
+**Tertiary finding:** Beast Industries $2.6B confirms Session 10's 6:1 content-to-commerce ratio. But Warren letter on Step acquisition introduces regulatory complication: community trust as financial distribution mechanism creates regulatory exposure proportional to audience vulnerability. The "content-to-commerce" stack is proven but requires fiduciary responsibility standards when the commerce involves minors.
+
+**Pattern update:** ELEVEN-SESSION ARC:
+- Sessions 1-6: Community-owned IP structural advantages
+- Session 7: Foundation→SpaceX pipeline verified
+- Session 8: French Red Team = institutional commissioning; production cost collapse confirmed
+- Session 9: Community-less AI model tried at scale → eliminated by platform enforcement
+- Session 10: Narrative failure mechanism identified (institutional propagation needed); creator economy bifurcation confirmed; MrBeast loss-leader model
+- Session 11: Concentrated-actor model identified — the specific variable explaining pipeline success/failure
+
+The META-PATTERN through 11 sessions: **The fiction-to-reality pipeline works through concentrated actors, not mass narratives.** Every confirmed success case (Foundation→SpaceX, French Red Team, industrial 3D printing, community-first IP) involves concentrated actors making unilateral decisions. Every confirmed failure case (Google Glass, VR Wave 1, 3D printing consumer, early NFT speculation) involves distributed adoption requirements. This is now the load-bearing claim for Belief 1.
+
+**Confidence shift:**
+- Belief 1 (narrative as civilizational infrastructure): FURTHER REFINED AND STRENGTHENED. Now has a specific, testable mechanism: "does the pipeline run through a concentrated actor or require distributed adoption?" This is falsifiable and predictive — it enables forecasts about which narrative→material outcome attempts will work. Three new case studies (Google Glass, VR Wave 1, 3D Printing) corroborate the model.
+- Belief 2 (fiction-to-reality pipeline is real but probabilistic): STRENGTHENED — the concentrated-actor model resolves the "probabilistic" qualifier. The pipeline is reliable for concentrated actors; probabilistic/slow for distributed adoption. The uncertainty is no longer random — it's systematically tied to adoption mechanism.
+- Belief 3 (production cost collapse → community = new scarcity): REFINED — community moat requires genuine engagement binding, not just any community mechanism. Speculation-anchored community is fragile (Web3 gaming lesson). The refinement makes the belief more specific.
+
+**New claim candidates (should be extracted next session):**
+1. PRIMARY: "The fiction-to-reality pipeline produces material outcomes through concentrated actors (founders, executives, institutions) who make unilateral decisions from narrative-derived philosophical architecture; it produces delayed or no outcomes when requiring distributed consumer adoption as the final mechanism"
+2. REFINEMENT: "Community anchored in genuine engagement (skill, progression, narrative, shared creative identity) sustains economic value through market cycles while speculation-anchored communities collapse — the community moat requires authentic binding mechanisms not financial incentives"
+3. COMPLICATION: "The content-to-community-to-commerce stack's power as financial distribution creates regulatory responsibility proportional to audience vulnerability — community trust deployed with minors requires fiduciary standards"
