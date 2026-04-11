@@ -7,9 +7,10 @@ date: 2024-01-01
 domain: entertainment
 secondary_domains: []
 format: article
-status: unprocessed
+status: null-result
 priority: high
 tags: [fiction-to-reality, concentrated-actor, distributed-adoption, belief-1, narrative-infrastructure, philosophy-architecture, foundation-spacex, disconfirmation]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
