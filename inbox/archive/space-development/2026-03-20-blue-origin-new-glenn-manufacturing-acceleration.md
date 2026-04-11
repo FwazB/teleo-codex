@@ -7,9 +7,12 @@ date: 2026-03-20
 domain: space-development
 secondary_domains: []
 format: news
-status: unprocessed
+status: processed
+processed_by: astra
+processed_date: 2026-04-11
 priority: medium
 tags: [new-glenn, blue-origin, manufacturing, terawave, launch-cadence, vertically-integrated]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
