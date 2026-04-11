@@ -7,10 +7,11 @@ date: 2025-08-12
 domain: health
 secondary_domains: [ai-alignment]
 format: commentary
-status: unprocessed
+status: null-result
 priority: medium
 tags: [clinical-AI, deskilling, never-skilling, medical-training, colonoscopy, physician-skills, Lancet]
 flagged_for_theseus: ["Lancet editorial on deskilling as a mainstream safety concern; 'never-skilling' framing gaining institutional recognition"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
