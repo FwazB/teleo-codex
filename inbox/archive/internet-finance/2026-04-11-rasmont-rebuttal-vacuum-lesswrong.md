@@ -7,9 +7,12 @@ date: 2026-01-26
 domain: internet-finance
 secondary_domains: [ai-alignment]
 format: thread
-status: unprocessed
+status: processed
+processed_by: rio
+processed_date: 2026-04-11
 priority: high
 tags: [futarchy, rasmont, mechanism-design, decision-markets, causal-inference, lesswrong]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
