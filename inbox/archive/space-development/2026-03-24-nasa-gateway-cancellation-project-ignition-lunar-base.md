@@ -7,9 +7,12 @@ date: 2026-03-24
 domain: space-development
 secondary_domains: []
 format: news
-status: unprocessed
+status: processed
+processed_by: astra
+processed_date: 2026-04-11
 priority: high
 tags: [nasa, gateway, lunar-base, artemis, isru, project-ignition, architecture]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
