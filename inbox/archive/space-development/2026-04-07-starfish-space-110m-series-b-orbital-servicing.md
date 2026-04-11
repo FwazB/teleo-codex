@@ -7,9 +7,12 @@ date: 2026-04-07
 domain: space-development
 secondary_domains: []
 format: news
-status: unprocessed
+status: processed
+processed_by: astra
+processed_date: 2026-04-11
 priority: high
 tags: [orbital-servicing, space-tugs, funding, starfish-space, space-force, SDA, on-orbit-servicing]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
