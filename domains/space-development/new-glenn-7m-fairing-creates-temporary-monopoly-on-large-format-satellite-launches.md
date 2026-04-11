@@ -2,7 +2,7 @@
 type: claim
 domain: space-development
 description: "Physical fairing size constraints create captive customer dynamics where satellites requiring >5m fairings have no alternative launch provider"
-confidence: experimental
+confidence: likely
 source: NextBigFuture February 2026 report, AST SpaceMobile Block 2 specifications
 created: 2026-04-11
 title: New Glenn's 7-meter commercial fairing creates a temporary monopoly on large-format satellite launches until Starship enters commercial service
