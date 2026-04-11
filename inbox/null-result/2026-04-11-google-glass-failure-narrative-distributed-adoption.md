@@ -7,9 +7,10 @@ date: 2024-01-01
 domain: entertainment
 secondary_domains: []
 format: article
-status: unprocessed
+status: null-result
 priority: high
 tags: [narrative-failure, google-glass, distributed-adoption, fiction-to-reality, belief-1, disconfirmation, institutional-support]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
