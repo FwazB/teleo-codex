@@ -7,9 +7,10 @@ date: 2026-01-01
 domain: entertainment
 secondary_domains: []
 format: article
-status: unprocessed
+status: null-result
 priority: high
 tags: [creator-economy, subscription, ad-revenue, community-economics, belief-3, recurring-revenue, paid-community]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
