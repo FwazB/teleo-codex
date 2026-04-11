@@ -7,9 +7,12 @@ date: 2026-01-01
 domain: health
 secondary_domains: []
 format: research-paper
-status: unprocessed
+status: processed
+processed_by: vida
+processed_date: 2026-04-11
 priority: high
 tags: [GLP-1, micronutrient, deficiency, nutrition, vitamin-D, iron, calcium, protein, sarcopenia, monitoring, 2026]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
