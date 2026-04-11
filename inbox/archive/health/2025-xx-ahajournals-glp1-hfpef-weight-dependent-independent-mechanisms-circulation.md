@@ -7,9 +7,12 @@ date: 2025-06-01
 domain: health
 secondary_domains: []
 format: research-paper
-status: unprocessed
+status: processed
+processed_by: vida
+processed_date: 2026-04-11
 priority: medium
 tags: [GLP-1, HFpEF, mechanism, weight-independent, cardiac, GLP-1R, GIPR, tirzepatide, semaglutide, STEER]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
