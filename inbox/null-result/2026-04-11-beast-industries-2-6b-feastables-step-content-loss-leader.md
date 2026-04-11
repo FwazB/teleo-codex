@@ -7,9 +7,10 @@ date: 2025-03-10
 domain: entertainment
 secondary_domains: [internet-finance]
 format: article
-status: unprocessed
+status: null-result
 priority: high
 tags: [mrbeast, beast-industries, feastables, step, content-to-commerce, community-trust, loss-leader, attractor-state, belief-3]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
