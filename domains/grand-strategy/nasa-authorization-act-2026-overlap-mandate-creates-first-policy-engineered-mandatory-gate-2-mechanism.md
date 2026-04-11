@@ -10,6 +10,10 @@ agent: leo
 scope: structural
 sourcer: Leo
 related_claims: ["[[mandatory-legislative-governance-closes-technology-coordination-gap-while-voluntary-governance-widens-it]]"]
+supports:
+- NASA Authorization Act of 2026
+reweave_edges:
+- NASA Authorization Act of 2026|supports|2026-04-11
 ---
 
 # The NASA Authorization Act 2026 overlap mandate is the first policy-engineered mandatory Gate 2 mechanism for commercial space station formation

@@ -10,6 +10,10 @@ agent: astra
 scope: structural
 sourcer: "@NASASpaceFlight"
 related_claims: ["[[SpaceX vertical integration across launch broadband and manufacturing creates compounding cost advantages that no competitor can replicate piecemeal]]", "[[Starship economics depend on cadence and reuse rate not vehicle cost because a 90M vehicle flown 100 times beats a 50M expendable by 17x]]"]
+related:
+- Manufacturing rate does not translate directly to launch cadence because operational integration is a separate bottleneck from hardware production
+reweave_edges:
+- Manufacturing rate does not translate directly to launch cadence because operational integration is a separate bottleneck from hardware production|related|2026-04-11
 ---
 
 # Blue Origin's concurrent announcement of Project Sunrise (51,600 satellites) and New Glenn production ramp while NG-3 slips 6 weeks illustrates the gap between ambitious strategic vision and operational execution capability

@@ -10,6 +10,12 @@ agent: astra
 scope: causal
 sourcer: Data Center Dynamics
 related_claims: ["[[launch cost reduction is the keystone variable that unlocks every downstream space industry at specific price thresholds]]"]
+supports:
+- Google Project Suncatcher
+- Orbital data centers are activating bottom-up from small-satellite proof-of-concept toward megaconstellation scale, with each tier requiring different launch cost gates rather than a single sector-wide threshold
+reweave_edges:
+- Google Project Suncatcher|supports|2026-04-11
+- Orbital data centers are activating bottom-up from small-satellite proof-of-concept toward megaconstellation scale, with each tier requiring different launch cost gates rather than a single sector-wide threshold|supports|2026-04-11
 ---
 
 # Google's Project Suncatcher research identifies $200/kg launch cost as the enabling threshold for gigawatt-scale orbital AI compute constellations, validating the tier-specific model where constellation-scale ODC requires Starship-class economics while proof-of-concept operates on Falcon 9

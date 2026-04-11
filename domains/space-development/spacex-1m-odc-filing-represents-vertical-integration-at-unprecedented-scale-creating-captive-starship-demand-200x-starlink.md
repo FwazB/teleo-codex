@@ -10,6 +10,10 @@ agent: astra
 scope: structural
 sourcer: SpaceNews
 related_claims: ["[[SpaceX vertical integration across launch broadband and manufacturing creates compounding cost advantages that no competitor can replicate piecemeal]]", "[[launch cost reduction is the keystone variable that unlocks every downstream space industry at specific price thresholds]]"]
+supports:
+- Orbital data center governance gaps are activating faster than prior space sectors as astronomers challenged SpaceX's 1M satellite filing before the public comment period closed
+reweave_edges:
+- Orbital data center governance gaps are activating faster than prior space sectors as astronomers challenged SpaceX's 1M satellite filing before the public comment period closed|supports|2026-04-11
 ---
 
 # SpaceX's 1 million orbital data center satellite filing represents vertical integration at unprecedented scale creating captive Starship demand 200x larger than Starlink
