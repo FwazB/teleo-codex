@@ -32,7 +32,7 @@ The community-speculation distinction: communities anchored around genuine gamep
 
 **KB connections:**
 - [[community ownership accelerates growth through aligned evangelism not passive holding]] — this data shows "aligned" must mean engaged around the actual product, not around speculation
-- [[the media attractor state is community-filtered IP with AI-collapsed production costs]] — gaming is proving this attractor earlier than other entertainment categories
+- the media attractor state is community-filtered IP with AI-collapsed production costs — gaming is proving this attractor earlier than other entertainment categories
 - [[fanchise management is a stack of increasing fan engagement from content extensions through co-creation and co-ownership]] — the play-and-own model is exactly this engagement stack
 
 **Extraction hints:**

@@ -55,7 +55,7 @@ Fiction-to-reality pipeline fails (or is severely delayed) when:
 
 **KB connections:**
 - [[narratives are infrastructure not just communication because they coordinate action at civilizational scale]] — this model SPECIFIES when the infrastructure function activates
-- [[no designed master narrative has achieved organic adoption at civilizational scale]] — consistent with the model: organic adoption = distributed adoption = slow/unreliable
+- no designed master narrative has achieved organic adoption at civilizational scale — consistent with the model: organic adoption = distributed adoption = slow/unreliable
 - [[ideological adoption is a complex contagion requiring multiple reinforcing exposures from trusted sources not simple viral spread through weak ties]] — complex contagion research is part of the distributed adoption barrier story
 
 **Extraction hints:**

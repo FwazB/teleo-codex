@@ -52,7 +52,7 @@ tags: [mrbeast, beast-industries, feastables, step, content-to-commerce, communi
 **KB connections:**
 - [[the media attractor state is community-filtered IP with AI-collapsed production costs where content becomes a loss leader for the scarce complements of fandom community and ownership]] — this IS the attractor state at scale
 - [[community ownership accelerates growth through aligned evangelism not passive holding]] — MrBeast's content spend IS the community building mechanism; Step is the commercial harvest
-- [[value flows to whichever resources are scarce and disruption shifts which resources are scarce making resource-scarcity analysis the core strategic framework]] — MrBeast's scarce resource is community trust, not content production
+- value flows to whichever resources are scarce and disruption shifts which resources are scarce making resource-scarcity analysis the core strategic framework — MrBeast's scarce resource is community trust, not content production
 
 **Extraction hints:**
 - CLAIM CANDIDATE (from Session 10, now with more data): "The content-to-community-to-commerce stack generates ~6:1 revenue multiplier at mega-creator scale, with content as loss leader and community trust as the scarce asset that generates the commercial value"
