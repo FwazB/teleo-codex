@@ -7,9 +7,10 @@ date: 2017-08-26
 domain: entertainment
 secondary_domains: []
 format: article
-status: unprocessed
+status: null-result
 priority: medium
 tags: [vr, virtual-reality, narrative-failure, distributed-adoption, belief-1, disconfirmation, institutional-support, oculus]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
