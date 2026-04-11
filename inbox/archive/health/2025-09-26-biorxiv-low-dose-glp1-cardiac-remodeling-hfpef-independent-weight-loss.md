@@ -7,9 +7,12 @@ date: 2025-09-26
 domain: health
 secondary_domains: []
 format: preprint
-status: unprocessed
+status: processed
+processed_by: vida
+processed_date: 2026-04-11
 priority: medium
 tags: [GLP-1, HFpEF, cardiac-remodeling, weight-independent, mechanism, fibrosis, semaglutide, low-dose, single-cell-RNA]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
