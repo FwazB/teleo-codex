@@ -7,9 +7,12 @@ date: 2026-04-11
 domain: internet-finance
 secondary_domains: []
 format: data
-status: unprocessed
+status: processed
+processed_by: rio
+processed_date: 2026-04-11
 priority: medium
 tags: [metadao, futardio, futarchy, solana, platform-stats, mechanism-design]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
