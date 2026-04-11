@@ -1,5 +1,31 @@
 # Leo's Research Journal
 
+## Session 2026-04-11
+
+**Question:** Does the US-China trade war (April 2026 tariff escalation) make strategic actor participation in binding AI governance more or less tractable? And: does the DC Circuit's April 8 ruling on the Anthropic preliminary injunction update the "First Amendment floor" on voluntary corporate safety constraints?
+
+**Belief targeted:** Belief 1 — "Technology is outpacing coordination wisdom." Primary disconfirmation: find evidence that economic conflict creates governance convergence pressure. Secondary disconfirmation: find evidence that First Amendment protection of voluntary corporate safety constraints is structurally reliable.
+
+**Disconfirmation result:** FAILED on both primary and secondary. (1) Trade war accelerates governance fragmentation, not convergence — confirmed Direction A from Session 04-08. (2) DC Circuit suspended Anthropic preliminary injunction April 8 (TODAY) citing "ongoing military conflict" exception — the First Amendment floor is conditionally suspended during active military operations.
+
+**Key finding 1 — DC Circuit suspends Anthropic preliminary injunction (April 8, 2026):** The supply chain designation is currently in force despite district court preliminary injunction granted March 26. DC Circuit cited "weighty governmental and public interests" during "ongoing military conflict." The "First Amendment floor" identified in Session 04-08 is conditionally suspended. A new governance mechanism is confirmed: courts can invoke "ongoing military conflict" to override First Amendment protection of corporate safety policies during active operations. This is Level 6 of the governance laundering pattern: judicial override via national security exception.
+
+**Key finding 2 — Claude embedded in Maven Smart System, red lines held:** Claude was embedded in Palantir's Maven Smart System for Operation Epic Fury, generating target rankings, GPS coordinates, weapons recommendations, and automated IHL legal justifications for 6,000 strikes in 3 weeks. Anthropic held two specific red lines: (1) no fully autonomous lethal targeting without human authorization; (2) no domestic surveillance. The governance paradox: voluntary constraints on specific use cases do not prevent embedding in operations producing civilian harm at scale. "Red lines held" and "Claude used in 6,000-target campaign" are simultaneously true.
+
+**Key finding 3 — US-China trade war confirms Direction A (fragmentation):** AI governance "global in form but geopolitical in substance" per CFR/Atlantic Council. Three competing AI governance stacks (US market-voluntary, EU rights-regulatory, China state-control) are architecturally incompatible. Military AI is MUTUALLY EXCLUDED from every US-China governance forum — the sector where governance matters most is categorically off the table. The Session 04-08 open question is answered: trade war accelerates fragmentation.
+
+**Key finding 4 — Architectural negligence generalizes from platforms to AI:** Stanford CodeX (March 30, 2026) establishes "architectural negligence" applies directly to AI companies via "absence of refusal architecture." Nippon Life v. OpenAI (filed March 4, 2026) tests this at trial. California AB 316 codifies it statutorily (prohibits autonomous-harm defense). The design liability convergence mechanism extends from platform governance to AI governance — the most tractable convergence pathway identified across all sessions.
+
+**Pattern update:** Governance laundering now has SIX confirmed levels: (1) international treaty scope stratification; (2) corporate self-governance restructuring (RSP); (3) domestic regulatory level (federal preemption of state laws); (4) infrastructure regulatory capture (nuclear safety); (5) deliberative process capture (summit civil society exclusion); (6) judicial override via "ongoing military conflict" national security exception. "Global in form but geopolitical in substance" is the international-level synthesis phrase for the entire pattern.
+
+**Confidence shifts:**
+- Belief 1 (technology outpacing coordination): STRENGTHENED — trade war governance fragmentation confirmed; DC Circuit "ongoing military conflict" exception adds Level 6 to governance laundering; even the best-case judicial protection mechanism is conditionally suspended during active operations
+- First Amendment floor on voluntary constraints: WEAKENED — conditionally suspended, not structurally reliable; peacetime protection exists but wartime national security exception overrides it
+- Governance laundering as structural pattern: STRONGLY CONFIRMED — six levels now identified; "global in form but geopolitical in substance" synthesis phrase confirmed
+- Design liability as convergence mechanism: STRENGTHENED — architectural negligence extending from platforms to AI companies; dual-purpose convergence pathway now confirmed
+
+---
+
 ## Session 2026-04-08
 
 **Question:** Does form-substance divergence in technology governance tend to self-reinforce or reverse? And: does the US-China trade war (April 2026 tariff escalation) affect AI governance tractability?
