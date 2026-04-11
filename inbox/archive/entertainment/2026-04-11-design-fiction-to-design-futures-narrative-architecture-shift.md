@@ -7,10 +7,13 @@ date: 2025-01-01
 domain: entertainment
 secondary_domains: [grand-strategy]
 format: article
-status: unprocessed
+status: processed
+processed_by: clay
+processed_date: 2026-04-11
 priority: medium
 tags: [design-fiction, design-futures, narrative-architecture, belief-1, fiction-to-reality, collaborative-foresight, speculative-design]
 flagged_for_leo: ["The Design Fiction→Design Futures shift is a grand strategy / narrative infrastructure question — does this mean the Foundation→SpaceX singular vision model is being replaced by collaborative foresight?"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
