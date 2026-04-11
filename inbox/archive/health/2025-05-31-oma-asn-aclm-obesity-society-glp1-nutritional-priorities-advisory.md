@@ -7,9 +7,12 @@ date: 2025-05-31
 domain: health
 secondary_domains: []
 format: clinical-advisory
-status: unprocessed
+status: processed
+processed_by: vida
+processed_date: 2026-04-11
 priority: high
 tags: [GLP-1, semaglutide, tirzepatide, nutrition, micronutrient-deficiency, protein, food-insecurity, SNAP, equity, clinical-guidance]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
