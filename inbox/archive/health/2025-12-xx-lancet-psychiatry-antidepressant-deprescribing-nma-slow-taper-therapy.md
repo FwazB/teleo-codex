@@ -7,9 +7,12 @@ date: 2025-12-01
 domain: health
 secondary_domains: []
 format: research-paper
-status: unprocessed
+status: processed
+processed_by: vida
+processed_date: 2026-04-11
 priority: high
 tags: [antidepressant, depression, discontinuation, relapse, CBT, psychotherapy, continuous-treatment-model, pharmacotherapy]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
