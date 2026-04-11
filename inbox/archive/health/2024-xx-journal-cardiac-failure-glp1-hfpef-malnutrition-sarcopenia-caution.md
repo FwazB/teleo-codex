@@ -7,9 +7,12 @@ date: 2024-09-01
 domain: health
 secondary_domains: []
 format: research-paper
-status: unprocessed
+status: processed
+processed_by: vida
+processed_date: 2026-04-11
 priority: high
 tags: [GLP-1, HFpEF, heart-failure, sarcopenia, malnutrition, sarcopenic-obesity, muscle-loss, lean-mass, obesity-paradox]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
