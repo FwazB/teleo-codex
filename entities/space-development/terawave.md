@@ -10,11 +10,11 @@ status: announced
 # TeraWave
 
 **Type:** Satellite constellation (communications layer)
-**Parent:** [[blue-origin]]
+**Parent:** blue-origin
 **Status:** Announced January 2026
 **Architecture:** 5,408 satellites designed for enterprise-grade connectivity
 **Performance:** Up to 6 terabits per second
-**Strategic positioning:** Communications/relay layer beneath [[project-sunrise]] compute layer
+**Strategic positioning:** Communications/relay layer beneath project-sunrise compute layer
 
 ## Overview
 
