@@ -7,10 +7,13 @@ date: 2025-08-01
 domain: health
 secondary_domains: [ai-alignment]
 format: research-paper
-status: unprocessed
+status: processed
+processed_by: vida
+processed_date: 2026-04-11
 priority: high
 tags: [clinical-AI, deskilling, automation-bias, medical-training, never-skilling, mis-skilling, physician, safety]
 flagged_for_theseus: ["Three-pathway deskilling model extends KB's existing automation bias framework; 'never-skilling' is a novel category not yet in KB"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
