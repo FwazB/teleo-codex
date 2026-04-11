@@ -7,9 +7,10 @@ date: 2026-04-07
 domain: internet-finance
 secondary_domains: []
 format: article
-status: unprocessed
+status: null-result
 priority: medium
 tags: [kalshi, scotus, prediction-markets, states, federalism, cftc, amicus, tribal-gaming]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
