@@ -8,18 +8,18 @@ domains: [internet-finance, ai-alignment]
 
 # Nicolas Rasmont
 
-LessWrong contributor known for formal critiques of futarchy mechanism design.
+Author of the most formal structural critique of futarchy's causal-inference problem.
 
 ## Timeline
 
-- **2025-12-01** — Published "Futarchy is Parasitic on What It Tries to Govern" on LessWrong, arguing conditional decision markets are structurally incapable of estimating causal policy effects due to selection vs causation bias
+- **2026-01-24** — Created LessWrong account
+- **2026-01-26** — Published "Futarchy is Parasitic on What It Tries to Govern" on LessWrong, arguing that conditional decision markets structurally cannot distinguish causal policy effects from selection correlations
 
-## Contributions
+## Profile
 
-**Futarchy Critique:** Developed the most formally stated structural impossibility argument against futarchy, claiming the mechanism is systematically biased toward selection correlations rather than causal effects even when perfectly implemented with rational traders.
+- **Platform**: LessWrong (48 karma as of April 2026)
+- **Known work**: Single debut post presenting the Bronze Bull and Bailout Inversion examples of futarchy's evidential-vs-causal reasoning problem
 
-## Related Work
+## Significance
 
-- Builds on Dynomight's 2022-2025 series on conditional markets
-- Part of active LessWrong debate on futarchy's epistemic foundations
-- Distinct from implementation critiques (manipulation, fraud, illiquidity) - focuses on structural mechanism design
+Rasmont's January 2026 post represents the most formally stated structural impossibility argument against futarchy in the research series, yet generated zero substantive responses in 2.5 months—a rebuttal vacuum that itself constitutes evidence about the state of futarchy theory.
