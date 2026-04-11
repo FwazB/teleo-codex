@@ -7,9 +7,12 @@ date: 2024-01-01
 domain: entertainment
 secondary_domains: []
 format: article
-status: unprocessed
+status: processed
+processed_by: clay
+processed_date: 2026-04-11
 priority: medium
 tags: [3d-printing, narrative-failure, consumer-adoption, belief-1, disconfirmation, distributed-adoption, skill-gap]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
