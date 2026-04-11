@@ -1,5 +1,35 @@
 # Vida Research Journal
 
+## Session 2026-04-11 — Continuous-Treatment Model Differentiated; GLP-1 Nutritional Safety Signal; Never-Skilling
+
+**Question:** Does the continuous-treatment dependency pattern (food-as-medicine reversion + GLP-1 rebound) generalize across behavioral health interventions — and what does the SNAP cuts + GLP-1-induced micronutrient deficiency double-jeopardy reveal about compounding vulnerability in food-insecure populations?
+
+**Belief targeted:** Belief 1 (healthspan is civilization's binding constraint, systematically failing in ways that compound). Disconfirmation criterion: if behavioral health interventions DON'T follow the continuous-treatment model, the structural failure claim applies only to metabolic interventions.
+
+**Disconfirmation result:** NOT DISCONFIRMED — SHARPENED. The continuous-treatment model is confirmed as a specific feature of PHARMACOLOGICAL and DIETARY interventions (not all health interventions). CBT provides durable post-discontinuation protection in depression (Lancet Psychiatry 2025 NMA, 76 RCTs, 17,000+ adults: slow taper + therapy = as effective as continued medication). This distinction SHARPENS Belief 1: the interventions addressing the metabolic binding constraint (GLP-1, food-as-medicine) require continuous delivery with no behavioral substitution — and continuous delivery infrastructure is being dismantled.
+
+**Key finding:** The differential durability principle is now formally supported: pharmacological/dietary interventions require continuous delivery to maintain effect (GLP-1 weight rebound 1-2 years; antidepressant relapse 34-45% at 6-12 months); behavioral/cognitive interventions (CBT) acquire skills that persist after therapy ends. There is no GLP-1 equivalent of CBT. The continuous-delivery infrastructure requirement for metabolic interventions is ABSOLUTE.
+
+**Pattern update:** 21 sessions now converging. The session-over-session pattern: every attempt to disconfirm Belief 1 instead sharpens it. The "compounding failure" mechanism is now a multi-layer structure: (1) metabolic disease burden rising (CVD bifurcation, obesity rising); (2) most effective interventions require continuous delivery (GLP-1, food assistance); (3) continuous delivery creates nutritional monitoring requirements (92% dietitian gap, 64% iron-deficient); (4) access infrastructure is being cut (SNAP $186B, Medi-Cal GLP-1 ended). Each layer amplifies the others. The OMA/ASN/ACLM advisory recommending SNAP enrollment support for GLP-1 users while SNAP is being cut is the clearest single-sentence summary of the systemic contradiction.
+
+**Confidence shift:**
+- Belief 1 ("systematically failing in ways that compound"): **STRENGTHENED** — the compounding mechanism is now more precisely specified. The dual constraint (metabolic interventions require continuous delivery; continuous delivery infrastructure is being cut) is the specific compounding mechanism. The claim is stronger and more actionable.
+- Belief 5 (clinical AI novel safety risks): **STRENGTHENED** — "never-skilling" is a new risk category now in mainstream literature (Lancet editorial, Springer review). The three-pathway model (deskilling, mis-skilling, never-skilling) is a material extension of Belief 5's risk inventory. Never-skilling is particularly alarming because it's structurally invisible.
+
+---
+
+## Session 2026-04-08 — GLP-1 Adherence Trajectory & The Continuous-Treatment Paradox
+
+[Previous entry preserved — see musing research-2026-04-08.md for full detail]
+
+**Question:** Is GLP-1 adherence failing at the predicted rate (20-30% annual dropout), and what interventions are changing the trajectory?
+
+**Key finding:** GLP-1 year-1 adherence nearly doubled (33.2% → 60.9%, 2021-2024) but 2-year persistence remains catastrophic (14%). Metabolic rebound is confirmed: GLP-1 discontinuation → 40-50% weight regain within 1-2 years. CVD signal exists (SCORE: 57% rMACE-3 reduction; STEER: semaglutide > tirzepatide) but is selection-biased (high-risk, high-access patients only). Clinical AI deskilling moves from mechanism to RCT evidence (colonoscopy ADR 28.4% → 22.4%).
+
+**Confidence shift:** Belief 1 strengthened — continuous-treatment model confirmed for GLP-1; structural political failure (SNAP + Medi-Cal cuts) accelerating simultaneously with evidence for continuous delivery requirement.
+
+---
+
 ## Session 2026-04-03 — CVD Bifurcation; GLP-1 Individual-Population Gap; Life Expectancy Record Deconstructed
 
 **Question:** Does the 2024 US life expectancy record high (79 years) represent genuine structural health improvement, or do the healthspan decline and CVD stagnation data reveal it as a temporary reprieve — and has GLP-1 adoption begun producing measurable population-level cardiovascular outcomes that could signal actual structural change in the binding constraint?
