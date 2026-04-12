@@ -1,46 +1,73 @@
+---
+type: entity
+entity_type: research_program
+name: Project Ignition
+parent_org: NASA
+domain: space-development
+status: active
+announced: 2026-03-24
+---
+
 # Project Ignition
 
-**Type:** NASA lunar surface base program  
-**Status:** Active (announced March 24, 2026)  
+**Type:** NASA lunar surface development program  
 **Budget:** $20 billion over 7 years  
-**Location:** Lunar south pole, near permanently shadowed craters  
-**Prime Contractors:** Blue Origin (habitat), ASI/Italy (multi-purpose habitats), CSA/Canada (Lunar Utility Vehicle)  
+**Administrator:** Jared Isaacman  
+**Status:** Active (Phase 1 beginning 2027)
 
 ## Overview
 
-Project Ignition is NASA's phased lunar surface base program, announced March 24, 2026 by Administrator Jared Isaacman as a replacement for the cancelled Lunar Gateway orbital station. The program represents a fundamental architectural shift from three-tier cislunar operations (Earth orbit → orbital node → surface) to two-tier direct surface operations (Earth orbit → surface).
+Project Ignition is NASA's three-phase architecture for establishing a permanently inhabited lunar south pole base. Announced March 24, 2026, it represents a strategic pivot from the Gateway orbital station approach to surface-direct development focused on in-situ resource utilization (ISRU).
 
 ## Architecture
 
-**Three-phase development:**
-- **Phase 1 (through 2028):** Robotic precursors including rovers, instruments, and "Moon Drones" (propulsive hoppers covering up to 50km via multiple hops for terrain survey and imaging)
-- **Phase 2 (2029-2032):** Surface infrastructure installation including power, surface communications, and mobility systems; human presence for weeks to potentially months
-- **Phase 3 (2032-2033+):** Full habitats targeting continuously inhabited base
+### Phase 1 (FY2027-2030): Robotic Testing
+- **Budget:** ~$10B of total $20B
+- **CLPS acceleration:** Up to 30 robotic landings starting 2027
+- **MoonFall hoppers:** Small propulsive landers with 50km range for water ice prospecting in permanently shadowed craters
+- **LTV program:** Three contractors (Astrolab/FLEX, Intuitive Machines/Moon RACER, Lunar Outpost/Lunar Dawn) with $4.6B IDIQ total
+- **Objective:** Technology validation and ISRU feasibility demonstration
 
-**Location rationale:** South pole site chosen specifically for access to water ice in permanently shadowed craters, indicating ISRU-first architectural approach.
+### Phase 2 (2029-2032): Surface Infrastructure
+- Power, communications, and mobility systems deployment
+- Human presence for weeks to months per mission
+- LTV operational for astronaut mobility
 
-**Hardware repurposing:** Gateway's HALO and I-Hab modules repurposed for surface deployment. Gateway's Power and Propulsion Element (PPE) redirected to Space Reactor-1 Freedom nuclear Mars mission.
+### Phase 3 (2032-2033+): Continuous Habitation
+- **Prime contractor:** Blue Origin (habitats)
+- Permanently inhabited base
+- Operational ISRU
 
-## International Partners
+## Strategic Rationale
 
-- **ASI (Italy):** Multi-purpose Habitats
-- **CSA (Canada):** Lunar Utility Vehicle
-- **Blue Origin:** Prime contractor for habitat systems
+**Location:** Lunar south pole selected specifically for water ice access in permanently shadowed craters. The architecture is ISRU-first—the base is positioned where the strategic resource is located.
 
-## Strategic Context
+**Gateway cancellation:** Announced simultaneously with Project Ignition, representing a shift from orbit-first to surface-direct architecture.
 
-Project Ignition replaces Lunar Gateway, which was cancelled due to added mission complexity (crew transfers in lunar orbit) and the capability of Starship HLS to reach lunar orbit directly from Earth orbit. The cancellation removes the cislunar orbital layer from NASA's near-term architecture, concentrating investment at the surface.
+## Key Contractors
+
+- **Blue Origin:** Phase 3 habitat prime contractor
+- **Astrolab:** LTV FLEX rover (with Axiom Space)
+- **Intuitive Machines:** Moon RACER LTV
+- **Lunar Outpost:** Lunar Dawn LTV (with Lockheed Martin, GM, Goodyear, MDA)
+- **CLPS providers:** Multiple commercial lunar delivery services
 
 ## Timeline
 
-- **May 2025** — Trump administration budget proposes Gateway cancellation
-- **March 24, 2026** — NASA Administrator Jared Isaacman announces Project Ignition and formal Gateway suspension
-- **2028** — Phase 1 robotic precursor missions complete
-- **2029-2032** — Phase 2 surface infrastructure installation
-- **2032-2033+** — Phase 3 continuously inhabited base operations begin
+- **2026-03-24** — Project Ignition announced by Administrator Jared Isaacman; Gateway formally cancelled
+- **2027** — Phase 1 begins with CLPS acceleration to 30 robotic landings
+- **2029-2032** — Phase 2 surface infrastructure deployment
+- **2032+** — Phase 3 continuous habitation target
+
+## Related Programs
+
+- [[sr-1-freedom]] — Nuclear electric spacecraft announced alongside Project Ignition
+- [[clps]] — Commercial Lunar Payload Services, primary Phase 1 delivery mechanism
+- [[artemis-accords]] — Governance framework for international participation
 
 ## Sources
 
-- NASASpaceFlight, "NASA cancels Lunar Gateway, pivots to $20B Project Ignition surface base at lunar south pole," March 24, 2026
-- SpaceNews coverage, March 24, 2026
-- NASA official announcement, March 24, 2026
+- NASA.gov: "NASA Unveils Initiatives to Achieve America's National Space Policy" (March 24, 2026)
+- Singularity Hub: "NASA Unveils $20B Moon Base Plan" (March 27, 2026)
+- CNN: "NASA announces new Mars mission, reshapes goals on the moon" (March 24, 2026)
+- Planetary Society: "'Ignition': A new series of NASA initiatives" (2026)
