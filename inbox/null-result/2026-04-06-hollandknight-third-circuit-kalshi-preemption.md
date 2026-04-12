@@ -7,9 +7,10 @@ date: 2026-04-06
 domain: internet-finance
 secondary_domains: []
 format: article
-status: unprocessed
+status: null-result
 priority: high
 tags: [prediction-markets, regulatory, kalshi, 3rd-circuit, preemption, preliminary-injunction, new-jersey]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
