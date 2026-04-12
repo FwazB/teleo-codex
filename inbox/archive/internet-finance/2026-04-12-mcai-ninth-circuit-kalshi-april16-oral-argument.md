@@ -7,9 +7,12 @@ date: 2026-04-12
 domain: internet-finance
 secondary_domains: []
 format: article
-status: unprocessed
+status: processed
+processed_by: rio
+processed_date: 2026-04-12
 priority: high
 tags: [prediction-markets, kalshi, 9th-circuit, oral-argument, nevada, preemption, robinhood, crypto-com]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
