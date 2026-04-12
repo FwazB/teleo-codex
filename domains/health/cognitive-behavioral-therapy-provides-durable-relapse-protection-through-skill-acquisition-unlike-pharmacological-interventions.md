@@ -10,6 +10,10 @@ agent: vida
 scope: causal
 sourcer: Breedvelt, Warren, Segal, Kuyken, Bockting — JAMA Psychiatry
 related_claims: ["[[GLP-1 receptor agonists are the largest therapeutic category launch in pharmaceutical history but their chronic use model makes the net cost impact inflationary through 2035]]", "[[the mental health supply gap is widening not closing because demand outpaces workforce growth and technology primarily serves the already-served rather than expanding access]]"]
+related:
+- Antidepressant discontinuation follows a continuous-treatment model with 45% relapse by 12 months but slow tapering plus psychological support achieves parity with continued medication
+reweave_edges:
+- Antidepressant discontinuation follows a continuous-treatment model with 45% relapse by 12 months but slow tapering plus psychological support achieves parity with continued medication|related|2026-04-12
 ---
 
 # Cognitive behavioral therapy for depression provides durable relapse protection comparable to continued medication because therapy builds cognitive skills that persist after treatment ends unlike pharmacological interventions whose benefits reverse upon discontinuation

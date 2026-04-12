@@ -15,8 +15,10 @@ related:
 reweave_edges:
 - Real-world semaglutide use in ASCVD patients shows 43-57% MACE reduction compared to 20% in SELECT trial because treated populations have better adherence and access creating positive selection bias|related|2026-04-09
 - Semaglutide achieves 29-43 percent lower major adverse cardiovascular event rates compared to tirzepatide despite tirzepatide's superior weight loss suggesting a GLP-1 receptor-specific cardioprotective mechanism independent of weight reduction|supports|2026-04-10
+- GLP-1 receptor agonists provide cardiovascular benefits through weight-independent mechanisms including direct cardiac GLP-1R signaling which explains why semaglutide outperforms tirzepatide in MACE reduction despite inferior weight loss|supports|2026-04-12
 supports:
 - Semaglutide achieves 29-43 percent lower major adverse cardiovascular event rates compared to tirzepatide despite tirzepatide's superior weight loss suggesting a GLP-1 receptor-specific cardioprotective mechanism independent of weight reduction
+- GLP-1 receptor agonists provide cardiovascular benefits through weight-independent mechanisms including direct cardiac GLP-1R signaling which explains why semaglutide outperforms tirzepatide in MACE reduction despite inferior weight loss
 ---
 
 # Semaglutide produces superior cardiovascular outcomes compared to tirzepatide despite achieving less weight loss because GLP-1 receptor-specific cardiac mechanisms operate independently of weight reduction
