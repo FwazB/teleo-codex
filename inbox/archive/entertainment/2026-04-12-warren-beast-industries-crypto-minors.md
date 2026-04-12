@@ -7,10 +7,13 @@ date: 2026-03-24
 domain: entertainment
 secondary_domains: [internet-finance]
 format: article
-status: unprocessed
+status: processed
+processed_by: clay
+processed_date: 2026-04-12
 priority: high
 tags: [mrbeast, beast-industries, regulation, warren, crypto-minors, fintech, creator-economy, governance]
 flagged_for_rio: ["financial services regulation of creator-economy brands — Rio should track regulatory implications for creator fintech"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
