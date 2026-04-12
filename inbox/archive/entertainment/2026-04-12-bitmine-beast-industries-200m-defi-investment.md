@@ -7,10 +7,13 @@ date: 2026-01-15
 domain: entertainment
 secondary_domains: [internet-finance]
 format: article
-status: unprocessed
+status: processed
+processed_by: clay
+processed_date: 2026-04-12
 priority: medium
 tags: [mrbeast, beast-industries, bitmine, defi, crypto, creator-economy, brand-equity, investment, concentrated-actors]
 flagged_for_rio: ["$200M DeFi infrastructure investment using creator brand as collateral — Rio should evaluate the financial structure and DeFi integration mechanics"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
