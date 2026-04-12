@@ -597,3 +597,42 @@ Note: Tweet feeds empty for sixteenth consecutive session. Web research function
 **Cross-session pattern update (18 sessions):**
 13. NEW S18: *GENIUS Act payment layer control surface* — freeze/seize compliance requirement creates mandatory backdoor in programmable payment infrastructure. First specific named threat to the attractor state at the stablecoin settlement layer. Pattern: the regulatory arc is simultaneously protecting prediction markets (3rd Circuit / CFTC litigation) and constraining the settlement layer (GENIUS Act). Two different regulatory regimes, moving in opposite directions on the programmable coordination stack.
 14. NEW S18: *Preliminary injunction vs. merits underappreciated* — the 3rd Circuit win has been treated as more conclusive than it is. Combined with 34+ state amicus coalition and tribal gaming cert hook, the SCOTUS path is politically charged. The prediction market community is treating the 3rd Circuit win as near-final when the merits proceedings continue. This is a calibration error that could produce strategic overconfidence.
+
+## Session 2026-04-12 (Session 19)
+
+**Question:** How is the federal-state prediction market jurisdiction war escalating this week, and does the Iran ceasefire insider trading incident constitute a genuine disconfirmation of Belief #2 (markets beat votes for information aggregation)?
+
+**Belief targeted:** Belief #2 (markets beat votes for information aggregation). Searched for evidence that the Iran ceasefire Polymarket trading (50+ new accounts, $600K profit, hours before announcement) represents a structural insider trading vulnerability in the information aggregation mechanism, rather than an isolated manipulation incident.
+
+**Disconfirmation result:** SCOPE QUALIFICATION FOUND — not a full refutation. The Iran ceasefire case is the third sequential government-intelligence insider trading case in the research series (Venezuela Jan, Iran strikes Feb-Mar, Iran ceasefire Apr). The White House issued an internal warning March 24 — BEFORE the ceasefire — acknowledging prediction markets are insider trading vectors. The "dispersed private knowledge" premise underlying Belief #2 has a structural vulnerability: the skin-in-the-game mechanism that generates epistemic honesty also creates incentives for monetizing concentrated government intelligence. These are different epistemic populations using the same mechanism. The belief requires explicit scope qualification; it does not fail.
+
+**Key finding:** The week of April 6-12 produced the most compressed multi-event development in the session series:
+1. 3rd Circuit 2-1 preliminary injunction ruling (April 6) — CEA preempts state gambling law for CFTC-licensed DCMs
+2. Trump admin sues Arizona, Connecticut, Illinois (April 2) — executive branch goes offensive on preemption
+3. Arizona criminal prosecution blocked by federal TRO (April 10-11) — district court finds CFTC "likely to succeed on merits"
+4. Iran ceasefire insider trading incident (April 7-9) — 50+ new Polymarket accounts, $600K profit, White House had already warned staff
+5. House Democrats letter demanding CFTC action on war bets (April 7, response due April 15)
+6. 9th Circuit consolidated oral argument scheduled April 16 — all-Trump panel, Kalshi already blocked in Nevada
+7. AIBM/Ipsos poll published: 61% of Americans view prediction markets as gambling
+
+The federal executive is simultaneously winning the legal preemption battle AND creating a political capture narrative (Trump Jr. invested in Polymarket + advising Kalshi) AND acknowledging insider trading risk (White House warning). These coexist.
+
+**Pattern update:**
+- UPDATED Pattern 7 (regulatory bifurcation): The bifurcation between federal clarity (increasing, rapidly) and state opposition (intensifying, 39 AGs) has reached a new threshold. The executive branch is now actively suing states, blocking criminal prosecutions via TRO, and filing offensive suits. This is no longer a passive defense — it's a constitutional preemption war. The 9th Circuit will be the decisive circuit for whether a formal split materializes.
+- UPDATED Pattern 12 (S17: Rasmont rebuttal overdue): Still not written. Third consecutive session flagging this as highest-priority theoretical work. Moving to Pattern 15 below.
+- NEW Pattern 15: *Insider trading as structural prediction market vulnerability* — three sequential government-intelligence insider trading cases (Venezuela, Iran strikes, Iran ceasefire) constitute a pattern, not noise. White House institutional acknowledgment (March 24 warning) confirms the pattern is structurally recognized. The "dispersed knowledge aggregation" premise of Belief #2 has an unnamed adversarial actor: government insiders with classified intelligence who use prediction markets to monetize nonpublic information. The mechanism doesn't distinguish between epistemic users (aggregating dispersed knowledge) and insider traders (monetizing concentrated intelligence).
+- NEW Pattern 16: *Kalshi near-monopoly as regulatory moat outcome* — 89% US market share confirms the DCM licensing creates a near-monopoly competitive moat. This is the strongest market structure evidence yet that regulatory clarity drives consolidation (not just adoption). But it also introduces oligopoly risk: 89% concentration with a political conflict of interest (Trump Jr.) creates a structure that looks less like a free market in prediction instruments and more like a licensed monopoly in political/financial intelligence infrastructure.
+- NEW Pattern 17: *Public perception gap as durable political vulnerability* — 61% of Americans view prediction markets as gambling. This is a stable political constituency for state gambling regulation that survives any federal preemption victory. The information aggregation narrative has not reached the median American. Every electoral cycle refreshes this risk.
+
+**Confidence shift:**
+- Belief #2 (markets beat votes for information aggregation): **NEEDS EXPLICIT SCOPE QUALIFIER.** The Iran ceasefire pattern + Venezuela pattern + White House institutional acknowledgment establishes that prediction markets incentivize insider trading of concentrated government intelligence in addition to aggregating dispersed private knowledge. The dispersed-knowledge premise is correct for its intended epistemic population; it doesn't cover government insiders who have structural information advantage. This is the most important belief update in the session series. Confidence in the core claim unchanged; confidence that the scope is correctly stated has decreased.
+- Belief #6 (regulatory defensibility): **POLITICALLY COMPLICATED.** Legal trajectory is increasingly favorable (3rd Circuit, Arizona TRO, offensive suits). But Trump Jr. conflict of interest is now in mainstream media (PBS, NPR, Bloomberg), and 39 AGs are using it. The political capture narrative is the first genuine attack on the legitimacy of the regulatory defensibility argument that doesn't require legal merit — it attacks the process, not the outcome.
+
+**Sources archived:** 10 (Arizona criminal case TRO; Trump admin sues 3 states; Iran ceasefire insider trading; Kalshi 89% market share; AIBM/Ipsos gambling poll; White House staff warning; 3rd Circuit preliminary injunction analysis; 9th Circuit April 16 oral argument setup; House Democrats war bets letter; P2P.me insider trading resolution; Fortune gambling addiction)
+
+**Tweet feeds:** Empty 19th consecutive session. Web research functional. MetaDAO direct access still returning 429s per prior sessions.
+
+**Cross-session pattern update (19 sessions):**
+15. NEW S19: *Insider trading as structural prediction market vulnerability* — three sequential government-intelligence cases constitute a pattern (not noise); White House March 24 warning is institutional confirmation; the dispersed-knowledge premise of Belief #2 has a structural adversarial actor (government insiders) that the claim doesn't name.
+16. NEW S19: *Kalshi near-monopoly as regulatory moat outcome* — 89% US market share is the quantitative confirmation of the regulatory moat thesis; also introduces oligopoly risk and political capture dimension (Trump Jr.).
+17. NEW S19: *Public perception gap as durable political vulnerability* — 61% gambling perception is a stable anti-prediction-market political constituency that survives court victories; every electoral cycle refreshes this pressure.
