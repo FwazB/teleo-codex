@@ -7,9 +7,12 @@ date: 2025-10-01
 domain: entertainment
 secondary_domains: []
 format: article
-status: unprocessed
+status: processed
+processed_by: clay
+processed_date: 2026-04-12
 priority: medium
 tags: [claynosaurz, mipjunior, community-ip, superfans, ugc, narrative-architecture, nicholas-cabana]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
