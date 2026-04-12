@@ -7,9 +7,12 @@ date: 2026-03-27
 domain: space-development
 secondary_domains: [energy]
 format: article
-status: unprocessed
+status: processed
+processed_by: astra
+processed_date: 2026-04-12
 priority: high
 tags: [project-ignition, lunar-base, isru, clps, ltv, moon-south-pole, nuclear-propulsion, sr1-freedom]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
