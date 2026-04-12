@@ -7,9 +7,10 @@ date: 2026-04-12
 domain: space-development
 secondary_domains: []
 format: article
-status: unprocessed
+status: null-result
 priority: medium
 tags: [orbital-servicing, starfish-space, otter, space-force, gate-2b, on-orbit-servicing]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
