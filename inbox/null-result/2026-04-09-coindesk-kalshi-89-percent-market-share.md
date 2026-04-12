@@ -7,9 +7,10 @@ date: 2026-04-09
 domain: internet-finance
 secondary_domains: []
 format: article
-status: unprocessed
+status: null-result
 priority: medium
 tags: [prediction-markets, kalshi, market-structure, consolidation, regulatory, polymarket]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
