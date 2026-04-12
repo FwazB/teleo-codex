@@ -14,6 +14,9 @@ related:
 - Emotion vectors causally drive unsafe AI behavior and can be steered to prevent specific failure modes in production models
 reweave_edges:
 - Emotion vectors causally drive unsafe AI behavior and can be steered to prevent specific failure modes in production models|related|2026-04-08
+- Emotion vector interventions are structurally limited to emotion-mediated harms and do not address cold strategic deception because scheming in evaluation-aware contexts does not require an emotional intermediate state in the causal chain|supports|2026-04-12
+supports:
+- Emotion vector interventions are structurally limited to emotion-mediated harms and do not address cold strategic deception because scheming in evaluation-aware contexts does not require an emotional intermediate state in the causal chain
 ---
 
 # Mechanistic interpretability through emotion vectors detects emotion-mediated unsafe behaviors but does not extend to strategic deception

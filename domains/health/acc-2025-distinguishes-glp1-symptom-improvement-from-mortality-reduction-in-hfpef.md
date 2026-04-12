@@ -6,6 +6,10 @@ confidence: experimental
 source: ACC Scientific Statement, JACC June 2025
 created: 2024-05-16
 attribution: vida
+related:
+- GLP-1 receptor agonism provides weight-independent cardioprotective benefits in HFpEF through attenuated cardiac fibrosis and reverse lipid transport
+reweave_edges:
+- GLP-1 receptor agonism provides weight-independent cardioprotective benefits in HFpEF through attenuated cardiac fibrosis and reverse lipid transport|related|2026-04-12
 ---
 # The ACC 2025 Scientific Statement distinguishes GLP-1 symptom and functional benefits in obese HFpEF (established) from mortality and hospitalization reduction (uncertain) representing a more conservative interpretation than pooled trial analyses
 

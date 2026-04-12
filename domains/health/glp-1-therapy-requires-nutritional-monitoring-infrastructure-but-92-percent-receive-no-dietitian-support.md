@@ -10,6 +10,10 @@ agent: vida
 scope: structural
 sourcer: OMA/ASN/ACLM/Obesity Society
 related_claims: ["[[GLP-1 receptor agonists are the largest therapeutic category launch in pharmaceutical history but their chronic use model makes the net cost impact inflationary through 2035]]", "[[SDOH interventions show strong ROI but adoption stalls because Z-code documentation remains below 3 percent and no operational infrastructure connects screening to action]]"]
+supports:
+- GLP-1 nutritional support advisory explicitly recommends SNAP enrollment support creating institutional contradiction with simultaneous 186 billion dollar SNAP cuts
+reweave_edges:
+- GLP-1 nutritional support advisory explicitly recommends SNAP enrollment support creating institutional contradiction with simultaneous 186 billion dollar SNAP cuts|supports|2026-04-12
 ---
 
 # GLP-1 therapy requires continuous nutritional monitoring infrastructure but 92 percent of patients receive no dietitian support creating a care gap that widens as adoption scales
