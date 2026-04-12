@@ -1,8 +1,8 @@
 ---
 type: claim
 domain: internet-finance
-description: The March 25, 2026 bipartisan bill banning Congress, President, and executive officials from trading on political-event prediction markets treats them as securities-adjacent instruments subject to insider trading law
-confidence: experimental
+description: The March 25, 2026 bipartisan PREDICT Act, which bans Congress, the President, and executive officials from trading on political-event prediction markets and treats them as securities-adjacent instruments subject to insider trading law, strengthens their classification as financial instruments rather than gambling.
+confidence: high
 source: PREDICT Act (Preventing Real-time Exploitation and Deceptive Insider Congressional Trading Act), introduced March 25, 2026
 created: 2026-04-12
 title: PREDICT Act bipartisan legislation applying insider trading law to prediction markets strengthens their classification as financial instruments rather than gambling
