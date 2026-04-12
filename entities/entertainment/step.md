@@ -1,21 +1,24 @@
 # Step
 
-**Type:** company  
-**Status:** active  
-**Domain:** entertainment  
-**Secondary Domains:** internet-finance  
+**Type:** Company  
+**Domain:** Entertainment (secondary: Internet Finance)  
+**Status:** Acquired  
+**Founded:** [Date unknown]  
+**Headquarters:** [Location unknown]  
 
 ## Overview
 
-Financial app for teens and young adults with 7M+ users. Acquired by Beast Industries on February 9, 2026.
-
-## Key Details
-
-- **User Base:** 7M+ users, including minors
-- **Banking Partner:** Evolve Bank & Trust
-- **Acquisition:** Beast Industries, February 9, 2026
+Youth-focused fintech app acquired by Beast Industries in February 2026.
 
 ## Timeline
 
-- **2026-02-09** — Acquired by Beast Industries
-- **2026-03-26** — Senator Warren raised concerns about crypto/DeFi expansion plans, Evolve Bank partnership risk (Synapse bankruptcy, Federal Reserve enforcement action, data breach), and potential advertising to minors encouraging crypto investment
+- **2021** — Valued at $920M with 7 million users
+- **2026-02-10** — Acquired by Beast Industries (Jimmy Donaldson's parent company). No financial terms disclosed. Acquisition follows Beast Industries' strategic expansion into financial services including trademark filings for 'Beast Financial' (October 2025) and $200M investment from Bitmine for DeFi platform (January 2026).
+
+## Strategic Context
+
+Step acquisition represents Beast Industries' entry into regulated financial services, using MrBeast's 470M subscriber base (39% of YouTube's 13-17 demographic) as customer acquisition funnel. CEO Jeff Housenbold framed strategy as 'meeting our audiences where they are, with practical, technology-driven solutions.'
+
+## Sources
+
+- American Banker, "Beast Industries Acquires Step" (2026-02-10)
