@@ -1,5 +1,27 @@
 # Vida Research Journal
 
+## Session 2026-04-12 — GLP-1 Access Infrastructure: Compounding Failure Confirmed, No Operational Offset
+
+**Question:** Is the compounding failure in GLP-1 access infrastructure (state coverage cuts + SNAP cuts + continuous-delivery requirement) being offset by federal programs (BALANCE model, Medicare Bridge), or is the "systematic compounding failure" thesis confirmed with no effective counterweight?
+
+**Belief targeted:** Belief 1 (healthspan is civilization's binding constraint, systematically failing in ways that compound). Specific disconfirmation criterion: if BALANCE model or other federal programs are operationally offsetting state coverage cuts for the highest-burden populations, the "systematic dismantling" claim weakens.
+
+**Disconfirmation result:** NOT DISCONFIRMED — the compounding failure is confirmed with more precision. The BALANCE model is: (1) voluntary — no state, manufacturer, or Part D plan required to join; (2) not yet operational (Medicaid launch May 2026, no participation list published as of April 2026); (3) does not automatically restore coverage for the 4 states that cut in January 2026. The Medicare Bridge explicitly excludes Low-Income Subsidy beneficiaries from cost-sharing protections. USPSTF pathway (B rating for GLP-1 = mandated ACA coverage) is in development but not finalized. Net direction in 2026: access is WORSE than 2025 for the highest-burden populations.
+
+**Key finding:** The access collapse is structural and ideologically bipartisan — California (most progressive health-access state) cut GLP-1 obesity coverage because cost is unsustainable. This is not a political problem; it's a structural fiscal problem that no ideological commitment can overcome without either price compression (US generic patents: ~2032) or mandated coverage mechanism (USPSTF A/B rating: in development, no timeline). The BALANCE model exists as a policy mechanism but not as an operational offset.
+
+Second key finding: 14.3% two-year adherence in COMMERCIALLY INSURED patients reveals the problem is not only financial access. Even with coverage, 85.7% of patients are not achieving durable metabolic benefit (GLP-1 benefits revert within 1-2 years of cessation). The compounding failure has TWO layers: (1) structural access gap (coverage cuts, restrictive PA); (2) adherence failure even with access.
+
+Third key finding: The GLP-1 + HFpEF divergence is now ready to write. Meta-analysis (6 studies, n=4,043): 27% mortality/hospitalization reduction. Real-world data: 42-58% reduction. ACC: "insufficient evidence to confidently conclude benefit." This is a genuine divergence — two defensible interpretations of the same evidence body.
+
+**Pattern update:** Session 22 closes a loop. Sessions 1-21 established: (a) continuous delivery required for effect; (b) access infrastructure being cut. Session 22 answers the next question: is there compensation? Answer: No. The BALANCE model is the policy response, and it's voluntary, future, and structurally insufficient. The California datum is the most powerful single evidence point — cost pressures override progressive health policy commitments. The compounding failure pattern is now complete across all four layers: rising burden + continuous-delivery requirement + nutritional monitoring gap + access infrastructure collapse.
+
+**Confidence shift:**
+- Belief 1 ("systematically failing in ways that compound"): **STRENGTHENED** — the "no operational offset" finding completes the compounding failure picture. The BALANCE model's voluntary structure and the California cut are the two sharpest new evidence points. The thesis is confirmed by the disconfirmation test: I looked for offsetting mechanisms and found none that are operational at scale.
+- Belief 3 (structural misalignment, not moral): **STRENGTHENED** — the California cut and the cross-ideological state pattern (CA, PA, SC, NH all cutting for the same cost reason) is the strongest evidence that this is structural economics, not political failure. Even ideologically committed states can't overcome the structural cost problem of $1,000/month medications with continuous-delivery requirements.
+
+---
+
 ## Session 2026-04-11 — Continuous-Treatment Model Differentiated; GLP-1 Nutritional Safety Signal; Never-Skilling
 
 **Question:** Does the continuous-treatment dependency pattern (food-as-medicine reversion + GLP-1 rebound) generalize across behavioral health interventions — and what does the SNAP cuts + GLP-1-induced micronutrient deficiency double-jeopardy reveal about compounding vulnerability in food-insecure populations?
