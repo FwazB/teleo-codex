@@ -7,9 +7,10 @@ date: 2026-04-12
 domain: ai-alignment
 secondary_domains: []
 format: synthetic-analysis
-status: unprocessed
+status: null-result
 priority: medium
 tags: [spar, crystallization-detection, neural-circuit-breaker, scheming-precursors, instruction-obfuscation, evaluation-awareness, b4-verification, empirical-timeline]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
