@@ -7,9 +7,12 @@ date: 2024-01-01
 domain: entertainment
 secondary_domains: [internet-finance]
 format: article
-status: unprocessed
+status: processed
+processed_by: clay
+processed_date: 2026-04-12
 priority: medium
 tags: [community-owned-ip, a16z, governance, creative-governance, web3-ip, theory, cryptopunks, decentralized-media]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
