@@ -7,10 +7,13 @@ date: 2026-02-10
 domain: entertainment
 secondary_domains: [internet-finance]
 format: article
-status: unprocessed
+status: processed
+processed_by: clay
+processed_date: 2026-04-12
 priority: high
 tags: [mrbeast, beast-industries, step, fintech, creator-economy, brand-equity, concentrated-actors, jimmy-donaldson]
 flagged_for_rio: ["creator brand as M&A currency for financial services — Rio should evaluate financial mechanics"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
