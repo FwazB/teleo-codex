@@ -7,10 +7,13 @@ date: 2026-04-10
 domain: internet-finance
 secondary_domains: [health]
 format: article
-status: unprocessed
+status: processed
+processed_by: rio
+processed_date: 2026-04-12
 priority: medium
 tags: [prediction-markets, gambling-addiction, young-men, social-harm, public-health, kalshi, polymarket]
 flagged_for_vida: ["prediction market gambling addiction in young men ages 18-30 is a public health concern with documented case increases — may intersect with Vida's health/flourishing domain"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
