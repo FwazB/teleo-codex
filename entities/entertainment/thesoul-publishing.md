@@ -1,20 +1,21 @@
 # TheSoul Publishing
 
-**Type:** Digital content production company  
-**Status:** Active  
-**Domain:** Entertainment, Digital Media
+**Type:** Company
+**Domain:** Entertainment / Digital Content
+**Status:** Active
 
 ## Overview
 
-TheSoul Publishing is a digital content studio known for viral how-to and craft content. Claims 2 billion followers across platforms. Primary known property is 5-Minute Crafts.
-
-## Content Strategy
-
-- Algorithm-optimized viral content
-- Structured weekly release schedules
-- Short-form educational/entertainment format
-- Multi-platform distribution
+TheSoul Publishing is a digital content production company known for high-volume, algorithmically-optimized content. Parent company of viral brands including 5-Minute Crafts and BrightSide, with 2B+ social media followers across platforms. Not a traditional narrative animation studio; specializes in content scale and viral distribution mechanics.
 
 ## Timeline
 
-- **2025-05-16** — Launched Lil Pudgys animated series partnership with Pudgy Penguins. Produced 1,000+ minutes of animation targeting ages 6-11. Series features four penguin roommates in UnderBerg. Despite TheSoul's claimed 2B follower network, the Pudgy Penguins YouTube channel had only ~13,000 subscribers at launch.
+- **2025-03-01** — Announced as production partner for Pudgy Penguins' Lil Pudgys animated series (1,000+ minutes of content, spring 2025-2026). Partnership signals client optimization for volume and algorithmic distribution over narrative depth.
+
+## Business Model
+
+TheSoul's core competency is producing high volumes of content optimized for social platform algorithms and viral distribution, not narrative storytelling or character development. This positions them as infrastructure for "minimum viable narrative" strategies where content serves brand licensing rather than entertainment revenue.
+
+## Sources
+
+- Animation Magazine / Kidscreen, March 2025
