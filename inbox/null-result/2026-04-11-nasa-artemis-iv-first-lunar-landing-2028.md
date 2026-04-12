@@ -7,9 +7,10 @@ date: 2026-04-11
 domain: space-development
 secondary_domains: []
 format: article
-status: unprocessed
+status: null-result
 priority: high
 tags: [artemis, artemis-iv, artemis-v, lunar-landing, south-pole, starship-hls, blue-moon, 2028]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
