@@ -7,9 +7,12 @@ date: 2026-04-12
 domain: ai-alignment
 secondary_domains: []
 format: synthetic-analysis
-status: unprocessed
+status: processed
+processed_by: theseus
+processed_date: 2026-04-12
 priority: low
 tags: [emotion-vectors, scheming, goal-persistence, interpretability, b4-verification, anthropic, null-result]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
