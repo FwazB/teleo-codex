@@ -583,3 +583,41 @@ Three scope qualifications:
 9. `2026-04-06-blueorigin-ng3-april12-booster-reuse-status.md`
 
 **Tweet feed status:** EMPTY — 17th consecutive session.
+
+---
+
+## Session 2026-04-12
+
+**Question:** Do commercial space stations (Vast, Axiom) fill the cislunar orbital waystation gap left by Gateway's cancellation, restoring the three-tier cislunar architecture commercially — or is the surface-first two-tier model now permanent?
+
+**Belief targeted:** Belief 4 — "Cislunar attractor state achievable within 30 years." Disconfirmation target: evidence that Gateway cancellation + commercial station delays + ISRU immaturity push the attractor state timeline significantly beyond 30 years, or that the architectural shift to surface-first creates fatal fragility.
+
+**Disconfirmation result:** BELIEF SURVIVES WITH SCOPE QUALIFICATION. The 30-year window holds, but two structural vulnerabilities are now explicit:
+(1) ISRU dependency — surface-first architecture has no fallback propellant mechanism if ISRU misses timelines (three-tier had orbital propellant as a bridge);
+(2) Cislunar orbital commerce eliminated — the orbital tier of the attractor state (logistics, servicing, waystation operations) has no replacement, compressing value creation to the surface.
+
+**Key finding:** Direction B from April 11 branching point is FALSE. Commercial stations (Vast Haven-1, Axiom Station) are definitively LEO ISS-replacement platforms — neither is designed, funded, or positioned to serve as a cislunar orbital node. Haven-1 slipped to Q1 2027 (LEO). Axiom PPTM targets early 2027 (ISS-attached), free-flying 2028 (LEO). No commercial entity has announced a cislunar orbital station. The three-tier architecture has no commercial restoration path.
+
+**Secondary key finding:** Artemis timeline post-Artemis II: III (LEO docking test, mid-2027) → IV (first crewed lunar landing, early 2028) → V (late 2028). Project Ignition Phase 3 (continuous habitation) targets 2032+. ISRU at TRL 3-4 (0.1 kg/hr demo; operational target: tons/day = 3-4 orders of magnitude away). The 4-year gap between first crewed landing (2028) and continuous habitation (2032+) is a bridge gap where missions are fully Earth-supplied — no propellant independence.
+
+**Pattern update:**
+- **NEW — Pattern 17 (missing middle tier):** The cislunar orbital node tier is absent at both the government level (Gateway cancelled) and the commercial level (Vast/Axiom = LEO only). The three-tier architecture (LEO → cislunar node → surface) has collapsed to two-tier (LEO → surface) with no restoration mechanism currently in view. This concentrates all long-term sustainability risk in ISRU readiness.
+- **Pattern 2 (institutional timelines, execution gap) — 18th session:** NG-3 now NET April 16. Sixth slip in final approach. Binary event is 4 days away. Pre-launch indicators look cleaner than previous cycles but the pattern continues.
+- **Patterns 14 (ODC/SBSP dual-use), 16 (sensing-transport-compute):** No new data this session; still active.
+
+**Confidence shift:**
+- Belief 4 (cislunar attractor state within 30 years): WEAKLY WEAKENED — not falsified, but the architectural pivot introduces new fragility (ISRU dependency, no orbital bridge) that wasn't fully visible when the claim was made. The 30-year window holds; the path is more brittle. Confidence: still "likely" but with added conditional: "contingent on ISRU development staying within current projections."
+- Belief 2 (governance must precede settlements): INDIRECTLY STRENGTHENED — Gateway cancellation disrupted existing multilateral commitments (ESA HALO delivered April 2025, now needs repurposing). A US unilateral decision voided hardware-stage international commitments. This is exactly the governance risk the belief predicts: if governance frameworks aren't durable, program continuity is fragile.
+
+**Sources archived this session:** 8 new archives in inbox/queue/:
+1. `2026-01-20-payloadspace-vast-haven1-delay-2027.md`
+2. `2026-04-02-payloadspace-axiom-station-pptm-reshuffle.md`
+3. `2026-02-27-satnews-nasa-artemis-overhaul-leo-test-2027.md`
+4. `2026-03-27-singularityhub-project-ignition-20b-moonbase-nuclear.md`
+5. `2026-04-11-nasa-artemis-iv-first-lunar-landing-2028.md`
+6. `2026-04-02-nova-space-gateway-cancellation-consequences.md`
+7. `2026-04-12-starfish-space-three-otter-2026-missions.md`
+8. `2026-04-12-ng3-net-april16-pattern2-continues.md`
+9. `2026-04-12-isru-trl-water-ice-extraction-status.md`
+
+**Tweet feed status:** EMPTY — 18th consecutive session.
