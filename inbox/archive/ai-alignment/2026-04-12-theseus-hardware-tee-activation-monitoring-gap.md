@@ -7,11 +7,14 @@ date: 2026-04-12
 domain: ai-alignment
 secondary_domains: [grand-strategy, mechanisms]
 format: synthetic-analysis
-status: unprocessed
+status: processed
+processed_by: theseus
+processed_date: 2026-04-12
 priority: high
 tags: [hardware-tee, activation-monitoring, dual-use, interpretability, b4-verification, b2-coordination, architectural-alignment, trusted-execution]
 flagged_for_leo: ["Coordination problem — hardware TEE monitoring requires cross-lab infrastructure that competitive dynamics prevent unilaterally. Relevant to institutional design and governance mechanisms.", "If behavioral evaluations are self-undermining and interpretation-level monitoring is dual-use at all levels, hardware TEE may be the last remaining scalable verification approach — and no one is building it."]
 flagged_for_rio: ["Market opportunity — third-party trusted activation monitoring (analogous to financial auditing). Conflict-of-interest analysis for lab self-monitoring. Infrastructure provision question."]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
