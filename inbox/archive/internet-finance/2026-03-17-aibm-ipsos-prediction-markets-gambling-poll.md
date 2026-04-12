@@ -7,9 +7,12 @@ date: 2026-03-17
 domain: internet-finance
 secondary_domains: []
 format: article
-status: unprocessed
+status: processed
+processed_by: rio
+processed_date: 2026-04-12
 priority: medium
 tags: [prediction-markets, public-perception, gambling, regulation, survey, political-sustainability]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
