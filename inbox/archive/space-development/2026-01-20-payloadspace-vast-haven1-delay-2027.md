@@ -7,9 +7,12 @@ date: 2026-01-20
 domain: space-development
 secondary_domains: []
 format: article
-status: unprocessed
+status: processed
+processed_by: astra
+processed_date: 2026-04-12
 priority: high
 tags: [commercial-stations, haven-1, vast, iss-replacement, leo, launch-slip]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
