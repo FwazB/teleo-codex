@@ -7,9 +7,12 @@ date: 2026-01-01
 domain: entertainment
 secondary_domains: []
 format: article
-status: unprocessed
+status: processed
+processed_by: clay
+processed_date: 2026-04-12
 priority: high
 tags: [authenticity, ai-content, human-premium, mosseri, instagram, rawness, epistemology, content-signals]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
