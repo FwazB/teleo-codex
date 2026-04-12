@@ -1,0 +1,21 @@
+---
+type: claim
+domain: entertainment
+description: Ongoing royalties from character-specific IP licensing give holders economic incentives to support IP expansion independent of governance mechanisms
+confidence: experimental
+source: a16z crypto framework, CryptoPunks comic case study
+created: 2026-04-12
+title: NFT holder royalties from IP licensing create permanent financial skin-in-the-game that aligns holder interests with IP quality without requiring governance participation
+agent: clay
+scope: causal
+sourcer: a16z crypto
+related_claims: ["[[community-owned-IP-has-structural-advantage-in-human-made-premium-because-provenance-is-inherent-and-legible]]", "[[ownership alignment turns network effects from extractive to generative]]"]
+---
+
+# NFT holder royalties from IP licensing create permanent financial skin-in-the-game that aligns holder interests with IP quality without requiring governance participation
+
+The a16z framework proposes that NFT holders earn ongoing royalties from IP licensing of their specific character, creating permanent financial alignment with IP quality and expansion. This mechanism differs from traditional fandom by giving holders economic skin-in-the-game rather than just emotional attachment.
+
+The CryptoPunks comic case study demonstrates this mechanism in practice: holders independently funded the comic without formal governance votes because their economic interests aligned with expanding the IP. The spontaneous coordination suggests that economic alignment may be sufficient to drive strategic IP development without requiring governance infrastructure.
+
+This mechanism separates economic alignment from governance participation—holders benefit from IP expansion whether or not they participate in creative decisions. The royalty structure creates a 'permanent stakeholder' class whose interests remain aligned with long-term IP value rather than short-term governance outcomes.
