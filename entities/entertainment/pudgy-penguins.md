@@ -1,44 +1,22 @@
 # Pudgy Penguins
 
-**Type:** Company (NFT-based IP)
+**Type:** Company (Igloo Inc.)
+**Domain:** Entertainment / Web3 IP
 **Status:** Active
-**Domain:** Entertainment
-**Founded:** 2021 (NFT collection), acquired by Luca Netz 2022
-**Leadership:** Luca Netz (CEO), Igloo Inc. (parent company)
+**Founded:** 2021 (NFT collection), Igloo Inc. corporate entity
 
 ## Overview
 
-Pudgy Penguins is an NFT-based intellectual property company that has achieved mainstream commercial scale through retail partnerships, licensing deals, and meme proliferation. Despite "community-owned" branding, operational control is centralized under Igloo Inc. and CEO Luca Netz.
-
-## Business Model
-
-NFT holders earn ~5% on net revenues from their specific penguin's IP licensing, creating financial alignment but not creative governance authority. Strategic decisions (retail partnerships, entertainment deals, financial services) are made by Netz and the Igloo Inc. team.
-
-## Commercial Metrics
-
-- 2M+ Schleich figurines sold
-- 10,000+ retail locations
-- 3,100 Walmart stores
-- 79.5B GIPHY views (outperforming Disney and Pokémon in views per upload)
-- $120M 2026 revenue target
-- 2027 IPO target
-
-## Products
-
-- Physical collectibles (Schleich partnership)
-- Pengu Card (Visa debit, launched March 24, 2026, available in 170+ countries)
-- Digital content and memes
+Pudgy Penguins is an NFT-originated IP brand operated by Igloo Inc. The project began as an NFT collection and has expanded into physical retail (toys in major retailers) and animated content.
 
 ## Timeline
 
-- **2021** — Pudgy Penguins NFT collection launched
-- **2022** — Acquired by Luca Netz, restructured under Igloo Inc.
-- **2024-2025** — Retail expansion: 2M+ figurines sold, 10,000+ retail locations including 3,100 Walmart stores
-- **2025-03-01** — CoinDesk Research publishes operational analysis revealing centralized governance structure
-- **2026-03-24** — Pengu Card (Visa debit) launched in 170+ countries
-- **2026** — $120M revenue target
-- **2027** — IPO target announced
+- **2025-03-01** — Announced partnership with TheSoul Publishing to produce Lil Pudgys animated series: 1,000+ minutes of 5-minute episodes, two per week, launching spring 2025 and continuing through 2026. Series follows four penguin characters (Atlas, Eureka, Snofia, Springer) in "UnderBerg" setting. Self-financed by Igloo Inc., distributed exclusively on Pudgy Penguins YouTube channel. TheSoul Publishing (parent of 5-Minute Crafts, 2B+ social followers) chosen as production partner, signaling volume/algorithmic optimization over narrative depth strategy.
+
+## Strategic Approach
+
+Pudgy Penguins' content strategy reveals "minimum viable narrative" philosophy: invest in story infrastructure sufficient to sustain brand licensing, but optimize production for volume and algorithmic distribution rather than narrative quality. The choice of TheSoul Publishing (known for viral content scale, not storytelling) over traditional animation studios indicates IP-as-infrastructure investment model where financial alignment through NFT ownership substitutes for entertainment revenue.
 
 ## Sources
 
-- CoinDesk Research, "Pudgy Penguins: A New Blueprint for Tokenized Culture" (2025-03-01)
+- Animation Magazine / Kidscreen, March 2025
