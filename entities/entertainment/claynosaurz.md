@@ -1,50 +1,35 @@
----
-type: entity
-entity_type: company
-name: Claynosaurz
-domain: entertainment
-status: active
-founded: ~2022
-headquarters: Unknown
-website: https://claynosaurz.com
-tags: [nft, animation, character-ip, community-ip, solana, sui]
----
-
 # Claynosaurz
 
-**Type:** Character IP / NFT project  
+**Type:** Company  
+**Domain:** Entertainment  
 **Status:** Active  
-**Blockchain:** Migrating from Solana to Sui
+**Founded:** [Date unknown]  
+**Founder:** Nicholas Cabana  
 
 ## Overview
 
-Claynosaurz is a character IP project that originated as an NFT collection and is expanding into animation and consumer products. The project positions itself as attempting something "Clayhistorical" — building community-owned IP with mainstream entertainment ambitions.
+Claynosaurz is a community-driven animated IP project positioned as next-generation entertainment property built on superfan engagement, UGC distribution, and multi-platform strategy.
 
-## Key Personnel
+## Business Model
 
-- **David Horvath** — Brand Management & Consumer Product Growth, Asia (hired July 2025). Co-founder of Uglydoll, executive producer of Nickelodeon Jr.'s Bossy Bear, Sony's Uverchan, NHK Japan's LittleBony.
-
-## Strategic Approach
-
-**Asia-First Strategy:** Following the Uglydoll playbook of building cultural legitimacy in Japan/Korea before global expansion, rather than US-first entertainment model.
-
-**Distribution Path:** Toys → Animation → Cultural legitimacy, leveraging Horvath's demonstrated track record with this progression.
-
-**Target Audience:** "Those who don't collect at all, but bring character brands into their daily life" (Horvath) — prioritizing mainstream adoption over Web3-native collectors.
-
-## Market Data (as of July 2025)
-
-- Floor price: 14.72 SOL
-- Market cap: 150,604 SOL
-- 24-hour volume: 507 SOL
+Community IP model where fans function as brand ambassadors and distribution layer through UGC content creation. Cabana describes AI tools as enabling fans to "become brand collaborators rather than mere consumers" through fan art, remixes, and UGC content, though formal creative governance mechanisms are not publicly documented.
 
 ## Timeline
 
-- **2025-07-29** — Hired David Horvath (Uglydoll co-founder) as Brand Management & Consumer Product Growth, Asia. Floor price rose 16% to 14.72 SOL within 24 hours, trading volume spiked 71% to 507 SOL.
-- **2025** — Won 31 awards at Collision Awards
-- **2025** — Appeared at Annecy International Film Festival
-- **2025** — Announced migration from Solana to Sui blockchain
+- **2025-06-XX** — Appeared at Annecy International Film Festival 2025
+- **2025-XX-XX** — Achieved 31 wins at 2025 Collision Awards
+- **2025-10-01** — Nicholas Cabana spoke at MIPJunior 2025 (Cannes) on panel "Storytelling Beyond Borders: Creating IPs That Travel," pitching community IP model to traditional entertainment buyers
+- **2025-10-01** — Reported 450M+ views across platforms
 
-## Notes
+## Key Personnel
 
-Claynosaurz represents a test case for community-owned IP with traditional entertainment ambitions. The Horvath hire signals serious execution of mainstream IP strategy rather than Web3-native community governance. No confirmed animation premiere as of April 2026.
+- **Nicholas Cabana** — Founder
+
+## Strategic Positioning
+
+Cabana frames Claynosaurz as categorical break from traditional entertainment IP development, citing disruption thesis: "When a 10-year-old kid in his basement can record a video, upload it to YouTube, and outperform Netflix's Friday premiere, it's a sign that we need to do things differently."
+
+## Sources
+
+- MIPJunior 2025 panel appearance (October 2025)
+- Claynosaurz news archive
