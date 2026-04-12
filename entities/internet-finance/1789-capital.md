@@ -7,12 +7,12 @@
 
 ## Overview
 
-1789 Capital is a venture capital firm that invested in Polymarket. The fund is managed by Donald Trump Jr., creating a conflict of interest when the Trump administration filed lawsuits against three states to assert federal jurisdiction over prediction markets in April 2026.
+Venture capital fund led by Donald Trump Jr. that has invested in prediction market platforms including Polymarket.
 
 ## Timeline
 
-- **2026-04-02** — Disclosed as investor in Polymarket, creating political controversy as Trump administration simultaneously sues states to protect prediction market platforms
+- **2026-04-06** — Front Office Sports reports 1789 Capital invested in Polymarket while Trump Jr. simultaneously serves as strategic advisor to rival Kalshi, creating conflict of interest during Trump administration's federal preemption campaign
 
 ## Significance
 
-The fund's investment in Polymarket while Donald Trump Jr.'s father's administration actively litigates to protect prediction market platforms from state regulation represents a direct financial conflict of interest that undermines the political legitimacy of federal preemption efforts, regardless of legal merit.
+The fund's dual exposure to competing prediction market platforms (Polymarket investment, Kalshi advisory) while the Trump administration pursues regulatory actions benefiting both platforms has created a documented conflict of interest covered by PBS, NPR, and Bloomberg.
