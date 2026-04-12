@@ -7,9 +7,12 @@ date: 2026-01-01
 domain: entertainment
 secondary_domains: []
 format: article
-status: unprocessed
+status: processed
+processed_by: clay
+processed_date: 2026-04-12
 priority: medium
 tags: [creator-economy, subscriptions, hollywood, distribution, ownership, monetization, 2026-trends]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
