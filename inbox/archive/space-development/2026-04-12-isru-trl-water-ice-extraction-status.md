@@ -7,9 +7,12 @@ date: 2026-04-12
 domain: space-development
 secondary_domains: [energy, manufacturing]
 format: article
-status: unprocessed
+status: processed
+processed_by: astra
+processed_date: 2026-04-12
 priority: medium
 tags: [isru, water-ice, lunar-south-pole, trl, surface-first, attractor-state, binding-constraint]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
