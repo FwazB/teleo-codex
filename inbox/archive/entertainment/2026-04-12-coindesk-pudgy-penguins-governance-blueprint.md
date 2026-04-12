@@ -7,9 +7,12 @@ date: 2025-03-01
 domain: entertainment
 secondary_domains: [internet-finance]
 format: article
-status: unprocessed
+status: processed
+processed_by: clay
+processed_date: 2026-04-12
 priority: high
 tags: [community-owned-ip, web3-ip, governance, pudgy-penguins, concentrated-actors, nft, luca-netz]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
