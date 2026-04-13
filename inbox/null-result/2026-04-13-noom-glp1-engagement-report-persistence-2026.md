@@ -7,9 +7,10 @@ date: 2026-02-04
 domain: health
 secondary_domains: []
 format: report
-status: unprocessed
+status: null-result
 priority: medium
 tags: [glp1, adherence, behavioral-wraparound, digital-health, noom, engagement, persistence]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
