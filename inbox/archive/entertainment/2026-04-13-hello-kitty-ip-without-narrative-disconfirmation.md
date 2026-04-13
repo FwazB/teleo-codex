@@ -7,9 +7,12 @@ date: 2024-11-01
 domain: entertainment
 secondary_domains: []
 format: thread
-status: unprocessed
+status: processed
+processed_by: clay
+processed_date: 2026-04-13
 priority: high
 tags: [hello-kitty, sanrio, brand-identity, narrative, ip-without-story, disconfirmation, blank-canvas]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
