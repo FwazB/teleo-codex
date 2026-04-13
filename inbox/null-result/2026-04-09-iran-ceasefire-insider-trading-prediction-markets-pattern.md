@@ -7,9 +7,10 @@ date: 2026-04-09
 domain: internet-finance
 secondary_domains: []
 format: thread
-status: unprocessed
+status: null-result
 priority: high
 tags: [insider-trading, prediction-markets, iran, government-intelligence, manipulation, information-aggregation, belief-disconfirmation]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
