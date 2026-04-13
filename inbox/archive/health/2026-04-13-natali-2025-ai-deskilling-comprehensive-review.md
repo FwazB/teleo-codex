@@ -7,10 +7,13 @@ date: 2025-01-01
 domain: health
 secondary_domains: [ai-alignment]
 format: article
-status: unprocessed
+status: processed
+processed_by: vida
+processed_date: 2026-04-13
 priority: high
 tags: [clinical-ai, deskilling, automation-bias, medical-education, ai-safety, cross-specialty]
 flagged_for_theseus: ["Cross-specialty deskilling evidence body directly relevant to AI safety in high-stakes domains; neurological mechanism proposed; automation bias in medical context"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
