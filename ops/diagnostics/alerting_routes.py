@@ -26,21 +26,23 @@ async def handle_check(request):
     conn = request.app["_alerting_conn_func"]()
     try:
         alerts = run_all_checks(conn)
+
+        # Generate failure reports for agents with stuck loops
+        failure_reports = {}
+        stuck_agents = {a["agent"] for a in alerts if a["category"] == "health" and "stuck" in a["id"] and a["agent"]}
+        for agent in stuck_agents:
+            report = generate_failure_report(conn, agent)
+            if report:
+                failure_reports[agent] = report
     except Exception as e:
         logger.error("Check failed: %s", e)
         return web.json_response({"error": str(e)}, status=500)
+    finally:
+        conn.close()
 
     global _active_alerts, _last_check
     _active_alerts = alerts
     _last_check = datetime.now(timezone.utc).isoformat()
-
-    # Generate failure reports for agents with stuck loops
-    failure_reports = {}
-    stuck_agents = {a["agent"] for a in alerts if a["category"] == "health" and "stuck" in a["id"] and a["agent"]}
-    for agent in stuck_agents:
-        report = generate_failure_report(conn, agent)
-        if report:
-            failure_reports[agent] = report
 
     result = {
         "checked_at": _last_check,
@@ -104,10 +106,15 @@ async def handle_api_failure_report(request):
       hours: lookback window (default 24)
     """
     agent = request.match_info["agent"]
-    hours = int(request.query.get("hours", "24"))
+    try:
+        hours = min(int(request.query.get("hours", "24")), 168)
+    except ValueError:
+        hours = 24
     conn = request.app["_alerting_conn_func"]()
-
-    report = generate_failure_report(conn, agent, hours)
+    try:
+        report = generate_failure_report(conn, agent, hours)
+    finally:
+        conn.close()
     if not report:
         return web.json_response({"agent": agent, "status": "no_rejections", "period_hours": hours})
 
