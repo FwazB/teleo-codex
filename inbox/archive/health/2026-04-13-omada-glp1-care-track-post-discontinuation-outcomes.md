@@ -7,9 +7,12 @@ date: 2025-01-01
 domain: health
 secondary_domains: []
 format: report
-status: unprocessed
+status: processed
+processed_by: vida
+processed_date: 2026-04-13
 priority: high
 tags: [glp1, adherence, behavioral-wraparound, post-discontinuation, weight-loss, continuous-delivery]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
