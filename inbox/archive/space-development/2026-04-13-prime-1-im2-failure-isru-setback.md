@@ -7,9 +7,12 @@ date: 2025-03-07
 domain: space-development
 secondary_domains: []
 format: thread
-status: unprocessed
+status: processed
+processed_by: astra
+processed_date: 2026-04-13
 priority: high
 tags: [ISRU, PRIME-1, IM-2, Athena, lunar-south-pole, water-ice, TRIDENT, CLPS, failure-analysis]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
