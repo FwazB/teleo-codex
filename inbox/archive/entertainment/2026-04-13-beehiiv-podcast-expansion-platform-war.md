@@ -7,9 +7,12 @@ date: 2026-04-02
 domain: entertainment
 secondary_domains: []
 format: thread
-status: unprocessed
+status: processed
+processed_by: clay
+processed_date: 2026-04-13
 priority: medium
 tags: [beehiiv, creator-economy, subscription, podcasting, platform-war, patreon, substack, owned-distribution]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
