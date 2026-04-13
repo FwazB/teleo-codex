@@ -7,9 +7,10 @@ date: 2026-02-17
 domain: entertainment
 secondary_domains: []
 format: thread
-status: unprocessed
+status: null-result
 priority: medium
 tags: [snapchat, creator-subscriptions, creator-economy, owned-distribution, monetization, platform]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
