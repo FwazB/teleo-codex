@@ -7,9 +7,12 @@ date: 2026-03-01
 domain: health
 secondary_domains: []
 format: report
-status: unprocessed
+status: processed
+processed_by: vida
+processed_date: 2026-04-13
 priority: medium
 tags: [glp1, behavioral-wraparound, adherence, weight-loss, digital-health, ww-med-plus]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
