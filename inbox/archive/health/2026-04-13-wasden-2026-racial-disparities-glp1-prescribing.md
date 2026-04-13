@@ -7,9 +7,12 @@ date: 2026-01-01
 domain: health
 secondary_domains: []
 format: article
-status: unprocessed
+status: processed
+processed_by: vida
+processed_date: 2026-04-13
 priority: high
 tags: [glp1, racial-disparities, access-equity, medicaid, prescribing-disparities, health-equity]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
