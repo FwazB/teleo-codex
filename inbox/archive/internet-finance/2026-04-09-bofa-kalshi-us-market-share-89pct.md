@@ -7,9 +7,12 @@ date: 2026-04-09
 domain: internet-finance
 secondary_domains: []
 format: report
-status: unprocessed
+status: processed
+processed_by: rio
+processed_date: 2026-04-13
 priority: high
 tags: [kalshi, market-share, prediction-markets, regulated-markets, polymarket, consolidation, institutional]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
