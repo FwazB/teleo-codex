@@ -7,10 +7,13 @@ date: 2026-03-23
 domain: entertainment
 secondary_domains: [internet-finance]
 format: thread
-status: unprocessed
+status: processed
+processed_by: clay
+processed_date: 2026-04-13
 priority: high
 tags: [beast-industries, mrbeast, creator-economy, fintech, crypto, regulation, senate, step-app]
 flagged_for_rio: ["financial services regulatory framework for creator-economy brands; DeFi expansion through creator trust as M&A currency"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
