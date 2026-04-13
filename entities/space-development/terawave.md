@@ -1,33 +1,24 @@
 # TeraWave
 
-**Type:** Satellite communications network  
-**Operator:** Blue Origin  
-**Status:** Announced (January 2026)  
-**Scale:** 5,408 satellites  
-**Throughput:** Up to 6 Tbps  
+**Type:** Broadband satellite constellation  
+**Parent:** Blue Origin  
+**Status:** Announced, deployment planned  
+**Scale:** 5,000+ satellites by end 2027  
 
 ## Overview
+TeraWave is Blue Origin's broadband satellite constellation, announced in January 2026. It serves dual purposes: commercial broadband service and communications backbone for Project Sunrise orbital data centers.
 
-TeraWave is Blue Origin's enterprise-grade satellite communications network, announced in January 2026. It serves as the communications relay layer for Project Sunrise, Blue Origin's orbital data center constellation.
-
-## Technical Specifications
-
-- 5,408 satellites
-- Enterprise-grade connectivity
-- Up to 6 Tbps throughput
-- Integrated with Project Sunrise compute layer
+## Technical Architecture
+- **Communications:** Optical inter-satellite links
+- **Launch vehicle:** New Glenn 9×4 variant
+- **Deployment schedule:** 5,000+ satellites by end 2027
 
 ## Strategic Role
-
-TeraWave is the middle layer in Blue Origin's three-tier vertical integration strategy for orbital compute: New Glenn launch capability (bottom), TeraWave communications relay (middle), and Project Sunrise compute infrastructure (top). This architecture mirrors SpaceX's Starship + Starlink + Starcloud stack.
+TeraWave functions as an anchor tenant for New Glenn manufacturing ramp, providing commercial demand independent of government contracts. The constellation also provides the communications infrastructure for Project Sunrise orbital compute nodes.
 
 ## Timeline
+- **2026-01** — TeraWave constellation announced
+- **2026-03** — Project Sunrise filing references TeraWave as primary communications backbone
 
-- **2026-01** — TeraWave announced (5,408 satellites, 6 Tbps throughput)
-- **2026-03-19** — Project Sunrise FCC filing references TeraWave as communications relay layer
-
-## Related
-
-- [[blue-origin]]
-- [[project-sunrise]]
-- [[new-glenn]]
+## Context
+Announced one month before SpaceX's orbital compute FCC filing and two months before Blue Origin's Project Sunrise filing, suggesting rapid strategic response to competitive moves in the orbital infrastructure space.
