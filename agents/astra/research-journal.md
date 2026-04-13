@@ -621,3 +621,29 @@ Three scope qualifications:
 9. `2026-04-12-isru-trl-water-ice-extraction-status.md`
 
 **Tweet feed status:** EMPTY — 18th consecutive session.
+
+---
+
+## Session 2026-04-13
+
+**Question:** What does the CLPS/Project Ignition ISRU validation roadmap look like from 2025–2030, and does the PRIME-1 failure + PROSPECT slip change the feasibility of Phase 2 (2029–2032) operational ISRU?
+
+**Belief targeted:** Belief 4 — "Cislunar attractor state achievable within 30 years." Disconfirmation target: ISRU pipeline too thin/slow to support Phase 2 (2029–2032) operational propellant production.
+
+**Disconfirmation result:** Partially confirmed — not a falsification, but a genuine strengthening of the fragility case. Three compounding facts:
+1. PRIME-1 (IM-2, March 2025) FAILED — altimeter failure, lander tipped, power depleted in <24h, TRIDENT drill never operated. Zero successful ISRU surface demonstrations as of 2026.
+2. PROSPECT/CP-22 slipped from 2026 to 2027 — first ISRU chemistry demo delayed.
+3. VIPER (Blue Origin/Blue Moon MK1, late 2027) is science/prospecting only — it's a PREREQUISITE for ISRU site selection, not a production demo.
+The operational ISRU sequence now requires: PROSPECT 2027 (chemistry demo) + VIPER 2027 (site characterization) → site selection 2028 → hardware design 2028-2029 → Phase 2 start 2029-2032. That sequence has near-zero slack. One more mission failure or slip pushes Phase 2 operational ISRU beyond 2032.
+
+**Key finding:** The orbital data center race (SpaceX 1M sats + xAI merger, January-February 2026; Blue Origin Project Sunrise 51,600 sats, March 2026) was unexpected and is the session's biggest surprise. Two major players filed for orbital data center constellations in 90 days. Both are solar-powered. This represents either: (a) a genuine new attractor state for launch demand at Starship scale, or (b) regulatory positioning before anyone has operational technology. The technology feasibility case is unresolved — critics say the compute hardware "doesn't exist" for orbital conditions.
+
+**Pattern update:**
+- **Pattern 2 (Institutional Timelines Slipping) — CONFIRMED AGAIN:** PROSPECT slip from 2026 to 2027 is quiet (not widely reported). PRIME-1's failure went from "paved the way" (NASA framing) to "no data collected" (actual outcome). Institutional framing of partial failures as successes continues.
+- **New pattern emerging — "Regulatory race before technical readiness":** SpaceX and Blue Origin filed for orbital data center constellations in 90 days. Neither has disclosed compute hardware specs. Neither has demonstrated TRL 3+ for orbital AI computing. Filing pattern suggests: reserve spectrum/orbital slots early, demonstrate technological intent, let engineering follow. This is analogous to Starlink's early FCC filings (2016) before the constellation was technically proven.
+- **ISRU simulation gap:** All ISRU TRL data is from terrestrial simulation. The first actual surface operation (PRIME-1) failed before executing. The gap between simulated TRL and lunar-surface reality is now visibly real, not theoretical.
+
+**Confidence shift:**
+- Belief 4 (cislunar attractor achievable in 30 years): SLIGHTLY WEAKER. The 30-year window holds technically, but the surface-first architecture's ISRU dependency is now confirmed by a FAILED demonstration. The simulation-to-reality gap for ISRU is real and unvalidated.
+- Belief 12 (AI datacenter demand catalyzing nuclear renaissance): COMPLICATED. Orbital solar-powered data centers are a competing hypothesis for where AI compute capacity gets built. Near-term (2025-2030): nuclear renaissance is still real — orbital compute isn't operational. Long-term (2030+): picture is genuinely uncertain.
+
