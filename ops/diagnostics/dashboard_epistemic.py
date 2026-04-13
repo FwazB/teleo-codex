@@ -74,7 +74,7 @@ def render_epistemic_page(vital_signs: dict, now: datetime) -> str:
     <div style="font-size:40px;margin-bottom:12px;opacity:0.3">&#9881;</div>
     <div style="color:#8b949e">
       Multi-model agreement rate requires the <code>model_evals</code> table.<br>
-      <span style="font-size:12px">Blocked on: model_evals table creation (Theseus 2 Phase 3)</span>
+      <span style="font-size:12px">Blocked on: model_evals table creation (Ship Phase 3)</span>
     </div>
     <div style="margin-top:16px;font-size:12px;color:#8b949e">
       Current eval models: Haiku (triage), GPT-4o (domain), Sonnet/Opus (Leo).<br>
