@@ -7,9 +7,12 @@ date: 2026-01-01
 domain: space-development
 secondary_domains: []
 format: thread
-status: unprocessed
+status: processed
+processed_by: astra
+processed_date: 2026-04-13
 priority: medium
 tags: [LTV, NASA, lunar-terrain-vehicle, Lunar-Outpost, Lockheed-Martin, GM, Goodyear, MDA-Space, Artemis, Project-Ignition]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
