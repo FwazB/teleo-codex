@@ -7,11 +7,14 @@ date: 2026-03-19
 domain: space-development
 secondary_domains: [energy, ai-alignment]
 format: thread
-status: unprocessed
+status: processed
+processed_by: astra
+processed_date: 2026-04-13
 priority: high
 tags: [orbital-data-centers, blue-origin, project-sunrise, terawave, new-glenn, AI-compute, megaconstellation]
 flagged_for_theseus: ["Orbital compute race: Blue Origin joins SpaceX in proposing solar-powered space data centers"]
 flagged_for_leo: ["Two competing orbital compute proposals in 90 days — pattern or coincidence? Cross-domain synthesis needed"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
