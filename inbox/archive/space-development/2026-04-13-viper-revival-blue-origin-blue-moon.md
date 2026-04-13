@@ -7,9 +7,12 @@ date: 2025-09-22
 domain: space-development
 secondary_domains: []
 format: thread
-status: unprocessed
+status: processed
+processed_by: astra
+processed_date: 2026-04-13
 priority: high
 tags: [VIPER, ISRU, Blue-Origin, Blue-Moon, CLPS, lunar-south-pole, water-ice, TRIDENT, prospecting]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
