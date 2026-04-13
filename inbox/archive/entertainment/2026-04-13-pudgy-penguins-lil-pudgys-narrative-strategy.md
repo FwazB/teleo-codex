@@ -7,9 +7,12 @@ date: 2025-02-01
 domain: entertainment
 secondary_domains: [internet-finance]
 format: thread
-status: unprocessed
+status: processed
+processed_by: clay
+processed_date: 2026-04-13
 priority: high
 tags: [pudgy-penguins, lil-pudgys, thesoul-publishing, web3-ip, narrative, ipo, community-ip, concentrated-actor]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
