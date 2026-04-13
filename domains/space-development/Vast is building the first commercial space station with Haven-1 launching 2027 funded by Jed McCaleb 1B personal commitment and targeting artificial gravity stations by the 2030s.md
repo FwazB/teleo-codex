@@ -5,7 +5,12 @@ description: "Iterative three-station approach from Haven Demo through Haven-1 s
 confidence: likely
 source: "Astra, Vast company research via Bloomberg SpaceNews vastspace.com February 2026"
 created: 2026-03-20
-challenged_by: ["financial sustainability beyond McCaleb's personal commitment is unproven"]
+challenged_by:
+- financial sustainability beyond McCaleb's personal commitment is unproven
+supports:
+- Haven-1 slip to Q1 2027 compresses the commercial station succession timeline against ISS deorbit around 2030
+reweave_edges:
+- Haven-1 slip to Q1 2027 compresses the commercial station succession timeline against ISS deorbit around 2030|supports|2026-04-13
 ---
 
 # Vast is building the first commercial space station with Haven-1 launching 2027 funded by Jed McCaleb 1B personal commitment and targeting artificial gravity stations by the 2030s

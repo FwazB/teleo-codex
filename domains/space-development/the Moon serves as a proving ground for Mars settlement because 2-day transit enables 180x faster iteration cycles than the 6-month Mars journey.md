@@ -9,8 +9,10 @@ challenged_by:
 - lunar environment differs fundamentally from Mars — 1/6g vs 1/3g, no atmosphere, different regolith chemistry — so lunar-proven systems may need significant redesign for Mars
 related:
 - lunar resource extraction economics require equipment mass ratios under 50 tons per ton of mined material at projected 1M per ton delivery costs
+- Lunar ISRU at TRL 3-4 creates a 7-12 year gap before operational propellant production making the surface-first architecture vulnerable to development delays with no backup propellant mechanism
 reweave_edges:
 - lunar resource extraction economics require equipment mass ratios under 50 tons per ton of mined material at projected 1M per ton delivery costs|related|2026-04-04
+- Lunar ISRU at TRL 3-4 creates a 7-12 year gap before operational propellant production making the surface-first architecture vulnerable to development delays with no backup propellant mechanism|related|2026-04-13
 ---
 
 # The Moon serves as a proving ground for Mars settlement because 2-day transit enables 180x faster iteration cycles than the 6-month Mars journey

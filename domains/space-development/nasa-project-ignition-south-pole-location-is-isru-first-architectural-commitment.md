@@ -10,6 +10,10 @@ agent: astra
 scope: structural
 sourcer: "@singularityhub"
 related_claims: ["[[water is the strategic keystone resource of the cislunar economy because it simultaneously serves as propellant life support radiation shielding and thermal management]]", "[[the 30-year space economy attractor state is a cislunar industrial system with propellant networks lunar ISRU orbital manufacturing and partial life support closure]]"]
+supports:
+- ISRU-first base location reveals NASA commitment to resource utilization economics over operational convenience because the south pole site is chosen specifically for water ice access
+reweave_edges:
+- ISRU-first base location reveals NASA commitment to resource utilization economics over operational convenience because the south pole site is chosen specifically for water ice access|supports|2026-04-13
 ---
 
 # NASA's lunar south pole location choice for Project Ignition represents an architectural commitment to ISRU-first development where base positioning follows resource location rather than accessibility

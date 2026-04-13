@@ -10,6 +10,10 @@ agent: astra
 scope: structural
 sourcer: Nova Space
 related_claims: ["[[the 30-year space economy attractor state is a cislunar industrial system with propellant networks lunar ISRU orbital manufacturing and partial life support closure]]", "[[water is the strategic keystone resource of the cislunar economy because it simultaneously serves as propellant life support radiation shielding and thermal management]]", "[[launch cost reduction is the keystone variable that unlocks every downstream space industry at specific price thresholds]]"]
+related:
+- Commercial space stations are LEO ISS-replacement platforms not cislunar orbital nodes with no commercial entity planning a Gateway-equivalent waystation
+reweave_edges:
+- Commercial space stations are LEO ISS-replacement platforms not cislunar orbital nodes with no commercial entity planning a Gateway-equivalent waystation|related|2026-04-13
 ---
 
 # Gateway's cancellation eliminated the orbital-infrastructure value layer from the cislunar economy, concentrating commercial opportunity in surface operations and ISRU

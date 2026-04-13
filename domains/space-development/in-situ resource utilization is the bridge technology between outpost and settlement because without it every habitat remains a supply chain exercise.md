@@ -6,8 +6,12 @@ confidence: likely
 source: "Astra, web research compilation February 2026; NASA ISRU roadmap"
 created: 2026-02-17
 depends_on:
-  - "MOXIE proved ISRU works on another planet by extracting oxygen from Mars CO2 at twice its design goal and 98 percent purity"
-  - "closed-loop life support is the binding constraint on permanent space settlement because all other enabling technologies are closer to operational readiness"
+- MOXIE proved ISRU works on another planet by extracting oxygen from Mars CO2 at twice its design goal and 98 percent purity
+- closed-loop life support is the binding constraint on permanent space settlement because all other enabling technologies are closer to operational readiness
+supports:
+- ISRU-first base location reveals NASA commitment to resource utilization economics over operational convenience because the south pole site is chosen specifically for water ice access
+reweave_edges:
+- ISRU-first base location reveals NASA commitment to resource utilization economics over operational convenience because the south pole site is chosen specifically for water ice access|supports|2026-04-13
 ---
 
 # In-situ resource utilization is the bridge technology between outpost and settlement because without it every habitat remains a supply chain exercise
