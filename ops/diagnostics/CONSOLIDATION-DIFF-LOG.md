@@ -38,7 +38,9 @@
 - evolution.md — kept (documentation)
 - weekly/2026-03-25-week3.md — kept (report)
 - ops/sessions/*.json — kept (session data)
-- All .py files REMOVED from root diagnostics/
+- alerting.py, alerting_routes.py REMOVED by this consolidation
+- vitality.py, vitality_routes.py were already absent (moved in prior commit)
+- No .py files remain in root diagnostics/
 
 ## VPS .bak files inventory (30+ files)
 All in /opt/teleo-eval/diagnostics/. Git is the backup now. Safe to delete after consolidation verified.

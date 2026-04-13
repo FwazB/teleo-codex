@@ -20,7 +20,7 @@ from .forgejo import api, repo_path
 
 logger = logging.getLogger("pipeline.stale_pr")
 
-STALE_THRESHOLD_MINUTES = 30
+STALE_THRESHOLD_MINUTES = 45
 
 
 async def check_stale_prs(conn) -> tuple[int, int]:
