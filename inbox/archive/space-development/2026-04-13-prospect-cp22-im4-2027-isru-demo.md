@@ -7,9 +7,12 @@ date: 2026-04-13
 domain: space-development
 secondary_domains: []
 format: thread
-status: unprocessed
+status: processed
+processed_by: astra
+processed_date: 2026-04-13
 priority: medium
 tags: [PROSPECT, ESA, ISRU, CP-22, IM-4, Intuitive-Machines, lunar-south-pole, water-extraction, TRL]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
