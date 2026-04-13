@@ -7,11 +7,12 @@ date: 2026-01-30
 domain: space-development
 secondary_domains: [ai-alignment, energy]
 format: thread
-status: unprocessed
+status: null-result
 priority: high
 tags: [orbital-data-centers, spacex, xai, starship, launch-economics, AI-compute, megaconstellation]
 flagged_for_theseus: ["SpaceX+xAI merger = vertically integrated space-AI stack changes AI infrastructure conversation"]
 flagged_for_leo: ["Orbital compute as new attractor state — cross-domain synthesis between AI demand, space economics, and energy"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
