@@ -7,10 +7,13 @@ date: 2026-03-01
 domain: health
 secondary_domains: [ai-alignment]
 format: article
-status: unprocessed
+status: processed
+processed_by: vida
+processed_date: 2026-04-13
 priority: medium
 tags: [never-skilling, medical-education, clinical-ai, deskilling, ai-safety, orthopaedics]
 flagged_for_theseus: ["Never-skilling named formally in peer-reviewed literature as distinct risk category from deskilling; provides language and framing for the AI capability → human deskilling pathway"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
