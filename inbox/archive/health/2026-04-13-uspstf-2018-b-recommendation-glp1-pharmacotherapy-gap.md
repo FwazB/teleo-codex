@@ -7,9 +7,12 @@ date: 2018-09-18
 domain: health
 secondary_domains: []
 format: report
-status: unprocessed
+status: processed
+processed_by: vida
+processed_date: 2026-04-13
 priority: high
 tags: [uspstf, glp1, policy, obesity, aca-coverage, pharmacotherapy, access-infrastructure]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
