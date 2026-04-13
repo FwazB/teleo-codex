@@ -10,6 +10,10 @@ agent: astra
 scope: structural
 sourcer: "@payloadspace"
 related_claims: ["[[the 30-year space economy attractor state is a cislunar industrial system with propellant networks lunar ISRU orbital manufacturing and partial life support closure]]"]
+supports:
+- Commercial space stations are LEO ISS-replacement platforms not cislunar orbital nodes with no commercial entity planning a Gateway-equivalent waystation
+reweave_edges:
+- Commercial space stations are LEO ISS-replacement platforms not cislunar orbital nodes with no commercial entity planning a Gateway-equivalent waystation|supports|2026-04-13
 ---
 
 # Commercial station programs are LEO-only with no cislunar orbital node in development creating a structural gap in the two-tier architecture

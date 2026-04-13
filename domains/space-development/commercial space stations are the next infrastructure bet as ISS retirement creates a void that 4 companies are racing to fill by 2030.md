@@ -12,12 +12,14 @@ supports:
 - Commercial space station market has stratified into three tiers by development phase with manufacturing-ready programs holding structural advantage over design-phase competitors
 - Commercial station capital concentrates in the strongest contender rather than diversifying across the sector when government anchor customer commitments are uncertain
 - No commercial space station has announced a firm launch date as of March 2026, despite ISS 2030 retirement representing a hard operational deadline
+- Haven-1 slip to Q1 2027 compresses the commercial station succession timeline against ISS deorbit around 2030
 reweave_edges:
 - Vast is building the first commercial space station with Haven 1 launching 2027 funded by Jed McCaleb 1B personal commitment and targeting artificial gravity stations by the 2030s|supports|2026-04-04
 - Anchor customer uncertainty is now the binding constraint for commercial station programs not technical capability or launch costs|related|2026-04-07
 - Commercial space station market has stratified into three tiers by development phase with manufacturing-ready programs holding structural advantage over design-phase competitors|supports|2026-04-10
 - Commercial station capital concentrates in the strongest contender rather than diversifying across the sector when government anchor customer commitments are uncertain|supports|2026-04-10
 - No commercial space station has announced a firm launch date as of March 2026, despite ISS 2030 retirement representing a hard operational deadline|supports|2026-04-10
+- Haven-1 slip to Q1 2027 compresses the commercial station succession timeline against ISS deorbit around 2030|supports|2026-04-13
 related:
 - Anchor customer uncertainty is now the binding constraint for commercial station programs not technical capability or launch costs
 ---

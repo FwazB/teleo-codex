@@ -13,9 +13,11 @@ attribution:
       context: "Astra synthesis from 20 research sessions (2026-03-11 through 2026-03-30), nuclear renaissance hyperscaler PPA data (Session 2026-03-28), ODC cost analysis (Sessions 2026-03-24, 2026-03-25)"
 related:
 - {'Gate 2C concentrated buyer demand activates through two distinct modes': 'parity mode at ~1x cost (driven by ESG and hedging) and strategic premium mode at ~1.8-2x cost (driven by genuinely unavailable attributes)'}
+- Gate 2C concentrated buyer demand activates through two distinct modes: parity mode at ~1x cost (driven by ESG and hedging) and strategic premium mode at ~1.8-2x cost (driven by genuinely unavailable attributes)
 reweave_edges:
 - {'Gate 2C concentrated buyer demand activates through two distinct modes': 'parity mode at ~1x cost (driven by ESG and hedging) and strategic premium mode at ~1.8-2x cost (driven by genuinely unavailable attributes)|related|2026-04-11'}
 - {'Gate 2C concentrated buyer demand activates through two distinct modes': 'parity mode at ~1x cost (driven by ESG and hedging) and strategic premium mode at ~1.8-2x cost (driven by genuinely unavailable attributes)|related|2026-04-12'}
+- Gate 2C concentrated buyer demand activates through two distinct modes: parity mode at ~1x cost (driven by ESG and hedging) and strategic premium mode at ~1.8-2x cost (driven by genuinely unavailable attributes)|related|2026-04-13
 ---
 
 # Gate 2 demand formation mechanisms are cost-parity constrained: government floors are cost-independent, concentrated private buyers require 2-3x proximity, organic markets require full parity

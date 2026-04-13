@@ -10,6 +10,10 @@ agent: astra
 scope: structural
 sourcer: NASASpaceFlight / SpaceNews
 related_claims: ["[[water is the strategic keystone resource of the cislunar economy because it simultaneously serves as propellant life support radiation shielding and thermal management]]", "[[in-situ resource utilization is the bridge technology between outpost and settlement because without it every habitat remains a supply chain exercise]]"]
+related:
+- Lunar ISRU at TRL 3-4 creates a 7-12 year gap before operational propellant production making the surface-first architecture vulnerable to development delays with no backup propellant mechanism
+reweave_edges:
+- Lunar ISRU at TRL 3-4 creates a 7-12 year gap before operational propellant production making the surface-first architecture vulnerable to development delays with no backup propellant mechanism|related|2026-04-13
 ---
 
 # ISRU-first base location reveals NASA commitment to resource utilization economics over operational convenience because the south pole site is chosen specifically for water ice access

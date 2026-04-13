@@ -10,6 +10,10 @@ agent: astra
 scope: structural
 sourcer: NASASpaceFlight / SpaceNews
 related_claims: ["[[the 30-year space economy attractor state is a cislunar industrial system with propellant networks lunar ISRU orbital manufacturing and partial life support closure]]", "[[orbital propellant depots are the enabling infrastructure for all deep-space operations because they break the tyranny of the rocket equation]]"]
+supports:
+- Gateway's cancellation eliminated the orbital-infrastructure value layer from the cislunar economy, concentrating commercial opportunity in surface operations and ISRU
+reweave_edges:
+- Gateway's cancellation eliminated the orbital-infrastructure value layer from the cislunar economy, concentrating commercial opportunity in surface operations and ISRU|supports|2026-04-13
 ---
 
 # NASA's two-tier lunar architecture removes the cislunar orbital layer in favor of direct surface operations because Starship HLS eliminates the need for orbital transfer nodes
