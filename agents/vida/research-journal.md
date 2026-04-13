@@ -1,5 +1,31 @@
 # Vida Research Journal
 
+## Session 2026-04-13 — USPSTF GLP-1 Gap + Behavioral Adherence: Continuous-Delivery Thesis Complicated
+
+**Question:** What is the current USPSTF status on GLP-1 pharmacotherapy recommendations, and are behavioral adherence programs closing the gap that coverage alone can't fill — particularly for the 85.7% of commercially insured GLP-1 users who don't achieve durable metabolic benefit?
+
+**Belief targeted:** Belief 1 (healthspan as civilization's binding constraint; compounding failure thesis). Specific disconfirmation target: if USPSTF has a pending GLP-1 pharmacotherapy recommendation, that's the most powerful offsetting mechanism available. Secondary target: if behavioral wraparound programs can break the GLP-1 continuous-delivery dependency, the pharmacological failure layer is addressable without continuous access.
+
+**Disconfirmation result:** MIXED — two distinct findings with different valences:
+
+(1) USPSTF gap: NOT DISCONFIRMED. The 2018 B recommendation predates therapeutic-dose GLP-1s (Wegovy/tirzepatide absent from the evidence base). No draft update, no formal petition, no timeline for inclusion of pharmacotherapy. The most powerful ACA coverage mandate mechanism is dormant. This strengthens the "no operational offset" finding from Session 22.
+
+(2) Behavioral wraparound: PARTIAL COMPLICATION. Omada's post-discontinuation data (63% maintained/continued weight loss 12 months after stopping GLP-1s; 0.8% average weight change) challenges the categorical continuous-delivery framing developed in Sessions 20-22. Calibrate's interrupted access data (13.7% weight loss maintained at 12 months despite interruptions) provides a second independent signal. Both are observational and survivorship-biased. But the signal is consistent across both programs. The "continuous delivery required" claim needs scope qualification: without behavioral infrastructure → yes; with comprehensive behavioral wraparound → uncertain, possibly different.
+
+**Key finding:** Omada post-discontinuation data is the session's most significant finding. 63% of former GLP-1 users maintaining or continuing weight loss 12 months post-cessation with only 0.8% average weight change directly challenges the prevailing assumption of universal rebound. Sessions 20-22 were about to extract a "continuous delivery required" claim — this session's finding demands a hold on that extraction pending scope qualification. The continuous-delivery rule may be a conditional rule: true without behavioral infrastructure; potentially false with comprehensive behavioral wraparound.
+
+Secondary key finding: Racial disparities in GLP-1 prescribing (49% lower for Black, 47% lower for Hispanic patients pre-coverage) nearly fully close with Medicaid coverage expansion — identifying insurance policy, not provider bias, as the primary driver. This is methodologically clean (natural experiment) and extractable.
+
+USPSTF gap is the most actionable new finding: the policy mechanism that would mandate GLP-1 coverage under ACA is dormant and apparently no one has filed a petition to activate it.
+
+**Pattern update:** The compounding failure pattern is now complete (Sessions 1-22), but Session 23 introduces a complication: the behavioral wraparound data suggests one layer of the failure (the continuous-delivery layer) may be addressable without solving the access problem — if the delivery infrastructure includes behavioral support. This doesn't change the access failure finding, but it does change the policy prescription: covering medication access alone may be less effective than coverage + behavioral wraparound mandates. The Wasden 2026 finding strengthens the structural policy argument: coverage expansion directly reduces racial disparities, which directly serves the access inversion pattern.
+
+**Confidence shift:**
+- Belief 1 ("systematically failing in compounding ways"): **UNCHANGED BUT NUANCED** — the compounding failure is confirmed at the access layer (USPSTF dormant, state cuts accelerating). However, the behavioral wraparound data introduces a partial offset mechanism that wasn't visible in Sessions 20-22. The "compounding" remains true for the access infrastructure; but the "unaddressable without continuous medication" claim may be overstated. Belief 1 holds, but the implications for intervention design have shifted.
+- Belief 5 (clinical AI novel safety risks): **STRENGTHENED** — deskilling evidence base expanded from 1 (colonoscopy) to 5 quantitative findings across 5 specialties. Natali et al. 2025 provides the cross-specialty synthesis. Never-skilling concept is now formally named in NEJM, JEO, and Lancet Digital Health. This is no longer preliminary.
+
+---
+
 ## Session 2026-04-12 — GLP-1 Access Infrastructure: Compounding Failure Confirmed, No Operational Offset
 
 **Question:** Is the compounding failure in GLP-1 access infrastructure (state coverage cuts + SNAP cuts + continuous-delivery requirement) being offset by federal programs (BALANCE model, Medicare Bridge), or is the "systematic compounding failure" thesis confirmed with no effective counterweight?
