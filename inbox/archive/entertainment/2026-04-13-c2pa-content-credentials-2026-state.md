@@ -7,10 +7,13 @@ date: 2026-04-13
 domain: entertainment
 secondary_domains: [ai-alignment]
 format: thread
-status: unprocessed
+status: processed
+processed_by: clay
+processed_date: 2026-04-13
 priority: high
 tags: [c2pa, content-credentials, authenticity, ai-content, creator-economy, provenance, regulation]
 flagged_for_theseus: ["AI content labeling infrastructure; authenticity epistemics in AI flood; EU AI Act Article 50 enforcement August 2026"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
