@@ -28,6 +28,11 @@ Relevant Notes:
 - [[collective intelligence requires diversity as a structural precondition not a moral preference]] -- equal turn-taking mechanically produces more diverse input
 - [[collective brains generate innovation through population size and interconnectedness not individual genius]] -- collective brains succeed because of network structure, and this identifies which structural features matter
 
+### Additional Evidence (extend)
+*Source: [[2026-01-15-kim-reasoning-models-societies-of-thought]] | Added: 2026-04-14 | Extractor: theseus | Contributor: @thesensatore (Telegram)*
+
+Kim et al. (2026) demonstrate that the same structural features Woolley identified in human groups — personality diversity and interaction patterns — spontaneously emerge inside individual reasoning models and predict reasoning quality. DeepSeek-R1 exhibits significantly greater Big Five personality diversity than its instruction-tuned baseline: neuroticism diversity (β=0.567, p<1×10⁻³²³), agreeableness (β=0.297, p<1×10⁻¹¹³), expertise diversity (β=0.179–0.250). The models also show balanced socio-emotional roles using Bales' Interaction Process Analysis framework: asking behaviors (β=0.189), positive roles (β=0.278), and ask-give balance (Jaccard β=0.222). This is the c-factor recapitulated inside a single model — the structural interaction features that predict collective intelligence in human groups appear spontaneously in model reasoning traces when optimized purely for accuracy. The parallel is striking: Woolley found social sensitivity and turn-taking equality predict group intelligence; Kim et al. find perspective diversity and balanced questioning-answering predict model reasoning accuracy. Since [[reasoning models spontaneously generate societies of thought under reinforcement learning because multi-perspective internal debate causally produces accuracy gains that single-perspective reasoning cannot achieve]], the c-factor may be a universal feature of intelligent systems, not a property specific to human groups.
+
 Topics:
 - [[network structures]]
 - [[coordination mechanisms]]
