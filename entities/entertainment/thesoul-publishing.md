@@ -1,21 +1,25 @@
 # TheSoul Publishing
 
-**Type:** Company
-**Domain:** Entertainment / Digital Content
-**Status:** Active
+**Type:** Company  
+**Domain:** Entertainment  
+**Status:** Active  
 
 ## Overview
 
-TheSoul Publishing is a digital content production company known for high-volume, algorithmically-optimized content. Parent company of viral brands including 5-Minute Crafts and BrightSide, with 2B+ social media followers across platforms. Not a traditional narrative animation studio; specializes in content scale and viral distribution mechanics.
-
-## Timeline
-
-- **2025-03-01** — Announced as production partner for Pudgy Penguins' Lil Pudgys animated series (1,000+ minutes of content, spring 2025-2026). Partnership signals client optimization for volume and algorithmic distribution over narrative depth.
+TheSoul Publishing is a digital media company known for producing high-volume, algorithmically optimized content for YouTube and social platforms. Parent company of 5-Minute Crafts, one of YouTube's largest channels with 80M+ subscribers.
 
 ## Business Model
 
-TheSoul's core competency is producing high volumes of content optimized for social platform algorithms and viral distribution, not narrative storytelling or character development. This positions them as infrastructure for "minimum viable narrative" strategies where content serves brand licensing rather than entertainment revenue.
+High-volume content production optimized for algorithm performance and viral distribution rather than narrative depth. Known for content farming at scale.
+
+## Strategic Positioning
+
+Represents production-volume-first approach, opposite of artisanal narrative studios. Controversial reputation for low-quality content farming and SEO/algorithm optimization.
+
+## Timeline
+
+- **2025-02** — Partnership announced with Pudgy Penguins to produce Lil Pudgys animated series (1,000+ minutes, 5-minute episodes, 2x/week release schedule)
 
 ## Sources
 
-- Animation Magazine / Kidscreen, March 2025
+- Animation Magazine (2025-02): Pudgy Penguins partnership announcement
