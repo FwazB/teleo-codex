@@ -7,9 +7,12 @@ date: 2026-02-27
 domain: space-development
 secondary_domains: [energy]
 format: article
-status: unprocessed
+status: processed
+processed_by: astra
+processed_date: 2026-04-14
 priority: high
 tags: [orbital-data-centers, power, AI, economics, cost-analysis, IEEE, technical-assessment]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
