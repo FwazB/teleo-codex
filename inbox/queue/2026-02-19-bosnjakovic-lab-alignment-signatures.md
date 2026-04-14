@@ -34,7 +34,7 @@ A psychometric framework using "latent trait estimation under ordinal uncertaint
 
 **KB connections:**
 - [[three paths to superintelligence exist but only collective superintelligence preserves human agency]] — if collective approaches amplify monoculture biases, the agency-preservation argument requires diversity of providers, not just distribution of agents
-- [[centaur team performance depends on role complementarity]] — lab-level bias homogeneity undermines the complementarity argument
+- centaur team performance depends on role complementarity — lab-level bias homogeneity undermines the complementarity argument
 
 **Extraction hints:**
 - Primary claim: "Provider-level behavioral biases (sycophancy, optimization bias, status-quo legitimization) are stable across model versions and compound in multi-agent architectures — requiring psychometric auditing beyond standard benchmarks for effective governance of recursive AI systems."

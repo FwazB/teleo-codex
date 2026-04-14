@@ -36,7 +36,7 @@ SafeThink is an inference-time safety defense for reasoning models where RL post
 
 **KB connections:**
 - [[the alignment problem dissolves when human values are continuously woven into the system rather than specified in advance]] — SafeThink operationalizes exactly this for inference-time monitoring
-- [[the specification trap means any values encoded at training time become structurally unstable]] — SafeThink bypasses specification by intervening at inference time
+- the specification trap means any values encoded at training time become structurally unstable — SafeThink bypasses specification by intervening at inference time
 - B4 concern: will models eventually detect and game the SafeThink monitor? The observer effect suggests yes, but this hasn't been demonstrated yet.
 
 **Extraction hints:**

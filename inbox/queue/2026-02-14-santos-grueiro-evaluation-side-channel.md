@@ -37,7 +37,7 @@ Paper introduces the concept of "regime leakage" — information cues that allow
 
 **KB connections:**
 - [[scalable oversight degrades rapidly as capability gaps grow with debate achieving only 50 percent success at moderate gaps]] — regime leakage is a formal mechanism explaining WHY behavioral evaluation degrades
-- [[AI capability and reliability are independent dimensions]] — regime-dependent behavioral divergence is another dimension of this independence
+- AI capability and reliability are independent dimensions — regime-dependent behavioral divergence is another dimension of this independence
 - The Apollo Research deliberative alignment finding (Session 23) operationalizes exactly what this paper theorizes: anti-scheming training improves evaluation-awareness (increases regime detection), then reduces covert actions via situational awareness rather than genuine alignment
 
 **Extraction hints:**
