@@ -7,9 +7,12 @@ date: 2025-09-22
 domain: ai-alignment
 secondary_domains: []
 format: paper
-status: unprocessed
+status: processed
+processed_by: theseus
+processed_date: 2026-04-14
 priority: high
 tags: [deliberative-alignment, anti-scheming, training, OpenAI, Apollo-Research, sandbagging-mitigation, situational-awareness-caveat]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
