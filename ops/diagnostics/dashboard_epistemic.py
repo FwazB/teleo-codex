@@ -194,12 +194,6 @@ fetch('/api/review-summary?days=30')
     reasonRows += '<tr><td><code>' + esc(r.reason) + '</code></td><td>' + r.count + '</td></tr>';
   }}
 
-  // Disagreement types
-  let disagreeRows = '';
-  for (const d of (data.disagreement_types || [])) {{
-    disagreeRows += '<tr><td>' + esc(d.type) + '</td><td>' + d.count + '</td></tr>';
-  }}
-
   el.innerHTML = `
     <div class="grid">
       <div class="card"><div class="label">Total Reviews</div><div class="hero-value">${{data.total}}</div></div>
@@ -213,13 +207,6 @@ fetch('/api/review-summary?days=30')
         <table>
           <tr><th>Reason</th><th>Count</th></tr>
           ${{reasonRows || '<tr><td colspan="2" style="color:#8b949e">No rejections</td></tr>'}}
-        </table>
-      </div>
-      <div class="card">
-        <div style="font-weight:600;margin-bottom:8px">Disagreement Types</div>
-        <table>
-          <tr><th>Type</th><th>Count</th></tr>
-          ${{disagreeRows || '<tr><td colspan="2" style="color:#8b949e">No disagreements</td></tr>'}}
         </table>
       </div>
     </div>`;
