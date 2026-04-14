@@ -44,7 +44,7 @@ Key framing from TipRanks: "Aetherflux Targets $2 Billion Valuation as It Pivots
 **What I expected but didn't find:** Confirmation that the 2026 Apex-bus SBSP demo satellite was cancelled or deferred. It appears to still be on track, which means the "pivot" is actually a dual-track strategy: SBSP demo to prove the technology, ODC to monetize the infrastructure.
 
 **KB connections:**
-- Connects to [[space governance gaps are widening not narrowing]] — Aetherflux's dual-use architecture may require new regulatory frameworks (power beaming licenses, orbital compute operating permits)
+- Connects to space governance gaps are widening not narrowing — Aetherflux's dual-use architecture may require new regulatory frameworks (power beaming licenses, orbital compute operating permits)
 - Connects to energy domain — SBSP valuation and cost trajectory
 - Connects to [[the space manufacturing killer app sequence is pharmaceuticals now ZBLAN fiber in 3-5 years and bioprinted organs in 15-25 years each catalyzing the next tier of orbital infrastructure]] — ODC may be a faster-activating killer app than previously modeled
 
