@@ -95,7 +95,7 @@ Cory's point: even without formalizing the math, active inference as a **guiding
 3. Agent picks tonight's research direction from whichever has the highest combined signal
 4. After research, agent updates both maps
 
-This is active inference as a **protocol** — like the Residue prompt was a protocol that produced 6x gains without computing anything ([[structured exploration protocols reduce human intervention by 6x]]). The math formalizes why it works; the protocol captures the benefit.
+This is active inference as a **protocol** — like the Residue prompt was a protocol that produced 6x gains without computing anything (structured exploration protocols reduce human intervention by 6x). The math formalizes why it works; the protocol captures the benefit.
 
 The analogy is exact: Residue structured exploration without modeling the search space. Active-inference-as-protocol structures research direction without computing variational free energy. Both work because they encode the *logic* of the framework (reduce uncertainty, not confirm beliefs) into actionable rules.
 
