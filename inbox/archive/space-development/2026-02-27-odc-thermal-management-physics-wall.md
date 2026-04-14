@@ -7,9 +7,12 @@ date: 2026-02-27
 domain: space-development
 secondary_domains: [manufacturing]
 format: article
-status: unprocessed
+status: processed
+processed_by: astra
+processed_date: 2026-04-14
 priority: high
 tags: [orbital-data-centers, thermal-management, cooling, radiators, heat-dissipation, physics-constraint]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
