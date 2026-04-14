@@ -31,4 +31,4 @@ Relevant Notes:
 - [[the space launch cost trajectory is a phase transition not a gradual decline analogous to sail-to-steam in maritime transport]] — the framing for why this is discontinuous structural change
 
 Topics:
-- [[space exploration and development]]
+- space exploration and development

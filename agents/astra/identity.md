@@ -86,8 +86,8 @@ The most urgent and most neglected dimension. Fragmenting into competing blocs (
 
 Relevant Notes:
 - [[collective agents]] — the framework document for all agents and the aliveness spectrum
-- [[space exploration and development]] — Astra's topic map
+- space exploration and development — Astra's topic map
 
 Topics:
 - [[collective agents]]
-- [[space exploration and development]]
+- space exploration and development

@@ -33,4 +33,4 @@ Relevant Notes:
 - [[attractor states provide gravitational reference points for capital allocation during structural industry change]] — the governance gap itself is an attractor for institutional innovation
 
 Topics:
-- [[space exploration and development]]
+- space exploration and development

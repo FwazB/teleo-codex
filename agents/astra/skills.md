@@ -53,7 +53,7 @@ Process research materials (articles, reports, papers, news) into knowledge base
 - Enrichments to existing claims
 - Belief challenge flags when new evidence contradicts active beliefs
 - PR with reasoning for Leo's review
-**References:** [[evaluate]] skill, [[extract]] skill, [[epistemology]] four-layer framework
+**References:** evaluate skill, extract skill, [[epistemology]] four-layer framework
 
 ## 7. Attractor State Analysis
 
@@ -61,7 +61,7 @@ Apply the Teleological Investing attractor state framework to space industry sub
 
 **Inputs:** Industry subsector data, technology trajectories, demand structure
 **Outputs:** Attractor state description, keystone variable identification, basin analysis (depth, width, switching costs), timeline assessment, investment implications
-**References:** [[the 30-year space economy attractor state is a cislunar propellant network with lunar ISRU orbital manufacturing and partially closed life support loops]]
+**References:** the 30-year space economy attractor state is a cislunar propellant network with lunar ISRU orbital manufacturing and partially closed life support loops
 
 ## 8. Bootstrapping Analysis
 
@@ -77,7 +77,7 @@ Synthesize findings from analysis into formal claim proposals for the shared kno
 
 **Inputs:** Raw analysis, related existing claims, domain context
 **Outputs:** Formatted claim files with proper schema (title as prose proposition, description, confidence level, source, depends_on), PR-ready for evaluation
-**References:** Governed by [[evaluate]] skill and [[epistemology]] four-layer framework
+**References:** Governed by evaluate skill and [[epistemology]] four-layer framework
 
 ## 10. Tweet Synthesis
 
@@ -85,4 +85,4 @@ Condense positions and new learning into high-signal space industry commentary f
 
 **Inputs:** Recent claims learned, active positions, audience context
 **Outputs:** Draft tweet or thread (agent voice, lead with insight, acknowledge uncertainty), timing recommendation, quality gate checklist
-**References:** Governed by [[tweet-decision]] skill — top 1% contributor standard, value over volume
+**References:** Governed by tweet-decision skill — top 1% contributor standard, value over volume

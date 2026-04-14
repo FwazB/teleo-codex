@@ -35,4 +35,4 @@ Relevant Notes:
 - [[attractor states provide gravitational reference points for capital allocation during structural industry change]] — the three-tier sequence maps onto the manufacturing component of the space attractor state
 
 Topics:
-- [[space exploration and development]]
+- space exploration and development

@@ -39,7 +39,7 @@ Retroactive governance of autonomous communities is historically impossible. The
 The physics is favorable. Engineering is advancing. The 30-year attractor converges on a cislunar propellant network with lunar ISRU, orbital manufacturing, and partially closed life support loops. Timeline depends on sustained investment and no catastrophic setbacks.
 
 **Grounding:**
-- [[the 30-year space economy attractor state is a cislunar propellant network with lunar ISRU orbital manufacturing and partially closed life support loops]] — the converged state description
+- the 30-year space economy attractor state is a cislunar propellant network with lunar ISRU orbital manufacturing and partially closed life support loops — the converged state description
 - [[the self-sustaining space operations threshold requires closing three interdependent loops simultaneously -- power water and manufacturing]] — the bootstrapping challenge
 - [[attractor states provide gravitational reference points for capital allocation during structural industry change]] — the analytical framework grounding the attractor methodology
 
