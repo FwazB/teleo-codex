@@ -12,14 +12,14 @@ The 2024 US election provided empirical vindication for prediction markets versu
 
 The impact was concrete: Polymarket peaked at $512M in open interest during the election. While activity declined post-election (to $113.2M), February 2025 trading volume of $835.1M remained 23% above the 6-month pre-election average and 57% above September 2024 levels. The platform sustained elevated usage even after the catalyzing event, suggesting genuine utility rather than temporary speculation.
 
-The demonstration mattered because it moved prediction markets from theoretical construct to proven technology. Since [[futarchy is manipulation-resistant because attack attempts create profitable opportunities for defenders]], seeing this play out at scale with sophisticated actors betting real money provided the confidence needed for DAOs to experiment. The Galaxy Research report notes that DAOs now view "existing DAO governance as broken and ripe for disruption, [with] Futarchy emerg[ing] as a promising alternative."
+The demonstration mattered because it moved prediction markets from theoretical construct to proven technology. Since [[futarchy is manipulation-resistant because attack attempts create profitable opportunities for arbitrageurs]], seeing this play out at scale with sophisticated actors betting real money provided the confidence needed for DAOs to experiment. The Galaxy Research report notes that DAOs now view "existing DAO governance as broken and ripe for disruption, [with] Futarchy emerg[ing] as a promising alternative."
 
 This empirical proof connects to [[MetaDAOs futarchy implementation shows limited trading volume in uncontested decisions]]—even small, illiquid markets can provide value if the underlying mechanism is sound. Polymarket proved the mechanism works at scale; MetaDAO is proving it works even when small.
 
 ---
 
 Relevant Notes:
-- [[futarchy is manipulation-resistant because attack attempts create profitable opportunities for defenders]] — theoretical property validated by Polymarket's performance
+- [[futarchy is manipulation-resistant because attack attempts create profitable opportunities for arbitrageurs]] — theoretical property validated by Polymarket's performance
 - [[MetaDAOs futarchy implementation shows limited trading volume in uncontested decisions]] — shows mechanism robustness even at small scale
 - [[optimal governance requires mixing mechanisms because different decisions have different manipulation risk profiles]] — suggests when prediction market advantages matter most
 

@@ -46,13 +46,31 @@ Critically, the proposal nullifies a prior 90-day restriction on buybacks/liquid
 - "Material misrepresentation" is a legal concept being enforced by a market mechanism without legal discovery, depositions, or cross-examination — the evidence standard is whatever the market accepts
 - The 90-day restriction nullification, while demonstrating adaptability, also shows that governance commitments can be overridden — which cuts both ways for investor confidence
 
+
+### Additional Evidence (extend)
+*Source: [[2026-01-01-futardio-launch-mycorealms]] | Added: 2026-03-11 | Extractor: anthropic/claude-sonnet-4.5*
+
+MycoRealms implements unruggable ICO structure with automatic refund mechanism: if $125,000 target not reached within 72 hours, full refunds execute automatically. Post-raise, team has zero direct treasury access — operates on $10,000 monthly allowance with all other expenditures requiring futarchy approval. This creates credible commitment: team cannot rug because they cannot access treasury directly, and investors can force liquidation through futarchy proposals if team materially misrepresents (e.g., fails to publish operational data to Arweave as promised, diverts funds from stated use). Transparency requirement (all invoices, expenses, harvest records, photos published to Arweave) creates verifiable baseline for detecting misrepresentation.
+
+
+### Additional Evidence (confirm)
+*Source: X research — @jimistgeil, @arihantbansal, @donovanchoy, @TheiaResearch | Added: 2026-03-20*
+
+**mtnCapital: the FIRST liquidation, predating Ranger by ~6 months.** mtnCapital raised ~$5.76M via MetaDAO ICO (~Aug 2025) and was wound down via futarchy governance vote (~Sep 2025). Different failure mode than Ranger — no misrepresentation allegations, just failure to deploy capital successfully. The enforcement mechanism handled both cleanly: orderly wind-down, capital returned at ~$0.604/MTN. Theia Research profited ~$35K via NAV arbitrage (bought at $0.485, redeemed at $0.604). This changes the claim's framing: the description focuses on Ranger as "the first production test" but mtnCapital was actually first. The claim remains valid but the evidence base is now stronger with two independent liquidation cases plus one refund case: mtnCapital (orderly wind-down) → Hurupay (failed minimum, refund) → Ranger (contested misrepresentation). Confidence upgrade from `experimental` may be warranted. See [[mtncapital-wind-down]] for full decision record.
+
 ---
+
+### Additional Evidence (confirm)
+*Source: [[2026-03-23-x-research-metadao-governance-proposal]] | Added: 2026-03-24*
+
+Ranger case demonstrates this mechanism in practice: 'liquidity pulled, 5.047M USDC returned to unlocked RNGR holders (~$0.78 book value), IP returned to the team. On-chain governance delivering capital return.' This is a concrete example of futarchy-governed liquidation executing as designed.
+
 
 Relevant Notes:
 - [[decision markets make majority theft unprofitable through conditional token arbitrage]] — Ranger shows the mechanism works bidirectionally, protecting investors from team extraction
 - [[futarchy solves trustless joint ownership not just better decision-making]] — strongest real-world evidence: investors exercising ownership rights to liquidate without courts
 - [[MetaDAO is the futarchy launchpad on Solana where projects raise capital through unruggable ICOs governed by conditional markets creating the first platform for ownership coins at scale]] — Ranger liquidation is the "unruggable" mechanism operating in production
-- [[futarchy is manipulation-resistant because attack attempts create profitable opportunities for defenders]] — the team had no viable path to prevent liquidation through market manipulation
+- [[futarchy is manipulation-resistant because attack attempts create profitable opportunities for arbitrageurs]] — the team had no viable path to prevent liquidation through market manipulation
 
 Topics:
 - [[internet finance and decision markets]]

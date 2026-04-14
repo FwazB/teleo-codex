@@ -279,6 +279,48 @@ Healthcare is the clearest case study for TeleoHumanity's thesis: purpose-driven
 
 **Attractor type:** Knowledge-reorganization with regulatory-catalyzed elements. Organizational transformation, not technology, is the binding constraint.
 
+
+### Additional Evidence (challenge)
+*Source: 2014-00-00-aspe-pace-effect-costs-nursing-home-mortality | Added: 2026-03-10 | Extractor: anthropic/claude-sonnet-4.5*
+
+PACE provides the most comprehensive real-world test of the prevention-first attractor model: 100% capitation, fully integrated medical/social/psychiatric care, continuous monitoring of a nursing-home-eligible population, and 8-year longitudinal data (2006-2011). Yet the ASPE/HHS evaluation reveals that PACE does NOT reduce total costs—Medicare capitation rates are equivalent to FFS overall (with lower costs only in the first 6 months post-enrollment), while Medicaid costs are significantly HIGHER under PACE. The value is in restructuring care (community vs. institution, chronic vs. acute) and quality improvements (significantly lower nursing home utilization across all measures, some evidence of lower mortality), not in cost savings. This directly challenges the assumption that prevention-first, integrated care inherently 'profits from health' in an economic sense. The 'flywheel' may be clinical and social value, not financial ROI. If the attractor state requires economic efficiency to be sustainable, PACE suggests it may not be achievable through care integration alone.
+
+
+### Additional Evidence (extend)
+*Source: 2024-09-19-commonwealth-fund-mirror-mirror-2024 | Added: 2026-03-12 | Extractor: anthropic/claude-sonnet-4.5*
+
+The Commonwealth Fund's 2024 international comparison provides evidence that the prevention-first attractor state is not theoretical — peer nations demonstrate it empirically. The top performers (Australia, Netherlands) achieve better health outcomes with lower spending as percentage of GDP, suggesting their systems have structural features that prevent rather than treat. The US paradox (2nd in care process, last in outcomes, highest spending, lowest efficiency) reveals a system optimized for treating sickness rather than producing health. The efficiency domain rankings (US among worst — highest spending, lowest return) quantify the cost of a sick-care attractor state. The international benchmark shows that systems with better access, equity, and prevention orientation achieve superior outcomes at lower cost, suggesting the prevention-first attractor state is achievable and economically superior to the current US sick-care model.
+
+
+### Additional Evidence (confirm)
+*Source: 2025-07-24-kff-medicare-advantage-2025-enrollment-update | Added: 2026-03-15*
+
+C-SNP growth of 71% in one year shows MA plans are rapidly building chronic disease management infrastructure. With 21% of MA enrollment now in SNPs (up from 14% in 2020), the market is structurally shifting toward continuous care management models that align with prevention-first economics.
+
+
+### Additional Evidence (challenge)
+*Source: [[2025-03-17-norc-pace-market-assessment-for-profit-expansion]] | Added: 2026-03-16*
+
+PACE is the strongest counter-evidence to attractor state inevitability. Operating since the 1970s with full capitation for the most complex Medicare/Medicaid patients (avg 76 years, 7+ chronic conditions, nursing-home eligible), PACE has achieved only 0.13% Medicare penetration (80,815 enrollees out of 67M eligible) as of 2025. Seven structural barriers prevent scaling despite clinical success: capital requirements, awareness deficits, insufficient enrollee concentration, geographic concentration in 3 states, dual-eligibility requirements, state-by-state regulatory complexity, and single-state operator structures. The 50-year timeline proves that model superiority does not guarantee market adoption—structural barriers can indefinitely prevent the attractor state even when the model demonstrably works.
+
+
+### Additional Evidence (confirm)
+*Source: [[2025-12-23-cms-balance-model-glp1-obesity-coverage]] | Added: 2026-03-16*
+
+The BALANCE Model is the first federal policy explicitly designed to test the prevention-first attractor state thesis. By combining GLP-1 access with lifestyle supports and adjusting capitated payment rates, CMS is creating the aligned payment structure that the attractor state requires. The model's success or failure will provide the strongest empirical test yet of whether prevention-first systems can be profitable under risk-bearing arrangements.
+
+
+### Additional Evidence (confirm)
+*Source: [[2025-12-01-who-glp1-global-guidelines-obesity]] | Added: 2026-03-16*
+
+WHO's three-pillar framework mirrors the attractor state architecture: (1) creating healthier environments through population-level policies = prevention infrastructure, (2) protecting individuals at high risk = targeted intervention, (3) ensuring access to lifelong person-centered care = continuous monitoring and aligned incentives. The WHO explicitly positions GLP-1s within this comprehensive system rather than as standalone pharmacotherapy, confirming that medication effectiveness depends on embedding within structural prevention infrastructure.
+
+
+### Additional Evidence (challenge)
+*Source: [[2026-03-20-obbba-vbc-enrollment-stability-mechanism]] | Added: 2026-03-20*
+
+OBBBA's work requirements and semi-annual redeterminations create enrollment fragmentation that prevents VBC plans from capturing prevention investment ROI. With 5.3M losing coverage through work requirements and 700K through semi-annual churn, the continuous enrollment assumption underlying the prevention-first attractor state is being actively degraded by policy. The attractor requires conditions (stable enrollment, 12-36 month investment horizons) that OBBBA is systematically destroying.
+
 ---
 
 Relevant Notes:

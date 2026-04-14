@@ -32,6 +32,11 @@ Relevant Notes:
 - [[mechanism design changes the game itself to produce better equilibria rather than expecting players to find optimal strategies]] -- Ostrom's eight design principles ARE mechanism design for commons: they restructure the game so that sustainable resource use becomes the equilibrium rather than overexploitation
 - [[emotions function as mechanism design by evolution making cooperation self-enforcing without external authority]] -- Ostrom's graduated sanctions and community monitoring function like evolved emotions: they make defection costly from within the community rather than requiring external enforcement
 
+### Additional Evidence (extend)
+*Source: [[2026-03-21-evans-bratton-aguera-agentic-ai-intelligence-explosion]] | Added: 2026-04-14 | Extractor: theseus | Contributor: @thesensatore (Telegram)*
+
+Evans, Bratton & Agüera y Arcas (2026) extend Ostrom's design principles directly to AI agent governance. They propose "institutional alignment" — governance through persistent role-based templates modeled on courtrooms, markets, and bureaucracies, where agent identity matters less than role protocol fulfillment. This is Ostrom's architecture applied to digital agents: defined boundaries (role templates), collective-choice arrangements (role modification through protocol evolution), monitoring by accountable monitors (AI systems checking AI systems), graduated sanctions (constitutional checks between government and private AI), and nested enterprises (multiple institutional templates operating at different scales). The key extension: while Ostrom studied human communities managing physical commons, Evans et al. argue the same structural properties govern any multi-agent system managing shared resources — including AI collectives managing shared knowledge, compute, or decision authority. Since [[designing coordination rules is categorically different from designing coordination outcomes as nine intellectual traditions independently confirm]], institutional alignment inherits Ostrom's central insight: design the governance architecture, let governance outcomes emerge.
+
 Topics:
 - [[livingip overview]]
 - [[coordination mechanisms]]

@@ -35,12 +35,24 @@ This pattern is general. Since [[futarchy adoption faces friction from token pri
 - MetaDAO's current scale ($219M total futarchy marketcap) may be too small to attract sophisticated attacks that the removed mechanisms were designed to prevent
 - Hanson might argue that MetaDAO's version isn't really futarchy at all — just conditional prediction markets used for governance, which is a narrower claim
 
+
+### Additional Evidence (confirm)
+*Source: [[2023-12-03-futardio-proposal-migrate-autocrat-program-to-v01]] | Added: 2026-03-15*
+
+MetaDAO's Autocrat v0.1 simplified by making proposal slots configurable and reducing default duration to 3 days. The proposer explicitly framed this as enabling 'quicker feedback loops,' suggesting the original implementation's fixed duration was a practical barrier to adoption.
+
+
+### Additional Evidence (confirm)
+*Source: [[2024-08-03-futardio-proposal-approve-q3-roadmap]] | Added: 2026-03-15*
+
+MetaDAO's roadmap included 'cardboard cutout' design phase for grants product, explicitly gathering requirements from both prospective DAO users and decision market traders before implementation. This user-centered design approach demonstrates practical adaptation of futarchy theory to real user needs.
+
 ---
 
 Relevant Notes:
 - [[MetaDAOs Autocrat program implements futarchy through conditional token markets where proposals create parallel pass and fail universes settled by time-weighted average price over a three-day window]] — the simplified implementation
 - [[futarchy adoption faces friction from token price psychology proposal complexity and liquidity requirements]] — each friction point is a simplification target
-- [[futarchy is manipulation-resistant because attack attempts create profitable opportunities for defenders]] — does manipulation resistance survive simplification?
+- [[futarchy is manipulation-resistant because attack attempts create profitable opportunities for arbitrageurs]] — does manipulation resistance survive simplification?
 
 Topics:
 - [[internet finance and decision markets]]

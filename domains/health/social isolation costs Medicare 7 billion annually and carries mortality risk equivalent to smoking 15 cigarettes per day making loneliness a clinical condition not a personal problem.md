@@ -17,6 +17,24 @@ The structural challenge: there is no equivalent to the NHS link worker role in 
 
 Loneliness exists at the intersection of clinical medicine and social infrastructure. It cannot be treated with medication or therapy alone -- it requires community-level intervention that the healthcare system is not designed to deliver.
 
+
+### Additional Evidence (extend)
+*Source: [[2021-02-00-pmc-japan-ltci-past-present-future]] | Added: 2026-03-15 | Extractor: anthropic/claude-sonnet-4.5*
+
+Japan's LTCI system addresses the care infrastructure gap that the US relies on unpaid family labor ($870B annually) to fill. The system provides both facility-based and home-based care chosen by beneficiaries, integrating medical care with welfare services. This infrastructure directly addresses the social isolation problem by providing professional care delivery rather than relying on family members who may be geographically distant or unable to provide adequate care. Japan's solution demonstrates that treating long-term care as a social insurance problem rather than a family responsibility creates the infrastructure needed to address isolation at scale.
+
+
+### Additional Evidence (extend)
+*Source: [[2025-07-24-aarp-caregiving-crisis-63-million]] | Added: 2026-03-15*
+
+Caregivers themselves become socially isolated as a direct consequence of caregiving responsibilities. With 63 million Americans providing an average 18 hours/week of unpaid care, and more than 13 million struggling to care for their own health, the caregiving role creates a structural pathway to social isolation. This compounds the $7B Medicare cost: not only are isolated elderly people costly, but the caregiving system creates new isolated individuals from the working-age population.
+
+
+### Additional Evidence (confirm)
+*Source: [[2025-09-01-lancet-public-health-social-prescribing-england-national-rollout]] | Added: 2026-03-18*
+
+England's social prescribing explicitly targets social isolation through link workers connecting patients to community resources. 60% of patients were female, 23% ethnic minorities, with deprived area representation increasing from 23% to 42% (2017-2023). Service refusal declined from 22% to 12%, suggesting acceptability. However, researchers note rollout 'has NOT been sufficiently targeted at areas with highest need' despite equity gains.
+
 ---
 
 Relevant Notes:

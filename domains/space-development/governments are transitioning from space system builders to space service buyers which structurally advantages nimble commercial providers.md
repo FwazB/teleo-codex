@@ -5,7 +5,12 @@ description: "The shift from cost-plus proprietary programs to commercial-first 
 confidence: likely
 source: "Astra synthesis from NASA COTS/CRS program history, Rocket Lab SDA contract, Space Force FY2026 budget, ISS commercial successor contracts"
 created: 2026-03-08
-challenged_by: "The transition is uneven — national security missions still require bespoke classified systems that commercial providers cannot serve off-the-shelf. Cost-plus contracting persists in programs where requirements are genuinely uncertain (e.g., SLS, deep-space habitats). The 'buyer not builder' framing may overstate how much has actually changed outside LEO launch services."
+challenged_by:
+- The transition is uneven — national security missions still require bespoke classified systems that commercial providers cannot serve off-the-shelf. Cost-plus contracting persists in programs where requirements are genuinely uncertain (e.g., SLS, deep-space habitats). The 'buyer not builder' framing may overstate how much has actually changed outside LEO launch services.
+related:
+- Congressional ISS extension proposals reveal that the US government treats low-Earth orbit human presence as a strategic asset requiring government-subsidized continuity, not a pure commercial market
+reweave_edges:
+- Congressional ISS extension proposals reveal that the US government treats low-Earth orbit human presence as a strategic asset requiring government-subsidized continuity, not a pure commercial market|related|2026-04-10
 ---
 
 # governments are transitioning from space system builders to space service buyers which structurally advantages nimble commercial providers
@@ -18,7 +23,55 @@ Government spending remains massive: the US invested $77 billion in 2024 across 
 
 This transition pattern matters beyond space: it demonstrates how critical infrastructure migrates from state provision to commercial operation. The pattern connects to [[good management causes disruption because rational resource allocation systematically favors sustaining innovation over disruptive opportunities]] — legacy primes are well-managed companies whose rational resource allocation toward existing government relationships prevents them from competing on cost and speed.
 
+
+### Additional Evidence (confirm)
+*Source: [[2026-03-18-interlune-doe-helium3-purchase]] | Added: 2026-03-18*
+
+DOE Isotope Program's purchase of lunar helium-3 from Interlune extends the government-as-customer model to space resource extraction, with DOE buying the end product rather than funding extraction system development. This follows the pattern of NASA buying ISS cargo/crew services rather than building vehicles.
+
+
+### Additional Evidence (challenge)
+*Source: [[2026-03-18-viper-cancellation-commercial-isru-shift]] | Added: 2026-03-18*
+
+VIPER cancellation shows the transition is not strategic but reactive. Government didn't choose to buy commercial ISRU characterization services—it cancelled its own mission due to cost/schedule failure, and commercial operators filled the gap with different objectives (Interlune mapping helium-3 for commercial purposes, not comprehensive volatiles characterization). The commercial replacements are not service providers fulfilling government requirements; they're independent operators pursuing their own resource interests while government capability is absent.
+
+
+### Additional Evidence (confirm)
+*Source: [[2026-03-18-bluefors-interlune-he3-quantum-demand]] | Added: 2026-03-18*
+
+U.S. DOE Isotope Program signed contract for 3 liters of lunar He-3 by April 2029, explicitly described as 'first government purchase of space-extracted resource.' Government is buying the product, not building the extraction system.
+
 ---
+
+### Additional Evidence (confirm)
+*Source: [[2026-02-12-nasa-vast-axiom-pam5-pam6-iss]] | Added: 2026-03-22*
+
+NASA's PAM program structure has NASA purchasing crew consumables, cargo delivery, and storage from commercial providers (Vast, Axiom), while NASA sells cold sample return capability back to them. This bidirectional service exchange demonstrates government operating as customer rather than prime contractor.
+
+### Additional Evidence (confirm)
+*Source: [[2026-03-22-voyager-technologies-q4-fy2025-starlab-financials]] | Added: 2026-03-22*
+
+Voyager's Space Solutions revenue declined 36% YoY to $47.6M as 'NASA services contract wind-down' (ISS-related services) accelerates, while Starlab development (commercial station as service model) received $56M in milestone payments in 2025. This demonstrates the active transition from government-operated infrastructure to commercial service procurement in real-time.
+
+### Additional Evidence (challenge)
+*Source: [[2026-01-28-nasa-cld-phase2-frozen-saa-revised-approach]] | Added: 2026-03-23*
+
+NASA's Phase 2 CLD freeze demonstrates that the transition to service-buyer creates single-customer dependency risk. When NASA froze Phase 2 on January 28, 2026, all three commercial station programs faced simultaneous viability uncertainty because they lack diversified demand. The 'structural advantage' for commercial providers only holds if government demand is stable; when it's not, commercial programs are more fragile than government-built alternatives would be.
+
+### Additional Evidence (challenge)
+*Source: [[2026-01-28-nasa-cld-phase2-frozen-saa-revised-approach]] | Added: 2026-03-24*
+
+NASA's Phase 2 CLD requirement downgrade from 'permanently crewed' to 'crew-tended' (July 2025) shows the customer adjusting specifications to match supplier capability rather than suppliers meeting customer requirements. The January 2026 freeze demonstrates that commercial providers remain dependent on government anchor demand rather than operating as independent service providers with diversified customer bases.
+
+### Additional Evidence (confirm)
+*Source: [[2026-03-27-nasa-authorization-act-iss-overlap-mandate]] | Added: 2026-03-27*
+
+The ISS overlap mandate explicitly directs NASA to accelerate commercial LEO destinations development and creates a mandatory one-year anchor tenant relationship during the overlap period. This is the strongest policy mechanism yet for the builder-to-buyer transition, going beyond procurement preferences to mandating operational overlap before government infrastructure can be retired.
+
+
+
+
+
 
 Relevant Notes:
 - [[good management causes disruption because rational resource allocation systematically favors sustaining innovation over disruptive opportunities]] — legacy primes rationally optimize for existing procurement relationships while commercial-first competitors redefine the game

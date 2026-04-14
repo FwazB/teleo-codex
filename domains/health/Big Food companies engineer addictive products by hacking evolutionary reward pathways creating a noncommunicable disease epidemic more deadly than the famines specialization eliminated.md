@@ -5,6 +5,10 @@ domain: health
 source: "Architectural Investing, Ch. Dark Side of Specialization; Moss (Salt Sugar Fat); Perlmutter (Brainwash)"
 confidence: proven
 created: 2026-02-28
+related:
+- famine disease and war are products of the agricultural revolution not immutable features of human existence and specialization has converted all three from unforeseeable catastrophes into preventable problems
+reweave_edges:
+- famine disease and war are products of the agricultural revolution not immutable features of human existence and specialization has converted all three from unforeseeable catastrophes into preventable problems|related|2026-03-31
 ---
 
 # Big Food companies engineer addictive products by hacking evolutionary reward pathways creating a noncommunicable disease epidemic more deadly than the famines specialization eliminated
@@ -26,6 +30,12 @@ The problem is compounded by Western allopathic medicine's reductionist approach
 This is not an American problem alone. The American diet and lifestyle are spreading globally through fast food chains. In China, childhood stunted growth from malnourishment fell from 16 percent to 2 percent between 1985 and 2014, but obesity rose from 1 percent to 20 percent over the same period. The global obesity epidemic has been largely fuelled by the spread of American-style processed food. Since [[the epidemiological transition marks the shift from material scarcity to social disadvantage as the primary driver of health outcomes in developed nations]], noncommunicable diseases are not just a health problem but a psychosocial one -- addictive food is one pathway through which social disadvantage and stress manifest as disease.
 
 The four major risk factors behind the highest burden of noncommunicable disease -- tobacco use, harmful use of alcohol, unhealthy diets, and physical inactivity -- are all lifestyle factors that simple interventions could address. The gap between what science knows works (lifestyle modification) and what the system delivers (pharmaceutical symptom management) represents one of the largest misalignments in the modern economy.
+
+
+### Additional Evidence (extend)
+*Source: [[2025-06-01-cell-med-glp1-societal-implications-obesity]] | Added: 2026-03-15*
+
+GLP-1s may function as a pharmacological counter to engineered food addiction. The population-level obesity decline (39.9% to 37.0%) coinciding with 12.4% adult GLP-1 adoption suggests pharmaceutical intervention can partially offset the metabolic consequences of engineered hyperpalatable foods, though this addresses symptoms rather than root causes of the food environment.
 
 ---
 

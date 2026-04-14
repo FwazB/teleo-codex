@@ -47,7 +47,7 @@ Information aggregation theory provides the theoretical grounding for:
 
 - **Prediction markets:** [[speculative markets aggregate information through incentive and selection effects not wisdom of crowds]] — prediction market accuracy IS Hayek's price mechanism applied to forecasting.
 
-- **Futarchy:** [[futarchy is manipulation-resistant because attack attempts create profitable opportunities for defenders]] — futarchy works because the price mechanism aggregates dispersed governance knowledge more efficiently than voting.
+- **Futarchy:** [[futarchy is manipulation-resistant because attack attempts create profitable opportunities for arbitrageurs]] — futarchy works because the price mechanism aggregates dispersed governance knowledge more efficiently than voting.
 
 - **The internet finance thesis:** [[internet finance generates 50 to 100 basis points of additional annual GDP growth by unlocking capital allocation to previously inaccessible assets and eliminating intermediation friction]] — the GDP impact comes from extending the price mechanism to assets and decisions previously coordinated through hierarchy.
 
@@ -59,7 +59,7 @@ Information aggregation theory provides the theoretical grounding for:
 
 Relevant Notes:
 - [[speculative markets aggregate information through incentive and selection effects not wisdom of crowds]] — prediction markets as formalized Hayekian information aggregation
-- [[futarchy is manipulation-resistant because attack attempts create profitable opportunities for defenders]] — futarchy as price-mechanism governance
+- [[futarchy is manipulation-resistant because attack attempts create profitable opportunities for arbitrageurs]] — futarchy as price-mechanism governance
 - [[mechanism design enables incentive-compatible coordination by constructing rules under which self-interested agents voluntarily reveal private information and take socially optimal actions]] — mechanism design formalizes Hayek's insight about incentive-compatible information revelation
 - [[Hayek argued that designed rules of just conduct enable spontaneous order of greater complexity than deliberate arrangement could achieve]] — the broader Hayekian framework that the knowledge problem grounds
 - [[internet finance generates 50 to 100 basis points of additional annual GDP growth by unlocking capital allocation to previously inaccessible assets and eliminating intermediation friction]] — extending price mechanisms to new domains

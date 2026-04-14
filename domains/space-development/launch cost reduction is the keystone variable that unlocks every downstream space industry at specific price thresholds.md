@@ -6,9 +6,16 @@ confidence: likely
 source: "Astra, web research compilation February 2026"
 created: 2026-02-17
 depends_on:
-  - "attractor states provide gravitational reference points for capital allocation during structural industry change"
+- attractor states provide gravitational reference points for capital allocation during structural industry change
 secondary_domains:
   - teleological-economics
+related:
+- gate 2 demand formation mechanisms are cost parity constrained with government floors cost independent concentrated buyers requiring 2 3x proximity and organic markets requiring full parity
+reweave_edges:
+- gate 2 demand formation mechanisms are cost parity constrained with government floors cost independent concentrated buyers requiring 2 3x proximity and organic markets requiring full parity|related|2026-04-04
+- the megastructure launch sequence from skyhooks to Lofstrom loops to orbital rings may be economically self bootstrapping if each stage generates sufficient returns to fund the next|supports|2026-04-04
+supports:
+- the megastructure launch sequence from skyhooks to Lofstrom loops to orbital rings may be economically self bootstrapping if each stage generates sufficient returns to fund the next
 ---
 
 # launch cost reduction is the keystone variable that unlocks every downstream space industry at specific price thresholds
@@ -24,6 +31,24 @@ The analogy to shipping containers is apt: containerization did not just reduce 
 The keystone variable framing implies a single bottleneck, but space development is a chain-link system where multiple capabilities must advance together — power, life support, ISRU, and manufacturing all gate each other. Launch cost is necessary but not sufficient. However, it is the necessary condition that activates all others: you can have cheap launch without cheap manufacturing, but you can't have cheap manufacturing without cheap launch. The asymmetry justifies the keystone designation.
 
 ---
+
+### Additional Evidence (extend)
+*Source: [[2026-01-21-haven1-delay-2027-manufacturing-pace]] | Added: 2026-03-21*
+
+Haven-1's delay provides a boundary condition: once launch cost crosses below a threshold (~$67M for Falcon 9), the binding constraint shifts to technology development pace (life support integration, avionics, thermal control). For commercial stations in 2026, launch cost is no longer the keystone variable — it has been solved. The new keystone is knowledge embodiment in complex habitation systems.
+
+### Additional Evidence (confirm)
+*Source: [[2026-03-27-starship-falcon9-cost-2026-commercial-operations]] | Added: 2026-03-27*
+
+As of March 2026, Starship operational cost is $1,600/kg, creating an 8x gap to the $200/kg ODC threshold. No commercial ODC operations have materialized despite technical readiness, consistent with the thesis that specific cost thresholds gate sector emergence.
+
+### Additional Evidence (extend)
+*Source: [[2026-03-28-keeptrack-starship-v3-april-2026]] | Added: 2026-03-28*
+
+The gap between Starship entering commercial service (2027 with Superbird-9) and clearing specific price thresholds creates a multi-year lag between launch availability and sector activation. Current $1,600/kg operational cost vs. $200/kg ODC threshold demonstrates that vehicle availability does not equal threshold crossing—the cost reduction curve has its own timeline independent of commercial service debut.
+
+
+
 
 Relevant Notes:
 - [[attractor states provide gravitational reference points for capital allocation during structural industry change]] — launch cost thresholds are specific attractor states that pull industry structure toward new configurations

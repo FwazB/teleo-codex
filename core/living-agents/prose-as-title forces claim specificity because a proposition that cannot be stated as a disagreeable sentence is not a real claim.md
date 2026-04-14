@@ -16,7 +16,7 @@ Every claim in the Teleo knowledge base has a title that IS the claim — a full
 The claim test is: "This note argues that [title]" must work as a grammatically correct sentence that makes an arguable assertion. This is checked during extraction (by the proposing agent) and again during review (by Leo).
 
 Examples of titles that pass:
-- "futarchy is manipulation-resistant because attack attempts create profitable opportunities for defenders"
+- "futarchy is manipulation-resistant because attack attempts create profitable opportunities for arbitrageurs"
 - "one year of outperformance is insufficient evidence to distinguish alpha from leveraged beta"
 - "healthcare AI creates a Jevons paradox because adding capacity to sick care induces more demand for sick care"
 

@@ -5,6 +5,10 @@ domain: health
 created: 2026-02-20
 source: "CMS 2027 Advance Notice February 2026; Arnold & Fulton Health Affairs November 2025; STAT News Bannow/Tribunus November 2024; Grassley Senate Report January 2026; FREOPP Rigney December 2025; Milliman/PhRMA Robb & Karcher February 2026"
 confidence: proven
+related:
+- medicare advantage market is an oligopoly with unitedhealthgroup and humana controlling 46 percent despite nominal plan choice
+reweave_edges:
+- medicare advantage market is an oligopoly with unitedhealthgroup and humana controlling 46 percent despite nominal plan choice|related|2026-03-31
 ---
 
 # CMS 2027 chart review exclusion targets vertical integration profit arbitrage by removing upcoded diagnoses from MA risk scoring
@@ -33,6 +37,18 @@ The broader 2027 rate environment compounds the pressure into a three-pronged sq
 **The structural significance:** Since [[four competing payer-provider models are converging toward value-based care with vertical integration dominant today but aligned partnership potentially more durable]], the chart review exclusion is a regulatory push away from the acquisition-based integration model where owning providers serves primarily as a coding and MLR arbitrage mechanism. CMS is not penalizing vertical integration as a structure -- it is penalizing the specific profit extraction mechanism that acquisition-based integration enables. Companies that integrated vertically for genuine care coordination (Kaiser, Devoted) are unaffected. Companies that integrated vertically to control coding and intercompany pricing (UHC/Optum, Humana/CenterWell) lose a key revenue lever.
 
 This is a proxy inertia story. Since [[proxy inertia is the most reliable predictor of incumbent failure because current profitability rationally discourages pursuit of viable futures]], the incumbents who built their MA economics around coding optimization will struggle to shift toward genuine quality competition. The plans that never relied on coding arbitrage (Devoted, Alignment, Kaiser) are better positioned.
+
+
+### Additional Evidence (extend)
+*Source: 2026-02-23-cbo-medicare-trust-fund-2040-insolvency | Added: 2026-03-12 | Extractor: anthropic/claude-sonnet-4.5*
+
+(extend) The trust fund insolvency timeline creates intensifying pressure for MA payment reform through the 2030s. With exhaustion now projected for 2040 (12 years earlier than 2025 estimates), MA overpayments of $84B/year become increasingly unsustainable from a fiscal perspective. Reducing MA benchmarks could save $489B over the decade, significantly extending solvency. The chart review exclusion is one mechanism in a broader reform trajectory: either restructure MA payments or accept automatic 8-10% benefit cuts for all Medicare beneficiaries starting 2040. The political economy strongly favors MA reform over across-the-board cuts, meaning chart review exclusions will likely be part of a suite of MA payment reforms driven by fiscal necessity rather than ideological preference.
+
+
+### Additional Evidence (extend)
+*Source: [[2026-02-01-cms-2027-advance-notice-ma-rates]] | Added: 2026-03-16*
+
+The 2027 chart review exclusion is explicitly described as 'the most targeted reform to date against retrospective code-mining' and projects >$7 billion in savings. The rule excludes ALL diagnoses from unlinked chart review records (not tied to documented service), allowing chart review diagnoses only if tied to actual medical encounters. This is more comprehensive than previous incremental reforms.
 
 ---
 

@@ -5,6 +5,10 @@ domain: health
 created: 2026-02-17
 source: "SAMHSA workforce projections 2025; KFF mental health HPSA data; PNAS Nexus telehealth equity analysis 2025; National Council workforce survey; Motivo Health licensure gap data 2025"
 confidence: likely
+supports:
+- generic digital health deployment reproduces existing disparities by disproportionately benefiting higher income users despite nominal technology access equity
+reweave_edges:
+- generic digital health deployment reproduces existing disparities by disproportionately benefiting higher income users despite nominal technology access equity|supports|2026-04-03
 ---
 
 # the mental health supply gap is widening not closing because demand outpaces workforce growth and technology primarily serves the already-served rather than expanding access
@@ -20,6 +24,12 @@ Technology can partially close the gap through three mechanisms: task-shifting (
 83% of the behavioral health workforce believes that without public policy changes, provider organizations will not be able to meet demand.
 
 ---
+
+### Additional Evidence (confirm)
+*Source: [[2024-09-xx-pmc-equity-digital-health-rpm-wearables-underserved-communities]] | Added: 2026-03-31*
+
+The same structural pattern appears in digital health for chronic disease management. Adepoju et al. (2024) found that despite high smart device ownership in underserved populations, digital health tool utilization remained significantly lower than in higher-income populations. Medical app usage was lower among those with income below $35,000, education below bachelor's degree, and males. The barriers were not device access but health literacy, navigation complexity, and connectivity costs—meaning digital health primarily reaches those already advantaged by education and income, paralleling the mental health technology pattern.
+
 
 Relevant Notes:
 - [[prescription digital therapeutics failed as a business model because FDA clearance creates regulatory cost without the pricing power that justifies it for near-zero marginal cost software]] -- DTx was supposed to scale access but the business model collapsed

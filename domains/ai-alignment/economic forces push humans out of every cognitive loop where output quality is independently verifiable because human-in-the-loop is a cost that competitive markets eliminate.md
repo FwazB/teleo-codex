@@ -21,6 +21,12 @@ This creates a structural inversion: the market preserves human-in-the-loop exac
 
 ---
 
+### Additional Evidence (extend)
+*Source: [[2026-03-30-defense-one-military-ai-human-judgement-deskilling]] | Added: 2026-03-30*
+
+Military tempo pressure is the non-economic analog to market forces pushing humans out of verification loops. Even when accountability formally requires human oversight, operational tempo can make meaningful oversight impossible—creating the same functional outcome (humans removed from decision loops) through different mechanisms (speed requirements rather than cost pressure).
+
+
 Relevant Notes:
 - [[the alignment tax creates a structural race to the bottom because safety training costs capability and rational competitors skip it]] — human-in-the-loop is itself an alignment tax that markets eliminate through the same competitive dynamic
 - [[voluntary safety pledges cannot survive competitive pressure because unilateral commitments are structurally punished when competitors advance without equivalent constraints]] — removing human oversight is the micro-level version of this macro-level dynamic

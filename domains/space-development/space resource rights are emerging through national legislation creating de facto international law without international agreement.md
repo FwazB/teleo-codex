@@ -6,6 +6,10 @@ confidence: likely
 source: "US Commercial Space Launch Competitiveness Act Title IV (2015), Luxembourg Space Resources Act (2017), UAE Space Law (2020), Japan Space Resources Act (2021), UNCOPUOS Working Group draft Recommended Principles (2025)"
 created: 2026-03-08
 challenged_by: "The 'fishing in international waters' analogy may not hold — celestial bodies are finite and geographically concentrated (lunar south pole ice deposits), unlike open ocean fisheries. As extraction becomes material, non-spacefaring nations excluded from benefit-sharing may contest these norms through the UN or ICJ. The UNCOPUOS 2025 draft principles are non-binding, leaving the legal framework untested in any actual dispute."
+supports:
+- the Artemis Accords create a de facto legal framework for space resource extraction signed by 61 countries but contested by China and Russia
+reweave_edges:
+- the Artemis Accords create a de facto legal framework for space resource extraction signed by 61 countries but contested by China and Russia|supports|2026-04-04
 ---
 
 # space resource rights are emerging through national legislation creating de facto international law without international agreement
@@ -17,6 +21,18 @@ These laws thread a legal needle: granting property rights in extracted resource
 The UNCOPUOS Working Group on Space Resource Activities produced draft Recommended Principles in 2025 suggesting a "conditional legitimacy model" — extraction is compatible with non-appropriation if embedded in a governance framework preserving free access, avoiding harmful interference, and subject to continuing supervision. These principles are non-binding.
 
 This pattern — national legislation creating de facto international norms through accumulation of consistent domestic practice — is a governance design insight with implications beyond space. It demonstrates that when multilateral treaty-making stalls, coordinated unilateral action by like-minded states can establish operative legal frameworks. This parallels the Artemis Accords approach: [[the Artemis Accords replace multilateral treaty-making with bilateral norm-setting to create governance through coalition practice rather than universal consensus]]. Both represent governance emergence through practice rather than negotiation.
+
+
+### Additional Evidence (extend)
+*Source: [[2026-03-18-spacenews-lunar-economy-resources-reactors]] | Added: 2026-03-18*
+
+SpaceNews reports that India has now adopted 'first to explore, first to own' principle alongside US, Luxembourg, UAE, and Japan. The article notes Congress enacted laws establishing this principle and it has been 'adopted by India, Luxembourg, UAE, Japan' creating 'de facto international law through national legislation without international agreement.' This extends the coalition beyond the original Artemis Accords signatories and shows the framework spreading to major emerging space powers.
+
+
+### Additional Evidence (confirm)
+*Source: [[2026-01-29-interlune-5m-safe-500m-contracts-2026-milestones]] | Added: 2026-03-19*
+
+The U.S. DOE contract to purchase 3 liters of lunar He-3 by April 2029 is the first government purchase of a space-extracted resource, establishing operational precedent for the resource rights regime. The transaction demonstrates that U.S. national legislation (Space Act of 2015) is sufficient legal framework for government procurement of space resources without requiring international treaty consensus.
 
 ---
 

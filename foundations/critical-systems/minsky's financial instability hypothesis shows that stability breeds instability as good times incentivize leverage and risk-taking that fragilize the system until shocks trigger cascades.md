@@ -41,6 +41,11 @@ Relevant Notes:
 - [[simulated annealing maps the physics of cooling onto optimization by starting with high randomness and gradually reducing it]] -- financial regulation attempts to provide calibrated perturbation rather than relying on catastrophic random restarts
 - [[five errors behind systemic financial failures are engineering overreach smooth-sailing fallacy risk-seeking incentives social herding and inside view bias]] -- Rumelt names the micro-level cognitive mechanisms driving Minsky's macro instability dynamic
 
+### Additional Evidence (extend)
+*Source: Karl Friston active inference framework, Per Bak self-organized criticality, Abdalla manuscript self-organized criticality section | Added: 2026-04-02 | Extractor: Theseus*
+
+Friston's concept of "autovitiation" — systems that destroy their own fixed points as a feature, not a bug — provides the formal generalization of Minsky's mechanism. Minsky's financial instability is a specific instance of autovitiation: the stable economic regime generates the conditions (increasing leverage, declining standards, disaster myopia) that destroy the stability of that regime. The system does not merely respond to external shocks; it internally generates the forces that undermine its own equilibrium. This connects Minsky's financial-specific observation to a broader principle: complex adaptive systems at criticality do not have stable fixed points because the dynamics that produce apparent stability simultaneously erode the foundations of that stability. The manuscript's analysis of supply chain fragility (efficiency optimization creating systemic vulnerability), healthcare fragility (private equity reducing hospital beds to increase profitability), and energy infrastructure fragility (deferred maintenance by investor-owned utilities) all demonstrate autovitiation in non-financial domains — optimization for short-term performance that destroys the long-term conditions for that performance.
+
 Topics:
 - [[livingip overview]]
 - [[systemic risk]]

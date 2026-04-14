@@ -19,7 +19,19 @@ Smith notes this is an overoptimization problem: each individual decision to use
 
 The timeline concern is that this fragility accumulates gradually and invisibly. There is no threshold event. Each generation of developers understands slightly less of the stack they maintain, each codebase becomes slightly more AI-dependent, and the gap between "what civilization runs on" and "what humans can maintain" widens until it becomes unbridgeable.
 
+
+### Additional Evidence (extend)
+*Source: [[2026-02-24-catalini-simple-economics-agi]] | Added: 2026-03-19*
+
+Catalini's framework shows this fragility emerges from economic incentives, not just technical capability. The Missing Junior Loop means no new experts are trained, while the Codifier's Curse means existing experts are incentivized to withhold knowledge. Together, these create a 'Hollow Economy' where infrastructure operates but nobody understands it—and this outcome is economically rational at the firm level even when catastrophic collectively.
+
 ---
+
+### Additional Evidence (extend)
+*Source: [[2026-03-26-aisle-openssl-zero-days]] | Added: 2026-03-26*
+
+AISLE's patch generation for AI-discovered vulnerabilities creates a dependency loop: 5 of 12 official OpenSSL patches incorporated AISLE's proposed fixes, meaning we are increasingly relying on AI to patch vulnerabilities that only AI can find. This creates a specific instance of civilizational fragility where the security of critical infrastructure (OpenSSL is used by 95%+ of IT organizations) depends on AI systems both finding and fixing vulnerabilities that human review systematically misses.
+
 
 Relevant Notes:
 - [[recursive self-improvement creates explosive intelligence gains because the system that improves is itself improving]] — the Machine Stops risk is the inverse: recursive delegation creates explosive fragility as the systems that maintain civilization are themselves maintained by AI

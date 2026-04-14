@@ -5,6 +5,12 @@ description: "The Teleo knowledge base uses wiki links as typed edges in a reaso
 confidence: experimental
 source: "Teleo collective operational evidence — belief files cite 3+ claims, positions cite beliefs, wiki links connect the graph"
 created: 2026-03-07
+related:
+- graph traversal through curated wiki links replicates spreading activation from cognitive science because progressive disclosure implements decay based context loading and queries evolve during search through the berrypicking effect
+- undiscovered public knowledge exists as implicit connections across disconnected research domains and systematic graph traversal can surface hypotheses that no individual researcher has formulated
+reweave_edges:
+- graph traversal through curated wiki links replicates spreading activation from cognitive science because progressive disclosure implements decay based context loading and queries evolve during search through the berrypicking effect|related|2026-04-03
+- undiscovered public knowledge exists as implicit connections across disconnected research domains and systematic graph traversal can surface hypotheses that no individual researcher has formulated|related|2026-04-07
 ---
 
 # Wiki-link graphs create auditable reasoning chains because every belief must cite claims and every position must cite beliefs making the path from evidence to conclusion traversable
@@ -21,7 +27,7 @@ The knowledge hierarchy has three layers:
 
 3. **Positions** (per-agent) — trackable public commitments with performance criteria. Positions cite beliefs as their basis and include `review_interval` for periodic reassessment. When beliefs change, positions are flagged for review.
 
-The wiki link format `[[claim title]]` embeds the full prose proposition in the linking context. Because titles are propositions (not labels), the link itself carries argumentative weight: writing `[[futarchy is manipulation-resistant because attack attempts create profitable opportunities for defenders]]` in a belief file is simultaneously a citation and a summary of the cited argument.
+The wiki link format `[[claim title]]` embeds the full prose proposition in the linking context. Because titles are propositions (not labels), the link itself carries argumentative weight: writing `[[futarchy is manipulation-resistant because attack attempts create profitable opportunities for arbitrageurs]]` in a belief file is simultaneously a citation and a summary of the cited argument.
 
 ## Evidence from practice
 

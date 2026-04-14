@@ -19,6 +19,12 @@ In February 2026, Epic launched native AI Charting -- its own ambient scribe bui
 
 Wachter (UCSF Chair of Medicine) describes AI scribes as "the first technology we've brought into health care, maybe with the exception of video interpreters, where everybody says this is fantastic." The behavioral shift is immediate and visible: physicians put their phone down, tell patients they're recording, and make eye contact for the first time since EHR adoption. Wachter frames this as reclaiming "the humanity of the visit" -- the physician is no longer "pecking away" at a screen. This is notable because it inverts the EHR's original failure: the electronic health record digitized data but enslaved physicians to typing, creating the burned-out, screen-staring doctor that patients have endured for a decade. AI scribes fix the harm that the previous technology wave created.
 
+
+### Additional Evidence (extend)
+*Source: [[2026-03-11-wvu-abridge-rural-health-systems-expansion]] | Added: 2026-03-16*
+
+Rural hospitals face severe physician workforce shortages where documentation burden disproportionately affects rural providers who lack the staffing depth of academic medical centers. WVU Medicine's deployment across rural facilities suggests ambient AI may address physician retention in underserved areas by reducing the administrative burden that drives rural physician burnout. This extends the burnout relationship beyond time savings to workforce retention in resource-constrained settings.
+
 ---
 
 Relevant Notes:

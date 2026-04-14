@@ -6,7 +6,12 @@ confidence: likely
 source: "Noah Smith 'Roundup #78: Roboliberalism' (Feb 2026, Noahopinion); cites Brynjolfsson (Stanford), Gimbel (counter), Imas (J-curve), Yotzov survey (6000 executives)"
 created: 2026-03-06
 challenges:
-  - "[[internet finance generates 50 to 100 basis points of additional annual GDP growth by unlocking capital allocation to previously inaccessible assets and eliminating intermediation friction]]"
+- [['internet finance generates 50 to 100 basis points of additional annual GDP growth by unlocking capital allocation to previously inaccessible assets and eliminating intermediation friction']]
+- [[internet finance generates 50 to 100 basis points of additional annual GDP growth by unlocking capital allocation to previously inaccessible assets and eliminating intermediation friction]]
+related:
+- macro AI productivity gains remain statistically undetectable despite clear micro level benefits because coordination costs verification tax and workslop absorb individual level improvements before they reach aggregate measures
+reweave_edges:
+- macro AI productivity gains remain statistically undetectable despite clear micro level benefits because coordination costs verification tax and workslop absorb individual level improvements before they reach aggregate measures|related|2026-04-06
 ---
 
 # current productivity statistics cannot distinguish AI impact from noise because measurement resolution is too low and adoption too early for macro attribution

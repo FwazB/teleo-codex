@@ -36,6 +36,30 @@ The "Claude Code founders" framing is significant. The solo AI-native builder �
 - Since [[futarchy adoption faces friction from token price psychology proposal complexity and liquidity requirements]], the friction hasn't been fully eliminated — it's been shifted from gatekeeper access to market participation complexity
 - Survivorship bias risk: we see the successful fast raises, not the proposals that sat with zero commitment
 
+
+### Additional Evidence (confirm)
+*Source: 2026-01-01-futardio-launch-mycorealms | Added: 2026-03-11 | Extractor: anthropic/claude-sonnet-4.5*
+
+MycoRealms demonstrates 72-hour permissionless raise window on Futardio for $125,000 USDC with automatic deployment: if target reached, treasury/spending limits/liquidity deploy automatically; if target missed, full refunds execute automatically. No gatekeepers, no due diligence bottleneck — market pricing determines success. This compresses what would traditionally be a multi-month fundraising process (pitch deck preparation, investor meetings, term sheet negotiation, legal documentation, wire transfers) into a 3-day permissionless window. Notably, this includes physical infrastructure (mushroom farm) not just digital projects.
+
+
+### Additional Evidence (confirm)
+*Source: 2026-03-03-futardio-launch-futardio-cult | Added: 2026-03-11 | Extractor: anthropic/claude-sonnet-4.5*
+
+Futardio cult raised $11.4M in under 24 hours through MetaDAO's futarchy platform (launched 2026-03-03, closed 2026-03-04), confirming sub-day fundraising timelines for futarchy-governed launches. This provides concrete timing data supporting the compression thesis: traditional meme coin launches through centralized platforms typically require days to weeks for comparable capital formation.
+
+
+### Additional Evidence (confirm)
+*Source: [[2026-01-00-alearesearch-metadao-fair-launches-misaligned-market]] | Added: 2026-03-12 | Extractor: anthropic/claude-sonnet-4.5*
+
+MetaDAO ICO platform processed 8 project launches between April 2025 and January 2026, raising $25.6M total. Each ICO operated through defined subscription windows with pro-rata allocation, compressing capital formation to single-day events. $390M in committed demand across 8 launches demonstrates that permissionless futarchy-governed raises can aggregate capital at scale without traditional due diligence bottlenecks. Platform generated $300M in trading volume, indicating liquid secondary markets formed immediately post-launch.
+
+
+### Additional Evidence (confirm)
+*Source: [[2025-10-06-futardio-launch-umbra]] | Added: 2026-03-15*
+
+Umbra completed its raise in 4 days (Oct 6-10, 2025) through MetaDAO's futarchy platform, raising $3M final allocation from $154.9M committed. This provides empirical confirmation of sub-week fundraising timelines for futarchy-governed raises.
+
 ---
 
 Relevant Notes:

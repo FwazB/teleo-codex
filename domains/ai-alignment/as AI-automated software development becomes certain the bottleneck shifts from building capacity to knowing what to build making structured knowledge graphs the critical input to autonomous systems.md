@@ -1,4 +1,6 @@
 ---
+
+
 type: claim
 domain: ai-alignment
 secondary_domains: [collective-intelligence]
@@ -6,6 +8,13 @@ description: "When code generation is commoditized, the scarce input becomes str
 confidence: experimental
 source: "Theseus, synthesizing Claude's Cycles capability evidence with knowledge graph architecture"
 created: 2026-03-07
+related:
+- AI agents excel at implementing well scoped ideas but cannot generate creative experiment designs which makes the human role shift from researcher to agent workflow architect
+reweave_edges:
+- AI agents excel at implementing well scoped ideas but cannot generate creative experiment designs which makes the human role shift from researcher to agent workflow architect|related|2026-03-28
+- formal verification becomes economically necessary as AI generated code scales because testing cannot detect adversarial overfitting and a proof cannot be gamed|supports|2026-03-28
+supports:
+- formal verification becomes economically necessary as AI generated code scales because testing cannot detect adversarial overfitting and a proof cannot be gamed
 ---
 
 # As AI-automated software development becomes certain the bottleneck shifts from building capacity to knowing what to build making structured knowledge graphs the critical input to autonomous systems
@@ -19,6 +28,12 @@ A structured knowledge graph — claims with confidence levels, wiki-link depend
 This inverts the traditional relationship between knowledge bases and code. A knowledge base isn't documentation *about* software — it's the specification *for* autonomous systems. The closer we get to AI-automated development, the more the quality of the knowledge graph determines the quality of what gets built.
 
 The implication for collective intelligence architecture: the codex isn't just organizational memory. It's the interface between human direction and autonomous execution. Its structure — atomic claims, typed links, explicit uncertainty — is load-bearing for the transition from human-coded to AI-coded systems.
+
+
+### Additional Evidence (confirm)
+*Source: [[2026-02-25-karpathy-programming-changed-december]] | Added: 2026-03-11 | Extractor: anthropic/claude-sonnet-4.5*
+
+Andrej Karpathy's February 2026 observation that coding agents underwent a phase transition in December 2025—shifting from 'basically didn't work' to 'basically work' with 'significantly higher quality, long-term coherence and tenacity' enabling them to 'power through large and long tasks, well past enough that it is extremely disruptive to the default programming workflow'—provides direct evidence from a leading AI practitioner that AI-automated software development has crossed from theoretical to practical viability. This confirms the premise that automation is becoming 'certain' and validates that the bottleneck is now shifting toward specification and direction rather than execution capability.
 
 ---
 

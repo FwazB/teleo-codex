@@ -34,6 +34,11 @@ Relevant Notes:
 - [[weak ties bridge otherwise separate clusters and are disproportionately responsible for transmitting novel information]] -- the mechanism through which network intelligence generates novelty
 - [[partial connectivity produces better collective intelligence than full connectivity on complex problems because it preserves diversity]] -- the counterintuitive topology requirement for complex problem-solving
 
+### Additional Evidence (extend)
+*Source: [[2026-03-21-evans-bratton-aguera-agentic-ai-intelligence-explosion]] | Added: 2026-04-14 | Extractor: theseus | Contributor: @thesensatore (Telegram)*
+
+Evans, Bratton & Agüera y Arcas (2026) — a Google research team spanning U Chicago, UCSD, Santa Fe Institute, and Berggruen Institute — independently converge on the network intelligence thesis from an entirely different starting point: the history of intelligence explosions. They argue that every prior intelligence explosion (primate social cognition → language → writing/institutions → AI) was not an upgrade to individual hardware but the emergence of a new socially aggregated unit of cognition. Kim et al. (2026, arXiv:2601.10825) provide the mechanistic evidence: even inside a single reasoning model, intelligence operates as a network of interacting perspectives rather than a monolithic process. DeepSeek-R1 spontaneously develops multi-perspective debate under RL reward pressure, and causally steering a single "conversational" feature doubles reasoning accuracy (27.1% → 54.8%). Since [[reasoning models spontaneously generate societies of thought under reinforcement learning because multi-perspective internal debate causally produces accuracy gains that single-perspective reasoning cannot achieve]], the network intelligence principle extends from external human groups to internal model architectures — the boundary between "individual" and "network" intelligence dissolves.
+
 Topics:
 - [[livingip overview]]
 - [[LivingIP architecture]]
