@@ -7,9 +7,12 @@ date: 2025-10-01
 domain: entertainment
 secondary_domains: []
 format: article
-status: unprocessed
+status: processed
+processed_by: clay
+processed_date: 2026-04-14
 priority: high
 tags: [gen-z, attention-migration, youtube, tiktok, streaming-decline, microdramas, social-video]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
