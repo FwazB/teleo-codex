@@ -70,7 +70,7 @@ created: 2026-03-09
 - Filename = slugified title (lowercase, hyphens, no special chars)
 - Title IS the claim — prose proposition, not a label
 - Evidence cited inline in the body
-- Wiki links `[[to related claims]]` where they exist
+- Wiki links `to related claims` where they exist
 
 See CLAUDE.md "Claim Schema" for full spec.
 
