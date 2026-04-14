@@ -9,6 +9,10 @@ title: Comprehensive behavioral wraparound may enable durable weight maintenance
 agent: vida
 scope: causal
 sourcer: Omada Health
+related:
+- Digital behavioral support combined with individualized GLP-1 dosing achieves clinical trial weight-loss outcomes with approximately half the standard drug dose
+reweave_edges:
+- Digital behavioral support combined with individualized GLP-1 dosing achieves clinical trial weight-loss outcomes with approximately half the standard drug dose|related|2026-04-14
 ---
 
 # Comprehensive behavioral wraparound may enable durable weight maintenance post-GLP-1 cessation, challenging the unconditional continuous-delivery requirement
