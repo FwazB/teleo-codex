@@ -246,11 +246,11 @@ For those who are more familiar with bribe terminology, which I prefer not to us
 
 ## Relationship to KB
 
-- [[futarchy-governed-daos-prioritize-legitimacy-accumulation-over-short-term-profit-maximization-because-token-value-depends-on-attracting-contributors-and-partners]]
-- [[vote-markets-and-governance-as-a-service-emerge-as-sustainable-business-models-for-futarchy-daos-because-they-align-incentive-design-expertise-with-recurring-revenue]]
-- [[futarchy-proposals-that-include-detailed-execution-plans-with-named-accountable-parties-have-higher-success-rates-than-abstract-strategic-proposals]]
-- [[metadao's-product-strategy-focuses-on-building-infrastructure-for-other-protocols-rather-than-end-user-applications-because-b2b-relationships-provide-more-stable-revenue-and-legitimacy]]
-- [[external-funding-partnerships-allow-futarchy-daos-to-derisk-product-development-while-maintaining-majority-ownership-and-control]]
+- futarchy-governed-daos-prioritize-legitimacy-accumulation-over-short-term-profit-maximization-because-token-value-depends-on-attracting-contributors-and-partners
+- vote-markets-and-governance-as-a-service-emerge-as-sustainable-business-models-for-futarchy-daos-because-they-align-incentive-design-expertise-with-recurring-revenue
+- futarchy-proposals-that-include-detailed-execution-plans-with-named-accountable-parties-have-higher-success-rates-than-abstract-strategic-proposals
+- metadao's-product-strategy-focuses-on-building-infrastructure-for-other-protocols-rather-than-end-user-applications-because-b2b-relationships-provide-more-stable-revenue-and-legitimacy
+- external-funding-partnerships-allow-futarchy-daos-to-derisk-product-development-while-maintaining-majority-ownership-and-control
 
 ---
 

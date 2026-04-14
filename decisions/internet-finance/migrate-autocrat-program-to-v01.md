@@ -108,11 +108,11 @@ For future versions, I should always be able to use verifiable builds.
 
 ## Relationship to KB
 
-- [[futarchy-implementations-prioritize-operational-iteration-speed-over-security-guarantees-during-early-development-phases]]
-- [[futarchy-governed-daos-face-inherent-tensions-between-trustless-verification-requirements-and-the-need-for-rapid-governance-system-upgrades]]
-- [[shorter-proposal-durations-in-futarchy-markets-trade-information-aggregation-quality-for-operational-velocity]]
-- [[futarchy-daos-must-continuously-tune-their-own-temporal-parameters-through-self-referential-governance-proposals]]
-- [[early-stage-futarchy-adoption-requires-accepting-counter-party-risk-that-contradicts-the-trustless-premises-of-blockchain-governance]]
+- futarchy-implementations-prioritize-operational-iteration-speed-over-security-guarantees-during-early-development-phases
+- futarchy-governed-daos-face-inherent-tensions-between-trustless-verification-requirements-and-the-need-for-rapid-governance-system-upgrades
+- shorter-proposal-durations-in-futarchy-markets-trade-information-aggregation-quality-for-operational-velocity
+- futarchy-daos-must-continuously-tune-their-own-temporal-parameters-through-self-referential-governance-proposals
+- early-stage-futarchy-adoption-requires-accepting-counter-party-risk-that-contradicts-the-trustless-premises-of-blockchain-governance
 
 ---
 

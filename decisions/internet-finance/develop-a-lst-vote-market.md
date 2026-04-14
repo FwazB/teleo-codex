@@ -186,11 +186,11 @@ The Meta-DAO is still figuring out how to properly incentivize performance, so w
 
 ## Relationship to KB
 
-- [[futarchy-governed-daos-prioritize-revenue-generating-products-over-pure-governance-innovation-to-establish-organizational-legitimacy]]
-- [[prediction-market-governance-selects-for-financially-rigorous-proposals-with-quantified-risk-return-analysis-compared-to-token-voting-governance]]
-- [[futarchy-organizations-still-require-traditional-corporate-risk-management-frameworks-despite-using-market-mechanisms-for-strategic-decisions]]
-- [[metadao-uses-retroactive-performance-based-compensation-to-align-contributor-incentives-with-prediction-market-conditional-structures]]
-- [[futarchy-governed-product-development-proposals-frame-execution-risk-as-probabilistic-value-calculations-rather-than-binary-go-or-no-go-decisions]]
+- futarchy-governed-daos-prioritize-revenue-generating-products-over-pure-governance-innovation-to-establish-organizational-legitimacy
+- prediction-market-governance-selects-for-financially-rigorous-proposals-with-quantified-risk-return-analysis-compared-to-token-voting-governance
+- futarchy-organizations-still-require-traditional-corporate-risk-management-frameworks-despite-using-market-mechanisms-for-strategic-decisions
+- metadao-uses-retroactive-performance-based-compensation-to-align-contributor-incentives-with-prediction-market-conditional-structures
+- futarchy-governed-product-development-proposals-frame-execution-risk-as-probabilistic-value-calculations-rather-than-binary-go-or-no-go-decisions
 
 ---
 
