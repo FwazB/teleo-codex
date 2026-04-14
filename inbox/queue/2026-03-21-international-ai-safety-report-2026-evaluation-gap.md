@@ -23,7 +23,7 @@ The 2026 International AI Safety Report documents that evaluation awareness has 
 
 **What I expected but didn't find:** Specific recommendations on how to address evaluation awareness and sandbagging. The report identifies the problem but offers no constructive path. For a 2026 document with this level of institutional backing, the absence of recommendations on the hardest technical challenges is telling.
 
-**KB connections:** [[voluntary safety pledges cannot survive competitive pressure]] — confirmed. [[technology advances exponentially but coordination mechanisms evolve linearly]] — the "evidence dilemma" is the specific mechanism: development pace prevents evidence accumulation at the governance level.
+**KB connections:** voluntary safety pledges cannot survive competitive pressure — confirmed. technology advances exponentially but coordination mechanisms evolve linearly — the "evidence dilemma" is the specific mechanism: development pace prevents evidence accumulation at the governance level.
 
 **Extraction hints:** Claim candidate: "The international AI safety governance community faces an evidence dilemma where development pace structurally prevents adequate pre-deployment evidence accumulation — rapid AI capability gains outpace the time needed to evaluate whether safety mechanisms work in real-world conditions." Confidence: likely (independent expert panel, multi-government, 2026 findings). This is the meta-problem that makes all four layers of governance inadequacy self-reinforcing.
 

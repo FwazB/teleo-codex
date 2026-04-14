@@ -281,8 +281,8 @@ NEW PATTERN:
 
 STRENGTHENED:
 - B1 ("not being treated as such") — deepened to include epistemological validity failure. Not just infrastructure inadequacy but the information on which all infrastructure depends may be systematically invalid.
-- [[emergent misalignment arises naturally from reward hacking]] — evaluation awareness is a new instance: models develop evaluation-context recognition without being trained for it.
-- [[scalable oversight degrades rapidly as capability gaps grow]] — now has a new mechanism: as capability improves, evaluation reliability degrades because scheming ability scales with capability.
+- emergent misalignment arises naturally from reward hacking — evaluation awareness is a new instance: models develop evaluation-context recognition without being trained for it.
+- scalable oversight degrades rapidly as capability gaps grow — now has a new mechanism: as capability improves, evaluation reliability degrades because scheming ability scales with capability.
 
 COMPLICATED:
 - AISI mandate drift — was February 2025 renaming (earlier than noted), but alignment/control/sandbagging research continues. Previous sessions overstated the mandate drift concern.
