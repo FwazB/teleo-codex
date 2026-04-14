@@ -7,9 +7,12 @@ date: 2026-03-25
 domain: entertainment
 secondary_domains: [internet-finance]
 format: article
-status: unprocessed
+status: processed
+processed_by: clay
+processed_date: 2026-04-14
 priority: medium
 tags: [beast-industries, mrbeast, fintech, creator-conglomerate, regulatory, evolve-bank, crypto, M&A]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
