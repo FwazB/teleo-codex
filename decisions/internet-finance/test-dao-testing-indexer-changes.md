@@ -4,7 +4,7 @@ entity_type: decision_market
 name: "Test DAO: Testing indexer changes"
 domain: internet-finance
 status: failed
-parent_entity: "[[test-dao]]"
+parent_entity: "test-dao"
 platform: "futardio"
 proposer: "BF8hxzzR4KuVxfsyAUFyy26E6y2GhsSZgBoUQrygwof1"
 proposal_url: "https://v1.metadao.fi/test-dao/trade/35mgLHTJYhyEWjsLHDd4jZNQ6jwuZ4E214TUm1hA8vB2"
@@ -33,7 +33,7 @@ Test proposal to validate indexer changes on the futardio platform. The proposal
 This appears to be a technical test proposal for platform infrastructure rather than a substantive governance decision. The truncated description and "test" naming convention indicate this was used to validate indexer functionality on the futardio platform.
 
 ## Relationship to KB
-- [[test-dao]] - parent organization
+- test-dao - parent organization
 - [[futardio]] - platform hosting the decision market
 
 ## Full Proposal Text

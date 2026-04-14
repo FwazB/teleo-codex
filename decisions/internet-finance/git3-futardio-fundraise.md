@@ -47,7 +47,7 @@ The refunding outcome is notable because Git3 had a live MVP, clear technical ar
 
 - [[git3]] — parent entity
 - [[futardio]] — fundraising platform
-- [[MetaDAO]] — futarchy infrastructure provider
+- MetaDAO — futarchy infrastructure provider
 - Demonstrates futarchy-governed fundraise failure despite live MVP and technical merit
 
 ## Full Proposal Text

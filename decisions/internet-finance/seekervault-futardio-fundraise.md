@@ -47,7 +47,7 @@ The pitch emphasized multiple revenue streams (subscriptions, creator economy ta
 ## Relationship to KB
 - [[seekervault]] — parent entity, fundraise attempt
 - [[futardio]] — platform used for raise
-- [[MetaDAO]] — futarchy governance infrastructure
+- MetaDAO — futarchy governance infrastructure
 
 ## Full Proposal Text
 

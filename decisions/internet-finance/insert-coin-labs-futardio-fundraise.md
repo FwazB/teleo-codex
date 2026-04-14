@@ -4,7 +4,7 @@ entity_type: decision_market
 name: "Insert Coin Labs: Futardio Fundraise"
 domain: internet-finance
 status: failed
-parent_entity: "[[insert-coin-labs]]"
+parent_entity: "insert-coin-labs"
 platform: futardio
 proposal_url: "https://v1.metadao.fi/insert-coin-labs/trade/62Yxd8gLQ2YYmY2TifhChJG4tVdf4b1oAHcMfwTL2WUu"
 proposal_date: 2026-03-05
@@ -41,8 +41,8 @@ Demonstrates market skepticism toward gaming studio fundraises even with live pr
 
 ## Relationship to KB
 - [[futardio]] — fundraising platform
-- [[insert-coin-labs]] — parent entity
-- [[MetaDAO]] — underlying futarchy infrastructure
+- insert-coin-labs — parent entity
+- MetaDAO — underlying futarchy infrastructure
 - Contrasts with [[futardio-cult-raised-11-4-million-in-one-day-through-futarchy-governed-meme-coin-launch]] showing market selectivity
 
 ## Full Proposal Text

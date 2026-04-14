@@ -35,7 +35,7 @@ Largest MetaDAO ICO by commitment volume ($102.9M). Demonstrates that futarchy-g
 ## Relationship to KB
 - [[solomon]] — parent entity
 - [[metadao]] — ICO platform
-- [[metadao-ico-platform-demonstrates-15x-oversubscription-validating-futarchy-governed-capital-formation]] — 51.5x oversubscription extends this pattern
+- metadao-ico-platform-demonstrates-15x-oversubscription-validating-futarchy-governed-capital-formation — 51.5x oversubscription extends this pattern
 
 ## Full Proposal Text
 

@@ -48,7 +48,7 @@ The failure provides a data point on what Futardio's permissionless launch model
 
 - [[futardio]] — fundraise platform
 - [[island]] — parent entity
-- [[MetaDAO]] — governance infrastructure provider
+- MetaDAO — governance infrastructure provider
 
 ## Full Proposal Text
 

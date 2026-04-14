@@ -81,7 +81,7 @@ First futarchy-governed treasury management proposal with formalized risk scorin
 - [[metadao]] - futarchy infrastructure provider
 
 Topics:
-- [[domains/internet-finance/_map]]
+- domains/internet-finance/_map
 
 ## Full Proposal Text
 
