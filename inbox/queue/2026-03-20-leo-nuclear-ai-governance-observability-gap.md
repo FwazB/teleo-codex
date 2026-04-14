@@ -62,7 +62,7 @@ The nuclear timeline (~23 years from Hiroshima to NPT) is often cited as evidenc
 - [[technology advances exponentially but coordination mechanisms evolve linearly creating a widening gap]] — observability gap adds a new mechanism for why this widening is structural, not just temporary
 - Bench2cop: zero coverage of oversight evasion capabilities — the specific evidence for the observability gap
 - EU AI Act Article 92: compulsory evaluation powers exist but can't inspect what matters
-- [[nuclear near-misses prove that even low annual extinction probability compounds to near-certainty over millennia]] — nuclear governance (imperfect but real) provides partial mitigation of this risk; AI governance lacking equivalent observability provides much weaker mitigation
+- nuclear near-misses prove that even low annual extinction probability compounds to near-certainty over millennia — nuclear governance (imperfect but real) provides partial mitigation of this risk; AI governance lacking equivalent observability provides much weaker mitigation
 
 **Extraction hints:**
 
