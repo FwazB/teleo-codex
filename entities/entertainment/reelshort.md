@@ -3,25 +3,32 @@
 **Type:** Microdrama streaming platform  
 **Parent:** Crazy Maple Studio  
 **Status:** Active (2026)  
-**Category:** Short-form video entertainment
+**Category:** Short-form video, microdramas  
 
 ## Overview
 
-ReelShort is the category-leading microdrama platform, offering serialized short-form video narratives with 60-90 second episodes in vertical format optimized for smartphone viewing. The platform pioneered the commercial-scale 'conversion funnel' approach to narrative content, explicitly structuring episodes around engineered cliffhangers rather than traditional story arcs.
+ReelShort is the category-leading microdrama platform, delivering serialized short-form video narratives in 60-90 second episodes optimized for vertical smartphone viewing. The platform pioneered the commercial-scale 'conversion funnel' approach to narrative content, explicitly prioritizing engagement mechanics over traditional story architecture.
 
 ## Business Model
 
-- Pay-per-episode and subscription revenue
-- Strong conversion rates on cliffhanger episode breaks
-- Content in English, Korean, Hindi, Spanish (expanding from Chinese-language origin)
+- **Revenue model:** Pay-per-episode and subscription
+- **Format:** Vertical video, 60-90 second episodes
+- **Content strategy:** Engineered cliffhangers with 'hook, escalate, cliffhanger, repeat' structure
+- **Monetization:** Conversion on cliffhanger breaks
 
 ## Market Position
 
-- Category leader in microdramas (2025-2026)
-- Competes with FlexTV, DramaBox, MoboReels
-- Format originated in China (2018), formally recognized as genre by China's NRTA (2020)
+- **Category leader** in microdramas (2025-2026)
+- **Content languages:** English, Korean, Hindi, Spanish (expanding from Chinese origin)
+- **Competition:** FlexTV, DramaBox, MoboReels
 
 ## Timeline
 
-- **2025** — Reached 370M+ downloads and $700M revenue, establishing category leadership in microdramas
-- **2026** — Maintained market dominance as global microdrama revenue projected to reach $14B
+- **2025** — Reached 370M+ downloads and $700M revenue, establishing category leadership
+- **2025** — US market reached 28M viewers (Variety report)
+- **2026** — Continued expansion as part of $11B global microdrama market (projected $14B)
+
+## Sources
+
+- Digital Content Next (2026-03-05): Market analysis and revenue data
+- Variety (2025): US viewer reach data
