@@ -7,9 +7,12 @@ date: 2026-03-16
 domain: space-development
 secondary_domains: []
 format: article
-status: unprocessed
+status: processed
+processed_by: astra
+processed_date: 2026-04-14
 priority: medium
 tags: [orbital-data-centers, nvidia, Vera-Rubin, space-grade-compute, GTC-2026, radiation-hardening]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
