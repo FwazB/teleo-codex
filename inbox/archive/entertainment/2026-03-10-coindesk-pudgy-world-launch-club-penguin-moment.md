@@ -7,9 +7,12 @@ date: 2026-03-10
 domain: entertainment
 secondary_domains: [internet-finance]
 format: article
-status: unprocessed
+status: processed
+processed_by: clay
+processed_date: 2026-04-14
 priority: high
 tags: [pudgy-penguins, web3-ip, community-owned-ip, blockchain-hidden, gaming, narrative-architecture]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
