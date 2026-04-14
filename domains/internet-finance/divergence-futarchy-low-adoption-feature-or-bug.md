@@ -47,7 +47,7 @@ The barriers interpretation says structural friction prevents participation even
 ---
 
 Relevant Notes:
-- [[futarchy is manipulation-resistant because attack attempts create profitable opportunities for defenders]] — mechanism soundness (separate from adoption)
+- futarchy is manipulation-resistant because attack attempts create profitable opportunities for defenders — mechanism soundness (separate from adoption)
 - [[futarchy-proposals-with-favorable-economics-can-fail-due-to-participation-friction-not-market-disagreement]] — direct evidence for friction interpretation
 
 Topics:
