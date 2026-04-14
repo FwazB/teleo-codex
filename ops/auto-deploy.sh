@@ -96,7 +96,7 @@ fi
 if [ -n "$RESTART" ]; then
   log "Restarting:$RESTART"
   sudo systemctl restart $RESTART
-  sleep 5
+  sleep 15
 
   FAIL=0
   for svc in $RESTART; do
