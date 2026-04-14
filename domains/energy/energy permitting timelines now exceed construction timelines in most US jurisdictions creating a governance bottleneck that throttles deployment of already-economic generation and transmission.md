@@ -34,7 +34,7 @@ Relevant Notes:
 - [[AI datacenter power demand creates a 5-10 year infrastructure lag because grid construction and interconnection cannot match the pace of chip design cycles]] — the permitting bottleneck is a major component of this infrastructure lag
 - [[solar photovoltaic costs have fallen 99 percent over four decades making unsubsidized solar the cheapest new electricity source in history and the decline is not slowing]] — solar is economic but permitting throttles deployment
 - [[knowledge embodiment lag means technology is available decades before organizations learn to use it optimally creating a productivity paradox]] — permitting lag is a governance variant of knowledge embodiment lag
-- [[space traffic management is a governance vacuum because there is no mandatory global system for tracking maneuverable objects creating collision risk that grows nonlinearly with constellation scale]] — same pattern: governance lags technology in both energy and space
+- space traffic management is a governance vacuum because there is no mandatory global system for tracking maneuverable objects creating collision risk that grows nonlinearly with constellation scale — same pattern: governance lags technology in both energy and space
 
 Topics:
-- [[energy systems]]
+- energy systems

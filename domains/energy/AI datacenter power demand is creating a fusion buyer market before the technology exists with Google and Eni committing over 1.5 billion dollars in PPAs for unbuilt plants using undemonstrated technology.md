@@ -57,7 +57,7 @@ Relevant Notes:
 - [[Commonwealth Fusion Systems is the best-capitalized private fusion company with 2.86B raised and the clearest technical moat from HTS magnets but faces a decade-long gap between SPARC demonstration and commercial revenue]] — PPAs bridge the gap between demo and revenue
 - [[fusion contributing meaningfully to global electricity is a 2040s event at the earliest because 2026-2030 demonstrations must succeed before capital flows to pilot plants that take another decade to build]] — demand pull may compress this timeline
 - [[the gap between scientific breakeven and engineering breakeven is the central deception in fusion hype because wall-plug efficiency turns Q of 1 into net energy loss]] — PPAs are contingent on Q>1 which is scientific, not engineering breakeven
-- [[SMRs could break the nuclear construction cost curse through factory fabrication and modular deployment but none have reached commercial operation yet]] — competing for the same datacenter power market
+- SMRs could break the nuclear construction cost curse through factory fabrication and modular deployment but none have reached commercial operation yet — competing for the same datacenter power market
 
 Topics:
 - energy systems

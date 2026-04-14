@@ -37,4 +37,4 @@ Relevant Notes:
 - [[Commonwealth Fusion Systems is the best-capitalized private fusion company with 2.86B raised and the clearest technical moat from HTS magnets but faces a decade-long gap between SPARC demonstration and commercial revenue]] — fusion as long-term firm power, not near-term LDES alternative
 
 Topics:
-- [[energy systems]]
+- energy systems

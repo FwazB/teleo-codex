@@ -33,4 +33,4 @@ Relevant Notes:
 - [[the atoms-to-bits spectrum positions industries between defensible-but-linear and scalable-but-commoditizable with the sweet spot where physical data generation feeds software that scales independently]] — battery manufacturing is atoms-side with software-managed dispatch optimization
 
 Topics:
-- [[energy systems]]
+- energy systems

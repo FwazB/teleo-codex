@@ -35,4 +35,4 @@ Relevant Notes:
 - [[knowledge embodiment lag means technology is available decades before organizations learn to use it optimally creating a productivity paradox]] — solar was cost-competitive years before deployment matched its economics
 
 Topics:
-- [[energy systems]]
+- energy systems
