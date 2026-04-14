@@ -7,9 +7,12 @@ date: 2026-02-01
 domain: ai-alignment
 secondary_domains: []
 format: paper
-status: unprocessed
+status: processed
+processed_by: theseus
+processed_date: 2026-04-14
 priority: medium
 tags: [evaluation-gap, governance, international-coordination, AI-Safety-Report, evidence-dilemma, voluntary-commitments, situational-awareness]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
