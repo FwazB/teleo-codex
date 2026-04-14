@@ -7,9 +7,12 @@ date: 2025-07-01
 domain: ai-alignment
 secondary_domains: []
 format: paper
-status: unprocessed
+status: processed
+processed_by: theseus
+processed_date: 2026-04-14
 priority: high
 tags: [evaluation-awareness, sandbagging, interpretability, safety-evaluation, behavioral-evaluation-validity, governance-implications]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
