@@ -7,9 +7,10 @@ date: 2026-04-01
 domain: entertainment
 secondary_domains: []
 format: article
-status: unprocessed
+status: null-result
 priority: medium
 tags: [hollywood, layoffs, AI-displacement, jobs, disruption, slope-reading]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
