@@ -25,7 +25,7 @@ Relevant Notes:
 - [[recursive self-improvement creates explosive intelligence gains because the system that improves is itself improving]] — Smith's jagged intelligence thesis challenges this: superintelligence may arrive through combination rather than recursion
 - [[bostrom takes single-digit year timelines to superintelligence seriously while acknowledging decades-long alternatives remain possible]] — if SI is already here via jagged intelligence, timeline debates are moot
 - [[the first mover to superintelligence likely gains decisive strategic advantage because the gap between leader and followers accelerates during takeoff]] — jagged intelligence distributes SI across multiple labs simultaneously, complicating first-mover dynamics
-- [[centaur teams outperform both pure humans and pure AI because complementary strengths compound]] — jagged intelligence makes centaur complementarity more precise: humans contribute where AI is jagged-weak
+- centaur teams outperform both pure humans and pure AI because complementary strengths compound — jagged intelligence makes centaur complementarity more precise: humans contribute where AI is jagged-weak
 
 Topics:
 - [[_map]]
