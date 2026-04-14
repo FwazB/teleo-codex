@@ -6,6 +6,7 @@ confidence: experimental
 source: "Aldasoro et al (BIS), cited in Noah Smith 'Roundup #78: Roboliberalism' (Feb 2026, Noahopinion); EU firm-level data"
 created: 2026-03-06
 challenges:
+- [['AI labor displacement operates as a self-funding feedback loop because companies substitute AI for labor as OpEx not CapEx meaning falling aggregate demand does not slow AI adoption']]
 - [[AI labor displacement operates as a self-funding feedback loop because companies substitute AI for labor as OpEx not CapEx meaning falling aggregate demand does not slow AI adoption]]
 related:
 - macro AI productivity gains remain statistically undetectable despite clear micro level benefits because coordination costs verification tax and workslop absorb individual level improvements before they reach aggregate measures

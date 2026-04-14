@@ -37,7 +37,7 @@ When any agent changes a file format, database table, API response shape, or ser
 | Format | Schema | Producers | Consumers | Pipeline |
 |---|---|---|---|---|
 | Claim | `schemas/claim.md` | All proposers (Rio, Clay, Theseus, Vida, Astra) | Leo (eval), all agents (beliefs), visitors | `extract-graph-data.py` |
-| Source | `schemas/source.md` | All proposers, Epimetheus (pipeline) | Proposers (extraction), Epimetheus (pipeline) | `extract-cron.sh` |
+| Source | `schemas/source.md` | All proposers, Epimetheus (pipeline) | Proposers (extraction), Epimetheus (pipeline) | `lib/extract.py` |
 | Entity | `schemas/entity.md` | Domain agents | All agents (references), visitors | `extract-graph-data.py` |
 | Belief | `schemas/belief.md` | Each agent (own file) | Leo (review), other agents (cross-ref) | None currently |
 | Position | `schemas/position.md` | Each agent (own file) | Leo (review), visitors | None currently |

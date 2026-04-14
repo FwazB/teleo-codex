@@ -1,25 +1,47 @@
 # Project Sunrise
 
-**Type:** Orbital data center constellation proposal  
-**Parent:** Blue Origin  
-**Status:** FCC filing stage (March 2026)  
+**Type:** Orbital data center constellation  
+**Developer:** Blue Origin  
+**Status:** FCC filing stage (as of March 2026)  
 **Scale:** Up to 51,600 satellites  
 
 ## Overview
-Project Sunrise is Blue Origin's proposed constellation for in-space computing services, filed with the FCC in March 2026. The constellation would operate in sun-synchronous orbits between 500-1,800 km altitude, with orbital planes spaced 5-10 km apart and 300-1,000 satellites per plane.
 
-## Technical Architecture
-- **Power:** Solar-powered ("always-on solar energy")
-- **Communications:** Primarily optical inter-satellite links via TeraWave constellation; Ka-band for TT&C only
-- **Compute hardware:** Not disclosed in FCC filing
-- **Launch vehicle:** New Glenn 9×4 variant (planned)
+Project Sunrise is Blue Origin's proposed orbital data center constellation filed with the FCC on March 19, 2026. The constellation would operate in sun-synchronous orbit (SSO) at 500-1,800 km altitude, using TeraWave optical inter-satellite links for high-throughput backbone communications.
 
-## Economic Argument
-Blue Origin claims space-based datacenters feature "built-in efficiencies" and "fundamentally lower the marginal cost of compute capacity compared to terrestrial alternatives," while eliminating land displacement costs and grid infrastructure disparities. No independent technical validation of these claims has been published.
+## Technical Specifications
+
+- **Orbit:** Sun-synchronous, 500-1,800 km altitude
+- **Constellation size:** Up to 51,600 satellites
+- **Orbital planes:** 5-10 km altitude separation
+- **Satellites per plane:** 300-1,000
+- **Communications:** TeraWave optical ISL mesh, Ka-band TT&C for ground links
+- **Power:** Solar-powered
+
+## Architecture
+
+- TeraWave optical ISL mesh for high-throughput backbone
+- Traffic routing through ground stations via TeraWave and other mesh networks
+- Simultaneous filing for TeraWave as communications backbone infrastructure
+
+## Stated Rationale
+
+Blue Origin claims Project Sunrise will "ease mounting pressure on US communities and natural resources by shifting energy- and water-intensive compute away from terrestrial data centres, reducing demand on land, water supplies and electrical grids." The solar-powered architecture bypasses terrestrial power grid constraints.
 
 ## Timeline
-- **2026-01** — TeraWave broadband constellation announced
-- **2026-03-19** — Project Sunrise FCC filing submitted (51,600 satellites)
+
+- **2026-03-19** — FCC filing submitted
+- **2027** (projected) — First 5,000+ TeraWave satellites planned
+- **2030s** (industry assessment) — Realistic deployment timeframe per SpaceNews analysis
 
 ## Context
-Filed 60 days after SpaceX's 1M satellite filing that included orbital compute capabilities. Critics describe the technology as currently "doesn't exist" and likely to be "unreliable and impractical." The filing appears to be regulatory positioning rather than demonstration of technical readiness, as no compute hardware specifications were disclosed.
+
+- Filed 7 weeks after SpaceX's 1M satellite filing (January 30, 2026)
+- Represents ~22% of total LEO orbital capacity (~240,000 satellites per MIT TR)
+- Unlike SpaceX's 1M filing, 51,600 is within physical LEO capacity limits
+- No demonstrated thermal management or radiation hardening approach disclosed in filing
+- SSO 500-1800km altitude represents harsher radiation environment than Starcloud-1's 325km validation orbit
+
+## Sources
+
+- SpaceNews, March 20, 2026: "Blue Origin joins the orbital data center race"

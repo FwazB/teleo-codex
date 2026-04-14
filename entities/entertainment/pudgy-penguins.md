@@ -1,49 +1,52 @@
 # Pudgy Penguins
 
-**Type:** Company  
-**Domain:** Entertainment  
-**Status:** Active  
-**Founded:** 2021 (NFT collection), 2024 (corporate entity under Luca Netz)  
+**Type:** Web3 IP / Consumer Brand  
+**Founded:** 2021 (NFT collection), restructured 2022 under Luca Netz  
+**CEO:** Luca Netz  
+**Domain:** Entertainment, Consumer Products  
+**Status:** Active, targeting IPO 2027
 
 ## Overview
 
-Pudgy Penguins is a community-owned IP project that originated as an NFT collection and evolved into a multi-platform entertainment brand. Under CEO Luca Netz, the company pivoted from 'selling jpegs' to building a global consumer IP platform through mainstream retail distribution, viral social media content, and hidden blockchain infrastructure.
+Pudgy Penguins is a Web3 IP company that inverted the standard NFT-to-brand strategy by prioritizing mainstream retail distribution and viral content before community building. The company positions itself as "a global IP that has an NFT, rather than being an NFT collection trying to become a brand."
 
 ## Business Model
 
-- **Retail Distribution:** 2M+ Schleich figurines across 10,000+ retail locations including 3,100 Walmart stores
-- **Digital Media:** 79.5B GIPHY views (reportedly outperforms Disney and Pokémon per upload)
-- **Web3 Infrastructure:** Pudgy World game (launched March 9, 2026), PENGU token, NFT collections
-- **Content Production:** Lil Pudgys animated series (1,000+ minutes self-financed)
+**Revenue Streams:**
+- Physical retail products (Schleich figurines, trading cards)
+- NFT royalties and secondary sales
+- Licensing partnerships
+- Digital collectibles (Pengu Card)
 
-## Strategic Approach
+**Distribution Strategy:**
+- Retail-first approach: 10,000+ retail locations globally
+- Viral content: 79.5B GIPHY views (reportedly outperforms Disney/Pokémon per upload in reaction gif category)
+- Physical products as primary customer acquisition channel
 
-**Minimum Viable Narrative:** Partnership with TheSoul Publishing (parent of 5-Minute Crafts) for high-volume content production rather than narrative-focused studios. Characters described as 'four penguin roommates with basic personalities' in 'UnderBerg' setting.
+## Key Metrics (2025-2026)
 
-**Hiding Blockchain:** Deliberately designed consumer-facing products to hide crypto elements. CoinDesk noted Pudgy World 'doesn't feel like crypto at all.' Blockchain treated as invisible infrastructure.
+- **2025 Revenue:** ~$50M (CEO confirmed)
+- **2026 Target:** $120M
+- **Retail Distribution:** 2M+ Schleich figurines sold, 3,100 Walmart stores
+- **Vibes TCG:** 4M cards sold
+- **Pengu Card:** Available in 170+ countries
+- **GIPHY Views:** 79.5B total
 
-**Mainstream-First Acquisition:** Acquire users through viral media and retail before Web3 onboarding, inverting typical crypto project trajectory.
+## Strategic Positioning
 
-## Financial Trajectory
+Unlike Bored Ape Yacht Club and Azuki, which built exclusive NFT communities first and then aimed for mainstream adoption, Pudgy Penguins inverted the sequence: mainstream distribution and viral content first, with NFT/blockchain as invisible infrastructure layer.
 
-- **2026 Revenue Target:** $50M-$120M (sources vary)
-- **IPO Target:** 2027 (Luca Netz stated he'd be 'disappointed' without IPO within 2 years)
-- **Pengu Card:** Operating in 170+ countries
+## Content Production
 
-## Key Personnel
+**Narrative Approach:** Minimum viable narrative—characters exist (Atlas, Eureka, Snofia, Springer) but minimal world-building investment.
 
-- **Luca Netz:** CEO, architect of pivot from NFT project to consumer brand
+**Animation Partnership:** Lil Pudgys series produced with TheSoul Publishing (parent company of 5-Minute Crafts), following volume-production model rather than quality-first approach.
 
 ## Timeline
 
-- **2021** — Pudgy Penguins NFT collection launched
-- **2024** — Luca Netz acquires project, pivots strategy toward mainstream consumer brand
-- **2025-02** — Lil Pudgys animated series announced with TheSoul Publishing partnership
-- **2026-03-09** — Pudgy World game launched with hidden blockchain infrastructure
-- **2026** — 2M+ Schleich figurines sold across 10,000+ retail locations; 79.5B GIPHY views achieved
-
-## Sources
-
-- Animation Magazine (2025-02): Lil Pudgys series announcement
-- CoinDesk: Strategic framing and Pudgy World review
-- kidscreen: Retail distribution and financial targets
+- **2021** — Original Pudgy Penguins NFT collection launched
+- **2022** — Luca Netz acquires project and restructures strategy
+- **2024** — Schleich figurine partnership launches, achieving mass retail distribution
+- **2025** — Achieved ~$50M revenue; Vibes TCG launches with 4M cards sold
+- **2026-02** — CoinDesk Research deep-dive published; company targeting $120M revenue
+- **2027** — Target IPO date (CEO stated: "I'd be disappointed in myself if we don't IPO in the next two years")
