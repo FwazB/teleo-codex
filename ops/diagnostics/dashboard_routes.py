@@ -237,9 +237,9 @@ async def handle_extraction_yield_by_domain(request):
 
         # Sources per domain (approximate from PR source_path domain)
         source_counts = conn.execute(
-            """SELECT domain, COUNT(DISTINCT source_url) as sources
+            """SELECT domain, COUNT(DISTINCT path) as sources
                FROM sources s
-               JOIN prs p ON p.source_path LIKE '%' || s.url || '%'
+               JOIN prs p ON p.source_path LIKE '%' || s.path || '%'
                WHERE s.created_at > datetime('now', ? || ' days')
                GROUP BY domain""",
             (f"-{days}",),
@@ -444,6 +444,8 @@ async def handle_cascade_coverage(request):
             for r in triggered
         ]
 
+        insufficient_data = total_triggered < 5
+
         return web.json_response({
             "days": days,
             "total_triggered": total_triggered,
@@ -452,6 +454,7 @@ async def handle_cascade_coverage(request):
             "total_notifications": summaries["total_notifications"] if summaries else 0,
             "merges_with_cascade": summaries["total_merges_with_cascade"] if summaries else 0,
             "by_agent": by_agent,
+            "insufficient_data": insufficient_data,
         })
     finally:
         conn.close()
@@ -490,7 +493,7 @@ async def handle_review_summary(request):
             (f"-{days}",),
         ).fetchall()
 
-        # Rejection reasons
+        # Rejection reasons — try review_records first, fall back to prs.eval_issues
         reasons = conn.execute(
             """SELECT rejection_reason, COUNT(*) as cnt
                FROM review_records
@@ -500,15 +503,17 @@ async def handle_review_summary(request):
             (f"-{days}",),
         ).fetchall()
 
-        # Disagreement types
-        disagreements = conn.execute(
-            """SELECT disagreement_type, COUNT(*) as cnt
-               FROM review_records
-               WHERE disagreement_type IS NOT NULL
-               AND reviewed_at > datetime('now', ? || ' days')
-               GROUP BY disagreement_type ORDER BY cnt DESC""",
-            (f"-{days}",),
-        ).fetchall()
+        rejection_source = "review_records"
+        if not reasons:
+            reasons = conn.execute(
+                """SELECT value AS rejection_reason, COUNT(*) as cnt
+                   FROM prs, json_each(prs.eval_issues)
+                   WHERE eval_issues IS NOT NULL AND eval_issues != '[]'
+                   AND created_at > datetime('now', ? || ' days')
+                   GROUP BY value ORDER BY cnt DESC""",
+                (f"-{days}",),
+            ).fetchall()
+            rejection_source = "prs.eval_issues"
 
         # Per-reviewer breakdown
         reviewers = conn.execute(
@@ -541,7 +546,7 @@ async def handle_review_summary(request):
             "total": total,
             "outcomes": {r["outcome"]: r["cnt"] for r in outcomes},
             "rejection_reasons": [{"reason": r["rejection_reason"], "count": r["cnt"]} for r in reasons],
-            "disagreement_types": [{"type": r["disagreement_type"], "count": r["cnt"]} for r in disagreements],
+            "rejection_source": rejection_source,
             "reviewers": [
                 {"reviewer": r["reviewer"], "approved": r["approved"], "approved_with_changes": r["approved_with_changes"],
                  "rejected": r["rejected"], "total": r["total"]}
@@ -553,6 +558,124 @@ async def handle_review_summary(request):
                 for r in domains
             ],
         })
+    finally:
+        conn.close()
+
+
+# ─── GET /api/agent-scorecard ──────────────────────────────────────────────
+
+async def handle_agent_scorecard(request):
+    """Per-agent scorecard: PRs submitted, review outcomes, rejection reasons.
+
+    Data from review_records (structured reviews) + prs (submission counts).
+    Falls back to prs.eval_issues for rejection reasons when review_records
+    has no rejections yet.
+    """
+    conn = request.app["_get_conn"]()
+    try:
+        try:
+            days = min(int(request.query.get("days", "30")), 90)
+        except ValueError:
+            days = 30
+        day_filter = f"-{days}"
+
+        # PRs submitted per agent
+        prs_by_agent = conn.execute(
+            """SELECT agent, COUNT(*) as cnt FROM prs
+               WHERE agent IS NOT NULL
+               AND created_at > datetime('now', ? || ' days')
+               GROUP BY agent""",
+            (day_filter,),
+        ).fetchall()
+        prs_map = {r["agent"]: r["cnt"] for r in prs_by_agent}
+
+        # Review outcomes from review_records
+        review_data = {}
+        try:
+            reviews = conn.execute(
+                """SELECT reviewer as agent, outcome, COUNT(*) as cnt
+                   FROM review_records
+                   WHERE reviewed_at > datetime('now', ? || ' days')
+                   GROUP BY reviewer, outcome""",
+                (day_filter,),
+            ).fetchall()
+            for r in reviews:
+                agent = r["agent"]
+                if agent not in review_data:
+                    review_data[agent] = {"approved": 0, "approved_with_changes": 0, "rejected": 0, "total": 0}
+                review_data[agent][r["outcome"].replace("-", "_")] = r["cnt"]
+                review_data[agent]["total"] += r["cnt"]
+        except sqlite3.OperationalError:
+            pass
+
+        # If review_records is empty, fall back to audit_log eval events
+        if not review_data:
+            evals = conn.execute(
+                """SELECT
+                      COALESCE(json_extract(detail, '$.agent'), json_extract(detail, '$.domain_agent')) as agent,
+                      event, COUNT(*) as cnt
+                   FROM audit_log
+                   WHERE stage='evaluate'
+                   AND event IN ('approved','changes_requested','domain_rejected','tier05_rejected')
+                   AND timestamp > datetime('now', ? || ' days')
+                   GROUP BY agent, event""",
+                (day_filter,),
+            ).fetchall()
+            for r in evals:
+                agent = r["agent"]
+                if not agent:
+                    continue
+                if agent not in review_data:
+                    review_data[agent] = {"approved": 0, "approved_with_changes": 0, "rejected": 0, "total": 0}
+                if r["event"] == "approved":
+                    review_data[agent]["approved"] += r["cnt"]
+                elif r["event"] == "changes_requested":  # fixer auto-remediated; equivalent in pre-review_records era
+                    review_data[agent]["approved_with_changes"] += r["cnt"]
+                else:
+                    review_data[agent]["rejected"] += r["cnt"]
+                review_data[agent]["total"] += r["cnt"]
+
+        # Rejection reasons from prs.eval_issues (canonical source)
+        reason_rows = conn.execute(
+            """SELECT agent, value as reason, COUNT(*) as cnt
+               FROM prs, json_each(prs.eval_issues)
+               WHERE eval_issues IS NOT NULL AND eval_issues != '[]'
+               AND agent IS NOT NULL
+               AND created_at > datetime('now', ? || ' days')
+               GROUP BY agent, reason ORDER BY agent, cnt DESC""",
+            (day_filter,),
+        ).fetchall()
+        reasons_map = {}
+        for r in reason_rows:
+            if r["agent"] not in reasons_map:
+                reasons_map[r["agent"]] = {}
+            reasons_map[r["agent"]][r["reason"]] = r["cnt"]
+
+        # Build scorecards
+        all_agents = sorted(set(list(prs_map.keys()) + list(review_data.keys())))
+        scorecards = []
+        for agent in all_agents:
+            if agent in ("unknown", None):
+                continue
+            rd = review_data.get(agent, {"approved": 0, "approved_with_changes": 0, "rejected": 0, "total": 0})
+            total_reviews = rd["total"]
+            approved = rd["approved"]
+            approved_wc = rd["approved_with_changes"]
+            rejected = rd["rejected"]
+            approval_rate = ((approved + approved_wc) / total_reviews * 100) if total_reviews else 0
+            scorecards.append({
+                "agent": agent,
+                "total_prs": prs_map.get(agent, 0),
+                "total_reviews": total_reviews,
+                "approved": approved,
+                "approved_with_changes": approved_wc,
+                "rejected": rejected,
+                "approval_rate": round(approval_rate, 1),
+                "rejection_reasons": reasons_map.get(agent, {}),
+            })
+
+        scorecards.sort(key=lambda x: x["total_reviews"], reverse=True)
+        return web.json_response({"days": days, "scorecards": scorecards})
     finally:
         conn.close()
 
@@ -998,6 +1121,7 @@ def register_dashboard_routes(app: web.Application, get_conn):
     app.router.add_get("/api/agents-dashboard", handle_agents_dashboard)
     app.router.add_get("/api/cascade-coverage", handle_cascade_coverage)
     app.router.add_get("/api/review-summary", handle_review_summary)
+    app.router.add_get("/api/agent-scorecard", handle_agent_scorecard)
     app.router.add_get("/api/trace/{trace_id}", handle_trace)
     app.router.add_get("/api/growth", handle_growth)
     app.router.add_get("/api/pr-lifecycle", handle_pr_lifecycle)
