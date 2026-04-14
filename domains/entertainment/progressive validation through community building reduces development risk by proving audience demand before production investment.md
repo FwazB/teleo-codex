@@ -5,6 +5,17 @@ description: "Web3-native entertainment brands like Claynosaurz demonstrate a 'l
 confidence: experimental
 source: "Clay, from Claynosaurz entertainment industry analysis and Variety exclusive on Mediawan animated series partnership (June 2025)"
 created: 2026-03-06
+supports:
+- Claynosaurz
+- community owned IP grows through complex contagion not viral spread because fandom requires multiple reinforcing exposures from trusted community members
+- youtube first distribution for major studio coproductions signals platform primacy over traditional broadcast windowing
+reweave_edges:
+- Claynosaurz|supports|2026-04-04
+- community co creation in animation production includes storyboard sharing script collaboration and collectible integration as specific mechanisms|related|2026-04-04
+- community owned IP grows through complex contagion not viral spread because fandom requires multiple reinforcing exposures from trusted community members|supports|2026-04-04
+- youtube first distribution for major studio coproductions signals platform primacy over traditional broadcast windowing|supports|2026-04-04
+related:
+- community co creation in animation production includes storyboard sharing script collaboration and collectible integration as specific mechanisms
 ---
 
 # Progressive validation through community building reduces development risk by proving audience demand before production investment
@@ -24,6 +35,18 @@ The model's advantages compound: creators maintain ownership and negotiating lev
 As Claynosaurz creator Nicholas Cabana describes: they "flipped the traditional model" by "building the IP directly with fans," allowing them to "prepackage the brand within the audience" because it's "tough for large studios to take a risk on nascent brands if they're not proven or battle-tested."
 
 This is the lean startup model applied to entertainment IP incubation — build, measure, learn — with NFTs and $CLAY tokens providing the financing mechanism and community ownership providing the engagement incentive.
+
+
+### Additional Evidence (confirm)
+*Source: [[2026-02-20-claynosaurz-mediawan-animated-series-update]] | Added: 2026-03-10 | Extractor: anthropic/claude-sonnet-4.5*
+
+Claynosaurz built 450M+ views, 200M+ impressions, and 530K+ subscribers before securing Mediawan co-production deal for 39-episode animated series. The community metrics preceded the production investment, demonstrating progressive validation in practice. Founders (former VFX artists at Sony Pictures, Animal Logic, Framestore) used community building to de-risk the pitch to traditional studio partner, validating the thesis that audience demand proven through community metrics reduces perceived development risk.
+
+
+### Additional Evidence (confirm)
+*Source: [[2026-02-20-claynosaurz-mediawan-animated-series-update]] | Added: 2026-03-12 | Extractor: anthropic/claude-sonnet-4.5*
+
+Claynosaurz secured a 39-episode co-production deal with Mediawan Kids & Family after demonstrating 450M+ views, 200M+ impressions, and 530K+ community subscribers across digital platforms. The community metrics preceded the production partnership announcement (June 2025), validating that studios use pre-existing engagement data as risk mitigation when evaluating IP partnerships. Mediawan's willingness to co-produce with a community-driven IP (rather than traditional studio-owned IP) suggests the community validation was a decisive factor in reducing perceived development risk.
 
 ---
 

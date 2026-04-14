@@ -5,6 +5,10 @@ description: "AI-native healthcare companies generate $500K-1M+ ARR per FTE comp
 confidence: likely
 source: "Bessemer Venture Partners, State of Health AI 2026 (bvp.com/atlas/state-of-health-ai-2026)"
 created: 2026-03-07
+related:
+- home based care could capture 265 billion in medicare spending by 2025 through hospital at home remote monitoring and post acute shift
+reweave_edges:
+- home based care could capture 265 billion in medicare spending by 2025 through hospital at home remote monitoring and post acute shift|related|2026-03-31
 ---
 
 # AI-native health companies achieve 3-5x the revenue productivity of traditional health services because AI eliminates the linear scaling constraint between headcount and output
@@ -25,6 +29,24 @@ The mechanism: AI replaces the marginal human hours in documentation, triage, co
 The implication for the healthcare attractor state: since [[the healthcare attractor state is a prevention-first system where aligned payment continuous monitoring and AI-augmented care delivery create a flywheel that profits from health rather than sickness]], AI-native unit economics make the prevention-first model economically viable in a way that labor-intensive care delivery never could. Prevention requires continuous engagement with healthy populations — economically impossible at $100-200K ARR per FTE, potentially viable at $500K-1M+.
 
 Since [[healthcares defensible layer is where atoms become bits because physical-to-digital conversion generates the data that powers AI care while building patient trust that software alone cannot create]], the most defensible AI-native health companies will be those that control both the data generation (atoms) and the AI processing (bits), not pure-play AI software companies layered onto someone else's clinical data.
+
+
+### Additional Evidence (confirm)
+*Source: [[2025-06-01-abridge-valuation-growth-ai-scribe-metrics]] | Added: 2026-03-16*
+
+Abridge reached $100M ARR with 150+ health system customers by May 2025, achieving $5.3B valuation. This represents the clearest real-world validation of AI-native productivity claims in healthcare - a documentation platform scaling to 9-figure revenue without the linear headcount scaling that would be required for traditional medical transcription or documentation services.
+
+
+### Additional Evidence (confirm)
+*Source: [[2026-01-01-bvp-state-of-health-ai-2026]] | Added: 2026-03-16*
+
+BVP reports AI-native healthcare companies achieve $500K-$1M+ ARR per FTE with 70-80%+ software-like margins, compared to $100-200K for traditional healthcare services and $200-400K for pre-AI healthcare SaaS. This is the primary source for the productivity claim, providing the specific ranges that support the 3-5x multiplier.
+
+
+### Additional Evidence (challenge)
+*Source: [[2026-02-04-epic-ai-charting-ambient-scribe-market-disruption]] | Added: 2026-03-18*
+
+Abridge's productivity premium may not survive platform commoditization. Despite being KLAS #1 ambient scribe with 150+ health system deployments, Epic's native AI Charting threatens Abridge's core documentation revenue through integration advantages and 'good enough' quality at lower switching costs. Abridge is repositioning toward clinical decision support and prior authorization—higher-value use cases Epic hasn't matched—suggesting the productivity premium only holds when the AI company can stay ahead of platform commoditization cycles.
 
 ---
 

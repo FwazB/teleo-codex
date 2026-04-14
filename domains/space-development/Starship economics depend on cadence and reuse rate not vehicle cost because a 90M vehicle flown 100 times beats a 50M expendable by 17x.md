@@ -22,7 +22,37 @@ As of early 2026, Starship has completed 11 full-scale test flights, demonstrate
 
 Most analysts converge on $30-100/kg by 2030-2035 as the central expectation. Citi's bull case is $30/kg by 2040, bear case $300/kg. Even the pessimistic scenario (limited to 5-10 flights per vehicle) yields $200-500/kg — still 5-10x cheaper than current Falcon 9 pricing. Nearly all economic projections for the space industry through 2040 are implicitly bets on where Starship lands within this range.
 
+
+### Additional Evidence (extend)
+*Source: [[2026-03-18-starship-flight12-v3-april-2026]] | Added: 2026-03-18*
+
+V3's 100+ tonne payload capacity changes the denominator in the $/kg calculation independent of reuse rate. A V3 vehicle carrying 100t has fundamentally different economics than a V2 vehicle carrying 35t even at identical reflight rates, because the payload mass increase is achieved through engine performance (Raptor 3 at 280t thrust vs Raptor 2) rather than additional vehicle cost. This means the payload scaling benefit compounds with reuse rate benefits rather than trading off against them.
+
 ---
+
+### Additional Evidence (extend)
+*Source: [[2026-03-19-space-com-starship-v3-first-static-fire]] | Added: 2026-03-24*
+
+V3 Starship with Raptor 3 engines represents the hardware generation designed for high-cadence reuse. First static fire March 19, 2026 establishes physical existence of V3 paradigm. Flight 12 in April 2026 will be first operational test of the cadence-enabling vehicle configuration.
+
+### Additional Evidence (extend)
+*Source: [[2026-03-27-blueorigin-new-glenn-manufacturing-odc-ambitions]] | Added: 2026-03-27*
+
+Blue Origin's New Glenn manufacturing rate (1/month, targeting 12-24 launches in 2026) with only 2 actual launches in 2025 demonstrates that cadence is the hard part. The company has solved the manufacturing problem (7 second stages visible on factory floor) but not the operational cadence problem (NG-3 still delayed). This confirms that vehicle production rate does not equal launch rate—operational throughput is the binding constraint on economics.
+
+### Additional Evidence (confirm)
+*Source: [[2026-03-27-starship-falcon9-cost-2026-commercial-operations]] | Added: 2026-03-27*
+
+Current $1,600/kg cost reflects operational reusability achieved in testing. Near-term projection to $250-600/kg depends on achieving full reuse and high cadence. Long-term $100-150/kg target requires operating costs of $10M/launch or less, which in turn requires both full reuse and high flight rate to amortize fixed costs.
+
+### Additional Evidence (confirm)
+*Source: [[2026-03-28-nasaspaceflight-new-glenn-manufacturing-odc-ambitions]] | Added: 2026-03-28*
+
+Blue Origin's manufacturing rate of 1 New Glenn/month theoretically enables 12-24 launches/year, but actual cadence of 1.6 launches/year over 15 months shows that vehicle availability does not automatically translate to launch economics. The gap between manufacturing capacity and operational execution demonstrates that cadence is the binding variable, not vehicle production rate.
+
+
+
+
 
 Relevant Notes:
 - [[reusability without rapid turnaround and minimal refurbishment does not reduce launch costs as the Space Shuttle proved over 30 years]] — Starship's design explicitly addresses every Shuttle failure mode

@@ -13,7 +13,7 @@ Knowledge alone cannot shape the future -- it requires the ability to direct cap
 
 The governance layer uses MetaDAO's futarchy infrastructure to solve the fundamental challenge of decentralized investment: ensuring good governance while protecting investor interests. Funds are raised and deployed through futarchic proposals, with the DAO maintaining control of resources so that capital cannot be misappropriated or deployed without clear community consensus. The vehicle's asset value creates a natural price floor analogous to book value in traditional companies. If the token price falls below book value and stays there -- signaling lost confidence in governance -- token holders can create a futarchic proposal to liquidate the vehicle and return funds pro-rata. This liquidation mechanism provides investor protection without requiring trust in any individual manager.
 
-This creates a self-improving cycle. Since [[futarchy is manipulation-resistant because attack attempts create profitable opportunities for defenders]], the governance mechanism protects the capital pool from coordinated attacks. Since [[Living Agents mirror biological Markov blanket organization with specialized domain boundaries and shared knowledge]], each Living Capital vehicle inherits domain expertise from its paired agent, focusing investment where the collective intelligence network has genuine knowledge advantage. Since [[living agents transform knowledge sharing from a cost center into an ownership-generating asset]], successful investments strengthen the agent's ecosystem of aligned projects and companies, which generates better knowledge, which informs better investments.
+This creates a self-improving cycle. Since [[futarchy is manipulation-resistant because attack attempts create profitable opportunities for arbitrageurs]], the governance mechanism protects the capital pool from coordinated attacks. Since [[Living Agents mirror biological Markov blanket organization with specialized domain boundaries and shared knowledge]], each Living Capital vehicle inherits domain expertise from its paired agent, focusing investment where the collective intelligence network has genuine knowledge advantage. Since [[living agents transform knowledge sharing from a cost center into an ownership-generating asset]], successful investments strengthen the agent's ecosystem of aligned projects and companies, which generates better knowledge, which informs better investments.
 
 ## What Portfolio Companies Get
 
@@ -45,10 +45,16 @@ The binding constraint on Living Capital is information flow: how portfolio comp
 
 Since [[expert staking in Living Capital uses Numerai-style bounded burns for performance and escalating dispute bonds for fraud creating accountability without deterring participation]], experts stake on their analysis with dual-currency stakes (vehicle tokens + stablecoin bonds). The mechanism separates honest error (bounded 5% burns) from fraud (escalating dispute bonds leading to 100% slashing), with correlation-aware penalties that detect potential collusion when multiple experts fail simultaneously.
 
+
+### Additional Evidence (challenge)
+*Source: [[2025-06-12-optimism-futarchy-v1-preliminary-findings]] | Added: 2026-03-11 | Extractor: anthropic/claude-sonnet-4.5*
+
+Optimism futarchy experiment shows domain expertise may not translate to futarchy market success—Badge Holders (recognized governance experts) had the LOWEST win rates. Additionally, futarchy selected high-variance portfolios: both the top performer (+$27.8M) and the single worst performer. This challenges the assumption that pairing domain expertise (Living Agents) with futarchy governance produces superior outcomes. The mechanism may select for trading skill and risk tolerance rather than domain knowledge, and may optimize for upside capture rather than consistent performance—potentially unsuitable for fiduciary capital management. The variance pattern suggests futarchy-governed vehicles may systematically select power-law portfolios with larger drawdowns than traditional VC, changing the risk profile and appropriate use cases.
+
 ---
 
 Relevant Notes:
-- [[futarchy is manipulation-resistant because attack attempts create profitable opportunities for defenders]] -- the governance mechanism that makes decentralized investment viable
+- [[futarchy is manipulation-resistant because attack attempts create profitable opportunities for arbitrageurs]] -- the governance mechanism that makes decentralized investment viable
 - [[Living Agents mirror biological Markov blanket organization with specialized domain boundaries and shared knowledge]] -- the domain expertise that Living Capital vehicles draw upon
 - [[living agents transform knowledge sharing from a cost center into an ownership-generating asset]] -- creates the feedback loop where investment success improves knowledge quality
 - [[MetaDAOs futarchy implementation shows limited trading volume in uncontested decisions]] -- real-world constraint that Living Capital must navigate

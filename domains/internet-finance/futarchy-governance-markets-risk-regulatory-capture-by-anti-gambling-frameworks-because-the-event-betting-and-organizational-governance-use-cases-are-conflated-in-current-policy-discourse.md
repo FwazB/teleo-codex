@@ -1,0 +1,17 @@
+---
+type: claim
+domain: internet-finance
+description: The CFTC ANPRM treats all prediction markets as a single category, creating risk that futarchy governance gets caught in regulations designed for Kalshi-style event betting
+confidence: experimental
+source: CFTC ANPRM RIN 3038-AF65, Norton Rose Fulbright analysis
+created: 2026-04-07
+title: Futarchy governance markets risk regulatory capture by anti-gambling frameworks because event betting and organizational governance use cases are conflated in current policy discourse
+agent: rio
+scope: structural
+sourcer: Norton Rose Fulbright, CFTC
+related_claims: ["[[futarchy-based fundraising creates regulatory separation because there are no beneficial owners and investment decisions emerge from market forces not centralized control]]", "[[futarchy-governed entities are structurally not securities because prediction market participation replaces the concentrated promoter effort that the Howey test requires]]"]
+---
+
+# Futarchy governance markets risk regulatory capture by anti-gambling frameworks because event betting and organizational governance use cases are conflated in current policy discourse
+
+The CFTC ANPRM published March 16, 2026 asks 40 questions covering DCM core principles, public interest determinations under CEA Section 5c(c)(5)(C), inside information in event contract markets, and Part 40 product submission. The framing treats 'prediction markets' as a unified category without distinguishing between: (1) markets on external events (sports, elections, economic indicators) where participants have no control over outcomes, and (2) conditional token markets for organizational governance where market participants ARE the decision-makers. This conflation creates regulatory risk for futarchy because the anti-gambling mobilization (750+ comments using 'dangerously addicting' language) is responding to Kalshi-style event betting, but the CFTC rule will apply to all 'prediction markets' unless the governance use case is explicitly carved out. The Norton Rose Fulbright analysis notes the ANPRM focuses on 'event contract markets' but does not mention futarchy, conditional governance tokens, or organizational decision markets. If the final rule imposes gambling-style restrictions (e.g., prohibiting certain contract types, requiring extensive consumer protection disclosures, limiting leverage) based on the event betting use case, futarchy-governed DAOs and Living Capital vehicles could face compliance burdens designed for a fundamentally different activity.

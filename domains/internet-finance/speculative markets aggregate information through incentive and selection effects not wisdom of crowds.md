@@ -14,16 +14,22 @@ First, stronger accuracy incentives reduce cognitive biases - when money is at s
 
 The key is that markets discriminate between informed and uninformed participants not through explicit credentialing but through profit and loss. Uninformed traders either learn to defer to better information or lose their money and exit. This creates a natural selection mechanism entirely different from democratic voting where uninformed and informed votes count equally.
 
-Empirically, the most accurate speculative markets are those with the most "noise trading" - uninformed participation actually increases accuracy by creating arbitrage opportunities that draw in informed specialists and make price manipulation profitable to correct. This explains why [[futarchy is manipulation-resistant because attack attempts create profitable opportunities for defenders]] - manipulation is just a form of noise trading.
+Empirically, the most accurate speculative markets are those with the most "noise trading" - uninformed participation actually increases accuracy by creating arbitrage opportunities that draw in informed specialists and make price manipulation profitable to correct. This explains why [[futarchy is manipulation-resistant because attack attempts create profitable opportunities for arbitrageurs]] - manipulation is just a form of noise trading.
 
 This mechanism is crucial for [[Living Capital vehicles pair Living Agent domain expertise with futarchy-governed investment to direct capital toward crucial innovations]]. Markets don't need every participant to be a domain expert; they need enough noise trading to create liquidity and enough specialists to correct errors.
 
 The selection effect also relates to [[trial and error is the only coordination strategy humanity has ever used]] - markets implement trial and error at the individual level (traders learn or exit) rather than requiring society-wide experimentation.
 
+
+### Additional Evidence (extend)
+*Source: [[2025-06-12-optimism-futarchy-v1-preliminary-findings]] | Added: 2026-03-11 | Extractor: anthropic/claude-sonnet-4.5*
+
+Optimism futarchy experiment reveals the selection effect works for ordinal ranking but fails for cardinal estimation. Markets correctly identified which projects would outperform alternatives (futarchy selections beat Grants Council by $32.5M), but catastrophically failed at magnitude prediction (8x overshoot: $239M predicted vs $31M actual). This suggests the incentive/selection mechanism produces comparative advantage assessment ("this will outperform that") rather than absolute forecasting accuracy. Additionally, Badge Holders (domain experts) had the LOWEST win rates, indicating the selection effect filters for trading skill and calibration ability, not domain knowledge—a different kind of 'information' than typically assumed. The mechanism aggregates trader wisdom (risk management, position sizing, timing) rather than domain wisdom (technical assessment, ecosystem understanding).
+
 ---
 
 Relevant Notes:
-- [[futarchy is manipulation-resistant because attack attempts create profitable opportunities for defenders]] -- noise trading explanation
+- [[futarchy is manipulation-resistant because attack attempts create profitable opportunities for arbitrageurs]] -- noise trading explanation
 - [[Living Capital vehicles pair Living Agent domain expertise with futarchy-governed investment to direct capital toward crucial innovations]] -- relies on specialist correction mechanism
 - [[trial and error is the only coordination strategy humanity has ever used]] -- market-based vs society-wide trial and error
 - [[called-off bets enable conditional estimates without requiring counterfactual verification]] -- the mechanism that channels speculative incentives into conditional policy evaluation

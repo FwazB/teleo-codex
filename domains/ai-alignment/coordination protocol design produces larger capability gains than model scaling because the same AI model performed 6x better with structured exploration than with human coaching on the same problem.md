@@ -1,4 +1,5 @@
 ---
+
 type: claim
 domain: ai-alignment
 secondary_domains: [collective-intelligence]
@@ -6,6 +7,10 @@ description: "Across the Knuth Hamiltonian decomposition problem, gains from bet
 confidence: experimental
 source: "Aquino-Michaels 2026, 'Completing Claude's Cycles' (github.com/no-way-labs/residue); Knuth 2026, 'Claude's Cycles'"
 created: 2026-03-07
+related:
+- AI agents can reach cooperative program equilibria inaccessible in traditional game theory because open source code transparency enables conditional strategies that require mutual legibility
+reweave_edges:
+- AI agents can reach cooperative program equilibria inaccessible in traditional game theory because open source code transparency enables conditional strategies that require mutual legibility|related|2026-03-28
 ---
 
 # coordination protocol design produces larger capability gains than model scaling because the same AI model performed 6x better with structured exploration than with human coaching on the same problem
@@ -36,6 +41,12 @@ This is the empirical foundation for [[AI alignment is a coordination problem no
 The finding also strengthens [[no research group is building alignment through collective intelligence infrastructure despite the field converging on problems that require it]]. If coordination architecture produces 6x capability gains on hard problems, the absence of alignment research focused on multi-agent coordination protocols represents a significant missed opportunity.
 
 Since [[the alignment tax creates a structural race to the bottom because safety training costs capability and rational competitors skip it]], coordination-based alignment that *increases* capability rather than taxing it would face no race-to-the-bottom pressure. The Residue prompt is alignment infrastructure that happens to make the system more capable, not less.
+
+
+### Additional Evidence (extend)
+*Source: [[2025-11-29-sistla-evaluating-llms-open-source-games]] | Added: 2026-03-19*
+
+Open-source game framework provides 'interpretability, inter-agent transparency, and formal verifiability' as coordination infrastructure. The paper shows agents adapting mechanisms across repeated games, suggesting protocol design (the game structure) shapes strategic behavior more than base model capability.
 
 ---
 

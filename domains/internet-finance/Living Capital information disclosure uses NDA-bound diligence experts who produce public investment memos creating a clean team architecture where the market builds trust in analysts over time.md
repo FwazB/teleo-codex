@@ -78,6 +78,12 @@ Start with the Delaware LLC wrapper under Reg D 506(c) -- accredited investors o
 
 ---
 
+### Additional Evidence (challenge)
+*Source: [[2026-03-28-tg-shared-robinhanson-2037680495321055257-s-46]] | Added: 2026-03-28*
+
+Robin Hanson observes that 20-40% of stock price changes happen before official firm announcements, indicating rampant insider trading, yet stock markets function fine. This suggests that Living Capital's strict NDA-bound clean team architecture may be over-engineered relative to the actual information leakage tolerance that functional markets demonstrate. If traditional equity markets tolerate substantial pre-announcement information flow without breaking, the case for strict information barriers in futarchy-governed investment may be weaker than assumed.
+
+
 Relevant Notes:
 - [[Living Capital vehicles pair Living Agent domain expertise with futarchy-governed investment to direct capital toward crucial innovations]] -- the vehicle this information architecture serves
 - [[futarchy-based fundraising creates regulatory separation because there are no beneficial owners and investment decisions emerge from market forces not centralized control]] -- the governance structure the information flows into

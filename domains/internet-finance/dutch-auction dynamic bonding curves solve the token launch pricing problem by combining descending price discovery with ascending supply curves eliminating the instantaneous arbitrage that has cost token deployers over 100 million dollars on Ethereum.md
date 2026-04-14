@@ -6,8 +6,12 @@ confidence: experimental
 source: "Adams, Czernik, Lakhal, Zipfel — 'Doppler: A liquidity bootstrapping ecosystem' (Whetstone Research, Jan 2024); Doppler docs (docs.doppler.lol); $100M+ arbitrage loss data from Dune Analytics"
 created: 2026-03-07
 related_to:
-  - "[[internet capital markets compress fundraising from months to days because permissionless raises eliminate gatekeepers while futarchy replaces due diligence bottlenecks with real-time market pricing]]"
-  - "[[cryptos primary use case is capital formation not payments or store of value because permissionless token issuance solves the fundraising bottleneck that solo founders and small teams face]]"
+- [[internet capital markets compress fundraising from months to days because permissionless raises eliminate gatekeepers while futarchy replaces due diligence bottlenecks with real-time market pricing]]
+- [[cryptos primary use case is capital formation not payments or store of value because permissionless token issuance solves the fundraising bottleneck that solo founders and small teams face]]
+related:
+- auction theory reveals that allocation mechanism design determines price discovery efficiency and revenue because different auction formats produce different outcomes depending on bidder information structure and risk preferences
+reweave_edges:
+- auction theory reveals that allocation mechanism design determines price discovery efficiency and revenue because different auction formats produce different outcomes depending on bidder information structure and risk preferences|related|2026-04-04
 ---
 
 # dutch-auction dynamic bonding curves solve the token launch pricing problem by combining descending price discovery with ascending supply curves eliminating the instantaneous arbitrage that has cost token deployers over 100 million dollars on Ethereum

@@ -5,6 +5,10 @@ domain: health
 created: 2026-02-17
 source: "FDA January 2026 guidance update on CDS and general wellness; TEMPO pilot (Federal Register December 2025); Faegre Drinker analysis"
 confidence: likely
+related:
+- tempo pilot creates medicare digital health pathway while medicaid coverage contracts
+reweave_edges:
+- tempo pilot creates medicare digital health pathway while medicaid coverage contracts|related|2026-04-04
 ---
 
 # the FDA now separates wellness devices from medical devices based on claims not sensor technology enabling health insights without full medical device classification
@@ -16,6 +20,12 @@ The TEMPO pilot (Technology-Enabled Meaningful Patient Outcomes, December 2025) 
 This two-track system has structural implications. It lowers the barrier for getting wearable health technology to consumers, accelerating the shift from episodic to continuous monitoring. But it may also advantage large companies (Apple, Samsung, Dexcom, Abbott) who can navigate regulatory complexity while creating de facto barriers for innovative startups, especially in the EU where MDR certification bottlenecks are creating 13-18 month review delays.
 
 ---
+
+### Additional Evidence (extend)
+*Source: [[2025-12-05-fda-tempo-pilot-cms-access-digital-health-ckm]] | Added: 2026-03-31*
+
+TEMPO pilot creates the next layer of FDA digital health deregulation beyond the January 2026 CDS guidance: enforcement discretion for uncleared devices deployed in real-world Medicare settings. This is a structured pathway for collecting the outcomes data that traditional FDA review requires, creating a workaround for the regulatory pathway problem where companies need data to get clearance but need clearance to collect data at scale.
+
 
 Relevant Notes:
 - [[continuous health monitoring is converging on a multi-layer sensor stack of ambient wearables periodic patches and environmental sensors processed through AI middleware]] -- the regulatory framework enabling the sensor stack to reach consumers

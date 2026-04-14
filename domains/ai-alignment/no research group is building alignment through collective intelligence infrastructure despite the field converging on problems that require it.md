@@ -1,10 +1,21 @@
 ---
+
+
+
 description: Current alignment approaches are all single-model focused while the hardest problems preference diversity scalable oversight and value evolution are inherently collective
 type: claim
 domain: ai-alignment
 created: 2026-02-17
 source: "Survey of alignment research landscape 2025-2026"
 confidence: likely
+related:
+- ai enhanced collective intelligence requires federated learning architectures to preserve data sovereignty at scale
+- national scale collective intelligence infrastructure requires seven trust properties to achieve legitimacy
+- transparent algorithmic governance where AI response rules are public and challengeable through the same epistemic process as the knowledge base is a structurally novel alignment approach
+reweave_edges:
+- ai enhanced collective intelligence requires federated learning architectures to preserve data sovereignty at scale|related|2026-03-28
+- national scale collective intelligence infrastructure requires seven trust properties to achieve legitimacy|related|2026-03-28
+- transparent algorithmic governance where AI response rules are public and challengeable through the same epistemic process as the knowledge base is a structurally novel alignment approach|related|2026-03-28
 ---
 
 # no research group is building alignment through collective intelligence infrastructure despite the field converging on problems that require it
@@ -17,7 +28,31 @@ This gap is remarkable because the field's own findings point toward collective 
 
 The alignment field has converged on a problem they cannot solve with their current paradigm (single-model alignment), and the alternative paradigm (collective alignment through distributed architecture) has barely been explored. This is the opening for the TeleoHumanity thesis -- not as philosophical speculation but as practical infrastructure that addresses problems the alignment community has identified but cannot solve within their current framework.
 
+
+### Additional Evidence (challenge)
+*Source: 2024-11-00-ai4ci-national-scale-collective-intelligence | Added: 2026-03-15 | Extractor: anthropic/claude-sonnet-4.5*
+
+The UK AI for Collective Intelligence Research Network represents a national-scale institutional commitment to building CI infrastructure with explicit alignment goals. Funded by UKRI/EPSRC, the network proposes the 'AI4CI Loop' (Gathering Intelligence → Informing Behaviour) as a framework for multi-level decision making. The research strategy includes seven trust properties (human agency, security, privacy, transparency, fairness, value alignment, accountability) and specifies technical requirements including federated learning architectures, secure data repositories, and foundation models adapted for collective intelligence contexts. This is not purely academic—it's a government-backed infrastructure program with institutional resources. However, the strategy is prospective (published 2024-11) and describes a research agenda rather than deployed systems, so it represents institutional intent rather than operational infrastructure.
+
+
+### Additional Evidence (challenge)
+*Source: 2026-01-00-kim-third-party-ai-assurance-framework | Added: 2026-03-19*
+
+CMU researchers have built and validated a third-party AI assurance framework with four operational components (Responsibility Assignment Matrix, Interview Protocol, Maturity Matrix, Assurance Report Template), tested on two real deployment cases. This represents concrete infrastructure-building work, though at small scale and not yet applicable to frontier AI.
+
 ---
+
+### Additional Evidence (challenge)
+*Source: 2026-03-21-aisi-control-research-program-synthesis | Added: 2026-03-21*
+
+UK AISI has built systematic evaluation infrastructure for loss-of-control capabilities (monitoring, sandbagging, self-replication, cyber attack scenarios) across 11+ papers in 2025-2026. The infrastructure gap is not in evaluation research but in collective intelligence approaches and in the governance-research translation layer that would integrate these evaluations into binding compliance requirements.
+
+### Additional Evidence (challenge)
+*Source: [[2026-03-30-oxford-aigi-automated-interpretability-model-auditing-research-agenda]] | Added: 2026-03-30*
+
+Oxford Martin AI Governance Initiative is actively building the governance research agenda for interpretability-based auditing through domain experts. Their January 2026 research agenda proposes infrastructure where domain experts (not just alignment researchers) can query models and receive actionable explanations. However, this is a research agenda, not implemented infrastructure, so the institutional gap claim may still hold at the implementation level.
+
+
 
 Relevant Notes:
 - [[AI alignment is a coordination problem not a technical problem]] -- the gap in collective alignment validates the coordination framing
@@ -31,4 +66,4 @@ Relevant Notes:
 Topics:
 - [[livingip overview]]
 - [[coordination mechanisms]]
-- [[domains/ai-alignment/_map]]
+- domains/ai-alignment/_map

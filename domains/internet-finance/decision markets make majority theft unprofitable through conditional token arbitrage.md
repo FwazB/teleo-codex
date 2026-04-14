@@ -18,10 +18,22 @@ This mechanism proof connects to [[optimal governance requires mixing mechanisms
 
 **Bidirectional protection (Mar 2026 evidence).** The Ranger Finance liquidation demonstrates that the mechanism works not only to protect minorities from majority theft, but also to protect investors from team extraction. Tokenholders alleged material misrepresentation ($5B volume/$2M revenue claimed vs $2B/$500K actual), and the conditional market priced liquidation at 97% pass with $581K in volume. The team had no viable path to prevent liquidation through market manipulation — the same arbitrage dynamics that protect against majority raids also prevent teams from blocking investor-initiated liquidation. Since [[futarchy-governed liquidation is the enforcement mechanism that makes unruggable ICOs credible because investors can force full treasury return when teams materially misrepresent]], the conditional token arbitrage mechanism is the enforcement layer for the entire "unruggable ICO" thesis.
 
+
+### Additional Evidence (confirm)
+*Source: [[2026-03-17-metadao-q1-2026-update]] | Added: 2026-03-18*
+
+The VC discount rejection case shows the mechanism working in practice: the market literally priced in 'we rejected the extractive deal' as positive (16% price surge), proving that conditional markets make minority exploitation unprofitable. The community rejected a deal that would have diluted their position, and the token price rewarded that decision.
+
+
+### Additional Evidence (confirm)
+*Source: X research — @jimistgeil, @arihantbansal, @donovanchoy, @nonstopTheo | Added: 2026-03-20*
+
+**NAV floor arbitrage (mtnCapital, ~Sep 2025).** The mtnCapital wind-down is the FIRST futarchy-governed liquidation, predating Ranger by ~6 months. When the fund failed to deploy capital successfully, futarchy governance enabled orderly wind-down with capital returned at ~$0.604/MTN. Theia Research executed the textbook NAV arbitrage: bought 297K $MTN at avg $0.485 (below redemption value), voted for wind-down, redeemed at $0.604 — profiting ~$35K. This confirms the conditional token arbitrage mechanism creates a price floor at NAV: when token price < redemption value, rational actors buy and vote to liquidate, guaranteeing profit and enforcing the floor. The mechanism works in both directions — preventing extraction (Ben Hawkins, VC discount rejection) AND creating orderly liquidation when projects fail (mtnCapital, Ranger). See [[mtncapital-wind-down]] for full decision record.
+
 ---
 
 Relevant Notes:
-- [[futarchy is manipulation-resistant because attack attempts create profitable opportunities for defenders]] — general principle this mechanism implements
+- [[futarchy is manipulation-resistant because attack attempts create profitable opportunities for arbitrageurs]] — general principle this mechanism implements
 - [[optimal governance requires mixing mechanisms because different decisions have different manipulation risk profiles]] — explains when this protection is most valuable
 - [[token economics replacing management fees and carried interest creates natural meritocracy in investment governance]] — shows how mechanism-enforced fairness enables new organizational forms
 - [[mechanism design changes the game itself to produce better equilibria rather than expecting players to find optimal strategies]] -- conditional token arbitrage IS mechanism design: the market structure transforms a game where majority theft is rational into one where it is unprofitable

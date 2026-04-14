@@ -18,7 +18,31 @@ The analogy to the [[the personbyte is a fundamental quantization limit on knowl
 
 Every other space business — manufacturing, mining, refueling, habitats — is gated by power availability. This makes space power the highest-leverage investment category in the space economy: it doesn't compete with other space businesses, it enables all of them. Companies solving space power sit at the root of the dependency tree. This parallels how [[launch cost reduction is the keystone variable that unlocks every downstream space industry at specific price thresholds]] gates access to orbit — power gates what you can do once you're there.
 
+
+### Additional Evidence (confirm)
+*Source: [[2026-03-18-astrobotic-lunagrid-power-service]] | Added: 2026-03-18*
+
+Astrobotic's LunaGrid is the first commercial attempt to solve the lunar power constraint with a power-as-a-service model. LunaGrid-Lite will demonstrate 1 kW transmission over 500m of cable in 2026-2027, with full commissioning of a 10 kW VSAT system at the lunar south pole in 2028. The $34.6M NASA contract and Honda partnership for regenerative fuel cells (to survive 14-day lunar nights) confirms that power infrastructure is the critical path for sustained lunar operations.
+
+
+### Additional Evidence (extend)
+*Source: [[2026-03-18-astrobotic-lunagrid-lite-cdr-flight-model]] | Added: 2026-03-18*
+
+LunaGrid-Lite completed CDR in August 2025 and is fabricating flight hardware for a mid-2026 lunar deployment. The system will demonstrate 1 kW power transmission over 500m of cable. However, the scaling roadmap reveals a critical gap: 1 kW demo (2026) → 10 kW VSAT (2028) → 50 kW VSAT-XL (later). Commercial-scale He-3 extraction requires ~1.2 MW based on Interlune's excavator specs (100 tonnes/hour at 10x less power than 12 MW heat-based systems). This creates a 5-7 year gap between LunaGrid's demonstration capability and extraction-scale power requirements, making power availability a binding constraint on the 2029 pilot plant timeline unless supplemented by nuclear fission surface power.
+
+
+### Additional Evidence (extend)
+*Source: [[2026-03-18-interlune-excavator-full-scale-prototype]] | Added: 2026-03-18*
+
+Interlune's full-scale lunar excavator prototype processes 100 metric tons of regolith per hour, but the press release emphasizes 'reduced power consumption' without providing specific kW requirements. This creates an observable gap between demonstrated hardware capability (excavation throughput) and the power infrastructure needed to operate it continuously. LunaGrid's 1kW demonstration scale is orders of magnitude below what continuous 100-tonne/hour excavation would require, making power the binding constraint on whether this hardware can actually operate as designed.
+
 ---
+
+### Additional Evidence (extend)
+*Source: [[2025-12-10-cnbc-starcloud-first-llm-trained-space-h100]] | Added: 2026-03-24*
+
+Orbital AI compute in sun-synchronous orbit may be the first space operation where the power constraint is fundamentally solved rather than merely managed. Near-continuous solar illumination in SSO provides power for GPU compute without the grid, cooling, or water infrastructure constraints of terrestrial data centers. This is qualitatively different from ISRU or manufacturing, where power enables other processes; for compute, power-to-computation conversion is the primary operation. Starcloud's business model explicitly targets this advantage, suggesting that orbital compute may be the first space industry where power abundance (rather than power scarcity) is the architectural foundation.
+
 
 Relevant Notes:
 - [[launch cost reduction is the keystone variable that unlocks every downstream space industry at specific price thresholds]] — launch cost gates access to orbit; power gates capability once there. Together they form the two deepest constraints in the space economy dependency tree

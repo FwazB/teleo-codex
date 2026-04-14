@@ -5,6 +5,10 @@ domain: health
 created: 2026-03-06
 source: "Devoted Health membership data 2025-2026; CMS 2027 Advance Notice February 2026; UnitedHealth 2026 guidance; Humana star ratings impact analysis; TSB Series F and F-Prime due diligence"
 confidence: likely
+related:
+- medicare advantage market is an oligopoly with unitedhealthgroup and humana controlling 46 percent despite nominal plan choice
+reweave_edges:
+- medicare advantage market is an oligopoly with unitedhealthgroup and humana controlling 46 percent despite nominal plan choice|related|2026-03-31
 ---
 
 # Devoted is the fastest-growing MA plan at 121 percent growth because purpose-built technology outperforms acquisition-based vertical integration during CMS tightening
@@ -22,6 +26,18 @@ Devoted was built from scratch on the Orinoco platform — a unified AI-native o
 **The proof of concept for purpose-built integration.** Since [[four competing payer-provider models are converging toward value-based care with vertical integration dominant today but aligned partnership potentially more durable]], Devoted's growth during CMS tightening is the strongest evidence that purpose-built full-stack integration outperforms acquisition-based integration when the regulatory environment penalizes coding arbitrage. The aligned partner model — building technology and care delivery together rather than acquiring existing systems — proves more durable when the environment shifts to genuine quality competition.
 
 Since [[proxy inertia is the most reliable predictor of incumbent failure because current profitability rationally discourages pursuit of viable futures]], UnitedHealth's $9 billion annual technology spend directed at optimizing existing infrastructure (consolidating 18 EMRs, AI scribing within legacy workflows) rather than rebuilding around prevention is textbook proxy inertia. The margin from coding arbitrage rationally prevents pursuit of the purpose-built alternative.
+
+
+### Additional Evidence (extend)
+*Source: 2025-07-24-kff-medicare-advantage-2025-enrollment-update | Added: 2026-03-15*
+
+Market concentration data shows UHG gained 505K members while Humana lost 297K in 2025, suggesting the oligopoly is consolidating further toward the largest player. This creates the competitive environment where purpose-built entrants like Devoted can differentiate through technology rather than scale.
+
+
+### Additional Evidence (confirm)
+*Source: [[2026-02-01-cms-2027-advance-notice-ma-rates]] | Added: 2026-03-16*
+
+Industry analysis explicitly notes that 'purpose-built MA plans (lower coding intensity, genuine care delivery) are better positioned than acquisition-based plans' in response to the 2027 reform package. Insurers warn that flat rates plus chart review exclusion could drive benefit cuts and market exits, suggesting acquisition-based models face existential pressure.
 
 ---
 

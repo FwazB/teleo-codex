@@ -6,6 +6,10 @@ created: 2026-02-17
 source: "Critch & Krueger, ARCHES (arXiv 2006.04948, June 2020); Critch, What Multipolar Failure Looks Like (Alignment Forum); Carichon et al, Multi-Agent Misalignment Crisis (arXiv 2506.01080, June 2025)"
 confidence: likely
 tradition: "game theory, institutional economics"
+supports:
+- distributed superintelligence may be less stable and more dangerous than unipolar because resource competition between superintelligent agents creates worse coordination failures than a single misaligned system
+reweave_edges:
+- distributed superintelligence may be less stable and more dangerous than unipolar because resource competition between superintelligent agents creates worse coordination failures than a single misaligned system|supports|2026-04-06
 ---
 
 # multipolar failure from competing aligned AI systems may pose greater existential risk than any single misaligned superintelligence

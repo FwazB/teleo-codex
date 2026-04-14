@@ -34,6 +34,12 @@ The implication for Living Capital: since [[agents create dozens of proposals bu
 
 ---
 
+### Additional Evidence (challenge)
+*Source: [[2026-03-21-pineanalytics-metadao-q4-2025-report]] | Added: 2026-03-24*
+
+As of Q1 2026, MetaDAO's ICO platform remains application-gated with permissionless launches still in development as a roadmap goal, not a live feature. The platform has not yet solved the brand separation problem - it continues to operate as a curated platform while the permissionless mechanism remains theoretical. This timing is significant because the Q4 2025 report captures the platform's peak state before the Q1 2026 Trove/Ranger/Hurupay failures.
+
+
 Relevant Notes:
 - [[agents create dozens of proposals but only those attracting minimum stake become live futarchic decisions creating a permissionless attention market for capital formation]] — the attention market may also need tiering
 - [[MetaDAO is the futarchy launchpad on Solana where projects raise capital through unruggable ICOs governed by conditional markets creating the first platform for ownership coins at scale]] — brand separation modifies the platform positioning

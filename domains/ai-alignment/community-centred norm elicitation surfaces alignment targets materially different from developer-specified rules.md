@@ -1,10 +1,15 @@
 ---
+
 description: STELA experiments with underrepresented communities empirically show that deliberative norm elicitation produces substantively different AI rules than developer teams create revealing whose values is an empirical question
 type: claim
 domain: ai-alignment
 created: 2026-02-17
 source: "Bergman et al, STELA (Scientific Reports, March 2024); includes DeepMind researchers"
 confidence: likely
+related:
+- representative sampling and deliberative mechanisms should replace convenience platforms for ai alignment feedback
+reweave_edges:
+- representative sampling and deliberative mechanisms should replace convenience platforms for ai alignment feedback|related|2026-03-28
 ---
 
 # community-centred norm elicitation surfaces alignment targets materially different from developer-specified rules
@@ -18,6 +23,12 @@ This matters because the default in AI alignment is developer-specified values. 
 Since [[democratic alignment assemblies produce constitutions as effective as expert-designed ones while better representing diverse populations]], the CIP/Anthropic experiment shows democratic input works mechanically. STELA adds that it produces different outputs -- different not just in process but in substance. Since [[pluralistic alignment must accommodate irreducibly diverse values simultaneously rather than converging on a single aligned state]], the STELA finding provides empirical grounding for why pluralism is necessary, not just philosophically desirable.
 
 Since [[collective intelligence requires diversity as a structural precondition not a moral preference]], community-centred norm elicitation is a concrete mechanism for ensuring the structural diversity that collective alignment requires. Without it, alignment defaults to the values of whichever demographic builds the systems.
+
+
+### Additional Evidence (confirm)
+*Source: [[2025-11-00-operationalizing-pluralistic-values-llm-alignment]] | Added: 2026-03-15*
+
+Empirical study with 27,375 ratings from 1,095 participants shows that demographic composition of training data produces 3-5 percentage point differences in model behavior across emotional awareness and toxicity dimensions. This quantifies the magnitude of difference between community-sourced and developer-specified alignment targets.
 
 ---
 

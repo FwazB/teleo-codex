@@ -5,6 +5,12 @@ description: "The Shuttle averaged $54,500/kg despite being 'reusable' because e
 confidence: proven
 source: "NASA Space Shuttle program cost data ($1.5B per launch, 27,500 kg payload, $54,500/kg over 30 years of operations), SpaceX Falcon 9 reuse economics for contrast"
 created: 2026-03-07
+related:
+- China is the only credible peer competitor in space with comprehensive capabilities and state directed acceleration closing the reusability gap in 5 8 years
+- europe space launch strategic irrelevance without starship class capability
+reweave_edges:
+- China is the only credible peer competitor in space with comprehensive capabilities and state directed acceleration closing the reusability gap in 5 8 years|related|2026-04-04
+- europe space launch strategic irrelevance without starship class capability|related|2026-04-04
 ---
 
 # reusability without rapid turnaround and minimal refurbishment does not reduce launch costs as the Space Shuttle proved over 30 years
@@ -17,7 +23,37 @@ The Shuttle's failure mode is a general pattern applicable beyond space: any tec
 
 SpaceX's Falcon 9 demonstrated the correct approach with booster recovery requiring minimal refurbishment, achieving 167 launches in 2025 alone — a cadence the Shuttle never approached. The Shuttle's design locked NASA into a cost structure for 30 years, demonstrating how early architectural choices compound — a direct illustration of path dependence where [[launch cost reduction is the keystone variable that unlocks every downstream space industry at specific price thresholds]] was delayed by decades because the wrong reusability architecture was chosen.
 
+
+### Additional Evidence (extend)
+*Source: [[2026-03-18-blue-origin-ng3-booster-reuse]] | Added: 2026-03-18*
+
+Blue Origin's New Glenn booster achieved ~3 month turnaround for first reuse attempt (NG-2 Nov 2025 to NG-3 late Feb 2026), with booster designed for 25+ flights. This represents a significantly faster turnaround than Space Shuttle's multi-month refurbishment cycles, suggesting Blue Origin learned from Shuttle's operational failures.
+
+
+### Additional Evidence (extend)
+*Source: [[2026-03-18-new-glenn-ng3-booster-reuse-pending]] | Added: 2026-03-18*
+
+Blue Origin's New Glenn NG-3 mission demonstrates a ~3-month booster turnaround time (Nov 2025 landing to March 2026 relaunch). This is slower than SpaceX's best (<30 days) but faster than early Falcon 9 reuse cycles, providing a new data point on the turnaround spectrum between Space Shuttle (months of refurbishment) and mature SpaceX operations.
+
 ---
+
+### Additional Evidence (extend)
+*Source: [[2026-03-19-spacex-starship-b19-partial-static-fire-10-engines]] | Added: 2026-03-25*
+
+V3 qualification timeline shows the challenge of validating new engine generations at scale. The 10-engine partial static fire (March 16) to 33-engine full static fire sequence demonstrates that even with successful engine startup, ground systems integration (GSE at new Pad 2) creates qualification bottlenecks. Each delay in V3 validation extends the timeline to operational reusability with Raptor 3.
+
+### Additional Evidence (confirm)
+*Source: [[2026-03-27-blueorigin-new-glenn-manufacturing-odc-ambitions]] | Added: 2026-03-27*
+
+Blue Origin's New Glenn program shows manufacturing rate (1/month) significantly exceeding launch cadence (2 total launches in 2025), with NG-3 still delayed as of March 2026. This demonstrates that building reusable hardware does not automatically translate to high-cadence operations—the operational knowledge (pad turnaround, refurbishment processes, flight software maturity) lags behind manufacturing capability.
+
+### Additional Evidence (extend)
+*Source: [[2026-03-28-nasaspaceflight-new-glenn-manufacturing-odc-ambitions]] | Added: 2026-03-28*
+
+New Glenn NG-3 mission will attempt first booster reuse (reflying 'Never Tell Me The Odds' from NG-1), but the 15-month gap between NG-1 and NG-3 demonstrates that achieving reuse is separate from achieving rapid reuse. Even with a reusable booster available since January 2025, operational tempo remains the binding constraint on cost reduction through reuse economics.
+
+
+
 
 Relevant Notes:
 - [[launch cost reduction is the keystone variable that unlocks every downstream space industry at specific price thresholds]] — the Shuttle's failure to reduce costs delayed downstream industries by decades

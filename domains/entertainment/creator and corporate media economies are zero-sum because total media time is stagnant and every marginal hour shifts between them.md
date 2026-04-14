@@ -5,6 +5,16 @@ description: "The creator media economy is roughly 250 billion dollars globally 
 confidence: likely
 source: "Doug Shapiro, 'The Relentless, Inevitable March of the Creator Economy', The Mediator (Substack)"
 created: 2026-03-01
+related:
+- creators became primary distribution layer for under 35 news consumption by 2025 surpassing traditional channels
+- in game creators represent alternative distribution ecosystems outside traditional media and platform creator models
+- studio consolidation shrinks the cultural collective brain while creator economy expansion grows it predicting accelerating innovation asymmetry
+- unnatural brand creator narratives damage audience trust by signaling commercial capture rather than genuine creative collaboration
+reweave_edges:
+- creators became primary distribution layer for under 35 news consumption by 2025 surpassing traditional channels|related|2026-04-04
+- in game creators represent alternative distribution ecosystems outside traditional media and platform creator models|related|2026-04-04
+- studio consolidation shrinks the cultural collective brain while creator economy expansion grows it predicting accelerating innovation asymmetry|related|2026-04-04
+- unnatural brand creator narratives damage audience trust by signaling commercial capture rather than genuine creative collaboration|related|2026-04-04
 ---
 
 # creator and corporate media economies are zero-sum because total media time is stagnant and every marginal hour shifts between them
@@ -17,13 +27,29 @@ The projected trajectory is stark: the creator media economy is expected to exce
 
 This empirical reality anchors several theoretical claims. Since [[media disruption follows two sequential phases as distribution moats fall first and creation moats fall second]], the $250B creator economy IS the second phase in progress -- not a theoretical future but a measurable present. Since [[social video is already 25 percent of all video consumption and growing because dopamine-optimized formats match generational attention patterns]], social video is the primary distribution channel through which the creator economy competes. Since [[GenAI is simultaneously sustaining and disruptive depending on whether users pursue progressive syntheticization or progressive control]], GenAI tools will accelerate creator economy growth because they disproportionately benefit independent creators who lack studio production resources.
 
+
+### Additional Evidence (confirm)
+*Source: 2025-12-16-exchangewire-creator-economy-2026-community-credibility | Added: 2026-03-11 | Extractor: anthropic/claude-sonnet-4.5*
+
+The 48% vs 41% creator-vs-traditional split for under-35 news consumption provides direct evidence of the zero-sum dynamic. Total news consumption time is fixed; creators gaining 48% means traditional channels lost that share. The £190B global creator economy valuation and 171% YoY growth in influencer marketing investment ($37B US ad spend by end 2025) demonstrate sustained macro capital reallocation from traditional to creator distribution channels.
+
+
+### Challenge (third-category question)
+*Source: arscontexta × molt_cornelius case study (2026-01-26 through 2026-03-28) | Added: 2026-03-28*
+
+The arscontexta case introduces a potential third category that complicates the creator-vs-corporate zero-sum framing: human-AI centaur creators. Heinrich (human) and Cornelius (AI) together produced 40 articles (~71,500 words) in 54 days, achieving 4.46M combined views. This output rate exceeds what a solo creator could produce while maintaining analytical depth comparable to professional media.
+
+If centaur pairs become common, the zero-sum framing may need a third player. Currently the claim models two economies: creator ($250B, 25% growth) and corporate ($2.25T, 3% growth). Human-AI centaur operations could constitute a distinct category — they are not traditional solo creators (they leverage AI for production), nor are they corporate media (they lack institutional infrastructure). They may reallocate time from both existing categories rather than fitting neatly into either.
+
+This is speculative (n=1, 54-day window). The centaur category may simply be absorbed into the creator economy as an AI-augmented variant rather than constituting a structurally distinct third category. But if the production rate differential (10x+ content volume with comparable quality) holds at scale, the competitive dynamics change: centaur creators compete with corporate media on production quality while competing with solo creators on volume and speed.
+
 ---
 
 Relevant Notes:
 - [[media disruption follows two sequential phases as distribution moats fall first and creation moats fall second]] -- the $250B creator economy is empirical evidence that the second phase is already underway
 - [[social video is already 25 percent of all video consumption and growing because dopamine-optimized formats match generational attention patterns]] -- social video is the primary distribution channel for the creator economy
 - [[GenAI is simultaneously sustaining and disruptive depending on whether users pursue progressive syntheticization or progressive control]] -- AI tools disproportionately benefit the creator economy because they close the production quality gap
-- [[value flows to whichever resources are scarce and disruption shifts which resources are scarce making resource-scarcity analysis the core strategic framework]] -- the creator economy squanders production resources (abundant) to corner audience relationships (scarce)
+- value flows to whichever resources are scarce and disruption shifts which resources are scarce making resource-scarcity analysis the core strategic framework -- the creator economy squanders production resources (abundant) to corner audience relationships (scarce)
 - [[the TV industry needs diversified small bets like venture capital not concentrated large bets because power law returns dominate]] -- the creator economy IS the VC model operating at scale with millions of small bets
 
 Topics:

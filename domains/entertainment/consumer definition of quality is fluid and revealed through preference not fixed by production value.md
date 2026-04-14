@@ -19,6 +19,24 @@ Mr. Beast's average video (~100M views in the first week, 20 minutes long) would
 
 This is more dangerous for incumbents than simple cost competition because they cannot defend on their own terms. When quality is redefined, the incumbent's accumulated advantages in the old quality attributes become less relevant, and defending the old definition becomes a losing strategy.
 
+
+### Additional Evidence (extend)
+*Source: [[2026-01-01-multiple-human-made-premium-brand-positioning]] | Added: 2026-03-10 | Extractor: anthropic/claude-sonnet-4.5*
+
+The 2026 emergence of 'human-made' as a premium market label provides concrete evidence that quality definition now explicitly includes provenance and human creation as consumer-valued attributes distinct from production value. WordStream reports that 'the human-made label will be a selling point that content marketers use to signal the quality of their creation.' EY notes consumers want 'human-led storytelling, emotional connection, and credible reporting,' indicating quality now encompasses verifiable human authorship. PrismHaus reports brands using 'Human-Made' labels see higher conversion rates, demonstrating consumer preference reveals this new quality dimension through revealed preference (higher engagement/purchase). This extends the original claim by showing that quality definition has shifted to include verifiable human provenance as a distinct dimension orthogonal to traditional production metrics (cinematography, sound design, editing, etc.).
+
+
+### Additional Evidence (extend)
+*Source: [[2026-02-01-seedance-2-ai-video-benchmark]] | Added: 2026-03-16*
+
+The 2026 benchmark shows AI video quality (hand anatomy, lip-sync) has crossed the threshold where technical tells are no longer visible, yet consumer adoption remains low (Sora <8% D30 retention). This suggests that once quality becomes indistinguishable, the preference signal shifts to factors other than production value — likely authenticity, provenance, or use case fit rather than visual fidelity.
+
+
+### Additional Evidence (extend)
+*Source: [[2025-06-18-arxiv-fanfiction-age-of-ai]] | Added: 2026-03-18*
+
+Fanfiction communities reveal that quality is not just fluid but RELATIONAL: embedded in community values and social context. Members evaluate through emotional depth, character consistency, and evidence of author engagement—criteria that are inherently social. A technically competent AI story may be deemed 'low quality' if it lacks authentic voice. This means quality definitions can be structurally incompatible with AI-generated content regardless of technical capability.
+
 ---
 
 Relevant Notes:
