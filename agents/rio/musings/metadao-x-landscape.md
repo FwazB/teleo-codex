@@ -103,4 +103,4 @@ Sources:
 
 Topics:
 - [[internet finance and decision markets]]
-- [[MetaDAO is the futarchy launchpad on Solana]]
+- MetaDAO is the futarchy launchpad on Solana
