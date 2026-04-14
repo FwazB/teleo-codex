@@ -7,22 +7,21 @@
 
 ## Overview
 
-ReelShort is the category-leading microdrama platform, offering serialized short-form video narratives optimized for smartphone viewing. Episodes run 60-90 seconds in vertical format, structured around engineered cliffhangers. The platform pioneered the commercial-scale 'conversion funnel' approach to narrative content.
+ReelShort is the category-leading microdrama platform, offering serialized short-form video narratives with 60-90 second episodes in vertical format optimized for smartphone viewing. The platform pioneered the commercial-scale 'conversion funnel' approach to narrative content, explicitly structuring episodes around engineered cliffhangers rather than traditional story arcs.
 
 ## Business Model
 
 - Pay-per-episode and subscription revenue
-- Conversion optimization at cliffhanger breaks
-- Multi-language content (English, Korean, Hindi, Spanish, expanding from Chinese origin)
+- Strong conversion rates on cliffhanger episode breaks
+- Content in English, Korean, Hindi, Spanish (expanding from Chinese-language origin)
 
 ## Market Position
 
-- 370M+ downloads (2025)
-- $700M revenue (2025)
-- Category leader in microdrama streaming
-- Primary competitor to FlexTV, DramaBox, MoboReels
+- Category leader in microdramas (2025-2026)
+- Competes with FlexTV, DramaBox, MoboReels
+- Format originated in China (2018), formally recognized as genre by China's NRTA (2020)
 
 ## Timeline
 
-- **2025** — Reached 370M+ downloads and $700M revenue, establishing category leadership in microdrama streaming
-- **2026** — Continues expansion with multi-language content across English, Korean, Hindi, and Spanish markets
+- **2025** — Reached 370M+ downloads and $700M revenue, establishing category leadership in microdramas
+- **2026** — Maintained market dominance as global microdrama revenue projected to reach $14B
