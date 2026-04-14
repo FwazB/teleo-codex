@@ -36,4 +36,4 @@ Relevant Notes:
 - [[nation-states will inevitably assert control over frontier AI development because the monopoly on force is the foundational state function and weapons-grade AI capability in private hands is structurally intolerable to governments]] — the political response vector
 
 Topics:
-- [[domains/ai-alignment/_map]]
+- domains/ai-alignment/_map

@@ -25,4 +25,4 @@ Relevant Notes:
 - [[structured exploration protocols reduce human intervention by 6x because the Residue prompt enabled 5 unguided AI explorations to solve what required 31 human-coached explorations]] — evidence of AI autonomy in complex problem-solving
 
 Topics:
-- [[domains/ai-alignment/_map]]
+- domains/ai-alignment/_map

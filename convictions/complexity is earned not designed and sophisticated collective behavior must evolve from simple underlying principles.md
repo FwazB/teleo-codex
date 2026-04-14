@@ -29,4 +29,4 @@ Relevant Notes:
 - [[designing coordination rules is categorically different from designing coordination outcomes as nine intellectual traditions independently confirm]] — design the rules, not the behavior
 
 Topics:
-- [[foundations/collective-intelligence/_map]]
+- foundations/collective-intelligence/_map

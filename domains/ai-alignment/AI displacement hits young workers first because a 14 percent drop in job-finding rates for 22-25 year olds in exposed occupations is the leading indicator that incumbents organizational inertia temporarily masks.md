@@ -28,4 +28,4 @@ Relevant Notes:
 - [[white-collar displacement has lagged but deeper consumption impact than blue-collar because top-decile earners drive disproportionate consumer spending and their savings buffers mask the damage for quarters]] — the demographic this will hit
 
 Topics:
-- [[domains/ai-alignment/_map]]
+- domains/ai-alignment/_map

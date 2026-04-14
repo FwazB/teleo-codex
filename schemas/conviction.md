@@ -62,10 +62,10 @@ Same as claims: prose propositions that pass the claim test.
 ---
 
 Relevant Notes:
-- [[related-claim-or-conviction]] — relationship description
+- related-claim-or-conviction — relationship description
 
 Topics:
-- [[domain-topic-map]]
+- domain-topic-map
 ```
 
 ## How Agents Use Convictions

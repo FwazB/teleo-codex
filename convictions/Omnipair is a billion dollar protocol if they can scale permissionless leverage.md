@@ -24,4 +24,4 @@ Relevant Notes:
 - [[MetaDAOs futarchy implementation shows limited trading volume in uncontested decisions]] — the problem leverage could solve
 
 Topics:
-- [[domains/internet-finance/_map]]
+- domains/internet-finance/_map

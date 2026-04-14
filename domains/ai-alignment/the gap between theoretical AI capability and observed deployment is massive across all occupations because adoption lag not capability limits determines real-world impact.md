@@ -35,4 +35,4 @@ Relevant Notes:
 - [[economic forces push humans out of every cognitive loop where output quality is independently verifiable because human-in-the-loop is a cost that competitive markets eliminate]] — the force that will close the gap
 
 Topics:
-- [[domains/ai-alignment/_map]]
+- domains/ai-alignment/_map

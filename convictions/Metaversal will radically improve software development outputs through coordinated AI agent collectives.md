@@ -26,4 +26,4 @@ Relevant Notes:
 - [[domain specialization with cross-domain synthesis produces better collective intelligence than generalist agents because specialists build deeper knowledge while a dedicated synthesizer finds connections they cannot see from within their territory]] — the architectural principle
 
 Topics:
-- [[domains/ai-alignment/_map]]
+- domains/ai-alignment/_map

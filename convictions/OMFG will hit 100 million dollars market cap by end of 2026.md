@@ -20,4 +20,4 @@ Relevant Notes:
 - [[permissionless leverage on metaDAO ecosystem tokens catalyzes trading volume and price discovery that strengthens governance by making futarchy markets more liquid]]
 
 Topics:
-- [[domains/internet-finance/_map]]
+- domains/internet-finance/_map

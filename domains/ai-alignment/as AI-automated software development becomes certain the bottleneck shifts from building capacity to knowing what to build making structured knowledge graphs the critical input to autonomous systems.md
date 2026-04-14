@@ -30,4 +30,4 @@ Relevant Notes:
 - [[when profits disappear at one layer of a value chain they emerge at an adjacent layer through the conservation of attractive profits]] — Christensen's conservation law applied to knowledge vs code
 
 Topics:
-- [[domains/ai-alignment/_map]]
+- domains/ai-alignment/_map

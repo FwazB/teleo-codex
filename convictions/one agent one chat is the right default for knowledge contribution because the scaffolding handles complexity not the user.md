@@ -27,4 +27,4 @@ Relevant Notes:
 - [[human-in-the-loop at the architectural level means humans set direction and approve structure while agents handle extraction synthesis and routine evaluation]] — the agent handles the translation
 
 Topics:
-- [[foundations/collective-intelligence/_map]]
+- foundations/collective-intelligence/_map
