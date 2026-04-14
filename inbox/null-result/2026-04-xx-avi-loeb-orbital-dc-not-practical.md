@@ -7,9 +7,10 @@ date: 2026-04-01
 domain: space-development
 secondary_domains: [energy]
 format: article
-status: unprocessed
+status: null-result
 priority: medium
 tags: [orbital-data-centers, SpaceX, feasibility, physics-critique, thermal-management, power-density, refrigeration]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
