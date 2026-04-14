@@ -44,6 +44,6 @@ NVIDIA co-invested in Starcloud. Mission objective: determine whether data-cente
 - Key scope condition: this demonstration is altitude-specific and duration-limited (11 months is not long-term reliability).
 
 ## Curator Notes
-PRIMARY CONNECTION: [[Starship achieving routine operations at sub-100 dollars per kg]] — the ODC cost case depends directly on Starship pricing, and this demo is the proof of concept that makes the case real.
+PRIMARY CONNECTION: Starship achieving routine operations at sub-100 dollars per kg — the ODC cost case depends directly on Starship pricing, and this demo is the proof of concept that makes the case real.
 WHY ARCHIVED: The seminal ODC hardware proof-of-concept. Sets the TRL baseline for commercial GPU in space.
 EXTRACTION HINT: Focus on the altitude-environment gap (325km vs. 500-1800km) as the key caveat that limits what this demonstration proves.

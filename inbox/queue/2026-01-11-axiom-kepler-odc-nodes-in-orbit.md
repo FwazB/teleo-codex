@@ -32,13 +32,13 @@ The nodes are built to national security standards (SDA Tranche 1) — making th
 
 **What I expected but didn't find:** No indication of compute scale (FLOPS, watts) for these nodes. They're described as inference-class (filtering, compression, AI/ML on imagery) — not training class. This is edge compute, not data-center-class AI training.
 
-**KB connections:** Directly connects to [[space governance gaps are widening not narrowing]] — the SDA is filling the governance gap for orbital compute through standards rather than regulation. Also connects to Pattern 12 (national security demand floor) from the research journal.
+**KB connections:** Directly connects to space governance gaps are widening not narrowing — the SDA is filling the governance gap for orbital compute through standards rather than regulation. Also connects to Pattern 12 (national security demand floor) from the research journal.
 
 **Extraction hints:**
 - Claim candidate: Orbital edge compute for space-to-space relay has reached operational deployment (TRL 9) as of January 2026, validated by Axiom/Kepler SDA-compatible nodes — distinct from the data-center-class AI training use case which remains pre-commercial.
 - Divergence candidate with SpaceX/Blue Origin big-constellation claims: are the deployed use cases (edge inference) fundamentally different from the announced use cases (AI training at scale)?
 
 ## Curator Notes
-PRIMARY CONNECTION: [[the space manufacturing killer app sequence]] analog — ODC's actual near-term use case (edge compute for space assets) may be structurally different from the announced use case (replacing terrestrial AI data centers).
+PRIMARY CONNECTION: the space manufacturing killer app sequence analog — ODC's actual near-term use case (edge compute for space assets) may be structurally different from the announced use case (replacing terrestrial AI data centers).
 WHY ARCHIVED: First real operational proof point for ODC sector — sets the baseline for what "ODC in practice" looks like vs. announced visions.
 EXTRACTION HINT: Focus on the edge-vs-training distinction and the defense-standards-first development pattern.

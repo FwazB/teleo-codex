@@ -41,13 +41,13 @@ Economic viability requires cheap launch at high frequency. Starship is the enab
 
 **What I expected but didn't find:** The article doesn't quantify the solar array mass penalty (what fraction of satellite mass goes to power generation vs. compute). This is a critical design driver.
 
-**KB connections:** [[orbital debris is a classic commons tragedy where individual launch incentives are private but collision risk is externalized]] — MIT's debris concern is the Kessler syndrome risk made concrete. A 1M satellite ODC constellation that starts generating debris becomes a shared risk for ALL operators, not just SpaceX.
+**KB connections:** orbital debris is a classic commons tragedy where individual launch incentives are private but collision risk is externalized — MIT's debris concern is the Kessler syndrome risk made concrete. A 1M satellite ODC constellation that starts generating debris becomes a shared risk for ALL operators, not just SpaceX.
 
 **Extraction hints:**
 - CLAIM CANDIDATE: Total LEO orbital shell capacity is approximately 240,000 satellites across all usable shells, setting a hard physical ceiling on constellation scale independent of launch capability or economics.
 - This is a constraint on BOTH SpaceX (1M proposal) and Blue Origin (51,600) — though Blue Origin is within physical limits, SpaceX is not.
 
 ## Curator Notes
-PRIMARY CONNECTION: [[orbital debris is a classic commons tragedy]] — the orbital capacity limit is the strongest version of the debris argument.
+PRIMARY CONNECTION: orbital debris is a classic commons tragedy — the orbital capacity limit is the strongest version of the debris argument.
 WHY ARCHIVED: The MIT TR article is the most credible and concise technical constraint summary in the public domain. The 240,000 satellite ceiling is the key extractable claim.
 EXTRACTION HINT: Focus on the orbital capacity ceiling as an independent, physics-based constraint that doesn't depend on any economic or technical feasibility arguments.
