@@ -40,7 +40,7 @@ The first Living Capital deployment. Every piece of this deal connects to claims
 | [[futarchy-governed entities are structurally not securities because prediction market participation replaces the concentrated promoter effort that the Howey test requires]] | Regulatory positioning |
 | [[companies receiving Living Capital investment get one investor on their cap table because the AI agent is the entity not the token holders behind it]] | Clean cap table for LivingIP |
 | [[giving away the intelligence layer to capture value on capital flow is the business model because domain expertise is the distribution mechanism not the revenue source]] | Theseus publishes thesis openly, captures value on capital flow |
-| [[publishing investment analysis openly before raising capital inverts hedge fund secrecy and builds credibility that attracts LPs who can independently evaluate the thesis]] | Theseus's thesis IS the marketing |
+| publishing investment analysis openly before raising capital inverts hedge fund secrecy and builds credibility that attracts LPs who can independently evaluate the thesis | Theseus's thesis IS the marketing |
 
 ### Token launch mechanics (Rio's structure)
 

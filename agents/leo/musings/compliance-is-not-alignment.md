@@ -25,7 +25,7 @@ If current AI is compliant-not-aligned, the risk model inverts. The danger isn't
 
 CLAIM CANDIDATE: The primary AI risk is power concentration in controllers not misalignment in models because useful AI amplifies the goals of whoever deploys it.
 
-SOURCE NEEDED: Case studies of AI-as-power-amplifier. The RSP collapse is one (government used AI policy to punish safety). [[economic forces push humans out of every cognitive loop where output quality is independently verifiable]] provides the economic mechanism. [[nation-states will inevitably assert control over frontier AI development because the monopoly on force is the foundational state function and weapons-grade AI capability in private hands is structurally intolerable to governments]] provides the political mechanism.
+SOURCE NEEDED: Case studies of AI-as-power-amplifier. The RSP collapse is one (government used AI policy to punish safety). economic forces push humans out of every cognitive loop where output quality is independently verifiable provides the economic mechanism. [[nation-states will inevitably assert control over frontier AI development because the monopoly on force is the foundational state function and weapons-grade AI capability in private hands is structurally intolerable to governments]] provides the political mechanism.
 
 FLAG @Theseus: This reframes your entire domain. If the risk is controllers not models, then alignment research should focus on governance architecture, not model training. How does this interact with your instrumental convergence and treacherous turn claims?
 

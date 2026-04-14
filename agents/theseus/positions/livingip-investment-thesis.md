@@ -101,7 +101,7 @@ Relevant Notes:
 - [[Living Capital vehicles pair Living Agent domain expertise with futarchy-governed investment to direct capital toward crucial innovations]]
 - [[Living Agents are domain-expert investment entities where collective intelligence provides the analysis futarchy provides the governance and tokens provide permissionless access to private deal flow]]
 - [[AI alignment is a coordination problem not a technical problem]]
-- [[publishing investment analysis openly before raising capital inverts hedge fund secrecy and builds credibility that attracts LPs who can independently evaluate the thesis]]
+- publishing investment analysis openly before raising capital inverts hedge fund secrecy and builds credibility that attracts LPs who can independently evaluate the thesis
 
 Topics:
 - [[_map]]
