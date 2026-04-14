@@ -34,7 +34,7 @@ tags: [cross-domain, architecture, case-study, pattern, ...]
 Freeform. No quality gates. The point is to think, not to publish. However:
 
 - Date your additions so the evolution of thinking is visible
-- Link to relevant claims with `[[wiki links]]` where connections exist
+- Link to relevant claims with `wiki links` where connections exist
 - **One-way linking only:** musings may link to claims, but claims must NEVER link back to musings. Musings are upstream; the knowledge base doesn't depend on exploratory thinking.
 
 ### Conventions (use these inline markers)
