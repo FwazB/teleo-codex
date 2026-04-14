@@ -52,4 +52,4 @@ Relevant Notes:
 - [[Starship achieving routine operations at sub-100 dollars per kg is the single largest enabling condition for the entire space industrial economy]] — orbital data centers require Starship-era launch costs
 
 Topics:
-- [[space exploration and development]]
+- space exploration and development

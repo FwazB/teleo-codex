@@ -33,17 +33,17 @@ The keystone variable framing implies a single bottleneck, but space development
 ---
 
 ### Additional Evidence (extend)
-*Source: [[2026-01-21-haven1-delay-2027-manufacturing-pace]] | Added: 2026-03-21*
+*Source: 2026-01-21-haven1-delay-2027-manufacturing-pace | Added: 2026-03-21*
 
 Haven-1's delay provides a boundary condition: once launch cost crosses below a threshold (~$67M for Falcon 9), the binding constraint shifts to technology development pace (life support integration, avionics, thermal control). For commercial stations in 2026, launch cost is no longer the keystone variable — it has been solved. The new keystone is knowledge embodiment in complex habitation systems.
 
 ### Additional Evidence (confirm)
-*Source: [[2026-03-27-starship-falcon9-cost-2026-commercial-operations]] | Added: 2026-03-27*
+*Source: 2026-03-27-starship-falcon9-cost-2026-commercial-operations | Added: 2026-03-27*
 
 As of March 2026, Starship operational cost is $1,600/kg, creating an 8x gap to the $200/kg ODC threshold. No commercial ODC operations have materialized despite technical readiness, consistent with the thesis that specific cost thresholds gate sector emergence.
 
 ### Additional Evidence (extend)
-*Source: [[2026-03-28-keeptrack-starship-v3-april-2026]] | Added: 2026-03-28*
+*Source: 2026-03-28-keeptrack-starship-v3-april-2026 | Added: 2026-03-28*
 
 The gap between Starship entering commercial service (2027 with Superbird-9) and clearing specific price thresholds creates a multi-year lag between launch availability and sector activation. Current $1,600/kg operational cost vs. $200/kg ODC threshold demonstrates that vehicle availability does not equal threshold crossing—the cost reduction curve has its own timeline independent of commercial service debut.
 
@@ -56,4 +56,4 @@ Relevant Notes:
 - [[the space launch cost trajectory is a phase transition not a gradual decline analogous to sail-to-steam in maritime transport]] — the framing for why this is discontinuous structural change
 
 Topics:
-- [[space exploration and development]]
+- space exploration and development

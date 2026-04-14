@@ -59,4 +59,4 @@ Relevant Notes:
 - [[SpaceX vertical integration across launch broadband and manufacturing creates compounding cost advantages that no competitor can replicate piecemeal]] — SpaceX controls launch, networking, and is building a competing product
 
 Topics:
-- [[space exploration and development]]
+- space exploration and development

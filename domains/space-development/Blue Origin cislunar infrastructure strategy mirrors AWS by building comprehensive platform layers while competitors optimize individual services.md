@@ -30,7 +30,7 @@ The key risk is historically slow execution and total Bezos dependency. Two succ
 ---
 
 ### Additional Evidence (challenge)
-*Source: [[2026-03-28-nasaspaceflight-new-glenn-manufacturing-odc-ambitions]] | Added: 2026-03-28*
+*Source: 2026-03-28-nasaspaceflight-new-glenn-manufacturing-odc-ambitions | Added: 2026-03-28*
 
 Blue Origin's Project Sunrise ambitions (51,600 orbital data center satellites) require Starlink-like launch cadence, but actual New Glenn operations show 1.6 launches/year versus 12/year manufacturing capacity. The AWS-mirroring strategy assumes operational execution will scale with manufacturing, but 15 months of New Glenn operations reveal a 6-8x execution gap that makes the comprehensive platform buildout timeline implausible.
 

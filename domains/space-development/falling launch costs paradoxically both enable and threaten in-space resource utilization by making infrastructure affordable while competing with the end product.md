@@ -28,43 +28,43 @@ The investment implication is that ISRU businesses should be evaluated not again
 
 
 ### Additional Evidence (extend)
-*Source: [[2026-03-18-interlune-doe-helium3-purchase]] | Added: 2026-03-18*
+*Source: 2026-03-18-interlune-doe-helium3-purchase | Added: 2026-03-18*
 
 Helium-3 extraction avoids the launch cost competition problem that threatens water-for-propellant economics because helium-3's terrestrial scarcity and quantum computing demand create a market where lunar extraction competes against constrained Earth supply rather than against launch services. This suggests resources with high Earth-side value and limited terrestrial supply may be more economically viable than resources primarily valuable for in-space use.
 
 
 ### Additional Evidence (extend)
-*Source: [[2026-03-18-spacenews-lunar-economy-resources-reactors]] | Added: 2026-03-18*
+*Source: 2026-03-18-spacenews-lunar-economy-resources-reactors | Added: 2026-03-18*
 
 The helium-3 quantum computing demand creates a case where lunar resources have Earth-side markets that launch cost reductions cannot compete with, because the resource literally doesn't exist on Earth in sufficient quantities. This represents a boundary condition where the paradox doesn't apply: when the resource is unavailable terrestrially, launch costs only affect the extraction economics, not the market viability.
 
 
 ### Additional Evidence (extend)
-*Source: [[2026-03-18-interlune-afwerx-terrestrial-he3-extraction]] | Added: 2026-03-18*
+*Source: 2026-03-18-interlune-afwerx-terrestrial-he3-extraction | Added: 2026-03-18*
 
 Interlune is developing terrestrial helium-3 extraction via cryogenic distillation from natural helium gas streams under a $1.25M AFWERX contract. This represents a direct terrestrial supply alternative to lunar He-3, not just cheaper launch competing with space resources. The He-3 concentration in natural helium (~0.0001% He-3/He-4 ratio) limits terrestrial scale, but proves the extraction technology works and creates a dual-use hedge for Interlune's lunar thesis.
 
 
 ### Additional Evidence (challenge)
-*Source: [[2026-03-18-interlune-afwerx-terrestrial-he3-extraction]] | Added: 2026-03-18*
+*Source: 2026-03-18-interlune-afwerx-terrestrial-he3-extraction | Added: 2026-03-18*
 
 Interlune's terrestrial He-3 extraction program suggests the threat to lunar resource economics may come from improved terrestrial extraction technology rather than just cheaper launch. If cryogenic distillation becomes economical at scale, the scarcity premium driving lunar He-3 prices could collapse before lunar infrastructure is built. This is a supply-side substitution risk, not a launch cost arbitrage.
 
 
 ### Additional Evidence (extend)
-*Source: [[2026-02-00-euca2al9-china-nature-adr-he3-replacement]] | Added: 2026-03-19*
+*Source: 2026-02-00-euca2al9-china-nature-adr-he3-replacement | Added: 2026-03-19*
 
 EuCo2Al9 ADR materials create a terrestrial alternative to lunar He-3 extraction, demonstrating the substitution risk pattern at the materials level. If rare-earth ADR can achieve qubit-temperature cooling without He-3, it eliminates the quantum computing demand driver for lunar He-3 mining before space infrastructure costs fall enough to make extraction economical. This extends the launch cost paradox from 'cheap launch competes with space resources' to 'terrestrial material substitution races against space infrastructure deployment.'
 
 
 ### Additional Evidence (extend)
-*Source: [[2026-01-29-interlune-5m-safe-500m-contracts-2026-milestones]] | Added: 2026-03-19*
+*Source: 2026-01-29-interlune-5m-safe-500m-contracts-2026-milestones | Added: 2026-03-19*
 
 Interlune's milestone-gated financing structure suggests investors are managing the 'launch cost competition' risk by deferring capital deployment until technology proves out. The $23M raised vs. $500M+ contracts ratio shows investors won't fund full-scale infrastructure until extraction is demonstrated, precisely because falling launch costs create uncertainty about whether lunar He-3 can compete with terrestrial alternatives or Earth-launched supplies.
 
 
 ### Additional Evidence (extend)
-*Source: [[2025-07-30-jacs-kyb3f10-adr-27mK-helium-free]] | Added: 2026-03-20*
+*Source: 2025-07-30-jacs-kyb3f10-adr-27mK-helium-free | Added: 2026-03-20*
 
 ADR systems using frustrated magnets (KYb3F10) achieved 27.2 mK in July 2025, approaching superconducting qubit temperatures and demonstrating that He-3 substitution technology is advancing faster than previously assumed. The gap between research ADR (27.2 mK) and qubit requirements (10-15 mK) is now only ~2x, compared to commercial ADR at 100-300 mK (4-10x gap). This accelerates the substitution timeline for He-3 demand in quantum computing, the primary terrestrial application driving cislunar He-3 extraction economics.
 

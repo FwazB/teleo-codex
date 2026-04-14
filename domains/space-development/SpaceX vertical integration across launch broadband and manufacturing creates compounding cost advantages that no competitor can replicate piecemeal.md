@@ -27,37 +27,37 @@ The question for the space industry is not whether SpaceX will be dominant but w
 
 
 ### Additional Evidence (challenge)
-*Source: [[2026-03-18-blue-origin-ng3-booster-reuse]] | Added: 2026-03-18*
+*Source: 2026-03-18-blue-origin-ng3-booster-reuse | Added: 2026-03-18*
 
 Blue Origin's patient capital model ($14B+ Bezos investment) produced a second operational reusable heavy-lift provider with successful booster landing on only 2nd orbital attempt (NG-2) and first reuse attempt at ~3 month turnaround (NG-3). The booster is designed for 25+ flights, approaching Falcon 9's operational reuse economics. This demonstrates that sustained capital investment without revenue pressure can produce competitive reusable launch capability, challenging the necessity of SpaceX's specific vertical integration model.
 
 
 ### Additional Evidence (extend)
-*Source: [[2026-03-18-varda-w5-vertically-integrated-bus]] | Added: 2026-03-18*
+*Source: 2026-03-18-varda-w5-vertically-integrated-bus | Added: 2026-03-18*
 
 Varda's vertical integration milestone (own bus + own heatshield) demonstrates the pattern extends beyond launch to space manufacturing. The C-PICA heatshield manufactured in-house at El Segundo enables faster iteration cycles and cost reduction through the same flywheel mechanism SpaceX uses for Falcon 9.
 
 
 ### Additional Evidence (challenge)
-*Source: [[2026-03-18-new-glenn-ng3-booster-reuse-pending]] | Added: 2026-03-18*
+*Source: 2026-03-18-new-glenn-ng3-booster-reuse-pending | Added: 2026-03-18*
 
 Blue Origin achieved booster landing on only their 2nd attempt (NG-2, Nov 2025) and is now demonstrating reuse on NG-3 with a 3-month turnaround. This suggests non-SpaceX players can achieve operational reuse cadence faster than SpaceX's historical learning curve, challenging the claim that SpaceX's advantages are unreplicable. However, the 3-month turnaround is still 3-6x slower than SpaceX's mature operations, so the competitive moat may be in optimization speed rather than capability access.
 
 
 ### Additional Evidence (extend)
-*Source: [[2026-03-00-commercial-stations-haven1-slip-orbital-reef-delays]] | Added: 2026-03-19*
+*Source: 2026-03-00-commercial-stations-haven1-slip-orbital-reef-delays | Added: 2026-03-19*
 
 Orbital Reef's multi-party structure (Blue Origin, Sierra Space, Boeing) appears to be creating coordination delays and funding allocation challenges, contrasting with vertically integrated approaches. Blue Origin's capital allocation across New Shepard, New Glenn, BE-4 engines, and Orbital Reef simultaneously may be straining even Bezos's 'patient capital' model—the first signal that Blue Origin's multi-program strategy faces resource constraints. This suggests vertical integration advantages extend beyond technical efficiency to capital allocation coherence.
 
 ---
 
 ### Additional Evidence (extend)
-*Source: [[2025-12-10-cnbc-starcloud-first-llm-trained-space-h100]] | Added: 2026-03-24*
+*Source: 2025-12-10-cnbc-starcloud-first-llm-trained-space-h100 | Added: 2026-03-24*
 
 Starcloud's use of SpaceX rideshare to bootstrap orbital AI compute, combined with NVIDIA's strategic backing (GPU manufacturer + compute operator relationship), suggests a similar vertical-integration pattern emerging in the orbital data center sector. NVIDIA's Space Computing initiative and commitment to deploy Blackwell platforms by October 2026 creates a semiconductor-platform-vendor-to-orbital-operator relationship analogous to SpaceX's launch-to-Starlink integration. This may indicate that vertical integration advantages compound across different space industry segments, not just within SpaceX's specific stack.
 
 ### Additional Evidence (extend)
-*Source: [[2026-03-27-blueorigin-new-glenn-manufacturing-odc-ambitions]] | Added: 2026-03-27*
+*Source: 2026-03-27-blueorigin-new-glenn-manufacturing-odc-ambitions | Added: 2026-03-27*
 
 Blue Origin is attempting to replicate the SpaceX/Starlink vertical integration model with New Glenn + Project Sunrise (51,600 satellite ODC constellation). Manufacturing rate of 1 rocket/month with 12-24 launch target for 2026 shows serious infrastructure investment, but the gap between manufacturing capability and launch cadence (only 2 flights in 2025, NG-3 delayed as of March 2026) reveals that building the vertical integration infrastructure is insufficient—operational execution at scale is the binding constraint.
 

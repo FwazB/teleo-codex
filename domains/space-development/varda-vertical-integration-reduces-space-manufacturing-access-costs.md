@@ -33,7 +33,7 @@ This claim infers cost reduction from vertical integration and cadence accelerat
 
 
 ### Additional Evidence (confirm)
-*Source: [[2026-03-18-varda-w5-vertically-integrated-bus]] | Added: 2026-03-18*
+*Source: 2026-03-18-varda-w5-vertically-integrated-bus | Added: 2026-03-18*
 
 Varda W-5 mission (January 2026) successfully deployed first vertically integrated satellite bus and in-house manufactured C-PICA heatshield, completing full mission lifecycle control. This is the 5th mission (4 in 2025 alone), demonstrating the vertical integration thesis is now operational at scale, not theoretical.
 
@@ -44,4 +44,4 @@ Relevant Notes:
 - [[launch cost reduction is the keystone variable that unlocks every downstream space industry at specific price thresholds]]
 
 Topics:
-- [[domains/space-development/_map]]
+- domains/space-development/_map

@@ -42,4 +42,4 @@ Relevant Notes:
 - [[microgravity-discovered pharmaceutical polymorphs are a novel IP mechanism because new crystal forms enable patent extension reformulation and new delivery methods]] — the specific IP mechanism
 
 Topics:
-- [[space exploration and development]]
+- space exploration and development

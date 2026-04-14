@@ -30,44 +30,44 @@ The attractor state is a marketplace of orbital platforms serving manufacturing,
 
 
 ### Additional Evidence (challenge)
-*Source: [[2026-03-00-commercial-stations-haven1-slip-orbital-reef-delays]] | Added: 2026-03-19*
+*Source: 2026-03-00-commercial-stations-haven1-slip-orbital-reef-delays | Added: 2026-03-19*
 
 Haven-1 has slipped from 2026 to 2027 (second delay), with first crewed mission now targeting summer 2027. Orbital Reef faces reported funding constraints at Blue Origin despite passing System Definition Review. Only Axiom remains on schedule with Hab One targeting 2026 ISS attachment. The ISS deorbit remains fixed at 2031, meaning the operational overlap window for knowledge transfer is compressing from 5+ years to potentially 4 years or less. This timeline slippage extends even to commercial programs with private capital, suggesting Pattern 2 (institutional timeline slippage) applies beyond government programs.
 
 ---
 
 ### Additional Evidence (challenge)
-*Source: [[2026-01-21-haven1-delay-2027-manufacturing-pace]] | Added: 2026-03-21*
+*Source: 2026-01-21-haven1-delay-2027-manufacturing-pace | Added: 2026-03-21*
 
 Haven-1, the first privately-funded commercial station attempt, has slipped 6 months (mid-2026 to Q1 2027) due to life support and thermal control integration pace. The delay is explicitly NOT launch-cost-related — Falcon 9 is available and affordable. This suggests the 'race to 2030' may be constrained more by technology maturation timelines than by capital or launch access, potentially widening the gap between first-mover aspirations and operational reality.
 
 ### Additional Evidence (extend)
-*Source: [[2026-02-26-starlab-ccdr-full-scale-development]] | Added: 2026-03-21*
+*Source: 2026-02-26-starlab-ccdr-full-scale-development | Added: 2026-03-21*
 
 Starlab completed Commercial Critical Design Review (CCDR) with NASA in February 2026, transitioning from design to full-scale development. This is the first commercial station program to reach CCDR milestone. Timeline: CDR expected late 2026, hardware fabrication 2026-2027, integration 2027-2028, single-flight Starship launch in 2028. The 2028 launch gives Starlab a 3-year operational window before ISS deorbits in 2031. Partnership consortium includes Voyager (prime, NYSE:VOYG), Airbus (inflatable habitat), Mitsubishi, MDA Space (robotics), Palantir (operations/data), Northrop Grumman (integration). Station designed for 12 simultaneous researchers. Development costs projected at $2.8-3.3B total, with $217.5M NASA Phase 1 funding and $15M Texas Space Commission funding. Critical constraint: NASA Phase 2 funding frozen as of January 28, 2026, creating funding gap of potentially $500M-$750M that private consortium must fill.
 
 ### Additional Evidence (extend)
-*Source: [[2026-02-12-nasa-vast-axiom-pam5-pam6-iss]] | Added: 2026-03-22*
+*Source: 2026-02-12-nasa-vast-axiom-pam5-pam6-iss | Added: 2026-03-22*
 
 NASA awarded Axiom Mission 5 and Vast's first PAM in February 2026, demonstrating active government demand for commercial station services even before stations are operational. Vast's PAM award before Haven-1 launches shows NASA creating operational experience and revenue streams that reduce commercial station development risk.
 
 ### Additional Evidence (extend)
-*Source: [[2026-03-22-voyager-technologies-q4-fy2025-starlab-financials]] | Added: 2026-03-22*
+*Source: 2026-03-22-voyager-technologies-q4-fy2025-starlab-financials | Added: 2026-03-22*
 
 Voyager Technologies completed Starlab's commercial Critical Design Review (CCDR) in 2025, marking 31 total milestones completed with $183.2M NASA cash received inception-to-date. The company maintains $704.7M liquidity (+15% sequential) specifically to bridge the design-to-manufacturing transition, demonstrating that commercial station developers are actively progressing through development gates with substantial capital reserves.
 
 ### Additional Evidence (challenge)
-*Source: [[2026-01-28-nasa-cld-phase2-frozen-saa-revised-approach]] | Added: 2026-03-23*
+*Source: 2026-01-28-nasa-cld-phase2-frozen-saa-revised-approach | Added: 2026-03-23*
 
 NASA's January 28, 2026 Phase 2 CLD freeze placed the entire commercial station sector on hold indefinitely, and the July 2025 requirement reduction from 'permanently crewed' to 'crew-tended' suggests programs cannot meet the original operational bar. The freeze converts the 2030 timeline from a target to an open question, and the requirement softening reveals capability gaps that weren't visible in Phase 1 awards.
 
 ### Additional Evidence (challenge)
-*Source: [[2026-01-28-nasa-cld-phase2-frozen-saa-revised-approach]] | Added: 2026-03-24*
+*Source: 2026-01-28-nasa-cld-phase2-frozen-saa-revised-approach | Added: 2026-03-24*
 
 NASA Phase 2 CLD program frozen January 28, 2026 with no replacement timeline, converting $1-1.5B anticipated funding into indefinite risk. Requirements previously softened from 'permanently crewed' to 'crew-tended' in July 2025, suggesting original operational bar was unachievable. Phil McAlister characterized freeze as 'schedule risk' not 'safety risk,' implying programs can wait but cannot proceed without NASA anchor funding.
 
 ### Additional Evidence (extend)
-*Source: [[2026-03-27-nasa-authorization-act-iss-overlap-mandate]] | Added: 2026-03-27*
+*Source: 2026-03-27-nasa-authorization-act-iss-overlap-mandate | Added: 2026-03-27*
 
 The NASA Authorization Act of 2026 overlap mandate creates a policy-engineered Gate 2 by requiring ISS to operate alongside a fully operational commercial station for one year with 180 days of concurrent crew operations. This transforms the 'void' from a market opportunity into a mandated transition condition with specific technical requirements and government anchor tenant guarantees.
 

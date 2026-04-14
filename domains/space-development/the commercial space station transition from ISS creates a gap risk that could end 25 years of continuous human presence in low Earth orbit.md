@@ -37,4 +37,4 @@ Relevant Notes:
 - [[Axiom Space has the strongest operational position for commercial orbital habitation but the weakest financial position among funded competitors]] — Axiom's financial instability is the single largest risk factor
 
 Topics:
-- [[space exploration and development]]
+- space exploration and development

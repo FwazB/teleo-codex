@@ -41,4 +41,4 @@ Relevant Notes:
 - [[microgravity eliminates convection sedimentation and container effects producing measurably superior materials across fiber optics pharmaceuticals and semiconductors]] <!-- claim pending -->
 
 Topics:
-- [[domains/space-development/_map]]
+- domains/space-development/_map

@@ -41,4 +41,4 @@ Relevant Notes:
 - [[the commercial space station transition from ISS creates a gap risk that could end 25 years of continuous human presence in low Earth orbit]] — Axiom's financial difficulties are the single largest risk factor for the gap scenario
 
 Topics:
-- [[space exploration and development]]
+- space exploration and development

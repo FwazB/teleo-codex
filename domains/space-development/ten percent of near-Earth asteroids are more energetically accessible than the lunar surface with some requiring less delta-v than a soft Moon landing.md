@@ -38,4 +38,4 @@ Relevant Notes:
 - [[the Moon serves as a proving ground for Mars settlement because 2-day transit enables 180x faster iteration cycles than the 6-month Mars journey]] — lunar proximity advantage offsets asteroid energy advantage for development iteration
 
 Topics:
-- [[space exploration and development]]
+- space exploration and development

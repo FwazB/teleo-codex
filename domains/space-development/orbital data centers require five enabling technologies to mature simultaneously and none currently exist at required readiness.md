@@ -49,4 +49,4 @@ Relevant Notes:
 - [[modern AI accelerators are more radiation-tolerant than expected because Google TPU testing showed no hard failures up to 15 krad suggesting consumer chips may survive LEO environments]] — technology #4 showing promising early results
 
 Topics:
-- [[space exploration and development]]
+- space exploration and development

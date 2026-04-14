@@ -22,7 +22,7 @@ This two-track system has structural implications. It lowers the barrier for get
 ---
 
 ### Additional Evidence (extend)
-*Source: [[2025-12-05-fda-tempo-pilot-cms-access-digital-health-ckm]] | Added: 2026-03-31*
+*Source: 2025-12-05-fda-tempo-pilot-cms-access-digital-health-ckm | Added: 2026-03-31*
 
 TEMPO pilot creates the next layer of FDA digital health deregulation beyond the January 2026 CDS guidance: enforcement discretion for uncleared devices deployed in real-world Medicare settings. This is a structured pathway for collecting the outcomes data that traditional FDA review requires, creating a workaround for the regulatory pathway problem where companies need data to get clearance but need clearance to collect data at scale.
 

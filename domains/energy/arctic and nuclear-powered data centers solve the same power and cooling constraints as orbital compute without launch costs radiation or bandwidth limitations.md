@@ -47,4 +47,4 @@ Relevant Notes:
 - [[space-based computing at datacenter scale is blocked by thermal physics because radiative cooling in vacuum requires surface areas that grow faster than compute density]] — the physics constraint giving terrestrial alternatives their advantage
 
 Topics:
-- [[space exploration and development]]
+- space exploration and development

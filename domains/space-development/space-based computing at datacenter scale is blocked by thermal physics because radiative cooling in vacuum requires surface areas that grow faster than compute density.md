@@ -45,4 +45,4 @@ Relevant Notes:
 - [[distributed LEO inference networks could serve global AI requests at 4-20ms latency competitive with centralized terrestrial data centers for latency-tolerant workloads]] — the viable long-term use case
 
 Topics:
-- [[space exploration and development]]
+- space exploration and development

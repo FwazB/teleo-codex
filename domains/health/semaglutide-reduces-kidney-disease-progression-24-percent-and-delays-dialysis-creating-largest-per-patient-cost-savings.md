@@ -49,7 +49,7 @@ SELECT trial economic model shows $2,074 per-subject lifetime savings from avoid
 
 
 ### Additional Evidence (extend)
-*Source: [[2025-06-01-value-in-health-comprehensive-semaglutide-medicare-economics]] | Added: 2026-03-18*
+*Source: 2025-06-01-value-in-health-comprehensive-semaglutide-medicare-economics | Added: 2026-03-18*
 
 In the Medicare comprehensive model, CKD-related savings contribute $2,074 per subject treated, which is smaller than T2D savings ($14,431/subject) but still material. The 10-year modeling window may underestimate dialysis delay value since ESRD costs accumulate over longer periods. MASH savings were only $28M system-wide, suggesting treatment costs don't accumulate enough in the 10-year window to produce large offsets despite clinical efficacy.
 

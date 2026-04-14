@@ -40,4 +40,4 @@ Relevant Notes:
 - [[microgravity eliminates convection sedimentation and container effects producing measurably superior materials across fiber optics pharmaceuticals and semiconductors]] — microgravity is an advantage for manufacturing but a fundamental problem for mining
 
 Topics:
-- [[space exploration and development]]
+- space exploration and development

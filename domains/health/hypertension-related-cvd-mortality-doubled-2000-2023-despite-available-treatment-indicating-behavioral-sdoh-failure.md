@@ -33,12 +33,12 @@ This provides the strongest single empirical case for the claim that medical car
 ---
 
 ### Additional Evidence (extend)
-*Source: [[2024-xx-ajpm-cvd-mortality-trends-2010-2022-update-final-data]] | Added: 2026-03-31*
+*Source: 2024-xx-ajpm-cvd-mortality-trends-2010-2022-update-final-data | Added: 2026-03-31*
 
 US CVD age-adjusted mortality rate in 2022 returned to 2012 levels (434.6 per 100,000 for adults ≥35), erasing a decade of progress. Adults aged 35-54 experienced elimination of the preceding decade's CVD gains from 2019-2022, with 228,524 excess CVD deaths 2020-2022 (9% above expected). The midlife pattern is inconsistent with COVID harvesting (which primarily affects the frail elderly) and suggests structural disease load.
 
 ### Additional Evidence (extend)
-*Source: [[2024-06-xx-aha-hypertension-sdoh-systematic-review-57-studies]] | Added: 2026-03-31*
+*Source: 2024-06-xx-aha-hypertension-sdoh-systematic-review-57-studies | Added: 2026-03-31*
 
 Systematic review of 57 studies identifies the specific SDOH mechanisms: food insecurity, unemployment, poverty-level income, low education, and inadequate insurance independently predict hypertension prevalence and poor BP control. The review explicitly states that 'multilevel collaboration and community-engaged practices are necessary to reduce hypertension disparities — siloed clinical or technology interventions are insufficient.'
 
