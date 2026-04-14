@@ -36,7 +36,7 @@ Copy this into your PR description and fill it in:
 | File type | Example | Needs manifest? |
 |-----------|---------|-----------------|
 | Python application code | bot.py, app.py, alerting.py | Yes |
-| Shell scripts on VPS | extract-cron.sh, evaluate-trigger.sh | Yes |
+| Shell scripts on VPS | research-session.sh, auto-deploy.sh | Yes |
 | systemd service/timer files | teleo-bot.service | Yes |
 | Database migrations | ALTER TABLE, new tables | Yes |
 | HTML/CSS/JS served by app | dashboard.html, teleo-app | Yes |
