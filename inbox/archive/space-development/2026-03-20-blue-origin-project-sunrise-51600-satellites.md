@@ -7,9 +7,12 @@ date: 2026-03-20
 domain: space-development
 secondary_domains: [energy]
 format: article
-status: unprocessed
+status: processed
+processed_by: astra
+processed_date: 2026-04-14
 priority: high
 tags: [orbital-data-centers, Blue-Origin, Project-Sunrise, FCC, TeraWave, SSO, feasibility]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
