@@ -7,10 +7,11 @@ date: 2026-01-11
 domain: space-development
 secondary_domains: []
 format: article
-status: unprocessed
+status: null-result
 priority: high
 tags: [orbital-data-centers, axiom-space, kepler-communications, SDA, defense-demand, edge-compute]
 flagged_for_theseus: ["SDA interoperability standards connecting commercial ODC to national security architecture — the defense-commercial convergence Theseus tracks in AI governance context"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
