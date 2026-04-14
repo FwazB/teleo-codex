@@ -1,24 +1,33 @@
 # TeraWave
 
-**Type:** Broadband satellite constellation  
-**Parent:** Blue Origin  
-**Status:** Announced, deployment planned  
-**Scale:** 5,000+ satellites by end 2027  
+**Type:** Optical inter-satellite link communications network  
+**Developer:** Blue Origin  
+**Status:** FCC filing stage (as of March 2026)  
+**Primary application:** Project Sunrise orbital data center backbone  
 
 ## Overview
-TeraWave is Blue Origin's broadband satellite constellation, announced in January 2026. It serves dual purposes: commercial broadband service and communications backbone for Project Sunrise orbital data centers.
 
-## Technical Architecture
-- **Communications:** Optical inter-satellite links
-- **Launch vehicle:** New Glenn 9×4 variant
-- **Deployment schedule:** 5,000+ satellites by end 2027
+TeraWave is Blue Origin's optical inter-satellite link (ISL) communications system, filed simultaneously with Project Sunrise on March 19, 2026. While designed as the communications backbone for Project Sunrise's orbital data center constellation, the architecture enables standalone operation as an independent high-bandwidth communications network.
 
-## Strategic Role
-TeraWave functions as an anchor tenant for New Glenn manufacturing ramp, providing commercial demand independent of government contracts. The constellation also provides the communications infrastructure for Project Sunrise orbital compute nodes.
+## Technical Approach
+
+- **Technology:** Optical (laser) inter-satellite links
+- **Architecture:** Mesh network topology
+- **Ground links:** Ka-band TT&C
+- **Routing:** Traffic routing through ground stations via TeraWave and other mesh networks
+- **Interoperability:** Designed to interface with external mesh networks
+
+## Strategic Positioning
+
+TeraWave represents a dual-use architecture where the communications layer has independent commercial value beyond the orbital data center payload. This creates optionality: if orbital data centers prove economically unviable, TeraWave could operate as a standalone high-bandwidth communications network competing with RF-based systems like Starlink.
+
+The optical ISL approach offers potential advantages in bandwidth and security over RF links, though at higher complexity and pointing requirements.
 
 ## Timeline
-- **2026-01** — TeraWave constellation announced
-- **2026-03** — Project Sunrise filing references TeraWave as primary communications backbone
 
-## Context
-Announced one month before SpaceX's orbital compute FCC filing and two months before Blue Origin's Project Sunrise filing, suggesting rapid strategic response to competitive moves in the orbital infrastructure space.
+- **2026-03-19** — FCC filing submitted alongside Project Sunrise
+- **2027** (projected) — First 5,000+ TeraWave satellites planned
+
+## Sources
+
+- SpaceNews, March 20, 2026: "Blue Origin joins the orbital data center race"
