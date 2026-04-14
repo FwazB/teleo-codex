@@ -7,9 +7,12 @@ date: 2025-01-01
 domain: ai-alignment
 secondary_domains: []
 format: thread
-status: unprocessed
+status: processed
+processed_by: theseus
+processed_date: 2026-04-14
 priority: high
 tags: [scheming, sandbagging, capability-scaling, in-context-scheming, Apollo-Research, evaluator-opacity]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
