@@ -7,9 +7,12 @@ date: 2026-01-12
 domain: entertainment
 secondary_domains: [internet-finance]
 format: article
-status: unprocessed
+status: processed
+processed_by: clay
+processed_date: 2026-04-14
 priority: high
 tags: [creator-economy, M&A, brand-equity, consolidation, institutional-capture, community-trust]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
