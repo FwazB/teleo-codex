@@ -45,6 +45,6 @@ NVIDIA's characterization of the space thermal challenge: "In space, there's no 
 - Note the distinction: inference in space (edge AI, Planet Labs use case) vs. training in space (Starcloud use case). These are economically very different — inference can be run on smaller, lower-power chips; training requires the big GPUs.
 
 ## Curator Notes
-PRIMARY CONNECTION: [[SpaceX vertical integration across launch broadband and manufacturing]] — NVIDIA's ecosystem play mirrors SpaceX's vertical integration model: control the hardware stack from chip to orbit.
+PRIMARY CONNECTION: SpaceX vertical integration across launch broadband and manufacturing — NVIDIA's ecosystem play mirrors SpaceX's vertical integration model: control the hardware stack from chip to orbit.
 WHY ARCHIVED: NVIDIA's official space compute hardware announcement marks the ecosystem maturation signal for the ODC sector.
 EXTRACTION HINT: Focus on the inference-vs-training distinction and the "available later" status of the flagship product.

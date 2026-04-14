@@ -47,7 +47,7 @@ IEEE Spectrum's formal technical assessment of orbital data center economics and
 
 **What I expected but didn't find:** Any specific technical spec for what "solid but not heroic engineering" means in the thermal management context. The 3x cost ratio is useful, but the component breakdown (how much is from launch cost, hardware premiums, and thermal management design) would be more useful for tracking which constraint to watch.
 
-**KB connections:** [[energy cost thresholds activate industries the same way launch cost thresholds do]] — orbital compute has a cost threshold: 3x parity today, path to 1x parity requires both Starship at cadence AND thermal management breakthroughs. Both conditions must be met simultaneously.
+**KB connections:** energy cost thresholds activate industries the same way launch cost thresholds do — orbital compute has a cost threshold: 3x parity today, path to 1x parity requires both Starship at cadence AND thermal management breakthroughs. Both conditions must be met simultaneously.
 
 **Extraction hints:**
 - The 3x cost premium with "solid engineering" vs. 7-10x with current technology quantifies how much Starship's cost reduction has already improved the ODC economics without any deployment yet.

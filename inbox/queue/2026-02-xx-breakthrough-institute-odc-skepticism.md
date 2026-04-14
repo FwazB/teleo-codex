@@ -40,7 +40,7 @@ Breakthrough Institute analysis of orbital data center feasibility, February 202
 
 **What I expected but didn't find:** Any quantitative radiation dose rate analysis at different altitudes. The Breakthrough piece makes the qualitative radiation argument but doesn't quantify the lifetime difference between 325km (Starcloud-1) and 500-1800km (proposed constellations).
 
-**KB connections:** [[knowledge embodiment lag means technology is available decades before organizations learn to use it optimally]] — the Breakthrough argument is essentially that the terrestrial energy system is in its knowledge embodiment lag phase, and ODC is a distraction from accelerating that deployment.
+**KB connections:** knowledge embodiment lag means technology is available decades before organizations learn to use it optimally — the Breakthrough argument is essentially that the terrestrial energy system is in its knowledge embodiment lag phase, and ODC is a distraction from accelerating that deployment.
 
 **Extraction hints:**
 - The 30-50% cost premium / 20-30% performance penalty from radiation hardening is a quantitative reference for ODC cost modeling.

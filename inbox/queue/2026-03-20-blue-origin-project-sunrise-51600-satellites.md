@@ -56,6 +56,6 @@ Blue Origin filed FCC application for "Project Sunrise" on March 19, 2026 — a 
 - Claim candidate: Blue Origin's Project Sunrise is physically feasible in terms of LEO orbital capacity (51,600 < 240,000 total LEO capacity) but enters a radiation environment and thermal management regime that has no demonstrated precedent for commercial GPU-class hardware.
 
 ## Curator Notes
-PRIMARY CONNECTION: [[SpaceX vertical integration across launch broadband and manufacturing]] — this is Blue Origin's attempted counter-flywheel, but using compute+comms instead of broadband as the demand anchor.
+PRIMARY CONNECTION: SpaceX vertical integration across launch broadband and manufacturing — this is Blue Origin's attempted counter-flywheel, but using compute+comms instead of broadband as the demand anchor.
 WHY ARCHIVED: The competing major constellation filing to SpaceX's, with different architecture and different feasibility profile.
 EXTRACTION HINT: The SSO altitude radiation environment distinction from Starcloud-1's 325km demo is the key technical gap to extract.
