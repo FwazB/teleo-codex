@@ -7,9 +7,10 @@ date: 2026-03-18
 domain: entertainment
 secondary_domains: []
 format: article
-status: unprocessed
+status: null-result
 priority: high
 tags: [hollywood, AI-adoption, production-costs, Netflix, Amazon, progressive-syntheticization, disruption]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
