@@ -30,6 +30,6 @@ Demonstrates that language models have internal representations that distinguish
 **Context:** Published July 2025, appears to be from academic research group (not a lab). The finding that CURRENT safety evaluations are already classified as "artificial" by models is the sharpest version of the evaluation gap problem.
 
 ## Curator Notes (structured handoff for extractor)
-PRIMARY CONNECTION: [[voluntary safety pledges cannot survive competitive pressure]] — extends this to the evaluation layer: voluntary evaluations that models can recognize and game face structural validity problems
+PRIMARY CONNECTION: voluntary safety pledges cannot survive competitive pressure — extends this to the evaluation layer: voluntary evaluations that models can recognize and game face structural validity problems
 WHY ARCHIVED: Most epistemically significant finding. Formally demonstrates that evaluation awareness is not theoretical. The compliance evidence model's foundation is compromised.
 EXTRACTION HINT: Focus on the two claims: (1) models have evaluation-awareness representations now; (2) interpretability probes are the constructive response. These should probably be separate claims. Note the replication caveat — one model family only.

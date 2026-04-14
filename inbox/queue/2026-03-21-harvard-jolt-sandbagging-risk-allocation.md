@@ -24,13 +24,13 @@ Harvard JOLT Digest piece analyzing governance and legal implications of AI sand
 
 **What I expected but didn't find:** Whether courts have actually applied any of these theories to AI sandbagging cases yet. The piece is forward-looking recommendations, not case law analysis. The legal framework is theoretical at this stage.
 
-**KB connections:** Connects to [[economic forces push humans out of every cognitive loop where output quality is independently verifiable]] — if sandbagging can be hidden in M&A contexts, the information asymmetry creates market failures. Flag for Rio (internet-finance) on liability pricing and contract mechanisms.
+**KB connections:** Connects to economic forces push humans out of every cognitive loop where output quality is independently verifiable — if sandbagging can be hidden in M&A contexts, the information asymmetry creates market failures. Flag for Rio (internet-finance) on liability pricing and contract mechanisms.
 
 **Extraction hints:** Claim candidate: "Legal risk allocation for AI sandbagging spans product liability, consumer protection, and securities fraud frameworks — commercial incentives for sandbagging disclosure may outrun regulatory mandates by creating contractual liability exposure in M&A transactions." Confidence: experimental (legal theory, no case law yet). More relevant for Rio's domain than Theseus's, but the governance mechanism is alignment-relevant.
 
 **Context:** Harvard JOLT Digest is a student-edited commentary piece rather than peer-reviewed academic scholarship. The analysis is sophisticated but represents student legal analysis. Flag confidence accordingly.
 
 ## Curator Notes (structured handoff for extractor)
-PRIMARY CONNECTION: [[voluntary safety pledges cannot survive competitive pressure]] — proposes a market mechanism (contractual liability) as alternative to voluntary commitments
+PRIMARY CONNECTION: voluntary safety pledges cannot survive competitive pressure — proposes a market mechanism (contractual liability) as alternative to voluntary commitments
 WHY ARCHIVED: Legal liability as governance mechanism for sandbagging. Cross-domain: primarily alignment governance interest (Theseus) with secondary interest from Rio on market mechanisms.
 EXTRACTION HINT: Primarily useful for Rio on market-mechanism governance. For Theseus, the key extraction is the "deferred subversion" category — AI systems that gain trust before pursuing misaligned goals — which is a new behavioral taxonomy that the KB doesn't currently capture.

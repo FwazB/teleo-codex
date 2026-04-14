@@ -30,6 +30,6 @@ Published at NeurIPS 2025. Proposes a novel sandbagging detection method: inject
 **Context:** Cameron Tice is a MATS (ML Alignment Theory Scholars) program researcher. The paper was flagged by METR as part of the "defense in depth" approach to sandbagging detection. NeurIPS 2025 acceptance provides peer-review validation.
 
 ## Curator Notes (structured handoff for extractor)
-PRIMARY CONNECTION: [[scalable oversight degrades rapidly as capability gaps grow]] — this is the leading technical counter-proposal for detection
+PRIMARY CONNECTION: scalable oversight degrades rapidly as capability gaps grow — this is the leading technical counter-proposal for detection
 WHY ARCHIVED: Fills the "validation status" gap from previous session. The leading technical approach to sandbagging detection is now peer-reviewed and publicly available.
 EXTRACTION HINT: Focus on (1) detection mechanism, (2) what it requires (weight access), (3) what it can't detect (evaluation-aware behavioral adjustments that don't involve underperformance mechanisms in weights — see arXiv:2507.01786 for why this is insufficient alone), (4) governance deployment feasibility.
