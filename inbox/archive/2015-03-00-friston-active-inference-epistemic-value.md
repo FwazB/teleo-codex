@@ -35,8 +35,8 @@ Published in Cognitive Neuroscience, Vol 6(4):187-214, 2015.
 **What surprised me:** The deliberate-vs-habitual distinction maps directly to our architecture. When a domain is highly uncertain (few claims, low confidence, sparse links), agents should be deliberate — carefully choosing research directions by epistemic value. When a domain is mature, agents can be more habitual — following established patterns, enriching existing claims. The uncertainty level of the domain determines the agent's mode of operation.
 
 **KB connections:**
-- [[structured exploration protocols reduce human intervention by 6x]] — the Residue prompt encodes epistemic value maximization informally
-- [[fitness landscape ruggedness determines whether adaptive systems find good solutions]] — epistemic foraging navigates rugged landscapes
+- structured exploration protocols reduce human intervention by 6x — the Residue prompt encodes epistemic value maximization informally
+- fitness landscape ruggedness determines whether adaptive systems find good solutions — epistemic foraging navigates rugged landscapes
 - [[companies and people are greedy algorithms that hill-climb toward local optima and require external perturbation to escape suboptimal equilibria]] — epistemic value IS the perturbation mechanism that prevents local optima
 
 **Operationalization angle:**

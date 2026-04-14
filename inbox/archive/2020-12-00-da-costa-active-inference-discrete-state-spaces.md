@@ -36,7 +36,7 @@ Published in Journal of Mathematical Psychology, December 2020. Also on arXiv: h
 
 **KB connections:**
 - [[biological systems minimize free energy to maintain their states and resist entropic decay]] — this is the technical formalization
-- [[structured exploration protocols reduce human intervention by 6x]] — the Residue prompt as an informal EFE-minimizing protocol
+- structured exploration protocols reduce human intervention by 6x — the Residue prompt as an informal EFE-minimizing protocol
 
 **Operationalization angle:**
 1. **Claim graph as discrete state-space**: Our KB can be modeled as a discrete state-space where each state is a configuration of claims, confidence levels, and wiki links. Research actions move between states by adding/enriching claims.

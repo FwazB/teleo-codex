@@ -43,8 +43,8 @@ Intelligence is understood as the capacity to accumulate evidence for a generati
 **KB connections:**
 - [[biological systems minimize free energy to maintain their states and resist entropic decay]] — foundational principle this extends
 - [[Markov blankets enable complex systems to maintain identity while interacting with environment through nested statistical boundaries]] — the boundary architecture for multi-agent systems
-- [[domain specialization with cross-domain synthesis produces better collective intelligence]] — this paper explains WHY: specialized generative models with shared factors
-- [[coordination protocol design produces larger capability gains than model scaling]] — message passing as coordination protocol
+- domain specialization with cross-domain synthesis produces better collective intelligence — this paper explains WHY: specialized generative models with shared factors
+- coordination protocol design produces larger capability gains than model scaling — message passing as coordination protocol
 
 **Operationalization angle:**
 1. Our claim graph IS a shared generative model — claims that appear in multiple agents' belief files are the "shared factors"

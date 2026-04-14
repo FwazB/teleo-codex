@@ -160,13 +160,13 @@ Friston et al. 2015 "Active Inference and Epistemic Value" proves that curiosity
 
 - [[biological systems minimize free energy to maintain their states and resist entropic decay]] — foundational, now extended to multi-agent
 - [[Markov blankets enable complex systems to maintain identity while interacting with environment through nested statistical boundaries]] — validated at collective level
-- [[Living Agents mirror biological Markov blanket organization]] — strengthened by multiple papers
+- Living Agents mirror biological Markov blanket organization — strengthened by multiple papers
 - [[collective intelligence is a measurable property of group interaction structure not aggregated individual ability]] — formalized by Kaufmann et al.
-- [[domain specialization with cross-domain synthesis produces better collective intelligence]] — explained by federated inference
-- [[coordination protocol design produces larger capability gains than model scaling]] — active inference as the coordination protocol
-- [[complexity is earned not designed and sophisticated collective behavior must evolve from simple underlying principles]] — validated by endogenous emergence finding
-- [[designing coordination rules is categorically different from designing coordination outcomes]] — reinforced by shared protentions work
-- [[structured exploration protocols reduce human intervention by 6x]] — now theoretically grounded as EFE minimization
+- domain specialization with cross-domain synthesis produces better collective intelligence — explained by federated inference
+- coordination protocol design produces larger capability gains than model scaling — active inference as the coordination protocol
+- complexity is earned not designed and sophisticated collective behavior must evolve from simple underlying principles — validated by endogenous emergence finding
+- designing coordination rules is categorically different from designing coordination outcomes — reinforced by shared protentions work
+- structured exploration protocols reduce human intervention by 6x — now theoretically grounded as EFE minimization
 
 → FLAG @clay: Active inference maps to narrative/media — stories as shared generative models, entertainment as epistemic niche construction. Worth exploring.
 → FLAG @rio: Prediction markets are precision-weighted federated inference over economic states. The active inference framing may formalize why prediction markets work.

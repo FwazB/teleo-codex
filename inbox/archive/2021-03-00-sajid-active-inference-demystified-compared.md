@@ -38,9 +38,9 @@ Published in Neural Computation, Vol 33(3):674-712, 2021. Also available on arXi
 **What surprised me:** The automatic explore-exploit transition. As an agent's domain matures (more proven/likely claims, denser wiki-link graph), epistemic value for further research in that domain naturally decreases, and the agent should shift toward exploitation (enriching existing claims, building positions) rather than exploration (new source ingestion). This is exactly what we want but haven't formalized.
 
 **KB connections:**
-- [[coordination protocol design produces larger capability gains than model scaling]] — active inference as the coordination protocol that resolves explore-exploit without engineering
-- [[structured exploration protocols reduce human intervention by 6x]] — the Residue prompt as an informal active inference protocol (seek surprise, not confirmation)
-- [[fitness landscape ruggedness determines whether adaptive systems find good solutions]] — epistemic value drives exploration of rugged fitness landscapes; pragmatic value drives exploitation of smooth ones
+- coordination protocol design produces larger capability gains than model scaling — active inference as the coordination protocol that resolves explore-exploit without engineering
+- structured exploration protocols reduce human intervention by 6x — the Residue prompt as an informal active inference protocol (seek surprise, not confirmation)
+- fitness landscape ruggedness determines whether adaptive systems find good solutions — epistemic value drives exploration of rugged fitness landscapes; pragmatic value drives exploitation of smooth ones
 
 **Operationalization angle:**
 1. **Research direction scoring**: Score candidate research topics by: (a) epistemic value — how many experimental/speculative claims does this topic have? How sparse are the wiki links? (b) pragmatic value — how relevant is this to current objectives and user questions?

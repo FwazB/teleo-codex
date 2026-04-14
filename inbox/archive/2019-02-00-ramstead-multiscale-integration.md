@@ -35,7 +35,7 @@ Published in Synthese, 2019 (epub). Also via PMC: https://pmc.ncbi.nlm.nih.gov/a
 **KB connections:**
 - [[Markov blankets enable complex systems to maintain identity while interacting with environment through nested statistical boundaries]] — extends the blanket formalism to cognitive systems
 - [[emergence is the fundamental pattern of intelligence from ant colonies to brains to civilizations]] — provides the formal framework
-- [[human civilization passes falsifiable superorganism criteria]] — eusocial insect parallel
+- human civilization passes falsifiable superorganism criteria — eusocial insect parallel
 
 **Operationalization angle:**
 1. **Additive free energy as metric**: Total KB uncertainty = sum of (domain uncertainties) + (cross-domain boundary uncertainties). Both need attention. An agent that reduces its own uncertainty but doesn't connect to other domains has only partially reduced collective free energy.

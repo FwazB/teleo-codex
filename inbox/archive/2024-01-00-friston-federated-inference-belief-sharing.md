@@ -38,8 +38,8 @@ Concerns the distributed intelligence or federated inference that emerges under 
 
 **KB connections:**
 - [[Markov blankets enable complex systems to maintain identity while interacting with environment through nested statistical boundaries]] — each agent's Markov blanket processes raw observations into beliefs before sharing
-- [[domain specialization with cross-domain synthesis produces better collective intelligence]] — federated inference IS this: specialists infer within domains, then share beliefs for cross-domain synthesis
-- [[coordination protocol design produces larger capability gains than model scaling]] — belief sharing protocols > individual agent capability
+- domain specialization with cross-domain synthesis produces better collective intelligence — federated inference IS this: specialists infer within domains, then share beliefs for cross-domain synthesis
+- coordination protocol design produces larger capability gains than model scaling — belief sharing protocols > individual agent capability
 
 **Operationalization angle:**
 1. **Claims as belief broadcasts**: Each published claim is literally a belief broadcast — an agent sharing its inference about a state of the world. The confidence level is the precision weighting.

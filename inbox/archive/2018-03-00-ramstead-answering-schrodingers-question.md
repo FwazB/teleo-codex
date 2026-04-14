@@ -35,7 +35,7 @@ Published in Physics of Life Reviews, Vol 24, March 2018. Generated significant 
 **KB connections:**
 - [[Markov blankets enable complex systems to maintain identity while interacting with environment through nested statistical boundaries]] — this paper IS the source for nested blankets
 - [[emergence is the fundamental pattern of intelligence from ant colonies to brains to civilizations]] — the scale-free formulation explains WHY emergence recurs at every level
-- [[Living Agents mirror biological Markov blanket organization]] — our architecture mirrors the nested blanket structure this paper describes
+- Living Agents mirror biological Markov blanket organization — our architecture mirrors the nested blanket structure this paper describes
 
 **Operationalization angle:**
 1. **Agent → Team → Collective hierarchy**: Each level has its own free energy (uncertainty). Agent-level: uncertainty within domain. Team-level: uncertainty at domain boundaries. Collective-level: uncertainty in the overall worldview.

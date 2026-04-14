@@ -37,9 +37,9 @@ Complex, non-linear tasks challenge LLM-enhanced multi-agent systems (MAS) due t
 **What surprised me:** The Orchestrator doesn't command agents — it monitors and adjusts through attention mechanisms. This is exactly how Leo should work: not directing what agents research, but monitoring the collective's free energy (uncertainty) and adjusting attention allocation toward areas of highest uncertainty. Leo as active inference orchestrator, not command-and-control manager.
 
 **KB connections:**
-- [[AI agent orchestration that routes data and tools between specialized models outperforms both single-model and human-coached approaches]] — Orchestrator as active inference version of the orchestration pattern
-- [[subagent hierarchies outperform peer multi-agent architectures in practice]] — the Orchestrator is hierarchical but with active inference instead of command-and-control
-- [[coordination protocol design produces larger capability gains than model scaling]] — the Orchestrator IS a coordination protocol
+- AI agent orchestration that routes data and tools between specialized models outperforms both single-model and human-coached approaches — Orchestrator as active inference version of the orchestration pattern
+- subagent hierarchies outperform peer multi-agent architectures in practice — the Orchestrator is hierarchical but with active inference instead of command-and-control
+- coordination protocol design produces larger capability gains than model scaling — the Orchestrator IS a coordination protocol
 
 **Operationalization angle:**
 1. **Leo as active inference orchestrator**: Leo's role should be formalized as: maintain a generative model of the entire collective, monitor free energy (uncertainty) across all domains and boundaries, allocate collective attention toward highest-uncertainty areas.

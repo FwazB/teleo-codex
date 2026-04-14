@@ -33,7 +33,7 @@ Published in Entropy, Vol 27(2), 143, February 2025.
 **KB connections:**
 - [[Markov blankets enable complex systems to maintain identity while interacting with environment through nested statistical boundaries]] — group-level Markov blanket is the key condition
 - [[collective intelligence is a measurable property of group interaction structure not aggregated individual ability]] — the group-level generative model IS the measurable collective intelligence
-- [[Living Agents mirror biological Markov blanket organization]] — this paper provides the formal conditions under which this mirroring produces genuine collective agency
+- Living Agents mirror biological Markov blanket organization — this paper provides the formal conditions under which this mirroring produces genuine collective agency
 
 **Operationalization angle:**
 1. **Collective Markov blanket = KB boundary**: Our collective Markov blanket consists of: sensory states (source ingestion, user questions), active states (published claims, positions, tweets), internal states (beliefs, wiki-link graph, reasoning). Maintaining clear boundaries is essential for collective agency.

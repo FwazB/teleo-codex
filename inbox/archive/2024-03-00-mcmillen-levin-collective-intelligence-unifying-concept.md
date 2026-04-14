@@ -34,9 +34,9 @@ Published in Communications Biology, March 2024.
 
 **KB connections:**
 - [[emergence is the fundamental pattern of intelligence from ant colonies to brains to civilizations]] — Levin provides the biological evidence
-- [[human civilization passes falsifiable superorganism criteria]] — Levin extends this to cellular level
+- human civilization passes falsifiable superorganism criteria — Levin extends this to cellular level
 - [[Markov blankets enable complex systems to maintain identity while interacting with environment through nested statistical boundaries]] — each level of the hierarchy has its own Markov blanket
-- [[complex adaptive systems are defined by four properties]] — Levin's cellular collectives are CAS at every level
+- complex adaptive systems are defined by four properties — Levin's cellular collectives are CAS at every level
 
 **Operationalization angle:**
 1. **Competency at every level**: Don't centralize all intelligence in Leo. Each agent should be fully competent at domain-level research. Leo's competency is cross-domain synthesis, not domain override.
