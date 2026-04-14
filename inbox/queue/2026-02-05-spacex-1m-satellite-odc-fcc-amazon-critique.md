@@ -42,13 +42,13 @@ SpaceX filed FCC application January 30, 2026 for authority to launch up to 1 mi
 
 **What I expected but didn't find:** Any technical specification in the FCC filing about radiation hardening, thermal management design, or compute architecture. The filing is at the level of "we want to launch satellites to do compute" — no engineering substance.
 
-**KB connections:** [[orbital debris is a classic commons tragedy]] — 1M satellites dramatically increases Kessler syndrome risk. MIT TR notes LEO capacity may be limited to ~240,000 satellites across all shells. SpaceX is filing for 4x physical capacity.
+**KB connections:** orbital debris is a classic commons tragedy — 1M satellites dramatically increases Kessler syndrome risk. MIT TR notes LEO capacity may be limited to ~240,000 satellites across all shells. SpaceX is filing for 4x physical capacity.
 
 **Extraction hints:**
 - CLAIM CANDIDATE (DIVERGENCE): SpaceX's 1M satellite ODC filing may be a spectrum-reservation strategy (filing > engineering plan) rather than an engineering commitment — consistent with SpaceX's Starlink mega-constellation filing history. Diverges with literal interpretation as a deployment plan.
 - Note: This filing is filed under SpaceX's regulatory authority, not an engineering review.
 
 ## Curator Notes
-PRIMARY CONNECTION: [[SpaceX vertical integration across launch broadband and manufacturing]] — this is SpaceX potentially vertically integrating into compute (via Starlink network + xAI + ODC constellation).
+PRIMARY CONNECTION: SpaceX vertical integration across launch broadband and manufacturing — this is SpaceX potentially vertically integrating into compute (via Starlink network + xAI + ODC constellation).
 WHY ARCHIVED: The authoritative statement of the anti-ODC case at mass scale. Amazon's 44x launch capacity math is the clearest single data point against SpaceX's constellation claims.
 EXTRACTION HINT: Focus on the launch cadence math (44x gap) as the binding physical constraint, not just the cost or technology constraints.

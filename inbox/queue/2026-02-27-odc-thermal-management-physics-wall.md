@@ -47,7 +47,7 @@ Technical analysis of heat dissipation constraints for orbital data centers, pub
 
 **What I expected but didn't find:** Any analysis of what fraction of satellite mass is consumed by radiators vs. compute vs. solar panels. This mass ratio is critical for the economics: if 70% of mass is radiator and solar, then 30% is compute — which means the compute density is much lower than terrestrial data centers.
 
-**KB connections:** [[power is the binding constraint on all space operations]] — extends directly: power generation (solar panels) and power dissipation (radiators) are the two dominant mass fractions for any ODC satellite. The compute itself may be the smallest mass component.
+**KB connections:** power is the binding constraint on all space operations — extends directly: power generation (solar panels) and power dissipation (radiators) are the two dominant mass fractions for any ODC satellite. The compute itself may be the smallest mass component.
 
 **Extraction hints:**
 - CLAIM CANDIDATE: Orbital data centers face a physics-based thermal constraint requiring ~1,200 sq meters of radiator per megawatt of waste heat, making the 1,200 sq km of radiator area needed for 1 GW of compute a structural ceiling on constellation-scale AI training.

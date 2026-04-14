@@ -40,7 +40,7 @@ Harvard astrophysicist Avi Loeb's April 2026 critique of SpaceX's orbital data c
 
 **What I expected but didn't find:** Loeb's piece focuses on physics but doesn't address whether the correct comparison is to 100 GW in a first deployment vs. starting small (Starcloud-3's 200 kW first, scaling over decades). The critique is against the stated vision, not the early stages.
 
-**KB connections:** Connects to [[power is the binding constraint on all space operations]] — for ODC, power generation and thermal dissipation are inseparably linked binding constraints.
+**KB connections:** Connects to power is the binding constraint on all space operations — for ODC, power generation and thermal dissipation are inseparably linked binding constraints.
 
 **Extraction hints:**
 - The 100 GW / 100 million sq meter solar array requirement is the clearest physics-based evidence that SpaceX's 1M satellite ODC vision is in the "science fiction" category for the foreseeable future.
