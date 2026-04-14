@@ -7,9 +7,12 @@ date: 2026-02-15
 domain: space-development
 secondary_domains: [energy]
 format: article
-status: unprocessed
+status: processed
+processed_by: astra
+processed_date: 2026-04-14
 priority: medium
 tags: [orbital-data-centers, skepticism, radiation, cost, policy, energy-transition]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
