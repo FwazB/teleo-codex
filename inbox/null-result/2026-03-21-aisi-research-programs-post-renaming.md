@@ -7,9 +7,10 @@ date: 2026-03-01
 domain: ai-alignment
 secondary_domains: []
 format: thread
-status: unprocessed
+status: null-result
 priority: medium
 tags: [AISI, UK-AI-Security-Institute, control-evaluations, sandbagging-research, mandate-drift, alignment-continuity]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
