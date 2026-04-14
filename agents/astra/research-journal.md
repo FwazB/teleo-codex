@@ -4,6 +4,30 @@ Cross-session pattern tracker. Review after 5+ sessions for convergent observati
 
 ---
 
+## Session 2026-04-14
+
+**Question:** What is the actual TRL of in-orbit computing hardware — can radiation hardening, thermal management, and power density support the orbital data center thesis at any meaningful scale?
+
+**Belief targeted:** Belief 2 — "Launch cost is the keystone variable." Disconfirmation test: if ODC is technically infeasible regardless of launch cost, the demand signal that would make Starship at 1M sats/year real collapses — testing whether any downstream industry actually depends on the keystone variable in a falsifiable way.
+
+**Disconfirmation result:** NOT FALSIFIED — STRONGLY VALIDATED AND GIVEN A SPECIFIC NUMBER. The ODC sector IS developing (Axiom/Kepler nodes operational January 2026, Starcloud-1 H100 operating since November 2025, $170M Series A in March 2026). More importantly: Starcloud CEO explicitly stated that Starcloud-3's cost competitiveness requires ~$500/kg launch cost. This is the first explicitly stated industry activation threshold discovered in the research archive — Belief 2 now has a specific, citable, falsifiable downstream industry that activates at a specific price. The belief is not just theoretically supported; it has a concrete test case.
+
+**Key finding:** Thermal management is the binding physical constraint on ODC scaling — not launch cost, not radiation hardening, not orbital debris. The 1,200 sq meters of radiator required per MW of waste heat is a physics-based ceiling that doesn't yield to cheaper launches or better chips. For gigawatt-scale AI training ODCs, required radiator area is 1.2 km² — a ~35m × 35m radiating surface per megawatt. Starcloud-2 (October 2026) will carry "the largest commercial deployable radiator ever sent to space" — for a multi-GPU demonstrator. This means thermal management is already binding at small scale, not a future problem.
+
+**Secondary finding:** The ODC sector splits into two fundamentally different use cases: (1) edge inference for space assets — already operational (Axiom/Kepler, Planet Labs), solving the on-orbit data processing problem; and (2) AI training competition with terrestrial data centers — speculative, 2030s+, requires $500/kg launch + large radiators + radiation-hardened multi-year hardware. Nearly all current deployments are edge inference, not training. The media/investor framing of ODC conflates these two distinct markets.
+
+**Pattern update:**
+- **Pattern 11 (ODC sector):** UPGRADED from Gate 0 (announcement) to Gate 1a (multiple proof-of-concept hardware systems in orbit, significant investment formation, hardware ecosystem crystallizing). NOT yet Gate 1b (economic viability). The upgrade is confirmed by Axiom/Kepler operational nodes + Starcloud-1 H100 operation + $170M investment at $1.1B valuation.
+- **Pattern 2 (Institutional Timelines Slipping):** NG-3 slip to April 16 (from February 2026 original) — 7-8 weeks of slip, consistent with the pattern's 16+ consecutive confirmation sessions. Blue Origin's Project Sunrise 5,000-sat-by-2027 claim vs. ~3 launches in 16 months is the most extreme execution gap quantification yet.
+- **New Pattern 13 candidate — "Spectrum Reservation Overclaiming":** SpaceX's 1M satellite filing likely exceeds total LEO physical capacity (240,000 satellites across all shells per MIT TR). This may be a spectrum/orbital reservation play rather than an engineering plan — consistent with SpaceX's Starlink mega-filing history. If confirmed across two cases (Starlink early filings vs. actual deployments), this becomes a durable pattern: large satellite system filings overstate constellation scale to lock up frequency coordination rights.
+
+**Confidence shift:**
+- Belief 2 (launch cost keystone): STRONGER — found the first explicit downstream industry activation threshold: ODC activates at ~$500/kg. Belief now has a specific falsifiable test case.
+- Belief 12 (AI datacenter demand → nuclear renaissance): UNCHANGED for near-term (2025-2030). ODC capacity is in megawatts, nuclear renaissance is about hundreds of GW. The 2030+ picture is more complicated but the 2025-2030 claim is unaffected.
+- Pattern 11 ODC Gate 1a: upgraded from Gate 0 (announcement/R&D) to Gate 1a (demonstrated hardware, investment).
+
+---
+
 ## Session 2026-04-11
 
 **Question:** How does NASA's architectural pivot from Lunar Gateway to Project Ignition surface base change the attractor state timeline and structure, and does Blue Origin's Project Sunrise filing alter the ODC competitive landscape?
