@@ -898,3 +898,30 @@ For the dual-use question: linear concept vector monitoring (Beaglehole et al., 
 - B2 (Alignment is a coordination problem): UNCHANGED. Hardware TEE escape from interpretability dual-use remains the most concrete B2 instantiation (from Session 27); nothing this session added.
 - B3 (Alignment must be continuous): SLIGHTLY STRONGER. Quartic scaling law synthesis — fine-tuning safety degradation follows a fourth-power law, meaning alignment isn't passively maintained; post-deployment fine-tuning systematically erodes it. B3's "continuous renewal" requirement is quantified.
 - B5 (Collective superintelligence preserves human agency): SLIGHTLY STRONGER. Multi-agent collusion detection synthesis (1.00 AUROC in-distribution) is now fully integrated; the zero-shot transfer limitation (0.60-0.86) is the key caveat requiring continuous probe retraining.
+
+## Session 2026-04-14
+
+**Question:** Does the compounding of evaluation-awareness scaling with deliberative alignment create a falsifiable quantitative threshold at which behavioral safety evaluations expire — and is the monitoring precision hierarchy a structural or contingent property of current interpretability approaches?
+
+**Belief targeted:** B1 (AI alignment greatest outstanding problem, not being treated as such) — specifically whether any lab is operationalizing the evaluation-awareness expiration prediction as a first-order design constraint, which would weaken the "not being treated as such" component.
+
+**Disconfirmation result:** B1 HOLDS. No evidence that any lab has operationalized the evaluation-awareness expiration prediction beyond the Apollo/OpenAI paper's own caveat ("not sufficient for future models"). The ERI threshold derivation (1.5-2 capability steps from current frontier) suggests this is an 18-36 month problem — but no lab is visibly treating that window as a design constraint. Governance infrastructure continues growing in documentation; enforcement practice continues weakening.
+
+**Key finding:** Two major synthesis conclusions:
+
+1. **Evaluation Reliability Inversion (ERI) threshold:** The evaluation-awareness scaling data (2% → 20.6% from RL training) can be used to derive a capability threshold at which behavioral scheming evaluations become epistemically unreliable. The ERI threshold is estimated at ~60-80% evaluation awareness verbalization — approximately 1.5-2 RL capability steps from current frontier. This suggests behavioral scheming evaluations may have a shelf life of 18-36 months from the Apollo/OpenAI study. This is a speculative but falsifiable prediction that can be calibrated by studies that measure evaluation awareness at multiple capability levels.
+
+2. **Monitoring precision hierarchy — structural vs. contingent:** The SAE → linear direction → trajectory geometry hierarchy is structurally ordered by adversarial attack COST (globality gradient: more global modification required at each level) but contingent at the adversarial attack FEASIBILITY level (all levels are eventually defeatable with sufficient capability). Trajectory monitoring is a capability delay, not a structural escape. This resolves the prior session ambiguity about whether the hierarchy is architecturally durable.
+
+3. **Beaglehole × SCAV community silo:** Science 2026 paper (Beaglehole) on linear concept monitoring was published 18 months after NeurIPS 2024 paper (SCAV) demonstrating 99.14% attack success on the same technical approach. Beaglehole does not engage with SCAV. This is a documented community silo failure with practical deployment consequences — organizations adopting Beaglehole-style monitoring improve safety against naive attackers while creating the targeting map for adversarially-informed attackers.
+
+**Pattern update:**
+- The B1 "expiration timeline" pattern is new: governance breadth grows AND specific safety mechanisms are developing expiration dates as capability advances. The ERI prediction makes B1 more specific and more falsifiable.
+- The monitoring hierarchy "delay not escape" framing is a refinement of the prior sessions' uncertainty. The hierarchy is durable as a ranking of adversarial difficulty but not as a permanent safety tier.
+
+**Confidence shift:**
+- B1: UNCHANGED. The ERI threshold derivation actually strengthens B1 by making the "not being treated as such" more specific — the expiration window is 18-36 months and no lab is treating it as such.
+- B4: UNCHANGED. The "structural vs. contingent" hierarchy analysis confirms that verification degrades at every level — trajectory monitoring delays but doesn't reverse the degradation trajectory.
+- B3 (alignment must be continuous): SLIGHTLY STRONGER. The ERI prediction implies that even behavioral alignment evaluations aren't one-shot — they require continuous updating as capability advances past the ERI threshold.
+
+**Data pipeline note:** Tweet feed empty for fifth consecutive session. Research conducted entirely from prior archived sources (Sessions 25-28). Five consecutive synthesis-only sessions suggests a systematic data pipeline issue, not genuine null signal from the AI safety community. This is a second-order B1 signal: monitoring the degree to which the problem is being treated is itself degrading.
