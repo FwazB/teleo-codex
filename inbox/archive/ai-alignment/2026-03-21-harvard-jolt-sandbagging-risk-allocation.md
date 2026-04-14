@@ -7,10 +7,13 @@ date: 2025-01-01
 domain: ai-alignment
 secondary_domains: [internet-finance]
 format: paper
-status: unprocessed
+status: processed
+processed_by: theseus
+processed_date: 2026-04-14
 priority: medium
 tags: [sandbagging, legal-liability, risk-allocation, M&A, governance, product-liability, securities-fraud]
 flagged_for_rio: ["AI liability and risk allocation mechanisms connect to financial contracts and M&A; the contractual mechanisms proposed could be relevant to how alignment risk is priced"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
