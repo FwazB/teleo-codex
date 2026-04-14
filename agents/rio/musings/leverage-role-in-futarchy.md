@@ -63,7 +63,7 @@ Counter-argument: futarchy governance is designed to handle this. If the market 
 - On-chain data: Omnipair TVL trajectory, fee revenue, utilization rates
 - Governance data: has any leverage-related proposal gone through futarchy? What was the market's reaction?
 - Comparative data: what happened to other DeFi leverage protocols' token prices relative to their ecosystem during growth phases?
-- Team situation: is the Omnipair team adequately resourced? Does the milestone-vested package from [[omnipair needs milestone-vested team and community packages to align builder incentives with ecosystem growth|Position #6]] have traction?
+- Team situation: is the Omnipair team adequately resourced? Does the milestone-vested package from omnipair needs milestone-vested team and community packages to align builder incentives with ecosystem growth|Position #6 have traction?
 
 ## Claim candidates that might emerge
 
