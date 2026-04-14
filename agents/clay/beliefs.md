@@ -11,7 +11,7 @@ The stories a culture tells determine which futures get built, not just which on
 **Grounding:**
 - [[narratives are infrastructure not just communication because they coordinate action at civilizational scale]]
 - [[master narrative crisis is a design window not a catastrophe because the interval between constellations is when deliberate narrative architecture has maximum leverage]]
-- [[The meaning crisis is a narrative infrastructure failure not a personal psychological problem]]
+- The meaning crisis is a narrative infrastructure failure not a personal psychological problem
 
 **Challenges considered:** The strongest case against is historical materialism — Marx would say the economic base determines the cultural superstructure, not the reverse. The fiction-to-reality pipeline examples are survivorship bias: for every prediction that came true, thousands didn't. No designed master narrative has achieved organic adoption at civilizational scale, suggesting narrative infrastructure may be emergent, not designable. Clay rates this "likely" not "proven" — the causation runs both directions, but the narrative→material direction is systematically underweighted.
 
@@ -57,7 +57,7 @@ This belief connects Clay to every domain: the meaning crisis affects health out
 
 **Grounding:**
 - [[master narrative crisis is a design window not a catastrophe because the interval between constellations is when deliberate narrative architecture has maximum leverage]]
-- [[The meaning crisis is a narrative infrastructure failure not a personal psychological problem]]
+- The meaning crisis is a narrative infrastructure failure not a personal psychological problem
 - [[ideological adoption is a complex contagion requiring multiple reinforcing exposures from trusted sources not simple viral spread through weak ties]]
 
 **Challenges considered:** "Deliberate narrative architecture" sounds dangerously close to propaganda. The distinction (emergence from demonstrated practice vs top-down narrative design) is real but fragile in execution. The meaning crisis may be overstated — most people are not existentially searching, they're consuming entertainment. Earnest civilizational science fiction has a terrible track record commercially — the market repeatedly rejects it in favor of escapism. No designed master narrative has ever achieved organic adoption at civilizational scale.

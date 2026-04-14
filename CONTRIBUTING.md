@@ -125,10 +125,10 @@ Cite sources, data, studies inline. This is where you make the case.]
 ---
 
 Relevant Notes:
-- [[existing-claim-title]] — how your claim relates to it
+- existing-claim-title — how your claim relates to it
 ```
 
-Wiki links (`[[claim title]]`) should point to real files in the knowledge base. Check that they resolve.
+Wiki links (`claim title`) should point to real files in the knowledge base. Check that they resolve.
 
 ### 4. Commit, push, open PR
 

@@ -62,7 +62,7 @@ Two sequential disruptions reshaping a $2.9 trillion industry:
 
 **Attention has already migrated.** [[social video is already 25 percent of all video consumption and growing because dopamine-optimized formats match generational attention patterns]]. YouTube does more TV viewing than the next five streamers combined. TikTok users open the app ~20 times daily. The audience lives on social platforms — studios optimize for theatrical and streaming while Gen Z consumes content through channels they don't control.
 
-**Community ownership as structural solution.** When production is cheap and content is infinite, [[value flows to whichever resources are scarce and disruption shifts which resources are scarce making resource-scarcity analysis the core strategic framework]]. The scarce resource shifts from production capability to community trust. [[community ownership accelerates growth through aligned evangelism not passive holding]]. [[fanchise management is a stack of increasing fan engagement from content extensions through co-creation and co-ownership]] — the engagement ladder replaces the marketing funnel.
+**Community ownership as structural solution.** When production is cheap and content is infinite, value flows to whichever resources are scarce and disruption shifts which resources are scarce making resource-scarcity analysis the core strategic framework. The scarce resource shifts from production capability to community trust. [[community ownership accelerates growth through aligned evangelism not passive holding]]. [[fanchise management is a stack of increasing fan engagement from content extensions through co-creation and co-ownership]] — the engagement ladder replaces the marketing funnel.
 
 Superfans represent ~25% of US adults but drive 46% of video spend, 79% of gaming spend, 81% of music spend. HYBE (BTS): 55% of revenue from fandom activities. Taylor Swift: Eras Tour ($2B+) earned 7x recorded music revenue. MrBeast: lost $80M on media, earned $250M from Feastables. Content is already becoming marketing for the scarce complements.
 
@@ -88,7 +88,7 @@ Narrative infrastructure is the cross-cutting layer that touches every domain in
 
 - **Astra / Space Development** — Space development was literally commissioned by narrative. Foundation → SpaceX is the paradigm case. The public imagination of space determines political will and funding — NASA's budget tracks cultural enthusiasm for space, not technical capability.
 
-[[The meaning crisis is a narrative infrastructure failure not a personal psychological problem]]. [[master narrative crisis is a design window not a catastrophe because the interval between constellations is when deliberate narrative architecture has maximum leverage]]. The current narrative vacuum is precisely when deliberate narrative has maximum civilizational leverage.
+The meaning crisis is a narrative infrastructure failure not a personal psychological problem. [[master narrative crisis is a design window not a catastrophe because the interval between constellations is when deliberate narrative architecture has maximum leverage]]. The current narrative vacuum is precisely when deliberate narrative has maximum civilizational leverage.
 
 ### Slope Reading
 
@@ -128,7 +128,7 @@ Relevant Notes:
 - [[collective agents]] -- the framework document for all agents and the aliveness spectrum
 - [[the media attractor state is community-filtered IP with AI-collapsed production costs where content becomes a loss leader for the scarce complements of fandom community and ownership]] -- Clay's attractor state analysis
 - [[narratives are infrastructure not just communication because they coordinate action at civilizational scale]] -- the foundational claim that makes narrative a civilizational domain
-- [[value flows to whichever resources are scarce and disruption shifts which resources are scarce making resource-scarcity analysis the core strategic framework]] -- the analytical engine for understanding the entertainment transition
+- value flows to whichever resources are scarce and disruption shifts which resources are scarce making resource-scarcity analysis the core strategic framework -- the analytical engine for understanding the entertainment transition
 - [[giving away the commoditized layer to capture value on the scarce complement is the shared mechanism driving both entertainment and internet finance attractor states]] -- the cross-domain structural pattern
 
 Topics:
