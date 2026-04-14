@@ -64,7 +64,7 @@ detect_code_pr() {
 
   files=$(gh pr view "$pr_number" --json files --jq '.files[].path' 2>/dev/null || echo "")
 
-  if echo "$files" | grep -qE "^ops/|^diagnostics/|\.py$|\.sh$|\.js$|\.html$|\.css$|\.json$"; then
+  if echo "$files" | grep -qE "^ops/|\.py$|\.sh$|\.js$|\.html$|\.css$|\.json$"; then
     echo "true"
   else
     echo "false"

@@ -68,9 +68,11 @@ Check auto-deploy status: `journalctl -u teleo-auto-deploy -n 20`
 ## Shell and Python Safety
 
 - Run `bash -n script.sh` after modifying any shell script.
+- Never suppress stderr on critical git commands (`2>/dev/null || true`). Log errors, fail hard.
 - Never interpolate shell variables into Python strings via `'$var'`.
   Pass values via `os.environ` or `sys.argv`.
 - Never write credentials to `.git/config`. Use per-command `git -c http.extraHeader`.
+- Tunable constants live in `ops/pipeline-v2/lib/config.py`. Don't hardcode numbers in module files.
 
 ## Schema Changes
 

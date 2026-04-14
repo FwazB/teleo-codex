@@ -4,6 +4,13 @@
 # Exits silently when nothing has changed.
 set -euo pipefail
 
+LOCK_FILE="/tmp/teleo-auto-deploy.lock"
+exec 9>"$LOCK_FILE"
+if ! flock -n 9; then
+  logger -t "auto-deploy" "Another deploy is already running. Skipping."
+  exit 0
+fi
+
 DEPLOY_CHECKOUT="/opt/teleo-eval/workspaces/deploy"
 PIPELINE_DIR="/opt/teleo-eval/pipeline"
 DIAGNOSTICS_DIR="/opt/teleo-eval/diagnostics"
@@ -33,7 +40,10 @@ fi
 
 log "New commits: ${OLD_SHA:0:8} -> ${NEW_SHA:0:8}"
 
-git checkout main --quiet 2>/dev/null || true
+if ! git checkout main --quiet 2>&1; then
+  log "ERROR: git checkout main failed — dirty tree or corrupted index"
+  exit 1
+fi
 if ! git pull --ff-only --quiet 2>&1; then
   log "ERROR: git pull --ff-only failed. Manual intervention needed."
   exit 1
@@ -43,7 +53,7 @@ fi
 ERRORS=0
 for f in ops/pipeline-v2/lib/*.py ops/pipeline-v2/*.py ops/diagnostics/*.py; do
   [ -f "$f" ] || continue
-  if ! python3 -c "import ast, sys; ast.parse(open(sys.argv[1]).read())" "$f" 2>/dev/null; then
+  if ! python3 -c "import ast, sys; ast.parse(open(sys.argv[1]).read())" "$f" 2>&1; then
     log "SYNTAX ERROR: $f"
     ERRORS=$((ERRORS + 1))
   fi
@@ -55,7 +65,7 @@ fi
 log "Syntax check passed"
 
 # Sync to working directories (mirrors deploy.sh logic)
-RSYNC_FLAGS="-az --exclude=__pycache__ --exclude=*.pyc --exclude=*.bak*"
+RSYNC_FLAGS="-az --exclude='__pycache__' --exclude='*.pyc' --exclude='*.bak*'"
 
 rsync $RSYNC_FLAGS ops/pipeline-v2/lib/ "$PIPELINE_DIR/lib/"
 
@@ -63,6 +73,7 @@ for f in teleo-pipeline.py reweave.py batch-extract-50.sh; do
   [ -f "ops/pipeline-v2/$f" ] && rsync $RSYNC_FLAGS "ops/pipeline-v2/$f" "$PIPELINE_DIR/$f"
 done
 
+rsync $RSYNC_FLAGS ops/pipeline-v2/telegram/ "$PIPELINE_DIR/telegram/"
 rsync $RSYNC_FLAGS ops/diagnostics/ "$DIAGNOSTICS_DIR/"
 rsync $RSYNC_FLAGS ops/agent-state/ "$AGENT_STATE_DIR/"
 [ -f ops/research-session.sh ] && rsync $RSYNC_FLAGS ops/research-session.sh /opt/teleo-eval/research-session.sh
@@ -117,7 +128,8 @@ if [ -n "$RESTART" ]; then
   fi
 
   if [ "$FAIL" -gt 0 ]; then
-    log "WARNING: Smoke test failures. NOT updating stamp. Will retry next cycle."
+    # Code is already synced — push a fix, don't wait for next cycle
+    log "WARNING: Smoke test failures. NOT updating stamp. Will retry next cycle. Push a fix."
     exit 1
   fi
 else

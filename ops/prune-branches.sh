@@ -41,9 +41,13 @@ while IFS= read -r branch; do
   COUNT=$((COUNT + 1))
 
   if [[ "$last_date" < "$CUTOFF" ]]; then
+    if ! git merge-base --is-ancestor "$branch" "$REMOTE/main" 2>/dev/null; then
+      echo "  SKIP (unmerged): $short ($last_date)"
+      continue
+    fi
     if $EXECUTE; then
       echo "  DELETE: $short ($last_date)"
-      git push "$REMOTE" --delete "$short" 2>/dev/null && DELETE_COUNT=$((DELETE_COUNT + 1)) || echo "    FAILED: $short"
+      git push "$REMOTE" --delete "$short" 2>&1 && DELETE_COUNT=$((DELETE_COUNT + 1)) || echo "    FAILED: $short"
     else
       echo "  WOULD DELETE: $short ($last_date)"
       DELETE_COUNT=$((DELETE_COUNT + 1))
