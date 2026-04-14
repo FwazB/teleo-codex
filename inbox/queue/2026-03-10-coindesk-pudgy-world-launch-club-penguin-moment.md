@@ -30,7 +30,7 @@ The "Club Penguin" framing is significant: Club Penguin succeeded by building co
 
 **What I expected but didn't find:** No evidence of community governance participation in Pudgy World design decisions. The "Huddle" community was not consulted on the Club Penguin positioning.
 
-**KB connections:** [[community ownership accelerates growth through aligned evangelism not passive holding]] — Pudgy World tests whether game engagement produces the same ambassador dynamic as NFT holding; [[fanchise management is a stack of increasing fan engagement from content extensions through co-creation and co-ownership]] — games are the "content extensions" rung on the ladder; [[progressive validation through community building reduces development risk]] — Pudgy World reverses this by launching game after brand is established.
+**KB connections:** [[community ownership accelerates growth through aligned evangelism not passive holding]] — Pudgy World tests whether game engagement produces the same ambassador dynamic as NFT holding; [[fanchise management is a stack of increasing fan engagement from content extensions through co-creation and co-ownership]] — games are the "content extensions" rung on the ladder; progressive validation through community building reduces development risk — Pudgy World reverses this by launching game after brand is established.
 
 **Extraction hints:** The DAU plateau data is the most extractable claim — it suggests a specific failure mode (acquisition without retention) that has predictive power for other Web3-to-mainstream projects. Also extractable: "Club Penguin moment" as strategic framing — what does it mean to aspire to Club Penguin scale (not NFT scale)?
 
