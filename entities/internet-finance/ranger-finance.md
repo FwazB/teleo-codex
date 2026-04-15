@@ -2,19 +2,12 @@
 
 **Type:** Company  
 **Domain:** internet-finance  
-**Status:** Liquidating  
-**Launch Platform:** MetaDAO (curated)  
+**Status:** Liquidated
 
 ## Overview
 
-Ranger Finance is a MetaDAO curated ownership coin launch that raised $8M against $86.4M in committed demand. The project subsequently missed revenue projections by 75%, triggering futarchy-governed liquidation proceedings.
-
-## Significance
-
-Ranger Finance serves as the primary cautionary tale for MetaDAO's ownership coin model, demonstrating how futarchy governance can enforce investor protection through market-governed liquidation when teams materially underperform.
+Ranger Finance was a project that raised capital through MetaDAO's futarchy-governed platform and was subsequently liquidated through the platform's governance mechanism.
 
 ## Timeline
 
-- **[Date Unknown]** — Raised $8M through MetaDAO curated launch against $86.4M committed demand
-- **[Date Unknown]** — Missed revenue projections by 75%
-- **2026-04-03** — Currently liquidating with 90%+ recovery from ICO price through futarchy governance
+- **2026-04** — Treasury liquidated via MetaDAO futarchy after allegations of material misrepresentations including 4x revenue overstatement. All remaining cash returned to tokenholders, IP transferred back to team. Demonstrated first production use of futarchy-governed liquidation mechanism.

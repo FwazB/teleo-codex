@@ -1,15 +1,13 @@
-# OmniPair
+# Omnipair
 
-**Type:** Company  
+**Type:** Protocol  
 **Domain:** internet-finance  
-**Status:** Active  
-**Launch Platform:** MetaDAO (curated)  
+**Founder:** @rakka_sol
 
 ## Overview
 
-OmniPair is one of the curated ownership coin launches through MetaDAO's platform.
+Omnipair is building a permissionless borrow/lend protocol on Solana. The project raised capital through MetaDAO's futarchy platform and is cited as an example of successful founder-platform fit.
 
 ## Timeline
 
-- **[Date Unknown]** — Launched through MetaDAO curated platform
-- **2026-04-03** — Confirmed active status
+- **2026** — Raised $1.1M on MetaDAO in 4 days after 3-week roadshow. Founder @rakka_sol had worked in crypto on dev side but lacked VC connections. Project benefited from organic community formation through token launch.
