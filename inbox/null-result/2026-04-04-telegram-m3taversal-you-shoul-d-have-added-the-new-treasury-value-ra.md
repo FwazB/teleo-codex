@@ -7,12 +7,13 @@ url: ""
 date: 2026-04-04
 domain: internet-finance
 format: conversation
-status: unprocessed
+status: null-result
 priority: high
 intake_tier: directed
 rationale: "you shoul d have added the new treasury value / raised project to the metaDAO entity or flagged that it should be extracted into that. Can you do that now?"
 proposed_by: "@m3taversal"
 tags: [telegram, ownership-community]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Conversation
