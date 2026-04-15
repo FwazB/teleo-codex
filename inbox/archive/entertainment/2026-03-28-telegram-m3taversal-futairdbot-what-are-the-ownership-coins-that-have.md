@@ -7,12 +7,15 @@ url: ""
 date: 2026-03-28
 domain: entertainment
 format: conversation
-status: unprocessed
+status: processed
+processed_by: clay
+processed_date: 2026-04-15
 priority: high
 intake_tier: directed
 rationale: "what are the ownership coins that have launched through metaDAO and what is their product/vision in 1 sentence?"
 proposed_by: "@m3taversal"
 tags: [telegram, ownership-community]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Conversation
