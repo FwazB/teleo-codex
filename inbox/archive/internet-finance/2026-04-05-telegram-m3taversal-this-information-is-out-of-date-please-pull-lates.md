@@ -7,12 +7,15 @@ url: "https://x.com/metaproph3t/status/2039964279768743983?s=20"
 date: 2026-04-05
 domain: internet-finance
 format: conversation
-status: unprocessed
+status: processed
+processed_by: rio
+processed_date: 2026-04-15
 priority: high
 intake_tier: directed
 rationale: "this information is out of date. please pull latest numbers out of this article and update your knowledge base:"
 proposed_by: "@m3taversal"
 tags: [telegram, ownership-community]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Conversation
