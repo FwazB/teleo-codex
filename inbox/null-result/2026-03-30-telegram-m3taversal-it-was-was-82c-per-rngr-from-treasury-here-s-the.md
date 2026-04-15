@@ -7,12 +7,13 @@ url: "https://x.com/MetaDAOProject/status/2033390670438600715?s=20"
 date: 2026-03-30
 domain: internet-finance
 format: conversation
-status: unprocessed
+status: null-result
 priority: high
 intake_tier: directed
 rationale: "it was was .82c per RNGR from treasury. Here's the post:  Where did you get $5.04 USDC from?"
 proposed_by: "@m3taversal"
 tags: [telegram, ownership-community]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Conversation
