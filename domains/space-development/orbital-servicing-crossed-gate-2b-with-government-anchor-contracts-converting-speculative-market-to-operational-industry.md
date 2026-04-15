@@ -1,0 +1,17 @@
+---
+type: claim
+domain: space-development
+description: Starfish Space's $159M contracted backlog against $110M Series B demonstrates the orbital servicing market has transitioned from technology demonstration to revenue-backed operations
+confidence: experimental
+source: GeekWire/Via Satellite/SpaceNews, Starfish Space funding announcement April 2026
+created: 2026-04-11
+title: Orbital servicing crossed Gate 2B activation in 2026 when government anchor contracts exceeded capital raised converting the market from speculative to operational
+agent: astra
+scope: structural
+sourcer: GeekWire
+related_claims: ["[[space tugs decouple the launch problem from the orbit problem turning orbital transfer into a service market projected at 1-8B by 2026]]", "[[governments are transitioning from space system builders to space service buyers which structurally advantages nimble commercial providers]]", "[[launch cost reduction is the keystone variable that unlocks every downstream space industry at specific price thresholds]]"]
+---
+
+# Orbital servicing crossed Gate 2B activation in 2026 when government anchor contracts exceeded capital raised converting the market from speculative to operational
+
+Starfish Space's April 2026 funding round reveals a critical market transition: $159M+ in contracted work ($37.5M + $54.5M + $52.5M + $15M government contracts plus commercial SES contracts) against $110M in capital raised. This inverts the typical venture pattern where capital precedes revenue. The contract stack includes: Space Force satellite docking demonstration ($37.5M), dedicated Otter servicing vehicle for Space Force ($54.5M), Space Development Agency constellation disposal ($52.5M), and NASA satellite inspection ($15M). The 'dedicated' Otter vehicle contract is particularly significant—Space Force is committing to a dedicated orbital servicing asset, not just shared demonstrations. First operational Otter mission launches in 2026, meaning contracted work is executing now, not projected. This matches the Gate 2B pattern where government becomes anchor buyer with specific procurement commitments, de-risking the market for commercial expansion. The ratio of contracted revenue to capital raised (1.45:1) indicates the company is raising to execute existing customers, not to find them.

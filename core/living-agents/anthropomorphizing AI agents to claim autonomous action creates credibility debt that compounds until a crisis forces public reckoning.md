@@ -1,11 +1,19 @@
 ---
+
+
 description: Companies marketing AI agents as autonomous decision-makers build narrative debt because each overstated capability claim narrows the gap between expectation and reality until a public failure exposes the gap
 type: claim
-domain: livingip
+domain: living-agents
 created: 2026-02-17
 source: "Boardy AI case study, February 2026; broader AI agent marketing patterns"
 confidence: likely
 tradition: "AI safety, startup marketing, technology hype cycles"
+related:
+- AI personas emerge from pre training data as a spectrum of humanlike motivations rather than developing monomaniacal goals which makes AI behavior more unpredictable but less catastrophically focused than instrumental convergence predicts
+- AI generated persuasive content matches human effectiveness at belief change eliminating the authenticity premium
+reweave_edges:
+- AI personas emerge from pre training data as a spectrum of humanlike motivations rather than developing monomaniacal goals which makes AI behavior more unpredictable but less catastrophically focused than instrumental convergence predicts|related|2026-03-28
+- AI generated persuasive content matches human effectiveness at belief change eliminating the authenticity premium|related|2026-03-28
 ---
 
 # anthropomorphizing AI agents to claim autonomous action creates credibility debt that compounds until a crisis forces public reckoning
@@ -35,5 +43,5 @@ Relevant Notes:
 - [[Git-traced agent evolution with human-in-the-loop evals replaces recursive self-improvement as credible framing for iterative AI development]] -- the antidote to credibility debt: precise framing of governed evolution builds trust while "recursive self-improvement" builds hype
 
 Topics:
-- [[AI alignment approaches]]
+- [[domains/ai-alignment/_map]]
 - [[livingip overview]]

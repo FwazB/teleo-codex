@@ -23,6 +23,18 @@ If non-ATL costs fall to thousands or millions rather than hundreds of millions,
 
 A concrete early signal: a 9-person team reportedly produced an animated film for ~$700K. The trajectory is from $200M to potentially $1M or less for competitive content, with the timeline gated by consumer acceptance rather than technology capability.
 
+
+### Additional Evidence (confirm)
+*Source: [[2026-01-01-mckinsey-ai-film-tv-production-future]] | Added: 2026-03-16*
+
+McKinsey projects $10B of US original content spend (approximately 20% of total) will be addressable by AI by 2030, with single-digit productivity improvements already visible in some use cases. However, AI-generated output is not yet at quality level to drive meaningful disruption in premium production.
+
+
+### Additional Evidence (confirm)
+*Source: [[2026-02-01-seedance-2-ai-video-benchmark]] | Added: 2026-03-16*
+
+Seedance 2.0 benchmark data from 2026 shows near-perfect hand anatomy scores (complex finger movements with zero visible hallucinations), native 2K resolution, and 4-15 second dynamic duration. Hand anatomy was the most visible quality barrier in 2024; crossing this threshold with phoneme-level lip-sync across 8+ languages indicates AI video has reached the technical capability for live-action substitution in many production contexts.
+
 ---
 
 Relevant Notes:

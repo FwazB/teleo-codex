@@ -1,7 +1,7 @@
 ---
 description: The on-chain governance mechanism -- anyone stakes 500K META to create a proposal that splits tokens into conditional pass/fail variants traded in parallel AMMs with TWAP-based settlement at a 1.5 percent threshold
 type: analysis
-domain: livingip
+domain: internet-finance
 created: 2026-03-04
 confidence: likely
 source: "MetaDAO Founder/Operator Legal Pack, Solomon Labs governance docs, MetaDAO Terms of Service, inbox research files"
@@ -26,7 +26,7 @@ Autocrat is MetaDAO's core governance program on Solana -- the on-chain implemen
 
 **The buyout mechanic is the critical innovation.** Since [[futarchy enables trustless joint ownership by forcing dissenters to be bought out through pass markets]], opponents of a proposal sell in the pass market, forcing supporters to buy their tokens at market price. This creates minority protection through economic mechanism rather than legal enforcement. If a treasury spending proposal would destroy value, rational holders sell pass tokens, driving down the pass TWAP, and the proposal fails. Extraction attempts become self-defeating because the market prices in the extraction.
 
-**Why TWAP over spot price.** Spot prices can be manipulated by large orders placed just before settlement. TWAP distributes the price signal over the entire decision window, making manipulation exponentially more expensive -- you'd need to maintain a manipulated price for three full days, not just one moment. This connects to why [[futarchy is manipulation-resistant because attack attempts create profitable opportunities for defenders]]: sustained price distortion creates sustained arbitrage opportunities.
+**Why TWAP over spot price.** Spot prices can be manipulated by large orders placed just before settlement. TWAP distributes the price signal over the entire decision window, making manipulation exponentially more expensive -- you'd need to maintain a manipulated price for three full days, not just one moment. This connects to why [[futarchy is manipulation-resistant because attack attempts create profitable opportunities for arbitrageurs]]: sustained price distortion creates sustained arbitrage opportunities.
 
 **On-chain program details (as of March 2026):**
 - Autocrat v0 (original): `meta3cxKzFBmWYgCVozmvCQAS3y9b3fGxrG9HkHL7Wi`
@@ -53,11 +53,59 @@ Autocrat is MetaDAO's core governance program on Solana -- the on-chain implemen
 
 **Limitations.** [[MetaDAOs futarchy implementation shows limited trading volume in uncontested decisions]] -- when proposals are clearly good or clearly bad, few traders participate because the expected profit from trading in a consensus market is near zero. This is a structural feature, not a bug: contested decisions get more participation precisely because they're uncertain, which is when you most need information aggregation. But it does mean uncontested proposals can pass or fail with very thin markets, making the TWAP potentially noisy.
 
+
+### Additional Evidence (extend)
+*Source: [[2025-03-28-futardio-proposal-should-sanctum-build-a-sanctum-mobile-app-wonder]] | Added: 2026-03-11 | Extractor: anthropic/claude-sonnet-4.5*
+
+Sanctum's Wonder proposal (2frDGSg1frwBeh3bc6R7XKR2wckyMTt6pGXLGLPgoota, created 2025-03-28, completed 2025-03-31) represents the first major test of Autocrat futarchy for strategic product direction rather than treasury operations. The team explicitly stated: 'Even though this is not a proposal that involves community CLOUD funds, this is going to be the largest product decision ever made by the Sanctum team, so we want to put it up to governance vote.' The proposal to build a consumer mobile app (Wonder) with automatic yield optimization, gasless transfers, and curated project participation failed despite team conviction backed by market comparables (Phantom $3B valuation, Jupiter $1.7B market cap, MetaMask $320M swap fees). This demonstrates Autocrat's capacity to govern strategic pivots beyond operational decisions, though the failure raises questions about whether futarchy markets discount consumer product risk or disagreed with the user segmentation thesis.
+
+
+### Additional Evidence (extend)
+*Source: [[2024-06-22-futardio-proposal-thailanddao-event-promotion-to-boost-deans-list-dao-engageme]] | Added: 2026-03-15 | Extractor: anthropic/claude-sonnet-4.5*
+
+Dean's List DAO proposal (DgXa6gy7nAFFWe8VDkiReQYhqe1JSYQCJWUBV8Mm6aM) used Autocrat v0.3 with 3-day trading period and 3% TWAP threshold. Proposal completed 2024-06-25 with failed status. This provides concrete implementation data: small DAOs (FDV $123K) can deploy Autocrat with custom TWAP thresholds (3% vs. typical higher thresholds), but low absolute dollar amounts may be insufficient to attract trader participation even when percentage returns are favorable.
+
+
+### Additional Evidence (extend)
+*Source: [[2023-12-03-futardio-proposal-migrate-autocrat-program-to-v01]] | Added: 2026-03-15*
+
+Autocrat v0.1 made the three-day window configurable rather than hardcoded, with the proposer stating it was 'most importantly' designed to 'allow for quicker feedback loops.' The proposal passed with 990K META migrated, demonstrating community acceptance of parameterized proposal duration.
+
+
+### Additional Evidence (confirm)
+*Source: [[2024-07-04-futardio-proposal-proposal-3]] | Added: 2026-03-15*
+
+Proposal #3 on MetaDAO (account EXehk1u3qUJZSxJ4X3nHsiTocRhzwq3eQAa6WKxeJ8Xs) ran on Autocrat version 0.3, created 2024-07-04, and completed/ended 2024-07-08 - confirming the four-day operational window (proposal creation plus three-day settlement period) specified in the mechanism design.
+
+
+### Additional Evidence (confirm)
+*Source: [[2025-03-05-futardio-proposal-proposal-1]] | Added: 2026-03-15*
+
+Production deployment data from futard.io shows Proposal #1 on DAO account De8YzDKudqgeJXqq6i7q82AgxxrQ1JXXfMgouQuPyhY using Autocrat version 0.3, with proposal created, ended, and completed all on 2025-03-05. This confirms operational use of the Autocrat v0.3 implementation in live governance.
+
+
+### Additional Evidence (confirm)
+*Source: [[2024-12-02-futardio-proposal-approve-deans-list-treasury-management]] | Added: 2026-03-15*
+
+Dean's List DAO treasury proposal required TWAP > 3% for passage, with the proposal arguing potential 5-20% FDV increase from de-risking would exceed this threshold. Proposal completed December 5, 2024 after 3-day duration.
+
+
+### Additional Evidence (extend)
+*Source: [[2025-02-10-futardio-proposal-addy-dao-proposal]] | Added: 2026-03-16*
+
+Addy DAO proposal 16 explicitly instructs 'Do NOT TRADE' during testing phase, revealing that futarchy implementations require operational testing modes where the market mechanism is deliberately disabled. This suggests production futarchy systems need dual-track proposal types: live governance proposals with active markets and testing proposals with frozen markets.
+
 ---
+
+### Additional Evidence (extend)
+*Source: [[2026-03-23-x-research-metadao-governance-proposal]] | Added: 2026-03-24*
+
+@LauncherEco working on adding 'MetaDAO-style multi-outcome futarchy to Moloch.sol as an autonomous governance mechanism' indicates the Autocrat architecture is being adapted to Ethereum governance frameworks, expanding beyond Solana.
+
 
 Relevant Notes:
 - [[futarchy enables trustless joint ownership by forcing dissenters to be bought out through pass markets]] -- the economic mechanism for minority protection
-- [[futarchy is manipulation-resistant because attack attempts create profitable opportunities for defenders]] -- why TWAP settlement makes manipulation expensive
+- [[futarchy is manipulation-resistant because attack attempts create profitable opportunities for arbitrageurs]] -- why TWAP settlement makes manipulation expensive
 - [[MetaDAOs futarchy implementation shows limited trading volume in uncontested decisions]] -- the participation challenge in consensus scenarios
 - [[agents create dozens of proposals but only those attracting minimum stake become live futarchic decisions creating a permissionless attention market for capital formation]] -- the proposal filtering this mechanism enables
 - [[STAMP replaces SAFE plus token warrant by adding futarchy-governed treasury spending allowances that prevent the extraction problem that killed legacy ICOs]] -- the investment instrument that integrates with this governance mechanism

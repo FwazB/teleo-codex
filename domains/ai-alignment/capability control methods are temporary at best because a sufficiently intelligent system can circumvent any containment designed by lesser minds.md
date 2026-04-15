@@ -17,6 +17,12 @@ This leaves motivation selection as the only durable approach: either direct spe
 
 ---
 
+### Additional Evidence (confirm)
+*Source: [[2026-03-21-replibench-autonomous-replication-capabilities]] | Added: 2026-03-23*
+
+Current models already demonstrate >50% success on hardest variants of tasks designed to test circumvention of security controls (KYC, persistent deployment evasion). The capability trajectory shows rapid improvement in exactly the domains where containment depends on security measures designed by humans.
+
+
 Relevant Notes:
 - [[safe AI development requires building alignment mechanisms before scaling capability]] -- Bostrom's analysis shows why motivation selection must precede capability scaling
 - [[the alignment problem dissolves when human values are continuously woven into the system rather than specified in advance]] -- continuous weaving is a form of motivation selection that avoids the limitations of both direct specification and one-shot loading

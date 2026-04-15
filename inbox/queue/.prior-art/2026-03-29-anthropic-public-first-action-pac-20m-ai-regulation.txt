@@ -1,0 +1,3 @@
+## Prior Art (automated pre-screening)
+
+- [voluntary-ai-safety-commitments-to-statutory-law-pathway-requires-bipartisan-support-which-slotkin-bill-lacks](domains/ai-alignment/voluntary-ai-safety-commitments-to-statutory-law-pathway-requires-bipartisan-support-which-slotkin-bill-lacks.md) — similarity: 0.67 — matched query: "voluntary AI safety standards insufficient without statutory regulation binding "

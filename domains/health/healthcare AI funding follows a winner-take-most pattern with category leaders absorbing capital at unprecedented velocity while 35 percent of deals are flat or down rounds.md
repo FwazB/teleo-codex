@@ -1,10 +1,15 @@
 ---
+
 description: Global healthcare venture financing reached 60.4 billion in 2025 but AI-native companies capture 54 percent of funding with a 19 percent deal premium while mega-deals over 100 million account for 42 percent of total and Agilon collapsed from 10 billion to 255 million
 type: claim
 domain: health
 created: 2026-02-17
-source: "Health tech VC landscape analysis February 2026; OpenEvidence Abridge Hippocratic AI fundraising disclosures; Agilon Health SEC filings; Rock Health digital health funding reports 2025"
+source: "Health tech VC landscape analysis February 2026; OpenEvidence Abridge Hippocratic AI fundraising disclosures; Agilon Health SEC filings; Rock Health digital health funding reports 2025; Bessemer Venture Partners State of Health AI 2026"
 confidence: likely
+related:
+- AI native health companies achieve 3 5x the revenue productivity of traditional health services because AI eliminates the linear scaling constraint between headcount and output
+reweave_edges:
+- AI native health companies achieve 3 5x the revenue productivity of traditional health services because AI eliminates the linear scaling constraint between headcount and output|related|2026-03-28
 ---
 
 # healthcare AI funding follows a winner-take-most pattern with category leaders absorbing capital at unprecedented velocity while 35 percent of deals are flat or down rounds
@@ -17,7 +22,27 @@ Global healthcare venture financing reached $60.4 billion in 2025, the strongest
 
 The emerging consensus: healthcare AI is a platform shift, not a bubble, but the shift creates winner-take-most dynamics where category leaders absorb capital while everyone else fights for scraps. The IPO window is opening cautiously (Hinge Health at ~60% discount, Insilico Medicine in Hong Kong). 2026 demands fundamentals: clinical-grade evidence, regulatory clarity, proven path to profitability. 15 new unicorns were minted in 2025, predominantly in AI-enabled categories.
 
+**Bessemer corroboration (January 2026):** 527 VC deals in 2025 totaling an estimated $14B deployed. Average deal size increased 42% year-over-year (from $20.7M to $29.3M). Series D+ valuations jumped 63%. AI companies captured 55% of health tech funding (up from 37% in 2024). For every $1 invested in AI broadly, $0.22 goes to healthcare AI — exceeding healthcare's 18% GDP share. The Health Tech 2.0 IPO wave produced 6 companies with $36.6B combined market cap, averaging 67% annualized revenue growth. Health tech M&A hit 400 deals in 2025 (up from 350 in 2024), with strategic acquirers consolidating AI capabilities.
+
+
+### Additional Evidence (confirm)
+*Source: [[2026-01-01-bvp-state-of-health-ai-2026]] | Added: 2026-03-16*
+
+Abridge raised $300M Series E at $5B valuation and Ambiance raised $243M Series C at $1.04B valuation by early 2026, demonstrating the capital concentration in category leaders. Function Health's $300M Series C at $2.2B valuation further confirms winner-take-most dynamics in health AI.
+
+
+### Additional Evidence (confirm)
+*Source: [[2026-01-01-openevidence-clinical-ai-growth-12b-valuation]] | Added: 2026-03-18*
+
+OpenEvidence valuation trajectory demonstrates winner-take-most dynamics: $3.5B → $6B → $12B in under 12 months, with $250M Series D led by Thrive Capital and DST Global. This 3.4x valuation increase in months while 35% of healthcare AI deals are flat/down rounds confirms capital concentration in category leaders.
+
 ---
+
+### Additional Evidence (confirm)
+*Source: [[2026-03-21-openevidence-12b-valuation-nct07199231-outcomes-gap]] | Added: 2026-03-21*
+
+OpenEvidence raised $250M at $12B valuation in January 2026, representing a 3.4x valuation increase in approximately 3 months (from $3.5B in October 2025). This is extraordinary velocity even by AI standards, with the company achieving $150M ARR (1,803% YoY growth from $7.9M in 2024) at ~90% gross margins. The winner-take-most pattern is evident as OE captures the clinical AI category.
+
 
 Relevant Notes:
 - [[OpenEvidence became the fastest-adopted clinical technology in history reaching 40 percent of US physicians daily within two years]] -- the category-defining company in healthcare AI clinical workflows, $12B valuation

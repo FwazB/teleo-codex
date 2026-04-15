@@ -1,7 +1,7 @@
 ---
 description: Electrification took 30 years to show productivity gains because factories had to be physically redesigned for unit drive -- a pattern repeated in every historical transition
 type: claim
-domain: livingip
+domain: teleological-economics
 created: 2026-02-17
 confidence: likely
 source: "Attractor state historical backtesting, Feb 2026"
@@ -26,6 +26,8 @@ This directly qualifies the attractor state framework's timing predictions. Sinc
 For teleological investing, the implication is that knowledge embodiment lag creates a predictable window of undervaluation. Since [[economic path dependence means early technological choices compound irreversibly through dominant designs and industrial structures]], the lag period is when path-dependent choices are being made but their implications are not yet visible in productivity data. The investor who understands that the lag is organizational, not technological, can identify when the organizational learning is reaching its tipping point -- when the new architecture is proven in leading firms and ready for broad adoption.
 
 The connection to [[the product space constrains diversification to adjacent products because knowledge and knowhow accumulate only incrementally through related capabilities]] is direct: knowledge embodiment lag IS the time required to traverse the product space from old capability to new. You cannot skip steps. The factory owner in 1900 could not jump from shaft-and-belt to unit drive without first experimenting with group drive (one motor replacing the steam engine), learning from that, and then reconceiving the entire layout. Each step built the knowledge base for the next.
+
+**AI as the current case (2026).** The knowledge embodiment lag is playing out in real time with AI adoption. Imas identifies a productivity J-curve: (1) adoption phase where workers use AI within existing workflows and gains are minimal or negative, (2) plateau phase where task-level gains exist but organizations haven't restructured, (3) restructuring phase where macro productivity gains materialize. The Solow Paradox is the direct precedent — computers didn't show in productivity statistics until the late 1990s, ~15 years after widespread adoption, when businesses restructured around networked computing. Brynjolfsson claims 2.7% US productivity growth in 2025 proves AI impact, but Gimbel counters that BLS payroll revisions are within normal ranges, GDP gets revised, and immigration policy confounds labor supply data. A survey of 6,000 executives (Yotzov) confirms the J-curve interpretation: they report small current impact but expect future gains — consistent with the plateau phase. Neither catastrophists nor utopians can claim macro evidence yet. If the computer productivity lag applies, macro AI gains may not be measurable until the mid-2030s. (Sources: Imas, Gimbel, Yotzov via Noah Smith, "Roundup #78: Roboliberalism," Noahopinion, Feb 2026.)
 
 ---
 

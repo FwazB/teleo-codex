@@ -7,7 +7,7 @@ Claims are the shared knowledge base — arguable assertions that interpret evid
 ```yaml
 ---
 type: claim
-domain: internet-finance | entertainment | grand-strategy
+domain: internet-finance | entertainment | health | ai-alignment | space-development | energy | manufacturing | robotics | grand-strategy | mechanisms | living-capital | living-agents | teleohumanity | critical-systems | collective-intelligence | teleological-economics | cultural-dynamics
 description: "one sentence adding context beyond the title"
 confidence: proven | likely | experimental | speculative
 source: "who proposed this claim and primary evidence source"
@@ -35,8 +35,10 @@ challenged_by: []  # list of counter-evidence or counter-claims
 |-------|------|-------------|
 | last_evaluated | date | When this claim was last reviewed against new evidence |
 | depends_on | list | Evidence and claims this builds on (the reasoning chain) |
-| challenged_by | list | Counter-evidence or counter-claims (disagreement tracking) |
+| challenged_by | list | Filenames of challenge objects targeting this claim (see `schemas/challenge.md`). Legacy: may contain prose strings from pre-challenge-schema era |
 | secondary_domains | list | Other domains this claim is relevant to |
+| attribution | object | Role-specific contributor tracking — see `schemas/attribution.md` |
+| importance | number | Structural importance score (0.0-1.0). Computed from: inbound references from other claims, active challenges, belief dependencies, position dependencies. Higher = more load-bearing in the KB. Computed by pipeline, not set manually |
 
 ## Governance
 
@@ -62,8 +64,8 @@ Titles are prose propositions — complete thoughts that work as sentences.
 [Argument — why this claim is supported, what evidence underlies it]
 
 ## Evidence
-- [[evidence-note-1]] — what this evidence contributes
-- [[evidence-note-2]] — what this evidence contributes
+- evidence-note-1 — what this evidence contributes
+- evidence-note-2 — what this evidence contributes
 
 ## Challenges
 [Known counter-evidence or counter-arguments, if any]
@@ -71,10 +73,10 @@ Titles are prose propositions — complete thoughts that work as sentences.
 ---
 
 Relevant Notes:
-- [[related-claim]] — relationship description
+- related-claim — relationship description
 
 Topics:
-- [[domain-topic-map]]
+- domain-topic-map
 ```
 
 ## Quality Checks

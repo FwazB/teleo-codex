@@ -1,10 +1,10 @@
 ---
 description: The investment framework works by treating attractor states as informed priors on industry destinations then updating conviction as evidence accumulates -- longer time horizons produce tighter posteriors which is why the approach outperforms over decades
-type: framework
-domain: livingip
+type: claim
+domain: teleological-economics
 created: 2026-02-28
 confidence: likely
-source: "Synthesis from Architectural Investing book and vault attractor dynamics research"
+source: "Synthesis from Architectural Investing book and vault attractor dynamics research. Enriched by Rio (Aschenbrenner extraction) with live case study: SA LP Q4 2025 portfolio pivot as real-time Bayesian update."
 tradition: "Teleological Investing, Bayesian epistemology, complexity economics"
 ---
 
@@ -17,6 +17,8 @@ This framing clarifies why the approach works better over longer time horizons. 
 The Bayesian frame also explains the framework's relationship to uncertainty. Classical investing tries to eliminate uncertainty -- build better models, get more data, reduce the error bars. Teleological investing accepts uncertainty about the *path* while maintaining conviction about the *destination*. [[the shape of the prior distribution determines the prediction rule and getting the prior wrong produces worse predictions than having less data with the right prior]] -- having the right structural prior (needs-based attractor) matters more than having granular data about quarterly earnings. This is why the book's core thought experiment works: imagining how a superintelligence would allocate resources is a way of constructing the right prior, not a way of predicting the future.
 
 The updating mechanism has a specific structure. Evidence that confirms the attractor direction (technology maturation, regulatory tailwinds, incumbent proxy inertia) increases conviction and position size. Evidence against (technology proving infeasible, needs shifting, alternative architectures emerging) decreases conviction. [[proxy inertia is the most reliable predictor of incumbent failure because current profitability rationally discourages pursuit of viable futures]] -- proxy inertia is Bayesian evidence: when incumbents protect current profits instead of pursuing the attractor, it confirms the prior because it means the market is not yet pricing in the convergence.
+
+**Live case study: Aschenbrenner's Q4 2025 portfolio pivot.** Situational Awareness LP ($5.52B, founded Sept 2024) underwent a dramatic rotation in Q4 2025: exiting Nvidia and Broadcom (consensus AI chip plays) and concentrating into physical infrastructure — Bloom Energy (+$911M, largest holding), CoreWeave call options (+$651M, 672% increase), Core Scientific (9.4% stake), and Bitcoin miners pivoting to AI hosting. The prior (AI infrastructure buildout is near-inevitable) stayed constant. The posterior updated: the binding constraint shifted from compute chips to electricity and physical hosting. This is Bayesian updating in action — the thesis direction didn't change, but the specific bottleneck position did as evidence accumulated. The contrarian element sharpens this: while the market piled into chip stocks, Aschenbrenner shorted Nvidia and Broadcom via puts while going long on power infrastructure. Since [[value in industry transitions accrues to bottleneck positions in the emerging architecture not to pioneers or to the largest incumbents]], this pivot demonstrates real-time bottleneck identification — the kind of posterior update the Bayesian framework demands. Whether the update proves correct is TBD. (Source: SEC 13F filings Q4 2025.)
 
 The critical danger is getting the prior wrong. [[industry transitions produce speculative overshoot because correct identification of the attractor state attracts capital faster than the knowledge embodiment lag can absorb it]] -- even with the right attractor, capital can arrive too early. Bayesian discipline means sizing positions proportionally to posterior confidence, not the strength of conviction about direction. You can be highly confident about where the industry goes while remaining uncertain about when, and the position sizing should reflect that distinction.
 

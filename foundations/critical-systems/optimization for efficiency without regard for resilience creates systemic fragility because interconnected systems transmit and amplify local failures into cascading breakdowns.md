@@ -1,11 +1,16 @@
 ---
+
 description: Globalized supply chains lean healthcare infrastructure and overleveraged financial systems all optimize for efficiency during normal times while accumulating hidden tail risk that materializes catastrophically during shocks
 type: claim
-domain: livingip
+domain: critical-systems
 source: "Architectural Investing, Ch. Introduction; Taleb (Black Swan)"
 confidence: proven
 tradition: "complexity economics, risk management, Teleological Investing"
 created: 2026-02-28
+related:
+- delegating critical infrastructure development to AI creates civilizational fragility because humans lose the ability to understand maintain and fix the systems civilization depends on
+reweave_edges:
+- delegating critical infrastructure development to AI creates civilizational fragility because humans lose the ability to understand maintain and fix the systems civilization depends on|related|2026-03-28
 ---
 
 # optimization for efficiency without regard for resilience creates systemic fragility because interconnected systems transmit and amplify local failures into cascading breakdowns

@@ -5,6 +5,10 @@ domain: health
 source: "Architectural Investing, Ch. Epidemiological Transition; JAMA 2019"
 confidence: proven
 created: 2026-02-28
+related:
+- hypertension related cvd mortality doubled 2000 2023 despite available treatment indicating behavioral sdoh failure
+reweave_edges:
+- hypertension related cvd mortality doubled 2000 2023 despite available treatment indicating behavioral sdoh failure|related|2026-03-31
 ---
 
 # Americas declining life expectancy is driven by deaths of despair concentrated in populations and regions most damaged by economic restructuring since the 1980s
@@ -28,7 +32,25 @@ As Steven Woolf, the study's lead author, puts it: "this is an emergent crisis. 
 
 This data powerfully validates [[the epidemiological transition marks the shift from material scarcity to social disadvantage as the primary driver of health outcomes in developed nations]]. The US is the richest country in the world spending more on healthcare than any other nation, yet ranks in the mid-40s globally in life expectancy alongside Lebanon, Cuba, and Chile. The problem is not material -- it is psychosocial, and the current healthcare system is structurally incapable of addressing it because it treats symptoms not causes.
 
+
+### Additional Evidence (extend)
+*Source: 2026-03-20-annals-internal-medicine-obbba-health-outcomes | Added: 2026-03-20*
+
+OBBBA adds a second mechanism for US life expectancy decline: policy-driven coverage loss (16,000+ preventable deaths annually, per Annals of Internal Medicine peer-reviewed study). This mechanism compounds deaths of despair because the populations losing Medicaid coverage heavily overlap with deaths-of-despair populations (rural, economically restructured regions). The mortality signal will appear in 2028-2030 data as a distinct but interacting pathway.
+
 ---
+
+### Additional Evidence (extend)
+*Source: 2026-03-10-abrams-bramajo-pnas-birth-cohort-mortality-us-life-expectancy | Added: 2026-03-24*
+
+PNAS 2026 cohort analysis shows the deaths-of-despair framing is incomplete: post-1970 US birth cohorts show mortality deterioration not just in external causes (overdoses, suicide) but also in cardiovascular disease and cancer simultaneously. The problem is multi-causal across all three major cause categories, not primarily driven by external causes.
+
+### Additional Evidence (extend)
+*Source: [[2025-05-01-jama-cardiology-cardia-food-insecurity-incident-cvd-midlife]] | Added: 2026-04-01*
+
+Food insecurity functions as a co-mechanism in the deaths of despair pathway. CARDIA study shows 41% elevated CVD risk from food insecurity in young adulthood, independent of income/education, suggesting nutritional pathways (not just economic deprivation) drive cardiovascular mortality in economically damaged populations.
+
+
 
 Relevant Notes:
 - [[the epidemiological transition marks the shift from material scarcity to social disadvantage as the primary driver of health outcomes in developed nations]] -- the US life expectancy reversal is the most dramatic empirical confirmation of this claim

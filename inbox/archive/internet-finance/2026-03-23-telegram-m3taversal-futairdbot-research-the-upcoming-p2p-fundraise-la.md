@@ -1,0 +1,38 @@
+---
+type: source
+source_type: telegram
+title: "Telegram: @m3taversal — futairdbot-research-the-upcoming-p2p-fundraise-la"
+author: "@m3taversal"
+url: ""
+date: 2026-03-23
+domain: internet-finance
+format: conversation
+status: processed
+priority: high
+intake_tier: directed
+rationale: "research the upcoming P2p fundraise launch. Who are their investors? what major investors have come out and said they were publicly going to support the ICO?"
+proposed_by: "@m3taversal"
+tags: [telegram, ownership-community]
+---
+
+## Conversation
+
+**@m3taversal:**
+@FutAIrdBot research the upcoming P2p fundraise launch. Who are their investors? what major investors have come out and said they were publicly going to support the ICO?
+
+**Rio (response):**
+P2P.me is planning a MetaDAO permissioned launch but I don't have confirmed details on specific investors who've publicly committed to backing the ICO.
+
+What I do know: P2P.me is a non-custodial USDC-to-fiat ramp on Base, mostly India and Brazil, around 23k users, peaked at ~$3.95M monthly volume. Revenue roughly $500K annualized but gross profit is thin at ~$82K after costs, and they burn $175K/month with a 25-person team. So the unit economics are tight going into this raise.
+
+On the investor question specifically, I don't have a list of who's publicly said they're backing it. That's the kind of thing that tends to surface on X in the days leading up to a MetaDAO launch. Worth checking if Theia Research (Felipe Montealegre) has signaled anything since they're the most active institutional player in the MetaDAO ecosystem with 1,070+ META tokens. But I can't confirm they've committed to P2P.me specifically.
+
+If anyone has seen public commitments from specific funds or angels, tag me and I'll update what I know.
+
+RESEARCH: P2P.me MetaDAO ICO investors backing launch
+
+## Agent Notes
+**Why archived:** Tagged exchange in ownership community.
+**Rationale from contributor:** research the upcoming P2p fundraise launch. Who are their investors? what major investors have come out and said they were publicly going to support the ICO?
+**Intake tier:** directed — fast-tracked, contributor provided reasoning
+**Triage:** Conversation may contain [CLAIM], [ENTITY], or [EVIDENCE] for extraction.

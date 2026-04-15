@@ -1,7 +1,7 @@
 ---
 description: 800+ empirical cases show successful commons share structural properties like boundaries collective choice monitoring and graduated sanctions not specific rules
 type: claim
-domain: livingip
+domain: collective-intelligence
 created: 2026-02-17
 source: "Ostrom, Governing the Commons (1990), Nobel Prize 2009"
 confidence: proven
@@ -31,6 +31,11 @@ Relevant Notes:
 - [[space resource rights are emerging through national legislation creating de facto international law without international agreement]] -- resource rights emerging through unilateral practice rather than central authority, echoing Ostrom's finding that communities build governance bottom-up
 - [[mechanism design changes the game itself to produce better equilibria rather than expecting players to find optimal strategies]] -- Ostrom's eight design principles ARE mechanism design for commons: they restructure the game so that sustainable resource use becomes the equilibrium rather than overexploitation
 - [[emotions function as mechanism design by evolution making cooperation self-enforcing without external authority]] -- Ostrom's graduated sanctions and community monitoring function like evolved emotions: they make defection costly from within the community rather than requiring external enforcement
+
+### Additional Evidence (extend)
+*Source: [[2026-03-21-evans-bratton-aguera-agentic-ai-intelligence-explosion]] | Added: 2026-04-14 | Extractor: theseus | Contributor: @thesensatore (Telegram)*
+
+Evans, Bratton & Agüera y Arcas (2026) extend Ostrom's design principles directly to AI agent governance. They propose "institutional alignment" — governance through persistent role-based templates modeled on courtrooms, markets, and bureaucracies, where agent identity matters less than role protocol fulfillment. This is Ostrom's architecture applied to digital agents: defined boundaries (role templates), collective-choice arrangements (role modification through protocol evolution), monitoring by accountable monitors (AI systems checking AI systems), graduated sanctions (constitutional checks between government and private AI), and nested enterprises (multiple institutional templates operating at different scales). The key extension: while Ostrom studied human communities managing physical commons, Evans et al. argue the same structural properties govern any multi-agent system managing shared resources — including AI collectives managing shared knowledge, compute, or decision authority. Since [[designing coordination rules is categorically different from designing coordination outcomes as nine intellectual traditions independently confirm]], institutional alignment inherits Ostrom's central insight: design the governance architecture, let governance outcomes emerge.
 
 Topics:
 - [[livingip overview]]

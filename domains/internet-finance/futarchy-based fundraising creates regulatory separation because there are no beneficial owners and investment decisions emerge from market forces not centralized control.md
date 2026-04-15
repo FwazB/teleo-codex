@@ -1,7 +1,7 @@
 ---
 description: The legal argument for why futarchic capital vehicles differ from traditional securities -- emergent ownership, market-driven decisions, and raise-then-propose structure create layers of separation between the fundraise and the investment target
 type: claim
-domain: livingip
+domain: internet-finance
 created: 2026-02-28
 confidence: experimental
 source: "LivingIP Master Plan"
@@ -13,7 +13,7 @@ The regulatory argument for Living Capital vehicles rests on three structural di
 
 **No beneficial owners.** Since [[futarchy solves trustless joint ownership not just better decision-making]], ownership is distributed across token holders without any individual or entity controlling the capital pool. Unlike a traditional fund with a GP/LP structure where the general partner has fiduciary control, a futarchic fund has no manager making investment decisions. This matters because securities regulation typically focuses on identifying beneficial owners and their fiduciary obligations. When ownership is genuinely distributed and governance is emergent, the regulatory framework that assumes centralized control may not apply.
 
-**Decisions are emergent from market forces.** Investment decisions are not made by a board, a fund manager, or a voting majority. They emerge from the conditional token mechanism: traders evaluate whether a proposed investment increases or decreases the value of the fund, and the market outcome determines the decision. Since [[futarchy is manipulation-resistant because attack attempts create profitable opportunities for defenders]], the market mechanism is self-correcting. Since [[speculative markets aggregate information through incentive and selection effects not wisdom of crowds]], the decisions are not centralized judgment calls -- they are aggregated information processed through skin-in-the-game markets.
+**Decisions are emergent from market forces.** Investment decisions are not made by a board, a fund manager, or a voting majority. They emerge from the conditional token mechanism: traders evaluate whether a proposed investment increases or decreases the value of the fund, and the market outcome determines the decision. Since [[futarchy is manipulation-resistant because attack attempts create profitable opportunities for arbitrageurs]], the market mechanism is self-correcting. Since [[speculative markets aggregate information through incentive and selection effects not wisdom of crowds]], the decisions are not centralized judgment calls -- they are aggregated information processed through skin-in-the-game markets.
 
 **Living Agents add a layer of emergent behavior.** The Living Agent that serves as the fund's spokesperson and analytical engine has its own Living Constitution -- a document that articulates the fund's purpose, investment philosophy, and governance model. The agent's behavior is shaped by its community of contributors, not by a single entity's directives. This creates an additional layer of separation between any individual's intent and the fund's investment actions.
 
@@ -26,6 +26,12 @@ Since [[decision markets make majority theft unprofitable through conditional to
 **The timing dependency.** Since [[anti-payvidor legislation targets all insurer-provider integration without distinguishing acquisition-based arbitrage from purpose-built care delivery]], the regulatory environment for Devoted specifically adds complexity. Public perception of crypto at the time of the raise matters. Companies need to understand that having a publicly trading proxy for their value is a double-edged sword.
 
 ---
+
+### Additional Evidence (confirm)
+*Source: [[2026-03-25-tg-shared-shayonsengupta-2033923393095881205-s-20]] | Added: 2026-03-25*
+
+Sengupta argues credible decentralization is essential for p2p.me's survival: 'For a business whose core product is helping users onramp/offramp across several jurisdictions, the protocol's survival depends on no single entity being captured. As part of the MetaDAO launch, all IP, assets, and mint authority gradually transfers from the existing entity structure to the on-chain treasury with all ownership and governance directly transferred to tokenholders.' This demonstrates a real-world use case where futarchy governance provides regulatory protection through decentralization.
+
 
 Relevant Notes:
 - [[futarchy solves trustless joint ownership not just better decision-making]] -- the deeper innovation that makes this structure possible

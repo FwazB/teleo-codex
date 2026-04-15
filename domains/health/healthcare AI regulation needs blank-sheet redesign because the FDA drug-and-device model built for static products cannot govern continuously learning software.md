@@ -1,10 +1,21 @@
 ---
+
+
+
 description: Wachter argues AI should be regulated more like physician licensing with competency exams and ongoing certification rather than the FDA approval model designed for drugs and devices that remain static forever
 type: claim
 domain: health
 created: 2026-02-18
 source: "DJ Patil interviewing Bob Wachter, Commonwealth Club, February 9 2026; Wachter 'A Giant Leap' (2026)"
 confidence: likely
+related:
+- CMS is creating AI specific reimbursement codes which will formalize a two speed adoption system where proven AI applications get payment parity while experimental ones remain in cash pay limbo
+- FDA is replacing animal testing with AI models and organ on chip as the default preclinical pathway which will compress drug development timelines and reduce the 90 percent clinical failure rate
+- consumer willingness to pay out of pocket for AI enhanced care is outpacing reimbursement creating a cash pay adoption pathway that bypasses traditional payer gatekeeping
+reweave_edges:
+- CMS is creating AI specific reimbursement codes which will formalize a two speed adoption system where proven AI applications get payment parity while experimental ones remain in cash pay limbo|related|2026-03-28
+- FDA is replacing animal testing with AI models and organ on chip as the default preclinical pathway which will compress drug development timelines and reduce the 90 percent clinical failure rate|related|2026-03-28
+- consumer willingness to pay out of pocket for AI enhanced care is outpacing reimbursement creating a cash pay adoption pathway that bypasses traditional payer gatekeeping|related|2026-03-28
 ---
 
 # healthcare AI regulation needs blank-sheet redesign because the FDA drug-and-device model built for static products cannot govern continuously learning software
@@ -18,6 +29,12 @@ This matters because the regulatory gap is widening. AI tools are being deployed
 The AI payment problem compounds the regulatory gap. No payer currently reimburses AI-enabled mammograms despite evidence that AI mammography detects early cancers more reliably than human radiologists alone. Patients pay $50-75 out of pocket for the AI overlay. This misalignment may force the transition to value-based care, where health systems are paid a fixed amount with the expectation they will buy and use AI tools that help deliver better care at lower cost. The payment question and the regulatory question are intertwined: without a regulatory framework, payers have no basis for coverage decisions.
 
 ---
+
+### Additional Evidence (extend)
+*Source: [[2026-03-20-iatrox-openevidence-uk-dtac-nice-esf-governance-review]] | Added: 2026-03-24*
+
+UK NHS governance provides a contrasting model: DTAC (Digital Technology Assessment Criteria) + MHRA Class 1 registration + NICE Evidence Standards Framework creates a multi-layer assessment specifically for digital health tools. NHS England launched a supplier registry in January 2026 with 19 registered ambient voice transcription suppliers, all DTAC-compliant. This demonstrates an alternative regulatory approach to AI clinical tools that is more comprehensive than FDA's device-focused model.
+
 
 Relevant Notes:
 - [[the FDA now separates wellness devices from medical devices based on claims not sensor technology enabling health insights without full medical device classification]] -- the FDA has already created flexibility for wellness devices; clinical AI needs a parallel regulatory innovation

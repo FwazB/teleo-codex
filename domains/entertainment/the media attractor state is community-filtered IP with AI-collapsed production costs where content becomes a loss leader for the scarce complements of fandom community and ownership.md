@@ -5,6 +5,10 @@ description: "Derived using the 8-component template -- two keystone variables (
 confidence: likely
 source: "Media attractor state derivation using vault knowledge (16 Shapiro notes, community ownership notes, memetics notes) + 2026 industry research; Rumelt Good Strategy Bad Strategy; Shapiro The Mediator; Christensen disruption theory"
 created: 2026-03-01
+related:
+- cost plus deals shifted economic risk from talent to streamers while misaligning creative incentives
+reweave_edges:
+- cost plus deals shifted economic risk from talent to streamers while misaligning creative incentives|related|2026-04-04
 ---
 
 # the media attractor state is community-filtered IP with AI-collapsed production costs where content becomes a loss leader for the scarce complements of fandom community and ownership
@@ -283,6 +287,30 @@ Entertainment is the domain where TeleoHumanity eats its own cooking.
 **Keystone variables:** Two interrelated gates -- (1) content creation cost per minute (at keystone, crossing now) and (2) fan economic participation at scale (pre-keystone).
 
 **Attractor type:** Technology-driven (AI cost collapse) with knowledge-reorganization elements (IP-as-platform requires institutional restructuring).
+
+
+### Additional Evidence (extend)
+*Source: [[2026-01-01-multiple-human-made-premium-brand-positioning]] | Added: 2026-03-10 | Extractor: anthropic/claude-sonnet-4.5*
+
+The crystallization of 'human-made' as a premium label adds a new dimension to the scarcity analysis: not just community and ownership, but verifiable human provenance becomes scarce and valuable as AI content becomes abundant. EY's guidance that companies must 'keep what people see and feel recognizably human—authentic faces, genuine stories and shared cultural moments' to build 'deeper trust and stronger brand value' suggests human provenance is becoming a distinct scarce complement alongside community and ownership. As production costs collapse toward compute costs (per the non-ATL production costs claim), the ability to credibly signal human creation becomes a scarce resource that differentiates content. Community-owned IP may have structural advantage in signaling this provenance because ownership structure itself communicates human creation, while corporate content must construct proof through external verification. This extends the attractor claim by identifying human provenance as an additional scarce complement that becomes valuable in the AI-abundant, community-filtered media landscape.
+
+
+### Additional Evidence (confirm)
+*Source: [[2025-02-27-fortune-mrbeast-5b-valuation-beast-industries]] | Added: 2026-03-12 | Extractor: anthropic/claude-sonnet-4.5*
+
+Beast Industries' $5B valuation and revenue trajectory ($899M → $1.6B → $4.78B by 2029) with media projected at only 1/5 of revenue by 2026 provides enterprise-scale validation of content-as-loss-leader. The media business operates at ~$80M loss while Feastables generates $250M revenue with $20M+ profit, demonstrating that content functions as customer acquisition infrastructure rather than primary revenue source. The $5B valuation prices the integrated system (content → audience → products) rather than content alone, representing market validation that this attractor state is real and scalable. Feastables' presence in 30,000+ retail locations (Walmart, Target, 7-Eleven) shows the model translates to physical retail distribution, not just direct-to-consumer. This is the first enterprise-scale validation of the loss-leader model where media revenue is subordinate to product revenue.
+
+
+### Additional Evidence (confirm)
+*Source: [[2026-03-01-cvleconomics-creator-owned-platforms-future-media-work]] | Added: 2026-03-16*
+
+Dropout's behavior confirms the loss-leader prediction: they maintain identical pricing for 3+ years, grandfather legacy subscribers, and explicitly encourage password sharing — all behaviors that treat content as customer acquisition rather than direct monetization. The 40-45% margins come from eliminating distributor costs, not from maximizing per-user extraction.
+
+
+### Additional Evidence (confirm)
+*Source: [[2026-03-02-transformativeworks-ao3-statistics-2025-update]] | Added: 2026-03-18*
+
+AO3 reached 17M+ works and 879M weekly page views (125M daily) with zero editorial curation, using only folksonomy tagging and community self-selection (kudos, bookmarks, comments as social signals). The platform grew 22% year-over-year in 2025 despite being 17 years old, demonstrating that community filtering scales without quality gatekeeping. AO3's 'Don't Like, Don't Read' policy with tag-based discoverability proves community-filtered content can achieve massive scale.
 
 ---
 

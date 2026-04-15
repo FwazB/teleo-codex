@@ -1,10 +1,14 @@
 ---
 description: Free energy is an upper bound on surprise and its long-term average equals entropy -- by minimizing free energy organisms keep themselves in a small set of viable states far from thermodynamic dissolution
 type: claim
-domain: livingip
+domain: critical-systems
 created: 2026-02-16
-confidence: proven
+confidence: likely
 source: "Friston 2010, Nature Reviews Neuroscience; Friston et al 2006, Journal of Physiology Paris"
+supports:
+- active inference operates at every scale of biological organization from cells to societies
+reweave_edges:
+- active inference operates at every scale of biological organization from cells to societies|supports|2026-04-04
 ---
 
 # biological systems minimize free energy to maintain their states and resist entropic decay

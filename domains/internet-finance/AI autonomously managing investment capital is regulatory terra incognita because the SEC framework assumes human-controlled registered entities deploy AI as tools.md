@@ -1,7 +1,7 @@
 ---
 description: The SEC's robo-adviser framework assumes a registered human-controlled entity deploys AI as a tool with fiduciary oversight — the scenario where an AI agent IS the adviser autonomously allocating capital through futarchy has no regulatory precedent or guidance
 type: analysis
-domain: livingip
+domain: internet-finance
 created: 2026-03-05
 confidence: experimental
 source: "SEC Robo-Adviser Guidance (2017), SEC 2026 Examination Priorities, Columbia Law Review Vol. 117 No. 6 (Ji 2017), Living Capital thesis development March 2026"
@@ -46,6 +46,12 @@ Since [[companies receiving Living Capital investment get one investor on their 
 The SEC's 2026 examination priorities flag that firms claiming to use AI must demonstrate AI tools "genuinely influence investment decisions." Under Atkins, the SEC Crypto Task Force held roundtables on DeFi (June 2025) and tokenization (May 2025), signaling openness to new frameworks. The Gensler-era PDA rule (which would have required eliminating AI conflicts of interest) was withdrawn in June 2025.
 
 This is a more favorable political environment than existed two years ago. But the fundamental legal framework — the Investment Advisers Act of 1940 — hasn't changed. The honest framing: the window is open for advocacy, not for assumption that the rules don't apply.
+
+
+### Additional Evidence (confirm)
+*Source: [[2026-03-17-sec-cftc-token-taxonomy-interpretation]] | Added: 2026-03-18*
+
+The SEC's March 2026 Token Taxonomy framework confirms this claim by omission. The entire 68-page interpretation assumes human issuers making representations to human investors throughout. The investment contract termination doctrine — "issuer fulfills or abandons representations" — implicitly requires a human actor making and completing promises. An AI autonomously managing investment decisions doesn't fit the "issuer makes/fulfills/abandons representations" model because the AI never made human-style representations in the first place. The framework inadvertently raises a new question: if an AI system performs the "essential managerial efforts," does the investment contract analysis even apply in the traditional sense? The framework's continued silence on AI-managed capital, even in a landmark document designed to comprehensively classify crypto assets, confirms this remains genuinely uncharted territory.
 
 ---
 

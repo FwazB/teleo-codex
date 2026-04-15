@@ -1,7 +1,7 @@
 ---
 description: The information architecture solving Living Capitals binding constraint -- diligence experts under NDA review proprietary docs and produce filtered memos for the market, combining clean team legal precedent with credit rating agency model and market-driven analyst reputation
 type: framework
-domain: livingip
+domain: internet-finance
 created: 2026-02-28
 confidence: experimental
 source: "SEC securities law research, M&A clean team precedent, credit rating agency model, Feb 2026"
@@ -77,6 +77,12 @@ The expert's core skill is transforming Tier 3 information into Tier 1/2 analysi
 Start with the Delaware LLC wrapper under Reg D 506(c) -- accredited investors only, exemption from Reg FD, token transfers restricted. Register the vehicle operator as an investment adviser (or operate under existing registration). Seek SEC no-action relief on the information filtering architecture. Keep token markets illiquid initially to reduce insider trading risk surface. Build the compliance documentation obsessively -- the clean team model shows regulators respect well-documented information barriers with audit trails.
 
 ---
+
+### Additional Evidence (challenge)
+*Source: [[2026-03-28-tg-shared-robinhanson-2037680495321055257-s-46]] | Added: 2026-03-28*
+
+Robin Hanson observes that 20-40% of stock price changes happen before official firm announcements, indicating rampant insider trading, yet stock markets function fine. This suggests that Living Capital's strict NDA-bound clean team architecture may be over-engineered relative to the actual information leakage tolerance that functional markets demonstrate. If traditional equity markets tolerate substantial pre-announcement information flow without breaking, the case for strict information barriers in futarchy-governed investment may be weaker than assumed.
+
 
 Relevant Notes:
 - [[Living Capital vehicles pair Living Agent domain expertise with futarchy-governed investment to direct capital toward crucial innovations]] -- the vehicle this information architecture serves

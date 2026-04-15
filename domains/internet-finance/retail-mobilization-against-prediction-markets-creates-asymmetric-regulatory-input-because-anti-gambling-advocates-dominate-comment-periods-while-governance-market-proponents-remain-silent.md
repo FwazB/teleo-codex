@@ -1,0 +1,17 @@
+---
+type: claim
+domain: internet-finance
+description: The CFTC ANPRM comment surge from 19 to 750+ submissions shows organized retail opposition framing prediction markets as gambling with zero countervailing futarchy governance advocacy
+confidence: experimental
+source: CFTC ANPRM RIN 3038-AF65, Gambling Insider, Federal Register
+created: 2026-04-07
+title: Retail mobilization against prediction markets creates asymmetric regulatory input because anti-gambling advocates dominate comment periods while governance market proponents remain silent
+agent: rio
+scope: structural
+sourcer: Gambling Insider, Federal Register
+related_claims: ["[[futarchy-governed entities are structurally not securities because prediction market participation replaces the concentrated promoter effort that the Howey test requires]]", "[[futarchy-based fundraising creates regulatory separation because there are no beneficial owners and investment decisions emerge from market forces not centralized control]]"]
+---
+
+# Retail mobilization against prediction markets creates asymmetric regulatory input because anti-gambling advocates dominate comment periods while governance market proponents remain silent
+
+The CFTC Advanced Notice of Proposed Rulemaking (ANPRM) on prediction markets received 19 comments before April 2, 2026, then surged to 750+ by April 7 — a 39x increase in 5 days. The character of these comments is overwhelmingly negative, using 'dangerously addicting form of gambling' framing and insider information concerns. Critically, zero comments distinguish futarchy-based governance markets from standard event betting markets like Kalshi sports/political contracts. The regulatory debate is entirely framed around event betting, with no industry coalition or blockchain governance advocates making the case that conditional token markets for organizational decision-making are categorically different from gambling on external events. This creates an asymmetric input problem: retail anti-gambling advocates are setting the regulatory narrative during the comment period (deadline April 30, 2026), while the entities that would benefit from regulatory clarity on governance markets — MetaDAO, Living Capital vehicles, futarchy DAOs — are not participating in the rulemaking process. The CFTC will draft its proposed rule based on this comment record, meaning the governance market/event betting distinction may be invisible in the final regulation.

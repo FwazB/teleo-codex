@@ -34,6 +34,12 @@ The connection to futarchy governance is important. Since [[MetaDAOs Autocrat pr
 
 ---
 
+### Additional Evidence (extend)
+*Source: [[2026-03-25-tg-shared-shayonsengupta-2033923393095881205-s-20]] | Added: 2026-03-25*
+
+p2p.me plans to use performance-based token vesting for country leads: 'A country lead in Argentina or Nigeria could receive tokens that vest against volume milestones, which inherently aligns incentives with the necessary cost and complexity of navigating every aspect of launching those markets (sourcing liquidity, integrating local payment rails, figuring out a compliance and KYC solutions).' This extends the concept to geographic expansion coordination, not just protocol development.
+
+
 Relevant Notes:
 - [[token economics replacing management fees and carried interest creates natural meritocracy in investment governance]] — Mint Governor extends meritocracy from governance to supply
 - [[MetaDAOs Autocrat program implements futarchy through conditional token markets where proposals create parallel pass and fail universes settled by time-weighted average price over a three-day window]] — the governance mechanism that could govern dynamic minting decisions

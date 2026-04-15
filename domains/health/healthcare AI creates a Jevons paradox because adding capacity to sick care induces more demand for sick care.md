@@ -1,10 +1,23 @@
 ---
+
+
+
 description: Nearly every AI application in healthcare optimizes the 10-20% clinical side while 80-90% of outcomes are driven by non-clinical factors so making sick care more efficient produces more sick care not better health
 type: claim
 domain: health
 created: 2026-02-23
 source: "Devoted Health AI Overview Memo, 2026"
 confidence: likely
+related:
+- AI native health companies achieve 3 5x the revenue productivity of traditional health services because AI eliminates the linear scaling constraint between headcount and output
+- CMS is creating AI specific reimbursement codes which will formalize a two speed adoption system where proven AI applications get payment parity while experimental ones remain in cash pay limbo
+- consumer willingness to pay out of pocket for AI enhanced care is outpacing reimbursement creating a cash pay adoption pathway that bypasses traditional payer gatekeeping
+supports:
+- optimization for efficiency without regard for resilience creates systemic fragility because interconnected systems transmit and amplify local failures into cascading breakdowns
+reweave_edges:
+- AI native health companies achieve 3 5x the revenue productivity of traditional health services because AI eliminates the linear scaling constraint between headcount and output|related|2026-03-28
+- CMS is creating AI specific reimbursement codes which will formalize a two speed adoption system where proven AI applications get payment parity while experimental ones remain in cash pay limbo|related|2026-03-28
+- consumer willingness to pay out of pocket for AI enhanced care is outpacing reimbursement creating a cash pay adoption pathway that bypasses traditional payer gatekeeping|related|2026-03-28
 ---
 
 # healthcare AI creates a Jevons paradox because adding capacity to sick care induces more demand for sick care
@@ -26,7 +39,7 @@ Relevant Notes:
 - [[healthcare is a complex adaptive system requiring simple enabling rules not complicated management because standardized processes erode the clinical autonomy needed for value creation]] -- healthcare requires system change, not component optimization
 - [[prescription digital therapeutics failed as a business model because FDA clearance creates regulatory cost without the pricing power that justifies it for near-zero marginal cost software]] -- point solutions fail in healthcare because regulatory cost exceeds pricing power
 - [[healthcares defensible layer is where atoms become bits because physical-to-digital conversion generates the data that powers AI care while building patient trust that software alone cannot create]] -- the defensible position is at the atoms-to-bits conversion, not in AI engines alone
-- [[performance overshooting creates a vacuum for good-enough alternatives when products exceed what mainstream customers need]] -- AI diagnostic accuracy already exceeds physician performance on benchmarks, yet outcomes barely improve, suggesting the bottleneck is not accuracy but system integration
+- [[good management causes disruption because rational resource allocation systematically favors sustaining innovation over disruptive opportunities]] -- AI diagnostic accuracy already exceeds physician performance on benchmarks, yet outcomes barely improve, suggesting the bottleneck is not accuracy but system integration
 
 Topics:
 - health and wellness

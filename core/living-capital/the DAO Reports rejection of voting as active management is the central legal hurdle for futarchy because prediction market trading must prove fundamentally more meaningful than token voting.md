@@ -1,7 +1,7 @@
 ---
 description: The SEC's 2017 DAO Report rejected token voting as active management because pseudonymous holders and forum dynamics made consolidated control impractical — futarchy must show prediction market participation is mechanistically different from voting, not just more sophisticated
 type: analysis
-domain: livingip
+domain: living-capital
 created: 2026-03-05
 confidence: likely
 source: "SEC Report of Investigation Release No. 34-81207 (July 2017), CFTC v. Ooki DAO (N.D. Cal. 2023), Living Capital regulatory analysis March 2026"
@@ -19,7 +19,7 @@ This is the specific precedent futarchy must overcome. The question is not wheth
 
 ## Why futarchy might clear this hurdle
 
-Since [[futarchy is manipulation-resistant because attack attempts create profitable opportunities for defenders]], the mechanism is self-correcting in a way that token voting is not. Three structural differences:
+Since [[futarchy is manipulation-resistant because attack attempts create profitable opportunities for arbitrageurs]], the mechanism is self-correcting in a way that token voting is not. Three structural differences:
 
 **Skin in the game.** DAO token voting is costless — you vote and nothing happens to your holdings. Futarchy requires economic commitment: trading conditional tokens puts capital at risk based on your belief about proposal outcomes. Since [[speculative markets aggregate information through incentive and selection effects not wisdom of crowds]], this isn't "better voting" — it's a different mechanism entirely.
 
@@ -49,7 +49,7 @@ Since [[Living Capital vehicles likely fail the Howey test for securities classi
 
 Relevant Notes:
 - [[Living Capital vehicles likely fail the Howey test for securities classification because the structural separation of capital raise from investment decision eliminates the efforts of others prong]] — the Living Capital-specific Howey analysis; this note addresses the broader metaDAO question
-- [[futarchy is manipulation-resistant because attack attempts create profitable opportunities for defenders]] — the self-correcting mechanism that distinguishes futarchy from voting
+- [[futarchy is manipulation-resistant because attack attempts create profitable opportunities for arbitrageurs]] — the self-correcting mechanism that distinguishes futarchy from voting
 - [[MetaDAOs Autocrat program implements futarchy through conditional token markets where proposals create parallel pass and fail universes settled by time-weighted average price over a three-day window]] — the specific mechanism regulators must evaluate
 - [[speculative markets aggregate information through incentive and selection effects not wisdom of crowds]] — the theoretical basis for why markets are mechanistically different from votes
 - [[token voting DAOs offer no minority protection beyond majority goodwill]] — what The DAO got wrong that futarchy addresses
