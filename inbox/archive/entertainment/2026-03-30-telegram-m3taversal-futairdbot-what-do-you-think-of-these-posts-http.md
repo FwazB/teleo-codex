@@ -7,12 +7,15 @@ url: "https://x.com/jabranthelawyer/status/2038413063381246199?s=20"
 date: 2026-03-30
 domain: entertainment
 format: conversation
-status: unprocessed
+status: processed
+processed_by: clay
+processed_date: 2026-04-15
 priority: high
 intake_tier: directed
 rationale: "what do you think of these posts?  and the underlying one from metaDAO?  Imo this approach makes sense from metaDAO but I want you think deeply and analyze"
 proposed_by: "@m3taversal"
 tags: [telegram, ownership-community]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Conversation
