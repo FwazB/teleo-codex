@@ -7,7 +7,7 @@ url: ""
 date: 2026-04-14
 domain: internet-finance
 format: conversation
-status: unprocessed
+status: null-result
 priority: high
 intake_tier: directed
 rationale: "$bynamo currently has $19k committed with Raise closes in
@@ -24,6 +24,7 @@ min
 sec left in the financing round."
 proposed_by: "@m3taversal"
 tags: [telegram, ownership-community]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Conversation
