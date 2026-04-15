@@ -7,12 +7,13 @@ url: "https://x.com/therealchaseeb/status/2036828912181977290?s=20"
 date: 2026-03-26
 domain: internet-finance
 format: conversation
-status: unprocessed
+status: null-result
 priority: high
 intake_tier: directed
 rationale: "this is an important resource about the current state of Perps on Solana"
 proposed_by: "@m3taversal"
 tags: [telegram, ownership-community]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Conversation
