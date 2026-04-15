@@ -7,12 +7,15 @@ url: "https://x.com/Abbasshaikh/status/2038325566303314046?s=20"
 date: 2026-03-30
 domain: internet-finance
 format: conversation
-status: unprocessed
+status: processed
+processed_by: rio
+processed_date: 2026-04-15
 priority: high
 intake_tier: directed
 rationale: "what are the takeaways from this $UMBRA update?"
 proposed_by: "@m3taversal"
 tags: [telegram, ownership-community]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Conversation
