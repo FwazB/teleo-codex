@@ -7,12 +7,13 @@ url: "https://x.com/P2Pdotme/status/2037874540022227160?s=20"
 date: 2026-03-28
 domain: internet-finance
 format: conversation
-status: unprocessed
+status: null-result
 priority: high
 intake_tier: directed
 rationale: "I feel like this is a much better take from teh p2p team than their previous post. You should also do research about what people are saying about P2p on X, especially as it relates to betting on their"
 proposed_by: "@m3taversal"
 tags: [telegram, ownership-community]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Conversation
