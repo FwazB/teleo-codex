@@ -7,12 +7,15 @@ url: ""
 date: 2026-03-30
 domain: internet-finance
 format: conversation
-status: unprocessed
+status: processed
+processed_by: rio
+processed_date: 2026-04-15
 priority: high
 intake_tier: directed
 rationale: "what do you think of the ownership coin landscape. What companies would you classify as ownership coins and why?"
 proposed_by: "@m3taversal"
 tags: [telegram, ownership-community]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Conversation
