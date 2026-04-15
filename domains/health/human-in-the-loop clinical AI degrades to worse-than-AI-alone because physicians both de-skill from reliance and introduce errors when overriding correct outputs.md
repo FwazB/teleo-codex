@@ -7,8 +7,10 @@ source: "DJ Patil interviewing Bob Wachter, Commonwealth Club, February 9 2026; 
 confidence: likely
 supports:
 - NCT07328815 - Mitigating Automation Bias in Physician-LLM Diagnostic Reasoning
+- Does human oversight improve or degrade AI clinical decision-making?
 reweave_edges:
 - NCT07328815 - Mitigating Automation Bias in Physician-LLM Diagnostic Reasoning|supports|2026-04-07
+- Does human oversight improve or degrade AI clinical decision-making?|supports|2026-04-15
 ---
 
 # human-in-the-loop clinical AI degrades to worse-than-AI-alone because physicians both de-skill from reliance and introduce errors when overriding correct outputs

@@ -11,6 +11,9 @@ depends_on:
   - "value-based care transitions stall at the payment boundary because 60 percent of payments touch value metrics but only 14 percent bear full risk"
 supports:
   - "the healthcare attractor state is a prevention-first system where aligned payment continuous monitoring and AI-augmented care delivery create a flywheel that profits from health rather than sickness"
+- Does prevention-first care reduce total healthcare costs or just redistribute them from acute to chronic spending?
+reweave_edges:
+- Does prevention-first care reduce total healthcare costs or just redistribute them from acute to chronic spending?|supports|2026-04-15
 ---
 
 # GLP-1 cost evidence accelerates value-based care adoption by proving that prevention-first interventions generate net savings under capitation within 24 months

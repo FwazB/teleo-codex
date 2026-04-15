@@ -10,8 +10,10 @@ challenges:
 - [[AI labor displacement operates as a self-funding feedback loop because companies substitute AI for labor as OpEx not CapEx meaning falling aggregate demand does not slow AI adoption]]
 related:
 - macro AI productivity gains remain statistically undetectable despite clear micro level benefits because coordination costs verification tax and workslop absorb individual level improvements before they reach aggregate measures
+- Does AI substitute for human labor or complement it — and at what phase does the pattern shift?
 reweave_edges:
 - macro AI productivity gains remain statistically undetectable despite clear micro level benefits because coordination costs verification tax and workslop absorb individual level improvements before they reach aggregate measures|related|2026-04-06
+- Does AI substitute for human labor or complement it — and at what phase does the pattern shift?|related|2026-04-15
 ---
 
 # early AI adoption increases firm productivity without reducing employment suggesting capital deepening not labor replacement as the dominant mechanism
