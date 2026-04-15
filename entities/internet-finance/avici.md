@@ -1,19 +1,15 @@
 # Avici
 
-**Type:** Protocol  
+**Type:** Company  
 **Domain:** internet-finance  
 **Status:** Active  
-**Launch Date:** ~2025-2026  
+**Launch Platform:** MetaDAO (curated)  
 
 ## Overview
 
-Avici is an ownership coin launched through MetaDAO's futarchy-governed ICO platform. It is one of eight projects that raised capital through MetaDAO's unruggable ICO mechanism as of early 2026.
-
-## Governance
-
-Avici operates under futarchy governance with the anti-rug liquidation structure standard to MetaDAO ownership coins.
+Avici is one of the curated ownership coin launches through MetaDAO's platform.
 
 ## Timeline
 
-- **~2025-2026** — Launched ICO through MetaDAO platform
-- **2026-04-02** — Confirmed as actively trading ownership coin
+- **[Date Unknown]** — Launched through MetaDAO curated platform
+- **2026-04-03** — Confirmed active status

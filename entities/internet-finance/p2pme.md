@@ -2,12 +2,14 @@
 
 **Type:** Company  
 **Domain:** internet-finance  
-**Status:** Active (fundraising ongoing)  
+**Status:** Active  
+**Launch Platform:** MetaDAO (curated)  
 
 ## Overview
 
-P2P.me is a project raising capital through MetaDAO's permissioned futarchy launchpad. As of March 2026, the raise has hit its minimum threshold and will proceed.
+P2P.me is one of the curated ownership coin launches through MetaDAO's platform.
 
 ## Timeline
 
-- **2026-03** — Ongoing fundraise through MetaDAO permissioned launchpad, hit minimum threshold
+- **[Date Unknown]** — Launched through MetaDAO curated platform
+- **2026-04-03** — Confirmed active status

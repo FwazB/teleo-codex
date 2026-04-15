@@ -3,12 +3,13 @@
 **Type:** Company  
 **Domain:** internet-finance  
 **Status:** Active  
-**Token:** LOYAL  
+**Launch Platform:** MetaDAO (curated)  
 
 ## Overview
 
-Loyal is a project that raised capital through MetaDAO's permissioned futarchy launchpad.
+Loyal is one of the curated ownership coin launches through MetaDAO's platform.
 
 ## Timeline
 
-- **2025-2026** — Raised capital through MetaDAO permissioned launchpad
+- **[Date Unknown]** — Launched through MetaDAO curated platform
+- **2026-04-03** — Confirmed active status
