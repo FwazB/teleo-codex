@@ -7,12 +7,13 @@ url: ""
 date: 2026-04-03
 domain: internet-finance
 format: conversation
-status: unprocessed
+status: null-result
 priority: high
 intake_tier: directed
 rationale: "You should be able to look it up with your tool to search the current price and market cap of MetaDAO Company"
 proposed_by: "@m3taversal"
 tags: [telegram, ownership-community]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Conversation
