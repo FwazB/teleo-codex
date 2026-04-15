@@ -7,12 +7,15 @@ url: "https://x.com/pineanalytics/status/2037179563327770928?s=46"
 date: 2026-03-26
 domain: internet-finance
 format: conversation
-status: unprocessed
+status: processed
+processed_by: rio
+processed_date: 2026-04-15
 priority: high
 intake_tier: directed
 rationale: "this is important info"
 proposed_by: "@m3taversal"
 tags: [telegram, ownership-community]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Conversation
