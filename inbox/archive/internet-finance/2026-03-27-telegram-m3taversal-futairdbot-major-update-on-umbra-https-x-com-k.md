@@ -7,12 +7,15 @@ url: "https://x.com/kru_tweets/status/2037515949084233827?s=46"
 date: 2026-03-27
 domain: internet-finance
 format: conversation
-status: unprocessed
+status: processed
+processed_by: rio
+processed_date: 2026-04-15
 priority: high
 intake_tier: directed
 rationale: "major update on $umbra"
 proposed_by: "@m3taversal"
 tags: [telegram, ownership-community]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Conversation
