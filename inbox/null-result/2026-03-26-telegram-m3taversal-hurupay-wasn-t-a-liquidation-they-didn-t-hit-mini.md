@@ -7,12 +7,13 @@ url: ""
 date: 2026-03-26
 domain: internet-finance
 format: conversation
-status: unprocessed
+status: null-result
 priority: high
 intake_tier: directed
 rationale: "hurupay wasn't a liquidation. They didn't hit minimum and refunded as a result. thats very different from a liquidation."
 proposed_by: "@m3taversal"
 tags: [telegram, ownership-community]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Conversation
