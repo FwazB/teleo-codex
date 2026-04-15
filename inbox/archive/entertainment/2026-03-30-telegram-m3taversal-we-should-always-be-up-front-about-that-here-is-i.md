@@ -7,12 +7,15 @@ url: "https://x.com/metaproph3t/status/2038369060598223268"
 date: 2026-03-30
 domain: entertainment
 format: conversation
-status: unprocessed
+status: processed
+processed_by: clay
+processed_date: 2026-04-15
 priority: high
 intake_tier: directed
 rationale: "we should always be up front about that. Here is is:"
 proposed_by: "@m3taversal"
 tags: [telegram, ownership-community]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Conversation
