@@ -1,14 +1,13 @@
 # Avici
 
-**Type:** Company  
-**Domain:** internet-finance  
-**Status:** Active  
-**Token:** AVICI  
+**Type:** Token project  
+**Launch Platform:** MetaDAO permissioned launchpad  
+**Status:** Launched
 
 ## Overview
 
-Avici is a project that raised capital through MetaDAO's permissioned futarchy launchpad.
+Avici is a project that launched through MetaDAO's futarchy-governed launchpad infrastructure.
 
 ## Timeline
 
-- **2025-2026** — Raised capital through MetaDAO permissioned launchpad
+- **2026-03-30** — Confirmed as launched through MetaDAO permissioned launchpad
