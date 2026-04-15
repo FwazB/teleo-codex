@@ -1,28 +1,24 @@
----
-type: entity
-entity_type: company
-name: P2P.me
-domain: internet-finance
-status: active
-founded: 2025
----
-
 # P2P.me
 
-P2P.me is a project that raised capital through MetaDAO's futarchy-governed ICO platform.
-
-## Timeline
-
-- **2026-03-17** — P2P.me team placed ~$20,000 Polymarket bet on their own ICO fundraising outcome, 10 days before public launch, while holding oral $3M commitment from Multicoin Capital
-- **2026-03-27** — P2P.me disclosed insider trading, apologized, and announced trading proceeds would go to MetaDAO Treasury; adopted formal policy prohibiting future prediction market trading on own project outcomes
-- **2026-03-30** — MetaDAO extended P2P.me ICO with refund window for investors (first extension)
-- **2026-03-31** — MetaDAO extended P2P.me ICO again (second extension)
-- **2026-04-05** — MetaDAO governance voted to pass buyback proposal for P2P.me despite insider trading disclosure; ICO raised approximately $500K versus $6M target
+**Type:** Protocol  
+**Domain:** internet-finance  
+**Status:** Active (fundraising)
 
 ## Overview
 
-The P2P.me case became a test of futarchy's self-policing capacity when the team's insider trading on Polymarket was disclosed. While MetaDAO governance passed the buyback proposal (not punishing the team at the mechanism level), market participants effectively killed the fundraise by withholding capital—demonstrating market punishment at the participant level even when governance punishment didn't materialize.
+P2P.me is a protocol conducting an ICO on MetaDAO's futarchy-governed launchpad.
 
-Legal observers noted the $3M oral VC commitment could constitute "material non-public information" even absent signed documents. P2P.me disputed this, arguing unsigned commitments made the outcome genuinely uncertain.
+## Timeline
 
-From Pine Analytics: The case involved below-NAV token creation and risk-free arbitrage for liquidation proposers, allowing the buyback to pass even with knowledge of the insider trading.
+- **2026-03-26** — ICO launched on metadao.fi with $6M target and 4-day duration. Raised $757K across 143 deposit events, with 92 deposits under $100 and 4 deposits over $10K. Source: PineAnalytics
+
+## Fundraising
+
+- **ICO Structure:** Fixed $6M target, 4-day duration
+- **Platform:** metadao.fi (MetaDAO futarchy launchpad)
+- **Progress (Day 1):** $757K raised, 143 deposits
+- **Distribution:** 64% of deposits under $100 (retail by count), 4 deposits over $10K (whale concentration)
+
+## Sources
+
+- PineAnalytics tweet, March 26, 2026: https://x.com/pineanalytics/status/2037179563327770928
