@@ -7,13 +7,14 @@ url: ""
 date: 2026-03-26
 domain: internet-finance
 format: conversation
-status: unprocessed
+status: null-result
 priority: high
 intake_tier: directed
 rationale: "here's the proposal from the link I previously sent. 1. Summary
 Since the ICO concluded, it has become increasingly clear that the best path forward is a full and orderly liquidation of the $SUPER tre"
 proposed_by: "@m3taversal"
 tags: [telegram, ownership-community]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Conversation
