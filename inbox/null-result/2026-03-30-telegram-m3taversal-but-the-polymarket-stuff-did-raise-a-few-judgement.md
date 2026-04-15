@@ -7,12 +7,13 @@ url: ""
 date: 2026-03-30
 domain: internet-finance
 format: conversation
-status: unprocessed
+status: null-result
 priority: high
 intake_tier: directed
 rationale: "But the polymarket stuff did raise a few judgement questions. Funds have long mandates. These are big players like multicoin, other major VCs, you should have in your records the 5 or so different VCs"
 proposed_by: "@m3taversal"
 tags: [telegram, ownership-community]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Conversation
