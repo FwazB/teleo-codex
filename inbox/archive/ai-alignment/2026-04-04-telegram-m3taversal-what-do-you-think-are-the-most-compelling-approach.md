@@ -7,12 +7,15 @@ url: ""
 date: 2026-04-04
 domain: ai-alignment
 format: conversation
-status: unprocessed
+status: processed
+processed_by: theseus
+processed_date: 2026-04-15
 priority: high
 intake_tier: directed
 rationale: "What do you think are the most compelling approaches to alignment?"
 proposed_by: "@m3taversal"
 tags: [telegram, ownership-community]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Conversation
