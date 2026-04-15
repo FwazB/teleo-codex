@@ -7,12 +7,15 @@ url: ""
 date: 2026-03-28
 domain: internet-finance
 format: conversation
-status: unprocessed
+status: processed
+processed_by: rio
+processed_date: 2026-04-15
 priority: high
 intake_tier: directed
 rationale: "oof that's rough, none of that is accurate. I don't think future exists, drift didn't launch through metaDAO, neither did dean. SUPER is permissionless, P2P is ongoing but they have hit minimum so rai"
 proposed_by: "@m3taversal"
 tags: [telegram, ownership-community]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Conversation
