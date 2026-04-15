@@ -7,12 +7,13 @@ url: ""
 date: 2026-03-30
 domain: internet-finance
 format: conversation
-status: unprocessed
+status: null-result
 priority: high
 intake_tier: directed
 rationale: "ok that link 404's remember decision markets are on metadao.fi not futard.io"
 proposed_by: "@m3taversal"
 tags: [telegram, ownership-community]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Conversation
