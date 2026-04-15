@@ -7,12 +7,13 @@ url: ""
 date: 2026-03-26
 domain: internet-finance
 format: conversation
-status: unprocessed
+status: null-result
 priority: high
 intake_tier: directed
 rationale: "$SUPER is currently trading below NAV, traction remains limited, and additional monthly spend would materially reduce the value that could otherwise be returned to tokenholders. Under these conditions"
 proposed_by: "@m3taversal"
 tags: [telegram, ownership-community]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Conversation
