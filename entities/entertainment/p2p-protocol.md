@@ -26,4 +26,4 @@ Sheldon previously built and exited a food delivery business that reached $2M in
 - **2024** — P2P Protocol founded
 - **2025-06** — Founder placed bet on Polymarket that P2P would reach $6M ICO commits
 - **2025-07-11** — Public disclosure of founder's Polymarket position begins circulating
-- **2025-07-13** — [[metadao-p2p-polymarket-conflict]] MetaDAO addresses controversy, extends sale 2 days, offers refunds but does not cancel raise
+- **2025-07-13** — metadao-p2p-polymarket-conflict MetaDAO addresses controversy, extends sale 2 days, offers refunds but does not cancel raise
