@@ -7,12 +7,13 @@ url: "https://x.com/sjdedic/status/2037819062697242729?s=46"
 date: 2026-03-28
 domain: entertainment
 format: conversation
-status: unprocessed
+status: null-result
 priority: high
 intake_tier: directed
 rationale: "another interesting take on the p2p poly market stuff"
 proposed_by: "@m3taversal"
 tags: [telegram, ownership-community]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Conversation
