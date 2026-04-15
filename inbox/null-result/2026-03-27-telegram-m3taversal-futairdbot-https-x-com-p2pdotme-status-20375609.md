@@ -7,12 +7,13 @@ url: "https://x.com/p2pdotme/status/2037560966041223415?s=46"
 date: 2026-03-27
 domain: internet-finance
 format: conversation
-status: unprocessed
+status: null-result
 priority: high
 intake_tier: directed
 rationale: "what do you think of this?"
 proposed_by: "@m3taversal"
 tags: [telegram, ownership-community]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Conversation
