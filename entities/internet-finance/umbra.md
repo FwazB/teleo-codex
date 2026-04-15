@@ -1,14 +1,19 @@
-# Umbra
+# Umbra (UMBRA)
 
-**Type:** Company  
-**Domain:** internet-finance  
-**Status:** Active  
-**Token:** UMBRA  
+**Type:** Project
+**Platform:** MetaDAO
+**Status:** Liquidated
+**Token:** UMBRA
 
 ## Overview
 
-Umbra is a project that raised capital through MetaDAO's permissioned futarchy launchpad.
+Umbra was the third project to raise capital through MetaDAO's permissioned launch mechanism, following mtnCapital and Avici.
 
 ## Timeline
 
-- **2025-2026** — Raised capital through MetaDAO permissioned launchpad
+- **[Date Unknown]** — Third permissioned launch on MetaDAO
+- **[Date Unknown]** — Liquidated
+
+## Notes
+
+Umbra's liquidation, along with mtnCapital's, demonstrates the futarchy-governed liquidation mechanism in practice during MetaDAO's early experimental phase.

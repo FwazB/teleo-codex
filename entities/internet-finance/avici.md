@@ -1,14 +1,17 @@
-# Avici
+# Avici (AVICI)
 
-**Type:** Company  
-**Domain:** internet-finance  
-**Status:** Active  
-**Token:** AVICI  
+**Type:** Project
+**Platform:** MetaDAO
+**Token:** AVICI
 
 ## Overview
 
-Avici is a project that raised capital through MetaDAO's permissioned futarchy launchpad.
+Avici was the second project to raise capital through MetaDAO's permissioned launch mechanism, following mtnCapital and preceding Umbra.
 
 ## Timeline
 
-- **2025-2026** — Raised capital through MetaDAO permissioned launchpad
+- **[Date Unknown]** — Second permissioned launch on MetaDAO
+
+## Notes
+
+Avici represents the middle experiment in MetaDAO's early permissioned launch sequence.
