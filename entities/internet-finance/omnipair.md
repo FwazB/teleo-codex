@@ -1,17 +1,19 @@
 # Omnipair
 
-**Type:** Ownership coin
-**Launch Platform:** MetaDAO futarchy launchpad
-**Status:** Launched
+**Type:** Protocol  
+**Domain:** internet-finance  
+**Status:** Active  
+**Launch Date:** ~2025-2026  
 
 ## Overview
 
-Omnipair is an ownership coin launched through MetaDAO's futarchy-governed ICO platform on Solana.
+Omnipair is an ownership coin launched through MetaDAO's futarchy-governed ICO platform. It is one of eight projects that raised capital through MetaDAO's unruggable ICO mechanism as of early 2026.
+
+## Governance
+
+Omnipair operates under futarchy governance with the anti-rug liquidation structure standard to MetaDAO ownership coins.
 
 ## Timeline
 
-- **2026-04-01** — Confirmed as one of the ownership coins launched through MetaDAO's permissioned launchpad
-
-## Sources
-
-- Telegram conversation with @m3taversal, April 2026
+- **~2025-2026** — Launched ICO through MetaDAO platform
+- **2026-04-02** — Confirmed as actively trading ownership coin
