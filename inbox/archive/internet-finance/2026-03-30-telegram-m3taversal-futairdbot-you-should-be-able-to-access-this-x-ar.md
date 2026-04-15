@@ -7,12 +7,15 @@ url: "https://x.com/p2pdotfound/status/2038631308956692643?s=20"
 date: 2026-03-30
 domain: internet-finance
 format: conversation
-status: unprocessed
+status: processed
+processed_by: rio
+processed_date: 2026-04-15
 priority: high
 intake_tier: directed
 rationale: "You should be able to access this X article. Let me know your thoguhts:"
 proposed_by: "@m3taversal"
 tags: [telegram, ownership-community]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Conversation
