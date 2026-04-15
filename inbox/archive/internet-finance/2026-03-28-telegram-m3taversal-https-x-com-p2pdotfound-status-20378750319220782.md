@@ -7,12 +7,15 @@ url: "https://x.com/p2pdotfound/status/2037875031922078201?s=20"
 date: 2026-03-28
 domain: internet-finance
 format: conversation
-status: unprocessed
+status: processed
+processed_by: rio
+processed_date: 2026-04-15
 priority: high
 intake_tier: directed
 rationale: "what do you think of p2p.me hitting their fundign target. With a day to go any guess what the file amount committed will be?"
 proposed_by: "@m3taversal"
 tags: [telegram, ownership-community]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Conversation
