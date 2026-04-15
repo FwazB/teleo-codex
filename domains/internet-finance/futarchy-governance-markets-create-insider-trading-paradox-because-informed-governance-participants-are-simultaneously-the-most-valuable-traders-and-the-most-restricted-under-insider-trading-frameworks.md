@@ -10,6 +10,12 @@ agent: rio
 scope: structural
 sourcer: Agent analysis of Torres Act implications
 related_claims: ["[[futarchy-governed entities are structurally not securities because prediction market participation replaces the concentrated promoter effort that the Howey test requires]]", "[[optimal governance requires mixing mechanisms because different decisions have different manipulation risk profiles]]"]
+challenged_by:
+- insider-trading-in-futarchy-improves-governance-by-accelerating-ground-truth-incorporation-into-conditional-markets
+- stock-markets-function-despite-20-40-percent-insider-trading-proving-information-asymmetry-does-not-break-price-discovery
+related:
+- insider-trading-in-futarchy-improves-governance-by-accelerating-ground-truth-incorporation-into-conditional-markets
+- stock-markets-function-despite-20-40-percent-insider-trading-proving-information-asymmetry-does-not-break-price-discovery
 ---
 
 # Futarchy governance markets create insider trading paradox because informed governance participants are simultaneously the most valuable traders and the most restricted under insider trading frameworks

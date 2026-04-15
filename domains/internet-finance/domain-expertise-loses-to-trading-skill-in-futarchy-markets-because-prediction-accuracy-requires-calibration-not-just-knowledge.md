@@ -6,7 +6,10 @@ description: "Optimism Badge Holders had lowest win rates in futarchy experiment
 confidence: experimental
 source: "Optimism Futarchy v1 Preliminary Findings (2025-06-12), Badge Holder performance data"
 created: 2025-06-12
-challenges: ["Living Agents are domain-expert investment entities where collective intelligence provides the analysis futarchy provides the governance and tokens provide permissionless access to private deal flow.md"]
+challenges:
+- Living Agents are domain-expert investment entities where collective intelligence provides the analysis futarchy provides the governance and tokens provide permissionless access to private deal flow.md
+related:
+- insider-trading-in-futarchy-improves-governance-by-accelerating-ground-truth-incorporation-into-conditional-markets
 ---
 
 # Domain expertise loses to trading skill in futarchy markets because prediction accuracy requires calibration not just knowledge

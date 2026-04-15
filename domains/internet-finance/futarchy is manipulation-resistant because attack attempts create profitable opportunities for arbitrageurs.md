@@ -5,6 +5,8 @@ domain: internet-finance
 created: 2026-02-16
 confidence: likely
 source: "Governance - Meritocratic Voting + Futarchy"
+related:
+- insider-trading-in-futarchy-improves-governance-by-accelerating-ground-truth-incorporation-into-conditional-markets
 ---
 
 # futarchy is manipulation-resistant because attack attempts create profitable opportunities for arbitrageurs
