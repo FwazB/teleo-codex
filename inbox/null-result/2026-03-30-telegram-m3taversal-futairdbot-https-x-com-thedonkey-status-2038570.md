@@ -7,12 +7,13 @@ url: "https://x.com/Thedonkey/status/2038570719794131309?s=20"
 date: 2026-03-30
 domain: internet-finance
 format: conversation
-status: unprocessed
+status: null-result
 priority: high
 intake_tier: directed
 rationale: "this is pretty interesting. Think you should ingest as much of this guys profile as possible. I believe he's on the P2p team"
 proposed_by: "@m3taversal"
 tags: [telegram, ownership-community]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Conversation
