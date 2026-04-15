@@ -7,12 +7,13 @@ url: ""
 date: 2026-03-30
 domain: internet-finance
 format: conversation
-status: unprocessed
+status: null-result
 priority: high
 intake_tier: directed
 rationale: "what does it mean for it to be permissionless for p2p.me to add a country for a few hundred bucks thats massively enabled by AI. I'm referencing the P2p.me tweet i sent you or logged in knowledge base"
 proposed_by: "@m3taversal"
 tags: [telegram, ownership-community]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Conversation
