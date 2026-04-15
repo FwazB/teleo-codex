@@ -7,12 +7,13 @@ url: "https://x.com/wsj/status/2037146683960676492?s=46"
 date: 2026-03-26
 domain: internet-finance
 format: conversation
-status: unprocessed
+status: null-result
 priority: high
 intake_tier: directed
 rationale: "why do you think about this?"
 proposed_by: "@m3taversal"
 tags: [telegram, ownership-community]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Conversation
