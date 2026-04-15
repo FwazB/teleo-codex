@@ -7,12 +7,13 @@ url: "https://x.com/Thedonkey/status/2038570719794131309?s=20"
 date: 2026-03-30
 domain: internet-finance
 format: conversation
-status: unprocessed
+status: null-result
 priority: high
 intake_tier: directed
 rationale: "I believe this post  says community members are paid .2% of total volume per month. Seems like at reasonable levels of adoption that could be a lot of money"
 proposed_by: "@m3taversal"
 tags: [telegram, ownership-community]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Conversation
