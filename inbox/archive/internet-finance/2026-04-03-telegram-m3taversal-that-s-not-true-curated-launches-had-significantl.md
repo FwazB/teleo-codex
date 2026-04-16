@@ -7,7 +7,9 @@ url: ""
 date: 2026-04-03
 domain: internet-finance
 format: conversation
-status: unprocessed
+status: processed
+processed_by: rio
+processed_date: 2026-04-16
 priority: high
 intake_tier: directed
 rationale: "that's not true, curated launches had significantly more committed typically"
