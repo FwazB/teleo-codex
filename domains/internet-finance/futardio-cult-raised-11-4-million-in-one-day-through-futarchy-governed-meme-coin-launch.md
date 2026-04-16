@@ -42,3 +42,10 @@ The "experimental" confidence reflects the single data point and confounded caus
 **Source:** @m3taversal correction, 2026-04-03
 
 Curated MetaDAO ICOs pulled $25.6M against $390M in committed demand across eight launches, with individual raises like Dean's List and Avici being massively oversubscribed. This shows Futardio's $11.4M was not exceptional in absolute terms compared to the curated track, though it remains impressive for a permissionless memecoin launch specifically.
+
+
+## Challenging Evidence
+
+**Source:** @m3taversal, Telegram conversation 2026-04-03
+
+@m3taversal directly challenged the Fancy Cats claim, stating 'That's wrong where'd you get that from' when presented with information that Fancy Cats was a project that launched on MetaDAO's futardio platform and immediately entered refunding status. The contributor's pushback suggests the factual basis of this claim (that Fancy Cats launched and failed on futardio) may be incorrect, though the specific correction was not provided in the conversation.
