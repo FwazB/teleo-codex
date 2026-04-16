@@ -1,22 +1,24 @@
----
-type: entity
-entity_type: organization
-name: Nevada Gaming Control Board
-domain: internet-finance
-secondary_domains: [grand-strategy]
-status: active
-tracked_by: rio
-created: 2026-03-11
----
-
 # Nevada Gaming Control Board
 
-The Nevada Gaming Control Board is the state regulatory agency overseeing gambling operations in Nevada. In late January 2026, the Board sued Polymarket to halt sports-related prediction contracts, arguing they constitute unlicensed gambling under state jurisdiction.
+**Type:** Organization  
+**Status:** Active  
+**Domain:** Internet Finance  
+**Founded:** [Historical Nevada gaming regulator]  
+**Description:** Nevada state gaming regulatory authority that obtained TRO against Kalshi and initiated enforcement actions against prediction market platforms.
 
 ## Timeline
 
-- **2026-01-XX** — Sued [[polymarket]] to halt sports-related prediction contracts, creating federal-vs-state jurisdictional conflict over whether prediction markets are CFTC-regulated derivatives or state-regulated gambling
+- **2026** — Obtained TRO blocking Kalshi operations in Nevada; initiated enforcement actions against Robinhood Derivatives and Crypto.com
+- **2026-04-16** — Defended consolidated cases before 9th Circuit on CEA preemption vs. Nevada gaming law
 
-## Relationship to KB
+## Overview
 
-The Nevada Gaming Control Board lawsuit represents the unresolved federal-state classification conflict for prediction markets. CFTC treats them as derivatives; states may treat them as gambling. This jurisdictional tension could fragment prediction market regulation similar to online poker's state-by-state legal landscape.
+The Nevada Gaming Control Board is the state regulatory authority responsible for enforcing Nevada gaming laws. In 2026, the Board successfully obtained a temporary restraining order against Kalshi at the district court level and initiated parallel enforcement actions against Robinhood Derivatives and Crypto.com, arguing that prediction market contracts fall under Nevada's gaming law definitions of "sports pool" and "percentage game."
+
+## Legal Strategy
+
+The Board's enforcement actions test whether state gaming law can regulate CFTC-licensed prediction market platforms, challenging the scope of federal Commodity Exchange Act preemption. The consolidated 9th Circuit cases represent the Board's defense of state regulatory authority over prediction markets operating within Nevada.
+
+## Sources
+
+- MCAI Lex Vision, "9th Circuit consolidates Kalshi, Robinhood, Crypto.com oral arguments for April 16" (2026-04-12)

@@ -7,12 +7,15 @@ url: ""
 date: 2026-03-24
 domain: internet-finance
 format: conversation
-status: unprocessed
+status: processed
+processed_by: rio
+processed_date: 2026-04-04
 priority: high
 intake_tier: directed
 rationale: "what is the consensus on P2p.me in recent X posts and articles? last 48 hrs, I've seen a lot of content on X and want a summary. Also which recent posts ahve gotten the most engagement?"
 proposed_by: "@m3taversal"
 tags: [telegram, ownership-community]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Conversation

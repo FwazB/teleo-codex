@@ -7,9 +7,12 @@ date: 2024-12-00
 domain: ai-alignment
 secondary_domains: []
 format: paper
-status: unprocessed
+status: processed
+processed_by: theseus
+processed_date: 2026-04-04
 priority: high
 tags: [sandbagging, noise-injection, detection, capability-evaluation, NeurIPS2025, weight-perturbation, model-agnostic, detection-reliability, B4-relevant]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content

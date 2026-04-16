@@ -10,16 +10,18 @@ created: 2026-02-17
 source: "DPO Survey 2025 (arXiv 2503.11701)"
 confidence: likely
 related:
-  - "rlchf aggregated rankings variant combines evaluator rankings via social welfare function before reward model training"
-  - "rlhf is implicit social choice without normative scrutiny"
-  - "the variance of a learned preference sensitivity distribution diagnoses dataset heterogeneity and collapses to fixed parameter behavior when preferences are homogeneous"
+- rlchf aggregated rankings variant combines evaluator rankings via social welfare function before reward model training
+- rlhf is implicit social choice without normative scrutiny
+- the variance of a learned preference sensitivity distribution diagnoses dataset heterogeneity and collapses to fixed parameter behavior when preferences are homogeneous
+- learning human values from observed behavior through inverse reinforcement learning is structurally safer than specifying objectives directly because the agent maintains uncertainty about what humans actually want
 reweave_edges:
-  - "rlchf aggregated rankings variant combines evaluator rankings via social welfare function before reward model training|related|2026-03-28"
-  - "rlhf is implicit social choice without normative scrutiny|related|2026-03-28"
-  - "single reward rlhf cannot align diverse preferences because alignment gap grows proportional to minority distinctiveness|supports|2026-03-28"
-  - "the variance of a learned preference sensitivity distribution diagnoses dataset heterogeneity and collapses to fixed parameter behavior when preferences are homogeneous|related|2026-03-28"
+- rlchf aggregated rankings variant combines evaluator rankings via social welfare function before reward model training|related|2026-03-28
+- rlhf is implicit social choice without normative scrutiny|related|2026-03-28
+- single reward rlhf cannot align diverse preferences because alignment gap grows proportional to minority distinctiveness|supports|2026-03-28
+- the variance of a learned preference sensitivity distribution diagnoses dataset heterogeneity and collapses to fixed parameter behavior when preferences are homogeneous|related|2026-03-28
+- learning human values from observed behavior through inverse reinforcement learning is structurally safer than specifying objectives directly because the agent maintains uncertainty about what humans actually want|related|2026-04-06
 supports:
-  - "single reward rlhf cannot align diverse preferences because alignment gap grows proportional to minority distinctiveness"
+- single reward rlhf cannot align diverse preferences because alignment gap grows proportional to minority distinctiveness
 ---
 
 # RLHF and DPO both fail at preference diversity because they assume a single reward function can capture context-dependent human values
@@ -43,6 +45,11 @@ Relevant Notes:
 - [[democracies fail at information aggregation not coordination because voters are rationally irrational about policy beliefs]] -- preference aggregation problems parallel alignment preference compression
 - [[overfitting is the idolatry of data a consequence of optimizing for what we can measure rather than what matters]] -- RLHF's single reward function is a proxy metric that the model overfits to: it optimizes for what the reward function measures rather than the diverse human values it is supposed to capture
 - [[regularization combats overfitting by penalizing complexity so models must justify every added factor]] -- pluralistic alignment approaches may function as regularization: rather than fitting one complex reward function, maintaining multiple simpler preference models prevents overfitting to any single evaluator's biases
+
+### Additional Evidence (extend)
+*Source: [[2026-03-21-evans-bratton-aguera-agentic-ai-intelligence-explosion]] | Added: 2026-04-14 | Extractor: theseus | Contributor: @thesensatore (Telegram)*
+
+Evans, Bratton & Agüera y Arcas (2026) identify a deeper structural problem with RLHF beyond preference diversity: it is a "dyadic parent-child correction model" that cannot scale to governing billions of agents. The correction model assumes one human correcting one model — a relationship that breaks at institutional scale just as it breaks at preference diversity. Their alternative — institutional alignment through persistent role-based templates (courtrooms, markets, bureaucracies) — provides governance through structural constraints rather than individual correction. This parallels Ostrom's design principles: successful commons governance emerges from architectural properties (boundaries, monitoring, graduated sanctions) not from correcting individual behavior. Since [[reasoning models spontaneously generate societies of thought under reinforcement learning because multi-perspective internal debate causally produces accuracy gains that single-perspective reasoning cannot achieve]], RLHF's dyadic model is additionally inadequate because it treats a model that internally functions as a society as if it were a single agent to be corrected.
 
 Topics:
 - [[livingip overview]]

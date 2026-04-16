@@ -1,5 +1,7 @@
 .DS_Store
 *.DS_Store
 ops/sessions/
-ops/__pycache__/
+__pycache__/
 **/.extraction-debug/
+pipeline.db
+*.excalidraw

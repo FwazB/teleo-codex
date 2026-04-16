@@ -1,23 +1,17 @@
----
-type: entity
-entity_type: company
-name: Mediawan Kids & Family
-domain: entertainment
-status: active
-parent_company: Mediawan
-tracked_by: clay
-created: 2026-03-11
----
-
 # Mediawan Kids & Family
 
-Kids and family content division of Mediawan, a major European studio group. Notable for entering co-production partnerships with community-driven IP rather than exclusively developing studio-owned properties.
+**Type:** Production company (animation)
+**Parent:** Mediawan Group
+**Focus:** Children's animated content
+
+## Overview
+
+Mediawan Kids & Family is the children's content division of European media group Mediawan. The company owns Wildshed Studios (Bristol), an award-winning animation studio.
 
 ## Timeline
 
-- **2025-06-02** — Announced 39-episode co-production partnership with Claynosaurz for CG-animated series (7 min episodes, target ages 6-12). YouTube-first distribution strategy followed by traditional TV licensing. Partnership followed Claynosaurz demonstrating 450M+ views and 530K+ community subscribers.
+- **2025-06-02** — Announced co-production deal with Claynosaurz Inc. for 39-episode animated series. Company president stated buyers now seek content with 'pre-existing engagement and data' as risk mitigation, describing the Claynosaurz deal as 'the very first time a digital collectible brand is expanded into a TV series.'
 
-## Relationship to KB
+## Strategic Position
 
-- Case study for [[traditional media buyers now seek content with pre-existing community engagement data as risk mitigation]]
-- Partnership structure validates [[progressive validation through community building reduces development risk by proving audience demand before production investment]]
+First major traditional animation studio to publicly articulate community engagement metrics as greenlight criteria, signaling institutional adoption of community-validated IP as a content category.

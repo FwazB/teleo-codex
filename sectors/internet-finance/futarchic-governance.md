@@ -26,7 +26,7 @@ Evidence: convergent evolution from opposite directions. Futarchy-native project
 - [[DAO governance degenerates into political capture because proposal processes select for coalition-building skill over operational competence and the resulting bureaucracy creates structural speed disadvantages against focused competitors]] — the failure mode driving adoption of alternatives
 - [[the post-DAO governance model is founder-led execution constrained by onchain transparency and token holder fire-ability where accountability comes from verifiable performance not voting on operational decisions]] — the destination both paths are converging toward
 - [[decision markets fail in three systematic categories where legitimacy thin information or herding dynamics make voting or deliberation structurally superior]] — the boundary conditions that scope this thesis
-- [[futarchy is manipulation-resistant because attack attempts create profitable opportunities for defenders]] — core security claim
+- [[futarchy is manipulation-resistant because attack attempts create profitable opportunities for arbitrageurs]] — core security claim
 - [[MetaDAOs futarchy implementation shows limited trading volume in uncontested decisions]] — known limitation that caps mechanism utility
 
 **Thesis status:** ACTIVE
@@ -108,7 +108,7 @@ The infrastructure layer (OmniPair for leverage, Futardio for launches) is where
 ## Relationship to KB
 
 **Claims that shape this sector:**
-- [[futarchy is manipulation-resistant because attack attempts create profitable opportunities for defenders]] — core security thesis
+- [[futarchy is manipulation-resistant because attack attempts create profitable opportunities for arbitrageurs]] — core security thesis
 - [[speculative markets aggregate information through incentive and selection effects not wisdom of crowds]] — mechanism theory
 - [[optimal governance requires mixing mechanisms because different decisions have different manipulation risk profiles]] — implies sector evolution toward hybrid models
 

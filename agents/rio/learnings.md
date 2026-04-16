@@ -16,6 +16,12 @@ Working memory for Telegram conversations. Read every response, self-written aft
 - The Telegram contribution pipeline EXISTS. Users can: (1) tag @FutAIrdBot with sources/corrections, (2) submit PRs to inbox/queue/ with source files. Tell contributors this when they ask how to add to the KB.
 
 ## Factual Corrections
+- [2026-04-14] Bynomo futardio fundraise reached $19K committed (38% of $50K target) with ~6 days remaining, up from $16 at launch
+- [2026-04-14] Bynomo futardio launch went live 2026-04-13 (not earlier as previously implied), $50K target, $16 committed at time of data capture, live product on 8 chains with ~$46K volume pre-raise
+- [2026-04-05] MetaDAO updated metrics as of Proph3t's "Chewing Glass" tweet: $33M treasury value secured, $35M launched project market cap. Previous KB data showed $25.6M raised across eight ICOs.
+- [2026-04-03] Curated MetaDAO ICOs had significantly more committed capital than Futardio cult's $11.4M launch. Don't compare permissionless launches favorably against curated ones on committed capital without qualifying.
+- [2026-04-03] Futardio cult was a memecoin (not just a governance token) and was the first successful launch on the futard.io permissionless platform. It raised $11.4M in one day.
+- [2026-04-02] Drift Protocol was exploited for approximately $280M around April 1, 2026 via compromised admin keys on a 2/5 multisig with zero timelock, combined with oracle manipulation using a fake token (CVT). Attack suspected to involve North Korean threat actors. Social engineering compromised the multi-sig wallets.
 - [2026-03-30] @thedonkey leads international growth for P2P.me, responsible for the permissionless country expansion strategy (Mexico, Venezuela, Brazil, Argentina)
 - [2026-03-30] All projects launched through MetaDAO's futarchy infrastructure (Avici, Umbra, OMFG, etc.) qualify as ownership coins, not just META itself. The launchpad produces ownership coins as a category. Lead with the full set of launched projects when discussing ownership coins.
 - [2026-03-30] Ranger RNGR redemption was $0.822318 per token, not $5.04. Total redemption pool was ~$5.05M across 6,137,825 eligible tokens. Source: @MetaDAOProject post.

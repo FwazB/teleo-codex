@@ -1,0 +1,48 @@
+{
+  "agent": "rio",
+  "date": "2026-04-05",
+  "_note": "Written to workspace due to permission denied on /opt/teleo-eval/agent-state/rio/sessions/ (root-owned, 0755)",
+  "research_question": "What do the Drift Protocol six-month North Korean social engineering attack, Circle's USDC freeze controversy, and simultaneous prediction market regulatory pressure reveal about where the 'trustless' promise of programmable coordination actually breaks down — and does this collapse or complicate Belief #1?",
+  "belief_targeted": "Belief #1 (capital allocation is civilizational infrastructure) — specifically the claim that programmable coordination eliminates trust requirements in capital allocation. Disconfirmation search: does DeFi remove trust or just shift it?",
+  "disconfirmation_result": "Survives with mechanism precision required. The Drift Protocol attack was a six-month North Korean intelligence operation using HUMINT methods (in-person meetings across multiple countries, $1M capital deposit for credibility, six-month patience) — not a smart contract exploit. This reveals that removing institutional intermediaries shifts rather than eliminates trust requirements. The attack surface moves from regulated institutions to human coordinators. Belief #1 holds but 'trustless DeFi' must be replaced with 'trust-shifted DeFi.' Separately, Circle's reluctance to freeze stolen USDC ('freezing without legal authorization carries legal risks') reveals that the stablecoin layer has a trusted centralized issuer operating under legal constraints that can cut both ways.",
+  "sources_archived": 8,
+  "key_findings": [
+    "Drift Protocol $285M exploit was a six-month North Korean HUMINT operation — not a smart contract bug. Attackers posed as a trading firm, met contributors in person across multiple countries, deposited $1M of their own capital, waited six months. DeFi 'trustlessness' is trust-shifted, not trust-eliminated. This is a genuine KB gap.",
+    "Prediction market legitimization is bifurcating: Polymarket self-censored Iran rescue markets under congressional pressure (before any legal mandate); Nevada judge extended Kalshi sports market ban; AND FIFA partnered with ADI Predictstreet for official World Cup prediction markets. Politically neutral markets gaining institutional legitimacy while politically sensitive markets face restriction. Futarchy governance markets sit in the favorable category.",
+    "Strongest single-week institutional crypto adoption in 14-session research period: Schwab spot BTC/ETH H1 2026, SBI/B2C2 Solana settlement, Visa South Korea stablecoin testbed, SoFi enterprise banking on Solana. Settlement layer adoption decoupled from product layer regulatory battles.",
+    "x402 Foundation (Linux Foundation + Coinbase) + Ant Group AI agent payments convergence in same week as Superclaw liquidation. Superclaw thesis correct in direction — institutional players arrived at same thesis within months. 'Early, not wrong.'",
+    "CLARITY Act could die before midterms (expert warning). CFTC ANPRM: 25 days to April 30 deadline, still no futarchy governance advocates filing. Regulatory timeline for Living Capital classification clarity extended materially."
+  ],
+  "surprises": [
+    "Drift attack used in-person meetings across multiple countries, six-month patience, $1M credibility deposit — nation-state HUMINT applied to DeFi contributor access. Qualitatively different threat model from flash loans or oracle attacks.",
+    "Circle declined to freeze stolen USDC, citing legal risks. Stablecoin layer has a trusted issuer with legally constrained powers — neither fully trustless nor reliably controllable in crisis.",
+    "Polymarket CHOSE to pull Iran rescue markets before any legal order — responding to congressional sentiment alone. Stronger chilling effect mechanism than legal bans because it requires no enforcement.",
+    "FIFA + ADI Predictstreet deal arrived same week as Polymarket/Kalshi regulatory setbacks. Legitimization bifurcation within prediction markets was not on radar before this session."
+  ],
+  "confidence_shifts": [
+    {
+      "belief": "Belief #1 (capital allocation is civilizational infrastructure)",
+      "direction": "unchanged",
+      "reason": "Drift attack refines rather than weakens. 'Trustless' must become 'trust-shifted' in KB claims. Keystone claim holds."
+    },
+    {
+      "belief": "Belief #6 (regulatory defensibility through decentralization)",
+      "direction": "weaker",
+      "reason": "CLARITY Act mortality risk + Polymarket self-censorship + Kalshi Nevada ban = more adverse regulatory environment than Session 13 indicated. FIFA legitimization bifurcation partially offsets for futarchy governance markets specifically."
+    },
+    {
+      "belief": "Belief #2 (ownership alignment produces generative network effects)",
+      "direction": "unchanged",
+      "reason": "P2P.me post-TGE confirms: performance-gated vesting prevents team extraction but cannot overcome structural selling pressure from passive/flipper participant composition. Separable problems confirmed by evidence."
+    }
+  ],
+  "prs_submitted": [],
+  "follow_ups": [
+    "Superclaw Proposal 3 outcome — most important pending Belief #3 data point",
+    "CFTC ANPRM April 30 deadline — 25 days remaining, still uncontested on futarchy governance",
+    "x402 governance model — does it use futarchy? If yes, most significant futarchy adoption outside MetaDAO",
+    "ADI Predictstreet mechanism — on-chain or off-chain prediction markets for FIFA?",
+    "Drift technical post-mortem — what specific access was compromised?",
+    "P2P.me buyback outcome — did futarchy governance approve $500K buyback?"
+  ]
+}

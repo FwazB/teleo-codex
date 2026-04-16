@@ -7,9 +7,12 @@ date: 2026-03-15
 domain: ai-alignment
 secondary_domains: []
 format: article
-status: unprocessed
+status: processed
+processed_by: theseus
+processed_date: 2026-04-04
 priority: medium
 tags: [credible-commitment, voluntary-safety, Anthropic-Pentagon, cheap-talk, race-dynamics, game-theory, alignment-governance, B2-coordination]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content

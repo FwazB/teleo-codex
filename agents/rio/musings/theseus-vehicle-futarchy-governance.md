@@ -30,7 +30,7 @@ But the details matter enormously for a treasury making real investments.
 
 **The mechanism works:**
 - [[MetaDAOs Autocrat program implements futarchy through conditional token markets where proposals create parallel pass and fail universes settled by time-weighted average price over a three-day window]] — the base infrastructure exists
-- [[futarchy is manipulation-resistant because attack attempts create profitable opportunities for defenders]] — sophisticated adversaries can't buy outcomes
+- [[futarchy is manipulation-resistant because attack attempts create profitable opportunities for arbitrageurs]] — sophisticated adversaries can't buy outcomes
 - [[decision markets make majority theft unprofitable through conditional token arbitrage]] — minority holders are protected
 
 **The mechanism has known limits:**

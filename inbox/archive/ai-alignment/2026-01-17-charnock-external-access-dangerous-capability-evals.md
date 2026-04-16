@@ -7,9 +7,12 @@ date: 2026-01-17
 domain: ai-alignment
 secondary_domains: []
 format: paper
-status: unprocessed
+status: processed
+processed_by: theseus
+processed_date: 2026-04-04
 priority: high
 tags: [external-evaluation, access-framework, dangerous-capabilities, EU-Code-of-Practice, evaluation-independence, translation-gap, governance-bridge, AL1-AL2-AL3]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content

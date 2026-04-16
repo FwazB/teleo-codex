@@ -90,7 +90,7 @@ This is the first attempt to produce peer-reviewed academic evidence on futarchy
 ## Relationship to KB
 - [[metadao]] — parent entity, treasury allocation
 - [[metadao-hire-robin-hanson]] — prior proposal to hire Hanson as advisor (passed Feb 2025)
-- [[futarchy is manipulation-resistant because attack attempts create profitable opportunities for defenders]] — the mechanism being experimentally tested
+- [[futarchy is manipulation-resistant because attack attempts create profitable opportunities for arbitrageurs]] — the mechanism being experimentally tested
 - [[speculative markets aggregate information through incentive and selection effects not wisdom of crowds]] — the theoretical claim the research will validate or challenge
 - [[futarchy implementations must simplify theoretical mechanisms for production adoption because original designs include impractical elements that academics tolerate but users reject]] — Hanson bridges theory and implementation; research may identify which simplifications matter
 

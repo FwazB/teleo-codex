@@ -3,7 +3,7 @@
 The tools that make Living Capital and agent governance work. Futarchy, prediction markets, token economics, and mechanism design principles. These are the HOW — the specific mechanisms that implement the architecture.
 
 ## Futarchy
-- [[futarchy is manipulation-resistant because attack attempts create profitable opportunities for defenders]] — why market governance is robust
+- [[futarchy is manipulation-resistant because attack attempts create profitable opportunities for arbitrageurs]] — why market governance is robust
 - [[futarchy solves trustless joint ownership not just better decision-making]] — the deeper insight
 - [[futarchy enables trustless joint ownership by forcing dissenters to be bought out through pass markets]] — the mechanism
 - [[decision markets make majority theft unprofitable through conditional token arbitrage]] — minority protection

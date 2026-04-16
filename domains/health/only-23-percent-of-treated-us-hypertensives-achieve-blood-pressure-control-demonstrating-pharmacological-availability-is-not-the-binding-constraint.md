@@ -12,9 +12,16 @@ attribution:
     - handle: "jacc-study-authors"
       context: "JACC longitudinal study 1999-2023, NHANES nationally representative data"
 supports:
-  - "hypertension related cvd mortality doubled 2000 2023 despite available treatment indicating behavioral sdoh failure"
+- hypertension related cvd mortality doubled 2000 2023 despite available treatment indicating behavioral sdoh failure
+- US hypertension-related cardiovascular mortality nearly doubled from 2000 to 2019 while treatment and control rates stagnated for 15 years demonstrating structural access failure not drug unavailability
 reweave_edges:
-  - "hypertension related cvd mortality doubled 2000 2023 despite available treatment indicating behavioral sdoh failure|supports|2026-03-31"
+- hypertension related cvd mortality doubled 2000 2023 despite available treatment indicating behavioral sdoh failure|supports|2026-03-31
+- food as medicine interventions produce clinically significant improvements during active delivery but benefits fully revert when structural food environment support is removed|related|2026-04-03
+- generic digital health deployment reproduces existing disparities by disproportionately benefiting higher income users despite nominal technology access equity|related|2026-04-03
+- US hypertension-related cardiovascular mortality nearly doubled from 2000 to 2019 while treatment and control rates stagnated for 15 years demonstrating structural access failure not drug unavailability|supports|2026-04-10
+related:
+- food as medicine interventions produce clinically significant improvements during active delivery but benefits fully revert when structural food environment support is removed
+- generic digital health deployment reproduces existing disparities by disproportionately benefiting higher income users despite nominal technology access equity
 ---
 
 # Only 23 percent of treated US hypertensives achieve blood pressure control demonstrating pharmacological availability is not the binding constraint in cardiometabolic disease management
@@ -42,6 +49,12 @@ The systematic review establishes that the binding constraints are SDOH-mediated
 *Source: [[2025-11-10-statnews-aha-food-is-medicine-bp-reverts-to-baseline-juraschek]] | Added: 2026-04-01*
 
 Boston food-as-medicine RCT achieved BP improvement during active 12-week intervention but complete reversion to baseline 6 months post-program, confirming that the binding constraint is structural food environment, not medication availability or patient knowledge. Even when dietary intervention works during active delivery, unchanged food environment regenerates disease.
+
+### Additional Evidence (confirm)
+*Source: [[2026-01-21-aha-2026-heart-disease-stroke-statistics-update]] | Added: 2026-04-03*
+
+The AHA 2026 report notes that 1 in 3 US adults has hypertension and hypertension control rates have worsened since 2015, occurring simultaneously with hypertensive disease mortality doubling. This confirms that treatment availability is not the limiting factor—control rates are declining despite available pharmacotherapy.
+
 
 
 

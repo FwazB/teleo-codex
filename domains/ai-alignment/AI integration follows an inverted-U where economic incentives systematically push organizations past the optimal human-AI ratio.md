@@ -8,11 +8,13 @@ confidence: experimental
 source: "Synthesis across Dell'Acqua et al. (Harvard/BCG, 2023), Noy & Zhang (Science, 2023), Brynjolfsson et al. (Stanford/NBER, 2023), and Nature meta-analysis of human-AI performance (2024-2025)"
 created: 2026-03-28
 depends_on:
-  - "human verification bandwidth is the binding constraint on AGI economic impact not intelligence itself because the marginal cost of AI execution falls to zero while the capacity to validate audit and underwrite responsibility remains finite"
+- human verification bandwidth is the binding constraint on AGI economic impact not intelligence itself because the marginal cost of AI execution falls to zero while the capacity to validate audit and underwrite responsibility remains finite
 related:
-  - "human ideas naturally converge toward similarity over social learning chains making AI a net diversity injector rather than a homogenizer under high exposure conditions"
+- human ideas naturally converge toward similarity over social learning chains making AI a net diversity injector rather than a homogenizer under high exposure conditions
+- macro AI productivity gains remain statistically undetectable despite clear micro level benefits because coordination costs verification tax and workslop absorb individual level improvements before they reach aggregate measures
 reweave_edges:
-  - "human ideas naturally converge toward similarity over social learning chains making AI a net diversity injector rather than a homogenizer under high exposure conditions|related|2026-03-28"
+- human ideas naturally converge toward similarity over social learning chains making AI a net diversity injector rather than a homogenizer under high exposure conditions|related|2026-03-28
+- macro AI productivity gains remain statistically undetectable despite clear micro level benefits because coordination costs verification tax and workslop absorb individual level improvements before they reach aggregate measures|related|2026-04-06
 ---
 
 # AI integration follows an inverted-U where economic incentives systematically push organizations past the optimal human-AI ratio
@@ -50,6 +52,11 @@ Relevant Notes:
 - [[human verification bandwidth is the binding constraint on AGI economic impact not intelligence itself because the marginal cost of AI execution falls to zero while the capacity to validate audit and underwrite responsibility remains finite]] — the verification bandwidth constraint is exactly what the inverted-U mechanism operates through
 - [[the progression from autocomplete to autonomous agent teams follows a capability-matched escalation where premature adoption creates more chaos than value]] — premature adoption is the inverted-U overshoot in action
 - [[multi-agent coordination improves parallel task performance but degrades sequential reasoning because communication overhead fragments linear workflows]] — the baseline paradox (coordination hurts above 45% accuracy) is a specific instance of the inverted-U
+
+### Additional Evidence (supporting)
+*Source: California Management Review "Seven Myths" meta-analysis (2025), BetterUp/Stanford workslop research, METR RCT | Added: 2026-04-04 | Extractor: Theseus*
+
+The inverted-U mechanism now has aggregate-level confirmation. The California Management Review "Seven Myths of AI and Employment" meta-analysis (2025) synthesized 371 individual estimates of AI's labor-market effects and found no robust, statistically significant relationship between AI adoption and aggregate labor-market outcomes once publication bias is controlled. This null aggregate result despite clear micro-level benefits is exactly what the inverted-U mechanism predicts: individual-level productivity gains are absorbed by coordination costs, verification tax, and workslop before reaching aggregate measures. The BetterUp/Stanford workslop research quantifies the absorption: approximately 40% of AI productivity gains are consumed by downstream rework — fixing errors, checking outputs, and managing plausible-looking mistakes. Additionally, a meta-analysis of 74 automation-bias studies found a 12% increase in commission errors (accepting incorrect AI suggestions) across domains. The METR randomized controlled trial of AI coding tools revealed a 39-percentage-point perception-reality gap: developers reported feeling 20% more productive but were objectively 19% slower. These findings suggest that micro-level productivity surveys systematically overestimate real gains, explaining how the inverted-U operates invisibly at scale.
 
 Topics:
 - [[_map]]

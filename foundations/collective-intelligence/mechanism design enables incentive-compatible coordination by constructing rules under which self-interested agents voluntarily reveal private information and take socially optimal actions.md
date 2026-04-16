@@ -15,7 +15,7 @@ Mechanism design is the engineering discipline of game theory. Where game theory
 
 Roger Myerson's revelation principle (1981) is the foundational result. It proves that for any mechanism where agents play complex strategies, there exists an equivalent direct mechanism where agents simply report their private information truthfully — and truth-telling is optimal. This doesn't mean all mechanisms use direct revelation, but it means that when analyzing what outcomes are achievable, you only need to consider truth-telling mechanisms. The practical implication: if you can't design a mechanism where honest reporting is optimal, no mechanism achieves that outcome.
 
-This result is why [[futarchy is manipulation-resistant because attack attempts create profitable opportunities for defenders]] — conditional prediction markets are mechanisms where honest price signals are incentive-compatible because manipulators who push prices away from true values create arbitrage opportunities for informed traders. The market mechanism makes truth-telling (accurate pricing) the profitable strategy.
+This result is why [[futarchy is manipulation-resistant because attack attempts create profitable opportunities for arbitrageurs]] — conditional prediction markets are mechanisms where honest price signals are incentive-compatible because manipulators who push prices away from true values create arbitrage opportunities for informed traders. The market mechanism makes truth-telling (accurate pricing) the profitable strategy.
 
 ## Implementation theory
 
@@ -51,7 +51,7 @@ Without mechanism design theory, claims about futarchy, auction design, and toke
 
 Relevant Notes:
 - [[designing coordination rules is categorically different from designing coordination outcomes as nine intellectual traditions independently confirm]] — mechanism design is the formal theory of rule design
-- [[futarchy is manipulation-resistant because attack attempts create profitable opportunities for defenders]] — a specific application of incentive-compatible mechanism design
+- [[futarchy is manipulation-resistant because attack attempts create profitable opportunities for arbitrageurs]] — a specific application of incentive-compatible mechanism design
 - [[speculative markets aggregate information through incentive and selection effects not wisdom of crowds]] — the "incentive effect" is mechanism design applied to information aggregation
 - [[redistribution proposals are futarchys hardest unsolved problem because they can increase measured welfare while reducing productive value creation]] — an example of mechanism design limits
 - [[quadratic voting fails for crypto because Sybil resistance and collusion prevention are unsolvable]] — a mechanism design failure diagnosis

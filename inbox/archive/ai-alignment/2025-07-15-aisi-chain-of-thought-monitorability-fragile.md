@@ -7,10 +7,13 @@ date: 2025-07-15
 domain: ai-alignment
 secondary_domains: [grand-strategy]
 format: paper
-status: unprocessed
+status: processed
+processed_by: theseus
+processed_date: 2026-04-04
 priority: medium
 tags: [AISI, chain-of-thought, monitorability, CoT-oversight, fragility, evaluation-integrity, reasoning-transparency]
 flagged_for_leo: ["the 'fragile' framing is significant — chain-of-thought is described as an OPPORTUNITY that may not persist; if CoT reasoning becomes hidden or uninterpretable, the last window into model intent closes; this is a time-limited governance mechanism"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content

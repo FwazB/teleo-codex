@@ -39,7 +39,7 @@ Note: The later "Release a Launchpad" proposal (2025-02-26) by Proph3t and Kolla
 ## Relationship to KB
 - [[metadao]] — governance decision, quality filtering
 - [[futarchy adoption faces friction from token price psychology proposal complexity and liquidity requirements]] — this proposal was too simple to pass
-- [[futarchy is manipulation-resistant because attack attempts create profitable opportunities for defenders]] — the market correctly filtered a low-quality proposal
+- [[futarchy is manipulation-resistant because attack attempts create profitable opportunities for arbitrageurs]] — the market correctly filtered a low-quality proposal
 
 ---
 

@@ -12,9 +12,9 @@ attribution:
     - handle: "al-jazeera"
       context: "Al Jazeera expert analysis, March 25, 2026"
 related:
-  - "court protection plus electoral outcomes create legislative windows for ai governance"
+- court protection plus electoral outcomes create legislative windows for ai governance
 reweave_edges:
-  - "court protection plus electoral outcomes create legislative windows for ai governance|related|2026-03-31"
+- court protection plus electoral outcomes create legislative windows for ai governance|related|2026-03-31
 ---
 
 # Court protection against executive AI retaliation combined with midterm electoral outcomes creates a legislative pathway for statutory AI regulation

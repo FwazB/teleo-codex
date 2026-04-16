@@ -15,6 +15,12 @@ summary: "Proposal to replace CLOB-based futarchy markets with AMM implementatio
 tracked_by: rio
 created: 2026-03-11
 source_archive: "inbox/archive/2024-01-24-futardio-proposal-develop-amm-program-for-futarchy.md"
+supports:
+- amm futarchy reduces state rent costs by 99 percent versus clob by eliminating orderbook storage requirements
+- amm futarchy reduces state rent costs from 135 225 sol annually to near zero by replacing clob market pairs
+reweave_edges:
+- amm futarchy reduces state rent costs by 99 percent versus clob by eliminating orderbook storage requirements|supports|2026-04-04
+- amm futarchy reduces state rent costs from 135 225 sol annually to near zero by replacing clob market pairs|supports|2026-04-04
 ---
 
 # MetaDAO: Develop AMM Program for Futarchy?
@@ -58,7 +64,7 @@ The liquidity-weighted pricing mechanism is novel in futarchy implementations—
 - metadao.md — core mechanism upgrade
 - [[MetaDAOs Autocrat program implements futarchy through conditional token markets where proposals create parallel pass and fail universes settled by time-weighted average price over a three-day window]] — mechanism evolution from TWAP to liquidity-weighted pricing
 - [[futarchy adoption faces friction from token price psychology proposal complexity and liquidity requirements]] — addresses liquidity barrier
-- [[futarchy is manipulation-resistant because attack attempts create profitable opportunities for defenders]] — implements explicit fee-based defender incentives
+- [[futarchy is manipulation-resistant because attack attempts create profitable opportunities for arbitrageurs]] — implements explicit fee-based defender incentives
 
 ## Full Proposal Text
 

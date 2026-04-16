@@ -7,10 +7,17 @@ source: "Astra, Theseus compute infrastructure research 2026-03-24; TSMC CEO pub
 created: 2026-03-24
 secondary_domains: ["ai-alignment"]
 depends_on:
-  - "value in industry transitions accrues to bottleneck positions in the emerging architecture not to pioneers or to the largest incumbents"
+- value in industry transitions accrues to bottleneck positions in the emerging architecture not to pioneers or to the largest incumbents
 challenged_by:
-  - "Intel EMIB and other alternatives may break the TSMC CoWoS monopoly by 2027-2028"
-  - "chiplet architectures with smaller interposers could reduce packaging constraints"
+- Intel EMIB and other alternatives may break the TSMC CoWoS monopoly by 2027-2028
+- chiplet architectures with smaller interposers could reduce packaging constraints
+related:
+- ASML EUV lithography monopoly is the deepest chokepoint in semiconductor manufacturing because 30 years of co developed precision optics created an unreplicable ecosystem that gates all leading edge chip production
+reweave_edges:
+- ASML EUV lithography monopoly is the deepest chokepoint in semiconductor manufacturing because 30 years of co developed precision optics created an unreplicable ecosystem that gates all leading edge chip production|related|2026-04-04
+- HBM memory supply concentration creates a three vendor chokepoint where all production is sold out through 2026 gating every AI training system regardless of processor architecture|supports|2026-04-04
+supports:
+- HBM memory supply concentration creates a three vendor chokepoint where all production is sold out through 2026 gating every AI training system regardless of processor architecture
 ---
 
 # CoWoS advanced packaging is the binding bottleneck on AI compute scaling because TSMC near-monopoly on interposer technology gates total accelerator output regardless of chip design capability

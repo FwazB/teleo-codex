@@ -7,9 +7,12 @@ date: 2024-00-00
 domain: ai-alignment
 secondary_domains: [internet-finance]
 format: paper
-status: unprocessed
+status: processed
+processed_by: theseus
+processed_date: 2026-04-04
 priority: high
 tags: [coordinated-pausing, evaluation-based-coordination, dangerous-capabilities, mandatory-evaluation, governance-architecture, antitrust, GovAI, B1-disconfirmation, translation-gap]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content

@@ -51,7 +51,7 @@ The "Unruggable ICO" protection mechanism operated as designed for the misrepres
 - [[Futarchy solves trustless joint ownership not just better decision-making]] — direct evidence update. Two liquidations with capital returned is the strongest empirical support to date.
 - [[MetaDAO empirical results show smaller participants gaining influence through futarchy]] — minority RNGR holders successfully forced a liquidation against a team with information advantage
 - [[MetaDAOs futarchy implementation shows limited trading volume in uncontested decisions]] — if $581K traded, this was a contested decision (much higher than $58K average). Contested governance generates more market engagement — important scope qualifier.
-- [[Futarchy is manipulation-resistant because attack attempts create profitable opportunities for defenders]] — the FairScale implicit put option problem is separable from the liquidation governance question. Liquidation works; early-stage quality filtering doesn't.
+- [[futarchy is manipulation-resistant because attack attempts create profitable opportunities for arbitrageurs]] — the FairScale implicit put option problem is separable from the liquidation governance question. Liquidation works; early-stage quality filtering doesn't.
 
 **Extraction hints:**
 - Claim candidate: "MetaDAO's futarchy governance has successfully executed capital return through two separate liquidation decisions, establishing a two-case empirical pattern for the trustless joint ownership mechanism"

@@ -5,6 +5,10 @@ description: "Commonwealth Fund's 2024 international comparison shows US last ov
 confidence: proven
 source: "Commonwealth Fund Mirror Mirror 2024 report (Blumenthal et al, 2024-09-19)"
 created: 2026-03-11
+supports:
+- The US has the world's largest healthspan-lifespan gap (12.4 years) despite highest per-capita healthcare spending, indicating structural system failure rather than resource scarcity
+reweave_edges:
+- The US has the world's largest healthspan-lifespan gap (12.4 years) despite highest per-capita healthcare spending, indicating structural system failure rather than resource scarcity|supports|2026-04-07
 ---
 
 # US healthcare ranks last among peer nations despite highest spending because access and equity failures override clinical quality

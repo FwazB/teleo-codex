@@ -7,10 +7,13 @@ date: 2026-03-10
 domain: ai-alignment
 secondary_domains: [grand-strategy]
 format: article
-status: unprocessed
+status: processed
+processed_by: theseus
+processed_date: 2026-04-04
 priority: high
 tags: [Anthropic-Pentagon, Europe, EU-AI-Act, voluntary-commitments, governance, military-AI, supply-chain-risk, European-policy]
 flagged_for_leo: ["This is directly relevant to Leo's cross-domain synthesis: whether European regulatory architecture can compensate for US voluntary commitment failure. This is the specific governance architecture question at the intersection of AI safety and grand strategy."]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content

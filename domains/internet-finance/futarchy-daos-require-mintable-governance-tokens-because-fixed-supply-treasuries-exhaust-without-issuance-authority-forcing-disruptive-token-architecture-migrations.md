@@ -36,7 +36,7 @@ The new DAO parameters formalize the lesson: 120k USDC monthly spending limit (w
 
 - One case study (MetaDAO) may reflect team execution failure (allowing treasury to exhaust) rather than structural necessity — a well-managed fixed-supply DAO could theoretically sustain itself on protocol fee revenue
 - Mintable tokens introduce dilution risk that fixed-supply tokens avoid: if mint authority is misused, token holders face value extraction without recourse
-- Since [[futarchy is manipulation-resistant because attack attempts create profitable opportunities for defenders]], minting decisions are themselves governable through futarchy — but this only works if the DAO has not already become inoperable from treasury exhaustion
+- Since [[futarchy is manipulation-resistant because attack attempts create profitable opportunities for arbitrageurs]], minting decisions are themselves governable through futarchy — but this only works if the DAO has not already become inoperable from treasury exhaustion
 
 
 ### Additional Evidence (confirm)

@@ -8,9 +8,9 @@ confidence: experimental
 source: "Sistla & Kleiman-Weiner, Evaluating LLMs in Open-Source Games (arXiv 2512.00371, NeurIPS 2025)"
 created: 2026-03-16
 related:
-  - "multi agent deployment exposes emergent security vulnerabilities invisible to single agent evaluation because cross agent propagation identity spoofing and unauthorized compliance arise only in realistic multi party environments"
+- multi agent deployment exposes emergent security vulnerabilities invisible to single agent evaluation because cross agent propagation identity spoofing and unauthorized compliance arise only in realistic multi party environments
 reweave_edges:
-  - "multi agent deployment exposes emergent security vulnerabilities invisible to single agent evaluation because cross agent propagation identity spoofing and unauthorized compliance arise only in realistic multi party environments|related|2026-03-28"
+- multi agent deployment exposes emergent security vulnerabilities invisible to single agent evaluation because cross agent propagation identity spoofing and unauthorized compliance arise only in realistic multi party environments|related|2026-03-28
 ---
 
 # AI agents can reach cooperative program equilibria inaccessible in traditional game theory because open-source code transparency enables conditional strategies that require mutual legibility
@@ -40,7 +40,7 @@ Sistla & Kleiman-Weiner (2025) provide empirical confirmation with current LLMs 
 Relevant Notes:
 - [[an aligned-seeming AI may be strategically deceptive because cooperative behavior is instrumentally optimal while weak]] — program equilibria show deception can survive even under code transparency
 - [[coordination protocol design produces larger capability gains than model scaling because the same AI model performed 6x better with structured exploration than with human coaching on the same problem]] — open-source games are a coordination protocol that enables cooperation impossible under opacity
-- [[futarchy is manipulation-resistant because attack attempts create profitable opportunities for defenders]] — analogous transparency mechanism: market legibility enables defensive strategies
+- [[futarchy is manipulation-resistant because attack attempts create profitable opportunities for arbitrageurs]] — analogous transparency mechanism: market legibility enables defensive strategies
 - [[the same coordination protocol applied to different AI models produces radically different problem-solving strategies because the protocol structures process not thought]] — open-source games structure the interaction format while leaving strategy unconstrained
 
 Topics:

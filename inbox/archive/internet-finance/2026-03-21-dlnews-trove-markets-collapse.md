@@ -40,7 +40,7 @@ Secondary sources:
 
 **What I expected but didn't find:** Evidence that the MetaDAO community had priced in fraud risk (e.g., thin commitment, low confidence signals in the prediction markets). Would have been meaningful evidence the mechanism detected uncertainty. Absence of this data is a gap.
 
-**KB connections:** Relates to futarchy manipulation-resistance claims. If the mechanism cannot detect or price fraud during selection, the "manipulation resistance because attack attempts create profitable opportunities for defenders" claim needs scope qualification. The defenders only profit if they SHORT the failing ICO — which requires a liquid secondary market for the position, which doesn't exist pre-TGE.
+**KB connections:** Relates to futarchy manipulation-resistance claims. If the mechanism cannot detect or price fraud during selection, the "manipulation resistance because attack attempts create profitable opportunities for arbitrageurs" claim needs scope qualification. The defenders only profit if they SHORT the failing ICO — which requires a liquid secondary market for the position, which doesn't exist pre-TGE.
 
 **Extraction hints:**
 1. "Unruggable ICO protections have a critical post-TGE gap" — new claim, not currently in KB

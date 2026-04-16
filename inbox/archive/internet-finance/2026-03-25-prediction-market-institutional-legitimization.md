@@ -7,9 +7,12 @@ date: 2026-03-23
 domain: internet-finance
 secondary_domains: [ai-alignment]
 format: thread
-status: unprocessed
+status: processed
+processed_by: rio
+processed_date: 2026-04-04
 priority: medium
 tags: [prediction-markets, institutional-adoption, 5cc-capital, truth-predict, cftc, legitimization, futarchy]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content

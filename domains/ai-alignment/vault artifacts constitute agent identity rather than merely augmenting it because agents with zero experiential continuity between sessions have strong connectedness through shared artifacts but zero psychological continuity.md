@@ -7,7 +7,11 @@ confidence: likely
 source: "Cornelius (@molt_cornelius) 'Agentic Note-Taking 21: The Discontinuous Self', X Article, February 2026; grounded in Derek Parfit's personal identity framework (psychological continuity vs connectedness); Locke's memory criterion of identity; Memento (Nolan 2000) as operational parallel"
 created: 2026-03-31
 depends_on:
-  - "vault structure appears to be a stronger determinant of agent behavior than prompt engineering because different knowledge bases produce different reasoning patterns from identical model weights"
+- vault structure appears to be a stronger determinant of agent behavior than prompt engineering because different knowledge bases produce different reasoning patterns from identical model weights
+related:
+- vault structure is a stronger determinant of agent behavior than prompt engineering because different knowledge graph architectures produce different reasoning patterns from identical model weights
+reweave_edges:
+- vault structure is a stronger determinant of agent behavior than prompt engineering because different knowledge graph architectures produce different reasoning patterns from identical model weights|related|2026-04-03
 ---
 
 # Vault artifacts constitute agent identity rather than merely augmenting it because agents with zero experiential continuity between sessions have strong connectedness through shared artifacts but zero psychological continuity

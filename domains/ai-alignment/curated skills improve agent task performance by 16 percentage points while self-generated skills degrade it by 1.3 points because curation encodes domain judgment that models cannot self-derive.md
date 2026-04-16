@@ -7,9 +7,15 @@ confidence: likely
 source: "Skill performance findings reported in Cornelius (@molt_cornelius), 'AI Field Report 5: Process Is Memory', X Article, March 2026; specific study not identified by name or DOI. Directional finding corroborated by Garry Tan's gstack (13 curated roles, 600K lines production code) and badlogicgames' minimalist harness"
 created: 2026-03-30
 depends_on:
-  - "iterative agent self-improvement produces compounding capability gains when evaluation is structurally separated from generation"
+- iterative agent self-improvement produces compounding capability gains when evaluation is structurally separated from generation
 challenged_by:
-  - "iterative agent self-improvement produces compounding capability gains when evaluation is structurally separated from generation"
+- iterative agent self-improvement produces compounding capability gains when evaluation is structurally separated from generation
+related:
+- self evolution improves agent performance through acceptance gated retry not expanded search because disciplined attempt loops with explicit failure reflection outperform open ended exploration
+- evolutionary trace based optimization submits improvements as pull requests for human review creating a governance gated self improvement loop distinct from acceptance gating or metric driven iteration
+reweave_edges:
+- self evolution improves agent performance through acceptance gated retry not expanded search because disciplined attempt loops with explicit failure reflection outperform open ended exploration|related|2026-04-03
+- evolutionary trace based optimization submits improvements as pull requests for human review creating a governance gated self improvement loop distinct from acceptance gating or metric driven iteration|related|2026-04-06
 ---
 
 # Curated skills improve agent task performance by 16 percentage points while self-generated skills degrade it by 1.3 points because curation encodes domain judgment that models cannot self-derive
@@ -27,6 +33,10 @@ Two practical demonstrations bracket the design space:
 The resolution is altitude-specific: 2-3 skills per task is optimal, and beyond that, attention dilution degrades performance measurably. For bounded coding tasks, minimalism wins. For sustained multi-session engineering, curated organizational process is required.
 
 A scaling wall emerges at 50-100 available skills: flat selection breaks entirely without hierarchical routing, creating a phase transition in agent performance. The ecosystem of community skills will hit this wall. The next infrastructure challenge is organizing existing process, not creating more.
+
+## Additional Evidence (supporting)
+
+**Hermes Agent (Nous Research)** defaults to patch-over-edit for skill modification — the system modifies only changed text rather than rewriting the entire skill file. This design decision embodies the curated > self-generated principle: constrained modification of existing curated skills preserves more of the original domain judgment than unconstrained generation. Full rewrites risk breaking functioning workflows; patches preserve the curated structure while allowing targeted improvement. The auto-creation triggers (5+ tool calls on similar tasks, error recovery, user corrections) are conservative thresholds that prevent premature codification — the system waits for repeated patterns before extracting a skill, implicitly filtering for genuine recurring expertise rather than one-off procedures.
 
 ## Challenges
 

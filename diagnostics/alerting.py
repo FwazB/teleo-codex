@@ -468,7 +468,7 @@ def generate_failure_report(conn: sqlite3.Connection, agent: str, hours: int = 2
            FROM audit_log, json_each(json_extract(detail, '$.issues'))
            WHERE stage='evaluate'
            AND event IN ('changes_requested','domain_rejected','tier05_rejected')
-           AND json_extract(detail, '$.agent') = ?
+           AND COALESCE(json_extract(detail, '$.agent'), json_extract(detail, '$.domain_agent')) = ?
            AND timestamp > datetime('now', ? || ' hours')
            GROUP BY tag ORDER BY cnt DESC
            LIMIT 5""",

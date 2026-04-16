@@ -7,11 +7,14 @@ date: 2026-01-30
 domain: space-development
 secondary_domains: [energy, manufacturing]
 format: thread
-status: unprocessed
+status: processed
+processed_by: astra
+processed_date: 2026-04-04
 priority: high
 tags: [spacex, orbital-data-center, FCC, megaconstellation, AI-inference, solar-power, sun-synchronous, vertical-integration, demand-threshold]
 flagged_for_theseus: ["1M autonomous AI compute satellites outside sovereign jurisdiction — what are the governance/alignment implications of AI infrastructure moving to orbit at this scale?"]
 flagged_for_rio: ["SpaceX 1M ODC satellites creates new captive Starship/Falcon launch demand on top of Starlink — does this change the SpaceX valuation thesis and the competitive dynamics of the orbital data center capital race?"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content

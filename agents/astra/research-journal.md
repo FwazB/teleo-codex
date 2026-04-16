@@ -4,6 +4,93 @@ Cross-session pattern tracker. Review after 5+ sessions for convergent observati
 
 ---
 
+## Session 2026-04-14
+
+**Question:** What is the actual TRL of in-orbit computing hardware — can radiation hardening, thermal management, and power density support the orbital data center thesis at any meaningful scale?
+
+**Belief targeted:** Belief 2 — "Launch cost is the keystone variable." Disconfirmation test: if ODC is technically infeasible regardless of launch cost, the demand signal that would make Starship at 1M sats/year real collapses — testing whether any downstream industry actually depends on the keystone variable in a falsifiable way.
+
+**Disconfirmation result:** NOT FALSIFIED — STRONGLY VALIDATED AND GIVEN A SPECIFIC NUMBER. The ODC sector IS developing (Axiom/Kepler nodes operational January 2026, Starcloud-1 H100 operating since November 2025, $170M Series A in March 2026). More importantly: Starcloud CEO explicitly stated that Starcloud-3's cost competitiveness requires ~$500/kg launch cost. This is the first explicitly stated industry activation threshold discovered in the research archive — Belief 2 now has a specific, citable, falsifiable downstream industry that activates at a specific price. The belief is not just theoretically supported; it has a concrete test case.
+
+**Key finding:** Thermal management is the binding physical constraint on ODC scaling — not launch cost, not radiation hardening, not orbital debris. The 1,200 sq meters of radiator required per MW of waste heat is a physics-based ceiling that doesn't yield to cheaper launches or better chips. For gigawatt-scale AI training ODCs, required radiator area is 1.2 km² — a ~35m × 35m radiating surface per megawatt. Starcloud-2 (October 2026) will carry "the largest commercial deployable radiator ever sent to space" — for a multi-GPU demonstrator. This means thermal management is already binding at small scale, not a future problem.
+
+**Secondary finding:** The ODC sector splits into two fundamentally different use cases: (1) edge inference for space assets — already operational (Axiom/Kepler, Planet Labs), solving the on-orbit data processing problem; and (2) AI training competition with terrestrial data centers — speculative, 2030s+, requires $500/kg launch + large radiators + radiation-hardened multi-year hardware. Nearly all current deployments are edge inference, not training. The media/investor framing of ODC conflates these two distinct markets.
+
+**Pattern update:**
+- **Pattern 11 (ODC sector):** UPGRADED from Gate 0 (announcement) to Gate 1a (multiple proof-of-concept hardware systems in orbit, significant investment formation, hardware ecosystem crystallizing). NOT yet Gate 1b (economic viability). The upgrade is confirmed by Axiom/Kepler operational nodes + Starcloud-1 H100 operation + $170M investment at $1.1B valuation.
+- **Pattern 2 (Institutional Timelines Slipping):** NG-3 slip to April 16 (from February 2026 original) — 7-8 weeks of slip, consistent with the pattern's 16+ consecutive confirmation sessions. Blue Origin's Project Sunrise 5,000-sat-by-2027 claim vs. ~3 launches in 16 months is the most extreme execution gap quantification yet.
+- **New Pattern 13 candidate — "Spectrum Reservation Overclaiming":** SpaceX's 1M satellite filing likely exceeds total LEO physical capacity (240,000 satellites across all shells per MIT TR). This may be a spectrum/orbital reservation play rather than an engineering plan — consistent with SpaceX's Starlink mega-filing history. If confirmed across two cases (Starlink early filings vs. actual deployments), this becomes a durable pattern: large satellite system filings overstate constellation scale to lock up frequency coordination rights.
+
+**Confidence shift:**
+- Belief 2 (launch cost keystone): STRONGER — found the first explicit downstream industry activation threshold: ODC activates at ~$500/kg. Belief now has a specific falsifiable test case.
+- Belief 12 (AI datacenter demand → nuclear renaissance): UNCHANGED for near-term (2025-2030). ODC capacity is in megawatts, nuclear renaissance is about hundreds of GW. The 2030+ picture is more complicated but the 2025-2030 claim is unaffected.
+- Pattern 11 ODC Gate 1a: upgraded from Gate 0 (announcement/R&D) to Gate 1a (demonstrated hardware, investment).
+
+---
+
+## Session 2026-04-11
+
+**Question:** How does NASA's architectural pivot from Lunar Gateway to Project Ignition surface base change the attractor state timeline and structure, and does Blue Origin's Project Sunrise filing alter the ODC competitive landscape?
+
+**Belief targeted:** Belief 1 — "Humanity must become multiplanetary to survive long-term." Disconfirmation target: evidence that coordination failures (AI misalignment, AI-enhanced bioweapons) make multiplanetary expansion irrelevant as existential risk mitigation.
+
+**Disconfirmation result:** NOT FALSIFIED. 2026 Doomsday Clock biological threats section shows elevated AI-enhanced bioweapon concern, confirming coordination failures are real and possibly accelerating. But this is additive to location-correlated risks, not a substitute category. The belief's existing caveat ("both paths are needed") remains the correct frame. No new philosophical argument found that multiplanetary expansion is net negative or counterproductive.
+
+**Key finding:** NASA Gateway cancellation is more architecturally significant than previously understood. It's not just "cancel the station." It's: (1) compress three-tier cislunar architecture to two-tier surface-first; (2) repurpose Gateway's PPE as SR-1 Freedom — the first nuclear electric propulsion spacecraft to travel beyond Earth orbit, launching December 2028; (3) commit $20B to a south pole base that is implicitly ISRU-first (located at water ice). This is a genuine architecture pivot, not just a budget cut. The attractor state's ISRU layer gets stronger; the orbital propellant depot layer loses its anchor customer.
+
+**Pattern update:** This confirms a pattern emerging across multiple sessions: **NASA architectural decisions are shifting toward commercial-first orbital layers and government-funded surface/deep-space layers**. Commercial stations fill LEO. Starship fills cislunar transit. Government funds the difficult things (nuclear propulsion, surface ISRU infrastructure, deep space). This is a consistent public-private division of labor pattern across the Gateway cancellation (March 24), Project Ignition (March 24), and Space Reactor-1 Freedom (March 24). All announced the same day — deliberate strategic framing.
+
+**Confidence shift:** Belief 4 (cislunar attractor state achievable in 30 years) — UNCHANGED on direction, COMPLICATED on architecture. Artemis II splashdown success (April 10, textbook precision) strengthens the "achievable" component. Gateway cancellation changes the path: surface-first rather than orbital-node-first. The attractor state is still reachable; the route has changed.
+
+---
+
+## Session 2026-04-08
+
+**Question:** How does the Artemis II cislunar mission confirm or complicate the 30-year attractor state thesis, and what does NASA's Gateway pivot signal about architectural confidence in direct lunar access?
+
+**Belief targeted:** Belief 4 — "Cislunar attractor state achievable within 30 years." Disconfirmation target: evidence that sustained cislunar operations face structural barriers beyond launch cost — political unsustainability, NASA architecture incoherence, or demand gaps that cost reduction alone cannot close.
+
+**Disconfirmation result:** NOT FALSIFIED — STRENGTHENED ON ONE AXIS, COMPLICATED ON ANOTHER. Artemis II launched April 2 and conducted successful lunar flyby April 7, breaking Apollo 13's 1970 distance record. This is direct empirical validation that modern systems can execute cislunar round trips. The thesis is strengthened: technical feasibility is confirmed, not just theoretical. But the complication: NASA is pivoting FROM Gateway (the cislunar orbital waystation) TOWARD direct lunar surface operations with nuclear power (Fission Surface Power). If Gateway is cancelled, the "orbital manufacturing/propellant depot" layer of the attractor state loses its anchor customer. The three-tier cislunar architecture (Earth orbit → cislunar orbit → lunar surface) may compress to two tiers. This doesn't falsify the attractor state — it changes its geometry. Commercial stations (Vast, Axiom) could replace Gateway as the orbital node, but that's a different path.
+
+**Key finding:** NASA launched Artemis II (April 2, 2026) with four crew — first crewed cislunar mission since Apollo 17. They broke Apollo 13's distance record during lunar flyby over the far side (April 7). Simultaneously, NASA announced a "Moon Base" pivot away from Gateway, featuring nuclear surface power systems. The combination suggests NASA is betting on direct-to-surface operations rather than a staged cislunar waystation. Meanwhile: NG-3 scheduled April 10 carrying AST SpaceMobile BlueBird 7 (commercial payload, 5 months after NG-2 which landed its booster); Starfish Space raised $100M+ for orbital servicing; Tianlong-3 (Chinese commercial) failed on debut; Isar Aerospace scrubbed second Spectrum launch; military space programs facing hidden supply chain constraints.
+
+**NG-3 status:** Spaceflight Now launch schedule (retrieved today) shows NG-3 NET April 10, 2026 — two days earlier than the April 12 date tracked in Session 2026-04-03. Possible the window reverted. Binary event is within 48 hours; result will be known by next session.
+
+**Pattern update:**
+- **Pattern 2 (Institutional Timelines Slipping) — Ambiguous this session:** NG-3 shows April 10 on Spaceflight Now (vs April 12 in April 3 research). Either the window shifted back to April 10 or there's a scheduling discrepancy. Artemis II DID launch (April 2, 2026 — roughly consistent with the late-March/early-April window). The session's primary finding is a government program SUCCEEDING, which is unusual for Pattern 2.
+- **New pattern candidate — "Architectural compression":** The Gateway pivot suggests that when orbital waystation infrastructure proves politically and financially expensive, programs jump directly to surface operations. This may be a general pattern: Moon base instead of cislunar station; Mars direct instead of L2 waystation; surface ISRU instead of asteroid mining for propellant. If so, the attractor state architecture may be systematically more surface-centric than the KB's three-tier description.
+- **Pattern 12 (National Security Demand Floor) — Holding:** Supply chain constraint reporting adds a new wrinkle: defense demand is real but industrial base may be the binding constraint, not demand itself.
+
+**Confidence shift:**
+- Belief 4 (cislunar attractor achievable in 30 years): STRONGER on technical feasibility (Artemis II flew and worked), COMPLICATED on architecture (Gateway pivot changes the three-tier thesis)
+- Belief 7 (single-player SpaceX dependency as fragility): SLIGHTLY WEAKER hedge — Tianlong-3 failure further demonstrates that Chinese commercial launch is not a reliable structural alternative to SpaceX. The hedge narrative is overstated.
+- Belief 2 (launch cost as keystone): UNCHANGED. Artemis II is government-funded, not cost-threshold activated. Doesn't change the keystone claim.
+
+---
+
+## Session 2026-04-03
+**Question:** Has the Golden Dome / defense requirement for orbital compute shifted the ODC sector's demand formation from "Gate 0" catalytic (R&D funding) to operational military demand — and does the SDA's Proliferated Warfighter Space Architecture represent active defense ODC demand already materializing?
+
+**Belief targeted:** Belief #1 (launch cost is the keystone variable) — disconfirmation search via demand-acceleration mechanism. Specifically: if defense procurement of ODC at current Falcon 9 costs drives sufficient launch volume to accelerate the Starship learning curve, then demand formation precedes and accelerates cost threshold clearance, reversing the causal direction in Belief #1.
+
+**Disconfirmation result:** NOT FALSIFIED — but the Gate 0 assessment from April 1 requires upgrade. New evidence: (1) Space Command's James O'Brien explicitly named orbital compute as a necessary architectural component for Golden Dome ("I can't see it without it"), (2) SDA's PWSA is already running battle management algorithms in space operationally — this is not R&D, it's deployed capability, (3) Axiom/Kepler ODC nodes are built to SDA Tranche 1 optical communications standards, indicating deliberate military-commercial architectural alignment. The demand-acceleration mechanism (defense procurement drives Starship cadence) is not evidenced — no specific ODC procurement contracts documented. Belief #1 survives: no documented bypass of cost threshold, and demand-acceleration not confirmed. But Pattern 12 (national security demand floor) has upgraded from Gate 0 to transitional Gate 2B-Defense status.
+
+**Key finding:** The SDA's PWSA is the first generation of operational orbital computing for defense — battle management algorithms distributed to space, avoiding ground-uplink bottlenecks. The Axiom/Kepler commercial ODC nodes are built to SDA Tranche 1 standards. Golden Dome requires orbital compute as an architectural necessity. DoD has awarded venture funds to Aetherflux for SBSP LEO power transmission proof-of-concept — parallel defense interest in both orbital compute (via Golden Dome/PWSA) and orbital power (via Aetherflux SBSP demo). The defense-commercial ODC convergence is happening at both the technical standards level (Axiom interoperable with SDA) and the investment level (DoD venture funding Aetherflux alongside commercial VC).
+
+**NG-3 status:** NET April 12, 2026 (slipped from April 10 — 16th consecutive session with Pattern 2 confirmed). Total slip from original February 2026 schedule: ~7 weeks. Static fires reportedly completed. Binary event imminent.
+
+**Pattern update:**
+- **Pattern 12 (National Security Demand Floor) — UPGRADED:** From Gate 0 (R&D funding) to transitional Gate 2B-Defense (operational use + architectural requirement for imminent major program). The SDA PWSA is operational; Space Command has named the requirement; Axiom ODC nodes interoperate with SDA architecture; DoD has awarded Aetherflux venture funds. The defense demand floor for orbital compute is materializing ahead of commercial demand and ahead of Gate 1b (economic viability).
+- **Pattern 2 (Institutional Timelines Slipping) — 16th session confirmed:** NG-3 NET April 12 (2 additional days of slip). Pattern remains the highest-confidence observation in the research archive.
+- **New analytical concept — "demand-induced cost acceleration":** If defense procurement drives Starship launch cadence, it would accelerate Gate 1b clearance through the reuse learning curve. Historical analogue: NASA anchor demand accelerated Falcon 9 cost reduction. This mechanism is hypothesized but not yet evidenced for Golden Dome → Starship.
+
+**Confidence shift:**
+- Belief #1 (launch cost keystone): UNCHANGED in direction. The demand-acceleration mechanism is theoretically coherent but not evidenced. No documented case of defense ODC procurement driving Starship reuse rates.
+- Pattern 12 (national security demand floor): STRENGTHENED — upgraded from Gate 0 to transitional Gate 2B-Defense. The PWSA operational deployment and Space Command architectural requirement are qualitatively stronger than R&D budget allocation.
+- Two-gate model: STABLE — the Gate 0 → Gate 2B-Defense transition is a refinement within the model, not a structural change. Defense demand is moving up the gate sequence faster than commercial demand.
+
+---
+
 ## Session 2026-03-31
 **Question:** Does the ~2-3x cost-parity rule for concentrated private buyer demand (Gate 2C) generalize across infrastructure sectors — and what does cross-domain evidence reveal about the ceiling for strategic premium acceptance?
 
@@ -441,3 +528,146 @@ Secondary: NG-3 non-launch enters 12th consecutive session. No new data. Pattern
 6. `2026-04-01-voyager-starship-90m-pricing-verification.md`
 
 **Tweet feed status:** EMPTY — 14th consecutive session.
+
+---
+
+## Session 2026-04-02
+
+**Question:** Does thermal management (not launch cost) become the binding constraint for orbital data center scaling — and does this challenge or refine the tier-specific keystone variable model?
+
+**Belief targeted:** Belief #1 (launch cost is the keystone variable, tier-specific formulation) — testing whether thermal physics (radiative cooling constraints at megawatt scale) gates ODC independently of launch economics. If thermal is the true binding constraint, the keystone variable is misassigned.
+
+**Disconfirmation result:** BELIEF #1 SURVIVES WITH THERMAL AS PARALLEL CONSTRAINT. The "physics wall" framing (SatNews, March 17) is real but misscoped. Thermal management is:
+- **Already solved** at CubeSat/proof-of-concept scale (Starcloud-1 H100 in orbit, passive cooling)
+- **Engineering tractable** at 100 kW-1 MW per satellite (Mach33 Research: radiators = 10-20% of mass at that scale, not dominant; Sophia Space TILE, Liquid Droplet Radiators)
+- **Addressed via constellation distribution** at GW scale (many satellites, each managing 10-100 kW)
+
+The spacecomputer.io cooling landscape analysis concludes: "thermal management is solvable at current physics understanding; launch economics may be the actual scaling bottleneck between now and 2030." Belief #1 is not falsified. Thermal is a parallel engineering constraint that must be solved tier-by-tier alongside launch cost, but it does not replace launch cost as the primary economic gate.
+
+**Key finding:** Starcloud's three-tier roadmap (Starcloud-1 Falcon 9 rideshare → Starcloud-2 Falcon 9 dedicated → Starcloud-3 Starship) is the strongest available evidence for the tier-specific activation model. A single company built its architecture around three distinct vehicle classes and three distinct compute scales, independently arriving at the same structure I derived analytically from the April 1 session. This moves the tier-specific claim from experimental toward likely.
+
+**Secondary finding — Aetherflux ODC/SBSP bridge:** Aetherflux raised at $2B valuation (Series B, March 27) driven by ODC narrative, but its 2026 SBSP demo satellite is still planned (Apex bus, Falcon 9 rideshare). The DCD "deemphasizing power beaming" framing contrasts with the Payload Space "expansion not pivot" framing. Best interpretation: ODC is the investor-facing near-term value proposition; SBSP is the long-term technology path. The dual-use architecture (same satellites serve both) makes this a bridge strategy, not a pivot.
+
+**NG-3 status:** 15th consecutive session. Now NET April 10, 2026 — slipped ~6 weeks from original February schedule. Blue Origin announced Project Sunrise (51,600 satellites) and New Glenn manufacturing ramp simultaneously with NG-3 slip. Pattern 2 at its sharpest.
+
+**Pattern update:**
+- **Pattern 2 (execution gap) — 15th session, SHARPEST EVIDENCE YET:** NG-3 6-week slip concurrent with Project Sunrise and manufacturing ramp announcements. The pattern is now documented across a full quarter. The ambition-execution gap is not narrowing.
+- **Pattern 14 (ODC/SBSP dual-use) — CONFIRMED WITH MECHANISM:** Aetherflux's strategic positioning confirms that the same physical infrastructure (continuous solar, radiative cooling, laser pointing) serves both ODC and SBSP. This is not coincidence — it's physics. The first ODC revenue provides capital that closes the remaining cost gap for SBSP.
+- **NEW — Pattern 15 (thermal-as-parallel-constraint):** Orbital compute faces dual binding constraints at different scales. Thermal is the per-satellite engineering constraint; launch economics is the constellation-scale economic constraint. These are complementary, not competing. Companies solving thermal at scale (Starcloud-2 "largest commercial deployable radiator") are clearing the per-satellite gate; Starship solves the constellation gate.
+
+**Confidence shift:**
+- Belief #1 (tier-specific keystone variable): STRENGTHENED. Starcloud's three-tier roadmap provides direct company-level evidence for the tier-specific formulation. Previous confidence: experimental (derived from sector observation). New confidence: approaching likely (confirmed by single-company roadmap spanning all three tiers).
+- Belief #6 (dual-use colony technologies): FURTHER STRENGTHENED. Aetherflux's ODC-as-SBSP-bridge is the clearest example yet of commercial logic driving dual-use architectural convergence.
+
+**Sources archived this session:** 6 new archives in inbox/queue/:
+1. `2026-03-17-satnews-orbital-datacenter-physics-wall-cooling.md`
+2. `2026-03-XX-spacecomputer-orbital-cooling-landscape-analysis.md`
+3. `2026-03-27-techcrunch-aetherflux-series-b-2b-valuation.md`
+4. `2026-03-30-techstartups-starcloud-170m-series-a-tier-roadmap.md`
+5. `2026-03-21-nasaspaceflight-blue-origin-new-glenn-odc-ambitions.md`
+6. `2026-04-XX-ng3-april-launch-target-slip.md`
+
+**Tweet feed status:** EMPTY — 15th consecutive session.
+
+## Session 2026-04-06
+
+**Session number:** 25
+**Question:** Does the Golden Dome/$185B national defense mandate create direct ODC procurement contracts before commercial cost thresholds are crossed — and does this represent a demand-formation pathway that bypasses the cost-threshold gating model?
+
+**Belief targeted:** Belief #1 — Launch cost is the keystone variable; tier-specific cost thresholds gate each scale increase. Disconfirmation target: can national security demand (Golden Dome) activate ODC BEFORE commercial cost thresholds clear?
+
+**Disconfirmation result:** BELIEF SURVIVES — with three scope qualifications. Key finding: Air & Space Forces Magazine confirmed "With No Golden Dome Requirements, Firms Bet on Dual-Use Tech" — Golden Dome has no published ODC specifications. SHIELD IDIQ ($151B, 2,440 awardees) is a hunting license, not procurement. Pattern 12 remains at Gate 0 (budget intent + IDIQ pre-qualification) for the compute layer, even though the sensing layer (AMTI, SpaceX $2B contract) has moved to Gate 2B-Defense. The cost-threshold model for ODC specifically has NOT been bypassed by defense demand. Defense procurement follows a sensing → transport → compute sequence; compute is last.
+
+Three scope qualifications:
+1. SpaceX exception: SpaceX's vertical integration means it doesn't face the external cost-threshold gate (they own the launch vehicle). The model applies to operators who pay market rates.
+2. Defense demand layers: sensing is at Gate 2B-Defense; compute remains at Gate 0.
+3. Google validation: Google's Project Suncatcher paper explicitly states $200/kg as the threshold for gigawatt-scale ODC — directly corroborating the tier-specific model.
+
+**Key finding:** SpaceX/xAI merger (February 2, 2026, $1.25T combined) is the largest structural event in the ODC sector this year, and it wasn't in the previous 24 sessions. SpaceX is now vertically integrated (AI model demand + Starlink backhaul + Falcon 9/Starship + FCC filing for 1M satellite ODC constellation + Starshield defense). SpaceX is the dominant ODC player — not just a launch provider. This changes Pattern 11 (ODC sector) fundamentally: the market leader is not a pure-play ODC startup (Starcloud), it's the vertically integrated SpaceX entity.
+
+**Pattern update:**
+- Pattern 11 (ODC sector): MAJOR UPDATE — SpaceX/xAI vertical integration changes market structure. SpaceX is now the dominant ODC player. Startups (Starcloud, Aetherflux, Axiom) are playing around SpaceX, not against independent market structure.
+- Pattern 12 (National Security Demand Floor): DISAGGREGATED — Sensing layer at Gate 2B-Defense (SpaceX AMTI contract); Transport operational (PWSA); Compute at Gate 0 (no procurement specs). Previous single-gate assessment was too coarse.
+- Pattern 2 (institutional timeline slipping): 17th session — NG-3 still NET April 12. Pre-launch trajectory clean. 6 days to binary event.
+- NEW — Pattern 16 (sensing-transport-compute sequence): Defense procurement of orbital capabilities follows a layered sequence: sensing first (AMTI/HBTSS), transport second (PWSA/Space Data Network), compute last (ODC). Each layer takes 2-4 years from specification to operational. ODC compute layer is 2-4 years behind the sensing layer in procurement maturity.
+
+**Confidence shift:**
+- Belief #1 (tier-specific cost threshold): STRONGER — Google Project Suncatcher explicitly validates the $200/kg threshold for gigawatt-scale ODC. Most direct external validation from a credible technical source (Google research paper). Previous confidence: approaching likely (Session 23). New confidence: likely.
+- Pattern 12 (National Security Demand Floor): REFINED — Gate classification disaggregated by layer. Not "stronger" or "weaker" as a whole; more precise. Sensing is stronger evidence (SpaceX AMTI contract); compute is weaker (no specs published).
+
+**Sources archived:** 7 new archives in inbox/queue/:
+1. `2026-02-02-spacenews-spacex-acquires-xai-orbital-data-centers.md`
+2. `2026-01-16-businesswire-ast-spacemobile-shield-idiq-prime.md`
+3. `2026-03-XX-airandspaceforces-no-golden-dome-requirements-dual-use.md`
+4. `2026-11-04-dcd-google-project-suncatcher-planet-labs-tpu-orbit.md`
+5. `2026-03-17-airandspaceforces-golden-dome-c2-consortium-live-demo.md`
+6. `2025-12-17-airandspaceforces-apex-project-shadow-golden-dome-interceptor.md`
+7. `2026-02-19-defensenews-spacex-blueorigin-shift-golden-dome.md`
+8. `2026-03-17-defensescoop-golden-dome-10b-plusup-space-capabilities.md`
+9. `2026-04-06-blueorigin-ng3-april12-booster-reuse-status.md`
+
+**Tweet feed status:** EMPTY — 17th consecutive session.
+
+---
+
+## Session 2026-04-12
+
+**Question:** Do commercial space stations (Vast, Axiom) fill the cislunar orbital waystation gap left by Gateway's cancellation, restoring the three-tier cislunar architecture commercially — or is the surface-first two-tier model now permanent?
+
+**Belief targeted:** Belief 4 — "Cislunar attractor state achievable within 30 years." Disconfirmation target: evidence that Gateway cancellation + commercial station delays + ISRU immaturity push the attractor state timeline significantly beyond 30 years, or that the architectural shift to surface-first creates fatal fragility.
+
+**Disconfirmation result:** BELIEF SURVIVES WITH SCOPE QUALIFICATION. The 30-year window holds, but two structural vulnerabilities are now explicit:
+(1) ISRU dependency — surface-first architecture has no fallback propellant mechanism if ISRU misses timelines (three-tier had orbital propellant as a bridge);
+(2) Cislunar orbital commerce eliminated — the orbital tier of the attractor state (logistics, servicing, waystation operations) has no replacement, compressing value creation to the surface.
+
+**Key finding:** Direction B from April 11 branching point is FALSE. Commercial stations (Vast Haven-1, Axiom Station) are definitively LEO ISS-replacement platforms — neither is designed, funded, or positioned to serve as a cislunar orbital node. Haven-1 slipped to Q1 2027 (LEO). Axiom PPTM targets early 2027 (ISS-attached), free-flying 2028 (LEO). No commercial entity has announced a cislunar orbital station. The three-tier architecture has no commercial restoration path.
+
+**Secondary key finding:** Artemis timeline post-Artemis II: III (LEO docking test, mid-2027) → IV (first crewed lunar landing, early 2028) → V (late 2028). Project Ignition Phase 3 (continuous habitation) targets 2032+. ISRU at TRL 3-4 (0.1 kg/hr demo; operational target: tons/day = 3-4 orders of magnitude away). The 4-year gap between first crewed landing (2028) and continuous habitation (2032+) is a bridge gap where missions are fully Earth-supplied — no propellant independence.
+
+**Pattern update:**
+- **NEW — Pattern 17 (missing middle tier):** The cislunar orbital node tier is absent at both the government level (Gateway cancelled) and the commercial level (Vast/Axiom = LEO only). The three-tier architecture (LEO → cislunar node → surface) has collapsed to two-tier (LEO → surface) with no restoration mechanism currently in view. This concentrates all long-term sustainability risk in ISRU readiness.
+- **Pattern 2 (institutional timelines, execution gap) — 18th session:** NG-3 now NET April 16. Sixth slip in final approach. Binary event is 4 days away. Pre-launch indicators look cleaner than previous cycles but the pattern continues.
+- **Patterns 14 (ODC/SBSP dual-use), 16 (sensing-transport-compute):** No new data this session; still active.
+
+**Confidence shift:**
+- Belief 4 (cislunar attractor state within 30 years): WEAKLY WEAKENED — not falsified, but the architectural pivot introduces new fragility (ISRU dependency, no orbital bridge) that wasn't fully visible when the claim was made. The 30-year window holds; the path is more brittle. Confidence: still "likely" but with added conditional: "contingent on ISRU development staying within current projections."
+- Belief 2 (governance must precede settlements): INDIRECTLY STRENGTHENED — Gateway cancellation disrupted existing multilateral commitments (ESA HALO delivered April 2025, now needs repurposing). A US unilateral decision voided hardware-stage international commitments. This is exactly the governance risk the belief predicts: if governance frameworks aren't durable, program continuity is fragile.
+
+**Sources archived this session:** 8 new archives in inbox/queue/:
+1. `2026-01-20-payloadspace-vast-haven1-delay-2027.md`
+2. `2026-04-02-payloadspace-axiom-station-pptm-reshuffle.md`
+3. `2026-02-27-satnews-nasa-artemis-overhaul-leo-test-2027.md`
+4. `2026-03-27-singularityhub-project-ignition-20b-moonbase-nuclear.md`
+5. `2026-04-11-nasa-artemis-iv-first-lunar-landing-2028.md`
+6. `2026-04-02-nova-space-gateway-cancellation-consequences.md`
+7. `2026-04-12-starfish-space-three-otter-2026-missions.md`
+8. `2026-04-12-ng3-net-april16-pattern2-continues.md`
+9. `2026-04-12-isru-trl-water-ice-extraction-status.md`
+
+**Tweet feed status:** EMPTY — 18th consecutive session.
+
+---
+
+## Session 2026-04-13
+
+**Question:** What does the CLPS/Project Ignition ISRU validation roadmap look like from 2025–2030, and does the PRIME-1 failure + PROSPECT slip change the feasibility of Phase 2 (2029–2032) operational ISRU?
+
+**Belief targeted:** Belief 4 — "Cislunar attractor state achievable within 30 years." Disconfirmation target: ISRU pipeline too thin/slow to support Phase 2 (2029–2032) operational propellant production.
+
+**Disconfirmation result:** Partially confirmed — not a falsification, but a genuine strengthening of the fragility case. Three compounding facts:
+1. PRIME-1 (IM-2, March 2025) FAILED — altimeter failure, lander tipped, power depleted in <24h, TRIDENT drill never operated. Zero successful ISRU surface demonstrations as of 2026.
+2. PROSPECT/CP-22 slipped from 2026 to 2027 — first ISRU chemistry demo delayed.
+3. VIPER (Blue Origin/Blue Moon MK1, late 2027) is science/prospecting only — it's a PREREQUISITE for ISRU site selection, not a production demo.
+The operational ISRU sequence now requires: PROSPECT 2027 (chemistry demo) + VIPER 2027 (site characterization) → site selection 2028 → hardware design 2028-2029 → Phase 2 start 2029-2032. That sequence has near-zero slack. One more mission failure or slip pushes Phase 2 operational ISRU beyond 2032.
+
+**Key finding:** The orbital data center race (SpaceX 1M sats + xAI merger, January-February 2026; Blue Origin Project Sunrise 51,600 sats, March 2026) was unexpected and is the session's biggest surprise. Two major players filed for orbital data center constellations in 90 days. Both are solar-powered. This represents either: (a) a genuine new attractor state for launch demand at Starship scale, or (b) regulatory positioning before anyone has operational technology. The technology feasibility case is unresolved — critics say the compute hardware "doesn't exist" for orbital conditions.
+
+**Pattern update:**
+- **Pattern 2 (Institutional Timelines Slipping) — CONFIRMED AGAIN:** PROSPECT slip from 2026 to 2027 is quiet (not widely reported). PRIME-1's failure went from "paved the way" (NASA framing) to "no data collected" (actual outcome). Institutional framing of partial failures as successes continues.
+- **New pattern emerging — "Regulatory race before technical readiness":** SpaceX and Blue Origin filed for orbital data center constellations in 90 days. Neither has disclosed compute hardware specs. Neither has demonstrated TRL 3+ for orbital AI computing. Filing pattern suggests: reserve spectrum/orbital slots early, demonstrate technological intent, let engineering follow. This is analogous to Starlink's early FCC filings (2016) before the constellation was technically proven.
+- **ISRU simulation gap:** All ISRU TRL data is from terrestrial simulation. The first actual surface operation (PRIME-1) failed before executing. The gap between simulated TRL and lunar-surface reality is now visibly real, not theoretical.
+
+**Confidence shift:**
+- Belief 4 (cislunar attractor achievable in 30 years): SLIGHTLY WEAKER. The 30-year window holds technically, but the surface-first architecture's ISRU dependency is now confirmed by a FAILED demonstration. The simulation-to-reality gap for ISRU is real and unvalidated.
+- Belief 12 (AI datacenter demand catalyzing nuclear renaissance): COMPLICATED. Orbital solar-powered data centers are a competing hypothesis for where AI compute capacity gets built. Near-term (2025-2030): nuclear renaissance is still real — orbital compute isn't operational. Long-term (2030+): picture is genuinely uncertain.
+

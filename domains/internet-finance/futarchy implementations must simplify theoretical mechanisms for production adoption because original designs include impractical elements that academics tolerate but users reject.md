@@ -52,7 +52,7 @@ MetaDAO's roadmap included 'cardboard cutout' design phase for grants product, e
 Relevant Notes:
 - [[MetaDAOs Autocrat program implements futarchy through conditional token markets where proposals create parallel pass and fail universes settled by time-weighted average price over a three-day window]] — the simplified implementation
 - [[futarchy adoption faces friction from token price psychology proposal complexity and liquidity requirements]] — each friction point is a simplification target
-- [[futarchy is manipulation-resistant because attack attempts create profitable opportunities for defenders]] — does manipulation resistance survive simplification?
+- [[futarchy is manipulation-resistant because attack attempts create profitable opportunities for arbitrageurs]] — does manipulation resistance survive simplification?
 
 Topics:
 - [[internet finance and decision markets]]

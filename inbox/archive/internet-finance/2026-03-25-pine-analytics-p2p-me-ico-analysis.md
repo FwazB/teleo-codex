@@ -7,9 +7,12 @@ date: 2026-03-15
 domain: internet-finance
 secondary_domains: []
 format: thread
-status: unprocessed
+status: processed
+processed_by: rio
+processed_date: 2026-04-04
 priority: high
 tags: [metadao, p2p-me, ico, tokenomics, ownership-coins, futarchy, performance-vesting]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content

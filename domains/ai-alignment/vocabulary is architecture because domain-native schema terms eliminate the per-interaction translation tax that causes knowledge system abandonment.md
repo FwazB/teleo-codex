@@ -20,6 +20,24 @@ The design implication is derivation rather than configuration: vocabulary shoul
 
 For multi-domain systems, the architecture composes through isolation at the template layer and unity at the graph layer. Each domain gets its own vocabulary and processing logic; underneath, all notes share one graph connected by wiki links. Cross-domain connections emerge precisely because the shared graph bridges vocabularies that would otherwise never meet.
 
+## Additional Evidence (supporting)
+
+**Six domain implementations demonstrating the universal skeleton (Cornelius, 2026):** The four-phase processing skeleton (capture → process → connect → verify) adapts to any domain through vocabulary mapping alone, with each domain requiring domain-native terms at the process layer while sharing identical graph infrastructure underneath:
+
+1. **Students:** courses/concepts/exams/bridges. Capture = lecture notes and problem sets. Process = concept extraction with mastery tracking. Connect = prerequisite graphs and cross-course bridges. Verify = exam postmortems updating concept mastery. Domain-native: "mastery," "prerequisites," "confusion pairs."
+
+2. **Fiction writers:** canon/characters/worlds/timelines. Capture = scene drafts and world-building notes. Process = rule extraction (magic systems, character constraints, geography). Connect = consistency graph across narrative threads. Verify = canon gates firing on every scene commit. Domain-native: "canon," "consistency," "world rules."
+
+3. **Companies:** decisions/assumptions/strategies/metrics. Capture = meeting notes, strategy documents, quarterly reviews. Process = assumption extraction with expiry dates. Connect = strategy drift detection across decision chains. Verify = assumption register reconciliation on schedule. Domain-native: "assumptions," "drift," "strategic rationale."
+
+4. **Traders:** positions/theses/edges/regimes. Capture = market observations, trade logs, research notes. Process = edge hypothesis extraction with conviction scores. Connect = conviction graph tracking thesis evolution. Verify = pre-trade hooks checking position against stated thesis. Domain-native: "edge," "conviction," "regime."
+
+5. **X creators:** discourse/archive/voice/analytics. Capture = draft threads, engagement data, audience signals. Process = voice pattern extraction, resonance analysis. Connect = content metabolism linking past performance to current drafts. Verify = voice-check hooks ensuring consistency with stated identity. Domain-native: "voice," "resonance," "content metabolism."
+
+6. **Startup founders:** decisions/assumptions/strategies/pivots. Capture = investor conversations, user feedback, metrics dashboards. Process = assumption extraction with falsification criteria. Connect = pivot signal detection across multiple metrics. Verify = strategy drift detection on quarterly cycle. Domain-native: "burn rate context," "pivot signals," "assumption register."
+
+The universality of the skeleton across six unrelated domains — while each requires completely different vocabulary — is the strongest evidence that vocabulary is the adaptation layer and the underlying architecture is genuinely domain-independent. Each domain derives its vocabulary through conversation about how practitioners actually work, not selection from presets.
+
 ## Challenges
 
 The deepest question is whether vocabulary transformation changes how the agent *thinks* or merely how it *labels*. If renaming "claim extraction" to "insight extraction" runs the same decomposition logic under a friendlier name, the vocabulary change is cosmetic — the system speaks therapy wearing a researcher's coat. Genuine domain adaptation may require not just different words but different operations, and the line between vocabulary that guides the agent toward the right operations and vocabulary that merely decorates the wrong ones is thinner than established.

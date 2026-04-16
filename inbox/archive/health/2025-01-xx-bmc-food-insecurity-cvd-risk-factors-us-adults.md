@@ -7,9 +7,12 @@ date: 2025-01-01
 domain: health
 secondary_domains: []
 format: article
-status: unprocessed
+status: processed
+processed_by: vida
+processed_date: 2026-04-04
 priority: medium
 tags: [food-insecurity, cardiovascular, hypertension, SDOH, diet, ultra-processed-food, CVD-risk]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content

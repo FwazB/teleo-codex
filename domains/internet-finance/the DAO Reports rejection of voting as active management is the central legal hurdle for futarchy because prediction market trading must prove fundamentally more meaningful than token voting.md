@@ -19,7 +19,7 @@ This is the specific precedent futarchy must overcome. The question is not wheth
 
 ## Why futarchy might clear this hurdle
 
-Since [[futarchy is manipulation-resistant because attack attempts create profitable opportunities for defenders]], the mechanism is self-correcting in a way that token voting is not. Three structural differences:
+Since [[futarchy is manipulation-resistant because attack attempts create profitable opportunities for arbitrageurs]], the mechanism is self-correcting in a way that token voting is not. Three structural differences:
 
 **Skin in the game.** DAO token voting is costless — you vote and nothing happens to your holdings. Futarchy requires economic commitment: trading conditional tokens puts capital at risk based on your belief about proposal outcomes. Since [[speculative markets aggregate information through incentive and selection effects not wisdom of crowds]], this isn't "better voting" — it's a different mechanism entirely.
 
@@ -62,7 +62,7 @@ The CFTC ANPRM creates a parallel regulatory hurdle: futarchy must prove it is c
 Relevant Notes:
 - [[Living Capital vehicles likely fail the Howey test for securities classification because the structural separation of capital raise from investment decision eliminates the efforts of others prong]] — the Living Capital-specific Howey analysis; this note addresses the broader metaDAO question
 - [[the SECs investment contract termination doctrine creates a formal regulatory off-ramp where crypto assets can transition from securities to commodities by demonstrating fulfilled promises or sufficient decentralization]] — the new framework that lowers the bar
-- [[futarchy is manipulation-resistant because attack attempts create profitable opportunities for defenders]] — the self-correcting mechanism that distinguishes futarchy from voting
+- [[futarchy is manipulation-resistant because attack attempts create profitable opportunities for arbitrageurs]] — the self-correcting mechanism that distinguishes futarchy from voting
 - [[MetaDAOs Autocrat program implements futarchy through conditional token markets where proposals create parallel pass and fail universes settled by time-weighted average price over a three-day window]] — the specific mechanism regulators must evaluate
 - [[speculative markets aggregate information through incentive and selection effects not wisdom of crowds]] — the theoretical basis for why markets are mechanistically different from votes
 - [[token voting DAOs offer no minority protection beyond majority goodwill]] — what The DAO got wrong that futarchy addresses

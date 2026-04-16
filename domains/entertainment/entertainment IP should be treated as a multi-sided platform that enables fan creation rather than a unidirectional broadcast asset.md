@@ -35,6 +35,11 @@ SCP Foundation's four-layer quality governance (greenlight peer review → commu
 
 The Ars Contexta plugin operationalizes IP-as-platform for knowledge methodology. The methodology is published free via X Articles (39 articles, 888K views), while the community builds on it (vertical applications across students, traders, companies, researchers, fiction writers, founders, creators), and the product (Claude Code plugin, GitHub repo) monetizes the ecosystem. This is structurally identical to Shapiro's framework: the IP (methodology) enables community creation (vertical applications, community implementations), which generates distribution (each vertical reaches a new professional community), which feeds back to the platform (plugin adoption). The parallel to gaming is precise: just as Counter-Strike emerged from fans building on Half-Life, community implementations of the methodology extend it beyond the creator's original scope.
 
+### Additional Evidence (extend)
+*Source: 2026-04-01 Paramount/Skydance/WBD merger research | Added: 2026-04-01*
+
+Warner-Paramount's merger creates the largest IP library in entertainment history (Harry Potter, DC, Game of Thrones, Mission: Impossible, Top Gun, Star Trek, SpongeBob, Yellowstone, HBO prestige catalog) — but the debt-constrained capital structure may prevent full activation of IP-as-platform. This creates a natural experiment: the entity with the most IP has the least capital flexibility to build platform infrastructure around it. If Warner-Paramount warehouses these franchises rather than enabling fan creation ecosystems, it validates that IP library scale without platform activation is a depreciating asset. Conversely, if debt pressure forces selective platform activation (e.g., opening Harry Potter or DC to community creation to generate revenue without proportional production spend), it validates the IP-as-platform thesis through economic necessity rather than strategic vision.
+
 ---
 
 Relevant Notes:

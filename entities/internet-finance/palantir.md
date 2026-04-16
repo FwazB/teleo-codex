@@ -19,4 +19,4 @@ Palantir is a data analytics and software company known for government and enter
 
 ## Relationship to KB
 
-Palantir's involvement in prediction market surveillance represents institutional monitoring infrastructure supplementing market-based manipulation resistance. Relevant to [[futarchy is manipulation-resistant because attack attempts create profitable opportunities for defenders]] as evidence that large-scale prediction markets combine market self-correction with external surveillance.
+Palantir's involvement in prediction market surveillance represents institutional monitoring infrastructure supplementing market-based manipulation resistance. Relevant to [[futarchy is manipulation-resistant because attack attempts create profitable opportunities for arbitrageurs]] as evidence that large-scale prediction markets combine market self-correction with external surveillance.

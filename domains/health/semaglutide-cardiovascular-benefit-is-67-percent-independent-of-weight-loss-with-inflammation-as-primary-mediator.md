@@ -11,6 +11,15 @@ attribution:
   sourcer:
     - handle: "deanfield-et-al.-(select-investigators)"
       context: "Deanfield et al., SELECT investigators, The Lancet November 2025; Colhoun/Lincoff ESC 2024 mediation analysis"
+related:
+- Real-world semaglutide use in ASCVD patients shows 43-57% MACE reduction compared to 20% in SELECT trial because treated populations have better adherence and access creating positive selection bias
+reweave_edges:
+- Real-world semaglutide use in ASCVD patients shows 43-57% MACE reduction compared to 20% in SELECT trial because treated populations have better adherence and access creating positive selection bias|related|2026-04-09
+- Semaglutide produces superior cardiovascular outcomes compared to tirzepatide despite achieving less weight loss because GLP-1 receptor-specific cardiac mechanisms operate independently of weight reduction|supports|2026-04-10
+- Semaglutide achieves 29-43 percent lower major adverse cardiovascular event rates compared to tirzepatide despite tirzepatide's superior weight loss suggesting a GLP-1 receptor-specific cardioprotective mechanism independent of weight reduction|supports|2026-04-10
+supports:
+- Semaglutide produces superior cardiovascular outcomes compared to tirzepatide despite achieving less weight loss because GLP-1 receptor-specific cardiac mechanisms operate independently of weight reduction
+- Semaglutide achieves 29-43 percent lower major adverse cardiovascular event rates compared to tirzepatide despite tirzepatide's superior weight loss suggesting a GLP-1 receptor-specific cardioprotective mechanism independent of weight reduction
 ---
 
 # Semaglutide's cardiovascular benefit is approximately 67-69% independent of weight or adiposity change, with anti-inflammatory pathways (hsCRP) accounting for more of the benefit than weight loss

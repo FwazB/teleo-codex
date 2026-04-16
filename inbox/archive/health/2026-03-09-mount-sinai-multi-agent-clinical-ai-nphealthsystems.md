@@ -7,9 +7,12 @@ date: 2026-03-09
 domain: health
 secondary_domains: [ai-alignment]
 format: research paper
-status: unprocessed
+status: processed
+processed_by: vida
+processed_date: 2026-04-04
 priority: high
 tags: [clinical-ai-safety, multi-agent-ai, efficiency, noharm, agentic-ai, healthcare-workflow, atoms-to-bits, belief-5]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content

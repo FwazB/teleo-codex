@@ -7,9 +7,12 @@ date: 2025-08-00
 domain: ai-alignment
 secondary_domains: []
 format: regulatory-document
-status: unprocessed
+status: processed
+processed_by: theseus
+processed_date: 2026-04-04
 priority: medium
 tags: [EU-AI-Act, Code-of-Practice, GPAI, systemic-risk, evaluation-requirements, principles-based, no-mandatory-benchmarks, loss-of-control, Article-55, Article-92, enforcement-2026]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content

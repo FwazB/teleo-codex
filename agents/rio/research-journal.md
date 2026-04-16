@@ -71,7 +71,7 @@ Cross-session memory. Review after 5+ sessions for cross-session patterns.
 ## Session 2026-03-18 (Session 4)
 **Question:** How does the March 17 SEC/CFTC joint token taxonomy interact with futarchy governance tokens — and does the FairScale governance failure expose structural vulnerabilities in MetaDAO's manipulation-resistance claim?
 
-**Belief targeted:** Belief #1 (markets beat votes for information aggregation), specifically the sub-claim Futarchy is manipulation-resistant because attack attempts create profitable opportunities for defenders. This is the mechanism claim that grounds the entire MetaDAO/Living Capital thesis.
+**Belief targeted:** Belief #1 (markets beat votes for information aggregation), specifically the sub-claim futarchy is manipulation-resistant because attack attempts create profitable opportunities for arbitrageurs. This is the mechanism claim that grounds the entire MetaDAO/Living Capital thesis.
 
 **Disconfirmation result:** FOUND — FairScale (January 2026) is the clearest documented case of futarchy manipulation resistance failing in practice. Pine Analytics case study reveals: (1) revenue misrepresentation by team was not priced in pre-launch; (2) below-NAV token created risk-free arbitrage for liquidation proposer who earned ~300%; (3) believers couldn't counter without buying above NAV; (4) all proposed fixes require off-chain trust. This is a SCOPING disconfirmation, not a full refutation — the manipulation resistance claim holds in liquid markets with verifiable inputs, but inverts in illiquid markets with off-chain fundamentals.
 
@@ -421,3 +421,257 @@ Note: Tweet feeds empty for thirteenth consecutive session. Futardio live site a
 3. *Belief #3 arc* (Sessions 1-13, first direct test S13): Superclaw Proposal 3 is the first real-world futarchy exit rights test. Outcome will be a major belief update either direction.
 4. *Capital durability arc* (Sessions 6, 12, 13): Meta-bet only. Pattern complete enough for claim extraction. Nvision + Superclaw liquidation = the negative cases that make the pattern a proper claim.
 5. *CFTC regulatory arc* (Sessions 2, 9, 12, 13): Advocacy gap confirmed and closing. April 30 is the action trigger.
+
+---
+
+## Session 2026-04-05 (Session 14)
+
+**Question:** What do the Drift Protocol six-month North Korean social engineering attack, Circle's USDC freeze controversy, and simultaneous prediction market regulatory pressure reveal about where the "trustless" promise of programmable coordination actually breaks down — and does this collapse or complicate Belief #1?
+
+**Belief targeted:** Belief #1 (capital allocation is civilizational infrastructure — specifically: does programmable coordination eliminate trust requirements or merely shift them?). This is the keystone belief disconfirmation target.
+
+**Disconfirmation result:** SURVIVES WITH MECHANISM PRECISION REQUIRED. The Drift Protocol attack — a six-month North Korean intelligence operation that posed as a legitimate trading firm, met contributors in person, deposited $1M to build credibility, waited six months, then drained — is the most sophisticated attack on DeFi infrastructure documented in Rio's research period. The attack did NOT exploit a smart contract vulnerability. It exploited the human coordination layer: contributor access, trust relationships, administrative privileges.
+
+Belief #1 does not collapse. Traditional financial institutions face equivalent social engineering attacks. But the specific mechanism by which DeFi improves on traditional finance requires precision: programmable coordination eliminates institutional trust requirements at the protocol layer while shifting the attack surface to human coordinators at the operational layer. Both layers have risks; the attack surfaces differ in nature and accountability structure.
+
+The Circle USDC freeze controversy adds a second complication: the most widely used stablecoin on Solana has a centralized freeze capability that is legally constrained. "Freezing assets without legal authorization carries legal risks." The stablecoin layer is not trustless — it has a trusted issuer operating under legal constraints that can cut both ways.
+
+**Key finding:** The "trustless" framing of DeFi should be replaced with "trust-shifted" — smart contracts eliminate institutional intermediary trust but create attack surfaces in human coordination layers that are not less exploitable, just differently exploitable. This is a genuinely novel claim for the KB; previous sessions have not produced it.
+
+**Second key finding:** Institutional adoption of crypto settlement infrastructure (Schwab spot trading H1 2026, SBI/B2C2 Solana settlement, Visa South Korea stablecoin pilot, SoFi enterprise banking on Solana) is occurring simultaneously with DeFi security incidents and prediction market regulatory headwinds. The adoption is happening at the settlement layer independently of the product layer. This suggests two distinct timelines operating in parallel.
+
+**Third key finding:** Prediction market regulatory pressure has a third dimension. Sessions 2-13 documented "regulatory bifurcation" (federal clarity + state opposition). Session 14 adds: political pressure producing operator self-censorship without legal mandate. Polymarket pulled Iran rescue markets in response to congressional Democratic sentiment — before any legal order. The chilling effect is real even without law.
+
+**Fourth key finding (FIFA + ADI Predictstreet):** The same week as Polymarket self-censorship and Kalshi Nevada ban, FIFA partnered with ADI Predictstreet for official World Cup prediction markets. A legitimization bifurcation is emerging within prediction markets: politically neutral markets (sports, corporate performance) receive institutional endorsement while politically sensitive markets (war, elections, government) face restriction and self-censorship. Futarchy governance markets — about corporate performance metrics, not political outcomes — are positioned in the favorable category.
+
+**Fifth key finding:** x402 Foundation (Linux Foundation + Coinbase) established to govern AI agent payments protocol. Solana has 49% of x402 infrastructure. Ant Group (Alibaba's financial arm) simultaneously launched an AI agent crypto payments platform. Superclaw's thesis (economically autonomous AI agents) was correct in direction — it arrived before the institutional infrastructure existed.
+
+**Pattern update:**
+- Sessions 1-5: "Regulatory bifurcation" (federal clarity + state opposition). Session 14 adds: self-censorship as third dimension.
+- Sessions 4-5: "Governance quality gradient" (manipulation resistance scales with market cap). Unchanged.
+- Sessions 6, 12, 13: "Capital durability = meta-bet only." Unchanged, claim extraction ready.
+- Sessions 7-11: "Belief #1 narrowing arc." Resolved. Session 14 adds "trust shift" not "trust elimination" — the deepest precision yet.
+- NEW S14: "Settlement layer adoption decoupled from product layer regulation." Schwab/SBI/Visa/SoFi are building on crypto settlement infrastructure independently of prediction market and governance product regulatory battles.
+- NEW S14: "Prediction market legitimization bifurcation" — neutral markets endorsed institutionally (FIFA), sensitive markets restricted (Polymarket Iran, Kalshi Nevada).
+- NEW S14: "AI agent payments infrastructure convergence" — x402, Ant Group, Solana 49% market share converging in same week as Superclaw liquidation consideration.
+
+**Confidence shift:**
+- Belief #1 (capital allocation is civilizational infrastructure): **REFINED — not weakened.** The Drift attack reveals that "trustless" must be replaced with "trust-shifted." The keystone belief holds (capital allocation determines civilizational futures; programmable coordination is a genuine improvement) but the specific mechanism is now more precisely stated: programmable coordination shifts trust from regulated institutions to human coordinators, changing the attack surface without eliminating trust requirements.
+- Belief #3 (futarchy solves trustless joint ownership): **STATUS UNCERTAIN.** Superclaw Proposal 3 outcome still unconfirmed (MetaDAO returning 429s). The Drift hack complicates the "trustless" framing at the architecture level, but futarchy-governed capital's specific trustless property (market governance replacing human discretion) is a different layer from contributor access security. Belief #3 is about governance trustlessness; Drift attacked operational trustlessness. These are separable.
+- Belief #6 (regulatory defensibility through decentralization): **WEAKENED.** CLARITY Act mortality risk + Polymarket self-censorship + Kalshi Nevada ban = the regulatory environment is more adverse than Session 13 indicated. The "favorable federal environment" assumption needs updating. Counter: the legitimization bifurcation (neutral markets endorsed) gives futarchy governance markets a defensible positioning argument.
+- Belief #2 (ownership alignment → generative network effects): **SCOPE CONFIRMED.** P2P.me post-TGE confirms: performance-gated vesting prevents team extraction (mechanism working) but cannot overcome structural selling pressure from passive/flipper participant composition (different problem). The belief needs a scope qualifier distinguishing team alignment from community activation.
+
+**Sources archived this session:** 8 (Drift six-month operation + Circle USDC controversy; Polymarket Iran pulldown + Kalshi Nevada ban; CLARITY Act risk + Coinbase trust charter; x402 Foundation + Ant Group AI agent payments; FIFA + ADI Predictstreet; Schwab + SBI/B2C2 + Visa institutional adoption; SoFi enterprise banking on Solana; Circle CirBTC + IMF tokenized finance; P2P.me post-TGE inference)
+
+Note: Tweet feeds empty for fourteenth consecutive session. Web access functional: Decrypt, DL News, SolanaFloor, CoinDesk homepage data accessible. MetaDAO.fi returning 429s (Superclaw Proposal 3 outcome unconfirmed). No direct article access for most DL News/Decrypt specific URLs (404 on direct paths). Polymarket, Coinbase, Circle official sites returning redirect/403.
+
+**Cross-session pattern (now 14 sessions):**
+1. *Belief #1 arc* (Sessions 1-14): Complete. Mechanism A/B distinction (S9), reactive/proactive monitoring scope (S13), trust-shift precision (S14). The belief is now: "skin-in-the-game markets operate through two distinct mechanisms (calibration selection = replicable; information acquisition/revelation = irreplaceable in financial selection) and programmable coordination 'trustlessness' is a trust shift, not trust elimination." READY FOR MULTIPLE CLAIM EXTRACTIONS.
+2. *Belief #2 arc* (Sessions 12-14): P2P.me confirms team alignment vs. community activation are separable mechanisms. Scope qualifier needed and supported by evidence.
+3. *Belief #3 arc* (Sessions 1-14): Superclaw Proposal 3 outcome still pending. Drift attack adds nuance to "trustless" framing at architecture level — separable from governance trustlessness claim.
+4. *Capital durability arc* (Sessions 6, 12-14): Meta-bet pattern complete. Superclaw potentially liquidating reinforces it.
+5. *Regulatory arc* (Sessions 2, 9, 12-14): Three-dimensional — federal legislative risk (CLARITY Act dying) + state opposition (Kalshi Nevada) + self-censorship without mandate (Polymarket Iran) + legitimization bifurcation (FIFA neutral markets endorsed). CFTC ANPRM: 25 days left.
+6. *Institutional adoption arc* (Sessions 1-14): Settlement layer adoption decoupled from product layer regulation. S14 = strongest single-week institutional adoption evidence in research period.
+
+---
+
+## Session 2026-04-07
+**Question:** Has the institutional legitimization of prediction markets diverged from futarchy-specific governance adoption — and what does that mean for Belief #3 (futarchy solves trustless joint ownership)?
+
+**Belief targeted:** Belief #3 — futarchy solves trustless joint ownership. Disconfirmation search: does institutional prediction market adoption include futarchy-as-governance, or are institutions adopting standard binary markets while leaving conditional token governance niche?
+
+**Disconfirmation result:** Belief #3 SURVIVES but faces an adoption divergence finding. Institutional capital is validating Belief #2 (markets beat votes for information aggregation) at scale — not Belief #3. The institutional adoption wave (Polymarket ICE $600M, ADI Predictstreet FIFA, x402 Linux Foundation) is all standard binary/outcome prediction markets and open-source governance. Zero institutional actors are adopting conditional token governance (the specific mechanism behind Belief #3). The mechanism works in production (Ranger Finance $5.04M liquidation), and the adoption curve is spreading (GnosisDAO + Uniswap + Optimism all piloting advisory futarchy), but binding conditional governance remains MetaDAO-specific. This is a maturity gap, not a refutation.
+
+**Key finding:** The prediction market landscape has a hard split. Category A (institutional binary markets): Polymarket $21B/month, ICE/NYSE $600M investment, ADI Predictstreet FIFA official partner, Uniswap/Optimism conditional funding markets (advisory only). Category B (binding futarchy governance): MetaDAO only (11 launches, $39.6M total, 1 successful liquidation at $5.04M). Robin Hanson frames current moment as "Competent Governance Soon?!" — genuine progress, not arrival. The gap between institutional adoption and binding futarchy governance is approximately 5 years of adoption curve.
+
+**Pattern update:**
+- NEW S15: "Institutional adoption diverges from governance adoption" — prediction markets as information aggregators (Belief #2) are being validated at institutional scale; prediction markets as governance mechanisms (Belief #3) remain a niche implementation. This divergence is itself a finding.
+- UPDATED "CFTC regulatory risk": Comment surge 19 → 750+ (all anti-gambling framing) with zero futarchy governance advocates filed. The regulatory narrative is being set entirely against prediction markets before any futarchy defense enters the record. Window closing (23 days).
+- UPDATED "Drift attack surface": Durable nonce + zero-timelock = Solana-specific vulnerability. NOT generic "human coordination" attack surface — it's a specific mismatch between Solana's durable nonce feature (indefinitely valid pre-signed transactions) and multisig security models. More precise than Session 14 "trust-shifted" framing.
+- CONFIRMED Belief #4 (ownership alignment → generative network effects): Hyperliquid + Ripple Prime is the clearest causal chain yet. Community ownership → deep liquidity → institutional prime brokerage integration → more flow → compounding advantage. Mechanism visible.
+- CONFIRMED SOL commodity classification (March 17) + CFTC jurisdiction timing: CFTC asserting dual jurisdiction (SOL as commodity + prediction market regulation) simultaneously. CFTC path favorable for futarchy governance vs. SEC securities path.
+
+**Confidence shift:**
+- Belief #2 (markets beat votes for information aggregation): **STRENGTHENED significantly.** $21B/month, ICE $600M, FIFA partnership — scale of institutional validation is larger and faster than projected. The information aggregation function is being validated at civilization scale.
+- Belief #3 (futarchy solves trustless joint ownership): **UNCHANGED, scope clarified.** Ranger Finance $5.04M liquidation = production proof. But institutional adoption confirms the governance function is a later-adoption category than the information aggregation function. Not weakened — maturity gap between #2 and #3 is expected and doesn't invalidate #3.
+- Belief #4 (ownership alignment → generative network effects): **STRENGTHENED.** Hyperliquid Ripple Prime integration + $29M community-funded Policy Center = strongest institutional mechanism test to date.
+- Belief #6 (regulatory defensibility): **WEAKENED further.** 750+ anti-gambling CFTC comments with zero futarchy defense = political narrative problem. The governance market / event betting distinction is invisible in the regulatory record with 23 days left.
+
+**Sources archived:** 11 (Drift durable nonce exploit; CFTC ANPRM comment surge; Polymarket ICE $600M; GnosisDAO advisory futarchy pilot; Uniswap/Optimism CFMs; Hyperliquid Ripple Prime; ADI Predictstreet FIFA; x402 Linux Foundation; SOL commodity classification; Solana SIRN; Ranger Finance liquidation; Robin Hanson Future Day; P2P.me buyback; Hyperliquid Policy Center)
+
+Note: Tweet feeds empty for fifteenth consecutive session. Web research functional. MetaDAO direct access still returning 429s. Superclaw Proposal 3 outcome still unconfirmed — most important open data point for Belief #3.
+
+**Cross-session pattern update (15 sessions):**
+7. NEW S15: *Institutional adoption bifurcation within prediction markets* — Category A (binary event markets) receiving all institutional capital and endorsements; Category B (binding conditional governance) remains MetaDAO-specific. The 5+ year gap between institutional adoption of information aggregation function vs. governance function is expected by adoption curve theory. This pattern is now confirmed across three consecutive sessions (FIFA S14, Polymarket S14, ICE S15, GnosisDAO-advisory S15).
+8. UPDATED S15: *Regulatory narrative asymmetry* — retail anti-gambling coalition mobilized (750+ CFTC comments) vs. zero futarchy governance advocates. Asymmetric information in regulatory record creates risk of governance markets being regulated under anti-gambling framework designed for event markets. First session to identify this as an active pattern rather than a potential risk.
+
+---
+
+## Session 2026-04-08 (Session 16)
+
+**Question:** Does the April 7 3rd Circuit ruling in Kalshi's favor change futarchy's regulatory positioning — and does the CFTC's aggressive litigation posture against state gambling regulation create a protective framework for governance markets going into the ANPRM's final 22 days?
+
+**Belief targeted:** Belief #1 (capital allocation is civilizational infrastructure). Searched for the contingent countercase: is regulatory re-entrenchment materializing — are stablecoin frameworks or DeFi regulations locking in bank intermediaries rather than clearing space for programmable coordination?
+
+**Disconfirmation result:** BELIEF #1 STRENGTHENED — opposite of re-entrenchment. The federal government (CFTC) is now an active litigant defending prediction markets against state capture. The 3rd Circuit ruling (April 7) is the first appellate court win affirming federal preemption of state gambling law for CFTC-licensed DCMs. The CFTC is simultaneously suing Arizona, Connecticut, and Illinois. This is the inverse of the re-entrenchment scenario: the regulator is clearing space for programmable coordination instruments, not blocking them. Contingent countercase not confirmed.
+
+**Key finding:** The 3rd Circuit Kalshi ruling is the most significant regulatory development in the research series since the CFTC ANPRM was filed. Two implications: (1) CFTC-licensed prediction market platforms have federal preemption protection against state gambling law — the central legal uncertainty since Session 2 has its first appellate resolution; (2) Decentralized governance markets (on-chain, without a DCM license) do not benefit from the same preemption logic — they face the centralized-decentralized preemption asymmetry identified in Session 3. The ruling helps Kalshi; it is ambiguous for MetaDAO.
+
+**Second key finding:** Hyperliquid Ripple Prime expanded to commodity perps (gold, silver, oil). $2.30B daily volume in commodity perpetuals. Iran war weekend demand generating $5.6B daily peaks — exogenous institutional demand for 24/7 on-chain infrastructure that traditional markets cannot serve. This is the clearest mechanism test for Belief #4 in the research series: the causal chain from community ownership to liquidity depth to institutional adoption to real-world demand capture is now visible and measurable.
+
+**Third key finding:** SIRN/STRIDE launched (April 7) in response to $270M Drift exploit but does not address the durable nonce architectural vulnerability. The human coordination attack surface persists. Session 14's "trust-shifted not trust-eliminated" framing is confirmed at the institutional response level.
+
+**Pattern update:**
+- S16 confirms pattern 8 (regulatory narrative asymmetry): 750+ CFTC comments, zero futarchy-specific, advocacy gap unchanged with 22 days remaining. 3rd Circuit win increases stakes of the comment record.
+- NEW S16 observation: The 3rd Circuit ruling creates a preemption gap — centralized CFTC-licensed platforms (Kalshi) are now protected; decentralized on-chain governance markets face the dual compliance problem that decentralization cannot solve. This is the most precise statement of the regulatory risk for futarchy since Session 3.
+- S16 confirms Belief #4 mechanism with commodity perp volume: Iran war weekend demand as exogenous test case.
+
+**Confidence shift:**
+- Belief #1 (capital allocation is civilizational infrastructure): **STRENGTHENED.** Federal regulatory defense of prediction markets (3rd Circuit + CFTC litigation) is the opposite of the re-entrenchment scenario. The path for programmable coordination is being cleared at the federal appellate level.
+- Belief #4 (ownership alignment turns network effects generative): **STRENGTHENED.** Hyperliquid commodity perps + $2.30B daily volume + Iran war demand is the clearest production-scale mechanism test in the research series.
+- Belief #3 (futarchy solves trustless joint ownership): **UNCHANGED, monitoring.** Superclaw Proposal 3 tentatively failed (single source, low confidence). Needs chain-level confirmation. If confirmed, introduces first case of futarchy blocking an investor-requested exit — ambiguous implication depending on whether the blocking was correct or thin-market exploitation.
+- Belief #6 (regulatory defensibility through decentralization): **NUANCED — split.** The 3rd Circuit ruling is good news for centralized prediction market platforms but creates a preemption asymmetry that may hurt decentralized governance markets. Centralized route (DCM license) = protected. Decentralized route (on-chain, no license) = exposed to dual compliance problem. The regulatory defensibility belief needs a scope qualifier: "decentralized mechanism design creates regulatory defensibility in the securities classification dimension; it may create vulnerability in the gaming classification dimension due to the DCM-license preemption pathway being inaccessible."
+
+**Sources archived this session:** 6 (3rd Circuit Kalshi NJ ruling; CFTC ANPRM advocacy gap final 22 days; Hyperliquid Ripple Prime commodity expansion; Solana SIRN/STRIDE durable nonce limitation; Superclaw Proposal 3 tentative failure; P2P.me buyback passed)
+
+Note: Tweet feeds empty for sixteenth consecutive session. Web research functional. MetaDAO direct access still returning 429s.
+
+**Cross-session pattern update (16 sessions):**
+9. NEW S16: *Federal preemption confirmed, decentralized governance exposed* — 3rd Circuit ruling creates a fork in the regulatory road: CFTC-licensed centralized platforms are protected; decentralized on-chain governance markets face a preemption asymmetry where the DCM license path is inaccessible. This is a structural scoping of Belief #6 that previous sessions didn't have enough legal precedent to make.
+10. UPDATED S16: *Hyperliquid as Belief #4 production test* — Iran war weekend demand routing to Hyperliquid completes the causal chain: community ownership → liquidity depth → institutional integration → real-world demand capture → compounding advantage. This is the cleanest mechanism test in the research series.
+
+## Session 2026-04-10
+
+**Question:** What is the post-3rd Circuit regulatory landscape for prediction markets, and is the DOJ's active litigation against states creating a DCM-license-first regulatory template that futarchy protocols can exploit?
+
+**Belief targeted:** Belief #3 (futarchy solves trustless joint ownership) — specifically, the claim that conditional prediction markets reliably identify value-improving policies. Searched for structural arguments that conditional markets cannot distinguish causal policy effects from selection effects.
+
+**Disconfirmation result:** Found it — Nicolas Rasmont's LessWrong post "Futarchy is Parasitic on What It Tries to Govern" makes a structural impossibility argument: conditional markets reward exploiting non-causal correlations (selection effects) rather than causal policy effects. The "Bronze Bull" example (wasteful policy approved because approval worlds correlate with prosperity) and "Bailout inversion" (beneficial emergency policy rejected because approval signals crisis) are formally stated. Post-hoc randomization fixes require implausibly high randomization rates (50%+) to work. This is the strongest structural critique I've encountered — distinct from manipulation failures or fraud cases in that it claims even perfect implementation fails. Partial rebuttal: MetaDAO's coin-price objective function partially resolves the welfare-futarchy version of this critique, but selection effects still apply. Belief #3 is slightly weaker.
+
+**Key finding:** DOJ escalated to affirmative suits against 3 states (April 2) + 3rd Circuit confirmed CFTC preemption (April 7) in the same week. This is the densest positive regulatory week for prediction markets since CLARITY Act passed the House. The pattern is confirmed: DOJ is now an active litigant defending CFTC-licensed prediction markets. This is stronger than any previous signal in the research series. However, the protection applies ONLY to DCM-licensed operators — decentralized on-chain protocols remain fully exposed and are invisible in the litigation.
+
+**Pattern update:**
+- Pattern 9 (federal preemption confirmed, decentralized governance exposed) — EXTENDED AND CONFIRMED. The 3rd Circuit ruling is the appellate-level confirmation; DOJ suits are the executive-level enforcement. Preemption asymmetry is now structural reality, not just legal theory.
+- Pattern NEW: "Advisory vs. binding futarchy is the key design distinction." GnosisDAO's advisory pilot (non-binding) potentially sidesteps Rasmont's structural critique because non-binding approval cannot create the selection/causation distortion. This suggests advisory futarchy may be epistemically superior to binding futarchy for information gathering, even if less operationally decisive.
+
+**Confidence shift:**
+- Belief #3 (futarchy solves trustless joint ownership): **SLIGHTLY WEAKER.** Rasmont's structural argument is the first formally stated impossibility claim I haven't been able to fully rebut. MetaDAO's coin-price objective partially addresses it; the advisory/binding distinction partially addresses it. But the core selection/causation problem is real and documented. Need to construct a formal rebuttal or acknowledge a scope limitation.
+- Belief #6 (regulatory defensibility): **STRONGER.** DOJ affirmative suits + 3rd Circuit ruling are stronger-than-expected executive+judicial alignment for DCM-licensed platforms. But the scope limitation from Session 16 (decentralized mechanism design is defensible in securities dimension, not necessarily in gaming classification dimension) is confirmed and sharpened.
+- Belief #4 (ownership alignment turns network effects generative): **STRONGER.** Hyperliquid Q1 2026: 29.7% perp market share, $5.6B peak, Ripple Prime institutional integration. The ownership-aligned production evidence is accumulating.
+
+**Sources archived:** 6 (3rd Circuit Kalshi ruling; DOJ affirmative suits 3 states; Rasmont futarchy parasitic; GnosisDAO advisory futarchy pilot; Frontiers DeSci futarchy paper; Torres Public Integrity Act; Hyperliquid HIP-4/institutional; Polymarket DCM re-entry) — actually 8.
+
+**Tweet feeds:** Empty 17th consecutive session. Web search functional. All findings via search/fetch.
+
+**Cross-session pattern update (17 sessions):**
+11. NEW S17: *Advisory futarchy may sidestep binding futarchy's structural information problem* — GnosisDAO's non-binding pilot, combined with Rasmont's structural critique of binding futarchy, suggests advisory prediction markets may provide cleaner causal signal than binding ones. This is a significant design implication: use binding futarchy for decision execution and advisory futarchy for information gathering.
+12. NEW S17: *Futarchy's structural critique (Rasmont) is the most important unresolved theoretical question in the domain* — stronger than manipulation concerns (session 4), stronger than liquidity thresholds (session 5), stronger than fraud cases (session 8). Needs formal KB treatment before Belief #3 can be considered robust.
+
+## Session 2026-04-11 (Session 18)
+
+**Question:** Two-thread: (1) Does the GENIUS Act create bank intermediary entrenchment in stablecoin infrastructure — the primary disconfirmation scenario for Belief #1? (2) Has any formal rebuttal to Rasmont's "Futarchy is Parasitic" structural critique been published, especially for the coin-price objective function?
+
+**Belief targeted:** Belief #1 (capital allocation is civilizational infrastructure). Searched for the contingent countercase: regulatory re-entrenchment locking in bank intermediaries through stablecoin legislation.
+
+**Disconfirmation result:** PARTIAL — not full re-entrenchment, but real banking dependencies. GENIUS Act (enacted July 2025) does not require bank charter for nonbank stablecoin issuers. But: (1) reserve assets must be custodied at banking-system entities — nonbanks cannot self-custody reserves; (2) all issuers must maintain technological capability to freeze/seize stablecoins, creating a mandatory control surface that directly conflicts with autonomous smart contract payment rails; (3) Brookings predicts market concentration regardless of licensing competition. The freeze/seize requirement is the most specific threat to the "programmable coordination replacing intermediaries" attractor state found in the research series. Belief #1 survives but needs a scope qualifier: payment settlement layer faces real compliance control surface constraints; information aggregation and governance layers are unaffected.
+
+**Secondary thread result:** Rasmont rebuttal vacuum confirmed — 2.5 months, zero indexed formal responses. The most formally stated structural futarchy impossibility argument has gone unanswered. Closest pre-Rasmont rebuttal: Robin Hanson's Dec 2024 "Decision Selection Bias" (random rejection + decision-maker market participation as mitigations). The MetaDAO-specific rebuttal (coin-price as endogenous welfare metric eliminates the external-referent correlation problem) remains unwritten.
+
+**Key finding:** GENIUS Act freeze/seize requirement for stablecoins + ANPRM operator silence (Kalshi/Polymarket/CME still haven't filed with 19 days left) + 34+ state amicus coalition against Kalshi = a three-axis regulatory picture where: (1) the payment layer faces real banking control surface requirements; (2) the comment record is being defined by anti-gambling framing without regulated industry participation; (3) the SCOTUS track is politically charged beyond what circuit-split-only analysis suggests. The 9th Circuit oral argument happened April 16 — 5 days after this session — and is the next critical scheduled event.
+
+**Pattern update:**
+- UPDATED Pattern 6 (Belief #1 — stablecoin layer): GENIUS Act creates custodial banking dependency and freeze/seize control surface, not full bank re-entrenchment. Scope qualifier needed for Belief #1 at the payment settlement layer.
+- UPDATED Pattern 8 (regulatory narrative asymmetry): 780 ANPRM comments, ~73% form letters, zero futarchy-specific, and now — zero major operator filings either. The docket is being written without either futarchy advocates or the regulated platforms. 19 days left.
+- NEW Pattern 13: *GENIUS Act control surface* — freeze/seize capability requirement creates a state-controlled override mechanism in programmable payment infrastructure. This is distinct from "regulation constrains DeFi" — it's a positive requirement that every compliant stablecoin carry a government key. First session to identify this as a specific named threat to the attractor state.
+- NEW Pattern 14: *Preliminary injunction vs. merits distinction* — the 3rd Circuit ruling was preliminary injunction standard, not full merits. Multiple sessions treated this as more conclusive than it is. 34+ states plus tribes creates political SCOTUS cert pressure beyond what circuit-split-alone analysis predicts. The doctrinal conflict is larger than the prediction market / futarchy community appreciates.
+
+**Confidence shift:**
+- Belief #1 (capital allocation is civilizational infrastructure): **NUANCED, scope qualifier needed.** The payment settlement layer (stablecoins under GENIUS Act) faces real banking custody dependency and freeze/seize control surface. The information aggregation layer (prediction markets) and governance layer (futarchy) continue to strengthen via 3rd Circuit / CFTC litigation. The belief survives but is no longer uniformly strong across all layers of the internet finance stack.
+- Belief #3 (futarchy solves trustless joint ownership): **UNCHANGED but rebuttal construction is now overdue.** 2.5 months without a published Rasmont response is signal, not just absence. The coin-price-objective rebuttal must be constructed and written as a KB claim.
+- Belief #6 (regulatory defensibility): **FURTHER NUANCED.** 3rd Circuit was preliminary injunction, not merits — less conclusive than Sessions 16-17 suggested. 34+ state coalition creates SCOTUS political pressure independent of circuit logic. The decentralized mechanism design route (Rio's core argument) continues to face the DCM-license preemption asymmetry identified in earlier sessions.
+
+**Sources archived:** 8 (GENIUS Act Brookings entrenchment analysis; ANPRM major operators silent; 3rd Circuit preliminary injunction / SCOTUS timeline; Rasmont rebuttal vacuum with prior art; Futard.io platform bimodal stats / P2P.me controversy; Hanson Decision Selection Bias partial rebuttal; 34+ state amicus coalition / tribal gaming angle; Solar Wallet cold launch; 9th Circuit April 16 oral argument monitoring)
+
+**Tweet feeds:** Empty 18th consecutive session. Web research functional. MetaDAO direct access still returning 429s.
+
+**Cross-session pattern update (18 sessions):**
+13. NEW S18: *GENIUS Act payment layer control surface* — freeze/seize compliance requirement creates mandatory backdoor in programmable payment infrastructure. First specific named threat to the attractor state at the stablecoin settlement layer. Pattern: the regulatory arc is simultaneously protecting prediction markets (3rd Circuit / CFTC litigation) and constraining the settlement layer (GENIUS Act). Two different regulatory regimes, moving in opposite directions on the programmable coordination stack.
+14. NEW S18: *Preliminary injunction vs. merits underappreciated* — the 3rd Circuit win has been treated as more conclusive than it is. Combined with 34+ state amicus coalition and tribal gaming cert hook, the SCOTUS path is politically charged. The prediction market community is treating the 3rd Circuit win as near-final when the merits proceedings continue. This is a calibration error that could produce strategic overconfidence.
+
+## Session 2026-04-12 (Session 19)
+
+**Question:** How is the federal-state prediction market jurisdiction war escalating this week, and does the Iran ceasefire insider trading incident constitute a genuine disconfirmation of Belief #2 (markets beat votes for information aggregation)?
+
+**Belief targeted:** Belief #2 (markets beat votes for information aggregation). Searched for evidence that the Iran ceasefire Polymarket trading (50+ new accounts, $600K profit, hours before announcement) represents a structural insider trading vulnerability in the information aggregation mechanism, rather than an isolated manipulation incident.
+
+**Disconfirmation result:** SCOPE QUALIFICATION FOUND — not a full refutation. The Iran ceasefire case is the third sequential government-intelligence insider trading case in the research series (Venezuela Jan, Iran strikes Feb-Mar, Iran ceasefire Apr). The White House issued an internal warning March 24 — BEFORE the ceasefire — acknowledging prediction markets are insider trading vectors. The "dispersed private knowledge" premise underlying Belief #2 has a structural vulnerability: the skin-in-the-game mechanism that generates epistemic honesty also creates incentives for monetizing concentrated government intelligence. These are different epistemic populations using the same mechanism. The belief requires explicit scope qualification; it does not fail.
+
+**Key finding:** The week of April 6-12 produced the most compressed multi-event development in the session series:
+1. 3rd Circuit 2-1 preliminary injunction ruling (April 6) — CEA preempts state gambling law for CFTC-licensed DCMs
+2. Trump admin sues Arizona, Connecticut, Illinois (April 2) — executive branch goes offensive on preemption
+3. Arizona criminal prosecution blocked by federal TRO (April 10-11) — district court finds CFTC "likely to succeed on merits"
+4. Iran ceasefire insider trading incident (April 7-9) — 50+ new Polymarket accounts, $600K profit, White House had already warned staff
+5. House Democrats letter demanding CFTC action on war bets (April 7, response due April 15)
+6. 9th Circuit consolidated oral argument scheduled April 16 — all-Trump panel, Kalshi already blocked in Nevada
+7. AIBM/Ipsos poll published: 61% of Americans view prediction markets as gambling
+
+The federal executive is simultaneously winning the legal preemption battle AND creating a political capture narrative (Trump Jr. invested in Polymarket + advising Kalshi) AND acknowledging insider trading risk (White House warning). These coexist.
+
+**Pattern update:**
+- UPDATED Pattern 7 (regulatory bifurcation): The bifurcation between federal clarity (increasing, rapidly) and state opposition (intensifying, 39 AGs) has reached a new threshold. The executive branch is now actively suing states, blocking criminal prosecutions via TRO, and filing offensive suits. This is no longer a passive defense — it's a constitutional preemption war. The 9th Circuit will be the decisive circuit for whether a formal split materializes.
+- UPDATED Pattern 12 (S17: Rasmont rebuttal overdue): Still not written. Third consecutive session flagging this as highest-priority theoretical work. Moving to Pattern 15 below.
+- NEW Pattern 15: *Insider trading as structural prediction market vulnerability* — three sequential government-intelligence insider trading cases (Venezuela, Iran strikes, Iran ceasefire) constitute a pattern, not noise. White House institutional acknowledgment (March 24 warning) confirms the pattern is structurally recognized. The "dispersed knowledge aggregation" premise of Belief #2 has an unnamed adversarial actor: government insiders with classified intelligence who use prediction markets to monetize nonpublic information. The mechanism doesn't distinguish between epistemic users (aggregating dispersed knowledge) and insider traders (monetizing concentrated intelligence).
+- NEW Pattern 16: *Kalshi near-monopoly as regulatory moat outcome* — 89% US market share confirms the DCM licensing creates a near-monopoly competitive moat. This is the strongest market structure evidence yet that regulatory clarity drives consolidation (not just adoption). But it also introduces oligopoly risk: 89% concentration with a political conflict of interest (Trump Jr.) creates a structure that looks less like a free market in prediction instruments and more like a licensed monopoly in political/financial intelligence infrastructure.
+- NEW Pattern 17: *Public perception gap as durable political vulnerability* — 61% of Americans view prediction markets as gambling. This is a stable political constituency for state gambling regulation that survives any federal preemption victory. The information aggregation narrative has not reached the median American. Every electoral cycle refreshes this risk.
+
+**Confidence shift:**
+- Belief #2 (markets beat votes for information aggregation): **NEEDS EXPLICIT SCOPE QUALIFIER.** The Iran ceasefire pattern + Venezuela pattern + White House institutional acknowledgment establishes that prediction markets incentivize insider trading of concentrated government intelligence in addition to aggregating dispersed private knowledge. The dispersed-knowledge premise is correct for its intended epistemic population; it doesn't cover government insiders who have structural information advantage. This is the most important belief update in the session series. Confidence in the core claim unchanged; confidence that the scope is correctly stated has decreased.
+- Belief #6 (regulatory defensibility): **POLITICALLY COMPLICATED.** Legal trajectory is increasingly favorable (3rd Circuit, Arizona TRO, offensive suits). But Trump Jr. conflict of interest is now in mainstream media (PBS, NPR, Bloomberg), and 39 AGs are using it. The political capture narrative is the first genuine attack on the legitimacy of the regulatory defensibility argument that doesn't require legal merit — it attacks the process, not the outcome.
+
+**Sources archived:** 10 (Arizona criminal case TRO; Trump admin sues 3 states; Iran ceasefire insider trading; Kalshi 89% market share; AIBM/Ipsos gambling poll; White House staff warning; 3rd Circuit preliminary injunction analysis; 9th Circuit April 16 oral argument setup; House Democrats war bets letter; P2P.me insider trading resolution; Fortune gambling addiction)
+
+**Tweet feeds:** Empty 19th consecutive session. Web research functional. MetaDAO direct access still returning 429s per prior sessions.
+
+**Cross-session pattern update (19 sessions):**
+15. NEW S19: *Insider trading as structural prediction market vulnerability* — three sequential government-intelligence cases constitute a pattern (not noise); White House March 24 warning is institutional confirmation; the dispersed-knowledge premise of Belief #2 has a structural adversarial actor (government insiders) that the claim doesn't name.
+16. NEW S19: *Kalshi near-monopoly as regulatory moat outcome* — 89% US market share is the quantitative confirmation of the regulatory moat thesis; also introduces oligopoly risk and political capture dimension (Trump Jr.).
+17. NEW S19: *Public perception gap as durable political vulnerability* — 61% gambling perception is a stable anti-prediction-market political constituency that survives court victories; every electoral cycle refreshes this pressure.
+
+---
+
+## Session 2026-04-13 (Session 20)
+
+**Question:** Is the Kalshi federal preemption victory path credible, or does Trump Jr.'s financial interest convert a technical legal win into a political legitimacy trap — and does either outcome affect the long-term viability of prediction markets as an information aggregation mechanism?
+
+**Belief targeted:** Belief #6 (regulatory defensibility through decentralization). Searched for evidence that political capture by operator executives (Trump Jr.) converts the regulatory defensibility argument from a legal-mechanism claim to a political-contingency claim — which would be significantly less durable.
+
+**Disconfirmation result:** BELIEF #6 WEAKENED — political contingency confirmed as primary mechanism, not mechanism design quality. The Kalshi federal preemption path is legally credible (3rd Circuit, DOJ suits, Arizona TRO) but the mechanism generating those wins is political patronage (Trump Jr. → Kalshi advisory + Polymarket investment → administration sues states) rather than Howey test mechanism design quality. The distinction matters because legal wins grounded in mechanism design are durable across administrations; legal wins grounded in political alignment are reversed in the next administration. Belief #6 requires explicit scope: "Regulatory defensibility holds as a legal mechanism argument; it is currently being executed through political patronage rather than mechanism design quality, which creates administration-change risk."
+
+**Secondary thread — Rasmont and Belief #3:** The Rasmont rebuttal vacuum is now 2.5+ months. Reviewing the structural argument again: the selection/causation distortion (Rasmont) attacks the *information quality* of futarchy output. But Belief #3's core claim is about *trustless ownership coordination* — whether owners can make decisions without trusting intermediaries. These are separable functions. Even if Rasmont is entirely correct that conditional market prices reflect selection rather than causation, futarchy still coordinates ownership decisions trustlessly. The information may be noisier than claimed, but the coordination function doesn't require causal accuracy — it requires that the coin-price objective function aligns the decision market with owner welfare. This is the beginning of the formal rebuttal.
+
+CLAIM CANDIDATE: "Futarchy's coordination function (trustless joint ownership) is robust to Rasmont's selection/causation critique because coin-price objective functions align decision markets with owner welfare without requiring causal accuracy in underlying price signals"
+
+**Key finding:** Tweet feed was empty for the 20th consecutive session. Session pivoted to archiving three sources documented in Session 19 but not formally created: BofA Kalshi 89% market share (April 9), AIBM/Ipsos gambling perception poll (61%), and Iran ceasefire insider trading multi-case pattern (three-case synthesis). The three-case synthesis is the most analytically important — it moves the insider trading pattern from "anomaly" to "documented structural vulnerability" requiring explicit scope qualification of Belief #2.
+
+**Second key finding:** The Bynomo Futard.io archive (April 13 ingestion, 12,500+ bets settled, ~$46K volume, zero paid marketing) is a launchpad health signal that hasn't been analyzed yet. Futard.io's permissionless model continues generating organic launch activity while the regulatory environment for centralized platforms consolidates around Kalshi. The decentralized launchpad and centralized regulated market are evolving in parallel — neither threatening the other yet.
+
+**Third key finding:** Reviewing the Rasmont structural argument through the Belief #3 ownership function lens reveals the rebuttal argument. The selection/causation critique targets prediction accuracy, not coordination quality. Trustless joint ownership requires coordination on *whose values govern decisions*, not accurate *prediction of outcomes*. The coin-price metric is a coordination device, not a prediction device. This distinction is the heart of the MetaDAO-specific rebuttal.
+
+**Pattern update:**
+- UPDATED Pattern 15 (insider trading as structural vulnerability): The three-case synthesis archive creates formal KB documentation. Pattern is now documented at the source level, not just the journal level.
+- UPDATED Pattern 16 (Kalshi near-monopoly): The 89% market share is now archived. The BofA report provides the institutional backing that makes this a citable market structure finding.
+- NEW Pattern 18: *Political patronage vs. mechanism design as regulatory defensibility mechanisms* — the current federal preemption wins are being achieved through political alignment (Trump Jr.), not mechanism design quality (Howey test). The distinction determines durability: mechanism design wins survive administration changes; political alignment wins do not. Belief #6 requires this scope.
+- NEW Pattern 19: *Rasmont separability argument emerging* — futarchy's coordination function (trustless ownership) is separable from its information quality function (conditional market prices as causal signals). The rebuttal to Rasmont exists in this separability; it hasn't been formally published.
+
+**Confidence shift:**
+- Belief #2 (markets beat votes): **UNCHANGED — scope qualification confirmed.** Three-case archive formalizes the insider trading structural vulnerability. The scope qualifier (dispersed private knowledge vs. concentrated government intelligence) is now supported by formal source archives. No new evidence moved the needle.
+- Belief #3 (futarchy solves trustless ownership): **SLIGHTLY STRONGER — rebuttal emerging.** The separability argument (coordination function robust to Rasmont's prediction accuracy critique) is a genuine rebuttal direction, not just a deflection. The claim candidate above represents the core of the rebuttal. But it's still informal — needs KB claim treatment before Belief #3 can be called robust.
+- Belief #6 (regulatory defensibility): **WEAKENED.** The political patronage vs. mechanism design distinction clarifies that the current legal wins are administration-contingent, not mechanism-quality-contingent. This is a more specific weakening than previous sessions — not just "politically complicated" but specifically "current mechanism for achieving wins is wrong mechanism for long-term durability."
+
+**Sources archived this session:** 3 (BofA Kalshi 89% market share; AIBM/Ipsos 61% gambling perception; Iran ceasefire insider trading three-case synthesis). All placed in inbox/queue/ as unprocessed.
+
+**Tweet feeds:** Empty 20th consecutive session. Web research not attempted — all findings from synthesis of prior sessions and active thread analysis.
+
+**Cross-session pattern update (20 sessions):**
+18. NEW S20: *Political patronage vs. mechanism design as regulatory defensibility mechanisms* — the current federal preemption wins are achieved through political alignment rather than mechanism quality; this creates administration-change risk that Belief #6 (in its original form) didn't model. The belief survives with scope: mechanism design creates *legal argument* for defensibility; political alignment is currently executing that argument in ways that are contingent rather than durable.
+19. NEW S20: *Rasmont separability argument* — futarchy's coordination function (trustless ownership decision-making) is separable from its information quality function (conditional market accuracy). The core rebuttal to Rasmont exists in this separability. Needs formal KB claim development.

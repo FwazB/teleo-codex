@@ -34,7 +34,7 @@ This belief connects to every sibling domain. Clay's cultural production needs m
 - [[speculative markets aggregate information through incentive and selection effects not wisdom of crowds]] — the mechanism is selection pressure, not crowd aggregation
 - [[Market wisdom exceeds crowd wisdom]] — skin-in-the-game forces participants to pay for wrong beliefs
 
-**Challenges considered:** Markets can be manipulated by deep-pocketed actors, and thin markets produce noisy signals. Counter: [[Futarchy is manipulation-resistant because attack attempts create profitable opportunities for defenders]] — manipulation attempts create arbitrage opportunities that attract corrective capital. The mechanism is self-healing, though liquidity thresholds are real constraints. [[Quadratic voting fails for crypto because Sybil resistance and collusion prevention are unsolvable]] — theoretical alternatives to markets collapse when pseudonymous actors create unlimited identities. Markets are more robust.
+**Challenges considered:** Markets can be manipulated by deep-pocketed actors, and thin markets produce noisy signals. Counter: [[futarchy is manipulation-resistant because attack attempts create profitable opportunities for arbitrageurs]] — manipulation attempts create arbitrage opportunities that attract corrective capital. The mechanism is self-healing, though liquidity thresholds are real constraints. [[Quadratic voting fails for crypto because Sybil resistance and collusion prevention are unsolvable]] — theoretical alternatives to markets collapse when pseudonymous actors create unlimited identities. Markets are more robust.
 
 **Depends on positions:** All positions involving futarchy governance, Living Capital decision mechanisms, and Teleocap platform design.
 

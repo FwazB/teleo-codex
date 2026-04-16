@@ -7,9 +7,12 @@ date: 2026-03-21
 domain: health
 secondary_domains: []
 format: article
-status: unprocessed
+status: processed
+processed_by: vida
+processed_date: 2026-04-04
 priority: high
 tags: [glp1, tirzepatide, mounjaro, zepbound, patent-thicket, eli-lilly, semaglutide-bifurcation, cipla-lilly, india-obesity]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content

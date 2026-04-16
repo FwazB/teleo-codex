@@ -1,5 +1,4 @@
 ---
-
 type: claim
 domain: ai-alignment
 description: "US AI chip export controls have verifiably changed corporate behavior (Nvidia designing compliance chips, data center relocations, sovereign compute strategies) but target geopolitical competition not AI safety, leaving a governance vacuum for how safely frontier capability is developed"
@@ -7,9 +6,12 @@ confidence: likely
 source: "US export control regulations (Oct 2022, Oct 2023, Dec 2024, Jan 2025), Nvidia compliance chip design reports, sovereign compute strategy announcements; theseus AI coordination research (Mar 2026)"
 created: 2026-03-16
 related:
-  - "inference efficiency gains erode AI deployment governance without triggering compute monitoring thresholds because governance frameworks target training concentration while inference optimization distributes capability below detection"
+- inference efficiency gains erode AI deployment governance without triggering compute monitoring thresholds because governance frameworks target training concentration while inference optimization distributes capability below detection
 reweave_edges:
-  - "inference efficiency gains erode AI deployment governance without triggering compute monitoring thresholds because governance frameworks target training concentration while inference optimization distributes capability below detection|related|2026-03-28"
+- inference efficiency gains erode AI deployment governance without triggering compute monitoring thresholds because governance frameworks target training concentration while inference optimization distributes capability below detection|related|2026-03-28
+- AI governance discourse has been captured by economic competitiveness framing, inverting predicted participation patterns where China signs non-binding declarations while the US opts out|supports|2026-04-04
+supports:
+- AI governance discourse has been captured by economic competitiveness framing, inverting predicted participation patterns where China signs non-binding declarations while the US opts out
 ---
 
 # compute export controls are the most impactful AI governance mechanism but target geopolitical competition not safety leaving capability development unconstrained

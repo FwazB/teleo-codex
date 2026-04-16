@@ -6,7 +6,22 @@ confidence: likely
 source: "Astra, web research compilation February 2026"
 created: 2026-02-17
 depends_on:
-  - "commercial space stations are the next infrastructure bet as ISS retirement creates a void that 4 companies are racing to fill by 2030"
+- commercial space stations are the next infrastructure bet as ISS retirement creates a void that 4 companies are racing to fill by 2030
+related:
+- Vast is building the first commercial space station with Haven 1 launching 2027 funded by Jed McCaleb 1B personal commitment and targeting artificial gravity stations by the 2030s
+reweave_edges:
+- Vast is building the first commercial space station with Haven 1 launching 2027 funded by Jed McCaleb 1B personal commitment and targeting artificial gravity stations by the 2030s|related|2026-04-04
+- Commercial space station market has stratified into three tiers by development phase with manufacturing-ready programs holding structural advantage over design-phase competitors|supports|2026-04-10
+- No commercial space station has announced a firm launch date as of March 2026, despite ISS 2030 retirement representing a hard operational deadline|supports|2026-04-10
+- Congressional ISS extension proposals reveal that the US government treats low-Earth orbit human presence as a strategic asset requiring government-subsidized continuity, not a pure commercial market|supports|2026-04-10
+- Commercial station programs are LEO-only with no cislunar orbital node in development creating a structural gap in the two-tier architecture|supports|2026-04-13
+- Haven-1 slip to Q1 2027 compresses the commercial station succession timeline against ISS deorbit around 2030|supports|2026-04-13
+supports:
+- Commercial space station market has stratified into three tiers by development phase with manufacturing-ready programs holding structural advantage over design-phase competitors
+- No commercial space station has announced a firm launch date as of March 2026, despite ISS 2030 retirement representing a hard operational deadline
+- Congressional ISS extension proposals reveal that the US government treats low-Earth orbit human presence as a strategic asset requiring government-subsidized continuity, not a pure commercial market
+- Commercial station programs are LEO-only with no cislunar orbital node in development creating a structural gap in the two-tier architecture
+- Haven-1 slip to Q1 2027 compresses the commercial station succession timeline against ISS deorbit around 2030
 ---
 
 # The commercial space station transition from ISS creates a gap risk that could end 25 years of continuous human presence in low Earth orbit

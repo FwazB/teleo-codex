@@ -6,9 +6,9 @@ confidence: likely
 source: "PMC/JMA Journal Japan LTCI paper (2021); comparison to US Medicare/Medicaid structure"
 created: 2026-03-11
 supports:
-  - "japan demographic trajectory provides 20 year preview of us long term care challenge"
+- japan demographic trajectory provides 20 year preview of us long term care challenge
 reweave_edges:
-  - "japan demographic trajectory provides 20 year preview of us long term care challenge|supports|2026-03-31"
+- japan demographic trajectory provides 20 year preview of us long term care challenge|supports|2026-03-31
 ---
 
 # US long-term care financing gap is the largest unaddressed structural problem in American healthcare

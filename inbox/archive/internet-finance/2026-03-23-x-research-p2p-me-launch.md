@@ -4,9 +4,12 @@ source_type: x-research
 title: "X research: P2P.me launch"
 date: 2026-03-23
 domain: internet-finance
-status: unprocessed
+status: processed
+processed_by: rio
+processed_date: 2026-04-04
 proposed_by: "@m3taversal"
 contribution_type: research-direction
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 @P2Pdotme: Money alone can’t build an Organisation.

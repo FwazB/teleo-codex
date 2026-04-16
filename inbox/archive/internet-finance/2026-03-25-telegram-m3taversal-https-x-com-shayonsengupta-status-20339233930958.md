@@ -7,12 +7,15 @@ url: "https://x.com/shayonsengupta/status/2033923393095881205?s=20"
 date: 2026-03-25
 domain: internet-finance
 format: conversation
-status: unprocessed
+status: processed
+processed_by: rio
+processed_date: 2026-04-04
 priority: high
 intake_tier: directed
 rationale: "you should already have Sdedic and Kuleen's posts."
 proposed_by: "@m3taversal"
 tags: [telegram, ownership-community]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Conversation

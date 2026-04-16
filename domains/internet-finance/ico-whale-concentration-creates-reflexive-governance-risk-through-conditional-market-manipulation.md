@@ -38,7 +38,7 @@ P2P.me ICO showed concurrent Polymarket activity betting on the ICO outcome whil
 
 
 Relevant Notes:
-- futarchy-is-manipulation-resistant-because-attack-attempts-create-profitable-opportunities-for-defenders.md
+- futarchy-is-manipulation-resistant-because-attack-attempts-create-profitable-opportunities-for-arbitrageurs.md
 - fixed-target-ico-capital-concentration-creates-whale-dominance-reflexivity-risk-because-small-contributor-counts-mask-extreme-capital-distribution.md
 
 Topics:

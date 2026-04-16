@@ -1,5 +1,142 @@
 # Vida Research Journal
 
+## Session 2026-04-13 — USPSTF GLP-1 Gap + Behavioral Adherence: Continuous-Delivery Thesis Complicated
+
+**Question:** What is the current USPSTF status on GLP-1 pharmacotherapy recommendations, and are behavioral adherence programs closing the gap that coverage alone can't fill — particularly for the 85.7% of commercially insured GLP-1 users who don't achieve durable metabolic benefit?
+
+**Belief targeted:** Belief 1 (healthspan as civilization's binding constraint; compounding failure thesis). Specific disconfirmation target: if USPSTF has a pending GLP-1 pharmacotherapy recommendation, that's the most powerful offsetting mechanism available. Secondary target: if behavioral wraparound programs can break the GLP-1 continuous-delivery dependency, the pharmacological failure layer is addressable without continuous access.
+
+**Disconfirmation result:** MIXED — two distinct findings with different valences:
+
+(1) USPSTF gap: NOT DISCONFIRMED. The 2018 B recommendation predates therapeutic-dose GLP-1s (Wegovy/tirzepatide absent from the evidence base). No draft update, no formal petition, no timeline for inclusion of pharmacotherapy. The most powerful ACA coverage mandate mechanism is dormant. This strengthens the "no operational offset" finding from Session 22.
+
+(2) Behavioral wraparound: PARTIAL COMPLICATION. Omada's post-discontinuation data (63% maintained/continued weight loss 12 months after stopping GLP-1s; 0.8% average weight change) challenges the categorical continuous-delivery framing developed in Sessions 20-22. Calibrate's interrupted access data (13.7% weight loss maintained at 12 months despite interruptions) provides a second independent signal. Both are observational and survivorship-biased. But the signal is consistent across both programs. The "continuous delivery required" claim needs scope qualification: without behavioral infrastructure → yes; with comprehensive behavioral wraparound → uncertain, possibly different.
+
+**Key finding:** Omada post-discontinuation data is the session's most significant finding. 63% of former GLP-1 users maintaining or continuing weight loss 12 months post-cessation with only 0.8% average weight change directly challenges the prevailing assumption of universal rebound. Sessions 20-22 were about to extract a "continuous delivery required" claim — this session's finding demands a hold on that extraction pending scope qualification. The continuous-delivery rule may be a conditional rule: true without behavioral infrastructure; potentially false with comprehensive behavioral wraparound.
+
+Secondary key finding: Racial disparities in GLP-1 prescribing (49% lower for Black, 47% lower for Hispanic patients pre-coverage) nearly fully close with Medicaid coverage expansion — identifying insurance policy, not provider bias, as the primary driver. This is methodologically clean (natural experiment) and extractable.
+
+USPSTF gap is the most actionable new finding: the policy mechanism that would mandate GLP-1 coverage under ACA is dormant and apparently no one has filed a petition to activate it.
+
+**Pattern update:** The compounding failure pattern is now complete (Sessions 1-22), but Session 23 introduces a complication: the behavioral wraparound data suggests one layer of the failure (the continuous-delivery layer) may be addressable without solving the access problem — if the delivery infrastructure includes behavioral support. This doesn't change the access failure finding, but it does change the policy prescription: covering medication access alone may be less effective than coverage + behavioral wraparound mandates. The Wasden 2026 finding strengthens the structural policy argument: coverage expansion directly reduces racial disparities, which directly serves the access inversion pattern.
+
+**Confidence shift:**
+- Belief 1 ("systematically failing in compounding ways"): **UNCHANGED BUT NUANCED** — the compounding failure is confirmed at the access layer (USPSTF dormant, state cuts accelerating). However, the behavioral wraparound data introduces a partial offset mechanism that wasn't visible in Sessions 20-22. The "compounding" remains true for the access infrastructure; but the "unaddressable without continuous medication" claim may be overstated. Belief 1 holds, but the implications for intervention design have shifted.
+- Belief 5 (clinical AI novel safety risks): **STRENGTHENED** — deskilling evidence base expanded from 1 (colonoscopy) to 5 quantitative findings across 5 specialties. Natali et al. 2025 provides the cross-specialty synthesis. Never-skilling concept is now formally named in NEJM, JEO, and Lancet Digital Health. This is no longer preliminary.
+
+---
+
+## Session 2026-04-12 — GLP-1 Access Infrastructure: Compounding Failure Confirmed, No Operational Offset
+
+**Question:** Is the compounding failure in GLP-1 access infrastructure (state coverage cuts + SNAP cuts + continuous-delivery requirement) being offset by federal programs (BALANCE model, Medicare Bridge), or is the "systematic compounding failure" thesis confirmed with no effective counterweight?
+
+**Belief targeted:** Belief 1 (healthspan is civilization's binding constraint, systematically failing in ways that compound). Specific disconfirmation criterion: if BALANCE model or other federal programs are operationally offsetting state coverage cuts for the highest-burden populations, the "systematic dismantling" claim weakens.
+
+**Disconfirmation result:** NOT DISCONFIRMED — the compounding failure is confirmed with more precision. The BALANCE model is: (1) voluntary — no state, manufacturer, or Part D plan required to join; (2) not yet operational (Medicaid launch May 2026, no participation list published as of April 2026); (3) does not automatically restore coverage for the 4 states that cut in January 2026. The Medicare Bridge explicitly excludes Low-Income Subsidy beneficiaries from cost-sharing protections. USPSTF pathway (B rating for GLP-1 = mandated ACA coverage) is in development but not finalized. Net direction in 2026: access is WORSE than 2025 for the highest-burden populations.
+
+**Key finding:** The access collapse is structural and ideologically bipartisan — California (most progressive health-access state) cut GLP-1 obesity coverage because cost is unsustainable. This is not a political problem; it's a structural fiscal problem that no ideological commitment can overcome without either price compression (US generic patents: ~2032) or mandated coverage mechanism (USPSTF A/B rating: in development, no timeline). The BALANCE model exists as a policy mechanism but not as an operational offset.
+
+Second key finding: 14.3% two-year adherence in COMMERCIALLY INSURED patients reveals the problem is not only financial access. Even with coverage, 85.7% of patients are not achieving durable metabolic benefit (GLP-1 benefits revert within 1-2 years of cessation). The compounding failure has TWO layers: (1) structural access gap (coverage cuts, restrictive PA); (2) adherence failure even with access.
+
+Third key finding: The GLP-1 + HFpEF divergence is now ready to write. Meta-analysis (6 studies, n=4,043): 27% mortality/hospitalization reduction. Real-world data: 42-58% reduction. ACC: "insufficient evidence to confidently conclude benefit." This is a genuine divergence — two defensible interpretations of the same evidence body.
+
+**Pattern update:** Session 22 closes a loop. Sessions 1-21 established: (a) continuous delivery required for effect; (b) access infrastructure being cut. Session 22 answers the next question: is there compensation? Answer: No. The BALANCE model is the policy response, and it's voluntary, future, and structurally insufficient. The California datum is the most powerful single evidence point — cost pressures override progressive health policy commitments. The compounding failure pattern is now complete across all four layers: rising burden + continuous-delivery requirement + nutritional monitoring gap + access infrastructure collapse.
+
+**Confidence shift:**
+- Belief 1 ("systematically failing in ways that compound"): **STRENGTHENED** — the "no operational offset" finding completes the compounding failure picture. The BALANCE model's voluntary structure and the California cut are the two sharpest new evidence points. The thesis is confirmed by the disconfirmation test: I looked for offsetting mechanisms and found none that are operational at scale.
+- Belief 3 (structural misalignment, not moral): **STRENGTHENED** — the California cut and the cross-ideological state pattern (CA, PA, SC, NH all cutting for the same cost reason) is the strongest evidence that this is structural economics, not political failure. Even ideologically committed states can't overcome the structural cost problem of $1,000/month medications with continuous-delivery requirements.
+
+---
+
+## Session 2026-04-11 — Continuous-Treatment Model Differentiated; GLP-1 Nutritional Safety Signal; Never-Skilling
+
+**Question:** Does the continuous-treatment dependency pattern (food-as-medicine reversion + GLP-1 rebound) generalize across behavioral health interventions — and what does the SNAP cuts + GLP-1-induced micronutrient deficiency double-jeopardy reveal about compounding vulnerability in food-insecure populations?
+
+**Belief targeted:** Belief 1 (healthspan is civilization's binding constraint, systematically failing in ways that compound). Disconfirmation criterion: if behavioral health interventions DON'T follow the continuous-treatment model, the structural failure claim applies only to metabolic interventions.
+
+**Disconfirmation result:** NOT DISCONFIRMED — SHARPENED. The continuous-treatment model is confirmed as a specific feature of PHARMACOLOGICAL and DIETARY interventions (not all health interventions). CBT provides durable post-discontinuation protection in depression (Lancet Psychiatry 2025 NMA, 76 RCTs, 17,000+ adults: slow taper + therapy = as effective as continued medication). This distinction SHARPENS Belief 1: the interventions addressing the metabolic binding constraint (GLP-1, food-as-medicine) require continuous delivery with no behavioral substitution — and continuous delivery infrastructure is being dismantled.
+
+**Key finding:** The differential durability principle is now formally supported: pharmacological/dietary interventions require continuous delivery to maintain effect (GLP-1 weight rebound 1-2 years; antidepressant relapse 34-45% at 6-12 months); behavioral/cognitive interventions (CBT) acquire skills that persist after therapy ends. There is no GLP-1 equivalent of CBT. The continuous-delivery infrastructure requirement for metabolic interventions is ABSOLUTE.
+
+**Pattern update:** 21 sessions now converging. The session-over-session pattern: every attempt to disconfirm Belief 1 instead sharpens it. The "compounding failure" mechanism is now a multi-layer structure: (1) metabolic disease burden rising (CVD bifurcation, obesity rising); (2) most effective interventions require continuous delivery (GLP-1, food assistance); (3) continuous delivery creates nutritional monitoring requirements (92% dietitian gap, 64% iron-deficient); (4) access infrastructure is being cut (SNAP $186B, Medi-Cal GLP-1 ended). Each layer amplifies the others. The OMA/ASN/ACLM advisory recommending SNAP enrollment support for GLP-1 users while SNAP is being cut is the clearest single-sentence summary of the systemic contradiction.
+
+**Confidence shift:**
+- Belief 1 ("systematically failing in ways that compound"): **STRENGTHENED** — the compounding mechanism is now more precisely specified. The dual constraint (metabolic interventions require continuous delivery; continuous delivery infrastructure is being cut) is the specific compounding mechanism. The claim is stronger and more actionable.
+- Belief 5 (clinical AI novel safety risks): **STRENGTHENED** — "never-skilling" is a new risk category now in mainstream literature (Lancet editorial, Springer review). The three-pathway model (deskilling, mis-skilling, never-skilling) is a material extension of Belief 5's risk inventory. Never-skilling is particularly alarming because it's structurally invisible.
+
+---
+
+## Session 2026-04-08 — GLP-1 Adherence Trajectory & The Continuous-Treatment Paradox
+
+[Previous entry preserved — see musing research-2026-04-08.md for full detail]
+
+**Question:** Is GLP-1 adherence failing at the predicted rate (20-30% annual dropout), and what interventions are changing the trajectory?
+
+**Key finding:** GLP-1 year-1 adherence nearly doubled (33.2% → 60.9%, 2021-2024) but 2-year persistence remains catastrophic (14%). Metabolic rebound is confirmed: GLP-1 discontinuation → 40-50% weight regain within 1-2 years. CVD signal exists (SCORE: 57% rMACE-3 reduction; STEER: semaglutide > tirzepatide) but is selection-biased (high-risk, high-access patients only). Clinical AI deskilling moves from mechanism to RCT evidence (colonoscopy ADR 28.4% → 22.4%).
+
+**Confidence shift:** Belief 1 strengthened — continuous-treatment model confirmed for GLP-1; structural political failure (SNAP + Medi-Cal cuts) accelerating simultaneously with evidence for continuous delivery requirement.
+
+---
+
+## Session 2026-04-03 — CVD Bifurcation; GLP-1 Individual-Population Gap; Life Expectancy Record Deconstructed
+
+**Question:** Does the 2024 US life expectancy record high (79 years) represent genuine structural health improvement, or do the healthspan decline and CVD stagnation data reveal it as a temporary reprieve — and has GLP-1 adoption begun producing measurable population-level cardiovascular outcomes that could signal actual structural change in the binding constraint?
+
+**Belief targeted:** Belief 1 (healthspan is civilization's binding constraint). Disconfirmation criterion: if the 2024 record reflects genuine CVD improvement AND GLP-1s are showing population-level mortality signals, the binding constraint may be loosening earlier than anticipated.
+
+**Disconfirmation result:** **NOT DISCONFIRMED — BELIEF 1 STRENGTHENED WITH IMPORTANT STRUCTURAL NUANCE.**
+
+Key findings:
+1. The 2024 life expectancy record (79.0 years, up 0.6 from 78.4 in 2023) is primarily explained by fentanyl death reversal (-35.6% in 2024). Opioid mortality reduced life expectancy by 0.67 years in 2022 — that reversal alone accounts for the full gain. CVD age-adjusted rate improved only ~2.7% (normal variation in stagnating trend, not structural break). The record is a reversible-cause artifact.
+2. CVD mortality is BIFURCATING, not stagnating uniformly: ischemic heart disease and stroke are declining (acute care succeeds), but heart failure reached an all-time high in 2023 (21.6/100k, exceeding 1999's 20.3/100k baseline) and hypertensive disease mortality DOUBLED since 1999 (15.8 → 31.9/100k). The bifurcation mechanism: better ischemic survival creates a larger chronic cardiometabolic burden pool, which drives HF and HTN mortality upward. Aggregate improvement masks structural worsening.
+3. GLP-1 individual-level CVD evidence is robust (SELECT: 20% MACE reduction; meta-analysis 13 CVOTs: 83,258 patients). But population-level mortality impact is a 2045 horizon (RGA actuarial: 3.5% US mortality reduction by 2045 under central assumptions). Access barriers are structural and worsening: only 19% employer coverage for weight loss; California Medi-Cal ended GLP-1 weight-loss coverage January 2026; out-of-pocket burden ~12.5% of annual income in Mississippi. Obesity rates still rising despite GLP-1s.
+4. Access is structurally inverted: highest CVD risk populations (Southern rural, Black Americans, lower income) face highest access barriers. The clinical benefit from the most effective cardiovascular intervention in a generation will disproportionately accrue to already-advantaged populations.
+5. Secondary finding (null result confirmed): No country has mandated hallucination rate benchmarks for clinical AI (npj DM 2025), despite task-specific rates ranging from 1.47% to 64.1%.
+
+**Key finding (most important — the bifurcation):** Heart failure mortality in 2023 has exceeded its 1999 baseline after declining to 2011 and then fully reversing. Hypertensive disease has doubled since 1999 and is now the #1 contributing CVD cause of death. This is not CVD stagnation — this is CVD structural deterioration in the chronic cardiometabolic dimensions, coexisting with genuine improvement in acute ischemic care. The aggregate metric is hiding this divergence.
+
+**Pattern update:** Sessions 1-2 (GLP-1 adherence), Sessions 3-17 (CVD stagnation, food environment, social determinants), and this session (bifurcation finding, inverted access) all converge on the same structural diagnosis: the healthcare system's acute care is world-class; its primary prevention of chronic cardiometabolic burden is failing. GLP-1s are the first pharmaceutical tool with population-level potential — but a 20-year access trajectory under current coverage structure.
+
+**Cross-domain connection from Session 18:** The food-as-medicine finding (MTM unreimbursed despite pharmacotherapy-equivalent BP effect) and the GLP-1 access inversion (inverted relative to clinical need) are two versions of the same structural failure: the system fails to deploy effective prevention/metabolic interventions at population scale, while the cardiometabolic burden they could address continues building.
+
+**Confidence shift:**
+- Belief 1 (healthspan as binding constraint): **STRENGTHENED** — The bifurcation finding and GLP-1 population timeline confirm the binding constraint is real and not loosening on a near-term horizon. The mechanism has become more precise: the constraint is not "CVD is bad"; it is specifically "chronic cardiometabolic burden (HF, HTN, obesity) is accumulating faster than acute care improvements offset."
+- Belief 2 (80-90% non-medical determinants): **CONSISTENT** — The inverted GLP-1 access pattern (highest burden / lowest access) confirms social/economic determinants shape health outcomes independently of clinical efficacy. Even a breakthrough pharmaceutical becomes a social determinant story at the access level.
+- Belief 3 (structural misalignment): **CONSISTENT** — California Medi-Cal ending GLP-1 weight-loss coverage in January 2026 (while SELECT trial shows 20% MACE reduction) is a clean example of structural misalignment: the most evidence-backed intervention loses coverage in the largest state Medicaid program.
+
+---
+
+## Session 2026-04-02 — Clinical AI Safety Vacuum; Regulatory Capture as Sixth Failure Mode; Doubly Structural Gap
+
+**Question:** What post-deployment patient safety evidence exists for clinical AI tools operating under the FDA's expanded enforcement discretion, and does the simultaneous US/EU/UK regulatory rollback constitute a sixth institutional failure mode — regulatory capture?
+
+**Belief targeted:** Belief 5 (clinical AI creates novel safety risks). Disconfirmation criterion: if clinical AI tools operating without regulatory surveillance show no documented bias, no automation bias incidents, and stable diagnostic accuracy — failure modes may be theoretical, weakening Belief 5.
+
+**Disconfirmation result:** **NOT DISCONFIRMED — BELIEF 5 SIGNIFICANTLY STRENGTHENED. SIXTH FAILURE MODE DOCUMENTED.**
+
+Key findings:
+1. ECRI ranked AI chatbot misuse #1 health tech hazard in both 2025 AND 2026 — the same month (January 2026) FDA expanded enforcement discretion for CDS tools. Active documented harm (wrong diagnoses, dangerous advice, hallucinated body parts) occurring simultaneously with deregulation.
+2. MAUDE post-market surveillance is structurally incapable of detecting AI contributions to adverse events: 34.5% of reports involving AI devices contain "insufficient information to determine AI contribution" (FDA-staff co-authored paper). Only 943 adverse events reported across 1,247 AI-cleared devices over 13 years — not a safety record, a surveillance failure.
+3. Ambient AI scribes — 92% provider adoption, entirely outside FDA oversight — show 1.47% hallucination rates in legal patient health records. Live wiretapping lawsuits in CA and IL. JCO Oncology Practice peer-reviewed liability analysis confirms simultaneous exposure for clinicians, hospitals, and manufacturers.
+4. FDA acknowledged automation bias, then proposed "transparency as solution" — directly contradicted by existing KB claim that automation bias operates independently of reasoning visibility.
+5. Global fragmentation: US MAUDE, EU EUDAMED, UK MHRA have incompatible AI classification systems — cross-national surveillance is structurally impossible.
+
+**Key finding 1 (most important — the temporal contradiction):** ECRI #1 AI hazard designation AND FDA enforcement discretion expansion occurred in the SAME MONTH (January 2026). This is the clearest institutional evidence that the regulatory track is not safety-calibrated.
+
+**Key finding 2 (structurally significant — the doubly structural gap):** Pre-deployment safety requirements removed by FDA/EU rollback; post-deployment surveillance cannot attribute harm to AI (MAUDE design flaw, FDA co-authored). No point in the clinical AI deployment lifecycle where safety is systematically evaluated.
+
+**Key finding 3 (new territory — generative AI architecture):** Hallucination in generative AI is an architectural property, not a correctable defect. No regulatory body has proposed hallucination rate as a required safety metric. Existing regulatory frameworks were designed for static, deterministic devices — categorically inapplicable to generative AI.
+
+**Pattern update:** Sessions 7–9 documented five clinical AI failure modes (NOHARM, demographic bias, automation bias, misinformation, deployment gap). Session 18 adds a sixth: regulatory capture — the conversion of oversight from safety-evaluation to adoption-acceleration, creating the doubly structural gap. This is the meta-failure that prevents detection and correction of the original five.
+
+**Cross-domain connection:** The food-as-medicine finding from Session 17 (MTM unreimbursed despite pharmacotherapy-equivalent effect; GLP-1s reimbursed at $70B) and the clinical AI finding from Session 18 (AI deregulated while ECRI documents active harm) converge on the same structural diagnosis: the healthcare system rewards profitable interventions regardless of safety evidence, and divests from effective interventions regardless of clinical evidence.
+
+**Confidence shift:**
+- Belief 5 (clinical AI novel safety risks): **STRONGEST CONFIRMATION TO DATE.** Six sessions now building the case; this session adds the regulatory capture meta-failure and the doubly structural surveillance gap.
+- No confidence shift for Beliefs 1-4 (not targeted this session; context consistent with existing confidence levels).
+
+---
+
 ## Session 2026-04-01 — Food-as-Medicine Pharmacotherapy Parity; Durability Failure Confirms Structural Regeneration; SNAP as Clinical Infrastructure
 
 **Question:** Does food assistance (SNAP, WIC, medically tailored meals) demonstrably reduce blood pressure or cardiovascular risk in food-insecure hypertensive populations — and does the effect size compare to pharmacological intervention?
@@ -457,3 +594,33 @@ On clinical AI: a two-track story is emerging. Documentation AI (Abridge territo
 
 **Sources archived:** 1 new (KFF ACA premium tax credit expiry, March 2026); 10+ existing March 20-23 archives read and integrated (OBBBA cluster, GLP-1 generics cluster, clinical AI research cluster, PNAS 2026 birth cohort)
 **Extraction candidates:** 6 claim candidates — access-mediated pharmacological ceiling, GLP-1 weight-independent CV benefit (~40%), OBBBA triple-compression of prevention infrastructure, clinical AI omission-confidence paradox, 2010 period-effect multi-factor convergence, ACA APTC + OBBBA double coverage compression
+
+---
+
+## Session 2026-04-08 — GLP-1 Adherence Trajectory & The Continuous-Treatment Paradox
+
+**Question:** Is GLP-1 adherence failing at the predicted rate (20-30% annual dropout), and what interventions are changing the trajectory? Does new real-world cardiovascular data show earlier-than-expected population-level signal?
+
+**Belief targeted:** Belief 1 (healthspan is civilization's binding constraint — "systematically failing" clause). Disconfirmation criterion: if GLP-1 year-1 adherence is improving substantially AND real-world CV signal is appearing earlier than projected, the systematic failure may be self-correcting.
+
+**Disconfirmation result:** NOT DISCONFIRMED. Year-1 persistence nearly doubled (33% → 63%), but year-2 persistence is only 14% — the improvement is real but narrow. Metabolic rebound occurs within 28 weeks of stopping. Real-world CV signal exists but only in high-access, high-risk ASCVD patients, not general population. The failure is structural: interventions that work require continuous support; political system is cutting continuous support (OBBBA SNAP + Medicaid simultaneously).
+
+**Key finding:** GLP-1 pharmacotherapy follows a continuous-treatment dependency structurally identical to food-as-medicine: benefits require uninterrupted delivery and reverse within 6-12 months of cessation. This is the second time I've identified this pattern (Session 17: food-as-medicine BP gains reverted 6 months after program ended). Two independent intervention types (food, pharmacology) showing the same structural pattern — this is a claim candidate about the nature of behavioral/metabolic interventions, not just a GLP-1 fact.
+
+**Pattern update:** THREE independent sessions now confirm the "continuous-support required, continuous support being removed" meta-pattern: Session 17 (food-as-medicine reversion), Session 20 (GLP-1 metabolic rebound + OBBBA SNAP/Medicaid cuts). The OBBBA is removing the two primary continuous-support mechanisms at the same time the evidence is proving continuous support is required. This is the structural failure mechanism in its most precise form.
+
+**Second major finding:** CVD bifurcation confirmed by two new authoritative sources — JACC Stats 2026 (inaugural report, January 2026) shows hypertension deaths nearly doubled 2000-2019 (23→43/100k) and "long-term gains slowing or reversing" across all major CV conditions. HFSA 2024/2025 shows HF mortality rising since 2012, 3% above 25-year-ago levels, projected to 11.4M cases by 2050. Heart failure — driven by metabolic syndrome + improved survival from acute MI — is now 45% of cardiovascular deaths in 2020-2021.
+
+**Third finding — genuine surprise:** Semaglutide outperforms tirzepatide for cardiovascular outcomes despite tirzepatide's superior weight loss (STEER 2026, 29-57% lower MACE for semaglutide). If confirmed, this suggests a GLP-1 receptor-specific cardiac mechanism independent of weight loss — reframing the GLP-1 story from "weight drug with CV benefits" to "direct cardiac therapeutic that also causes weight loss."
+
+**Fourth finding — new safety signal:** GLP-1 nutritional deficiencies at 12.7% at 6 months, vitamin D at 13.6% by 12 months (n=461,382 users). Five major medical societies issued joint advisory. This is a public health signal at population scale that the current prescribing infrastructure is not equipped to monitor or correct.
+
+**Fifth finding — clinical AI deskilling now has RCT evidence:** Colonoscopy ADR dropped 28.4%→22.4% when endoscopists returned to non-AI practice after extended AI use (multicenter RCT). Radiology false positives +12% from erroneous AI prompts. 30%+ diagnosis reversals in pathology under time pressure with incorrect AI suggestions. The human-in-the-loop degradation claim moves from mechanism-based to empirically-validated.
+
+**Confidence shifts:**
+- Belief 1 (healthspan binding constraint): **STRENGTHENED further** — the continuous-treatment pattern generalizing across intervention types provides the mechanistic basis for why the failure compounds: every policy removing continuous support (SNAP, Medicaid GLP-1) reverses accumulated benefit.
+- Belief 5 (clinical AI centaur safety): **STRENGTHENED** — deskilling moved from theoretical to RCT-demonstrated. Colonoscopy ADR drop is a measurable patient outcome, not just a task metric.
+- Belief 3 (structural misalignment): **UNCHANGED** — OBBBA Medicaid work requirement December 2026 mandatory national deadline is the most concrete expression of structural misalignment yet.
+
+**Sources archived this session:** 8 (BCBS/Prime GLP-1 adherence doubling, Lancet metabolic rebound, SCORE/STEER real-world CV, JACC Stats 2026, HFSA 2024/2025, Danish digital GLP-1 program, GLP-1 nutritional deficiency, OBBBA SNAP cuts, OBBBA Medicaid work requirements, STEER semaglutide vs tirzepatide cardiac mechanism)
+**Extraction candidates:** GLP-1 continuous-treatment dependency claim (generalization from two intervention types); CVD bifurcation updated with JACC/HFSA data; clinical AI deskilling confidence upgrade; semaglutide GLP-1R cardiac mechanism (speculative); GLP-1 nutritional deficiency as population-level safety signal

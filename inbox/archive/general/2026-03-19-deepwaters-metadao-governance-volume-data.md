@@ -44,11 +44,11 @@ DeepWaters Capital valuation analysis of MetaDAO includes the first systematic d
 
 **KB connections:**
 - [[MetaDAOs futarchy implementation shows limited trading volume in uncontested decisions]] — the $58K average suggests limited volume is systemic, not just in uncontested cases
-- Futarchy is manipulation-resistant because attack attempts create profitable opportunities for defenders — at $58K average, the "profitable opportunities for defenders" requires defenders to be able to move a $58K market; this is achievable for well-capitalized actors but not for distributed retail holders
+- futarchy is manipulation-resistant because attack attempts create profitable opportunities for arbitrageurs — at $58K average, the "profitable opportunities for arbitrageurs" requires defenders to be able to move a $58K market; this is achievable for well-capitalized actors but not for distributed retail holders
 
 **Extraction hints:**
 - Claim candidate: "MetaDAO's decision markets average $58K in trading volume per proposal across 65 proposals, indicating that governance markets currently function as directional signal mechanisms rather than high-conviction capital allocation tools, with manipulation resistance dependent on whether attacker capital exceeds governance market depth"
-- Enrichment candidate: This provides empirical grounding for the scope qualifier being developed for Futarchy is manipulation-resistant because attack attempts create profitable opportunities for defenders
+- Enrichment candidate: This provides empirical grounding for the scope qualifier being developed for futarchy is manipulation-resistant because attack attempts create profitable opportunities for arbitrageurs
 
 **Context:** DeepWaters Capital is a DeFi research firm. The 65-proposal data appears to be from the governance market's full history through approximately Q4 2025. The $58K per proposal is aggregate, including both MetaDAO's own governance and ICO project governance.
 

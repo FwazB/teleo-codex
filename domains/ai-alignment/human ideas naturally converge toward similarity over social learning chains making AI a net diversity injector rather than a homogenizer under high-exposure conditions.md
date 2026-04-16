@@ -8,12 +8,12 @@ confidence: experimental
 source: "Theseus, from Doshi & Hauser (2025), 'How AI Ideas Affect the Creativity, Diversity, and Evolution of Human Ideas'"
 created: 2026-03-11
 depends_on:
-  - "high AI exposure increases collective idea diversity without improving individual creative quality creating an asymmetry between group and individual effects"
-  - "partial connectivity produces better collective intelligence than full connectivity on complex problems because it preserves diversity"
+- high AI exposure increases collective idea diversity without improving individual creative quality creating an asymmetry between group and individual effects
+- partial connectivity produces better collective intelligence than full connectivity on complex problems because it preserves diversity
 related:
-  - "task difficulty moderates AI idea adoption more than source disclosure with difficult problems generating AI reliance regardless of whether the source is labeled"
+- task difficulty moderates AI idea adoption more than source disclosure with difficult problems generating AI reliance regardless of whether the source is labeled
 reweave_edges:
-  - "task difficulty moderates AI idea adoption more than source disclosure with difficult problems generating AI reliance regardless of whether the source is labeled|related|2026-03-28"
+- task difficulty moderates AI idea adoption more than source disclosure with difficult problems generating AI reliance regardless of whether the source is labeled|related|2026-03-28
 ---
 
 # human ideas naturally converge toward similarity over social learning chains making AI a net diversity injector rather than a homogenizer under high-exposure conditions

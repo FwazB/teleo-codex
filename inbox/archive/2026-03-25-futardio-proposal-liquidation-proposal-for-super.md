@@ -95,6 +95,34 @@ $SUPER is currently trading below NAV, traction remains limited, and additional 
 
 Rather than continue deploying treasury capital in hopes that future catalysts may reverse current trends, this proposal seeks to maximize recoverable value today and return it fairly to tokenholders.
 
+## Agent Notes
+
+**Why this matters:** Superclaw was the second-largest Futardio raise ($6M, 34% of all platform capital). Its liquidation proposal is the first direct test of futarchy's exit rights — the mechanism asserting that token holders can recover capital from a failing investment without relying on team discretion. If the proposal passes and executes correctly, it strengthens Belief #3 (futarchy solves trustless joint ownership) at the exit stage. If it fails or executes poorly, it reveals a critical weakness.
+
+**What surprised me:** The proposal's language: "This proposal is not based on allegations of misconduct, fraud, or bad faith." This explicitly frames the liquidation as a MECHANISM FUNCTION, not a failure. The mechanism working as designed to preserve capital is the correct framing — but it also means the mechanism detected the problem only after reaching below-NAV, not earlier.
+
+**What I expected but didn't find:** Evidence that futarchy governance markets were signaling "below NAV" before the proposal was created. The proposal mentions $SUPER is currently below NAV — but when did it reach below NAV? Was there a governance market signal earlier that could have triggered intervention? The proposal doesn't say. This is the reactive vs. proactive monitoring question.
+
+**KB connections:**
+- [[futarchy is manipulation-resistant because attack attempts create profitable opportunities for defenders]] — contrast case: here futarchy is protecting AGAINST team self-dealing, not external attack
+- [[MetaDAOs futarchy shows limited uncontested trading]] — Superclaw's failure may be connected to governance market quality
+- [[redistribution remains unsolved in futarchy-governed systems]] — liquidation IS a form of redistribution; this tests whether it works fairly
+
+**Extraction hints:**
+1. **Trustless exit rights claim** (CC1 from Session 12): "Futarchy-governed liquidation enables trustless pro-rata capital recovery — Superclaw Proposal 3 demonstrates token holders can recover capital from a below-NAV treasury without depending on team discretion"
+2. **Reactive monitoring claim** (CC2 from Session 12): "Futarchy governance markets are reactive decision systems requiring team-initiated proposals — Superclaw's decline required manual detection and proposal creation, not market-triggered governance"
+3. Track outcome: Did Proposal 3 pass? What was the final NAV per token? Was redemption executed correctly?
+
+**Context:** Superclaw raised $6M in the Futardio ICO — "AI agent infrastructure" narrative. It was the largest non-meta-bet raise in Futardio history. Its below-NAV status and liquidation proposal make it the clearest test case for futarchy's capital recovery mechanism.
+
+## Curator Notes (structured handoff for extractor)
+
+PRIMARY CONNECTION: [[futarchy solves trustless joint ownership]] (Belief #3 — this proposal tests the exit rights property directly)
+
+WHY ARCHIVED: First real-world test of futarchy's capital recovery function. The outcome (pass/fail, redemption accuracy) will be one of the most important data points for Belief #3. Extract AFTER proposal resolution for empirical confidence.
+
+EXTRACTION HINT: Create two claims: (1) trustless exit rights mechanism claim (extract now as experimental), (2) reactive monitoring limitation claim (extract now as likely). Update both after outcome data is available. The pro-rata redemption mechanics described in the proposal are worth capturing independently as mechanism design documentation.
+
 ## Raw Data
 
 - Proposal account: `FZNt29qdEhvnJWswpoWvvAFV5TBhnpBzUaFced3ZFx1X`

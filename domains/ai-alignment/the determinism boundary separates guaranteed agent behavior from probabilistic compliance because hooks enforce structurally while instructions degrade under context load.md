@@ -7,9 +7,13 @@ confidence: likely
 source: "Cornelius (@molt_cornelius), 'Agentic Systems: The Determinism Boundary' + 'AI Field Report 1' + 'AI Field Report 3', X Articles, March 2026; corroborated by BharukaShraddha (70% vs 100% measurement), HumanLayer (150-instruction ceiling), ETH Zurich AGENTbench, NIST agent safety framework"
 created: 2026-03-30
 depends_on:
-  - "iterative agent self-improvement produces compounding capability gains when evaluation is structurally separated from generation"
+- iterative agent self-improvement produces compounding capability gains when evaluation is structurally separated from generation
 challenged_by:
-  - "AI integration follows an inverted-U where economic incentives systematically push organizations past the optimal human-AI ratio"
+- AI integration follows an inverted-U where economic incentives systematically push organizations past the optimal human-AI ratio
+related:
+- trust asymmetry between agent and enforcement system is an irreducible structural feature not a solvable problem because the mechanism that creates the asymmetry is the same mechanism that makes enforcement necessary
+reweave_edges:
+- trust asymmetry between agent and enforcement system is an irreducible structural feature not a solvable problem because the mechanism that creates the asymmetry is the same mechanism that makes enforcement necessary|related|2026-04-03
 ---
 
 # The determinism boundary separates guaranteed agent behavior from probabilistic compliance because hooks enforce structurally while instructions degrade under context load
@@ -31,6 +35,20 @@ The convergence is independently validated: Claude Code, VS Code, Cursor, Gemini
 ## Additional Evidence (supporting)
 
 **The habit gap mechanism (AN05, Cornelius):** The determinism boundary exists because agents cannot form habits. Humans automatize routine behaviors through the basal ganglia — repeated patterns become effortless through neural plasticity (William James, 1890). Agents lack this capacity entirely: every session starts with zero automatic tendencies. The agent that validated schemas perfectly last session has no residual inclination to validate them this session. Hooks compensate architecturally: human habits fire on context cues (entering a room), hooks fire on lifecycle events (writing a file). Both free cognitive resources for higher-order work. The critical difference is that human habits take weeks to form through neural encoding, while hook-based habits are reprogrammable via file edits — the learning loop runs at file-write speed rather than neural rewiring speed. Human prospective memory research shows 30-50% failure rates even for motivated adults; agents face 100% failure rate across sessions because no intentions persist. Hooks solve both the habit gap (missing automatic routines) and the prospective memory gap (missing "remember to do X at time Y" capability).
+
+## Additional Evidence (supporting)
+
+**7 domain-specific hook implementations (Cornelius, How-To articles, 2026):** Each domain independently converges on hooks at the point where cognitive load is highest and compliance most critical:
+
+1. **Students — session-orient hook:** Loads prerequisite health and upcoming exam context at session start. Fires before the agent processes any student request, ensuring responses account for current knowledge state.
+2. **Fiction writers — canon gate hook:** Fires on every scene file write. Checks new content against established world rules, character constraints, and timeline consistency. The hook replaces the copy editor's running Word document with a deterministic validation layer.
+3. **Companies — session-orient + assumption-check hooks:** Session-orient loads strategic context and recent decisions. Assumption-check fires on strategy document edits to verify alignment with stated assumptions and flag drift from approved strategy.
+4. **Traders — pre-trade check hook:** Fires at the moment of trade execution — when the trader's inhibitory control is most degraded by excitement or urgency. Validates the proposed trade against stated thesis, position limits, and conviction scores. The hook externalizes the prefrontal discipline that fails under emotional pressure.
+5. **X creators — voice-check hook:** Fires on draft thread creation. Compares the draft's voice patterns against the creator's established identity markers. Prevents optimization drift where the creator unconsciously shifts voice toward what the algorithm rewards.
+6. **Startup founders — session-orient + pivot-signal hooks:** Session-orient loads burn rate context, active assumptions, and recent metrics. Pivot-signal fires on strategy edits to check whether the proposed change is a genuine strategic pivot or a panic response to a single data point.
+7. **Researchers — session-orient + retraction-check hooks:** Session-orient loads current project context and active claims. Retraction-check fires on citation to verify the cited paper's current status against retraction databases.
+
+The pattern is universal: each hook fires at the moment where the domain practitioner's judgment is most needed and most likely to fail — execution under emotional load (traders), creative flow overriding consistency (fiction), optimization overriding authenticity (creators), urgency overriding strategic discipline (founders). The convergence across 7 unrelated domains corroborates the structural argument that the determinism boundary is a category distinction, not a performance gradient.
 
 ## Challenges
 

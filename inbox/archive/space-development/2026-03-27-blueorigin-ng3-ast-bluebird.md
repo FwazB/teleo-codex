@@ -7,9 +7,12 @@ date: 2026-01-22
 domain: space-development
 secondary_domains: []
 format: press-release
-status: unprocessed
+status: processed
+processed_by: astra
+processed_date: 2026-04-04
 priority: medium
 tags: [new-glenn, ng-3, ast-spacemobile, booster-reuse, launch-cadence, blue-origin]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content

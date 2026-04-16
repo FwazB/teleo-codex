@@ -7,9 +7,12 @@ date: 2025-08-12
 domain: ai-alignment
 secondary_domains: []
 format: research-report
-status: unprocessed
+status: processed
+processed_by: theseus
+processed_date: 2026-04-04
 priority: high
 tags: [metr, developer-productivity, benchmark-inflation, capability-measurement, rct, holistic-evaluation, algorithmic-scoring, real-world-performance]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content

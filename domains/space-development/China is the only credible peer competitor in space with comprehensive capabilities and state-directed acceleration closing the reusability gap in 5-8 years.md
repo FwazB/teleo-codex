@@ -5,7 +5,12 @@ description: "Tiangong station, lunar sample return, Long March 10 booster recov
 confidence: likely
 source: "Astra, web research compilation February 2026"
 created: 2026-03-20
-challenged_by: ["China's reusability timeline may be optimistic given that Long March 12A first-stage recovery failed in December 2025"]
+challenged_by:
+- China's reusability timeline may be optimistic given that Long March 12A first-stage recovery failed in December 2025
+related:
+- Chinese commercial launch vehicles have failed on debut at higher rates than Chinese state launch, creating a meaningful gap between China's strategic space ambitions and commercial launch capability
+reweave_edges:
+- Chinese commercial launch vehicles have failed on debut at higher rates than Chinese state launch, creating a meaningful gap between China's strategic space ambitions and commercial launch capability|related|2026-04-10
 ---
 
 # China is the only credible peer competitor in space with comprehensive capabilities and state-directed acceleration closing the reusability gap in 5-8 years

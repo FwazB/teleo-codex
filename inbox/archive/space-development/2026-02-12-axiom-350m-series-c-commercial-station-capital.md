@@ -7,9 +7,12 @@ date: 2026-02-12
 domain: space-development
 secondary_domains: []
 format: article
-status: unprocessed
+status: processed
+processed_by: astra
+processed_date: 2026-04-04
 priority: high
 tags: [commercial-stations, capital-formation, axiom-space, ISS-replacement, anchor-customer]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content

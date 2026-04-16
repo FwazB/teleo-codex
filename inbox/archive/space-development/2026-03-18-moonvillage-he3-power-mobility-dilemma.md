@@ -7,9 +7,12 @@ date: 2026-03-18
 domain: space-development
 secondary_domains: []
 format: analysis
-status: unprocessed
+status: processed
+processed_by: astra
+processed_date: 2026-04-04
 priority: high
 tags: [helium-3, lunar-isru, feasibility, critical-analysis, power-constraints]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content

@@ -35,3 +35,10 @@ The "experimental" confidence reflects the single data point and confounded caus
 *Source: [[2026-03-07-futardio-launch-areal]] | Added: 2026-03-11 | Extractor: anthropic/claude-sonnet-4.5*
 
 (challenge) Areal launched on Futardio 2026-03-07 with a $50,000 funding target but only raised $11,654 before entering REFUNDING status by 2026-03-08. This represents a failed futarchy-governed launch on the same platform, contrasting sharply with CULT's $11.4M success. The variance suggests futarchy-governed launches have high outcome variance and that mechanism quality alone does not guarantee capital formation success. Market participants still evaluate project fundamentals, team credibility, and business model viability regardless of governance structure.
+
+
+## Challenging Evidence
+
+**Source:** @m3taversal correction, 2026-04-03
+
+Curated MetaDAO ICOs pulled $25.6M against $390M in committed demand across eight launches, with individual raises like Dean's List and Avici being massively oversubscribed. This shows Futardio's $11.4M was not exceptional in absolute terms compared to the curated track, though it remains impressive for a permissionless memecoin launch specifically.

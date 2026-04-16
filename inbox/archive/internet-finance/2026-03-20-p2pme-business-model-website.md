@@ -7,9 +7,12 @@ date: 2026-03-20
 domain: internet-finance
 secondary_domains: []
 format: website
-status: unprocessed
+status: processed
+processed_by: rio
+processed_date: 2026-04-04
 priority: high
 tags: [p2p-ico, metadao, stablecoin, on-ramp, india, brazil, indonesia, vc-backed, community-ownership, quality-filter]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
@@ -63,7 +66,7 @@ tags: [p2p-ico, metadao, stablecoin, on-ramp, india, brazil, indonesia, vc-backe
 
 **KB connections:**
 - MetaDAO empirical results show smaller participants gaining influence through futarchy — if P2P.me passes at 182x gross profit multiple, that challenges whether MetaDAO's futarchy correctly prices early-stage companies
-- Futarchy is manipulation-resistant because attack attempts create profitable opportunities for defenders — who are the "defenders" when the ICO is VC-backed and the seller is the team + existing VCs? The dynamic may be inverted from the canonical case.
+- futarchy is manipulation-resistant because attack attempts create profitable opportunities for arbitrageurs — who are the "defenders" when the ICO is VC-backed and the seller is the team + existing VCs? The dynamic may be inverted from the canonical case.
 
 **Extraction hints:**
 - Live test result (after March 26): If P2P.me passes, record as evidence that VC imprimatur + growth narrative overrides valuation discipline. If it fails/gets rejected, record as evidence quality filtering is improving post-FairScale.

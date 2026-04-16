@@ -11,6 +11,10 @@ attribution:
   sourcer:
     - handle: "kff-health-news"
       context: "KFF survey (March 2026), 51% of marketplace enrollees report costs 'a lot higher' after enhanced APTC expiration"
+supports:
+- Double coverage compression occurs when Medicaid work requirements contract coverage below 138 percent FPL while APTC expiry eliminates subsidies for 138-400 percent FPL simultaneously
+reweave_edges:
+- Double coverage compression occurs when Medicaid work requirements contract coverage below 138 percent FPL while APTC expiry eliminates subsidies for 138-400 percent FPL simultaneously|supports|2026-04-09
 ---
 
 # Enhanced ACA premium tax credit expiration in 2026 creates a second simultaneous coverage loss pathway above the Medicaid income threshold, compressing coverage options across the entire low-to-moderate income spectrum in parallel with OBBBA Medicaid cuts

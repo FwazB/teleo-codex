@@ -7,10 +7,13 @@ date: 2026-01-27
 domain: space-development
 secondary_domains: [ai-alignment]
 format: news
-status: unprocessed
+status: processed
+processed_by: astra
+processed_date: 2026-04-04
 priority: high
 tags: [helium-3, DARPA, cryocooler, quantum-computing, defense, he3-alternatives, cislunar-resources, substitution-risk]
 flagged_for_theseus: ["DARPA urgency on He-3-free cooling implies US defense quantum computing is supply-chain constrained on He-3 — AI hardware supply chain implications"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content

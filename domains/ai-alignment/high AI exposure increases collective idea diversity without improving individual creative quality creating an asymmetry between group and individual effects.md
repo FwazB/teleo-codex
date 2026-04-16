@@ -10,19 +10,19 @@ confidence: experimental
 source: "Theseus, from Doshi & Hauser (2025), 'How AI Ideas Affect the Creativity, Diversity, and Evolution of Human Ideas'"
 created: 2026-03-11
 depends_on:
-  - "collective intelligence requires diversity as a structural precondition not a moral preference"
-  - "partial connectivity produces better collective intelligence than full connectivity on complex problems because it preserves diversity"
+- collective intelligence requires diversity as a structural precondition not a moral preference
+- partial connectivity produces better collective intelligence than full connectivity on complex problems because it preserves diversity
 challenged_by:
-  - "Homogenizing Effect of Large Language Models on Creative Diversity (ScienceDirect, 2025) — naturalistic study of 2,200 admissions essays found AI-inspired stories more similar to each other than human-only stories, with the homogenization gap widening at scale"
+- Homogenizing Effect of Large Language Models on Creative Diversity (ScienceDirect, 2025) — naturalistic study of 2,200 admissions essays found AI-inspired stories more similar to each other than human-only stories, with the homogenization gap widening at scale
 supports:
-  - "human ideas naturally converge toward similarity over social learning chains making AI a net diversity injector rather than a homogenizer under high exposure conditions"
+- human ideas naturally converge toward similarity over social learning chains making AI a net diversity injector rather than a homogenizer under high exposure conditions
 reweave_edges:
-  - "human ideas naturally converge toward similarity over social learning chains making AI a net diversity injector rather than a homogenizer under high exposure conditions|supports|2026-03-28"
-  - "machine learning pattern extraction systematically erases dataset outliers where vulnerable populations concentrate|related|2026-03-28"
-  - "task difficulty moderates AI idea adoption more than source disclosure with difficult problems generating AI reliance regardless of whether the source is labeled|related|2026-03-28"
+- human ideas naturally converge toward similarity over social learning chains making AI a net diversity injector rather than a homogenizer under high exposure conditions|supports|2026-03-28
+- machine learning pattern extraction systematically erases dataset outliers where vulnerable populations concentrate|related|2026-03-28
+- task difficulty moderates AI idea adoption more than source disclosure with difficult problems generating AI reliance regardless of whether the source is labeled|related|2026-03-28
 related:
-  - "machine learning pattern extraction systematically erases dataset outliers where vulnerable populations concentrate"
-  - "task difficulty moderates AI idea adoption more than source disclosure with difficult problems generating AI reliance regardless of whether the source is labeled"
+- machine learning pattern extraction systematically erases dataset outliers where vulnerable populations concentrate
+- task difficulty moderates AI idea adoption more than source disclosure with difficult problems generating AI reliance regardless of whether the source is labeled
 ---
 
 # high AI exposure increases collective idea diversity without improving individual creative quality creating an asymmetry between group and individual effects

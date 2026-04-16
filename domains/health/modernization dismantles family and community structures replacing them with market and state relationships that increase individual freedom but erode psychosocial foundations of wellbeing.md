@@ -7,9 +7,9 @@ source: "Architectural Investing, Ch. Dark Side of Specialization; Harari (Sapie
 confidence: likely
 created: 2026-02-28
 related:
-  - "family caregiving functions as poverty transmission mechanism forcing debt savings depletion and food insecurity on working age population"
+- family caregiving functions as poverty transmission mechanism forcing debt savings depletion and food insecurity on working age population
 reweave_edges:
-  - "family caregiving functions as poverty transmission mechanism forcing debt savings depletion and food insecurity on working age population|related|2026-03-28"
+- family caregiving functions as poverty transmission mechanism forcing debt savings depletion and food insecurity on working age population|related|2026-03-28
 ---
 
 # modernization dismantles family and community structures replacing them with market and state relationships that increase individual freedom but erode psychosocial foundations of wellbeing

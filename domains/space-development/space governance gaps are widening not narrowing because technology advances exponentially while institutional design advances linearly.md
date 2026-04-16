@@ -6,11 +6,15 @@ confidence: likely
 source: "Astra, web research compilation February 2026"
 created: 2026-02-17
 depends_on:
-  - "technology advances exponentially but coordination mechanisms evolve linearly creating a widening gap"
-  - "designing coordination rules is categorically different from designing coordination outcomes as nine intellectual traditions independently confirm"
+- technology advances exponentially but coordination mechanisms evolve linearly creating a widening gap
+- designing coordination rules is categorically different from designing coordination outcomes as nine intellectual traditions independently confirm
 secondary_domains:
   - collective-intelligence
   - grand-strategy
+related:
+- spacetech series a funding gap is the structural bottleneck because specialized vcs concentrate at seed while generalists lack domain expertise for hardware companies
+reweave_edges:
+- spacetech series a funding gap is the structural bottleneck because specialized vcs concentrate at seed while generalists lack domain expertise for hardware companies|related|2026-04-04
 ---
 
 # space governance gaps are widening not narrowing because technology advances exponentially while institutional design advances linearly

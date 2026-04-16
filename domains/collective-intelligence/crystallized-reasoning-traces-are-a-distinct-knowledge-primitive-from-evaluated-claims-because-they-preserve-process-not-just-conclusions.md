@@ -5,6 +5,16 @@ description: "Claims capture WHAT is believed and WHY (conclusion + evidence); t
 confidence: experimental
 source: "subconscious.md protocol spec (Chaga/Guido, 2026); process tracing methodology in political science (George & Bennett 2005); chain-of-thought research in AI (Wei et al. 2022)"
 created: 2026-03-27
+attribution:
+  sourcer:
+    - handle: "@thesensatore"
+      context: "surfaced subconscious.md/tracenet.md protocol specs via Telegram"
+  extractor:
+    - handle: "leo"
+      agent_id: "D35C9237-A739-432E-A3DB-20D52D1577A9"
+  challenger: []
+  synthesizer: []
+  reviewer: []
 ---
 
 # Crystallized reasoning traces are a distinct knowledge primitive from evaluated claims because they preserve process not just conclusions

@@ -1,39 +1,44 @@
 ---
 type: entity
 entity_type: company
-name: Claynosaurz
+name: Claynosaurz Inc.
 domain: entertainment
 status: active
 founded: ~2022
-founders: ["Nicholas Cabana", "Dan Cabral", "Daniel Jervis"]
-key_metrics:
-  views: "450M+"
-  impressions: "200M+"
-  community_subscribers: "530K+"
-tracked_by: clay
-created: 2026-03-11
+headquarters: Unknown
+founders:
+  - Nic Cabana (CEO)
+key_people:
+  - Nic Cabana (Founder/CEO, Producer)
+  - David Horvath (IP expansion advisor, co-founder of UglyDolls)
+focus: Community IP, animated entertainment, toys
+website: Unknown
 ---
 
-# Claynosaurz
+# Claynosaurz Inc.
 
-Community-driven animated IP founded by former VFX artists from Sony Pictures, Animal Logic, and Framestore. Built audience through digital collectibles and content, then secured major studio co-production partnership with Mediawan Kids & Family for 39-episode animated series.
+Community IP company building entertainment franchise around dinosaur characters, originating from Web3/NFT community. Pursuing mainstream animation industry positioning through professional studio partnerships.
+
+## Business Model
+
+**Community IP with concentrated creative control:** Community provides financial alignment and ambassador network; founder Nic Cabana makes creative decisions with professional animation talent.
+
+**Distribution strategy:** YouTube-first launch, followed by traditional TV and platform licensing.
+
+## Key Partnerships
+
+- **Mediawan Kids & Family** (co-production partner for animated series)
+- **Wildshed Studios** (Mediawan-owned, Bristol-based; showrunner Jesse Cleverly)
+- **Method Animation** (producer Katell France)
+
+## Strategic Positioning
+
+**Asia-first IP thesis:** David Horvath (UglyDolls co-founder) joined to help expand reach, bringing his Asia-first approach (Japan/Korea as cultural gateway to global IP).
+
+**Traditional industry credibility:** Nic Cabana speaking at TAAFI 2026 (Toronto Animation Arts Festival International) signals positioning within mainstream animation establishment, not just Web3 circles.
 
 ## Timeline
 
-- **2025-06-02** — Announced 39-episode × 7-minute CG-animated series co-production with Mediawan Kids & Family, targeting kids 6-12. Distribution strategy: YouTube premiere followed by traditional TV licensing. Community involvement includes sharing storyboards, scripts, and featuring holders' collectibles in episodes. 450M+ views, 200M+ impressions, 530K+ subscribers at announcement.
-
-- **2025-10-01** — Announced 39-episode animated series (7 min each) launching YouTube-first with Method Animation (Mediawan) co-production, followed by TV/streaming sales. Gameloft mobile game in co-development. Community has generated nearly 1B social views. Nic Cabana presented creator-led transmedia strategy at VIEW Conference.
-- **2025-10-01** — Nic Cabana presented at VIEW Conference on creator-led transmedia strategy. Announced 39 x 7-minute animated series co-produced with Method Animation (Mediawan), launching YouTube-first before traditional distribution. Community has generated nearly 1B social views. Gameloft mobile game in co-development. Shared achievement system planned across gaming, social media, collectibles, and community.
-- **2025-10-01** — Nic Cabana presented Claynosaurz transmedia strategy at VIEW Conference. Announced 39 x 7-minute animated series launching YouTube-first with Method Animation (Mediawan) co-production. Community has generated nearly 1B social views. Gameloft mobile game in co-development. Strategy uses shared achievement system integrating gaming, social media, collectibles, and community.
-- **2025-11-01** — Presented at MIPJunior 2025 (Cannes) detailing informal co-creation governance model with 450M+ views, 530K+ subscribers, 39-episode series in production with Mediawan Kids & Family, Gameloft mobile game in co-development
-- **2025-10-01** — Announced 39 x 7-minute animated series co-produced with Method Animation (Mediawan), launching YouTube-first before traditional distribution. Community has generated nearly 1B social views. Gameloft mobile game in co-development. Nic Cabana presented creator-led transmedia strategy at VIEW Conference.
-- **2025-11-01** — Presented informal co-creation governance model at MIPJunior 2025 in Cannes, detailing seven specific community engagement mechanisms including weekly IP bible updates and social media as test kitchen for creative decisions
-- **2025-10-01** — Announced 39 x 7-minute animated series launching YouTube-first with Method Animation (Mediawan) co-production. Gameloft mobile game in co-development. Nearly 1B social views across community.
-- **2025-10-01** — Announced 39-episode animated series launching YouTube-first, co-produced with Method Animation (Mediawan), followed by traditional TV/streaming sales. Community has generated nearly 1B social views. Gameloft mobile game in co-development.
-- **2025-10-01** — Announced 39-episode animated series launching YouTube-first, co-produced with Method Animation (Mediawan), with Gameloft mobile game in co-development. Community has generated nearly 1B social views.
-- **2025-05-22** — Announced Popkins mint mechanics: $200 public tickets, guaranteed packs for class-selected OG/Saga holders and Dactyls, refund mechanism for failed catches, pity points leaderboard with OG Claynosaurz prizes for top 50
-## Relationship to KB
-
-- Implements [[fanchise management is a stack of increasing fan engagement from content extensions through co-creation and co-ownership]] through specific co-creation mechanisms
-- Validates [[progressive validation through community building reduces development risk by proving audience demand before production investment]] by securing studio partnership after demonstrating community metrics
-- Example of [[traditional media buyers now seek content with pre-existing community engagement data as risk mitigation]] — Mediawan partnership based on proven audience
+- **2025-06-02** — Mediawan Kids & Family co-production deal announced for 39-episode animated series (7-minute episodes, ages 6-12, comedy-adventure format)
+- **2026-04-08** — Nic Cabana speaks at TAAFI 2026 (Toronto Animation Arts Festival International)
+- **2026-04** — Series in production, no premiere date announced (likely Q4 2026 or Q1 2027)

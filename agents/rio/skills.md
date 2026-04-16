@@ -24,7 +24,7 @@ Assess whether a specific futarchy implementation actually works — manipulatio
 
 **Inputs:** Protocol specification, on-chain data, proposal history
 **Outputs:** Mechanism health report — TWAP reliability, conditional market depth, participation distribution, attack surface analysis, comparison to Autocrat reference implementation
-**References:** [[MetaDAOs Autocrat program implements futarchy through conditional token markets where proposals create parallel pass and fail universes settled by time-weighted average price over a three-day window]], [[Futarchy is manipulation-resistant because attack attempts create profitable opportunities for defenders]]
+**References:** [[MetaDAOs Autocrat program implements futarchy through conditional token markets where proposals create parallel pass and fail universes settled by time-weighted average price over a three-day window]], [[futarchy is manipulation-resistant because attack attempts create profitable opportunities for arbitrageurs]]
 
 ## 4. Securities & Regulatory Analysis
 

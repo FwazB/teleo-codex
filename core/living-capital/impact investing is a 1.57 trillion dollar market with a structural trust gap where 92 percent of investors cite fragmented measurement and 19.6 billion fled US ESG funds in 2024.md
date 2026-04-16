@@ -57,7 +57,7 @@ Since [[futarchy-based fundraising creates regulatory separation because there a
 Relevant Notes:
 - [[Living Capital vehicles pair Living Agent domain expertise with futarchy-governed investment to direct capital toward crucial innovations]] -- the vehicle design these market dynamics justify
 - [[futarchy-based fundraising creates regulatory separation because there are no beneficial owners and investment decisions emerge from market forces not centralized control]] -- the legal architecture enabling retail access
-- [[futarchy is manipulation-resistant because attack attempts create profitable opportunities for defenders]] -- governance quality argument vs manager discretion
+- [[futarchy is manipulation-resistant because attack attempts create profitable opportunities for arbitrageurs]] -- governance quality argument vs manager discretion
 - [[ownership alignment turns network effects from extractive to generative]] -- contributor ownership as the alternative to passive LP structures
 - [[good management causes disruption because rational resource allocation systematically favors sustaining innovation over disruptive opportunities]] -- incumbent ESG managers rationally optimize for AUM growth not impact quality
 

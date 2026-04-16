@@ -7,11 +7,15 @@ source: "Astra, Theseus compute infrastructure research 2026-03-24; CHIPS Act pu
 created: 2026-03-24
 secondary_domains: ["ai-alignment"]
 depends_on:
-  - "the personbyte is a fundamental quantization limit on knowledge accumulation forcing all complex production into networked teams"
-  - "knowledge embodiment lag means technology is available decades before organizations learn to use it optimally creating a productivity paradox"
+- the personbyte is a fundamental quantization limit on knowledge accumulation forcing all complex production into networked teams
+- knowledge embodiment lag means technology is available decades before organizations learn to use it optimally creating a productivity paradox
 challenged_by:
-  - "CHIPS Act and EU Chips Act subsidies may successfully diversify fab geography if sustained over multiple fab generations"
-  - "advanced packaging may become more geographically distributed than logic fabrication reducing the single-geography risk"
+- CHIPS Act and EU Chips Act subsidies may successfully diversify fab geography if sustained over multiple fab generations
+- advanced packaging may become more geographically distributed than logic fabrication reducing the single-geography risk
+related:
+- ASML EUV lithography monopoly is the deepest chokepoint in semiconductor manufacturing because 30 years of co developed precision optics created an unreplicable ecosystem that gates all leading edge chip production
+reweave_edges:
+- ASML EUV lithography monopoly is the deepest chokepoint in semiconductor manufacturing because 30 years of co developed precision optics created an unreplicable ecosystem that gates all leading edge chip production|related|2026-04-04
 ---
 
 # Semiconductor fab cost escalation means each new process node is a nation-state commitment because 20B-plus capital costs and multi-year construction create irreversible geographic path dependence

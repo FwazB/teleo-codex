@@ -7,9 +7,12 @@ date: 2026-03-09
 domain: health
 secondary_domains: []
 format: article
-status: unprocessed
+status: processed
+processed_by: vida
+processed_date: 2026-04-04
 priority: high
 tags: [glp1, semaglutide, dr-reddys, india-export, patent-court, global-generics, canada, evergreening]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
