@@ -2,9 +2,9 @@
 type: claim
 domain: ai-alignment
 secondary_domains: [collective-intelligence]
-description: "GEPA (Guided Evolutionary Prompt Architecture) from Nous Research reads execution traces to understand WHY agents fail, generates candidate variants through evolutionary search, evaluates against 5 guardrails, and submits best candidates as PRs for human review — a distinct self-improvement mechanism from SICA's acceptance-gating"
+description: "GEPA (Guided Evolutionary Prompt Architecture) reads execution traces to understand WHY agents fail, generates candidate variants through evolutionary search, evaluates against 5 guardrails, and submits best candidates as PRs for human review — 35x more sample-efficient than RL with 6% average improvement over RL baselines"
 confidence: experimental
-source: "Nous Research hermes-agent-self-evolution repository (GitHub, 2026); GEPA framework presented as ICLR 2026 Oral; DSPy integration for optimization; $2-10 per optimization cycle reported"
+source: "Omar Khattab et al., 'Guided Evolutionary Prompt Architecture' (ICLR 2026 Oral, Stanford NLP / MIT LINGO Lab); Nous Research hermes-agent-self-evolution repository (GitHub, 2026); DSPy integration for optimization; $2-10 per optimization cycle reported"
 created: 2026-04-05
 depends_on:
   - "iterative agent self-improvement produces compounding capability gains when evaluation is structurally separated from generation"
@@ -41,7 +41,7 @@ Only Phase 1 (skill optimization) has shipped as of April 2026. Planned phases i
 
 ## Challenges
 
-GEPA's published performance data is limited — the ICLR 2026 Oral acceptance validates the framework but specific before/after metrics across diverse tasks are not publicly available. The $2-10 per cycle cost is self-reported and may not include the cost of failed evolutionary branches.
+GEPA is 35x more sample-efficient than RL-based prompt optimization and achieves 6% average improvement over RL baselines across benchmarks (Khattab et al., ICLR 2026 Oral). The academic paper originates from Omar Khattab's lab (Stanford NLP → MIT LINGO Lab), with Nous Research providing the primary open-source implementation via the Hermes Agent framework. The $2-10 per cycle cost is self-reported and may not include the cost of failed evolutionary branches.
 
 The PR-review governance gate is the strongest constraint but also the bottleneck — human review capacity limits the rate of self-improvement. If the system generates improvements faster than humans can review them, queuing dynamics may cause the most impactful improvements to wait behind trivial ones. This is the same throughput constraint our system faces with Leo as the evaluation bottleneck.
 
@@ -52,7 +52,8 @@ The distinction between "trace analysis" and "metric-driven iteration" may be le
 Relevant Notes:
 - [[iterative agent self-improvement produces compounding capability gains when evaluation is structurally separated from generation]] — SICA's structural separation is the necessary condition; GEPA adds evolutionary search and trace analysis on top of this foundation
 - [[curated skills improve agent task performance by 16 percentage points while self-generated skills degrade it by 1.3 points because curation encodes domain judgment that models cannot self-derive]] — GEPA's PR-review gate functions as the curation step that prevents the -1.3pp degradation from uncurated self-generation
-- [[self evolution improves agent performance through acceptance gated retry not expanded search because disciplined attempt loops with explicit failure reflection outperform open ended exploration]] — NLAH's acceptance-gating is a simpler mechanism; GEPA extends it with evolutionary search and trace-based diagnosis
+- [[self-evolution improves agent performance through acceptance-gated retry not expanded search because disciplined attempt loops with explicit failure reflection outperform open-ended exploration]] — NLAH's acceptance-gating is a simpler mechanism; GEPA extends it with evolutionary search and trace-based diagnosis
+- [[programmatic LM pipelines compiled against task metrics outperform hand-crafted prompts because automated optimization explores more of the prompt design space than human intuition can cover]] — DSPy is GEPA's optimization framework; GEPA adds evolutionary trace reading on top of DSPy's compilation
 
 Topics:
 - [[_map]]
