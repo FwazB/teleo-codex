@@ -5,6 +5,10 @@ domain: health
 created: 2026-02-17
 source: "PwC From Breaking Point to Breakthrough 2025; synthesis of ambient documentation, diagnostic AI, and drug discovery evidence (February 2026)"
 confidence: likely
+supports:
+- Does human oversight improve or degrade AI clinical decision-making?
+reweave_edges:
+- Does human oversight improve or degrade AI clinical decision-making?|supports|2026-04-16
 ---
 
 # the physician role shifts from information processor to relationship manager as AI automates documentation triage and evidence synthesis

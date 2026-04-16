@@ -17,9 +17,11 @@ reweave_edges:
 - GLP 1 cost evidence accelerates value based care adoption by proving that prevention first interventions generate net savings under capitation within 24 months|related|2026-04-04
 - GLP-1 access structure is inverted relative to clinical need because populations with highest obesity prevalence and cardiometabolic risk face the highest barriers creating an equity paradox where the most effective cardiovascular intervention will disproportionately benefit already-advantaged populations|supports|2026-04-04
 - GLP-1 access follows systematic inversion where states with highest obesity prevalence have both lowest Medicaid coverage rates and highest income-relative out-of-pocket costs|supports|2026-04-14
+- Is the GLP-1 economic problem unsustainable chronic costs or wasted investment from low persistence?|supports|2026-04-16
 supports:
 - GLP-1 access structure is inverted relative to clinical need because populations with highest obesity prevalence and cardiometabolic risk face the highest barriers creating an equity paradox where the most effective cardiovascular intervention will disproportionately benefit already-advantaged populations
 - GLP-1 access follows systematic inversion where states with highest obesity prevalence have both lowest Medicaid coverage rates and highest income-relative out-of-pocket costs
+- Is the GLP-1 economic problem unsustainable chronic costs or wasted investment from low persistence?
 ---
 
 # Lower-income patients show higher GLP-1 discontinuation rates suggesting affordability not just clinical factors drive persistence

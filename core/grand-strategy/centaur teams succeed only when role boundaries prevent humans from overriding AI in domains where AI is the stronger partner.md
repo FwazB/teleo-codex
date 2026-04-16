@@ -11,6 +11,10 @@ depends_on:
   - "human-in-the-loop clinical AI degrades to worse-than-AI-alone because physicians both de-skill from reliance and introduce errors when overriding correct outputs"
   - "AI scribes reached 92 percent provider adoption in under 3 years because documentation is the rare healthcare workflow where AI value is immediate unambiguous and low-risk"
   - "scalable oversight degrades rapidly as capability gaps grow with debate achieving only 50 percent success at moderate gaps"
+supports:
+- Does human oversight improve or degrade AI clinical decision-making?
+reweave_edges:
+- Does human oversight improve or degrade AI clinical decision-making?|supports|2026-04-16
 ---
 
 # centaur teams succeed only when role boundaries prevent humans from overriding AI in domains where AI is the stronger partner

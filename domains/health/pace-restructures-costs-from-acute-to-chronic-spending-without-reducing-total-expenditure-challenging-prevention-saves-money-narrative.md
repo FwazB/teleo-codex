@@ -9,6 +9,10 @@ last_evaluated: 2026-03-10
 depends_on: []
 challenged_by: []
 secondary_domains: ["teleological-economics"]
+challenges:
+- Does prevention-first care reduce total healthcare costs or just redistribute them from acute to chronic spending?
+reweave_edges:
+- Does prevention-first care reduce total healthcare costs or just redistribute them from acute to chronic spending?|challenges|2026-04-16
 ---
 
 # PACE restructures costs from acute to chronic spending without reducing total expenditure, challenging the prevention-saves-money narrative

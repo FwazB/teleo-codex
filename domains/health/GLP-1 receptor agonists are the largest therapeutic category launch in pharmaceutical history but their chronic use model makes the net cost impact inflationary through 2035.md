@@ -20,8 +20,10 @@ reweave_edges:
 - GLP-1 access structure is inverted relative to clinical need because populations with highest obesity prevalence and cardiometabolic risk face the highest barriers creating an equity paradox where the most effective cardiovascular intervention will disproportionately benefit already-advantaged populations|related|2026-04-04
 - GLP-1 receptor agonists show 20% individual-level mortality reduction but are projected to reduce US population mortality by only 3.5% by 2045 because access barriers and adherence constraints create a 20-year lag between clinical efficacy and population-level detectability|related|2026-04-04
 - semaglutide reduces kidney disease progression 24 percent and delays dialysis creating largest per patient cost savings|related|2026-04-04
+- Is the GLP-1 economic problem unsustainable chronic costs or wasted investment from low persistence?|supports|2026-04-16
 supports:
 - glp 1 persistence drops to 15 percent at two years for non diabetic obesity patients undermining chronic use economics
+- Is the GLP-1 economic problem unsustainable chronic costs or wasted investment from low persistence?
 ---
 
 # GLP-1 receptor agonists are the largest therapeutic category launch in pharmaceutical history but their chronic use model makes the net cost impact inflationary through 2035

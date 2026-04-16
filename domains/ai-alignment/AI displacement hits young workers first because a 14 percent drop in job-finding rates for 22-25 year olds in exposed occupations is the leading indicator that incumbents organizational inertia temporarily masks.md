@@ -6,6 +6,10 @@ description: "Anthropic's labor market data shows entry-level hiring declining i
 confidence: experimental
 source: "Massenkoff & McCrory 2026, Current Population Survey analysis post-ChatGPT"
 created: 2026-03-08
+related:
+- Does AI substitute for human labor or complement it — and at what phase does the pattern shift?
+reweave_edges:
+- Does AI substitute for human labor or complement it — and at what phase does the pattern shift?|related|2026-04-16
 ---
 
 # AI displacement hits young workers first because a 14 percent drop in job-finding rates for 22-25 year olds in exposed occupations is the leading indicator that incumbents organizational inertia temporarily masks
