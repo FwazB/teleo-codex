@@ -4,7 +4,7 @@ entity_type: decision_market
 name: "Umbra: Road to Mainnet — Operational Expansion"
 domain: internet-finance
 status: passed
-parent_entity: "[[umbra]]"
+parent_entity: "[[umbra-privacy-protocol]]"
 platform: "futardio"
 proposer: "Umbra team"
 proposal_url: "https://www.metadao.fi/projects/umbra/proposal/3seyB3i5bLQcUReaQoLkgwkNbVH7U7nnfiAFVaNawU6F"
@@ -27,7 +27,7 @@ Umbra proposed operational expansion to support the path to mainnet deployment, 
 - **Duration:** 2026-01-13 to ~2026-01-16
 
 ## Relationship to KB
-- [[umbra]] — parent entity, mainnet preparation
+- [[umbra-privacy-protocol]] — parent entity, mainnet preparation
 - [[futardio]] — governance platform
 
 ## Full Proposal Text

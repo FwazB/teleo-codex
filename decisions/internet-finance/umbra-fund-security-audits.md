@@ -4,7 +4,7 @@ entity_type: decision_market
 name: "Umbra: UMBRA-001 — Fund Security Audits"
 domain: internet-finance
 status: passed
-parent_entity: "[[umbra]]"
+parent_entity: "[[umbra-privacy-protocol]]"
 platform: "futardio"
 proposer: "Umbra team"
 proposal_url: "https://www.metadao.fi/projects/umbra/proposal/71nYHjLpgY7evn9G4UaGCBd6cYHpGWzrzd3ESs2KUduG"
@@ -30,7 +30,7 @@ Umbra allocated treasury funds for security audits before mainnet launch, follow
 Second FaaS-launched project (after Omnipair) using futarchy to approve pre-launch security audits, establishing this as a standard governance pattern.
 
 ## Relationship to KB
-- [[umbra]] — parent entity, pre-launch security
+- [[umbra-privacy-protocol]] — parent entity, pre-launch security
 - [[futardio]] — governance platform
 
 ## Full Proposal Text

@@ -4,7 +4,7 @@ entity_type: decision_market
 name: "Ranger: RNGR $2M Buyback"
 domain: internet-finance
 status: passed
-parent_entity: "[[ranger-finance]]"
+parent_entity: "[[ranger-protocol]]"
 platform: "futardio"
 proposer: "Community Members"
 proposal_url: "https://www.metadao.fi/projects/ranger/proposal/6cdhy4j6CAAJjE1z2iQDsFda2BrqJkhtHrRWT9QasSoa"
@@ -34,7 +34,7 @@ Community-initiated proposal to deploy $2M USDC from treasury to purchase RNGR t
 Demonstrates the ownership coin NAV defense mechanism in practice. When token price falls below NAV, the treasury becomes an arbitrage target — rational actors can buy tokens cheap and vote for liquidation to extract treasury value. The buyback attempts to close the NAV gap and prevent adversarial liquidation. The 90-day cooldown prevents repeated buyback/liquidation cycling.
 
 ## Relationship to KB
-- [[ranger-finance]] — parent entity, treasury defense
+- [[ranger-protocol]] — parent entity, treasury defense
 - [[ownership coin treasuries should be actively managed through buybacks and token sales as continuous capital calibration not treated as static war chests]] — buyback mechanism
 - [[decision markets make majority theft unprofitable through conditional token arbitrage]] — NAV defense
 

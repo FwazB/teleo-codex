@@ -4,7 +4,7 @@
 **Status:** Passed  
 **Category:** Liquidation  
 **Parent Entity:** [[metadao]]  
-**Affected Project:** [[ranger-finance]]  
+**Affected Project:** [[ranger-protocol]]  
 
 ## Decision Summary
 

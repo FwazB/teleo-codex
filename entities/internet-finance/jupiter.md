@@ -44,7 +44,7 @@ Relevant Entities:
 - [[omnipair]] — SDK integration (highest-impact catalyst)
 - [[meteora]] — routed AMM
 - [[raydium]] — routed AMM
-- [[ranger-finance]] — former aggregation client (liquidated)
+- [[ranger-protocol]] — former aggregation client (liquidated)
 
 Topics:
 - [[internet finance and decision markets]]
