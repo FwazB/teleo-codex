@@ -22,7 +22,7 @@ chain:
   price_usd: null
   circulating_supply: null
   total_supply: 25800000
-  treasury_multisig: null
+  treasury_multisig: "9Rykf7i9fxUaXD8iD6GSGpRaoWQQP51Uiq1oxSE9oDzx"
   treasury_multisig_usd: null
   lp_pools:
   - dex: futarchy-amm

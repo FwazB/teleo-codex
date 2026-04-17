@@ -25,7 +25,7 @@ chain:
   price_usd: null
   circulating_supply: null
   total_supply: null
-  treasury_multisig: null
+  treasury_multisig: "DGgYoUcu1aDZt4GEL5NQiducwHRGbkMWsUzsXh2j622G"
   treasury_multisig_usd: null
   lp_pools:
     - dex: meteora

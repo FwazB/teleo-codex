@@ -29,6 +29,20 @@ built_on: ["Solana"]
 tags: ["futarchy", "decision-markets", "ownership-coins", "capital-formation", "launchpad"]
 initial_token_price_usd: 0.001
 monthly_allowance_usd: 240000
+chain:
+  token_mint: "METAewgxyPbgwsseH8T16a39CQ5VyVxZi9zXiDPY18m"
+  network: solana
+  market_cap_usd: null
+  price_usd: null
+  circulating_supply: null
+  total_supply: null
+  treasury_multisig: "BfzJzFUeE54zv6Q2QdAZR4yx7UXuYRsfkeeirrRcxDvk"
+  treasury_multisig_usd: null
+  lp_pools:
+    - dex: futarchy-amm
+      address: "CUPoiqkK4hxyCiJcLC4yE9AtJP1MoV1vFV2vx3jqwWeS"
+  equity_value_usd: null
+  data_updated: null
 ---
 
 # MetaDAO
