@@ -1,34 +1,71 @@
 ---
+name: "Ranger"
+ticker: "$RNGR"
 type: entity
-entity_type: protocol
-name: Ranger Protocol
+subtype: ownership-coin
 domain: internet-finance
 status: liquidated
+launch_platform: metadao-curated
+launch_date: "2026-01"
+
+raise:
+  amount_raised_usd: 8000000
+  amount_committed_usd: null
+  oversubscription_ratio: null
+
+chain:
+  token_address: null
+  network: solana
+  market_cap_usd: null
+  price_usd: null
+  circulating_supply: null
+  total_supply: null
+  treasury_multisig_usd: null
+  treasury_multisig_address: null
+  lp_usdc_protocol_controlled_usd: null
+  lp_pool_addresses: []
+  equity_value_usd: null
+  data_updated: null
+
+holders: []
+
+traction:
+  revenue_monthly_usd: null
+  customers: null
+  key_metrics:
+    - "Claimed: $5B volume, $2M revenue (2025)"
+    - "Actual: ~$2B volume, ~$500K revenue (on-chain analysis)"
+
+liquidation:
+  date: "2026-03-12"
+  return_per_dollar: 0.78
+  reason: "Material misrepresentation of revenue and volume metrics. On-chain analysis showed ~$2B volume vs $5B claimed, ~$500K revenue vs $2M claimed. Activity flatlined after ICO announcement."
+
+tracked_by: rio
 ---
 
-# Ranger Protocol
+# Ranger
 
-**Type:** Perpetual aggregator protocol  
-**Chain:** Solana  
-**Status:** Liquidated via futarchy governance (2026)  
-**Fundraise:** $8M+ raised on MetaDAO platform  
+Ranger was marketed as the "first perp aggregator on Solana" and raised $8M+ through MetaDAO's curated ICO in January 2026. Liquidated in March 2026 after tokenholder governance proved material misrepresentation — on-chain analysis showed volume and revenue were roughly 60-75% below what the team claimed pre-ICO. The liquidation returned 5.047M USDC to unlocked RNGR holders (~$0.78 per dollar of book value) with IP transferred back to the team (Glint House PTE). 97% market support for the liquidation proposal.
 
-## Overview
+## Significance
 
-Ranger was marketed as the "first perp aggregator on Solana" and raised over $8 million through MetaDAO's futarchy-governed ICO platform.
+Ranger's liquidation was the highest-profile test of the "unruggable ICO" thesis. It demonstrated three things: (1) futarchy governance can enforce investor protection by unwinding projects, (2) futarchy can override its own prior decisions (overrode a 90-day cooldown on buyback/liquidation proposals) when new evidence emerges, and (3) the mechanism returns meaningful capital (~78 cents on the dollar) rather than going to zero.
 
 ## Timeline
 
-- **2024-2025** — Raised $8M+ on MetaDAO as perpetual aggregator protocol
-- **2026-03** — MetaDAO governance voted to shut down project and return funds
-- **2026-03** — Liquidation executed: 5.047M USDC returned to unlocked RNGR holders (~$0.78 book value), IP returned to team
+- **2025-11** — ICO announcement
+- **2025-12** — Co-founder presentation claiming $5B volume and $2M revenue for 2025
+- **2026-01** — Raised $8M+ via futarchy ICO on MetaDAO; token peaked at TGE, fell 74-90%
+- **2026-03** — Liquidation proposal brought by RNGR holders; on-chain analysis showed ~$2B volume and ~$500K revenue
+- **2026-03-12** — Liquidation snapshot; 5.047M USDC returned to unlocked holders (~$0.78 book value)
+- **2026-03-17** — Liquidation portal launched; IP returned to Glint House PTE
 
-- **2026-03** — [[metadao-ranger-liquidation-2026-03]] Passed: Liquidation executed, 5.047M USDC returned to holders at ~$0.78 book value
-## Significance
+---
 
-Ranger represents the first documented case of futarchy-governed liquidation executing as designed. The MetaDAO community voted to shut down the project and return remaining treasury funds to token holders, demonstrating the "unruggable ICO" mechanism in practice. The liquidation returned approximately $0.78 per dollar of book value to unlocked token holders.
+Relevant Notes:
+- [[metadao]] — launch platform
+- [[mtncapital]] — first liquidation precedent
 
-## Sources
-
-- @BetQuant: "Ranger — the 'first perp aggregator on Solana' that raised $8M+ on MetaDAO? Now MetaDAO is considering shutting the project down and returning f[unds]"
-- @defiprime: "Result: liquidity pulled, 5.047M USDC returned to unlocked RNGR holders (~$0.78 book value), IP returned to the team. On-chain governance delivering capital return."
+Topics:
+- [[internet finance and decision markets]]

@@ -1,15 +1,68 @@
+---
+name: "Loyal"
+ticker: "$LOYAL"
+type: entity
+subtype: ownership-coin
+domain: internet-finance
+status: active
+launch_platform: metadao-curated
+launch_date: "2025-10-18"
+
+raise:
+  amount_raised_usd: 2500000
+  amount_committed_usd: 75900000
+  oversubscription_ratio: 151.0
+
+chain:
+  token_address: "LYLikzBQtpa9ZgVrJsqYGQpR3cC1WMJrBHaXGrQmeta"
+  network: solana
+  market_cap_usd: null
+  price_usd: null
+  circulating_supply: null
+  total_supply: null
+  treasury_multisig_usd: null
+  treasury_multisig_address: null
+  lp_usdc_protocol_controlled_usd: null
+  lp_pool_addresses: []
+  equity_value_usd: null
+  data_updated: null
+
+holders: []
+
+traction:
+  revenue_monthly_usd: null
+  customers: null
+  key_metrics: []
+
+liquidation:
+  date: null
+  return_per_dollar: null
+  reason: null
+
+tracked_by: rio
+---
+
 # Loyal
 
-**Type:** Company  
-**Domain:** internet-finance  
-**Status:** Active  
-**Launch Platform:** MetaDAO (curated)  
+Loyal is a private decentralized intelligence protocol powered by MagicBlock and Arcium, launched through MetaDAO's curated ICO. Second-highest oversubscription ratio on the platform at 151x ($75.9M committed against a $500K target, raised $2.5M final). The protocol focuses on privacy-preserving computation for decentralized intelligence applications.
 
-## Overview
+## Gaps
 
-Loyal is one of the curated ownership coin launches through MetaDAO's platform.
+- Treasury multisig address unknown
+- Current market cap, price, and supply data needed
+- LP pool addresses needed
+- Revenue and user/traction metrics not documented
+- Team/founder information not documented
+- Price performance data not documented
 
 ## Timeline
 
-- **[Date Unknown]** — Launched through MetaDAO curated platform
-- **2026-04-03** — Confirmed active status
+- **2025-10-18 to 2025-10-22** — MetaDAO ICO: $500K target, $75.9M committed, $2.5M raised (151x oversubscribed)
+
+---
+
+Relevant Notes:
+- [[metadao]] — launch platform
+
+Topics:
+- [[internet finance and decision markets]]

@@ -4,7 +4,7 @@ entity_type: decision_market
 name: "Umbra: Futardio ICO Launch"
 domain: internet-finance
 status: passed
-parent_entity: "[[umbra]]"
+parent_entity: "[[umbra-privacy-protocol]]"
 platform: "futardio"
 proposer: "Umbra team"
 proposal_url: "https://www.futard.io/launch/9kx7UDFzFt7e2V4pFtawnupKKvRR3EhV7P1Pxmc5XCQj"
@@ -27,7 +27,7 @@ Umbra launched via MetaDAO's futarchy-governed ICO platform.
 - **Duration:** 2025-10-06 to 2025-10-10
 
 ## Relationship to KB
-- [[umbra]] — parent entity
+- [[umbra-privacy-protocol]] — parent entity
 - [[metadao]] — ICO platform
 
 ## Full Proposal Text

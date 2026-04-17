@@ -4,7 +4,7 @@ entity_type: decision_market
 name: "Ranger: Futardio ICO Launch"
 domain: internet-finance
 status: passed
-parent_entity: "[[ranger-finance]]"
+parent_entity: "[[ranger-protocol]]"
 platform: "futardio"
 proposer: "Ranger Finance team"
 proposal_url: "https://v1.metadao.fi/ranger/trade/8Nmd13rpULJjY7h6oxCfuTWy8WkZxcuDrDWiSdnViVuo"
@@ -41,7 +41,7 @@ Ranger Finance, a perps aggregator and trading terminal on Solana, launched via 
 First MetaDAO ICO with pre-existing investors and obligations, setting precedent for how legacy cap table structures integrate with futarchy governance. The bid program (excess capital returnable) addresses oversubscription concerns. Team performance package with price-based unlocks at specific multiples of ICO price demonstrates the milestone-vesting model.
 
 ## Relationship to KB
-- [[ranger-finance]] — parent entity
+- [[ranger-protocol]] — parent entity
 - [[metadao]] — ICO platform
 - [[performance-unlocked-team-tokens-with-price-multiple-triggers-and-twap-settlement-create-long-term-alignment-without-initial-dilution]] — team package structure
 

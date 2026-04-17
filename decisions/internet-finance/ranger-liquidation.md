@@ -4,7 +4,7 @@ entity_type: decision_market
 name: "Ranger: Liquidate Ranger Finance"
 domain: internet-finance
 status: passed
-parent_entity: "[[ranger-finance]]"
+parent_entity: "[[ranger-protocol]]"
 platform: "futardio"
 proposer: "Group of RNGR tokenholders"
 proposal_url: "https://www.metadao.fi/projects/ranger/proposal/DPATwR2HLcGZCBZCTffzagV4r7dp5FF2C9aJmiuCDUpS"
@@ -44,7 +44,7 @@ Third futarchy-governed liquidation on MetaDAO (after mtnCapital and Hurupay), b
 The detailed on-chain evidence (Dune queries, Discord screenshots, timeline analysis) presented in the proposal shows the level of due diligence possible when governance is transparent and data is on-chain.
 
 ## Relationship to KB
-- [[ranger-finance]] — parent entity, liquidation event
+- [[ranger-protocol]] — parent entity, liquidation event
 - [[futarchy-governed liquidation is the enforcement mechanism that makes unruggable ICOs credible because investors can force full treasury return when teams materially misrepresent]] — strongest evidence
 - [[futarchy can override its own prior decisions when new evidence emerges because conditional markets re-evaluate proposals against current information not historical commitments]] — overrode 90-day cooldown
 - [[ownership coins primary value proposition is investor protection not governance quality because anti-rug enforcement through market-governed liquidation creates credible exit guarantees that no amount of decision optimization can match]] — liquidation as investor protection

@@ -62,7 +62,7 @@ Evidence: convergent evolution from opposite directions. Futarchy-native project
 
 | Entity | What Happened | When | Lesson |
 |--------|--------------|------|--------|
-| [[ranger-finance]] | Liquidation proposal passed via futarchy. $6M raised, volume 60% below projections, revenue 75% below. 90%+ recovery from ICO price. | 2026-03 | Futarchy-governed liquidation IS the enforcement mechanism — system working as designed. 90%+ investor recovery validates unruggable ICO promise. |
+| [[ranger-protocol]] | Liquidation proposal passed via futarchy. $6M raised, volume 60% below projections, revenue 75% below. 90%+ recovery from ICO price. | 2026-03 | Futarchy-governed liquidation IS the enforcement mechanism — system working as designed. 90%+ investor recovery validates unruggable ICO promise. |
 | MycoRealms (v1) | First launch failed, relaunched | 2025-2026 | Low relaunch cost (~$90) enables iteration — failure is not permanent |
 
 ## Competitive Dynamics

@@ -57,13 +57,13 @@ These are the 10 projects that launched through MetaDAO's curated ICO process, i
 |---|---------|--------|--------|--------|
 | 1 | mtnCapital | $MTN | [[mtncapital]] | Liquidated (~Sep 2025) |
 | 2 | OmniPair | $OMFG | [[omnipair]] | Active |
-| 3 | Umbra | $UMBRA | [[umbra]] | Active |
+| 3 | Umbra | $UMBRA | [[umbra-privacy-protocol]] | Active |
 | 4 | Avici | $AVICI | [[avici]] | Active |
 | 5 | Loyal | $LOYAL | [[loyal]] | Active |
-| 6 | ZKFG | $ZKFG | — | Active |
-| 7 | PAYS | $PAYS | — | Active |
-| 8 | SOLO | $SOLO | — | Active |
-| 9 | Ranger | $RNGR | [[ranger-finance]] | Liquidated (Mar 2026) |
+| 6 | ZKFG | $ZKFG | [[zkfg]] | Active |
+| 7 | Paystream | $PAYS | [[paystream]] | Active |
+| 8 | Solomon Labs | $SOLO | [[solomon]] | Active |
+| 9 | Ranger | $RNGR | [[ranger-protocol]] | Liquidated (Mar 2026) |
 | 10 | P2P.me | $P2P | [[p2p-me]] | Complete (Mar 2026) |
 
 **Key patterns:**
@@ -188,7 +188,7 @@ Relevant Entities:
 - [[umia]] — cross-chain competitor (Base/Ethereum)
 - [[omnipair]] — ecosystem launch (#2, $OMFG)
 - [[mtncapital]] — first launch, first liquidation
-- [[ranger-finance]] — second liquidation, enforcement precedent
+- [[ranger-protocol]] — second liquidation, enforcement precedent
 - [[p2p-me]] — most recent curated ICO
 - [[superclaw]] — largest Futardio permissionless raise
 
