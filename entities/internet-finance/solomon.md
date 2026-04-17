@@ -1,25 +1,22 @@
 ---
-name: "Solomon Labs"
-ticker: "$SOLO"
+name: Solomon Labs
+ticker: $SOLO
 type: entity
 subtype: ownership-coin
 domain: internet-finance
 status: active
 launch_platform: metadao-curated
-launch_date: "2025-11-14"
-
+launch_date: '2025-11-14'
 raise:
   target_usd: 2000000
   amount_raised_usd: 8000000
   amount_committed_usd: 102900000
   oversubscription_ratio: 51.5
-  initial_token_price_usd: 0.80
-
+  initial_token_price_usd: 0.8
 operations:
   monthly_allowance_usd: 100000
-
 chain:
-  token_mint: "SoLo9oxzLDpcq1dpqAgMwgce5WqkRDtNXK7EPnbmeta"
+  token_mint: SoLo9oxzLDpcq1dpqAgMwgce5WqkRDtNXK7EPnbmeta
   network: solana
   market_cap_usd: null
   price_usd: null
@@ -28,27 +25,26 @@ chain:
   treasury_multisig: null
   treasury_multisig_usd: null
   lp_pools:
-    - dex: meteora
-      address: "o5rJFXSKTsuws58rBMNPG8jdKdnY4Z7ouU29dyohE4g"
-    - dex: meteora
-      address: "ASJ37krwSJ7eea7Yn6JkgrxjtymVfZkmUDsybdxELx5s"
+  - dex: futarchy-amm
+    address: DzYtzoNvPbyFCzwZA6cSm9eDEEmxEB9f8AGkJXUXgnSA
+  - dex: meteora
+    address: o5rJFXSKTsuws58rBMNPG8jdKdnY4Z7ouU29dyohE4g
+  - dex: meteora
+    address: ASJ37krwSJ7eea7Yn6JkgrxjtymVfZkmUDsybdxELx5s
   equity_value_usd: null
   data_updated: null
-
 holders: []
-
 traction:
   revenue_monthly_usd: null
   customers: null
   key_metrics:
-    - "Target APY: 16-20% via basis strategy (long spot, short perp) + T-bills"
-    - "Team tokens: 500K SOLO per milestone (2x/4x/8x/16x/32x price triggers via 3-month TWAP after 18-month cliff)"
-
+  - 'Target APY: 16-20% via basis strategy (long spot, short perp) + T-bills'
+  - 'Team tokens: 500K SOLO per milestone (2x/4x/8x/16x/32x price triggers via 3-month
+    TWAP after 18-month cliff)'
 liquidation:
   date: null
   return_per_dollar: null
   reason: null
-
 tracked_by: rio
 ---
 

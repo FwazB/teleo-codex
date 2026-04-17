@@ -1,25 +1,22 @@
 ---
-name: "Loyal"
-ticker: "$LOYAL"
+name: Loyal
+ticker: $LOYAL
 type: entity
 subtype: ownership-coin
 domain: internet-finance
 status: active
 launch_platform: metadao-curated
-launch_date: "2025-10-18"
-
+launch_date: '2025-10-18'
 raise:
   target_usd: 500000
   amount_raised_usd: 2500000
   amount_committed_usd: 75900000
   oversubscription_ratio: 151.0
   initial_token_price_usd: 0.25
-
 operations:
   monthly_allowance_usd: 60000
-
 chain:
-  token_mint: "LYLikzBQtpa9ZgVrJsqYGQpR3cC1WMJrBHaXGrQmeta"
+  token_mint: LYLikzBQtpa9ZgVrJsqYGQpR3cC1WMJrBHaXGrQmeta
   network: solana
   market_cap_usd: null
   price_usd: null
@@ -27,22 +24,20 @@ chain:
   total_supply: null
   treasury_multisig: null
   treasury_multisig_usd: null
-  lp_pools: []
+  lp_pools:
+  - dex: futarchy-amm
+    address: GxpJkPEsPmuRCCTNnfZaDKg4X3gf4ZPgmqgFqtibaPtK
   equity_value_usd: null
   data_updated: null
-
 holders: []
-
 traction:
   revenue_monthly_usd: null
   customers: null
   key_metrics: []
-
 liquidation:
   date: null
   return_per_dollar: null
   reason: null
-
 tracked_by: rio
 ---
 

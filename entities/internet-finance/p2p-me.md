@@ -1,25 +1,22 @@
 ---
-name: "P2P.me"
-ticker: "$P2P"
+name: P2P.me
+ticker: $P2P
 type: entity
 subtype: ownership-coin
 domain: internet-finance
 status: active
 launch_platform: metadao-curated
-launch_date: "2026-03-26"
-
+launch_date: '2026-03-26'
 raise:
   target_usd: null
   amount_raised_usd: 6000000
   amount_committed_usd: 7300000
   oversubscription_ratio: 1.1
   initial_token_price_usd: null
-
 operations:
   monthly_allowance_usd: null
-
 chain:
-  token_mint: null
+  token_mint: P2PXup1ZvMpCDkJn3PQxtBYgxeCSfH39SFeurGSmeta
   network: solana
   market_cap_usd: null
   price_usd: null
@@ -27,45 +24,44 @@ chain:
   total_supply: 25800000
   treasury_multisig: null
   treasury_multisig_usd: null
-  lp_pools: []
+  lp_pools:
+  - dex: futarchy-amm
+    address: CFYmVUEYikV8DaKDNs6WSHC5uAxG6T7KqFBCsAebACFu
   equity_value_usd: null
   data_updated: null
-
 holders:
-  - name: "Multicoin Capital"
-    role: "lead"
-    estimated_pct: null
-  - name: "Coinbase Ventures"
-    role: "lead"
-    estimated_pct: null
-  - name: "Top 10 wallets"
-    role: "early"
-    estimated_pct: 93
-
+- name: Multicoin Capital
+  role: lead
+  estimated_pct: null
+- name: Coinbase Ventures
+  role: lead
+  estimated_pct: null
+- name: Top 10 wallets
+  role: early
+  estimated_pct: 93
 traction:
   revenue_monthly_usd: 48000
   customers: 23000
   key_metrics:
-    - "27% MoM growth sustained over 16 months"
-    - "NPS: 80"
-    - "Peak monthly volume: $3.95M (Feb 2026)"
-    - "Annualized revenue: ~$578K"
-    - "Monthly burn: $175K (25-person team)"
-    - "Runway: ~34 months"
-    - "Fraud rate: <1/1000 transactions"
-    - "Sub-90-second settlement"
-    - "6 countries live: India (78%), Brazil (15%), Argentina, Indonesia, Venezuela, Mexico"
-    - "336 contributors, 93% from 10 wallets"
-    - "FDV: ~$15.5M ($0.60/token, 10M sold)"
-    - "50% liquid at launch"
-    - "Team unlock: performance-based 2x-32x price triggers"
-    - "Investor lock: 12 months then staggered over 12 months"
-
+  - 27% MoM growth sustained over 16 months
+  - 'NPS: 80'
+  - 'Peak monthly volume: $3.95M (Feb 2026)'
+  - 'Annualized revenue: ~$578K'
+  - 'Monthly burn: $175K (25-person team)'
+  - 'Runway: ~34 months'
+  - 'Fraud rate: <1/1000 transactions'
+  - Sub-90-second settlement
+  - '6 countries live: India (78%), Brazil (15%), Argentina, Indonesia, Venezuela,
+    Mexico'
+  - 336 contributors, 93% from 10 wallets
+  - 'FDV: ~$15.5M ($0.60/token, 10M sold)'
+  - 50% liquid at launch
+  - 'Team unlock: performance-based 2x-32x price triggers'
+  - 'Investor lock: 12 months then staggered over 12 months'
 liquidation:
   date: null
   return_per_dollar: null
   reason: null
-
 tracked_by: rio
 ---
 
