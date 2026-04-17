@@ -20,6 +20,10 @@ key_metrics:
 tracked_by: rio
 created: 2026-03-11
 source_archive: "inbox/archive/2026-03-03-futardio-launch-versus.md"
+related:
+- {'Avici': 'Futardio Launch'}
+reweave_edges:
+- {'Avici': 'Futardio Launch|related|2026-04-17'}
 ---
 
 # VERSUS: Futardio Fundraise

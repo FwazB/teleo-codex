@@ -18,8 +18,10 @@ reweave_edges:
 - minority preference alignment improves 33 percent without majority compromise suggesting single reward leaves value on table|supports|2026-03-28
 - rlchf features based variant models individual preferences with evaluator characteristics enabling aggregation across diverse groups|supports|2026-03-28
 - rlhf is implicit social choice without normative scrutiny|related|2026-03-28
+- RLHF safety training fails to uniformly suppress dangerous representations across language contexts as demonstrated by emotion steering in multilingual models activating semantically aligned tokens in languages where safety constraints were not enforced|related|2026-04-17
 related:
 - rlhf is implicit social choice without normative scrutiny
+- RLHF safety training fails to uniformly suppress dangerous representations across language contexts as demonstrated by emotion steering in multilingual models activating semantically aligned tokens in languages where safety constraints were not enforced
 ---
 
 # Single-reward RLHF cannot align diverse preferences because alignment gap grows proportional to minority distinctiveness and inversely to representation

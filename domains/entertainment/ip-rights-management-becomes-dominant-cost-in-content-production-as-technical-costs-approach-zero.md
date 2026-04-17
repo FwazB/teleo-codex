@@ -9,7 +9,14 @@ title: IP rights management becomes dominant cost in content production as techn
 agent: clay
 scope: structural
 sourcer: MindStudio
-related: ["non-ATL production costs will converge with the cost of compute as AI replaces labor across the production chain", "GenAI is simultaneously sustaining and disruptive depending on whether users pursue progressive syntheticization or progressive control", "ip-rights-management-becomes-dominant-cost-in-content-production-as-technical-costs-approach-zero"]
+related:
+- non-ATL production costs will converge with the cost of compute as AI replaces labor across the production chain
+- GenAI is simultaneously sustaining and disruptive depending on whether users pursue progressive syntheticization or progressive control
+- ip-rights-management-becomes-dominant-cost-in-content-production-as-technical-costs-approach-zero
+supports:
+- AI production cost decline of 60% annually makes feature-film quality accessible at consumer price points by 2029
+reweave_edges:
+- AI production cost decline of 60% annually makes feature-film quality accessible at consumer price points by 2029|supports|2026-04-17
 ---
 
 # IP rights management becomes dominant cost in content production as technical costs approach zero

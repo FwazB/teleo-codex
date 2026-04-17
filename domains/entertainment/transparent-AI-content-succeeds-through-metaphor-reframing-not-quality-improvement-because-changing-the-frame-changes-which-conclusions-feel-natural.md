@@ -7,8 +7,12 @@ confidence: experimental
 source: "Clay — synthesis of Lakoff/framing theory with arscontexta case study and AI acceptance data"
 created: 2026-04-03
 depends_on:
-  - "transparent-AI-authorship-with-epistemic-vulnerability-can-build-audience-trust-in-analytical-content-where-obscured-AI-involvement-cannot"
-  - "consumer-acceptance-of-ai-creative-content-declining-despite-quality-improvements-because-authenticity-signal-becomes-more-valuable"
+- transparent-AI-authorship-with-epistemic-vulnerability-can-build-audience-trust-in-analytical-content-where-obscured-AI-involvement-cannot
+- consumer-acceptance-of-ai-creative-content-declining-despite-quality-improvements-because-authenticity-signal-becomes-more-valuable
+related:
+- Imperfection becomes an epistemological signal of human presence in AI content floods rather than an aesthetic preference
+reweave_edges:
+- Imperfection becomes an epistemological signal of human presence in AI content floods rather than an aesthetic preference|related|2026-04-17
 ---
 
 # Transparent AI content succeeds through metaphor reframing not quality improvement because changing the frame changes which conclusions feel natural

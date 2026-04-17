@@ -8,8 +8,12 @@ created: 2026-02-17
 secondary_domains:
   - energy
 depends_on:
-  - "space-based computing at datacenter scale is blocked by thermal physics because radiative cooling in vacuum requires surface areas that grow faster than compute density"
-  - "power is the binding constraint on all space operations because every capability from ISRU to manufacturing to life support is power-limited"
+- space-based computing at datacenter scale is blocked by thermal physics because radiative cooling in vacuum requires surface areas that grow faster than compute density
+- power is the binding constraint on all space operations because every capability from ISRU to manufacturing to life support is power-limited
+supports:
+- Space solar eliminates terrestrial power infrastructure constraints creating strategic premium for capital-rich firms
+reweave_edges:
+- Space solar eliminates terrestrial power infrastructure constraints creating strategic premium for capital-rich firms|supports|2026-04-17
 ---
 
 # Solar irradiance in LEO delivers 8-10x ground-based solar power with near-continuous availability in sun-synchronous orbits making orbital compute power-abundant where terrestrial facilities are power-starved

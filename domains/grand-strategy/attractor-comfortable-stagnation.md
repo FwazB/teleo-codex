@@ -6,9 +6,13 @@ confidence: experimental
 source: "Leo, synthesis of Abdalla manuscript on efficiency-resilience tradeoff, Ming Dynasty Haijin parallel, Tainter's collapse theory, existing KB claims on deaths of despair"
 created: 2026-04-02
 depends_on:
-  - "Americas declining life expectancy is driven by deaths of despair concentrated in populations and regions most damaged by economic restructuring since the 1980s"
-  - "the epidemiological transition marks the shift from material scarcity to social disadvantage as the primary driver of health outcomes in developed nations"
-  - "optimization for efficiency without regard for resilience creates systemic fragility because interconnected systems transmit and amplify local failures into cascading breakdowns"
+- Americas declining life expectancy is driven by deaths of despair concentrated in populations and regions most damaged by economic restructuring since the 1980s
+- the epidemiological transition marks the shift from material scarcity to social disadvantage as the primary driver of health outcomes in developed nations
+- optimization for efficiency without regard for resilience creates systemic fragility because interconnected systems transmit and amplify local failures into cascading breakdowns
+related:
+- attractor post scarcity multiplanetary
+reweave_edges:
+- attractor post scarcity multiplanetary|related|2026-04-17
 ---
 
 # Comfortable Stagnation is the most insidious negative civilizational attractor because material comfort sufficient to prevent mobilization masks accumulating existential vulnerabilities producing civilizational decay through contentment rather than crisis

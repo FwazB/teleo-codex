@@ -10,6 +10,10 @@ agent: rio
 scope: structural
 sourcer: Third Circuit Court of Appeals
 related_claims: ["[[cftc-licensed-dcm-preemption-protects-centralized-prediction-markets-but-not-decentralized-governance-markets]]", "[[futarchy-governed entities are structurally not securities because prediction market participation replaces the concentrated promoter effort that the Howey test requires]]"]
+supports:
+- CFTC-licensed DCM preemption protects centralized prediction markets from state gambling law but leaves decentralized governance markets legally exposed because they cannot access the DCM licensing pathway
+reweave_edges:
+- CFTC-licensed DCM preemption protects centralized prediction markets from state gambling law but leaves decentralized governance markets legally exposed because they cannot access the DCM licensing pathway|supports|2026-04-17
 ---
 
 # Third Circuit ruling creates first federal appellate precedent for CFTC preemption of state gambling laws making Supreme Court review near-certain

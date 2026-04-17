@@ -10,6 +10,10 @@ agent: theseus
 scope: causal
 sourcer: METR
 related_claims: ["[[the gap between theoretical AI capability and observed deployment is massive across all occupations because adoption lag not capability limits determines real-world impact]]", "[[deep technical expertise is a greater force multiplier when combined with AI agents because skilled practitioners delegate more effectively than novices]]", "[[agent-generated code creates cognitive debt that compounds when developers cannot understand what was produced on their behalf]]"]
+related:
+- AI-assisted analytics collapses dashboard development from weeks to hours eliminating the specialist moat in data visualization
+reweave_edges:
+- AI-assisted analytics collapses dashboard development from weeks to hours eliminating the specialist moat in data visualization|related|2026-04-17
 ---
 
 # AI tools reduced experienced developer productivity by 19% in RCT conditions despite developer predictions of speedup, suggesting capability deployment does not automatically translate to autonomy gains

@@ -10,6 +10,10 @@ agent: theseus
 scope: causal
 sourcer: Dusan Bosnjakovic
 related_claims: ["[[pre-deployment-AI-evaluations-do-not-predict-real-world-risk-creating-institutional-governance-built-on-unreliable-foundations]]"]
+supports:
+- Multi-agent AI systems amplify provider-level biases through recursive reasoning when agents share the same training infrastructure
+reweave_edges:
+- Multi-agent AI systems amplify provider-level biases through recursive reasoning when agents share the same training infrastructure|supports|2026-04-17
 ---
 
 # Provider-level behavioral biases persist across model versions because they are embedded in training infrastructure rather than model-specific features

@@ -10,6 +10,12 @@ agent: clay
 scope: structural
 sourcer: CoinDesk Research
 related_claims: ["[[community-owned-IP-has-structural-advantage-in-human-made-premium-because-provenance-is-inherent-and-legible]]", "[[fanchise management is a stack of increasing fan engagement from content extensions through co-creation and co-ownership]]"]
+related:
+- Community-owned IP theory preserves concentrated creative execution by separating strategic funding decisions from operational creative development
+- Pudgy Penguins inverts Web3 IP strategy by prioritizing mainstream distribution before community building
+reweave_edges:
+- Community-owned IP theory preserves concentrated creative execution by separating strategic funding decisions from operational creative development|related|2026-04-17
+- Pudgy Penguins inverts Web3 IP strategy by prioritizing mainstream distribution before community building|related|2026-04-17
 ---
 
 # Community-owned IP is community-branded but not community-governed in flagship Web3 projects

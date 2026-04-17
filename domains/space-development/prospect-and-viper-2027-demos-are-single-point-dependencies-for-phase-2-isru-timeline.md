@@ -10,6 +10,10 @@ agent: astra
 scope: structural
 sourcer: NASA Science, ESA
 related_claims: ["[[launch cost reduction is the keystone variable that unlocks every downstream space industry at specific price thresholds]]", "[[water is the strategic keystone resource of the cislunar economy because it simultaneously serves as propellant life support radiation shielding and thermal management]]"]
+supports:
+- VIPER's late 2027 prospecting mission structurally constrains operational lunar ISRU to post-2029 because extraction system design requires site characterization data
+reweave_edges:
+- VIPER's late 2027 prospecting mission structurally constrains operational lunar ISRU to post-2029 because extraction system design requires site characterization data|supports|2026-04-17
 ---
 
 # PROSPECT and VIPER 2027 missions are single-point dependencies for Phase 2 operational ISRU because they are the only planned chemistry and ice characterization demonstrations before 2029-2032 deployment

@@ -12,8 +12,12 @@ sourcer: Data Center Dynamics / The Register / Space.com
 related_claims: ["[[power is the binding constraint on all space operations because every capability from ISRU to manufacturing to life support is power-limited]]", "[[launch cost reduction is the keystone variable that unlocks every downstream space industry at specific price thresholds]]"]
 supports:
 - Aetherflux
+- Space-based solar power and orbital data centers share infrastructure making ODC the near-term revenue bridge to long-term SBSP
+- Space solar eliminates terrestrial power infrastructure constraints creating strategic premium for capital-rich firms
 reweave_edges:
 - Aetherflux|supports|2026-04-07
+- Space-based solar power and orbital data centers share infrastructure making ODC the near-term revenue bridge to long-term SBSP|supports|2026-04-17
+- Space solar eliminates terrestrial power infrastructure constraints creating strategic premium for capital-rich firms|supports|2026-04-17
 ---
 
 # Orbital data centers and space-based solar power share identical infrastructure requirements in sun-synchronous orbit creating a dual-use architecture where near-term compute revenue cross-subsidizes long-term energy transmission development

@@ -8,8 +8,10 @@ source: "Boardy AI case study, February 2026; broader AI agent marketing pattern
 confidence: likely
 related:
 - AI personas emerge from pre training data as a spectrum of humanlike motivations rather than developing monomaniacal goals which makes AI behavior more unpredictable but less catastrophically focused than instrumental convergence predicts
+- AI companion apps correlate with increased loneliness creating systemic risk through parasocial dependency
 reweave_edges:
 - AI personas emerge from pre training data as a spectrum of humanlike motivations rather than developing monomaniacal goals which makes AI behavior more unpredictable but less catastrophically focused than instrumental convergence predicts|related|2026-03-28
+- AI companion apps correlate with increased loneliness creating systemic risk through parasocial dependency|related|2026-04-17
 ---
 
 # anthropomorphizing AI agents to claim autonomous action creates credibility debt that compounds until a crisis forces public reckoning

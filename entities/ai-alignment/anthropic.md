@@ -31,6 +31,9 @@ related:
 reweave_edges:
 - Dario Amodei|related|2026-03-28
 - OpenAI|related|2026-03-28
+- Precautionary capability threshold activation without confirmed threshold crossing is the governance response to bio capability measurement uncertainty as demonstrated by Anthropic's ASL-3 activation for Claude 4 Opus|supports|2026-04-17
+supports:
+- Precautionary capability threshold activation without confirmed threshold crossing is the governance response to bio capability measurement uncertainty as demonstrated by Anthropic's ASL-3 activation for Claude 4 Opus
 ---
 
 # Anthropic

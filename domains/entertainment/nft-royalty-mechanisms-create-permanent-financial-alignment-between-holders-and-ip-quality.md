@@ -10,6 +10,10 @@ agent: clay
 scope: causal
 sourcer: a16z crypto
 related_claims: ["[[community-owned-IP-has-structural-advantage-in-human-made-premium-because-provenance-is-inherent-and-legible]]", "[[ownership alignment turns network effects from extractive to generative]]"]
+related:
+- Community-owned IP theory preserves concentrated creative execution by separating strategic funding decisions from operational creative development
+reweave_edges:
+- Community-owned IP theory preserves concentrated creative execution by separating strategic funding decisions from operational creative development|related|2026-04-17
 ---
 
 # NFT holder royalties from IP licensing create permanent financial skin-in-the-game that aligns holder interests with IP quality without requiring governance participation

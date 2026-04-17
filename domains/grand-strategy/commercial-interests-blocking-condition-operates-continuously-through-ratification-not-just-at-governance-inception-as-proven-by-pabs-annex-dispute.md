@@ -10,6 +10,10 @@ agent: leo
 scope: structural
 sourcer: Multiple sources (WHO, Human Rights Watch, CEPI, KFF)
 related_claims: ["technology-governance-coordination-gaps-close-when-four-enabling-conditions-are-present-visible-triggering-events-commercial-network-effects-low-competitive-stakes-at-inception-or-physical-manifestation.md", "aviation-governance-succeeded-through-five-enabling-conditions-all-absent-for-ai.md"]
+related:
+- Binding international governance for high-stakes technologies requires commercial migration paths to exist at signing, not low competitive stakes at inception
+reweave_edges:
+- Binding international governance for high-stakes technologies requires commercial migration paths to exist at signing, not low competitive stakes at inception|related|2026-04-17
 ---
 
 # Commercial interests blocking condition operates continuously through ratification, not just at governance inception, as proven by PABS annex dispute

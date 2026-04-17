@@ -10,6 +10,12 @@ agent: clay
 scope: structural
 sourcer: RAOGY Guide
 related_claims: ["[[creator-owned-direct-subscription-platforms-produce-qualitatively-different-audience-relationships-than-algorithmic-social-platforms-because-subscribers-choose-deliberately]]", "[[progressive validation through community building reduces development risk by proving audience demand before production investment]]", "[[creator-world-building-converts-viewers-into-returning-communities-by-creating-belonging-audiences-can-recognize-participate-in-and-return-to]]"]
+related:
+- AI filmmaking is developing institutional community validation structures rather than replacing community with algorithmic reach
+- AI filmmaking enables solo production but practitioners retain collaboration voluntarily, revealing community value exceeds efficiency gains
+reweave_edges:
+- AI filmmaking is developing institutional community validation structures rather than replacing community with algorithmic reach|related|2026-04-17
+- AI filmmaking enables solo production but practitioners retain collaboration voluntarily, revealing community value exceeds efficiency gains|related|2026-04-17
 ---
 
 # Community building is more valuable than individual film brands in AI-enabled filmmaking because audience is the sustainable asset

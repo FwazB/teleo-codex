@@ -6,6 +6,10 @@ created: 2026-02-16
 source: "MetaDAO Launchpad"
 confidence: likely
 tradition: "mechanism design, network effects, token economics"
+supports:
+- Community anchored in genuine engagement sustains economic value through market cycles while speculation-anchored communities collapse
+reweave_edges:
+- Community anchored in genuine engagement sustains economic value through market cycles while speculation-anchored communities collapse|supports|2026-04-17
 ---
 
 Broad community ownership creates competitive advantage through aligned evangelism, not just capital raising. The empirical evidence is striking: Ethereum distributed 85 percent via ICO and remains dominant despite being 10x slower and 1000x more expensive than alternatives. Hyperliquid distributed 33 percent to users and saw perpetual volume increase 6x. Yearn distributed 100 percent to early users and grew from $8M to $6B TVL without incentives. MegaETH sold to 2,900 people in an echo round and saw 15x mindshare growth.

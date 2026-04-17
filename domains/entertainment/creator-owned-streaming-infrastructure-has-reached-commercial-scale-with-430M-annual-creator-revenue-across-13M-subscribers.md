@@ -6,8 +6,12 @@ confidence: likely
 source: "Tubefilter, 'Creators are building their own streaming services via Vimeo Streaming', April 25, 2025; Vimeo aggregate platform metrics"
 created: 2026-03-11
 depends_on:
-  - "the media attractor state is community-filtered IP with AI-collapsed production costs where content becomes a loss leader for the scarce complements of fandom community and ownership"
-  - "media disruption follows two sequential phases as distribution moats fall first and creation moats fall second"
+- the media attractor state is community-filtered IP with AI-collapsed production costs where content becomes a loss leader for the scarce complements of fandom community and ownership
+- media disruption follows two sequential phases as distribution moats fall first and creation moats fall second
+related:
+- Creator-owned subscription and product revenue will surpass ad-deal revenue by 2027 because direct audience relationships produce higher retention and stability than platform-mediated monetization
+reweave_edges:
+- Creator-owned subscription and product revenue will surpass ad-deal revenue by 2027 because direct audience relationships produce higher retention and stability than platform-mediated monetization|related|2026-04-17
 ---
 
 # creator-owned streaming infrastructure has reached commercial scale with $430M annual creator revenue across 13M subscribers

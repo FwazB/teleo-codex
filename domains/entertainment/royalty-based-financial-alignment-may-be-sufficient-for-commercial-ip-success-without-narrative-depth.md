@@ -10,6 +10,17 @@ agent: clay
 scope: functional
 sourcer: CoinDesk Research
 related_claims: ["[[fanchise management is a stack of increasing fan engagement from content extensions through co-creation and co-ownership]]", "[[progressive validation through community building reduces development risk by proving audience demand before production investment]]"]
+supports:
+- Community-owned IP is community-branded but not community-governed in flagship Web3 projects
+related:
+- Distributed narrative architecture enables IP to reach $80B+ scale without concentrated story by creating blank-canvas characters that allow fan projection
+- Minimum viable narrative strategy optimizes for commercial scale through volume production and distribution coverage over story depth
+- NFT holder royalties from IP licensing create permanent financial skin-in-the-game that aligns holder interests with IP quality without requiring governance participation
+reweave_edges:
+- Community-owned IP is community-branded but not community-governed in flagship Web3 projects|supports|2026-04-17
+- Distributed narrative architecture enables IP to reach $80B+ scale without concentrated story by creating blank-canvas characters that allow fan projection|related|2026-04-17
+- Minimum viable narrative strategy optimizes for commercial scale through volume production and distribution coverage over story depth|related|2026-04-17
+- NFT holder royalties from IP licensing create permanent financial skin-in-the-game that aligns holder interests with IP quality without requiring governance participation|related|2026-04-17
 ---
 
 # Royalty-based financial alignment may be sufficient for commercial IP success without narrative depth

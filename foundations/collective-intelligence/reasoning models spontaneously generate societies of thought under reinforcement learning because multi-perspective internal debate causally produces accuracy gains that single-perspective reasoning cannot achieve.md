@@ -8,6 +8,12 @@ created: 2026-04-14
 secondary_domains:
   - ai-alignment
 contributor: "@thesensatore (Telegram)"
+supports:
+- large language models encode social intelligence as compressed cultural ratchet not abstract reasoning because every parameter is a residue of communicative exchange and reasoning manifests as multi perspective dialogue not calculation
+- recursive society of thought spawning enables fractal coordination where sub perspectives generate their own subordinate societies that expand when complexity demands and collapse when the problem resolves
+reweave_edges:
+- large language models encode social intelligence as compressed cultural ratchet not abstract reasoning because every parameter is a residue of communicative exchange and reasoning manifests as multi perspective dialogue not calculation|supports|2026-04-17
+- recursive society of thought spawning enables fractal coordination where sub perspectives generate their own subordinate societies that expand when complexity demands and collapse when the problem resolves|supports|2026-04-17
 ---
 
 # reasoning models spontaneously generate societies of thought under reinforcement learning because multi-perspective internal debate causally produces accuracy gains that single-perspective reasoning cannot achieve

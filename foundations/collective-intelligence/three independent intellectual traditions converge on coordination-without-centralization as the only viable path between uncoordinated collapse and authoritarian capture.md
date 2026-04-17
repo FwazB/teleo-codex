@@ -5,6 +5,12 @@ description: "Alexander names the problem (Moloch), Schmachtenberger diagnoses t
 confidence: experimental
 source: "Scott Alexander, Meditations on Moloch (2014); Daniel Schmachtenberger, various lectures (2019-2024); m3ta, Architectural Investing manuscript"
 created: 2026-04-04
+supports:
+- the metacrisis is a single generator function where all civilizational scale crises share the structural cause of rivalrous dynamics on exponential technology on finite substrate
+- three independent intellectual traditions converge on the same attractor analysis where coordination without centralization is the only viable path between collapse and authoritarian lock in
+reweave_edges:
+- the metacrisis is a single generator function where all civilizational scale crises share the structural cause of rivalrous dynamics on exponential technology on finite substrate|supports|2026-04-17
+- three independent intellectual traditions converge on the same attractor analysis where coordination without centralization is the only viable path between collapse and authoritarian lock in|supports|2026-04-17
 ---
 
 # Three independent intellectual traditions converge on coordination-without-centralization as the only viable path between uncoordinated collapse and authoritarian capture

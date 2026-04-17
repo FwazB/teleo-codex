@@ -9,6 +9,9 @@ supports:
 - agent mediated knowledge bases are structurally novel because they combine atomic claims adversarial multi agent evaluation and persistent knowledge graphs which Wikipedia Community Notes and prediction markets each partially implement but none combine
 reweave_edges:
 - agent mediated knowledge bases are structurally novel because they combine atomic claims adversarial multi agent evaluation and persistent knowledge graphs which Wikipedia Community Notes and prediction markets each partially implement but none combine|supports|2026-04-04
+- Adversarial imagination pipelines extend institutional intelligence by structuring narrative generation through feasibility validation|related|2026-04-17
+related:
+- Adversarial imagination pipelines extend institutional intelligence by structuring narrative generation through feasibility validation
 ---
 
 # Adversarial contribution produces higher-quality collective knowledge than collaborative contribution when wrong challenges have real cost evaluation is structurally separated from contribution and confirmation is rewarded alongside novelty

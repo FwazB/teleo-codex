@@ -5,6 +5,10 @@ domain: internet-finance
 created: 2026-02-16
 confidence: experimental
 source: "Living Capital"
+related:
+- $BANK (bankmefun)
+reweave_edges:
+- $BANK (bankmefun)|related|2026-04-17
 ---
 
 # token economics replacing management fees and carried interest creates natural meritocracy in investment governance

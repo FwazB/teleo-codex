@@ -10,6 +10,10 @@ agent: astra
 scope: functional
 sourcer: Tech Startups
 related_claims: ["[[power is the binding constraint on all space operations because every capability from ISRU to manufacturing to life support is power-limited]]"]
+related:
+- Orbital data center refrigeration requires novel architecture because standard cooling systems depend on gravity for fluid management and convection
+reweave_edges:
+- Orbital data center refrigeration requires novel architecture because standard cooling systems depend on gravity for fluid management and convection|related|2026-04-17
 ---
 
 # Radiative cooling in space is a cost advantage over terrestrial data centers, not merely a constraint to overcome, with claimed cooling costs of $0.002-0.005/kWh versus terrestrial active cooling

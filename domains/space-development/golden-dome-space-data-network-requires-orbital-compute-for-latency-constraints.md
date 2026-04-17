@@ -16,6 +16,9 @@ supports:
 reweave_edges:
 - Golden Dome missile defense requires orbital compute because ground-based processing transmission latency exceeds time-critical decision windows for missile interception|supports|2026-04-04
 - Military and commercial space architectures are converging on the same distributed orbital compute design because both require low-latency data processing across multi-orbit satellite networks|supports|2026-04-04
+- IDIQ contract vehicles create procurement readiness without procurement commitment by pre-qualifying vendors before requirements exist|related|2026-04-17
+related:
+- IDIQ contract vehicles create procurement readiness without procurement commitment by pre-qualifying vendors before requirements exist
 ---
 
 # Golden Dome's Space Data Network requires distributed orbital data processing because sensor-to-shooter missile defense latency constraints make ground-based processing architecturally infeasible

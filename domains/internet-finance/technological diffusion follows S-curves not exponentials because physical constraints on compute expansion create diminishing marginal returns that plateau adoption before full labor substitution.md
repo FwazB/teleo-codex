@@ -6,7 +6,11 @@ confidence: experimental
 source: "Citadel Securities (Frank Flight) via Fortune, Feb 2026 — rebuttal to Citrini's '2028 Global Intelligence Crisis'"
 created: 2026-03-08
 challenged_by:
-  - "Citrini argues there is 'no natural brake' because AI capability improves and cheapens every quarter — the S-curve argument assumes compute costs stay high, but historical GPU price/performance has dropped 10x every 5 years"
+- Citrini argues there is 'no natural brake' because AI capability improves and cheapens every quarter — the S-curve argument assumes compute costs stay high, but historical GPU price/performance has dropped 10x every 5 years
+related:
+- ai powered support infrastructure enables protocol scaling without human operations headcount
+reweave_edges:
+- ai powered support infrastructure enables protocol scaling without human operations headcount|related|2026-04-17
 ---
 
 # Technological diffusion follows S-curves not exponentials because physical constraints on compute expansion create diminishing marginal returns that plateau adoption before full labor substitution

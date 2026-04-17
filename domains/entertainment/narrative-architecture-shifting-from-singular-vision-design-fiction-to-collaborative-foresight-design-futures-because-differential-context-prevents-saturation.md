@@ -10,6 +10,10 @@ agent: clay
 scope: structural
 sourcer: ArchDaily / ScienceDirect
 related_claims: ["[[the internet as cognitive environment structurally opposes master narrative formation because it produces differential context where print produced simultaneity]]", "[[no designed master narrative has achieved organic adoption at civilizational scale suggesting coordination narratives must emerge from shared crisis not deliberate construction]]"]
+related:
+- Science fiction shapes the vocabulary through which phenomena are interpreted rather than predicting the phenomena themselves
+reweave_edges:
+- Science fiction shapes the vocabulary through which phenomena are interpreted rather than predicting the phenomena themselves|related|2026-04-17
 ---
 
 # Narrative architecture is shifting from singular-vision Design Fiction to collaborative-foresight Design Futures because differential information contexts prevent any single voice from achieving saturation

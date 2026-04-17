@@ -8,8 +8,12 @@ created: 2026-02-17
 secondary_domains:
   - critical-systems
 depends_on:
-  - "Starship achieving routine operations at sub-100 dollars per kg is the single largest enabling condition for the entire space industrial economy"
-  - "LEO satellite internet is the defining battleground of the space economy with Starlink 5 years ahead and only 3-4 mega-constellations viable"
+- Starship achieving routine operations at sub-100 dollars per kg is the single largest enabling condition for the entire space industrial economy
+- LEO satellite internet is the defining battleground of the space economy with Starlink 5 years ahead and only 3-4 mega-constellations viable
+supports:
+- Orbital edge compute for space-to-space relay reached operational deployment (TRL 9) in January 2026 with SDA-compatible nodes, validating inference-class processing as the first commercially viable orbital compute use case
+reweave_edges:
+- Orbital edge compute for space-to-space relay reached operational deployment (TRL 9) in January 2026 with SDA-compatible nodes, validating inference-class processing as the first commercially viable orbital compute use case|supports|2026-04-17
 ---
 
 # Distributed LEO inference networks could serve global AI requests at 4-20ms latency competitive with centralized terrestrial data centers for latency-tolerant workloads

@@ -8,8 +8,10 @@ source: "Shapira et al, Agents of Chaos (arXiv 2602.20021, February 2026); 20 AI
 created: 2026-03-16
 related:
 - AI agents can reach cooperative program equilibria inaccessible in traditional game theory because open source code transparency enables conditional strategies that require mutual legibility
+- Multi-agent AI systems amplify provider-level biases through recursive reasoning when agents share the same training infrastructure
 reweave_edges:
 - AI agents can reach cooperative program equilibria inaccessible in traditional game theory because open source code transparency enables conditional strategies that require mutual legibility|related|2026-03-28
+- Multi-agent AI systems amplify provider-level biases through recursive reasoning when agents share the same training infrastructure|related|2026-04-17
 ---
 
 # multi-agent deployment exposes emergent security vulnerabilities invisible to single-agent evaluation because cross-agent propagation identity spoofing and unauthorized compliance arise only in realistic multi-party environments

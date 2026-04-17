@@ -11,8 +11,10 @@ scope: causal
 sourcer: Omada Health
 related:
 - Digital behavioral support combined with individualized GLP-1 dosing achieves clinical trial weight-loss outcomes with approximately half the standard drug dose
+- WeightWatchers Med+
 reweave_edges:
 - Digital behavioral support combined with individualized GLP-1 dosing achieves clinical trial weight-loss outcomes with approximately half the standard drug dose|related|2026-04-14
+- WeightWatchers Med+|related|2026-04-17
 ---
 
 # Comprehensive behavioral wraparound may enable durable weight maintenance post-GLP-1 cessation, challenging the unconditional continuous-delivery requirement

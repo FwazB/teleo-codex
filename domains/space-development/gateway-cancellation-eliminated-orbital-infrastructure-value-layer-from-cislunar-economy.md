@@ -14,6 +14,9 @@ related:
 - Commercial space stations are LEO ISS-replacement platforms not cislunar orbital nodes with no commercial entity planning a Gateway-equivalent waystation
 reweave_edges:
 - Commercial space stations are LEO ISS-replacement platforms not cislunar orbital nodes with no commercial entity planning a Gateway-equivalent waystation|related|2026-04-13
+- NASA's two-tier lunar architecture removes the cislunar orbital layer in favor of direct surface operations because Starship HLS eliminates the need for orbital transfer nodes|supports|2026-04-17
+supports:
+- NASA's two-tier lunar architecture removes the cislunar orbital layer in favor of direct surface operations because Starship HLS eliminates the need for orbital transfer nodes
 ---
 
 # Gateway's cancellation eliminated the orbital-infrastructure value layer from the cislunar economy, concentrating commercial opportunity in surface operations and ISRU

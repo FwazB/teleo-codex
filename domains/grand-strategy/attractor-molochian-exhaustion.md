@@ -6,10 +6,14 @@ confidence: experimental
 source: "Leo, synthesis of Scott Alexander Meditations on Moloch, Abdalla manuscript price-of-anarchy framework, Schmachtenberger metacrisis generator function concept, KB coordination failure claims"
 created: 2026-04-02
 depends_on:
-  - "coordination failures arise from individually rational strategies that produce collectively irrational outcomes because the Nash equilibrium of non-cooperation dominates when trust and enforcement are absent"
-  - "technology advances exponentially but coordination mechanisms evolve linearly creating a widening gap"
-  - "collective action fails by default because rational individuals free-ride on group efforts when they cannot be excluded from benefits regardless of contribution"
-  - "the alignment tax creates a structural race to the bottom because safety training costs capability and rational competitors skip it"
+- coordination failures arise from individually rational strategies that produce collectively irrational outcomes because the Nash equilibrium of non-cooperation dominates when trust and enforcement are absent
+- technology advances exponentially but coordination mechanisms evolve linearly creating a widening gap
+- collective action fails by default because rational individuals free-ride on group efforts when they cannot be excluded from benefits regardless of contribution
+- the alignment tax creates a structural race to the bottom because safety training costs capability and rational competitors skip it
+related:
+- attractor comfortable stagnation
+reweave_edges:
+- attractor comfortable stagnation|related|2026-04-17
 ---
 
 # Molochian Exhaustion is a stable negative civilizational attractor where competitive dynamics between rational actors systematically destroy shared value and it is the default basin humanity occupies when coordination mechanisms cannot scale with technological capability

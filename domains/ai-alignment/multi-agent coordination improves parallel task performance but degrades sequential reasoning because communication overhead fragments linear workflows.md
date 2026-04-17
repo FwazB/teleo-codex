@@ -11,8 +11,10 @@ depends_on:
 - subagent hierarchies outperform peer multi-agent architectures in practice because deployed systems consistently converge on one primary agent controlling specialized helpers
 related:
 - multi agent coordination delivers value only when three conditions hold simultaneously natural parallelism context overflow and adversarial verification value
+- Multi-agent AI systems amplify provider-level biases through recursive reasoning when agents share the same training infrastructure
 reweave_edges:
 - multi agent coordination delivers value only when three conditions hold simultaneously natural parallelism context overflow and adversarial verification value|related|2026-04-03
+- Multi-agent AI systems amplify provider-level biases through recursive reasoning when agents share the same training infrastructure|related|2026-04-17
 ---
 
 # Multi-agent coordination improves parallel task performance but degrades sequential reasoning because communication overhead fragments linear workflows

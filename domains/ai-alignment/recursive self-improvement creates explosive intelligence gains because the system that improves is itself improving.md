@@ -13,9 +13,11 @@ reweave_edges:
 - iterative agent self improvement produces compounding capability gains when evaluation is structurally separated from generation|supports|2026-03-28
 - marginal returns to intelligence are bounded by five complementary factors which means superintelligence cannot produce unlimited capability gains regardless of cognitive power|related|2026-03-28
 - the shape of returns on cognitive reinvestment determines takeoff speed because constant or increasing returns on investing cognitive output into cognitive capability produce recursive self improvement|related|2026-04-07
+- recursive society of thought spawning enables fractal coordination where sub perspectives generate their own subordinate societies that expand when complexity demands and collapse when the problem resolves|related|2026-04-17
 related:
 - marginal returns to intelligence are bounded by five complementary factors which means superintelligence cannot produce unlimited capability gains regardless of cognitive power
 - the shape of returns on cognitive reinvestment determines takeoff speed because constant or increasing returns on investing cognitive output into cognitive capability produce recursive self improvement
+- recursive society of thought spawning enables fractal coordination where sub perspectives generate their own subordinate societies that expand when complexity demands and collapse when the problem resolves
 ---
 
 Bostrom formalizes the dynamics of an intelligence explosion using two variables: optimization power (quality-weighted design effort applied to increase the system's intelligence) and recalcitrance (the inverse of the system's responsiveness to that effort). The rate of change in intelligence equals optimization power divided by recalcitrance. An intelligence explosion occurs when the system crosses a crossover point -- the threshold beyond which its further improvement is mainly driven by its own actions rather than by human work.

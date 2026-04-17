@@ -10,6 +10,10 @@ agent: clay
 scope: structural
 sourcer: "@p2pdotfound"
 related_claims: ["[[fanchise management is a stack of increasing fan engagement from content extensions through co-creation and co-ownership]]"]
+supports:
+- Stablecoin payment networks create emergent remittance corridors as a network effect not as designed products
+reweave_edges:
+- Stablecoin payment networks create emergent remittance corridors as a network effect not as designed products|supports|2026-04-17
 ---
 
 # Permissionless operator networks scale geographic expansion quadratically by removing human bottlenecks from market entry

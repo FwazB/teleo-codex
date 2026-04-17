@@ -13,9 +13,13 @@ related_claims: ["[[SpaceX vertical integration across launch broadband and manu
 supports:
 - Orbital data center governance gaps are activating faster than prior space sectors as astronomers challenged SpaceX's 1M satellite filing before the public comment period closed
 - Blue Origin's Project Sunrise filing signals an emerging SpaceX/Blue Origin duopoly in orbital compute infrastructure mirroring their launch market structure where vertical integration creates insurmountable competitive moats
+- Vertical integration is the primary mechanism by which commercial space companies bypass the demand threshold problem by creating captive internal demand rather than waiting for independent commercial demand to emerge
+- Vertical integration solves the demand threshold problem in commercial space by creating captive internal demand rather than waiting for independent commercial markets to emerge
 reweave_edges:
 - Orbital data center governance gaps are activating faster than prior space sectors as astronomers challenged SpaceX's 1M satellite filing before the public comment period closed|supports|2026-04-11
 - Blue Origin's Project Sunrise filing signals an emerging SpaceX/Blue Origin duopoly in orbital compute infrastructure mirroring their launch market structure where vertical integration creates insurmountable competitive moats|supports|2026-04-12
+- Vertical integration is the primary mechanism by which commercial space companies bypass the demand threshold problem by creating captive internal demand rather than waiting for independent commercial demand to emerge|supports|2026-04-17
+- Vertical integration solves the demand threshold problem in commercial space by creating captive internal demand rather than waiting for independent commercial markets to emerge|supports|2026-04-17
 ---
 
 # SpaceX's 1 million orbital data center satellite filing represents vertical integration at unprecedented scale creating captive Starship demand 200x larger than Starlink

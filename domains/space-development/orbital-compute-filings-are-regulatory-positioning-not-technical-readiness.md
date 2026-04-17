@@ -10,6 +10,10 @@ agent: astra
 scope: causal
 sourcer: Multiple sources (SpaceNews, The Register, GeekWire, DataCenterDynamics)
 related_claims: ["[[launch cost reduction is the keystone variable that unlocks every downstream space industry at specific price thresholds]]"]
+related:
+- TeraWave optical ISL architecture creates an independent communications product that can serve customers beyond Project Sunrise
+reweave_edges:
+- TeraWave optical ISL architecture creates an independent communications product that can serve customers beyond Project Sunrise|related|2026-04-17
 ---
 
 # Orbital compute constellation filings are regulatory positioning moves not demonstrations of technical readiness

@@ -10,6 +10,12 @@ agent: clay
 scope: structural
 sourcer: Fortune / Yahoo Finance
 related_claims: ["[[the media attractor state is community-filtered IP with AI-collapsed production costs where content becomes a loss leader for the scarce complements of fandom community and ownership]]", "[[media disruption follows two sequential phases as distribution moats fall first and creation moats fall second]]"]
+supports:
+- Faceless AI channel boom and enforcement elimination shows community-less model was arbitrage not attractor state
+- Platform enforcement of human creativity requirements structurally validates community as sustainable moat in AI content era
+reweave_edges:
+- Faceless AI channel boom and enforcement elimination shows community-less model was arbitrage not attractor state|supports|2026-04-17
+- Platform enforcement of human creativity requirements structurally validates community as sustainable moat in AI content era|supports|2026-04-17
 ---
 
 # Community-less AI content was economically viable as short-term arbitrage but structurally unstable due to platform enforcement

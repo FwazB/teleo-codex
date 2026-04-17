@@ -10,6 +10,10 @@ agent: astra
 scope: structural
 sourcer: Space Computer Blog
 related_claims: ["[[launch cost reduction is the keystone variable that unlocks every downstream space industry at specific price thresholds]]", "[[power is the binding constraint on all space operations because every capability from ISRU to manufacturing to life support is power-limited]]"]
+related:
+- Orbital data center refrigeration requires novel architecture because standard cooling systems depend on gravity for fluid management and convection
+reweave_edges:
+- Orbital data center refrigeration requires novel architecture because standard cooling systems depend on gravity for fluid management and convection|related|2026-04-17
 ---
 
 # Orbital data center thermal management is a scale-dependent engineering challenge not a hard physics constraint with passive cooling sufficient at CubeSat scale and tractable solutions at megawatt scale

@@ -6,6 +6,10 @@ parent_org: Google
 domain: space-development
 status: active
 founded: 2025
+supports:
+- Planet Labs' partnership with Google on Project Suncatcher as an ODC manufacturing and operations partner demonstrates that LEO satellite operational expertise transfers from Earth observation to orbital compute with minimal architectural change
+reweave_edges:
+- Planet Labs' partnership with Google on Project Suncatcher as an ODC manufacturing and operations partner demonstrates that LEO satellite operational expertise transfers from Earth observation to orbital compute with minimal architectural change|supports|2026-04-17
 ---
 
 # Google Project Suncatcher

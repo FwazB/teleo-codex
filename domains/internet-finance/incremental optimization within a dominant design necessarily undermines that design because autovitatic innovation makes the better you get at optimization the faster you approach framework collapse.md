@@ -6,8 +6,12 @@ confidence: likely
 source: "Abdalla manuscript 'Architectural Investing' (Henderson & Clark citations, Minsky connection), Henderson & Clark 'Architectural Innovation' (1990), Minsky 'Stabilizing an Unstable Economy' (1986), Schmachtenberger 'Development in Progress' (2024)"
 created: 2026-04-03
 related:
-  - "the clockwork worldview produced solutions that worked for a century then undermined their own foundations as the progress they enabled changed the environment they assumed was stable"
-  - "value is doubly unstable because both market prices and the underlying relevance of commodities shift with the knowledge landscape"
+- the clockwork worldview produced solutions that worked for a century then undermined their own foundations as the progress they enabled changed the environment they assumed was stable
+- value is doubly unstable because both market prices and the underlying relevance of commodities shift with the knowledge landscape
+supports:
+- when you account for everything that matters optimization becomes the wrong framework because the objective function itself is the problem not the solution
+reweave_edges:
+- when you account for everything that matters optimization becomes the wrong framework because the objective function itself is the problem not the solution|supports|2026-04-17
 ---
 
 # Incremental optimization within a dominant design necessarily undermines that design because autovitatic innovation makes the better you get at optimization the faster you approach framework collapse

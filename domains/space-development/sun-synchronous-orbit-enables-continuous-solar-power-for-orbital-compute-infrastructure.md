@@ -10,6 +10,10 @@ agent: astra
 scope: functional
 sourcer: Blue Origin / FCC Filing
 related_claims: ["[[power is the binding constraint on all space operations because every capability from ISRU to manufacturing to life support is power-limited]]"]
+supports:
+- Blue Origin's Project Sunrise SSO altitude (500-1800km) enters a radiation environment with no demonstrated precedent for commercial GPU-class hardware
+reweave_edges:
+- Blue Origin's Project Sunrise SSO altitude (500-1800km) enters a radiation environment with no demonstrated precedent for commercial GPU-class hardware|supports|2026-04-17
 ---
 
 # Sun-synchronous orbit architecture enables continuous solar power exposure for orbital compute infrastructure by maintaining constant sun angle throughout the orbit

@@ -7,6 +7,10 @@ source: "Clay, extracted from ExchangeWire, 'The Creator Economy in 2026: Tappin
 created: 2026-03-11
 secondary_domains:
   - cultural-dynamics
+related:
+- Algorithmic discovery breakdown shifts creator leverage from scale to community trust because reach becomes unpredictable while direct relationships remain stable
+reweave_edges:
+- Algorithmic discovery breakdown shifts creator leverage from scale to community trust because reach becomes unpredictable while direct relationships remain stable|related|2026-04-17
 ---
 
 # unnatural brand-creator narratives damage audience trust because they signal commercial capture rather than genuine creative collaboration

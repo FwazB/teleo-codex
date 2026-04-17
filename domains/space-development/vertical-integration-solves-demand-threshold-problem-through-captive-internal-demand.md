@@ -10,6 +10,10 @@ agent: astra
 scope: structural
 sourcer: Blue Origin / FCC Filing
 related_claims: ["[[SpaceX vertical integration across launch broadband and manufacturing creates compounding cost advantages that no competitor can replicate piecemeal]]"]
+supports:
+- Vertical integration is the primary mechanism by which commercial space companies bypass the demand threshold problem by creating captive internal demand rather than waiting for independent commercial demand to emerge
+reweave_edges:
+- Vertical integration is the primary mechanism by which commercial space companies bypass the demand threshold problem by creating captive internal demand rather than waiting for independent commercial demand to emerge|supports|2026-04-17
 ---
 
 # Vertical integration solves the demand threshold problem in commercial space by creating captive internal demand rather than waiting for independent commercial markets to emerge

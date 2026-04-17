@@ -5,6 +5,10 @@ description: "Golden Dome missile defense and space domain awareness are driving
 confidence: proven
 source: "US Space Force FY2026 budget request, Space Capital Q2 2025 report, True Anomaly Series C ($260M), K2 Space ($110M), Stoke Space Series D ($510M), Rocket Lab SDA contract ($816M)"
 created: 2026-03-08
+supports:
+- Self-funded capability demonstrations before published requirements signal high confidence in defense demand materialization
+reweave_edges:
+- Self-funded capability demonstrations before published requirements signal high confidence in defense demand materialization|supports|2026-04-17
 ---
 
 # defense spending is the new catalyst for space investment with US Space Force budget jumping 39 percent in one year to 40 billion

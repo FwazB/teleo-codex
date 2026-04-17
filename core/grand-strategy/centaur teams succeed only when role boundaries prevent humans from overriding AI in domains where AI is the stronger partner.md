@@ -7,10 +7,14 @@ confidence: experimental
 source: "Synthesis by Leo from: centaur team claim (Kasparov); HITL degradation claim (Wachter/Patil, Stanford-Harvard study); AI scribe adoption (Bessemer 2026); alignment scalable oversight claims"
 created: 2026-03-07
 depends_on:
-  - "centaur team performance depends on role complementarity not mere human-AI combination"
-  - "human-in-the-loop clinical AI degrades to worse-than-AI-alone because physicians both de-skill from reliance and introduce errors when overriding correct outputs"
-  - "AI scribes reached 92 percent provider adoption in under 3 years because documentation is the rare healthcare workflow where AI value is immediate unambiguous and low-risk"
-  - "scalable oversight degrades rapidly as capability gaps grow with debate achieving only 50 percent success at moderate gaps"
+- centaur team performance depends on role complementarity not mere human-AI combination
+- human-in-the-loop clinical AI degrades to worse-than-AI-alone because physicians both de-skill from reliance and introduce errors when overriding correct outputs
+- AI scribes reached 92 percent provider adoption in under 3 years because documentation is the rare healthcare workflow where AI value is immediate unambiguous and low-risk
+- scalable oversight degrades rapidly as capability gaps grow with debate achieving only 50 percent success at moderate gaps
+supports:
+- Does human oversight improve or degrade AI clinical decision-making?
+reweave_edges:
+- Does human oversight improve or degrade AI clinical decision-making?|supports|2026-04-17
 ---
 
 # centaur teams succeed only when role boundaries prevent humans from overriding AI in domains where AI is the stronger partner

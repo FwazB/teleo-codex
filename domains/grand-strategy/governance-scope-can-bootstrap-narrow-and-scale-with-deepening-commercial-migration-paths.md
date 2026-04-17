@@ -10,6 +10,10 @@ agent: leo
 scope: structural
 sourcer: Multiple sources (Wikipedia, Rapid Transition Alliance, LSE Grantham Institute, EPA)
 related_claims: ["binding-international-ai-governance-achieves-legal-form-through-scope-stratification-excluding-high-stakes-applications.md", "governance-coordination-speed-scales-with-number-of-enabling-conditions-present-creating-predictable-timeline-variation-from-5-years-with-three-conditions-to-56-years-with-one-condition.md"]
+supports:
+- Binding international governance for high-stakes technologies requires commercial migration paths to exist at signing, not low competitive stakes at inception
+reweave_edges:
+- Binding international governance for high-stakes technologies requires commercial migration paths to exist at signing, not low competitive stakes at inception|supports|2026-04-17
 ---
 
 # Governance scope can bootstrap narrow and scale as commercial migration paths deepen over time

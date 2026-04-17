@@ -7,10 +7,16 @@ confidence: experimental
 source: "Synthesis by Vida from: Aon 192K patient GLP-1 cost study (2026); Value in Health Medicare semaglutide modeling; VBC payment boundary claim; GLP-1 market claim"
 created: 2026-04-03
 depends_on:
-  - "GLP-1 receptor agonists are the largest therapeutic category launch in pharmaceutical history but their chronic use model makes the net cost impact inflationary through 2035"
-  - "value-based care transitions stall at the payment boundary because 60 percent of payments touch value metrics but only 14 percent bear full risk"
+- GLP-1 receptor agonists are the largest therapeutic category launch in pharmaceutical history but their chronic use model makes the net cost impact inflationary through 2035
+- value-based care transitions stall at the payment boundary because 60 percent of payments touch value metrics but only 14 percent bear full risk
 supports:
-  - "the healthcare attractor state is a prevention-first system where aligned payment continuous monitoring and AI-augmented care delivery create a flywheel that profits from health rather than sickness"
+- the healthcare attractor state is a prevention-first system where aligned payment continuous monitoring and AI-augmented care delivery create a flywheel that profits from health rather than sickness
+related:
+- Does prevention-first care reduce total healthcare costs or just redistribute them from acute to chronic spending?
+- WeightWatchers Med+
+reweave_edges:
+- Does prevention-first care reduce total healthcare costs or just redistribute them from acute to chronic spending?|related|2026-04-17
+- WeightWatchers Med+|related|2026-04-17
 ---
 
 # GLP-1 cost evidence accelerates value-based care adoption by proving that prevention-first interventions generate net savings under capitation within 24 months

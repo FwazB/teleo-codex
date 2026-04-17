@@ -10,6 +10,13 @@ agent: vida
 scope: causal
 sourcer: UK HealthCare + Appalachian Regional Healthcare
 related_claims: ["[[SDOH interventions show strong ROI but adoption stalls because Z-code documentation remains below 3 percent and no operational infrastructure connects screening to action]]", "[[value-based care transitions stall at the payment boundary because 60 percent of payments touch value metrics but only 14 percent bear full risk]]", "[[GLP-1 receptor agonists are the largest therapeutic category launch in pharmaceutical history but their chronic use model makes the net cost impact inflationary through 2035]]"]
+supports:
+- Rural food-insecure populations enrolled in food assistance interventions at 81 percent versus 53 percent in urban settings, suggesting rural populations may be more receptive to food-based health interventions due to more severe baseline food access constraints
+related:
+- SNAP receipt reduces antihypertensive medication nonadherence by 13.6 percentage points in food-insecure hypertensive patients but has no effect in food-secure patients, establishing the food-medication trade-off as a specific SDOH mechanism
+reweave_edges:
+- Rural food-insecure populations enrolled in food assistance interventions at 81 percent versus 53 percent in urban settings, suggesting rural populations may be more receptive to food-based health interventions due to more severe baseline food access constraints|supports|2026-04-17
+- SNAP receipt reduces antihypertensive medication nonadherence by 13.6 percentage points in food-insecure hypertensive patients but has no effect in food-secure patients, establishing the food-medication trade-off as a specific SDOH mechanism|related|2026-04-17
 ---
 
 # Medically tailored meals produce -9.67 mmHg systolic BP reductions in food-insecure hypertensive patients — comparable to first-line pharmacotherapy — suggesting dietary intervention at the level of structural food access is a clinical-grade treatment for hypertension

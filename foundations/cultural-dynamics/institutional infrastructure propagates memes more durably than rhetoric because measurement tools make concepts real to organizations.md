@@ -6,6 +6,10 @@ created: 2026-02-17
 source: "Web research compilation, February 2026"
 confidence: likely
 tradition: "applied memetics, institutional design, sustainability history"
+supports:
+- Narrative produces material civilizational outcomes only when coupled with institutional propagation infrastructure because narrative alone shifts sentiment but fails to overcome institutionalized norms
+reweave_edges:
+- Narrative produces material civilizational outcomes only when coupled with institutional propagation infrastructure because narrative alone shifts sentiment but fails to overcome institutionalized norms|supports|2026-04-17
 ---
 
 The journey of "sustainability" from fringe environmentalism to corporate mandate is a masterclass in institutional memetic engineering. The Brundtland Commission in 1987 defined "sustainable development" as development that "meets the needs of the present without compromising the ability of future generations to meet their own needs" -- brilliant memetic engineering that reframed environmentalism in economic language, making it legible to policymakers and business leaders. But the real propagation mechanism was infrastructure, not rhetoric.

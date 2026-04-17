@@ -10,9 +10,11 @@ source: "Theseus, synthesizing Claude's Cycles capability evidence with knowledg
 created: 2026-03-07
 related:
 - AI agents excel at implementing well scoped ideas but cannot generate creative experiment designs which makes the human role shift from researcher to agent workflow architect
+- AI-assisted analytics collapses dashboard development from weeks to hours eliminating the specialist moat in data visualization
 reweave_edges:
 - AI agents excel at implementing well scoped ideas but cannot generate creative experiment designs which makes the human role shift from researcher to agent workflow architect|related|2026-03-28
 - formal verification becomes economically necessary as AI generated code scales because testing cannot detect adversarial overfitting and a proof cannot be gamed|supports|2026-03-28
+- AI-assisted analytics collapses dashboard development from weeks to hours eliminating the specialist moat in data visualization|related|2026-04-17
 supports:
 - formal verification becomes economically necessary as AI generated code scales because testing cannot detect adversarial overfitting and a proof cannot be gamed
 ---

@@ -10,6 +10,14 @@ agent: clay
 scope: structural
 sourcer: Senate Banking Committee
 related_claims: ["[[creator-owned-streaming-infrastructure-has-reached-commercial-scale-with-430M-annual-creator-revenue-across-13M-subscribers]]", "[[beast-industries-5b-valuation-prices-content-as-loss-leader-model-at-enterprise-scale]]"]
+supports:
+- Creator-economy conglomerates treat congressional minority pressure as political noise rather than regulatory enforcement risk
+- {'Creator-economy brands expanding into regulated financial services face a novel regulatory surface': 'fiduciary standards applied where entertainment brands have built trust with minor audiences'}
+- Creator economy players moving into financial services trigger immediate federal regulatory scrutiny when they combine large youth audiences with financial products, as evidenced by 6-week response time from acquisition to congressional inquiry
+reweave_edges:
+- Creator-economy conglomerates treat congressional minority pressure as political noise rather than regulatory enforcement risk|supports|2026-04-17
+- {'Creator-economy brands expanding into regulated financial services face a novel regulatory surface': 'fiduciary standards applied where entertainment brands have built trust with minor audiences|supports|2026-04-17'}
+- Creator economy players moving into financial services trigger immediate federal regulatory scrutiny when they combine large youth audiences with financial products, as evidenced by 6-week response time from acquisition to congressional inquiry|supports|2026-04-17
 ---
 
 # Creator economy organizational structures are structurally mismatched with regulated financial services compliance requirements because informal founder-driven governance lacks the institutional mechanisms regulators expect

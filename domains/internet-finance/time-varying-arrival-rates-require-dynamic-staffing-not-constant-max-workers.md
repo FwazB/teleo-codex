@@ -5,6 +5,10 @@ description: "Replacing non-stationary arrival rates with constant staffing lead
 confidence: proven
 source: "Whitt et al., 'Staffing a Service System with Non-Poisson Non-Stationary Arrivals', Cambridge Core, 2016"
 created: 2026-03-11
+related:
+- backpressure prevents pipeline failure by creating feedback loop between consumer capacity and producer rate
+reweave_edges:
+- backpressure prevents pipeline failure by creating feedback loop between consumer capacity and producer rate|related|2026-04-17
 ---
 
 # Time-varying arrival rates require dynamic staffing not constant MAX_WORKERS because using average or maximum rates as constants creates systematic misallocation across the arrival cycle

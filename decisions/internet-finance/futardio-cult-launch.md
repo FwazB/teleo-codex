@@ -15,6 +15,10 @@ summary: "Futardio cult raised via MetaDAO ICO — funds for fan merch, token li
 tracked_by: rio
 created: 2026-03-24
 source_archive: "inbox/archive/2026-03-03-futardio-launch-futardio-cult.md"
+related:
+- {'Avici': 'Futardio Launch'}
+reweave_edges:
+- {'Avici': 'Futardio Launch|related|2026-04-17'}
 ---
 
 # Futardio Cult: Futardio Launch

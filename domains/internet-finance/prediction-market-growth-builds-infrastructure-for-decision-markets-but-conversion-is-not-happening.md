@@ -6,6 +6,10 @@ description: "Prediction markets grew from $15.8B to $63.5B annual volume (2024-
 confidence: likely
 source: "Messari (@0xWeiler valuation thread, Mar 2026), CertiK 2025 report, Pine Analytics MetaDAO Q4 2025 report, Robin Hanson (Overcoming Bias 2025)"
 created: 2026-03-26
+related:
+- Augur
+reweave_edges:
+- Augur|related|2026-04-17
 ---
 
 # Prediction market growth builds infrastructure for decision markets but the conversion is not happening

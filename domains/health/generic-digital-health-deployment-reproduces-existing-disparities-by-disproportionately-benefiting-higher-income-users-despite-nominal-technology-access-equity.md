@@ -13,8 +13,10 @@ attribution:
       context: "Adepoju et al. 2024, PMC11450565"
 related:
 - Tailored digital health interventions achieve clinically significant systolic BP reductions at 12 months in US populations experiencing health disparities, but the effect is conditional on design specificity for these populations rather than generic deployment
+- Rural food-insecure populations enrolled in food assistance interventions at 81 percent versus 53 percent in urban settings, suggesting rural populations may be more receptive to food-based health interventions due to more severe baseline food access constraints
 reweave_edges:
 - Tailored digital health interventions achieve clinically significant systolic BP reductions at 12 months in US populations experiencing health disparities, but the effect is conditional on design specificity for these populations rather than generic deployment|related|2026-04-07
+- Rural food-insecure populations enrolled in food assistance interventions at 81 percent versus 53 percent in urban settings, suggesting rural populations may be more receptive to food-based health interventions due to more severe baseline food access constraints|related|2026-04-17
 ---
 
 # Generic digital health deployment reproduces existing disparities by disproportionately benefiting higher-income, higher-education users despite nominal technology access equity, because health literacy and navigation barriers concentrate digital health benefits upward

@@ -12,8 +12,12 @@ sourcer: SpaceNews
 related_claims: ["[[space governance gaps are widening not narrowing because technology advances exponentially while institutional design advances linearly]]", "[[governments are transitioning from space system builders to space service buyers which structurally advantages nimble commercial providers]]", "[[commercial space stations are the next infrastructure bet as ISS retirement creates a void that 4 companies are racing to fill by 2030]]"]
 supports:
 - Commercial station capital concentrates in the strongest contender rather than diversifying across the sector when government anchor customer commitments are uncertain
+- NASA CLD Phase 2 funding freeze creates existential risk for design-phase programs that lack private capital to self-fund manufacturing transition
+- Policy-driven funding freezes can be as damaging to commercial space program timelines as technical delays because they create capital formation uncertainty
 reweave_edges:
 - Commercial station capital concentrates in the strongest contender rather than diversifying across the sector when government anchor customer commitments are uncertain|supports|2026-04-10
+- NASA CLD Phase 2 funding freeze creates existential risk for design-phase programs that lack private capital to self-fund manufacturing transition|supports|2026-04-17
+- Policy-driven funding freezes can be as damaging to commercial space program timelines as technical delays because they create capital formation uncertainty|supports|2026-04-17
 ---
 
 # Anchor customer uncertainty is now the binding constraint for commercial station programs not technical capability or launch costs

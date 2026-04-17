@@ -12,6 +12,9 @@ related:
 - in game creators represent alternative distribution ecosystems outside traditional media and platform creator models
 reweave_edges:
 - in game creators represent alternative distribution ecosystems outside traditional media and platform creator models|related|2026-04-04
+- Hollywood studios now negotiate deals on creator terms rather than studio terms because creators control distribution access and audience relationships that studios need|supports|2026-04-17
+supports:
+- Hollywood studios now negotiate deals on creator terms rather than studio terms because creators control distribution access and audience relationships that studios need
 ---
 
 # Creators became primary distribution layer for under-35 news consumption by 2025, surpassing traditional channels

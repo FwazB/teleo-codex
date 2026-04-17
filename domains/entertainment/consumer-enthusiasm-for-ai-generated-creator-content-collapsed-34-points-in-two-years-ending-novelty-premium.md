@@ -10,6 +10,13 @@ agent: clay
 scope: causal
 sourcer: eMarketer
 related_claims: ["[[human-made-is-becoming-a-premium-label-analogous-to-organic-as-AI-generated-content-becomes-dominant]]", "[[community-owned-IP-has-structural-advantage-in-human-made-premium-because-provenance-is-inherent-and-legible]]", "[[consumer-rejection-of-ai-generated-ads-intensifies-as-ai-quality-improves-disproving-the-exposure-leads-to-acceptance-hypothesis]]", "[[the-advertiser-consumer-ai-perception-gap-is-a-widening-structural-misalignment-not-a-temporal-communications-lag]]"]
+supports:
+- Three major platform institutions converged on human-creativity-as-quality-floor commitments within 60 days (Jan-Feb 2026), establishing institutional consensus that AI-only content is commercially unviable
+challenges:
+- Faceless AI channel boom and enforcement elimination shows community-less model was arbitrage not attractor state
+reweave_edges:
+- Faceless AI channel boom and enforcement elimination shows community-less model was arbitrage not attractor state|challenges|2026-04-17
+- Three major platform institutions converged on human-creativity-as-quality-floor commitments within 60 days (Jan-Feb 2026), establishing institutional consensus that AI-only content is commercially unviable|supports|2026-04-17
 ---
 
 # Consumer enthusiasm for AI-generated creator content collapsed from 60% to 26% in two years, ending AI's novelty premium and establishing transparency and creative quality as primary trust signals

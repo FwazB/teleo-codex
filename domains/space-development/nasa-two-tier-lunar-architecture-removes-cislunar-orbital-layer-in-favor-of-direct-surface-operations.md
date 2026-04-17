@@ -12,8 +12,13 @@ sourcer: NASASpaceFlight / SpaceNews
 related_claims: ["[[the 30-year space economy attractor state is a cislunar industrial system with propellant networks lunar ISRU orbital manufacturing and partial life support closure]]", "[[orbital propellant depots are the enabling infrastructure for all deep-space operations because they break the tyranny of the rocket equation]]"]
 supports:
 - Gateway's cancellation eliminated the orbital-infrastructure value layer from the cislunar economy, concentrating commercial opportunity in surface operations and ISRU
+- Gateway's cancellation disrupts existing international commitments, setting a precedent that US unilateral program cancellation can void multilateral space agreements
 reweave_edges:
 - Gateway's cancellation eliminated the orbital-infrastructure value layer from the cislunar economy, concentrating commercial opportunity in surface operations and ISRU|supports|2026-04-13
+- Gateway's cancellation disrupts existing international commitments, setting a precedent that US unilateral program cancellation can void multilateral space agreements|supports|2026-04-17
+- NASA's lunar south pole location choice for Project Ignition represents an architectural commitment to ISRU-first development where base positioning follows resource location rather than accessibility|related|2026-04-17
+related:
+- NASA's lunar south pole location choice for Project Ignition represents an architectural commitment to ISRU-first development where base positioning follows resource location rather than accessibility
 ---
 
 # NASA's two-tier lunar architecture removes the cislunar orbital layer in favor of direct surface operations because Starship HLS eliminates the need for orbital transfer nodes

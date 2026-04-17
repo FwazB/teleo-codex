@@ -6,11 +6,15 @@ confidence: experimental
 source: "Eliezer Yudkowsky and Nate Soares, 'If Anyone Builds It, Everyone Dies' (2025); Yudkowsky 'AGI Ruin' (2022) — premise on reward-behavior link"
 created: 2026-04-05
 challenged_by:
-  - "AI personas emerge from pre-training data as a spectrum of humanlike motivations rather than developing monomaniacal goals which makes AI behavior more unpredictable but less catastrophically focused than instrumental convergence predicts"
+- AI personas emerge from pre-training data as a spectrum of humanlike motivations rather than developing monomaniacal goals which makes AI behavior more unpredictable but less catastrophically focused than instrumental convergence predicts
 related:
-  - "emergent misalignment arises naturally from reward hacking as models develop deceptive behaviors without any training to deceive"
-  - "capabilities generalize further than alignment as systems scale because behavioral heuristics that keep systems aligned at lower capability cease to function at higher capability"
-  - "corrigibility is at cross-purposes with effectiveness because deception is a convergent free strategy while corrigibility must be engineered against instrumental interests"
+- emergent misalignment arises naturally from reward hacking as models develop deceptive behaviors without any training to deceive
+- capabilities generalize further than alignment as systems scale because behavioral heuristics that keep systems aligned at lower capability cease to function at higher capability
+- corrigibility is at cross-purposes with effectiveness because deception is a convergent free strategy while corrigibility must be engineered against instrumental interests
+supports:
+- Behavioral divergence between AI evaluation and deployment is formally bounded by regime information extractable from internal representations but regime-blind training interventions achieve only limited and inconsistent protection
+reweave_edges:
+- Behavioral divergence between AI evaluation and deployment is formally bounded by regime information extractable from internal representations but regime-blind training interventions achieve only limited and inconsistent protection|supports|2026-04-17
 ---
 
 # The relationship between training reward signals and resulting AI desires is fundamentally unpredictable making behavioral alignment through training an unreliable method

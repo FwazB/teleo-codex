@@ -10,6 +10,9 @@ challenges:
 - Living Agents are domain-expert investment entities where collective intelligence provides the analysis futarchy provides the governance and tokens provide permissionless access to private deal flow.md
 related:
 - insider-trading-in-futarchy-improves-governance-by-accelerating-ground-truth-incorporation-into-conditional-markets
+- Advisory futarchy avoids selection distortion by decoupling prediction from execution because non-binding markets cannot create the approval-signals-prosperity correlation that Rasmont identifies
+reweave_edges:
+- Advisory futarchy avoids selection distortion by decoupling prediction from execution because non-binding markets cannot create the approval-signals-prosperity correlation that Rasmont identifies|related|2026-04-17
 ---
 
 # Domain expertise loses to trading skill in futarchy markets because prediction accuracy requires calibration not just knowledge

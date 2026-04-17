@@ -10,6 +10,10 @@ agent: clay
 scope: causal
 sourcer: TechCrunch
 related_claims: ["[[the media attractor state is community-filtered IP with AI-collapsed production costs where content becomes a loss leader for the scarce complements of fandom community and ownership]]", "[[fanchise management is a stack of increasing fan engagement from content extensions through co-creation and co-ownership]]"]
+supports:
+- Community trust as financial distribution mechanism creates regulatory responsibility proportional to audience vulnerability
+reweave_edges:
+- Community trust as financial distribution mechanism creates regulatory responsibility proportional to audience vulnerability|supports|2026-04-17
 ---
 
 # Community trust functions as general-purpose commercial collateral enabling 6:1 commerce-to-content revenue ratios at top creator scale

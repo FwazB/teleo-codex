@@ -6,6 +6,13 @@ created: 2026-02-21
 source: "Master Narratives Theory research synthesis -- cross-referencing Ansary, Toynbee, historical case studies"
 confidence: likely
 tradition: "cultural history, narrative theory, social theory"
+supports:
+- Narrative architecture is shifting from singular-vision Design Fiction to collaborative-foresight Design Futures because differential information contexts prevent any single voice from achieving saturation
+related:
+- Narrative produces material civilizational outcomes only when coupled with institutional propagation infrastructure because narrative alone shifts sentiment but fails to overcome institutionalized norms
+reweave_edges:
+- Narrative architecture is shifting from singular-vision Design Fiction to collaborative-foresight Design Futures because differential information contexts prevent any single voice from achieving saturation|supports|2026-04-17
+- Narrative produces material civilizational outcomes only when coupled with institutional propagation infrastructure because narrative alone shifts sentiment but fails to overcome institutionalized norms|related|2026-04-17
 ---
 
 # no designed master narrative has achieved organic adoption at civilizational scale suggesting coordination narratives must emerge from shared crisis not deliberate construction

@@ -13,9 +13,13 @@ related_claims: ["[[defense spending is the new catalyst for space investment wi
 supports:
 - Commercial orbital data center interoperability with SDA Tranche 1 optical communications standards reflects deliberate architectural alignment between commercial ODC and operational defense space computing
 - Golden Dome's Space Data Network requires distributed orbital data processing because sensor-to-shooter missile defense latency constraints make ground-based processing architecturally infeasible
+- Satellite bus platforms are architecturally agnostic between defense and commercial applications enabling dual-use business models
+- SDA Tranche 1 interoperability standards built into commercial ODC nodes from day one create deliberate dual-use architecture where defense requirements shape commercial orbital compute development
 reweave_edges:
 - Commercial orbital data center interoperability with SDA Tranche 1 optical communications standards reflects deliberate architectural alignment between commercial ODC and operational defense space computing|supports|2026-04-04
 - Golden Dome's Space Data Network requires distributed orbital data processing because sensor-to-shooter missile defense latency constraints make ground-based processing architecturally infeasible|supports|2026-04-04
+- Satellite bus platforms are architecturally agnostic between defense and commercial applications enabling dual-use business models|supports|2026-04-17
+- SDA Tranche 1 interoperability standards built into commercial ODC nodes from day one create deliberate dual-use architecture where defense requirements shape commercial orbital compute development|supports|2026-04-17
 ---
 
 # Military and commercial space architectures are converging on the same distributed orbital compute design because both require low-latency data processing across multi-orbit satellite networks

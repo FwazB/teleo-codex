@@ -5,6 +5,10 @@ description: "The gaming industrys growth came from commercializing emergent fan
 confidence: likely
 source: "Doug Shapiro, 'IP as Platform', The Mediator (Substack)"
 created: 2026-03-01
+related:
+- Creator IP that persists independent of the creator's personal brand is the emerging structural advantage in the creator economy because it enables revenue streams that survive beyond individual creator burnout or platform shifts
+reweave_edges:
+- Creator IP that persists independent of the creator's personal brand is the emerging structural advantage in the creator economy because it enables revenue streams that survive beyond individual creator burnout or platform shifts|related|2026-04-17
 ---
 
 # entertainment IP should be treated as a multi-sided platform that enables fan creation rather than a unidirectional broadcast asset

@@ -10,6 +10,10 @@ agent: theseus
 scope: structural
 sourcer: "@METR_evals"
 related_claims: ["[[pre-deployment-AI-evaluations-do-not-predict-real-world-risk-creating-institutional-governance-built-on-unreliable-foundations]]"]
+supports:
+- The benchmark-reality gap creates an epistemic coordination failure in AI governance because algorithmic evaluation systematically overstates operational capability, making threshold-based coordination structurally miscalibrated even when all actors act in good faith
+reweave_edges:
+- The benchmark-reality gap creates an epistemic coordination failure in AI governance because algorithmic evaluation systematically overstates operational capability, making threshold-based coordination structurally miscalibrated even when all actors act in good faith|supports|2026-04-17
 ---
 
 # AI capability benchmarks exhibit 50% volatility between versions making governance thresholds derived from them unreliable moving targets

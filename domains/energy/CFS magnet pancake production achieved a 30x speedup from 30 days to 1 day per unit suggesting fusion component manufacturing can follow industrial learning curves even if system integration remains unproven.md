@@ -7,9 +7,14 @@ source: "Astra, CFS fusion deep dive April 2026; CFS Tokamak Times blog, TechCru
 created: 2026-04-06
 secondary_domains: ["manufacturing"]
 depends_on:
-  - "Commonwealth Fusion Systems is the best-capitalized private fusion company with 2.86B raised and the clearest technical moat from HTS magnets but faces a decade-long gap between SPARC demonstration and commercial revenue"
-  - "high-temperature superconducting magnets collapse tokamak economics because magnetic confinement scales as B to the fourth power making compact fusion devices viable for the first time"
-challenged_by: ["manufacturing speed on identical components does not predict ability to handle integration challenges when 18 magnets, vacuum vessel, cryostat, and plasma heating systems must work together as a precision instrument — ITER's delays happened at integration not component manufacturing"]
+- Commonwealth Fusion Systems is the best-capitalized private fusion company with 2.86B raised and the clearest technical moat from HTS magnets but faces a decade-long gap between SPARC demonstration and commercial revenue
+- high-temperature superconducting magnets collapse tokamak economics because magnetic confinement scales as B to the fourth power making compact fusion devices viable for the first time
+challenged_by:
+- manufacturing speed on identical components does not predict ability to handle integration challenges when 18 magnets, vacuum vessel, cryostat, and plasma heating systems must work together as a precision instrument — ITER's delays happened at integration not component manufacturing
+related:
+- CFS HTS magnet manufacturing is a platform business that generates revenue from competitors and adjacent industries making CFS profitable regardless of which fusion approach wins
+reweave_edges:
+- CFS HTS magnet manufacturing is a platform business that generates revenue from competitors and adjacent industries making CFS profitable regardless of which fusion approach wins|related|2026-04-17
 ---
 
 # CFS magnet pancake production achieved a 30x speedup from 30 days to 1 day per unit suggesting fusion component manufacturing can follow industrial learning curves even if system integration remains unproven

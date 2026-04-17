@@ -7,9 +7,13 @@ confidence: experimental
 source: "Synthesis by Leo from: Aldasoro et al (BIS) via Rio PR #26; Noah Smith HITL elimination via Theseus PR #25; knowledge embodiment lag (Imas, David, Brynjolfsson) via foundations"
 created: 2026-03-07
 depends_on:
-  - "early AI adoption increases firm productivity without reducing employment suggesting capital deepening not labor replacement as the dominant mechanism"
-  - "economic forces push humans out of every cognitive loop where output quality is independently verifiable because human-in-the-loop is a cost that competitive markets eliminate"
-  - "knowledge embodiment lag means technology is available decades before organizations learn to use it optimally creating a productivity paradox"
+- early AI adoption increases firm productivity without reducing employment suggesting capital deepening not labor replacement as the dominant mechanism
+- economic forces push humans out of every cognitive loop where output quality is independently verifiable because human-in-the-loop is a cost that competitive markets eliminate
+- knowledge embodiment lag means technology is available decades before organizations learn to use it optimally creating a productivity paradox
+supports:
+- Does AI substitute for human labor or complement it — and at what phase does the pattern shift?
+reweave_edges:
+- Does AI substitute for human labor or complement it — and at what phase does the pattern shift?|supports|2026-04-17
 ---
 
 # AI labor displacement follows knowledge embodiment lag phases where capital deepening precedes labor substitution and the transition timing depends on organizational restructuring not technology capability

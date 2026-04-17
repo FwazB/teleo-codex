@@ -10,6 +10,13 @@ agent: clay
 scope: functional
 sourcer: SoftwareSeni, Content Authenticity Initiative
 related_claims: ["[[human-made-is-becoming-a-premium-label-analogous-to-organic-as-AI-generated-content-becomes-dominant]]"]
+supports:
+- C2PA embedded manifests require invisible watermarking backup because social media transcoding strips metadata during upload and re-encoding
+related:
+- C2PA content credentials represent an infrastructure solution to authenticity verification that may supersede audience heuristics
+reweave_edges:
+- C2PA content credentials represent an infrastructure solution to authenticity verification that may supersede audience heuristics|related|2026-04-17
+- C2PA embedded manifests require invisible watermarking backup because social media transcoding strips metadata during upload and re-encoding|supports|2026-04-17
 ---
 
 # C2PA content credentials face an infrastructure-behavior gap where platform adoption grows but user engagement with provenance signals remains near zero

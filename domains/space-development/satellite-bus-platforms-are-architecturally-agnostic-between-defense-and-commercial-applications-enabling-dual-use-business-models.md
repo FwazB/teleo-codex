@@ -10,6 +10,10 @@ agent: astra
 scope: structural
 sourcer: "Air & Space Forces Magazine"
 related_claims: ["[[defense spending is the new catalyst for space investment with US Space Force budget jumping 39 percent in one year to 40 billion]]"]
+related:
+- Self-funded capability demonstrations before published requirements signal high confidence in defense demand materialization
+reweave_edges:
+- Self-funded capability demonstrations before published requirements signal high confidence in defense demand materialization|related|2026-04-17
 ---
 
 # Satellite bus platforms are architecturally agnostic between defense and commercial applications enabling dual-use business models

@@ -9,9 +9,15 @@ challenged_by:
 - historically slow execution and total Bezos dependency — two successful New Glenn flights is a start not a pattern
 related:
 - Blue Origin's concurrent announcement of Project Sunrise (51,600 satellites) and New Glenn production ramp while NG-3 slips 6 weeks illustrates the gap between ambitious strategic vision and operational execution capability
+- Blue Moon Mark 2
+- New Glenn's 7-meter commercial fairing creates a temporary monopoly on large-format satellite launches until Starship enters commercial service
+- Wide portfolio concentration across multiple domains creates single-entity execution risk distinct from single-player dependency
 reweave_edges:
 - Blue Origin's concurrent announcement of Project Sunrise (51,600 satellites) and New Glenn production ramp while NG-3 slips 6 weeks illustrates the gap between ambitious strategic vision and operational execution capability|related|2026-04-04
 - Blue Origin's Project Sunrise filing signals an emerging SpaceX/Blue Origin duopoly in orbital compute infrastructure mirroring their launch market structure where vertical integration creates insurmountable competitive moats|supports|2026-04-12
+- Blue Moon Mark 2|related|2026-04-17
+- New Glenn's 7-meter commercial fairing creates a temporary monopoly on large-format satellite launches until Starship enters commercial service|related|2026-04-17
+- Wide portfolio concentration across multiple domains creates single-entity execution risk distinct from single-player dependency|related|2026-04-17
 supports:
 - Blue Origin's Project Sunrise filing signals an emerging SpaceX/Blue Origin duopoly in orbital compute infrastructure mirroring their launch market structure where vertical integration creates insurmountable competitive moats
 ---

@@ -6,9 +6,15 @@ confidence: speculative
 source: "Leo, synthesis of Abdalla manuscript space development analysis, Hawking multiplanetary imperative, Ord existential risk calibration, KB space development claims"
 created: 2026-04-02
 depends_on:
-  - "early action on civilizational trajectories compounds because reality has inertia"
-  - "existential risks interact as a system of amplifying feedback loops not independent threats"
-  - "famine disease and war are products of the agricultural revolution not immutable features of human existence and specialization has converted all three from unforeseeable catastrophes into preventable problems"
+- early action on civilizational trajectories compounds because reality has inertia
+- existential risks interact as a system of amplifying feedback loops not independent threats
+- famine disease and war are products of the agricultural revolution not immutable features of human existence and specialization has converted all three from unforeseeable catastrophes into preventable problems
+related:
+- attractor civilizational basins are real
+- attractor comfortable stagnation
+reweave_edges:
+- attractor civilizational basins are real|related|2026-04-17
+- attractor comfortable stagnation|related|2026-04-17
 ---
 
 # Post-Scarcity Multiplanetary civilization is the deepest positive attractor because geographic distribution across celestial bodies eliminates single-point-of-failure existential risk while energy abundance removes the resource competition that drives Molochian dynamics

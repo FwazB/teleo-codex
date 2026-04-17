@@ -7,6 +7,12 @@ founded: 2019
 parent_organization: French Army
 domain: entertainment
 secondary_domains: [grand-strategy]
+supports:
+- Adversarial imagination pipelines extend institutional intelligence by structuring narrative generation through feasibility validation
+- Institutionalized fiction commissioning by military bodies demonstrates narrative is treated as strategic intelligence not cultural decoration
+reweave_edges:
+- Adversarial imagination pipelines extend institutional intelligence by structuring narrative generation through feasibility validation|supports|2026-04-17
+- Institutionalized fiction commissioning by military bodies demonstrates narrative is treated as strategic intelligence not cultural decoration|supports|2026-04-17
 ---
 
 # French Red Team Defense

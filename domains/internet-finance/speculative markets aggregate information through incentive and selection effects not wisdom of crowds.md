@@ -6,6 +6,10 @@ created: 2026-02-16
 source: "Hanson, Shall We Vote on Values But Bet on Beliefs (2013)"
 confidence: proven
 tradition: "futarchy, prediction markets, efficient market hypothesis"
+related:
+- Advisory futarchy avoids selection distortion by decoupling prediction from execution because non-binding markets cannot create the approval-signals-prosperity correlation that Rasmont identifies
+reweave_edges:
+- Advisory futarchy avoids selection distortion by decoupling prediction from execution because non-binding markets cannot create the approval-signals-prosperity correlation that Rasmont identifies|related|2026-04-17
 ---
 
 Hanson explicitly rejects the "wisdom of crowds" narrative for why speculative markets work. The best track bettors have no higher IQ than average bettors, yet markets aggregate information effectively through three mechanisms that have nothing to do with crowd intelligence.

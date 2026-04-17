@@ -5,6 +5,13 @@ description: "The alignment problem is not hypothetical future AI — capitalism
 confidence: experimental
 source: "m3ta, Architectural Investing manuscript; Daniel Schmachtenberger and Liv Boeree, Win-Win podcast (2024); Scott Alexander, Meditations on Moloch (2014)"
 created: 2026-04-04
+supports:
+- when you account for everything that matters optimization becomes the wrong framework because the objective function itself is the problem not the solution
+related:
+- AI with ubiquitous sensors could theoretically perform the three core functions of financial markets rendering traditional finance infrastructure obsolete
+reweave_edges:
+- when you account for everything that matters optimization becomes the wrong framework because the objective function itself is the problem not the solution|supports|2026-04-17
+- AI with ubiquitous sensors could theoretically perform the three core functions of financial markets rendering traditional finance infrastructure obsolete|related|2026-04-17
 ---
 
 # Global capitalism functions as a misaligned optimizer that produces outcomes no participant would choose because individual rationality aggregates into collective irrationality without coordination mechanisms

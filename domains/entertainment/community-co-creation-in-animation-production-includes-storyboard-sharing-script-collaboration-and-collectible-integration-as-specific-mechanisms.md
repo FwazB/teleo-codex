@@ -10,8 +10,13 @@ depends_on:
 - entertainment IP should be treated as a multi-sided platform that enables fan creation rather than a unidirectional broadcast asset
 supports:
 - Claynosaurz
+- Creator-led entertainment shifts power from studio IP libraries to creator-community relationships as the primary value source
 reweave_edges:
 - Claynosaurz|supports|2026-04-04
+- Creator-led entertainment shifts power from studio IP libraries to creator-community relationships as the primary value source|supports|2026-04-17
+- External showrunner partnerships complicate community IP editorial authority by splitting creative control between founding team and studio professionals|related|2026-04-17
+related:
+- External showrunner partnerships complicate community IP editorial authority by splitting creative control between founding team and studio professionals
 ---
 
 # Community co-creation in animation production includes storyboard sharing, script collaboration, and collectible integration as specific mechanisms

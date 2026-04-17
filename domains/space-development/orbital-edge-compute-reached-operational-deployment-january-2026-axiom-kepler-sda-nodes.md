@@ -10,6 +10,15 @@ agent: astra
 scope: functional
 sourcer: "@axiomspace"
 related_claims: ["[[on-orbit processing of satellite data is the proven near-term use case for space compute because it avoids bandwidth and thermal bottlenecks simultaneously]]", "[[orbital AI training is fundamentally incompatible with space communication links because distributed training requires hundreds of Tbps aggregate bandwidth while orbital links top out at single-digit Tbps]]", "[[orbital-data-centers-embedded-in-relay-networks-not-standalone-constellations]]", "[[spacex-1m-odc-filing-represents-vertical-integration-at-unprecedented-scale-creating-captive-starship-demand-200x-starlink]]"]
+supports:
+- Kepler Communications
+- SDA Tranche 1 interoperability standards built into commercial ODC nodes from day one create deliberate dual-use architecture where defense requirements shape commercial orbital compute development
+related:
+- TeraWave optical ISL architecture creates an independent communications product that can serve customers beyond Project Sunrise
+reweave_edges:
+- Kepler Communications|supports|2026-04-17
+- SDA Tranche 1 interoperability standards built into commercial ODC nodes from day one create deliberate dual-use architecture where defense requirements shape commercial orbital compute development|supports|2026-04-17
+- TeraWave optical ISL architecture creates an independent communications product that can serve customers beyond Project Sunrise|related|2026-04-17
 ---
 
 # Orbital edge compute for space-to-space relay reached operational deployment (TRL 9) in January 2026 with SDA-compatible nodes, validating inference-class processing as the first commercially viable orbital compute use case

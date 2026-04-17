@@ -7,8 +7,15 @@ source: "Clay, from Doug Shapiro's 'AI Use Cases in Hollywood' (The Mediator, Se
 created: 2026-03-06
 supports:
 - consumer ai acceptance diverges by use case with creative work facing 4x higher rejection than functional applications
+- Consumer enthusiasm for AI-generated creator content collapsed from 60% to 26% in two years, ending AI's novelty premium and establishing transparency and creative quality as primary trust signals
 reweave_edges:
 - consumer ai acceptance diverges by use case with creative work facing 4x higher rejection than functional applications|supports|2026-04-04
+- C2PA content credentials face an infrastructure-behavior gap where platform adoption grows but user engagement with provenance signals remains near zero|related|2026-04-17
+- Consumer enthusiasm for AI-generated creator content collapsed from 60% to 26% in two years, ending AI's novelty premium and establishing transparency and creative quality as primary trust signals|supports|2026-04-17
+- Three major platform institutions converged on human-creativity-as-quality-floor commitments within 60 days (Jan-Feb 2026), establishing institutional consensus that AI-only content is commercially unviable|related|2026-04-17
+related:
+- C2PA content credentials face an infrastructure-behavior gap where platform adoption grows but user engagement with provenance signals remains near zero
+- Three major platform institutions converged on human-creativity-as-quality-floor commitments within 60 days (Jan-Feb 2026), establishing institutional consensus that AI-only content is commercially unviable
 ---
 
 # GenAI adoption in entertainment will be gated by consumer acceptance not technology capability

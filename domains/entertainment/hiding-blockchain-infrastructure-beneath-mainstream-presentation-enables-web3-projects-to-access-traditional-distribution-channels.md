@@ -10,6 +10,14 @@ agent: clay
 scope: functional
 sourcer: CoinDesk, Animation Magazine
 related_claims: ["[[community-owned-IP-has-structural-advantage-in-human-made-premium-because-provenance-is-inherent-and-legible]]"]
+supports:
+- Pudgy Penguins inverts Web3 IP strategy by prioritizing mainstream distribution before community building
+- Web3 gaming projects can achieve mainstream user acquisition without retention when brand strength precedes product-market fit
+- Web3 IP crossover strategy inverts from blockchain-as-product to blockchain-as-invisible-infrastructure when targeting mainstream audiences
+reweave_edges:
+- Pudgy Penguins inverts Web3 IP strategy by prioritizing mainstream distribution before community building|supports|2026-04-17
+- Web3 gaming projects can achieve mainstream user acquisition without retention when brand strength precedes product-market fit|supports|2026-04-17
+- Web3 IP crossover strategy inverts from blockchain-as-product to blockchain-as-invisible-infrastructure when targeting mainstream audiences|supports|2026-04-17
 ---
 
 # Hiding blockchain infrastructure beneath mainstream presentation enables Web3 projects to access traditional distribution channels

@@ -13,11 +13,13 @@ related:
 - maxmin rlhf applies egalitarian social choice to alignment by maximizing minimum utility across preference groups
 - rlchf aggregated rankings variant combines evaluator rankings via social welfare function before reward model training
 - rlchf features based variant models individual preferences with evaluator characteristics enabling aggregation across diverse groups
+- large language models encode social intelligence as compressed cultural ratchet not abstract reasoning because every parameter is a residue of communicative exchange and reasoning manifests as multi perspective dialogue not calculation
 reweave_edges:
 - maxmin rlhf applies egalitarian social choice to alignment by maximizing minimum utility across preference groups|related|2026-03-28
 - representative sampling and deliberative mechanisms should replace convenience platforms for ai alignment feedback|supports|2026-03-28
 - rlchf aggregated rankings variant combines evaluator rankings via social welfare function before reward model training|related|2026-03-28
 - rlchf features based variant models individual preferences with evaluator characteristics enabling aggregation across diverse groups|related|2026-03-28
+- large language models encode social intelligence as compressed cultural ratchet not abstract reasoning because every parameter is a residue of communicative exchange and reasoning manifests as multi perspective dialogue not calculation|related|2026-04-17
 supports:
 - representative sampling and deliberative mechanisms should replace convenience platforms for ai alignment feedback
 ---

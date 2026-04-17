@@ -10,9 +10,13 @@ challenged_by:
 related:
 - lunar resource extraction economics require equipment mass ratios under 50 tons per ton of mined material at projected 1M per ton delivery costs
 - Lunar ISRU at TRL 3-4 creates a 7-12 year gap before operational propellant production making the surface-first architecture vulnerable to development delays with no backup propellant mechanism
+- Blue Moon Mark 2
+- Lunar Outpost
 reweave_edges:
 - lunar resource extraction economics require equipment mass ratios under 50 tons per ton of mined material at projected 1M per ton delivery costs|related|2026-04-04
 - Lunar ISRU at TRL 3-4 creates a 7-12 year gap before operational propellant production making the surface-first architecture vulnerable to development delays with no backup propellant mechanism|related|2026-04-13
+- Blue Moon Mark 2|related|2026-04-17
+- Lunar Outpost|related|2026-04-17
 ---
 
 # The Moon serves as a proving ground for Mars settlement because 2-day transit enables 180x faster iteration cycles than the 6-month Mars journey

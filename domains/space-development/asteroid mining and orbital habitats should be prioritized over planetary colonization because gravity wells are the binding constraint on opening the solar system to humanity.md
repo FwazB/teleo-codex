@@ -8,9 +8,13 @@ created: 2026-02-28
 secondary_domains:
   - manufacturing
 depends_on:
-  - "asteroid mining second wave succeeds where the first failed because launch costs fell 10x spacecraft costs fell 30x and real customers now exist"
-  - "ten percent of near-Earth asteroids are more energetically accessible than the lunar surface with some requiring less delta-v than a soft Moon landing"
-  - "orbital propellant depots are the enabling infrastructure for all deep-space operations because they break the tyranny of the rocket equation"
+- asteroid mining second wave succeeds where the first failed because launch costs fell 10x spacecraft costs fell 30x and real customers now exist
+- ten percent of near-Earth asteroids are more energetically accessible than the lunar surface with some requiring less delta-v than a soft Moon landing
+- orbital propellant depots are the enabling infrastructure for all deep-space operations because they break the tyranny of the rocket equation
+related:
+- radiation protection for space habitation converges on a multi layered strategy because no single approach provides adequate shielding against both galactic cosmic rays and solar particle events
+reweave_edges:
+- radiation protection for space habitation converges on a multi layered strategy because no single approach provides adequate shielding against both galactic cosmic rays and solar particle events|related|2026-04-17
 ---
 
 # Asteroid mining and orbital habitats should be prioritized over planetary colonization because gravity wells are the binding constraint on opening the solar system to humanity

@@ -9,8 +9,15 @@ challenged_by:
 - The transition is uneven — national security missions still require bespoke classified systems that commercial providers cannot serve off-the-shelf. Cost-plus contracting persists in programs where requirements are genuinely uncertain (e.g., SLS, deep-space habitats). The 'buyer not builder' framing may overstate how much has actually changed outside LEO launch services.
 related:
 - Congressional ISS extension proposals reveal that the US government treats low-Earth orbit human presence as a strategic asset requiring government-subsidized continuity, not a pure commercial market
+- Gateway's cancellation disrupts existing international commitments, setting a precedent that US unilateral program cancellation can void multilateral space agreements
+- Policy-driven funding freezes can be as damaging to commercial space program timelines as technical delays because they create capital formation uncertainty
 reweave_edges:
 - Congressional ISS extension proposals reveal that the US government treats low-Earth orbit human presence as a strategic asset requiring government-subsidized continuity, not a pure commercial market|related|2026-04-10
+- Gateway's cancellation disrupts existing international commitments, setting a precedent that US unilateral program cancellation can void multilateral space agreements|related|2026-04-17
+- Government R&D funding creates a Gate 0 mechanism that validates technology and de-risks commercial investment without substituting for commercial demand|supports|2026-04-17
+- Policy-driven funding freezes can be as damaging to commercial space program timelines as technical delays because they create capital formation uncertainty|related|2026-04-17
+supports:
+- Government R&D funding creates a Gate 0 mechanism that validates technology and de-risks commercial investment without substituting for commercial demand
 ---
 
 # governments are transitioning from space system builders to space service buyers which structurally advantages nimble commercial providers

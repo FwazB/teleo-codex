@@ -12,9 +12,13 @@ depends_on:
 related:
 - human ideas naturally converge toward similarity over social learning chains making AI a net diversity injector rather than a homogenizer under high exposure conditions
 - macro AI productivity gains remain statistically undetectable despite clear micro level benefits because coordination costs verification tax and workslop absorb individual level improvements before they reach aggregate measures
+- AI companion apps correlate with increased loneliness creating systemic risk through parasocial dependency
+- AI tools reduced experienced developer productivity by 19% in RCT conditions despite developer predictions of speedup, suggesting capability deployment does not automatically translate to autonomy gains
 reweave_edges:
 - human ideas naturally converge toward similarity over social learning chains making AI a net diversity injector rather than a homogenizer under high exposure conditions|related|2026-03-28
 - macro AI productivity gains remain statistically undetectable despite clear micro level benefits because coordination costs verification tax and workslop absorb individual level improvements before they reach aggregate measures|related|2026-04-06
+- AI companion apps correlate with increased loneliness creating systemic risk through parasocial dependency|related|2026-04-17
+- AI tools reduced experienced developer productivity by 19% in RCT conditions despite developer predictions of speedup, suggesting capability deployment does not automatically translate to autonomy gains|related|2026-04-17
 ---
 
 # AI integration follows an inverted-U where economic incentives systematically push organizations past the optimal human-AI ratio

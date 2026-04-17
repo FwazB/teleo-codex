@@ -7,8 +7,14 @@ source: "Clay, from Doug Shapiro's 'Why Hollywood Talent Will Embrace AI' (The M
 created: 2026-03-06
 related:
 - non ATL production costs will converge with the cost of compute as AI replaces labor across the production chain
+- AI narrative filmmaking breakthrough will be a filmmaker using AI tools not pure AI automation
+- AI production cost decline of 60% annually makes feature-film quality accessible at consumer price points by 2029
+- IP rights management becomes dominant cost in content production as technical costs approach zero
 reweave_edges:
 - non ATL production costs will converge with the cost of compute as AI replaces labor across the production chain|related|2026-04-04
+- AI narrative filmmaking breakthrough will be a filmmaker using AI tools not pure AI automation|related|2026-04-17
+- AI production cost decline of 60% annually makes feature-film quality accessible at consumer price points by 2029|related|2026-04-17
+- IP rights management becomes dominant cost in content production as technical costs approach zero|related|2026-04-17
 ---
 
 # Hollywood talent will embrace AI because narrowing creative paths within the studio system leave few alternatives

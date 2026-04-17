@@ -6,7 +6,14 @@ description: "Community-owned IP has structural advantage in capturing human-mad
 confidence: experimental
 source: "Synthesis from 2026 human-made premium trend analysis (WordStream, PrismHaus, Monigle, EY) applied to existing entertainment claims"
 created: 2026-01-01
-depends_on: ["human-made is becoming a premium label analogous to organic as AI-generated content becomes dominant", "the media attractor state is community-filtered IP with AI-collapsed production costs where content becomes a loss leader for the scarce complements of fandom community and ownership", "entertainment IP should be treated as a multi-sided platform that enables fan creation rather than a unidirectional broadcast asset"]
+depends_on:
+- human-made is becoming a premium label analogous to organic as AI-generated content becomes dominant
+- the media attractor state is community-filtered IP with AI-collapsed production costs where content becomes a loss leader for the scarce complements of fandom community and ownership
+- entertainment IP should be treated as a multi-sided platform that enables fan creation rather than a unidirectional broadcast asset
+related:
+- C2PA content credentials represent an infrastructure solution to authenticity verification that may supersede audience heuristics
+reweave_edges:
+- C2PA content credentials represent an infrastructure solution to authenticity verification that may supersede audience heuristics|related|2026-04-17
 ---
 
 # Community-owned IP has structural advantage in human-made premium because provenance is inherent and legible

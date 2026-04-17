@@ -5,6 +5,10 @@ description: "Standard financial analysis treats underlying relevance as fixed a
 confidence: likely
 source: "m3ta, Architectural Investing manuscript; Cesar Hidalgo, Why Information Grows (2015)"
 created: 2026-04-04
+related:
+- products and technologies are crystals of imagination that carry economic value proportional to the knowledge embedded in them not the raw materials they contain
+reweave_edges:
+- products and technologies are crystals of imagination that carry economic value proportional to the knowledge embedded in them not the raw materials they contain|related|2026-04-17
 ---
 
 # Value is doubly unstable because both market prices and underlying relevance shift with the knowledge landscape

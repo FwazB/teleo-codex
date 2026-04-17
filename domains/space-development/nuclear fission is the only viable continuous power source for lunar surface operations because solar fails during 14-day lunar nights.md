@@ -8,7 +8,11 @@ created: 2026-02-17
 secondary_domains:
   - energy
 depends_on:
-  - "power is the binding constraint on all space operations because every capability from ISRU to manufacturing to life support is power-limited"
+- power is the binding constraint on all space operations because every capability from ISRU to manufacturing to life support is power-limited
+related:
+- Heat-based helium-3 extraction on the lunar surface faces a fundamental power-mobility dilemma that makes large-scale extraction impractical with current technology
+reweave_edges:
+- Heat-based helium-3 extraction on the lunar surface faces a fundamental power-mobility dilemma that makes large-scale extraction impractical with current technology|related|2026-04-17
 ---
 
 # Nuclear fission is the only viable continuous power source for lunar surface operations because solar fails during 14-day lunar nights

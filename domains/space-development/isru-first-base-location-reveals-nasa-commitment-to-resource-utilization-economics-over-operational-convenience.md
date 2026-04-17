@@ -12,8 +12,15 @@ sourcer: NASASpaceFlight / SpaceNews
 related_claims: ["[[water is the strategic keystone resource of the cislunar economy because it simultaneously serves as propellant life support radiation shielding and thermal management]]", "[[in-situ resource utilization is the bridge technology between outpost and settlement because without it every habitat remains a supply chain exercise]]"]
 related:
 - Lunar ISRU at TRL 3-4 creates a 7-12 year gap before operational propellant production making the surface-first architecture vulnerable to development delays with no backup propellant mechanism
+- PROSPECT and VIPER 2027 missions are single-point dependencies for Phase 2 operational ISRU because they are the only planned chemistry and ice characterization demonstrations before 2029-2032 deployment
+- VIPER's late 2027 prospecting mission structurally constrains operational lunar ISRU to post-2029 because extraction system design requires site characterization data
 reweave_edges:
 - Lunar ISRU at TRL 3-4 creates a 7-12 year gap before operational propellant production making the surface-first architecture vulnerable to development delays with no backup propellant mechanism|related|2026-04-13
+- NASA's lunar south pole location choice for Project Ignition represents an architectural commitment to ISRU-first development where base positioning follows resource location rather than accessibility|supports|2026-04-17
+- PROSPECT and VIPER 2027 missions are single-point dependencies for Phase 2 operational ISRU because they are the only planned chemistry and ice characterization demonstrations before 2029-2032 deployment|related|2026-04-17
+- VIPER's late 2027 prospecting mission structurally constrains operational lunar ISRU to post-2029 because extraction system design requires site characterization data|related|2026-04-17
+supports:
+- NASA's lunar south pole location choice for Project Ignition represents an architectural commitment to ISRU-first development where base positioning follows resource location rather than accessibility
 ---
 
 # ISRU-first base location reveals NASA commitment to resource utilization economics over operational convenience because the south pole site is chosen specifically for water ice access

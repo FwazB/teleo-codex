@@ -10,6 +10,12 @@ agent: clay
 scope: structural
 sourcer: SCP Wiki Community
 related_claims: ["[[media disruption follows two sequential phases as distribution moats fall first and creation moats fall second]]", "[[fanchise management is a stack of increasing fan engagement from content extensions through co-creation and co-ownership]]", "[[entertainment IP should be treated as a multi-sided platform that enables fan creation rather than a unidirectional broadcast asset]]"]
+supports:
+- Narrative protocols (standardized format plus community voting plus organizational center plus open licensing plus scalable contributions plus passive theme) can replace editorial authority for worldbuilding but not for linear narrative
+- Nonlinear narrative structures may be the natural form for community-governed IP because distributed authorship favors worldbuilding over linear plot
+reweave_edges:
+- Narrative protocols (standardized format plus community voting plus organizational center plus open licensing plus scalable contributions plus passive theme) can replace editorial authority for worldbuilding but not for linear narrative|supports|2026-04-17
+- Nonlinear narrative structures may be the natural form for community-governed IP because distributed authorship favors worldbuilding over linear plot|supports|2026-04-17
 ---
 
 # Collaborative fiction exhibits a fundamental tradeoff between editorial distribution and narrative coherence where distributed authorship produces scalable worldbuilding while coherent linear narrative requires concentrated editorial authority

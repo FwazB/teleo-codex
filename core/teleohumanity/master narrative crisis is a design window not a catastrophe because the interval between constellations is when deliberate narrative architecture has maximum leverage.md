@@ -6,6 +6,10 @@ created: 2026-02-21
 source: "Tamim Ansary, The Invention of Yesterday (2019); McLennan College Distinguished Lecture Series"
 confidence: likely
 tradition: "cultural history, narrative theory"
+related:
+- Narrative architecture is shifting from singular-vision Design Fiction to collaborative-foresight Design Futures because differential information contexts prevent any single voice from achieving saturation
+reweave_edges:
+- Narrative architecture is shifting from singular-vision Design Fiction to collaborative-foresight Design Futures because differential information contexts prevent any single voice from achieving saturation|related|2026-04-17
 ---
 
 # master narrative crisis is a design window not a catastrophe because the interval between constellations is when deliberate narrative architecture has maximum leverage

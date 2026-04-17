@@ -10,9 +10,15 @@ secondary_domains:
 related:
 - creators became primary distribution layer for under 35 news consumption by 2025 surpassing traditional channels
 - unnatural brand creator narratives damage audience trust by signaling commercial capture rather than genuine creative collaboration
+- Creator IP that persists independent of the creator's personal brand is the emerging structural advantage in the creator economy because it enables revenue streams that survive beyond individual creator burnout or platform shifts
+- Creator platform competition is converging on all-in-one owned distribution infrastructure where newsletter, podcast, and subscription bundling becomes the default business model
+- Hollywood studios now negotiate deals on creator terms rather than studio terms because creators control distribution access and audience relationships that studios need
 reweave_edges:
 - creators became primary distribution layer for under 35 news consumption by 2025 surpassing traditional channels|related|2026-04-04
 - unnatural brand creator narratives damage audience trust by signaling commercial capture rather than genuine creative collaboration|related|2026-04-04
+- Creator IP that persists independent of the creator's personal brand is the emerging structural advantage in the creator economy because it enables revenue streams that survive beyond individual creator burnout or platform shifts|related|2026-04-17
+- Creator platform competition is converging on all-in-one owned distribution infrastructure where newsletter, podcast, and subscription bundling becomes the default business model|related|2026-04-17
+- Hollywood studios now negotiate deals on creator terms rather than studio terms because creators control distribution access and audience relationships that studios need|related|2026-04-17
 ---
 
 # Creator-brand partnerships are shifting from transactional campaigns toward long-term joint ventures with shared formats, audiences, and revenue

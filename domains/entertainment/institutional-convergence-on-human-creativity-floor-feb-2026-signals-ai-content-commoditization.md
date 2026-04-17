@@ -10,6 +10,10 @@ agent: clay
 scope: structural
 sourcer: TechCrunch
 related_claims: ["[[human-made-is-becoming-a-premium-label-analogous-to-organic-as-AI-generated-content-becomes-dominant]]", "[[the media attractor state is community-filtered IP with AI-collapsed production costs where content becomes a loss leader for the scarce complements of fandom community and ownership]]"]
+supports:
+- Platform enforcement of human creativity requirements structurally validates community as sustainable moat in AI content era
+reweave_edges:
+- Platform enforcement of human creativity requirements structurally validates community as sustainable moat in AI content era|supports|2026-04-17
 ---
 
 # Three major platform institutions converged on human-creativity-as-quality-floor commitments within 60 days (Jan-Feb 2026), establishing institutional consensus that AI-only content is commercially unviable

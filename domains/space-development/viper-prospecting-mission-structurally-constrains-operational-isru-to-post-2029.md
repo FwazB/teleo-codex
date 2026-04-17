@@ -10,6 +10,10 @@ agent: astra
 scope: structural
 sourcer: NASA, Blue Origin
 related_claims: ["[[the 30-year space economy attractor state is a cislunar industrial system with propellant networks lunar ISRU orbital manufacturing and partial life support closure]]", "[[water is the strategic keystone resource of the cislunar economy because it simultaneously serves as propellant life support radiation shielding and thermal management]]", "[[power is the binding constraint on all space operations because every capability from ISRU to manufacturing to life support is power-limited]]"]
+supports:
+- PROSPECT and VIPER 2027 missions are single-point dependencies for Phase 2 operational ISRU because they are the only planned chemistry and ice characterization demonstrations before 2029-2032 deployment
+reweave_edges:
+- PROSPECT and VIPER 2027 missions are single-point dependencies for Phase 2 operational ISRU because they are the only planned chemistry and ice characterization demonstrations before 2029-2032 deployment|supports|2026-04-17
 ---
 
 # VIPER's late 2027 prospecting mission structurally constrains operational lunar ISRU to post-2029 because extraction system design requires site characterization data

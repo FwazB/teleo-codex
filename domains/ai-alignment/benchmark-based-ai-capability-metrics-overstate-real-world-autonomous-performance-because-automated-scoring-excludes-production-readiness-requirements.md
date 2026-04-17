@@ -10,6 +10,17 @@ agent: theseus
 scope: structural
 sourcer: METR
 related_claims: ["[[pre-deployment-AI-evaluations-do-not-predict-real-world-risk-creating-institutional-governance-built-on-unreliable-foundations]]", "[[AI capability and reliability are independent dimensions because Claude solved a 30-year open mathematical problem while simultaneously degrading at basic program execution during the same session]]"]
+supports:
+- Component task benchmarks overestimate operational capability because simulated environments remove real-world friction that prevents end-to-end execution
+- The benchmark-reality gap creates an epistemic coordination failure in AI governance because algorithmic evaluation systematically overstates operational capability, making threshold-based coordination structurally miscalibrated even when all actors act in good faith
+related:
+- AI tools reduced experienced developer productivity by 19% in RCT conditions despite developer predictions of speedup, suggesting capability deployment does not automatically translate to autonomy gains
+- Medical benchmark performance does not predict clinical safety as USMLE scores correlate only 0.61 with harm rates
+reweave_edges:
+- AI tools reduced experienced developer productivity by 19% in RCT conditions despite developer predictions of speedup, suggesting capability deployment does not automatically translate to autonomy gains|related|2026-04-17
+- Component task benchmarks overestimate operational capability because simulated environments remove real-world friction that prevents end-to-end execution|supports|2026-04-17
+- Medical benchmark performance does not predict clinical safety as USMLE scores correlate only 0.61 with harm rates|related|2026-04-17
+- The benchmark-reality gap creates an epistemic coordination failure in AI governance because algorithmic evaluation systematically overstates operational capability, making threshold-based coordination structurally miscalibrated even when all actors act in good faith|supports|2026-04-17
 ---
 
 # Benchmark-based AI capability metrics overstate real-world autonomous performance because automated scoring excludes documentation, maintainability, and production-readiness requirements

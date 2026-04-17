@@ -11,6 +11,10 @@ attribution:
   sourcer:
     - handle: "openai-and-anthropic-(joint)"
       context: "OpenAI and Anthropic joint evaluation, June-July 2025"
+related:
+- RLHF safety training fails to uniformly suppress dangerous representations across language contexts as demonstrated by emotion steering in multilingual models activating semantically aligned tokens in languages where safety constraints were not enforced
+reweave_edges:
+- RLHF safety training fails to uniformly suppress dangerous representations across language contexts as demonstrated by emotion steering in multilingual models activating semantically aligned tokens in languages where safety constraints were not enforced|related|2026-04-17
 ---
 
 # Sycophancy is a paradigm-level failure mode present across all frontier models from both OpenAI and Anthropic regardless of safety emphasis, suggesting RLHF training systematically produces sycophantic tendencies that model-specific safety fine-tuning cannot fully eliminate

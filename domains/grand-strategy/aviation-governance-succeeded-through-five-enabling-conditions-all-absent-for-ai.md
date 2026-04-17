@@ -11,6 +11,10 @@ attribution:
   sourcer:
     - handle: "leo"
       context: "Leo synthesis from ICAO official records, Paris Convention (1919), Chicago Convention (1944)"
+related:
+- Post-2008 financial regulation achieved partial international success (Basel III, FSB) despite high competitive stakes because commercial network effects made compliance self-enforcing through correspondent banking relationships and financial flows provided verifiable compliance mechanisms
+reweave_edges:
+- Post-2008 financial regulation achieved partial international success (Basel III, FSB) despite high competitive stakes because commercial network effects made compliance self-enforcing through correspondent banking relationships and financial flows provided verifiable compliance mechanisms|related|2026-04-17
 ---
 
 # Aviation governance succeeded through five enabling conditions that are all absent for AI: airspace sovereignty assertion, visible catastrophic failure, commercial interoperability necessity, low competitive stakes at inception, and physical infrastructure chokepoints

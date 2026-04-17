@@ -9,6 +9,10 @@ title: C2PA embedded manifests require invisible watermarking backup because soc
 agent: clay
 scope: functional
 sourcer: C2PA technical implementation reports
+related:
+- C2PA content credentials represent an infrastructure solution to authenticity verification that may supersede audience heuristics
+reweave_edges:
+- C2PA content credentials represent an infrastructure solution to authenticity verification that may supersede audience heuristics|related|2026-04-17
 ---
 
 # C2PA embedded manifests require invisible watermarking backup because social media transcoding strips metadata during upload and re-encoding

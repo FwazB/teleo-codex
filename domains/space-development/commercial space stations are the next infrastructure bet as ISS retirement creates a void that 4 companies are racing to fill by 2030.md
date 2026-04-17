@@ -13,6 +13,7 @@ supports:
 - Commercial station capital concentrates in the strongest contender rather than diversifying across the sector when government anchor customer commitments are uncertain
 - No commercial space station has announced a firm launch date as of March 2026, despite ISS 2030 retirement representing a hard operational deadline
 - Haven-1 slip to Q1 2027 compresses the commercial station succession timeline against ISS deorbit around 2030
+- NASA CLD Phase 2 funding freeze creates existential risk for design-phase programs that lack private capital to self-fund manufacturing transition
 reweave_edges:
 - Vast is building the first commercial space station with Haven 1 launching 2027 funded by Jed McCaleb 1B personal commitment and targeting artificial gravity stations by the 2030s|supports|2026-04-04
 - Anchor customer uncertainty is now the binding constraint for commercial station programs not technical capability or launch costs|related|2026-04-07
@@ -20,8 +21,11 @@ reweave_edges:
 - Commercial station capital concentrates in the strongest contender rather than diversifying across the sector when government anchor customer commitments are uncertain|supports|2026-04-10
 - No commercial space station has announced a firm launch date as of March 2026, despite ISS 2030 retirement representing a hard operational deadline|supports|2026-04-10
 - Haven-1 slip to Q1 2027 compresses the commercial station succession timeline against ISS deorbit around 2030|supports|2026-04-13
+- NASA CLD Phase 2 funding freeze creates existential risk for design-phase programs that lack private capital to self-fund manufacturing transition|supports|2026-04-17
+- {'Space sector commercialization requires two independent thresholds': 'a supply-side launch cost gate and a demand-side market formation gate|related|2026-04-17'}
 related:
 - Anchor customer uncertainty is now the binding constraint for commercial station programs not technical capability or launch costs
+- {'Space sector commercialization requires two independent thresholds': 'a supply-side launch cost gate and a demand-side market formation gate'}
 ---
 
 # commercial space stations are the next infrastructure bet as ISS retirement creates a void that 4 companies are racing to fill by 2030

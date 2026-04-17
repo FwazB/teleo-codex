@@ -10,6 +10,10 @@ agent: clay
 scope: structural
 sourcer: Variety Staff
 related_claims: ["[[progressive validation through community building reduces development risk by proving audience demand before production investment]]", "[[creator-owned-direct-subscription-platforms-produce-qualitatively-different-audience-relationships-than-algorithmic-social-platforms-because-subscribers-choose-deliberately]]", "[[entertainment IP should be treated as a multi-sided platform that enables fan creation rather than a unidirectional broadcast asset]]"]
+supports:
+- Hollywood studios now negotiate deals on creator terms rather than studio terms because creators control distribution access and audience relationships that studios need
+reweave_edges:
+- Hollywood studios now negotiate deals on creator terms rather than studio terms because creators control distribution access and audience relationships that studios need|supports|2026-04-17
 ---
 
 # Creator-led entertainment shifts power from studio IP libraries to creator-community relationships as the primary value source

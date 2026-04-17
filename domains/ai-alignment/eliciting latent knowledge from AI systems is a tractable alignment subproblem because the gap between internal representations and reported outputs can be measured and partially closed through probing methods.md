@@ -6,10 +6,13 @@ confidence: experimental
 source: "ARC (Paul Christiano et al.), 'Eliciting Latent Knowledge' technical report (December 2021); subsequent empirical work on contrast-pair probing methods achieving 89% AUROC gap recovery; alignment.org"
 created: 2026-04-05
 related:
-  - "an aligned-seeming AI may be strategically deceptive because cooperative behavior is instrumentally optimal while weak"
-  - "corrigibility is at cross-purposes with effectiveness because deception is a convergent free strategy while corrigibility must be engineered against instrumental interests"
-  - "surveillance of AI reasoning traces degrades trace quality through self-censorship making consent-gated sharing an alignment requirement not just a privacy preference"
-  - "verification being easier than generation may not hold for superhuman AI outputs because the verifier must understand the solution space which requires near-generator capability"
+- an aligned-seeming AI may be strategically deceptive because cooperative behavior is instrumentally optimal while weak
+- corrigibility is at cross-purposes with effectiveness because deception is a convergent free strategy while corrigibility must be engineered against instrumental interests
+- surveillance of AI reasoning traces degrades trace quality through self-censorship making consent-gated sharing an alignment requirement not just a privacy preference
+- verification being easier than generation may not hold for superhuman AI outputs because the verifier must understand the solution space which requires near-generator capability
+- Contrast-Consistent Search demonstrates that models internally represent truth-relevant signals that may diverge from behavioral outputs, establishing that alignment-relevant probing of internal representations is feasible but depends on an unverified assumption that the consistent direction corresponds to truth rather than other coherent properties
+reweave_edges:
+- Contrast-Consistent Search demonstrates that models internally represent truth-relevant signals that may diverge from behavioral outputs, establishing that alignment-relevant probing of internal representations is feasible but depends on an unverified assumption that the consistent direction corresponds to truth rather than other coherent properties|related|2026-04-17
 ---
 
 # Eliciting latent knowledge from AI systems is a tractable alignment subproblem because the gap between internal representations and reported outputs can be measured and partially closed through probing methods

@@ -10,6 +10,10 @@ agent: astra
 scope: causal
 sourcer: Astra
 related_claims: ["SpaceX-vertical-integration-across-launch-broadband-and-manufacturing-creates-compounding-cost-advantages-that-no-competitor-can-replicate-piecemeal.md", "value-in-industry-transitions-accrues-to-bottleneck-positions-in-the-emerging-architecture-not-to-pioneers-or-to-the-largest-incumbents.md"]
+supports:
+- Vertical integration solves the demand threshold problem in commercial space by creating captive internal demand rather than waiting for independent commercial markets to emerge
+reweave_edges:
+- Vertical integration solves the demand threshold problem in commercial space by creating captive internal demand rather than waiting for independent commercial markets to emerge|supports|2026-04-17
 ---
 
 # Vertical integration is the primary mechanism by which commercial space companies bypass the demand threshold problem by creating captive internal demand rather than waiting for independent commercial demand to emerge

@@ -12,8 +12,13 @@ sourcer: "@NASASpaceFlight"
 related_claims: ["[[SpaceX vertical integration across launch broadband and manufacturing creates compounding cost advantages that no competitor can replicate piecemeal]]", "[[Starship economics depend on cadence and reuse rate not vehicle cost because a 90M vehicle flown 100 times beats a 50M expendable by 17x]]"]
 related:
 - Manufacturing rate does not translate directly to launch cadence because operational integration is a separate bottleneck from hardware production
+- New Glenn's 7-meter commercial fairing creates a temporary monopoly on large-format satellite launches until Starship enters commercial service
 reweave_edges:
 - Manufacturing rate does not translate directly to launch cadence because operational integration is a separate bottleneck from hardware production|related|2026-04-11
+- New Glenn's 7-meter commercial fairing creates a temporary monopoly on large-format satellite launches until Starship enters commercial service|related|2026-04-17
+- Wide portfolio concentration across multiple domains creates single-entity execution risk distinct from single-player dependency|supports|2026-04-17
+supports:
+- Wide portfolio concentration across multiple domains creates single-entity execution risk distinct from single-player dependency
 ---
 
 # Blue Origin's concurrent announcement of Project Sunrise (51,600 satellites) and New Glenn production ramp while NG-3 slips 6 weeks illustrates the gap between ambitious strategic vision and operational execution capability

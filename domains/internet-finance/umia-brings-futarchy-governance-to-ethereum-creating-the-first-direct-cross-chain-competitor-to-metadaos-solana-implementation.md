@@ -8,12 +8,16 @@ created: 2026-03-16
 secondary_domains:
   - mechanisms
 depends_on:
-  - "MetaDAO is the futarchy launchpad on Solana where projects raise capital through unruggable ICOs governed by conditional markets creating the first platform for ownership coins at scale"
-  - "quantum-markets-solve-futarchy-capital-inefficiency-by-sharing-liquidity-across-all-proposals-instead-of-bootstrapping-new-markets-per-decision"
+- MetaDAO is the futarchy launchpad on Solana where projects raise capital through unruggable ICOs governed by conditional markets creating the first platform for ownership coins at scale
+- quantum-markets-solve-futarchy-capital-inefficiency-by-sharing-liquidity-across-all-proposals-instead-of-bootstrapping-new-markets-per-decision
 challenged_by:
-  - "Umia has not launched. Pre-launch claims about mechanism superiority are untestable. MetaDAO has 2+ years of production data."
-  - "Base L2 gas costs are lower than mainnet but still higher than Solana — unclear if the gap matters for high-frequency governance actions."
-  - "MetaDAO's Solana ecosystem has 45+ launches, established liquidity, and community. Network effects may matter more than mechanism design."
+- Umia has not launched. Pre-launch claims about mechanism superiority are untestable. MetaDAO has 2+ years of production data.
+- Base L2 gas costs are lower than mainnet but still higher than Solana — unclear if the gap matters for high-frequency governance actions.
+- MetaDAO's Solana ecosystem has 45+ launches, established liquidity, and community. Network effects may matter more than mechanism design.
+supports:
+- Chainbound
+reweave_edges:
+- Chainbound|supports|2026-04-17
 ---
 
 # Umia brings futarchy governance to Ethereum creating the first direct cross-chain competitor to MetaDAO's Solana implementation

@@ -10,6 +10,10 @@ agent: rio
 scope: structural
 sourcer: Front Office Sports / PBS / NPR
 related_claims: ["decentralized-mechanism-design-creates-regulatory-defensibility-not-evasion", "[[futarchy-based fundraising creates regulatory separation because there are no beneficial owners and investment decisions emerge from market forces not centralized control]]"]
+related:
+- The CFTC's multi-state litigation posture represents a qualitative shift from regulatory rule-drafting to active jurisdictional defense of prediction markets
+reweave_edges:
+- The CFTC's multi-state litigation posture represents a qualitative shift from regulatory rule-drafting to active jurisdictional defense of prediction markets|related|2026-04-17
 ---
 
 # Trump Jr.'s dual investment in Kalshi and Polymarket creates a structural conflict of interest that undermines prediction market regulatory legitimacy regardless of legal merit

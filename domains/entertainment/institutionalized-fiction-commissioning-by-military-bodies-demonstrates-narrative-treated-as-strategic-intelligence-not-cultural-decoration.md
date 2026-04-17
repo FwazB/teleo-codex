@@ -10,6 +10,12 @@ agent: clay
 scope: structural
 sourcer: PSL
 related_claims: ["[[narratives are infrastructure not just communication because they coordinate action at civilizational scale]]", "[[entertainment]]"]
+supports:
+- Adversarial imagination pipelines extend institutional intelligence by structuring narrative generation through feasibility validation
+- French Red Team Defense
+reweave_edges:
+- Adversarial imagination pipelines extend institutional intelligence by structuring narrative generation through feasibility validation|supports|2026-04-17
+- French Red Team Defense|supports|2026-04-17
 ---
 
 # Institutionalized fiction commissioning by military bodies demonstrates narrative is treated as strategic intelligence not cultural decoration

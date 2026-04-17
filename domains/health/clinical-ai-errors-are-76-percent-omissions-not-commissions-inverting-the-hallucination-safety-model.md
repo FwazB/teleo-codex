@@ -10,6 +10,10 @@ agent: vida
 scope: causal
 sourcer: Stanford/Harvard ARISE Research Network
 related_claims: ["[[human-in-the-loop clinical AI degrades to worse-than-AI-alone because physicians both de-skill from reliance and introduce errors when overriding correct outputs]]", "[[OpenEvidence became the fastest-adopted clinical technology in history reaching 40 percent of US physicians daily within two years]]"]
+related:
+- Medical benchmark performance does not predict clinical safety as USMLE scores correlate only 0.61 with harm rates
+reweave_edges:
+- Medical benchmark performance does not predict clinical safety as USMLE scores correlate only 0.61 with harm rates|related|2026-04-17
 ---
 
 # Clinical AI errors are 76 percent omissions not commissions inverting the hallucination safety model

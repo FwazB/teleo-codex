@@ -6,7 +6,12 @@ confidence: likely
 source: "Astra, fusion power landscape research February 2026; MIT News, CFS, DOE Milestone validation September 2025"
 created: 2026-03-20
 secondary_domains: ["space-development"]
-challenged_by: ["REBCO tape supply chain scaling is unproven at fleet levels — global production is limited and fusion-grade tape requires stringent quality control"]
+challenged_by:
+- REBCO tape supply chain scaling is unproven at fleet levels — global production is limited and fusion-grade tape requires stringent quality control
+supports:
+- CFS HTS magnet manufacturing is a platform business that generates revenue from competitors and adjacent industries making CFS profitable regardless of which fusion approach wins
+reweave_edges:
+- CFS HTS magnet manufacturing is a platform business that generates revenue from competitors and adjacent industries making CFS profitable regardless of which fusion approach wins|supports|2026-04-17
 ---
 
 # High-temperature superconducting magnets collapse tokamak economics because magnetic confinement scales as B to the fourth power making compact fusion devices viable for the first time

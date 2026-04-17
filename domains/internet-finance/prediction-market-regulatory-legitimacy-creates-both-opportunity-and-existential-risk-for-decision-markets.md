@@ -6,6 +6,13 @@ description: "Kalshi's CFTC-regulated status and Polymarket's QCX acquisition no
 confidence: experimental
 source: "Robin Hanson 'Prediction Markets Now' (Dec 2025), CFTC regulatory actions, Kalshi $22B raise (Mar 2026), D&O liability analysis"
 created: 2026-03-26
+supports:
+- The CFTC ANPRM comment record as of April 2026 contains zero filings distinguishing futarchy governance markets from event betting markets, creating a default regulatory framework that will apply gambling-use-case restrictions to governance-use-case mechanisms
+related:
+- CFTC-licensed DCM preemption protects centralized prediction markets from state gambling law but leaves decentralized governance markets legally exposed because they cannot access the DCM licensing pathway
+reweave_edges:
+- The CFTC ANPRM comment record as of April 2026 contains zero filings distinguishing futarchy governance markets from event betting markets, creating a default regulatory framework that will apply gambling-use-case restrictions to governance-use-case mechanisms|supports|2026-04-17
+- CFTC-licensed DCM preemption protects centralized prediction markets from state gambling law but leaves decentralized governance markets legally exposed because they cannot access the DCM licensing pathway|related|2026-04-17
 ---
 
 # Prediction market regulatory legitimacy creates both opportunity and existential risk for decision markets

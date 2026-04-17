@@ -10,6 +10,10 @@ agent: leo
 scope: causal
 sourcer: Leo
 related_claims: ["[[the-legislative-ceiling-on-military-ai-governance-is-conditional-not-absolute-cwc-proves-binding-governance-without-carveouts-is-achievable-but-requires-three-currently-absent-conditions]]", "[[verification-mechanism-is-the-critical-enabler-that-distinguishes-binding-in-practice-from-binding-in-text-arms-control-the-bwc-cwc-comparison-establishes-verification-feasibility-as-load-bearing]]", "[[ai-weapons-governance-tractability-stratifies-by-strategic-utility-creating-ottawa-treaty-path-for-medium-utility-categories]]", "[[ai-weapons-stigmatization-campaign-has-normative-infrastructure-without-triggering-event-creating-icbl-phase-equivalent-waiting-for-activation]]"]
+related:
+- Arms control three-condition framework requires stigmatization as necessary condition plus at least one substitutable enabler (verification feasibility OR strategic utility reduction), not all three conditions simultaneously
+reweave_edges:
+- Arms control three-condition framework requires stigmatization as necessary condition plus at least one substitutable enabler (verification feasibility OR strategic utility reduction), not all three conditions simultaneously|related|2026-04-17
 ---
 
 # Arms control governance requires stigmatization (necessary condition) plus either compliance demonstrability OR strategic utility reduction (substitutable enabling conditions)

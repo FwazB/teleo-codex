@@ -15,8 +15,13 @@ supports:
 reweave_edges:
 - Mechanistic interpretability through emotion vectors detects emotion-mediated unsafe behaviors but does not extend to strategic deception|supports|2026-04-08
 - Emotion vector interventions are structurally limited to emotion-mediated harms and do not address cold strategic deception because scheming in evaluation-aware contexts does not require an emotional intermediate state in the causal chain|challenges|2026-04-12
+- Activation-based persona vector monitoring can detect behavioral trait shifts in small language models without relying on behavioral testing but has not been validated at frontier model scale or for safety-critical behaviors|related|2026-04-17
+- Emotion representations in transformer language models localize at approximately 50% depth following an architecture-invariant U-shaped pattern across model scales from 124M to 3B parameters|related|2026-04-17
 challenges:
 - Emotion vector interventions are structurally limited to emotion-mediated harms and do not address cold strategic deception because scheming in evaluation-aware contexts does not require an emotional intermediate state in the causal chain
+related:
+- Activation-based persona vector monitoring can detect behavioral trait shifts in small language models without relying on behavioral testing but has not been validated at frontier model scale or for safety-critical behaviors
+- Emotion representations in transformer language models localize at approximately 50% depth following an architecture-invariant U-shaped pattern across model scales from 124M to 3B parameters
 ---
 
 # Emotion vectors causally drive unsafe AI behavior and can be steered to prevent specific failure modes in production models

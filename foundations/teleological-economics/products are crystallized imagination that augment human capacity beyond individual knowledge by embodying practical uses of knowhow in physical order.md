@@ -6,6 +6,10 @@ created: 2026-02-16
 source: "Hidalgo, Why Information Grows (2015)"
 confidence: likely
 tradition: "complexity economics, information theory, network science"
+supports:
+- products and technologies are crystals of imagination that carry economic value proportional to the knowledge embedded in them not the raw materials they contain
+reweave_edges:
+- products and technologies are crystals of imagination that carry economic value proportional to the knowledge embedded in them not the raw materials they contain|supports|2026-04-17
 ---
 
 Hidalgo draws a fundamental distinction between two kinds of products: those that existed first in the world and then in our heads (like edible apples), and those that existed first in someone's head and then in the world (like Apple computers). Only the latter are "crystals of imagination" -- physical embodiments of information that originated as mental computation. This distinction reframes what the economy actually produces: not goods and services in the traditional sense, but packets of physically embodied information whose source is human imagination.

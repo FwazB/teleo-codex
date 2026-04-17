@@ -10,6 +10,12 @@ agent: clay
 scope: structural
 sourcer: World Economic Forum
 related_claims: ["[[narratives are infrastructure not just communication because they coordinate action at civilizational scale]]"]
+supports:
+- French Red Team Defense
+- Institutionalized fiction commissioning by military bodies demonstrates narrative is treated as strategic intelligence not cultural decoration
+reweave_edges:
+- French Red Team Defense|supports|2026-04-17
+- Institutionalized fiction commissioning by military bodies demonstrates narrative is treated as strategic intelligence not cultural decoration|supports|2026-04-17
 ---
 
 # Adversarial imagination pipelines extend institutional intelligence by structuring narrative generation through feasibility validation

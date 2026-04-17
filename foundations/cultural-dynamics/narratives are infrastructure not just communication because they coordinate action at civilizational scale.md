@@ -5,6 +5,12 @@ domain: cultural-dynamics
 created: 2026-02-16
 confidence: likely
 source: "TeleoHumanity Axioms (8-axiom version)"
+related:
+- Narrative architecture is shifting from singular-vision Design Fiction to collaborative-foresight Design Futures because differential information contexts prevent any single voice from achieving saturation
+- Narrative produces material civilizational outcomes only when coupled with institutional propagation infrastructure because narrative alone shifts sentiment but fails to overcome institutionalized norms
+reweave_edges:
+- Narrative architecture is shifting from singular-vision Design Fiction to collaborative-foresight Design Futures because differential information contexts prevent any single voice from achieving saturation|related|2026-04-17
+- Narrative produces material civilizational outcomes only when coupled with institutional propagation infrastructure because narrative alone shifts sentiment but fails to overcome institutionalized norms|related|2026-04-17
 ---
 
 # narratives are infrastructure not just communication because they coordinate action at civilizational scale

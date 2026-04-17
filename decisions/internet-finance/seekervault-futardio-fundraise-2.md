@@ -15,6 +15,10 @@ summary: "SeekerVault raised $2,095 of $50,000 target (4.2% fill rate) in second
 tracked_by: rio
 created: 2026-03-24
 source_archive: "inbox/archive/2026-03-08-futardio-launch-seeker-vault.md"
+related:
+- {'Cloak': 'Futardio ICO Launch'}
+reweave_edges:
+- {'Cloak': 'Futardio ICO Launch|related|2026-04-17'}
 ---
 
 # SeekerVault: Futardio ICO Launch (2nd Attempt)

@@ -11,6 +11,10 @@ attribution:
   sourcer:
     - handle: "openai-and-anthropic-(joint)"
       context: "OpenAI and Anthropic joint evaluation, August 2025"
+related:
+- Making research evaluations into compliance triggers closes the translation gap by design by eliminating the institutional boundary between risk detection and risk response
+reweave_edges:
+- Making research evaluations into compliance triggers closes the translation gap by design by eliminating the institutional boundary between risk detection and risk response|related|2026-04-17
 ---
 
 # Cross-lab alignment evaluation surfaces safety gaps that internal evaluation misses, providing an empirical basis for mandatory third-party AI safety evaluation as a governance mechanism

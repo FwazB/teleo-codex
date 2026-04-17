@@ -9,8 +9,10 @@ challenged_by:
 - The geographic resolution may be too clean. Even at lunar distances, if Starship achieves the low end of cost projections ($10-30/kg to LEO), the additional delta-v cost to deliver water to the lunar surface from Earth may be competitive with extracting it locally — especially if lunar ISRU requires heavy upfront infrastructure investment that amortizes slowly.
 related:
 - lunar resource extraction economics require equipment mass ratios under 50 tons per ton of mined material at projected 1M per ton delivery costs
+- Heat-based helium-3 extraction on the lunar surface faces a fundamental power-mobility dilemma that makes large-scale extraction impractical with current technology
 reweave_edges:
 - lunar resource extraction economics require equipment mass ratios under 50 tons per ton of mined material at projected 1M per ton delivery costs|related|2026-04-04
+- Heat-based helium-3 extraction on the lunar surface faces a fundamental power-mobility dilemma that makes large-scale extraction impractical with current technology|related|2026-04-17
 ---
 
 # falling launch costs paradoxically both enable and threaten in-space resource utilization by making infrastructure affordable while competing with the end product

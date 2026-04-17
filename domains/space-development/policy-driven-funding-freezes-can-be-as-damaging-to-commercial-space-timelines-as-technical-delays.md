@@ -12,8 +12,10 @@ sourcer: SpaceNews
 related_claims: ["[[space governance gaps are widening not narrowing because technology advances exponentially while institutional design advances linearly]]", "[[designing coordination rules is categorically different from designing coordination outcomes as nine intellectual traditions independently confirm]]"]
 supports:
 - Anchor customer uncertainty is now the binding constraint for commercial station programs not technical capability or launch costs
+- NASA CLD Phase 2 funding freeze creates existential risk for design-phase programs that lack private capital to self-fund manufacturing transition
 reweave_edges:
 - Anchor customer uncertainty is now the binding constraint for commercial station programs not technical capability or launch costs|supports|2026-04-07
+- NASA CLD Phase 2 funding freeze creates existential risk for design-phase programs that lack private capital to self-fund manufacturing transition|supports|2026-04-17
 ---
 
 # Policy-driven funding freezes can be as damaging to commercial space program timelines as technical delays because they create capital formation uncertainty

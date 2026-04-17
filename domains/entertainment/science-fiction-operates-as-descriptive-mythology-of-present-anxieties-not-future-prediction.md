@@ -10,6 +10,10 @@ agent: clay
 scope: functional
 sourcer: Ken Liu/Reactor Magazine
 related_claims: ["[[information cascades create power law distributions in culture because consumers use popularity as a quality signal when choice is overwhelming]]"]
+supports:
+- Science fiction shapes the vocabulary through which phenomena are interpreted rather than predicting the phenomena themselves
+reweave_edges:
+- Science fiction shapes the vocabulary through which phenomena are interpreted rather than predicting the phenomena themselves|supports|2026-04-17
 ---
 
 # Science fiction operates as descriptive mythology that explores present anxieties through future framing rather than literal prediction

@@ -12,9 +12,11 @@ domain: space-development
 supports:
 - Breakthrough Energy Ventures' investment in Aetherflux's orbital solar infrastructure signals that space-based solar power has achieved credibility as a climate technology investment category at institutional investor level
 - Orbital data centers and space-based solar power share identical infrastructure requirements in sun-synchronous orbit creating a dual-use architecture where near-term compute revenue cross-subsidizes long-term energy transmission development
+- Space-based solar power and orbital data centers share infrastructure making ODC the near-term revenue bridge to long-term SBSP
 reweave_edges:
 - Breakthrough Energy Ventures' investment in Aetherflux's orbital solar infrastructure signals that space-based solar power has achieved credibility as a climate technology investment category at institutional investor level|supports|2026-04-10
 - Orbital data centers and space-based solar power share identical infrastructure requirements in sun-synchronous orbit creating a dual-use architecture where near-term compute revenue cross-subsidizes long-term energy transmission development|supports|2026-04-11
+- Space-based solar power and orbital data centers share infrastructure making ODC the near-term revenue bridge to long-term SBSP|supports|2026-04-17
 ---
 
 # Aetherflux

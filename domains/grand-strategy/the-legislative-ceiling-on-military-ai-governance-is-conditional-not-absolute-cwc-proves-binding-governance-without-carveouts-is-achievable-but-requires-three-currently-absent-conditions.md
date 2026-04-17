@@ -13,8 +13,13 @@ attribution:
       context: "Leo synthesis from CWC treaty record (1997), OPCW verification history, NPT/BWC/Ottawa Treaty comparison"
 supports:
 - ai weapons governance tractability stratifies by strategic utility creating ottawa treaty path for medium utility categories
+- Arms control governance requires stigmatization (necessary condition) plus either compliance demonstrability OR strategic utility reduction (substitutable enabling conditions)
 reweave_edges:
 - ai weapons governance tractability stratifies by strategic utility creating ottawa treaty path for medium utility categories|supports|2026-04-04
+- Arms control governance requires stigmatization (necessary condition) plus either compliance demonstrability OR strategic utility reduction (substitutable enabling conditions)|supports|2026-04-17
+- Arms control three-condition framework requires stigmatization as necessary condition plus at least one substitutable enabler (verification feasibility OR strategic utility reduction), not all three conditions simultaneously|related|2026-04-17
+related:
+- Arms control three-condition framework requires stigmatization as necessary condition plus at least one substitutable enabler (verification feasibility OR strategic utility reduction), not all three conditions simultaneously
 ---
 
 # The legislative ceiling on military AI governance is conditional rather than logically necessary — the CWC demonstrates that binding mandatory governance of military programs without great-power carve-outs is achievable when three enabling conditions converge: weapon stigmatization, verification feasibility, and reduced strategic utility — all currently absent and on negative trajectory for AI

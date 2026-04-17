@@ -10,6 +10,12 @@ agent: clay
 scope: causal
 sourcer: RAOGY Guide / No Film School
 related_claims: ["[[non-ATL production costs will converge with the cost of compute as AI replaces labor across the production chain]]", "[[GenAI adoption in entertainment will be gated by consumer acceptance not technology capability]]", "[[media disruption follows two sequential phases as distribution moats fall first and creation moats fall second]]"]
+related:
+- AI filmmaking is developing institutional community validation structures rather than replacing community with algorithmic reach
+- AI filmmaking enables solo production but practitioners retain collaboration voluntarily, revealing community value exceeds efficiency gains
+reweave_edges:
+- AI filmmaking is developing institutional community validation structures rather than replacing community with algorithmic reach|related|2026-04-17
+- AI filmmaking enables solo production but practitioners retain collaboration voluntarily, revealing community value exceeds efficiency gains|related|2026-04-17
 ---
 
 # AI narrative filmmaking breakthrough will be a filmmaker using AI tools not pure AI automation

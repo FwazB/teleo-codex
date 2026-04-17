@@ -15,6 +15,10 @@ summary: "Proposal to develop multi-modal proposal functionality allowing multip
 tracked_by: rio
 created: 2026-03-11
 source_archive: "inbox/archive/2024-02-20-futardio-proposal-develop-multi-option-proposals.md"
+related:
+- agrippa
+reweave_edges:
+- agrippa|related|2026-04-17
 ---
 
 # MetaDAO: Develop Multi-Option Proposals?

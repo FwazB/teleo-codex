@@ -13,6 +13,11 @@ supports:
 - Dropout
 reweave_edges:
 - Dropout|supports|2026-04-04
+- Creator-owned subscription and product revenue will surpass ad-deal revenue by 2027 because direct audience relationships produce higher retention and stability than platform-mediated monetization|related|2026-04-17
+- Zero-percent revenue share models structurally pressure the creator platform sector toward lower extraction rates by forcing incumbents to compete on take rate rather than features|related|2026-04-17
+related:
+- Creator-owned subscription and product revenue will surpass ad-deal revenue by 2027 because direct audience relationships produce higher retention and stability than platform-mediated monetization
+- Zero-percent revenue share models structurally pressure the creator platform sector toward lower extraction rates by forcing incumbents to compete on take rate rather than features
 ---
 
 # established creators generate more revenue from owned streaming subscriptions than from equivalent social platform ad revenue

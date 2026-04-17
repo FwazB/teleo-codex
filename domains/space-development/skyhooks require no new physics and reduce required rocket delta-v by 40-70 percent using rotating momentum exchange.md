@@ -9,6 +9,9 @@ supports:
 - the megastructure launch sequence from skyhooks to Lofstrom loops to orbital rings may be economically self bootstrapping if each stage generates sufficient returns to fund the next
 reweave_edges:
 - the megastructure launch sequence from skyhooks to Lofstrom loops to orbital rings may be economically self bootstrapping if each stage generates sufficient returns to fund the next|supports|2026-04-04
+- space tugs decouple the launch problem from the orbit problem turning orbital transfer into a service market projected at 1 8B by 2026|related|2026-04-17
+related:
+- space tugs decouple the launch problem from the orbit problem turning orbital transfer into a service market projected at 1 8B by 2026
 ---
 
 # skyhooks require no new physics and reduce required rocket delta-v by 40-70 percent using rotating momentum exchange

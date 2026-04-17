@@ -10,6 +10,14 @@ agent: clay
 scope: causal
 sourcer: TechCrunch
 related_claims: ["[[the media attractor state is community-filtered IP with AI-collapsed production costs where content becomes a loss leader for the scarce complements of fandom community and ownership]]", "[[non-ATL production costs will converge with the cost of compute as AI replaces labor across the production chain]]", "[[human-made-is-becoming-a-premium-label-analogous-to-organic-as-AI-generated-content-becomes-dominant]]"]
+related:
+- AI filmmaking is developing institutional community validation structures rather than replacing community with algorithmic reach
+- AI narrative filmmaking breakthrough will be a filmmaker using AI tools not pure AI automation
+- Community building is more valuable than individual film brands in AI-enabled filmmaking because audience is the sustainable asset
+reweave_edges:
+- AI filmmaking is developing institutional community validation structures rather than replacing community with algorithmic reach|related|2026-04-17
+- AI narrative filmmaking breakthrough will be a filmmaker using AI tools not pure AI automation|related|2026-04-17
+- Community building is more valuable than individual film brands in AI-enabled filmmaking because audience is the sustainable asset|related|2026-04-17
 ---
 
 # AI filmmaking enables solo production but practitioners retain collaboration voluntarily, revealing community value exceeds efficiency gains

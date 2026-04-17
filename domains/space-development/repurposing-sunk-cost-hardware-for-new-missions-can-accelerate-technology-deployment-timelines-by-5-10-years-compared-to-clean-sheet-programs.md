@@ -10,6 +10,10 @@ agent: astra
 scope: causal
 sourcer: NASASpaceFlight
 related_claims: ["[[proxy inertia is the most reliable predictor of incumbent failure because current profitability rationally discourages pursuit of viable futures]]"]
+supports:
+- Space Reactor-1 Freedom (SR-1 Freedom)
+reweave_edges:
+- Space Reactor-1 Freedom (SR-1 Freedom)|supports|2026-04-17
 ---
 
 # Repurposing sunk-cost hardware for new missions can accelerate technology deployment timelines by 5-10 years compared to clean-sheet programs

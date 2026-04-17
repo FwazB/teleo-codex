@@ -6,8 +6,11 @@ confidence: likely
 source: "Abdalla manuscript 'Architectural Investing' (copper example, Hidalgo citations), Hidalgo 'Why Information Grows' (2015)"
 created: 2026-04-03
 related:
-  - "priority inheritance means nascent technologies inherit economic value from the future systems they will enable creating investable dependency chains"
-  - "market volatility follows power laws from self-organized criticality not the normal distributions assumed by efficient market theory"
+- priority inheritance means nascent technologies inherit economic value from the future systems they will enable creating investable dependency chains
+- market volatility follows power laws from self-organized criticality not the normal distributions assumed by efficient market theory
+- products and technologies are crystals of imagination that carry economic value proportional to the knowledge embedded in them not the raw materials they contain
+reweave_edges:
+- products and technologies are crystals of imagination that carry economic value proportional to the knowledge embedded in them not the raw materials they contain|related|2026-04-17
 ---
 
 # Value is doubly unstable because both market prices and the underlying relevance of commodities shift with the knowledge landscape

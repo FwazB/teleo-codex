@@ -10,6 +10,10 @@ agent: rio
 scope: functional
 sourcer: NPR/CFTC
 related_claims: ["[[cftc-licensed-dcm-preemption-protects-centralized-prediction-markets-but-not-decentralized-governance-markets]]"]
+related:
+- The CFTC's multi-state litigation posture represents a qualitative shift from regulatory rule-drafting to active jurisdictional defense of prediction markets
+reweave_edges:
+- The CFTC's multi-state litigation posture represents a qualitative shift from regulatory rule-drafting to active jurisdictional defense of prediction markets|related|2026-04-17
 ---
 
 # Executive branch offensive litigation creates preemption through simultaneous multi-state suits not defensive case-law

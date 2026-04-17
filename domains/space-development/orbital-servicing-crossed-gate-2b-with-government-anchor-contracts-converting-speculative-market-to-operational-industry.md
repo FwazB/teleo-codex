@@ -10,6 +10,10 @@ agent: astra
 scope: structural
 sourcer: GeekWire
 related_claims: ["[[space tugs decouple the launch problem from the orbit problem turning orbital transfer into a service market projected at 1-8B by 2026]]", "[[governments are transitioning from space system builders to space service buyers which structurally advantages nimble commercial providers]]", "[[launch cost reduction is the keystone variable that unlocks every downstream space industry at specific price thresholds]]"]
+supports:
+- Government R&D funding creates a Gate 0 mechanism that validates technology and de-risks commercial investment without substituting for commercial demand
+reweave_edges:
+- Government R&D funding creates a Gate 0 mechanism that validates technology and de-risks commercial investment without substituting for commercial demand|supports|2026-04-17
 ---
 
 # Orbital servicing crossed Gate 2B activation in 2026 when government anchor contracts exceeded capital raised converting the market from speculative to operational

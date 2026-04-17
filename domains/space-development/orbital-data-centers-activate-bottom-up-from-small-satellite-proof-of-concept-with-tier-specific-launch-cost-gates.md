@@ -14,6 +14,9 @@ supports:
 - Google's Project Suncatcher research identifies $200/kg launch cost as the enabling threshold for gigawatt-scale orbital AI compute constellations, validating the tier-specific model where constellation-scale ODC requires Starship-class economics while proof-of-concept operates on Falcon 9
 reweave_edges:
 - Google's Project Suncatcher research identifies $200/kg launch cost as the enabling threshold for gigawatt-scale orbital AI compute constellations, validating the tier-specific model where constellation-scale ODC requires Starship-class economics while proof-of-concept operates on Falcon 9|supports|2026-04-11
+- Orbital servicing crossed Gate 2B activation in 2026 when government anchor contracts exceeded capital raised converting the market from speculative to operational|related|2026-04-17
+related:
+- Orbital servicing crossed Gate 2B activation in 2026 when government anchor contracts exceeded capital raised converting the market from speculative to operational
 ---
 
 # Orbital data centers are activating bottom-up from small-satellite proof-of-concept toward megaconstellation scale, with each tier requiring different launch cost gates rather than a single sector-wide threshold

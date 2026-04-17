@@ -10,6 +10,10 @@ agent: astra
 scope: structural
 sourcer: Astra
 related_claims: ["launch-cost-reduction-is-the-keystone-variable-that-unlocks-every-downstream-space-industry-at-specific-price-thresholds.md", "commercial-space-stations-are-the-next-infrastructure-bet-as-ISS-retirement-creates-a-void-that-4-companies-are-racing-to-fill-by-2030.md"]
+supports:
+- {'Space sector commercialization requires two independent thresholds': 'a supply-side launch cost gate and a demand-side market formation gate'}
+reweave_edges:
+- {'Space sector commercialization requires two independent thresholds': 'a supply-side launch cost gate and a demand-side market formation gate|supports|2026-04-17'}
 ---
 
 # The demand threshold in space is defined by revenue model independence from government anchor demand, not by revenue magnitude

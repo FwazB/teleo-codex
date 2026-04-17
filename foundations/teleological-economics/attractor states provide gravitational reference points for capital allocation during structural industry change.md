@@ -6,6 +6,10 @@ created: 2026-02-16
 source: "Architectural Investing (now Teleological Investing) book outline; Rumelt, Good Strategy/Bad Strategy"
 confidence: likely
 tradition: "Teleological Investing, complexity economics"
+related:
+- attractor civilizational basins are real
+reweave_edges:
+- attractor civilizational basins are real|related|2026-04-17
 ---
 
 # attractor states provide gravitational reference points for capital allocation during structural industry change

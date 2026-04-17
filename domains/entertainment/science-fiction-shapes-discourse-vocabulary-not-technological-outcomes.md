@@ -10,6 +10,10 @@ agent: clay
 scope: causal
 sourcer: Ken Liu/Reactor Magazine
 related_claims: ["[[narratives are infrastructure not just communication because they coordinate action at civilizational scale]]", "[[media disruption follows two sequential phases as distribution moats fall first and creation moats fall second]]"]
+supports:
+- Science fiction operates as descriptive mythology that explores present anxieties through future framing rather than literal prediction
+reweave_edges:
+- Science fiction operates as descriptive mythology that explores present anxieties through future framing rather than literal prediction|supports|2026-04-17
 ---
 
 # Science fiction shapes the vocabulary through which phenomena are interpreted rather than predicting the phenomena themselves

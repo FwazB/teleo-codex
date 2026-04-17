@@ -8,9 +8,18 @@ created: 2026-03-11
 supports:
 - Dropout
 - Nebula
+- Critical Role Beacon
 reweave_edges:
 - Dropout|supports|2026-04-04
 - Nebula|supports|2026-04-04
+- Creator-owned subscription and product revenue will surpass ad-deal revenue by 2027 because direct audience relationships produce higher retention and stability than platform-mediated monetization|related|2026-04-17
+- Creator platform competition is converging on all-in-one owned distribution infrastructure where newsletter, podcast, and subscription bundling becomes the default business model|related|2026-04-17
+- Critical Role Beacon|supports|2026-04-17
+- Zero-percent revenue share models structurally pressure the creator platform sector toward lower extraction rates by forcing incumbents to compete on take rate rather than features|related|2026-04-17
+related:
+- Creator-owned subscription and product revenue will surpass ad-deal revenue by 2027 because direct audience relationships produce higher retention and stability than platform-mediated monetization
+- Creator platform competition is converging on all-in-one owned distribution infrastructure where newsletter, podcast, and subscription bundling becomes the default business model
+- Zero-percent revenue share models structurally pressure the creator platform sector toward lower extraction rates by forcing incumbents to compete on take rate rather than features
 ---
 
 # Creator-owned streaming uses dual-platform strategy with free tier for acquisition and owned platform for monetization

@@ -6,9 +6,13 @@ confidence: experimental
 source: "Leo, synthesis of Abdalla manuscript on fragility from efficiency, Schmachtenberger epistemic commons analysis, existing KB claims on AI persuasion and information quality"
 created: 2026-04-02
 depends_on:
-  - "AI-generated-persuasive-content-matches-human-effectiveness-at-belief-change-eliminating-the-authenticity-premium"
-  - "optimization for efficiency without regard for resilience creates systemic fragility because interconnected systems transmit and amplify local failures into cascading breakdowns"
-  - "AI is collapsing the knowledge-producing communities it depends on creating a self-undermining loop that collective intelligence can break"
+- AI-generated-persuasive-content-matches-human-effectiveness-at-belief-change-eliminating-the-authenticity-premium
+- optimization for efficiency without regard for resilience creates systemic fragility because interconnected systems transmit and amplify local failures into cascading breakdowns
+- AI is collapsing the knowledge-producing communities it depends on creating a self-undermining loop that collective intelligence can break
+related:
+- attractor digital feudalism
+reweave_edges:
+- attractor digital feudalism|related|2026-04-17
 ---
 
 # Epistemic Collapse is a civilizational attractor because AI-generated content can destroy the shared information commons faster than institutions can adapt making collective sensemaking impossible and trapping civilization in decision paralysis or manufactured consent

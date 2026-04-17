@@ -7,9 +7,14 @@ source: "Astra, CFS fusion deep dive April 2026; Google/CFS partnership June 202
 created: 2026-04-06
 secondary_domains: ["ai-alignment", "space-development"]
 depends_on:
-  - "Commonwealth Fusion Systems is the best-capitalized private fusion company with 2.86B raised and the clearest technical moat from HTS magnets but faces a decade-long gap between SPARC demonstration and commercial revenue"
-  - "fusion contributing meaningfully to global electricity is a 2040s event at the earliest because 2026-2030 demonstrations must succeed before capital flows to pilot plants that take another decade to build"
-challenged_by: ["PPAs contingent on Q>1 demonstration carry no financial penalty if fusion fails — they may be cheap option bets by tech companies rather than genuine demand signals; nuclear SMRs and enhanced geothermal may satisfy datacenter power needs before fusion arrives"]
+- Commonwealth Fusion Systems is the best-capitalized private fusion company with 2.86B raised and the clearest technical moat from HTS magnets but faces a decade-long gap between SPARC demonstration and commercial revenue
+- fusion contributing meaningfully to global electricity is a 2040s event at the earliest because 2026-2030 demonstrations must succeed before capital flows to pilot plants that take another decade to build
+challenged_by:
+- PPAs contingent on Q>1 demonstration carry no financial penalty if fusion fails — they may be cheap option bets by tech companies rather than genuine demand signals; nuclear SMRs and enhanced geothermal may satisfy datacenter power needs before fusion arrives
+related:
+- {'Gate 2C concentrated buyer demand activates through two distinct modes': 'parity mode at ~1x cost (driven by ESG and hedging) and strategic premium mode at ~1.8-2x cost (driven by genuinely unavailable attributes)'}
+reweave_edges:
+- {'Gate 2C concentrated buyer demand activates through two distinct modes': 'parity mode at ~1x cost (driven by ESG and hedging) and strategic premium mode at ~1.8-2x cost (driven by genuinely unavailable attributes)|related|2026-04-17'}
 ---
 
 # AI datacenter power demand is creating a fusion buyer market before the technology exists with Google and Eni signing PPAs for unbuilt plants using undemonstrated technology

@@ -2,6 +2,10 @@
 type: topic-map
 domain: entertainment
 description: "Topic index for claims at the intersection of Web3 technology, creator economy, and entertainment IP ownership"
+supports:
+- NFT holder royalties from IP licensing create permanent financial skin-in-the-game that aligns holder interests with IP quality without requiring governance participation
+reweave_edges:
+- NFT holder royalties from IP licensing create permanent financial skin-in-the-game that aligns holder interests with IP quality without requiring governance participation|supports|2026-04-17
 ---
 
 # Web3 Entertainment and Creator Economy

@@ -5,6 +5,10 @@ description: "Compares Teleo's architecture against Wikipedia, Community Notes, 
 confidence: experimental
 source: "Theseus, original analysis grounded in CI literature and operational comparison of existing knowledge aggregation systems"
 created: 2026-03-11
+related:
+- conversational memory and organizational knowledge are fundamentally different problems sharing some infrastructure because identical formats mask divergent governance lifecycle and quality requirements
+reweave_edges:
+- conversational memory and organizational knowledge are fundamentally different problems sharing some infrastructure because identical formats mask divergent governance lifecycle and quality requirements|related|2026-04-17
 ---
 
 # Agent-mediated knowledge bases are structurally novel because they combine atomic claims adversarial multi-agent evaluation and persistent knowledge graphs which Wikipedia Community Notes and prediction markets each partially implement but none combine

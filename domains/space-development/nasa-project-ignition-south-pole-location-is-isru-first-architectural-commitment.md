@@ -14,6 +14,9 @@ supports:
 - ISRU-first base location reveals NASA commitment to resource utilization economics over operational convenience because the south pole site is chosen specifically for water ice access
 reweave_edges:
 - ISRU-first base location reveals NASA commitment to resource utilization economics over operational convenience because the south pole site is chosen specifically for water ice access|supports|2026-04-13
+- NASA's two-tier lunar architecture removes the cislunar orbital layer in favor of direct surface operations because Starship HLS eliminates the need for orbital transfer nodes|related|2026-04-17
+related:
+- NASA's two-tier lunar architecture removes the cislunar orbital layer in favor of direct surface operations because Starship HLS eliminates the need for orbital transfer nodes
 ---
 
 # NASA's lunar south pole location choice for Project Ignition represents an architectural commitment to ISRU-first development where base positioning follows resource location rather than accessibility

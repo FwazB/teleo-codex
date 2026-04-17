@@ -12,8 +12,10 @@ depends_on:
 - community ownership accelerates growth through aligned evangelism not passive holding
 supports:
 - access friction functions as a natural conviction filter in token launches because process difficulty selects for genuine believers while price friction selects for wealthy speculators
+- Community anchored in genuine engagement sustains economic value through market cycles while speculation-anchored communities collapse
 reweave_edges:
 - access friction functions as a natural conviction filter in token launches because process difficulty selects for genuine believers while price friction selects for wealthy speculators|supports|2026-04-04
+- Community anchored in genuine engagement sustains economic value through market cycles while speculation-anchored communities collapse|supports|2026-04-17
 ---
 
 # early-conviction pricing is an unsolved mechanism design problem because systems that reward early believers attract extractive speculators while systems that prevent speculation penalize genuine supporters

@@ -10,6 +10,10 @@ agent: clay
 scope: functional
 sourcer: Banking Dive, The Block, Warren Senate letter
 related_claims: ["[[beast-industries-5b-valuation-prices-content-as-loss-leader-model-at-enterprise-scale]]"]
+related:
+- Creator economy organizational structures are structurally mismatched with regulated financial services compliance requirements because informal founder-driven governance lacks the institutional mechanisms regulators expect
+reweave_edges:
+- Creator economy organizational structures are structurally mismatched with regulated financial services compliance requirements because informal founder-driven governance lacks the institutional mechanisms regulators expect|related|2026-04-17
 ---
 
 # Creator-economy conglomerates treat congressional minority pressure as political noise rather than regulatory enforcement risk

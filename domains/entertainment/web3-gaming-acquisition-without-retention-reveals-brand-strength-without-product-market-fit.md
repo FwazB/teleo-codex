@@ -10,6 +10,14 @@ agent: clay
 scope: causal
 sourcer: CoinDesk
 related_claims: ["[[web3-ip-crossover-strategy-inverts-from-blockchain-as-product-to-blockchain-as-invisible-infrastructure]]", "[[progressive validation through community building reduces development risk by proving audience demand before production investment]]"]
+related:
+- Community anchored in genuine engagement sustains economic value through market cycles while speculation-anchored communities collapse
+- Hiding blockchain infrastructure beneath mainstream presentation enables Web3 projects to access traditional distribution channels
+- Web3 IP crossover strategy inverts from blockchain-as-product to blockchain-as-invisible-infrastructure when targeting mainstream audiences
+reweave_edges:
+- Community anchored in genuine engagement sustains economic value through market cycles while speculation-anchored communities collapse|related|2026-04-17
+- Hiding blockchain infrastructure beneath mainstream presentation enables Web3 projects to access traditional distribution channels|related|2026-04-17
+- Web3 IP crossover strategy inverts from blockchain-as-product to blockchain-as-invisible-infrastructure when targeting mainstream audiences|related|2026-04-17
 ---
 
 # Web3 gaming projects can achieve mainstream user acquisition without retention when brand strength precedes product-market fit

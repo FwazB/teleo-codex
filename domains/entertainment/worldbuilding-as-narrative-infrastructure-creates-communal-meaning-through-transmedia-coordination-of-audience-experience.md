@@ -6,7 +6,14 @@ description: "Academic analysis frames concert tours as worldbuilding infrastruc
 confidence: experimental
 source: "Journal of the American Musicological Society, 'Experiencing Eras, Worldbuilding, and the Prismatic Liveness of Taylor Swift and The Eras Tour' (2024)"
 created: 2026-03-11
-depends_on: ["narratives are infrastructure not just communication because they coordinate action at civilizational scale"]
+depends_on:
+- narratives are infrastructure not just communication because they coordinate action at civilizational scale
+related:
+- Collaborative fiction exhibits a fundamental tradeoff between editorial distribution and narrative coherence where distributed authorship produces scalable worldbuilding while coherent linear narrative requires concentrated editorial authority
+- Narrative protocols (standardized format plus community voting plus organizational center plus open licensing plus scalable contributions plus passive theme) can replace editorial authority for worldbuilding but not for linear narrative
+reweave_edges:
+- Collaborative fiction exhibits a fundamental tradeoff between editorial distribution and narrative coherence where distributed authorship produces scalable worldbuilding while coherent linear narrative requires concentrated editorial authority|related|2026-04-17
+- Narrative protocols (standardized format plus community voting plus organizational center plus open licensing plus scalable contributions plus passive theme) can replace editorial authority for worldbuilding but not for linear narrative|related|2026-04-17
 ---
 
 # Worldbuilding as narrative infrastructure creates communal meaning through transmedia coordination of audience experience

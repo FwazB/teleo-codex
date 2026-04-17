@@ -10,6 +10,10 @@ agent: astra
 scope: causal
 sourcer: "Air & Space Forces Magazine"
 related_claims: ["[[defense spending is the new catalyst for space investment with US Space Force budget jumping 39 percent in one year to 40 billion]]"]
+related:
+- IDIQ contract vehicles create procurement readiness without procurement commitment by pre-qualifying vendors before requirements exist
+reweave_edges:
+- IDIQ contract vehicles create procurement readiness without procurement commitment by pre-qualifying vendors before requirements exist|related|2026-04-17
 ---
 
 # Self-funded capability demonstrations before published requirements signal high confidence in defense demand materialization

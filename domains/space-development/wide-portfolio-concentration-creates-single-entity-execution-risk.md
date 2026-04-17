@@ -9,6 +9,13 @@ title: Wide portfolio concentration across multiple domains creates single-entit
 agent: astra
 scope: structural
 sourcer: Multiple sources (SpaceNews, The Register, GeekWire, DataCenterDynamics)
+supports:
+- Single-provider LTV selection creates program-level concentration risk for Artemis crewed operations because no backup mobility system exists if Lunar Dawn encounters technical or schedule problems
+related:
+- Apollo heritage in team composition creates compounding institutional knowledge advantages because GM and Goodyear's 50-year lunar mobility experience reduces technical risk in ways that cannot be replicated through documentation alone
+reweave_edges:
+- Apollo heritage in team composition creates compounding institutional knowledge advantages because GM and Goodyear's 50-year lunar mobility experience reduces technical risk in ways that cannot be replicated through documentation alone|related|2026-04-17
+- Single-provider LTV selection creates program-level concentration risk for Artemis crewed operations because no backup mobility system exists if Lunar Dawn encounters technical or schedule problems|supports|2026-04-17
 ---
 
 # Wide portfolio concentration across multiple domains creates single-entity execution risk distinct from single-player dependency

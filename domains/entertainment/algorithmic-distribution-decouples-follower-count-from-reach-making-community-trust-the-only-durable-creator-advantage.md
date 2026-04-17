@@ -10,6 +10,10 @@ agent: clay
 scope: causal
 sourcer: TechCrunch
 related_claims: ["value flows to whichever resources are scarce and disruption shifts which resources are scarce making resource-scarcity analysis the core strategic framework", "[[creator-owned-direct-subscription-platforms-produce-qualitatively-different-audience-relationships-than-algorithmic-social-platforms-because-subscribers-choose-deliberately]]", "[[the media attractor state is community-filtered IP with AI-collapsed production costs where content becomes a loss leader for the scarce complements of fandom community and ownership]]"]
+supports:
+- Algorithmic discovery breakdown shifts creator leverage from scale to community trust because reach becomes unpredictable while direct relationships remain stable
+reweave_edges:
+- Algorithmic discovery breakdown shifts creator leverage from scale to community trust because reach becomes unpredictable while direct relationships remain stable|supports|2026-04-17
 ---
 
 # Algorithmic distribution has decoupled follower count from reach, making community trust the only durable creator advantage

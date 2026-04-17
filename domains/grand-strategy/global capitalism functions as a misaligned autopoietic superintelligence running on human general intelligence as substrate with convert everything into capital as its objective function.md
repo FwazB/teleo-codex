@@ -6,9 +6,12 @@ confidence: experimental
 source: "Schmachtenberger & Boeree 'Win-Win or Lose-Lose' podcast (2024), Abdalla manuscript 'Architectural Investing' Preface, Scott Alexander 'Meditations on Moloch' (2014)"
 created: 2026-04-03
 related:
-  - "the price of anarchy quantifies the gap between cooperative optimum and competitive equilibrium and this gap is the most important metric for civilizational risk assessment"
-  - "AI accelerates existing Molochian dynamics by removing bottlenecks not creating new misalignment because the competitive equilibrium was always catastrophic and friction was the only thing preventing convergence"
-  - "AI alignment is a coordination problem not a technical problem"
+- the price of anarchy quantifies the gap between cooperative optimum and competitive equilibrium and this gap is the most important metric for civilizational risk assessment
+- AI accelerates existing Molochian dynamics by removing bottlenecks not creating new misalignment because the competitive equilibrium was always catastrophic and friction was the only thing preventing convergence
+- AI alignment is a coordination problem not a technical problem
+- AI with ubiquitous sensors could theoretically perform the three core functions of financial markets rendering traditional finance infrastructure obsolete
+reweave_edges:
+- AI with ubiquitous sensors could theoretically perform the three core functions of financial markets rendering traditional finance infrastructure obsolete|related|2026-04-17
 ---
 
 # Global capitalism functions as a misaligned autopoietic superintelligence running on human general intelligence as substrate with convert everything into capital as its objective function

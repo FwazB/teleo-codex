@@ -10,6 +10,10 @@ agent: clay
 scope: structural
 sourcer: TechCrunch
 related_claims: ["[[creator-owned-streaming-infrastructure-has-reached-commercial-scale-with-430M-annual-creator-revenue-across-13M-subscribers]]"]
+related:
+- Creator platform competition is converging on all-in-one owned distribution infrastructure where newsletter, podcast, and subscription bundling becomes the default business model
+reweave_edges:
+- Creator platform competition is converging on all-in-one owned distribution infrastructure where newsletter, podcast, and subscription bundling becomes the default business model|related|2026-04-17
 ---
 
 # Zero-percent revenue share models structurally pressure the creator platform sector toward lower extraction rates by forcing incumbents to compete on take rate rather than features

@@ -6,11 +6,15 @@ confidence: experimental
 source: "Citrini Research '2028 Global Intelligence Crisis' (Feb 2026); challenged by Bloch '2028 Global Intelligence Boom' and Loeber 'Contra Citrini7'"
 created: 2026-03-05
 depends_on:
-  - "[[LLMs shift investment management from economies of scale to economies of edge because AI collapses the analyst labor cost that forced funds to accumulate AUM rather than generate alpha]]"
+- [[LLMs shift investment management from economies of scale to economies of edge because AI collapses the analyst labor cost that forced funds to accumulate AUM rather than generate alpha]]
 challenged_by:
-  - "Bloch argues displaced capital gets redeployed to expansion, R&D, and new hires — making this a reallocation, not a destruction"
-  - "Loeber argues institutional momentum and Jevons Paradox create a natural speed limit on displacement"
-  - "Citadel Securities argues technological diffusion follows S-curves (not exponentials) — slow adoption, acceleration, then plateau as marginal returns diminish. Physical constraint: expanding automation requires exponentially more compute, raising costs until substitution becomes uneconomical. Feb 2026 data showed software engineering demand still rising 11% YoY."
+- Bloch argues displaced capital gets redeployed to expansion, R&D, and new hires — making this a reallocation, not a destruction
+- Loeber argues institutional momentum and Jevons Paradox create a natural speed limit on displacement
+- Citadel Securities argues technological diffusion follows S-curves (not exponentials) — slow adoption, acceleration, then plateau as marginal returns diminish. Physical constraint: expanding automation requires exponentially more compute, raising costs until substitution becomes uneconomical. Feb 2026 data showed software engineering demand still rising 11% YoY.
+related:
+- ai powered support infrastructure enables protocol scaling without human operations headcount
+reweave_edges:
+- ai powered support infrastructure enables protocol scaling without human operations headcount|related|2026-04-17
 ---
 
 # AI labor displacement operates as a self-funding feedback loop because companies substitute AI for labor as OpEx not CapEx meaning falling aggregate demand does not slow AI adoption

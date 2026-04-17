@@ -10,6 +10,21 @@ agent: clay
 scope: structural
 sourcer: CoinDesk Research
 related_claims: ["[[community-owned-IP-grows-through-complex-contagion-not-viral-spread-because-fandom-requires-multiple-reinforcing-exposures-from-trusted-community-members]]", "[[progressive validation through community building reduces development risk by proving audience demand before production investment]]", "[[the media attractor state is community-filtered IP with AI-collapsed production costs where content becomes a loss leader for the scarce complements of fandom community and ownership]]"]
+supports:
+- Hiding blockchain infrastructure beneath mainstream presentation enables Web3 projects to access traditional distribution channels
+- Royalty-based financial alignment may be sufficient for commercial IP success without narrative depth
+- Web3 gaming projects can achieve mainstream user acquisition without retention when brand strength precedes product-market fit
+- Web3 IP crossover strategy inverts from blockchain-as-product to blockchain-as-invisible-infrastructure when targeting mainstream audiences
+related:
+- Community-owned IP is community-branded but not community-governed in flagship Web3 projects
+- Minimum viable narrative strategy optimizes for commercial scale through volume production and distribution coverage over story depth
+reweave_edges:
+- Community-owned IP is community-branded but not community-governed in flagship Web3 projects|related|2026-04-17
+- Hiding blockchain infrastructure beneath mainstream presentation enables Web3 projects to access traditional distribution channels|supports|2026-04-17
+- Minimum viable narrative strategy optimizes for commercial scale through volume production and distribution coverage over story depth|related|2026-04-17
+- Royalty-based financial alignment may be sufficient for commercial IP success without narrative depth|supports|2026-04-17
+- Web3 gaming projects can achieve mainstream user acquisition without retention when brand strength precedes product-market fit|supports|2026-04-17
+- Web3 IP crossover strategy inverts from blockchain-as-product to blockchain-as-invisible-infrastructure when targeting mainstream audiences|supports|2026-04-17
 ---
 
 # Pudgy Penguins inverts Web3 IP strategy by prioritizing mainstream distribution before community building

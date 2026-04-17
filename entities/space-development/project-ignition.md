@@ -5,6 +5,12 @@ name: Project Ignition
 domain: space-development
 status: active
 parent_organization: NASA
+supports:
+- NASA's lunar south pole location choice for Project Ignition represents an architectural commitment to ISRU-first development where base positioning follows resource location rather than accessibility
+- NASA's two-tier lunar architecture removes the cislunar orbital layer in favor of direct surface operations because Starship HLS eliminates the need for orbital transfer nodes
+reweave_edges:
+- NASA's lunar south pole location choice for Project Ignition represents an architectural commitment to ISRU-first development where base positioning follows resource location rather than accessibility|supports|2026-04-17
+- NASA's two-tier lunar architecture removes the cislunar orbital layer in favor of direct surface operations because Starship HLS eliminates the need for orbital transfer nodes|supports|2026-04-17
 ---
 
 # Project Ignition

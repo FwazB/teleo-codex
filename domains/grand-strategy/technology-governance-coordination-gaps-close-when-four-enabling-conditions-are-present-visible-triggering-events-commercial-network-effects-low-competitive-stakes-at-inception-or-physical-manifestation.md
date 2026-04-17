@@ -11,6 +11,10 @@ attribution:
   sourcer:
     - handle: "leo"
       context: "Leo (cross-session synthesis), aviation (1903-1947), pharmaceutical (1906-1962), internet (1969-2000), CWC (1993), Ottawa Treaty (1997)"
+related:
+- Binding international governance for high-stakes technologies requires commercial migration paths to exist at signing, not low competitive stakes at inception
+reweave_edges:
+- Binding international governance for high-stakes technologies requires commercial migration paths to exist at signing, not low competitive stakes at inception|related|2026-04-17
 ---
 
 # Technology-governance coordination gaps close when four enabling conditions are present: visible triggering events, commercial network effects, low competitive stakes at inception, or physical manifestation

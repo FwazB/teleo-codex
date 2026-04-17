@@ -13,12 +13,14 @@ attribution:
       context: "American Heart Association Hypertension journal, systematic review of 57 studies following PRISMA guidelines, 2024"
 related:
 - only 23 percent of treated us hypertensives achieve blood pressure control demonstrating pharmacological availability is not the binding constraint
+- SNAP receipt reduces antihypertensive medication nonadherence by 13.6 percentage points in food-insecure hypertensive patients but has no effect in food-secure patients, establishing the food-medication trade-off as a specific SDOH mechanism
 supports:
 - food as medicine interventions produce clinically significant improvements during active delivery but benefits fully revert when structural food environment support is removed
 - Food insecurity creates a bidirectional reinforcing loop with cardiovascular disease where disease drives dietary insufficiency through medical costs and dietary insufficiency drives disease through ultra-processed food reliance
 reweave_edges:
 - food as medicine interventions produce clinically significant improvements during active delivery but benefits fully revert when structural food environment support is removed|supports|2026-04-03
 - Food insecurity creates a bidirectional reinforcing loop with cardiovascular disease where disease drives dietary insufficiency through medical costs and dietary insufficiency drives disease through ultra-processed food reliance|supports|2026-04-07
+- SNAP receipt reduces antihypertensive medication nonadherence by 13.6 percentage points in food-insecure hypertensive patients but has no effect in food-secure patients, establishing the food-medication trade-off as a specific SDOH mechanism|related|2026-04-17
 ---
 
 # Five adverse SDOH independently predict hypertension risk and poor BP control: food insecurity, unemployment, poverty-level income, low education, and government or no insurance

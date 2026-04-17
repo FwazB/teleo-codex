@@ -9,6 +9,10 @@ status: active
 focus_areas: [lunar mobility, commercial lunar exploration, LTV services]
 key_people: []
 website: https://www.lunaroutpost.com
+supports:
+- Single-provider LTV selection creates program-level concentration risk for Artemis crewed operations because no backup mobility system exists if Lunar Dawn encounters technical or schedule problems
+reweave_edges:
+- Single-provider LTV selection creates program-level concentration risk for Artemis crewed operations because no backup mobility system exists if Lunar Dawn encounters technical or schedule problems|supports|2026-04-17
 ---
 
 # Lunar Outpost

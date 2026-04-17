@@ -19,6 +19,9 @@ reweave_edges:
 - Medicaid work requirements cause coverage loss through procedural churn not employment screening because 5.3 million projected uninsured exceeds the population of able-bodied unemployed adults|supports|2026-04-09
 - One Big Beautiful Bill Act (OBBBA)|challenges|2026-04-09
 - Value-based care requires enrollment stability as structural precondition because prevention ROI depends on multi-year attribution and semi-annual redeterminations break the investment timeline|supports|2026-04-10
+- Provider tax freeze blocks state CHW expansion by eliminating the funding mechanism not the program because provider taxes fund 17 percent of state Medicaid share and CHW SPAs require state match|related|2026-04-17
+related:
+- Provider tax freeze blocks state CHW expansion by eliminating the funding mechanism not the program because provider taxes fund 17 percent of state Medicaid share and CHW SPAs require state match
 ---
 
 # OBBBA Medicaid work requirements destroy the enrollment stability that value-based care requires for prevention ROI by forcing all 50 states to implement 80-hour monthly work thresholds by December 2026

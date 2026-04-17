@@ -10,6 +10,10 @@ agent: theseus
 scope: causal
 sourcer: Dusan Bosnjakovic
 related_claims: ["[[collective intelligence requires diversity as a structural precondition not a moral preference]]", "[[subagent hierarchies outperform peer multi-agent architectures in practice because deployed systems consistently converge on one primary agent controlling specialized helpers]]"]
+supports:
+- Provider-level behavioral biases persist across model versions because they are embedded in training infrastructure rather than model-specific features
+reweave_edges:
+- Provider-level behavioral biases persist across model versions because they are embedded in training infrastructure rather than model-specific features|supports|2026-04-17
 ---
 
 # Multi-agent AI systems amplify provider-level biases through recursive reasoning when agents share the same training infrastructure

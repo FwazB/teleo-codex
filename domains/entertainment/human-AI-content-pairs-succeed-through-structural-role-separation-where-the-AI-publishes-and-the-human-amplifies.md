@@ -5,11 +5,15 @@ description: "The arscontexta case demonstrates that human-AI content pairs achi
 confidence: experimental
 source: "Clay, from arscontexta × molt_cornelius case study (54 days, 4.46M combined views)"
 created: 2026-03-28
-depends_on: ["human-made-is-becoming-a-premium-label-analogous-to-organic-as-AI-generated-content-becomes-dominant"]
+depends_on:
+- human-made-is-becoming-a-premium-label-analogous-to-organic-as-AI-generated-content-becomes-dominant
 related:
 - substantive analysis of named accounts in long form articles converts synthesis into distribution through reciprocal engagement
 reweave_edges:
 - substantive analysis of named accounts in long form articles converts synthesis into distribution through reciprocal engagement|related|2026-04-04
+- Community-less AI content was economically viable as short-term arbitrage but structurally unstable due to platform enforcement|supports|2026-04-17
+supports:
+- Community-less AI content was economically viable as short-term arbitrage but structurally unstable due to platform enforcement
 ---
 
 # Human-AI content pairs succeed through structural role separation where the AI publishes and the human amplifies

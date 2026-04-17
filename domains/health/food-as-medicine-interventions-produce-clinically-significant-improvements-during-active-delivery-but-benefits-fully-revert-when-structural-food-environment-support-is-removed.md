@@ -15,6 +15,11 @@ supports:
 - Medically tailored meals produce -9.67 mmHg systolic BP reductions in food-insecure hypertensive patients — comparable to first-line pharmacotherapy — suggesting dietary intervention at the level of structural food access is a clinical-grade treatment for hypertension
 reweave_edges:
 - Medically tailored meals produce -9.67 mmHg systolic BP reductions in food-insecure hypertensive patients — comparable to first-line pharmacotherapy — suggesting dietary intervention at the level of structural food access is a clinical-grade treatment for hypertension|supports|2026-04-03
+- Rural food-insecure populations enrolled in food assistance interventions at 81 percent versus 53 percent in urban settings, suggesting rural populations may be more receptive to food-based health interventions due to more severe baseline food access constraints|related|2026-04-17
+- SNAP receipt reduces antihypertensive medication nonadherence by 13.6 percentage points in food-insecure hypertensive patients but has no effect in food-secure patients, establishing the food-medication trade-off as a specific SDOH mechanism|related|2026-04-17
+related:
+- Rural food-insecure populations enrolled in food assistance interventions at 81 percent versus 53 percent in urban settings, suggesting rural populations may be more receptive to food-based health interventions due to more severe baseline food access constraints
+- SNAP receipt reduces antihypertensive medication nonadherence by 13.6 percentage points in food-insecure hypertensive patients but has no effect in food-secure patients, establishing the food-medication trade-off as a specific SDOH mechanism
 ---
 
 # Food-as-medicine interventions produce clinically significant BP and LDL improvements during active delivery but benefits fully revert to baseline when structural food environment support is removed, confirming the food environment as the proximate disease-generating mechanism rather than a modifiable behavioral choice
