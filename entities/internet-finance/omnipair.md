@@ -9,21 +9,31 @@ launch_platform: metadao-curated
 launch_date: "2025-H2"
 
 raise:
-  amount_raised_usd: 1100000
+  target_usd: 300000
+  amount_raised_usd: 1118102
   amount_committed_usd: 5500000
   oversubscription_ratio: 5.0
+  initial_token_price_usd: 0.1118
+
+operations:
+  monthly_allowance_usd: 50000
 
 chain:
-  token_address: null
+  token_mint: "omfgRBnxHsNJh6YeGbGAmWenNkenzsXyBXm3WDhmeta"
   network: solana
   market_cap_usd: null
   price_usd: null
   circulating_supply: null
   total_supply: null
+  treasury_multisig: null
   treasury_multisig_usd: null
-  treasury_multisig_address: null
-  lp_usdc_protocol_controlled_usd: null
-  lp_pool_addresses: []
+  lp_pools:
+    - dex: meteora
+      address: "BiNnErm2VDkbKGiABj9ZRUjybz879NhH2heeWE7m5M6d"
+    - dex: meteora
+      address: "JBFvVa5nVLjR3tsDqQwa7ZYBBVceDebQSr6DoCPqwRf8"
+    - dex: raydium
+      address: "2WNhaB6TPyZ3ynJjAUM4ZZ1Hdeep8FJ3A76FjGjTVjjS"
   equity_value_usd: null
   data_updated: null
 
@@ -54,11 +64,10 @@ OmniPair is a generalized AMM with permissionless margin on Solana, enabling syn
 
 ## Gaps
 
-- Token address needed for on-chain tracking
 - Treasury multisig address unknown
-- Current market cap, price, and supply data needed
-- LP pool addresses needed
+- Current market cap, price, and supply data needed (auto-fetch will populate)
 - Revenue and user metrics not documented
+- Monthly allowance discrepancy: MetaDAO launchpad page shows $10K/month, spreadsheet says $50K — needs verification
 
 ## Timeline
 

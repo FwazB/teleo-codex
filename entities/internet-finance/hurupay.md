@@ -3,7 +3,10 @@ type: entity
 entity_type: company
 name: Hurupay
 domain: internet-finance
-status: active
+subtype: ownership-coin
+status: failed
+launch_platform: metadao-curated
+launch_date: "2026-02-03"
 founded: 2023
 headquarters: Kenya
 key_people:
@@ -13,6 +16,30 @@ key_people:
   - Maxwel Ochieng (Founding Engineer)
   - Collins Wanga (Compliance Lead)
 website: https://hurupay.com
+
+raise:
+  target_usd: 3000000
+  amount_raised_usd: 0
+  amount_committed_usd: 2003593
+  oversubscription_ratio: 0
+  initial_token_price_usd: null
+
+operations:
+  monthly_allowance_usd: null
+
+chain:
+  token_mint: null
+  network: solana
+  market_cap_usd: null
+  price_usd: null
+  circulating_supply: null
+  total_supply: null
+  treasury_multisig: null
+  treasury_multisig_usd: null
+  lp_pools: []
+  equity_value_usd: null
+  data_updated: null
+
 key_metrics:
   total_volume: "$36M+ (12 months)"
   revenue: "$500K+ (12 months)"

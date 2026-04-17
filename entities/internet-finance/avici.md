@@ -9,21 +9,27 @@ launch_platform: metadao-curated
 launch_date: "2025-10-14"
 
 raise:
+  target_usd: 2000000
   amount_raised_usd: 3500000
   amount_committed_usd: 34200000
   oversubscription_ratio: 17.0
+  initial_token_price_usd: 0.35
+
+operations:
+  monthly_allowance_usd: 100000
 
 chain:
-  token_address: "BANKJmvhT8tiJRsBSS1n2HryMBPvT5Ze4HU95DUAmeta"
+  token_mint: "BANKJmvhT8tiJRsBSS1n2HryMBPvT5Ze4HU95DUAmeta"
   network: solana
   market_cap_usd: null
   price_usd: null
   circulating_supply: null
   total_supply: null
+  treasury_multisig: null
   treasury_multisig_usd: null
-  treasury_multisig_address: null
-  lp_usdc_protocol_controlled_usd: null
-  lp_pool_addresses: []
+  lp_pools:
+    - dex: meteora
+      address: "5gB4NPgFB3MHFHSeKN4sbaY6t9MB8ikCe9HyiKYid4Td"
   equity_value_usd: null
   data_updated: null
 

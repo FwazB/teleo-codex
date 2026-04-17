@@ -27,6 +27,8 @@ key_metrics:
 competitors: ["[[jupiter-lfg]]", "[[umia]]", "[[pump-fun]]"]
 built_on: ["Solana"]
 tags: ["futarchy", "decision-markets", "ownership-coins", "capital-formation", "launchpad"]
+initial_token_price_usd: 0.001
+monthly_allowance_usd: 240000
 ---
 
 # MetaDAO

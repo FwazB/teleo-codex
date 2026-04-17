@@ -9,21 +9,25 @@ launch_platform: metadao-curated
 launch_date: "2025-H2"
 
 raise:
-  amount_raised_usd: null
+  target_usd: null
+  amount_raised_usd: 5700000
   amount_committed_usd: null
   oversubscription_ratio: null
+  initial_token_price_usd: 0.001
+
+operations:
+  monthly_allowance_usd: null
 
 chain:
-  token_address: null
+  token_mint: "mtnc7NNSpAJuvYNmayXU63WhWZGgFzwQ2yeYWqemeta"
   network: solana
   market_cap_usd: null
   price_usd: null
   circulating_supply: null
   total_supply: null
+  treasury_multisig: null
   treasury_multisig_usd: null
-  treasury_multisig_address: null
-  lp_usdc_protocol_controlled_usd: null
-  lp_pool_addresses: []
+  lp_pools: []
   equity_value_usd: null
   data_updated: null
 
@@ -48,10 +52,11 @@ mtnCapital was the first ownership coin launched through MetaDAO's curated ICO p
 
 ## Gaps
 
-- Raise amount, committed amount, and oversubscription ratio unknown
-- Token address not documented
+- Committed amount and oversubscription ratio unknown
 - Liquidation return-per-dollar not documented
 - Exact liquidation date and mechanism details need confirmation
+- Treasury multisig address unknown
+- Monthly allowance unknown
 
 ## Timeline
 
