@@ -1,6 +1,7 @@
 ---
 type: entity
 entity_type: company
+subtype: ownership-coin
 name: "MetaDAO"
 domain: internet-finance
 handles: ["@MetaDAOProject"]
@@ -30,7 +31,7 @@ tags: ["futarchy", "decision-markets", "ownership-coins", "capital-formation", "
 initial_token_price_usd: 0.001
 monthly_allowance_usd: 240000
 chain:
-  token_mint: "METAewgxyPbgwsseH8T16a39CQ5VyVxZi9zXiDPY18m"
+  token_mint: "METAwkXcqyXKy1AtsSgJ8JiUHwGCafnZL38n3vYmeta"
   network: solana
   market_cap_usd: null
   price_usd: null
