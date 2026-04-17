@@ -10,11 +10,11 @@ launch_date: "2026-01"
 
 raise:
   amount_raised_usd: 8000000
-  amount_committed_usd: null
-  oversubscription_ratio: null
+  amount_committed_usd: 86400000
+  oversubscription_ratio: 14.4
 
 chain:
-  token_address: null
+  token_address: "RNGRtJMbCveqCp7AC6U95KmrdKecFckaJZiWbPGmeta"
   network: solana
   market_cap_usd: null
   price_usd: null
