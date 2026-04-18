@@ -9,8 +9,13 @@ tradition: "complexity economics, risk management, Teleological Investing"
 created: 2026-02-28
 related:
 - delegating critical infrastructure development to AI creates civilizational fragility because humans lose the ability to understand maintain and fix the systems civilization depends on
+- incremental optimization within a dominant design necessarily undermines that design because success creates the conditions that invalidate the framework
 reweave_edges:
 - delegating critical infrastructure development to AI creates civilizational fragility because humans lose the ability to understand maintain and fix the systems civilization depends on|related|2026-03-28
+- efficiency optimization converts resilience into fragility across five independent infrastructure domains through the same Molochian mechanism|supports|2026-04-18
+- incremental optimization within a dominant design necessarily undermines that design because success creates the conditions that invalidate the framework|related|2026-04-18
+supports:
+- efficiency optimization converts resilience into fragility across five independent infrastructure domains through the same Molochian mechanism
 ---
 
 # optimization for efficiency without regard for resilience creates systemic fragility because interconnected systems transmit and amplify local failures into cascading breakdowns

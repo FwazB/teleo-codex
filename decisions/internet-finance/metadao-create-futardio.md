@@ -17,6 +17,10 @@ category: strategy
 summary: "Minimal proposal to create Futardio — failed, likely due to lack of specification and justification"
 tags: ["futarchy", "futardio", "governance-filtering"]
 source_archive: "inbox/archive/2024-11-21-futardio-proposal-should-metadao-create-futardio.md"
+related:
+- "{'Futardio': 'Proposal'}"
+reweave_edges:
+- "{'Futardio': 'Proposal'}"
 ---
 
 # MetaDAO: Should MetaDAO Create Futardio?

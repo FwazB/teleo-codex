@@ -15,6 +15,10 @@ summary: "Tokenholders voted to liquidate Ranger Finance citing material misrepr
 tracked_by: rio
 created: 2026-03-24
 source_archive: "inbox/archive/2026-03-02-futardio-proposal-liquidate-ranger-finance.md"
+related:
+- FairScale
+reweave_edges:
+- FairScale|related|2026-04-18
 ---
 
 # Ranger: Liquidate Ranger Finance

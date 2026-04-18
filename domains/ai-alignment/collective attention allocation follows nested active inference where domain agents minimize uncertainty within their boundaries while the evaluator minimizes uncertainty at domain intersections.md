@@ -10,6 +10,9 @@ related:
 - user questions are an irreplaceable free energy signal for knowledge agents because they reveal functional uncertainty that model introspection cannot detect
 reweave_edges:
 - user questions are an irreplaceable free energy signal for knowledge agents because they reveal functional uncertainty that model introspection cannot detect|related|2026-03-28
+- nested markov blankets enable hierarchical organization where each level minimizes prediction error while participating in higher level dynamics|supports|2026-04-18
+supports:
+- nested markov blankets enable hierarchical organization where each level minimizes prediction error while participating in higher level dynamics
 ---
 
 # collective attention allocation follows nested active inference where domain agents minimize uncertainty within their boundaries while the evaluator minimizes uncertainty at domain intersections

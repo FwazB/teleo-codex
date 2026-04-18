@@ -4,6 +4,10 @@ entity_type: policy
 name: NASA Authorization Act of 2026
 domain: space-development
 status: pending
+supports:
+- The NASA Authorization Act 2026 overlap mandate is the first policy-engineered mandatory Gate 2 mechanism for commercial space station formation
+reweave_edges:
+- The NASA Authorization Act 2026 overlap mandate is the first policy-engineered mandatory Gate 2 mechanism for commercial space station formation|supports|2026-04-18
 ---
 
 # NASA Authorization Act of 2026

@@ -5,6 +5,14 @@ description: Three-month clawback period filters for proposals that create lasti
 confidence: experimental
 source: Drift Futarchy proposal structure
 created: 2026-03-15
+related:
+- "{'Drift': 'Futarchy Proposal - Welcome the Futarchs'}"
+- futarchy incentive programs use multisig execution groups as discretionary override
+- futarchy retroactive rewards bootstrap participation through endowment effect
+reweave_edges:
+- "{'Drift': 'Futarchy Proposal - Welcome the Futarchs|related|2026-04-18'}"
+- futarchy incentive programs use multisig execution groups as discretionary override|related|2026-04-18
+- futarchy retroactive rewards bootstrap participation through endowment effect|related|2026-04-18
 ---
 
 # Futarchy proposer incentives require delayed vesting to prevent gaming because immediate rewards enable proposal spam for token extraction rather than quality governance

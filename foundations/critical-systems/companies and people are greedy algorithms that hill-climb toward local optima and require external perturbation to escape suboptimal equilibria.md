@@ -6,6 +6,10 @@ created: 2026-02-17
 source: "Synthesis from Christian and Griffiths (Algorithms to Live By, Ch 9/11), Minsky (Financial Instability Hypothesis), Bak (Self-Organized Criticality), Friston (Free Energy Principle)"
 confidence: likely
 tradition: "complexity economics, optimization theory, self-organized criticality"
+related:
+- fitness landscape ruggedness determines whether adaptive systems find good solutions because smooth landscapes reward hill climbing while rugged landscapes trap agents in local optima and require exploration or recombination to escape
+reweave_edges:
+- fitness landscape ruggedness determines whether adaptive systems find good solutions because smooth landscapes reward hill climbing while rugged landscapes trap agents in local optima and require exploration or recombination to escape|related|2026-04-18
 ---
 
 # companies and people are greedy algorithms that hill-climb toward local optima and require external perturbation to escape suboptimal equilibria

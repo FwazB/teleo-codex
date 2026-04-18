@@ -10,6 +10,12 @@ agent: rio
 scope: functional
 sourcer: Nicolas Rasmont
 related_claims: ["[[conditional-decision-markets-are-structurally-biased-toward-selection-correlations-rather-than-causal-policy-effects]]"]
+related:
+- Conditional decision markets are structurally biased toward selection correlations rather than causal policy effects, making futarchy approval signals evidential rather than causal
+- Hanson's decision-selection-bias solution requires decision-makers to trade in markets to reveal private information and approximately 5 percent random rejection of otherwise-approved proposals
+reweave_edges:
+- Conditional decision markets are structurally biased toward selection correlations rather than causal policy effects, making futarchy approval signals evidential rather than causal|related|2026-04-18
+- Hanson's decision-selection-bias solution requires decision-makers to trade in markets to reveal private information and approximately 5 percent random rejection of otherwise-approved proposals|related|2026-04-18
 ---
 
 # Post-hoc randomization requires implausibly high implementation rates (50%+) to overcome selection bias in futarchy

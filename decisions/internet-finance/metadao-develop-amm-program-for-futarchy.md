@@ -18,9 +18,11 @@ source_archive: "inbox/archive/2024-01-24-futardio-proposal-develop-amm-program-
 supports:
 - amm futarchy reduces state rent costs by 99 percent versus clob by eliminating orderbook storage requirements
 - amm futarchy reduces state rent costs from 135 225 sol annually to near zero by replacing clob market pairs
+- joebuild
 reweave_edges:
 - amm futarchy reduces state rent costs by 99 percent versus clob by eliminating orderbook storage requirements|supports|2026-04-04
 - amm futarchy reduces state rent costs from 135 225 sol annually to near zero by replacing clob market pairs|supports|2026-04-04
+- joebuild|supports|2026-04-18
 ---
 
 # MetaDAO: Develop AMM Program for Futarchy?

@@ -10,8 +10,10 @@ related:
 - value is doubly unstable because both market prices and the underlying relevance of commodities shift with the knowledge landscape
 supports:
 - when you account for everything that matters optimization becomes the wrong framework because the objective function itself is the problem not the solution
+- incremental optimization within a dominant design necessarily undermines that design because success creates the conditions that invalidate the framework
 reweave_edges:
 - when you account for everything that matters optimization becomes the wrong framework because the objective function itself is the problem not the solution|supports|2026-04-17
+- incremental optimization within a dominant design necessarily undermines that design because success creates the conditions that invalidate the framework|supports|2026-04-18
 ---
 
 # Incremental optimization within a dominant design necessarily undermines that design because autovitatic innovation makes the better you get at optimization the faster you approach framework collapse

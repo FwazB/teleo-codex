@@ -21,6 +21,10 @@ key_metrics:
 tracked_by: rio
 created: 2026-03-11
 source_archive: "inbox/archive/2026-03-04-futardio-launch-superclaw.md"
+related:
+- "{'LobsterFutarchy': 'Futardio ICO Launch'}"
+reweave_edges:
+- "{'LobsterFutarchy': 'Futardio ICO Launch|related|2026-04-18'}"
 ---
 
 # Superclaw: Futardio Fundraise

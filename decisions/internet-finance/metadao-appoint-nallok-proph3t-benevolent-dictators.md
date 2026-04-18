@@ -21,6 +21,10 @@ key_metrics:
 tracked_by: rio
 created: 2026-03-11
 source_archive: "inbox/archive/2024-03-26-futardio-proposal-appoint-nallok-and-proph3t-benevolent-dictators-for-three-mo.md"
+related:
+- "{'MetaDAO': 'Approve Performance-Based Compensation for Proph3t and Nallok'}"
+reweave_edges:
+- "{'MetaDAO': 'Approve Performance-Based Compensation for Proph3t and Nallok|related|2026-04-18'}"
 ---
 
 # MetaDAO: Appoint Nallok and Proph3t Benevolent Dictators for Three Months

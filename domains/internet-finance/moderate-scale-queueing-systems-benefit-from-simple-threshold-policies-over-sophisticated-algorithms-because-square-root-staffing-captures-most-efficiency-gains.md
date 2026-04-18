@@ -5,7 +5,21 @@ description: "At 5-20 server scale, queueing theory threshold policies capture m
 confidence: likely
 source: "van Leeuwaarden, Mathijsen, Sanders (SIAM Review 2018) - empirical validation of square-root staffing at moderate scale"
 created: 2026-03-11
-depends_on: ["square-root-staffing-principle-achieves-economies-of-scale-in-queueing-systems-by-operating-near-full-utilization-with-manageable-delays.md"]
+depends_on:
+- square-root-staffing-principle-achieves-economies-of-scale-in-queueing-systems-by-operating-near-full-utilization-with-manageable-delays.md
+supports:
+- halfin whitt qed regime enables systems to operate near full utilization while maintaining service quality through utilization approaching one at rate one over square root n
+related:
+- hysteresis in autoscaling prevents oscillation by using asymmetric thresholds for scale up and scale down
+- littles law provides minimum worker capacity floor for pipeline systems but requires buffer margin for variance
+- multi server queueing systems exhibit economies of scale because safety margin grows sublinearly with system size
+- non stationary service systems require dynamic worker allocation because fixed staffing wastes capacity during low demand and creates bottlenecks during peaks
+reweave_edges:
+- halfin whitt qed regime enables systems to operate near full utilization while maintaining service quality through utilization approaching one at rate one over square root n|supports|2026-04-18
+- hysteresis in autoscaling prevents oscillation by using asymmetric thresholds for scale up and scale down|related|2026-04-18
+- littles law provides minimum worker capacity floor for pipeline systems but requires buffer margin for variance|related|2026-04-18
+- multi server queueing systems exhibit economies of scale because safety margin grows sublinearly with system size|related|2026-04-18
+- non stationary service systems require dynamic worker allocation because fixed staffing wastes capacity during low demand and creates bottlenecks during peaks|related|2026-04-18
 ---
 
 # Moderate-scale queueing systems benefit from simple threshold policies over sophisticated algorithms because square-root staffing captures most efficiency gains

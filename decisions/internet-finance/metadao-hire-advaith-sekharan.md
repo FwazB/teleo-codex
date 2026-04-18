@@ -15,6 +15,14 @@ summary: "Hire Advaith Sekharan as founding engineer with $180K salary and 237 M
 tracked_by: rio
 created: 2026-03-11
 source_archive: "inbox/archive/2024-10-22-futardio-proposal-hire-advaith-sekharan-as-founding-engineer.md"
+related:
+- Convex founder compensation with market cap milestones creates stronger alignment than linear vesting because payout utility must exceed reservation wage utility plus effort cost
+- "{'MetaDAO': 'Appoint Nallok and Proph3t Benevolent Dictators for Three Months'}"
+- "{'MetaDAO': 'Approve Performance-Based Compensation for Proph3t and Nallok'}"
+reweave_edges:
+- Convex founder compensation with market cap milestones creates stronger alignment than linear vesting because payout utility must exceed reservation wage utility plus effort cost|related|2026-04-18
+- "{'MetaDAO': 'Appoint Nallok and Proph3t Benevolent Dictators for Three Months|related|2026-04-18'}"
+- "{'MetaDAO': 'Approve Performance-Based Compensation for Proph3t and Nallok|related|2026-04-18'}"
 ---
 
 # MetaDAO: Hire Advaith Sekharan as Founding Engineer?

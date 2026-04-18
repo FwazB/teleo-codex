@@ -15,6 +15,10 @@ summary: "Withdraw 90% of tokens from single-sided Meteora DAMM v2 pool and burn
 tracked_by: rio
 created: 2026-03-24
 source_archive: "inbox/archive/2025-12-23-futardio-proposal-liquidity-adjustment-proposal.md"
+related:
+- "{'Loyal': 'Buyback LOYAL Up To NAV'}"
+reweave_edges:
+- "{'Loyal': 'Buyback LOYAL Up To NAV|related|2026-04-18'}"
 ---
 
 # Loyal: Liquidity Adjustment — Withdraw and Burn Meteora Pool Tokens

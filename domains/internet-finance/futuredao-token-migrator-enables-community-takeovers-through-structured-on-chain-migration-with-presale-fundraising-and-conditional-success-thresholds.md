@@ -5,6 +5,12 @@ description: "FutureDAO's token migrator combines on-chain token swaps with pres
 confidence: experimental
 source: "FutureDAO proposal on futard.io, 2024-06-05"
 created: 2024-06-05
+supports:
+- "{'FutureDAO': 'Fund the Rug Bounty Program'}"
+- FutureDAO
+reweave_edges:
+- "{'FutureDAO': 'Fund the Rug Bounty Program|supports|2026-04-18'}"
+- FutureDAO|supports|2026-04-18
 ---
 
 # FutureDAO token migrator enables community takeovers through structured on-chain migration with presale fundraising and conditional success thresholds

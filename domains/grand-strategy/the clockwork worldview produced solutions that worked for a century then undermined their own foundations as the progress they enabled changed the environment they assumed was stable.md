@@ -6,8 +6,14 @@ confidence: likely
 source: "Abdalla manuscript 'Architectural Investing' Introduction (lines 67-77), Gaddis 'On Grand Strategy', McChrystal 'Team of Teams', Schmachtenberger 'Development in Progress' Part I"
 created: 2026-04-03
 related:
-  - "efficiency optimization systematically converts resilience into fragility across supply chains energy infrastructure financial markets and healthcare"
-  - "the price of anarchy quantifies the gap between cooperative optimum and competitive equilibrium and this gap is the most important metric for civilizational risk assessment"
+- efficiency optimization systematically converts resilience into fragility across supply chains energy infrastructure financial markets and healthcare
+- the price of anarchy quantifies the gap between cooperative optimum and competitive equilibrium and this gap is the most important metric for civilizational risk assessment
+- incremental optimization within a dominant design necessarily undermines that design because success creates the conditions that invalidate the framework
+supports:
+- incremental optimization within a dominant design necessarily undermines that design because autovitatic innovation makes the better you get at optimization the faster you approach framework collapse
+reweave_edges:
+- incremental optimization within a dominant design necessarily undermines that design because autovitatic innovation makes the better you get at optimization the faster you approach framework collapse|supports|2026-04-18
+- incremental optimization within a dominant design necessarily undermines that design because success creates the conditions that invalidate the framework|related|2026-04-18
 ---
 
 # The clockwork worldview produced solutions that worked for a century then undermined their own foundations as the progress they enabled changed the environment they assumed was stable

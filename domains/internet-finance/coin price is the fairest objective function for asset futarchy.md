@@ -6,6 +6,12 @@ created: 2026-02-16
 source: "Heavey, Futarchy as Trustless Joint Ownership (2024)"
 confidence: likely
 tradition: "futarchy, mechanism design, DAO governance"
+related:
+- Formal coordination mechanisms require shared narrative as prerequisite for valid objective function specification because the choice of what to optimize for is a narrative commitment the mechanism cannot make autonomously
+- MetaDAO's coin-price objective function partially resolves the Rasmont selection-correlation critique by making the welfare metric endogenous to the market mechanism, while retaining macro-tailwind selection bias
+reweave_edges:
+- Formal coordination mechanisms require shared narrative as prerequisite for valid objective function specification because the choice of what to optimize for is a narrative commitment the mechanism cannot make autonomously|related|2026-04-18
+- MetaDAO's coin-price objective function partially resolves the Rasmont selection-correlation critique by making the welfare metric endogenous to the market mechanism, while retaining macro-tailwind selection bias|related|2026-04-18
 ---
 
 Vitalik Buterin once noted that "pure futarchy has proven difficult to introduce, because in practice objective functions are very difficult to define (it's not just coin price that people want!)." For asset futarchy governing valuable holdings, this objection misses the point. Coin price is not merely acceptable—it is the fairest and most elegant objective function, and probably the only acceptable one for DAOs holding valuable assets.

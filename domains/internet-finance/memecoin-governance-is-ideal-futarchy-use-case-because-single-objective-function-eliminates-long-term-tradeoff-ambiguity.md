@@ -5,6 +5,10 @@ description: "Memecoin holders have purely price-maximizing preferences making f
 confidence: experimental
 source: "MetaDAO Futardio proposal, 2024-08-14"
 created: 2026-03-11
+related:
+- MetaDAO's coin-price objective function partially resolves the Rasmont selection-correlation critique by making the welfare metric endogenous to the market mechanism, while retaining macro-tailwind selection bias
+reweave_edges:
+- MetaDAO's coin-price objective function partially resolves the Rasmont selection-correlation critique by making the welfare metric endogenous to the market mechanism, while retaining macro-tailwind selection bias|related|2026-04-18
 ---
 
 # Memecoin governance is ideal futarchy use case because single objective function eliminates long-term tradeoff ambiguity

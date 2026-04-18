@@ -6,6 +6,10 @@ created: 2026-02-16
 source: "Bak, How Nature Works (1996)"
 confidence: proven
 tradition: "self-organized criticality, complexity science, statistical physics"
+related:
+- complex adaptive systems are defined by four properties that distinguish them from merely complicated systems agents with schemata adaptation through feedback nonlinear interactions and emergent macro patterns
+reweave_edges:
+- complex adaptive systems are defined by four properties that distinguish them from merely complicated systems agents with schemata adaptation through feedback nonlinear interactions and emergent macro patterns|related|2026-04-18
 ---
 
 # complex systems drive themselves to the critical state without external tuning because energy input and dissipation naturally select for the critical slope

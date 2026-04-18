@@ -19,6 +19,10 @@ key_metrics:
 tracked_by: rio
 created: 2026-03-11
 source_archive: "inbox/archive/2026-03-05-futardio-launch-git3.md"
+supports:
+- "{'Git3': 'Futardio Fundraise'}"
+reweave_edges:
+- "{'Git3': 'Futardio Fundraise|supports|2026-04-18'}"
 ---
 
 # Git3

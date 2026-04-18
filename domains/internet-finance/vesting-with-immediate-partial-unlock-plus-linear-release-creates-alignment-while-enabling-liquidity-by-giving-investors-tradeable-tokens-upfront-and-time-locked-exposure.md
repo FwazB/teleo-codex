@@ -5,6 +5,13 @@ description: "Hybrid vesting structures balance investor liquidity needs with lo
 confidence: experimental
 source: "MetaDAO Proposal 8 (Ben Hawkins OTC trade), 2024-02-18"
 created: 2026-03-11
+supports:
+- "{'IslandDAO': 'Implement 3-Week Vesting for DAO Payments'}"
+related:
+- Convex founder compensation with market cap milestones creates stronger alignment than linear vesting because payout utility must exceed reservation wage utility plus effort cost
+reweave_edges:
+- Convex founder compensation with market cap milestones creates stronger alignment than linear vesting because payout utility must exceed reservation wage utility plus effort cost|related|2026-04-18
+- "{'IslandDAO': 'Implement 3-Week Vesting for DAO Payments|supports|2026-04-18'}"
 ---
 
 # Vesting with immediate partial unlock plus linear release creates alignment while enabling liquidity by giving investors tradeable tokens upfront and time-locked exposure

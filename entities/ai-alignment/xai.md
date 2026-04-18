@@ -23,9 +23,11 @@ last_updated: 2026-03-16
 related:
 - Google DeepMind
 - OpenAI
+- Linux Foundation governance of x402 protocol structurally signals AI agent payment infrastructure as neutral open standard rather than corporate platform play
 reweave_edges:
 - Google DeepMind|related|2026-03-28
 - OpenAI|related|2026-03-28
+- Linux Foundation governance of x402 protocol structurally signals AI agent payment infrastructure as neutral open standard rather than corporate platform play|related|2026-04-18
 ---
 
 # xAI

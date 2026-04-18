@@ -15,6 +15,18 @@ summary: "Transition from USDC payments to $DEAN token distributions funded by s
 tracked_by: rio
 created: 2026-03-11
 source_archive: "inbox/archive/2024-07-18-futardio-proposal-enhancing-the-deans-list-dao-economic-model.md"
+related:
+- "{\"Dean's List\": 'Approve Treasury De-Risking Strategy'}"
+- "{'IslandDAO': 'Implement 3-Week Vesting for DAO Payments'}"
+- "{'IslandDAO': 'Reward the University of Waterloo Blockchain Club with 1 Million $DEAN Tokens'}"
+- "{\"Dean's List\": 'Update Liquidity Fee Structure'}"
+- "{'IslandDAO': \"Treasury Proposal (Dean's List Proposal)\"}"
+reweave_edges:
+- "{\"Dean's List\": 'Approve Treasury De-Risking Strategy|related|2026-04-18'}"
+- "{'IslandDAO': 'Implement 3-Week Vesting for DAO Payments|related|2026-04-18'}"
+- "{'IslandDAO': 'Reward the University of Waterloo Blockchain Club with 1 Million $DEAN Tokens|related|2026-04-18'}"
+- "{\"Dean's List\": 'Update Liquidity Fee Structure|related|2026-04-18'}"
+- "{'IslandDAO': \"Treasury Proposal (Dean's List Proposal)|related|2026-04-18\"}"
 ---
 
 # IslandDAO: Enhancing The Dean's List DAO Economic Model

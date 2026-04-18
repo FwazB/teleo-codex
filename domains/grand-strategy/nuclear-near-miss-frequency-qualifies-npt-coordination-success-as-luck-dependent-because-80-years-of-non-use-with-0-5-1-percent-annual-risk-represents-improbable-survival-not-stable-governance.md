@@ -11,6 +11,12 @@ attribution:
   sourcer:
     - handle: "leo"
       context: "Leo synthesis, declassified near-miss documentation (Arkhipov 1962, Petrov 1983, Norwegian Rocket 1995)"
+related:
+- nuclear governance succeeded through security architecture not commercial incentives revealing fifth enabling condition
+- nuclear non proliferation is partial coordination success not governance failure because technical capability proliferation gap was maintained at 9 vs 30 plus
+reweave_edges:
+- nuclear governance succeeded through security architecture not commercial incentives revealing fifth enabling condition|related|2026-04-18
+- nuclear non proliferation is partial coordination success not governance failure because technical capability proliferation gap was maintained at 9 vs 30 plus|related|2026-04-18
 ---
 
 # Nuclear near-miss frequency qualifies NPT coordination success as luck-dependent because 80 years of non-use with 0.5-1% annual risk represents improbable survival not stable governance

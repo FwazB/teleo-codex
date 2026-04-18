@@ -21,6 +21,23 @@ tags: [metadao, futardio, memecoin, launchpad, failed]
 tracked_by: rio
 created: 2026-03-24
 source_archive: "inbox/archive/2024-08-14-futardio-proposal-develop-memecoin-launchpad.md"
+supports:
+- "{'Futardio': 'Proposal'}"
+related:
+- "{'Futarchy Arena': 'Futardio ICO Launch'}"
+- "{'Futardio': 'Approve Budget for Pre-Governance Hackathon Development'}"
+- "{'Futardio Cult': 'Futardio Launch'}"
+- "{'Futardio Cult': 'Allocate $10K for FUTARDIO-USDC Meteora DLMM Liquidity Pool'}"
+- "{'MetaDAO': 'Develop Futarchy as a Service (FaaS)'}"
+- "{'MetaDAO': 'Develop Multi-Option Proposals?'}"
+reweave_edges:
+- "{'Futarchy Arena': 'Futardio ICO Launch|related|2026-04-18'}"
+- "{'Futardio': 'Approve Budget for Pre-Governance Hackathon Development|related|2026-04-18'}"
+- "{'Futardio Cult': 'Futardio Launch|related|2026-04-18'}"
+- "{'Futardio Cult': 'Allocate $10K for FUTARDIO-USDC Meteora DLMM Liquidity Pool|related|2026-04-18'}"
+- "{'Futardio': 'Proposal'}"
+- "{'MetaDAO': 'Develop Futarchy as a Service (FaaS)|related|2026-04-18'}"
+- "{'MetaDAO': 'Develop Multi-Option Proposals?|related|2026-04-18'}"
 ---
 
 # MetaDAO: Develop Memecoin Launchpad?

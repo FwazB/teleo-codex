@@ -6,6 +6,10 @@ confidence: experimental
 source: "MycoRealms launch on Futardio, 2026-01-01"
 created: 2026-01-01
 secondary_domains: [mechanisms]
+supports:
+- "{'MycoRealms': 'Futardio ICO Launch'}"
+reweave_edges:
+- "{'MycoRealms': 'Futardio ICO Launch|supports|2026-04-18'}"
 ---
 
 # MycoRealms demonstrates futarchy-governed physical infrastructure through $125K mushroom farm raise with market-controlled CAPEX deployment

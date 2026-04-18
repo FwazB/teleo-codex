@@ -6,6 +6,10 @@ status: unknown
 category: grants
 date_proposed: 2026-03-23
 date_resolved: null
+supports:
+- "{'MetaDAO': 'Fund Futarchy Applications Research — Dr. Robin Hanson, George Mason University'}"
+reweave_edges:
+- "{'MetaDAO': 'Fund Futarchy Applications Research — Dr. Robin Hanson, George Mason University|supports|2026-04-18'}"
 ---
 
 # MetaDAO: Fund Futarchy Research at George Mason University

@@ -5,6 +5,12 @@ domain: internet-finance
 created: 2026-02-16
 confidence: proven
 source: "Governance - Meritocratic Voting + Futarchy"
+related:
+- Is futarchy's low participation in uncontested decisions efficient disuse or a sign of structural adoption barriers?
+- Futarchy requires quantifiable exogenous KPIs as a deployment constraint because most DAO proposals lack measurable objectives
+reweave_edges:
+- Is futarchy's low participation in uncontested decisions efficient disuse or a sign of structural adoption barriers?|related|2026-04-18
+- Futarchy requires quantifiable exogenous KPIs as a deployment constraint because most DAO proposals lack measurable objectives|related|2026-04-18
 ---
 
 # MetaDAOs futarchy implementation shows limited trading volume in uncontested decisions

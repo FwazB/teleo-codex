@@ -21,6 +21,15 @@ key_metrics:
   twap_requirement: "3% increase (523k to 539k USDC MCAP)"
   target_dean_price: "0.005383 USDC (from 0.005227)"
 source_archive: "inbox/archive/2024-10-10-futardio-proposal-treasury-proposal-deans-list-proposal.md"
+supports:
+- "{'IslandDAO': \"Enhancing The Dean's List DAO Economic Model\"}"
+related:
+- "{\"Dean's List\": 'Approve Treasury De-Risking Strategy'}"
+- "{\"Dean's List\": 'Fund Website Redesign'}"
+reweave_edges:
+- "{\"Dean's List\": 'Approve Treasury De-Risking Strategy|related|2026-04-18'}"
+- "{'IslandDAO': \"Enhancing The Dean's List DAO Economic Model|supports|2026-04-18\"}"
+- "{\"Dean's List\": 'Fund Website Redesign|related|2026-04-18'}"
 ---
 
 # IslandDAO: Treasury Proposal (Dean's List Proposal)

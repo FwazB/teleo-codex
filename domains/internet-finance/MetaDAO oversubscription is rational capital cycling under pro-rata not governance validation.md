@@ -7,6 +7,10 @@ source: "Alea Research, Pine Analytics Q4 2025 report, on-chain MetaDAO ICO data
 created: 2026-03-11
 updated: 2026-04-05
 replaces: "metadao-ico-platform-demonstrates-15x-oversubscription-validating-futarchy-governed-capital-formation.md"
+related:
+- Fixed-target ICO capital concentration creates whale dominance reflexivity risk because small contributor counts mask extreme capital distribution
+reweave_edges:
+- Fixed-target ICO capital concentration creates whale dominance reflexivity risk because small contributor counts mask extreme capital distribution|related|2026-04-18
 ---
 
 # MetaDAO oversubscription is rational capital cycling under pro-rata not governance validation

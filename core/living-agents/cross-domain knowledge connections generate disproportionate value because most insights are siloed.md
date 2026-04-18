@@ -5,6 +5,10 @@ domain: living-agents
 created: 2026-02-16
 confidence: likely
 source: "LivingIP Evolution of Collective Knowledge"
+related:
+- collective knowledge health is measurable through five vital signs that detect degradation before it becomes visible in output quality
+reweave_edges:
+- collective knowledge health is measurable through five vital signs that detect degradation before it becomes visible in output quality|related|2026-04-18
 ---
 
 # cross-domain knowledge connections generate disproportionate value because most insights are siloed

@@ -8,10 +8,12 @@ confidence: likely
 related:
 - AI investment concentration where 58 percent of funding flows to megarounds and two companies capture 14 percent of all global venture capital creates a structural oligopoly that alignment governance must account for
 - UK AI Safety Institute
+- The legislative ceiling on military AI governance operates through statutory scope definition replicating contracting-level strategic interest inversion because any mandatory framework must either bind DoD (triggering national security opposition) or exempt DoD (preserving the legal mechanism gap)
 reweave_edges:
 - AI investment concentration where 58 percent of funding flows to megarounds and two companies capture 14 percent of all global venture capital creates a structural oligopoly that alignment governance must account for|related|2026-03-28
 - UK AI Safety Institute|related|2026-03-28
 - government safety penalties invert regulatory incentives by blacklisting cautious actors|supports|2026-03-31
+- The legislative ceiling on military AI governance operates through statutory scope definition replicating contracting-level strategic interest inversion because any mandatory framework must either bind DoD (triggering national security opposition) or exempt DoD (preserving the legal mechanism gap)|related|2026-04-18
 supports:
 - government safety penalties invert regulatory incentives by blacklisting cautious actors
 ---

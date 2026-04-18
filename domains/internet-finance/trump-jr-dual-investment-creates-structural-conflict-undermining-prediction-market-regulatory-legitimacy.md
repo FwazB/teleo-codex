@@ -12,8 +12,12 @@ sourcer: Front Office Sports / PBS / NPR
 related_claims: ["decentralized-mechanism-design-creates-regulatory-defensibility-not-evasion", "[[futarchy-based fundraising creates regulatory separation because there are no beneficial owners and investment decisions emerge from market forces not centralized control]]"]
 related:
 - The CFTC's multi-state litigation posture represents a qualitative shift from regulatory rule-drafting to active jurisdictional defense of prediction markets
+- Democratic demand for CFTC enforcement of existing war-bet rules creates a regulatory dilemma where enforcing expands offshore jurisdiction while refusing creates political ammunition
+- Executive branch offensive litigation creates preemption through simultaneous multi-state suits not defensive case-law
 reweave_edges:
 - The CFTC's multi-state litigation posture represents a qualitative shift from regulatory rule-drafting to active jurisdictional defense of prediction markets|related|2026-04-17
+- Democratic demand for CFTC enforcement of existing war-bet rules creates a regulatory dilemma where enforcing expands offshore jurisdiction while refusing creates political ammunition|related|2026-04-18
+- Executive branch offensive litigation creates preemption through simultaneous multi-state suits not defensive case-law|related|2026-04-18
 ---
 
 # Trump Jr.'s dual investment in Kalshi and Polymarket creates a structural conflict of interest that undermines prediction market regulatory legitimacy regardless of legal merit

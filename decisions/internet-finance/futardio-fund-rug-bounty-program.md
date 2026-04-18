@@ -15,6 +15,15 @@ summary: "Proposal to fund RugBounty.xyz platform development with $5,000 USDC t
 tracked_by: rio
 created: 2026-03-11
 source_archive: "inbox/archive/2024-06-14-futardio-proposal-fund-the-rug-bounty-program.md"
+supports:
+- FutureDAO
+related:
+- "{'Futardio': 'Approve Budget for Pre-Governance Hackathon Development'}"
+- "{'FutureDAO': 'Initiate Liquidity Farming for $FUTURE on Raydium'}"
+reweave_edges:
+- "{'Futardio': 'Approve Budget for Pre-Governance Hackathon Development|related|2026-04-18'}"
+- FutureDAO|supports|2026-04-18
+- "{'FutureDAO': 'Initiate Liquidity Farming for $FUTURE on Raydium|related|2026-04-18'}"
 ---
 
 # FutureDAO: Fund the Rug Bounty Program

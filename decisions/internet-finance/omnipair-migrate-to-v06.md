@@ -15,6 +15,10 @@ summary: "Migrate Omnipair liquidity from Raydium CPMM to MetaDAO v0.6 futarchyA
 tracked_by: rio
 created: 2026-03-24
 source_archive: "inbox/archive/2026-02-16-futardio-proposal-omfg-003-migrate-to-v06.md"
+related:
+- "{'Omnipair': 'OMFG-001 — Increase Allowance to $50K/mo'}"
+reweave_edges:
+- "{'Omnipair': 'OMFG-001 — Increase Allowance to $50K/mo|related|2026-04-18'}"
 ---
 
 # Omnipair: OMFG-003 — Migrate to V0.6

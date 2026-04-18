@@ -6,8 +6,11 @@ confidence: likely
 source: "Schmachtenberger & Harris on Lex Fridman #191 (2021), Schmachtenberger & Harris on JRE #1736 (2021), Schmachtenberger 'War on Sensemaking' Parts 1-4"
 created: 2026-04-03
 related:
-  - "epistemic commons degradation is the gateway failure that enables all other civilizational risks because you cannot coordinate on problems you cannot collectively perceive"
-  - "what propagates is what wins rivalrous competition not what is true and this applies across genes memes products scientific findings and sensemaking frameworks"
+- epistemic commons degradation is the gateway failure that enables all other civilizational risks because you cannot coordinate on problems you cannot collectively perceive
+- what propagates is what wins rivalrous competition not what is true and this applies across genes memes products scientific findings and sensemaking frameworks
+- internet social governance failed because harms are abstract and non attributable commercial stakes were peak at governance attempt and sovereignty conflicts prevent consensus
+reweave_edges:
+- internet social governance failed because harms are abstract and non attributable commercial stakes were peak at governance attempt and sovereignty conflicts prevent consensus|related|2026-04-18
 ---
 
 # Social media uniquely degrades democracy because it fractures the electorate itself rather than merely influencing policy making the regulatory body incapable of regulating its own degradation

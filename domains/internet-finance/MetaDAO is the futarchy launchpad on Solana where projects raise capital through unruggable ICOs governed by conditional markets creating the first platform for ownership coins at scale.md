@@ -5,6 +5,12 @@ domain: internet-finance
 created: 2026-03-04
 confidence: likely
 source: "MetaDAO Terms of Service, Founder/Operator Legal Pack, inbox research files, web research"
+related:
+- Futarchy Labs
+- Metaplex Genesis
+reweave_edges:
+- Futarchy Labs|related|2026-04-18
+- Metaplex Genesis|related|2026-04-18
 ---
 
 # MetaDAO is the futarchy launchpad on Solana where projects raise capital through unruggable ICOs governed by conditional markets creating the first platform for ownership coins at scale

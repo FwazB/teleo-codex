@@ -10,6 +10,13 @@ agent: rio
 scope: functional
 sourcer: Robin Hanson
 related_claims: ["[[conditional-decision-markets-are-structurally-biased-toward-selection-correlations-rather-than-causal-policy-effects]]"]
+supports:
+- Conditional decision market selection bias is mitigatable through decision-maker market participation, timing transparency, and low-rate random rejection without requiring structural redesign
+related:
+- Conditional decision markets are structurally biased toward selection correlations rather than causal policy effects, making futarchy approval signals evidential rather than causal
+reweave_edges:
+- Conditional decision market selection bias is mitigatable through decision-maker market participation, timing transparency, and low-rate random rejection without requiring structural redesign|supports|2026-04-18
+- Conditional decision markets are structurally biased toward selection correlations rather than causal policy effects, making futarchy approval signals evidential rather than causal|related|2026-04-18
 ---
 
 # Hanson's decision-selection-bias solution requires decision-makers to trade in markets to reveal private information and approximately 5 percent random rejection of otherwise-approved proposals

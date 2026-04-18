@@ -23,6 +23,10 @@ key_metrics:
 tracked_by: rio
 created: 2026-03-11
 source_archive: "inbox/archive/2024-02-05-futardio-proposal-execute-creation-of-spot-market-for-meta.md"
+supports:
+- "{'MetaDAO': 'Create Spot Market for META?'}"
+reweave_edges:
+- "{'MetaDAO': 'Create Spot Market for META?|supports|2026-04-18'}"
 ---
 
 # MetaDAO: Execute Creation of Spot Market for META?

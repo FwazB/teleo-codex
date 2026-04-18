@@ -15,6 +15,12 @@ summary: "Allocate $1.5M USDC for LOYAL buyback at max $0.238/token to protect t
 tracked_by: rio
 created: 2026-03-24
 source_archive: "inbox/archive/2025-11-26-futardio-proposal-buyback-loyal-up-to-nav.md"
+related:
+- "{'Loyal': 'Futardio ICO Launch'}"
+- "{'Loyal': 'Liquidity Adjustment — Withdraw and Burn Meteora Pool Tokens'}"
+reweave_edges:
+- "{'Loyal': 'Futardio ICO Launch|related|2026-04-18'}"
+- "{'Loyal': 'Liquidity Adjustment — Withdraw and Burn Meteora Pool Tokens|related|2026-04-18'}"
 ---
 
 # Loyal: Buyback LOYAL Up To NAV

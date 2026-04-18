@@ -15,6 +15,10 @@ summary: "Proposal to convert $150,000 USDC (6.8% of treasury) into ISC stableco
 tracked_by: rio
 created: 2026-03-11
 source_archive: "inbox/archive/2024-10-30-futardio-proposal-swap-150000-into-isc.md"
+related:
+- ISC (Inflation-Resistant Stablecoin)
+reweave_edges:
+- ISC (Inflation-Resistant Stablecoin)|related|2026-04-18
 ---
 
 # MetaDAO: Swap $150,000 into ISC?

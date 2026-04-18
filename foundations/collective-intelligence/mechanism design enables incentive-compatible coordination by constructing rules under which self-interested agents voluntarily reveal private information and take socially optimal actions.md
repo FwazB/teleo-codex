@@ -5,6 +5,10 @@ description: "Hurwicz, Myerson, and Maskin proved that institutional rules can b
 confidence: proven
 source: "Hurwicz (1960, 1972), Myerson (1981), Maskin (1999); Nobel Prize in Economics 2007"
 created: 2026-03-08
+related:
+- Formal coordination mechanisms require shared narrative as prerequisite for valid objective function specification because the choice of what to optimize for is a narrative commitment the mechanism cannot make autonomously
+reweave_edges:
+- Formal coordination mechanisms require shared narrative as prerequisite for valid objective function specification because the choice of what to optimize for is a narrative commitment the mechanism cannot make autonomously|related|2026-04-18
 ---
 
 # Mechanism design enables incentive-compatible coordination by constructing rules under which self-interested agents voluntarily reveal private information and take socially optimal actions

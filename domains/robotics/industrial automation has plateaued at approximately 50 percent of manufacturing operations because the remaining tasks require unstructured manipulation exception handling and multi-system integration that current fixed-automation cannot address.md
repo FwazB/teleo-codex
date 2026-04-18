@@ -6,11 +6,17 @@ confidence: likely
 source: "Astra, robotics industry research April 2026; PwC Global Industrial Manufacturing Outlook 2026; McKinsey industrial automation analysis"
 created: 2026-04-03
 depends_on:
-  - "knowledge embodiment lag means technology is available decades before organizations learn to use it optimally creating a productivity paradox"
+- knowledge embodiment lag means technology is available decades before organizations learn to use it optimally creating a productivity paradox
 challenged_by:
-  - "The 50% plateau may reflect rational economic optimization rather than a capability gap — firms automate precisely the tasks where ROI is clear and leave the rest intentionally"
+- The 50% plateau may reflect rational economic optimization rather than a capability gap — firms automate precisely the tasks where ROI is clear and leave the rest intentionally
 secondary_domains:
   - manufacturing
+related:
+- foundation models and physical robots are entering a co development loop where deployed robots generate training data that improves models which improve robot capabilities creating a flywheel that accelerates nonlinearly past fleet size thresholds
+- humanoid robot labor substitution will follow a predictable sector sequence from warehouse picking to elder care determined by the ratio of task structuredness to hourly labor cost
+reweave_edges:
+- foundation models and physical robots are entering a co development loop where deployed robots generate training data that improves models which improve robot capabilities creating a flywheel that accelerates nonlinearly past fleet size thresholds|related|2026-04-18
+- humanoid robot labor substitution will follow a predictable sector sequence from warehouse picking to elder care determined by the ratio of task structuredness to hourly labor cost|related|2026-04-18
 ---
 
 # Industrial automation has plateaued at approximately 50 percent of manufacturing operations because the remaining tasks require unstructured manipulation exception handling and multi-system integration that current fixed-automation cannot address

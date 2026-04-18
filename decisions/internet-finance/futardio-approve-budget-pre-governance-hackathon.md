@@ -15,6 +15,12 @@ summary: "Approved $25,000 budget for developing Pre-Governance Mandates tool an
 tracked_by: rio
 created: 2026-03-11
 source_archive: "inbox/archive/2024-08-30-futardio-proposal-approve-budget-for-pre-governance-hackathon-development.md"
+related:
+- "{'FutureDAO': 'Fund the Rug Bounty Program'}"
+- FutureDAO
+reweave_edges:
+- "{'FutureDAO': 'Fund the Rug Bounty Program|related|2026-04-18'}"
+- FutureDAO|related|2026-04-18
 ---
 
 # Futardio: Approve Budget for Pre-Governance Hackathon Development

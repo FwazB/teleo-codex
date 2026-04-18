@@ -6,6 +6,10 @@ created: 2026-02-17
 confidence: likely
 source: "Attractor state historical backtesting, Feb 2026"
 tradition: "Teleological Investing, complexity economics"
+related:
+- incumbents fail to respond to visible disruption because external structures lag even when executives see the threat clearly
+reweave_edges:
+- incumbents fail to respond to visible disruption because external structures lag even when executives see the threat clearly|related|2026-04-18
 ---
 
 # proxy inertia is the most reliable predictor of incumbent failure because current profitability rationally discourages pursuit of viable futures

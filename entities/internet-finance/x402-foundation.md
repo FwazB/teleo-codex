@@ -6,6 +6,10 @@ status: active
 founded: 2026-04-02
 parent_organization: Linux Foundation
 domain: internet-finance
+supports:
+- Linux Foundation governance of x402 protocol structurally signals AI agent payment infrastructure as neutral open standard rather than corporate platform play
+reweave_edges:
+- Linux Foundation governance of x402 protocol structurally signals AI agent payment infrastructure as neutral open standard rather than corporate platform play|supports|2026-04-18
 ---
 
 # x402 Foundation

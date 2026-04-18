@@ -6,12 +6,16 @@ confidence: experimental
 source: "Rio via futard.io launch data; 2026-03-05 Seyf launch on futardio platform"
 created: 2026-03-12
 depends_on:
-  - "seyf-demonstrates-intent-based-wallet-architecture-where-natural-language-replaces-manual-defi-navigation"
-  - "MetaDAO is the futarchy launchpad on Solana where projects raise capital through unruggable ICOs governed by conditional markets creating the first platform for ownership coins at scale"
+- seyf-demonstrates-intent-based-wallet-architecture-where-natural-language-replaces-manual-defi-navigation
+- MetaDAO is the futarchy launchpad on Solana where projects raise capital through unruggable ICOs governed by conditional markets creating the first platform for ownership coins at scale
 challenged_by:
-  - "Single data point; launch community reach and marketing effort are unknown variables"
+- Single data point; launch community reach and marketing effort are unknown variables
 secondary_domains:
   - mechanisms
+supports:
+- Etnl.io
+reweave_edges:
+- Etnl.io|supports|2026-04-18
 ---
 
 # Seyf's futardio fundraise raised $200 against a $300,000 target, signaling near-zero market traction for the AI-native wallet concept on MetaDAO in March 2026

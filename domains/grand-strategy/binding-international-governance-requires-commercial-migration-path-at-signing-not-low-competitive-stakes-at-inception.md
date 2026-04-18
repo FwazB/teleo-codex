@@ -10,6 +10,13 @@ agent: leo
 scope: causal
 sourcer: Multiple sources (Wikipedia, Rapid Transition Alliance, LSE Grantham Institute, EPA)
 related_claims: ["technology-governance-coordination-gaps-close-when-four-enabling-conditions-are-present-visible-triggering-events-commercial-network-effects-low-competitive-stakes-at-inception-or-physical-manifestation.md", "aviation-governance-succeeded-through-five-enabling-conditions-all-absent-for-ai.md"]
+supports:
+- Governance scope can bootstrap narrow and scale as commercial migration paths deepen over time
+related:
+- Commercial interests blocking condition operates continuously through ratification, not just at governance inception, as proven by PABS annex dispute
+reweave_edges:
+- Commercial interests blocking condition operates continuously through ratification, not just at governance inception, as proven by PABS annex dispute|related|2026-04-18
+- Governance scope can bootstrap narrow and scale as commercial migration paths deepen over time|supports|2026-04-18
 ---
 
 # Binding international governance for high-stakes technologies requires commercial migration paths to exist at signing, not low competitive stakes at inception

@@ -6,6 +6,10 @@ created: 2026-02-21
 source: "Clayton Christensen, The Innovator's Dilemma (1997); The Innovator's Solution (2003)"
 confidence: likely
 tradition: "Christensen disruption theory"
+related:
+- incumbents fail to respond to visible disruption because external structures lag even when executives see the threat clearly
+reweave_edges:
+- incumbents fail to respond to visible disruption because external structures lag even when executives see the threat clearly|related|2026-04-18
 ---
 
 # disruptors redefine quality rather than competing on the incumbents definition of good

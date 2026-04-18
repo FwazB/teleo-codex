@@ -5,6 +5,10 @@ description: "The Red Queen effect in CAS: when your fitness depends on other ad
 confidence: likely
 source: "Kauffman & Johnsen 'Coevolution to the Edge of Chaos' (1991); Arthur 'Complexity and the Economy' (2015); Van Valen 'A New Evolutionary Law' (1973)"
 created: 2026-03-08
+related:
+- fitness landscape ruggedness determines whether adaptive systems find good solutions because smooth landscapes reward hill climbing while rugged landscapes trap agents in local optima and require exploration or recombination to escape
+reweave_edges:
+- fitness landscape ruggedness determines whether adaptive systems find good solutions because smooth landscapes reward hill climbing while rugged landscapes trap agents in local optima and require exploration or recombination to escape|related|2026-04-18
 ---
 
 # Coevolution means agents' fitness landscapes shift as other agents adapt, creating a world where standing still is falling behind and the optimal strategy depends on what everyone else is doing

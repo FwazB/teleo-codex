@@ -15,6 +15,10 @@ summary: "Allocate 64,000 USDC for two-part security audit: Offside Labs (manual
 tracked_by: rio
 created: 2026-03-24
 source_archive: "inbox/archive/2025-10-31-futardio-proposal-omfg-002-fund-omnipair-security-audits.md"
+related:
+- "{'Omnipair': 'OMFG-001 — Increase Allowance to $50K/mo'}"
+reweave_edges:
+- "{'Omnipair': 'OMFG-001 — Increase Allowance to $50K/mo|related|2026-04-18'}"
 ---
 
 # Omnipair: OMFG-002 — Fund Security Audits

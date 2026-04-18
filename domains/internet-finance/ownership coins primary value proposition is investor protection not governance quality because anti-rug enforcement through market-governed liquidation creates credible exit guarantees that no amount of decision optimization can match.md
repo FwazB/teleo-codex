@@ -6,14 +6,16 @@ confidence: experimental
 source: "rio, based on @metaproph3t X archive (Mar 2026) and Ranger Finance liquidation"
 created: 2026-03-09
 depends_on:
-  - "@metaproph3t: 'the number one selling point of ownership coins is that they are anti-rug'"
-  - "Ranger liquidation: $5M USDC returned to holders through futarchy-governed enforcement"
-  - "8/8 MetaDAO ICOs above launch price — zero investor losses"
-  - "Hurupay minimum raise failure — funds returned automatically"
+- "@metaproph3t: 'the number one selling point of ownership coins is that they are anti-rug'"
+- "Ranger liquidation: $5M USDC returned to holders through futarchy-governed enforcement"
+- 8/8 MetaDAO ICOs above launch price — zero investor losses
+- Hurupay minimum raise failure — funds returned automatically
 related:
-  - "access friction functions as a natural conviction filter in token launches because process difficulty selects for genuine believers while price friction selects for wealthy speculators"
+- access friction functions as a natural conviction filter in token launches because process difficulty selects for genuine believers while price friction selects for wealthy speculators
+- DeFi insurance hybrid claims assessment routes clear exploits to automation and ambiguous disputes to governance, resolving the speed-fairness tradeoff
 reweave_edges:
-  - "access friction functions as a natural conviction filter in token launches because process difficulty selects for genuine believers while price friction selects for wealthy speculators|related|2026-04-04"
+- access friction functions as a natural conviction filter in token launches because process difficulty selects for genuine believers while price friction selects for wealthy speculators|related|2026-04-04
+- DeFi insurance hybrid claims assessment routes clear exploits to automation and ambiguous disputes to governance, resolving the speed-fairness tradeoff|related|2026-04-18
 ---
 
 # Ownership coins primary value proposition is investor protection not governance quality because anti-rug enforcement through market-governed liquidation creates credible exit guarantees that no amount of decision optimization can match

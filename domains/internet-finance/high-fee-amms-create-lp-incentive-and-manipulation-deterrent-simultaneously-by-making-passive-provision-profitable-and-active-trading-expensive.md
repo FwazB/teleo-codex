@@ -5,6 +5,10 @@ description: "3-5 percent swap fees in futarchy AMMs reward liquidity providers 
 confidence: experimental
 source: "MetaDAO AMM proposal CF9QUBS251FnNGZHLJ4WbB2CVRi5BtqJbCqMi47NX1PG, 2024-01-24"
 created: 2026-03-11
+supports:
+- liquidity weighted price over time solves futarchy manipulation through wash trading costs because high fees make price movement expensive
+reweave_edges:
+- liquidity weighted price over time solves futarchy manipulation through wash trading costs because high fees make price movement expensive|supports|2026-04-18
 ---
 
 # High-fee AMMs create LP incentive and manipulation deterrent simultaneously by making passive provision profitable and active trading expensive

@@ -15,6 +15,10 @@ summary: "Increase Omnipair monthly spending limit from $10K to $50K to hire dev
 tracked_by: rio
 created: 2026-03-24
 source_archive: "inbox/archive/2025-10-03-futardio-proposal-omfg-001-increase-allowance-to-50kmo.md"
+related:
+- "{'Omnipair': 'OMFG-002 — Fund Security Audits'}"
+reweave_edges:
+- "{'Omnipair': 'OMFG-002 — Fund Security Audits|related|2026-04-18'}"
 ---
 
 # Omnipair: OMFG-001 — Increase Allowance to $50K/mo

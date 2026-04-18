@@ -5,6 +5,10 @@ description: "Structured MDP algorithms that incorporate hysteresis properties a
 confidence: likely
 source: "Tournaire et al., 'Optimal Control Policies for Resource Allocation in the Cloud' (2021)"
 created: 2026-03-11
+related:
+- hysteresis in autoscaling prevents oscillation by using asymmetric thresholds for scale up and scale down
+reweave_edges:
+- hysteresis in autoscaling prevents oscillation by using asymmetric thresholds for scale up and scale down|related|2026-04-18
 ---
 
 # MDP-based autoscaling with hysteresis outperforms simple threshold heuristics for cloud resource allocation

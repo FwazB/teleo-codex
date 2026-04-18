@@ -23,6 +23,16 @@ key_metrics:
 tracked_by: rio
 created: 2026-03-11
 source_archive: "inbox/archive/2024-02-26-futardio-proposal-increase-meta-liquidity-via-a-dutch-auction.md"
+related:
+- "{'MetaDAO': 'Execute Creation of Spot Market for META?'}"
+- "{'MetaDAO': 'Fund META Market Making'}"
+- "{'MetaDAO': 'Engage in $100,000 OTC Trade with Ben Hawkins? [2]'}"
+- "{'MetaDAO': 'Engage in $250,000 OTC Trade with Colosseum'}"
+reweave_edges:
+- "{'MetaDAO': 'Execute Creation of Spot Market for META?|related|2026-04-18'}"
+- "{'MetaDAO': 'Fund META Market Making|related|2026-04-18'}"
+- "{'MetaDAO': 'Engage in $100,000 OTC Trade with Ben Hawkins? [2]|related|2026-04-18'}"
+- "{'MetaDAO': 'Engage in $250,000 OTC Trade with Colosseum|related|2026-04-18'}"
 ---
 
 # MetaDAO: Increase META Liquidity via a Dutch Auction

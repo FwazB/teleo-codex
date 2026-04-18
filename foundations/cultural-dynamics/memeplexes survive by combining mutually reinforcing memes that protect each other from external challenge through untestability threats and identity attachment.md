@@ -6,6 +6,10 @@ created: 2026-02-16
 source: "Blackmore, The Meme Machine (1999)"
 confidence: likely
 tradition: "memetics, evolutionary theory, cultural evolution"
+related:
+- identity protective cognition causes people to reject evidence that threatens their group identity even when they have the cognitive capacity to evaluate it correctly
+reweave_edges:
+- identity protective cognition causes people to reject evidence that threatens their group identity even when they have the cognitive capacity to evaluate it correctly|related|2026-04-18
 ---
 
 A memeplex is a group of memes that have come together because they replicate more successfully as a cluster than individually. Blackmore identifies specific "tricks" that successful memeplexes employ, using religions as the clearest examples but arguing the pattern applies to any self-reinforcing idea cluster -- political ideologies, scientific paradigms, New Age movements, conspiracy theories.

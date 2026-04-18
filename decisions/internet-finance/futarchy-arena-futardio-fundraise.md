@@ -15,6 +15,12 @@ summary: "Futarchy Arena raised $934 of $50,000 target (1.9% fill rate) for the 
 tracked_by: rio
 created: 2026-03-24
 source_archive: "inbox/archive/2026-03-04-futardio-launch-futarchy-arena.md"
+related:
+- "{'Hurupay': 'Futardio Fundraise'}"
+- "{'NFA.space': 'Futardio ICO Launch'}"
+reweave_edges:
+- "{'Hurupay': 'Futardio Fundraise|related|2026-04-18'}"
+- "{'NFA.space': 'Futardio ICO Launch|related|2026-04-18'}"
 ---
 
 # Futarchy Arena: Futardio ICO Launch

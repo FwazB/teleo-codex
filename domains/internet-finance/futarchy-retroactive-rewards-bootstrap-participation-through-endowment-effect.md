@@ -5,6 +5,15 @@ description: Token distributions to historical participants leverage behavioral 
 confidence: experimental
 source: Drift Futarchy proposal, endowment effect literature
 created: 2026-03-15
+supports:
+- "{'Drift': 'Futarchy Proposal - Welcome the Futarchs'}"
+related:
+- futarchy incentive programs use multisig execution groups as discretionary override
+- futarchy proposer incentives require delayed vesting to prevent gaming
+reweave_edges:
+- "{'Drift': 'Futarchy Proposal - Welcome the Futarchs|supports|2026-04-18'}"
+- futarchy incentive programs use multisig execution groups as discretionary override|related|2026-04-18
+- futarchy proposer incentives require delayed vesting to prevent gaming|related|2026-04-18
 ---
 
 # Futarchy retroactive rewards bootstrap participation through endowment effect by converting past engagement into token holdings that create psychological ownership

@@ -11,6 +11,10 @@ attribution:
   sourcer:
     - handle: "leo"
       context: "CS-KR public record, CCW GGE deliberations 2014-2025"
+related:
+- definitional ambiguity in autonomous weapons governance is strategic interest not bureaucratic failure because major powers preserve programs through vague thresholds
+reweave_edges:
+- definitional ambiguity in autonomous weapons governance is strategic interest not bureaucratic failure because major powers preserve programs through vague thresholds|related|2026-04-18
 ---
 
 # AI weapons stigmatization campaign has normative infrastructure without triggering event creating ICBL-phase-equivalent waiting for activation

@@ -17,6 +17,18 @@ category: fundraise
 summary: "Raise $1.5M by selling up to 4,000 META to VCs and angels at minimum $375/META ($7.81M FDV), no discount, no lockup"
 tags: ["futarchy", "fundraise", "capital-formation", "venture-capital"]
 source_archive: "inbox/archive/2024-06-26-futardio-proposal-approve-metadao-fundraise-2.md"
+related:
+- "{'MetaDAO': 'Appoint Nallok and Proph3t Benevolent Dictators for Three Months'}"
+- "{'MetaDAO': 'Approve Q3 Roadmap?'}"
+- "{'MetaDAO': 'Approve Performance-Based Compensation for Proph3t and Nallok'}"
+- "{'MetaDAO': 'Create Spot Market for META?'}"
+- "{'MetaDAO': 'Sell up to 2M META at market price or premium?'}"
+reweave_edges:
+- "{'MetaDAO': 'Appoint Nallok and Proph3t Benevolent Dictators for Three Months|related|2026-04-18'}"
+- "{'MetaDAO': 'Approve Q3 Roadmap?|related|2026-04-18'}"
+- "{'MetaDAO': 'Approve Performance-Based Compensation for Proph3t and Nallok|related|2026-04-18'}"
+- "{'MetaDAO': 'Create Spot Market for META?|related|2026-04-18'}"
+- "{'MetaDAO': 'Sell up to 2M META at market price or premium?|related|2026-04-18'}"
 ---
 
 # MetaDAO: Approve Fundraise #2

@@ -24,6 +24,20 @@ tags: [metadao, otc, ben-hawkins, liquidity, failed]
 tracked_by: rio
 created: 2026-03-24
 source_archive: "inbox/archive/2024-02-18-futardio-proposal-engage-in-100000-otc-trade-with-ben-hawkins-2.md"
+related:
+- "{'MetaDAO': 'Create Spot Market for META?'}"
+- "{'MetaDAO': 'Execute Creation of Spot Market for META?'}"
+- "{'MetaDAO': 'Fund META Market Making'}"
+- "{'MetaDAO': 'Omnibus Proposal - Migrate and Update'}"
+- "{'MetaDAO': 'Engage in $250,000 OTC Trade with Colosseum'}"
+- "{'MetaDAO': 'Sell up to 2M META at market price or premium?'}"
+reweave_edges:
+- "{'MetaDAO': 'Create Spot Market for META?|related|2026-04-18'}"
+- "{'MetaDAO': 'Execute Creation of Spot Market for META?|related|2026-04-18'}"
+- "{'MetaDAO': 'Fund META Market Making|related|2026-04-18'}"
+- "{'MetaDAO': 'Omnibus Proposal - Migrate and Update|related|2026-04-18'}"
+- "{'MetaDAO': 'Engage in $250,000 OTC Trade with Colosseum|related|2026-04-18'}"
+- "{'MetaDAO': 'Sell up to 2M META at market price or premium?|related|2026-04-18'}"
 ---
 
 # MetaDAO: Engage in $100,000 OTC Trade with Ben Hawkins? [2]

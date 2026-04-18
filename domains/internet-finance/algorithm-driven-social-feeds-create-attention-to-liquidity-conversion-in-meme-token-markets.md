@@ -6,6 +6,10 @@ confidence: speculative
 source: "Rio via futard.io Launchpet launch page (2026-03-05)"
 created: 2026-03-12
 secondary_domains: [cultural-dynamics]
+related:
+- "{'Launchpet': 'Futardio ICO Launch'}"
+reweave_edges:
+- "{'Launchpet': 'Futardio ICO Launch|related|2026-04-18'}"
 ---
 
 # Algorithm-driven social feeds create attention-to-liquidity conversion in meme token markets

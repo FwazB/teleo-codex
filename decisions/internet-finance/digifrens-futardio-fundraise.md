@@ -20,6 +20,12 @@ key_metrics:
   completion_rate: "3.3%"
   duration: "1 day"
 source_archive: "inbox/archive/2026-03-03-futardio-launch-digifrens.md"
+related:
+- "{'Git3': 'Futardio Fundraise'}"
+- MILO AI Agent
+reweave_edges:
+- "{'Git3': 'Futardio Fundraise|related|2026-04-18'}"
+- MILO AI Agent|related|2026-04-18
 ---
 
 # DigiFrens: Futardio Fundraise

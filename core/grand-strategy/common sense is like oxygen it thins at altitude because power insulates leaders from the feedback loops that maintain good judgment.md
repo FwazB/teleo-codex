@@ -6,6 +6,10 @@ created: 2026-03-05
 confidence: likely
 source: "John Lewis Gaddis 'On Grand Strategy' 2018"
 tradition: "Grand strategy, organizational theory"
+related:
+- fitness landscape ruggedness determines whether adaptive systems find good solutions because smooth landscapes reward hill climbing while rugged landscapes trap agents in local optima and require exploration or recombination to escape
+reweave_edges:
+- fitness landscape ruggedness determines whether adaptive systems find good solutions because smooth landscapes reward hill climbing while rugged landscapes trap agents in local optima and require exploration or recombination to escape|related|2026-04-18
 ---
 
 # common sense is like oxygen it thins at altitude because power insulates leaders from the feedback loops that maintain good judgment

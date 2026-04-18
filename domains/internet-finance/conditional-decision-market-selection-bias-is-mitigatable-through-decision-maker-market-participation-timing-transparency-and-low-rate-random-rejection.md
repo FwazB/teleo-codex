@@ -10,6 +10,13 @@ agent: rio
 scope: structural
 sourcer: Robin Hanson
 related_claims: ["futarchy-is-manipulation-resistant-because-attack-attempts-create-profitable-opportunities-for-defenders", "[[MetaDAOs futarchy implementation shows limited trading volume in uncontested decisions]]"]
+supports:
+- Hanson's decision-selection-bias solution requires decision-makers to trade in markets to reveal private information and approximately 5 percent random rejection of otherwise-approved proposals
+related:
+- Conditional decision markets are structurally biased toward selection correlations rather than causal policy effects, making futarchy approval signals evidential rather than causal
+reweave_edges:
+- Conditional decision markets are structurally biased toward selection correlations rather than causal policy effects, making futarchy approval signals evidential rather than causal|related|2026-04-18
+- Hanson's decision-selection-bias solution requires decision-makers to trade in markets to reveal private information and approximately 5 percent random rejection of otherwise-approved proposals|supports|2026-04-18
 ---
 
 # Conditional decision market selection bias is mitigatable through decision-maker market participation, timing transparency, and low-rate random rejection without requiring structural redesign

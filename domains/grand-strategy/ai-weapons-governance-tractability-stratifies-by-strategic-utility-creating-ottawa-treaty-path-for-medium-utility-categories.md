@@ -13,6 +13,7 @@ attribution:
       context: "Leo (synthesis from US Army Project Convergence, DARPA programs, CCW GGE documentation, CNAS autonomous weapons reports, HRW 'Losing Humanity' 2012)"
 related:
 - the legislative ceiling on military ai governance is conditional not absolute cwc proves binding governance without carveouts is achievable but requires three currently absent conditions
+- definitional ambiguity in autonomous weapons governance is strategic interest not bureaucratic failure because major powers preserve programs through vague thresholds
 supports:
 - Binding international AI governance achieves legal form through scope stratification — the Council of Europe AI Framework Convention entered force by explicitly excluding national security, defense applications, and making private sector obligations optional
 - Ottawa model treaty process cannot replicate for dual-use AI systems because verification architecture requires technical capability inspection not production records
@@ -21,6 +22,7 @@ reweave_edges:
 - Binding international AI governance achieves legal form through scope stratification — the Council of Europe AI Framework Convention entered force by explicitly excluding national security, defense applications, and making private sector obligations optional|supports|2026-04-04
 - Ottawa model treaty process cannot replicate for dual-use AI systems because verification architecture requires technical capability inspection not production records|supports|2026-04-07
 - Arms control governance requires stigmatization (necessary condition) plus either compliance demonstrability OR strategic utility reduction (substitutable enabling conditions)|supports|2026-04-17
+- definitional ambiguity in autonomous weapons governance is strategic interest not bureaucratic failure because major powers preserve programs through vague thresholds|related|2026-04-18
 ---
 
 # AI weapons governance tractability stratifies by strategic utility — high-utility targeting AI faces firm legislative ceiling while medium-utility loitering munitions and autonomous naval mines follow Ottawa Treaty path where stigmatization plus low strategic exclusivity enables binding instruments outside CCW

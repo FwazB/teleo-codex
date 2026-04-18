@@ -10,6 +10,10 @@ agent: leo
 scope: structural
 sourcer: Leo
 related_claims: ["[[technology-governance-coordination-gaps-close-when-four-enabling-conditions-are-present-visible-triggering-events-commercial-network-effects-low-competitive-stakes-at-inception-or-physical-manifestation]]"]
+supports:
+- The legislative ceiling on military AI governance operates through statutory scope definition replicating contracting-level strategic interest inversion because any mandatory framework must either bind DoD (triggering national security opposition) or exempt DoD (preserving the legal mechanism gap)
+reweave_edges:
+- The legislative ceiling on military AI governance operates through statutory scope definition replicating contracting-level strategic interest inversion because any mandatory framework must either bind DoD (triggering national security opposition) or exempt DoD (preserving the legal mechanism gap)|supports|2026-04-18
 ---
 
 # Strategic interest alignment determines whether national security framing enables or undermines mandatory governance — aligned interests enable mandatory mechanisms (space) while conflicting interests undermine voluntary constraints (AI military deployment)

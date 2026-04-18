@@ -5,6 +5,10 @@ description: "Estimating token value under pass versus fail conditions involves 
 confidence: likely
 source: "MetaDAO AMM proposal CF9QUBS251FnNGZHLJ4WbB2CVRi5BtqJbCqMi47NX1PG, 2024-01-24"
 created: 2026-03-11
+related:
+- liquidity weighted price over time solves futarchy manipulation through wash trading costs because high fees make price movement expensive
+reweave_edges:
+- liquidity weighted price over time solves futarchy manipulation through wash trading costs because high fees make price movement expensive|related|2026-04-18
 ---
 
 # Futarchy CLOB liquidity fragmentation creates wide spreads because pricing counterfactual governance outcomes has inherent uncertainty

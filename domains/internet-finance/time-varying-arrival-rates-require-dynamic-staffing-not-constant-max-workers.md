@@ -7,8 +7,17 @@ source: "Whitt et al., 'Staffing a Service System with Non-Poisson Non-Stationar
 created: 2026-03-11
 related:
 - backpressure prevents pipeline failure by creating feedback loop between consumer capacity and producer rate
+- hysteresis in autoscaling prevents oscillation by using asymmetric thresholds for scale up and scale down
+- littles law provides minimum worker capacity floor for pipeline systems but requires buffer margin for variance
 reweave_edges:
 - backpressure prevents pipeline failure by creating feedback loop between consumer capacity and producer rate|related|2026-04-17
+- constant rate approximation of time varying arrivals causes systematic staffing errors|supports|2026-04-18
+- hysteresis in autoscaling prevents oscillation by using asymmetric thresholds for scale up and scale down|related|2026-04-18
+- littles law provides minimum worker capacity floor for pipeline systems but requires buffer margin for variance|related|2026-04-18
+- non stationary service systems require dynamic worker allocation because fixed staffing wastes capacity during low demand and creates bottlenecks during peaks|supports|2026-04-18
+supports:
+- constant rate approximation of time varying arrivals causes systematic staffing errors
+- non stationary service systems require dynamic worker allocation because fixed staffing wastes capacity during low demand and creates bottlenecks during peaks
 ---
 
 # Time-varying arrival rates require dynamic staffing not constant MAX_WORKERS because using average or maximum rates as constants creates systematic misallocation across the arrival cycle

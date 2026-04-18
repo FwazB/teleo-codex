@@ -7,9 +7,13 @@ confidence: likely
 source: "AutoAgent (MarkTechPost coverage, April 2026) — same-family meta/task pairs achieve SOTA on SpreadsheetBench (96.5%) and TerminalBench (55.1%); Kim et al. ICML 2025 — ~60% error agreement within same-family models on evaluation tasks"
 created: 2026-04-05
 depends_on:
-  - "multi-model evaluation architecture"
+- multi-model evaluation architecture
 challenged_by:
-  - "multi-model evaluation architecture"
+- multi-model evaluation architecture
+supports:
+- human contributors structurally correct for correlated AI blind spots because external evaluators provide orthogonal error distributions that no same family model can replicate
+reweave_edges:
+- human contributors structurally correct for correlated AI blind spots because external evaluators provide orthogonal error distributions that no same family model can replicate|supports|2026-04-18
 ---
 
 # Evaluation and optimization have opposite model-diversity optima because evaluation benefits from cross-family diversity while optimization benefits from same-family reasoning pattern alignment

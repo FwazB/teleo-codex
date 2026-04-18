@@ -14,6 +14,10 @@ key_metrics:
 tracked_by: rio
 created: 2026-03-11
 source_archive: "inbox/archive/2026-03-04-futardio-launch-futarchy-arena.md"
+supports:
+- "{'Futarchy Arena': 'Futardio ICO Launch'}"
+reweave_edges:
+- "{'Futarchy Arena': 'Futardio ICO Launch|supports|2026-04-18'}"
 ---
 
 # Futarchy Arena

@@ -22,8 +22,17 @@ built_on: ["Solana", "MetaDAO Autocrat"]
 tags: ["launchpad", "ownership-coins", "futarchy", "unruggable-ico", "permissionless-launches"]
 related:
 - algorithm driven social feeds create attention to liquidity conversion in meme token markets
+- "{'Launchpet': 'Futardio ICO Launch'}"
+- "{'LobsterFutarchy': 'Futardio ICO Launch'}"
+- "{'NFA.space': 'Futardio ICO Launch'}"
 reweave_edges:
 - algorithm driven social feeds create attention to liquidity conversion in meme token markets|related|2026-04-04
+- "{'Futardio Cult': 'Futardio Launch|supports|2026-04-18'}"
+- "{'Launchpet': 'Futardio ICO Launch|related|2026-04-18'}"
+- "{'LobsterFutarchy': 'Futardio ICO Launch|related|2026-04-18'}"
+- "{'NFA.space': 'Futardio ICO Launch|related|2026-04-18'}"
+supports:
+- "{'Futardio Cult': 'Futardio Launch'}"
 ---
 
 # Futardio

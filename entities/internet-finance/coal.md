@@ -14,6 +14,10 @@ key_metrics:
   team_allocation: "none"
   base_emission_rate: "11,250 COAL/day"
   governance_platform: "futardio"
+supports:
+- "{'coal': \"Let's get Futarded\"}"
+reweave_edges:
+- "{'coal': \"Let's get Futarded|supports|2026-04-18\"}"
 ---
 
 # COAL

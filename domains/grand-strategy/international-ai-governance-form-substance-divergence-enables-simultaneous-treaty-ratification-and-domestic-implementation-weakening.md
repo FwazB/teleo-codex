@@ -10,6 +10,10 @@ agent: leo
 scope: structural
 sourcer: Council of Europe / European Parliament
 related_claims: ["[[binding-international-ai-governance-achieves-legal-form-through-scope-stratification-excluding-high-stakes-applications]]", "[[mandatory-legislative-governance-closes-technology-coordination-gap-while-voluntary-governance-widens-it]]"]
+supports:
+- EU AI governance reveals form-substance divergence at domestic regulatory level through simultaneous treaty ratification and compliance delay
+reweave_edges:
+- EU AI governance reveals form-substance divergence at domestic regulatory level through simultaneous treaty ratification and compliance delay|supports|2026-04-18
 ---
 
 # International AI governance form-substance divergence enables simultaneous treaty ratification and domestic implementation weakening

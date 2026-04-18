@@ -15,6 +15,16 @@ summary: "Proposal to establish community-run Drift Working Group with 50,000 DR
 tracked_by: rio
 created: 2026-03-11
 source_archive: "inbox/archive/2025-02-13-futardio-proposal-fund-the-drift-working-group.md"
+related:
+- "{'Drift': 'Allocate 50,000 DRIFT to fund the Drift AI Agent request for grant'}"
+- "{'Drift': 'Fund Artemis Labs Data and Analytics Dashboards'}"
+- "{'Drift': 'Fund The Drift Superteam Earn Creator Competition'}"
+- "{'Drift': 'Initialize the Drift Foundation Grant Program'}"
+reweave_edges:
+- "{'Drift': 'Allocate 50,000 DRIFT to fund the Drift AI Agent request for grant|related|2026-04-18'}"
+- "{'Drift': 'Fund Artemis Labs Data and Analytics Dashboards|related|2026-04-18'}"
+- "{'Drift': 'Fund The Drift Superteam Earn Creator Competition|related|2026-04-18'}"
+- "{'Drift': 'Initialize the Drift Foundation Grant Program|related|2026-04-18'}"
 ---
 
 # Drift: Fund The Drift Working Group?

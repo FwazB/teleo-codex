@@ -5,6 +5,14 @@ description: "The QED Halfin-Whitt regime shows server count n grows while utili
 confidence: proven
 source: "van Leeuwaarden, Mathijsen, Sanders (SIAM Review 2018) - Economies-of-Scale in Many-Server Queueing Systems"
 created: 2026-03-11
+supports:
+- halfin whitt qed regime enables systems to operate near full utilization while maintaining service quality through utilization approaching one at rate one over square root n
+- moderate scale queueing systems benefit from simple threshold policies over sophisticated algorithms because square root staffing captures most efficiency gains
+- multi server queueing systems exhibit economies of scale because safety margin grows sublinearly with system size
+reweave_edges:
+- halfin whitt qed regime enables systems to operate near full utilization while maintaining service quality through utilization approaching one at rate one over square root n|supports|2026-04-18
+- moderate scale queueing systems benefit from simple threshold policies over sophisticated algorithms because square root staffing captures most efficiency gains|supports|2026-04-18
+- multi server queueing systems exhibit economies of scale because safety margin grows sublinearly with system size|supports|2026-04-18
 ---
 
 # Square-root staffing principle achieves economies of scale in queueing systems by operating near full utilization with manageable delays

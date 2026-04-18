@@ -8,8 +8,10 @@ source: "Tomasev et al, Distributional AGI Safety (arXiv 2512.16856, December 20
 confidence: experimental
 related:
 - multi agent deployment exposes emergent security vulnerabilities invisible to single agent evaluation because cross agent propagation identity spoofing and unauthorized compliance arise only in realistic multi party environments
+- Hyperspace
 reweave_edges:
 - multi agent deployment exposes emergent security vulnerabilities invisible to single agent evaluation because cross agent propagation identity spoofing and unauthorized compliance arise only in realistic multi party environments|related|2026-03-28
+- Hyperspace|related|2026-04-18
 ---
 
 # AGI may emerge as a patchwork of coordinating sub-AGI agents rather than a single monolithic system

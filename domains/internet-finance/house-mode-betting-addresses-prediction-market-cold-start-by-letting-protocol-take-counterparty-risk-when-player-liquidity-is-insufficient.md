@@ -17,7 +17,11 @@ processed_date: 2026-03-05
 sources:
   - "[[2026-03-05-futardio-launch-tridash]]"
 depends_on:
-  - "[[futarchy-adoption-faces-friction-from-slow-feedback-loops-and-low-liquidity]]"
+- "[[futarchy-adoption-faces-friction-from-slow-feedback-loops-and-low-liquidity]]"
+supports:
+- house mode betting against protocol enables prediction markets to function with uneven liquidity by having the platform take counterparty risk
+reweave_edges:
+- house mode betting against protocol enables prediction markets to function with uneven liquidity by having the platform take counterparty risk|supports|2026-04-18
 ---
 
 # House mode betting addresses prediction market cold-start by letting protocol take counterparty risk when player liquidity is insufficient

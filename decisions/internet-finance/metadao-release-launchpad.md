@@ -17,6 +17,12 @@ category: strategy
 summary: "Launch permissioned launchpad for futarchy DAOs — 'unruggable ICOs' where all USDC goes to DAO treasury or liquidity pool"
 tags: ["futarchy", "launchpad", "unruggable-ico", "capital-formation", "futardio"]
 source_archive: "inbox/archive/2025-02-26-futardio-proposal-release-a-launchpad.md"
+related:
+- "{'MetaDAO': 'Approve Q3 Roadmap?'}"
+- "{'MetaDAO': 'Develop Futarchy as a Service (FaaS)'}"
+reweave_edges:
+- "{'MetaDAO': 'Approve Q3 Roadmap?|related|2026-04-18'}"
+- "{'MetaDAO': 'Develop Futarchy as a Service (FaaS)|related|2026-04-18'}"
 ---
 
 # MetaDAO: Release a Launchpad

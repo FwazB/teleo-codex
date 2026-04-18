@@ -24,6 +24,18 @@ key_metrics:
 tracked_by: rio
 created: 2026-03-11
 source_archive: "inbox/archive/2024-12-30-futardio-proposal-fund-deans-list-dao-website-redesign.md"
+related:
+- "{'IslandDAO': \"Enhancing The Dean's List DAO Economic Model\"}"
+- "{'IslandDAO': 'Reward the University of Waterloo Blockchain Club with 1 Million $DEAN Tokens'}"
+- "{\"Dean's List\": 'ThailandDAO Event Promotion to Boost Governance Engagement'}"
+- "{\"Dean's List\": 'Update Liquidity Fee Structure'}"
+- "{'IslandDAO': \"Treasury Proposal (Dean's List Proposal)\"}"
+reweave_edges:
+- "{'IslandDAO': \"Enhancing The Dean's List DAO Economic Model|related|2026-04-18\"}"
+- "{'IslandDAO': 'Reward the University of Waterloo Blockchain Club with 1 Million $DEAN Tokens|related|2026-04-18'}"
+- "{\"Dean's List\": 'ThailandDAO Event Promotion to Boost Governance Engagement|related|2026-04-18'}"
+- "{\"Dean's List\": 'Update Liquidity Fee Structure|related|2026-04-18'}"
+- "{'IslandDAO': \"Treasury Proposal (Dean's List Proposal)|related|2026-04-18\"}"
 ---
 
 # Dean's List: Fund Website Redesign

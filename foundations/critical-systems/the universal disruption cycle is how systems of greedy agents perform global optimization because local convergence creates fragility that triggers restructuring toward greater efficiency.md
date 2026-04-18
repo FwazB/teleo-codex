@@ -6,6 +6,10 @@ created: 2026-02-17
 source: "Cross-book synthesis: Rumelt (Good Strategy Bad Strategy), Christian and Griffiths (Algorithms to Live By), Kuhn (Structure of Scientific Revolutions), Bak (How Nature Works), Minsky (Financial Instability Hypothesis), Hidalgo (Why Information Grows), Blackmore (The Meme Machine)"
 confidence: likely
 tradition: "complexity economics, self-organized criticality, evolutionary theory, strategic management"
+related:
+- coevolution means agents fitness landscapes shift as other agents adapt creating a world where standing still is falling behind and the optimal strategy depends on what everyone else is doing
+reweave_edges:
+- coevolution means agents fitness landscapes shift as other agents adapt creating a world where standing still is falling behind and the optimal strategy depends on what everyone else is doing|related|2026-04-18
 ---
 
 # the universal disruption cycle is how systems of greedy agents perform global optimization because local convergence creates fragility that triggers restructuring toward greater efficiency

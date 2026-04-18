@@ -10,6 +10,10 @@ agent: leo
 scope: structural
 sourcer: Multiple sources (WHO, Human Rights Watch, CEPI, KFF)
 related_claims: ["technology-governance-coordination-gaps-close-when-four-enabling-conditions-are-present-visible-triggering-events-commercial-network-effects-low-competitive-stakes-at-inception-or-physical-manifestation.md", "triggering-event-architecture-requires-three-components-infrastructure-disaster-champion-as-confirmed-by-pharmaceutical-and-arms-control-cases.md"]
+related:
+- Commercial interests blocking condition operates continuously through ratification, not just at governance inception, as proven by PABS annex dispute
+reweave_edges:
+- Commercial interests blocking condition operates continuously through ratification, not just at governance inception, as proven by PABS annex dispute|related|2026-04-18
 ---
 
 # Maximum triggering events produce broad international adoption without powerful actor participation because strategic interests override catastrophic death toll

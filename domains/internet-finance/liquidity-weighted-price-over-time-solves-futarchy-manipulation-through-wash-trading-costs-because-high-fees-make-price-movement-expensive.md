@@ -5,6 +5,10 @@ description: "3-5% swap fees combined with liquidity-weighted averaging make was
 confidence: experimental
 source: "MetaDAO AMM proposal by joebuild, 2024-01-24"
 created: 2024-01-24
+supports:
+- high fee amms create lp incentive and manipulation deterrent simultaneously by making passive provision profitable and active trading expensive
+reweave_edges:
+- high fee amms create lp incentive and manipulation deterrent simultaneously by making passive provision profitable and active trading expensive|supports|2026-04-18
 ---
 
 # Liquidity-weighted price over time solves futarchy manipulation through wash trading costs because high fees make price movement expensive

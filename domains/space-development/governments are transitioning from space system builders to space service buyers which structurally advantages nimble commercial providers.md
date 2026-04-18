@@ -16,8 +16,10 @@ reweave_edges:
 - Gateway's cancellation disrupts existing international commitments, setting a precedent that US unilateral program cancellation can void multilateral space agreements|related|2026-04-17
 - Government R&D funding creates a Gate 0 mechanism that validates technology and de-risks commercial investment without substituting for commercial demand|supports|2026-04-17
 - Policy-driven funding freezes can be as damaging to commercial space program timelines as technical delays because they create capital formation uncertainty|related|2026-04-17
+- The NASA Authorization Act 2026 overlap mandate is the first policy-engineered mandatory Gate 2 mechanism for commercial space station formation|supports|2026-04-18
 supports:
 - Government R&D funding creates a Gate 0 mechanism that validates technology and de-risks commercial investment without substituting for commercial demand
+- The NASA Authorization Act 2026 overlap mandate is the first policy-engineered mandatory Gate 2 mechanism for commercial space station formation
 ---
 
 # governments are transitioning from space system builders to space service buyers which structurally advantages nimble commercial providers

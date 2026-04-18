@@ -11,6 +11,10 @@ attribution:
   sourcer:
     - handle: "leo"
       context: "Leo synthesis, NPT record (191 state parties), IAEA safeguards history"
+related:
+- nuclear near miss frequency qualifies npt coordination success as luck dependent because 80 years of non use with 0 5 1 percent annual risk represents improbable survival not stable governance
+reweave_edges:
+- nuclear near miss frequency qualifies npt coordination success as luck dependent because 80 years of non use with 0 5 1 percent annual risk represents improbable survival not stable governance|related|2026-04-18
 ---
 
 # Nuclear non-proliferation represents partial coordination success not governance failure because the gap between technically capable states and nuclear-armed states was maintained at 9 versus 30-plus over 80 years

@@ -6,12 +6,16 @@ confidence: likely
 source: "Astra, robotics industry research April 2026; Morgan Stanley BOM analysis; Standard Bots cost data; Unitree pricing April 2026"
 created: 2026-04-03
 depends_on:
-  - "launch cost reduction is the keystone variable that unlocks every downstream space industry at specific price thresholds"
+- launch cost reduction is the keystone variable that unlocks every downstream space industry at specific price thresholds
 challenged_by:
-  - "Current humanoid BOM costs of $50-60K per unit require 3-4x cost reduction to hit $13-17K targets — this assumes manufacturing scale that no humanoid producer has demonstrated"
+- Current humanoid BOM costs of $50-60K per unit require 3-4x cost reduction to hit $13-17K targets — this assumes manufacturing scale that no humanoid producer has demonstrated
 secondary_domains:
   - manufacturing
   - teleological-economics
+related:
+- humanoid robot labor substitution will follow a predictable sector sequence from warehouse picking to elder care determined by the ratio of task structuredness to hourly labor cost
+reweave_edges:
+- humanoid robot labor substitution will follow a predictable sector sequence from warehouse picking to elder care determined by the ratio of task structuredness to hourly labor cost|related|2026-04-18
 ---
 
 # Humanoid robots will cross the mass-market threshold when unit costs fall below 20000 dollars because that price point makes labor arbitrage viable across warehouse manufacturing and logistics sectors

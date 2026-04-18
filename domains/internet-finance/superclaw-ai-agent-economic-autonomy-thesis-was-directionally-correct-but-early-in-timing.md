@@ -13,6 +13,10 @@ related_claims:
   - linux-foundation-governance-of-x402-signals-ai-agent-payment-infrastructure-as-neutral-open-standard
   - superclaw
   - superclaw-liquidation-proposal
+related:
+- Linux Foundation governance of x402 protocol structurally signals AI agent payment infrastructure as neutral open standard rather than corporate platform play
+reweave_edges:
+- Linux Foundation governance of x402 protocol structurally signals AI agent payment infrastructure as neutral open standard rather than corporate platform play|related|2026-04-18
 ---
 
 # Superclaw's AI agent economic autonomy thesis was directionally correct but early in timing, with institutional players arriving at the same payment infrastructure thesis within months (correlational evidence)

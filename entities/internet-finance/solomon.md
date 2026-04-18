@@ -46,6 +46,10 @@ liquidation:
   return_per_dollar: null
   reason: null
 tracked_by: rio
+related:
+- "{'Cloak': 'Futardio ICO Launch'}"
+reweave_edges:
+- "{'Cloak': 'Futardio ICO Launch|related|2026-04-18'}"
 ---
 
 # Solomon Labs

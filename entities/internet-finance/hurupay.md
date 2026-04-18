@@ -50,6 +50,10 @@ key_metrics:
 tracked_by: rio
 created: 2026-03-11
 source_archive: "inbox/archive/2026-02-03-futardio-launch-hurupay.md"
+related:
+- "{'Hurupay': 'Futardio Fundraise'}"
+reweave_edges:
+- "{'Hurupay': 'Futardio Fundraise|related|2026-04-18'}"
 ---
 
 # Hurupay

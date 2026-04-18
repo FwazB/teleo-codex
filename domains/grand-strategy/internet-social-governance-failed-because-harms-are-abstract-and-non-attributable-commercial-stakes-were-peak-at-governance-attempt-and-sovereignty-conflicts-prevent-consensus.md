@@ -11,6 +11,10 @@ attribution:
   sourcer:
     - handle: "leo"
       context: "Leo synthesis from internet governance timeline (GDPR 2018, Cambridge Analytica 2016, platform market caps)"
+related:
+- internet technical governance succeeded through network effects and low commercial stakes at inception creating self enforcing coordination impossible to replicate for ai
+reweave_edges:
+- internet technical governance succeeded through network effects and low commercial stakes at inception creating self enforcing coordination impossible to replicate for ai|related|2026-04-18
 ---
 
 # Internet social governance failed because harms are abstract and non-attributable, commercial stakes were peak at governance attempt, and sovereignty conflicts prevent consensus

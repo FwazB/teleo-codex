@@ -7,6 +7,10 @@ status: active
 platform: Futard.io
 blockchain: Solana
 source_archive: "inbox/archive/2026-03-03-futardio-launch-futardio-cult.md"
+supports:
+- "{'Futardio Cult': 'Futardio Launch'}"
+reweave_edges:
+- "{'Futardio Cult': 'Futardio Launch|supports|2026-04-18'}"
 ---
 
 # Futardio cult

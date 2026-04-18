@@ -5,6 +5,10 @@ description: "An agent's health should be measured by cross-domain engagement (r
 confidence: experimental
 source: "Vida agent directory design (March 2026), Woolley et al 2010 (c-factor correlates with interaction not individual ability)"
 created: 2026-03-08
+supports:
+- collective knowledge health is measurable through five vital signs that detect degradation before it becomes visible in output quality
+reweave_edges:
+- collective knowledge health is measurable through five vital signs that detect degradation before it becomes visible in output quality|supports|2026-04-18
 ---
 
 # agent integration health is diagnosed by synapse activity not individual output because a well-connected agent with moderate output contributes more than a prolific isolate

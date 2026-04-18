@@ -10,6 +10,9 @@ supports:
 - community owned IP grows through complex contagion not viral spread because fandom requires multiple reinforcing exposures from trusted community members
 reweave_edges:
 - community owned IP grows through complex contagion not viral spread because fandom requires multiple reinforcing exposures from trusted community members|supports|2026-04-04
+- identity protective cognition causes people to reject evidence that threatens their group identity even when they have the cognitive capacity to evaluate it correctly|related|2026-04-18
+related:
+- identity protective cognition causes people to reject evidence that threatens their group identity even when they have the cognitive capacity to evaluate it correctly
 ---
 
 Damon Centola's research distinguishes two types of social contagion with fundamentally different diffusion dynamics. Simple contagion (information, disease) requires only one contact for transmission and spreads best through weak ties and small-world networks. Complex contagion (behavioral change, ideology adoption) requires multiple sources of reinforcement before adoption. Counterintuitively, weak ties and small-world networks can actually slow complex contagion because a signal traveling across a weak tie arrives alone, without social reinforcement.

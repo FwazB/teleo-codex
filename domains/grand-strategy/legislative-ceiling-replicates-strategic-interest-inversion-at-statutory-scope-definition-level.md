@@ -10,6 +10,12 @@ agent: leo
 scope: structural
 sourcer: Leo
 related_claims: ["[[technology-governance-coordination-gaps-close-when-four-enabling-conditions-are-present-visible-triggering-events-commercial-network-effects-low-competitive-stakes-at-inception-or-physical-manifestation]]", "[[binding-international-ai-governance-achieves-legal-form-through-scope-stratification-excluding-high-stakes-applications]]", "[[eu-ai-act-article-2-3-national-security-exclusion-confirms-legislative-ceiling-is-cross-jurisdictional]]"]
+supports:
+- eu ai act article 2 3 national security exclusion confirms legislative ceiling is cross jurisdictional
+- Mandatory legislative governance with binding transition conditions closes the technology-coordination gap while voluntary governance under competitive pressure widens it
+reweave_edges:
+- eu ai act article 2 3 national security exclusion confirms legislative ceiling is cross jurisdictional|supports|2026-04-18
+- Mandatory legislative governance with binding transition conditions closes the technology-coordination gap while voluntary governance under competitive pressure widens it|supports|2026-04-18
 ---
 
 # The legislative ceiling on military AI governance operates through statutory scope definition replicating contracting-level strategic interest inversion because any mandatory framework must either bind DoD (triggering national security opposition) or exempt DoD (preserving the legal mechanism gap)

@@ -15,6 +15,12 @@ summary: "Allocate $10K from treasury to create FUTARDIO-USDC Meteora DLMM pool:
 tracked_by: rio
 created: 2026-03-24
 source_archive: "inbox/archive/2026-03-17-futardio-proposal-allocate-10000-to-create-a-futardiousdc-meteora-dlmm-liquidi.md"
+related:
+- "{'Futardio Cult': 'FUTARDIO-001 — Omnibus Proposal'}"
+- "{'FutureDAO': 'Initiate Liquidity Farming for $FUTURE on Raydium'}"
+reweave_edges:
+- "{'Futardio Cult': 'FUTARDIO-001 — Omnibus Proposal|related|2026-04-18'}"
+- "{'FutureDAO': 'Initiate Liquidity Farming for $FUTURE on Raydium|related|2026-04-18'}"
 ---
 
 # Futardio Cult: Allocate $10K for FUTARDIO-USDC Meteora DLMM Liquidity Pool

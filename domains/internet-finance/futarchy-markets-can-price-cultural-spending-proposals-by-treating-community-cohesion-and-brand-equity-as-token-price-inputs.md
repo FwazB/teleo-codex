@@ -6,8 +6,12 @@ confidence: experimental
 source: "Rio; FutureDAO Champions NFT Collection proposal (2024-07-18, passed 2024-07-22)"
 created: 2026-03-12
 depends_on:
-  - "MetaDAOs Autocrat program implements futarchy through conditional token markets where proposals create parallel pass and fail universes settled by time-weighted average price over a three-day window"
-  - "coin price is the fairest objective function for asset futarchy"
+- MetaDAOs Autocrat program implements futarchy through conditional token markets where proposals create parallel pass and fail universes settled by time-weighted average price over a three-day window
+- coin price is the fairest objective function for asset futarchy
+related:
+- "{'NFA.space': 'Futardio ICO Launch'}"
+reweave_edges:
+- "{'NFA.space': 'Futardio ICO Launch|related|2026-04-18'}"
 ---
 
 # futarchy markets can price cultural spending proposals by treating community cohesion and brand equity as token price inputs

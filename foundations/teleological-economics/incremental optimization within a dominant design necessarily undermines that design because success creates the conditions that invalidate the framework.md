@@ -5,6 +5,10 @@ description: "Henderson and Clark's architectural innovation, Minsky's financial
 confidence: likely
 source: "Henderson & Clark (1990) Architectural Innovation; Hyman Minsky, The Financial Instability Hypothesis (1992); Daniel Schmachtenberger, various lectures (2019-2024); m3ta, Architectural Investing manuscript"
 created: 2026-04-04
+supports:
+- incremental optimization within a dominant design necessarily undermines that design because autovitatic innovation makes the better you get at optimization the faster you approach framework collapse
+reweave_edges:
+- incremental optimization within a dominant design necessarily undermines that design because autovitatic innovation makes the better you get at optimization the faster you approach framework collapse|supports|2026-04-18
 ---
 
 # Incremental optimization within a dominant design necessarily undermines that design because success creates the conditions that invalidate the framework

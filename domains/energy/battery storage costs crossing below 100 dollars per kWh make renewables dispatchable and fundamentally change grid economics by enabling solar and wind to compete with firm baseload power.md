@@ -7,10 +7,14 @@ source: "Astra; BloombergNEF Battery Price Survey 2023, BNEF Energy Storage Outl
 created: 2026-03-27
 secondary_domains: ["manufacturing"]
 depends_on:
-  - "solar photovoltaic costs have fallen 99 percent over four decades making unsubsidized solar the cheapest new electricity source in history and the decline is not slowing"
+- solar photovoltaic costs have fallen 99 percent over four decades making unsubsidized solar the cheapest new electricity source in history and the decline is not slowing
 challenged_by:
-  - "Lithium and critical mineral supply constraints may slow or reverse the cost decline trajectory"
-  - "Long-duration storage beyond 8 hours requires different chemistry than lithium-ion and remains uneconomic"
+- Lithium and critical mineral supply constraints may slow or reverse the cost decline trajectory
+- Long-duration storage beyond 8 hours requires different chemistry than lithium-ion and remains uneconomic
+related:
+- long duration energy storage beyond 8 hours remains unsolved at scale and is the binding constraint on a fully renewable grid
+reweave_edges:
+- long duration energy storage beyond 8 hours remains unsolved at scale and is the binding constraint on a fully renewable grid|related|2026-04-18
 ---
 
 # Battery storage costs crossing below 100 dollars per kWh make renewables dispatchable and fundamentally change grid economics by enabling solar and wind to compete with firm baseload power

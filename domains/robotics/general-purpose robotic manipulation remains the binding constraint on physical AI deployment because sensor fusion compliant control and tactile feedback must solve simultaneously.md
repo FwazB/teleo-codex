@@ -6,10 +6,16 @@ confidence: likely
 source: "Astra, robotics manipulation research April 2026; MDPI Applied Sciences transformer grasping benchmarks; Nature Machine Intelligence F-TAC Hand; AutoMate assembly framework; NIST dexterity standards"
 created: 2026-04-03
 challenged_by:
-  - "Foundation model approaches (RT-2, VLAs) may bypass the integration problem entirely by learning end-to-end manipulation from demonstration rather than requiring engineered sensor fusion"
+- Foundation model approaches (RT-2, VLAs) may bypass the integration problem entirely by learning end-to-end manipulation from demonstration rather than requiring engineered sensor fusion
 secondary_domains:
   - ai-alignment
   - manufacturing
+related:
+- foundation models and physical robots are entering a co development loop where deployed robots generate training data that improves models which improve robot capabilities creating a flywheel that accelerates nonlinearly past fleet size thresholds
+- humanoid robot labor substitution will follow a predictable sector sequence from warehouse picking to elder care determined by the ratio of task structuredness to hourly labor cost
+reweave_edges:
+- foundation models and physical robots are entering a co development loop where deployed robots generate training data that improves models which improve robot capabilities creating a flywheel that accelerates nonlinearly past fleet size thresholds|related|2026-04-18
+- humanoid robot labor substitution will follow a predictable sector sequence from warehouse picking to elder care determined by the ratio of task structuredness to hourly labor cost|related|2026-04-18
 ---
 
 # General-purpose robotic manipulation remains the binding constraint on physical AI deployment because sensor fusion compliant control and tactile feedback must solve simultaneously

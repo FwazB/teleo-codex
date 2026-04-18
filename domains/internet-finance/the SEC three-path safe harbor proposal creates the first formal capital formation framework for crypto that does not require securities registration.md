@@ -5,6 +5,10 @@ description: "Three proposed safe harbors — startup ($5M/4yr), fundraising ($7
 confidence: experimental
 source: "Chairman Atkins remarks on Regulation Crypto Assets (March 17, 2026)"
 created: 2026-03-18
+related:
+- National trust charters enable crypto exchanges to bypass congressional gridlock through federal banking infrastructure
+reweave_edges:
+- National trust charters enable crypto exchanges to bypass congressional gridlock through federal banking infrastructure|related|2026-04-18
 ---
 
 # The SEC three-path safe harbor proposal creates the first formal capital formation framework for crypto that does not require securities registration

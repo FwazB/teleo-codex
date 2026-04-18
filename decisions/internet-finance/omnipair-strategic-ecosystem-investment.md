@@ -15,6 +15,12 @@ summary: "Deploy 20,000 USDC to fund top 3 ideas built on Omnipair via Spark hac
 tracked_by: rio
 created: 2026-03-24
 source_archive: "inbox/archive/2026-03-12-futardio-proposal-omfg-004-strategic-ecosystem-investment.md"
+related:
+- "{'Omnipair': 'OMFG-002 — Fund Security Audits'}"
+- "{'Omnipair': 'OMFG-001 — Increase Allowance to $50K/mo'}"
+reweave_edges:
+- "{'Omnipair': 'OMFG-002 — Fund Security Audits|related|2026-04-18'}"
+- "{'Omnipair': 'OMFG-001 — Increase Allowance to $50K/mo|related|2026-04-18'}"
 ---
 
 # Omnipair: OMFG-004 — Strategic Ecosystem Investment

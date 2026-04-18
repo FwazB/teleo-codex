@@ -21,9 +21,12 @@ tracked_by: rio
 created: 2026-03-11
 source_archive: "inbox/archive/2026-03-03-futardio-launch-versus.md"
 related:
-- {'Avici': 'Futardio Launch'}
+- "{'Avici': 'Futardio Launch'}"
+- "{'Insert Coin Labs': 'Futardio Fundraise'}"
 reweave_edges:
-- {'Avici': 'Futardio Launch|related|2026-04-17'}
+- "{'Avici': 'Futardio Launch|related|2026-04-17'}"
+- "{'Avici': 'Futardio Launch|related|2026-04-18'}"
+- "{'Insert Coin Labs': 'Futardio Fundraise|related|2026-04-18'}"
 ---
 
 # VERSUS: Futardio Fundraise

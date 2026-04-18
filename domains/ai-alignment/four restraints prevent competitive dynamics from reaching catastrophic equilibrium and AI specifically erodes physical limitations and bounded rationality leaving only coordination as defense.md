@@ -10,8 +10,10 @@ depends_on:
 - technology advances exponentially but coordination mechanisms evolve linearly creating a widening gap
 related:
 - multipolar traps are the thermodynamic default because competition requires no infrastructure while coordination requires trust enforcement and shared information all of which are expensive and fragile
+- indigenous restraint technologies like the Sabbath are historical precedents for binding the maximum power principle through social technology
 reweave_edges:
 - multipolar traps are the thermodynamic default because competition requires no infrastructure while coordination requires trust enforcement and shared information all of which are expensive and fragile|related|2026-04-04
+- indigenous restraint technologies like the Sabbath are historical precedents for binding the maximum power principle through social technology|related|2026-04-18
 ---
 
 # four restraints prevent competitive dynamics from reaching catastrophic equilibrium and AI specifically erodes physical limitations and bounded rationality leaving only coordination as defense

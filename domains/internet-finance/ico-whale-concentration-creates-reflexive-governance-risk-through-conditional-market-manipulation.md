@@ -11,6 +11,10 @@ attribution:
   sourcer:
     - handle: "jussy_world"
       context: "@jussy_world, P2P.me ICO data showing 10 wallets filled 93% of $5.3M raise"
+supports:
+- Fixed-target ICO capital concentration creates whale dominance reflexivity risk because small contributor counts mask extreme capital distribution
+reweave_edges:
+- Fixed-target ICO capital concentration creates whale dominance reflexivity risk because small contributor counts mask extreme capital distribution|supports|2026-04-18
 ---
 
 # ICO whale concentration creates reflexive governance risk through conditional market manipulation because concentrated capital holders can profitably manipulate futarchy markets when their holdings exceed market depth

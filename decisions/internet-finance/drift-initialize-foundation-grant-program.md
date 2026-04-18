@@ -15,6 +15,14 @@ summary: "Drift DAO approved 100,000 DRIFT to launch a two-month pilot grants pr
 tracked_by: rio
 created: 2026-03-11
 source_archive: "inbox/archive/2024-07-09-futardio-proposal-initialize-the-drift-foundation-grant-program.md"
+related:
+- "{'Drift': 'Allocate 50,000 DRIFT to fund the Drift AI Agent request for grant'}"
+- "{'Drift': 'Fund Artemis Labs Data and Analytics Dashboards'}"
+- "{'Drift': 'Fund The Drift Working Group?'}"
+reweave_edges:
+- "{'Drift': 'Allocate 50,000 DRIFT to fund the Drift AI Agent request for grant|related|2026-04-18'}"
+- "{'Drift': 'Fund Artemis Labs Data and Analytics Dashboards|related|2026-04-18'}"
+- "{'Drift': 'Fund The Drift Working Group?|related|2026-04-18'}"
 ---
 
 # Drift: Initialize the Drift Foundation Grant Program

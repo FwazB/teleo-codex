@@ -15,6 +15,15 @@ summary: "Proposal to build a Saber vote market platform funded by $150k consort
 tracked_by: rio
 created: 2026-03-11
 source_archive: "inbox/archive/2023-12-16-futardio-proposal-develop-a-saber-vote-market.md"
+supports:
+- "{'MetaDAO': 'Develop a Saber Vote Market'}"
+related:
+- "{'MetaDAO': 'Develop a LST Vote Market'}"
+- "{'MetaDAO': 'Develop a LST Vote Market?'}"
+reweave_edges:
+- "{'MetaDAO': 'Develop a LST Vote Market|related|2026-04-18'}"
+- "{'MetaDAO': 'Develop a Saber Vote Market|supports|2026-04-18'}"
+- "{'MetaDAO': 'Develop a LST Vote Market?|related|2026-04-18'}"
 ---
 
 # MetaDAO: Develop a Saber Vote Market?

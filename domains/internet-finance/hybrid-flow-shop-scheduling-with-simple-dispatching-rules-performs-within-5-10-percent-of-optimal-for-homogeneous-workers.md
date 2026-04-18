@@ -5,6 +5,10 @@ description: "Operations research shows simple priority rules suffice for pipeli
 confidence: likely
 source: "ScienceDirect review article on Flexible Job Shop Scheduling Problem, 2023"
 created: 2026-03-11
+related:
+- general job shop scheduling is np complete for more than two machines
+reweave_edges:
+- general job shop scheduling is np complete for more than two machines|related|2026-04-18
 ---
 
 # Hybrid flow-shop scheduling with simple dispatching rules performs within 5-10 percent of optimal for homogeneous workers

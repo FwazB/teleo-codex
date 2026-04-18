@@ -17,6 +17,12 @@ category: treasury
 summary: "Burn ~979,000 of 982,464 treasury-held META tokens to reduce FDV and attract investors"
 tags: ["futarchy", "tokenomics", "treasury-management", "meta-token"]
 source_archive: "inbox/archive/2024-03-03-futardio-proposal-burn-993-of-meta-in-treasury.md"
+related:
+- "{'Futardio Cult': 'FUTARDIO-001 — Omnibus Proposal'}"
+- "{'Loyal': 'Liquidity Adjustment — Withdraw and Burn Meteora Pool Tokens'}"
+reweave_edges:
+- "{'Futardio Cult': 'FUTARDIO-001 — Omnibus Proposal|related|2026-04-18'}"
+- "{'Loyal': 'Liquidity Adjustment — Withdraw and Burn Meteora Pool Tokens|related|2026-04-18'}"
 ---
 
 # MetaDAO: Burn 99.3% of META in Treasury

@@ -5,6 +5,10 @@ description: "MetaDAO's pro-rata ICO allocation mechanism refunded 95% of commit
 confidence: experimental
 source: "Alea Research, MetaDAO: Fair Launches for a Misaligned Market, January 2026"
 created: 2026-03-11
+related:
+- Fixed-target ICO capital concentration creates whale dominance reflexivity risk because small contributor counts mask extreme capital distribution
+reweave_edges:
+- Fixed-target ICO capital concentration creates whale dominance reflexivity risk because small contributor counts mask extreme capital distribution|related|2026-04-18
 ---
 
 # Pro-rata ICO allocation creates capital inefficiency through massive oversubscription refunds

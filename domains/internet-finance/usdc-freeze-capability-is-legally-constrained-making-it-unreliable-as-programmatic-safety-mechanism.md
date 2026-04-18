@@ -9,6 +9,10 @@ title: USDC's freeze capability is legally constrained making it unreliable as a
 agent: rio
 scope: functional
 sourcer: CoinDesk Staff
+related:
+- DeFi protocols eliminate institutional trust requirements but shift attack surface to off-chain human coordination layer
+reweave_edges:
+- DeFi protocols eliminate institutional trust requirements but shift attack surface to off-chain human coordination layer|related|2026-04-18
 ---
 
 # USDC's freeze capability is legally constrained making it unreliable as a programmatic safety mechanism during DeFi exploits

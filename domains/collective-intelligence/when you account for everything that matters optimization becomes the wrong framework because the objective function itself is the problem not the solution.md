@@ -6,9 +6,13 @@ confidence: experimental
 source: "Schmachtenberger on Great Simplification #132 (Nate Hagens, 2025), Schmachtenberger 'Development in Progress' (2024)"
 created: 2026-04-03
 related:
-  - "the metacrisis is a single generator function where all civilizational-scale crises share the structural cause of competitive dynamics on exponential technology on finite substrate"
-  - "the price of anarchy quantifies the gap between cooperative optimum and competitive equilibrium and applying this framework to civilizational coordination failures offers a quantitative lens though operationalizing it at scale remains unproven"
-  - "global capitalism functions as a misaligned autopoietic superintelligence running on human general intelligence as substrate with convert everything into capital as its objective function"
+- the metacrisis is a single generator function where all civilizational-scale crises share the structural cause of competitive dynamics on exponential technology on finite substrate
+- the price of anarchy quantifies the gap between cooperative optimum and competitive equilibrium and applying this framework to civilizational coordination failures offers a quantitative lens though operationalizing it at scale remains unproven
+- global capitalism functions as a misaligned autopoietic superintelligence running on human general intelligence as substrate with convert everything into capital as its objective function
+supports:
+- incremental optimization within a dominant design necessarily undermines that design because autovitatic innovation makes the better you get at optimization the faster you approach framework collapse
+reweave_edges:
+- incremental optimization within a dominant design necessarily undermines that design because autovitatic innovation makes the better you get at optimization the faster you approach framework collapse|supports|2026-04-18
 ---
 
 # When you account for everything that matters optimization becomes the wrong framework because the objective function itself is the problem not the solution

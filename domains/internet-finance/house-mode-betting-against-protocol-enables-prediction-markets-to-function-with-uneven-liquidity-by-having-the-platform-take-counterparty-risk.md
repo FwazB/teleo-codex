@@ -5,6 +5,10 @@ description: "TriDash's house mode shows prediction markets can bootstrap throug
 confidence: experimental
 source: "TriDash game modes description via futard.io, 2026-03-05"
 created: 2026-03-11
+supports:
+- House mode betting addresses prediction market cold-start by letting protocol take counterparty risk when player liquidity is insufficient
+reweave_edges:
+- House mode betting addresses prediction market cold-start by letting protocol take counterparty risk when player liquidity is insufficient|supports|2026-04-18
 ---
 
 # House mode betting against protocol enables prediction markets to function with uneven liquidity by having the platform take counterparty risk

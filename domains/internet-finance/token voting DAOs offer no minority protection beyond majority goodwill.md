@@ -6,6 +6,10 @@ created: 2026-02-16
 source: "Heavey, Futarchy as Trustless Joint Ownership (2024)"
 confidence: proven
 tradition: "futarchy, mechanism design, DAO governance"
+related:
+- dao event perks as governance incentives create plutocratic access structures that may reduce rather than increase participation
+reweave_edges:
+- dao event perks as governance incentives create plutocratic access structures that may reduce rather than increase participation|related|2026-04-18
 ---
 
 The fundamental defect of token voting DAOs is that governance tokens are only useful if you command voting majority, and unlike equity shares they entitle minority holders to nothing. There is no internal mechanism preventing majorities from raiding treasuries and distributing assets only among themselves. Wholesale looting is not uncommon—Serum had multiple incidents, the CKS Mango raid remains unresolved, and the Uniswap DeFi Education Fund granted $20M based on a short forum post with no argument for token value accretion.

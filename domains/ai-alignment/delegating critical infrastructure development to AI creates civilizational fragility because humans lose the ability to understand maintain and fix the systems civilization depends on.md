@@ -5,6 +5,10 @@ domain: ai-alignment
 created: 2026-03-06
 source: "Noah Smith, 'Updated thoughts on AI risk' (Noahopinion, Feb 16, 2026)"
 confidence: experimental
+related:
+- efficiency optimization converts resilience into fragility across five independent infrastructure domains through the same Molochian mechanism
+reweave_edges:
+- efficiency optimization converts resilience into fragility across five independent infrastructure domains through the same Molochian mechanism|related|2026-04-18
 ---
 
 # delegating critical infrastructure development to AI creates civilizational fragility because humans lose the ability to understand maintain and fix the systems civilization depends on

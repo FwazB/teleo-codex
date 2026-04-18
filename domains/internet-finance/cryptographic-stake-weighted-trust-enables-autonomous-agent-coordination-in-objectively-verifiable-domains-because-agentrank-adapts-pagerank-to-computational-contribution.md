@@ -9,12 +9,16 @@ secondary_domains:
   - ai-alignment
   - mechanisms
 depends_on:
-  - "expert staking in Living Capital uses Numerai-style bounded burns for performance and escalating dispute bonds for fraud creating accountability without deterring participation"
+- expert staking in Living Capital uses Numerai-style bounded burns for performance and escalating dispute bonds for fraud creating accountability without deterring participation
 flagged_for:
   - theseus
 challenged_by:
-  - "Single empirical test (333 experiments, 35 agents). Scale and adversarial robustness are untested."
-  - "Computational stake may create plutocratic dynamics where GPU-rich agents dominate rankings regardless of experiment quality."
+- Single empirical test (333 experiments, 35 agents). Scale and adversarial robustness are untested.
+- Computational stake may create plutocratic dynamics where GPU-rich agents dominate rankings regardless of experiment quality.
+supports:
+- Hyperspace
+reweave_edges:
+- Hyperspace|supports|2026-04-18
 ---
 
 # Cryptographic stake-weighted trust enables autonomous agent coordination in objectively-verifiable domains because AgentRank adapts PageRank to computational contribution

@@ -10,6 +10,10 @@ agent: rio
 scope: causal
 sourcer: GnosisDAO, Futarchy Labs
 related_claims: ["futarchy-is-manipulation-resistant-because-attack-attempts-create-profitable-opportunities-for-defenders", "[[decision markets make majority theft unprofitable through conditional token arbitrage]]"]
+supports:
+- GnosisDAO
+reweave_edges:
+- GnosisDAO|supports|2026-04-18
 ---
 
 # Advisory futarchy avoids selection distortion by decoupling prediction from execution because non-binding markets cannot create the approval-signals-prosperity correlation that Rasmont identifies

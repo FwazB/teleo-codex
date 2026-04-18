@@ -8,6 +8,10 @@ confidence: likely
 tradition: "Christensen disruption theory"
 revised: 2026-03-07
 revision_reason: "Consolidated value-networks claim (perceptual filter mechanism + disk drive evidence) into this claim. 4→2 Christensen condensation."
+supports:
+- incumbents fail to respond to visible disruption because external structures lag even when executives see the threat clearly
+reweave_edges:
+- incumbents fail to respond to visible disruption because external structures lag even when executives see the threat clearly|supports|2026-04-18
 ---
 
 # good management causes disruption because rational resource allocation systematically favors sustaining innovation over disruptive opportunities

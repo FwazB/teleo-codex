@@ -19,6 +19,14 @@ key_metrics:
   commitment_ratio: "0.01"
   duration: "1 day"
 source_archive: "inbox/archive/2026-03-05-futardio-launch-runbookai.md"
+related:
+- "{'Git3': 'Futardio Fundraise'}"
+- "{'Insert Coin Labs': 'Futardio Fundraise'}"
+- MILO AI Agent
+reweave_edges:
+- "{'Git3': 'Futardio Fundraise|related|2026-04-18'}"
+- "{'Insert Coin Labs': 'Futardio Fundraise|related|2026-04-18'}"
+- MILO AI Agent|related|2026-04-18
 ---
 
 # RunBookAI: Futardio Fundraise

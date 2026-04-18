@@ -6,8 +6,12 @@ confidence: likely
 source: "Abdalla manuscript 'Architectural Investing' Introduction (lines 34-65), Pascal Lamy (former WTO Director-General) post-Covid remarks, Medtronic supply chain analysis"
 created: 2026-04-03
 related:
-  - "the price of anarchy quantifies the gap between cooperative optimum and competitive equilibrium and this gap is the most important metric for civilizational risk assessment"
-  - "AI accelerates existing Molochian dynamics by removing bottlenecks not creating new misalignment because the competitive equilibrium was always catastrophic and friction was the only thing preventing convergence"
+- the price of anarchy quantifies the gap between cooperative optimum and competitive equilibrium and this gap is the most important metric for civilizational risk assessment
+- AI accelerates existing Molochian dynamics by removing bottlenecks not creating new misalignment because the competitive equilibrium was always catastrophic and friction was the only thing preventing convergence
+supports:
+- efficiency optimization converts resilience into fragility across five independent infrastructure domains through the same Molochian mechanism
+reweave_edges:
+- efficiency optimization converts resilience into fragility across five independent infrastructure domains through the same Molochian mechanism|supports|2026-04-18
 ---
 
 # Efficiency optimization systematically converts resilience into fragility across supply chains energy infrastructure financial markets and healthcare

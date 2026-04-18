@@ -21,6 +21,12 @@ key_metrics:
   duration: "1 day"
   oversubscription_ratio: 0.0017
 source_archive: "inbox/archive/2026-03-03-futardio-launch-manna-finance.md"
+related:
+- "{'Hurupay': 'Futardio Fundraise'}"
+- "{'Insert Coin Labs': 'Futardio Fundraise'}"
+reweave_edges:
+- "{'Hurupay': 'Futardio Fundraise|related|2026-04-18'}"
+- "{'Insert Coin Labs': 'Futardio Fundraise|related|2026-04-18'}"
 ---
 
 # Manna Finance: Futardio Fundraise

@@ -6,11 +6,15 @@ confidence: experimental
 source: "rio, based on Ranger Finance liquidation proposal on MetaDAO (Mar 2026)"
 created: 2026-03-05
 depends_on:
-  - "Ranger Finance liquidation proposal — 97% pass likelihood, $581K volume"
-  - "Material misrepresentation evidence: $5B projected vs $2B actual volume, $2M vs $500K revenue"
-  - "On-chain evidence of activity collapse post-ICO announcement (farmers not users)"
+- Ranger Finance liquidation proposal — 97% pass likelihood, $581K volume
+- "Material misrepresentation evidence: $5B projected vs $2B actual volume, $2M vs $500K revenue"
+- On-chain evidence of activity collapse post-ICO announcement (farmers not users)
 challenged_by:
-  - "Single case — may not generalize to less clear-cut misrepresentations"
+- Single case — may not generalize to less clear-cut misrepresentations
+related:
+- FairScale
+reweave_edges:
+- FairScale|related|2026-04-18
 ---
 
 # Futarchy-governed liquidation is the enforcement mechanism that makes unruggable ICOs credible because investors can force full treasury return when teams materially misrepresent

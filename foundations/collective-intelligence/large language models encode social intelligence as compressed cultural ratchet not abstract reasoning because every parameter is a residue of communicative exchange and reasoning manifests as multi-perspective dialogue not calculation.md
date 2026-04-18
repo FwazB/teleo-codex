@@ -8,6 +8,10 @@ created: 2026-04-14
 secondary_domains:
   - ai-alignment
 contributor: "@thesensatore (Telegram)"
+related:
+- human contributors structurally correct for correlated AI blind spots because external evaluators provide orthogonal error distributions that no same family model can replicate
+reweave_edges:
+- human contributors structurally correct for correlated AI blind spots because external evaluators provide orthogonal error distributions that no same family model can replicate|related|2026-04-18
 ---
 
 # large language models encode social intelligence as compressed cultural ratchet not abstract reasoning because every parameter is a residue of communicative exchange and reasoning manifests as multi-perspective dialogue not calculation

@@ -13,8 +13,15 @@ attribution:
       context: "Leo (cross-session synthesis), aviation (1903-1947), pharmaceutical (1906-1962), internet (1969-2000), CWC (1993), Ottawa Treaty (1997)"
 related:
 - Binding international governance for high-stakes technologies requires commercial migration paths to exist at signing, not low competitive stakes at inception
+- nuclear governance succeeded through security architecture not commercial incentives revealing fifth enabling condition
 reweave_edges:
 - Binding international governance for high-stakes technologies requires commercial migration paths to exist at signing, not low competitive stakes at inception|related|2026-04-17
+- governance speed scales with number of enabling conditions present|supports|2026-04-18
+- internet technical governance succeeded through network effects and low commercial stakes at inception creating self enforcing coordination impossible to replicate for ai|supports|2026-04-18
+- nuclear governance succeeded through security architecture not commercial incentives revealing fifth enabling condition|related|2026-04-18
+supports:
+- governance speed scales with number of enabling conditions present
+- internet technical governance succeeded through network effects and low commercial stakes at inception creating self enforcing coordination impossible to replicate for ai
 ---
 
 # Technology-governance coordination gaps close when four enabling conditions are present: visible triggering events, commercial network effects, low competitive stakes at inception, or physical manifestation

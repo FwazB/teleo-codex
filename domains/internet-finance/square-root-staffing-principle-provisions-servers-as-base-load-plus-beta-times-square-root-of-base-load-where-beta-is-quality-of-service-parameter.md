@@ -5,6 +5,10 @@ description: "Optimal server provisioning follows R + β√R formula where R is 
 confidence: proven
 source: "Ward Whitt, What You Should Know About Queueing Models (2019)"
 created: 2026-03-11
+supports:
+- moderate scale queueing systems benefit from simple threshold policies over sophisticated algorithms because square root staffing captures most efficiency gains
+reweave_edges:
+- moderate scale queueing systems benefit from simple threshold policies over sophisticated algorithms because square root staffing captures most efficiency gains|supports|2026-04-18
 ---
 
 # Square-root staffing principle provisions servers as base load plus beta times square root of base load where beta is quality-of-service parameter

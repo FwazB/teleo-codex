@@ -5,6 +5,10 @@ description: "Using max or average rate instead of time-varying rate leads to ch
 confidence: proven
 source: "Liu et al. (NC State), 'Modeling and Simulation of Nonstationary Non-Poisson Arrival Processes' (2019)"
 created: 2026-03-11
+supports:
+- non stationary service systems require dynamic worker allocation because fixed staffing wastes capacity during low demand and creates bottlenecks during peaks
+reweave_edges:
+- non stationary service systems require dynamic worker allocation because fixed staffing wastes capacity during low demand and creates bottlenecks during peaks|supports|2026-04-18
 ---
 
 # Constant rate approximation of time-varying arrivals causes systematic staffing errors

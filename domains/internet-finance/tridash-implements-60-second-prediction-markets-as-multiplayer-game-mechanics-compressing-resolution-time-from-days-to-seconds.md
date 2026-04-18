@@ -6,6 +6,12 @@ confidence: experimental
 source: "TriDash project description via futard.io launch, 2026-03-05"
 created: 2026-03-11
 secondary_domains: [entertainment]
+related:
+- House mode betting addresses prediction market cold-start by letting protocol take counterparty risk when player liquidity is insufficient
+- house mode betting against protocol enables prediction markets to function with uneven liquidity by having the platform take counterparty risk
+reweave_edges:
+- House mode betting addresses prediction market cold-start by letting protocol take counterparty risk when player liquidity is insufficient|related|2026-04-18
+- house mode betting against protocol enables prediction markets to function with uneven liquidity by having the platform take counterparty risk|related|2026-04-18
 ---
 
 # TriDash implements 60-second prediction markets as multiplayer game mechanics compressing resolution time from days to seconds

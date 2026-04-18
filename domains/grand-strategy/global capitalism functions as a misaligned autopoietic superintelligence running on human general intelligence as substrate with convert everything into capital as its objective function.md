@@ -12,6 +12,9 @@ related:
 - AI with ubiquitous sensors could theoretically perform the three core functions of financial markets rendering traditional finance infrastructure obsolete
 reweave_edges:
 - AI with ubiquitous sensors could theoretically perform the three core functions of financial markets rendering traditional finance infrastructure obsolete|related|2026-04-17
+- global capitalism functions as a misaligned optimizer that produces outcomes no participant would choose because individual rationality aggregates into collective irrationality without coordination mechanisms|supports|2026-04-18
+supports:
+- global capitalism functions as a misaligned optimizer that produces outcomes no participant would choose because individual rationality aggregates into collective irrationality without coordination mechanisms
 ---
 
 # Global capitalism functions as a misaligned autopoietic superintelligence running on human general intelligence as substrate with convert everything into capital as its objective function
