@@ -32,6 +32,9 @@ chain:
       address: "7dVri3qjYD3uobSZL3Zth8vSCgU6r6R2nvFsh7uVfDte"
     - dex: meteora
       address: "D49HwsVnGNy16K3N7dFmcFEGQJZFKfxo3gWnGY5Kkc4K"
+  vesting_wallets:
+    - address: "3kX3EWm9iPB6oxFS2NJ71L6v5wzFZ8rQMEG6HC8QHJtF"
+      label: "team-vesting"
   equity_value_usd: null
   data_updated: null
 
