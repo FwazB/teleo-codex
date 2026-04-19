@@ -20,12 +20,22 @@ related:
 - "{'Futarchy Arena': 'Futardio ICO Launch'}"
 - "{'Loyal': 'Futardio ICO Launch'}"
 - "{'MycoRealms': 'Futardio ICO Launch'}"
+- "Avici: Futardio Launch"
+- "Futarchy Arena: Futardio ICO Launch"
+- "Loyal: Futardio ICO Launch"
+- "MycoRealms: Futardio ICO Launch"
+- seyf futardio fundraise raised 200 against 300000 target signaling near zero market traction for ai native wallet concept
 reweave_edges:
 - "{'Avici': 'Futardio Launch|related|2026-04-17'}"
 - "{'Avici': 'Futardio Launch|related|2026-04-18'}"
 - "{'Futarchy Arena': 'Futardio ICO Launch|related|2026-04-18'}"
 - "{'Loyal': 'Futardio ICO Launch|related|2026-04-18'}"
 - "{'MycoRealms': 'Futardio ICO Launch|related|2026-04-18'}"
+- "Avici: Futardio Launch|related|2026-04-19"
+- "Futarchy Arena: Futardio ICO Launch|related|2026-04-19"
+- "Loyal: Futardio ICO Launch|related|2026-04-19"
+- "MycoRealms: Futardio ICO Launch|related|2026-04-19"
+- seyf futardio fundraise raised 200 against 300000 target signaling near zero market traction for ai native wallet concept|related|2026-04-19
 ---
 
 # Futardio Cult: Futardio Launch

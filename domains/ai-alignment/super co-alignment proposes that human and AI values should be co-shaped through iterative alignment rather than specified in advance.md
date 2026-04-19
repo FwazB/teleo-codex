@@ -5,6 +5,10 @@ domain: ai-alignment
 created: 2026-02-17
 source: "Zeng et al, Super Co-alignment (arXiv 2504.17404, v5 June 2025)"
 confidence: experimental
+supports:
+- Alignment through continuous coordination outperforms upfront specification because deployment contexts inevitably diverge from training conditions making frozen values brittle
+reweave_edges:
+- Alignment through continuous coordination outperforms upfront specification because deployment contexts inevitably diverge from training conditions making frozen values brittle|supports|2026-04-19
 ---
 
 # super co-alignment proposes that human and AI values should be co-shaped through iterative alignment rather than specified in advance

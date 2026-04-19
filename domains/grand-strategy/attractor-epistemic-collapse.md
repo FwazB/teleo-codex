@@ -13,6 +13,9 @@ related:
 - attractor digital feudalism
 reweave_edges:
 - attractor digital feudalism|related|2026-04-17
+- social media uniquely degrades democracy because it fractures the electorate itself rather than merely influencing policy making the regulatory body incapable of regulating its own degradation|supports|2026-04-19
+supports:
+- social media uniquely degrades democracy because it fractures the electorate itself rather than merely influencing policy making the regulatory body incapable of regulating its own degradation
 ---
 
 # Epistemic Collapse is a civilizational attractor because AI-generated content can destroy the shared information commons faster than institutions can adapt making collective sensemaking impossible and trapping civilization in decision paralysis or manufactured consent

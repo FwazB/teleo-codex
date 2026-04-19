@@ -12,8 +12,10 @@ sourcer: Leo
 related_claims: ["[[technology-governance-coordination-gaps-close-when-four-enabling-conditions-are-present-visible-triggering-events-commercial-network-effects-low-competitive-stakes-at-inception-or-physical-manifestation]]", "[[governance-coordination-speed-scales-with-number-of-enabling-conditions-present-creating-predictable-timeline-variation-from-5-years-with-three-conditions-to-56-years-with-one-condition]]", "[[the-legislative-ceiling-on-military-ai-governance-is-conditional-not-absolute-cwc-proves-binding-governance-without-carveouts-is-achievable-but-requires-three-currently-absent-conditions]]"]
 related:
 - Commercial interests blocking condition operates continuously through ratification, not just at governance inception, as proven by PABS annex dispute
+- Maximum triggering events produce broad international adoption without powerful actor participation because strategic interests override catastrophic death toll
 reweave_edges:
 - Commercial interests blocking condition operates continuously through ratification, not just at governance inception, as proven by PABS annex dispute|related|2026-04-18
+- Maximum triggering events produce broad international adoption without powerful actor participation because strategic interests override catastrophic death toll|related|2026-04-19
 ---
 
 # Triggering events are sufficient to eventually produce domestic regulatory governance but cannot produce international treaty governance when Conditions 2, 3, and 4 are absent — demonstrated by COVID-19 producing domestic health governance reforms across major economies while failing to produce a binding international pandemic treaty 6 years after the largest triggering event in modern history

@@ -6,8 +6,14 @@ confidence: experimental
 source: "Pine Analytics MetaDAO Q4 2025 Quarterly Report, Mar 2026"
 created: 2026-03-08
 challenged_by:
-  - "Revenue concentration among 6 launches creates deal flow lumpiness risk — one quiet quarter could reverse the trend"
-  - "Revenue correlated with broader market sentiment means sustained downturn could compress futarchy adoption alongside everything else"
+- Revenue concentration among 6 launches creates deal flow lumpiness risk — one quiet quarter could reverse the trend
+- Revenue correlated with broader market sentiment means sustained downturn could compress futarchy adoption alongside everything else
+related:
+- Futarchy governance scaling constraint is trader sophistication not launch volume because governance markets are only as good as the people trading them
+- Futarchy ICO capital inflows concentrate in final 24 hours creating massive acceleration into close
+reweave_edges:
+- Futarchy governance scaling constraint is trader sophistication not launch volume because governance markets are only as good as the people trading them|related|2026-04-19
+- Futarchy ICO capital inflows concentrate in final 24 hours creating massive acceleration into close|related|2026-04-19
 ---
 
 # Futarchy protocols capture market share during downturns because governance-aligned capital formation attracts serious builders while speculative platforms lose volume proportionally to market sentiment

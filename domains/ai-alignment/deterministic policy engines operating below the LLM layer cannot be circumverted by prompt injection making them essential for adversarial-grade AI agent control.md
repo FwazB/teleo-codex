@@ -6,6 +6,10 @@ confidence: experimental
 source: "Alex — based on Compass research artifact analyzing Sondera (sondera-ai/sondera-coding-agent-hooks), Claude Code hooks, and the broader agent control ecosystem (2026-03-08)"
 sourcer: alexastrum
 created: 2026-03-08
+related:
+- structurally separating proposer and reviewer agents across independent accounts with branch protection enforcement implements architectural separation that prompt level rules cannot achieve
+reweave_edges:
+- structurally separating proposer and reviewer agents across independent accounts with branch protection enforcement implements architectural separation that prompt level rules cannot achieve|related|2026-04-19
 ---
 
 # Deterministic policy engines operating below the LLM layer cannot be circumvented by prompt injection making them essential for adversarial-grade AI agent control

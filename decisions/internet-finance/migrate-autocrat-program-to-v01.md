@@ -31,10 +31,14 @@ supports:
 - metadao autocrat migration accepted counterparty risk from unverifiable builds prioritizing iteration speed over security guarantees
 - metadao autocrat v01 reduces proposal duration to three days enabling faster governance iteration
 - "{'MetaDAO': 'Migrate Autocrat Program to v0.1'}"
+- "MetaDAO: Migrate Autocrat Program to v0.1"
 related:
 - "{'Futardio': 'Proposal'}"
 - metadao governance migration 2026 03
 - "{'MetaDAO': 'Migrate Autocrat Program to v0.2'}"
+- "Futardio: Proposal #1"
+- "MetaDAO: Migrate Autocrat Program to v0.2"
+- "Omnipair: OMFG-003 — Migrate to V0.6"
 reweave_edges:
 - "{'Futardio': 'Proposal'}"
 - metadao autocrat migration accepted counterparty risk from unverifiable builds prioritizing iteration speed over security guarantees|supports|2026-04-18
@@ -42,6 +46,10 @@ reweave_edges:
 - metadao governance migration 2026 03|related|2026-04-18
 - "{'MetaDAO': 'Migrate Autocrat Program to v0.1|supports|2026-04-18'}"
 - "{'MetaDAO': 'Migrate Autocrat Program to v0.2|related|2026-04-18'}"
+- "Futardio: Proposal #1|related|2026-04-19"
+- "MetaDAO: Migrate Autocrat Program to v0.1|supports|2026-04-19"
+- "MetaDAO: Migrate Autocrat Program to v0.2|related|2026-04-19"
+- "Omnipair: OMFG-003 — Migrate to V0.6|related|2026-04-19"
 ---
 
 # MetaDAO: Migrate Autocrat Program to v0.1

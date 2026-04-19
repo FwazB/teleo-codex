@@ -5,6 +5,15 @@ description: "The March 2026 MOU formally divides crypto jurisdiction: SEC contr
 confidence: proven
 source: "SEC-CFTC MOU (March 11, 2026); CFTC Release 9198-26; SEC Interpretive Release S7-2026-09"
 created: 2026-03-18
+supports:
+- SEC Token Taxonomy Framework (2026)
+related:
+- the SECs Transition Point mechanism creates a competitive incentive for token projects to decentralize because decentralization is now a formal pathway to reduced regulatory burden
+- the SECs distinction between the crypto asset and the investment contract means tokens are not inherently securities and only the surrounding transaction structure can create securities obligations
+reweave_edges:
+- SEC Token Taxonomy Framework (2026)|supports|2026-04-19
+- the SECs Transition Point mechanism creates a competitive incentive for token projects to decentralize because decentralization is now a formal pathway to reduced regulatory burden|related|2026-04-19
+- the SECs distinction between the crypto asset and the investment contract means tokens are not inherently securities and only the surrounding transaction structure can create securities obligations|related|2026-04-19
 ---
 
 # The SEC-CFTC jurisdictional split assigns SEC primary market authority over fundraising and CFTC secondary market authority over spot trading creating a dual-registration boundary that token projects must navigate

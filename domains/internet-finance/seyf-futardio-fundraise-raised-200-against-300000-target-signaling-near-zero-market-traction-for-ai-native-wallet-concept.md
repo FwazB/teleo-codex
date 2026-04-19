@@ -14,8 +14,10 @@ secondary_domains:
   - mechanisms
 supports:
 - Etnl.io
+- Seyf
 reweave_edges:
 - Etnl.io|supports|2026-04-18
+- Seyf|supports|2026-04-19
 ---
 
 # Seyf's futardio fundraise raised $200 against a $300,000 target, signaling near-zero market traction for the AI-native wallet concept on MetaDAO in March 2026

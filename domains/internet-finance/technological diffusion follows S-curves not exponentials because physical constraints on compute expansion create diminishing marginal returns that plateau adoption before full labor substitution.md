@@ -9,8 +9,10 @@ challenged_by:
 - Citrini argues there is 'no natural brake' because AI capability improves and cheapens every quarter — the S-curve argument assumes compute costs stay high, but historical GPU price/performance has dropped 10x every 5 years
 related:
 - ai powered support infrastructure enables protocol scaling without human operations headcount
+- sovereign AI tooling is a viable displacement response only for the technically sophisticated top percentile which means it cannot serve as a macro level solution to AI labor disruption
 reweave_edges:
 - ai powered support infrastructure enables protocol scaling without human operations headcount|related|2026-04-17
+- sovereign AI tooling is a viable displacement response only for the technically sophisticated top percentile which means it cannot serve as a macro level solution to AI labor disruption|related|2026-04-19
 ---
 
 # Technological diffusion follows S-curves not exponentials because physical constraints on compute expansion create diminishing marginal returns that plateau adoption before full labor substitution

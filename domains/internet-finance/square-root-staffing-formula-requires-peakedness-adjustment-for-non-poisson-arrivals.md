@@ -5,6 +5,10 @@ description: "Bursty arrival processes require more safety capacity than Poisson
 confidence: proven
 source: "Whitt et al., 'Staffing a Service System with Non-Poisson Non-Stationary Arrivals', Cambridge Core, 2016"
 created: 2026-03-11
+related:
+- square root staffing principle provisions servers as base load plus beta times square root of base load where beta is quality of service parameter
+reweave_edges:
+- square root staffing principle provisions servers as base load plus beta times square root of base load where beta is quality of service parameter|related|2026-04-19
 ---
 
 # Square-root staffing formula requires peakedness adjustment for non-Poisson arrivals because bursty processes need proportionally more safety capacity than the Poisson baseline predicts

@@ -18,9 +18,16 @@ source_archive: "inbox/archive/2024-02-18-futardio-proposal-engage-in-50000-otc-
 related:
 - "{'MetaDAO': 'Engage in $100,000 OTC Trade with Ben Hawkins? [2]'}"
 - "{'MetaDAO': 'Engage in $250,000 OTC Trade with Colosseum'}"
+- "MetaDAO: Engage in $100,000 OTC Trade with Ben Hawkins? [2]"
+- "MetaDAO: Engage in $250,000 OTC Trade with Colosseum"
 reweave_edges:
 - "{'MetaDAO': 'Engage in $100,000 OTC Trade with Ben Hawkins? [2]|related|2026-04-18'}"
 - "{'MetaDAO': 'Engage in $250,000 OTC Trade with Colosseum|related|2026-04-18'}"
+- "MetaDAO: Engage in $100,000 OTC Trade with Ben Hawkins? [2]|related|2026-04-19"
+- "MetaDAO: Engage in $250,000 OTC Trade with Colosseum|related|2026-04-19"
+- Pantera Capital|supports|2026-04-19
+supports:
+- Pantera Capital
 ---
 
 # MetaDAO: Engage in $50,000 OTC Trade with Pantera Capital

@@ -6,8 +6,14 @@ confidence: experimental
 source: "rio, based on Ranger Finance liquidation proposal nullifying prior 90-day restriction (Mar 2026)"
 created: 2026-03-05
 depends_on:
-  - "Ranger liquidation proposal explicitly nullifies prior 90-day buyback/liquidation restriction"
-  - "97% pass likelihood indicates market consensus that override is value-positive"
+- Ranger liquidation proposal explicitly nullifies prior 90-day buyback/liquidation restriction
+- 97% pass likelihood indicates market consensus that override is value-positive
+related:
+- Futarchy network effects emerge from governance lock-in not brand because conditional market treasury governance creates switching costs
+- Institutional holder redemption windows signal conviction through revealed preference not lockup duration
+reweave_edges:
+- Futarchy network effects emerge from governance lock-in not brand because conditional market treasury governance creates switching costs|related|2026-04-19
+- Institutional holder redemption windows signal conviction through revealed preference not lockup duration|related|2026-04-19
 ---
 
 # Futarchy can override its own prior decisions when new evidence emerges because conditional markets re-evaluate proposals against current information not historical commitments

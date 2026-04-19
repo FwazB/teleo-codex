@@ -5,6 +5,10 @@ domain: teleohumanity
 created: 2026-02-16
 confidence: experimental
 source: "TeleoHumanity Manifesto, Chapter 8"
+related:
+- rights expand as capabilities grow because capability creates moral obligation
+reweave_edges:
+- rights expand as capabilities grow because capability creates moral obligation|related|2026-04-19
 ---
 
 # collective superintelligence is the alternative to monolithic AI controlled by a few

@@ -10,8 +10,10 @@ depends_on:
 - coin price is the fairest objective function for asset futarchy
 related:
 - "{'NFA.space': 'Futardio ICO Launch'}"
+- "NFA.space: Futardio ICO Launch"
 reweave_edges:
 - "{'NFA.space': 'Futardio ICO Launch|related|2026-04-18'}"
+- "NFA.space: Futardio ICO Launch|related|2026-04-19"
 ---
 
 # futarchy markets can price cultural spending proposals by treating community cohesion and brand equity as token price inputs

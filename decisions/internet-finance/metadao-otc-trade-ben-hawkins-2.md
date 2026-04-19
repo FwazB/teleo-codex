@@ -31,6 +31,10 @@ related:
 - "{'MetaDAO': 'Omnibus Proposal - Migrate and Update'}"
 - "{'MetaDAO': 'Engage in $250,000 OTC Trade with Colosseum'}"
 - "{'MetaDAO': 'Sell up to 2M META at market price or premium?'}"
+- "MetaDAO: Create Spot Market for META?"
+- "MetaDAO: Execute Creation of Spot Market for META?"
+- "MetaDAO: Fund META Market Making"
+- "MetaDAO: Omnibus Proposal - Migrate and Update"
 reweave_edges:
 - "{'MetaDAO': 'Create Spot Market for META?|related|2026-04-18'}"
 - "{'MetaDAO': 'Execute Creation of Spot Market for META?|related|2026-04-18'}"
@@ -38,6 +42,10 @@ reweave_edges:
 - "{'MetaDAO': 'Omnibus Proposal - Migrate and Update|related|2026-04-18'}"
 - "{'MetaDAO': 'Engage in $250,000 OTC Trade with Colosseum|related|2026-04-18'}"
 - "{'MetaDAO': 'Sell up to 2M META at market price or premium?|related|2026-04-18'}"
+- "MetaDAO: Create Spot Market for META?|related|2026-04-19"
+- "MetaDAO: Execute Creation of Spot Market for META?|related|2026-04-19"
+- "MetaDAO: Fund META Market Making|related|2026-04-19"
+- "MetaDAO: Omnibus Proposal - Migrate and Update|related|2026-04-19"
 ---
 
 # MetaDAO: Engage in $100,000 OTC Trade with Ben Hawkins? [2]

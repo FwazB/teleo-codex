@@ -6,6 +6,10 @@ domain: internet-finance
 status: active
 tracked_by: rio
 created: 2026-03-11
+supports:
+- "ORE: Launch a boost for USDC-ORE?"
+reweave_edges:
+- "ORE: Launch a boost for USDC-ORE?|supports|2026-04-19"
 ---
 
 # ORE

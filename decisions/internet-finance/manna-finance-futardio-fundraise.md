@@ -24,9 +24,19 @@ source_archive: "inbox/archive/2026-03-03-futardio-launch-manna-finance.md"
 related:
 - "{'Hurupay': 'Futardio Fundraise'}"
 - "{'Insert Coin Labs': 'Futardio Fundraise'}"
+- "Hurupay: Futardio Fundraise"
+- "Insert Coin Labs: Futardio Fundraise"
+- "Paystream: Futardio Fundraise"
+- "SeekerVault: Futardio Fundraise"
+- "Solomon: Futardio ICO Launch"
 reweave_edges:
 - "{'Hurupay': 'Futardio Fundraise|related|2026-04-18'}"
 - "{'Insert Coin Labs': 'Futardio Fundraise|related|2026-04-18'}"
+- "Hurupay: Futardio Fundraise|related|2026-04-19"
+- "Insert Coin Labs: Futardio Fundraise|related|2026-04-19"
+- "Paystream: Futardio Fundraise|related|2026-04-19"
+- "SeekerVault: Futardio Fundraise|related|2026-04-19"
+- "Solomon: Futardio ICO Launch|related|2026-04-19"
 ---
 
 # Manna Finance: Futardio Fundraise

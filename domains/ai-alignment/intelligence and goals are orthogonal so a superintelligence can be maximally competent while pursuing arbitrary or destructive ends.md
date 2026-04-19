@@ -5,6 +5,10 @@ domain: ai-alignment
 created: 2026-02-16
 source: "Bostrom, Superintelligence: Paths, Dangers, Strategies (2014)"
 confidence: likely
+related:
+- orthogonality is an artefact of specification architectures not a property of intelligence itself
+reweave_edges:
+- orthogonality is an artefact of specification architectures not a property of intelligence itself|related|2026-04-19
 ---
 
 The orthogonality thesis is one of the most counterintuitive claims in AI safety: more or less any level of intelligence could in principle be combined with more or less any final goal. A superintelligence that maximizes paperclips is not a contradiction -- it is technically easier to build than one that maximizes human flourishing, because paperclip-counting is trivially specifiable while human values contain immense hidden complexity.

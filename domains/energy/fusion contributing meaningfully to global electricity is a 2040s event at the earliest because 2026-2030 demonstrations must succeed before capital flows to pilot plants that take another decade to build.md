@@ -15,6 +15,8 @@ related:
 - SPARC construction velocity from 30 days per magnet pancake to 1 per day demonstrates that fusion manufacturing learning curves follow industrial scaling patterns not physics experiment timelines
 - fusions attractor state is 5 15 percent of global generation by 2055 as firm dispatchable complement to renewables not as baseload replacement for fission
 - long duration energy storage beyond 8 hours remains unsolved at scale and is the binding constraint on a fully renewable grid
+- plasma facing materials science is the binding constraint on commercial fusion because no facility exists to test materials under fusion relevant neutron bombardment for the years needed to qualify them
+- private fusion has three credible approaches with independent risk profiles where CFS bets on proven tokamak physics Helion on engineering simplicity and TAE on aneutronic fuel
 reweave_edges:
 - AI datacenter power demand is creating a fusion buyer market before the technology exists with Google and Eni committing over 1.5 billion dollars in PPAs for unbuilt plants using undemonstrated technology|related|2026-04-17
 - AI datacenter power demand is creating a fusion buyer market before the technology exists with Google and Eni signing PPAs for unbuilt plants using undemonstrated technology|related|2026-04-17
@@ -23,6 +25,8 @@ reweave_edges:
 - SPARC construction velocity from 30 days per magnet pancake to 1 per day demonstrates that fusion manufacturing learning curves follow industrial scaling patterns not physics experiment timelines|related|2026-04-17
 - fusions attractor state is 5 15 percent of global generation by 2055 as firm dispatchable complement to renewables not as baseload replacement for fission|related|2026-04-18
 - long duration energy storage beyond 8 hours remains unsolved at scale and is the binding constraint on a fully renewable grid|related|2026-04-18
+- plasma facing materials science is the binding constraint on commercial fusion because no facility exists to test materials under fusion relevant neutron bombardment for the years needed to qualify them|related|2026-04-19
+- private fusion has three credible approaches with independent risk profiles where CFS bets on proven tokamak physics Helion on engineering simplicity and TAE on aneutronic fuel|related|2026-04-19
 ---
 
 # Fusion contributing meaningfully to global electricity is a 2040s event at the earliest because 2026-2030 demonstrations must succeed before capital flows to pilot plants that take another decade to build

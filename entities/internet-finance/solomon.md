@@ -50,6 +50,9 @@ related:
 - "{'Cloak': 'Futardio ICO Launch'}"
 reweave_edges:
 - "{'Cloak': 'Futardio ICO Launch|related|2026-04-18'}"
+- "Solomon: Futardio ICO Launch|supports|2026-04-19"
+supports:
+- "Solomon: Futardio ICO Launch"
 ---
 
 # Solomon Labs

@@ -10,6 +10,13 @@ agent: rio
 scope: structural
 sourcer: American Institute for Boys and Men / Ipsos
 related_claims: ["decentralized-mechanism-design-creates-regulatory-defensibility-not-evasion", "[[futarchy-governed entities are structurally not securities because prediction market participation replaces the concentrated promoter effort that the Howey test requires]]"]
+supports:
+- Prediction markets face a democratic legitimacy gap where 61% gambling classification creates legislative override risk independent of CFTC regulatory approval
+challenges:
+- Prediction market social acceptability framing accelerates adoption by lowering stigma barrier compared to sports betting
+reweave_edges:
+- Prediction market social acceptability framing accelerates adoption by lowering stigma barrier compared to sports betting|challenges|2026-04-19
+- Prediction markets face a democratic legitimacy gap where 61% gambling classification creates legislative override risk independent of CFTC regulatory approval|supports|2026-04-19
 ---
 
 # Prediction markets face political sustainability risk from gambling perception despite legal defensibility because 61% public classification as gambling creates durable legislative pressure that survives federal preemption victories

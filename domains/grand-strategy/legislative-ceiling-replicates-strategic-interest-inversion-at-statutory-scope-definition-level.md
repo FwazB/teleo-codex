@@ -13,9 +13,14 @@ related_claims: ["[[technology-governance-coordination-gaps-close-when-four-enab
 supports:
 - eu ai act article 2 3 national security exclusion confirms legislative ceiling is cross jurisdictional
 - Mandatory legislative governance with binding transition conditions closes the technology-coordination gap while voluntary governance under competitive pressure widens it
+- Strategic interest alignment determines whether national security framing enables or undermines mandatory governance — aligned interests enable mandatory mechanisms (space) while conflicting interests undermine voluntary constraints (AI military deployment)
 reweave_edges:
 - eu ai act article 2 3 national security exclusion confirms legislative ceiling is cross jurisdictional|supports|2026-04-18
 - Mandatory legislative governance with binding transition conditions closes the technology-coordination gap while voluntary governance under competitive pressure widens it|supports|2026-04-18
+- Soft-to-hard law transitions in AI governance succeed for procedural/rights-based domains but fail for capability-constraining governance because the transition requires interest alignment absent in strategic competition|related|2026-04-19
+- Strategic interest alignment determines whether national security framing enables or undermines mandatory governance — aligned interests enable mandatory mechanisms (space) while conflicting interests undermine voluntary constraints (AI military deployment)|supports|2026-04-19
+related:
+- Soft-to-hard law transitions in AI governance succeed for procedural/rights-based domains but fail for capability-constraining governance because the transition requires interest alignment absent in strategic competition
 ---
 
 # The legislative ceiling on military AI governance operates through statutory scope definition replicating contracting-level strategic interest inversion because any mandatory framework must either bind DoD (triggering national security opposition) or exempt DoD (preserving the legal mechanism gap)

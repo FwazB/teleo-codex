@@ -6,8 +6,12 @@ confidence: likely
 source: "Schmachtenberger 'War on Sensemaking' Parts 1-5 (2019-2020), Consilience Project essays (2021-2024)"
 created: 2026-04-03
 related:
-  - "what propagates is what wins rivalrous competition not what is true and this applies across genes memes products scientific findings and sensemaking frameworks"
-  - "AI alignment is a coordination problem not a technical problem"
+- what propagates is what wins rivalrous competition not what is true and this applies across genes memes products scientific findings and sensemaking frameworks
+- AI alignment is a coordination problem not a technical problem
+supports:
+- social media uniquely degrades democracy because it fractures the electorate itself rather than merely influencing policy making the regulatory body incapable of regulating its own degradation
+reweave_edges:
+- social media uniquely degrades democracy because it fractures the electorate itself rather than merely influencing policy making the regulatory body incapable of regulating its own degradation|supports|2026-04-19
 ---
 
 # Epistemic commons degradation is the gateway failure that enables all other civilizational risks because you cannot coordinate on problems you cannot collectively perceive

@@ -20,10 +20,14 @@ supports:
 related:
 - "{'Futardio': 'Approve Budget for Pre-Governance Hackathon Development'}"
 - "{'FutureDAO': 'Initiate Liquidity Farming for $FUTURE on Raydium'}"
+- "Futardio: Approve Budget for Pre-Governance Hackathon Development"
+- "FutureDAO: Initiate Liquidity Farming for $FUTURE on Raydium"
 reweave_edges:
 - "{'Futardio': 'Approve Budget for Pre-Governance Hackathon Development|related|2026-04-18'}"
 - FutureDAO|supports|2026-04-18
 - "{'FutureDAO': 'Initiate Liquidity Farming for $FUTURE on Raydium|related|2026-04-18'}"
+- "Futardio: Approve Budget for Pre-Governance Hackathon Development|related|2026-04-19"
+- "FutureDAO: Initiate Liquidity Farming for $FUTURE on Raydium|related|2026-04-19"
 ---
 
 # FutureDAO: Fund the Rug Bounty Program

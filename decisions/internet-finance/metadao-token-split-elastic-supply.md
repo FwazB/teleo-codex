@@ -17,6 +17,10 @@ category: mechanism
 summary: "1:1000 token split with mint authority to DAO governance — failed, but nearly identical proposal passed 6 months later"
 tags: ["futarchy", "token-split", "elastic-supply", "meta-token", "governance"]
 source_archive: "inbox/archive/2025-01-28-futardio-proposal-perform-token-split-and-adopt-elastic-supply-for-meta.md"
+supports:
+- MetaDAO treasury exhaustion forces token architecture migration because fixed supply prevents future governance flexibility
+reweave_edges:
+- MetaDAO treasury exhaustion forces token architecture migration because fixed supply prevents future governance flexibility|supports|2026-04-19
 ---
 
 # MetaDAO: Perform Token Split and Adopt Elastic Supply for META

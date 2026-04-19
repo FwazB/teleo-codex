@@ -23,6 +23,14 @@ key_metrics:
   monthly_burn: 4000
   runway_months: 10
 source_archive: "inbox/archive/2026-03-05-futardio-launch-insert-coin-labs.md"
+related:
+- Quantum Waffle
+- "RunBookAI: Futardio Fundraise"
+- "Send Arcade: Futardio ICO Launch"
+reweave_edges:
+- Quantum Waffle|related|2026-04-19
+- "RunBookAI: Futardio Fundraise|related|2026-04-19"
+- "Send Arcade: Futardio ICO Launch|related|2026-04-19"
 ---
 
 # Insert Coin Labs: Futardio Fundraise

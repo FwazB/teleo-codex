@@ -17,11 +17,15 @@ created: 2026-03-11
 source_archive: "inbox/archive/2024-01-12-futardio-proposal-create-spot-market-for-meta.md"
 supports:
 - "{'MetaDAO': 'Execute Creation of Spot Market for META?'}"
+- "MetaDAO: Execute Creation of Spot Market for META?"
 related:
 - "{'Drift': 'Prioritize Listing META?'}"
+- "Drift: Prioritize Listing META?"
 reweave_edges:
 - "{'Drift': 'Prioritize Listing META?|related|2026-04-18'}"
 - "{'MetaDAO': 'Execute Creation of Spot Market for META?|supports|2026-04-18'}"
+- "Drift: Prioritize Listing META?|related|2026-04-19"
+- "MetaDAO: Execute Creation of Spot Market for META?|supports|2026-04-19"
 ---
 
 # MetaDAO: Create Spot Market for META?

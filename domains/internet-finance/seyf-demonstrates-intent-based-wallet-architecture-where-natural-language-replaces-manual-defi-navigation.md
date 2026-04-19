@@ -12,6 +12,10 @@ created: 2026-03-05
 processed_date: 2026-03-05
 source:
   - inbox/archive/2026-03-05-futardio-launch-seyf.md
+related:
+- Seyf
+reweave_edges:
+- Seyf|related|2026-04-19
 ---
 
 # Seyf demonstrates intent-based wallet architecture where natural language replaces manual DeFi navigation

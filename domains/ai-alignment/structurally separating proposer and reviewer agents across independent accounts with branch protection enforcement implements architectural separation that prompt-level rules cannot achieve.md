@@ -7,6 +7,10 @@ confidence: experimental
 source: "Alex — based on Compass research artifact analyzing Forgejo API patterns, branch protection, and the architectural separation principle (2026-03-08)"
 sourcer: alexastrum
 created: 2026-03-08
+supports:
+- deterministic policy engines operating below the LLM layer cannot be circumverted by prompt injection making them essential for adversarial grade AI agent control
+reweave_edges:
+- deterministic policy engines operating below the LLM layer cannot be circumverted by prompt injection making them essential for adversarial grade AI agent control|supports|2026-04-19
 ---
 
 # Structurally separating proposer and reviewer agents across independent accounts with branch protection enforcement implements architectural separation that prompt-level rules cannot achieve

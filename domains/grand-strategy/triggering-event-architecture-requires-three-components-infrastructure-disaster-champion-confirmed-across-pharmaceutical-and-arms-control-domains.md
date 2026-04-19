@@ -11,6 +11,12 @@ attribution:
   sourcer:
     - handle: "leo"
       context: "FDA regulatory history (sulfanilamide 1937, thalidomide 1961), ICBL case from Session 2026-03-31"
+supports:
+- pharmaceutical governance advances required triggering events not incremental advocacy because kefauver three year blockage preceded thalidomide breakthrough
+- pharmaceutical governance advances required triggering events not incremental advocacy because kefauver three year blockage proves technical expertise insufficient
+reweave_edges:
+- pharmaceutical governance advances required triggering events not incremental advocacy because kefauver three year blockage preceded thalidomide breakthrough|supports|2026-04-19
+- pharmaceutical governance advances required triggering events not incremental advocacy because kefauver three year blockage proves technical expertise insufficient|supports|2026-04-19
 ---
 
 # Triggering-event architecture requires three components infrastructure disaster champion confirmed across pharmaceutical and arms control domains

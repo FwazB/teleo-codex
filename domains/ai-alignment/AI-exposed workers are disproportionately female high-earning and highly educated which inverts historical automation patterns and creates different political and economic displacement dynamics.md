@@ -6,6 +6,10 @@ description: "The demographic profile of AI-exposed workers — 16pp more female
 confidence: likely
 source: "Massenkoff & McCrory 2026, Current Population Survey baseline Aug-Oct 2022"
 created: 2026-03-08
+related:
+- profit wage divergence has been structural since the 1970s which means AI accelerates an existing distribution failure rather than creating a new one
+reweave_edges:
+- profit wage divergence has been structural since the 1970s which means AI accelerates an existing distribution failure rather than creating a new one|related|2026-04-19
 ---
 
 # AI-exposed workers are disproportionately female high-earning and highly educated which inverts historical automation patterns and creates different political and economic displacement dynamics

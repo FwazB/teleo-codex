@@ -6,7 +6,11 @@ confidence: experimental
 source: "Abdalla manuscript 'Architectural Investing' (concept developed across multiple sections), CS priority inheritance protocol (Sha, Rajkumar & Lehoczky 1990)"
 created: 2026-04-03
 related:
-  - "market volatility follows power laws from self-organized criticality not the normal distributions assumed by efficient market theory"
+- market volatility follows power laws from self-organized criticality not the normal distributions assumed by efficient market theory
+supports:
+- priority inheritance means nascent technologies inherit economic value from the future systems they will enable because dependency chains transmit importance backward through time
+reweave_edges:
+- priority inheritance means nascent technologies inherit economic value from the future systems they will enable because dependency chains transmit importance backward through time|supports|2026-04-19
 ---
 
 # Priority inheritance means nascent technologies inherit economic value from the future systems they will enable creating investable dependency chains

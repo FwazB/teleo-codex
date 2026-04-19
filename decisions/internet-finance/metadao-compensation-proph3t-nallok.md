@@ -20,12 +20,16 @@ source_archive: "inbox/archive/2024-05-27-futardio-proposal-approve-performance-
 supports:
 - Convex founder compensation with market cap milestones creates stronger alignment than linear vesting because payout utility must exceed reservation wage utility plus effort cost
 - "{'MetaDAO': 'Appoint Nallok and Proph3t Benevolent Dictators for Three Months'}"
+- "MetaDAO: Appoint Nallok and Proph3t Benevolent Dictators for Three Months"
 related:
 - "{'MetaDAO': 'Develop Multi-Option Proposals?'}"
+- "MetaDAO: Develop Multi-Option Proposals?"
 reweave_edges:
 - Convex founder compensation with market cap milestones creates stronger alignment than linear vesting because payout utility must exceed reservation wage utility plus effort cost|supports|2026-04-18
 - "{'MetaDAO': 'Appoint Nallok and Proph3t Benevolent Dictators for Three Months|supports|2026-04-18'}"
 - "{'MetaDAO': 'Develop Multi-Option Proposals?|related|2026-04-18'}"
+- "MetaDAO: Appoint Nallok and Proph3t Benevolent Dictators for Three Months|supports|2026-04-19"
+- "MetaDAO: Develop Multi-Option Proposals?|related|2026-04-19"
 ---
 
 # MetaDAO: Approve Performance-Based Compensation for Proph3t and Nallok

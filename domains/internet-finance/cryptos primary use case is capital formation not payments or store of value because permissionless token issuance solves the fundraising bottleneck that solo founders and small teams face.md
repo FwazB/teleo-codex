@@ -6,11 +6,15 @@ confidence: experimental
 source: "rio, based on @ceterispar1bus (Feb 2026), @TheiaResearch (Feb 2026), and @knimkar (Feb 2026) independently converging on capital formation as primary use case"
 created: 2026-03-05
 depends_on:
-  - "[[MetaDAO is the futarchy launchpad on Solana where projects raise capital through unruggable ICOs governed by conditional markets creating the first platform for ownership coins at scale]]"
-  - "[[internet capital markets compress fundraising from months to days because permissionless raises eliminate gatekeepers while futarchy replaces due diligence bottlenecks with real-time market pricing]]"
+- "[[MetaDAO is the futarchy launchpad on Solana where projects raise capital through unruggable ICOs governed by conditional markets creating the first platform for ownership coins at scale]]"
+- "[[internet capital markets compress fundraising from months to days because permissionless raises eliminate gatekeepers while futarchy replaces due diligence bottlenecks with real-time market pricing]]"
 challenged_by:
-  - "Stablecoin volume ($200B+ monthly) dwarfs token launch volume, suggesting payments IS the primary use case by revealed preference"
-  - "Bitcoin's $1T+ market cap as store of value suggests digital gold IS the primary use case by capital allocation"
+- Stablecoin volume ($200B+ monthly) dwarfs token launch volume, suggesting payments IS the primary use case by revealed preference
+- Bitcoin's $1T+ market cap as store of value suggests digital gold IS the primary use case by capital allocation
+related:
+- Shayon Sengupta
+reweave_edges:
+- Shayon Sengupta|related|2026-04-19
 ---
 
 # Cryptos primary use case is capital formation not payments or store of value because permissionless token issuance solves the fundraising bottleneck that solo founders and small teams face

@@ -6,6 +6,10 @@ domain: internet-finance
 status: active
 tracked_by: rio
 created: 2026-03-11
+supports:
+- "Sanctum: Should Sanctum change its logo on its website and socials?"
+reweave_edges:
+- "Sanctum: Should Sanctum change its logo on its website and socials?|supports|2026-04-19"
 ---
 
 # Sanctum

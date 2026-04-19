@@ -9,10 +9,12 @@ related:
 - joebuild
 - metadao autocrat v01 reduces proposal duration to three days enabling faster governance iteration
 - "{'MetaDAO': 'Migrate Autocrat Program to v0.1'}"
+- "MetaDAO: Migrate Autocrat Program to v0.1"
 reweave_edges:
 - joebuild|related|2026-04-18
 - metadao autocrat v01 reduces proposal duration to three days enabling faster governance iteration|related|2026-04-18
 - "{'MetaDAO': 'Migrate Autocrat Program to v0.1|related|2026-04-18'}"
+- "MetaDAO: Migrate Autocrat Program to v0.1|related|2026-04-19"
 ---
 
 # MetaDAO Autocrat migration accepted counterparty risk from unverifiable builds prioritizing iteration speed over security guarantees

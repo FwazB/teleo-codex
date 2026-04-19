@@ -8,11 +8,15 @@ created: 2026-03-16
 secondary_domains:
   - mechanisms
 depends_on:
-  - "early-conviction pricing is an unsolved mechanism design problem because systems that reward early believers attract extractive speculators while systems that prevent speculation penalize genuine supporters"
-  - "token launches are hybrid-value auctions where common-value price discovery and private-value community alignment require different mechanisms because auction theory optimized for one degrades the other"
+- early-conviction pricing is an unsolved mechanism design problem because systems that reward early believers attract extractive speculators while systems that prevent speculation penalize genuine supporters
+- token launches are hybrid-value auctions where common-value price discovery and private-value community alignment require different mechanisms because auction theory optimized for one degrades the other
 challenged_by:
-  - "Survivorship bias: we only observe the friction-gated assets that succeeded. The majority of friction-gated assets (ordinals that went to zero, early DeFi protocols) produced terrible outcomes."
-  - "Access friction may simply correlate with early timing, and early timing in bull markets produces outsized returns regardless of friction mechanism."
+- "Survivorship bias: we only observe the friction-gated assets that succeeded. The majority of friction-gated assets (ordinals that went to zero, early DeFi protocols) produced terrible outcomes."
+- Access friction may simply correlate with early timing, and early timing in bull markets produces outsized returns regardless of friction mechanism.
+related:
+- social login and embedded fiat on ramps target the two structural barriers to mainstream crypto adoption
+reweave_edges:
+- social login and embedded fiat on ramps target the two structural barriers to mainstream crypto adoption|related|2026-04-19
 ---
 
 # Access friction functions as a natural conviction filter in token launches because process difficulty selects for genuine believers while price friction selects for wealthy speculators

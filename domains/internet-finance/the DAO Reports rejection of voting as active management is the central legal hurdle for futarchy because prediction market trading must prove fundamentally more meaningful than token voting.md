@@ -5,6 +5,10 @@ domain: internet-finance
 created: 2026-03-05
 confidence: likely
 source: "SEC Report of Investigation Release No. 34-81207 (July 2017), CFTC v. Ooki DAO (N.D. Cal. 2023), Living Capital regulatory analysis March 2026"
+related:
+- the SECs treatment of staking rewards as service payments establishes that mechanical participation in network consensus is not an investment contract
+reweave_edges:
+- the SECs treatment of staking rewards as service payments establishes that mechanical participation in network consensus is not an investment contract|related|2026-04-19
 ---
 
 # the DAO Reports rejection of voting as active management is the central legal hurdle for futarchy because prediction market trading must prove fundamentally more meaningful than token voting

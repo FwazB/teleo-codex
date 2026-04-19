@@ -5,6 +5,10 @@ domain: ai-alignment
 created: 2026-02-16
 source: "Bostrom, Superintelligence: Paths, Dangers, Strategies (2014)"
 confidence: likely
+related:
+- orthogonality is an artefact of specification architectures not a property of intelligence itself
+reweave_edges:
+- orthogonality is an artefact of specification architectures not a property of intelligence itself|related|2026-04-19
 ---
 
 Bostrom identifies the value-loading problem as the central technical challenge of AI safety: how to get human values into an artificial agent's motivation system before it becomes too powerful to modify. The difficulty is that human values contain immense hidden complexity that is largely transparent to us. We fail to appreciate this complexity because our value judgments feel effortless, just as visual perception feels simple despite requiring billions of neurons performing continuous computation.

@@ -6,9 +6,13 @@ confidence: experimental
 source: "rio, based on @metanallok X archive (Mar 2026) and MetaDAO implementation history"
 created: 2026-03-09
 depends_on:
-  - "@metanallok: 'Robin wanted random proposal outcomes — impractical for production'"
-  - "MetaDAO Autocrat implementation — simplified from Hanson's original design"
-  - "Futardio launch — further simplification for permissionless adoption"
+- "@metanallok: 'Robin wanted random proposal outcomes — impractical for production'"
+- MetaDAO Autocrat implementation — simplified from Hanson's original design
+- Futardio launch — further simplification for permissionless adoption
+related:
+- Futarchy product-market fit emerged through iterative market rejection not initial design because MetaDAO's successful launchpad model was the third attempt after two failed proposals
+reweave_edges:
+- Futarchy product-market fit emerged through iterative market rejection not initial design because MetaDAO's successful launchpad model was the third attempt after two failed proposals|related|2026-04-19
 ---
 
 # Futarchy implementations must simplify theoretical mechanisms for production adoption because original designs include impractical elements that academics tolerate but users reject

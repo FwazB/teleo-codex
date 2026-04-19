@@ -18,9 +18,13 @@ source_archive: "inbox/archive/2025-01-14-futardio-proposal-should-deans-list-da
 related:
 - "{\"Dean's List\": 'Approve Treasury De-Risking Strategy'}"
 - "{'IslandDAO': 'Implement 3-Week Vesting for DAO Payments'}"
+- "Dean's List: Approve Treasury De-Risking Strategy"
+- "IslandDAO: Implement 3-Week Vesting for DAO Payments"
 reweave_edges:
 - "{\"Dean's List\": 'Approve Treasury De-Risking Strategy|related|2026-04-18'}"
 - "{'IslandDAO': 'Implement 3-Week Vesting for DAO Payments|related|2026-04-18'}"
+- "Dean's List: Approve Treasury De-Risking Strategy|related|2026-04-19"
+- "IslandDAO: Implement 3-Week Vesting for DAO Payments|related|2026-04-19"
 ---
 
 # Dean's List: Update Liquidity Fee Structure

@@ -7,8 +7,10 @@ source: "Kauffman & Johnsen 'Coevolution to the Edge of Chaos' (1991); Arthur 'C
 created: 2026-03-08
 related:
 - fitness landscape ruggedness determines whether adaptive systems find good solutions because smooth landscapes reward hill climbing while rugged landscapes trap agents in local optima and require exploration or recombination to escape
+- positive feedback loops amplify deviations from equilibrium while negative feedback loops dampen them and the balance between the two determines whether systems stabilize self correct or run away
 reweave_edges:
 - fitness landscape ruggedness determines whether adaptive systems find good solutions because smooth landscapes reward hill climbing while rugged landscapes trap agents in local optima and require exploration or recombination to escape|related|2026-04-18
+- positive feedback loops amplify deviations from equilibrium while negative feedback loops dampen them and the balance between the two determines whether systems stabilize self correct or run away|related|2026-04-19
 ---
 
 # Coevolution means agents' fitness landscapes shift as other agents adapt, creating a world where standing still is falling behind and the optimal strategy depends on what everyone else is doing

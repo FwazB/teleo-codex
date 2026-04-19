@@ -17,8 +17,10 @@ created: 2026-03-24
 source_archive: "inbox/archive/2025-12-23-futardio-proposal-liquidity-adjustment-proposal.md"
 related:
 - "{'Loyal': 'Buyback LOYAL Up To NAV'}"
+- "Loyal: Buyback LOYAL Up To NAV"
 reweave_edges:
 - "{'Loyal': 'Buyback LOYAL Up To NAV|related|2026-04-18'}"
+- "Loyal: Buyback LOYAL Up To NAV|related|2026-04-19"
 ---
 
 # Loyal: Liquidity Adjustment — Withdraw and Burn Meteora Pool Tokens

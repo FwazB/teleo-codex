@@ -20,9 +20,16 @@ source_archive: "inbox/archive/2025-08-07-futardio-proposal-migrate-meta-token.m
 supports:
 - metadao governance migration 2026 03
 - "{'MetaDAO': 'Omnibus Proposal - Migrate and Update'}"
+- "MetaDAO: Omnibus Proposal - Migrate and Update"
+- MetaDAO treasury exhaustion forces token architecture migration because fixed supply prevents future governance flexibility
 reweave_edges:
 - metadao governance migration 2026 03|supports|2026-04-18
 - "{'MetaDAO': 'Omnibus Proposal - Migrate and Update|supports|2026-04-18'}"
+- "MetaDAO: Omnibus Proposal - Migrate and Update|supports|2026-04-19"
+- MetaDAO treasury exhaustion forces token architecture migration because fixed supply prevents future governance flexibility|supports|2026-04-19
+- "Omnipair: OMFG-003 — Migrate to V0.6|related|2026-04-19"
+related:
+- "Omnipair: OMFG-003 — Migrate to V0.6"
 ---
 
 # MetaDAO: Migrate META Token

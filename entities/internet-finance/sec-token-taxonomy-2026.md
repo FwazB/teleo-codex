@@ -9,6 +9,10 @@ tracked_by: rio
 created: 2026-03-18
 last_updated: 2026-03-18
 tags: [sec, cftc, regulation, howey-test, securities, commodities, token-taxonomy]
+supports:
+- the SECs distinction between the crypto asset and the investment contract means tokens are not inherently securities and only the surrounding transaction structure can create securities obligations
+reweave_edges:
+- the SECs distinction between the crypto asset and the investment contract means tokens are not inherently securities and only the surrounding transaction structure can create securities obligations|supports|2026-04-19
 ---
 
 # SEC Token Taxonomy Framework (2026)

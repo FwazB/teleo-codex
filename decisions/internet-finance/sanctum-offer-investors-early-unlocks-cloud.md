@@ -16,6 +16,14 @@ summary: "Proposal to allow investors immediate unlock of vested CLOUD by forfei
 tracked_by: rio
 created: 2026-03-11
 source_archive: "inbox/archive/2025-08-20-futardio-proposal-should-sanctum-offer-investors-early-unlocks-of-their-cloud.md"
+related:
+- "Sanctum: Should Sanctum change its logo on its website and socials?"
+- "Sanctum: Should Sanctum implement CLOUD staking and active staking rewards?"
+- "Sanctum: Should Sanctum use up to 2.5M CLOUD to incentivise INF-SOL liquidity via Kamino Vaults?"
+reweave_edges:
+- "Sanctum: Should Sanctum change its logo on its website and socials?|related|2026-04-19"
+- "Sanctum: Should Sanctum implement CLOUD staking and active staking rewards?|related|2026-04-19"
+- "Sanctum: Should Sanctum use up to 2.5M CLOUD to incentivise INF-SOL liquidity via Kamino Vaults?|related|2026-04-19"
 ---
 
 # Sanctum: Should Sanctum offer investors early unlocks of their CLOUD?

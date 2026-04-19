@@ -5,6 +5,10 @@ domain: ai-alignment
 created: 2026-02-17
 source: "Spizzirri, Syntropic Frameworks (arXiv 2512.03048, November 2025); convergent finding across Zeng 2025, Sorensen 2024, Klassen 2024, Gabriel 2020"
 confidence: likely
+supports:
+- Alignment through continuous coordination outperforms upfront specification because deployment contexts inevitably diverge from training conditions making frozen values brittle
+reweave_edges:
+- Alignment through continuous coordination outperforms upfront specification because deployment contexts inevitably diverge from training conditions making frozen values brittle|supports|2026-04-19
 ---
 
 # the specification trap means any values encoded at training time become structurally unstable as deployment contexts diverge from training conditions

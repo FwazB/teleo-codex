@@ -7,8 +7,10 @@ source: "futard.io, Dean's List DAO economic model proposal, 2024-07-18"
 created: 2024-07-18
 supports:
 - "{'IslandDAO': \"Enhancing The Dean's List DAO Economic Model\"}"
+- "IslandDAO: Enhancing The Dean's List DAO Economic Model"
 reweave_edges:
 - "{'IslandDAO': \"Enhancing The Dean's List DAO Economic Model|supports|2026-04-18\"}"
+- "IslandDAO: Enhancing The Dean's List DAO Economic Model|supports|2026-04-19"
 ---
 
 # Treasury buyback model creates net buy pressure by converting stablecoin revenue to governance token purchases despite distributed token sell-offs

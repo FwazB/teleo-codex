@@ -5,6 +5,10 @@ domain: internet-finance
 created: 2026-03-04
 confidence: likely
 source: "MetaDAO Founder/Operator Legal Pack, Solomon Labs governance docs, MetaDAO Terms of Service, inbox research files"
+supports:
+- "MetaDAO: Migrate Autocrat Program to v0.2"
+reweave_edges:
+- "MetaDAO: Migrate Autocrat Program to v0.2|supports|2026-04-19"
 ---
 
 # MetaDAOs Autocrat program implements futarchy through conditional token markets where proposals create parallel pass and fail universes settled by time-weighted average price over a three-day window

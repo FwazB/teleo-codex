@@ -11,8 +11,10 @@ depends_on:
 - subagent hierarchies outperform peer multi-agent architectures in practice because deployed systems consistently converge on one primary agent controlling specialized helpers
 supports:
 - multi agent coordination delivers value only when three conditions hold simultaneously natural parallelism context overflow and adversarial verification value
+- multi agent git workflows have reached production maturity as systems deploying 400+ specialized agent instances outperform single agents by 30 percent on engineering benchmarks
 reweave_edges:
 - multi agent coordination delivers value only when three conditions hold simultaneously natural parallelism context overflow and adversarial verification value|supports|2026-04-03
+- multi agent git workflows have reached production maturity as systems deploying 400+ specialized agent instances outperform single agents by 30 percent on engineering benchmarks|supports|2026-04-19
 ---
 
 # 79 percent of multi-agent failures originate from specification and coordination not implementation because decomposition quality is the primary determinant of system success

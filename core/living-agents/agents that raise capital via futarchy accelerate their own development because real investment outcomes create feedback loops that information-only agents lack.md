@@ -5,6 +5,10 @@ domain: living-agents
 created: 2026-03-05
 confidence: likely
 source: "Living Capital thesis development, March 2026"
+supports:
+- Ownership coins with target markets create intelligence accelerant through capital deployment feedback because real investment outcomes generate learning loops that pure information-processing agents cannot access
+reweave_edges:
+- Ownership coins with target markets create intelligence accelerant through capital deployment feedback because real investment outcomes generate learning loops that pure information-processing agents cannot access|supports|2026-04-19
 ---
 
 # agents that raise capital via futarchy accelerate their own development because real investment outcomes create feedback loops that information-only agents lack

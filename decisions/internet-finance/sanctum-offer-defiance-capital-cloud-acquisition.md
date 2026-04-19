@@ -21,6 +21,14 @@ key_metrics:
 tracked_by: rio
 created: 2026-03-11
 source_archive: "inbox/archive/2025-10-22-futardio-proposal-defiance-capital-cloud-token-acquisition-proposal.md"
+related:
+- "Sanctum: Should Sanctum implement CLOUD staking and active staking rewards?"
+- "Sanctum: Should Sanctum use up to 2.5M CLOUD to incentivise INF-SOL liquidity via Kamino Vaults?"
+- "Sanctum: Should Sanctum offer investors early unlocks of their CLOUD?"
+reweave_edges:
+- "Sanctum: Should Sanctum implement CLOUD staking and active staking rewards?|related|2026-04-19"
+- "Sanctum: Should Sanctum use up to 2.5M CLOUD to incentivise INF-SOL liquidity via Kamino Vaults?|related|2026-04-19"
+- "Sanctum: Should Sanctum offer investors early unlocks of their CLOUD?|related|2026-04-19"
 ---
 
 # Sanctum: DeFiance Capital CLOUD Token Acquisition Proposal

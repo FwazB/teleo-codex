@@ -15,6 +15,12 @@ summary: "Launch USDC-ORE liquidity boost via Kamino vault at same multiplier as
 tracked_by: rio
 created: 2026-03-24
 source_archive: "inbox/archive/2024-12-04-futardio-proposal-launch-a-boost-for-usdc-ore.md"
+related:
+- "ORE: Adopt a sublinear supply function?"
+- "ORE: Increase ORE-SOL LP boost multiplier to 6x"
+reweave_edges:
+- "ORE: Adopt a sublinear supply function?|related|2026-04-19"
+- "ORE: Increase ORE-SOL LP boost multiplier to 6x|related|2026-04-19"
 ---
 
 # ORE: Launch a boost for USDC-ORE?

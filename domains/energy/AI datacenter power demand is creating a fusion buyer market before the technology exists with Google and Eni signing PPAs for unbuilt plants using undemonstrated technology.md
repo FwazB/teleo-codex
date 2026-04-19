@@ -14,10 +14,12 @@ challenged_by:
 related:
 - "{'Gate 2C concentrated buyer demand activates through two distinct modes': 'parity mode at ~1x cost (driven by ESG and hedging) and strategic premium mode at ~1.8-2x cost (driven by genuinely unavailable attributes)'}"
 - fusions attractor state is 5 15 percent of global generation by 2055 as firm dispatchable complement to renewables not as baseload replacement for fission
+- "Gate 2C concentrated buyer demand activates through two distinct modes: parity mode at ~1x cost (driven by ESG and hedging) and strategic premium mode at ~1.8-2x cost (driven by genuinely unavailable attributes)"
 reweave_edges:
 - "{'Gate 2C concentrated buyer demand activates through two distinct modes': 'parity mode at ~1x cost (driven by ESG and hedging) and strategic premium mode at ~1.8-2x cost (driven by genuinely unavailable attributes)|related|2026-04-17'}"
 - "{'Gate 2C concentrated buyer demand activates through two distinct modes': 'parity mode at ~1x cost (driven by ESG and hedging) and strategic premium mode at ~1.8-2x cost (driven by genuinely unavailable attributes)|related|2026-04-18'}"
 - fusions attractor state is 5 15 percent of global generation by 2055 as firm dispatchable complement to renewables not as baseload replacement for fission|related|2026-04-18
+- "Gate 2C concentrated buyer demand activates through two distinct modes: parity mode at ~1x cost (driven by ESG and hedging) and strategic premium mode at ~1.8-2x cost (driven by genuinely unavailable attributes)|related|2026-04-19"
 ---
 
 # AI datacenter power demand is creating a fusion buyer market before the technology exists with Google and Eni signing PPAs for unbuilt plants using undemonstrated technology

@@ -23,11 +23,15 @@ created: 2026-03-24
 source_archive: "inbox/archive/2023-11-18-futardio-proposal-develop-a-lst-vote-market.md"
 supports:
 - "{'MetaDAO': 'Develop a LST Vote Market'}"
+- "MetaDAO: Develop a LST Vote Market"
 related:
 - "{'MetaDAO': 'Develop a Saber Vote Market'}"
+- "MetaDAO: Develop a Saber Vote Market"
 reweave_edges:
 - "{'MetaDAO': 'Develop a LST Vote Market|supports|2026-04-18'}"
 - "{'MetaDAO': 'Develop a Saber Vote Market|related|2026-04-18'}"
+- "MetaDAO: Develop a LST Vote Market|supports|2026-04-19"
+- "MetaDAO: Develop a Saber Vote Market|related|2026-04-19"
 ---
 
 # MetaDAO: Develop a LST Vote Market?

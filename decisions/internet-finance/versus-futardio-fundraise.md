@@ -23,10 +23,18 @@ source_archive: "inbox/archive/2026-03-03-futardio-launch-versus.md"
 related:
 - "{'Avici': 'Futardio Launch'}"
 - "{'Insert Coin Labs': 'Futardio Fundraise'}"
+- "Avici: Futardio Launch"
+- "Insert Coin Labs: Futardio Fundraise"
+- Quantum Waffle
+- "Send Arcade: Futardio ICO Launch"
 reweave_edges:
 - "{'Avici': 'Futardio Launch|related|2026-04-17'}"
 - "{'Avici': 'Futardio Launch|related|2026-04-18'}"
 - "{'Insert Coin Labs': 'Futardio Fundraise|related|2026-04-18'}"
+- "Avici: Futardio Launch|related|2026-04-19"
+- "Insert Coin Labs: Futardio Fundraise|related|2026-04-19"
+- Quantum Waffle|related|2026-04-19
+- "Send Arcade: Futardio ICO Launch|related|2026-04-19"
 ---
 
 # VERSUS: Futardio Fundraise

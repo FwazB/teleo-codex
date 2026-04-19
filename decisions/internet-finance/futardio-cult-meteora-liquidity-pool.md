@@ -18,9 +18,13 @@ source_archive: "inbox/archive/2026-03-17-futardio-proposal-allocate-10000-to-cr
 related:
 - "{'Futardio Cult': 'FUTARDIO-001 — Omnibus Proposal'}"
 - "{'FutureDAO': 'Initiate Liquidity Farming for $FUTURE on Raydium'}"
+- "Futardio Cult: FUTARDIO-001 — Omnibus Proposal"
+- "FutureDAO: Initiate Liquidity Farming for $FUTURE on Raydium"
 reweave_edges:
 - "{'Futardio Cult': 'FUTARDIO-001 — Omnibus Proposal|related|2026-04-18'}"
 - "{'FutureDAO': 'Initiate Liquidity Farming for $FUTURE on Raydium|related|2026-04-18'}"
+- "Futardio Cult: FUTARDIO-001 — Omnibus Proposal|related|2026-04-19"
+- "FutureDAO: Initiate Liquidity Farming for $FUTURE on Raydium|related|2026-04-19"
 ---
 
 # Futardio Cult: Allocate $10K for FUTARDIO-USDC Meteora DLMM Liquidity Pool

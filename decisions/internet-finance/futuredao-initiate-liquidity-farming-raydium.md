@@ -15,6 +15,10 @@ summary: "Allocate 1% of $FUTURE supply to Raydium liquidity farm to bootstrap t
 tracked_by: rio
 created: 2026-03-11
 source_archive: "inbox/archive/2024-11-08-futardio-proposal-initiate-liquidity-farming-for-future-on-raydium.md"
+supports:
+- raydium liquidity farming follows standard pattern of 1 percent token allocation 7 to 90 day duration and clmm pool architecture
+reweave_edges:
+- raydium liquidity farming follows standard pattern of 1 percent token allocation 7 to 90 day duration and clmm pool architecture|supports|2026-04-19
 ---
 
 # FutureDAO: Initiate Liquidity Farming for $FUTURE on Raydium

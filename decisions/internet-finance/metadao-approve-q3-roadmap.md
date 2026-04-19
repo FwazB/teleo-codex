@@ -17,8 +17,10 @@ created: 2026-03-11
 source_archive: "inbox/archive/2024-08-03-futardio-proposal-approve-q3-roadmap.md"
 related:
 - "{'MetaDAO': 'Develop Futarchy as a Service (FaaS)'}"
+- "MetaDAO: Develop Futarchy as a Service (FaaS)"
 reweave_edges:
 - "{'MetaDAO': 'Develop Futarchy as a Service (FaaS)|related|2026-04-18'}"
+- "MetaDAO: Develop Futarchy as a Service (FaaS)|related|2026-04-19"
 ---
 
 # MetaDAO: Approve Q3 Roadmap?

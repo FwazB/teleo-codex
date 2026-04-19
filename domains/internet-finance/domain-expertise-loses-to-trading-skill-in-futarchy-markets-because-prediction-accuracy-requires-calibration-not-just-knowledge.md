@@ -11,8 +11,10 @@ challenges:
 related:
 - insider-trading-in-futarchy-improves-governance-by-accelerating-ground-truth-incorporation-into-conditional-markets
 - Advisory futarchy avoids selection distortion by decoupling prediction from execution because non-binding markets cannot create the approval-signals-prosperity correlation that Rasmont identifies
+- play money futarchy attracts participation but produces uncalibrated predictions because absence of downside risk removes selection pressure
 reweave_edges:
 - Advisory futarchy avoids selection distortion by decoupling prediction from execution because non-binding markets cannot create the approval-signals-prosperity correlation that Rasmont identifies|related|2026-04-17
+- play money futarchy attracts participation but produces uncalibrated predictions because absence of downside risk removes selection pressure|related|2026-04-19
 ---
 
 # Domain expertise loses to trading skill in futarchy markets because prediction accuracy requires calibration not just knowledge

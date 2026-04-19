@@ -11,6 +11,15 @@ attribution:
   sourcer:
     - handle: "leo"
       context: "FDA regulatory history 1906-1962 + ICBL landmine campaign (cross-domain confirmation)"
+supports:
+- pharmaceutical governance advances required triggering events not incremental advocacy because kefauver three year blockage preceded thalidomide breakthrough
+- pharmaceutical governance advances required triggering events not incremental advocacy because kefauver three year blockage proves technical expertise insufficient
+related:
+- Maximum triggering events produce broad international adoption without powerful actor participation because strategic interests override catastrophic death toll
+reweave_edges:
+- Maximum triggering events produce broad international adoption without powerful actor participation because strategic interests override catastrophic death toll|related|2026-04-19
+- pharmaceutical governance advances required triggering events not incremental advocacy because kefauver three year blockage preceded thalidomide breakthrough|supports|2026-04-19
+- pharmaceutical governance advances required triggering events not incremental advocacy because kefauver three year blockage proves technical expertise insufficient|supports|2026-04-19
 ---
 
 # Triggering-event architecture requires three components—infrastructure, disaster, champion—as confirmed by pharmaceutical and arms control cases independently

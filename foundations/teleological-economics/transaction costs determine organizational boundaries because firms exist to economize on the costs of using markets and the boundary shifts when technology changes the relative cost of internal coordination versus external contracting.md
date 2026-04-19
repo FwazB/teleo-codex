@@ -5,6 +5,10 @@ description: "Coase and Williamson's insight that firms are not production funct
 confidence: proven
 source: "Coase, 'The Nature of the Firm' (1937); Williamson, 'Markets and Hierarchies' (1975), 'The Economic Institutions of Capitalism' (1985); Nobel Prize in Economics 1991 (Coase), 2009 (Williamson)"
 created: 2026-03-08
+related:
+- platform economics creates winner take most markets through cross side network effects where the platform that reaches critical mass on any side locks in the entire ecosystem because multi sided markets tip faster than single sided ones
+reweave_edges:
+- platform economics creates winner take most markets through cross side network effects where the platform that reaches critical mass on any side locks in the entire ecosystem because multi sided markets tip faster than single sided ones|related|2026-04-19
 ---
 
 # Transaction costs determine organizational boundaries because firms exist to economize on the costs of using markets and the boundary shifts when technology changes the relative cost of internal coordination versus external contracting

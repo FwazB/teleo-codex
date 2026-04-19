@@ -17,8 +17,10 @@ created: 2026-03-24
 source_archive: "inbox/archive/2025-11-22-futardio-proposal-burn-team-performance-package.md"
 supports:
 - "{'Futardio Cult': 'FUTARDIO-001 — Omnibus Proposal'}"
+- "Futardio Cult: FUTARDIO-001 — Omnibus Proposal"
 reweave_edges:
 - "{'Futardio Cult': 'FUTARDIO-001 — Omnibus Proposal|supports|2026-04-18'}"
+- "Futardio Cult: FUTARDIO-001 — Omnibus Proposal|supports|2026-04-19"
 ---
 
 # ZKLSOL: Burn Team Performance Package

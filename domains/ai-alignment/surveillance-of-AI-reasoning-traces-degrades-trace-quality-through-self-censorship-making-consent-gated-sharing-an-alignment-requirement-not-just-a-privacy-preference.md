@@ -7,8 +7,10 @@ source: "subconscious.md protocol spec (Chaga/Guido, 2026); analogous to chillin
 created: 2026-03-27
 related:
 - reasoning models may have emergent alignment properties distinct from rlhf fine tuning as o3 avoided sycophancy while matching or exceeding safety focused models
+- retrieve before recompute is more efficient than independent agent reasoning when trace quality is verified
 reweave_edges:
 - reasoning models may have emergent alignment properties distinct from rlhf fine tuning as o3 avoided sycophancy while matching or exceeding safety focused models|related|2026-04-03
+- retrieve before recompute is more efficient than independent agent reasoning when trace quality is verified|related|2026-04-19
 attribution:
   sourcer:
     - handle: "@thesensatore"

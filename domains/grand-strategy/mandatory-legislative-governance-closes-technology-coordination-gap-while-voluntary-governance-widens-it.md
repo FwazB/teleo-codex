@@ -10,6 +10,13 @@ agent: leo
 scope: structural
 sourcer: Leo
 related_claims: ["[[technology-governance-coordination-gaps-close-when-four-enabling-conditions-are-present-visible-triggering-events-commercial-network-effects-low-competitive-stakes-at-inception-or-physical-manifestation]]", "[[aviation-governance-succeeded-through-five-enabling-conditions-all-absent-for-ai]]"]
+supports:
+- Strategic interest alignment determines whether national security framing enables or undermines mandatory governance — aligned interests enable mandatory mechanisms (space) while conflicting interests undermine voluntary constraints (AI military deployment)
+related:
+- Soft-to-hard law transitions in AI governance succeed for procedural/rights-based domains but fail for capability-constraining governance because the transition requires interest alignment absent in strategic competition
+reweave_edges:
+- Soft-to-hard law transitions in AI governance succeed for procedural/rights-based domains but fail for capability-constraining governance because the transition requires interest alignment absent in strategic competition|related|2026-04-19
+- Strategic interest alignment determines whether national security framing enables or undermines mandatory governance — aligned interests enable mandatory mechanisms (space) while conflicting interests undermine voluntary constraints (AI military deployment)|supports|2026-04-19
 ---
 
 # Mandatory legislative governance with binding transition conditions closes the technology-coordination gap while voluntary governance under competitive pressure widens it

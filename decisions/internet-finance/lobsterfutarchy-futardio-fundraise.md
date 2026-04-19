@@ -15,6 +15,12 @@ summary: "LobsterFutarchy raised $1,183 of $500,000 target (0.2% fill rate) for 
 tracked_by: rio
 created: 2026-03-24
 source_archive: "inbox/archive/2026-03-06-futardio-launch-lobsterfutarchy.md"
+related:
+- "SizeMatters: Futardio ICO Launch"
+- "Superclaw: Futardio Fundraise"
+reweave_edges:
+- "SizeMatters: Futardio ICO Launch|related|2026-04-19"
+- "Superclaw: Futardio Fundraise|related|2026-04-19"
 ---
 
 # LobsterFutarchy: Futardio ICO Launch

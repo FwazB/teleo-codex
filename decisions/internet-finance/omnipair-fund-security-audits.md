@@ -17,8 +17,12 @@ created: 2026-03-24
 source_archive: "inbox/archive/2025-10-31-futardio-proposal-omfg-002-fund-omnipair-security-audits.md"
 related:
 - "{'Omnipair': 'OMFG-001 — Increase Allowance to $50K/mo'}"
+- "Omnipair: OMFG-001 — Increase Allowance to $50K/mo"
+- "Omnipair: OMFG-004 — Strategic Ecosystem Investment"
 reweave_edges:
 - "{'Omnipair': 'OMFG-001 — Increase Allowance to $50K/mo|related|2026-04-18'}"
+- "Omnipair: OMFG-001 — Increase Allowance to $50K/mo|related|2026-04-19"
+- "Omnipair: OMFG-004 — Strategic Ecosystem Investment|related|2026-04-19"
 ---
 
 # Omnipair: OMFG-002 — Fund Security Audits

@@ -7,8 +7,12 @@ source: "Tournaire et al., 'Optimal Control Policies for Resource Allocation in 
 created: 2026-03-11
 related:
 - hysteresis in autoscaling prevents oscillation by using asymmetric thresholds for scale up and scale down
+- optimal queue policies have threshold structure making simple rules near optimal
+- pipeline state space size determines whether exact mdp solution or threshold heuristics are optimal
 reweave_edges:
 - hysteresis in autoscaling prevents oscillation by using asymmetric thresholds for scale up and scale down|related|2026-04-18
+- optimal queue policies have threshold structure making simple rules near optimal|related|2026-04-19
+- pipeline state space size determines whether exact mdp solution or threshold heuristics are optimal|related|2026-04-19
 ---
 
 # MDP-based autoscaling with hysteresis outperforms simple threshold heuristics for cloud resource allocation

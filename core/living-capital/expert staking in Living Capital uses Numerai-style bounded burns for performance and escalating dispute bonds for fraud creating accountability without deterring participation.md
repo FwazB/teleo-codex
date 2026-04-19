@@ -6,6 +6,10 @@ created: 2026-02-28
 confidence: experimental
 source: "Numerai, Augur, UMA, EigenLayer, a16z cryptoeconomics, STAKESURE, Feb 2026"
 tradition: "Mechanism design"
+related:
+- Protocol-specific first-loss staking creates stronger DeFi insurance underwriting incentives than socialized coverage pools because stakers bear concentrated losses on protocols they select
+reweave_edges:
+- Protocol-specific first-loss staking creates stronger DeFi insurance underwriting incentives than socialized coverage pools because stakers bear concentrated losses on protocols they select|related|2026-04-19
 ---
 
 # expert staking in Living Capital uses Numerai-style bounded burns for performance and escalating dispute bonds for fraud creating accountability without deterring participation

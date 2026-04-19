@@ -15,6 +15,12 @@ summary: "Allocate $2M USDC for RNGR buyback at max $0.78/token (NAV) to protect
 tracked_by: rio
 created: 2026-03-24
 source_archive: "inbox/archive/2026-01-12-futardio-proposal-rngr-2m-buyback.md"
+related:
+- "Loyal: Buyback LOYAL Up To NAV"
+- "Ranger: Futardio ICO Launch"
+reweave_edges:
+- "Loyal: Buyback LOYAL Up To NAV|related|2026-04-19"
+- "Ranger: Futardio ICO Launch|related|2026-04-19"
 ---
 
 # Ranger: RNGR $2M Buyback

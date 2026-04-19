@@ -7,8 +7,10 @@ source: "FutureDAO Raydium farm proposal, 2024-11-08; Raydium documentation"
 created: 2026-03-11
 supports:
 - "{'FutureDAO': 'Initiate Liquidity Farming for $FUTURE on Raydium'}"
+- "FutureDAO: Initiate Liquidity Farming for $FUTURE on Raydium"
 reweave_edges:
 - "{'FutureDAO': 'Initiate Liquidity Farming for $FUTURE on Raydium|supports|2026-04-18'}"
+- "FutureDAO: Initiate Liquidity Farming for $FUTURE on Raydium|supports|2026-04-19"
 ---
 
 # Raydium liquidity farming follows standard pattern of 1% token allocation, 7-90 day duration, and CLMM pool architecture

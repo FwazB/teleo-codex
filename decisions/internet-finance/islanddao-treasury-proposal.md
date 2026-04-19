@@ -23,13 +23,19 @@ key_metrics:
 source_archive: "inbox/archive/2024-10-10-futardio-proposal-treasury-proposal-deans-list-proposal.md"
 supports:
 - "{'IslandDAO': \"Enhancing The Dean's List DAO Economic Model\"}"
+- "IslandDAO: Enhancing The Dean's List DAO Economic Model"
 related:
 - "{\"Dean's List\": 'Approve Treasury De-Risking Strategy'}"
 - "{\"Dean's List\": 'Fund Website Redesign'}"
+- "Dean's List: Approve Treasury De-Risking Strategy"
+- "Dean's List: Fund Website Redesign"
 reweave_edges:
 - "{\"Dean's List\": 'Approve Treasury De-Risking Strategy|related|2026-04-18'}"
 - "{'IslandDAO': \"Enhancing The Dean's List DAO Economic Model|supports|2026-04-18\"}"
 - "{\"Dean's List\": 'Fund Website Redesign|related|2026-04-18'}"
+- "Dean's List: Approve Treasury De-Risking Strategy|related|2026-04-19"
+- "IslandDAO: Enhancing The Dean's List DAO Economic Model|supports|2026-04-19"
+- "Dean's List: Fund Website Redesign|related|2026-04-19"
 ---
 
 # IslandDAO: Treasury Proposal (Dean's List Proposal)

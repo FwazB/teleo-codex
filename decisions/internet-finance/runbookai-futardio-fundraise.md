@@ -23,10 +23,14 @@ related:
 - "{'Git3': 'Futardio Fundraise'}"
 - "{'Insert Coin Labs': 'Futardio Fundraise'}"
 - MILO AI Agent
+- "Git3: Futardio Fundraise"
+- "Insert Coin Labs: Futardio Fundraise"
 reweave_edges:
 - "{'Git3': 'Futardio Fundraise|related|2026-04-18'}"
 - "{'Insert Coin Labs': 'Futardio Fundraise|related|2026-04-18'}"
 - MILO AI Agent|related|2026-04-18
+- "Git3: Futardio Fundraise|related|2026-04-19"
+- "Insert Coin Labs: Futardio Fundraise|related|2026-04-19"
 ---
 
 # RunBookAI: Futardio Fundraise

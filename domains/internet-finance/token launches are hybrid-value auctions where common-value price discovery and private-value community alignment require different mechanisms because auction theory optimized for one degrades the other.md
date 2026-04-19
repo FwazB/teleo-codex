@@ -8,8 +8,10 @@ created: 2026-03-07
 secondary_domains: [mechanisms]
 related:
 - auction theory reveals that allocation mechanism design determines price discovery efficiency and revenue because different auction formats produce different outcomes depending on bidder information structure and risk preferences
+- platform economics creates winner take most markets through cross side network effects where the platform that reaches critical mass on any side locks in the entire ecosystem because multi sided markets tip faster than single sided ones
 reweave_edges:
 - auction theory reveals that allocation mechanism design determines price discovery efficiency and revenue because different auction formats produce different outcomes depending on bidder information structure and risk preferences|related|2026-04-04
+- platform economics creates winner take most markets through cross side network effects where the platform that reaches critical mass on any side locks in the entire ecosystem because multi sided markets tip faster than single sided ones|related|2026-04-19
 ---
 
 # Token launches are hybrid-value auctions where common-value price discovery and private-value community alignment require different mechanisms because auction theory optimized for one degrades the other

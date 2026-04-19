@@ -11,7 +11,12 @@ attribution:
   sourcer:
     - handle: "m3taversal"
       context: "@m3taversal via Telegram, responding to @jabranthelawyer and @metaproph3t Twitter discussion"
-related: ["futarchy governed permissionless launches require brand separation to manage reputational liability because failed projects on a curated platform damage the platforms credibility"]
+related:
+- futarchy governed permissionless launches require brand separation to manage reputational liability because failed projects on a curated platform damage the platforms credibility
+supports:
+- Permissioned launchpad curation creates implicit due diligence liability through intervention precedent because each curatorial decision becomes evidence of gatekeeper responsibility
+reweave_edges:
+- Permissioned launchpad curation creates implicit due diligence liability through intervention precedent because each curatorial decision becomes evidence of gatekeeper responsibility|supports|2026-04-19
 ---
 
 # Permissioned launch curation creates implicit endorsement liability for futarchy platforms because each approval decision is evidence of gatekeeper responsibility that regulators can use to impose due diligence obligations

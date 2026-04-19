@@ -9,6 +9,9 @@ supports:
 - amm futarchy reduces state rent costs from 135 225 sol annually to near zero by replacing clob market pairs
 reweave_edges:
 - amm futarchy reduces state rent costs from 135 225 sol annually to near zero by replacing clob market pairs|supports|2026-04-04
+- Reclaimable OpenBook market rent reduces futarchy proposal friction because the ~4 SOL creation cost previously deterred marginal proposals|related|2026-04-19
+related:
+- Reclaimable OpenBook market rent reduces futarchy proposal friction because the ~4 SOL creation cost previously deterred marginal proposals
 ---
 
 # AMM futarchy reduces state rent costs by 99 percent versus CLOB by eliminating orderbook storage requirements

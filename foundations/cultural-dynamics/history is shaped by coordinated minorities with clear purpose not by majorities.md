@@ -5,6 +5,10 @@ domain: cultural-dynamics
 created: 2026-02-16
 confidence: likely
 source: "TeleoHumanity Manifesto, Chapter 9"
+related:
+- rights expand as capabilities grow because capability creates moral obligation
+reweave_edges:
+- rights expand as capabilities grow because capability creates moral obligation|related|2026-04-19
 ---
 
 # history is shaped by coordinated minorities with clear purpose not by majorities

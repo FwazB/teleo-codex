@@ -19,10 +19,14 @@ related:
 - Convex founder compensation with market cap milestones creates stronger alignment than linear vesting because payout utility must exceed reservation wage utility plus effort cost
 - "{'MetaDAO': 'Appoint Nallok and Proph3t Benevolent Dictators for Three Months'}"
 - "{'MetaDAO': 'Approve Performance-Based Compensation for Proph3t and Nallok'}"
+- "MetaDAO: Appoint Nallok and Proph3t Benevolent Dictators for Three Months"
+- "MetaDAO: Approve Performance-Based Compensation for Proph3t and Nallok"
 reweave_edges:
 - Convex founder compensation with market cap milestones creates stronger alignment than linear vesting because payout utility must exceed reservation wage utility plus effort cost|related|2026-04-18
 - "{'MetaDAO': 'Appoint Nallok and Proph3t Benevolent Dictators for Three Months|related|2026-04-18'}"
 - "{'MetaDAO': 'Approve Performance-Based Compensation for Proph3t and Nallok|related|2026-04-18'}"
+- "MetaDAO: Appoint Nallok and Proph3t Benevolent Dictators for Three Months|related|2026-04-19"
+- "MetaDAO: Approve Performance-Based Compensation for Proph3t and Nallok|related|2026-04-19"
 ---
 
 # MetaDAO: Hire Advaith Sekharan as Founding Engineer?

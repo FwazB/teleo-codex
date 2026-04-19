@@ -24,8 +24,10 @@ reweave_edges:
 - learning human values from observed behavior through inverse reinforcement learning is structurally safer than specifying objectives directly because the agent maintains uncertainty about what humans actually want|related|2026-04-06
 - sycophancy is paradigm level failure across all frontier models suggesting rlhf systematically produces approval seeking|related|2026-04-17
 - large language models encode social intelligence as compressed cultural ratchet not abstract reasoning because every parameter is a residue of communicative exchange and reasoning manifests as multi perspective dialogue not calculation|related|2026-04-17
+- Collective intelligence architectures are structurally underexplored for alignment despite directly addressing preference diversity value evolution and scalable oversight|supports|2026-04-19
 supports:
 - single reward rlhf cannot align diverse preferences because alignment gap grows proportional to minority distinctiveness
+- Collective intelligence architectures are structurally underexplored for alignment despite directly addressing preference diversity value evolution and scalable oversight
 ---
 
 # RLHF and DPO both fail at preference diversity because they assume a single reward function can capture context-dependent human values

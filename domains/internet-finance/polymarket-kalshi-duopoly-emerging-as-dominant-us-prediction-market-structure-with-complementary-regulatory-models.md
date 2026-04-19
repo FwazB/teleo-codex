@@ -6,6 +6,10 @@ description: "Polymarket (crypto, CFTC-via-acquisition) and Kalshi (traditional 
 confidence: experimental
 source: "Multiple sources (PYMNTS, CoinDesk, Crowdfund Insider, TheBulldog.law), January 2026"
 created: 2026-03-11
+supports:
+- QCX
+reweave_edges:
+- QCX|supports|2026-04-19
 ---
 
 # Polymarket-Kalshi duopoly emerging as dominant US prediction market structure with complementary regulatory models

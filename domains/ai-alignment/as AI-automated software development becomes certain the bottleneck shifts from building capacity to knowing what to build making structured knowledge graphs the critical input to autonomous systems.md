@@ -11,11 +11,13 @@ created: 2026-03-07
 related:
 - AI agents excel at implementing well scoped ideas but cannot generate creative experiment designs which makes the human role shift from researcher to agent workflow architect
 - AI-assisted analytics collapses dashboard development from weeks to hours eliminating the specialist moat in data visualization
+- AI agents shift the research bottleneck from execution to ideation because agents implement well-scoped ideas but fail at creative experiment design
 reweave_edges:
 - AI agents excel at implementing well scoped ideas but cannot generate creative experiment designs which makes the human role shift from researcher to agent workflow architect|related|2026-03-28
 - formal verification becomes economically necessary as AI generated code scales because testing cannot detect adversarial overfitting and a proof cannot be gamed|supports|2026-03-28
 - AI-assisted analytics collapses dashboard development from weeks to hours eliminating the specialist moat in data visualization|related|2026-04-17
 - foundation models and physical robots are entering a co development loop where deployed robots generate training data that improves models which improve robot capabilities creating a flywheel that accelerates nonlinearly past fleet size thresholds|supports|2026-04-18
+- AI agents shift the research bottleneck from execution to ideation because agents implement well-scoped ideas but fail at creative experiment design|related|2026-04-19
 supports:
 - formal verification becomes economically necessary as AI generated code scales because testing cannot detect adversarial overfitting and a proof cannot be gamed
 - foundation models and physical robots are entering a co development loop where deployed robots generate training data that improves models which improve robot capabilities creating a flywheel that accelerates nonlinearly past fleet size thresholds

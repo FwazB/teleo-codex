@@ -14,9 +14,11 @@ supports:
 - Hanson's decision-selection-bias solution requires decision-makers to trade in markets to reveal private information and approximately 5 percent random rejection of otherwise-approved proposals
 related:
 - Conditional decision markets are structurally biased toward selection correlations rather than causal policy effects, making futarchy approval signals evidential rather than causal
+- Post-hoc randomization requires implausibly high implementation rates (50%+) to overcome selection bias in futarchy
 reweave_edges:
 - Conditional decision markets are structurally biased toward selection correlations rather than causal policy effects, making futarchy approval signals evidential rather than causal|related|2026-04-18
 - Hanson's decision-selection-bias solution requires decision-makers to trade in markets to reveal private information and approximately 5 percent random rejection of otherwise-approved proposals|supports|2026-04-18
+- Post-hoc randomization requires implausibly high implementation rates (50%+) to overcome selection bias in futarchy|related|2026-04-19
 ---
 
 # Conditional decision market selection bias is mitigatable through decision-maker market participation, timing transparency, and low-rate random rejection without requiring structural redesign

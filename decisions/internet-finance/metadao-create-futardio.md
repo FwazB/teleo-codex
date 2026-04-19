@@ -19,8 +19,12 @@ tags: ["futarchy", "futardio", "governance-filtering"]
 source_archive: "inbox/archive/2024-11-21-futardio-proposal-should-metadao-create-futardio.md"
 related:
 - "{'Futardio': 'Proposal'}"
+- "Futardio: Proposal #1"
+- "Test DAO: Testing indexer changes"
 reweave_edges:
 - "{'Futardio': 'Proposal'}"
+- "Futardio: Proposal #1|related|2026-04-19"
+- "Test DAO: Testing indexer changes|related|2026-04-19"
 ---
 
 # MetaDAO: Should MetaDAO Create Futardio?

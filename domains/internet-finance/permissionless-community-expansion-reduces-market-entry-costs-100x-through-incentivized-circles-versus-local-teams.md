@@ -13,8 +13,12 @@ attribution:
       context: "@Thedonkey (P2P.me founder), operational data from Brazil/Argentina/Venezuela/Mexico launches"
 supports:
 - Permissionless operator networks scale geographic expansion quadratically by removing human bottlenecks from market entry
+- Permissionless country expansion accelerates through operational learning because each market launch compresses timeline and reduces capital requirements
+- permissionless geographic expansion achieves 100x cost reduction through community leader revenue share replacing local teams
 reweave_edges:
 - Permissionless operator networks scale geographic expansion quadratically by removing human bottlenecks from market entry|supports|2026-04-04
+- Permissionless country expansion accelerates through operational learning because each market launch compresses timeline and reduces capital requirements|supports|2026-04-19
+- permissionless geographic expansion achieves 100x cost reduction through community leader revenue share replacing local teams|supports|2026-04-19
 ---
 
 # Permissionless community expansion reduces market entry costs by 100x (from $40K to $400) by replacing local teams with incentivized community circles compensated at 0.2% of volume

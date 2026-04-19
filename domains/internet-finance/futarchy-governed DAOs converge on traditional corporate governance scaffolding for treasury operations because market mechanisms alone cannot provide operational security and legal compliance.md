@@ -6,9 +6,20 @@ confidence: experimental
 source: "rio, based on Solomon DAO DP-00001 Treasury Subcommittee proposal (Mar 2026)"
 created: 2026-03-05
 depends_on:
-  - "Solomon DP-00001 full proposal text"
-  - "Three-step staged rollout for treasury deployment"
-  - "Pass threshold asymmetry: -300 bps team-sponsored, +300 bps non-team"
+- Solomon DP-00001 full proposal text
+- Three-step staged rollout for treasury deployment
+- "Pass threshold asymmetry: -300 bps team-sponsored, +300 bps non-team"
+supports:
+- "Solomon: DP-00001 — Treasury Subcommittee and Legal Budget"
+related:
+- solana defi will overtake hyperliquid within two years through composability advantage compounding
+- "Solomon: Futardio ICO Launch"
+- "Solomon: DP-00002 — SOLO Acquisition and Restricted Incentives Reserve"
+reweave_edges:
+- solana defi will overtake hyperliquid within two years through composability advantage compounding|related|2026-04-19
+- "Solomon: Futardio ICO Launch|related|2026-04-19"
+- "Solomon: DP-00002 — SOLO Acquisition and Restricted Incentives Reserve|related|2026-04-19"
+- "Solomon: DP-00001 — Treasury Subcommittee and Legal Budget|supports|2026-04-19"
 ---
 
 # Futarchy-governed DAOs converge on traditional corporate governance scaffolding for treasury operations because market mechanisms alone cannot provide operational security and legal compliance

@@ -41,11 +41,13 @@ liquidation:
 tracked_by: rio
 supports:
 - "{'Loyal': 'Futardio ICO Launch'}"
+- "Loyal: Futardio ICO Launch"
 related:
 - "{'Loyal': 'Buyback LOYAL Up To NAV'}"
 reweave_edges:
 - "{'Loyal': 'Buyback LOYAL Up To NAV|related|2026-04-18'}"
 - "{'Loyal': 'Futardio ICO Launch|supports|2026-04-18'}"
+- "Loyal: Futardio ICO Launch|supports|2026-04-19"
 ---
 
 # Loyal

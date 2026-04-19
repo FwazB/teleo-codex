@@ -9,10 +9,12 @@ supports:
 - halfin whitt qed regime enables systems to operate near full utilization while maintaining service quality through utilization approaching one at rate one over square root n
 - moderate scale queueing systems benefit from simple threshold policies over sophisticated algorithms because square root staffing captures most efficiency gains
 - multi server queueing systems exhibit economies of scale because safety margin grows sublinearly with system size
+- square root staffing principle provisions servers as base load plus beta times square root of base load where beta is quality of service parameter
 reweave_edges:
 - halfin whitt qed regime enables systems to operate near full utilization while maintaining service quality through utilization approaching one at rate one over square root n|supports|2026-04-18
 - moderate scale queueing systems benefit from simple threshold policies over sophisticated algorithms because square root staffing captures most efficiency gains|supports|2026-04-18
 - multi server queueing systems exhibit economies of scale because safety margin grows sublinearly with system size|supports|2026-04-18
+- square root staffing principle provisions servers as base load plus beta times square root of base load where beta is quality of service parameter|supports|2026-04-19
 ---
 
 # Square-root staffing principle achieves economies of scale in queueing systems by operating near full utilization with manageable delays

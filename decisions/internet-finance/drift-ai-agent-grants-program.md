@@ -19,10 +19,16 @@ related:
 - "{'Drift': 'Fund The Drift Superteam Earn Creator Competition'}"
 - "{'Drift': 'Fund The Drift Working Group?'}"
 - "{'Drift': 'Initialize the Drift Foundation Grant Program'}"
+- "Drift: Fund The Drift Superteam Earn Creator Competition"
+- "Drift: Fund The Drift Working Group?"
+- "Drift: Initialize the Drift Foundation Grant Program"
 reweave_edges:
 - "{'Drift': 'Fund The Drift Superteam Earn Creator Competition|related|2026-04-18'}"
 - "{'Drift': 'Fund The Drift Working Group?|related|2026-04-18'}"
 - "{'Drift': 'Initialize the Drift Foundation Grant Program|related|2026-04-18'}"
+- "Drift: Fund The Drift Superteam Earn Creator Competition|related|2026-04-19"
+- "Drift: Fund The Drift Working Group?|related|2026-04-19"
+- "Drift: Initialize the Drift Foundation Grant Program|related|2026-04-19"
 ---
 
 # Drift: Allocate 50,000 DRIFT to fund the Drift AI Agent request for grant

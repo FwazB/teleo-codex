@@ -15,6 +15,12 @@ summary: "SizeMatters raised $5K against $75K target (6.6% fill rate) for a priv
 tracked_by: rio
 created: 2026-03-24
 source_archive: "inbox/archive/2026-03-04-futardio-launch-sizematters.md"
+related:
+- "Open Music: Futardio ICO Launch"
+- "SeekerVault: Futardio ICO Launch (2nd Attempt)"
+reweave_edges:
+- "Open Music: Futardio ICO Launch|related|2026-04-19"
+- "SeekerVault: Futardio ICO Launch (2nd Attempt)|related|2026-04-19"
 ---
 
 # SizeMatters: Futardio ICO Launch

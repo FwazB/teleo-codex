@@ -31,13 +31,19 @@ tracked_by: rio
 created: 2026-03-24
 supports:
 - metadao governance migration 2026 03
+- "Omnipair: OMFG-003 — Migrate to V0.6"
 related:
 - "{'Futardio Cult': 'Allocate $10K for FUTARDIO-USDC Meteora DLMM Liquidity Pool'}"
 - "{'Loyal': 'Liquidity Adjustment — Withdraw and Burn Meteora Pool Tokens'}"
+- "Futardio Cult: Allocate $10K for FUTARDIO-USDC Meteora DLMM Liquidity Pool"
+- "Loyal: Liquidity Adjustment — Withdraw and Burn Meteora Pool Tokens"
 reweave_edges:
 - "{'Futardio Cult': 'Allocate $10K for FUTARDIO-USDC Meteora DLMM Liquidity Pool|related|2026-04-18'}"
 - "{'Loyal': 'Liquidity Adjustment — Withdraw and Burn Meteora Pool Tokens|related|2026-04-18'}"
 - metadao governance migration 2026 03|supports|2026-04-18
+- "Futardio Cult: Allocate $10K for FUTARDIO-USDC Meteora DLMM Liquidity Pool|related|2026-04-19"
+- "Loyal: Liquidity Adjustment — Withdraw and Burn Meteora Pool Tokens|related|2026-04-19"
+- "Omnipair: OMFG-003 — Migrate to V0.6|supports|2026-04-19"
 ---
 
 # MetaDAO: Omnibus Proposal - Migrate and Update

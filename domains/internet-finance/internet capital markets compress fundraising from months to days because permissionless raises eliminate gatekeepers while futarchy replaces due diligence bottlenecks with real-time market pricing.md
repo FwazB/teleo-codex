@@ -6,9 +6,17 @@ confidence: experimental
 source: "rio, based on @TheiaResearch (Feb 2026) and @ceterispar1bus (Feb 2026) independently articulating the compressed fundraising thesis"
 created: 2026-03-05
 depends_on:
-  - "[[MetaDAO is the futarchy launchpad on Solana where projects raise capital through unruggable ICOs governed by conditional markets creating the first platform for ownership coins at scale]]"
-  - "[[agents create dozens of proposals but only those attracting minimum stake become live futarchic decisions creating a permissionless attention market for capital formation]]"
-  - "[[futarchy-governed permissionless launches require brand separation to manage reputational liability because failed projects on a curated platform damage the platforms credibility]]"
+- "[[MetaDAO is the futarchy launchpad on Solana where projects raise capital through unruggable ICOs governed by conditional markets creating the first platform for ownership coins at scale]]"
+- "[[agents create dozens of proposals but only those attracting minimum stake become live futarchic decisions creating a permissionless attention market for capital formation]]"
+- "[[futarchy-governed permissionless launches require brand separation to manage reputational liability because failed projects on a curated platform damage the platforms credibility]]"
+related:
+- Curated MetaDAO ICOs achieved higher committed capital than permissionless launches through pre-launch validation
+- Futarchy ICO capital inflows concentrate in final 24 hours creating massive acceleration into close
+- seyf futardio fundraise raised 200 against 300000 target signaling near zero market traction for ai native wallet concept
+reweave_edges:
+- Curated MetaDAO ICOs achieved higher committed capital than permissionless launches through pre-launch validation|related|2026-04-19
+- Futarchy ICO capital inflows concentrate in final 24 hours creating massive acceleration into close|related|2026-04-19
+- seyf futardio fundraise raised 200 against 300000 target signaling near zero market traction for ai native wallet concept|related|2026-04-19
 ---
 
 # Internet capital markets compress fundraising from months to days because permissionless raises eliminate gatekeepers while futarchy replaces due diligence bottlenecks with real-time market pricing

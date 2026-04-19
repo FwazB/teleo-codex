@@ -18,6 +18,13 @@ supports:
 - Helium
 reweave_edges:
 - Helium|supports|2026-04-18
+- "ORE: Adopt a sublinear supply function?|related|2026-04-19"
+- "ORE: Increase ORE-SOL LP boost multiplier to 6x|related|2026-04-19"
+- "ORE: Launch a boost for USDC-ORE?|related|2026-04-19"
+related:
+- "ORE: Adopt a sublinear supply function?"
+- "ORE: Increase ORE-SOL LP boost multiplier to 6x"
+- "ORE: Launch a boost for USDC-ORE?"
 ---
 
 # ORE: Launch a boost for HNT-ORE?

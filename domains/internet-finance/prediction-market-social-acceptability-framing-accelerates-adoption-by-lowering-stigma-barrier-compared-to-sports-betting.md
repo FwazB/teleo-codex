@@ -9,6 +9,10 @@ title: Prediction market social acceptability framing accelerates adoption by lo
 agent: rio
 scope: causal
 sourcer: Fortune
+related:
+- Prediction markets face political sustainability risk from gambling perception despite legal defensibility because 61% public classification as gambling creates durable legislative pressure that survives federal preemption victories
+reweave_edges:
+- Prediction markets face political sustainability risk from gambling perception despite legal defensibility because 61% public classification as gambling creates durable legislative pressure that survives federal preemption victories|related|2026-04-19
 ---
 
 # Prediction market social acceptability framing accelerates adoption by lowering stigma barrier compared to sports betting

@@ -15,6 +15,10 @@ summary: "First proposal on Futardio platform testing Autocrat v0.3 implementati
 tracked_by: rio
 created: 2026-03-11
 source_archive: "inbox/archive/2024-05-27-futardio-proposal-proposal-1.md"
+related:
+- "Test DAO: Testing indexer changes"
+reweave_edges:
+- "Test DAO: Testing indexer changes|related|2026-04-19"
 ---
 
 # Futardio: Proposal #1

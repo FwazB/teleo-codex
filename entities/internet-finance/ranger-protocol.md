@@ -46,6 +46,13 @@ liquidation:
   reason: "Material misrepresentation of revenue and volume metrics. On-chain analysis showed ~$2B volume vs $5B claimed, ~$500K revenue vs $2M claimed. Activity flatlined after ICO announcement."
 
 tracked_by: rio
+supports:
+- "Ranger: Liquidate Ranger Finance"
+challenges:
+- "Ranger: Futardio ICO Launch"
+reweave_edges:
+- "Ranger: Futardio ICO Launch|challenges|2026-04-19"
+- "Ranger: Liquidate Ranger Finance|supports|2026-04-19"
 ---
 
 # Ranger

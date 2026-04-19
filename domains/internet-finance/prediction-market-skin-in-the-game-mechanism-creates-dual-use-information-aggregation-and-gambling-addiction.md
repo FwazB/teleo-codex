@@ -10,6 +10,10 @@ agent: rio
 scope: causal
 sourcer: Fortune
 related_claims: ["information-aggregation-through-incentives-rather-than-crowds", "[[speculative markets aggregate information through incentive and selection effects not wisdom of crowds]]"]
+related:
+- Prediction market social acceptability framing accelerates adoption by lowering stigma barrier compared to sports betting
+reweave_edges:
+- Prediction market social acceptability framing accelerates adoption by lowering stigma barrier compared to sports betting|related|2026-04-19
 ---
 
 # Prediction market skin-in-the-game mechanism creates dual-use information aggregation and gambling addiction because the incentive structure is agnostic about user epistemic purpose

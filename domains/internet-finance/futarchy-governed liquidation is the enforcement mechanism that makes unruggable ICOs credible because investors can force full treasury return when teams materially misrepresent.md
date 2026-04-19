@@ -15,6 +15,9 @@ related:
 - FairScale
 reweave_edges:
 - FairScale|related|2026-04-18
+- "Ranger: Liquidate Ranger Finance|supports|2026-04-19"
+supports:
+- "Ranger: Liquidate Ranger Finance"
 ---
 
 # Futarchy-governed liquidation is the enforcement mechanism that makes unruggable ICOs credible because investors can force full treasury return when teams materially misrepresent

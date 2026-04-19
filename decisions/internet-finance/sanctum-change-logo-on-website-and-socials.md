@@ -16,6 +16,14 @@ summary: "Fun governance experiment — temporarily change Sanctum logo for one 
 tracked_by: rio
 created: 2026-03-24
 source_archive: "inbox/archive/2025-02-03-futardio-proposal-should-sanctum-change-its-logo-on-its-website-and-socials.md"
+related:
+- "Sanctum: Should Sanctum build a Sanctum Mobile App (Wonder)?"
+- "Sanctum: Should Sanctum implement CLOUD staking and active staking rewards?"
+- "Sanctum: Should Sanctum offer investors early unlocks of their CLOUD?"
+reweave_edges:
+- "Sanctum: Should Sanctum build a Sanctum Mobile App (Wonder)?|related|2026-04-19"
+- "Sanctum: Should Sanctum implement CLOUD staking and active staking rewards?|related|2026-04-19"
+- "Sanctum: Should Sanctum offer investors early unlocks of their CLOUD?|related|2026-04-19"
 ---
 
 # Sanctum: Should Sanctum change its logo on its website and socials?

@@ -6,8 +6,14 @@ confidence: experimental
 source: "rio, based on @metaproph3t 'Learning, Fast' (Feb 2026) announcing futard.io for permissionless launches"
 created: 2026-03-05
 depends_on:
-  - "MetaDAO launching @futarddotio as separate brand"
-  - "Hurupay raise underperformance ($900k real demand vs $3-6M target)"
+- MetaDAO launching @futarddotio as separate brand
+- Hurupay raise underperformance ($900k real demand vs $3-6M target)
+related:
+- Permissioned launchpad curation creates implicit due diligence liability through intervention precedent because each curatorial decision becomes evidence of gatekeeper responsibility
+- the SEC framework treats meme coins as digital collectibles rather than securities creating a regulatory paradox where culturally driven tokens face less scrutiny than utility tokens sold with development promises
+reweave_edges:
+- Permissioned launchpad curation creates implicit due diligence liability through intervention precedent because each curatorial decision becomes evidence of gatekeeper responsibility|related|2026-04-19
+- the SEC framework treats meme coins as digital collectibles rather than securities creating a regulatory paradox where culturally driven tokens face less scrutiny than utility tokens sold with development promises|related|2026-04-19
 ---
 
 # Futarchy-governed permissionless launches require brand separation to manage reputational liability because failed projects on a curated platform damage the platforms credibility

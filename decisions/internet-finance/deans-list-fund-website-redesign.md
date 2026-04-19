@@ -30,12 +30,22 @@ related:
 - "{\"Dean's List\": 'ThailandDAO Event Promotion to Boost Governance Engagement'}"
 - "{\"Dean's List\": 'Update Liquidity Fee Structure'}"
 - "{'IslandDAO': \"Treasury Proposal (Dean's List Proposal)\"}"
+- "Dean's List: Approve Treasury De-Risking Strategy"
+- "IslandDAO: Enhancing The Dean's List DAO Economic Model"
+- "IslandDAO: Reward the University of Waterloo Blockchain Club with 1 Million $DEAN Tokens"
+- "Dean's List: ThailandDAO Event Promotion to Boost Governance Engagement"
+- "Dean's List: Update Liquidity Fee Structure"
 reweave_edges:
 - "{'IslandDAO': \"Enhancing The Dean's List DAO Economic Model|related|2026-04-18\"}"
 - "{'IslandDAO': 'Reward the University of Waterloo Blockchain Club with 1 Million $DEAN Tokens|related|2026-04-18'}"
 - "{\"Dean's List\": 'ThailandDAO Event Promotion to Boost Governance Engagement|related|2026-04-18'}"
 - "{\"Dean's List\": 'Update Liquidity Fee Structure|related|2026-04-18'}"
 - "{'IslandDAO': \"Treasury Proposal (Dean's List Proposal)|related|2026-04-18\"}"
+- "Dean's List: Approve Treasury De-Risking Strategy|related|2026-04-19"
+- "IslandDAO: Enhancing The Dean's List DAO Economic Model|related|2026-04-19"
+- "IslandDAO: Reward the University of Waterloo Blockchain Club with 1 Million $DEAN Tokens|related|2026-04-19"
+- "Dean's List: ThailandDAO Event Promotion to Boost Governance Engagement|related|2026-04-19"
+- "Dean's List: Update Liquidity Fee Structure|related|2026-04-19"
 ---
 
 # Dean's List: Fund Website Redesign

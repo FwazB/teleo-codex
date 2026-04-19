@@ -17,8 +17,14 @@ created: 2026-03-24
 source_archive: "inbox/archive/2026-03-05-futardio-launch-launchpet.md"
 related:
 - algorithm driven social feeds create attention to liquidity conversion in meme token markets
+- prosocial fee allocation in crypto platforms functions as a retention mechanism by attaching charitable identity to speculative trading
+- PURR
+- "SizeMatters: Futardio ICO Launch"
 reweave_edges:
 - algorithm driven social feeds create attention to liquidity conversion in meme token markets|related|2026-04-04
+- prosocial fee allocation in crypto platforms functions as a retention mechanism by attaching charitable identity to speculative trading|related|2026-04-19
+- PURR|related|2026-04-19
+- "SizeMatters: Futardio ICO Launch|related|2026-04-19"
 ---
 
 # Launchpet: Futardio ICO Launch

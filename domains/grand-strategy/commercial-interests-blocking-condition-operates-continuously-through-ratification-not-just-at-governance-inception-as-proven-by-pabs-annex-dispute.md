@@ -13,9 +13,11 @@ related_claims: ["technology-governance-coordination-gaps-close-when-four-enabli
 related:
 - Binding international governance for high-stakes technologies requires commercial migration paths to exist at signing, not low competitive stakes at inception
 - Governance scope can bootstrap narrow and scale as commercial migration paths deepen over time
+- Maximum triggering events produce broad international adoption without powerful actor participation because strategic interests override catastrophic death toll
 reweave_edges:
 - Binding international governance for high-stakes technologies requires commercial migration paths to exist at signing, not low competitive stakes at inception|related|2026-04-17
 - Governance scope can bootstrap narrow and scale as commercial migration paths deepen over time|related|2026-04-18
+- Maximum triggering events produce broad international adoption without powerful actor participation because strategic interests override catastrophic death toll|related|2026-04-19
 ---
 
 # Commercial interests blocking condition operates continuously through ratification, not just at governance inception, as proven by PABS annex dispute

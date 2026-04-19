@@ -8,8 +8,10 @@ source: "Anthropic/CIP, Collective Constitutional AI (arXiv 2406.07814, FAccT 20
 confidence: likely
 supports:
 - representative sampling and deliberative mechanisms should replace convenience platforms for ai alignment feedback
+- Collective intelligence architectures are structurally underexplored for alignment despite directly addressing preference diversity value evolution and scalable oversight
 reweave_edges:
 - representative sampling and deliberative mechanisms should replace convenience platforms for ai alignment feedback|supports|2026-03-28
+- Collective intelligence architectures are structurally underexplored for alignment despite directly addressing preference diversity value evolution and scalable oversight|supports|2026-04-19
 ---
 
 # democratic alignment assemblies produce constitutions as effective as expert-designed ones while better representing diverse populations

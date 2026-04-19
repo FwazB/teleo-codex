@@ -6,9 +6,16 @@ confidence: experimental
 source: "rio, based on @m3taversal 'Fluid Capital Stacks' article (Feb 2026) and MetaDAO ecosystem buyback evidence"
 created: 2026-03-05
 depends_on:
-  - "ownership coin treasuries respond to market signals"
-  - "MetaDAO ecosystem projects executing buybacks (Paystream, Ranger, Turbine Cash)"
-  - "Fluid Capital Stacks article by @m3taversal"
+- ownership coin treasuries respond to market signals
+- MetaDAO ecosystem projects executing buybacks (Paystream, Ranger, Turbine Cash)
+- Fluid Capital Stacks article by @m3taversal
+supports:
+- Ownership coin treasury management uses market cap to treasury ratio as continuous capital calibration signal not static war chest
+related:
+- Ownership coins with target markets create intelligence accelerant through capital deployment feedback because real investment outcomes generate learning loops that pure information-processing agents cannot access
+reweave_edges:
+- Ownership coin treasury management uses market cap to treasury ratio as continuous capital calibration signal not static war chest|supports|2026-04-19
+- Ownership coins with target markets create intelligence accelerant through capital deployment feedback because real investment outcomes generate learning loops that pure information-processing agents cannot access|related|2026-04-19
 ---
 
 # Ownership coin treasuries should be actively managed through buybacks and token sales as continuous capital calibration not treated as static war chests

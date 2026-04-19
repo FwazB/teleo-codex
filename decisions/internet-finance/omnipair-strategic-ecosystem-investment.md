@@ -18,9 +18,13 @@ source_archive: "inbox/archive/2026-03-12-futardio-proposal-omfg-004-strategic-e
 related:
 - "{'Omnipair': 'OMFG-002 — Fund Security Audits'}"
 - "{'Omnipair': 'OMFG-001 — Increase Allowance to $50K/mo'}"
+- "Omnipair: OMFG-002 — Fund Security Audits"
+- "Omnipair: OMFG-001 — Increase Allowance to $50K/mo"
 reweave_edges:
 - "{'Omnipair': 'OMFG-002 — Fund Security Audits|related|2026-04-18'}"
 - "{'Omnipair': 'OMFG-001 — Increase Allowance to $50K/mo|related|2026-04-18'}"
+- "Omnipair: OMFG-002 — Fund Security Audits|related|2026-04-19"
+- "Omnipair: OMFG-001 — Increase Allowance to $50K/mo|related|2026-04-19"
 ---
 
 # Omnipair: OMFG-004 — Strategic Ecosystem Investment

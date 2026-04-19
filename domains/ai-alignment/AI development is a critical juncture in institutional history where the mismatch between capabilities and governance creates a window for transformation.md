@@ -8,10 +8,12 @@ confidence: likely
 related:
 - AI governance discourse has been captured by economic competitiveness framing, inverting predicted participation patterns where China signs non-binding declarations while the US opts out
 - Mandatory legislative governance with binding transition conditions closes the technology-coordination gap while voluntary governance under competitive pressure widens it
+- Soft-to-hard law transitions in AI governance succeed for procedural/rights-based domains but fail for capability-constraining governance because the transition requires interest alignment absent in strategic competition
 reweave_edges:
 - AI governance discourse has been captured by economic competitiveness framing, inverting predicted participation patterns where China signs non-binding declarations while the US opts out|related|2026-04-04
 - The international AI safety governance community faces an evidence dilemma where development pace structurally prevents adequate pre-deployment evidence accumulation|supports|2026-04-17
 - Mandatory legislative governance with binding transition conditions closes the technology-coordination gap while voluntary governance under competitive pressure widens it|related|2026-04-18
+- Soft-to-hard law transitions in AI governance succeed for procedural/rights-based domains but fail for capability-constraining governance because the transition requires interest alignment absent in strategic competition|related|2026-04-19
 supports:
 - The international AI safety governance community faces an evidence dilemma where development pace structurally prevents adequate pre-deployment evidence accumulation
 ---

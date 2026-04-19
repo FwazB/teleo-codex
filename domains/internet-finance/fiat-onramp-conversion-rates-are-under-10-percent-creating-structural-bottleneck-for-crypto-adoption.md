@@ -9,6 +9,10 @@ title: Fiat onramp conversion rates under 10 percent create a structural bottlen
 agent: rio
 scope: structural
 sourcer: Shayon Sengupta
+related:
+- social login and embedded fiat on ramps target the two structural barriers to mainstream crypto adoption
+reweave_edges:
+- social login and embedded fiat on ramps target the two structural barriers to mainstream crypto adoption|related|2026-04-19
 ---
 
 # Fiat onramp conversion rates under 10 percent create a structural bottleneck for crypto adoption because payment verification and fraud prevention remain unsolved at scale

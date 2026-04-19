@@ -12,6 +12,10 @@ related_claims:
 sources:
   - "[[2025-03-28-futardio-proposal-should-sanctum-build-a-sanctum-mobile-app-wonder]]"
 created: 2025-03-28
+supports:
+- "Sanctum: Should Sanctum build a Sanctum Mobile App (Wonder)?"
+reweave_edges:
+- "Sanctum: Should Sanctum build a Sanctum Mobile App (Wonder)?|supports|2026-04-19"
 ---
 
 # Sanctum Wonder mobile app proposal failed MetaDAO futarchy vote (March 2025)
@@ -75,4 +79,3 @@ These questions connect to [[optimal governance requires mixing mechanisms for d
 *Source: [[2026-03-24-telegram-m3taversal-interesting-hadnt-thought-about-it-that-way-any]] | Added: 2026-03-24*
 
 Sanctum's futarchy markets were generally considered thin relative to MetaDAO's, which is part of why the experiment didn't get much follow-through. If the markets aren't liquid enough to feel credible, the team has less reason to keep using them.
-

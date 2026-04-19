@@ -23,12 +23,22 @@ related:
 - "{'MetaDAO': 'Approve Performance-Based Compensation for Proph3t and Nallok'}"
 - "{'MetaDAO': 'Create Spot Market for META?'}"
 - "{'MetaDAO': 'Sell up to 2M META at market price or premium?'}"
+- "MetaDAO: Appoint Nallok and Proph3t Benevolent Dictators for Three Months"
+- "MetaDAO: Approve Q3 Roadmap?"
+- "MetaDAO: Approve Performance-Based Compensation for Proph3t and Nallok"
+- "MetaDAO: Create Spot Market for META?"
+- "MetaDAO: Sell up to 2M META at market price or premium?"
 reweave_edges:
 - "{'MetaDAO': 'Appoint Nallok and Proph3t Benevolent Dictators for Three Months|related|2026-04-18'}"
 - "{'MetaDAO': 'Approve Q3 Roadmap?|related|2026-04-18'}"
 - "{'MetaDAO': 'Approve Performance-Based Compensation for Proph3t and Nallok|related|2026-04-18'}"
 - "{'MetaDAO': 'Create Spot Market for META?|related|2026-04-18'}"
 - "{'MetaDAO': 'Sell up to 2M META at market price or premium?|related|2026-04-18'}"
+- "MetaDAO: Appoint Nallok and Proph3t Benevolent Dictators for Three Months|related|2026-04-19"
+- "MetaDAO: Approve Q3 Roadmap?|related|2026-04-19"
+- "MetaDAO: Approve Performance-Based Compensation for Proph3t and Nallok|related|2026-04-19"
+- "MetaDAO: Create Spot Market for META?|related|2026-04-19"
+- "MetaDAO: Sell up to 2M META at market price or premium?|related|2026-04-19"
 ---
 
 # MetaDAO: Approve Fundraise #2

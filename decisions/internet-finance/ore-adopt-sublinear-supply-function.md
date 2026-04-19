@@ -15,6 +15,14 @@ summary: "Reduce ORE supply cap from 21M to 5M tokens and implement 10% annual e
 tracked_by: rio
 created: 2026-03-24
 source_archive: "inbox/archive/2024-11-18-futardio-proposal-adopt-a-sublinear-supply-function.md"
+related:
+- "Coal: Cut emissions by 50%?"
+- "COAL: Meta-PoW: The ORE Treasury Protocol"
+- "ORE: Increase ORE-SOL LP boost multiplier to 6x"
+reweave_edges:
+- "Coal: Cut emissions by 50%?|related|2026-04-19"
+- "COAL: Meta-PoW: The ORE Treasury Protocol|related|2026-04-19"
+- "ORE: Increase ORE-SOL LP boost multiplier to 6x|related|2026-04-19"
 ---
 
 # ORE: Adopt a sublinear supply function?

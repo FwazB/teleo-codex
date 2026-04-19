@@ -12,6 +12,13 @@ related_claims:
 sources:
   - "2025-03-28-futardio-proposal-should-sanctum-build-a-sanctum-mobile-app-wonder"
 created: 2025-03-28
+supports:
+- "Sanctum: Should Sanctum build a Sanctum Mobile App (Wonder)?"
+related:
+- social login and embedded fiat on ramps target the two structural barriers to mainstream crypto adoption
+reweave_edges:
+- "Sanctum: Should Sanctum build a Sanctum Mobile App (Wonder)?|supports|2026-04-19"
+- social login and embedded fiat on ramps target the two structural barriers to mainstream crypto adoption|related|2026-04-19
 ---
 
 # Consumer crypto adoption requires apps optimized for earning and belonging, not speculation
@@ -63,4 +70,3 @@ P2P.me's permissionless expansion model demonstrates earning-focused crypto adop
 *Source: [[2026-03-25-tg-shared-knimkar-2036423976281382950]] | Added: 2026-03-25*
 
 P2P.me's growth stalled in non-volume metrics since mid-2025 despite strong product-market fit on the core on/off-ramp function. Investor thesis acknowledges 'customers don't acquire themselves' and questions whether decentralized approach works, suggesting that even with utility-first products, centralized growth tactics (like Uber/DoorDash geographic expansion) may be necessary. This challenges the assumption that utility alone drives adoption.
-

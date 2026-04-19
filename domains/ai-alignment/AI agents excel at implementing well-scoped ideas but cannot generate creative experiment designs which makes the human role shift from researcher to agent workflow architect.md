@@ -18,6 +18,9 @@ reweave_edges:
 - iterative agent self improvement produces compounding capability gains when evaluation is structurally separated from generation|related|2026-03-28
 - tools and artifacts transfer between AI agents and evolve in the process because Agent O improved Agent Cs solver by combining it with its own structural knowledge creating a hybrid better than either original|related|2026-03-28
 - Hyperspace|related|2026-04-18
+- AI agents shift the research bottleneck from execution to ideation because agents implement well-scoped ideas but fail at creative experiment design|supports|2026-04-19
+supports:
+- AI agents shift the research bottleneck from execution to ideation because agents implement well-scoped ideas but fail at creative experiment design
 ---
 
 # AI agents excel at implementing well-scoped ideas but cannot generate creative experiment designs which makes the human role shift from researcher to agent workflow architect

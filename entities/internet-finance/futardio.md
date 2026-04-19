@@ -25,14 +25,24 @@ related:
 - "{'Launchpet': 'Futardio ICO Launch'}"
 - "{'LobsterFutarchy': 'Futardio ICO Launch'}"
 - "{'NFA.space': 'Futardio ICO Launch'}"
+- "Launchpet: Futardio ICO Launch"
+- "LobsterFutarchy: Futardio ICO Launch"
+- "NFA.space: Futardio ICO Launch"
+- prosocial fee allocation in crypto platforms functions as a retention mechanism by attaching charitable identity to speculative trading
 reweave_edges:
 - algorithm driven social feeds create attention to liquidity conversion in meme token markets|related|2026-04-04
 - "{'Futardio Cult': 'Futardio Launch|supports|2026-04-18'}"
 - "{'Launchpet': 'Futardio ICO Launch|related|2026-04-18'}"
 - "{'LobsterFutarchy': 'Futardio ICO Launch|related|2026-04-18'}"
 - "{'NFA.space': 'Futardio ICO Launch|related|2026-04-18'}"
+- "Futardio Cult: Futardio Launch|supports|2026-04-19"
+- "Launchpet: Futardio ICO Launch|related|2026-04-19"
+- "LobsterFutarchy: Futardio ICO Launch|related|2026-04-19"
+- "NFA.space: Futardio ICO Launch|related|2026-04-19"
+- prosocial fee allocation in crypto platforms functions as a retention mechanism by attaching charitable identity to speculative trading|related|2026-04-19
 supports:
 - "{'Futardio Cult': 'Futardio Launch'}"
+- "Futardio Cult: Futardio Launch"
 ---
 
 # Futardio

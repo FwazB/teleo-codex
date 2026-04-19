@@ -16,6 +16,14 @@ summary: "Implement CLOUD staking with 30-day vesting lockup and allocate 30M CL
 tracked_by: rio
 created: 2026-03-11
 source_archive: "inbox/archive/2025-02-06-futardio-proposal-should-sanctum-implement-cloud-staking-and-active-staking-re.md"
+related:
+- "Sanctum: Should Sanctum change its logo on its website and socials?"
+- "Sanctum: Should Sanctum use up to 2.5M CLOUD to incentivise INF-SOL liquidity via Kamino Vaults?"
+- "Sanctum: Should Sanctum offer investors early unlocks of their CLOUD?"
+reweave_edges:
+- "Sanctum: Should Sanctum change its logo on its website and socials?|related|2026-04-19"
+- "Sanctum: Should Sanctum use up to 2.5M CLOUD to incentivise INF-SOL liquidity via Kamino Vaults?|related|2026-04-19"
+- "Sanctum: Should Sanctum offer investors early unlocks of their CLOUD?|related|2026-04-19"
 ---
 
 # Sanctum: Should Sanctum implement CLOUD staking and active staking rewards?

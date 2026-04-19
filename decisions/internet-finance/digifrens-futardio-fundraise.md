@@ -23,9 +23,13 @@ source_archive: "inbox/archive/2026-03-03-futardio-launch-digifrens.md"
 related:
 - "{'Git3': 'Futardio Fundraise'}"
 - MILO AI Agent
+- "Git3: Futardio Fundraise"
+- "RunBookAI: Futardio Fundraise"
 reweave_edges:
 - "{'Git3': 'Futardio Fundraise|related|2026-04-18'}"
 - MILO AI Agent|related|2026-04-18
+- "Git3: Futardio Fundraise|related|2026-04-19"
+- "RunBookAI: Futardio Fundraise|related|2026-04-19"
 ---
 
 # DigiFrens: Futardio Fundraise

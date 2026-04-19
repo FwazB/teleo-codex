@@ -20,11 +20,19 @@ related:
 - "{'Drift': 'Fund Artemis Labs Data and Analytics Dashboards'}"
 - "{'Drift': 'Fund The Drift Superteam Earn Creator Competition'}"
 - "{'Drift': 'Initialize the Drift Foundation Grant Program'}"
+- "Drift: Allocate 50,000 DRIFT to fund the Drift AI Agent request for grant"
+- "Drift: Fund Artemis Labs Data and Analytics Dashboards"
+- "Drift: Fund The Drift Superteam Earn Creator Competition"
+- "Drift: Initialize the Drift Foundation Grant Program"
 reweave_edges:
 - "{'Drift': 'Allocate 50,000 DRIFT to fund the Drift AI Agent request for grant|related|2026-04-18'}"
 - "{'Drift': 'Fund Artemis Labs Data and Analytics Dashboards|related|2026-04-18'}"
 - "{'Drift': 'Fund The Drift Superteam Earn Creator Competition|related|2026-04-18'}"
 - "{'Drift': 'Initialize the Drift Foundation Grant Program|related|2026-04-18'}"
+- "Drift: Allocate 50,000 DRIFT to fund the Drift AI Agent request for grant|related|2026-04-19"
+- "Drift: Fund Artemis Labs Data and Analytics Dashboards|related|2026-04-19"
+- "Drift: Fund The Drift Superteam Earn Creator Competition|related|2026-04-19"
+- "Drift: Initialize the Drift Foundation Grant Program|related|2026-04-19"
 ---
 
 # Drift: Fund The Drift Working Group?

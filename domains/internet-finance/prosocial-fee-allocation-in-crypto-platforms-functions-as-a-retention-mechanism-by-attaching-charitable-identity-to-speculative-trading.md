@@ -8,8 +8,10 @@ created: 2026-03-12
 secondary_domains: [cultural-dynamics]
 related:
 - "{'Launchpet': 'Futardio ICO Launch'}"
+- "Launchpet: Futardio ICO Launch"
 reweave_edges:
 - "{'Launchpet': 'Futardio ICO Launch|related|2026-04-18'}"
+- "Launchpet: Futardio ICO Launch|related|2026-04-19"
 ---
 
 # Prosocial fee allocation in crypto platforms functions as a retention mechanism by attaching charitable identity to speculative trading

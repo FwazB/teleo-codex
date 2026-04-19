@@ -6,9 +6,13 @@ confidence: experimental
 source: "rio, based on @TheiaResearch X archive (Mar 2026), DAS NYC keynote preview"
 created: 2026-03-09
 depends_on:
-  - "@TheiaResearch: Token Problem thesis — time-based vesting is hedgeable"
-  - "DAS NYC keynote (March 25 2026): 'The Token Problem and Proposed Solutions'"
-  - "Standard token launch practice: 12-36 month cliff + linear unlock vesting schedules"
+- "@TheiaResearch: Token Problem thesis — time-based vesting is hedgeable"
+- "DAS NYC keynote (March 25 2026): 'The Token Problem and Proposed Solutions'"
+- "Standard token launch practice: 12-36 month cliff + linear unlock vesting schedules"
+related:
+- Institutional holder redemption windows signal conviction through revealed preference not lockup duration
+reweave_edges:
+- Institutional holder redemption windows signal conviction through revealed preference not lockup duration|related|2026-04-19
 ---
 
 # Time-based token vesting is hedgeable making standard lockups meaningless as alignment mechanisms because investors can short-sell to neutralize lockup exposure while appearing locked

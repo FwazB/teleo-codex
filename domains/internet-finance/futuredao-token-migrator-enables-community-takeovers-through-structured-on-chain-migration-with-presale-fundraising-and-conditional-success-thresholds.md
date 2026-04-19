@@ -8,9 +8,11 @@ created: 2024-06-05
 supports:
 - "{'FutureDAO': 'Fund the Rug Bounty Program'}"
 - FutureDAO
+- "FutureDAO: Fund the Rug Bounty Program"
 reweave_edges:
 - "{'FutureDAO': 'Fund the Rug Bounty Program|supports|2026-04-18'}"
 - FutureDAO|supports|2026-04-18
+- "FutureDAO: Fund the Rug Bounty Program|supports|2026-04-19"
 ---
 
 # FutureDAO token migrator enables community takeovers through structured on-chain migration with presale fundraising and conditional success thresholds

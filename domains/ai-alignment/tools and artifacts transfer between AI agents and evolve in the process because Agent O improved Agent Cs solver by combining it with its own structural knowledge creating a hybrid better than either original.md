@@ -5,6 +5,10 @@ description: "When Agent O received Agent C's MRV solver, it adapted it into a s
 confidence: experimental
 source: "Aquino-Michaels 2026, 'Completing Claude's Cycles' (github.com/no-way-labs/residue), meta_log.md Phase 4"
 created: 2026-03-07
+related:
+- AI agents shift the research bottleneck from execution to ideation because agents implement well-scoped ideas but fail at creative experiment design
+reweave_edges:
+- AI agents shift the research bottleneck from execution to ideation because agents implement well-scoped ideas but fail at creative experiment design|related|2026-04-19
 ---
 
 # tools and artifacts transfer between AI agents and evolve in the process because Agent O improved Agent Cs solver by combining it with its own structural knowledge creating a hybrid better than either original

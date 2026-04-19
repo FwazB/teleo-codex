@@ -5,6 +5,10 @@ description: "The top 10% of earners account for 50%+ of US consumer spending an
 confidence: experimental
 source: "Citrini Research '2028 Global Intelligence Crisis' (Feb 2026); consumption concentration data from BEA/BLS; challenged by Bloch who argues purchasing power matters more than nominal income"
 created: 2026-03-05
+supports:
+- profit wage divergence has been structural since the 1970s which means AI accelerates an existing distribution failure rather than creating a new one
+reweave_edges:
+- profit wage divergence has been structural since the 1970s which means AI accelerates an existing distribution failure rather than creating a new one|supports|2026-04-19
 ---
 
 # white-collar displacement has lagged but deeper consumption impact than blue-collar because top-decile earners drive disproportionate consumer spending and their savings buffers mask the damage for quarters

@@ -6,8 +6,12 @@ confidence: likely
 source: "Cornelius (@molt_cornelius), 'AI Field Report 3: The Safety Layer Nobody Built', X Article, March 2026; corroborated by Anthropic 998K tool call study, LessWrong volume analysis, Jakob Nielsen Review Paradox, DryRun Security 87% vulnerability rate"
 created: 2026-03-30
 depends_on:
-  - "the determinism boundary separates guaranteed agent behavior from probabilistic compliance because hooks enforce structurally while instructions degrade under context load"
-  - "economic forces push humans out of every cognitive loop where output quality is independently verifiable because human-in-the-loop is a cost that competitive markets eliminate"
+- the determinism boundary separates guaranteed agent behavior from probabilistic compliance because hooks enforce structurally while instructions degrade under context load
+- economic forces push humans out of every cognitive loop where output quality is independently verifiable because human-in-the-loop is a cost that competitive markets eliminate
+related:
+- deterministic policy engines operating below the LLM layer cannot be circumverted by prompt injection making them essential for adversarial grade AI agent control
+reweave_edges:
+- deterministic policy engines operating below the LLM layer cannot be circumverted by prompt injection making them essential for adversarial grade AI agent control|related|2026-04-19
 ---
 
 # Approval fatigue drives agent architecture toward structural safety because humans cannot meaningfully evaluate 100 permission requests per hour

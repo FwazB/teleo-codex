@@ -20,9 +20,15 @@ source_archive: "inbox/archive/2025-02-26-futardio-proposal-release-a-launchpad.
 related:
 - "{'MetaDAO': 'Approve Q3 Roadmap?'}"
 - "{'MetaDAO': 'Develop Futarchy as a Service (FaaS)'}"
+- "MetaDAO: Approve Q3 Roadmap?"
+- "MetaDAO: Develop Futarchy as a Service (FaaS)"
+- "Omnipair: OMFG-004 — Strategic Ecosystem Investment"
 reweave_edges:
 - "{'MetaDAO': 'Approve Q3 Roadmap?|related|2026-04-18'}"
 - "{'MetaDAO': 'Develop Futarchy as a Service (FaaS)|related|2026-04-18'}"
+- "MetaDAO: Approve Q3 Roadmap?|related|2026-04-19"
+- "MetaDAO: Develop Futarchy as a Service (FaaS)|related|2026-04-19"
+- "Omnipair: OMFG-004 — Strategic Ecosystem Investment|related|2026-04-19"
 ---
 
 # MetaDAO: Release a Launchpad

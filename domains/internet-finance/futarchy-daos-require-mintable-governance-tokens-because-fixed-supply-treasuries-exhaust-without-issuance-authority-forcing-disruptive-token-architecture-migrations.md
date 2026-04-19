@@ -6,10 +6,13 @@ confidence: experimental
 source: "rio, based on MetaDAO Migrate META Token proposal (Aug 2025) by Proph3t and Kollan"
 created: 2026-03-11
 depends_on:
-  - "MetaDAO Migrate META Token proposal (Proposal 15, completed 2025-08-10)"
-  - "METAC supply ~20K unmintable, treasury exhausted"
-  - "META supply ~20M mintable, DAO v0.5 Squads migration"
-challenged_by: []
+- MetaDAO Migrate META Token proposal (Proposal 15, completed 2025-08-10)
+- METAC supply ~20K unmintable, treasury exhausted
+- META supply ~20M mintable, DAO v0.5 Squads migration
+supports:
+- MetaDAO treasury exhaustion forces token architecture migration because fixed supply prevents future governance flexibility
+reweave_edges:
+- MetaDAO treasury exhaustion forces token architecture migration because fixed supply prevents future governance flexibility|supports|2026-04-19
 ---
 
 # Futarchy DAOs require mintable governance tokens because fixed-supply treasuries exhaust without issuance authority forcing disruptive token architecture migrations

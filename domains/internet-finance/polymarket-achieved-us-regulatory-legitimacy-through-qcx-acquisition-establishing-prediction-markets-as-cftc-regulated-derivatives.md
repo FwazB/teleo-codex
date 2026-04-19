@@ -8,11 +8,15 @@ source: "Multiple sources (PYMNTS, CoinDesk, Crowdfund Insider, TheBulldog.law),
 created: 2026-03-11
 supports:
 - The CFTC's multi-state litigation posture represents a qualitative shift from regulatory rule-drafting to active jurisdictional defense of prediction markets
+- QCX
 related:
 - CFTC-licensed DCM preemption protects centralized prediction markets from state gambling law but leaves decentralized governance markets legally exposed because they cannot access the DCM licensing pathway
+- Prediction market SCOTUS cert is likely by early 2027 because three-circuit litigation pattern creates formal split by summer 2026 and 34-state amicus participation signals federalism stakes justify review
 reweave_edges:
 - CFTC-licensed DCM preemption protects centralized prediction markets from state gambling law but leaves decentralized governance markets legally exposed because they cannot access the DCM licensing pathway|related|2026-04-17
 - The CFTC's multi-state litigation posture represents a qualitative shift from regulatory rule-drafting to active jurisdictional defense of prediction markets|supports|2026-04-17
+- Prediction market SCOTUS cert is likely by early 2027 because three-circuit litigation pattern creates formal split by summer 2026 and 34-state amicus participation signals federalism stakes justify review|related|2026-04-19
+- QCX|supports|2026-04-19
 ---
 
 # Polymarket achieved US regulatory legitimacy through $112M QCX acquisition establishing prediction markets as CFTC-regulated derivatives though federal-state classification conflict remains unresolved

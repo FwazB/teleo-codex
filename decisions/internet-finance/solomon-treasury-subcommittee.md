@@ -15,6 +15,10 @@ summary: "Fund $150K capped legal/compliance budget in segregated wallet and nom
 tracked_by: rio
 created: 2026-03-24
 source_archive: "inbox/archive/2026-03-05-futardio-proposal-dp-00001-mem-treasury-subcommittee-pre-formation-and-legal-b.md"
+related:
+- "Solomon: DP-00002 — SOLO Acquisition and Restricted Incentives Reserve"
+reweave_edges:
+- "Solomon: DP-00002 — SOLO Acquisition and Restricted Incentives Reserve|related|2026-04-19"
 ---
 
 # Solomon: DP-00001 — Treasury Subcommittee and Legal Budget

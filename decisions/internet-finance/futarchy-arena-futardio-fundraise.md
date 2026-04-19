@@ -18,9 +18,15 @@ source_archive: "inbox/archive/2026-03-04-futardio-launch-futarchy-arena.md"
 related:
 - "{'Hurupay': 'Futardio Fundraise'}"
 - "{'NFA.space': 'Futardio ICO Launch'}"
+- "Hurupay: Futardio Fundraise"
+- "NFA.space: Futardio ICO Launch"
+- "Send Arcade: Futardio ICO Launch"
 reweave_edges:
 - "{'Hurupay': 'Futardio Fundraise|related|2026-04-18'}"
 - "{'NFA.space': 'Futardio ICO Launch|related|2026-04-18'}"
+- "Hurupay: Futardio Fundraise|related|2026-04-19"
+- "NFA.space: Futardio ICO Launch|related|2026-04-19"
+- "Send Arcade: Futardio ICO Launch|related|2026-04-19"
 ---
 
 # Futarchy Arena: Futardio ICO Launch

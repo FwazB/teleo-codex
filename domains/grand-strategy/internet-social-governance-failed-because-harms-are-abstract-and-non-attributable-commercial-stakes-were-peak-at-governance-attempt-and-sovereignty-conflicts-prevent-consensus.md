@@ -13,8 +13,10 @@ attribution:
       context: "Leo synthesis from internet governance timeline (GDPR 2018, Cambridge Analytica 2016, platform market caps)"
 related:
 - internet technical governance succeeded through network effects and low commercial stakes at inception creating self enforcing coordination impossible to replicate for ai
+- social media uniquely degrades democracy because it fractures the electorate itself rather than merely influencing policy making the regulatory body incapable of regulating its own degradation
 reweave_edges:
 - internet technical governance succeeded through network effects and low commercial stakes at inception creating self enforcing coordination impossible to replicate for ai|related|2026-04-18
+- social media uniquely degrades democracy because it fractures the electorate itself rather than merely influencing policy making the regulatory body incapable of regulating its own degradation|related|2026-04-19
 ---
 
 # Internet social governance failed because harms are abstract and non-attributable, commercial stakes were peak at governance attempt, and sovereignty conflicts prevent consensus

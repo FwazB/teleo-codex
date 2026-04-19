@@ -31,11 +31,19 @@ related:
 - "{'MetaDAO': 'Omnibus Proposal - Migrate and Update'}"
 - "{'MetaDAO': 'Engage in $100,000 OTC Trade with Ben Hawkins? [2]'}"
 - "{'MetaDAO': 'Sell up to 2M META at market price or premium?'}"
+- "Drift: Prioritize Listing META?"
+- "MetaDAO: Omnibus Proposal - Migrate and Update"
+- "MetaDAO: Engage in $100,000 OTC Trade with Ben Hawkins? [2]"
+- "MetaDAO: Sell up to 2M META at market price or premium?"
 reweave_edges:
 - "{'Drift': 'Prioritize Listing META?|related|2026-04-18'}"
 - "{'MetaDAO': 'Omnibus Proposal - Migrate and Update|related|2026-04-18'}"
 - "{'MetaDAO': 'Engage in $100,000 OTC Trade with Ben Hawkins? [2]|related|2026-04-18'}"
 - "{'MetaDAO': 'Sell up to 2M META at market price or premium?|related|2026-04-18'}"
+- "Drift: Prioritize Listing META?|related|2026-04-19"
+- "MetaDAO: Omnibus Proposal - Migrate and Update|related|2026-04-19"
+- "MetaDAO: Engage in $100,000 OTC Trade with Ben Hawkins? [2]|related|2026-04-19"
+- "MetaDAO: Sell up to 2M META at market price or premium?|related|2026-04-19"
 ---
 
 # MetaDAO: Fund META Market Making

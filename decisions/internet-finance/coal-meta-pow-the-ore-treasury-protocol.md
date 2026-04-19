@@ -17,8 +17,10 @@ created: 2026-03-11
 source_archive: "inbox/archive/2025-11-07-futardio-proposal-meta-pow-the-ore-treasury-protocol.md"
 related:
 - "{'coal': \"Let's get Futarded\"}"
+- "coal: Let's get Futarded"
 reweave_edges:
 - "{'coal': \"Let's get Futarded|related|2026-04-18\"}"
+- "coal: Let's get Futarded|related|2026-04-19"
 ---
 
 # COAL: Meta-PoW: The ORE Treasury Protocol

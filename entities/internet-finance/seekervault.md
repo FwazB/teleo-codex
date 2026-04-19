@@ -16,6 +16,12 @@ key_metrics:
   outcome: "refunding"
   oversubscription_ratio: 0.016
 source_archive: "inbox/archive/2026-03-04-futardio-launch-seekervault.md"
+supports:
+- "SeekerVault: Futardio Fundraise"
+- "SeekerVault: Futardio ICO Launch (2nd Attempt)"
+reweave_edges:
+- "SeekerVault: Futardio Fundraise|supports|2026-04-19"
+- "SeekerVault: Futardio ICO Launch (2nd Attempt)|supports|2026-04-19"
 ---
 
 # SeekerVault

@@ -7,9 +7,14 @@ source: "Astra, CFS fusion deep dive April 2026; CFS corporate, Helion corporate
 created: 2026-04-06
 secondary_domains: ["space-development"]
 depends_on:
-  - "Commonwealth Fusion Systems is the best-capitalized private fusion company with 2.86B raised and the clearest technical moat from HTS magnets but faces a decade-long gap between SPARC demonstration and commercial revenue"
-  - "fusion contributing meaningfully to global electricity is a 2040s event at the earliest because 2026-2030 demonstrations must succeed before capital flows to pilot plants that take another decade to build"
-challenged_by: ["both could fail for unrelated reasons — CFS on tritium/materials, Helion on plasma confinement at scale — making fusion portfolio theory moot; TAE Technologies (aneutronic p-B11, $1.79B raised) and Tokamak Energy (UK, spherical tokamak, HTS magnets) are also credible contenders that this two-horse framing underweights"]
+- Commonwealth Fusion Systems is the best-capitalized private fusion company with 2.86B raised and the clearest technical moat from HTS magnets but faces a decade-long gap between SPARC demonstration and commercial revenue
+- fusion contributing meaningfully to global electricity is a 2040s event at the earliest because 2026-2030 demonstrations must succeed before capital flows to pilot plants that take another decade to build
+challenged_by:
+- both could fail for unrelated reasons — CFS on tritium/materials, Helion on plasma confinement at scale — making fusion portfolio theory moot; TAE Technologies (aneutronic p-B11, $1.79B raised) and Tokamak Energy (UK, spherical tokamak, HTS magnets) are also credible contenders that this two-horse framing underweights
+supports:
+- private fusion has three credible approaches with independent risk profiles where CFS bets on proven tokamak physics Helion on engineering simplicity and TAE on aneutronic fuel
+reweave_edges:
+- private fusion has three credible approaches with independent risk profiles where CFS bets on proven tokamak physics Helion on engineering simplicity and TAE on aneutronic fuel|supports|2026-04-19
 ---
 
 # Helion and CFS represent genuinely different fusion bets where Helion's field-reversed configuration trades plasma physics risk for engineering simplicity while CFS's tokamak trades engineering complexity for plasma physics confidence

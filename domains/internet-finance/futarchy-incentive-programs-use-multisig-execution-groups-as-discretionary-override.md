@@ -7,6 +7,7 @@ source: Drift Futarchy proposal execution structure
 created: 2026-03-15
 supports:
 - "{'Drift': 'Futarchy Proposal - Welcome the Futarchs'}"
+- "Drift: Futarchy Proposal - Welcome the Futarchs"
 related:
 - futarchy proposer incentives require delayed vesting to prevent gaming
 - futarchy retroactive rewards bootstrap participation through endowment effect
@@ -14,6 +15,7 @@ reweave_edges:
 - "{'Drift': 'Futarchy Proposal - Welcome the Futarchs|supports|2026-04-18'}"
 - futarchy proposer incentives require delayed vesting to prevent gaming|related|2026-04-18
 - futarchy retroactive rewards bootstrap participation through endowment effect|related|2026-04-18
+- "Drift: Futarchy Proposal - Welcome the Futarchs|supports|2026-04-19"
 ---
 
 # Futarchy incentive programs use multisig execution groups as discretionary override because pure algorithmic distribution cannot handle edge cases or gaming attempts

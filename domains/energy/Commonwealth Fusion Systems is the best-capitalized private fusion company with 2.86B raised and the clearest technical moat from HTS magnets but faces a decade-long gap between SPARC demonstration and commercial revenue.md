@@ -15,6 +15,7 @@ related:
 - CFS magnet pancake production achieved a 30x speedup from 30 days to 1 day per unit suggesting fusion component manufacturing can follow industrial learning curves even if system integration remains unproven
 - Helion and CFS represent genuinely different fusion bets where Helion's field reversed configuration trades plasma physics risk for engineering simplicity while CFS's tokamak trades engineering complexity for plasma physics confidence
 - SPARC construction velocity from 30 days per magnet pancake to 1 per day demonstrates that fusion manufacturing learning curves follow industrial scaling patterns not physics experiment timelines
+- plasma facing materials science is the binding constraint on commercial fusion because no facility exists to test materials under fusion relevant neutron bombardment for the years needed to qualify them
 reweave_edges:
 - AI datacenter power demand is creating a fusion buyer market before the technology exists with Google and Eni committing over 1.5 billion dollars in PPAs for unbuilt plants using undemonstrated technology|related|2026-04-17
 - AI datacenter power demand is creating a fusion buyer market before the technology exists with Google and Eni signing PPAs for unbuilt plants using undemonstrated technology|related|2026-04-17
@@ -22,6 +23,10 @@ reweave_edges:
 - CFS magnet pancake production achieved a 30x speedup from 30 days to 1 day per unit suggesting fusion component manufacturing can follow industrial learning curves even if system integration remains unproven|related|2026-04-17
 - Helion and CFS represent genuinely different fusion bets where Helion's field reversed configuration trades plasma physics risk for engineering simplicity while CFS's tokamak trades engineering complexity for plasma physics confidence|related|2026-04-17
 - SPARC construction velocity from 30 days per magnet pancake to 1 per day demonstrates that fusion manufacturing learning curves follow industrial scaling patterns not physics experiment timelines|related|2026-04-17
+- plasma facing materials science is the binding constraint on commercial fusion because no facility exists to test materials under fusion relevant neutron bombardment for the years needed to qualify them|related|2026-04-19
+- private fusion has three credible approaches with independent risk profiles where CFS bets on proven tokamak physics Helion on engineering simplicity and TAE on aneutronic fuel|supports|2026-04-19
+supports:
+- private fusion has three credible approaches with independent risk profiles where CFS bets on proven tokamak physics Helion on engineering simplicity and TAE on aneutronic fuel
 ---
 
 # Commonwealth Fusion Systems is the best-capitalized private fusion company with 2.86B raised and the clearest technical moat from HTS magnets but faces a decade-long gap between SPARC demonstration and commercial revenue

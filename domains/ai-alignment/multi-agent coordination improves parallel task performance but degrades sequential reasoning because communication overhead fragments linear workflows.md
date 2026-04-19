@@ -12,9 +12,11 @@ depends_on:
 related:
 - multi agent coordination delivers value only when three conditions hold simultaneously natural parallelism context overflow and adversarial verification value
 - Multi-agent AI systems amplify provider-level biases through recursive reasoning when agents share the same training infrastructure
+- multi agent git workflows have reached production maturity as systems deploying 400+ specialized agent instances outperform single agents by 30 percent on engineering benchmarks
 reweave_edges:
 - multi agent coordination delivers value only when three conditions hold simultaneously natural parallelism context overflow and adversarial verification value|related|2026-04-03
 - Multi-agent AI systems amplify provider-level biases through recursive reasoning when agents share the same training infrastructure|related|2026-04-17
+- multi agent git workflows have reached production maturity as systems deploying 400+ specialized agent instances outperform single agents by 30 percent on engineering benchmarks|related|2026-04-19
 ---
 
 # Multi-agent coordination improves parallel task performance but degrades sequential reasoning because communication overhead fragments linear workflows

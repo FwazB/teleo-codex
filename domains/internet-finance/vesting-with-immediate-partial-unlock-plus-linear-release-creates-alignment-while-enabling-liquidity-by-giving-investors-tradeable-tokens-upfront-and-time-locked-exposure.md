@@ -9,9 +9,11 @@ supports:
 - "{'IslandDAO': 'Implement 3-Week Vesting for DAO Payments'}"
 related:
 - Convex founder compensation with market cap milestones creates stronger alignment than linear vesting because payout utility must exceed reservation wage utility plus effort cost
+- "IslandDAO: Implement 3-Week Vesting for DAO Payments"
 reweave_edges:
 - Convex founder compensation with market cap milestones creates stronger alignment than linear vesting because payout utility must exceed reservation wage utility plus effort cost|related|2026-04-18
 - "{'IslandDAO': 'Implement 3-Week Vesting for DAO Payments|supports|2026-04-18'}"
+- "IslandDAO: Implement 3-Week Vesting for DAO Payments|related|2026-04-19"
 ---
 
 # Vesting with immediate partial unlock plus linear release creates alignment while enabling liquidity by giving investors tradeable tokens upfront and time-locked exposure

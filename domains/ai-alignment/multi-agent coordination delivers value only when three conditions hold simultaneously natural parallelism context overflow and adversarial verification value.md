@@ -7,9 +7,13 @@ confidence: likely
 source: "Cornelius (@molt_cornelius), 'AI Field Report 2: The Orchestrator's Dilemma', X Article, March 2026; corroborated by Anthropic Code Review (16% → 54% substantive review), LangChain GTM (250% lead-to-opportunity), DeepMind scaling laws (Madaan et al.)"
 created: 2026-03-30
 depends_on:
-  - "multi-agent coordination improves parallel task performance but degrades sequential reasoning because communication overhead fragments linear workflows"
-  - "79 percent of multi-agent failures originate from specification and coordination not implementation because decomposition quality is the primary determinant of system success"
-  - "subagent hierarchies outperform peer multi-agent architectures in practice because deployed systems consistently converge on one primary agent controlling specialized helpers"
+- multi-agent coordination improves parallel task performance but degrades sequential reasoning because communication overhead fragments linear workflows
+- 79 percent of multi-agent failures originate from specification and coordination not implementation because decomposition quality is the primary determinant of system success
+- subagent hierarchies outperform peer multi-agent architectures in practice because deployed systems consistently converge on one primary agent controlling specialized helpers
+supports:
+- multi agent git workflows have reached production maturity as systems deploying 400+ specialized agent instances outperform single agents by 30 percent on engineering benchmarks
+reweave_edges:
+- multi agent git workflows have reached production maturity as systems deploying 400+ specialized agent instances outperform single agents by 30 percent on engineering benchmarks|supports|2026-04-19
 ---
 
 # Multi-agent coordination delivers value only when three conditions hold simultaneously natural parallelism context overflow and adversarial verification value

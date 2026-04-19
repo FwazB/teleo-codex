@@ -26,6 +26,7 @@ related:
 - "{'Drift': 'Initialize the Drift Foundation Grant Program'}"
 - "{'Drift': 'Prioritize Listing META?'}"
 - futarchy proposer incentives require delayed vesting to prevent gaming
+- "Drift: Allocate 50,000 DRIFT to fund the Drift AI Agent request for grant"
 reweave_edges:
 - "{'Drift': 'Allocate 50,000 DRIFT to fund the Drift AI Agent request for grant|related|2026-04-18'}"
 - "{'Drift': 'Fund Artemis Labs Data and Analytics Dashboards|related|2026-04-18'}"
@@ -36,6 +37,7 @@ reweave_edges:
 - futarchy incentive programs use multisig execution groups as discretionary override|supports|2026-04-18
 - futarchy proposer incentives require delayed vesting to prevent gaming|related|2026-04-18
 - futarchy retroactive rewards bootstrap participation through endowment effect|supports|2026-04-18
+- "Drift: Allocate 50,000 DRIFT to fund the Drift AI Agent request for grant|related|2026-04-19"
 ---
 
 # Drift: Futarchy Proposal - Welcome the Futarchs

@@ -20,6 +20,10 @@ built_on: ["Solana"]
 tags: [metadao-curated-launch, ownership-coin, privacy, zk, lst, defi]
 competitors: ["Tornado Cash (defunct)", "Railgun", "other privacy mixers"]
 source_archive: "inbox/archive/2025-10-20-futardio-launch-zklsol.md"
+related:
+- "Cloak: Futardio ICO Launch"
+reweave_edges:
+- "Cloak: Futardio ICO Launch|related|2026-04-19"
 ---
 
 # ZKLSOL

@@ -6,6 +6,12 @@ created: 2026-02-16
 source: "MetaDAO Launchpad"
 confidence: likely
 tradition: "futarchy, DAO governance, mechanism design"
+related:
+- Futarchy conditional markets aggregate information through financial stake not voting participation
+- Futarchy network effects emerge from governance lock-in not brand because conditional market treasury governance creates switching costs
+reweave_edges:
+- Futarchy conditional markets aggregate information through financial stake not voting participation|related|2026-04-19
+- Futarchy network effects emerge from governance lock-in not brand because conditional market treasury governance creates switching costs|related|2026-04-19
 ---
 
 Futarchy creates fundamentally different ownership dynamics than token-voting by requiring proposal supporters to buy out dissenters through conditional markets. When a proposal emerges that token holders oppose, they can sell in the Pass market, forcing supporters to purchase those tokens at market prices to achieve passage. This mechanism transforms governance from majority rule to continuous price discovery.

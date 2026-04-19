@@ -18,9 +18,11 @@ source_archive: "inbox/archive/2024-08-30-futardio-proposal-approve-budget-for-p
 related:
 - "{'FutureDAO': 'Fund the Rug Bounty Program'}"
 - FutureDAO
+- "FutureDAO: Fund the Rug Bounty Program"
 reweave_edges:
 - "{'FutureDAO': 'Fund the Rug Bounty Program|related|2026-04-18'}"
 - FutureDAO|related|2026-04-18
+- "FutureDAO: Fund the Rug Bounty Program|related|2026-04-19"
 ---
 
 # Futardio: Approve Budget for Pre-Governance Hackathon Development

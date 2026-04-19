@@ -14,6 +14,10 @@ stage: mature
 built_on: ["Solana"]
 competitors: ["[[meteora]]", "[[omnipair]]"]
 tags: ["AMM", "CLMM", "solana", "metadao-adjacent"]
+related:
+- raydium liquidity farming follows standard pattern of 1 percent token allocation 7 to 90 day duration and clmm pool architecture
+reweave_edges:
+- raydium liquidity farming follows standard pattern of 1 percent token allocation 7 to 90 day duration and clmm pool architecture|related|2026-04-19
 ---
 
 # Raydium

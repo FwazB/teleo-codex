@@ -31,10 +31,14 @@ supports:
 related:
 - "{\"Dean's List\": 'Fund Website Redesign'}"
 - "{'IslandDAO': 'Reward the University of Waterloo Blockchain Club with 1 Million $DEAN Tokens'}"
+- "Dean's List: Fund Website Redesign"
+- "IslandDAO: Reward the University of Waterloo Blockchain Club with 1 Million $DEAN Tokens"
 reweave_edges:
 - dao event perks as governance incentives create plutocratic access structures that may reduce rather than increase participation|supports|2026-04-18
 - "{\"Dean's List\": 'Fund Website Redesign|related|2026-04-18'}"
 - "{'IslandDAO': 'Reward the University of Waterloo Blockchain Club with 1 Million $DEAN Tokens|related|2026-04-18'}"
+- "Dean's List: Fund Website Redesign|related|2026-04-19"
+- "IslandDAO: Reward the University of Waterloo Blockchain Club with 1 Million $DEAN Tokens|related|2026-04-19"
 ---
 
 # Dean's List: ThailandDAO Event Promotion to Boost Governance Engagement

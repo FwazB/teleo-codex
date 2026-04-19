@@ -5,6 +5,10 @@ description: "Meme coins classified as digital collectibles (community sentiment
 confidence: likely
 source: "SEC Interpretive Release S7-2026-09 (March 17, 2026); classification of meme coins under digital collectibles"
 created: 2026-03-18
+related:
+- Curated MetaDAO ICOs achieved higher committed capital than permissionless launches through pre-launch validation
+reweave_edges:
+- Curated MetaDAO ICOs achieved higher committed capital than permissionless launches through pre-launch validation|related|2026-04-19
 ---
 
 # The SEC framework treats meme coins as digital collectibles rather than securities creating a regulatory paradox where culturally-driven tokens face less scrutiny than utility tokens sold with development promises

@@ -17,8 +17,10 @@ created: 2026-03-24
 source_archive: "inbox/archive/2025-11-12-futardio-proposal-umbra-001-fund-umbra-security-audits.md"
 supports:
 - "{'Omnipair': 'OMFG-002 — Fund Security Audits'}"
+- "Omnipair: OMFG-002 — Fund Security Audits"
 reweave_edges:
 - "{'Omnipair': 'OMFG-002 — Fund Security Audits|supports|2026-04-18'}"
+- "Omnipair: OMFG-002 — Fund Security Audits|supports|2026-04-19"
 ---
 
 # Umbra: UMBRA-001 — Fund Security Audits

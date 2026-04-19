@@ -17,11 +17,15 @@ created: 2026-03-24
 source_archive: "inbox/archive/2024-12-02-futardio-proposal-approve-deans-list-treasury-management.md"
 supports:
 - "{'IslandDAO': \"Treasury Proposal (Dean's List Proposal)\"}"
+- "IslandDAO: Treasury Proposal (Dean's List Proposal)"
 related:
 - "{\"Dean's List\": 'Update Liquidity Fee Structure'}"
+- "Dean's List: Update Liquidity Fee Structure"
 reweave_edges:
 - "{\"Dean's List\": 'Update Liquidity Fee Structure|related|2026-04-18'}"
 - "{'IslandDAO': \"Treasury Proposal (Dean's List Proposal)|supports|2026-04-18\"}"
+- "Dean's List: Update Liquidity Fee Structure|related|2026-04-19"
+- "IslandDAO: Treasury Proposal (Dean's List Proposal)|supports|2026-04-19"
 ---
 
 # Dean's List: Approve Treasury De-Risking Strategy

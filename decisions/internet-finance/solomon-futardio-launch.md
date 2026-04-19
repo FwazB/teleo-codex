@@ -15,6 +15,12 @@ summary: "Solomon Labs raised $8M via MetaDAO ICO for composable yield-bearing s
 tracked_by: rio
 created: 2026-03-24
 source_archive: "inbox/archive/2025-11-14-futardio-launch-solomon.md"
+related:
+- "Solomon: DP-00002 — SOLO Acquisition and Restricted Incentives Reserve"
+- "Solomon: DP-00001 — Treasury Subcommittee and Legal Budget"
+reweave_edges:
+- "Solomon: DP-00002 — SOLO Acquisition and Restricted Incentives Reserve|related|2026-04-19"
+- "Solomon: DP-00001 — Treasury Subcommittee and Legal Budget|related|2026-04-19"
 ---
 
 # Solomon: Futardio ICO Launch

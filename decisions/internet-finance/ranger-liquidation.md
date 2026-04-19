@@ -17,8 +17,13 @@ created: 2026-03-24
 source_archive: "inbox/archive/2026-03-02-futardio-proposal-liquidate-ranger-finance.md"
 related:
 - FairScale
+- "Ranger: RNGR $2M Buyback"
 reweave_edges:
 - FairScale|related|2026-04-18
+- "Ranger: RNGR $2M Buyback|related|2026-04-19"
+- "Ranger: Futardio ICO Launch|challenges|2026-04-19"
+challenges:
+- "Ranger: Futardio ICO Launch"
 ---
 
 # Ranger: Liquidate Ranger Finance

@@ -23,8 +23,13 @@ created: 2026-03-11
 source_archive: "inbox/archive/2026-03-04-futardio-launch-superclaw.md"
 related:
 - "{'LobsterFutarchy': 'Futardio ICO Launch'}"
+- "LobsterFutarchy: Futardio ICO Launch"
 reweave_edges:
 - "{'LobsterFutarchy': 'Futardio ICO Launch|related|2026-04-18'}"
+- "LobsterFutarchy: Futardio ICO Launch|related|2026-04-19"
+- Superclaw's AI agent economic autonomy thesis was directionally correct but early in timing, with institutional players arriving at the same payment infrastructure thesis within months (correlational evidence)|supports|2026-04-19
+supports:
+- Superclaw's AI agent economic autonomy thesis was directionally correct but early in timing, with institutional players arriving at the same payment infrastructure thesis within months (correlational evidence)
 ---
 
 # Superclaw: Futardio Fundraise

@@ -15,6 +15,12 @@ summary: "Increase ORE-SOL LP boost multiplier from 4x to 6x to enhance liquidit
 tracked_by: rio
 created: 2026-03-11
 source_archive: "inbox/archive/2024-10-22-futardio-proposal-increase-ore-sol-lp-boost-multiplier-to-6x.md"
+related:
+- "ORE: Adopt a sublinear supply function?"
+- "ORE: Launch a boost for USDC-ORE?"
+reweave_edges:
+- "ORE: Adopt a sublinear supply function?|related|2026-04-19"
+- "ORE: Launch a boost for USDC-ORE?|related|2026-04-19"
 ---
 
 # ORE: Increase ORE-SOL LP boost multiplier to 6x

@@ -19,8 +19,13 @@ tags: ["futarchy", "robin-hanson", "advisory", "mechanism-design"]
 source_archive: "inbox/archive/2025-02-10-futardio-proposal-should-metadao-hire-robin-hanson-as-an-advisor.md"
 related:
 - "{'MetaDAO': 'Fund Futarchy Applications Research — Dr. Robin Hanson, George Mason University'}"
+- "MetaDAO: Fund Futarchy Applications Research — Dr. Robin Hanson, George Mason University"
 reweave_edges:
 - "{'MetaDAO': 'Fund Futarchy Applications Research — Dr. Robin Hanson, George Mason University|related|2026-04-18'}"
+- "MetaDAO: Fund Futarchy Applications Research — Dr. Robin Hanson, George Mason University|related|2026-04-19"
+- Robin Hanson|supports|2026-04-19
+supports:
+- Robin Hanson
 ---
 
 # MetaDAO: Hire Robin Hanson as Advisor

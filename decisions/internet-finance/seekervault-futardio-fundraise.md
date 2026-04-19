@@ -20,6 +20,10 @@ key_metrics:
   token_mint: "J4rMkvf4qwJgX2nK3ueeL4E423chSG2jVqgk5LAGmeta"
 tracked_by: rio
 created: 2026-03-11
+related:
+- "SeekerVault: Futardio ICO Launch (2nd Attempt)"
+reweave_edges:
+- "SeekerVault: Futardio ICO Launch (2nd Attempt)|related|2026-04-19"
 ---
 
 # SeekerVault: Futardio Fundraise

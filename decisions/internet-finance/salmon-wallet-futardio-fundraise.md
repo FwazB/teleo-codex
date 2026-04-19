@@ -25,6 +25,12 @@ launch_address: "Aakx1gdDoNQYqiv5uoqdXx56mGr6AbZh73SWpxHrk2qF"
 tracked_by: rio
 created: 2026-03-11
 source_archive: "inbox/archive/2026-03-03-futardio-launch-salmon-wallet.md"
+related:
+- "Paystream: Futardio Fundraise"
+- Quantum Waffle
+reweave_edges:
+- "Paystream: Futardio Fundraise|related|2026-04-19"
+- Quantum Waffle|related|2026-04-19
 ---
 
 # Salmon Wallet: Futardio Fundraise

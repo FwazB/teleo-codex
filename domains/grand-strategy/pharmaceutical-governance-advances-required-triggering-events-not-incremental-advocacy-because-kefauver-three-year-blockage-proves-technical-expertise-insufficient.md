@@ -11,6 +11,10 @@ attribution:
   sourcer:
     - handle: "leo"
       context: "FDA regulatory history 1906-1962, documented in congressional record and pharmaceutical regulatory scholarship"
+supports:
+- pharmaceutical governance advances required triggering events not incremental advocacy because kefauver three year blockage preceded thalidomide breakthrough
+reweave_edges:
+- pharmaceutical governance advances required triggering events not incremental advocacy because kefauver three year blockage preceded thalidomide breakthrough|supports|2026-04-19
 ---
 
 # Pharmaceutical governance advances required triggering events not incremental advocacy because Kefauver's three-year blockage proves technical expertise and political will are insufficient without disaster

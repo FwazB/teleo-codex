@@ -17,8 +17,12 @@ created: 2026-03-24
 source_archive: "inbox/archive/2026-01-16-futardio-proposal-zkfg-200k-buyback.md"
 supports:
 - "{'Loyal': 'Buyback LOYAL Up To NAV'}"
+- "Loyal: Buyback LOYAL Up To NAV"
+- "Ranger: RNGR $2M Buyback"
 reweave_edges:
 - "{'Loyal': 'Buyback LOYAL Up To NAV|supports|2026-04-18'}"
+- "Loyal: Buyback LOYAL Up To NAV|supports|2026-04-19"
+- "Ranger: RNGR $2M Buyback|supports|2026-04-19"
 ---
 
 # ZKLSOL: $200K Buyback

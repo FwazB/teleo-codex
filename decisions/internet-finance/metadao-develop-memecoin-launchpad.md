@@ -30,6 +30,9 @@ related:
 - "{'Futardio Cult': 'Allocate $10K for FUTARDIO-USDC Meteora DLMM Liquidity Pool'}"
 - "{'MetaDAO': 'Develop Futarchy as a Service (FaaS)'}"
 - "{'MetaDAO': 'Develop Multi-Option Proposals?'}"
+- "Futarchy Arena: Futardio ICO Launch"
+- "Futardio: Approve Budget for Pre-Governance Hackathon Development"
+- "Futardio Cult: Futardio Launch"
 reweave_edges:
 - "{'Futarchy Arena': 'Futardio ICO Launch|related|2026-04-18'}"
 - "{'Futardio': 'Approve Budget for Pre-Governance Hackathon Development|related|2026-04-18'}"
@@ -38,6 +41,9 @@ reweave_edges:
 - "{'Futardio': 'Proposal'}"
 - "{'MetaDAO': 'Develop Futarchy as a Service (FaaS)|related|2026-04-18'}"
 - "{'MetaDAO': 'Develop Multi-Option Proposals?|related|2026-04-18'}"
+- "Futarchy Arena: Futardio ICO Launch|related|2026-04-19"
+- "Futardio: Approve Budget for Pre-Governance Hackathon Development|related|2026-04-19"
+- "Futardio Cult: Futardio Launch|related|2026-04-19"
 ---
 
 # MetaDAO: Develop Memecoin Launchpad?

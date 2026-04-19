@@ -17,8 +17,10 @@ created: 2026-03-24
 source_archive: "inbox/archive/2026-03-04-futardio-proposal-futardio-001-omnibus-proposal.md"
 related:
 - "{'Futardio Cult': 'Allocate $10K for FUTARDIO-USDC Meteora DLMM Liquidity Pool'}"
+- "Futardio Cult: Allocate $10K for FUTARDIO-USDC Meteora DLMM Liquidity Pool"
 reweave_edges:
 - "{'Futardio Cult': 'Allocate $10K for FUTARDIO-USDC Meteora DLMM Liquidity Pool|related|2026-04-18'}"
+- "Futardio Cult: Allocate $10K for FUTARDIO-USDC Meteora DLMM Liquidity Pool|related|2026-04-19"
 ---
 
 # Futardio Cult: FUTARDIO-001 — Omnibus Proposal

@@ -11,6 +11,10 @@ scope: structural
 sourcer: Decrypt Staff
 related_claims: ["[[AI autonomously managing investment capital is regulatory terra incognita because the SEC framework assumes human-controlled registered entities deploy AI as tools]]"]
 secondary_domains: [ai-alignment]
+related:
+- Superclaw's AI agent economic autonomy thesis was directionally correct but early in timing, with institutional players arriving at the same payment infrastructure thesis within months (correlational evidence)
+reweave_edges:
+- Superclaw's AI agent economic autonomy thesis was directionally correct but early in timing, with institutional players arriving at the same payment infrastructure thesis within months (correlational evidence)|related|2026-04-19
 ---
 
 # Linux Foundation governance of x402 protocol structurally signals AI agent payment infrastructure as neutral open standard rather than corporate platform play

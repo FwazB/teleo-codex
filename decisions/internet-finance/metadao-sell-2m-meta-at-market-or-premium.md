@@ -29,8 +29,10 @@ tracked_by: rio
 created: 2026-03-24
 related:
 - "{'MetaDAO': 'Fund META Market Making'}"
+- "MetaDAO: Fund META Market Making"
 reweave_edges:
 - "{'MetaDAO': 'Fund META Market Making|related|2026-04-18'}"
+- "MetaDAO: Fund META Market Making|related|2026-04-19"
 ---
 
 # MetaDAO: Sell up to 2M META at market price or premium?

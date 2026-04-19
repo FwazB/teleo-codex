@@ -18,9 +18,13 @@ source_archive: "inbox/archive/2024-06-08-futardio-proposal-reward-the-universit
 related:
 - "{\"Dean's List\": 'Fund Website Redesign'}"
 - "{\"Dean's List\": 'ThailandDAO Event Promotion to Boost Governance Engagement'}"
+- "Dean's List: Fund Website Redesign"
+- "Dean's List: ThailandDAO Event Promotion to Boost Governance Engagement"
 reweave_edges:
 - "{\"Dean's List\": 'Fund Website Redesign|related|2026-04-18'}"
 - "{\"Dean's List\": 'ThailandDAO Event Promotion to Boost Governance Engagement|related|2026-04-18'}"
+- "Dean's List: Fund Website Redesign|related|2026-04-19"
+- "Dean's List: ThailandDAO Event Promotion to Boost Governance Engagement|related|2026-04-19"
 ---
 
 # IslandDAO: Reward the University of Waterloo Blockchain Club with 1 Million $DEAN Tokens
