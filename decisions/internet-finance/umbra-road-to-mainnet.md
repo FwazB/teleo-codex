@@ -15,6 +15,12 @@ summary: "Fund operational expansion for Umbra's path to mainnet deployment"
 tracked_by: rio
 created: 2026-03-24
 source_archive: "inbox/archive/2026-01-13-futardio-proposal-umbra-road-to-mainnet-operational-expansion.md"
+related:
+- "Umbra: UMBRA-001 — Fund Security Audits"
+- "Umbra: Futardio ICO Launch"
+reweave_edges:
+- "Umbra: UMBRA-001 — Fund Security Audits|related|2026-04-20"
+- "Umbra: Futardio ICO Launch|related|2026-04-20"
 ---
 
 # Umbra: Road to Mainnet — Operational Expansion

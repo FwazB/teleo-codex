@@ -26,8 +26,10 @@ reweave_edges:
 - "MetaDAO: Engage in $100,000 OTC Trade with Ben Hawkins? [2]|related|2026-04-19"
 - "MetaDAO: Engage in $250,000 OTC Trade with Colosseum|related|2026-04-19"
 - Pantera Capital|supports|2026-04-19
+- vesting with immediate partial unlock plus linear release creates alignment while enabling liquidity by giving investors tradeable tokens upfront and time locked exposure|supports|2026-04-20
 supports:
 - Pantera Capital
+- vesting with immediate partial unlock plus linear release creates alignment while enabling liquidity by giving investors tradeable tokens upfront and time locked exposure
 ---
 
 # MetaDAO: Engage in $50,000 OTC Trade with Pantera Capital

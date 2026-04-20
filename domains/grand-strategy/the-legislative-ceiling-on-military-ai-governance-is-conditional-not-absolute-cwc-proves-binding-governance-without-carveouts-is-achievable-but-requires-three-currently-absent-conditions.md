@@ -19,9 +19,11 @@ reweave_edges:
 - Arms control governance requires stigmatization (necessary condition) plus either compliance demonstrability OR strategic utility reduction (substitutable enabling conditions)|supports|2026-04-17
 - Arms control three-condition framework requires stigmatization as necessary condition plus at least one substitutable enabler (verification feasibility OR strategic utility reduction), not all three conditions simultaneously|related|2026-04-17
 - definitional ambiguity in autonomous weapons governance is strategic interest not bureaucratic failure because major powers preserve programs through vague thresholds|related|2026-04-18
+- "Weapons stigmatization campaigns require triggering events with four properties: attribution clarity, visibility, emotional resonance, and victimhood asymmetry|related|2026-04-20"
 related:
 - Arms control three-condition framework requires stigmatization as necessary condition plus at least one substitutable enabler (verification feasibility OR strategic utility reduction), not all three conditions simultaneously
 - definitional ambiguity in autonomous weapons governance is strategic interest not bureaucratic failure because major powers preserve programs through vague thresholds
+- "Weapons stigmatization campaigns require triggering events with four properties: attribution clarity, visibility, emotional resonance, and victimhood asymmetry"
 ---
 
 # The legislative ceiling on military AI governance is conditional rather than logically necessary — the CWC demonstrates that binding mandatory governance of military programs without great-power carve-outs is achievable when three enabling conditions converge: weapon stigmatization, verification feasibility, and reduced strategic utility — all currently absent and on negative trajectory for AI

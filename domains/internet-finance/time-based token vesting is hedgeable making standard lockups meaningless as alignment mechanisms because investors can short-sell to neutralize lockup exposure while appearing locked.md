@@ -11,8 +11,10 @@ depends_on:
 - "Standard token launch practice: 12-36 month cliff + linear unlock vesting schedules"
 related:
 - Institutional holder redemption windows signal conviction through revealed preference not lockup duration
+- Token vesting against volume milestones solves the country lead coordination problem by aligning incentives with the regulatory operational and execution risk of launching new markets
 reweave_edges:
 - Institutional holder redemption windows signal conviction through revealed preference not lockup duration|related|2026-04-19
+- Token vesting against volume milestones solves the country lead coordination problem by aligning incentives with the regulatory operational and execution risk of launching new markets|related|2026-04-20
 ---
 
 # Time-based token vesting is hedgeable making standard lockups meaningless as alignment mechanisms because investors can short-sell to neutralize lockup exposure while appearing locked

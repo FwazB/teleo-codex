@@ -22,9 +22,13 @@ depends_on:
 related:
 - House mode betting addresses prediction market cold-start by letting protocol take counterparty risk when player liquidity is insufficient
 - house mode betting against protocol enables prediction markets to function with uneven liquidity by having the platform take counterparty risk
+- "TriDash: Futardio ICO Launch"
+- tridash implements 60 second prediction markets as multiplayer game mechanics compressing resolution time from days to seconds
 reweave_edges:
 - House mode betting addresses prediction market cold-start by letting protocol take counterparty risk when player liquidity is insufficient|related|2026-04-18
 - house mode betting against protocol enables prediction markets to function with uneven liquidity by having the platform take counterparty risk|related|2026-04-18
+- "TriDash: Futardio ICO Launch|related|2026-04-20"
+- tridash implements 60 second prediction markets as multiplayer game mechanics compressing resolution time from days to seconds|related|2026-04-20
 ---
 
 # TriDash tests whether 60-second prediction market resolution enables faster feedback or primarily measures price noise

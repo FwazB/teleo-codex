@@ -12,8 +12,13 @@ sourcer: CoinDesk Staff
 related_claims: ["[[futarchy-governed DAOs converge on traditional corporate governance scaffolding for treasury operations because market mechanisms alone cannot provide operational security and legal compliance]]"]
 supports:
 - Solana durable nonce creates indefinite transaction validity attack surface for multisig governance because pre-signed approvals remain executable without expiration
+- Zero-timelock governance migrations create critical vulnerability windows by eliminating detection and response time for compromised multisig execution
 reweave_edges:
 - Solana durable nonce creates indefinite transaction validity attack surface for multisig governance because pre-signed approvals remain executable without expiration|supports|2026-04-19
+- USDC's freeze capability is legally constrained making it unreliable as a programmatic safety mechanism during DeFi exploits|related|2026-04-20
+- Zero-timelock governance migrations create critical vulnerability windows by eliminating detection and response time for compromised multisig execution|supports|2026-04-20
+related:
+- USDC's freeze capability is legally constrained making it unreliable as a programmatic safety mechanism during DeFi exploits
 ---
 
 # DeFi protocols eliminate institutional trust requirements but shift attack surface to off-chain human coordination layer

@@ -10,6 +10,10 @@ agent: rio
 scope: causal
 sourcer: "Sportico / Holland & Knight"
 related_claims: ["[[cftc-licensed-dcm-preemption-protects-centralized-prediction-markets-but-not-decentralized-governance-markets]]", "[[futarchy-based fundraising creates regulatory separation because there are no beneficial owners and investment decisions emerge from market forces not centralized control]]"]
+supports:
+- Third Circuit ruling creates first federal appellate precedent for CFTC preemption of state gambling laws making Supreme Court review near-certain
+reweave_edges:
+- Third Circuit ruling creates first federal appellate precedent for CFTC preemption of state gambling laws making Supreme Court review near-certain|supports|2026-04-20
 ---
 
 # Prediction market SCOTUS cert is likely by early 2027 because three-circuit litigation pattern creates formal split by summer 2026 and 34-state amicus participation signals federalism stakes justify review

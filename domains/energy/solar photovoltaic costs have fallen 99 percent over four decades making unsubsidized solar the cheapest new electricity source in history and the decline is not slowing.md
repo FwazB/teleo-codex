@@ -7,10 +7,14 @@ source: "Astra; IRENA Renewable Power Generation Costs 2023, Swanson's Law data,
 created: 2026-03-27
 secondary_domains: ["manufacturing", "space-development"]
 depends_on:
-  - "the atoms-to-bits spectrum positions industries between defensible-but-linear and scalable-but-commoditizable with the sweet spot where physical data generation feeds software that scales independently"
+- the atoms-to-bits spectrum positions industries between defensible-but-linear and scalable-but-commoditizable with the sweet spot where physical data generation feeds software that scales independently
 challenged_by:
-  - "Grid integration costs rise as solar penetration increases, partially offsetting generation cost declines"
-  - "Polysilicon supply chain concentration in China creates geopolitical risk to continued cost decline"
+- Grid integration costs rise as solar penetration increases, partially offsetting generation cost declines
+- Polysilicon supply chain concentration in China creates geopolitical risk to continued cost decline
+supports:
+- the energy transition is a compound phase transition where solar storage and grid integration are crossing cost thresholds simultaneously creating nonlinear acceleration that historical single technology transitions did not exhibit
+reweave_edges:
+- the energy transition is a compound phase transition where solar storage and grid integration are crossing cost thresholds simultaneously creating nonlinear acceleration that historical single technology transitions did not exhibit|supports|2026-04-20
 ---
 
 # Solar photovoltaic costs have fallen 99 percent over four decades making unsubsidized solar the cheapest new electricity source in history and the decline is not slowing

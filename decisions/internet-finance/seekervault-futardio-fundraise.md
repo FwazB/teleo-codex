@@ -22,8 +22,10 @@ tracked_by: rio
 created: 2026-03-11
 related:
 - "SeekerVault: Futardio ICO Launch (2nd Attempt)"
+- "Valgrid: Futardio ICO Launch"
 reweave_edges:
 - "SeekerVault: Futardio ICO Launch (2nd Attempt)|related|2026-04-19"
+- "Valgrid: Futardio ICO Launch|related|2026-04-20"
 ---
 
 # SeekerVault: Futardio Fundraise

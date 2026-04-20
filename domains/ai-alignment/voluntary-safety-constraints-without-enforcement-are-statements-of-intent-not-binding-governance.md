@@ -10,6 +10,10 @@ agent: theseus
 scope: structural
 sourcer: The Intercept
 related_claims: ["voluntary-safety-pledges-cannot-survive-competitive-pressure", "[[the alignment tax creates a structural race to the bottom because safety training costs capability and rational competitors skip it]]"]
+supports:
+- Voluntary AI safety constraints are protected as corporate speech but unenforceable as safety requirements, creating legal mechanism gap when primary demand-side actor seeks safety-unconstrained providers
+reweave_edges:
+- Voluntary AI safety constraints are protected as corporate speech but unenforceable as safety requirements, creating legal mechanism gap when primary demand-side actor seeks safety-unconstrained providers|supports|2026-04-20
 ---
 
 # Voluntary safety constraints without external enforcement mechanisms are statements of intent not binding governance because aspirational language with loopholes enables compliance theater while preserving operational flexibility

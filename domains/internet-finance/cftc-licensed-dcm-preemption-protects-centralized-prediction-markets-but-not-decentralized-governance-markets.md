@@ -14,6 +14,9 @@ related:
 - Prediction market SCOTUS cert is likely by early 2027 because three-circuit litigation pattern creates formal split by summer 2026 and 34-state amicus participation signals federalism stakes justify review
 reweave_edges:
 - Prediction market SCOTUS cert is likely by early 2027 because three-circuit litigation pattern creates formal split by summer 2026 and 34-state amicus participation signals federalism stakes justify review|related|2026-04-19
+- Third Circuit ruling creates first federal appellate precedent for CFTC preemption of state gambling laws making Supreme Court review near-certain|supports|2026-04-20
+supports:
+- Third Circuit ruling creates first federal appellate precedent for CFTC preemption of state gambling laws making Supreme Court review near-certain
 ---
 
 # CFTC-licensed DCM preemption protects centralized prediction markets from state gambling law but leaves decentralized governance markets legally exposed because they cannot access the DCM licensing pathway

@@ -19,6 +19,10 @@ key_metrics:
 competitors: ["[[polymarket]]"]
 built_on: ["Traditional finance rails (USD)"]
 tags: ["prediction-markets", "event-contracts", "regulated-exchange"]
+supports:
+- Trump Jr.'s dual investment in Kalshi and Polymarket creates a structural conflict of interest that undermines prediction market regulatory legitimacy regardless of legal merit
+reweave_edges:
+- Trump Jr.'s dual investment in Kalshi and Polymarket creates a structural conflict of interest that undermines prediction market regulatory legitimacy regardless of legal merit|supports|2026-04-20
 ---
 
 # Kalshi

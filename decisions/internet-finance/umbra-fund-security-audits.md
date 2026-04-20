@@ -18,9 +18,11 @@ source_archive: "inbox/archive/2025-11-12-futardio-proposal-umbra-001-fund-umbra
 supports:
 - "{'Omnipair': 'OMFG-002 — Fund Security Audits'}"
 - "Omnipair: OMFG-002 — Fund Security Audits"
+- "Umbra: Road to Mainnet — Operational Expansion"
 reweave_edges:
 - "{'Omnipair': 'OMFG-002 — Fund Security Audits|supports|2026-04-18'}"
 - "Omnipair: OMFG-002 — Fund Security Audits|supports|2026-04-19"
+- "Umbra: Road to Mainnet — Operational Expansion|supports|2026-04-20"
 ---
 
 # Umbra: UMBRA-001 — Fund Security Audits

@@ -14,9 +14,14 @@ attribution:
 supports:
 - pharmaceutical governance advances required triggering events not incremental advocacy because kefauver three year blockage preceded thalidomide breakthrough
 - pharmaceutical governance advances required triggering events not incremental advocacy because kefauver three year blockage proves technical expertise insufficient
+- triggering event architecture requires three components infrastructure disaster champion as confirmed by pharmaceutical and arms control cases
 reweave_edges:
 - pharmaceutical governance advances required triggering events not incremental advocacy because kefauver three year blockage preceded thalidomide breakthrough|supports|2026-04-19
 - pharmaceutical governance advances required triggering events not incremental advocacy because kefauver three year blockage proves technical expertise insufficient|supports|2026-04-19
+- triggering event architecture requires three components infrastructure disaster champion as confirmed by pharmaceutical and arms control cases|supports|2026-04-20
+- "Weapons stigmatization campaigns require triggering events with four properties: attribution clarity, visibility, emotional resonance, and victimhood asymmetry|related|2026-04-20"
+related:
+- "Weapons stigmatization campaigns require triggering events with four properties: attribution clarity, visibility, emotional resonance, and victimhood asymmetry"
 ---
 
 # Triggering-event architecture requires three components infrastructure disaster champion confirmed across pharmaceutical and arms control domains

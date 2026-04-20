@@ -27,6 +27,8 @@ related:
 - "Insert Coin Labs: Futardio Fundraise"
 - Quantum Waffle
 - "Send Arcade: Futardio ICO Launch"
+- The Meme Is Real
+- "Valgrid: Futardio ICO Launch"
 reweave_edges:
 - "{'Avici': 'Futardio Launch|related|2026-04-17'}"
 - "{'Avici': 'Futardio Launch|related|2026-04-18'}"
@@ -35,6 +37,8 @@ reweave_edges:
 - "Insert Coin Labs: Futardio Fundraise|related|2026-04-19"
 - Quantum Waffle|related|2026-04-19
 - "Send Arcade: Futardio ICO Launch|related|2026-04-19"
+- The Meme Is Real|related|2026-04-20
+- "Valgrid: Futardio ICO Launch|related|2026-04-20"
 ---
 
 # VERSUS: Futardio Fundraise

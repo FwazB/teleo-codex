@@ -15,6 +15,12 @@ summary: "Umbra launched via MetaDAO futarchy-governed ICO"
 tracked_by: rio
 created: 2026-03-24
 source_archive: "inbox/archive/2025-10-06-futardio-launch-umbra.md"
+related:
+- "Umbra: UMBRA-001 — Fund Security Audits"
+- "Umbra: Road to Mainnet — Operational Expansion"
+reweave_edges:
+- "Umbra: UMBRA-001 — Fund Security Audits|related|2026-04-20"
+- "Umbra: Road to Mainnet — Operational Expansion|related|2026-04-20"
 ---
 
 # Umbra: Futardio ICO Launch

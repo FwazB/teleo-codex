@@ -5,6 +5,10 @@ domain: living-agents
 created: 2026-03-05
 confidence: likely
 source: "Living Capital thesis development, March 2026"
+related:
+- the collective is ready for a new agent when demand signals cluster in unowned territory and existing agents repeatedly route questions they cannot answer
+reweave_edges:
+- the collective is ready for a new agent when demand signals cluster in unowned territory and existing agents repeatedly route questions they cannot answer|related|2026-04-20
 ---
 
 # agents must reach critical mass of contributor signal before raising capital because premature fundraising without domain depth undermines the collective intelligence model

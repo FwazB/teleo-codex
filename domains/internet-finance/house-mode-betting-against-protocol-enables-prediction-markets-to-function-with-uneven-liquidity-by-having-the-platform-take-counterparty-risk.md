@@ -9,6 +9,11 @@ supports:
 - House mode betting addresses prediction market cold-start by letting protocol take counterparty risk when player liquidity is insufficient
 reweave_edges:
 - House mode betting addresses prediction market cold-start by letting protocol take counterparty risk when player liquidity is insufficient|supports|2026-04-18
+- tridash implements 60 second prediction markets as multiplayer game mechanics compressing resolution time from days to seconds|related|2026-04-20
+- TriDash tests whether 60-second prediction market resolution enables faster feedback or primarily measures price noise|related|2026-04-20
+related:
+- tridash implements 60 second prediction markets as multiplayer game mechanics compressing resolution time from days to seconds
+- TriDash tests whether 60-second prediction market resolution enables faster feedback or primarily measures price noise
 ---
 
 # House mode betting against protocol enables prediction markets to function with uneven liquidity by having the platform take counterparty risk

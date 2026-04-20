@@ -7,6 +7,10 @@ status: active
 announced: 2026-03
 product: Prediction market platform
 domain: internet-finance
+supports:
+- Trump Jr. dual investment creates political legitimacy risk for prediction market preemption regardless of legal merit
+reweave_edges:
+- Trump Jr. dual investment creates political legitimacy risk for prediction market preemption regardless of legal merit|supports|2026-04-20
 ---
 
 # Truth Predict

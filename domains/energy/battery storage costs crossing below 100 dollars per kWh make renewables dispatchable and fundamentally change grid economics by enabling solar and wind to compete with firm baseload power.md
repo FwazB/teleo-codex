@@ -15,6 +15,9 @@ related:
 - long duration energy storage beyond 8 hours remains unsolved at scale and is the binding constraint on a fully renewable grid
 reweave_edges:
 - long duration energy storage beyond 8 hours remains unsolved at scale and is the binding constraint on a fully renewable grid|related|2026-04-18
+- the energy transition is a compound phase transition where solar storage and grid integration are crossing cost thresholds simultaneously creating nonlinear acceleration that historical single technology transitions did not exhibit|supports|2026-04-20
+supports:
+- the energy transition is a compound phase transition where solar storage and grid integration are crossing cost thresholds simultaneously creating nonlinear acceleration that historical single technology transitions did not exhibit
 ---
 
 # Battery storage costs crossing below 100 dollars per kWh make renewables dispatchable and fundamentally change grid economics by enabling solar and wind to compete with firm baseload power

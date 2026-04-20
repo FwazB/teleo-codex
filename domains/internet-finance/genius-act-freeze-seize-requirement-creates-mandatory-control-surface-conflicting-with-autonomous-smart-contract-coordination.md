@@ -16,6 +16,9 @@ related:
 reweave_edges:
 - GENIUS Act public company restriction creates asymmetric Big Tech barrier while permitting private non-financial issuers|related|2026-04-18
 - GENIUS Act reserve custody rules create indirect banking system dependency for nonbank stablecoin issuers without requiring bank charter|related|2026-04-18
+- USDC's freeze capability is legally constrained making it unreliable as a programmatic safety mechanism during DeFi exploits|supports|2026-04-20
+supports:
+- USDC's freeze capability is legally constrained making it unreliable as a programmatic safety mechanism during DeFi exploits
 ---
 
 # GENIUS Act freeze/seize requirement creates mandatory control surface that conflicts with autonomous smart contract payment coordination

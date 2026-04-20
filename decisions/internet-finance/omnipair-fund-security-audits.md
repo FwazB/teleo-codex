@@ -23,6 +23,9 @@ reweave_edges:
 - "{'Omnipair': 'OMFG-001 — Increase Allowance to $50K/mo|related|2026-04-18'}"
 - "Omnipair: OMFG-001 — Increase Allowance to $50K/mo|related|2026-04-19"
 - "Omnipair: OMFG-004 — Strategic Ecosystem Investment|related|2026-04-19"
+- "Umbra: UMBRA-001 — Fund Security Audits|supports|2026-04-20"
+supports:
+- "Umbra: UMBRA-001 — Fund Security Audits"
 ---
 
 # Omnipair: OMFG-002 — Fund Security Audits

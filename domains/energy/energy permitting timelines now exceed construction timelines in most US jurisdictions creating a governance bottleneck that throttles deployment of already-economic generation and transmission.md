@@ -7,11 +7,15 @@ source: "Astra; Lawrence Berkeley National Lab Queued Up 2024, FERC Order 2023, 
 created: 2026-03-27
 secondary_domains: ["ai-alignment"]
 depends_on:
-  - "AI datacenter power demand creates a 5-10 year infrastructure lag because grid construction and interconnection cannot match the pace of chip design cycles"
-  - "solar photovoltaic costs have fallen 99 percent over four decades making unsubsidized solar the cheapest new electricity source in history and the decline is not slowing"
+- AI datacenter power demand creates a 5-10 year infrastructure lag because grid construction and interconnection cannot match the pace of chip design cycles
+- solar photovoltaic costs have fallen 99 percent over four decades making unsubsidized solar the cheapest new electricity source in history and the decline is not slowing
 challenged_by:
-  - "FERC Order 2023 and state-level reforms may compress interconnection timelines significantly by 2027-2028"
-  - "Behind-the-meter and distributed generation can bypass the interconnection queue entirely"
+- FERC Order 2023 and state-level reforms may compress interconnection timelines significantly by 2027-2028
+- Behind-the-meter and distributed generation can bypass the interconnection queue entirely
+related:
+- the energy transition is a compound phase transition where solar storage and grid integration are crossing cost thresholds simultaneously creating nonlinear acceleration that historical single technology transitions did not exhibit
+reweave_edges:
+- the energy transition is a compound phase transition where solar storage and grid integration are crossing cost thresholds simultaneously creating nonlinear acceleration that historical single technology transitions did not exhibit|related|2026-04-20
 ---
 
 # Energy permitting timelines now exceed construction timelines in most US jurisdictions creating a governance bottleneck that throttles deployment of already-economic generation and transmission

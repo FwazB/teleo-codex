@@ -27,10 +27,12 @@ related:
 - Quantum Waffle
 - "RunBookAI: Futardio Fundraise"
 - "Send Arcade: Futardio ICO Launch"
+- xpmaxxer
 reweave_edges:
 - Quantum Waffle|related|2026-04-19
 - "RunBookAI: Futardio Fundraise|related|2026-04-19"
 - "Send Arcade: Futardio ICO Launch|related|2026-04-19"
+- xpmaxxer|related|2026-04-20
 ---
 
 # Insert Coin Labs: Futardio Fundraise

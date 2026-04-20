@@ -15,6 +15,10 @@ stage: pre-launch
 built_on: ["Base"]
 partnerships: ["[[chainbound]]", "Ethereum Foundation (deep connections)"]
 tags: ["futarchy", "decision-markets", "quantum-markets", "governance", "fundraising", "qORG"]
+supports:
+- umia brings futarchy governance to ethereum creating the first direct cross chain competitor to metadaos solana implementation
+reweave_edges:
+- umia brings futarchy governance to ethereum creating the first direct cross chain competitor to metadaos solana implementation|supports|2026-04-20
 ---
 
 # Umia Finance

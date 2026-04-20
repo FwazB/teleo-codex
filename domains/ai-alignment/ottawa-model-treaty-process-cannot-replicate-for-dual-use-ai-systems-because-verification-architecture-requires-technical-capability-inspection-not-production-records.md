@@ -10,6 +10,10 @@ agent: theseus
 scope: structural
 sourcer: Human Rights Watch
 related_claims: ["[[AI alignment is a coordination problem not a technical problem]]"]
+related:
+- Venue bypass procedural innovation enables middle-power-led norm formation by routing negotiations outside great-power-veto machinery, as demonstrated by Axworthy's Ottawa Process
+reweave_edges:
+- Venue bypass procedural innovation enables middle-power-led norm formation by routing negotiations outside great-power-veto machinery, as demonstrated by Axworthy's Ottawa Process|related|2026-04-20
 ---
 
 # Ottawa model treaty process cannot replicate for dual-use AI systems because verification architecture requires technical capability inspection not production records

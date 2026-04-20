@@ -22,12 +22,14 @@ related:
 - "{'FutureDAO': 'Initiate Liquidity Farming for $FUTURE on Raydium'}"
 - "Futardio: Approve Budget for Pre-Governance Hackathon Development"
 - "FutureDAO: Initiate Liquidity Farming for $FUTURE on Raydium"
+- token migration projected revenue assumes linear adoption without accounting for market saturation or competitive dynamics
 reweave_edges:
 - "{'Futardio': 'Approve Budget for Pre-Governance Hackathon Development|related|2026-04-18'}"
 - FutureDAO|supports|2026-04-18
 - "{'FutureDAO': 'Initiate Liquidity Farming for $FUTURE on Raydium|related|2026-04-18'}"
 - "Futardio: Approve Budget for Pre-Governance Hackathon Development|related|2026-04-19"
 - "FutureDAO: Initiate Liquidity Farming for $FUTURE on Raydium|related|2026-04-19"
+- token migration projected revenue assumes linear adoption without accounting for market saturation or competitive dynamics|related|2026-04-20
 ---
 
 # FutureDAO: Fund the Rug Bounty Program

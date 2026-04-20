@@ -14,6 +14,9 @@ related:
 - Arms control three-condition framework requires stigmatization as necessary condition plus at least one substitutable enabler (verification feasibility OR strategic utility reduction), not all three conditions simultaneously
 reweave_edges:
 - Arms control three-condition framework requires stigmatization as necessary condition plus at least one substitutable enabler (verification feasibility OR strategic utility reduction), not all three conditions simultaneously|related|2026-04-17
+- Venue bypass procedural innovation enables middle-power-led norm formation by routing negotiations outside great-power-veto machinery, as demonstrated by Axworthy's Ottawa Process|supports|2026-04-20
+supports:
+- Venue bypass procedural innovation enables middle-power-led norm formation by routing negotiations outside great-power-veto machinery, as demonstrated by Axworthy's Ottawa Process
 ---
 
 # Arms control governance requires stigmatization (necessary condition) plus either compliance demonstrability OR strategic utility reduction (substitutable enabling conditions)

@@ -5,6 +5,10 @@ description: "Team allocation structure that releases tokens only at 2x/4x/8x/16
 confidence: experimental
 source: "MycoRealms token structure, 2026-01-01"
 created: 2026-01-01
+related:
+- Token vesting against volume milestones solves the country lead coordination problem by aligning incentives with the regulatory operational and execution risk of launching new markets
+reweave_edges:
+- Token vesting against volume milestones solves the country lead coordination problem by aligning incentives with the regulatory operational and execution risk of launching new markets|related|2026-04-20
 ---
 
 # Performance-unlocked team tokens with price-multiple triggers and TWAP settlement create long-term alignment without initial dilution

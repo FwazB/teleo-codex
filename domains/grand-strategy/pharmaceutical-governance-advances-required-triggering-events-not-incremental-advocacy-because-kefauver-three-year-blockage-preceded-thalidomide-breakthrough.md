@@ -13,8 +13,10 @@ attribution:
       context: "FDA regulatory history, congressional record, documented in Carpenter 'Reputation and Power'"
 supports:
 - pharmaceutical governance advances required triggering events not incremental advocacy because kefauver three year blockage proves technical expertise insufficient
+- triggering event architecture requires three components infrastructure disaster champion as confirmed by pharmaceutical and arms control cases
 reweave_edges:
 - pharmaceutical governance advances required triggering events not incremental advocacy because kefauver three year blockage proves technical expertise insufficient|supports|2026-04-19
+- triggering event architecture requires three components infrastructure disaster champion as confirmed by pharmaceutical and arms control cases|supports|2026-04-20
 ---
 
 # Pharmaceutical governance advances required triggering events not incremental advocacy because Kefauver's three-year blockage preceded thalidomide breakthrough

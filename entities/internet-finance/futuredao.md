@@ -21,6 +21,9 @@ reweave_edges:
 - "{'FutureDAO': 'Fund the Rug Bounty Program|supports|2026-04-18'}"
 - futuredao token migrator enables community takeovers through structured on chain migration with presale fundraising and conditional success thresholds|supports|2026-04-18
 - "FutureDAO: Fund the Rug Bounty Program|supports|2026-04-19"
+- token migration fees distributed to staked nft holders create revenue sharing without direct dao treasury capture|related|2026-04-20
+related:
+- token migration fees distributed to staked nft holders create revenue sharing without direct dao treasury capture
 ---
 
 # FutureDAO

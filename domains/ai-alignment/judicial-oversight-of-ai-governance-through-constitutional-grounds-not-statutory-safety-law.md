@@ -13,8 +13,10 @@ attribution:
       context: "Judge Rita F. Lin, N.D. Cal., March 26, 2026, 43-page ruling in Anthropic v. U.S. Department of Defense"
 supports:
 - judicial oversight checks executive ai retaliation but cannot create positive safety obligations
+- Voluntary AI safety constraints are protected as corporate speech but unenforceable as safety requirements, creating legal mechanism gap when primary demand-side actor seeks safety-unconstrained providers
 reweave_edges:
 - judicial oversight checks executive ai retaliation but cannot create positive safety obligations|supports|2026-03-31
+- Voluntary AI safety constraints are protected as corporate speech but unenforceable as safety requirements, creating legal mechanism gap when primary demand-side actor seeks safety-unconstrained providers|supports|2026-04-20
 ---
 
 # Judicial oversight of AI governance operates through constitutional and administrative law grounds rather than statutory AI safety frameworks creating negative liberty protection without positive safety obligations

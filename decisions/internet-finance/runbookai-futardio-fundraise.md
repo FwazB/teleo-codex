@@ -25,12 +25,16 @@ related:
 - MILO AI Agent
 - "Git3: Futardio Fundraise"
 - "Insert Coin Labs: Futardio Fundraise"
+- The Meme Is Real
+- "Valgrid: Futardio ICO Launch"
 reweave_edges:
 - "{'Git3': 'Futardio Fundraise|related|2026-04-18'}"
 - "{'Insert Coin Labs': 'Futardio Fundraise|related|2026-04-18'}"
 - MILO AI Agent|related|2026-04-18
 - "Git3: Futardio Fundraise|related|2026-04-19"
 - "Insert Coin Labs: Futardio Fundraise|related|2026-04-19"
+- The Meme Is Real|related|2026-04-20
+- "Valgrid: Futardio ICO Launch|related|2026-04-20"
 ---
 
 # RunBookAI: Futardio Fundraise

@@ -15,6 +15,9 @@ related:
 - Superclaw's AI agent economic autonomy thesis was directionally correct but early in timing, with institutional players arriving at the same payment infrastructure thesis within months (correlational evidence)
 reweave_edges:
 - Superclaw's AI agent economic autonomy thesis was directionally correct but early in timing, with institutional players arriving at the same payment infrastructure thesis within months (correlational evidence)|related|2026-04-19
+- x402 Foundation|supports|2026-04-20
+supports:
+- x402 Foundation
 ---
 
 # Linux Foundation governance of x402 protocol structurally signals AI agent payment infrastructure as neutral open standard rather than corporate platform play

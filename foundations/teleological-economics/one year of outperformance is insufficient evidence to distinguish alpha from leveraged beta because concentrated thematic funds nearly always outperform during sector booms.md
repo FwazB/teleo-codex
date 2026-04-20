@@ -6,6 +6,10 @@ confidence: likely
 source: "rio, derived from Aschenbrenner SA LP case study (47% H1 2025), Cathie Wood/ARK Invest (Morningstar), Michael Burry/Scion Capital, Bill Miller/Legg Mason. Fortune Oct 2025, Morningstar fund analysis."
 created: 2026-03-07
 secondary_domains: [internet-finance]
+supports:
+- transparent thesis plus concentrated bets plus early outperformance is structurally identical whether the outcome is spectacular success or catastrophic failure
+reweave_edges:
+- transparent thesis plus concentrated bets plus early outperformance is structurally identical whether the outcome is spectacular success or catastrophic failure|supports|2026-04-20
 ---
 
 # One year of outperformance is insufficient evidence to distinguish alpha from leveraged beta because concentrated thematic funds nearly always outperform during sector booms

@@ -9,6 +9,9 @@ supports:
 - collective knowledge health is measurable through five vital signs that detect degradation before it becomes visible in output quality
 reweave_edges:
 - collective knowledge health is measurable through five vital signs that detect degradation before it becomes visible in output quality|supports|2026-04-18
+- the collective is ready for a new agent when demand signals cluster in unowned territory and existing agents repeatedly route questions they cannot answer|related|2026-04-20
+related:
+- the collective is ready for a new agent when demand signals cluster in unowned territory and existing agents repeatedly route questions they cannot answer
 ---
 
 # agent integration health is diagnosed by synapse activity not individual output because a well-connected agent with moderate output contributes more than a prolific isolate

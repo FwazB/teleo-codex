@@ -13,6 +13,9 @@ related:
 - DeFi protocols eliminate institutional trust requirements but shift attack surface to off-chain human coordination layer
 reweave_edges:
 - DeFi protocols eliminate institutional trust requirements but shift attack surface to off-chain human coordination layer|related|2026-04-18
+- Zero-timelock governance migrations create critical vulnerability windows by eliminating detection and response time for compromised multisig execution|supports|2026-04-20
+supports:
+- Zero-timelock governance migrations create critical vulnerability windows by eliminating detection and response time for compromised multisig execution
 ---
 
 # USDC's freeze capability is legally constrained making it unreliable as a programmatic safety mechanism during DeFi exploits

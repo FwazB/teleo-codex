@@ -15,6 +15,12 @@ summary: "TriDash raised $1,740 of $50,000 target (3.5% fill rate) for a real-ti
 tracked_by: rio
 created: 2026-03-24
 source_archive: "inbox/archive/2026-03-05-futardio-launch-tridash.md"
+related:
+- tridash implements 60 second prediction markets as multiplayer game mechanics compressing resolution time from days to seconds
+- TriDash tests whether 60-second prediction market resolution enables faster feedback or primarily measures price noise
+reweave_edges:
+- tridash implements 60 second prediction markets as multiplayer game mechanics compressing resolution time from days to seconds|related|2026-04-20
+- TriDash tests whether 60-second prediction market resolution enables faster feedback or primarily measures price noise|related|2026-04-20
 ---
 
 # TriDash: Futardio ICO Launch

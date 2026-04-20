@@ -6,6 +6,10 @@ created: 2026-02-28
 confidence: likely
 source: "Synthesis from Architectural Investing book and vault attractor dynamics research"
 tradition: "Teleological Investing, algorithmic game theory, behavioral finance"
+related:
+- transparent thesis plus concentrated bets plus early outperformance is structurally identical whether the outcome is spectacular success or catastrophic failure
+reweave_edges:
+- transparent thesis plus concentrated bets plus early outperformance is structurally identical whether the outcome is spectacular success or catastrophic failure|related|2026-04-20
 ---
 
 # teleological investing is structurally contrarian because most market participants are local optimizers whose short time horizons systematically undervalue long-horizon convergence plays

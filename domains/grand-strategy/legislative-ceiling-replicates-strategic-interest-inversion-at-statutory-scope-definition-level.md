@@ -14,11 +14,13 @@ supports:
 - eu ai act article 2 3 national security exclusion confirms legislative ceiling is cross jurisdictional
 - Mandatory legislative governance with binding transition conditions closes the technology-coordination gap while voluntary governance under competitive pressure widens it
 - Strategic interest alignment determines whether national security framing enables or undermines mandatory governance — aligned interests enable mandatory mechanisms (space) while conflicting interests undermine voluntary constraints (AI military deployment)
+- Corporate AI safety governance under government pressure operates as a three-track sequential stack where each track's structural ceiling necessitates the next track because voluntary ethics fails to competitive dynamics, litigation protects speech rights without compelling acceptance, and electoral investment faces the legislative ceiling
 reweave_edges:
 - eu ai act article 2 3 national security exclusion confirms legislative ceiling is cross jurisdictional|supports|2026-04-18
 - Mandatory legislative governance with binding transition conditions closes the technology-coordination gap while voluntary governance under competitive pressure widens it|supports|2026-04-18
 - Soft-to-hard law transitions in AI governance succeed for procedural/rights-based domains but fail for capability-constraining governance because the transition requires interest alignment absent in strategic competition|related|2026-04-19
 - Strategic interest alignment determines whether national security framing enables or undermines mandatory governance — aligned interests enable mandatory mechanisms (space) while conflicting interests undermine voluntary constraints (AI military deployment)|supports|2026-04-19
+- Corporate AI safety governance under government pressure operates as a three-track sequential stack where each track's structural ceiling necessitates the next track because voluntary ethics fails to competitive dynamics, litigation protects speech rights without compelling acceptance, and electoral investment faces the legislative ceiling|supports|2026-04-20
 related:
 - Soft-to-hard law transitions in AI governance succeed for procedural/rights-based domains but fail for capability-constraining governance because the transition requires interest alignment absent in strategic competition
 ---

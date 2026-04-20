@@ -6,6 +6,10 @@ created: 2026-02-28
 confidence: likely
 source: "Synthesis from Architectural Investing book and vault attractor dynamics research. Enriched by Rio (Aschenbrenner extraction) with live case study: SA LP Q4 2025 portfolio pivot as real-time Bayesian update."
 tradition: "Teleological Investing, Bayesian epistemology, complexity economics"
+related:
+- transparent thesis plus concentrated bets plus early outperformance is structurally identical whether the outcome is spectacular success or catastrophic failure
+reweave_edges:
+- transparent thesis plus concentrated bets plus early outperformance is structurally identical whether the outcome is spectacular success or catastrophic failure|related|2026-04-20
 ---
 
 # teleological investing is Bayesian reasoning applied to technology streams because attractor state analysis provides the prior and market evidence updates the posterior

@@ -63,6 +63,10 @@ liquidation:
   return_per_dollar: null
   reason: null
 tracked_by: rio
+supports:
+- zkTLS proofs enable trustless fiat payment verification by cryptographically attesting to payment confirmations over legacy rails without requiring intermediary trust
+reweave_edges:
+- zkTLS proofs enable trustless fiat payment verification by cryptographically attesting to payment confirmations over legacy rails without requiring intermediary trust|supports|2026-04-20
 ---
 
 # P2P.me

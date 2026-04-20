@@ -23,6 +23,10 @@ key_metrics:
   meta_circulating_supply: "17,421 tokens"
   transfer_amount: "2,060 META (overallocated for price flexibility)"
 source_archive: "inbox/archive/2024-03-19-futardio-proposal-engage-in-250000-otc-trade-with-colosseum.md"
+supports:
+- vesting with immediate partial unlock plus linear release creates alignment while enabling liquidity by giving investors tradeable tokens upfront and time locked exposure
+reweave_edges:
+- vesting with immediate partial unlock plus linear release creates alignment while enabling liquidity by giving investors tradeable tokens upfront and time locked exposure|supports|2026-04-20
 ---
 
 # MetaDAO: Engage in $250,000 OTC Trade with Colosseum

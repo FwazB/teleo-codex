@@ -14,12 +14,16 @@ attribution:
 supports:
 - pharmaceutical governance advances required triggering events not incremental advocacy because kefauver three year blockage preceded thalidomide breakthrough
 - pharmaceutical governance advances required triggering events not incremental advocacy because kefauver three year blockage proves technical expertise insufficient
+- triggering event architecture requires three components infrastructure disaster champion confirmed across pharmaceutical and arms control domains
+- Triggering events are sufficient to eventually produce domestic regulatory governance but cannot produce international treaty governance when Conditions 2, 3, and 4 are absent — demonstrated by COVID-19 producing domestic health governance reforms across major economies while failing to produce a binding international pandemic treaty 6 years after the largest triggering event in modern history
 related:
 - Maximum triggering events produce broad international adoption without powerful actor participation because strategic interests override catastrophic death toll
 reweave_edges:
 - Maximum triggering events produce broad international adoption without powerful actor participation because strategic interests override catastrophic death toll|related|2026-04-19
 - pharmaceutical governance advances required triggering events not incremental advocacy because kefauver three year blockage preceded thalidomide breakthrough|supports|2026-04-19
 - pharmaceutical governance advances required triggering events not incremental advocacy because kefauver three year blockage proves technical expertise insufficient|supports|2026-04-19
+- triggering event architecture requires three components infrastructure disaster champion confirmed across pharmaceutical and arms control domains|supports|2026-04-20
+- Triggering events are sufficient to eventually produce domestic regulatory governance but cannot produce international treaty governance when Conditions 2, 3, and 4 are absent — demonstrated by COVID-19 producing domestic health governance reforms across major economies while failing to produce a binding international pandemic treaty 6 years after the largest triggering event in modern history|supports|2026-04-20
 ---
 
 # Triggering-event architecture requires three components—infrastructure, disaster, champion—as confirmed by pharmaceutical and arms control cases independently
