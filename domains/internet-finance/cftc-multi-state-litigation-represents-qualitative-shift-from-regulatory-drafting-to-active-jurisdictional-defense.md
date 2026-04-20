@@ -23,3 +23,10 @@ The CFTC has filed suit against Arizona, Connecticut, and Illinois to block thei
 **Source:** 3rd Circuit ruling timing, April 7, 2026
 
 The 3rd Circuit ruling came on April 7, 2026, five days after the CFTC filed its multi-state lawsuit (April 2) and three days before the TRO was granted (April 10). This represents coordinated offensive litigation across judicial and executive branches within a single week, demonstrating the 'qualitative shift' to active jurisdictional defense.
+
+
+## Extending Evidence
+
+**Source:** The Nevada Independent, April 20, 2026; Nevada Gaming Control Board civil enforcement filing
+
+Nevada's Gaming Control Board filed a civil enforcement action in Carson City District Court following the 9th Circuit ruling, with officials arguing that Kalshi's 'continued operation harms the state and the public every day and poses an existential threat to the state's gaming industry.' This language reveals that state gaming regulators view prediction markets not just as jurisdictional encroachment but as an existential competitive threat to their regulated industries, which may explain the intensity of multi-state coordination against prediction market platforms.

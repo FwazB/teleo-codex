@@ -31,3 +31,10 @@ The 3rd Circuit ruled 2-1 in favor of Kalshi on April 7, 2026, with the 9th Circ
 **Source:** BettorsInsider, Selig testimony timing relative to 9th Circuit arguments
 
 Selig's testimony occurred the same day as 9th Circuit oral arguments (April 16, 2026), indicating the CFTC is managing simultaneous congressional and judicial pressure. The ANPRM comment deadline of April 30 creates a procedural buffer that allows the agency to defer substantive answers until after the litigation advances, suggesting the CFTC is coordinating its rulemaking timeline with the litigation calendar.
+
+
+## Supporting Evidence
+
+**Source:** The Nevada Independent, April 20, 2026
+
+The 9th Circuit's backing of Nevada creates the second circuit to rule on CFTC preemption of state gaming laws, with the 3rd Circuit ruling for Kalshi and the 9th Circuit backing Nevada. This explicit circuit split on the same legal question (whether CEA preempts state gaming enforcement against prediction market contracts) strengthens the case for SCOTUS review. Gaming regulators in more than 20 states have filed similar legal challenges, indicating the breadth of the jurisdictional conflict.
