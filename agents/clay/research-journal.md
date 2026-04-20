@@ -391,3 +391,24 @@ New observation: **Two divergent community-IP production strategies identified.*
 - **Infrastructure-behavior gap** (C2PA finding): Applies beyond C2PA. Authenticity verification infrastructure exists; user behavior hasn't changed. This pattern may recur elsewhere — technical solutions to social problems often face behavioral adoption gaps.
 - **Scope conflation risk**: I've been blurring "civilizational narrative" and "commercial IP narrative" throughout the research arc. Multiple sessions treated Pudgy Penguins commercial metrics as tests of Belief 1. They're not. Need to maintain scope discipline going forward.
 - **Regulatory surface asymmetry**: The real risk to Beast Industries is Evolve Bank (regulatory enforcement), not Warren (political pressure). This asymmetry (political noise vs. regulatory risk) is a pattern worth watching in creator-economy fintech expansion.
+
+---
+
+## Session 2026-04-20
+**Question:** Does short-form algorithmic content (microdramas, TikTok, Reels) displace long-form narrative consumption, or does it coexist in separate attention categories? Direction A from the April 14 branching point — the media substitution research thread.
+
+**Belief targeted:** Belief 1 — "Narrative is civilizational infrastructure." Specifically: the attention displacement mechanism threat — if short-form captures the attention space where civilizational narrative operates, Belief 1's mechanism is constrained even if the mechanism is valid.
+
+**Disconfirmation result:** Belief 1 holds, but the mechanism of the threat is more complex than expected. The displacement is operating on two levels:
+
+1. **Temporal/population level: NO displacement.** Streaming is at 44.8% of total US TV viewing (surpassing broadcast + cable combined — highest ever). IMG's "Short Form Fallacy" (2026): the industry is explicitly rejecting the displacement narrative. YouTube long-form growing. "Intentional viewership" trend. Microdramas have 1.1M MAU in the US vs Netflix's 12M — intense but narrow.
+
+2. **Cognitive/individual level: REAL fragmentation in heavy users.** Multiple 2025-2026 academic reviews (ResearchGate narrative review, medrxiv systematic review, APA PsycNet meta-analysis) confirm: heavy short-form use causes neurologically-detectable attentional fragmentation. "Repeated exposure recalibrates baseline attentional expectations." Gray matter and white matter changes in heavy users. BUT: reversible through interventions.
+
+**Key finding:** The audience stratification hypothesis is now well-supported. Heavy short-form users and heavy long-form narrative consumers appear to be increasingly non-overlapping populations. The cognitive fragmentation finding applies within the heavy short-form population, which largely doesn't overlap with the audience for civilizational narrative. This is the most important new finding for Belief 1: the threat is not to the population that would engage with Foundation or prestige TV; it's to a separate population.
+
+**Pattern update:** The attention displacement threat (introduced April 14) is now more precisely characterized as: real cognitive fragmentation in heavy users, not temporal displacement at population level. The scope distinction (civilizational narrative vs. commercial entertainment) continues to hold and now has a cognitive-level explanation: the two modes require different attentional capacities and attract different audiences.
+
+**Confidence shift:**
+- Belief 1: Slightly strengthened. The "attention displacement" mechanism threat has been investigated rigorously and found to be limited to a population that largely doesn't engage with civilizational narrative. The streaming 44.8% data is the strongest evidence I've found that the long-form attention economy is healthy.
+- The scope distinction (civilizational narrative vs. commercial IP narrative) is now backed by: Hello Kitty (April 13), microdramas/Pudgy Penguins (April 14), and streaming-vs-short-form stratification data (April 20). This should move from "challenges considered" to a formal scope clarification in beliefs.md. PR is overdue.
