@@ -24,3 +24,10 @@ The April 6, 2026 Third Circuit ruling in *Kalshi v. Flaherty* created the first
 **Source:** 3rd Circuit ruling, April 7, 2026; CNBC reporting
 
 The 3rd Circuit ruled 2-1 in favor of Kalshi on April 7, 2026, with the 9th Circuit Nevada decision expected 'in weeks.' This timing creates the predicted circuit split by summer 2026. The 3rd Circuit adopted 'DCM trading field preemption' while the 9th Circuit is expected to use narrower conflict/contract-specific analysis, creating an analytically deep split (different frameworks, not just outcomes).
+
+
+## Supporting Evidence
+
+**Source:** Fortune 2026-04-20
+
+Fortune reports 9th Circuit oral arguments occurred April 16, 2026, with ruling expected 'within weeks.' If 9th Circuit rules against Kalshi (opposite to 3rd Circuit's 2-1 ruling for Kalshi in April), this creates the formal circuit split. Gaming lawyers quoted say SCOTUS case is 'likely by next year' (2027). Trump administration filed CFTC amicus brief supporting Kalshi in 9th Circuit, adding executive branch weight to the preemption argument.

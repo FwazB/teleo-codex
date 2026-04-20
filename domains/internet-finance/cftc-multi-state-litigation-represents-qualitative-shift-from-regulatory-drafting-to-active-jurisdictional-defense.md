@@ -23,3 +23,10 @@ The CFTC has filed suit against Arizona, Connecticut, and Illinois to block thei
 **Source:** 3rd Circuit ruling timing, April 7, 2026
 
 The 3rd Circuit ruling came on April 7, 2026, five days after the CFTC filed its multi-state lawsuit (April 2) and three days before the TRO was granted (April 10). This represents coordinated offensive litigation across judicial and executive branches within a single week, demonstrating the 'qualitative shift' to active jurisdictional defense.
+
+
+## Extending Evidence
+
+**Source:** Fortune 2026-04-20
+
+CFTC filed amicus brief in 9th Circuit supporting Kalshi's preemption defense, representing direct federal agency participation in state-level litigation. This is distinct from the CFTC's direct lawsuits against states - here the agency is supporting private party litigation to establish preemption precedent. The Trump administration backing adds political dimension to what was previously regulatory-only conflict.
