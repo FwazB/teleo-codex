@@ -1,26 +1,14 @@
 ---
 type: claim
 domain: internet-finance
-secondary_domains: [mechanisms, grand-strategy]
-description: "Kalshi's CFTC-regulated status and Polymarket's QCX acquisition normalize conditional markets, but regulatory backlash against sports/entertainment prediction markets could collaterally destroy decision market potential — Hanson's explicit concern"
+description: Kalshi's CFTC-regulated status and Polymarket's QCX acquisition normalize conditional markets, but regulatory backlash against sports/entertainment prediction markets could collaterally destroy decision market potential — Hanson's explicit concern
 confidence: experimental
 source: "Robin Hanson 'Prediction Markets Now' (Dec 2025), CFTC regulatory actions, Kalshi $22B raise (Mar 2026), D&O liability analysis"
 created: 2026-03-26
-supports:
-- The CFTC ANPRM comment record as of April 2026 contains zero filings distinguishing futarchy governance markets from event betting markets, creating a default regulatory framework that will apply gambling-use-case restrictions to governance-use-case mechanisms
-- Congressional insider trading legislation for prediction markets treats them as financial instruments not gambling strengthening DCM regulatory legitimacy
-related:
-- CFTC-licensed DCM preemption protects centralized prediction markets from state gambling law but leaves decentralized governance markets legally exposed because they cannot access the DCM licensing pathway
-- Futarchy governance markets risk regulatory capture by anti-gambling frameworks because event betting and organizational governance use cases are conflated in current policy discourse
-- Prediction markets are spectator sports while decision markets require skin in the game creating fundamentally different cold start dynamics
-- Retail mobilization against prediction markets creates asymmetric regulatory input because anti-gambling advocates dominate comment periods while governance market proponents remain silent
-reweave_edges:
-- The CFTC ANPRM comment record as of April 2026 contains zero filings distinguishing futarchy governance markets from event betting markets, creating a default regulatory framework that will apply gambling-use-case restrictions to governance-use-case mechanisms|supports|2026-04-17
-- CFTC-licensed DCM preemption protects centralized prediction markets from state gambling law but leaves decentralized governance markets legally exposed because they cannot access the DCM licensing pathway|related|2026-04-17
-- Congressional insider trading legislation for prediction markets treats them as financial instruments not gambling strengthening DCM regulatory legitimacy|supports|2026-04-18
-- Futarchy governance markets risk regulatory capture by anti-gambling frameworks because event betting and organizational governance use cases are conflated in current policy discourse|related|2026-04-18
-- Prediction markets are spectator sports while decision markets require skin in the game creating fundamentally different cold start dynamics|related|2026-04-19
-- Retail mobilization against prediction markets creates asymmetric regulatory input because anti-gambling advocates dominate comment periods while governance market proponents remain silent|related|2026-04-19
+secondary_domains: ["mechanisms", "grand-strategy"]
+supports: ["The CFTC ANPRM comment record as of April 2026 contains zero filings distinguishing futarchy governance markets from event betting markets, creating a default regulatory framework that will apply gambling-use-case restrictions to governance-use-case mechanisms", "Congressional insider trading legislation for prediction markets treats them as financial instruments not gambling strengthening DCM regulatory legitimacy"]
+related: ["CFTC-licensed DCM preemption protects centralized prediction markets from state gambling law but leaves decentralized governance markets legally exposed because they cannot access the DCM licensing pathway", "Futarchy governance markets risk regulatory capture by anti-gambling frameworks because event betting and organizational governance use cases are conflated in current policy discourse", "Prediction markets are spectator sports while decision markets require skin in the game creating fundamentally different cold start dynamics", "Retail mobilization against prediction markets creates asymmetric regulatory input because anti-gambling advocates dominate comment periods while governance market proponents remain silent", "prediction-market-regulatory-legitimacy-creates-both-opportunity-and-existential-risk-for-decision-markets", "kalshi", "polymarket-achieved-us-regulatory-legitimacy-through-qcx-acquisition-establishing-prediction-markets-as-cftc-regulated-derivatives", "polymarket", "polymarket-kalshi-duopoly-emerging-as-dominant-us-prediction-market-structure-with-complementary-regulatory-models"]
+reweave_edges: ["The CFTC ANPRM comment record as of April 2026 contains zero filings distinguishing futarchy governance markets from event betting markets, creating a default regulatory framework that will apply gambling-use-case restrictions to governance-use-case mechanisms|supports|2026-04-17", "CFTC-licensed DCM preemption protects centralized prediction markets from state gambling law but leaves decentralized governance markets legally exposed because they cannot access the DCM licensing pathway|related|2026-04-17", "Congressional insider trading legislation for prediction markets treats them as financial instruments not gambling strengthening DCM regulatory legitimacy|supports|2026-04-18", "Futarchy governance markets risk regulatory capture by anti-gambling frameworks because event betting and organizational governance use cases are conflated in current policy discourse|related|2026-04-18", "Prediction markets are spectator sports while decision markets require skin in the game creating fundamentally different cold start dynamics|related|2026-04-19", "Retail mobilization against prediction markets creates asymmetric regulatory input because anti-gambling advocates dominate comment periods while governance market proponents remain silent|related|2026-04-19"]
 ---
 
 # Prediction market regulatory legitimacy creates both opportunity and existential risk for decision markets
@@ -63,3 +51,9 @@ Relevant Notes:
 Topics:
 - domains/internet-finance/_map
 - core/mechanisms/_map
+
+## Extending Evidence
+
+**Source:** Arizona Mirror April 10 2026 federal court TRO
+
+DCM registration now provides criminal prosecution immunity through Supremacy Clause, creating a two-tier system where federally registered prediction markets have constitutional protection while unregistered governance markets (like MetaDAO) remain exposed to state gambling enforcement
