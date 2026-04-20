@@ -31,3 +31,10 @@ The 3rd Circuit ruled 2-1 in favor of Kalshi on April 7, 2026, with the 9th Circ
 **Source:** BettorsInsider, Selig testimony timing relative to 9th Circuit arguments
 
 Selig's testimony occurred the same day as 9th Circuit oral arguments (April 16, 2026), indicating the CFTC is managing simultaneous congressional and judicial pressure. The ANPRM comment deadline of April 30 creates a procedural buffer that allows the agency to defer substantive answers until after the litigation advances, suggesting the CFTC is coordinating its rulemaking timeline with the litigation calendar.
+
+
+## Supporting Evidence
+
+**Source:** NPR 2026-04-02, Trump CFTC state lawsuits
+
+The Trump administration's simultaneous lawsuits against three states (Arizona, Connecticut, Illinois) accelerates the circuit split timeline. Emergency TRO granted in Arizona on April 10, 2026 creates first federal appellate precedent opportunity. The executive branch offensive litigation strategy through coordinated multi-state suits creates faster path to circuit split than defensive case-by-case litigation would have produced.
