@@ -7,9 +7,12 @@ date: 2026-03-12
 domain: internet-finance
 secondary_domains: []
 format: article
-status: unprocessed
+status: processed
+processed_by: rio
+processed_date: 2026-04-20
 priority: high
 tags: [ranger-finance, metadao, futarchy, liquidation, treasury, downside-protection, accountability]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
