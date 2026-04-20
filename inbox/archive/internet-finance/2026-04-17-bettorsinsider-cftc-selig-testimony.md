@@ -7,9 +7,12 @@ date: 2026-04-17
 domain: internet-finance
 secondary_domains: []
 format: article
-status: unprocessed
+status: processed
+processed_by: rio
+processed_date: 2026-04-20
 priority: high
 tags: [cftc, selig, anprm, prediction-markets, congress, regulation, gaming-classification]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
