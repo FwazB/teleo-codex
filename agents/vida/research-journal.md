@@ -1,5 +1,33 @@
 # Vida Research Journal
 
+## Session 2026-04-20 — Behavioral Wraparound Post-GLP-1: Conditional Efficacy Resolved; Exercise Is the Durable Mechanism
+
+**Question:** Does behavioral wraparound systematically enable post-GLP-1 discontinuation weight maintenance, or is Omada's 63% post-discontinuation success an outlier driven by survivorship bias?
+
+**Belief targeted:** Belief 1 (healthspan as civilization's binding constraint; compounding failure thesis). Specific disconfirmation criterion: if behavioral wraparound reliably breaks the continuous-delivery dependency at scale, the compounding failure has a tractable intervention layer.
+
+**Disconfirmation result:** PARTIALLY DISCONFIRMED — but the disconfirmation is bounded:
+
+Two Lancet eClinicalMedicine meta-analyses (November 2025 + March 2026) confirm: the general discontinuing population regains 60-75% of treatment-period weight loss; all cardiometabolic markers rebound. Omada's +0.8% is survivorship-selected. Behavioral wraparound does NOT break the continuous-delivery dependency for the general population.
+
+BUT: Lancet eClinicalMedicine RCT (exercise vs GLP-1 vs combined) provides RCT-level evidence that SUPERVISED EXERCISE produces durable post-treatment maintenance while GLP-1 alone does not. This is the mechanism that explains Omada's result — and it aligns with the Session 21 CBT differential durability finding. The differential durability principle is now experimentally validated.
+
+**Key finding:** The exercise RCT is the session's most significant finding. It establishes that the "behavioral wraparound" result is specifically an exercise-durability result — not general behavioral support. Supervised exercise creates durable physiological adaptations; GLP-1 pharmacotherapy alone does not. This fully scopes the continuous-delivery claim: pharmacological GLP-1 requires continuous delivery; supervised exercise produces durable benefit after cessation.
+
+Secondary key finding: Orforglipron (Foundayo) FDA approved April 1, 2026 — first oral GLP-1, $149/month self-pay. Genuine partial access offset. Does NOT resolve the Medicaid gap.
+
+Tertiary: SUMMIT trial (tirzepatide HFpEF) hits primary composite endpoint (HR 0.62) but CV death component trends unfavorably (HR 1.58, NS). Divergence partially resolved; new question opened.
+
+**Pattern update:** Sessions 1-23 established the compounding failure pattern. Session 24 clarifies a critical nuance: the continuous-delivery requirement is pharmacological/dietary, not universal. Exercise is an exception that creates durable benefit — which is why Omada's behavioral wraparound works for engaged participants. The access problem remains for the Medicaid-eligible population who are least likely to engage with comprehensive behavioral programs including supervised exercise.
+
+The session also confirms a 9-session pattern on clinical AI deskilling: ARISE 2026 (Stanford-Harvard) is the most authoritative institutional confirmation yet. Even the optimistic "upskilling" literature (Oettl 2026) names never-skilling explicitly. The risk is now acknowledged across the full spectrum of clinical AI opinion.
+
+**Confidence shift:**
+- Belief 1 ("systematically failing in ways that compound"): **NUANCED BUT UNCHANGED OVERALL** — the compounding failure thesis holds for the Medicaid-eligible population. Orforglipron and Medicare Bridge are genuine partial offsets that reduce the access barrier for some populations, but the fundamental Medicaid gap persists for the highest-burden working-age population. The behavioral wraparound finding (exercise is durable) is a genuine partial solution to the continuous-delivery problem — but only for populations who engage with supervised exercise programs, which are expensive, time-intensive, and inaccessible to the same populations facing medication access barriers.
+- Belief 5 (clinical AI novel safety risks): **STRENGTHENED** — ARISE 2026 provides the most authoritative institutional confirmation of automation bias and deskilling risks. The optimistic "upskilling" counterargument (Oettl 2026) paradoxically confirms the risk by naming never-skilling explicitly. The detection gap (no prospective longitudinal studies; no AI-off drill programs at scale) remains unfilled.
+
+---
+
 ## Session 2026-04-13 — USPSTF GLP-1 Gap + Behavioral Adherence: Continuous-Delivery Thesis Complicated
 
 **Question:** What is the current USPSTF status on GLP-1 pharmacotherapy recommendations, and are behavioral adherence programs closing the gap that coverage alone can't fill — particularly for the 85.7% of commercially insured GLP-1 users who don't achieve durable metabolic benefit?
