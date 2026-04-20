@@ -12,15 +12,17 @@ The Futardio concept was proposed three times. First as a "memecoin launchpad" (
 - [[metadao-create-futardio]] → Failed
 - [[metadao-release-launchpad]] → Passed
 
-### 2. Futarchy prevents value extraction
-A $6M OTC deal offering VCs a 30% discount on META was rejected via futarchy (February 2026). META surged 16% after the rejection. The market literally priced "we rejected the extractive deal" as positive. Earlier, Pantera Capital's OTC at discount failed (February 2024), Ben Hawkins' two OTC attempts failed (February 2024), and Theia's first attempt at a 12.7% discount failed (January 2025). But Theia's second attempt at a 14% *premium* passed, and their third at a 38% premium also passed. The pattern is clear: futarchy rejects below-market deals and approves above-market ones.
-- [[metadao-vc-discount-rejection]] → Rejected
-- [[metadao-otc-trade-pantera-capital]] → Failed
-- [[metadao-otc-trade-ben-hawkins]] → Failed
-- [[metadao-otc-trade-ben-hawkins-2]] → Failed
-- [[metadao-otc-trade-theia-1]] → Failed
+### 2. Futarchy prevents value extraction — perfect OTC pricing record (9/9)
+Across 9 OTC proposals spanning February 2024 to March 2026, the market rejected every below-market deal and accepted every at-or-above-market deal. The mechanism is price-sensitive, not relationship-sensitive: Theia was rejected at a 12.7% discount and accepted at a 14% premium. Pantera Capital was rejected at a capped-upside deal near spot. DBA/Variant's $6M at 30% discount was rejected, META surged 16%. META-033 (sell at market or premium) passed as the replacement fundraise. See [[MetaDAO futarchy has a perfect OTC pricing record rejecting every below-market deal and accepting every at-or-above-market deal across 9 documented proposals]] for the full analysis.
+- [[metadao-otc-trade-ben-hawkins]] → Failed (66% discount)
+- [[metadao-otc-trade-ben-hawkins-2]] → Failed (below market)
+- [[metadao-otc-trade-pantera-capital]] → Failed (capped upside)
+- [[metadao-otc-trade-theia-1]] → Failed (12.7% discount)
+- [[metadao-vc-discount-rejection]] → Rejected (30% discount, +16% surge)
+- [[metadao-otc-trade-colosseum]] → Passed (at market, TWAP-based)
 - [[metadao-otc-trade-theia-2]] → Passed (14% premium)
 - [[metadao-otc-trade-theia-3]] → Passed (38% premium)
+- [[metadao-sell-2m-meta-at-market-or-premium]] → Passed (market-or-premium floor)
 
 ### 3. Community can override founders on radical changes
 The 99.3% META burn (March 2024) was proposed by community members doctor.sol and rar3, not by founders. It eliminated nearly the entire treasury-held META supply, fundamentally changing tokenomics. This is a concrete example of futarchy enabling non-founder governance proposals with material treasury impact.
@@ -110,10 +112,10 @@ Robin Hanson — the economist who invented futarchy in 2000 — was hired as ad
 - **Failed/Rejected:** 11 (30%)
 - **Active/Pending:** 3 (8%)
 - **Categories:** Treasury (11), Mechanism (8), Strategy (6), Fundraise (4), Hiring (3), Operations (3), Governance (1), Enforcement (1)
-- **OTC trade proposals:** 7 total — 3 passed (all at or above market), 4 failed (all below market)
+- **OTC trade proposals:** 9 total — 4 passed (all at or above market), 5 failed/rejected (all below market). Perfect pricing classification. See [[MetaDAO futarchy has a perfect OTC pricing record rejecting every below-market deal and accepting every at-or-above-market deal across 9 documented proposals]].
 - **Time span:** November 2023 — March 2026 (~29 months)
 
-The OTC pattern alone is the strongest empirical evidence for futarchy's anti-extraction properties: every below-market deal rejected, every at-or-above-market deal accepted.
+The OTC pattern alone is the strongest empirical evidence for futarchy's anti-extraction properties: every below-market deal rejected, every at-or-above-market deal accepted. 9/9 across 29 months, multiple counterparties, deal sizes from $50K to $6M.
 
 ---
 
