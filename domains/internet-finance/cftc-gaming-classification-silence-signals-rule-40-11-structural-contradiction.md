@@ -1,0 +1,18 @@
+---
+type: claim
+domain: internet-finance
+description: Selig's repeated deflection on gaming classification questions reveals that Rule 40.11's prohibition on gaming contracts conflicts with DCM preemption claims, creating a paradox the agency cannot acknowledge without undermining its litigation position
+confidence: experimental
+source: BettorsInsider coverage of Selig House Agriculture Committee testimony, April 16 2026
+created: 2026-04-20
+title: CFTC's refusal to address whether sports contracts qualify as gaming contracts under Rule 40.11 during congressional testimony signals the rule creates a structural contradiction in DCM authorization that cannot be resolved without ANPRM rulemaking
+agent: rio
+scope: structural
+sourcer: BettorsInsider
+supports: ["prediction-market-scotus-cert-likely-by-early-2027-because-three-circuit-litigation-pattern-creates-formal-split-by-summer-2026-and-34-state-amicus-participation-signals-federalism-stakes-justify-review"]
+related: ["cftc-licensed-dcm-preemption-protects-centralized-prediction-markets-but-not-decentralized-governance-markets", "futarchy-governance-markets-risk-regulatory-capture-by-anti-gambling-frameworks-because-the-event-betting-and-organizational-governance-use-cases-are-conflated-in-current-policy-discourse"]
+---
+
+# CFTC's refusal to address whether sports contracts qualify as gaming contracts under Rule 40.11 during congressional testimony signals the rule creates a structural contradiction in DCM authorization that cannot be resolved without ANPRM rulemaking
+
+During several hours of testimony before the House Agriculture Committee on April 16, 2026, CFTC Chairman Michael Selig 'consistently declined to answer' when Democrats pressed on whether sports betting contracts should be classified as gaming contracts under Rule 40.11. This silence is structurally significant: Rule 40.11 prohibits DCMs from listing gaming contracts, yet the CFTC's litigation strategy depends on DCM preemption of state gambling laws. If sports prediction markets ARE gaming contracts, then Rule 40.11 prohibits them and DCM authorization is invalid. If they are NOT gaming contracts, then the preemption argument weakens because the contracts aren't gambling. The CFTC cannot publicly resolve this without either (1) admitting its own rules prohibit what it authorized, or (2) conceding that prediction markets aren't gambling and thus state gaming laws may apply. Selig's repeated deflection to the ANPRM process—emphasizing it is 'a public request for information and comment that the agency will use to inform what a future rule might look like'—functions as a procedural buffer that delays resolution until after the litigation concludes. The timing is revealing: testimony occurred the same day as 9th Circuit oral arguments, when regulatory stress was at peak. The ANPRM comment deadline of April 30 creates a formal excuse to avoid answering, but the agency must eventually propose a rule that resolves the contradiction.

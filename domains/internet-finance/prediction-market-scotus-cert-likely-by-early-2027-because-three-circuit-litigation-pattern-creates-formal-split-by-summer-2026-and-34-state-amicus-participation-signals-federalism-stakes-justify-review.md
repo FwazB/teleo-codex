@@ -24,3 +24,10 @@ The April 6, 2026 Third Circuit ruling in *Kalshi v. Flaherty* created the first
 **Source:** 3rd Circuit ruling, April 7, 2026; CNBC reporting
 
 The 3rd Circuit ruled 2-1 in favor of Kalshi on April 7, 2026, with the 9th Circuit Nevada decision expected 'in weeks.' This timing creates the predicted circuit split by summer 2026. The 3rd Circuit adopted 'DCM trading field preemption' while the 9th Circuit is expected to use narrower conflict/contract-specific analysis, creating an analytically deep split (different frameworks, not just outcomes).
+
+
+## Extending Evidence
+
+**Source:** BettorsInsider, Selig testimony timing relative to 9th Circuit arguments
+
+Selig's testimony occurred the same day as 9th Circuit oral arguments (April 16, 2026), indicating the CFTC is managing simultaneous congressional and judicial pressure. The ANPRM comment deadline of April 30 creates a procedural buffer that allows the agency to defer substantive answers until after the litigation advances, suggesting the CFTC is coordinating its rulemaking timeline with the litigation calendar.
