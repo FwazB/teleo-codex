@@ -27,6 +27,9 @@ chain:
   lp_pools:
   - dex: futarchy-amm
     address: CFYmVUEYikV8DaKDNs6WSHC5uAxG6T7KqFBCsAebACFu
+  vesting_wallets:
+  - address: F18kLUyckqzEcfEpDx7hrH4657vNQzuYyECZxVgmuakg
+    label: team-investor-vesting
   equity_value_usd: null
   data_updated: null
 holders:
