@@ -27,6 +27,8 @@ chain:
   lp_pools:
   - dex: futarchy-amm
     address: 6FRXzTe3HajL8Fwmmkupp8g3y3wn3g3QEjj8sABndre3
+  vesting_wallets:
+  - BAKbJz4m8ZXMUcH4pYCByhbDzrxhUdGVZRSRMDDZ9Jxr
   equity_value_usd: null
   data_updated: null
 holders: []

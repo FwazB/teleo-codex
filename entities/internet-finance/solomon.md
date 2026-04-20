@@ -31,6 +31,8 @@ chain:
     address: o5rJFXSKTsuws58rBMNPG8jdKdnY4Z7ouU29dyohE4g
   - dex: meteora
     address: ASJ37krwSJ7eea7Yn6JkgrxjtymVfZkmUDsybdxELx5s
+  vesting_wallets:
+  - Bo24B7DDVtpa9VxZ4LN8FrAT7TM3cgkri41a5GjFg5Dk
   equity_value_usd: null
   data_updated: null
 holders: []
