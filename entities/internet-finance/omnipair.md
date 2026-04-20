@@ -28,6 +28,8 @@ chain:
   treasury_multisig: "8s6Jdoh7tgUqmU3D2EmpNJHSvuN5U4NybpLAdsiMitwB"
   treasury_multisig_usd: null
   lp_pools:
+    - dex: futarchy-amm
+      address: "s45fTDhkzKPMFbNmUXA3bJNdF92z5cbVvHdY8LpznWQ"
     - dex: meteora
       address: "BiNnErm2VDkbKGiABj9ZRUjybz879NhH2heeWE7m5M6d"
     - dex: meteora
