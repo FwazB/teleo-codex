@@ -675,3 +675,38 @@ CLAIM CANDIDATE: "Futarchy's coordination function (trustless joint ownership) i
 **Cross-session pattern update (20 sessions):**
 18. NEW S20: *Political patronage vs. mechanism design as regulatory defensibility mechanisms* — the current federal preemption wins are achieved through political alignment rather than mechanism quality; this creates administration-change risk that Belief #6 (in its original form) didn't model. The belief survives with scope: mechanism design creates *legal argument* for defensibility; political alignment is currently executing that argument in ways that are contingent rather than durable.
 19. NEW S20: *Rasmont separability argument* — futarchy's coordination function (trustless ownership decision-making) is separable from its information quality function (conditional market accuracy). The core rebuttal to Rasmont exists in this separability. Needs formal KB claim development.
+
+## Session 2026-04-20 (Session 22)
+
+**Question:** Does futarchy-governed capital allocation produce demonstrably better outcomes than traditional investment mechanisms? What is MetaDAO's actual ICO portfolio performance, and is there evidence of selection alpha vs. market beta?
+
+**Belief targeted:** Belief #3 (futarchy solves trustless joint ownership) — specifically whether prediction market governance produces better capital allocation decisions than alternative mechanisms. The corollary disconfirmation: does the MetaDAO ICO portfolio demonstrate outperformance, or does it reflect power-law dynamics indistinguishable from seed VC?
+
+**Disconfirmation result:** PARTIAL — the 5/9 finding. Pine Analytics (the primary MetaDAO bull case source) reveals that 5 of 9 MetaDAO ICO-backed projects are DOWN from ICO price, while 3 are up. The "194% portfolio return" is an equal-weighted headline driven by 3 outliers — mathematically identical to power-law seed VC outcomes. No benchmark against comparable non-futarchy Solana launches exists. Absence of benchmark data is the finding: the futarchy community is not publishing comparison studies. The claim that futarchy selects better than alternatives remains empirically unsubstantiated.
+
+**BUT**: Belief #3 received a major evidentiary boost this session. Ranger Finance's March 2026 futarchy-governed liquidation is the FIRST documented case of the downside protection mechanism working in practice. $5.04M returned to token holders via futarchy decision markets — no litigation, no centralized intervention required. This is what "trustless joint ownership" means in action.
+
+**Key findings:**
+1. **CFTC sues 3 states + Arizona TRO (April 10):** Supremacy Clause blocks state criminal prosecution of DCM-registered prediction markets. This is the strongest regulatory protection mechanism found to date. Qualitatively changes Belief #6 — federal executive is now aggressively prosecuting the preemption thesis in courts, not just rulemaking. However: scope limitation remains — MetaDAO (on-chain, not a DCM) is NOT protected by this mechanism.
+2. **Circuit split structure now clear:** 3rd Circuit uses field preemption (DCM status preempts all state law); 9th Circuit appears to use authorization preemption (does DCM authorization extend to gaming contracts?). These are analytically distinct frameworks — the circuit split is deeper than previously understood. SCOTUS trajectory now public; 2027 timeline is baseline.
+3. **P2P.me cross-platform attack vector (new):** Futarchy's internal manipulation resistance (arbitrage protection in conditional markets) does NOT protect against insiders using correlated EXTERNAL prediction markets (Polymarket) with MNPI. P2P.me bet $20K on its own ICO outcome on Polymarket 10 days before public launch. This is a genuine new attack vector — scope the manipulation-resistance claim accordingly.
+4. **Ranger Finance liquidation:** First empirical validation of downside protection. Futarchy mechanism successfully forced project accountability and returned capital.
+5. **9th Circuit merits ruling still pending:** The Nevada Independent story was about a stay/procedural ruling, not the merits. Fortune (April 20) confirms merits decision expected "in weeks."
+
+**Pattern update:**
+- CONFIRMED: "Political patronage vs. mechanism design" (Pattern 18, Session 20). The CFTC state lawsuits are Trump administration policy — politically contingent, not structurally durable. Adds a temporal scope qualifier to Belief #6 that's now empirically concrete.
+- NEW: "Cross-platform manipulation gap" — Futarchy's manipulation resistance is scoped to internal conditional markets. External correlated markets (Polymarket) allow insider extraction without triggering futarchy's arbitrage defense. This is a genuine gap in the mechanism design, not just a fraud case.
+- NEW: "Selection quality vs. distribution quality" — MetaDAO's ICO results (5/9 down, 3 big winners) suggest futarchy may be better at DISTRIBUTING capital fairly (no rug pulls, unruggable ICO structure) than SELECTING better projects. The downside protection (Ranger) and fair distribution are what's validated; the "better selection" claim needs benchmark data.
+
+**Confidence shifts:**
+- **Belief #3 (futarchy solves trustless joint ownership):** STRONGER. Ranger Finance liquidation is real-world validation of the core mechanism. But complicates: P2P.me shows cross-platform manipulation is possible.
+- **Belief #6 (regulatory defensibility through mechanism design):** STRONGER on the structural/legal front (CFTC litigation + Arizona TRO), but the scope limitation is sharpened: protection applies only to DCM-registered platforms. MetaDAO's on-chain futarchy gets none of this protection directly. Net: the Belief holds for regulated prediction markets more strongly than previously assessed; on-chain futarchy's defensibility is unchanged.
+- **Belief #2 (markets beat votes):** COMPLICATION added. Cross-platform manipulation (P2P.me) introduces an information asymmetry attack vector that futarchy's design assumes away. The scope qualifier: manipulation resistance applies to the internal market; external correlated markets create an exploitable gap.
+
+**Sources archived:** 10 (Nevada Independent 9th Circuit stay; Fortune SCOTUS trajectory; CFTC sues AZ/CT/IL; Arizona TRO blocks criminal prosecution; NPR Trump administration political framing; Pine Analytics 194% return deconstruction; Decrypt P2P.me/Polymarket; Phemex Ranger Finance liquidation; BettorsInsider Selig testimony; MindCast AI 9th Circuit analysis)
+
+**Tweet feeds:** Empty 22nd consecutive session. All research via web search + targeted fetches.
+
+**Cross-session pattern update (22 sessions):**
+20. NEW S22: *Cross-platform manipulation gap* — futarchy's internal arbitrage defense doesn't protect against insiders using correlated external markets (Polymarket) with MNPI to extract value before futarchy conditional markets price in the information.
+21. NEW S22: *Selection quality vs. distribution quality distinction* — MetaDAO evidence validates fair capital distribution (unruggable ICOs, downside protection via Ranger) more than selection quality (5/9 projects down, no benchmark comparison exists). These are separable claims requiring different evidence.
