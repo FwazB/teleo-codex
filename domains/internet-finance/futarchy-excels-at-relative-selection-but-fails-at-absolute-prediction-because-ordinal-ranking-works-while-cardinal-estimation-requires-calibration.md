@@ -1,19 +1,14 @@
 ---
 type: claim
 domain: internet-finance
-secondary_domains: [collective-intelligence]
-description: "Optimism's futarchy experiment outperformed traditional grants by $32.5M TVL but overshot magnitude predictions by 8x, revealing mechanism's strength is comparative ranking not absolute forecasting"
+description: Optimism's futarchy experiment outperformed traditional grants by $32.5M TVL but overshot magnitude predictions by 8x, revealing mechanism's strength is comparative ranking not absolute forecasting
 confidence: experimental
-source: "Optimism Futarchy v1 Preliminary Findings (2025-06-12), 21-day experiment with 430 forecasters"
+source: Optimism Futarchy v1 Preliminary Findings (2025-06-12), 21-day experiment with 430 forecasters
 created: 2025-06-12
-depends_on:
-- MetaDAOs futarchy implementation shows limited trading volume in uncontested decisions.md
-related:
-- futarchy variance creates portfolio problem because mechanism selects both top performers and worst performers simultaneously
-- play money futarchy attracts participation but produces uncalibrated predictions because absence of downside risk removes selection pressure
-reweave_edges:
-- futarchy variance creates portfolio problem because mechanism selects both top performers and worst performers simultaneously|related|2026-04-18
-- play money futarchy attracts participation but produces uncalibrated predictions because absence of downside risk removes selection pressure|related|2026-04-19
+secondary_domains: ["collective-intelligence"]
+depends_on: ["MetaDAOs futarchy implementation shows limited trading volume in uncontested decisions.md"]
+related: ["futarchy variance creates portfolio problem because mechanism selects both top performers and worst performers simultaneously", "play money futarchy attracts participation but produces uncalibrated predictions because absence of downside risk removes selection pressure", "futarchy-excels-at-relative-selection-but-fails-at-absolute-prediction-because-ordinal-ranking-works-while-cardinal-estimation-requires-calibration", "futarchy-variance-creates-portfolio-problem-because-mechanism-selects-both-top-performers-and-worst-performers-simultaneously", "play-money-futarchy-attracts-participation-but-produces-uncalibrated-predictions-because-absence-of-downside-risk-removes-selection-pressure", "speculative markets aggregate information through incentive and selection effects not wisdom of crowds", "domain-expertise-loses-to-trading-skill-in-futarchy-markets-because-prediction-accuracy-requires-calibration-not-just-knowledge"]
+reweave_edges: ["futarchy variance creates portfolio problem because mechanism selects both top performers and worst performers simultaneously|related|2026-04-18", "play money futarchy attracts participation but produces uncalibrated predictions because absence of downside risk removes selection pressure|related|2026-04-19"]
 ---
 
 # Futarchy excels at relative selection but fails at absolute prediction because ordinal ranking works while cardinal estimation requires calibration
@@ -88,3 +83,9 @@ Relevant Notes:
 Topics:
 - domains/internet-finance/_map
 - foundations/collective-intelligence/_map
+
+## Challenging Evidence
+
+**Source:** Pine Analytics MetaDAO portfolio analysis, April 2026
+
+The 5-of-9 failure rate in MetaDAO ICOs challenges whether futarchy even excels at relative selection. Without a benchmark against comparable non-futarchy Solana launches over the same October 2025-April 2026 period, the 194% return is uninterpretable—it could be worse than, equal to, or better than the market baseline.
