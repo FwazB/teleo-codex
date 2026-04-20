@@ -960,3 +960,43 @@ For the dual-use question: linear concept vector monitoring (Beaglehole et al., 
 - B3 (alignment must be continuous): SLIGHTLY STRONGER. The ERI prediction implies that even behavioral alignment evaluations aren't one-shot — they require continuous updating as capability advances past the ERI threshold.
 
 **Data pipeline note:** Tweet feed empty for fifth consecutive session. Research conducted entirely from prior archived sources (Sessions 25-28). Five consecutive synthesis-only sessions suggests a systematic data pipeline issue, not genuine null signal from the AI safety community. This is a second-order B1 signal: monitoring the degree to which the problem is being treated is itself degrading.
+
+## Session 2026-04-20 (Session 30)
+
+**Question:** Can the three pending synthesis threads (ERI threshold, monitoring precision hierarchy, Beaglehole×SCAV divergence) be unified into a coherent theory of verification collapse — and does the unified picture constitute a novel structural claim about the relationship between capability scaling and alignment monitoring?
+
+**Belief targeted:** B4 ("Verification degrades faster than capability grows") — specifically whether trajectory geometry monitoring constitutes a structural escape from capability-scaling degradation. This was the disconfirmation search: if trajectory monitoring provides a genuine structural escape (not just a delay), B4 needs qualification.
+
+**Disconfirmation result:** B4 holds without qualification. The search for structural escape via trajectory geometry monitoring found no such evidence — no peer-reviewed adversarial robustness testing of trajectory monitoring exists, and the theoretical analysis (Session 29) shows it delays rather than escapes the dual-use problem. However, the session identified the hardware TEE escape hypothesis as the one remaining theoretical structural escape candidate — and as an unresolved open question, not a confirmed escape.
+
+**Key finding:** The three pending threads unify into a single structural dynamic — the **Capability-Coupled Dual-Use Principle:** As capability scales, the tools used to verify alignment improve AND the ability to defeat those verification tools improves proportionally. This coupling is because monitoring and evasion use the SAME underlying capability: understanding alignment-relevant model internals. Specific structure:
+- Level 1 (SAE feature monitoring): monitoring vector = attack vector (CFA²); no capability delay
+- Level 2 (linear concept direction): monitoring vector = attack vector (SCAV, 99.14% success); minimal delay
+- Level 3 (trajectory geometry): monitoring requires perturbing entire computation path; estimated 1-2 adversarial capability generation delay
+- Behavioral scheming evaluation (ERI): estimated 18-36 month runway (1.5-2 RL capability steps from September 2025 frontier)
+
+The Beaglehole × SCAV divergence is the most concrete manifestation: Science 2026 monitoring paper and NeurIPS 2024 attack paper use identical technical primitives; their authors' communities haven't integrated findings despite 18-month overlap. This is a documented community silo failure with operational consequences.
+
+**Archives created:** Four synthesis archives filed to `inbox/queue/`:
+1. Beaglehole×SCAV divergence formal proposal (divergence draft + claim extraction plan)
+2. Monitoring precision hierarchy structural vs. contingent analysis (claim candidate at 'experimental')
+3. ERI threshold quantitative derivation (claim candidate at 'speculative')
+4. Unified verification collapse synthesis (synthesis claim at 'experimental')
+
+**Cascade items processed:** Four cascade notifications from 2026-04-14 to 2026-04-19:
+- Alignment tax claim updated (Taylor/soldiering analogy) → strengthens B1 and B2, not a challenge
+- AI alignment as coordination problem claim modified → incorporates Friederich (2026) independent confirmation → strengthens B2
+- Arrow's impossibility + no-research-group gap + continuous alignment claims modified → all enrichments → no belief cascade needed
+
+**Pattern update:**
+- The "capability-coupled dual-use" framing is new. Previous sessions discussed dual-use at each level individually; this session recognized the underlying structural property that unifies all three levels.
+- The Beaglehole × SCAV community silo failure is the most operationally urgent finding pending extraction. If organizations adopt Beaglehole-style monitoring without reading SCAV, they improve security against naive attackers while creating attack infrastructure for adversarially-sophisticated ones.
+- This is the sixth consecutive synthesis session. The tweet data pipeline is confirmed unavailable for ~6 weeks. The synthesis arc (Sessions 25-30) has been productive despite this — integrating material from Sessions 21-25 into extractable claims — but future sessions need new empirical material when the pipeline restores.
+
+**Confidence shift:**
+- B4 (Verification degrades faster than capability grows): UNCHANGED in direction, REFINED in structure. The "capability-coupled dual-use" principle provides the most precise mechanistic account yet of HOW B4 operates at the monitoring level. The coupling principle is the structural mechanism; the monitoring hierarchy is its quantitative expression; ERI is its behavioral evaluation instantiation.
+- B1 (AI alignment greatest outstanding problem, not being treated as such): UNCHANGED. Cascade analysis confirms strengthening evidence for the race-to-the-bottom dynamic (alignment tax updated with Taylor/soldiering analogy). No new disconfirmation evidence found.
+- All other beliefs: UNCHANGED.
+
+**Cross-session pattern (30 sessions):** Sessions 1-6: theoretical foundation. Sessions 7-20: governance failure stack complete. Sessions 21-25: verification failure landscape — behavioral, interpretability, institutional. Sessions 26-29: monitoring precision hierarchy assembled (SAE → direction → trajectory). Session 30: synthesis complete — unified capability-coupled dual-use principle, with ERI providing the behavioral evaluation timeline and monitoring hierarchy providing the monitoring timeline. The constructive open question from Session 21 ("what architecture could operate under these constraints?") now has a more precise answer: hardware-enforced private monitoring + SPAR-style representation-level evaluation infrastructure, ideally before ERI occurs (~2026-2028 window). The window exists but is not being treated as such (B1).
+
