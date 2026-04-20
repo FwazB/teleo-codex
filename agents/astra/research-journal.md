@@ -4,6 +4,32 @@ Cross-session pattern tracker. Review after 5+ sessions for convergent observati
 
 ---
 
+## Session 2026-04-20
+**Question:** What specific Starship reuse economics close the $600/kg → $500/kg gap needed to activate orbital data center cost competitiveness — and does this gap analysis expose structural weaknesses in Belief 2's "each 10x drop activates a new industry" thesis?
+
+**Belief targeted:** Belief 2 — "Launch cost is the keystone variable, and chemical rockets are the bootstrapping tool." Disconfirmation path: if $500/kg ODC threshold is structurally unreachable within the chemical rocket paradigm, the prior session's validation was premature.
+
+**Disconfirmation result:** NOT FALSIFIED. The $500/kg threshold is structurally achievable via normal Starship reuse scaling (8-12 flights/booster), consistent with Falcon 9 learning curve precedent, within ~2-3 years of mature commercial operations. No structural barrier found. However, a precision update is warranted: the "10x drop activates a new industry" framing applies cleanly to single-gating industries (Starlink, EO) but oversimplifies compound-gating industries (ODC, ZBLAN, cislunar propellant networks) where launch cost is necessary but not sufficient. The ODC case requires four concurrent conditions to clear — launch cost is just the first and most visible.
+
+**Key finding:** The $600/kg → $500/kg gap is dominated by vehicle amortization, not refurbishment cost. Moving from 4-6 flights/booster (estimated early commercial ops) to 8-12 flights/booster reduces amortized vehicle cost by the required $15-22M/flight. Refurbishment learning (Falcon 9 precedent: 80-90% cost reduction over 5-6 years) contributes ~25% of the needed gap closure. The dominant lever is simply flying more.
+
+**Secondary finding:** SpaceX's pricing behavior on Falcon 9 shows the company extracts margin rather than immediately passing cost reductions to customers — prices held ~$62-67M/flight for years while cost floors dropped. The $500/kg threshold for ODC activation requires SpaceX to actually price near cost floor, which may require competitive pressure rather than just technical achievement. This adds 1-3 years of uncertainty to the ODC activation timeline.
+
+**Tertiary finding:** Pattern 13 (spectrum reservation overclaiming) confirmed with Starlink precedent. Starlink filed for ~42,000 satellites; deployed ~7,000 by mid-2025 (6:1 ratio). Applying to SpaceX's 1M ODC satellite filing: realistic deployment ~167,000 — still physically impossible in total LEO capacity. Filing is almost certainly a spectrum/orbital reservation play.
+
+**Information gap:** Tweet feed was empty this session. NG-3 (April 16 launch) outcome unknown. This is the most important unresolved binary event in active threads.
+
+**Pattern update:**
+- **Pattern 2 (Institutional Timelines Slipping):** UNCONFIRMED this session — no new data. NG-3 outcome unknown. Next session must resolve.
+- **Pattern 11 (ODC sector):** Gate 1a status MAINTAINED — no new evidence in either direction. Compound-gating analysis adds precision: even at Gate 1b (economic viability), the ODC activation requires non-launch conditions to clear, potentially delaying commercial formation to 2030-2032.
+- **Pattern 13 (Spectrum Reservation Overclaiming):** UPGRADED from "candidate" to CONFIRMED. Starlink 6:1 filing-to-deployment ratio provides the historical precedent. Pattern is real and systematic.
+
+**Confidence shift:**
+- Belief 2 (launch cost keystone): STABLE — prior session strengthened it; this session adds precision (compound-gating nuance) without weakening the core claim. The $500/kg threshold is reachable; the timeline question adds uncertainty.
+- Belief 7 (single-player SpaceX dependency): SLIGHTLY STRENGTHENED — NG-3 outcome unknown but Blue Origin's Project Sunrise arithmetic remains implausible regardless. The US competitive hedge for SpaceX dependency remains weak.
+
+---
+
 ## Session 2026-04-14
 
 **Question:** What is the actual TRL of in-orbit computing hardware — can radiation hardening, thermal management, and power density support the orbital data center thesis at any meaningful scale?
