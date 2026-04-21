@@ -7,10 +7,13 @@ date: 2026-03-25
 domain: entertainment
 secondary_domains: [internet-finance]
 format: official-document
-status: unprocessed
+status: processed
+processed_by: clay
+processed_date: 2026-04-21
 priority: medium
 tags: [Beast-Industries, MrBeast, Step, Senate, Warren, regulatory, crypto, fintech, teen-banking, Evolve-Bank]
 flagged_for_rio: ["Regulatory risk for creator-owned fintech — Evolve Bank AML exposure is the specific risk vector"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
