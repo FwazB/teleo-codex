@@ -5,6 +5,10 @@ description: "Market rejection of liquidity solution despite stated liquidity cr
 confidence: experimental
 source: "MetaDAO Proposal 8 failure, 2024-02-18 to 2024-02-24"
 created: 2026-03-11
+related:
+- MetaDAO futarchy has a perfect OTC pricing record rejecting every below market deal and accepting every at or above market deal across 9 documented proposals
+reweave_edges:
+- MetaDAO futarchy has a perfect OTC pricing record rejecting every below market deal and accepting every at or above market deal across 9 documented proposals|related|2026-04-21
 ---
 
 # Futarchy markets can reject solutions to acknowledged problems when the proposed solution creates worse second-order effects than the problem it solves
