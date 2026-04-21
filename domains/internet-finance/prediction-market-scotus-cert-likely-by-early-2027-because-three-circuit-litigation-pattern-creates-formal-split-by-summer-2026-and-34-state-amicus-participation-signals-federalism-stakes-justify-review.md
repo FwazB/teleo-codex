@@ -52,3 +52,10 @@ Bloomberg Law reports April 16, 2026 Ninth Circuit oral arguments showed all thr
 **Source:** ProphetX CFTC ANPRM comments, April 2026
 
 ProphetX's Section 4(c) proposal represents a regulatory hedge against adverse SCOTUS ruling. If the Court rejects field preemption, Section 4(c) provides an alternative authorization pathway that doesn't depend on the preemption doctrine. This suggests sophisticated operators are preparing for multiple legal outcomes.
+
+
+## Supporting Evidence
+
+**Source:** Bloomberg Law, April 17, 2026
+
+Bloomberg Law reports April 16, 2026 Ninth Circuit oral arguments showed all three Trump-appointed judges (Nelson, Bade, Lee) displaying marked skepticism toward prediction markets and CFTC preemption arguments. Judge Nelson focused on Rule 40.11 structural contradiction: CFTC regulations prohibit DCMs from listing gaming contracts unless CFTC grants exception. Legal observers at argument consensus: panel likely to rule for Nevada. Combined with Third Circuit's April 6 ruling for Kalshi (2-1 preliminary injunction for federal preemption), creates confirmed circuit split. Fortune (April 20) describes case as 'hurtling toward the Supreme Court.' This is the merits appeal, not the February 2026 administrative stay.

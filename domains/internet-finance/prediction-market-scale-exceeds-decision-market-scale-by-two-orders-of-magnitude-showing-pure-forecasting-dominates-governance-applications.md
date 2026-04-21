@@ -1,17 +1,14 @@
 ---
 type: claim
 domain: internet-finance
-secondary_domains: [grand-strategy]
-description: "Polymarket's $1B+ weekly volume versus MetaDAO's $57.3M total AUF shows prediction markets are 100x larger than decision markets, indicating forecasting has stronger product-market fit than governance"
+description: Polymarket's $1B+ weekly volume versus MetaDAO's $57.3M total AUF shows prediction markets are 100x larger than decision markets, indicating forecasting has stronger product-market fit than governance
 confidence: likely
-source: "Multiple sources (PYMNTS, CoinDesk, Crowdfund Insider, TheBulldog.law), January 2026; MetaDAO data"
+source: Multiple sources (PYMNTS, CoinDesk, Crowdfund Insider, TheBulldog.law), January 2026; MetaDAO data
 created: 2026-03-11
-related:
-- solana-defi-will-overtake-hyperliquid-within-two-years-through-composability-advantage-compounding
-reweave_edges:
-- solana-defi-will-overtake-hyperliquid-within-two-years-through-composability-advantage-compounding|related|2026-04-19
-sourced_from:
-- inbox/archive/internet-finance/2026-01-20-polymarket-cftc-approval-qcx-acquisition.md
+secondary_domains: ["grand-strategy"]
+related: ["solana-defi-will-overtake-hyperliquid-within-two-years-through-composability-advantage-compounding", "prediction-market-scale-exceeds-decision-market-scale-by-two-orders-of-magnitude-showing-pure-forecasting-dominates-governance-applications", "Polymarket vindicated prediction markets over polling in 2024 US election", "prediction-market-growth-builds-infrastructure-for-decision-markets-but-conversion-is-not-happening", "MetaDAOs futarchy implementation shows limited trading volume in uncontested decisions"]
+reweave_edges: ["solana-defi-will-overtake-hyperliquid-within-two-years-through-composability-advantage-compounding|related|2026-04-19"]
+sourced_from: ["inbox/archive/internet-finance/2026-01-20-polymarket-cftc-approval-qcx-acquisition.md"]
 ---
 
 # Prediction market scale exceeds decision market scale by two orders of magnitude showing pure forecasting dominates governance applications
@@ -58,3 +55,9 @@ The scale gap has widened dramatically since the original claim. February 2026 c
 Topics:
 - domains/internet-finance/_map
 - core/mechanisms/_map
+
+## Extending Evidence
+
+**Source:** Bloomberg Law, April 17, 2026
+
+Total prediction market trading volume exceeded $6.5 billion in first two weeks of April 2026. The Masters golf market alone reached $460M. This represents massive acceleration from prior scale estimates and demonstrates prediction markets are growing faster than regulatory certainty timeline, creating mismatch between market size and regulatory durability.
