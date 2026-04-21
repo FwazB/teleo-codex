@@ -59,3 +59,10 @@ Topics:
 **Source:** Bloomberg Law, April 17, 2026
 
 Nevada characterized sports event contracts as functionally identical to sportsbooks in Ninth Circuit arguments. The Masters golf market alone reached $460M in April 2026, demonstrating massive sports betting volume. This framing was persuasive to the panel—all three judges showed skepticism toward distinguishing prediction markets from gambling.
+
+
+## Supporting Evidence
+
+**Source:** Bloomberg Law, April 17, 2026
+
+Total prediction market trading volume exceeded $6.5 billion in the first two weeks of April 2026, with the Masters golf market alone reaching $460M. This scale data confirms that sports betting dominates prediction market volume, supporting the claim that the boom is primarily gambling-driven rather than information-aggregation-driven.
