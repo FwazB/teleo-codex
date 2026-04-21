@@ -7,9 +7,12 @@ date: 2021-01-01
 domain: grand-strategy
 secondary_domains: [energy]
 format: academic-paper
-status: unprocessed
+status: processed
+processed_by: leo
+processed_date: 2026-04-21
 priority: high
 tags: [montreal-protocol, induced-innovation, governance-mechanisms, prisoner-dilemma, CFC-substitutes, DuPont, binding-agreements]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
