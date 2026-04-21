@@ -30,3 +30,10 @@ The 3rd Circuit ruling came on April 7, 2026, five days after the CFTC filed its
 **Source:** The Nevada Independent, April 20, 2026; Nevada Gaming Control Board civil enforcement filing
 
 Nevada's Gaming Control Board filed a civil enforcement action in Carson City District Court following the 9th Circuit ruling, with officials arguing that Kalshi's 'continued operation harms the state and the public every day and poses an existential threat to the state's gaming industry.' This language reveals that state gaming regulators view prediction markets not just as jurisdictional encroachment but as an existential competitive threat to their regulated industries, which may explain the intensity of multi-state coordination against prediction market platforms.
+
+
+## Extending Evidence
+
+**Source:** MultiState legislative tracking (March 2026)
+
+The Curtis-Schiff bill filed three weeks after Arizona criminal charges (March 17) suggests coordination between state enforcement actions and federal legislative efforts. The timing during peak state-federal jurisdictional conflict indicates a multi-front strategy: states pursue criminal charges while Congress pursues legislative redefinition of CFTC authority.
