@@ -2,7 +2,7 @@
 type: claim
 domain: mechanisms
 description: "Long stasis interrupted by rapid change is not a separate evolutionary mechanism -- it's the emergent behavior of coupled adaptive systems that push each other to the edge of instability"
-confidence: experimental
+confidence: speculative
 source: "Bak and Sneppen (1993), Gould and Eldredge (1972), Kauffman 'Origins of Order' (1993), Bak 'How Nature Works' (1996)"
 created: 2026-04-21
 secondary_domains: [grand-strategy, collective-intelligence]

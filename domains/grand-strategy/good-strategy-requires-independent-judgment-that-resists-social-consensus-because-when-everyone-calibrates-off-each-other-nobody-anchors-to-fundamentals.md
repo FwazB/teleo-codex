@@ -2,7 +2,7 @@
 type: claim
 domain: grand-strategy
 description: "Strategic insight requires forming views from primary evidence rather than from the consensus of other strategists -- social calibration produces correlated errors that cascade"
-confidence: likely
+confidence: experimental
 source: "Rumelt (2011), Kahneman (anchoring, 1974), Soros (reflexivity, 1987), Keynes (beauty contest, 1936)"
 created: 2026-04-21
 secondary_domains: [collective-intelligence, internet-finance]

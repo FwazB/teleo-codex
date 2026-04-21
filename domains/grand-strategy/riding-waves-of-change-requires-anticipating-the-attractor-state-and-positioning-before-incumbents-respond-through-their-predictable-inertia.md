@@ -2,7 +2,7 @@
 type: claim
 domain: grand-strategy
 description: "Strategic advantage during transitions comes from reading where the system is headed (attractor state) and positioning while incumbents are still optimizing for the current equilibrium"
-confidence: likely
+confidence: experimental
 source: "Rumelt (2011), Grove 'Only the Paranoid Survive' (1996), Gaddis 'On Grand Strategy' (2018)"
 created: 2026-04-21
 secondary_domains: [mechanisms]
