@@ -2,7 +2,7 @@
 type: claim
 domain: grand-strategy
 description: "Every disruption is a scarcity shift -- what was scarce becomes abundant and what was abundant becomes scarce, and value migrates accordingly"
-confidence: likely
+confidence: experimental
 source: "m3taversal (Architectural Investing manuscript), Christensen (commoditization/de-commoditization, 2003), Thompson (Aggregation Theory)"
 created: 2026-04-21
 secondary_domains: [internet-finance, entertainment]

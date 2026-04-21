@@ -2,7 +2,7 @@
 type: claim
 domain: grand-strategy
 description: "The compounding of meta-capability -- improving the rate of improvement itself -- is the mechanism that separates civilizational progress from biological evolution"
-confidence: likely
+confidence: experimental
 source: "m3taversal (Architectural Investing manuscript), Deutsch 'The Beginning of Infinity' (2011), Mokyr 'The Lever of Riches' (1990)"
 created: 2026-04-21
 secondary_domains: [collective-intelligence, ai-alignment]
