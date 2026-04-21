@@ -24,3 +24,10 @@ The Anthropic preliminary injunction is a one-round victory that reveals a struc
 **Source:** DC Circuit Court of Appeals, Anthropic v. Pentagon, April 8, 2026
 
 DC Circuit April 8, 2026 ruling demonstrates voluntary constraints lack not only contractual enforcement (original claim) but also constitutional protection when government frames exclusion as supply chain risk management. The 'primarily financial' framing enabled administrative dismissal without First Amendment scrutiny, even though the underlying policy (refusing autonomous lethal weapons) is identical to speech protected in civil jurisdiction.
+
+
+## Extending Evidence
+
+**Source:** EO 14292, OSTP deadline miss through April 2026
+
+The DURC/PEPP case extends beyond voluntary constraints lacking enforcement—it shows that even mandatory oversight frameworks can be eliminated through executive action without replacement, creating governance absence rather than merely unenforced rules. The seven-month delay past the 120-day deadline suggests the absence may be indefinite.
