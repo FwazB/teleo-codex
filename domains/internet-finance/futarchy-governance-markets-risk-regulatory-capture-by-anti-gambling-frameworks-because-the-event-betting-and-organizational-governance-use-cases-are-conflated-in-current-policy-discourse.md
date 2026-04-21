@@ -31,3 +31,10 @@ Curtis-Schiff bipartisan legislation demonstrates the regulatory capture risk is
 **Source:** MultiState coverage of Prediction Markets Are Gambling Act (March 2026)
 
 Curtis-Schiff bipartisan bill demonstrates that the regulatory capture risk extends beyond administrative rulemaking to Congressional legislation. The bipartisan nature (Republican Curtis from non-gaming Utah + Democrat Schiff from California) suggests the anti-gambling coalition is broader and more durable than partisan regulatory battles. However, the bill's explicit scope limitation to CFTC-registered DCM platforms creates a structural protection for on-chain futarchy governance markets that operate outside the DCM framework.
+
+
+## Supporting Evidence
+
+**Source:** MultiState legislative tracking, March 23, 2026
+
+Curtis-Schiff Prediction Markets Are Gambling Act (March 2026) explicitly defines sports event contracts as gambling products requiring state gaming licenses rather than CFTC-regulated derivatives, with bipartisan Senate sponsorship including Republican Curtis (Utah) suggesting opposition extends beyond partisan lines. Bill targets CFTC-registered DCM platforms but does not explicitly address on-chain futarchy governance markets, creating potential scope distinction.
