@@ -24,3 +24,10 @@ The Montreal Protocol case refutes the 'low competitive stakes at inception' ena
 **Source:** Barrett (2003), Multilateral Fund analysis
 
 Montreal Protocol's Multilateral Fund (1990) paid developing countries' incremental phase-out costs, creating commercial migration path through side-payments. This solved second PD subgame where developing countries would free-ride by continuing cheap CFC production. Demonstrates that commercial migration paths can be engineered through financial transfers, not just network effects.
+
+
+## Extending Evidence
+
+**Source:** Maxwell & Briscoe (1997), DuPont CFC case
+
+Maxwell & Briscoe (1997) specify the DuPont mechanism: commercial migration path succeeded because DuPont held patents on HCFC/HFC substitutes while CFC patents were expiring. The $500 million investment in substitutes post-protocol demonstrates the path was not just available but profitable. This clarifies that 'commercial migration path' requires patent-protected substitutes held by leading firms, not merely technical alternatives.

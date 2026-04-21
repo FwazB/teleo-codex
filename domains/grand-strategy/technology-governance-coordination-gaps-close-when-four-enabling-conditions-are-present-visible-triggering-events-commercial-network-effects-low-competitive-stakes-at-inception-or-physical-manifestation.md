@@ -55,3 +55,10 @@ Topics:
 **Source:** Barrett (2003), Montreal Protocol analysis
 
 Barrett identifies trade sanctions as mechanism that can substitute for commercial network effects: Montreal Protocol had high competitive stakes at inception but succeeded through enforcement that made non-participation costly. This suggests a fifth enabling condition: credible enforcement mechanisms that transform game structure.
+
+
+## Extending Evidence
+
+**Source:** Maxwell & Briscoe (1997)
+
+DuPont case reveals 'low competitive stakes at inception' may be less important than 'patent-protected substitute ownership by leading firm.' Montreal Protocol succeeded not because stakes were low (CFC market was substantial) but because DuPont's patent position meant it profited more from the ban than from status quo. This suggests a fifth enabling condition: aligned patent structures.
