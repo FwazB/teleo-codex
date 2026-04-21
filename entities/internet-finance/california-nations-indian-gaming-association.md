@@ -1,25 +1,16 @@
 # California Nations Indian Gaming Association
 
-**Type:** Regional tribal gaming association
-**Domain:** Tribal gaming, California regulatory advocacy
-**Status:** Active
-
 ## Overview
-
-The California Nations Indian Gaming Association represents tribal gaming operators in California, one of the largest tribal gaming markets in the United States.
-
-## Key People
-
-- **James Siva** — Chairman (as of 2026)
-
-## Regulatory Positions
-
-### CFTC Prediction Markets (2026)
-
-Filed comments on the CFTC's ANPRM characterizing the CFTC's prediction market push as "the largest and fastest-moving threat our industry has ever seen in its 30 plus year existence."
-
-Argued that CFTC preemption of state gambling laws would eliminate the legal foundation for California's tribal gaming compacts.
+California-based tribal gaming trade association representing tribal nations operating gaming facilities under IGRA compacts.
 
 ## Timeline
+- **2026-04-20** — Chairman James Siva filed ANPRM comments characterizing CFTC prediction market push as 'the largest and fastest-moving threat our industry has ever seen in its 30 plus year existence'
 
-- **2026-04-20** — Filed ANPRM comments opposing CFTC prediction market framework
+## Regulatory Position
+Opposes CFTC field preemption of state gambling laws on grounds that it eliminates state authority to enforce tribal gaming compacts negotiated under IGRA.
+
+## Domain
+internet-finance
+
+## Tags
+tribal-gaming, IGRA, regulatory, stakeholders, prediction-markets
