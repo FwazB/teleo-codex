@@ -45,3 +45,10 @@ Judge Nelson's April 16, 2026 oral argument questioning made the Rule 40.11 para
 **Source:** casino.org, April 20, 2026 - Ninth Circuit oral arguments
 
 Judge Nelson directly confronted CFTC attorney Jordan Minot on the Rule 40.11 paradox during oral arguments. When Minot argued the CFTC doesn't define sports contracts as 'involving gaming,' Nelson replied: 'You go to a casino to make sports bets.' This exchange confirms the structural contradiction: prediction markets claim CFTC registration as DCMs provides federal preemption over state gaming laws, but CFR Rule 40.11 prohibits DCMs from listing gaming contracts unless the CFTC grants an exception. Nelson's framing makes the paradox explicit: the same CFTC framework that authorizes them also forbids their core product, eliminating the preemption shield.
+
+
+## Supporting Evidence
+
+**Source:** Bloomberg Law, April 17, 2026
+
+At April 16, 2026 Ninth Circuit oral arguments, Judge Nelson directly challenged CFTC attorney Minot on Rule 40.11: CFTC's own regulations prohibit DCMs from listing gaming contracts unless CFTC grants an exception. Nelson's framing: prediction markets either can't do the activity at all (gaming is prohibited on DCMs), or they're regulated by the state. The federal authorization they claim either doesn't exist or requires explicit CFTC permission which hasn't been granted specifically for sports event contracts. Minot's response (arguing CFTC doesn't define sports contracts as 'gaming') was apparently unpersuasive to the panel.
