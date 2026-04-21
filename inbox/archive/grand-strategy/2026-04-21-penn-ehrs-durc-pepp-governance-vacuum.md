@@ -7,11 +7,14 @@ date: 2025-09-29
 domain: grand-strategy
 secondary_domains: [health, ai-alignment]
 format: policy-document
-status: unprocessed
+status: processed
+processed_by: leo
+processed_date: 2026-04-21
 priority: high
 tags: [biosecurity, DURC, PEPP, gain-of-function, EO-14292, governance-vacuum, AI-bio-convergence, indirect-governance-erosion, mechanism-2]
 flagged_for_vida: ["DURC/PEPP rescission creates biosecurity governance vacuum — health domain, AI-assisted pathogen design risks"]
 flagged_for_theseus: ["AI-biosecurity convergence: AI capabilities for pathogen design advancing while oversight framework dismantled"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
