@@ -45,3 +45,10 @@ April 16, 2026 Ninth Circuit oral arguments revealed that even Trump-appointed j
 **Source:** Norton Rose Fulbright ANPRM analysis, April 2026
 
 Norton Rose analysis documents Chairman Selig's April 17, 2026 House Agriculture Committee testimony where he stated 'CFTC will no longer sit idly by while overzealous state governments undermine the agency's exclusive jurisdiction' and warned unregulated prediction markets could be 'the next FTX.' Selig hired David Miller (former CIA/SDNY) as Enforcement Director specifically for prediction markets. The ANPRM is advancing under sole-commissioner governance with no other sitting commissioners, meaning all major prediction market regulatory decisions flow through one person with prior Kalshi board membership. Norton Rose indicates no proposed rule before mid-2026, with final rule likely 2027-2028, making current regulatory favorability administration-contingent rather than institutionally durable.
+
+
+## Supporting Evidence
+
+**Source:** Norton Rose Fulbright ANPRM analysis (April 2026)
+
+Norton Rose Fulbright analysis confirms Selig's April 17 House Agriculture Committee testimony where he stated 'CFTC will no longer sit idly by while overzealous state governments undermine the agency's exclusive jurisdiction' and warned unregulated prediction markets could be 'the next FTX.' Analysis notes Selig is 'sole sitting CFTC commissioner' with 'prior Kalshi board membership' and that 'regulatory favorability is administration-contingent, not institutionally durable.' Timeline confirms no proposed rule before mid-2026, with NPRM likely late 2026 or early 2027, and final rule 2027-2028—meaning all major regulatory decisions flow through one person for 1-2 years.

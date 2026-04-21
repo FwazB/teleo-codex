@@ -24,3 +24,10 @@ The CFTC Advanced Notice of Proposed Rulemaking (ANPRM) on prediction markets re
 **Source:** Norton Rose Fulbright ANPRM analysis, April 2026
 
 Norton Rose Fulbright analysis documents that before April 2, only 19 comments were filed, but after April 2 (when CFTC sued three states, raising public visibility), submissions surged to 800+. The retail citizen comments are 'predominantly skeptical,' viewing prediction markets as gambling. This confirms the asymmetric mobilization pattern where anti-gambling sentiment generates mass participation while governance market proponents remain absent from the comment record.
+
+
+## Supporting Evidence
+
+**Source:** Norton Rose Fulbright ANPRM analysis (April 2026)
+
+Norton Rose analysis documents that after April 2, 2026, there was a sharp surge in retail citizen comments (predominantly skeptical) following CFTC suing three states. The comment record shows 'institutional skews negative; industry skews self-regulatory positive; retail skews skeptical.' This confirms the asymmetric mobilization pattern where anti-gambling sentiment generates public engagement while governance market proponents remain absent from the comment record.

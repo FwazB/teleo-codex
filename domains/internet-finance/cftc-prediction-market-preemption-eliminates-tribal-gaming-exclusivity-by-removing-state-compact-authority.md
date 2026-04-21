@@ -31,3 +31,10 @@ State gaming commissions' ANPRM submissions explicitly cite tribal gaming compac
 **Source:** Norton Rose Fulbright ANPRM analysis, April 2026
 
 Norton Rose analysis documents tribal gaming operators submitting ANPRM comments arguing IGRA-protected exclusivity is undermined by federal preemption of prediction markets. State gaming commissions cite tribal gaming compact threat as core argument against CFTC preemption. California Nations Indian Gaming Association was among submitters. The ANPRM explicitly addresses this tension in questions about public interest standards and state-federal jurisdictional boundaries.
+
+
+## Supporting Evidence
+
+**Source:** Norton Rose Fulbright ANPRM analysis (April 2026)
+
+Norton Rose analysis documents state gaming commissions' core arguments including tribal gaming compact threat: 'IGRA-protected exclusivity undermined' with Arizona filing 'first-ever criminal charges (March 17)' and 'eleven states with enforcement actions.' State gaming commissions cite '$600M+ in state tax revenue losses (American Gaming Association data)' and note that 'during NFL season, ~90% of Kalshi contracts involved sports—makes derivatives not gambling distinction hard to maintain.'
