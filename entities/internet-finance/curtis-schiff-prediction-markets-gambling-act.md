@@ -1,46 +1,33 @@
 # Curtis-Schiff Prediction Markets Are Gambling Act
 
-**Type:** Federal legislation  
-**Status:** Senate bill (as of March 2026)  
-**Sponsors:** Sen. Curtis (R-Utah), Sen. Schiff (D-California)  
-**Domain:** Prediction market regulation
-
 ## Overview
-
-Bipartisan Senate legislation introduced March 23, 2026 to explicitly prohibit CFTC-registered platforms from listing sports and casino-style prediction market products. Would codify state gaming commissions' position into federal law by defining sports event contracts as gambling products requiring state gaming licenses rather than CFTC registration.
+Bipartisan federal legislation introduced March 23, 2026 by Senator Curtis (R-Utah) and Senator Schiff (D-California) to explicitly classify sports and casino-style prediction market contracts as gambling products requiring state gaming licenses rather than derivatives under CFTC jurisdiction.
 
 ## Key Provisions
-
-- **Scope:** Applies to CFTC-registered Designated Contract Markets (DCMs)
-- **Definition:** Classifies sports event contracts as gambling products, not derivatives/swaps
-- **Licensing:** Would require state gaming licenses instead of CFTC registration
-- **Exclusions:** Does NOT explicitly address on-chain prediction markets or blockchain-based futarchy governance markets
+- **Regulatory Reclassification**: Defines sports event contracts as gambling products, not derivatives/swaps
+- **Licensing Requirement**: Would require state gaming licenses rather than CFTC registration for affected contracts
+- **Scope**: Applies to CFTC-registered DCM platforms; does NOT explicitly address on-chain prediction markets or futarchy governance markets
+- **Enforcement**: Would codify state gaming commissions' jurisdictional position into federal law
 
 ## Political Context
-
-- **Bipartisan support:** Republican Curtis (Utah) + Democrat Schiff (California) breaks partisan framing of prediction market debates
-- **Utah angle:** Curtis represents non-gaming state, suggesting opposition extends beyond state revenue protection
-- **Timing:** Filed three weeks after Arizona criminal charges (March 17, 2026), during peak state-federal jurisdictional conflict
-- **Industry context:** American Gaming Association had just released $600M state tax revenue loss data
+- **Bipartisan Sponsorship**: Curtis (Republican, Utah) and Schiff (Democrat, California) represent ideologically divergent states
+- **Utah Angle**: Curtis's sponsorship significant because Utah is not a major gaming state, suggesting opposition broader than state revenue protection
+- **Timing**: Filed three weeks after Arizona criminal charges (March 17, 2026), during peak state-federal jurisdictional conflict
+- **Revenue Context**: American Gaming Association had just released $600M state tax revenue loss data
 
 ## Legislative Status
-
 - Senate bill as of late March 2026
-- No House companion bill identified
+- No House companion bill identified as of source date
 - Would need to pass both chambers and overcome potential presidential opposition (Trump administration has been pro-prediction market)
 
-## Timeline
+## Regulatory Implications
+- **CFTC Preemption**: Would override CFTC's exclusive jurisdiction claim through Congressional action rather than court interpretation
+- **Centralized vs Decentralized**: Targets Kalshi/Polymarket-style DCM platforms directly; leaves on-chain futarchy in regulatory ambiguity
+- **Mechanism Design Limitation**: Represents a legislative threat that mechanism design quality cannot address
 
+## Timeline
 - **2026-03-23** — Bill introduced in Senate by Curtis and Schiff
 
-## Connections
-
-- Targets platforms: [[kalshi]], [[polymarket]]
-- Related litigation: Arizona criminal charges (March 17, 2026)
-- Industry opposition: American Gaming Association
-- Regulatory context: [[cftc]] exclusive jurisdiction claims
-
 ## Sources
-
-- MultiState legislative tracking (March 2026)
-- inbox/queue/2026-03-23-curtis-schiff-prediction-markets-gambling-act.md
+- MultiState legislative tracking, March 2026
+- American Gaming Association revenue impact data
