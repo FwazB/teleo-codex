@@ -7,9 +7,12 @@ date: 2026-04-16
 domain: space-development
 secondary_domains: []
 format: article
-status: unprocessed
+status: processed
+processed_by: astra
+processed_date: 2026-04-21
 priority: high
 tags: [Starship, SpaceX, reusability, launch-economics, V3, Raptor-3, ODC, cost-per-kg, Pad-2]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
