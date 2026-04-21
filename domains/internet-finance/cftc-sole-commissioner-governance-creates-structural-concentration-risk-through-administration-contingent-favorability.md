@@ -38,3 +38,10 @@ Chairman Selig testified April 17, 2026 to House Agriculture Committee stating '
 **Source:** Bloomberg Law, April 17, 2026
 
 April 16, 2026 Ninth Circuit oral arguments revealed that even Trump-appointed judges (Nelson, Bade, Lee) in the expected-friendly circuit applied hostile legal reasoning to prediction market preemption arguments. All three judges showed marked skepticism, with Judge Nelson focusing on Rule 40.11's structural prohibition of gaming contracts on DCMs. This demonstrates that political alignment does not override legal reasoning when arguments have structural weaknesses—the CFTC attorney's arguments failed to persuade any panel member despite favorable political context.
+
+
+## Supporting Evidence
+
+**Source:** Norton Rose Fulbright ANPRM analysis, April 2026
+
+Norton Rose analysis documents Chairman Selig's April 17, 2026 House Agriculture Committee testimony where he stated 'CFTC will no longer sit idly by while overzealous state governments undermine the agency's exclusive jurisdiction' and warned unregulated prediction markets could be 'the next FTX.' Selig hired David Miller (former CIA/SDNY) as Enforcement Director specifically for prediction markets. The ANPRM is advancing under sole-commissioner governance with no other sitting commissioners, meaning all major prediction market regulatory decisions flow through one person with prior Kalshi board membership. Norton Rose indicates no proposed rule before mid-2026, with final rule likely 2027-2028, making current regulatory favorability administration-contingent rather than institutionally durable.

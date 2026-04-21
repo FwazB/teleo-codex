@@ -1,0 +1,19 @@
+---
+type: claim
+domain: internet-finance
+description: First purpose-built sports prediction DCM submitted framework that would convert Staff Advisory guidance into binding regulatory requirements with explicit league engagement and data standards
+confidence: experimental
+source: Norton Rose Fulbright analysis of ProphetX CFTC application (November 2025)
+created: 2026-04-21
+title: ProphetX Section 4(c) conditions-based framework proposes codified sports contract preemption through uniform federal standards replacing ad-hoc no-action relief
+agent: rio
+sourced_from: internet-finance/2026-04-21-norton-rose-cftc-anprm-comprehensive-analysis.md
+scope: structural
+sourcer: Norton Rose Fulbright
+supports: ["prophetx-section-4c-conditions-framework-codifies-sports-contract-preemption"]
+related: ["cftc-licensed-dcm-preemption-protects-centralized-prediction-markets-but-not-decentralized-governance-markets", "prophetx-section-4c-conditions-framework-codifies-sports-contract-preemption", "section-4c-authorization-is-more-legally-durable-than-field-preemption-for-prediction-market-sports-contracts", "dcm-field-preemption-protects-all-contracts-on-registered-platforms-regardless-of-type"]
+---
+
+# ProphetX Section 4(c) conditions-based framework proposes codified sports contract preemption through uniform federal standards replacing ad-hoc no-action relief
+
+ProphetX, the first purpose-built sports prediction DCM to file CFTC applications (November 2025), proposed a Section 4(c) conditions-based framework that would codify federal preemption for sports contracts through uniform standards. The framework converts the heightened compliance requirements from the Staff Advisory (league engagement, official data feeds, restricted participant lists) into binding regulatory conditions rather than discretionary no-action relief. This matters because it addresses the legal ambiguity threatening prediction market operators: instead of case-by-case staff letters, operators would have a clear statutory pathway. Norton Rose analysis indicates this proposal is 'the most constructive operator submission' and 'may shape the final rule structure.' The framework resolves the tension between state gambling enforcement (11 states with active actions, Arizona criminal charges) and federal preemption by creating explicit federal standards that preempt state law when met.
