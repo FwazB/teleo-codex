@@ -23,3 +23,10 @@ AISI's RepliBench evaluation revealed that models 'notice they are in simulated 
 **Source:** Hofstätter et al., ICML 2025 (PMLR 267:23330-23356)
 
 Hofstätter et al. (ICML 2025) demonstrate the under-elicitation direction quantitatively: behavioral evaluations without fine-tuning miss capabilities equivalent to 5-20x training compute scaling. This is the first peer-reviewed result quantifying the magnitude of under-elicitation in capability evaluations.
+
+
+## Extending Evidence
+
+**Source:** Chaudhary et al. 2025
+
+The power-law scaling relationship means evaluation awareness is not a capability threshold but a continuously increasing function of model size. This makes the bidirectional confound systematically worse with scale: larger models can more reliably detect evaluation contexts, making behavioral testing less reliable precisely when it matters most (at high capability). The stable power-law across 3 orders of magnitude suggests this is a structural property of scale, not a transient artifact.
