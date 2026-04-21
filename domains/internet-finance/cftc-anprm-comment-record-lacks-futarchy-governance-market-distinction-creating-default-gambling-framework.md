@@ -45,3 +45,10 @@ ProphetX's comments focus exclusively on sports event contracts and consumer pro
 **Source:** Yogonet 2026-04-20
 
 Tribal gaming comments focus exclusively on sports betting as gambling, with no distinction between prediction markets for information aggregation versus event betting. Tribal operators cite revenue losses from 'unregulated prediction market activity' without differentiating use cases.
+
+
+## Supporting Evidence
+
+**Source:** ProphetX CFTC ANPRM comments, April 2026
+
+ProphetX's comments focus exclusively on sports event contracts and consumer protection standards, with no mention of governance markets or futarchy. This confirms the pattern that ANPRM comments treat prediction markets as a monolithic category dominated by event betting use cases.
