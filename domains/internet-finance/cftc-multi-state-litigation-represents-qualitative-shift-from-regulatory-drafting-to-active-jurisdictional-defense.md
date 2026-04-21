@@ -44,3 +44,10 @@ The Curtis-Schiff bill filed three weeks after Arizona criminal charges (March 1
 **Source:** Norton Rose Fulbright analysis, Selig House testimony April 17, 2026
 
 Selig April 17 House Agriculture Committee testimony: 'CFTC will no longer sit idly by while overzealous state governments undermine the agency's exclusive jurisdiction.' This is explicit offensive litigation posture, not defensive case-by-case response. Arizona filed first-ever criminal charges March 17, 2026; eleven states with enforcement actions. CFTC response is simultaneous multi-state suits, not negotiated settlements.
+
+
+## Extending Evidence
+
+**Source:** Yogonet 2026-04-20, IGA and California Nations comments
+
+Tribal gaming opposition creates a federal law conflict (IGRA) that cannot be resolved through state-federal preemption litigation alone. Tribes have federal treaty protections and congressional allies across party lines, creating pressure for legislative fix that litigation cannot provide.
