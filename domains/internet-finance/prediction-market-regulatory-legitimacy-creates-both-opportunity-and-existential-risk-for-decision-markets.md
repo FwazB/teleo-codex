@@ -64,3 +64,10 @@ Legislative pathway through Curtis-Schiff bill represents qualitatively differen
 **Source:** MultiState, Curtis-Schiff Prediction Markets Are Gambling Act, March 2026
 
 The Curtis-Schiff bill reveals a third pathway beyond court battles and CFTC rulemaking: Congressional legislation can directly override CFTC exclusive jurisdiction claims by redefining contract types. The bill's scope limitation to DCM platforms creates a potential safe harbor for on-chain governance markets operating outside CFTC registration, though this gap may be unintentional rather than protective.
+
+
+## Extending Evidence
+
+**Source:** ProphetX ANPRM comments, April 2026
+
+ProphetX's Section 4(c) proposal demonstrates that prediction market operators are actively shaping regulatory frameworks in ways that may not accommodate governance markets. The conditions-based framework focuses on sports betting compliance (league partnerships, consumer protection) rather than organizational governance use cases.
