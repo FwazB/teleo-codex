@@ -39,5 +39,5 @@ Relevant Notes:
 - [[the Cathie Wood failure mode shows that transparent thesis plus concentrated bets plus early outperformance is structurally identical whether the outcome is spectacular success or catastrophic failure]] -- the concentrated pivot carries ARK-style risk
 
 Topics:
-- [[attractor dynamics]]
+- [[maps/attractor dynamics]]
 - [[teleological-economics overview]]

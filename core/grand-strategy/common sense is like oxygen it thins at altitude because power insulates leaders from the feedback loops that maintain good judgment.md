@@ -35,5 +35,5 @@ Relevant Notes:
 - [[companies and people are greedy algorithms that hill-climb toward local optima and require external perturbation to escape suboptimal equilibria]] -- hill-climbing IS the altitude problem: success pulls you upward while eroding peripheral vision
 
 Topics:
-- [[attractor dynamics]]
-- [[competitive advantage and moats]]
+- [[maps/attractor dynamics]]
+- [[maps/competitive advantage and moats]]

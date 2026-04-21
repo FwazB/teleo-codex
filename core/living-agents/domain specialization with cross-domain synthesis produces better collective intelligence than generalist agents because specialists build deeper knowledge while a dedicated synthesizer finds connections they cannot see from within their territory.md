@@ -64,4 +64,4 @@ Relevant Notes:
 - [[partial connectivity produces better collective intelligence than full connectivity on complex problems because it preserves diversity]] — domain boundaries create partial connectivity
 
 Topics:
-- [[collective agents]]
+- [[maps/collective agents]]

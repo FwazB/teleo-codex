@@ -59,6 +59,6 @@ Claims underlying those beliefs:
 ---
 
 Topics:
-- [[rio positions]]
-- [[living capital]]
-- [[internet finance and decision markets]]
+- [[maps/rio positions]]
+- [[maps/living capital]]
+- [[maps/internet finance and decision markets]]

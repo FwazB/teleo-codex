@@ -51,4 +51,4 @@ Relevant Notes:
 - [[usage-based value attribution rewards contributions for actual utility not popularity]] — attribution is the prerequisite for value-based credit
 
 Topics:
-- [[collective agents]]
+- [[maps/collective agents]]

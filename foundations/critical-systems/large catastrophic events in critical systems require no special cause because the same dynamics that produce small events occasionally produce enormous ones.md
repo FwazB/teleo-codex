@@ -31,4 +31,4 @@ Relevant Notes:
 - [[catastrophes require no special cause because large events in critical systems follow the same power law as small ones]] -- source-faithful treatment of Bak's original argument from earthquakes through extinctions to market crashes
 
 Topics:
-- [[livingip overview]]
+- [[maps/livingip overview]]

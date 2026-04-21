@@ -29,4 +29,4 @@ Relevant Notes:
 - [[speculative markets aggregate information through incentive and selection effects not wisdom of crowds]] -- explains why the conditional estimates converge on truth
 
 Topics:
-- [[livingip overview]]
+- [[maps/livingip overview]]

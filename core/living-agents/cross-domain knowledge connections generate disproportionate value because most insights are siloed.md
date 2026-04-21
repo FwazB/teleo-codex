@@ -30,5 +30,5 @@ Relevant Notes:
 - [[specialization and value form an autocatalytic feedback loop where each amplifies the other exponentially]] -- specialization creates the silos; cross-domain connections are the mechanism that captures the value lost between them
 
 Topics:
-- [[livingip overview]]
-- [[LivingIP architecture]]
+- [[maps/livingip overview]]
+- [[maps/LivingIP architecture]]

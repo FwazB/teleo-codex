@@ -33,4 +33,4 @@ Relevant Notes:
 - [[print capitalism determined which scales of collective identity became cognitively available by creating simultaneity among anonymous strangers]] -- Anderson shows print created the shared context that enabled collective cognition at national scale; the internet provides connectivity without that shared context
 
 Topics:
-- [[livingip overview]]
+- [[maps/livingip overview]]

@@ -42,4 +42,4 @@ Relevant Notes:
 - [[pioneers prove concepts but fast followers with better capital allocation capture most long-term value in industry transitions]] — Wood proved the thesis then got destroyed by timing
 
 Topics:
-- [[attractor dynamics]]
+- [[maps/attractor dynamics]]

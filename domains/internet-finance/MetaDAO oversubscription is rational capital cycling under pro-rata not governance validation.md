@@ -48,8 +48,8 @@ The oversubscription ratio is not meaningless — it just measures different thi
 
 The evidence for MetaDAO's mechanism quality lives elsewhere:
 
-- **35% proposal rejection rate** — 3 Futardio proposals failed before being approved under a separate brand. The market says no when projects don't meet the bar. See [[metadao-decision-markets]].
-- **100% OTC pricing accuracy** — every below-market OTC deal rejected, every at-or-above-market deal accepted. The market enforces fair pricing without a centralized gatekeeper. See [[metadao-decision-markets]].
+- **35% proposal rejection rate** — 3 Futardio proposals failed before being approved under a separate brand. The market says no when projects don't meet the bar. See [[maps/metadao-decision-markets]].
+- **100% OTC pricing accuracy** — every below-market OTC deal rejected, every at-or-above-market deal accepted. The market enforces fair pricing without a centralized gatekeeper. See [[maps/metadao-decision-markets]].
 - **Anti-extraction enforcement** — mtnCapital and Ranger liquidations executed through futarchy governance. The mechanism penalized teams that underperformed, and the penalty was credible because no individual could prevent it. See [[ownership coins primary value proposition is investor protection not governance quality because anti-rug enforcement through market-governed liquidation creates credible exit guarantees that no amount of decision optimization can match]].
 - **65% pass rate** — proposals actually fail. This isn't rubber-stamping. The conditional market structure means participants have skin in the game on both sides of the pass/fail decision.
 
@@ -91,7 +91,7 @@ Relevant Notes:
 - [[MetaDAO is the futarchy launchpad on Solana where projects raise capital through unruggable ICOs governed by conditional markets creating the first platform for ownership coins at scale]]
 - [[ownership coins primary value proposition is investor protection not governance quality because anti-rug enforcement through market-governed liquidation creates credible exit guarantees that no amount of decision optimization can match]]
 - [[access friction functions as a natural conviction filter in token launches because earning platform-specific credentials costs time that pure capital allocators wont spend creating a self-selecting mechanism for genuine believers]]
-- [[metadao-decision-markets]]
+- [[maps/metadao-decision-markets]]
 
 Topics:
 - domains/internet-finance/_map

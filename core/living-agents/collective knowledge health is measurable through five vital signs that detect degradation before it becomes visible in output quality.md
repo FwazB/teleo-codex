@@ -79,5 +79,5 @@ Relevant Notes:
 - [[domain specialization with cross-domain synthesis produces better collective intelligence than generalist agents because specialists build deeper knowledge while a dedicated synthesizer finds connections they cannot see from within their territory]] — linkage density measures synthesis effectiveness
 
 Topics:
-- [[livingip overview]]
-- [[LivingIP architecture]]
+- [[maps/livingip overview]]
+- [[maps/LivingIP architecture]]

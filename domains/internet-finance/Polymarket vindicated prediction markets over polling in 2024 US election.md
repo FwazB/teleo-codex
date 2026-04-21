@@ -62,4 +62,4 @@ Relevant Notes:
 - [[optimal governance requires mixing mechanisms because different decisions have different manipulation risk profiles]] — suggests when prediction market advantages matter most
 
 Topics:
-- [[livingip overview]]
+- [[maps/livingip overview]]

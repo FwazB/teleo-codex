@@ -46,6 +46,6 @@ Relevant Notes:
 - [[verification is easier than generation for AI alignment at current capability levels but the asymmetry narrows as capability gaps grow creating a window of alignment opportunity that closes with scaling]] -- Christiano's foundational assumption that this claim empirically tests
 
 Topics:
-- [[livingip overview]]
-- [[coordination mechanisms]]
+- [[maps/livingip overview]]
+- [[maps/coordination mechanisms]]
 - [[domains/ai-alignment/_map]]

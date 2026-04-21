@@ -32,4 +32,4 @@ Relevant Notes:
 - [[the memory hierarchy is a speed-cost pyramid where the goal is the right information at the top not all information equally accessible]] -- the personbyte IS a caching limit: humans can only hold so much at the fast access layer, forcing networked teams as the next tier in the knowledge memory hierarchy
 
 Topics:
-- [[livingip overview]]
+- [[maps/livingip overview]]

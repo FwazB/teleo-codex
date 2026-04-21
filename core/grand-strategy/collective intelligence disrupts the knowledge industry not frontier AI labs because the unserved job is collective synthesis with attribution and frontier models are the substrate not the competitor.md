@@ -120,6 +120,6 @@ Relevant Notes:
 - [[industries are need-satisfaction systems and the attractor state is the configuration that most efficiently satisfies underlying human needs given available technology]] -- the knowledge industry attractor state is collective synthesis with attribution because it most efficiently satisfies the need to understand complex domains given AI + knowledge graphs + decision markets
 
 Topics:
-- [[LivingIP architecture]]
-- [[competitive advantage and moats]]
-- [[attractor dynamics]]
+- [[maps/LivingIP architecture]]
+- [[maps/competitive advantage and moats]]
+- [[maps/attractor dynamics]]

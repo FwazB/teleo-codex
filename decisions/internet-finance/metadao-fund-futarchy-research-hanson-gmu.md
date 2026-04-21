@@ -101,7 +101,7 @@ Relevant Entities:
 - [[proph3t]] — co-proposer
 
 Topics:
-- [[internet finance and decision markets]]
+- [[maps/internet finance and decision markets]]
 
 ## Full Proposal Text
 

@@ -55,5 +55,5 @@ Relevant Notes:
 - [[emergence is the fundamental pattern of intelligence from ant colonies to brains to civilizations]] — biological precedent for recursive coordination at multiple scales
 
 Topics:
-- [[coordination mechanisms]]
+- [[maps/coordination mechanisms]]
 - [[foundations/collective-intelligence/_map]]

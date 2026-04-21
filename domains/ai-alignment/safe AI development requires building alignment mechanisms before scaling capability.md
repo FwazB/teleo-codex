@@ -48,5 +48,5 @@ IAISR 2026 documents that frontier models achieved gold-medal IMO performance an
 - [[the more uncertain the environment the more proximate the objective must be because you cannot plan a detailed path through fog]] -- AI alignment under deep uncertainty demands proximate objectives: you cannot pre-specify alignment for a system that does not yet exist, but you can build and test alignment mechanisms at each capability level
 
 ## Topics
-- [[livingip overview]]
-- [[LivingIP architecture]]
+- [[maps/livingip overview]]
+- [[maps/LivingIP architecture]]

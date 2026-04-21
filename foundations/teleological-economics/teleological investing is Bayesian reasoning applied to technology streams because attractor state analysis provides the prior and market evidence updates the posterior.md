@@ -40,5 +40,5 @@ Relevant Notes:
 - [[knowledge embodiment lag means technology is available decades before organizations learn to use it optimally creating a productivity paradox]] -- the lag between technology availability and organizational readiness is a key variable in the updating process
 
 Topics:
-- [[attractor dynamics]]
+- [[maps/attractor dynamics]]
 - [[market dynamics]]

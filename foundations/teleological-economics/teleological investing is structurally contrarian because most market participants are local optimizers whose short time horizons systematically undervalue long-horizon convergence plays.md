@@ -46,5 +46,5 @@ Relevant Notes:
 - [[attractor states provide gravitational reference points for capital allocation during structural industry change]] -- the gravitational metaphor: the attractor pulls regardless of whether the market sees it yet
 
 Topics:
-- [[attractor dynamics]]
+- [[maps/attractor dynamics]]
 - [[market dynamics]]

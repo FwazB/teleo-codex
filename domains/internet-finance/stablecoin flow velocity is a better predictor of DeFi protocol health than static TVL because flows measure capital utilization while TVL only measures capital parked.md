@@ -43,4 +43,4 @@ Relevant Notes:
 - [[transaction costs determine organizational boundaries because firms exist to economize on the costs of using markets and the boundary shifts when technology changes the relative cost of internal coordination versus external contracting]] — oxranga's "moats were made of friction" maps directly
 
 Topics:
-- [[internet finance and decision markets]]
+- [[maps/internet finance and decision markets]]

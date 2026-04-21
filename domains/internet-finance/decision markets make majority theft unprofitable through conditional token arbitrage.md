@@ -44,4 +44,4 @@ Relevant Notes:
 - [[the Vickrey auction makes honesty the dominant strategy by paying winners the second-highest bid rather than their own]] -- decision markets achieve a Vickrey-like property: honest pricing becomes dominant because manipulation creates arbitrage opportunities that informed defenders exploit
 
 Topics:
-- [[livingip overview]]
+- [[maps/livingip overview]]

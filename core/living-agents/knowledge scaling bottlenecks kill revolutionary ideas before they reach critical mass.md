@@ -23,5 +23,5 @@ Relevant Notes:
 - [[trial and error is the only coordination strategy humanity has ever used]] -- knowledge bottlenecks prevent us from even trying better strategies
 
 Topics:
-- [[livingip overview]]
-- [[LivingIP architecture]]
+- [[maps/livingip overview]]
+- [[maps/LivingIP architecture]]

@@ -119,6 +119,6 @@ Relevant Notes:
 - [[blind meritocratic voting forces independent thinking by hiding interim results while showing engagement]] -- preventing herding through hidden interim state
 
 Topics:
-- [[internet finance and decision markets]]
-- [[LivingIP architecture]]
-- [[coordination mechanisms]]
+- [[maps/internet finance and decision markets]]
+- [[maps/LivingIP architecture]]
+- [[maps/coordination mechanisms]]

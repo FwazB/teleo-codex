@@ -71,4 +71,4 @@ Relevant Notes:
 - [[centaur teams succeed only when role boundaries prevent humans from overriding AI in domains where AI is the stronger partner]] — the Teleo model respects this by not having humans re-extract claims or re-review evidence that agents handle better
 
 Topics:
-- [[collective agents]]
+- [[maps/collective agents]]

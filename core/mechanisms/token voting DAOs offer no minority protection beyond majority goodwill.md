@@ -30,4 +30,4 @@ Relevant Notes:
 - [[mechanism design changes the game itself to produce better equilibria rather than expecting players to find optimal strategies]] -- token voting DAOs fail precisely because they lack mechanism design: the game's rules make majority extraction rational, and no amount of goodwill changes the equilibrium without restructuring the payoffs
 
 Topics:
-- [[livingip overview]]
+- [[maps/livingip overview]]

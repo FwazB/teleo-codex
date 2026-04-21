@@ -52,4 +52,4 @@ Relevant Notes:
 - [[the SEC frameworks silence on prediction markets and conditional tokens leaves futarchy governance mechanisms in a regulatory gap neither explicitly covered nor excluded from the token taxonomy]] — the SEC/CFTC boundary is where this gap sits
 
 Topics:
-- [[internet finance and decision markets]]
+- [[maps/internet finance and decision markets]]

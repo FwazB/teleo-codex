@@ -31,6 +31,6 @@ Relevant Notes:
 - [[cross-domain knowledge connections generate disproportionate value because most insights are siloed]] -- the mechanism by which agent intelligence compounds across portfolio holdings
 
 Topics:
-- [[internet finance and decision markets]]
-- [[LivingIP architecture]]
-- [[livingip overview]]
+- [[maps/internet finance and decision markets]]
+- [[maps/LivingIP architecture]]
+- [[maps/livingip overview]]

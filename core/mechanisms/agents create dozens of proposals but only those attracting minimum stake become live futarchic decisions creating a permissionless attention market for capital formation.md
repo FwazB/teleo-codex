@@ -33,5 +33,5 @@ Relevant Notes:
 - [[agent token price relative to NAV governs agent behavior through a simulated annealing mechanism where market volatility maps to exploration and market confidence maps to exploitation]] -- how agent exploration rate interacts with proposal generation
 
 Topics:
-- [[internet finance and decision markets]]
-- [[LivingIP architecture]]
+- [[maps/internet finance and decision markets]]
+- [[maps/LivingIP architecture]]

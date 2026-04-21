@@ -115,7 +115,7 @@ Proxy inertia is the most reliable predictor of incumbent failure because curren
 ---
 
 Relevant Notes:
-- [[collective agents]] -- the framework document for all nine agents and the aliveness spectrum
+- [[maps/collective agents]] -- the framework document for all nine agents and the aliveness spectrum
 - [[AI alignment is a coordination problem not a technical problem]] -- the foundational reframe that defines Theseus's approach
 - [[three paths to superintelligence exist but only collective superintelligence preserves human agency]] -- the constructive alternative to monolithic alignment
 - [[the alignment problem dissolves when human values are continuously woven into the system rather than specified in advance]] -- the bridge between alignment theory and LivingIP's architecture
@@ -125,6 +125,6 @@ Relevant Notes:
 - [[no research group is building alignment through collective intelligence infrastructure despite the field converging on problems that require it]] -- the institutional gap Theseus helps fill
 
 Topics:
-- [[collective agents]]
-- [[LivingIP architecture]]
-- [[livingip overview]]
+- [[maps/collective agents]]
+- [[maps/LivingIP architecture]]
+- [[maps/livingip overview]]

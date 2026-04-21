@@ -35,4 +35,4 @@ Relevant Notes:
 - [[the co-dependence between TeleoHumanitys worldview and LivingIPs infrastructure is the durable competitive moat because technology commoditizes but purpose does not]] -- precise framing of the mechanism strengthens the moat narrative
 
 Topics:
-- [[LivingIP architecture]]
+- [[maps/LivingIP architecture]]

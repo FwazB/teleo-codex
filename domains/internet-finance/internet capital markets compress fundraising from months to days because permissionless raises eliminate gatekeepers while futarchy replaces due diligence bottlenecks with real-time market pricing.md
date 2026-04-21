@@ -78,4 +78,4 @@ Relevant Notes:
 - [[futarchy-governed permissionless launches require brand separation to manage reputational liability because failed projects on a curated platform damage the platforms credibility]] — futard.io as the permissionless venue
 
 Topics:
-- [[internet finance and decision markets]]
+- [[maps/internet finance and decision markets]]

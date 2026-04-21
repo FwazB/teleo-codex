@@ -38,4 +38,4 @@ Relevant Notes:
 - [[the create-destroy discipline forces genuine strategic alternatives by deliberately attacking your initial insight before committing]] -- token-locked voting with outcome-based emissions forces a create-destroy discipline on investment decisions: participants must stake tokens (create commitment) and face dilution if wrong (destroy poorly-judged positions), preventing the anchoring bias that degrades traditional fund governance
 
 Topics:
-- [[livingip overview]]
+- [[maps/livingip overview]]

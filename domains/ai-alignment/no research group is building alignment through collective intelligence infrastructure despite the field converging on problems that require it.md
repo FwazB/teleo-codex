@@ -68,6 +68,6 @@ Relevant Notes:
 - [[universal alignment is mathematically impossible because Arrows impossibility theorem applies to aggregating diverse human preferences into a single coherent objective]] -- the impossibility of aggregation makes collective infrastructure the only viable path
 
 Topics:
-- [[livingip overview]]
-- [[coordination mechanisms]]
+- [[maps/livingip overview]]
+- [[maps/coordination mechanisms]]
 - domains/ai-alignment/_map

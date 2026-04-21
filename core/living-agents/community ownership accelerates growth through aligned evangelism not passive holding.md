@@ -34,4 +34,4 @@ Relevant Notes:
 - [[healthy growth is not engineered but emerges from growing demand for special capabilities while growth by acquisition in commodity industries destroys value]] -- community-driven growth is Rumelt's healthy growth: it emerges from genuine demand for aligned ownership, not from engineered token distribution or acquisition
 
 Topics:
-- [[livingip overview]]
+- [[maps/livingip overview]]

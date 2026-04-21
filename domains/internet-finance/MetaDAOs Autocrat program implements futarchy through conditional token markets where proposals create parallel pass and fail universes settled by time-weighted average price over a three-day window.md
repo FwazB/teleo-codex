@@ -116,4 +116,4 @@ Relevant Notes:
 - [[MetaDAOs Cayman SPC houses all launched projects as ring-fenced SegCos under a single entity with MetaDAO LLC as sole Director]] -- the legal entity governed by this mechanism
 
 Topics:
-- [[internet finance and decision markets]]
+- [[maps/internet finance and decision markets]]

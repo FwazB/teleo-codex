@@ -44,4 +44,4 @@ Relevant Notes:
 - [[futarchy is manipulation-resistant because attack attempts create profitable opportunities for arbitrageurs]] — futarchy handles the common-value governance layer; a separate private-value mechanism handles community alignment
 
 Topics:
-- [[internet finance and decision markets]]
+- [[maps/internet finance and decision markets]]

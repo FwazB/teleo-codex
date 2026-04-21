@@ -58,5 +58,5 @@ Relevant Notes:
 - [[MetaDAOs three-layer legal hierarchy separates formation agreements from contractual relationships from regulatory armor with each layer using different enforcement mechanisms]] — the full legal architecture
 
 Topics:
-- [[living capital]]
-- [[internet finance and decision markets]]
+- [[maps/living capital]]
+- [[maps/internet finance and decision markets]]

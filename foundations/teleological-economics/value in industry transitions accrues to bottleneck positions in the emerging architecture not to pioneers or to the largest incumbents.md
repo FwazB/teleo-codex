@@ -41,5 +41,5 @@ Relevant Notes:
 - [[healthcares defensible layer is where atoms become bits because physical-to-digital conversion generates the data that powers AI care while building patient trust that software alone cannot create]] -- atoms-to-bits conversion as the specific bottleneck position in healthcare's attractor state, with trust as the compounding isolating mechanism
 
 Topics:
-- [[attractor dynamics]]
-- [[livingip overview]]
+- [[maps/attractor dynamics]]
+- [[maps/livingip overview]]

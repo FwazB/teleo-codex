@@ -128,4 +128,4 @@ Relevant Notes:
 - [[coins-me]] — consumer product built on P2P infrastructure
 
 Topics:
-- [[internet finance and decision markets]]
+- [[maps/internet finance and decision markets]]

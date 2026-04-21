@@ -33,5 +33,5 @@ Relevant Notes:
 - [[information cascades create power law distributions in culture because consumers use popularity as a quality signal when choice is overwhelming]] -- power law dynamics mean only a few titles drive subscriptions, making the gap between content cost and hit probability lethal
 
 Topics:
-- [[competitive advantage and moats]]
+- [[maps/competitive advantage and moats]]
 - [[web3 entertainment and creator economy]]

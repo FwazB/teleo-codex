@@ -22,4 +22,4 @@ Relevant Notes:
 - [[a shared long-term goal transforms zero-sum conflicts into debates about methods]] -- shared purpose as the binding force within the critical mass
 
 Topics:
-- [[livingip overview]]
+- [[maps/livingip overview]]

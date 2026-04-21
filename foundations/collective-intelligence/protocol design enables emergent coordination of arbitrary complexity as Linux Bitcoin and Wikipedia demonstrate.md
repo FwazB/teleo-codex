@@ -38,6 +38,6 @@ Relevant Notes:
 - [[focus has two distinct strategic meanings -- coordination of mutually reinforcing policies and application of that coordinated power to the right target]] -- successful protocols embody both meanings of focus: mutually reinforcing rules that concentrate emergent coordination power at the right interface
 
 Topics:
-- [[livingip overview]]
-- [[coordination mechanisms]]
+- [[maps/livingip overview]]
+- [[maps/coordination mechanisms]]
 - [[emergence and complexity]]

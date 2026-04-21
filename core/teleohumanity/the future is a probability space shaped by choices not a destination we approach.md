@@ -28,5 +28,5 @@ Relevant Notes:
 - [[the more uncertain the environment the more proximate the objective must be because you cannot plan a detailed path through fog]] -- a branching probability space is the maximum-uncertainty environment, demanding the most proximate objectives and the shortest planning horizons
 
 Topics:
-- [[livingip overview]]
+- [[maps/livingip overview]]
 - [[civilizational foundations]]

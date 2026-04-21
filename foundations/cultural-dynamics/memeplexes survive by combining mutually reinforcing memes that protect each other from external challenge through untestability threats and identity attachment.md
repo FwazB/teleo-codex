@@ -32,4 +32,4 @@ Relevant Notes:
 - [[religions are the most powerful memeplexes because they combine all the self-protective tricks into a coherent self-reproducing system]] -- source-faithful treatment of religion as the ultimate instantiation of the memeplex pattern
 
 Topics:
-- [[livingip overview]]
+- [[maps/livingip overview]]

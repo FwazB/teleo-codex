@@ -30,6 +30,6 @@ Relevant Notes:
 - [[community ownership accelerates growth through aligned evangelism not passive holding]] — why free intelligence attracts more capital than paid intelligence
 
 Topics:
-- [[living capital]]
-- [[LivingIP architecture]]
-- [[competitive advantage and moats]]
+- [[maps/living capital]]
+- [[maps/LivingIP architecture]]
+- [[maps/competitive advantage and moats]]

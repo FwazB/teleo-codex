@@ -40,4 +40,4 @@ Relevant Notes:
 - the Vickrey auction makes honesty the dominant strategy by paying winners the second-highest bid rather than their own -- futarchy's manipulation resistance parallels the Vickrey auction's strategy-proofness: both restructure payoffs so that truthful behavior dominates without requiring external enforcement
 
 Topics:
-- [[livingip overview]]
+- [[maps/livingip overview]]

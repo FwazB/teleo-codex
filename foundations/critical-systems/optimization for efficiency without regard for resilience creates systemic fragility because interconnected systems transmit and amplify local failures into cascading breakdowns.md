@@ -49,4 +49,4 @@ Relevant Notes:
 Topics:
 - [[emergence and complexity]]
 - [[market dynamics]]
-- [[livingip overview]]
+- [[maps/livingip overview]]

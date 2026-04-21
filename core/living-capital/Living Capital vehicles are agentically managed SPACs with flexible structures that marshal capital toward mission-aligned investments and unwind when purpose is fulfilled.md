@@ -29,6 +29,6 @@ Relevant Notes:
 - [[Living Agents mirror biological Markov blanket organization with specialized domain boundaries and shared knowledge]] -- the agent architecture that gives each vehicle domain expertise
 
 Topics:
-- [[internet finance and decision markets]]
-- [[LivingIP architecture]]
-- [[livingip overview]]
+- [[maps/internet finance and decision markets]]
+- [[maps/LivingIP architecture]]
+- [[maps/livingip overview]]

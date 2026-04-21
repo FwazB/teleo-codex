@@ -22,4 +22,4 @@ Relevant Notes:
 - [[memes are intentionally designed sociocultural technologies not spontaneously emerging replicators]] -- framing as a specific design technique within meme engineering
 
 Topics:
-- [[livingip overview]]
+- [[maps/livingip overview]]

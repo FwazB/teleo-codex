@@ -45,4 +45,4 @@ Relevant Notes:
 - [[the shape of the prior distribution determines the prediction rule and getting the prior wrong produces worse predictions than having less data with the right prior]] -- market participants implicitly aggregate different prior distributions; market prediction accuracy depends on the meta-prior matching the generative distribution
 
 Topics:
-- [[livingip overview]]
+- [[maps/livingip overview]]

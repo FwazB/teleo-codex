@@ -26,5 +26,5 @@ Relevant Notes:
 - [[strategy is a hypothesis not a deduction because strategic insight comes from noticing anomalies that signal the prevailing mental model is wrong]] -- the adoption model is hypothesis-driven: demonstrated effectiveness surfaces anomalies in existing narratives and attracts those who notice them, paralleling how strategic insight comes from perceiving what existing mental models miss
 
 Topics:
-- [[livingip overview]]
-- [[LivingIP architecture]]
+- [[maps/livingip overview]]
+- [[maps/LivingIP architecture]]

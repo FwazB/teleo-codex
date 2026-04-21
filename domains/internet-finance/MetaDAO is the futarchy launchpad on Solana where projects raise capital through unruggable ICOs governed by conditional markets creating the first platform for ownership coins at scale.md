@@ -282,5 +282,5 @@ Relevant Notes:
 - [[Living Capital vehicles pair Living Agent domain expertise with futarchy-governed investment to direct capital toward crucial innovations]] -- why MetaDAO matters for Living Capital
 
 Topics:
-- [[internet finance and decision markets]]
-- [[LivingIP architecture]]
+- [[maps/internet finance and decision markets]]
+- [[maps/LivingIP architecture]]

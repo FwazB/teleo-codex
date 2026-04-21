@@ -23,5 +23,5 @@ Relevant Notes:
 - [[early action on civilizational trajectories compounds because reality has inertia]] -- expanding rights early compounds because each expansion becomes the new baseline
 
 Topics:
-- [[livingip overview]]
-- [[LivingIP architecture]]
+- [[maps/livingip overview]]
+- [[maps/LivingIP architecture]]

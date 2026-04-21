@@ -33,4 +33,4 @@ Relevant Notes:
 - [[governance mechanism diversity compounds organizational learning because disagreement between mechanisms reveals information no single mechanism can produce]] -- extends this note's risk-management framing: beyond matching mechanism to context, mechanism diversity compounds meta-learning about decision-making itself
 
 Topics:
-- [[internet finance and decision markets]]
+- [[maps/internet finance and decision markets]]

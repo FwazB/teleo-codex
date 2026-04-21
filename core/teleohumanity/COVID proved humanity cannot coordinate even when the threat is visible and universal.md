@@ -27,4 +27,4 @@ Relevant Notes:
 - [[existential risk breaks trial and error because the first failure is the last event]] -- COVID was survivable; the next coordination failure may not be
 
 Topics:
-- [[livingip overview]]
+- [[maps/livingip overview]]

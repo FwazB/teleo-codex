@@ -41,4 +41,4 @@ Relevant Notes:
 
 Topics:
 - [[memetics and cultural evolution]]
-- [[LivingIP architecture]]
+- [[maps/LivingIP architecture]]

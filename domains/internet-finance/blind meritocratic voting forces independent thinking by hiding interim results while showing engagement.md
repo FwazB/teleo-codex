@@ -28,4 +28,4 @@ Relevant Notes:
 - [[the noise-robustness tradeoff in sorting means efficient algorithms amplify errors while redundant comparisons absorb them]] -- reputation-weighted meritocratic voting absorbs noise through redundant evaluation across many voters, like bubble sort providing error correction that efficient algorithms lack
 
 Topics:
-- [[livingip overview]]
+- [[maps/livingip overview]]

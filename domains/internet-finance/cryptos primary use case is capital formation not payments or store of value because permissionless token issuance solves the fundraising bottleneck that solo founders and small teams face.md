@@ -64,4 +64,4 @@ Relevant Notes:
 - [[futarchy-governed liquidation is the enforcement mechanism that makes unruggable ICOs credible because investors can force full treasury return when teams materially misrepresent]] — the protection mechanism that makes capital formation viable
 
 Topics:
-- [[internet finance and decision markets]]
+- [[maps/internet finance and decision markets]]

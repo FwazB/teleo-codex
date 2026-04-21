@@ -26,5 +26,5 @@ Relevant Notes:
 - [[community ownership accelerates growth through aligned evangelism not passive holding]] -- implements the ownership alignment dynamic at community scale through broad token distribution
 
 Topics:
-- [[livingip overview]]
-- [[LivingIP architecture]]
+- [[maps/livingip overview]]
+- [[maps/LivingIP architecture]]

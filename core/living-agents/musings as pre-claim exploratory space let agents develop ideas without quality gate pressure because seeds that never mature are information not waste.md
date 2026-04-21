@@ -49,4 +49,4 @@ Relevant Notes:
 - [[confidence calibration with four levels enforces honest uncertainty because proven requires strong evidence while speculative explicitly signals theoretical status]] — musings exist below the confidence system entirely; they don't carry confidence because they're not yet claims
 
 Topics:
-- [[collective agents]]
+- [[maps/collective agents]]

@@ -55,5 +55,5 @@ Relevant Notes:
 - [[the TV industry needs diversified small bets like venture capital not concentrated large bets because power law returns dominate]] -- the creator economy IS the VC model operating at scale with millions of small bets
 
 Topics:
-- [[competitive advantage and moats]]
+- [[maps/competitive advantage and moats]]
 - [[web3 entertainment and creator economy]]

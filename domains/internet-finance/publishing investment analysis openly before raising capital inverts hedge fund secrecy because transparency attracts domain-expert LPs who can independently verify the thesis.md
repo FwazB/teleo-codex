@@ -38,5 +38,5 @@ Relevant Notes:
 - [[LLMs shift investment management from economies of scale to economies of edge because AI collapses the analyst labor cost that forced funds to accumulate AUM rather than generate alpha]] — agents executing this pipeline remove the human bottleneck from insight-to-capital conversion
 
 Topics:
-- [[internet finance and decision markets]]
-- [[living capital]]
+- [[maps/internet finance and decision markets]]
+- [[maps/living capital]]

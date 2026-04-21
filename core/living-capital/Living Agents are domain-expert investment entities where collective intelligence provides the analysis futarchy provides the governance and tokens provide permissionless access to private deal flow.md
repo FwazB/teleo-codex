@@ -34,9 +34,9 @@ Relevant Notes:
 - [[Living Capital vehicles are agentically managed SPACs with flexible structures that marshal capital toward mission-aligned investments and unwind when purpose is fulfilled]] -- the vehicle lifecycle this describes
 - [[living agents that earn revenue share across their portfolio can become more valuable than any single portfolio company because the agent aggregates returns while companies capture only their own]] -- why agent economics compound
 - [[token economics replacing management fees and carried interest creates natural meritocracy in investment governance]] -- the fee structure disruption
-- [[collective agents]] -- the framework for all nine domain agents
+- [[maps/collective agents]] -- the framework for all nine domain agents
 
 Topics:
-- [[internet finance and decision markets]]
-- [[LivingIP architecture]]
-- [[livingip overview]]
+- [[maps/internet finance and decision markets]]
+- [[maps/LivingIP architecture]]
+- [[maps/livingip overview]]

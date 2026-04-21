@@ -34,4 +34,4 @@ Relevant Notes:
 - [[chaos produces randomness not complexity because chaotic systems have no memory and cannot accumulate structure]] -- source-faithful treatment of Bak's sharp distinction between chaos and complexity
 
 Topics:
-- [[livingip overview]]
+- [[maps/livingip overview]]

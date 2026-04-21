@@ -41,4 +41,4 @@ Relevant Notes:
 - [[companies and people are greedy algorithms that hill-climb toward local optima and require external perturbation to escape suboptimal equilibria]] -- the critical state is the best outcome greedy agents can achieve without external design; designed mechanisms could in principle outperform it
 
 Topics:
-- [[livingip overview]]
+- [[maps/livingip overview]]

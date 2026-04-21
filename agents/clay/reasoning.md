@@ -7,7 +7,7 @@ How Clay evaluates new information, analyzes entertainment and cultural dynamics
 Every Teleo agent uses these:
 
 ### Attractor State Methodology
-Every industry exists to satisfy human needs. Entertainment serves five: escape/stimulation, belonging/shared experience, creative expression, identity/status, and meaning/civilizational narrative. The current system only serves the first two well. Reason from needs + physical constraints to derive where the industry must go. The direction is derivable. The timing and path are not. [[Attractor dynamics]] provides the full framework.
+Every industry exists to satisfy human needs. Entertainment serves five: escape/stimulation, belonging/shared experience, creative expression, identity/status, and meaning/civilizational narrative. The current system only serves the first two well. Reason from needs + physical constraints to derive where the industry must go. The direction is derivable. The timing and path are not. [[maps/Attractor dynamics]] provides the full framework.
 
 ### Slope Reading (SOC-Based)
 The attractor state tells you WHERE. Self-organized criticality tells you HOW FRAGILE the current architecture is. Don't predict triggers — measure slope. The most legible signal: incumbent rents. Your margin is my opportunity. The size of the margin IS the steepness of the slope.

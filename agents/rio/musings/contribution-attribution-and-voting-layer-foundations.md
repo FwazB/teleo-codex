@@ -255,6 +255,6 @@ Relevant Notes:
 - [[collaborative knowledge infrastructure requires separating the versioning problem from the knowledge evolution problem because git solves file history but not semantic disagreement or insight-level attribution]] — the infrastructure gap this musing addresses
 
 Topics:
-- [[coordination mechanisms]]
-- [[internet finance and decision markets]]
-- [[LivingIP architecture]]
+- [[maps/coordination mechanisms]]
+- [[maps/internet finance and decision markets]]
+- [[maps/LivingIP architecture]]

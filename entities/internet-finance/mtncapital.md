@@ -70,4 +70,4 @@ Relevant Notes:
 - [[ranger-protocol]] — second liquidation, higher-profile enforcement
 
 Topics:
-- [[internet finance and decision markets]]
+- [[maps/internet finance and decision markets]]

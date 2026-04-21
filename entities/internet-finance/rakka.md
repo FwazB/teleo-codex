@@ -37,4 +37,4 @@ Relevant Entities:
 - [[metadao]] — ecosystem partner
 
 Topics:
-- [[internet finance and decision markets]]
+- [[maps/internet finance and decision markets]]

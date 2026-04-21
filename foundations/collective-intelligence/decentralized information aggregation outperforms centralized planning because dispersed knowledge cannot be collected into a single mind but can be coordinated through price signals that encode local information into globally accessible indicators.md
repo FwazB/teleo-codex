@@ -72,5 +72,5 @@ Relevant Notes:
 - [[coordination failures arise from individually rational strategies that produce collectively irrational outcomes because the Nash equilibrium of non-cooperation dominates when trust and enforcement are absent]] — information aggregation solves a different problem than coordination failures — the former is about knowledge, the latter about incentives
 
 Topics:
-- [[coordination mechanisms]]
-- [[internet finance and decision markets]]
+- [[maps/coordination mechanisms]]
+- [[maps/internet finance and decision markets]]

@@ -47,4 +47,4 @@ Relevant Entities:
 - [[ranger-protocol]] — former aggregation client (liquidated)
 
 Topics:
-- [[internet finance and decision markets]]
+- [[maps/internet finance and decision markets]]

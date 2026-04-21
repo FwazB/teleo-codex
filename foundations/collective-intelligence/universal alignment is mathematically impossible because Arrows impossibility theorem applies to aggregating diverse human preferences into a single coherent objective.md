@@ -46,6 +46,6 @@ Relevant Notes:
 - [[inability to choose produces bad strategy because strategy requires saying no to some constituencies and group preferences cycle without an agenda-setter]] -- Rumelt applies Arrow's impossibility theorem to corporate strategy: without an agenda-setter, group preferences cycle rather than converging, producing the same structural impossibility in organizational strategy that formal social choice theory proves for AI alignment
 
 Topics:
-- [[livingip overview]]
-- [[coordination mechanisms]]
+- [[maps/livingip overview]]
+- [[maps/coordination mechanisms]]
 - [[domains/ai-alignment/_map]]

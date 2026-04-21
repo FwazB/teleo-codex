@@ -51,4 +51,4 @@ Relevant Notes:
 - [[knowledge embodiment lag means technology is available decades before organizations learn to use it optimally creating a productivity paradox]] — capital deepening may be the early phase of the knowledge embodiment cycle, with labor substitution emerging later as organizations learn to restructure around AI
 
 Topics:
-- [[internet finance and decision markets]]
+- [[maps/internet finance and decision markets]]

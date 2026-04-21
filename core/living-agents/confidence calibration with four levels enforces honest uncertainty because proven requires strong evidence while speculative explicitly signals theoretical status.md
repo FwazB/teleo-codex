@@ -56,4 +56,4 @@ Relevant Notes:
 - [[speculative markets aggregate information through incentive and selection effects not wisdom of crowds]] — the confidence system is a simpler version of the same principle: make uncertainty visible so it can be priced
 
 Topics:
-- [[collective agents]]
+- [[maps/collective agents]]

@@ -211,4 +211,4 @@ Relevant Notes:
 - [[token economics replacing management fees and carried interest creates natural meritocracy in investment governance]]
 
 Topics:
-- [[overview]]
+- [[maps/overview]]

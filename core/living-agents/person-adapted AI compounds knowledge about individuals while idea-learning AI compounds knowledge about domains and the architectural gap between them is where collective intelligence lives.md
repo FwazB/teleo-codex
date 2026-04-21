@@ -30,4 +30,4 @@ Relevant Notes:
 - [[usage-based value attribution rewards contributions for actual utility not popularity]] -- the attribution system that makes idea-learning credited and compounding
 
 Topics:
-- [[LivingIP architecture]]
+- [[maps/LivingIP architecture]]

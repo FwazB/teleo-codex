@@ -30,4 +30,4 @@ Relevant Notes:
 - [[exponential backoff provides finite patience and infinite mercy by progressively reducing demands on shared resources after each failure]] -- exponential backoff is optimized trial-and-error: each failure informs the next attempt's timing and intensity
 
 Topics:
-- [[livingip overview]]
+- [[maps/livingip overview]]

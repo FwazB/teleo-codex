@@ -55,7 +55,7 @@ Relevant Notes:
 - [[first principles industry analysis reasons from human needs and physical constraints treating everything between inputs and need satisfaction as convention subject to disruption]] -- first principles reasoning is the method for seeing the global optimum that greedy agents cannot see from their local peaks
 
 Topics:
-- [[livingip overview]]
-- [[attractor dynamics]]
+- [[maps/livingip overview]]
+- [[maps/attractor dynamics]]
 - [[market dynamics]]
 - [[emergence and complexity]]

@@ -33,6 +33,6 @@ Relevant Notes:
 - [[collective intelligence within a purpose-driven community faces a structural tension because shared worldview correlates errors while shared purpose enables coordination]] -- the hedgehog risk: shared conviction correlates errors
 
 Topics:
-- [[attractor dynamics]]
-- [[competitive advantage and moats]]
+- [[maps/attractor dynamics]]
+- [[maps/competitive advantage and moats]]
 - [[civilizational foundations]]

@@ -39,4 +39,4 @@ Relevant Notes:
 Topics:
 - [[historical transitions]]
 - [[emergence and complexity]]
-- [[livingip overview]]
+- [[maps/livingip overview]]

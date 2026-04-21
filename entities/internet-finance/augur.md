@@ -42,4 +42,4 @@ Relevant Entities:
 - [[polymarket]] — successor in crypto prediction markets
 
 Topics:
-- [[internet finance and decision markets]]
+- [[maps/internet finance and decision markets]]

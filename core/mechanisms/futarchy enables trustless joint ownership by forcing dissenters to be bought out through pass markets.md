@@ -30,4 +30,4 @@ Relevant Notes:
 - [[Living Capital vehicles pair Living Agent domain expertise with futarchy-governed investment to direct capital toward crucial innovations]] -- uses this trustless ownership model
 
 Topics:
-- [[livingip overview]]
+- [[maps/livingip overview]]

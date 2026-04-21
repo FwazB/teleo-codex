@@ -71,6 +71,6 @@ Relevant Notes:
 - [[giving away the commoditized layer to capture value on the scarce complement is the shared mechanism driving both entertainment and internet finance attractor states]] -- the broader pattern this ladder implements
 
 Topics:
-- [[LivingIP architecture]]
-- [[attractor dynamics]]
-- [[competitive advantage and moats]]
+- [[maps/LivingIP architecture]]
+- [[maps/attractor dynamics]]
+- [[maps/competitive advantage and moats]]

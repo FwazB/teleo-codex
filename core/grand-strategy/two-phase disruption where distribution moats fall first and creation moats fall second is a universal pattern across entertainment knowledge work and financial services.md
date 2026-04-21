@@ -53,5 +53,5 @@ Relevant Notes:
 - [[the universal disruption cycle is how systems of greedy agents perform global optimization because local convergence creates fragility that triggers restructuring toward greater efficiency]] -- two-phase disruption as a specific instance of the universal disruption cycle
 
 Topics:
-- [[competitive advantage and moats]]
-- [[attractor dynamics]]
+- [[maps/competitive advantage and moats]]
+- [[maps/attractor dynamics]]

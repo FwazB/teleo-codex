@@ -25,6 +25,6 @@ Relevant Notes:
 - [[collective intelligence is a measurable property of group interaction structure not aggregated individual ability]] -- equal participation structure increases collective intelligence, which ownership incentivizes
 
 Topics:
-- [[livingip overview]]
-- [[LivingIP architecture]]
+- [[maps/livingip overview]]
+- [[maps/LivingIP architecture]]
 - [[network structures]]

@@ -34,7 +34,7 @@ The key insight is that AIMD doesn't require predicting load, modeling arrivals,
 ---
 
 Relevant Notes:
-- [[coordination mechanisms]]
+- [[maps/coordination mechanisms]]
 - [[optimal governance requires mixing mechanisms because different decisions have different manipulation risk profiles]]
 - [[collective intelligence requires diversity as a structural precondition not a moral preference]]
 - [[designing coordination rules is categorically different from designing coordination outcomes as nine intellectual traditions independently confirm]]

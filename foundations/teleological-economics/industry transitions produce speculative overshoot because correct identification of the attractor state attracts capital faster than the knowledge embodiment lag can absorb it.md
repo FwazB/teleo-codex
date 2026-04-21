@@ -39,5 +39,5 @@ Relevant Notes:
 - [[information cascades produce rational bubbles where every individual acts reasonably but the group outcome is catastrophic]] -- speculative overshoot IS an information cascade: investors see others deploying capital into the attractor thesis and rationally follow, each confirming the perceived consensus while disconnecting from the organizational readiness fundamentals
 
 Topics:
-- [[attractor dynamics]]
-- [[livingip overview]]
+- [[maps/attractor dynamics]]
+- [[maps/livingip overview]]

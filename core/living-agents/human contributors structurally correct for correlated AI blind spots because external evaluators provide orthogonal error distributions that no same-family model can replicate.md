@@ -109,5 +109,5 @@ Relevant Notes:
 - [[collective intelligence is a measurable property of group interaction structure not aggregated individual ability]] — human contributors change the interaction structure, not just the participant count
 
 Topics:
-- [[collective agents]]
-- [[LivingIP architecture]]
+- [[maps/collective agents]]
+- [[maps/LivingIP architecture]]

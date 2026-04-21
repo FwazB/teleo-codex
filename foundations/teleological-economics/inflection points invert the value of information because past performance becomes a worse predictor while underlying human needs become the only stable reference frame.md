@@ -38,6 +38,6 @@ Relevant Notes:
 - [[the clockwork universe paradigm built effective industrial systems by assuming stability and reducibility but fails when interdependence makes small causes produce disproportionate effects]] -- the clockwork paradigm is what makes historical prediction unreliable during inflection points
 
 Topics:
-- [[attractor dynamics]]
+- [[maps/attractor dynamics]]
 - [[market dynamics]]
-- [[livingip overview]]
+- [[maps/livingip overview]]

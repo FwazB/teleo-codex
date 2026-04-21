@@ -37,4 +37,4 @@ Relevant Notes:
 - [[incomplete digitization insulates economies from AI displacement contagion because without standardized software systems AI has limited targets for automation and no private credit channel to transmit losses]] — a related structural insulation argument at the country level
 
 Topics:
-- [[internet finance and decision markets]]
+- [[maps/internet finance and decision markets]]

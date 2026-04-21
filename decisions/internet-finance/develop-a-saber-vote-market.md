@@ -271,4 +271,4 @@ Relevant Entities:
 - [[metadao]] — parent organization
 
 Topics:
-- [[internet finance and decision markets]]
+- [[maps/internet finance and decision markets]]

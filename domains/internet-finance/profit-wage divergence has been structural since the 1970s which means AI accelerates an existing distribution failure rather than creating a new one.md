@@ -31,4 +31,4 @@ Relevant Notes:
 - [[technology advances exponentially but coordination mechanisms evolve linearly creating a widening gap]] — the distribution mechanism has been failing for 50 years, supporting the coordination lag thesis
 
 Topics:
-- [[internet finance and decision markets]]
+- [[maps/internet finance and decision markets]]

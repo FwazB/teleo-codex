@@ -27,5 +27,5 @@ Relevant Notes:
 - [[strategic leverage combines anticipation insight into pivot points and concentrated effort and concentration works because of threshold effects]] -- early civilizational action IS strategic leverage: anticipation of trajectory dynamics, identification of pivot points (hinge of history moments), and concentrated effort while the threshold for meaningful deflection is still low
 
 Topics:
-- [[livingip overview]]
+- [[maps/livingip overview]]
 - [[civilizational foundations]]

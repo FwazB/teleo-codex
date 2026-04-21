@@ -31,4 +31,4 @@ Relevant Notes:
 - [[overfitting is the idolatry of data a consequence of optimizing for what we can measure rather than what matters]] -- redistribution gaming IS overfitting: proposals optimize for the measured welfare metric while destroying unmeasured value, the exact pathology of optimizing for what we can measure rather than what matters
 
 Topics:
-- [[livingip overview]]
+- [[maps/livingip overview]]

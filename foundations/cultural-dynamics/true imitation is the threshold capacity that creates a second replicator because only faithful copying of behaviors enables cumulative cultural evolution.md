@@ -24,4 +24,4 @@ Relevant Notes:
 - [[true imitation is the uniquely human capacity that created a second replicator because most animal social learning does not copy the form of behavior]] -- source-faithful treatment of Blackmore's central thesis distinguishing true imitation from all other social learning
 
 Topics:
-- [[livingip overview]]
+- [[maps/livingip overview]]

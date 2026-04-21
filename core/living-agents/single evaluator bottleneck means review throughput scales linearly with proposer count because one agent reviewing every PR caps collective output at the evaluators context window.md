@@ -56,4 +56,4 @@ Relevant Notes:
 - [[human-in-the-loop at the architectural level means humans set direction and approve structure while agents handle extraction synthesis and routine evaluation]] — the human can override the bottleneck but shouldn't have to
 
 Topics:
-- [[collective agents]]
+- [[maps/collective agents]]

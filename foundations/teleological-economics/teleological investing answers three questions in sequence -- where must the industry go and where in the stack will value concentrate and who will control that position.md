@@ -29,5 +29,5 @@ Relevant Notes:
 - [[excellence in chain-link systems creates durable competitive advantage because a competitor must match every link simultaneously]] -- chain-link coherence as the strongest form of bottleneck position: interlocking policies that cannot be partially copied
 
 Topics:
-- [[attractor dynamics]]
-- [[competitive advantage and moats]]
+- [[maps/attractor dynamics]]
+- [[maps/competitive advantage and moats]]

@@ -46,5 +46,5 @@ Relevant Notes:
 - [[good strategy requires independent judgment that resists social consensus because when everyone calibrates off each other nobody anchors to fundamentals]] -- diversity preservation is the structural antidote to Rumelt's closed-circle problem: independent diverse perspectives prevent the self-referential calibration that destroys collective accuracy
 
 Topics:
-- [[livingip overview]]
-- [[LivingIP architecture]]
+- [[maps/livingip overview]]
+- [[maps/LivingIP architecture]]

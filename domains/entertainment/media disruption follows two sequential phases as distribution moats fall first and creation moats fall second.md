@@ -44,5 +44,5 @@ Relevant Notes:
 - [[GenAI is simultaneously sustaining and disruptive depending on whether users pursue progressive syntheticization or progressive control]] -- how GenAI operates differently in the creation moat collapse
 
 Topics:
-- [[competitive advantage and moats]]
+- [[maps/competitive advantage and moats]]
 - [[web3 entertainment and creator economy]]

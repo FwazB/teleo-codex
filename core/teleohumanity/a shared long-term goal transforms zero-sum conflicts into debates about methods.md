@@ -27,5 +27,5 @@ Relevant Notes:
 - [[focus has two distinct strategic meanings -- coordination of mutually reinforcing policies and application of that coordinated power to the right target]] -- shared purpose provides both meanings of focus: it coordinates otherwise conflicting policies into mutual reinforcement and concentrates collective power on the target that matters most
 
 Topics:
-- [[livingip overview]]
-- [[LivingIP architecture]]
+- [[maps/livingip overview]]
+- [[maps/LivingIP architecture]]

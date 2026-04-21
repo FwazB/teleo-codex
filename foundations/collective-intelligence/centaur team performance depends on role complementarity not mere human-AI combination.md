@@ -60,5 +60,5 @@ Relevant Notes:
 Evans, Bratton & Agüera y Arcas (2026) place the centaur model at the center of the next intelligence explosion — not as a fixed human-AI pairing but as shifting configurations where roles redistribute dynamically. Their framing extends the complementarity principle: centaur teams succeed not just because roles are complementary at a point in time, but because the role allocation can shift as capabilities evolve. Agents "fork, differentiate, and recombine" — the centaur is not a pair but a society. This addresses the failure mode where AI capability grows to encompass the human's contribution (as in modern chess): if roles shift dynamically, the centaur adapts rather than breaks down. The institutional alignment framework further suggests that centaur performance can be stabilized through persistent role-based templates — courtrooms, markets, bureaucracies — where role protocol fulfillment matters more than the identity of the agent filling the role. Since [[reasoning models spontaneously generate societies of thought under reinforcement learning because multi-perspective internal debate causally produces accuracy gains that single-perspective reasoning cannot achieve]], even single models already function as internal centaurs, making multi-model centaur architectures a natural externalization.
 
 Topics:
-- [[livingip overview]]
-- [[LivingIP architecture]]
+- [[maps/livingip overview]]
+- [[maps/LivingIP architecture]]

@@ -49,4 +49,4 @@ Relevant Notes:
 
 Topics:
 - [[health and wellness]]
-- [[attractor dynamics]]
+- [[maps/attractor dynamics]]

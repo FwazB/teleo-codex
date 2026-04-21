@@ -36,5 +36,5 @@ Relevant Notes:
 - [[print capitalism determined which scales of collective identity became cognitively available by creating simultaneity among anonymous strangers]] -- Anderson specifies the medium-infrastructure layer: narrative content requires a medium whose structural properties make the target identity scale cognitively available
 
 Topics:
-- [[livingip overview]]
+- [[maps/livingip overview]]
 - [[civilizational foundations]]

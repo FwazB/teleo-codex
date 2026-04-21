@@ -38,7 +38,7 @@ Relevant Notes:
 - [[LivingIPs grand strategy uses internet finance agents and narrative infrastructure as parallel wedges where each proximate objective is the aspiration at progressively larger scale]] -- the concrete instantiation of this framework
 
 Topics:
-- [[livingip overview]]
-- [[LivingIP architecture]]
+- [[maps/livingip overview]]
+- [[maps/LivingIP architecture]]
 - [[civilizational foundations]]
-- [[attractor dynamics]]
+- [[maps/attractor dynamics]]

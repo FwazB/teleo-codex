@@ -22,4 +22,4 @@ Relevant Notes:
 - [[TeleoHumanity spreads through demonstrated capability not authority or conversion]] -- high-fidelity demonstration as propagation strategy
 
 Topics:
-- [[livingip overview]]
+- [[maps/livingip overview]]

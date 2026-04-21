@@ -40,4 +40,4 @@ Relevant Notes:
 - [[futarchy-governed entities are structurally not securities because prediction market participation replaces the concentrated promoter effort that the Howey test requires]] — futarchy's governance structure is precisely what the Transition Point rewards
 
 Topics:
-- [[internet finance and decision markets]]
+- [[maps/internet finance and decision markets]]

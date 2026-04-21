@@ -74,5 +74,5 @@ Relevant Notes:
 - [[the strongest memeplexes align individual incentive with collective behavior creating self-validating feedback loops]] — the successful mechanism must create this alignment: individual early investment = collective community growth
 
 Topics:
-- [[overview]]
-- [[coordination mechanisms]]
+- [[maps/overview]]
+- [[maps/coordination mechanisms]]

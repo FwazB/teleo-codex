@@ -39,4 +39,4 @@ Relevant Notes:
 
 Topics:
 - [[AI alignment approaches]]
-- [[coordination mechanisms]]
+- [[maps/coordination mechanisms]]

@@ -35,6 +35,6 @@ Relevant Notes:
 - [[minsky's financial instability hypothesis shows that stability breeds instability as good times incentivize leverage and risk-taking that fragilize the system until shocks trigger cascades]] -- financial markets are a concrete example of multipolar failure from locally rational actors
 
 Topics:
-- [[livingip overview]]
-- [[coordination mechanisms]]
+- [[maps/livingip overview]]
+- [[maps/coordination mechanisms]]
 - [[domains/ai-alignment/_map]]

@@ -25,5 +25,5 @@ Relevant Notes:
 - [[the silence of the cosmos suggests most civilizations develop technology faster than wisdom]] -- cosmic silence reinforces both the rarity of consciousness and the likelihood of its loss
 
 Topics:
-- [[livingip overview]]
+- [[maps/livingip overview]]
 - [[civilizational foundations]]

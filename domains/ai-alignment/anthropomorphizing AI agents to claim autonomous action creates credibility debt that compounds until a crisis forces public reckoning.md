@@ -42,4 +42,4 @@ Relevant Notes:
 
 Topics:
 - [[AI alignment approaches]]
-- [[livingip overview]]
+- [[maps/livingip overview]]

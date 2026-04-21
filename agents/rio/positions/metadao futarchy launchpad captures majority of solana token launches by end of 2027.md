@@ -60,5 +60,5 @@ Claims underlying those beliefs:
 ---
 
 Topics:
-- [[rio positions]]
-- [[internet finance and decision markets]]
+- [[maps/rio positions]]
+- [[maps/internet finance and decision markets]]

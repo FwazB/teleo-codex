@@ -27,4 +27,4 @@ Relevant Notes:
 - [[MetaDAO empirical results show smaller participants gaining influence through futarchy]] -- empirical evidence that futarchy achieves the egalitarian goal quadratic voting promises but cannot deliver
 
 Topics:
-- [[livingip overview]]
+- [[maps/livingip overview]]

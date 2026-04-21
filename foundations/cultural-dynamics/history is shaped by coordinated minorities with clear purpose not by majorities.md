@@ -33,5 +33,5 @@ Relevant Notes:
 - [[useful fictions have shelf lives and the rational individual fiction has expired]] -- the conditions of criticality that make the system ready to reorganize
 
 Topics:
-- [[livingip overview]]
-- [[LivingIP architecture]]
+- [[maps/livingip overview]]
+- [[maps/LivingIP architecture]]

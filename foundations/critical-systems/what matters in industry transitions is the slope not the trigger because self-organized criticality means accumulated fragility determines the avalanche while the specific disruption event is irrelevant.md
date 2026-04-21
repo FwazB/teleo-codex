@@ -40,5 +40,5 @@ Relevant Notes:
 
 Topics:
 - [[self-organized criticality]]
-- [[attractor dynamics]]
+- [[maps/attractor dynamics]]
 - [[market dynamics]]

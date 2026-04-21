@@ -33,4 +33,4 @@ Relevant Notes:
 - [[COVID proved humanity cannot coordinate even when the threat is visible and universal]] -- evidence that coordination fails even for simpler, isolated threats
 
 Topics:
-- [[livingip overview]]
+- [[maps/livingip overview]]

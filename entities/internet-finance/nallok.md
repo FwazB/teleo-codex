@@ -47,4 +47,4 @@ Relevant Entities:
 - [[proph3t]] — co-founder
 
 Topics:
-- [[internet finance and decision markets]]
+- [[maps/internet finance and decision markets]]

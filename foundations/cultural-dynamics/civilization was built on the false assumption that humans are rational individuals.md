@@ -25,5 +25,5 @@ Relevant Notes:
 - [[intelligence is a property of networks not individuals]] -- what actually produces the intelligence our institutions attribute to individuals
 
 Topics:
-- [[livingip overview]]
+- [[maps/livingip overview]]
 - [[civilizational foundations]]

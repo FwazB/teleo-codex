@@ -51,7 +51,7 @@ KEDA's two-phase scaling (0→1 via event trigger, 1→N via HPA metrics) implem
 
 Relevant Notes:
 - [[aimd-converges-to-fair-resource-allocation-without-global-coordination-through-local-congestion-signals]] <!-- claim pending -->
-- [[coordination mechanisms]]
+- [[maps/coordination mechanisms]]
 - [[designing coordination rules is categorically different from designing coordination outcomes as nine intellectual traditions independently confirm]]
 
 Topics:

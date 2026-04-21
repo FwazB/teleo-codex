@@ -52,5 +52,5 @@ Relevant Notes:
 - [[all agents running the same model family creates correlated blind spots that adversarial review cannot catch because the evaluator shares the proposers training biases]] — Hyperspace's heterogeneous compute (H100 vs CPU) naturally creates diversity. Mechanism design insight for our own pipeline.
 
 Topics:
-- [[internet finance and decision markets]]
-- [[coordination mechanisms]]
+- [[maps/internet finance and decision markets]]
+- [[maps/coordination mechanisms]]

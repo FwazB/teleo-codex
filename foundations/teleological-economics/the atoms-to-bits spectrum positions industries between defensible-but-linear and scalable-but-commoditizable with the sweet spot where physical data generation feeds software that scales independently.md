@@ -44,5 +44,5 @@ Relevant Notes:
 - [[competitive advantage must be actively deepened through isolating mechanisms because advantage that is not reinforced erodes]] -- the flywheel between atoms and bits IS the isolating mechanism
 
 Topics:
-- [[attractor dynamics]]
-- [[LivingIP architecture]]
+- [[maps/attractor dynamics]]
+- [[maps/LivingIP architecture]]

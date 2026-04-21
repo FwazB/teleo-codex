@@ -30,4 +30,4 @@ Relevant Notes:
 - [[companies and people are greedy algorithms that hill-climb toward local optima and require external perturbation to escape suboptimal equilibria]] -- FEP establishes that greedy optimization is the mathematical default for all self-maintaining systems, not just a behavioral tendency
 
 Topics:
-- [[livingip overview]]
+- [[maps/livingip overview]]

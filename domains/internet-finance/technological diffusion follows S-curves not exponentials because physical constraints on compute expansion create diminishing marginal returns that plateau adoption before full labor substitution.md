@@ -35,4 +35,4 @@ Relevant Notes:
 - [[knowledge embodiment lag means technology is available decades before organizations learn to use it optimally creating a productivity paradox]] — organizational absorption as S-curve mechanism
 
 Topics:
-- [[internet finance and decision markets]]
+- [[maps/internet finance and decision markets]]

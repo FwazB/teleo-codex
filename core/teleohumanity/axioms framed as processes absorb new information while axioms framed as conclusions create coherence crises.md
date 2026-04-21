@@ -32,5 +32,5 @@ Relevant Notes:
 - [[the manifesto requires deliberate design but claims emergence is how intelligence works]] -- another tension in the same family: designed axioms vs emergent understanding
 
 Topics:
-- [[LivingIP architecture]]
+- [[maps/LivingIP architecture]]
 - [[civilizational foundations]]

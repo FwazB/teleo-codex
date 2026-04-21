@@ -33,6 +33,6 @@ Relevant Notes:
 - [[MetaLex BORG structure provides automated legal entity formation for futarchy-governed investment vehicles through Cayman SPC segregated portfolios with on-chain representation]] -- one legal infrastructure option at the 3% layer
 
 Topics:
-- [[internet finance and decision markets]]
-- [[LivingIP architecture]]
-- [[livingip overview]]
+- [[maps/internet finance and decision markets]]
+- [[maps/LivingIP architecture]]
+- [[maps/livingip overview]]

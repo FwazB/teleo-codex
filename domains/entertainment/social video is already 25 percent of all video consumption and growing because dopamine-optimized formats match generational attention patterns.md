@@ -26,5 +26,5 @@ Relevant Notes:
 - [[meme propagation selects for simplicity novelty and conformity pressure rather than truth or utility]] -- social video optimizes for exactly the attributes that drive memetic selection
 
 Topics:
-- [[competitive advantage and moats]]
+- [[maps/competitive advantage and moats]]
 - [[web3 entertainment and creator economy]]

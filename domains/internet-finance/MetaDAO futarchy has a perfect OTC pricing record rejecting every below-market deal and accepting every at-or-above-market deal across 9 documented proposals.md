@@ -66,10 +66,10 @@ m3ta has flagged a Radium OTC rejection as the potential 10th data point, with t
 ---
 
 Relevant Notes:
-- [[metadao-decision-markets]] — full decision index with all 37 proposals
+- [[maps/metadao-decision-markets]] — full decision index with all 37 proposals
 - [[MetaDAO oversubscription is rational capital cycling under pro-rata not governance validation]] — what the oversubscription data does NOT prove (pricing mechanism works, allocation doesn't)
 - [[decision markets make majority theft unprofitable through conditional token arbitrage]] — theoretical mechanism underlying the OTC results
 - [[metadao]] — parent entity
 
 Topics:
-- [[internet finance and decision markets]]
+- [[maps/internet finance and decision markets]]

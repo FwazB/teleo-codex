@@ -54,5 +54,5 @@ Relevant Notes:
 - [[economic forces push humans out of every cognitive loop where output quality is independently verifiable because human-in-the-loop is a cost that competitive markets eliminate]] — competitive pressure accelerates the boundary problem
 
 Topics:
-- [[overview]]
-- [[coordination mechanisms]]
+- [[maps/overview]]
+- [[maps/coordination mechanisms]]

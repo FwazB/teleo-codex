@@ -38,4 +38,4 @@ Relevant Notes:
 - [[one year of outperformance is insufficient evidence to distinguish alpha from leveraged beta because concentrated thematic funds nearly always outperform during sector booms]] — caution: one quarter in a downturn is more informative than one quarter in an upturn, but still insufficient
 
 Topics:
-- [[internet finance and decision markets]]
+- [[maps/internet finance and decision markets]]

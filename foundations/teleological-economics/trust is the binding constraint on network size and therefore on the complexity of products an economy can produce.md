@@ -28,4 +28,4 @@ Relevant Notes:
 - [[space settlement governance must be designed before settlements exist because retroactive governance of autonomous communities is historically impossible]] -- trust infrastructure for off-world communities must precede settlement because isolated populations cannot build coordination institutions retroactively
 
 Topics:
-- [[livingip overview]]
+- [[maps/livingip overview]]

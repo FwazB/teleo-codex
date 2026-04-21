@@ -82,5 +82,5 @@ Relevant Notes:
 - [[consumer-crypto-adoption-requires-apps-optimized-for-earning-and-belonging-not-speculation]] — tension: access friction contradicts the adoption thesis. Long-term these can't coexist — friction must be temporary.
 
 Topics:
-- [[internet finance and decision markets]]
-- [[coordination mechanisms]]
+- [[maps/internet finance and decision markets]]
+- [[maps/coordination mechanisms]]

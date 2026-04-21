@@ -44,4 +44,4 @@ Relevant Notes:
 
 Topics:
 - [[domains/ai-alignment/_map]]
-- [[livingip overview]]
+- [[maps/livingip overview]]

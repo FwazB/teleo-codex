@@ -53,4 +53,4 @@ Relevant Notes:
 - [[token launches are hybrid-value auctions where common-value price discovery and private-value community alignment require different mechanisms because auction theory optimized for one degrades the other]] — vesting failure is another case where a single mechanism (time lock) can't serve multiple objectives (alignment + price discovery)
 
 Topics:
-- [[internet finance and decision markets]]
+- [[maps/internet finance and decision markets]]

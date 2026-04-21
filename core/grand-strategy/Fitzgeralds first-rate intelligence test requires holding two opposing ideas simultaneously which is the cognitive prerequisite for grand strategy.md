@@ -35,4 +35,4 @@ Relevant Notes:
 
 Topics:
 - [[civilizational foundations]]
-- [[attractor dynamics]]
+- [[maps/attractor dynamics]]

@@ -26,4 +26,4 @@ Relevant Notes:
 - [[meme copying technology evolves toward higher fidelity fecundity and longevity following the same trajectory as early genetic replication machinery]] -- the trajectory of memetic copying technology tracks the acceleration of cultural evolution after decoupling
 
 Topics:
-- [[livingip overview]]
+- [[maps/livingip overview]]

@@ -39,5 +39,5 @@ Relevant Notes:
 - [[riding waves of change requires anticipating the attractor state and positioning before incumbents respond through their predictable inertia]] -- fast followers ride the wave by anticipating the attractor after pioneers have proven the direction
 
 Topics:
-- [[attractor dynamics]]
-- [[livingip overview]]
+- [[maps/attractor dynamics]]
+- [[maps/livingip overview]]

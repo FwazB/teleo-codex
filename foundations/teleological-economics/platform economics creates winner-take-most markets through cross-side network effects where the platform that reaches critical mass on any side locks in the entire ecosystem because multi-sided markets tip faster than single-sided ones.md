@@ -58,5 +58,5 @@ Relevant Notes:
 - [[good management causes disruption because rational resource allocation systematically favors sustaining innovation over disruptive opportunities]] — platforms disrupt because incumbents rationally optimize existing business models instead of building platform alternatives
 
 Topics:
-- [[analytical-toolkit]]
-- [[attractor dynamics]]
+- [[maps/analytical-toolkit]]
+- [[maps/attractor dynamics]]

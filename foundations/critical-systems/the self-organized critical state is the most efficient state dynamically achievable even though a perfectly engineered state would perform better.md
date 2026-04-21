@@ -39,4 +39,4 @@ Relevant Notes:
 - [[the price of anarchy in selfish routing is only 4-3 so decentralized systems perform surprisingly close to optimal]] -- the critical state's efficiency paradox mirrors the price of anarchy: decentralized greedy agents achieve surprisingly close to optimal performance, and the remaining gap is the cost of achievability without central design
 
 Topics:
-- [[livingip overview]]
+- [[maps/livingip overview]]

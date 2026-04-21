@@ -85,4 +85,4 @@ Relevant Entities:
 - [[polymarket]] — primary competitor (crypto-native)
 
 Topics:
-- [[internet finance and decision markets]]
+- [[maps/internet finance and decision markets]]

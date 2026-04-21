@@ -68,4 +68,4 @@ Relevant Notes:
 - [[futarchy-governed permissionless launches require brand separation to manage reputational liability because failed projects on a curated platform damage the platforms credibility]] — brand separation is a social layer; the architectural layering here is a mechanism layer
 
 Topics:
-- [[internet finance and decision markets]]
+- [[maps/internet finance and decision markets]]

@@ -29,5 +29,5 @@ Relevant Notes:
 - [[the blockchain coordination attractor state is programmable trust infrastructure where verifiable protocols ownership alignment and market-tested governance enable coordination that scales with complexity rather than requiring trusted intermediaries]] -- the broader infrastructure context
 
 Topics:
-- [[internet finance and decision markets]]
-- [[blockchain infrastructure and coordination]]
+- [[maps/internet finance and decision markets]]
+- [[maps/blockchain infrastructure and coordination]]

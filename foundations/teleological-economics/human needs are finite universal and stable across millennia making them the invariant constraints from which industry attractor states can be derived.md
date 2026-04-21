@@ -33,5 +33,5 @@ Relevant Notes:
 - [[ideas cluster around cognitive attractors through reconstruction not faithful copying which means cultural stability comes from shared minds not replication fidelity]] -- cultural needs satisfaction patterns cluster around attractors too, with needs as the invariant attractors
 
 Topics:
-- [[livingip overview]]
-- [[attractor dynamics]]
+- [[maps/livingip overview]]
+- [[maps/attractor dynamics]]

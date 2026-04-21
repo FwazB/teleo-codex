@@ -28,4 +28,4 @@ Relevant Notes:
 - [[good management causes disruption because rational resource allocation systematically favors sustaining innovation over disruptive opportunities]] -- Shapiro's extension: the problem is not just rational resource allocation but structural inability to respond
 
 Topics:
-- [[competitive advantage and moats]]
+- [[maps/competitive advantage and moats]]

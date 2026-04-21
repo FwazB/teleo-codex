@@ -31,5 +31,5 @@ Relevant Notes:
 - [[the universal disruption cycle is how systems of greedy agents perform global optimization because local convergence creates fragility that triggers restructuring toward greater efficiency]] -- the disruption cycle IS paradoxical strategic logic operating at system level
 
 Topics:
-- [[attractor dynamics]]
-- [[competitive advantage and moats]]
+- [[maps/attractor dynamics]]
+- [[maps/competitive advantage and moats]]

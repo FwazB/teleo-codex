@@ -50,5 +50,5 @@ Relevant Notes:
 - [[healthcare AI creates a Jevons paradox because adding capacity to sick care induces more demand for sick care]] — the healthcare instance with the most extreme ratio (10-20% vs 80-90%)
 
 Topics:
-- [[overview]]
-- [[coordination mechanisms]]
+- [[maps/overview]]
+- [[maps/coordination mechanisms]]

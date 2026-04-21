@@ -28,5 +28,5 @@ Relevant Notes:
 - [[axioms framed as processes absorb new information while axioms framed as conclusions create coherence crises]] -- stress-tests whether the six axioms are genuinely process-framed or encode conclusions that could break under contradicting evidence
 
 Topics:
-- [[livingip overview]]
-- [[LivingIP architecture]]
+- [[maps/livingip overview]]
+- [[maps/LivingIP architecture]]

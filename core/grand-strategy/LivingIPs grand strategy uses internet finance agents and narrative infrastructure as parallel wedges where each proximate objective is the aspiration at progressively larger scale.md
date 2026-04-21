@@ -113,7 +113,7 @@ Relevant Notes:
 - [[focus has two distinct strategic meanings -- coordination of mutually reinforcing policies and application of that coordinated power to the right target]] -- the two-track structure as focused coordination applied at the right target
 
 Topics:
-- [[livingip overview]]
-- [[attractor dynamics]]
-- [[coordination mechanisms]]
-- [[LivingIP architecture]]
+- [[maps/livingip overview]]
+- [[maps/attractor dynamics]]
+- [[maps/coordination mechanisms]]
+- [[maps/LivingIP architecture]]

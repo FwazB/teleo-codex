@@ -82,4 +82,4 @@ Relevant Notes:
 - [[coin price is the fairest objective function for asset futarchy]] — "number go up" as objective function supports the protection framing: you either deliver value or get liquidated
 
 Topics:
-- [[internet finance and decision markets]]
+- [[maps/internet finance and decision markets]]

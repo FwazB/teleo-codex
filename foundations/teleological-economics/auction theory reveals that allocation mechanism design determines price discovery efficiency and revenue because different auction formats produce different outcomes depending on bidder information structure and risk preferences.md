@@ -54,5 +54,5 @@ Relevant Notes:
 - [[early-conviction pricing is an unsolved mechanism design problem because systems that reward early believers attract extractive speculators while systems that prevent speculation penalize genuine supporters]] — the unsolved auction design problem
 
 Topics:
-- [[analytical-toolkit]]
-- [[internet finance and decision markets]]
+- [[maps/analytical-toolkit]]
+- [[maps/internet finance and decision markets]]

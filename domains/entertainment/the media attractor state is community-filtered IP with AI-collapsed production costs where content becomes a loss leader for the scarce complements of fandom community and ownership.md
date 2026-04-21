@@ -338,4 +338,4 @@ Relevant Notes:
 
 Topics:
 - [[web3 entertainment and creator economy]]
-- [[attractor dynamics]]
+- [[maps/attractor dynamics]]

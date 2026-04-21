@@ -56,4 +56,4 @@ Relevant Entities:
 - [[futardio]] — launch template integration
 
 Topics:
-- [[internet finance and decision markets]]
+- [[maps/internet finance and decision markets]]

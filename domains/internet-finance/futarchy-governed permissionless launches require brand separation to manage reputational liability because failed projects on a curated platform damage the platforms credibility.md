@@ -88,4 +88,4 @@ Relevant Notes:
 - [[futarchy adoption faces friction from token price psychology proposal complexity and liquidity requirements]] — Hurupay underperformance is direct evidence of these frictions
 
 Topics:
-- [[internet finance and decision markets]]
+- [[maps/internet finance and decision markets]]

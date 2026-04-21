@@ -97,4 +97,4 @@ Relevant Notes:
 - [[metadao]] — launch platform (curated ICO #6)
 
 Topics:
-- [[internet finance and decision markets]]
+- [[maps/internet finance and decision markets]]

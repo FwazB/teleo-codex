@@ -48,4 +48,4 @@ Relevant Notes:
 - [[speculative markets aggregate information through incentive and selection effects not wisdom of crowds]] — market-verified performance metrics would be more robust than self-reported ones
 
 Topics:
-- [[internet finance and decision markets]]
+- [[maps/internet finance and decision markets]]

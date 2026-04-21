@@ -26,6 +26,6 @@ Relevant Notes:
 - [[LivingIPs knowledge industry strategy builds collective synthesis infrastructure first and lets the coordination narrative emerge from demonstrated practice rather than designing it in advance]] -- the strategic response to this market opening
 
 Topics:
-- [[LivingIP architecture]]
-- [[competitive advantage and moats]]
+- [[maps/LivingIP architecture]]
+- [[maps/competitive advantage and moats]]
 - [[superintelligence dynamics]]

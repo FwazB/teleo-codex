@@ -39,4 +39,4 @@ Relevant Notes:
 - [[protocol design enables emergent coordination of arbitrary complexity as Linux Bitcoin and Wikipedia demonstrate]] -- digital systems demonstrate emergence through designed protocols at scale
 
 Topics:
-- [[livingip overview]]
+- [[maps/livingip overview]]

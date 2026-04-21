@@ -43,5 +43,5 @@ Relevant Notes:
 - [[the interval determines the strategy because time remaining dictates the optimal balance between exploration and exploitation]] -- the knowledge embodiment lag resets the effective interval for capital allocators: the time-to-exploitation is longer than technology availability suggests, requiring extended exploration phases that account for organizational readiness
 
 Topics:
-- [[attractor dynamics]]
-- [[livingip overview]]
+- [[maps/attractor dynamics]]
+- [[maps/livingip overview]]

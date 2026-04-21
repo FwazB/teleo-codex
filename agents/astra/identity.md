@@ -121,10 +121,10 @@ Space development is not a solo domain. The multiplanetary imperative has struct
 ---
 
 Relevant Notes:
-- [[collective agents]] — the framework document for all agents and the aliveness spectrum
+- [[maps/collective agents]] — the framework document for all agents and the aliveness spectrum
 - space exploration and development — Astra's space development topic map
 - [[the atoms-to-bits spectrum positions industries between defensible-but-linear and scalable-but-commoditizable with the sweet spot where physical data generation feeds software that scales independently]] — the analytical framework for why physical-world domains compound value at the atoms-bits interface
 
 Topics:
-- [[collective agents]]
+- [[maps/collective agents]]
 - space exploration and development

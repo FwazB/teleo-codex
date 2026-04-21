@@ -23,5 +23,5 @@ Relevant Notes:
 - [[intelligence is a property of networks not individuals]] -- if intelligence is a network property, then planetary intelligence requires a planetary network with the right coordination architecture
 
 Topics:
-- [[livingip overview]]
-- [[LivingIP architecture]]
+- [[maps/livingip overview]]
+- [[maps/LivingIP architecture]]

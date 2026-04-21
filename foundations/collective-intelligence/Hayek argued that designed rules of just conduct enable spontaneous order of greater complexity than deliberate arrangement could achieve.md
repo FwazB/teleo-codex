@@ -32,6 +32,6 @@ Relevant Notes:
 - [[mechanism design changes the game itself to produce better equilibria rather than expecting players to find optimal strategies]] -- Hayek's rules of just conduct ARE mechanism design at the institutional scale: designing the game's rules so that greedy agents converge on outcomes more complex than any planner could arrange
 
 Topics:
-- [[livingip overview]]
-- [[coordination mechanisms]]
+- [[maps/livingip overview]]
+- [[maps/coordination mechanisms]]
 - [[economic systems]]

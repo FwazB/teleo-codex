@@ -58,5 +58,5 @@ Relevant Notes:
 - [[partial connectivity produces better collective intelligence than full connectivity on complex problems because it preserves diversity]] -- diversity principle at network level; this note applies it at mechanism level
 
 Topics:
-- [[internet finance and decision markets]]
-- [[coordination mechanisms]]
+- [[maps/internet finance and decision markets]]
+- [[maps/coordination mechanisms]]

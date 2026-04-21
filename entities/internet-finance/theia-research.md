@@ -69,4 +69,4 @@ Relevant Entities:
 - [[nallok]] — MetaDAO operator, OTC trade counterparty
 
 Topics:
-- [[internet finance and decision markets]]
+- [[maps/internet finance and decision markets]]

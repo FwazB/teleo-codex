@@ -32,6 +32,6 @@ Relevant Notes:
 - [[ideological adoption is a complex contagion requiring multiple reinforcing exposures from trusted sources not simple viral spread through weak ties]] — why building genuine expert buy-in requires deep engagement, not broadcast
 
 Topics:
-- [[living capital]]
-- [[collective agents]]
-- [[LivingIP architecture]]
+- [[maps/living capital]]
+- [[maps/collective agents]]
+- [[maps/LivingIP architecture]]

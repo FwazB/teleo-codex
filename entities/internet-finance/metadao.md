@@ -161,7 +161,7 @@ MetaDAO created a new category in crypto capital formation. No other platform co
 
 ## Decision Markets
 
-MetaDAO has 37 recorded governance decisions spanning 2023-2026. For the full index with takeaways, see [[metadao-decision-markets]].
+MetaDAO has 37 recorded governance decisions spanning 2023-2026. For the full index with takeaways, see [[maps/metadao-decision-markets]].
 
 **Most significant:**
 - **Burn 99.3% META** (2024-03) — Community-proposed radical supply reduction. Changed MetaDAO's entire token economics.
@@ -210,5 +210,5 @@ Relevant Entities:
 - [[superclaw]] — largest Futardio permissionless raise
 
 Topics:
-- [[internet finance and decision markets]]
-- [[metadao-decision-markets]]
+- [[maps/internet finance and decision markets]]
+- [[maps/metadao-decision-markets]]

@@ -26,5 +26,5 @@ Relevant Notes:
 - [[forgetting is an optimal caching policy because evicting the least recently used item is provably within a factor of two of perfect clairvoyance]] -- usage-based attribution naturally implements LRU-style valuation: recently and frequently used contributions float to the top of the value hierarchy while stale contributions decay, mirroring the provably near-optimal caching policy
 
 Topics:
-- [[livingip overview]]
-- [[LivingIP architecture]]
+- [[maps/livingip overview]]
+- [[maps/LivingIP architecture]]

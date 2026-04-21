@@ -64,4 +64,4 @@ Relevant Notes:
 - [[cryptos primary use case is capital formation not payments or store of value because permissionless token issuance solves the fundraising bottleneck that solo founders and small teams face]] — permissionless launches as the mechanism
 
 Topics:
-- [[internet finance and decision markets]]
+- [[maps/internet finance and decision markets]]

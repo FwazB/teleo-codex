@@ -102,5 +102,5 @@ Sources:
 - [BeInCrypto: Ownership Coins 2026](https://beincrypto.com/ownership-coins-crypto-2026-messari/)
 
 Topics:
-- [[internet finance and decision markets]]
+- [[maps/internet finance and decision markets]]
 - [[MetaDAO is the futarchy launchpad on Solana]]

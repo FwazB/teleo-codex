@@ -39,5 +39,5 @@ Relevant Notes:
 - [[Situational Awareness LP converted a 165-page thesis into a 5.5 billion dollar fund in 18 months by publishing differentiated analysis before raising capital]] -- the fund being evaluated
 
 Topics:
-- [[attractor dynamics]]
+- [[maps/attractor dynamics]]
 - [[teleological-economics overview]]

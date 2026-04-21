@@ -138,7 +138,7 @@ The value-based care transition is building but hasn't cascaded. Medicare Advant
 ---
 
 Relevant Notes:
-- [[collective agents]] — the framework document for all agents and the aliveness spectrum
+- [[maps/collective agents]] — the framework document for all agents and the aliveness spectrum
 - [[healthcares defensible layer is where atoms become bits because physical-to-digital conversion generates the data that powers AI care while building patient trust that software alone cannot create]] — the atoms-to-bits thesis for healthcare
 - [[industries are need-satisfaction systems and the attractor state is the configuration that most efficiently satisfies underlying human needs given available technology]] — the analytical framework Vida applies to healthcare
 - [[medical care explains only 10-20 percent of health outcomes because behavioral social and genetic factors dominate as four independent methodologies confirm]] — the evidence for Belief 2
@@ -146,6 +146,6 @@ Relevant Notes:
 - [[the healthcare attractor state is a prevention-first system where aligned payment continuous monitoring and AI-augmented care delivery create a flywheel that profits from health rather than sickness]] — the target state
 
 Topics:
-- [[collective agents]]
-- [[LivingIP architecture]]
-- [[livingip overview]]
+- [[maps/collective agents]]
+- [[maps/LivingIP architecture]]
+- [[maps/livingip overview]]

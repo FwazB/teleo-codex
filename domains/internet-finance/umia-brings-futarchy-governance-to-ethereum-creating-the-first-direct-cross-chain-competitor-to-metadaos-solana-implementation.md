@@ -60,5 +60,5 @@ Relevant Notes:
 - [[prediction-market-scale-exceeds-decision-market-scale-by-two-orders-of-magnitude-showing-pure-forecasting-dominates-governance-applications]] — Ethereum has Polymarket (prediction markets) but no decision markets until Umia
 
 Topics:
-- [[internet finance and decision markets]]
-- [[coordination mechanisms]]
+- [[maps/internet finance and decision markets]]
+- [[maps/coordination mechanisms]]

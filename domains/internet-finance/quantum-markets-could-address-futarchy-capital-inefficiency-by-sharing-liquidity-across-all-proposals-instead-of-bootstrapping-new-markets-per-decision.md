@@ -68,5 +68,5 @@ Relevant Notes:
 - [[futarchy adoption faces friction from token price psychology proposal complexity and liquidity requirements]] — quantum markets address the liquidity requirements friction specifically
 
 Topics:
-- [[internet finance and decision markets]]
-- [[coordination mechanisms]]
+- [[maps/internet finance and decision markets]]
+- [[maps/coordination mechanisms]]

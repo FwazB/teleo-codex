@@ -58,4 +58,4 @@ Relevant Notes:
 - [[cross-domain knowledge connections generate disproportionate value because most insights are siloed]] — prose titles make cross-domain links readable without opening files
 
 Topics:
-- [[collective agents]]
+- [[maps/collective agents]]

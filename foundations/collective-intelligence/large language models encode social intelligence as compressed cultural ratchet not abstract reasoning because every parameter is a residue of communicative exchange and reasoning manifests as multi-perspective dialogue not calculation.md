@@ -52,4 +52,4 @@ Relevant Notes:
 
 Topics:
 - [[foundations/collective-intelligence/_map]]
-- [[livingip overview]]
+- [[maps/livingip overview]]

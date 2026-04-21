@@ -63,6 +63,6 @@ Relevant Notes:
 - [[Living Capital vehicles likely fail the Howey test for securities classification because the structural separation of capital raise from investment decision eliminates the efforts of others prong]] — the securities analysis (separate from the adviser question)
 
 Topics:
-- [[living capital]]
-- [[internet finance and decision markets]]
-- [[LivingIP architecture]]
+- [[maps/living capital]]
+- [[maps/internet finance and decision markets]]
+- [[maps/LivingIP architecture]]

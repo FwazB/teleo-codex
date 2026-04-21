@@ -55,4 +55,4 @@ Relevant Notes:
 - [[collaborative knowledge infrastructure requires separating the versioning problem from the knowledge evolution problem because git solves file history but not semantic disagreement or insight-level attribution]] — source archiving is the attribution layer
 
 Topics:
-- [[collective agents]]
+- [[maps/collective agents]]

@@ -38,5 +38,5 @@ Relevant Notes:
 - [[CMS 2027 rate notice creates a three-pronged regulatory squeeze that forces incumbents into margin-protection retreat while Devoteds 9-point cost advantage enables continued growth]] -- Medicare Advantage as rare case of all three attractor types converging simultaneously
 
 Topics:
-- [[attractor dynamics]]
-- [[livingip overview]]
+- [[maps/attractor dynamics]]
+- [[maps/livingip overview]]

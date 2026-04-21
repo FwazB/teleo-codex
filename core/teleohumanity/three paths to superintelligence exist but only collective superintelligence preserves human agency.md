@@ -28,5 +28,5 @@ Relevant Notes:
 - [[developing superintelligence is surgery for a fatal condition not russian roulette because the baseline of inaction is itself catastrophic]] -- Bostrom's evolved position adds urgency to all three paths, strengthening the case for the collective one
 
 Topics:
-- [[livingip overview]]
+- [[maps/livingip overview]]
 - [[superintelligence dynamics]]

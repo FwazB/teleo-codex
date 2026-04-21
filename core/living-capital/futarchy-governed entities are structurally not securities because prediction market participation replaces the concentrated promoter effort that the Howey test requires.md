@@ -79,5 +79,5 @@ Relevant Notes:
 - [[legacy ICOs failed because team treasury control created extraction incentives that scaled with success]] — the failure mode that futarchy governance prevents
 
 Topics:
-- [[living capital]]
-- [[internet finance and decision markets]]
+- [[maps/living capital]]
+- [[maps/internet finance and decision markets]]

@@ -31,6 +31,6 @@ Relevant Notes:
 - [[publishing investment analysis openly before raising capital inverts hedge fund secrecy because transparency attracts domain-expert LPs who can independently verify the thesis]] — Aschenbrenner case study validating the model at human scale
 
 Topics:
-- [[living capital]]
-- [[LivingIP architecture]]
-- [[competitive advantage and moats]]
+- [[maps/living capital]]
+- [[maps/LivingIP architecture]]
+- [[maps/competitive advantage and moats]]

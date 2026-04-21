@@ -54,5 +54,5 @@ Relevant Notes:
 - [[Devoted Health proves that optimizing for member health outcomes is more profitable than extracting from them]] — Devoted as exemplar of a risk-bearing entity positioned to capture GLP-1 cost savings
 
 Topics:
-- [[livingip overview]]
-- [[rio positions]]
+- [[maps/livingip overview]]
+- [[maps/rio positions]]

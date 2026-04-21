@@ -34,6 +34,6 @@ Relevant Notes:
 - [[information cascades produce rational bubbles where every individual acts reasonably but the group outcome is catastrophic]] -- shared worldview risks producing information cascades where participants rationally follow each other's framing rather than relying on independent private signals, creating correlated errors invisible from within
 
 Topics:
-- [[livingip overview]]
-- [[coordination mechanisms]]
-- [[LivingIP architecture]]
+- [[maps/livingip overview]]
+- [[maps/coordination mechanisms]]
+- [[maps/LivingIP architecture]]

@@ -37,5 +37,5 @@ Relevant Notes:
 - [[internet capital markets compress fundraising from months to days because permissionless raises eliminate gatekeepers while futarchy replaces due diligence bottlenecks with real-time market pricing]] — safe harbor legitimizes the compressed fundraising model
 
 Topics:
-- [[internet finance and decision markets]]
-- [[living capital]]
+- [[maps/internet finance and decision markets]]
+- [[maps/living capital]]

@@ -33,5 +33,5 @@ Relevant Notes:
 - [[active inference unifies perception and action as complementary strategies for minimizing prediction error]] -- active inference describes the dynamics of sensory and active states at Markov blanket boundaries
 
 Topics:
-- [[livingip overview]]
+- [[maps/livingip overview]]
 - [[free energy principle]]

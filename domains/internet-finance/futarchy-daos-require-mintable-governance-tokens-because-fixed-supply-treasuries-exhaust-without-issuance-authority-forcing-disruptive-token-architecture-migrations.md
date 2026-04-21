@@ -58,4 +58,4 @@ Relevant Notes:
 - [[MetaDAOs Autocrat program implements futarchy through conditional token markets where proposals create parallel pass and fail universes settled by time-weighted average price over a three-day window]] — migration to v0.5 extends this claim with new program addresses
 
 Topics:
-- [[internet finance and decision markets]]
+- [[maps/internet finance and decision markets]]

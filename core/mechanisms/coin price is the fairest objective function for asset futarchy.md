@@ -31,4 +31,4 @@ Relevant Notes:
 - [[token economics replacing management fees and carried interest creates natural meritocracy in investment governance]] — shows how aligned incentives reshape organizational behavior
 
 Topics:
-- [[livingip overview]]
+- [[maps/livingip overview]]

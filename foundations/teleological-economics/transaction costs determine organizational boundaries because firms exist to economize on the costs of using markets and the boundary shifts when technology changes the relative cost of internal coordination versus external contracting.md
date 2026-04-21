@@ -67,5 +67,5 @@ Relevant Notes:
 - [[industries are need-satisfaction systems and the attractor state is the configuration that most efficiently satisfies underlying human needs given available technology]] — the attractor state is the minimum-transaction-cost configuration
 
 Topics:
-- [[analytical-toolkit]]
-- [[internet finance and decision markets]]
+- [[maps/analytical-toolkit]]
+- [[maps/internet finance and decision markets]]

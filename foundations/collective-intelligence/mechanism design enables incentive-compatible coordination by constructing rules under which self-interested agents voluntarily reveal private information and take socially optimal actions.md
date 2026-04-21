@@ -64,5 +64,5 @@ Relevant Notes:
 - [[Ostrom proved communities self-govern shared resources when eight design principles are met without requiring state control or privatization]] — Ostrom's design principles are empirically discovered mechanism design
 
 Topics:
-- [[coordination mechanisms]]
-- [[internet finance and decision markets]]
+- [[maps/coordination mechanisms]]
+- [[maps/internet finance and decision markets]]

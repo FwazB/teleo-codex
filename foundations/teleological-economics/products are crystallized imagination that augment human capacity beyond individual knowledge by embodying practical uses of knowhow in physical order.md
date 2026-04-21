@@ -34,4 +34,4 @@ Relevant Notes:
 - [[products are crystals of imagination because they embody information that originated in minds before existing in the world]] -- source-faithful treatment of Hidalgo's original argument on products as physically embodied imagination
 
 Topics:
-- [[livingip overview]]
+- [[maps/livingip overview]]

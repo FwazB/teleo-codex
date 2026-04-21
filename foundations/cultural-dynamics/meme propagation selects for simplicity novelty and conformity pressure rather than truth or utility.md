@@ -22,4 +22,4 @@ Relevant Notes:
 - [[the self is a memeplex that persists because memes attached to an identity get copied more than free-floating ideas]] -- identity attachment as one propagation mechanism
 
 Topics:
-- [[livingip overview]]
+- [[maps/livingip overview]]

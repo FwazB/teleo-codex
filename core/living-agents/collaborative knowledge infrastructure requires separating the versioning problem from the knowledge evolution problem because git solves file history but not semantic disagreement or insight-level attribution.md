@@ -126,11 +126,11 @@ The risk at this stage is spending weeks building database infrastructure instea
 
 Relevant Notes:
 - [[living documents evolve through collective intelligence while maintaining permanent attribution and value for creators]] -- claim-level frontmatter attribution is the mechanism; the proposer agent maintains contributor lists when refining language
-- [[LivingIP architecture]] -- where this fits in the overall system design
+- [[maps/LivingIP architecture]] -- where this fits in the overall system design
 - [[LivingIPs knowledge industry strategy builds collective synthesis infrastructure first and lets the coordination narrative emerge from demonstrated practice rather than designing it in advance]] -- infrastructure-first sequencing: build the minimum that works, then scale with demonstrated need
 - [[usage-based value attribution rewards contributions for actual utility not popularity]] -- claim-level attribution (not token-level) is the right granularity for utility tracking
 - [[community ownership accelerates growth through aligned evangelism not passive holding]] -- attribution must feel meaningful to contributors, which means tracking insights not tokens
 - [[designing coordination rules is categorically different from designing coordination outcomes as nine intellectual traditions independently confirm]] -- the evaluator pipeline designs rules for knowledge evolution, not predetermined outcomes
 
 Topics:
-- [[LivingIP architecture]]
+- [[maps/LivingIP architecture]]

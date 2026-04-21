@@ -44,4 +44,4 @@ Relevant Notes:
 - [[AI labor displacement operates as a self-funding feedback loop because companies substitute AI for labor as OpEx not CapEx meaning falling aggregate demand does not slow AI adoption]] — if we can't measure AI's productivity impact, we also can't measure AI's displacement impact at the macro level, which weakens both bull and bear macro narratives
 
 Topics:
-- [[internet finance and decision markets]]
+- [[maps/internet finance and decision markets]]

@@ -43,4 +43,4 @@ Relevant Notes:
 - [[futarchy-governed entities are structurally not securities because prediction market participation replaces the concentrated promoter effort that the Howey test requires]] — the mechanism that achieves the regulatory goal isn't itself classified
 
 Topics:
-- [[internet finance and decision markets]]
+- [[maps/internet finance and decision markets]]

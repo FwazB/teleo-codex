@@ -27,4 +27,4 @@ Relevant Notes:
 - [[trial and error is the only coordination strategy humanity has ever used]] -- MetaDAO is a live experiment in deliberate governance design, breaking the trial-and-error pattern
 
 Topics:
-- [[livingip overview]]
+- [[maps/livingip overview]]

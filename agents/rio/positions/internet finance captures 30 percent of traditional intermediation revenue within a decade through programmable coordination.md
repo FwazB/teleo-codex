@@ -58,6 +58,6 @@ Claims underlying those beliefs:
 ---
 
 Topics:
-- [[rio positions]]
-- [[internet finance and decision markets]]
-- [[attractor dynamics]]
+- [[maps/rio positions]]
+- [[maps/internet finance and decision markets]]
+- [[maps/attractor dynamics]]

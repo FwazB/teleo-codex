@@ -70,5 +70,5 @@ Relevant Notes:
 - [[social video is already 25 percent of all video consumption and growing because dopamine-optimized formats match generational attention patterns]] -- co-creation at level 5 naturally flows through social video distribution channels
 
 Topics:
-- [[competitive advantage and moats]]
+- [[maps/competitive advantage and moats]]
 - [[web3 entertainment and creator economy]]

@@ -26,4 +26,4 @@ Relevant Notes:
 - [[Ostrom proved communities self-govern shared resources when eight design principles are met without requiring state control or privatization]] -- institutional design principles for maintaining integrity during scaling
 
 Topics:
-- [[livingip overview]]
+- [[maps/livingip overview]]

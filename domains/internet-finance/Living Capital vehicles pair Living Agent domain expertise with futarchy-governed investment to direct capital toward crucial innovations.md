@@ -65,6 +65,6 @@ Relevant Notes:
 - [[impact investing is a 1.57 trillion dollar market with a structural trust gap where 92 percent of investors cite fragmented measurement and 19.6 billion fled US ESG funds in 2024]] -- the market opportunity these vehicles address
 
 Topics:
-- [[livingip overview]]
-- [[LivingIP architecture]]
-- [[internet finance and decision markets]]
+- [[maps/livingip overview]]
+- [[maps/LivingIP architecture]]
+- [[maps/internet finance and decision markets]]

@@ -96,4 +96,4 @@ Relevant Notes:
 - [[MetaDAO is the futarchy launchpad on Solana where projects raise capital through unruggable ICOs governed by conditional markets creating the first platform for ownership coins at scale]] — platform this would improve
 
 Topics:
-- [[internet finance and decision markets]]
+- [[maps/internet finance and decision markets]]

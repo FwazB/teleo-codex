@@ -23,4 +23,4 @@ Relevant Notes:
 - [[New Thought corrupts strategy by treating belief as the mechanism of success so that acknowledging obstacles becomes a failure of commitment]] -- New Thought as a self-validating memeplex: belief in success explains success, failure proves insufficient belief
 
 Topics:
-- [[livingip overview]]
+- [[maps/livingip overview]]

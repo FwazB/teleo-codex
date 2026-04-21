@@ -39,4 +39,4 @@ Relevant Notes:
 - [[speculative markets aggregate information through incentive and selection effects not wisdom of crowds]] -- even thin markets can aggregate information if specialist arbitrageurs participate
 
 Topics:
-- [[livingip overview]]
+- [[maps/livingip overview]]

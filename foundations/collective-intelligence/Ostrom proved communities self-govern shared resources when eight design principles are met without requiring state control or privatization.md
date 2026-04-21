@@ -38,5 +38,5 @@ Relevant Notes:
 Evans, Bratton & Agüera y Arcas (2026) extend Ostrom's design principles directly to AI agent governance. They propose "institutional alignment" — governance through persistent role-based templates modeled on courtrooms, markets, and bureaucracies, where agent identity matters less than role protocol fulfillment. This is Ostrom's architecture applied to digital agents: defined boundaries (role templates), collective-choice arrangements (role modification through protocol evolution), monitoring by accountable monitors (AI systems checking AI systems), graduated sanctions (constitutional checks between government and private AI), and nested enterprises (multiple institutional templates operating at different scales). The key extension: while Ostrom studied human communities managing physical commons, Evans et al. argue the same structural properties govern any multi-agent system managing shared resources — including AI collectives managing shared knowledge, compute, or decision authority. Since [[designing coordination rules is categorically different from designing coordination outcomes as nine intellectual traditions independently confirm]], institutional alignment inherits Ostrom's central insight: design the governance architecture, let governance outcomes emerge.
 
 Topics:
-- [[livingip overview]]
-- [[coordination mechanisms]]
+- [[maps/livingip overview]]
+- [[maps/coordination mechanisms]]

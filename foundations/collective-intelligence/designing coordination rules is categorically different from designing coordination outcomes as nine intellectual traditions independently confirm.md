@@ -44,6 +44,6 @@ Relevant Notes:
 - [[mechanism design changes the game itself to produce better equilibria rather than expecting players to find optimal strategies]] -- ATLB formalizes the rule-vs-outcome distinction as mechanism design: changing the game's rules so greedy agents converge on better equilibria without needing to compute global optima
 
 Topics:
-- [[livingip overview]]
+- [[maps/livingip overview]]
 - [[emergence and complexity]]
-- [[coordination mechanisms]]
+- [[maps/coordination mechanisms]]

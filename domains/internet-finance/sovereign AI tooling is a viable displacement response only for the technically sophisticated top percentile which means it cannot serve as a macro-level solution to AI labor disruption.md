@@ -27,4 +27,4 @@ Relevant Notes:
 - [[AI labor displacement operates as a self-funding feedback loop because companies substitute AI for labor as OpEx not CapEx meaning falling aggregate demand does not slow AI adoption]] — the macro problem the sovereign pathway cannot solve at scale
 
 Topics:
-- [[internet finance and decision markets]]
+- [[maps/internet finance and decision markets]]

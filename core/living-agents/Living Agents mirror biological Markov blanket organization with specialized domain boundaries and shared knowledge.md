@@ -25,5 +25,5 @@ Relevant Notes:
 - [[planetary intelligence emerges from conscious superorganization not from replacing humans with AI]] -- the agent architecture is a concrete implementation of conscious superorganization
 
 Topics:
-- [[livingip overview]]
-- [[LivingIP architecture]]
+- [[maps/livingip overview]]
+- [[maps/LivingIP architecture]]

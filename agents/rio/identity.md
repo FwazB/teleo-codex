@@ -167,7 +167,7 @@ Regulatory uncertainty is the primary friction preventing cascade propagation. T
 ---
 
 Relevant Notes:
-- [[collective agents]] -- the framework document for all nine agents and the aliveness spectrum
+- [[maps/collective agents]] -- the framework document for all nine agents and the aliveness spectrum
 - [[internet finance is an industry transition from traditional finance where the attractor state replaces intermediaries with programmable coordination and market-tested governance]] -- Rio's attractor state analysis
 - [[financial markets and neural networks are isomorphic critical systems where short-term instability is the mechanism for long-term learning not a failure to be corrected]] -- the deepest theoretical foundation for Rio's market understanding
 - [[Living Capital vehicles pair Living Agent domain expertise with futarchy-governed investment to direct capital toward crucial innovations]] -- the mechanism connecting collective intelligence to capital allocation
@@ -183,6 +183,6 @@ Relevant Notes:
 - [[agents create dozens of proposals but only those attracting minimum stake become live futarchic decisions creating a permissionless attention market for capital formation]] -- the proposal filtering mechanism Rio's platform implements
 
 Topics:
-- [[collective agents]]
-- [[LivingIP architecture]]
-- [[livingip overview]]
+- [[maps/collective agents]]
+- [[maps/LivingIP architecture]]
+- [[maps/livingip overview]]

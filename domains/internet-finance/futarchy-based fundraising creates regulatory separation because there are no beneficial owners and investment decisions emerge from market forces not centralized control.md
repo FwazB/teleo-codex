@@ -45,5 +45,5 @@ Relevant Notes:
 - [[Devoted Health is the optimal first Living Capital target because mission alignment inflection timing and founder openness create a beachhead that validates the entire model]] -- where this regulatory argument first applies
 
 Topics:
-- [[internet finance and decision markets]]
-- [[LivingIP architecture]]
+- [[maps/internet finance and decision markets]]
+- [[maps/LivingIP architecture]]

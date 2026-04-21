@@ -33,4 +33,4 @@ Relevant Notes:
 Topics:
 - [[civilizational foundations]]
 - [[memetics and cultural evolution]]
-- [[LivingIP architecture]]
+- [[maps/LivingIP architecture]]

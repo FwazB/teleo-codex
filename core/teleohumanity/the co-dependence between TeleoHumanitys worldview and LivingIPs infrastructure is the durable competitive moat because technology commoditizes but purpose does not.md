@@ -34,5 +34,5 @@ Relevant Notes:
 - [[priority inheritance means nascent technologies carry optionality value from their more sophisticated future versions]] -- the co-evolution between worldview and system is itself a form of priority inheritance: each iteration carries value from the more sophisticated future co-adaptation
 
 Topics:
-- [[livingip overview]]
-- [[LivingIP architecture]]
+- [[maps/livingip overview]]
+- [[maps/LivingIP architecture]]

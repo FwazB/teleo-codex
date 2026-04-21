@@ -105,6 +105,6 @@ Relevant Notes:
 - [[how do collective intelligence systems bootstrap past the cold-start quality threshold where early output quality determines whether experts join]] -- the cold-start risk: the Sentinel agent is the first empirical test
 
 Topics:
-- [[LivingIP architecture]]
-- [[competitive advantage and moats]]
-- [[attractor dynamics]]
+- [[maps/LivingIP architecture]]
+- [[maps/competitive advantage and moats]]
+- [[maps/attractor dynamics]]

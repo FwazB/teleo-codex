@@ -24,5 +24,5 @@ Relevant Notes:
 - [[collective superintelligence is the alternative to monolithic AI controlled by a few]] -- Living Agents are a concrete implementation of distributed collective intelligence
 
 Topics:
-- [[livingip overview]]
-- [[LivingIP architecture]]
+- [[maps/livingip overview]]
+- [[maps/LivingIP architecture]]

@@ -28,4 +28,4 @@ Relevant Notes:
 - [[companies and people are greedy algorithms that hill-climb toward local optima and require external perturbation to escape suboptimal equilibria]] -- incumbents optimize for profits at a layer that is commoditizing
 
 Topics:
-- [[competitive advantage and moats]]
+- [[maps/competitive advantage and moats]]

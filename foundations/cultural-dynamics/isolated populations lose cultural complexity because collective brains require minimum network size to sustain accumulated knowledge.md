@@ -27,4 +27,4 @@ Relevant Notes:
 - [[technology advances exponentially but coordination mechanisms evolve linearly creating a widening gap]] -- the gap creates fragmentation risk
 
 Topics:
-- [[livingip overview]]
+- [[maps/livingip overview]]

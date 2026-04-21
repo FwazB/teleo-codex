@@ -87,5 +87,5 @@ Relevant Entities:
 - [[genius-act]] — stablecoin carve-out referenced in framework
 
 Topics:
-- [[internet finance and decision markets]]
-- [[living capital]]
+- [[maps/internet finance and decision markets]]
+- [[maps/living capital]]

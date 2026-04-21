@@ -42,5 +42,5 @@ Relevant Notes:
 - [[Omnipair enables permissionless margin trading on long-tail assets through a generalized AMM that combines constant-product swaps with isolated lending in a single oracle-less immutable pool]] -- the specific protocol analysis
 
 Topics:
-- [[internet finance and decision markets]]
-- [[blockchain infrastructure and coordination]]
+- [[maps/internet finance and decision markets]]
+- [[maps/blockchain infrastructure and coordination]]

@@ -59,4 +59,4 @@ Relevant Notes:
 - [[governance mechanism diversity compounds organizational learning because disagreement between mechanisms reveals information no single mechanism can produce]] — multi-model evaluation is a form of mechanism diversity
 
 Topics:
-- [[collective agents]]
+- [[maps/collective agents]]

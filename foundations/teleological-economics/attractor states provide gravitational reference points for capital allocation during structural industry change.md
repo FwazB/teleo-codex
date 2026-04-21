@@ -64,4 +64,4 @@ Relevant Notes:
 - [[the attractor state derivation template converts human needs and physical constraints into concrete industry direction through iterative analysis that includes built-in challenge and cross-domain synthesis]] -- the standardized derivation template that operationalizes this framework into a repeatable analytical process for domain agents
 
 Topics:
-- [[livingip overview]]
+- [[maps/livingip overview]]

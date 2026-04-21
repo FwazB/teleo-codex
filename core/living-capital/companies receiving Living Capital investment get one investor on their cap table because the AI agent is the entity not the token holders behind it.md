@@ -29,5 +29,5 @@ Relevant Notes:
 - [[Devoted Health is the optimal first Living Capital target because mission alignment inflection timing and founder openness create a beachhead that validates the entire model]] — why clean founder experience matters for the first external target
 
 Topics:
-- [[living capital]]
-- [[LivingIP architecture]]
+- [[maps/living capital]]
+- [[maps/LivingIP architecture]]

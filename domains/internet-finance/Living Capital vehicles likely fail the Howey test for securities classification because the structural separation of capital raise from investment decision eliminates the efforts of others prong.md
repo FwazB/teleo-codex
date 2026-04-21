@@ -86,6 +86,6 @@ Relevant Notes:
 - [[STAMP replaces SAFE plus token warrant by adding futarchy-governed treasury spending allowances that prevent the extraction problem that killed legacy ICOs]] — the investment instrument designed for this structure
 
 Topics:
-- [[living capital]]
-- [[internet finance and decision markets]]
-- [[LivingIP architecture]]
+- [[maps/living capital]]
+- [[maps/internet finance and decision markets]]
+- [[maps/LivingIP architecture]]

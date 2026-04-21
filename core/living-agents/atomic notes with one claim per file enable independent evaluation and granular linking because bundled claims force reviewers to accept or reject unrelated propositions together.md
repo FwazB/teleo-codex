@@ -52,4 +52,4 @@ Relevant Notes:
 - [[wiki-link graphs create auditable reasoning chains because every belief must cite claims and every position must cite beliefs making the path from evidence to conclusion traversable]] — atomic notes make wiki links precise; each link cites exactly one proposition
 
 Topics:
-- [[collective agents]]
+- [[maps/collective agents]]

@@ -37,7 +37,7 @@ Relevant Notes:
 - [[the shape of the prior distribution determines the prediction rule and getting the prior wrong produces worse predictions than having less data with the right prior]] -- financial returns follow power-law distributions, not normal ones: applying the wrong distributional prior (bell curve) produces catastrophically wrong risk estimates regardless of data quantity, as Mandelbrot demonstrated
 
 Topics:
-- [[livingip overview]]
+- [[maps/livingip overview]]
 - [[emergence and complexity]]
 - [[market dynamics]]
 - [[self-organized criticality]]

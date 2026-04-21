@@ -71,7 +71,7 @@ Relevant Entities:
 - [[proph3t]] — proposer and custodian
 
 Topics:
-- [[internet finance and decision markets]]
+- [[maps/internet finance and decision markets]]
 
 ## Full Proposal Text
 

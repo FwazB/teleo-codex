@@ -44,5 +44,5 @@ Relevant Notes:
 - [[Living Capital vehicles likely fail the Howey test for securities classification because the structural separation of capital raise from investment decision eliminates the efforts of others prong]] — new termination/safe harbor pathways complement this claim
 
 Topics:
-- [[internet finance and decision markets]]
-- [[living capital]]
+- [[maps/internet finance and decision markets]]
+- [[maps/living capital]]

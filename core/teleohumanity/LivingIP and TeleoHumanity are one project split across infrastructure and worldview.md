@@ -24,5 +24,5 @@ Relevant Notes:
 - [[the resource-design tradeoff means organizations with fewer resources must compensate with tighter strategic coherence]] -- the tight coupling between LivingIP and TeleoHumanity is the resource-constrained organization's answer to incumbents with more capital: every element does double duty
 
 Topics:
-- [[livingip overview]]
-- [[LivingIP architecture]]
+- [[maps/livingip overview]]
+- [[maps/LivingIP architecture]]

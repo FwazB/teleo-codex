@@ -35,6 +35,6 @@ Relevant Notes:
 - [[living agents transform knowledge sharing from a cost center into an ownership-generating asset]] -- the broader principle this loop instantiates
 
 Topics:
-- [[LivingIP architecture]]
-- [[internet finance and decision markets]]
-- [[coordination mechanisms]]
+- [[maps/LivingIP architecture]]
+- [[maps/internet finance and decision markets]]
+- [[maps/coordination mechanisms]]

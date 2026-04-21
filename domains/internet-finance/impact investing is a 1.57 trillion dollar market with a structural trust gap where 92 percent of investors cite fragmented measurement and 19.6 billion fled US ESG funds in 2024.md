@@ -62,5 +62,5 @@ Relevant Notes:
 - [[good management causes disruption because rational resource allocation systematically favors sustaining innovation over disruptive opportunities]] -- incumbent ESG managers rationally optimize for AUM growth not impact quality
 
 Topics:
-- [[internet finance and decision markets]]
-- [[LivingIP architecture]]
+- [[maps/internet finance and decision markets]]
+- [[maps/LivingIP architecture]]

@@ -64,4 +64,4 @@ Relevant Notes:
 - [[current productivity statistics cannot distinguish AI impact from noise because measurement resolution is too low and adoption too early for macro attribution]] — consistent with Phase 1: macro statistics can't detect capital deepening yet
 
 Topics:
-- [[overview]]
+- [[maps/overview]]

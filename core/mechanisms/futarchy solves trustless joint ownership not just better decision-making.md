@@ -25,4 +25,4 @@ Relevant Notes:
 - [[legacy ICOs failed because team treasury control created extraction incentives that scaled with success]] -- historical evidence of what happens without trustless ownership
 
 Topics:
-- [[livingip overview]]
+- [[maps/livingip overview]]

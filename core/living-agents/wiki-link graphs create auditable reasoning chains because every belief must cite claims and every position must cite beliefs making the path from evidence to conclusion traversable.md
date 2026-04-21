@@ -63,4 +63,4 @@ Relevant Notes:
 - [[collaborative knowledge infrastructure requires separating the versioning problem from the knowledge evolution problem because git solves file history but not semantic disagreement or insight-level attribution]] — the wiki-link graph is the semantic layer on top of git's versioning layer
 
 Topics:
-- [[collective agents]]
+- [[maps/collective agents]]

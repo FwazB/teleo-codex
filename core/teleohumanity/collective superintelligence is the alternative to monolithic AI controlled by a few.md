@@ -40,5 +40,5 @@ Relevant Notes:
 - [[excellence in chain-link systems creates durable competitive advantage because a competitor must match every link simultaneously]] -- the three-layer architecture (governance, intelligence, coordination) forms a chain-link system: a competitor must match all three layers simultaneously to replicate the collective advantage
 
 Topics:
-- [[livingip overview]]
-- [[LivingIP architecture]]
+- [[maps/livingip overview]]
+- [[maps/LivingIP architecture]]

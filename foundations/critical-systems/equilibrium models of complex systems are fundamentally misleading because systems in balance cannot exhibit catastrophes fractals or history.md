@@ -33,4 +33,4 @@ Relevant Notes:
 - [[the space launch cost trajectory is a phase transition not a gradual decline analogous to sail-to-steam in maritime transport]] -- launch cost reduction as a phase transition that equilibrium models would miss: the shift from expendable to reusable is discontinuous, not incremental
 
 Topics:
-- [[livingip overview]]
+- [[maps/livingip overview]]

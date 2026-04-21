@@ -34,5 +34,5 @@ Relevant Notes:
 
 Topics:
 - [[network structures]]
-- [[coordination mechanisms]]
+- [[maps/coordination mechanisms]]
 - [[foundations/collective-intelligence/_map]]

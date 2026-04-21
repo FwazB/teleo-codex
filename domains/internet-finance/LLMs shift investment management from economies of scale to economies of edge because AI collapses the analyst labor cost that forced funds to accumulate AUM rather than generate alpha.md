@@ -51,4 +51,4 @@ Relevant Notes:
 - [[impact investing is a 1.57 trillion dollar market with a structural trust gap where 92 percent of investors cite fragmented measurement and 19.6 billion fled US ESG funds in 2024]] — the trust gap that cheap, transparent AI analysis can fill
 
 Topics:
-- [[internet finance and decision markets]]
+- [[maps/internet finance and decision markets]]

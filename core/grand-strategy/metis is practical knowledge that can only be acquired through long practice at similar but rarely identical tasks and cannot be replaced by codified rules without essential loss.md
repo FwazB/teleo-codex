@@ -33,5 +33,5 @@ Relevant Notes:
 
 Topics:
 - [[civilizational foundations]]
-- [[attractor dynamics]]
-- [[LivingIP architecture]]
+- [[maps/attractor dynamics]]
+- [[maps/LivingIP architecture]]

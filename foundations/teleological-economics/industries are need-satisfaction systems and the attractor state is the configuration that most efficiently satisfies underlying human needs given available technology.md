@@ -33,5 +33,5 @@ Relevant Notes:
 - [[first principles industry analysis reasons from human needs and physical constraints treating everything between inputs and need satisfaction as convention subject to disruption]] -- the methodology that operationalizes this framework
 
 Topics:
-- [[livingip overview]]
-- [[attractor dynamics]]
+- [[maps/livingip overview]]
+- [[maps/attractor dynamics]]

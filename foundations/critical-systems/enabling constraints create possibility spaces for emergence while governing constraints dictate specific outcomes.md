@@ -28,6 +28,6 @@ Relevant Notes:
 - [[the kernel of good strategy has three irreducible elements -- diagnosis guiding policy and coherent action -- and most strategies fail because they lack one or more]] -- Rumelt's guiding policy functions as an enabling constraint: it channels effort in a particular direction without specifying exact actions, creating a possibility space for coherent action to emerge
 
 Topics:
-- [[livingip overview]]
+- [[maps/livingip overview]]
 - [[emergence and complexity]]
-- [[coordination mechanisms]]
+- [[maps/coordination mechanisms]]

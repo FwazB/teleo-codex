@@ -61,4 +61,4 @@ Relevant Notes:
 - [[futarchy is manipulation-resistant because attack attempts create profitable opportunities for arbitrageurs]] — does manipulation resistance survive simplification?
 
 Topics:
-- [[internet finance and decision markets]]
+- [[maps/internet finance and decision markets]]

@@ -37,4 +37,4 @@ Relevant Notes:
 - [[consumer definition of quality is fluid and revealed through preference not fixed by production value]] — the "collectible" classification validates community-driven value
 
 Topics:
-- [[internet finance and decision markets]]
+- [[maps/internet finance and decision markets]]

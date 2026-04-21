@@ -58,5 +58,5 @@ Relevant Notes:
 - [[the gardener cultivates conditions for emergence while the builder imposes blueprints and complex adaptive systems systematically punish builders]]
 
 Topics:
-- [[collective agents]]
-- [[overview]]
+- [[maps/collective agents]]
+- [[maps/overview]]

@@ -37,4 +37,4 @@ Relevant Notes:
 - [[teleological investing is Bayesian reasoning applied to technology streams because attractor state analysis provides the prior and market evidence updates the posterior]] — the Bayesian update under adversity is what distinguishes success from failure
 
 Topics:
-- [[attractor dynamics]]
+- [[maps/attractor dynamics]]

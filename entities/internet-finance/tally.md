@@ -49,4 +49,4 @@ Relevant Entities:
 - [[metadao]] — market-based governance alternative
 
 Topics:
-- [[internet finance and decision markets]]
+- [[maps/internet finance and decision markets]]

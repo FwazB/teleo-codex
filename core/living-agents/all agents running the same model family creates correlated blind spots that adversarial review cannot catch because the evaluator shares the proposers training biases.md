@@ -71,4 +71,4 @@ Relevant Notes:
 - [[partial connectivity produces better collective intelligence than full connectivity on complex problems because it preserves diversity]] — model diversity is a different axis of the same principle
 
 Topics:
-- [[collective agents]]
+- [[maps/collective agents]]

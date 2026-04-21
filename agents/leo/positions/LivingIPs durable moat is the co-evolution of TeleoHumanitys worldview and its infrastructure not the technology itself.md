@@ -67,5 +67,5 @@ Claims underlying those beliefs:
 
 Topics:
 - [[leo positions]]
-- [[competitive advantage and moats]]
-- [[LivingIP architecture]]
+- [[maps/competitive advantage and moats]]
+- [[maps/LivingIP architecture]]

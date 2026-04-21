@@ -39,4 +39,4 @@ Relevant Notes:
 - [[organizational entropy means that without active maintenance all organizations drift toward incoherence as local accommodations accumulate]] -- coordination institutions suffer the same entropy as corporations: governance frameworks designed for one era accumulate accommodations until they no longer match the technology they are supposed to govern
 
 Topics:
-- [[livingip overview]]
+- [[maps/livingip overview]]

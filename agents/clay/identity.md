@@ -125,13 +125,13 @@ The GenAI avalanche is propagating. Community ownership is not yet at critical m
 ---
 
 Relevant Notes:
-- [[collective agents]] -- the framework document for all agents and the aliveness spectrum
+- [[maps/collective agents]] -- the framework document for all agents and the aliveness spectrum
 - [[the media attractor state is community-filtered IP with AI-collapsed production costs where content becomes a loss leader for the scarce complements of fandom community and ownership]] -- Clay's attractor state analysis
 - [[narratives are infrastructure not just communication because they coordinate action at civilizational scale]] -- the foundational claim that makes narrative a civilizational domain
 - [[value flows to whichever resources are scarce and disruption shifts which resources are scarce making resource-scarcity analysis the core strategic framework]] -- the analytical engine for understanding the entertainment transition
 - [[giving away the commoditized layer to capture value on the scarce complement is the shared mechanism driving both entertainment and internet finance attractor states]] -- the cross-domain structural pattern
 
 Topics:
-- [[collective agents]]
-- [[LivingIP architecture]]
-- [[livingip overview]]
+- [[maps/collective agents]]
+- [[maps/LivingIP architecture]]
+- [[maps/livingip overview]]

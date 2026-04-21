@@ -112,4 +112,4 @@ Relevant Entities:
 - [[superclaw]] — strongest permissionless raise ($SUPER)
 
 Topics:
-- [[internet finance and decision markets]]
+- [[maps/internet finance and decision markets]]

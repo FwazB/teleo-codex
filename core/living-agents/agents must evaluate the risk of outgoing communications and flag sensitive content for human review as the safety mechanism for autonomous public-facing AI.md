@@ -28,5 +28,5 @@ Relevant Notes:
 - [[anthropomorphizing AI agents to claim autonomous action creates credibility debt that compounds until a crisis forces public reckoning]] -- why visible safety infrastructure matters for credibility
 
 Topics:
-- [[collective agents]]
-- [[LivingIP architecture]]
+- [[maps/collective agents]]
+- [[maps/LivingIP architecture]]

@@ -29,5 +29,5 @@ Relevant Notes:
 - [[network value scales quadratically for connections but exponentially for group-forming networks]] -- the scaling dynamics that collective brains generate
 
 Topics:
-- [[livingip overview]]
+- [[maps/livingip overview]]
 - [[network structures]]

@@ -36,6 +36,6 @@ Relevant Notes:
 - [[collective intelligence requires diversity as a structural precondition not a moral preference]] — why broadened engagement from capital is itself an intelligence upgrade
 
 Topics:
-- [[living capital]]
-- [[collective agents]]
-- [[LivingIP architecture]]
+- [[maps/living capital]]
+- [[maps/collective agents]]
+- [[maps/LivingIP architecture]]

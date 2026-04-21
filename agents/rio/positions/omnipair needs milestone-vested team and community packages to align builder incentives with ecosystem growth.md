@@ -105,5 +105,5 @@ Relevant Notes:
 - [[token economics replacing management fees and carried interest creates natural meritocracy in investment governance]] -- milestone vesting as meritocratic compensation
 
 Topics:
-- [[rio positions]]
-- [[internet finance and decision markets]]
+- [[maps/rio positions]]
+- [[maps/internet finance and decision markets]]

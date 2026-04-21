@@ -112,7 +112,7 @@ Relevant Notes:
 - [[pioneers prove concepts but fast followers with better capital allocation capture most long-term value in industry transitions]] -- pioneer disadvantage maps to the Phase 3-4 boundary: pioneers operate during fragility while fast followers position during reconvergence
 
 Topics:
-- [[livingip overview]]
-- [[attractor dynamics]]
+- [[maps/livingip overview]]
+- [[maps/attractor dynamics]]
 - [[emergence and complexity]]
 - [[market dynamics]]

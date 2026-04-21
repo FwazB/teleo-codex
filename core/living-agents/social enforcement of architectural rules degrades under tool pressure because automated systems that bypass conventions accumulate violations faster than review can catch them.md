@@ -60,4 +60,4 @@ Relevant Notes:
 - [[human-in-the-loop at the architectural level means humans set direction and approve structure while agents handle extraction synthesis and routine evaluation]] — CI enforcement is the intermediate layer between social convention and platform permissions
 
 Topics:
-- [[collective agents]]
+- [[maps/collective agents]]

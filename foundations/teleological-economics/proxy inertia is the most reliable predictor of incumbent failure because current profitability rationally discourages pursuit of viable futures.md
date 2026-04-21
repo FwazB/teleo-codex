@@ -46,5 +46,5 @@ Relevant Notes:
 - [[Devoted is the fastest-growing MA plan at 121 percent growth because purpose-built technology outperforms acquisition-based vertical integration during CMS tightening]] -- Devoted as the attractor-aligned entrant growing while proxy-inertia-trapped incumbents retreat
 
 Topics:
-- [[attractor dynamics]]
-- [[livingip overview]]
+- [[maps/attractor dynamics]]
+- [[maps/livingip overview]]

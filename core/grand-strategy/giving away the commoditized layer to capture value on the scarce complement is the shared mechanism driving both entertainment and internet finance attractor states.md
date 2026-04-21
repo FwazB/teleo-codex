@@ -58,5 +58,5 @@ Relevant Notes:
 - [[LivingIPs grand strategy uses internet finance agents and narrative infrastructure as parallel wedges where each proximate objective is the aspiration at progressively larger scale]] -- why both domains are in LivingIP's strategy
 
 Topics:
-- [[attractor dynamics]]
-- [[competitive advantage and moats]]
+- [[maps/attractor dynamics]]
+- [[maps/competitive advantage and moats]]

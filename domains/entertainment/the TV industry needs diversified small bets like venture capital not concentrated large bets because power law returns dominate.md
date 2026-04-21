@@ -35,5 +35,5 @@ Relevant Notes:
 - [[five factors determine the speed and extent of disruption including quality definition change and ease of incumbent replication]] -- the VC model is hard for studios to replicate because their cost structures and organizational culture demand large concentrated bets
 
 Topics:
-- [[competitive advantage and moats]]
+- [[maps/competitive advantage and moats]]
 - [[web3 entertainment and creator economy]]

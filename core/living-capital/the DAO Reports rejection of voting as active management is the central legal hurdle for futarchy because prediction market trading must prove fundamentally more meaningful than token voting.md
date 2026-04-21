@@ -60,5 +60,5 @@ Relevant Notes:
 - [[Ooki DAO proved that DAOs without legal wrappers face general partnership liability making entity structure a prerequisite for any futarchy-governed vehicle]] — the enforcement precedent that cuts both ways
 
 Topics:
-- [[living capital]]
-- [[internet finance and decision markets]]
+- [[maps/living capital]]
+- [[maps/internet finance and decision markets]]

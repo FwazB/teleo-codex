@@ -64,5 +64,5 @@ Relevant Notes:
 - [[collective brains generate innovation through population size and interconnectedness not individual genius]] — model reasoning traces show the same mechanism at micro scale
 
 Topics:
-- [[coordination mechanisms]]
+- [[maps/coordination mechanisms]]
 - [[foundations/collective-intelligence/_map]]

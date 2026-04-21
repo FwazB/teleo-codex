@@ -69,6 +69,6 @@ Claims underlying those beliefs:
 
 Topics:
 - [[leo positions]]
-- [[livingip overview]]
-- [[LivingIP architecture]]
-- [[coordination mechanisms]]
+- [[maps/livingip overview]]
+- [[maps/LivingIP architecture]]
+- [[maps/coordination mechanisms]]

@@ -26,6 +26,6 @@ Relevant Notes:
 - [[industry-location matrices exhibit nestedness because complex products require diverse local capabilities]] -- source-faithful treatment of Hidalgo and Hausmann's original nestedness argument grounding the capability framework
 
 Topics:
-- [[livingip overview]]
+- [[maps/livingip overview]]
 - [[economic systems]]
 - [[network structures]]

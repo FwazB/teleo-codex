@@ -53,4 +53,4 @@ Relevant Notes:
 - [[the healthcare attractor state is a prevention-first system where aligned payment continuous monitoring and AI-augmented care delivery create a flywheel that profits from health rather than sickness]] — healthcare attractor state that the Jevons paradox delays but cannot prevent
 
 Topics:
-- [[overview]]
+- [[maps/overview]]

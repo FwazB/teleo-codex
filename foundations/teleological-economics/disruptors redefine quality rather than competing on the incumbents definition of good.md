@@ -30,5 +30,5 @@ Relevant Notes:
 - [[quality is revealed preference and disruptors change the definition not just the level]] -- Shapiro's extension of this insight to media with the quality-as-algorithm framework
 
 Topics:
-- [[competitive advantage and moats]]
-- [[LivingIP architecture]]
+- [[maps/competitive advantage and moats]]
+- [[maps/LivingIP architecture]]

@@ -35,4 +35,4 @@ Relevant Notes:
 - [[disruptors redefine quality rather than competing on the incumbents definition of good]] -- the complement: what disruptors do while incumbents are blind
 
 Topics:
-- [[competitive advantage and moats]]
+- [[maps/competitive advantage and moats]]
