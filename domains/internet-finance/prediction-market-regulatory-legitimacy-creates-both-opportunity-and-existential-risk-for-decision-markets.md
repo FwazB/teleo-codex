@@ -71,3 +71,10 @@ The Curtis-Schiff bill reveals a third pathway beyond court battles and CFTC rul
 **Source:** ProphetX ANPRM comments, April 2026
 
 ProphetX's Section 4(c) proposal demonstrates that prediction market operators are actively shaping regulatory frameworks in ways that may not accommodate governance markets. The conditions-based framework focuses on sports betting compliance (league partnerships, consumer protection) rather than organizational governance use cases.
+
+
+## Extending Evidence
+
+**Source:** MultiState, Curtis-Schiff Prediction Markets Are Gambling Act, March 23, 2026
+
+The Curtis-Schiff bill represents the existential risk pathway: bipartisan Congressional action to redefine prediction market sports contracts as gambling rather than derivatives. Filed during peak state-federal conflict (three weeks after Arizona charges), the bill would codify state gaming commission position into federal law. The bipartisan sponsorship (Curtis R-Utah, Schiff D-California) breaks partisan framing and increases political durability risk.
