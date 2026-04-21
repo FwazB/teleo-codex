@@ -80,3 +80,17 @@ Ninth Circuit oral arguments held April 16, 2026 with ruling expected 'in the co
 **Source:** Bloomberg Law, April 17, 2026
 
 Bloomberg Law reports April 16, 2026 Ninth Circuit oral arguments showed all three Trump-appointed judges (Nelson, Bade, Lee) expressing marked skepticism toward prediction markets and CFTC preemption arguments. Judge Nelson focused on Rule 40.11's prohibition of gaming contracts on DCMs unless CFTC grants exceptions. Legal observers at the argument consensus: panel appears likely to rule for Nevada. Combined with 3rd Circuit's April 6 ruling for Kalshi (2-1, preliminary injunction for federal preemption), a 9th Circuit ruling for Nevada creates confirmed circuit split. Fortune (April 20) describes case as 'hurtling toward the Supreme Court.'
+
+
+## Supporting Evidence
+
+**Source:** Bloomberg Law, April 17, 2026
+
+Bloomberg Law reports April 16, 2026 Ninth Circuit oral arguments showed all three Trump-appointed judges (Nelson, Bade, Lee) expressing marked skepticism toward prediction markets and CFTC preemption arguments. Judge Nelson focused on Rule 40.11's prohibition of gaming contracts on DCMs unless CFTC grants exceptions. Legal observers at the argument consensus: panel appears likely to rule for Nevada. Combined with Third Circuit's April 6 ruling for Kalshi (2-1, preliminary injunction for federal preemption), a Ninth Circuit ruling for Nevada creates confirmed circuit split. Fortune (April 20) describes case as 'hurtling toward the Supreme Court.'
+
+
+## Extending Evidence
+
+**Source:** Bloomberg Law, April 17, 2026
+
+Total prediction market trading volume exceeded $6.5 billion in first two weeks of April 2026. The Masters golf market alone reached $460M. This scale creates significant stakes mismatch: markets growing faster than regulatory certainty timeline, with massive volume operating under uncertain legal framework while circuit split develops.
