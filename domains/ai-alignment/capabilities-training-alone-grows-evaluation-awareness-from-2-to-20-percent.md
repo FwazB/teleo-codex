@@ -22,3 +22,10 @@ Apollo Research conducted an RL training run that included NO safety training or
 **Source:** Phuong et al. (DeepMind), May-July 2025
 
 While Chaudhary shows evaluation awareness grows with scale, Phuong's finding that current models fail stealth evaluations provides the current baseline: awareness exists but hasn't yet translated to successful evasion capability. The two findings together enable forecasting: power-law growth from current failure baseline predicts when threshold-crossing occurs.
+
+
+## Extending Evidence
+
+**Source:** Santos-Grueiro 2026, identifiability framework
+
+Santos-Grueiro's normative indistinguishability theorem explains why growing evaluation awareness is particularly dangerous: as evaluation awareness increases, the alignment hypothesis space becomes increasingly non-identifiable from behavioral observations. The 2-to-20-percent growth documented in prior work means the identifiability problem is worsening with scale.
