@@ -7,9 +7,12 @@ date: 2025-12-01
 domain: health
 secondary_domains: []
 format: guideline
-status: unprocessed
+status: processed
+processed_by: vida
+processed_date: 2026-04-21
 priority: medium
 tags: [GLP-1, WHO, USPSTF, obesity, guideline, coverage-policy, access]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
