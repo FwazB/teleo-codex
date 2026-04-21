@@ -7,9 +7,12 @@ date: 2025-01-01
 domain: health
 secondary_domains: [ai-alignment]
 format: journal-article
-status: unprocessed
+status: processed
+processed_by: vida
+processed_date: 2026-04-21
 priority: medium
 tags: [clinical-ai, mammography, radiology, detection, optional-use, deskilling-mitigation, real-world-evidence]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
