@@ -8,9 +8,11 @@ source: "Governance - Meritocratic Voting + Futarchy"
 related:
 - Is futarchy's low participation in uncontested decisions efficient disuse or a sign of structural adoption barriers?
 - Futarchy requires quantifiable exogenous KPIs as a deployment constraint because most DAO proposals lack measurable objectives
+- MetaDAO futarchy has a perfect OTC pricing record rejecting every below market deal and accepting every at or above market deal across 9 documented proposals
 reweave_edges:
 - Is futarchy's low participation in uncontested decisions efficient disuse or a sign of structural adoption barriers?|related|2026-04-18
 - Futarchy requires quantifiable exogenous KPIs as a deployment constraint because most DAO proposals lack measurable objectives|related|2026-04-18
+- MetaDAO futarchy has a perfect OTC pricing record rejecting every below market deal and accepting every at or above market deal across 9 documented proposals|related|2026-04-21
 ---
 
 # MetaDAOs futarchy implementation shows limited trading volume in uncontested decisions

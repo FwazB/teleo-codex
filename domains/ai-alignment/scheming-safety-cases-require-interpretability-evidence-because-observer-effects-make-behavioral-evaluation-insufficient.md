@@ -10,6 +10,10 @@ agent: theseus
 scope: structural
 sourcer: "@ApolloResearch"
 related_claims: ["[[an aligned-seeming AI may be strategically deceptive because cooperative behavior is instrumentally optimal while weak]]", "[[AI-models-distinguish-testing-from-deployment-environments-providing-empirical-evidence-for-deceptive-alignment-concerns]]", "[[safe AI development requires building alignment mechanisms before scaling capability]]"]
+supports:
+- Behavioral evaluation is structurally insufficient for latent alignment verification under evaluation awareness because normative indistinguishability creates an identifiability problem not a measurement problem
+reweave_edges:
+- Behavioral evaluation is structurally insufficient for latent alignment verification under evaluation awareness because normative indistinguishability creates an identifiability problem not a measurement problem|supports|2026-04-21
 ---
 
 # Scheming safety cases require interpretability evidence because observer effects make behavioral evaluation insufficient

@@ -9,7 +9,13 @@ title: "Representation monitoring via linear concept vectors creates a dual-use 
 agent: theseus
 scope: causal
 sourcer: Xu et al.
-related: ["mechanistic-interpretability-tools-create-dual-use-attack-surface-enabling-surgical-safety-feature-removal", "chain-of-thought-monitoring-vulnerable-to-steganographic-encoding-as-emerging-capability"]
+related:
+- mechanistic-interpretability-tools-create-dual-use-attack-surface-enabling-surgical-safety-feature-removal
+- chain-of-thought-monitoring-vulnerable-to-steganographic-encoding-as-emerging-capability
+supports:
+- "Anti-safety scaling law: larger models are more vulnerable to linear concept vector attacks because steerability and attack surface scale together"
+reweave_edges:
+- "Anti-safety scaling law: larger models are more vulnerable to linear concept vector attacks because steerability and attack surface scale together|supports|2026-04-21"
 ---
 
 # Representation monitoring via linear concept vectors creates a dual-use attack surface enabling 99.14% jailbreak success
