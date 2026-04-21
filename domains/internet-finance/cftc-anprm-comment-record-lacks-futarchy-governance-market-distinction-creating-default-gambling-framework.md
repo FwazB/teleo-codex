@@ -66,3 +66,10 @@ Norton Rose analysis of 800+ ANPRM comments shows submitters include state gamin
 **Source:** ProphetX CFTC ANPRM comments, April 2026
 
 ProphetX's ANPRM comments focus exclusively on sports event contracts and consumer protection standards, with no mention of governance markets or futarchy. This confirms the pattern that industry participants are not making the governance/betting distinction in regulatory submissions.
+
+
+## Extending Evidence
+
+**Source:** ProphetX CFTC ANPRM comments, April 2026
+
+ProphetX's Section 4(c) proposal recommends codifying best practices including consumer protection standards, anti-manipulation mechanisms, and league partnership requirements. This represents a constructive operator submission proposing specific regulatory mechanisms rather than just defending status quo, but still operates within the event-betting framework without addressing governance market distinctions.
