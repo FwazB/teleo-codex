@@ -7,9 +7,12 @@ date: 2024-01-01
 domain: health
 secondary_domains: []
 format: journal-article
-status: unprocessed
+status: processed
+processed_by: vida
+processed_date: 2026-04-21
 priority: high
 tags: [telehealth, mental-health, Medicaid, access-equity, provider-participation, structural-barrier, race]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
