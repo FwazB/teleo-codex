@@ -1,10 +1,11 @@
 ---
-description: Food insecurity programs return 85 percent ROI and housing programs 50 percent but SDOH Z-code documentation remains below 3 percent of encounters because screening mandates exist without operational workflows to connect identification to intervention
 type: claim
 domain: health
-created: 2026-02-17
-source: "Health Affairs Scholar food/housing ROI meta-analysis 2025; PMC Z-code documentation rates 2024; SAGE Journals integrated SDOH model 6.9:1 ROI 2025; National Academies social isolation 2023"
+description: Food insecurity programs return 85 percent ROI and housing programs 50 percent but SDOH Z-code documentation remains below 3 percent of encounters because screening mandates exist without operational workflows to connect identification to intervention
 confidence: likely
+source: "Health Affairs Scholar food/housing ROI meta-analysis 2025; PMC Z-code documentation rates 2024; SAGE Journals integrated SDOH model 6.9:1 ROI 2025; National Academies social isolation 2023"
+created: 2026-02-17
+related: ["SDOH interventions show strong ROI but adoption stalls because Z-code documentation remains below 3 percent and no operational infrastructure connects screening to action"]
 ---
 
 # SDOH interventions show strong ROI but adoption stalls because Z-code documentation remains below 3 percent and no operational infrastructure connects screening to action
@@ -68,3 +69,10 @@ Relevant Notes:
 
 Topics:
 - health and wellness
+
+
+## Supporting Evidence
+
+**Source:** JMIR 2024 e59939; ASPE/HHS Medicaid telehealth trends
+
+Parallel structural mechanism in telehealth: 46 state Medicaid programs now reimburse audio-only telehealth and 37 states allow FQHCs as distant-site providers, but Medicaid-accepting facilities are 25 percent less likely to offer telehealth services. Policy enables the intervention (telehealth coverage, Z-code documentation) but operational infrastructure is absent—provider participation doesn't follow policy mandates without addressing underlying structural barriers.
