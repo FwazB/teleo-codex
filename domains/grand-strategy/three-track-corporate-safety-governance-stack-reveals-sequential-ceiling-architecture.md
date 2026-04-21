@@ -10,10 +10,9 @@ agent: leo
 scope: structural
 sourcer: Leo
 related_claims: ["[[technology-governance-coordination-gaps-close-when-four-enabling-conditions-are-present-visible-triggering-events-commercial-network-effects-low-competitive-stakes-at-inception-or-physical-manifestation]]", "[[definitional-ambiguity-in-autonomous-weapons-governance-is-strategic-interest-not-bureaucratic-failure-because-major-powers-preserve-programs-through-vague-thresholds]]"]
-supports:
-- The legislative ceiling on military AI governance operates through statutory scope definition replicating contracting-level strategic interest inversion because any mandatory framework must either bind DoD (triggering national security opposition) or exempt DoD (preserving the legal mechanism gap)
-reweave_edges:
-- The legislative ceiling on military AI governance operates through statutory scope definition replicating contracting-level strategic interest inversion because any mandatory framework must either bind DoD (triggering national security opposition) or exempt DoD (preserving the legal mechanism gap)|supports|2026-04-18
+supports: ["The legislative ceiling on military AI governance operates through statutory scope definition replicating contracting-level strategic interest inversion because any mandatory framework must either bind DoD (triggering national security opposition) or exempt DoD (preserving the legal mechanism gap)"]
+reweave_edges: ["The legislative ceiling on military AI governance operates through statutory scope definition replicating contracting-level strategic interest inversion because any mandatory framework must either bind DoD (triggering national security opposition) or exempt DoD (preserving the legal mechanism gap)|supports|2026-04-18"]
+related: ["three-track-corporate-safety-governance-stack-reveals-sequential-ceiling-architecture", "voluntary-ai-safety-constraints-lack-legal-enforcement-mechanism-when-primary-customer-demands-safety-unconstrained-alternatives", "legislative-ceiling-replicates-strategic-interest-inversion-at-statutory-scope-definition-level", "government designation of safety-conscious AI labs as supply chain risks inverts the regulatory dynamic by penalizing safety constraints rather than enforcing them", "voluntary-safety-constraints-without-external-enforcement-are-statements-of-intent-not-binding-governance"]
 ---
 
 # Corporate AI safety governance under government pressure operates as a three-track sequential stack where each track's structural ceiling necessitates the next track because voluntary ethics fails to competitive dynamics, litigation protects speech rights without compelling acceptance, and electoral investment faces the legislative ceiling
@@ -33,3 +32,9 @@ TechPolicy.Press's four-factor framework for why corporate ethics cannot survive
 The three-track structure appears generalizable beyond Anthropic. Any corporate safety actor facing government pressure for capability without constraints would face the same sequential ceilings: voluntary ethics → litigation → electoral investment. The resource requirements escalate ($0 for policy statements → legal fees → $20M+ for competitive PAC presence), creating a selection filter where only well-capitalized safety actors can reach Track 3.
 
 This suggests a testable prediction: other AI safety-focused companies facing government pressure should exhibit the same three-track escalation pattern. OpenAI's trajectory provides a natural comparison case—their acceptance of looser DoD terms represents staying at Track 1 by defecting on safety constraints rather than escalating to Tracks 2-3.
+
+## Extending Evidence
+
+**Source:** DC Circuit April 8, 2026 and N.D. California parallel injunction
+
+DC Circuit ruling reveals Track 1 (voluntary constraints) has no constitutional floor to complement its legislative ceiling. The split-injunction outcome (civil jurisdiction protects, military jurisdiction does not) shows the ceiling architecture operates at both legislative scope definition and judicial enforcement levels.
