@@ -11,7 +11,7 @@ sourced_from: internet-finance/2026-04-16-solana-compass-kollan-house-futarchy-p
 scope: functional
 sourcer: Kollan House / Solana Compass
 supports: ["futarchy-solves-trustless-joint-ownership-not-just-better-decision-making"]
-related: ["metadao-empirical-results-show-smaller-participants-gaining-influence-through-futarchy", "futarchy-solves-trustless-joint-ownership-not-just-better-decision-making", "futarchy-governance-quality-degrades-on-low-salience-operational-decisions-because-thin-markets-lack-trader-participation", "MetaDAOs futarchy implementation shows limited trading volume in uncontested decisions", "futarchy-governance-overhead-increases-decision-friction-because-every-significant-action-requires-conditional-market-consensus-preventing-fast-pivots", "futarchy implementations must simplify theoretical mechanisms for production adoption because original designs include impractical elements that academics tolerate but users reject", "futarchy-solves-capital-formation-trust-problem-through-market-enforced-liquidation-rights"]
+related: ["metadao-empirical-results-show-smaller-participants-gaining-influence-through-futarchy", "futarchy-solves-trustless-joint-ownership-not-just-better-decision-making", "futarchy-governance-quality-degrades-on-low-salience-operational-decisions-because-thin-markets-lack-trader-participation", "MetaDAOs futarchy implementation shows limited trading volume in uncontested decisions", "futarchy-governance-overhead-increases-decision-friction-because-every-significant-action-requires-conditional-market-consensus-preventing-fast-pivots", "futarchy implementations must simplify theoretical mechanisms for production adoption because original designs include impractical elements that academics tolerate but users reject", "futarchy-solves-capital-formation-trust-problem-through-market-enforced-liquidation-rights", "metadao-futarchy-80-iq-governance-blocks-catastrophic-decisions-not-strategic-optimization"]
 ---
 
 # MetaDAO futarchy functions as 80 IQ governance capable of blocking catastrophic decisions but not sophisticated enough to replace executive judgment on complex strategy
@@ -24,3 +24,10 @@ Kollan House characterizes MetaDAO's current futarchy implementation as '~80 IQ'
 **Source:** Blockworks via agent notes, January 6, 2026
 
 Kollan House characterized current futarchy as '~80 IQ' — good enough to block catastrophic decisions, not yet sophisticated enough to replace C-suite judgment. The reset prepares the platform for throughput scale, not a mechanism rethink.
+
+
+## Supporting Evidence
+
+**Source:** Blockworks, January 6, 2026
+
+Kollan House characterized current futarchy as '~80 IQ' — good enough to block catastrophic decisions, not yet sophisticated enough to replace C-suite judgment. The omnibus proposal itself PASSED through futarchy governance, demonstrating the mechanism is self-governing its own strategic decisions rather than failing.
