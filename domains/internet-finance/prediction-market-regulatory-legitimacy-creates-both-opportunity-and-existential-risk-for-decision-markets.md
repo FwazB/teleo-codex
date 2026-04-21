@@ -57,3 +57,10 @@ Topics:
 **Source:** MultiState, March 2026
 
 Legislative pathway through Curtis-Schiff bill represents qualitatively different threat than court challenges because Congressional action can directly redefine CFTC jurisdiction regardless of legal precedent. Bipartisan sponsorship (Curtis R-Utah, Schiff D-California) increases political durability beyond partisan opposition. Bill scope limitation to CFTC-registered DCM platforms may create regulatory arbitrage opportunity for on-chain futarchy implementations.
+
+
+## Extending Evidence
+
+**Source:** MultiState, Curtis-Schiff Prediction Markets Are Gambling Act, March 2026
+
+The Curtis-Schiff bill reveals a third pathway beyond court battles and CFTC rulemaking: Congressional legislation can directly override CFTC exclusive jurisdiction claims by redefining contract types. The bill's scope limitation to DCM platforms creates a potential safe harbor for on-chain governance markets operating outside CFTC registration, though this gap may be unintentional rather than protective.
