@@ -1,43 +1,33 @@
 # ProphetX
 
-**Type:** Prediction market exchange  
-**Status:** Pre-launch (DCM/DCO applications pending)  
-**Founded:** 2024-2025  
-**Regulatory approach:** Compliance-first, purpose-built for sports event contracts
+**Type:** Prediction market exchange (sports event contracts)
+**Status:** Pre-launch (DCM/DCO applications pending)
+**Founded:** 2024-2025
+**Regulatory approach:** Compliance-first, purpose-built for CFTC registration
 
 ## Overview
 
-ProphetX is a U.S.-based prediction market exchange designed specifically for sports event contracts. The company filed applications with the CFTC in November 2025 to register as both a Designated Contract Market (DCM) and Derivatives Clearing Organization (DCO), making it the first U.S. exchange purpose-built for sports prediction markets.
+ProphetX is a U.S.-based prediction market exchange purpose-built for sports event contracts. Unlike existing operators that launched first and sought regulatory approval later, ProphetX filed CFTC applications for both Designated Contract Market (DCM) and Derivatives Clearing Organization (DCO) registration before launching operations.
 
 ## Regulatory Strategy
 
-ProphetX distinguishes itself through a compliance-first approach rather than the "operate and litigate" strategy pursued by incumbents like Kalshi and Polymarket. In April 2026, ProphetX filed substantive comments to the CFTC's Advance Notice of Proposed Rulemaking (ANPRM) on prediction markets.
+ProphetX's regulatory approach centers on Section 4(c) of the Commodity Exchange Act, which allows the CFTC to exempt specific transactions from regulatory requirements when in the public interest. In April 2026 ANPRM comments, ProphetX proposed the CFTC use Section 4(c) to create a uniform federal standard specifically for sports event contracts.
 
-### Section 4(c) Framework Proposal
-
-ProphetX's primary regulatory innovation is proposing that the CFTC use Section 4(c) of the Commodity Exchange Act to create a uniform federal standard specifically for sports event contracts. Key elements:
-
-- **Section 4(c) authority:** Allows the CFTC to exempt specific transactions from regulatory requirements when in the public interest
-- **Codification of no-action relief:** Would transform recent CFTC staff no-action letters for technology vendors into binding regulatory requirements
-- **Federal preemption mechanism:** Creates an additional basis for federal preemption over state gaming laws that is narrower and more targeted than existing "swaps" classification arguments
-- **Rule 40.11 resolution:** Provides explicit CFTC authorization that directly overrides Rule 40.11's "shall not list" prohibition for gaming contracts, rather than arguing around it through field preemption
-
-### Recommended Industry Standards
-
-ProphetX's ANPRM comments recommend codifying best practices across the prediction market industry:
-- Consumer protection standards
-- Anti-manipulation mechanisms
-- League partnership requirements
-
-## Market Position
-
-ProphetX represents a new competitive entrant with a different regulatory strategy than established players. While Kalshi and Polymarket have pursued aggressive expansion followed by litigation, ProphetX is building regulatory approval into its launch architecture.
+This approach differs from the existing preemption argument (that prediction markets are "swaps" that preempt state gaming laws) by seeking explicit CFTC authorization rather than relying on implicit permission. The Section 4(c) framework would:
+- Codify recent CFTC staff no-action relief for technology vendors into binding requirements
+- Create express federal authorization that directly overrides Rule 40.11's prohibition on gaming contracts
+- Provide a regulatory pathway that survives even if courts reject field preemption arguments
 
 ## Timeline
 
-- **November 2025** — Filed CFTC applications for DCM and DCO registration
-- **April 20, 2026** — Released public comments on CFTC ANPRM proposing Section 4(c) framework for sports contracts
+- **2024-2025** — Company founded
+- **November 2025** — Filed CFTC applications for DCM and DCO registration, becoming first U.S. exchange purpose-built for sports event contracts
+- **April 20, 2026** — Submitted ANPRM comments proposing Section 4(c) conditions-based framework for sports event contracts
+
+## Market Position
+
+ProphetX represents a new competitive entrant with a different regulatory strategy than incumbents like Kalshi (litigate to operate) or Polymarket (offshore then acquire). The compliance-first approach positions ProphetX as a model for regulatory engagement rather than regulatory arbitrage.
 
 ## Sources
 
-- PR Newswire, "ProphetX Releases Comments to CFTC on Prediction Markets Rulemaking," April 20, 2026
+- ProphetX CFTC ANPRM comments, April 20, 2026

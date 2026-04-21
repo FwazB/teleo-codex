@@ -57,3 +57,10 @@ Topics:
 **Source:** MultiState, March 2026
 
 Legislative pathway through Curtis-Schiff bill represents qualitatively different threat than court challenges because Congressional action can directly redefine CFTC jurisdiction regardless of legal precedent. Bipartisan sponsorship (Curtis R-Utah, Schiff D-California) increases political durability beyond partisan opposition. Bill scope limitation to CFTC-registered DCM platforms may create regulatory arbitrage opportunity for on-chain futarchy implementations.
+
+
+## Extending Evidence
+
+**Source:** ProphetX CFTC ANPRM comments, April 2026
+
+Section 4(c) framework proposal shows prediction market operators are pursuing sports-specific regulatory pathways that may further separate event betting from governance markets, potentially making it harder for futarchy to claim regulatory legitimacy through prediction market precedent
