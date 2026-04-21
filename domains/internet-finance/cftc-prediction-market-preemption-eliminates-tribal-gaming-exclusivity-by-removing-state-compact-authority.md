@@ -11,7 +11,7 @@ sourced_from: internet-finance/2026-04-20-yogonet-tribal-gaming-cftc-igra-threat
 scope: structural
 sourcer: Yogonet International
 supports: ["bipartisan-prediction-market-legislation-threatens-cftc-preemption-through-congressional-redefinition"]
-related: ["cftc-gaming-classification-silence-signals-rule-40-11-structural-contradiction", "dcm-field-preemption-protects-all-contracts-on-registered-platforms-regardless-of-type", "futarchy-governance-markets-risk-regulatory-capture-by-anti-gambling-frameworks-because-the-event-betting-and-organizational-governance-use-cases-are-conflated-in-current-policy-discourse"]
+related: ["cftc-gaming-classification-silence-signals-rule-40-11-structural-contradiction", "dcm-field-preemption-protects-all-contracts-on-registered-platforms-regardless-of-type", "futarchy-governance-markets-risk-regulatory-capture-by-anti-gambling-frameworks-because-the-event-betting-and-organizational-governance-use-cases-are-conflated-in-current-policy-discourse", "cftc-prediction-market-preemption-eliminates-tribal-gaming-exclusivity-by-removing-state-compact-authority"]
 ---
 
 # CFTC prediction market preemption eliminates tribal gaming exclusivity under IGRA by removing state authority to enforce gaming compacts
@@ -24,3 +24,10 @@ Tribal gaming exclusivity is established through state-tribal compacts negotiate
 **Source:** Norton Rose Fulbright ANPRM analysis, state gaming commission submissions
 
 State gaming commissions' ANPRM submissions explicitly cite tribal gaming compact threat: IGRA-protected exclusivity undermined by federal preemption. California Nations Indian Gaming Association submitted comments. During NFL season, ~90% of Kalshi contracts involved sports, making 'derivatives not gambling' distinction hard to maintain for tribal operators who negotiated exclusivity based on state gambling definitions.
+
+
+## Supporting Evidence
+
+**Source:** Norton Rose Fulbright ANPRM analysis, April 2026
+
+Norton Rose analysis documents tribal gaming operators submitting ANPRM comments arguing IGRA-protected exclusivity is undermined by federal preemption of prediction markets. State gaming commissions cite tribal gaming compact threat as core argument against CFTC preemption. California Nations Indian Gaming Association was among submitters. The ANPRM explicitly addresses this tension in questions about public interest standards and state-federal jurisdictional boundaries.

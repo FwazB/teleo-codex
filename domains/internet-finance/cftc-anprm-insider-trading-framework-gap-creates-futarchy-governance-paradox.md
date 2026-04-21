@@ -11,7 +11,7 @@ sourced_from: internet-finance/2026-04-21-norton-rose-cftc-anprm-comprehensive-a
 scope: structural
 sourcer: Norton Rose Fulbright
 supports: ["futarchy-governance-markets-create-insider-trading-paradox-because-informed-governance-participants-are-simultaneously-the-most-valuable-traders-and-the-most-restricted-under-insider-trading-frameworks"]
-related: ["cftc-anprm-comment-record-lacks-futarchy-governance-market-distinction-creating-default-gambling-framework", "futarchy-governance-markets-create-insider-trading-paradox-because-informed-governance-participants-are-simultaneously-the-most-valuable-traders-and-the-most-restricted-under-insider-trading-frameworks", "insider-trading-in-futarchy-improves-governance-by-accelerating-ground-truth-incorporation-into-conditional-markets", "retail-mobilization-against-prediction-markets-creates-asymmetric-regulatory-input-because-anti-gambling-advocates-dominate-comment-periods-while-governance-market-proponents-remain-silent", "cftc-anprm-economic-purpose-test-revival-creates-gatekeeping-mechanism-for-event-contracts"]
+related: ["cftc-anprm-comment-record-lacks-futarchy-governance-market-distinction-creating-default-gambling-framework", "futarchy-governance-markets-create-insider-trading-paradox-because-informed-governance-participants-are-simultaneously-the-most-valuable-traders-and-the-most-restricted-under-insider-trading-frameworks", "insider-trading-in-futarchy-improves-governance-by-accelerating-ground-truth-incorporation-into-conditional-markets", "retail-mobilization-against-prediction-markets-creates-asymmetric-regulatory-input-because-anti-gambling-advocates-dominate-comment-periods-while-governance-market-proponents-remain-silent", "cftc-anprm-economic-purpose-test-revival-creates-gatekeeping-mechanism-for-event-contracts", "cftc-anprm-insider-trading-framework-gap-creates-futarchy-governance-paradox"]
 ---
 
 # CFTC ANPRM insider trading framework creates futarchy governance paradox because informed governance participants are simultaneously the most valuable traders and most restricted under proposed disclosure obligations
@@ -24,3 +24,10 @@ The CFTC ANPRM explicitly asks whether asymmetric information trading should be 
 **Source:** Norton Rose Fulbright ANPRM analysis, April 2026
 
 ANPRM includes dedicated section on 'Inside information' asking 'whether asymmetric information trading should be permitted across different event categories.' Norton Rose Fulbright predicts final rule will include 'insider trading standards sharpened — explicit affirmative disclosure obligations closing Regulation 180.1 gap.' This confirms the regulatory gap exists and is being actively addressed, but the ANPRM's category-based approach (different rules for different event types) suggests the framework may not cleanly resolve the futarchy governance paradox where informed participation is both valuable and restricted.
+
+
+## Supporting Evidence
+
+**Source:** Norton Rose Fulbright ANPRM analysis, April 2026
+
+Norton Rose analysis indicates the ANPRM asks 'whether asymmetric information trading should be permitted across different event categories' and that the proposed rule will likely include 'Insider trading standards sharpened — explicit affirmative disclosure obligations closing Regulation 180.1 gap.' The ANPRM structure includes a dedicated section on 'Inside information' as one of six core topics with separately numbered questions. This confirms the regulatory gap exists and is being actively addressed, but the framework being developed applies to event contracts generally without distinguishing governance markets where insider knowledge is governance participation.

@@ -73,3 +73,10 @@ State gaming commissions' ANPRM comments cite that during NFL season, approximat
 **Source:** Curtis-Schiff Prediction Markets Are Gambling Act scope provisions
 
 Legislative focus on sports contracts specifically (Curtis-Schiff bill targets 'sports and casino-style products') confirms that the regulatory threat is concentrated on gambling-adjacent prediction markets, not information aggregation use cases
+
+
+## Supporting Evidence
+
+**Source:** Norton Rose Fulbright ANPRM analysis, April 2026
+
+State gaming commissions submitted ANPRM comments citing that during NFL season, approximately 90% of Kalshi contracts involved sports, making the 'derivatives not gambling' distinction hard to maintain. American Gaming Association data shows $600M+ in state tax revenue losses attributed to prediction market sports betting. Arizona filed first-ever criminal charges against prediction market operators on March 17, 2026. Eleven states have active enforcement actions. The ANPRM comment surge after April 2 (from 19 to 800+ submissions) coincided with CFTC suing three states, raising public visibility of sports betting controversy.

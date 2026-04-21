@@ -80,3 +80,10 @@ ProphetX's Section 4(c) proposal recommends codifying best practices including c
 **Source:** CFTC ANPRM tribal gaming comments, April 2026
 
 Tribal gaming stakeholders (IGA, California Nations Indian Gaming Association, Pueblo of Laguna) filed ANPRM comments exclusively focused on sports betting threat to IGRA compacts, with zero mention of governance markets or futarchy use cases. This confirms the comment record conflates all prediction markets with gambling.
+
+
+## Supporting Evidence
+
+**Source:** Norton Rose Fulbright ANPRM analysis, April 2026
+
+Norton Rose analysis of 800+ ANPRM comments (as of April 19, 2026) shows submitters include state gaming commissions, tribal gaming operators, prediction market operators (Kalshi, Polymarket, ProphetX), law firms, academics, and retail citizens. No futarchy governance market operators or advocates filed comments. The comment record is dominated by sports betting debate: state gaming commissions argue 90% of Kalshi contracts during NFL season involved sports, making 'derivatives not gambling' distinction hard to maintain. ProphetX's Section 4(c) framework is the most constructive operator submission but focuses on sports contracts, not governance markets. The ANPRM structure covers manipulation susceptibility, insider trading, economic purpose test, but has no category for organizational governance use cases.
