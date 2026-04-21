@@ -1,15 +1,16 @@
 ---
-
-description: STELA experiments with underrepresented communities empirically show that deliberative norm elicitation produces substantively different AI rules than developer teams create revealing whose values is an empirical question
-type: claim
-domain: ai-alignment
-created: 2026-02-17
-source: "Bergman et al, STELA (Scientific Reports, March 2024); includes DeepMind researchers"
 confidence: likely
+created: 2026-02-17
+description: STELA experiments with underrepresented communities empirically show that deliberative norm elicitation produces substantively different AI rules than developer teams create revealing whose
+  values is an empirical question
+domain: ai-alignment
 related:
 - representative-sampling-and-deliberative-mechanisms-should-replace-convenience-platforms-for-ai-alignment-feedback
+- futarchy-conditional-markets-aggregate-information-through-financial-stake-not-voting-participation
 reweave_edges:
 - representative-sampling-and-deliberative-mechanisms-should-replace-convenience-platforms-for-ai-alignment-feedback|related|2026-03-28
+source: Bergman et al, STELA (Scientific Reports, March 2024); includes DeepMind researchers
+type: claim
 ---
 
 # community-centred norm elicitation surfaces alignment targets materially different from developer-specified rules

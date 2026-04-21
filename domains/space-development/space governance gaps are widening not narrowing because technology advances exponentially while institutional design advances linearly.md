@@ -1,24 +1,26 @@
 ---
-type: claim
-domain: space-development
-description: "Commercial activity in orbit, manufacturing, resource extraction, and settlement planning all outpace regulatory frameworks, creating governance demand faster than supply across five accelerating dynamics"
 confidence: likely
-source: "Astra, web research compilation February 2026"
 created: 2026-02-17
 depends_on:
 - technology advances exponentially but coordination mechanisms evolve linearly creating a widening gap
 - designing coordination rules is categorically different from designing coordination outcomes as nine intellectual traditions independently confirm
-secondary_domains:
-  - collective-intelligence
-  - grand-strategy
-related_claims:
-  - nearly-all-space-technology-is-dual-use-making-arms-control-in-orbit-impossible-without-banning-the-commercial-applications-themselves
+description: Commercial activity in orbit, manufacturing, resource extraction, and settlement planning all outpace regulatory frameworks, creating governance demand faster than supply across five accelerating
+  dynamics
+domain: space-development
 related:
 - spacetech-series-a-funding-gap-is-the-structural-bottleneck-because-specialized-vcs-concentrate-at-seed-while-generalists-lack-domain-expertise-for-hardware-companies
+- attractor-molochian-exhaustion
+related_claims:
+- nearly-all-space-technology-is-dual-use-making-arms-control-in-orbit-impossible-without-banning-the-commercial-applications-themselves
 reweave_edges:
 - spacetech-series-a-funding-gap-is-the-structural-bottleneck-because-specialized-vcs-concentrate-at-seed-while-generalists-lack-domain-expertise-for-hardware-companies|related|2026-04-04
+secondary_domains:
+- collective-intelligence
+- grand-strategy
+source: Astra, web research compilation February 2026
 sourced_from:
 - inbox/archive/2026-02-17-astra-space-governance-regulation.md
+type: claim
 ---
 
 # space governance gaps are widening not narrowing because technology advances exponentially while institutional design advances linearly

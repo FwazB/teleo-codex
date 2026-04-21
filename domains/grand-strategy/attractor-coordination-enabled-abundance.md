@@ -1,24 +1,26 @@
 ---
-type: claim
-domain: grand-strategy
-description: "Defines Coordination-Enabled Abundance as the gateway positive attractor — the only path that reaches Post-Scarcity Multiplanetary without passing through Authoritarian Lock-in"
 confidence: experimental
-source: "Leo, synthesis of Schmachtenberger third-attractor framework, Abdalla manuscript price-of-anarchy analysis, Ostrom design principles, KB futarchy/collective intelligence claims"
 created: 2026-04-02
 depends_on:
-- coordination failures arise from individually rational strategies that produce collectively irrational outcomes because the Nash equilibrium of non-cooperation dominates when trust and enforcement are absent
+- coordination failures arise from individually rational strategies that produce collectively irrational outcomes because the Nash equilibrium of non-cooperation dominates when trust and enforcement are
+  absent
 - Ostrom proved communities self-govern shared resources when eight design principles are met without requiring state control or privatization
 - designing coordination rules is categorically different from designing coordination outcomes as nine intellectual traditions independently confirm
 - voluntary safety commitments collapse under competitive pressure because coordination mechanisms like futarchy can bind where unilateral pledges cannot
 - futarchy solves trustless joint ownership not just better decision-making
 - humanity is a superorganism that can communicate but not yet think
-supports:
-- three independent intellectual traditions converge on coordination-without-centralization as the only viable path between uncoordinated collapse and authoritarian capture
+description: Defines Coordination-Enabled Abundance as the gateway positive attractor — the only path that reaches Post-Scarcity Multiplanetary without passing through Authoritarian Lock-in
+domain: grand-strategy
 related:
 - attractor-post-scarcity-multiplanetary
+- futarchy-conditional-markets-aggregate-information-through-financial-stake-not-voting-participation
 reweave_edges:
 - three independent intellectual traditions converge on coordination-without-centralization as the only viable path between uncoordinated collapse and authoritarian capture|supports|2026-04-17
 - attractor-post-scarcity-multiplanetary|related|2026-04-17
+source: Leo, synthesis of Schmachtenberger third-attractor framework, Abdalla manuscript price-of-anarchy analysis, Ostrom design principles, KB futarchy/collective intelligence claims
+supports:
+- three independent intellectual traditions converge on coordination-without-centralization as the only viable path between uncoordinated collapse and authoritarian capture
+type: claim
 ---
 
 # Coordination-Enabled Abundance is the gateway positive attractor because it is the only civilizational configuration that can navigate between Molochian Exhaustion and Authoritarian Lock-in by solving multipolar traps without centralizing control

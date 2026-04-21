@@ -1,16 +1,20 @@
 ---
-type: claim
-domain: ai-alignment
-secondary_domains: [internet-finance, collective-intelligence]
-description: "Anthropic's own usage data shows Computer & Math at 96% theoretical exposure but 32% observed, with similar gaps in every category — the bottleneck is organizational adoption not technical capability."
 confidence: likely
-source: "Massenkoff & McCrory 2026, Anthropic Economic Index (Claude usage data Aug-Nov 2025) + Eloundou et al. 2023 theoretical feasibility ratings"
 created: 2026-03-08
+description: Anthropic's own usage data shows Computer & Math at 96% theoretical exposure but 32% observed, with similar gaps in every category — the bottleneck is organizational adoption not technical
+  capability.
+domain: ai-alignment
 related:
 - ai-tools-reduced-experienced-developer-productivity-in-rct-conditions-despite-predicted-speedup-suggesting-capability-deployment-does-not-translate-to-autonomy
 - divergence-ai-labor-displacement-substitution-vs-complementarity
+- AI datacenter power demand creates a 5-10 year infrastructure lag because grid construction and interconnection cannot match the pace of chip design cycles
+secondary_domains:
+- internet-finance
+- collective-intelligence
+source: Massenkoff & McCrory 2026, Anthropic Economic Index (Claude usage data Aug-Nov 2025) + Eloundou et al. 2023 theoretical feasibility ratings
 sourced_from:
 - inbox/archive/ai-alignment/2026-03-05-anthropic-labor-market-impacts.md
+type: claim
 ---
 
 # The gap between theoretical AI capability and observed deployment is massive across all occupations because adoption lag not capability limits determines real-world impact

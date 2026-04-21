@@ -1,16 +1,18 @@
 ---
-type: claim
-domain: energy
-description: "Fusion will not replace renewables for bulk energy but fills the firm dispatchable niche — data centers, dense cities, industrial heat, maritime — where baseload reliability and zero carbon justify a cost premium"
-confidence: experimental
-source: "Astra, attractor state analysis applied to fusion energy February 2026"
-created: 2026-03-20
 challenged_by:
 - advanced fission SMRs may fill the firm dispatchable niche before fusion arrives, making fusion commercially unnecessary
+confidence: experimental
+created: 2026-03-20
+description: Fusion will not replace renewables for bulk energy but fills the firm dispatchable niche — data centers, dense cities, industrial heat, maritime — where baseload reliability and zero carbon
+  justify a cost premium
+domain: energy
 related:
 - long-duration energy storage beyond 8 hours remains unsolved at scale and is the binding constraint on a fully renewable grid
+- space-based solar power economics depend almost entirely on launch cost reduction with viability threshold near 10 dollars per kg to orbit
 reweave_edges:
 - long-duration energy storage beyond 8 hours remains unsolved at scale and is the binding constraint on a fully renewable grid|related|2026-04-18
+source: Astra, attractor state analysis applied to fusion energy February 2026
+type: claim
 ---
 
 # Fusion's attractor state is 5-15 percent of global generation by 2055 as firm dispatchable complement to renewables not as baseload replacement for fission

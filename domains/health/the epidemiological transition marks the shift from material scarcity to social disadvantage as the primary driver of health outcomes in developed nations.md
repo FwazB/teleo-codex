@@ -1,20 +1,22 @@
 ---
-description: Once populations gain reliable access to basic necessities, further economic growth fails to improve health -- instead relative income distribution and psychosocial stress become the dominant determinants of life expectancy and disease burden
-type: claim
-domain: health
-source: "Architectural Investing, Ch. Epidemiological Transition; Wilkinson (1994)"
 confidence: likely
 created: 2026-02-28
-related_claims:
-  - us-cardiovascular-mortality-gains-reversing-after-decades-of-improvement-across-major-conditions
-  - ultra-processed-food-consumption-increases-incident-hypertension-through-chronic-inflammation-pathway
+description: Once populations gain reliable access to basic necessities, further economic growth fails to improve health -- instead relative income distribution and psychosocial stress become the dominant
+  determinants of life expectancy and disease burden
+domain: health
 related:
 - us-healthcare-ranks-last-among-peer-nations-despite-highest-spending-because-access-and-equity-failures-override-clinical-quality
+- attractor-comfortable-stagnation
+related_claims:
+- us-cardiovascular-mortality-gains-reversing-after-decades-of-improvement-across-major-conditions
+- ultra-processed-food-consumption-increases-incident-hypertension-through-chronic-inflammation-pathway
 reweave_edges:
 - us-healthcare-ranks-last-among-peer-nations-despite-highest-spending-because-access-and-equity-failures-override-clinical-quality|related|2026-04-04
 - after a threshold of material development relative deprivation replaces absolute deprivation as the primary driver of health outcomes|supports|2026-04-17
+source: Architectural Investing, Ch. Epidemiological Transition; Wilkinson (1994)
 supports:
 - after a threshold of material development relative deprivation replaces absolute deprivation as the primary driver of health outcomes
+type: claim
 ---
 
 # the epidemiological transition marks the shift from material scarcity to social disadvantage as the primary driver of health outcomes in developed nations

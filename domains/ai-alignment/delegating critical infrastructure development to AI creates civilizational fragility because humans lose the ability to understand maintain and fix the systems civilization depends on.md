@@ -1,16 +1,17 @@
 ---
-description: The "Machine Stops" scenario where AI-generated infrastructure becomes unmaintainable by humans, creating a single point of civilizational failure if AI systems are disrupted
-type: claim
-domain: ai-alignment
-created: 2026-03-06
-source: "Noah Smith, 'Updated thoughts on AI risk' (Noahopinion, Feb 16, 2026)"
 confidence: experimental
+created: 2026-03-06
+description: The "Machine Stops" scenario where AI-generated infrastructure becomes unmaintainable by humans, creating a single point of civilizational failure if AI systems are disrupted
+domain: ai-alignment
 related:
 - efficiency optimization converts resilience into fragility across five independent infrastructure domains through the same Molochian mechanism
+- never-skilling-is-detection-resistant-and-unrecoverable-making-it-worse-than-deskilling
 reweave_edges:
 - efficiency optimization converts resilience into fragility across five independent infrastructure domains through the same Molochian mechanism|related|2026-04-18
+source: Noah Smith, 'Updated thoughts on AI risk' (Noahopinion, Feb 16, 2026)
 sourced_from:
 - inbox/archive/general/2026-02-16-noahopinion-updated-thoughts-ai-risk.md
+type: claim
 ---
 
 # delegating critical infrastructure development to AI creates civilizational fragility because humans lose the ability to understand maintain and fix the systems civilization depends on

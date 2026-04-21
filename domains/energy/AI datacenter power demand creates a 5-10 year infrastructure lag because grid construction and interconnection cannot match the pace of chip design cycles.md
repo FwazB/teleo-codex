@@ -1,21 +1,25 @@
 ---
-type: claim
-domain: energy
-description: "Projected 8-9% of US electricity by 2030 for datacenters, nuclear deals cover 2-3 GW near-term against 25-30 GW needed, grid interconnection averages 5+ years with only 20% of projects reaching commercial operation"
-confidence: likely
-source: "Astra, Theseus compute infrastructure research 2026-03-24; IEA, Goldman Sachs April 2024, de Vries 2023 in Joule, grid interconnection queue data"
-created: 2026-03-24
-secondary_domains: ["ai-alignment", "manufacturing"]
-depends_on:
-- power is the binding constraint on all space operations because every capability from ISRU to manufacturing to life support is power-limited
-- knowledge embodiment lag means technology is available decades before organizations learn to use it optimally creating a productivity paradox
 challenged_by:
 - Nuclear SMRs and modular gas turbines may provide faster power deployment than traditional grid construction
 - Efficiency improvements in inference hardware may reduce power demand growth below current projections
+confidence: likely
+created: 2026-03-24
+depends_on:
+- power is the binding constraint on all space operations because every capability from ISRU to manufacturing to life support is power-limited
+- knowledge embodiment lag means technology is available decades before organizations learn to use it optimally creating a productivity paradox
+description: Projected 8-9% of US electricity by 2030 for datacenters, nuclear deals cover 2-3 GW near-term against 25-30 GW needed, grid interconnection averages 5+ years with only 20% of projects reaching
+  commercial operation
+domain: energy
 related:
 - small modular reactors could break nuclears construction cost curse by shifting from bespoke site-built projects to factory-manufactured standardized units but no SMR has yet operated commercially
+- the gap between theoretical AI capability and observed deployment is massive across all occupations because adoption lag not capability limits determines real-world impact
 reweave_edges:
 - small modular reactors could break nuclears construction cost curse by shifting from bespoke site-built projects to factory-manufactured standardized units but no SMR has yet operated commercially|related|2026-04-19
+secondary_domains:
+- ai-alignment
+- manufacturing
+source: Astra, Theseus compute infrastructure research 2026-03-24; IEA, Goldman Sachs April 2024, de Vries 2023 in Joule, grid interconnection queue data
+type: claim
 ---
 
 # AI datacenter power demand creates a 5-10 year infrastructure lag because grid construction and interconnection cannot match the pace of chip design cycles

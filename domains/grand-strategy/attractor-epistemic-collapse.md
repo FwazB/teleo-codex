@@ -1,21 +1,23 @@
 ---
-type: claim
-domain: grand-strategy
-description: "Defines Epistemic Collapse as a civilizational attractor where AI-generated content destroys the shared information commons, making collective sensemaking impossible and trapping civilization in paralysis or manipulation"
 confidence: experimental
-source: "Leo, synthesis of Abdalla manuscript on fragility from efficiency, Schmachtenberger epistemic commons analysis, existing KB claims on AI persuasion and information quality"
 created: 2026-04-02
 depends_on:
 - AI-generated-persuasive-content-matches-human-effectiveness-at-belief-change-eliminating-the-authenticity-premium
 - optimization for efficiency without regard for resilience creates systemic fragility because interconnected systems transmit and amplify local failures into cascading breakdowns
 - AI is collapsing the knowledge-producing communities it depends on creating a self-undermining loop that collective intelligence can break
+description: Defines Epistemic Collapse as a civilizational attractor where AI-generated content destroys the shared information commons, making collective sensemaking impossible and trapping civilization
+  in paralysis or manipulation
+domain: grand-strategy
 related:
 - attractor-digital-feudalism
+- what propagates is what wins rivalrous competition not what is true and this applies across genes memes products scientific findings and sensemaking frameworks
 reweave_edges:
 - attractor-digital-feudalism|related|2026-04-17
 - social media uniquely degrades democracy because it fractures the electorate itself rather than merely influencing policy making the regulatory body incapable of regulating its own degradation|supports|2026-04-19
+source: Leo, synthesis of Abdalla manuscript on fragility from efficiency, Schmachtenberger epistemic commons analysis, existing KB claims on AI persuasion and information quality
 supports:
 - social media uniquely degrades democracy because it fractures the electorate itself rather than merely influencing policy making the regulatory body incapable of regulating its own degradation
+type: claim
 ---
 
 # Epistemic Collapse is a civilizational attractor because AI-generated content can destroy the shared information commons faster than institutions can adapt making collective sensemaking impossible and trapping civilization in decision paralysis or manufactured consent

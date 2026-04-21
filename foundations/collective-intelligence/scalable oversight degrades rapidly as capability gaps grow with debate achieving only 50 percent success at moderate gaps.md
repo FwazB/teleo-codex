@@ -1,24 +1,27 @@
 ---
-description: 2025 scaling laws show oversight success rates of 10-52% at moderate Elo gaps meaning current approaches cannot reliably supervise superhuman systems
-type: claim
-domain: collective-intelligence
-created: 2026-02-17
-source: "Scaling Laws for Scalable Oversight (2025)"
 confidence: proven
-supports:
-- Nested scalable oversight achieves at most 51.7% success rate at capability gap Elo 400 with performance declining as capability differential increases
-- Scalable oversight success is highly domain-dependent with propositional debate tasks showing 52% success while code review and strategic planning tasks show ~10% success
-reweave_edges:
-- Nested scalable oversight achieves at most 51.7% success rate at capability gap Elo 400 with performance declining as capability differential increases|supports|2026-04-03
-- Scalable oversight success is highly domain-dependent with propositional debate tasks showing 52% success while code review and strategic planning tasks show ~10% success|supports|2026-04-03
-- iterated distillation and amplification preserves alignment across capability scaling by keeping humans in the loop at every iteration but distillation errors may compound making the alignment guarantee probabilistic not absolute|related|2026-04-06
+created: 2026-02-17
+description: 2025 scaling laws show oversight success rates of 10-52% at moderate Elo gaps meaning current approaches cannot reliably supervise superhuman systems
+domain: collective-intelligence
 related:
-- iterated distillation and amplification preserves alignment across capability scaling by keeping humans in the loop at every iteration but distillation errors may compound making the alignment guarantee probabilistic not absolute
+- iterated distillation and amplification preserves alignment across capability scaling by keeping humans in the loop at every iteration but distillation errors may compound making the alignment guarantee
+  probabilistic not absolute
 - behavioral-divergence-between-evaluation-and-deployment-is-bounded-by-regime-information-extractable-from-internal-representations
 - chain-of-thought-monitorability-is-time-limited-governance-window
 - inference-time-compute-creates-non-monotonic-safety-scaling-where-extended-reasoning-degrades-alignment
 - circuit-tracing-bottleneck-hours-per-prompt-limits-interpretability-scaling
 - verification-of-meaningful-human-control-is-technically-infeasible-because-ai-decision-opacity-and-adversarial-resistance-defeat-external-audit
+- clinical-ai-creates-three-distinct-skill-failure-modes-deskilling-misskilling-neverskilling
+reweave_edges:
+- Nested scalable oversight achieves at most 51.7% success rate at capability gap Elo 400 with performance declining as capability differential increases|supports|2026-04-03
+- Scalable oversight success is highly domain-dependent with propositional debate tasks showing 52% success while code review and strategic planning tasks show ~10% success|supports|2026-04-03
+- iterated distillation and amplification preserves alignment across capability scaling by keeping humans in the loop at every iteration but distillation errors may compound making the alignment guarantee
+  probabilistic not absolute|related|2026-04-06
+source: Scaling Laws for Scalable Oversight (2025)
+supports:
+- Nested scalable oversight achieves at most 51.7% success rate at capability gap Elo 400 with performance declining as capability differential increases
+- Scalable oversight success is highly domain-dependent with propositional debate tasks showing 52% success while code review and strategic planning tasks show ~10% success
+type: claim
 ---
 
 # scalable oversight degrades rapidly as capability gaps grow with debate achieving only 50 percent success at moderate gaps

@@ -1,30 +1,22 @@
 ---
-type: claim
-domain: space-development
-description: "Starcloud trained an LLM in space, Axiom launched orbital nodes, SpaceX filed for millions of satellites, Google plans Suncatcher — economics do not close yet but FCC filings signal conviction from major players"
 confidence: speculative
-source: "Astra, web research compilation February 2026"
 created: 2026-02-17
-related_claims:
-  - sda-interoperability-standards-create-dual-use-orbital-compute-architecture-from-inception
-  - orbital-edge-compute-reached-operational-deployment-january-2026-axiom-kepler-sda-nodes
-  - spacex-1m-satellite-filing-faces-44x-launch-cadence-gap-between-required-and-achieved-capacity
-  - orbital-data-center-microgravity-thermal-management-requires-novel-refrigeration-architecture-because-standard-systems-depend-on-gravity
-  - golden-dome-space-data-network-requires-orbital-compute-for-latency-constraints
-  - terawave-optical-isl-architecture-creates-independent-communications-product-separate-from-odc-constellation
-secondary_domains:
-  - critical-systems
 depends_on:
 - space-based computing at datacenter scale is blocked by thermal physics because radiative cooling in vacuum requires surface areas that grow faster than compute density
 - Starship achieving routine operations at sub-100 dollars per kg is the single largest enabling condition for the entire space industrial economy
-supports:
-- Starcloud is the first company to operate a datacenter-grade GPU in orbit but faces an existential dependency on SpaceX for launches while SpaceX builds a competing million-satellite constellation
-- orbital compute hardware cannot be serviced making every component either radiation-hardened redundant or disposable with failed hardware becoming debris or requiring expensive deorbit
-- Orbital data center deployment follows a three-tier launch vehicle activation sequence (rideshare → dedicated → constellation) where each tier unlocks an order-of-magnitude increase in compute scale
-- solar irradiance in LEO delivers 8-10x ground-based solar power with near-continuous availability in sun-synchronous orbits making orbital compute power-abundant where terrestrial facilities are power-starved
-- Starcloud
-- Orbital data centers are activating bottom-up from small-satellite proof-of-concept toward megaconstellation scale, with each tier requiring different launch cost gates rather than a single sector-wide threshold
-- Orbital data centers and space-based solar power share identical infrastructure requirements in sun-synchronous orbit creating a dual-use architecture where near-term compute revenue cross-subsidizes long-term energy transmission development
+description: Starcloud trained an LLM in space, Axiom launched orbital nodes, SpaceX filed for millions of satellites, Google plans Suncatcher — economics do not close yet but FCC filings signal conviction
+  from major players
+domain: space-development
+related:
+- Radiative cooling in space is a cost advantage over terrestrial data centers, not merely a constraint to overcome, with claimed cooling costs of $0.002-0.005/kWh versus terrestrial active cooling
+- AI compute demand is creating a terrestrial power crisis with 140 GW of new data center load against grid infrastructure already projected to fall 6 GW short by 2027
+related_claims:
+- sda-interoperability-standards-create-dual-use-orbital-compute-architecture-from-inception
+- orbital-edge-compute-reached-operational-deployment-january-2026-axiom-kepler-sda-nodes
+- spacex-1m-satellite-filing-faces-44x-launch-cadence-gap-between-required-and-achieved-capacity
+- orbital-data-center-microgravity-thermal-management-requires-novel-refrigeration-architecture-because-standard-systems-depend-on-gravity
+- golden-dome-space-data-network-requires-orbital-compute-for-latency-constraints
+- terawave-optical-isl-architecture-creates-independent-communications-product-separate-from-odc-constellation
 reweave_edges:
 - Starcloud is the first company to operate a datacenter-grade GPU in orbit but faces an existential dependency on SpaceX for launches while SpaceX builds a competing million-satellite constellation|supports|2026-04-04
 - orbital compute hardware cannot be serviced making every component either radiation-hardened redundant or disposable with failed hardware becoming debris or requiring expensive deorbit|supports|2026-04-04
@@ -32,12 +24,26 @@ reweave_edges:
 - Radiative cooling in space is a cost advantage over terrestrial data centers, not merely a constraint to overcome, with claimed cooling costs of $0.002-0.005/kWh versus terrestrial active cooling|related|2026-04-04
 - solar irradiance in LEO delivers 8-10x ground-based solar power with near-continuous availability in sun-synchronous orbits making orbital compute power-abundant where terrestrial facilities are power-starved|supports|2026-04-04
 - Starcloud|supports|2026-04-04
-- Orbital data centers are activating bottom-up from small-satellite proof-of-concept toward megaconstellation scale, with each tier requiring different launch cost gates rather than a single sector-wide threshold|supports|2026-04-11
-- Orbital data centers and space-based solar power share identical infrastructure requirements in sun-synchronous orbit creating a dual-use architecture where near-term compute revenue cross-subsidizes long-term energy transmission development|supports|2026-04-11
-related:
-- Radiative cooling in space is a cost advantage over terrestrial data centers, not merely a constraint to overcome, with claimed cooling costs of $0.002-0.005/kWh versus terrestrial active cooling
+- Orbital data centers are activating bottom-up from small-satellite proof-of-concept toward megaconstellation scale, with each tier requiring different launch cost gates rather than a single sector-wide
+  threshold|supports|2026-04-11
+- Orbital data centers and space-based solar power share identical infrastructure requirements in sun-synchronous orbit creating a dual-use architecture where near-term compute revenue cross-subsidizes
+  long-term energy transmission development|supports|2026-04-11
+secondary_domains:
+- critical-systems
+source: Astra, web research compilation February 2026
 sourced_from:
 - inbox/archive/2026-02-17-astra-space-data-centers-research.md
+supports:
+- Starcloud is the first company to operate a datacenter-grade GPU in orbit but faces an existential dependency on SpaceX for launches while SpaceX builds a competing million-satellite constellation
+- orbital compute hardware cannot be serviced making every component either radiation-hardened redundant or disposable with failed hardware becoming debris or requiring expensive deorbit
+- Orbital data center deployment follows a three-tier launch vehicle activation sequence (rideshare → dedicated → constellation) where each tier unlocks an order-of-magnitude increase in compute scale
+- solar irradiance in LEO delivers 8-10x ground-based solar power with near-continuous availability in sun-synchronous orbits making orbital compute power-abundant where terrestrial facilities are power-starved
+- Starcloud
+- Orbital data centers are activating bottom-up from small-satellite proof-of-concept toward megaconstellation scale, with each tier requiring different launch cost gates rather than a single sector-wide
+  threshold
+- Orbital data centers and space-based solar power share identical infrastructure requirements in sun-synchronous orbit creating a dual-use architecture where near-term compute revenue cross-subsidizes
+  long-term energy transmission development
+type: claim
 ---
 
 # Orbital data centers are the most speculative near-term space application but the convergence of AI compute demand and falling launch costs attracts serious players

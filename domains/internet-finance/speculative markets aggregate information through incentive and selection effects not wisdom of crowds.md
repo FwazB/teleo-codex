@@ -1,17 +1,18 @@
 ---
-description: Market accuracy comes from financial penalties for error and specialist arbitrage rather than averaging crowd opinions
-type: claim
-domain: internet-finance
-created: 2026-02-16
-source: "Hanson, Shall We Vote on Values But Bet on Beliefs (2013)"
 confidence: proven
-tradition: "futarchy, prediction markets, efficient market hypothesis"
+created: 2026-02-16
+description: Market accuracy comes from financial penalties for error and specialist arbitrage rather than averaging crowd opinions
+domain: internet-finance
 related:
 - Advisory futarchy avoids selection distortion by decoupling prediction from execution because non-binding markets cannot create the approval-signals-prosperity correlation that Rasmont identifies
 - futarchy-variance-creates-portfolio-problem-because-mechanism-selects-both-top-performers-and-worst-performers-simultaneously
+- universal alignment is mathematically impossible because Arrows impossibility theorem applies to aggregating diverse human preferences into a single coherent objective
 reweave_edges:
 - Advisory futarchy avoids selection distortion by decoupling prediction from execution because non-binding markets cannot create the approval-signals-prosperity correlation that Rasmont identifies|related|2026-04-17
 - futarchy-variance-creates-portfolio-problem-because-mechanism-selects-both-top-performers-and-worst-performers-simultaneously|related|2026-04-18
+source: Hanson, Shall We Vote on Values But Bet on Beliefs (2013)
+tradition: futarchy, prediction markets, efficient market hypothesis
+type: claim
 ---
 
 Hanson explicitly rejects the "wisdom of crowds" narrative for why speculative markets work. The best track bettors have no higher IQ than average bettors, yet markets aggregate information effectively through three mechanisms that have nothing to do with crowd intelligence.

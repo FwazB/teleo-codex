@@ -1,13 +1,16 @@
 ---
-type: claim
-domain: collective-intelligence
-description: "The deepest mechanism of epistemic collapse — selection pressure in all rivalrous domains rewards propagation fitness not truth, making information ecology degradation a structural feature of competition rather than an accident"
 confidence: likely
-source: "Schmachtenberger 'War on Sensemaking' Parts 1-5 (2019-2020), Dawkins 'The Selfish Gene' (1976) extended to memes, Boyd & Richerson cultural evolution framework"
 created: 2026-04-03
+description: The deepest mechanism of epistemic collapse — selection pressure in all rivalrous domains rewards propagation fitness not truth, making information ecology degradation a structural feature
+  of competition rather than an accident
+domain: collective-intelligence
 related:
-  - "global capitalism functions as a misaligned autopoietic superintelligence running on human general intelligence as substrate with convert everything into capital as its objective function"
-  - "AI accelerates existing Molochian dynamics by removing bottlenecks not creating new misalignment because the competitive equilibrium was always catastrophic and friction was the only thing preventing convergence"
+- global capitalism functions as a misaligned autopoietic superintelligence running on human general intelligence as substrate with convert everything into capital as its objective function
+- AI accelerates existing Molochian dynamics by removing bottlenecks not creating new misalignment because the competitive equilibrium was always catastrophic and friction was the only thing preventing
+  convergence
+- attractor-epistemic-collapse
+source: Schmachtenberger 'War on Sensemaking' Parts 1-5 (2019-2020), Dawkins 'The Selfish Gene' (1976) extended to memes, Boyd & Richerson cultural evolution framework
+type: claim
 ---
 
 # What propagates is what wins rivalrous competition not what is true and this applies across genes memes products scientific findings and sensemaking frameworks

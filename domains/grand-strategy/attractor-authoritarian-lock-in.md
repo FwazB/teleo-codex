@@ -1,23 +1,26 @@
 ---
-type: claim
-domain: grand-strategy
-description: "Defines Authoritarian Lock-in as a civilizational attractor where one actor centralizes control — stable but stagnant, with AI dramatically lowering the cost of achieving it"
 confidence: experimental
-source: "Leo, synthesis of Bostrom singleton hypothesis, historical analysis of Soviet/Ming/Roman centralization, Schmachtenberger two-attractor framework"
 created: 2026-04-02
 depends_on:
 - three paths to superintelligence exist but only collective superintelligence preserves human agency
 - technology advances exponentially but coordination mechanisms evolve linearly creating a widening gap
 - multipolar failure from competing aligned AI systems may pose greater existential risk than any single misaligned superintelligence
-supports:
-- attractor-digital-feudalism
+description: Defines Authoritarian Lock-in as a civilizational attractor where one actor centralizes control — stable but stagnant, with AI dramatically lowering the cost of achieving it
+domain: grand-strategy
 related:
 - attractor-civilizational-basins-are-real
 - attractor-comfortable-stagnation
+- nation-states will inevitably assert control over frontier AI development because the monopoly on force is the foundational state function and weapons-grade AI capability in private hands is structurally
+  intolerable to governments
+- lunar development is bifurcating into two competing governance blocs that mirror terrestrial geopolitical alignment
 reweave_edges:
 - attractor-civilizational-basins-are-real|related|2026-04-17
 - attractor-comfortable-stagnation|related|2026-04-17
 - attractor-digital-feudalism|supports|2026-04-17
+source: Leo, synthesis of Bostrom singleton hypothesis, historical analysis of Soviet/Ming/Roman centralization, Schmachtenberger two-attractor framework
+supports:
+- attractor-digital-feudalism
+type: claim
 ---
 
 # Authoritarian Lock-in is a stable negative civilizational attractor because centralized control eliminates the coordination problem by eliminating the need for coordination but AI makes this basin dramatically easier to fall into than at any previous point in history

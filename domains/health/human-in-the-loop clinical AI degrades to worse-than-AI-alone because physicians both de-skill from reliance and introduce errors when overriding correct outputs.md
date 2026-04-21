@@ -1,21 +1,24 @@
 ---
-description: Stanford-Harvard study shows AI alone 90 percent vs doctors plus AI 68 percent vs doctors alone 65 percent and a colonoscopy study found experienced gastroenterologists measurably de-skilled after just three months with AI assistance
-type: claim
-domain: health
-created: 2026-02-18
-source: "DJ Patil interviewing Bob Wachter, Commonwealth Club, February 9 2026; Stanford/Harvard diagnostic accuracy study; European colonoscopy AI de-skilling study"
 confidence: likely
+created: 2026-02-18
+description: Stanford-Harvard study shows AI alone 90 percent vs doctors plus AI 68 percent vs doctors alone 65 percent and a colonoscopy study found experienced gastroenterologists measurably de-skilled
+  after just three months with AI assistance
+domain: health
+related:
+- economic forces push humans out of every cognitive loop where output quality is independently verifiable because human-in-the-loop is a cost that competitive markets eliminate
 related_claims:
-  - ai-induced-deskilling-follows-consistent-cross-specialty-pattern-in-medicine
-  - never-skilling-is-detection-resistant-and-unrecoverable-making-it-worse-than-deskilling
-  - ai-assistance-produces-neurologically-grounded-irreversible-deskilling-through-prefrontal-disengagement-hippocampal-reduction-and-dopaminergic-reinforcement
-  - llms-amplify-human-cognitive-biases-through-sequential-processing-and-lack-contextual-resistance
-supports:
-- NCT07328815 - Mitigating Automation Bias in Physician-LLM Diagnostic Reasoning
-- Does human oversight improve or degrade AI clinical decision-making?
+- ai-induced-deskilling-follows-consistent-cross-specialty-pattern-in-medicine
+- never-skilling-is-detection-resistant-and-unrecoverable-making-it-worse-than-deskilling
+- ai-assistance-produces-neurologically-grounded-irreversible-deskilling-through-prefrontal-disengagement-hippocampal-reduction-and-dopaminergic-reinforcement
+- llms-amplify-human-cognitive-biases-through-sequential-processing-and-lack-contextual-resistance
 reweave_edges:
 - NCT07328815 - Mitigating Automation Bias in Physician-LLM Diagnostic Reasoning|supports|2026-04-07
 - Does human oversight improve or degrade AI clinical decision-making?|supports|2026-04-17
+source: DJ Patil interviewing Bob Wachter, Commonwealth Club, February 9 2026; Stanford/Harvard diagnostic accuracy study; European colonoscopy AI de-skilling study
+supports:
+- NCT07328815 - Mitigating Automation Bias in Physician-LLM Diagnostic Reasoning
+- Does human oversight improve or degrade AI clinical decision-making?
+type: claim
 ---
 
 # human-in-the-loop clinical AI degrades to worse-than-AI-alone because physicians both de-skill from reliance and introduce errors when overriding correct outputs

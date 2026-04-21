@@ -1,12 +1,16 @@
 ---
-description: Market dynamics structurally eliminate human oversight wherever AI output quality can be measured, making human-in-the-loop alignment a transitional phase rather than a durable safety mechanism
-type: claim
-domain: ai-alignment
-created: 2026-03-06
-source: "Noah Smith, 'Updated thoughts on AI risk' (Noahopinion, Feb 16, 2026); 'Superintelligence is already here, today' (Mar 2, 2026)"
 confidence: likely
+created: 2026-03-06
+description: Market dynamics structurally eliminate human oversight wherever AI output quality can be measured, making human-in-the-loop alignment a transitional phase rather than a durable safety mechanism
+domain: ai-alignment
+related:
+- human-in-the-loop clinical AI degrades to worse-than-AI-alone because physicians both de-skill from reliance and introduce errors when overriding correct outputs
+- ai-induced-deskilling-follows-consistent-cross-specialty-pattern-in-medicine
+- clinical-ai-creates-three-distinct-skill-failure-modes-deskilling-misskilling-neverskilling
+source: Noah Smith, 'Updated thoughts on AI risk' (Noahopinion, Feb 16, 2026); 'Superintelligence is already here, today' (Mar 2, 2026)
 sourced_from:
 - inbox/archive/general/2026-02-16-noahopinion-updated-thoughts-ai-risk.md
+type: claim
 ---
 
 # economic forces push humans out of every cognitive loop where output quality is independently verifiable because human-in-the-loop is a cost that competitive markets eliminate

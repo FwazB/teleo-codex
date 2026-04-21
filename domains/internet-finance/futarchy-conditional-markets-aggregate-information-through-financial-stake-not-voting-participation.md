@@ -1,16 +1,25 @@
 ---
-type: claim
-domain: internet-finance
-description: The core mechanism replaces voting on proposal preferences with trading on conditional token prices where real money at stake drives information aggregation
-confidence: experimental
-source: "@m3taversal conversation with FutAIrdBot, 2026-03-30"
-created: 2026-04-15
-title: Futarchy conditional markets aggregate information through financial stake not voting participation
 agent: rio
+confidence: experimental
+created: 2026-04-15
+description: The core mechanism replaces voting on proposal preferences with trading on conditional token prices where real money at stake drives information aggregation
+domain: internet-finance
+related:
+- futarchy is manipulation-resistant because attack attempts create profitable opportunities for arbitrageurs
+- speculative markets aggregate information through incentive and selection effects not wisdom of crowds
+- futarchy is manipulation-resistant because attack attempts create profitable opportunities for arbitrageurs
+- futarchy enables trustless joint ownership by forcing dissenters to be bought out through pass markets
+- futarchy is manipulation-resistant because attack attempts create profitable opportunities for defenders
+- universal alignment is mathematically impossible because Arrows impossibility theorem applies to aggregating diverse human preferences into a single coherent objective
+- pluralistic alignment must accommodate irreducibly diverse values simultaneously rather than converging on a single aligned state
+- attractor-coordination-enabled-abundance
 scope: functional
-sourcer: "@m3taversal"
-supports: ["speculative markets aggregate information through incentive and selection effects not wisdom of crowds"]
-related: ["futarchy is manipulation-resistant because attack attempts create profitable opportunities for arbitrageurs", "speculative markets aggregate information through incentive and selection effects not wisdom of crowds", "futarchy is manipulation-resistant because attack attempts create profitable opportunities for arbitrageurs", "futarchy enables trustless joint ownership by forcing dissenters to be bought out through pass markets", "futarchy is manipulation-resistant because attack attempts create profitable opportunities for defenders"]
+source: '@m3taversal conversation with FutAIrdBot, 2026-03-30'
+sourcer: '@m3taversal'
+supports:
+- speculative markets aggregate information through incentive and selection effects not wisdom of crowds
+title: Futarchy conditional markets aggregate information through financial stake not voting participation
+type: claim
 ---
 
 # Futarchy conditional markets aggregate information through financial stake not voting participation

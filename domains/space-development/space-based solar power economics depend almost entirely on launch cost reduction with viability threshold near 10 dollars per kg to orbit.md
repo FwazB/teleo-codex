@@ -1,17 +1,19 @@
 ---
-type: claim
-domain: space-development
-description: "SBSP market projected at $4.61B by 2041 but remains pre-commercial; the physics works, the economics close at $10/kg to orbit where Starship is heading, enabling 25 MW per launch"
 confidence: experimental
-source: "Astra, web research compilation February 2026"
 created: 2026-02-17
-secondary_domains:
-  - energy
 depends_on:
-  - "Starship achieving routine operations at sub-100 dollars per kg is the single largest enabling condition for the entire space industrial economy"
-  - "power is the binding constraint on all space operations because every capability from ISRU to manufacturing to life support is power-limited"
+- Starship achieving routine operations at sub-100 dollars per kg is the single largest enabling condition for the entire space industrial economy
+- power is the binding constraint on all space operations because every capability from ISRU to manufacturing to life support is power-limited
+description: SBSP market projected at $4.61B by 2041 but remains pre-commercial; the physics works, the economics close at $10/kg to orbit where Starship is heading, enabling 25 MW per launch
+domain: space-development
+related:
+- fusions attractor state is 5-15 percent of global generation by 2055 as firm dispatchable complement to renewables not as baseload replacement for fission
+secondary_domains:
+- energy
+source: Astra, web research compilation February 2026
 sourced_from:
 - inbox/archive/2026-02-17-astra-space-manufacturing-power.md
+type: claim
 ---
 
 # Space-based solar power economics depend almost entirely on launch cost reduction with viability threshold near 10 dollars per kg to orbit

@@ -1,19 +1,24 @@
 ---
-type: claim
-domain: grand-strategy
-description: "Molochian Exhaustion is a stable negative civilizational attractor where competitive dynamics between rational actors systematically destroy shared value — it is the default basin humanity falls into when coordination mechanisms fail to scale with technological capability"
 confidence: experimental
-source: "Leo, synthesis of Scott Alexander Meditations on Moloch, Abdalla manuscript price-of-anarchy framework, Schmachtenberger metacrisis generator function concept, KB coordination failure claims"
 created: 2026-04-02
 depends_on:
-- coordination failures arise from individually rational strategies that produce collectively irrational outcomes because the Nash equilibrium of non-cooperation dominates when trust and enforcement are absent
+- coordination failures arise from individually rational strategies that produce collectively irrational outcomes because the Nash equilibrium of non-cooperation dominates when trust and enforcement are
+  absent
 - technology advances exponentially but coordination mechanisms evolve linearly creating a widening gap
 - collective action fails by default because rational individuals free-ride on group efforts when they cannot be excluded from benefits regardless of contribution
 - the alignment tax creates a structural race to the bottom because safety training costs capability and rational competitors skip it
+description: Molochian Exhaustion is a stable negative civilizational attractor where competitive dynamics between rational actors systematically destroy shared value — it is the default basin humanity
+  falls into when coordination mechanisms fail to scale with technological capability
+domain: grand-strategy
 related:
 - attractor-comfortable-stagnation
+- value-based care transitions stall at the payment boundary because 60 percent of payments touch value metrics but only 14 percent bear full risk
+- healthcare AI creates a Jevons paradox because adding capacity to sick care induces more demand for sick care
+- space governance gaps are widening not narrowing because technology advances exponentially while institutional design advances linearly
 reweave_edges:
 - attractor-comfortable-stagnation|related|2026-04-17
+source: Leo, synthesis of Scott Alexander Meditations on Moloch, Abdalla manuscript price-of-anarchy framework, Schmachtenberger metacrisis generator function concept, KB coordination failure claims
+type: claim
 ---
 
 # Molochian Exhaustion is a stable negative civilizational attractor where competitive dynamics between rational actors systematically destroy shared value and it is the default basin humanity occupies when coordination mechanisms cannot scale with technological capability

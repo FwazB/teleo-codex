@@ -1,13 +1,15 @@
 ---
-type: claim
-domain: space-development
-description: "US-led Artemis coalition (61 nations) and China-led ILRS coalition (17+ nations) create incompatible governance frameworks for the Moon, both targeting the south pole"
 confidence: likely
-source: "Astra, web research compilation February 2026"
 created: 2026-02-17
 depends_on:
-  - "the Artemis Accords replace multilateral treaty-making with bilateral norm-setting to create governance through coalition practice rather than universal consensus"
-  - "space governance gaps are widening not narrowing because technology advances exponentially while institutional design advances linearly"
+- the Artemis Accords replace multilateral treaty-making with bilateral norm-setting to create governance through coalition practice rather than universal consensus
+- space governance gaps are widening not narrowing because technology advances exponentially while institutional design advances linearly
+description: US-led Artemis coalition (61 nations) and China-led ILRS coalition (17+ nations) create incompatible governance frameworks for the Moon, both targeting the south pole
+domain: space-development
+related:
+- attractor-authoritarian-lock-in
+source: Astra, web research compilation February 2026
+type: claim
 ---
 
 # Lunar development is bifurcating into two competing governance blocs that mirror terrestrial geopolitical alignment

@@ -1,27 +1,28 @@
 ---
-type: claim
-domain: energy
-description: "Iceland offers 100% renewable energy with 70%+ cooling cost reduction available now while nuclear SMRs address power at scale by late decade — both more practical than orbit for the next decade"
 confidence: likely
-source: "Astra, space data centers feasibility analysis February 2026; Arctida research on arctic free cooling"
 created: 2026-02-17
-secondary_domains:
-  - space-development
-  - critical-systems
 depends_on:
 - AI compute demand is creating a terrestrial power crisis with 140 GW of new data center load against grid infrastructure already projected to fall 6 GW short by 2027
 - space-based computing at datacenter scale is blocked by thermal physics because radiative cooling in vacuum requires surface areas that grow faster than compute density
+description: Iceland offers 100% renewable energy with 70%+ cooling cost reduction available now while nuclear SMRs address power at scale by late decade — both more practical than orbit for the next decade
+domain: energy
 related:
 - orbital compute hardware cannot be serviced making every component either radiation-hardened redundant or disposable with failed hardware becoming debris or requiring expensive deorbit
 - AI datacenter power demand creates a 5-10 year infrastructure lag because grid construction and interconnection cannot match the pace of chip design cycles
 - small modular reactors could break nuclears construction cost curse by shifting from bespoke site-built projects to factory-manufactured standardized units but no SMR has yet operated commercially
+- orbital data centers are the most speculative near-term space application but the convergence of AI compute demand and falling launch costs attracts serious players
 reweave_edges:
 - orbital compute hardware cannot be serviced making every component either radiation-hardened redundant or disposable with failed hardware becoming debris or requiring expensive deorbit|related|2026-04-04
 - AI datacenter power demand creates a 5-10 year infrastructure lag because grid construction and interconnection cannot match the pace of chip design cycles|related|2026-04-04
 - small modular reactors could break nuclears construction cost curse by shifting from bespoke site-built projects to factory-manufactured standardized units but no SMR has yet operated commercially|related|2026-04-19
+secondary_domains:
+- space-development
+- critical-systems
+source: Astra, space data centers feasibility analysis February 2026; Arctida research on arctic free cooling
 sourced_from:
 - inbox/archive/2026-02-17-astra-space-data-centers-research.md
 - inbox/archive/space-development/2026-03-XX-spacecomputer-orbital-cooling-landscape-analysis.md
+type: claim
 ---
 
 # Arctic and nuclear-powered data centers solve the same power and cooling constraints as orbital compute without launch costs radiation or bandwidth limitations

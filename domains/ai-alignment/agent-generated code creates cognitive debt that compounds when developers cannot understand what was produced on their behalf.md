@@ -1,12 +1,15 @@
 ---
-type: claim
-domain: ai-alignment
-description: "AI coding agents produce functional code that developers did not write and may not understand, creating cognitive debt — a deficit of understanding that compounds over time as each unreviewed modification increases the cost of future debugging, modification, and security review"
 confidence: likely
-source: "Simon Willison (@simonw), Agentic Engineering Patterns guide chapter, Feb 2026"
 created: 2026-03-09
+description: AI coding agents produce functional code that developers did not write and may not understand, creating cognitive debt — a deficit of understanding that compounds over time as each unreviewed
+  modification increases the cost of future debugging, modification, and security review
+domain: ai-alignment
+related:
+- ai-assistance-produces-neurologically-grounded-irreversible-deskilling-through-prefrontal-disengagement-hippocampal-reduction-and-dopaminergic-reinforcement
+source: Simon Willison (@simonw), Agentic Engineering Patterns guide chapter, Feb 2026
 sourced_from:
 - inbox/archive/ai-alignment/2026-03-09-simonw-x-archive.md
+type: claim
 ---
 
 # Agent-generated code creates cognitive debt that compounds when developers cannot understand what was produced on their behalf

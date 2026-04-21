@@ -1,20 +1,27 @@
 ---
-description: Social choice theory formally proves that no voting rule can simultaneously satisfy fairness respect for individual preferences and alignment with diverse values without dictatorial outcomes
-type: claim
-domain: collective-intelligence
-created: 2026-02-17
-source: "Conitzer et al, Social Choice for AI Alignment (arXiv 2404.10271, ICML 2024); Mishra, AI Alignment and Social Choice (arXiv 2310.16048, October 2023)"
 confidence: likely
-tradition: "social choice theory, formal methods"
+created: 2026-02-17
+description: Social choice theory formally proves that no voting rule can simultaneously satisfy fairness respect for individual preferences and alignment with diverse values without dictatorial outcomes
+domain: collective-intelligence
 related:
-- "{'Legal scholars and AI alignment researchers independently converged on the same core problem': 'AI cannot implement human value judgments reliably, as evidenced by IHL proportionality requirements and alignment specification challenges both identifying irreducible human judgment as the bottleneck'}"
-- "Legal scholars and AI alignment researchers independently converged on the same core problem: AI cannot implement human value judgments reliably, as evidenced by IHL proportionality requirements and alignment specification challenges both identifying irreducible human judgment as the bottleneck"
+- '{''Legal scholars and AI alignment researchers independently converged on the same core problem'': ''AI cannot implement human value judgments reliably, as evidenced by IHL proportionality requirements
+  and alignment specification challenges both identifying irreducible human judgment as the bottleneck''}'
+- 'Legal scholars and AI alignment researchers independently converged on the same core problem: AI cannot implement human value judgments reliably, as evidenced by IHL proportionality requirements and
+  alignment specification challenges both identifying irreducible human judgment as the bottleneck'
+- futarchy-conditional-markets-aggregate-information-through-financial-stake-not-voting-participation
 reweave_edges:
-- "{'Legal scholars and AI alignment researchers independently converged on the same core problem': 'AI cannot implement human value judgments reliably, as evidenced by IHL proportionality requirements and alignment specification challenges both identifying irreducible human judgment as the bottleneck|related|2026-04-17'}"
-- "{'Legal scholars and AI alignment researchers independently converged on the same core problem': 'AI cannot implement human value judgments reliably, as evidenced by IHL proportionality requirements and alignment specification challenges both identifying irreducible human judgment as the bottleneck|supports|2026-04-18'}"
-- "Legal scholars and AI alignment researchers independently converged on the same core problem: AI cannot implement human value judgments reliably, as evidenced by IHL proportionality requirements and alignment specification challenges both identifying irreducible human judgment as the bottleneck|related|2026-04-19"
+- '{''Legal scholars and AI alignment researchers independently converged on the same core problem'': ''AI cannot implement human value judgments reliably, as evidenced by IHL proportionality requirements
+  and alignment specification challenges both identifying irreducible human judgment as the bottleneck|related|2026-04-17''}'
+- '{''Legal scholars and AI alignment researchers independently converged on the same core problem'': ''AI cannot implement human value judgments reliably, as evidenced by IHL proportionality requirements
+  and alignment specification challenges both identifying irreducible human judgment as the bottleneck|supports|2026-04-18''}'
+- 'Legal scholars and AI alignment researchers independently converged on the same core problem: AI cannot implement human value judgments reliably, as evidenced by IHL proportionality requirements and
+  alignment specification challenges both identifying irreducible human judgment as the bottleneck|related|2026-04-19'
+source: Conitzer et al, Social Choice for AI Alignment (arXiv 2404.10271, ICML 2024); Mishra, AI Alignment and Social Choice (arXiv 2310.16048, October 2023)
 supports:
-- "{'Legal scholars and AI alignment researchers independently converged on the same core problem': 'AI cannot implement human value judgments reliably, as evidenced by IHL proportionality requirements and alignment specification challenges both identifying irreducible human judgment as the bottleneck'}"
+- '{''Legal scholars and AI alignment researchers independently converged on the same core problem'': ''AI cannot implement human value judgments reliably, as evidenced by IHL proportionality requirements
+  and alignment specification challenges both identifying irreducible human judgment as the bottleneck''}'
+tradition: social choice theory, formal methods
+type: claim
 ---
 
 # universal alignment is mathematically impossible because Arrows impossibility theorem applies to aggregating diverse human preferences into a single coherent objective
