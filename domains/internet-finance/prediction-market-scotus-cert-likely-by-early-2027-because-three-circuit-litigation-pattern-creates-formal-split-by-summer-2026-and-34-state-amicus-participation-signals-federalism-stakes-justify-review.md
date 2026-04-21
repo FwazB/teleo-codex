@@ -73,3 +73,17 @@ Ninth Circuit oral arguments on April 16, 2026 showed all three judges (Nelson, 
 **Source:** casino.org, April 20, 2026
 
 Ninth Circuit oral arguments held April 16, 2026 with ruling expected 'in the coming days' per casino.org April 20 article. Judge Nelson's exact language on Rule 40.11: '40.11 says any regulated entity shall not list for trading gaming contracts. It prohibits it from going on. The only way to get around it is if you get permission first.' Panel composition (Nelson, Bade, Lee - all Trump first-term appointees) showed marked skepticism despite being 'friendly' circuit. Multiple states (e.g., Arizona) have filed to delay their own cases pending this ruling, confirming its dispositive significance. Timeline compressed from typical 60-120 day window to potentially days, accelerating circuit split formation.
+
+
+## Supporting Evidence
+
+**Source:** Bloomberg Law, April 17, 2026
+
+Bloomberg Law reports April 16, 2026 Ninth Circuit oral arguments showed all three Trump-appointed judges (Nelson, Bade, Lee) displaying marked skepticism toward prediction markets and CFTC preemption arguments. Judge Nelson focused on Rule 40.11 structural contradiction: CFTC regulations prohibit DCMs from listing gaming contracts unless CFTC grants exception. Legal observers at argument consensus: panel likely to rule for Nevada. Combined with Third Circuit's April 6 ruling for Kalshi, Fortune (April 20) describes case as 'hurtling toward the Supreme Court.' Circuit split now confirmed with opposing outcomes from 3rd and 9th Circuits on federal preemption question.
+
+
+## Extending Evidence
+
+**Source:** Bloomberg Law, April 17, 2026
+
+Total prediction market trading volume exceeded $6.5 billion in first two weeks of April 2026. The Masters golf market alone reached $460M. This scale creates significant economic stakes for SCOTUS review beyond pure federalism questions - the markets are operating at institutional scale while regulatory certainty remains unresolved.
