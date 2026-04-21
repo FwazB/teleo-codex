@@ -11,7 +11,7 @@ sourced_from: internet-finance/2026-04-16-solana-compass-kollan-house-futarchy-p
 scope: structural
 sourcer: Kollan House / Solana Compass
 supports: ["metadaos-futarchy-implementation-shows-limited-trading-volume-in-uncontested-decisions"]
-related: ["shared-liquidity-amms-could-solve-futarchy-capital-inefficiency-by-routing-base-pair-deposits-into-all-derived-conditional-token-markets", "metadaos-futarchy-implementation-shows-limited-trading-volume-in-uncontested-decisions", "futarchy-clob-liquidity-fragmentation-creates-wide-spreads-because-pricing-counterfactual-governance-outcomes-has-inherent-uncertainty", "amm-futarchy-bootstraps-liquidity-through-high-fee-incentives-and-required-proposer-initial-liquidity-creating-self-reinforcing-depth", "amm-futarchy-reduces-state-rent-costs-from-135-225-sol-annually-to-near-zero-by-replacing-clob-market-pairs", "futarchy-solves-capital-formation-trust-problem-through-market-enforced-liquidation-rights", "futarchy-fundraising-eliminates-founder-treasury-control-creating-continuous-market-accountability-versus-traditional-raise-autonomy"]
+related: ["shared-liquidity-amms-could-solve-futarchy-capital-inefficiency-by-routing-base-pair-deposits-into-all-derived-conditional-token-markets", "metadaos-futarchy-implementation-shows-limited-trading-volume-in-uncontested-decisions", "futarchy-clob-liquidity-fragmentation-creates-wide-spreads-because-pricing-counterfactual-governance-outcomes-has-inherent-uncertainty", "amm-futarchy-bootstraps-liquidity-through-high-fee-incentives-and-required-proposer-initial-liquidity-creating-self-reinforcing-depth", "amm-futarchy-reduces-state-rent-costs-from-135-225-sol-annually-to-near-zero-by-replacing-clob-market-pairs", "futarchy-solves-capital-formation-trust-problem-through-market-enforced-liquidation-rights", "futarchy-fundraising-eliminates-founder-treasury-control-creating-continuous-market-accountability-versus-traditional-raise-autonomy", "metadao-futarchy-amm-spot-liquidity-borrowing-eliminates-locked-capital-requirement-for-proposals"]
 ---
 
 # MetaDAO Futarchy AMM eliminated locked-capital requirement for governance proposals through spot liquidity borrowing enabling uncapped raises
@@ -24,3 +24,10 @@ MetaDAO's Futarchy AMM innovation borrows spot liquidity from existing token poo
 **Source:** Blockworks, January 6, 2026
 
 The new Futarchy AMM eliminated the prior ~$150,000 locked-capital requirement to raise a governance proposal by borrowing spot liquidity from existing pools. This enables uncapped raises versus the old capped model, with excess funds above the minimum going into automatic market support at the ICO price. Configurable spending limits for founders are adjustable only through proposals.
+
+
+## Supporting Evidence
+
+**Source:** Blockworks, January 6, 2026
+
+The new Futarchy AMM eliminated the prior ~$150,000 locked-capital requirement to raise a governance proposal by borrowing spot liquidity from existing pools. This enables uncapped raises versus the old capped model, with excess funds above minimum going into automatic market support at the ICO price. Configurable spending limits for founders are adjustable only through proposals.
