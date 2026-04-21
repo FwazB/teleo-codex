@@ -24,3 +24,10 @@ The Montreal Protocol case refutes the 'low competitive stakes at inception' ena
 **Source:** Barrett (2003), Multilateral Fund analysis
 
 Montreal Protocol's Multilateral Fund (1990) paid developing countries' incremental phase-out costs, creating commercial migration path through side-payments. This solved second PD subgame where developing countries would free-ride by continuing cheap CFC production. Demonstrates that commercial migration paths can be engineered through financial transfers, not just network effects.
+
+
+## Extending Evidence
+
+**Source:** Dugoua (LSE 2021), patent analysis 1970-1995
+
+Montreal Protocol empirical data shows the migration path doesn't need commercial readiness at signing—only credible innovation pathway. DuPont's foundational substitute patents (not commercially ready products) were sufficient to make the strategic pivot viable. Post-agreement, 294 additional patents/year were filed (400% increase), demonstrating the agreement INDUCED the commercial migration path rather than requiring it pre-existing.

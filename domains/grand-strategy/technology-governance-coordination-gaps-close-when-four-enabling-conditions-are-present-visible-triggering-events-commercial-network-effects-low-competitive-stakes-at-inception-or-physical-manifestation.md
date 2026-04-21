@@ -55,3 +55,10 @@ Topics:
 **Source:** Barrett (2003), Montreal Protocol analysis
 
 Barrett identifies trade sanctions as mechanism that can substitute for commercial network effects: Montreal Protocol had high competitive stakes at inception but succeeded through enforcement that made non-participation costly. This suggests a fifth enabling condition: credible enforcement mechanisms that transform game structure.
+
+
+## Extending Evidence
+
+**Source:** Barrett (2003), Dugoua (2021)
+
+Montreal Protocol reveals a potential fifth enabling condition: enforcement mechanisms that transform game structure. Trade sanctions converted prisoner's dilemma to coordination game (Barrett 2003), which then enabled the four standard conditions to operate. This suggests the four-condition framework may require a structural precondition—transformation of strategic incentives through binding enforcement.
