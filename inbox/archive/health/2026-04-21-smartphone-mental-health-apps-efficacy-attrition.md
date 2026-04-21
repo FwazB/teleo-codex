@@ -7,9 +7,12 @@ date: 2025-01-01
 domain: health
 secondary_domains: []
 format: meta-analyses
-status: unprocessed
+status: processed
+processed_by: vida
+processed_date: 2026-04-21
 priority: high
 tags: [mental-health, digital-therapeutics, smartphone-apps, efficacy, attrition, access-equity, behavioral-health]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
