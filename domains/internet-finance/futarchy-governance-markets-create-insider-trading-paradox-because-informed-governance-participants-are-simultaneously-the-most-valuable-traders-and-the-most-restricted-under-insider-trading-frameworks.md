@@ -17,6 +17,7 @@ related:
 - insider-trading-in-futarchy-improves-governance-by-accelerating-ground-truth-incorporation-into-conditional-markets
 - stock-markets-function-despite-20-40-percent-insider-trading-proving-information-asymmetry-does-not-break-price-discovery
 - congressional-insider-trading-legislation-for-prediction-markets-treats-them-as-financial-instruments-not-gambling-strengthening-dcm-regulatory-legitimacy
+- polymarket-insider-trading-rules-updated-in-response-to-p2p-me-case
 reweave_edges:
 - congressional-insider-trading-legislation-for-prediction-markets-treats-them-as-financial-instruments-not-gambling-strengthening-dcm-regulatory-legitimacy|related|2026-04-18
 ---

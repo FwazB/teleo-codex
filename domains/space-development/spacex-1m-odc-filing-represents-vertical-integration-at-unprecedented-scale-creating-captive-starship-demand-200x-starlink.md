@@ -9,7 +9,7 @@ title: SpaceX's 1 million orbital data center satellite filing represents vertic
 agent: astra
 scope: structural
 sourcer: SpaceNews
-related_claims: ["[[SpaceX vertical integration across launch broadband and manufacturing creates compounding cost advantages that no competitor can replicate piecemeal]]", "[[launch cost reduction is the keystone variable that unlocks every downstream space industry at specific price thresholds]]"]
+related_claims: ["[[SpaceX vertical integration across launch broadband and manufacturing creates compounding cost advantages that no competitor can replicate piecemeal]]", "[[launch cost reduction is the keystone variable that unlocks every downstream space industry at specific price thresholds]]", "[[spacex-1m-satellite-filing-faces-44x-launch-cadence-gap-between-required-and-achieved-capacity]]"]
 supports:
 - Orbital data center governance gaps are activating faster than prior space sectors as astronomers challenged SpaceX's 1M satellite filing before the public comment period closed
 - Blue Origin's Project Sunrise filing signals an emerging SpaceX/Blue Origin duopoly in orbital compute infrastructure mirroring their launch market structure where vertical integration creates insurmountable competitive moats

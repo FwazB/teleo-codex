@@ -11,6 +11,8 @@ depends_on:
 secondary_domains:
   - collective-intelligence
   - grand-strategy
+related_claims:
+  - nearly-all-space-technology-is-dual-use-making-arms-control-in-orbit-impossible-without-banning-the-commercial-applications-themselves
 related:
 - spacetech-series-a-funding-gap-is-the-structural-bottleneck-because-specialized-vcs-concentrate-at-seed-while-generalists-lack-domain-expertise-for-hardware-companies
 reweave_edges:

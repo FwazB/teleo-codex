@@ -5,6 +5,11 @@ domain: health
 created: 2026-02-18
 source: "DJ Patil interviewing Bob Wachter, Commonwealth Club, February 9 2026; Stanford/Harvard diagnostic accuracy study; European colonoscopy AI de-skilling study"
 confidence: likely
+related_claims:
+  - ai-induced-deskilling-follows-consistent-cross-specialty-pattern-in-medicine
+  - never-skilling-is-detection-resistant-and-unrecoverable-making-it-worse-than-deskilling
+  - ai-assistance-produces-neurologically-grounded-irreversible-deskilling-through-prefrontal-disengagement-hippocampal-reduction-and-dopaminergic-reinforcement
+  - llms-amplify-human-cognitive-biases-through-sequential-processing-and-lack-contextual-resistance
 supports:
 - NCT07328815 - Mitigating Automation Bias in Physician-LLM Diagnostic Reasoning
 - Does human oversight improve or degrade AI clinical decision-making?

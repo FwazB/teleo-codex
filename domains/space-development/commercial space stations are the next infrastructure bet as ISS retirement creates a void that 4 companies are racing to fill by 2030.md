@@ -5,6 +5,11 @@ description: "Axiom (PPTM launching 2027), Vast (Haven-1 slipped to Q1 2027), St
 confidence: likely
 source: "Astra synthesis from NASA Commercial LEO Destinations program, Axiom Space funding ($605M+), Vast Haven-1 timeline, ISS Deorbit Vehicle contract ($843M to SpaceX), MIT Technology Review 2026 Breakthrough Technologies"
 created: 2026-03-08
+related_claims:
+  - commercial-space-station-market-stratified-by-development-phase-creating-three-tier-competitive-structure
+  - commercial-station-timeline-compression-tightens-iss-succession-window
+  - phase-2-funding-freeze-disproportionately-harms-design-phase-programs-dependent-on-nasa-capital-for-manufacturing-transition
+  - commercial-station-capital-concentrates-in-strongest-contender-when-anchor-customer-role-uncertain
 challenged_by:
 - Timeline slippage threatens a gap in continuous human orbital presence (unbroken since November 2000). Axiom's September 2024 cash crisis and down round shows how fragile commercial station timelines are. If none of the four achieve operational capability before ISS deorbits in 2031, the US could face its first period without permanent crewed LEO presence in 25 years.
 supports:

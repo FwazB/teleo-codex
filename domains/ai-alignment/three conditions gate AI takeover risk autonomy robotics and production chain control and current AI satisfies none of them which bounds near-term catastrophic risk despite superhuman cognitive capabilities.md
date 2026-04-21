@@ -8,6 +8,7 @@ confidence: experimental
 related:
 - marginal returns to intelligence are bounded by five complementary factors which means superintelligence cannot produce unlimited capability gains regardless of cognitive power
 - AI makes authoritarian lock-in dramatically easier by solving the information processing constraint that historically caused centralized control to fail
+- current-frontier-models-evaluate-17x-below-catastrophic-autonomy-threshold-by-formal-time-horizon-metrics
 reweave_edges:
 - marginal returns to intelligence are bounded by five complementary factors which means superintelligence cannot produce unlimited capability gains regardless of cognitive power|related|2026-03-28
 - AI makes authoritarian lock-in dramatically easier by solving the information processing constraint that historically caused centralized control to fail|related|2026-04-03

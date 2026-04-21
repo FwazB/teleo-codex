@@ -5,6 +5,13 @@ domain: health
 created: 2026-02-20
 source: "Braveman & Egerter 2019, Schroeder 2007, County Health Rankings, Dever 1976"
 confidence: proven
+related_claims:
+  - snap-benefit-loss-causes-measurable-mortality-through-food-insecurity-pathway
+  - snap-reduces-antihypertensive-nonadherence-through-food-medication-trade-off-relief
+  - us-healthspan-lifespan-gap-largest-globally-despite-highest-spending
+  - us-healthspan-declining-while-lifespan-recovers-creating-divergence
+  - cvd-mortality-stagnation-affects-all-income-levels-indicating-structural-system-failure
+  - us-hypertension-mortality-doubled-2000-2019-while-treatment-control-stagnated-structural-access-failure
 supports:
 - hypertension-related-cvd-mortality-doubled-2000-2023-despite-available-treatment-indicating-behavioral-sdoh-failure
 reweave_edges:

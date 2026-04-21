@@ -5,6 +5,9 @@ description: "The shift from cost-plus proprietary programs to commercial-first 
 confidence: likely
 source: "Astra synthesis from NASA COTS/CRS program history, Rocket Lab SDA contract, Space Force FY2026 budget, ISS commercial successor contracts"
 created: 2026-03-08
+related_claims:
+  - demand-threshold-in-space-is-revenue-model-independence-not-magnitude
+  - space-sector-commercialization-requires-independent-supply-and-demand-thresholds
 challenged_by:
 - The transition is uneven — national security missions still require bespoke classified systems that commercial providers cannot serve off-the-shelf. Cost-plus contracting persists in programs where requirements are genuinely uncertain (e.g., SLS, deep-space habitats). The 'buyer not builder' framing may overstate how much has actually changed outside LEO launch services.
 related:

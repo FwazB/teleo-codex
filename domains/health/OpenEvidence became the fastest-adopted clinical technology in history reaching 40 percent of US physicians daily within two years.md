@@ -5,6 +5,9 @@ domain: health
 created: 2026-02-17
 source: "OpenEvidence announcements 2025-2026; CNBC January 2026; Sutter Health integration February 2026"
 confidence: likely
+related_claims:
+  - generative-ai-medical-devices-require-new-regulatory-frameworks-because-non-determinism-continuous-updates-and-inherent-hallucination-are-architectural-properties
+  - medical-benchmark-performance-does-not-predict-clinical-safety-as-usmle-scores-correlate-only-0-61-with-harm-rates
 ---
 
 # OpenEvidence became the fastest-adopted clinical technology in history reaching 40 percent of US physicians daily within two years

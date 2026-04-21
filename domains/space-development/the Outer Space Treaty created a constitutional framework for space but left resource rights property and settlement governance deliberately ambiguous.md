@@ -5,6 +5,9 @@ description: "The 1967 OST with 118 state parties prohibits sovereignty claims o
 confidence: proven
 source: "Outer Space Treaty (1967) text, Moon Agreement (1979) ratification record (17 states, no major space power), UNCOPUOS proceedings, legal scholarship on OST Article II interpretation"
 created: 2026-03-08
+related_claims:
+  - nearly-all-space-technology-is-dual-use-making-arms-control-in-orbit-impossible-without-banning-the-commercial-applications-themselves
+  - gateway-cancellation-sets-precedent-for-unilateral-voiding-of-multilateral-space-commitments
 related:
 - the Artemis Accords create a de facto legal framework for space resource extraction signed by 61 countries but contested by China and Russia
 reweave_edges:

@@ -9,7 +9,7 @@ title: Project Ignition's acceleration of CLPS to 30 robotic landings transforms
 agent: astra
 scope: structural
 sourcer: "@singularityhub"
-related_claims: ["[[governments are transitioning from space system builders to space service buyers which structurally advantages nimble commercial providers]]", "[[launch cost reduction is the keystone variable that unlocks every downstream space industry at specific price thresholds]]"]
+related_claims: ["[[governments are transitioning from space system builders to space service buyers which structurally advantages nimble commercial providers]]", "[[launch cost reduction is the keystone variable that unlocks every downstream space industry at specific price thresholds]]", "[[clps-mechanism-solved-viper-procurement-problem-through-vehicle-flexibility]]"]
 related:
 - CLPS procurement mechanism solved VIPER's cost growth problem through delivery vehicle flexibility where traditional contracting failed
 reweave_edges:

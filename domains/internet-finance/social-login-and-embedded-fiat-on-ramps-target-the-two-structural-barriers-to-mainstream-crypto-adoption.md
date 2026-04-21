@@ -5,6 +5,9 @@ description: Social login and embedded fiat on-ramps aim to reduce barriers to c
 created: 2026-03-05
 processed_date: 2026-03-10
 confidence: speculative
+related:
+- zkTLS-proofs-enable-trustless-fiat-payment-verification-by-cryptographically-attesting-to-payment-confirmations-over-legacy-rails
+- fiat-onramp-conversion-rates-are-under-10-percent-creating-structural-bottleneck-for-crypto-adoption
 ---
 
 <!-- claim pending -->

@@ -7,6 +7,9 @@ source: "Bostrom, Superintelligence: Paths, Dangers, Strategies (2014)"
 confidence: likely
 related:
 - orthogonality is an artefact of specification architectures not a property of intelligence itself
+- autonomous-weapons-violate-existing-IHL-because-proportionality-requires-human-judgment
+- international-humanitarian-law-and-ai-alignment-converge-on-explainability-requirements
+- legal-and-alignment-communities-converge-on-AI-value-judgment-impossibility
 reweave_edges:
 - orthogonality is an artefact of specification architectures not a property of intelligence itself|related|2026-04-19
 ---

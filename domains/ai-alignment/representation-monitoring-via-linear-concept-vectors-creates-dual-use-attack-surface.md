@@ -12,6 +12,8 @@ sourcer: Xu et al.
 related:
 - mechanistic-interpretability-tools-create-dual-use-attack-surface-enabling-surgical-safety-feature-removal
 - chain-of-thought-monitoring-vulnerable-to-steganographic-encoding-as-emerging-capability
+- multi-layer-ensemble-probes-outperform-single-layer-by-29-78-percent
+- linear-probe-accuracy-scales-with-model-size-power-law
 supports:
 - "Anti-safety scaling law: larger models are more vulnerable to linear concept vector attacks because steerability and attack surface scale together"
 reweave_edges:

@@ -13,6 +13,8 @@ related_claims: ["[[technology advances exponentially but coordination mechanism
 supports:
 - Current frontier models evaluate at ~17x below METR's catastrophic risk threshold for autonomous AI R&D capability
 related:
+- current-frontier-models-evaluate-17x-below-catastrophic-autonomy-threshold-by-formal-time-horizon-metrics
+- frontier-ai-monitoring-evasion-capability-grew-from-minimal-mitigations-sufficient-to-26-percent-success-in-13-months
 - Frontier AI monitoring evasion capability grew from 'minimal mitigations sufficient' to 26% evasion success in 13 months across Claude generations
 reweave_edges:
 - Current frontier models evaluate at ~17x below METR's catastrophic risk threshold for autonomous AI R&D capability|supports|2026-04-06

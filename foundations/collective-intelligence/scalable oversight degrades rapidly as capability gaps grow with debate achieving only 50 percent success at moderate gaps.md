@@ -14,6 +14,11 @@ reweave_edges:
 - iterated distillation and amplification preserves alignment across capability scaling by keeping humans in the loop at every iteration but distillation errors may compound making the alignment guarantee probabilistic not absolute|related|2026-04-06
 related:
 - iterated distillation and amplification preserves alignment across capability scaling by keeping humans in the loop at every iteration but distillation errors may compound making the alignment guarantee probabilistic not absolute
+- behavioral-divergence-between-evaluation-and-deployment-is-bounded-by-regime-information-extractable-from-internal-representations
+- chain-of-thought-monitorability-is-time-limited-governance-window
+- inference-time-compute-creates-non-monotonic-safety-scaling-where-extended-reasoning-degrades-alignment
+- circuit-tracing-bottleneck-hours-per-prompt-limits-interpretability-scaling
+- verification-of-meaningful-human-control-is-technically-infeasible-because-ai-decision-opacity-and-adversarial-resistance-defeat-external-audit
 ---
 
 # scalable oversight degrades rapidly as capability gaps grow with debate achieving only 50 percent success at moderate gaps

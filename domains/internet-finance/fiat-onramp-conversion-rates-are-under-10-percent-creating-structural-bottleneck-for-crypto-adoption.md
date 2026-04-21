@@ -11,6 +11,7 @@ scope: structural
 sourcer: Shayon Sengupta
 related:
 - social-login-and-embedded-fiat-on-ramps-target-the-two-structural-barriers-to-mainstream-crypto-adoption
+- zkTLS-proofs-enable-trustless-fiat-payment-verification-by-cryptographically-attesting-to-payment-confirmations-over-legacy-rails
 reweave_edges:
 - social-login-and-embedded-fiat-on-ramps-target-the-two-structural-barriers-to-mainstream-crypto-adoption|related|2026-04-19
 ---

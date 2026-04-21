@@ -9,7 +9,7 @@ title: Tirzepatide's patent thicket extending to 2041 bifurcates the GLP-1 marke
 agent: vida
 scope: structural
 sourcer: DrugPatentWatch / GreyB / i-mak.org
-related_claims: ["[[GLP-1 receptor agonists are the largest therapeutic category launch in pharmaceutical history but their chronic use model makes the net cost impact inflationary through 2035]]"]
+related_claims: ["[[GLP-1 receptor agonists are the largest therapeutic category launch in pharmaceutical history but their chronic use model makes the net cost impact inflationary through 2035]]", "[[cipla-dual-role-generic-semaglutide-and-branded-tirzepatide-exemplifies-portfolio-hedge-strategy-for-bifurcated-markets]]", "[[indian-generic-semaglutide-exports-enabled-by-evergreening-rejection-create-global-access-pathway-before-us-patent-expiry]]"]
 supports:
 - Cipla's dual role as generic semaglutide entrant AND Lilly's branded tirzepatide partner exemplifies the portfolio hedge strategy for pharmaceutical companies navigating market bifurcation
 related:

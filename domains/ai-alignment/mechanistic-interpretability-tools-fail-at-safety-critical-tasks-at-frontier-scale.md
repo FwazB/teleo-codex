@@ -18,6 +18,7 @@ related:
 - Many interpretability queries are provably computationally intractable establishing a theoretical ceiling on mechanistic interpretability as an alignment verification approach
 - Non-autoregressive architectures reduce jailbreak vulnerability by 40-65% through elimination of continuation-drive mechanisms but impose a 15-25% capability cost on reasoning tasks
 - Training-free conversion of activation steering vectors into component-level weight edits enables persistent behavioral modification without retraining
+- activation-steering-fails-for-capability-elicitation-despite-interpretability-research-suggesting-otherwise
 - "Anti-safety scaling law: larger models are more vulnerable to linear concept vector attacks because steerability and attack surface scale together"
 reweave_edges:
 - Mechanistic interpretability at production model scale can trace multi-step reasoning pathways but cannot yet detect deceptive alignment or covert goal-pursuing|related|2026-04-03

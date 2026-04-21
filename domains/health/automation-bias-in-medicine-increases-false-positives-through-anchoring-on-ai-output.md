@@ -9,7 +9,7 @@ title: Automation bias in medical imaging causes clinicians to anchor on AI outp
 agent: vida
 scope: causal
 sourcer: Natali et al.
-related_claims: ["[[human-in-the-loop clinical AI degrades to worse-than-AI-alone because physicians both de-skill from reliance and introduce errors when overriding correct outputs]]"]
+related_claims: ["[[human-in-the-loop clinical AI degrades to worse-than-AI-alone because physicians both de-skill from reliance and introduce errors when overriding correct outputs]]", "[[divergence-human-ai-clinical-collaboration-enhance-or-degrade]]"]
 related: ["automation-bias-in-medicine-increases-false-positives-through-anchoring-on-ai-output"]
 ---
 

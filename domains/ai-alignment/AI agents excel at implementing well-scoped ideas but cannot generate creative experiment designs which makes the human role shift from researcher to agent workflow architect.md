@@ -13,6 +13,7 @@ related:
 - iterative agent self-improvement produces compounding capability gains when evaluation is structurally separated from generation
 - tools and artifacts transfer between AI agents and evolve in the process because Agent O improved Agent Cs solver by combining it with its own structural knowledge creating a hybrid better than either original
 - Hyperspace
+- ai-agents-shift-research-bottleneck-from-execution-to-ideation-because-agents-implement-well-scoped-ideas-but-fail-at-creative-experiment-design
 reweave_edges:
 - as AI-automated software development becomes certain the bottleneck shifts from building capacity to knowing what to build making structured knowledge graphs the critical input to autonomous systems|related|2026-03-28
 - iterative agent self-improvement produces compounding capability gains when evaluation is structurally separated from generation|related|2026-03-28

@@ -5,6 +5,8 @@ description: "Two-year real-world data shows only 15% of non-diabetic obesity pa
 confidence: likely
 source: "Journal of Managed Care & Specialty Pharmacy, Real-world Persistence and Adherence to GLP-1 RAs Among Obese Commercially Insured Adults Without Diabetes, 2024-08-01"
 created: 2026-03-11
+related_claims:
+  - divergence-glp1-economics-chronic-cost-vs-low-persistence
 depends_on:
 - GLP-1 receptor agonists are the largest therapeutic category launch in pharmaceutical history but their chronic use model makes the net cost impact inflationary through 2035
 challenges:

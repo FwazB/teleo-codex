@@ -9,6 +9,9 @@ source: "TeleoHumanity Manifesto, Chapter 8"
 related:
 - transparent algorithmic governance where AI response rules are public and challengeable through the same epistemic process as the knowledge base is a structurally novel alignment approach
 - rights expand as capabilities grow because capability creates moral obligation
+- training-free-weight-editing-converts-steering-vectors-to-persistent-alignment
+- alignment-through-continuous-coordination-outperforms-upfront-specification-because-deployment-contexts-diverge-from-training-conditions
+- inference-time-safety-monitoring-recovers-alignment-through-early-reasoning-intervention
 reweave_edges:
 - transparent algorithmic governance where AI response rules are public and challengeable through the same epistemic process as the knowledge base is a structurally novel alignment approach|related|2026-03-28
 - Alignment through continuous coordination outperforms upfront specification because deployment contexts inevitably diverge from training conditions making frozen values brittle|supports|2026-04-19

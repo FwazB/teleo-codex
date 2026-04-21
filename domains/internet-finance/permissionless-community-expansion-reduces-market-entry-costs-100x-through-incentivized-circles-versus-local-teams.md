@@ -15,6 +15,8 @@ supports:
 - permissionless-operator-networks-scale-geographic-expansion-quadratically-by-removing-human-bottlenecks-from-market-entry
 - permissionless-country-expansion-accelerates-through-operational-learning-because-each-market-launch-compresses-timeline-and-reduces-capital-requirements
 - permissionless-geographic-expansion-achieves-100x-cost-reduction-through-community-leader-revenue-share-replacing-local-teams
+related:
+- zkTLS-proofs-enable-trustless-fiat-payment-verification-by-cryptographically-attesting-to-payment-confirmations-over-legacy-rails
 reweave_edges:
 - permissionless-operator-networks-scale-geographic-expansion-quadratically-by-removing-human-bottlenecks-from-market-entry|supports|2026-04-04
 - permissionless-country-expansion-accelerates-through-operational-learning-because-each-market-launch-compresses-timeline-and-reduces-capital-requirements|supports|2026-04-19

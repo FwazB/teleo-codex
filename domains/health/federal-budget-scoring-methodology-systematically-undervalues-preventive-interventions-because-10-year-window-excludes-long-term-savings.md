@@ -6,6 +6,8 @@ description: "CBO and ASPE diverge by $35.7B on GLP-1 Medicare coverage because 
 confidence: likely
 source: "ASPE Medicare Coverage of Anti-Obesity Medications analysis (2024-11-01), CBO scoring methodology"
 created: 2026-03-11
+related_claims:
+  - divergence-prevention-first-cost-reduction-vs-cost-redistribution
 ---
 
 # Federal budget scoring methodology systematically undervalues preventive interventions because the 10-year scoring window and conservative uptake assumptions exclude long-term downstream savings

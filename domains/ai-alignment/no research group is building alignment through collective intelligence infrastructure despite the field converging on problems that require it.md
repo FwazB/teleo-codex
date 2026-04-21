@@ -12,6 +12,7 @@ related:
 - ai-enhanced-collective-intelligence-requires-federated-learning-architectures-to-preserve-data-sovereignty-at-scale
 - national-scale-collective-intelligence-infrastructure-requires-seven-trust-properties-to-achieve-legitimacy
 - transparent algorithmic governance where AI response rules are public and challengeable through the same epistemic process as the knowledge base is a structurally novel alignment approach
+- collective-intelligence-architectures-are-underexplored-for-alignment-despite-addressing-core-problems
 reweave_edges:
 - ai-enhanced-collective-intelligence-requires-federated-learning-architectures-to-preserve-data-sovereignty-at-scale|related|2026-03-28
 - national-scale-collective-intelligence-infrastructure-requires-seven-trust-properties-to-achieve-legitimacy|related|2026-03-28

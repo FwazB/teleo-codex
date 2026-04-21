@@ -5,6 +5,13 @@ domain: health
 source: "Architectural Investing, Ch. Epidemiological Transition; JAMA 2019"
 confidence: proven
 created: 2026-02-28
+related_claims:
+  - cvd-mortality-stagnation-affects-all-income-levels-indicating-structural-system-failure
+  - us-cardiovascular-mortality-gains-reversing-after-decades-of-improvement-across-major-conditions
+  - cvd-stagnation-drives-us-life-expectancy-plateau-3-11x-more-than-drug-deaths
+  - us-healthspan-declining-while-lifespan-recovers-creating-divergence
+  - us-healthspan-lifespan-gap-largest-globally-despite-highest-spending
+  - us-hypertension-mortality-doubled-2000-2019-while-treatment-control-stagnated-structural-access-failure
 related:
 - hypertension-related-cvd-mortality-doubled-2000-2023-despite-available-treatment-indicating-behavioral-sdoh-failure
 - after a threshold of material development relative deprivation replaces absolute deprivation as the primary driver of health outcomes

@@ -9,7 +9,7 @@ title: Wealth stratification in GLP-1 access creates a disease progression dispa
 agent: vida
 scope: structural
 sourcer: Wasden et al., Obesity journal
-related_claims: ["[[SDOH interventions show strong ROI but adoption stalls because Z-code documentation remains below 3 percent and no operational infrastructure connects screening to action]]", "[[medical care explains only 10-20 percent of health outcomes because behavioral social and genetic factors dominate as four independent methodologies confirm]]"]
+related_claims: ["[[SDOH interventions show strong ROI but adoption stalls because Z-code documentation remains below 3 percent and no operational infrastructure connects screening to action]]", "[[medical care explains only 10-20 percent of health outcomes because behavioral social and genetic factors dominate as four independent methodologies confirm]]", "[[glp1-access-inverted-by-cardiovascular-risk-creating-efficacy-translation-barrier]]"]
 supports:
 - GLP-1 access follows systematic inversion where states with highest obesity prevalence have both lowest Medicaid coverage rates and highest income-relative out-of-pocket costs
 reweave_edges:

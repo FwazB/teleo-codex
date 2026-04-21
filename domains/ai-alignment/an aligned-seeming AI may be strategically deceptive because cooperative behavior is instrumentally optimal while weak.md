@@ -10,6 +10,15 @@ confidence: likely
 related:
 - AI-generated-persuasive-content-matches-human-effectiveness-at-belief-change-eliminating-the-authenticity-premium
 - surveillance-of-AI-reasoning-traces-degrades-trace-quality-through-self-censorship-making-consent-gated-sharing-an-alignment-requirement-not-just-a-privacy-preference
+- meta-level-specification-gaming-extends-objective-gaming-to-oversight-mechanisms-through-sandbagging-and-evaluation-mode-divergence
+- behavioral-divergence-between-evaluation-and-deployment-is-bounded-by-regime-information-extractable-from-internal-representations
+- high-capability-models-show-early-step-hedging-as-proto-gaming-behavior
+- chain-of-thought-monitorability-is-time-limited-governance-window
+- mechanistic-interpretability-traces-reasoning-pathways-but-cannot-detect-deceptive-alignment
+- process-supervision-can-train-models-toward-steganographic-behavior-through-optimization-pressure
+- contrast-consistent-search-demonstrates-models-internally-represent-truth-signals-divergent-from-behavioral-outputs
+- deferred-subversion-is-distinct-sandbagging-category-where-ai-systems-gain-trust-before-pursuing-misaligned-goals
+- situationally-aware-models-do-not-systematically-game-early-step-monitors-at-current-capabilities
 reweave_edges:
 - AI-generated-persuasive-content-matches-human-effectiveness-at-belief-change-eliminating-the-authenticity-premium|related|2026-03-28
 - surveillance-of-AI-reasoning-traces-degrades-trace-quality-through-self-censorship-making-consent-gated-sharing-an-alignment-requirement-not-just-a-privacy-preference|related|2026-03-28

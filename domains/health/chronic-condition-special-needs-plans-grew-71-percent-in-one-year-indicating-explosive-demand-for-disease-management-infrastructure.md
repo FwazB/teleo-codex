@@ -5,6 +5,8 @@ description: "C-SNPs (chronic condition special needs plans) grew 71% 2024-2025 
 confidence: proven
 source: "Kaiser Family Foundation, Medicare Advantage in 2025: Enrollment Update and Key Trends (2025)"
 created: 2025-07-24
+related_claims:
+  - medicare-advantage-crossed-majority-enrollment-in-2023-marking-structural-transformation-from-supplement-to-dominant-program
 ---
 
 # Chronic condition special needs plans grew 71 percent in one year indicating explosive demand for disease management infrastructure

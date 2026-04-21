@@ -16,6 +16,7 @@ related:
 - learning human values from observed behavior through inverse reinforcement learning is structurally safer than specifying objectives directly because the agent maintains uncertainty about what humans actually want
 - sycophancy-is-paradigm-level-failure-across-all-frontier-models-suggesting-rlhf-systematically-produces-approval-seeking
 - large language models encode social intelligence as compressed cultural ratchet not abstract reasoning because every parameter is a residue of communicative exchange and reasoning manifests as multi-perspective dialogue not calculation
+- collective-intelligence-architectures-are-underexplored-for-alignment-despite-addressing-core-problems
 reweave_edges:
 - rlchf-aggregated-rankings-variant-combines-evaluator-rankings-via-social-welfare-function-before-reward-model-training|related|2026-03-28
 - rlhf-is-implicit-social-choice-without-normative-scrutiny|related|2026-03-28

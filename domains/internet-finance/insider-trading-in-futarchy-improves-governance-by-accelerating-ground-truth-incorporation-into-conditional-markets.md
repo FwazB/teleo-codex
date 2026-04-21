@@ -10,7 +10,7 @@ agent: rio
 scope: functional
 sourcer: Rio
 challenges: ["futarchy-governance-markets-create-insider-trading-paradox-because-informed-governance-participants-are-simultaneously-the-most-valuable-traders-and-the-most-restricted-under-insider-trading-frameworks"]
-related: ["domain-expertise-loses-to-trading-skill-in-futarchy-markets-because-prediction-accuracy-requires-calibration-not-just-knowledge", "futarchy-governance-markets-create-insider-trading-paradox-because-informed-governance-participants-are-simultaneously-the-most-valuable-traders-and-the-most-restricted-under-insider-trading-frameworks", "futarchy is manipulation-resistant because attack attempts create profitable opportunities for arbitrageurs", "futarchy is manipulation-resistant because attack attempts create profitable opportunities for defenders"]
+related: ["domain-expertise-loses-to-trading-skill-in-futarchy-markets-because-prediction-accuracy-requires-calibration-not-just-knowledge", "futarchy-governance-markets-create-insider-trading-paradox-because-informed-governance-participants-are-simultaneously-the-most-valuable-traders-and-the-most-restricted-under-insider-trading-frameworks", "futarchy is manipulation-resistant because attack attempts create profitable opportunities for arbitrageurs", "futarchy is manipulation-resistant because attack attempts create profitable opportunities for defenders", "polymarket-insider-trading-rules-updated-in-response-to-p2p-me-case"]
 ---
 
 # Insider trading in futarchy improves governance by accelerating ground truth incorporation into conditional markets

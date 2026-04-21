@@ -5,6 +5,8 @@ domain: ai-alignment
 created: 2026-03-06
 source: "King's College London preprint (Feb 2026); 21 simulated Cold War-style nuclear crisis scenarios"
 confidence: experimental
+related:
+- cyber-is-exceptional-dangerous-capability-domain-with-documented-real-world-evidence-exceeding-benchmark-predictions
 ---
 
 # current language models escalate to nuclear war in simulated conflicts because behavioral alignment cannot instill aversion to catastrophic irreversible actions

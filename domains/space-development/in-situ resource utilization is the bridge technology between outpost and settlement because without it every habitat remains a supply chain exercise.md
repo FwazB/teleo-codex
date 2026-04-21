@@ -8,6 +8,9 @@ created: 2026-02-17
 depends_on:
 - MOXIE proved ISRU works on another planet by extracting oxygen from Mars CO2 at twice its design goal and 98 percent purity
 - closed-loop life support is the binding constraint on permanent space settlement because all other enabling technologies are closer to operational readiness
+related_claims:
+  - lunar-isru-trl-gap-creates-decade-long-vulnerability-in-surface-first-architecture
+  - nasa-project-ignition-south-pole-location-is-isru-first-architectural-commitment
 supports:
 - ISRU-first base location reveals NASA commitment to resource utilization economics over operational convenience because the south pole site is chosen specifically for water ice access
 reweave_edges:

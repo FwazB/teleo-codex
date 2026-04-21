@@ -9,7 +9,7 @@ title: Single-provider LTV selection creates program-level concentration risk fo
 agent: astra
 scope: structural
 sourcer: Lunar Outpost, Lockheed Martin
-related_claims: ["[[commercial space stations are the next infrastructure bet as ISS retirement creates a void that 4 companies are racing to fill by 2030]]"]
+related_claims: ["[[commercial space stations are the next infrastructure bet as ISS retirement creates a void that 4 companies are racing to fill by 2030]]", "[[wide-portfolio-concentration-creates-single-entity-execution-risk]]"]
 supports:
 - lunar-outpost
 related:

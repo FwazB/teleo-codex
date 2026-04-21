@@ -5,6 +5,10 @@ domain: health
 created: 2026-02-17
 source: "Abridge clinical results 2025; Nuance DAX 263-physician study; Randomized trial (PMC 2025); Epic AI Charting launch February 2026"
 confidence: likely
+related_claims:
+  - ambient-ai-scribes-create-three-party-liability-exposure-outside-fda-oversight
+  - ambient-ai-scribes-face-wiretapping-litigation-for-consent-violations
+  - generative-ai-medical-devices-require-new-regulatory-frameworks-because-non-determinism-continuous-updates-and-inherent-hallucination-are-architectural-properties
 ---
 
 # ambient AI documentation reduces physician documentation burden by 73 percent but the relationship between automation and burnout is more complex than time savings alone

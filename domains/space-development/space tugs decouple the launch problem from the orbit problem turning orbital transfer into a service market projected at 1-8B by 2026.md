@@ -5,6 +5,8 @@ description: "In-space logistics enables satellites to ride cheaply to LEO on ri
 confidence: experimental
 source: "Astra, web research compilation February 2026"
 created: 2026-02-17
+related_claims:
+  - orbital-servicing-crossed-gate-2b-with-government-anchor-contracts-converting-speculative-market-to-operational-industry
 depends_on:
   - "launch cost reduction is the keystone variable that unlocks every downstream space industry at specific price thresholds"
 ---

@@ -12,6 +12,8 @@ related:
 - surveillance-of-AI-reasoning-traces-degrades-trace-quality-through-self-censorship-making-consent-gated-sharing-an-alignment-requirement-not-just-a-privacy-preference
 - the absence of a societal warning signal for AGI is a structural feature not an accident because capability scaling is gradual and ambiguous and collective action requires anticipation not reaction
 - Frontier AI labs allocate 6-15% of research headcount to safety versus 60-75% to capabilities with the ratio declining since 2024 as capabilities teams grow faster than safety teams
+- non-autoregressive-architectures-reduce-jailbreak-vulnerability-through-elimination-of-continuation-drive-at-capability-cost
+- voluntary-safety-constraints-without-external-enforcement-are-statements-of-intent-not-binding-governance
 reweave_edges:
 - AI talent circulation between frontier labs transfers alignment culture not just capability because researchers carry safety methodologies and institutional norms to their new organizations|related|2026-03-28
 - surveillance-of-AI-reasoning-traces-degrades-trace-quality-through-self-censorship-making-consent-gated-sharing-an-alignment-requirement-not-just-a-privacy-preference|related|2026-03-28

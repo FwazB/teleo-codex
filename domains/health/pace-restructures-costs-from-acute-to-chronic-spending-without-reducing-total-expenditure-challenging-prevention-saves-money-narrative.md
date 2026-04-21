@@ -7,6 +7,8 @@ source: "ASPE/HHS 2014 PACE evaluation (2006-2011 data), 8 states, 250+ enrollee
 created: 2026-03-10
 last_evaluated: 2026-03-10
 secondary_domains: ["teleological-economics"]
+related_claims:
+  - divergence-prevention-first-cost-reduction-vs-cost-redistribution
 challenges:
 - Does prevention-first care reduce total healthcare costs or just redistribute them from acute to chronic spending?
 reweave_edges:

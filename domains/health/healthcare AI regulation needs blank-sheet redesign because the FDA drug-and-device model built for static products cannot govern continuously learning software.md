@@ -8,6 +8,13 @@ domain: health
 created: 2026-02-18
 source: "DJ Patil interviewing Bob Wachter, Commonwealth Club, February 9 2026; Wachter 'A Giant Leap' (2026)"
 confidence: likely
+related_claims:
+  - clinical-ai-safety-gap-is-doubly-structural-with-no-pre-deployment-requirements-and-no-post-market-surveillance
+  - regulatory-rollback-clinical-ai-eu-us-2025-2026-removes-high-risk-oversight-despite-accumulating-failure-evidence
+  - fda-2026-cds-enforcement-discretion-expands-to-single-recommendation-ai-without-defining-clinical-appropriateness
+  - generative-ai-medical-devices-require-new-regulatory-frameworks-because-non-determinism-continuous-updates-and-inherent-hallucination-are-architectural-properties
+  - no-regulatory-body-globally-has-established-mandatory-hallucination-rate-benchmarks-for-clinical-ai-despite-evidence-base
+  - state-clinical-ai-disclosure-laws-fill-federal-regulatory-gap-created-by-fda-enforcement-discretion-expansion
 related:
 - CMS is creating AI-specific reimbursement codes which will formalize a two-speed adoption system where proven AI applications get payment parity while experimental ones remain in cash-pay limbo
 - FDA is replacing animal testing with AI models and organ-on-chip as the default preclinical pathway which will compress drug development timelines and reduce the 90 percent clinical failure rate

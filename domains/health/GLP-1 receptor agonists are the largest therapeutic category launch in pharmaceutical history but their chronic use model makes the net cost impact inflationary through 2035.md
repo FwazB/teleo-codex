@@ -5,6 +5,16 @@ domain: health
 created: 2026-02-17
 source: "Grand View Research GLP-1 market analysis 2025; CNBC Lilly/Novo earnings reports; PMC weight regain meta-analyses 2025; KFF Medicare GLP-1 cost modeling; Epic Research discontinuation data"
 confidence: likely
+related_claims:
+  - glp1-receptor-agonists-provide-cardiovascular-benefits-through-weight-independent-mechanisms
+  - semaglutide-outperforms-tirzepatide-cardiovascular-outcomes-despite-inferior-weight-loss
+  - indian-generic-semaglutide-exports-enabled-by-evergreening-rejection-create-global-access-pathway-before-us-patent-expiry
+  - glp1-year-one-persistence-doubled-2021-2024-supply-normalization
+  - glp-1-nutritional-support-advisory-recommends-snap-enrollment-creating-institutional-contradiction-with-snap-cuts
+  - digital-behavioral-support-enables-glp1-dose-reduction-while-maintaining-clinical-outcomes
+  - hypertensive-disease-mortality-doubled-1999-2023-becoming-leading-contributing-cvd-cause
+  - uspstf-glp1-policy-gap-leaves-aca-mandatory-coverage-dormant
+  - glp1-cardiac-benefits-weight-independent-via-fibrosis-attenuation
 related:
 - federal-budget-scoring-methodology-systematically-undervalues-preventive-interventions-because-10-year-window-excludes-long-term-savings
 - glp-1-multi-organ-protection-creates-compounding-value-across-kidney-cardiovascular-and-metabolic-endpoints

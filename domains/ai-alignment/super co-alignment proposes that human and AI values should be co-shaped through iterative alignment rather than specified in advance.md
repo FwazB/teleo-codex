@@ -5,6 +5,8 @@ domain: ai-alignment
 created: 2026-02-17
 source: "Zeng et al, Super Co-alignment (arXiv 2504.17404, v5 June 2025)"
 confidence: experimental
+related:
+- alignment-through-continuous-coordination-outperforms-upfront-specification-because-deployment-contexts-diverge-from-training-conditions
 supports:
 - Alignment through continuous coordination outperforms upfront specification because deployment contexts inevitably diverge from training conditions making frozen values brittle
 reweave_edges:

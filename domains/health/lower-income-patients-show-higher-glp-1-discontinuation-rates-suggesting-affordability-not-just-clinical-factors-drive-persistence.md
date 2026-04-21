@@ -5,6 +5,8 @@ description: "Income level correlates with GLP-1 discontinuation rates in commer
 confidence: experimental
 source: "Journal of Managed Care & Specialty Pharmacy, Real-world Persistence and Adherence to GLP-1 RAs Among Obese Commercially Insured Adults Without Diabetes, 2024-08-01"
 created: 2026-03-11
+related_claims:
+  - divergence-glp1-economics-chronic-cost-vs-low-persistence
 related:
 - federal-budget-scoring-methodology-systematically-undervalues-preventive-interventions-because-10-year-window-excludes-long-term-savings
 - glp-1-multi-organ-protection-creates-compounding-value-across-kidney-cardiovascular-and-metabolic-endpoints

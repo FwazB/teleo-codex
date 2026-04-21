@@ -5,6 +5,9 @@ domain: health
 created: 2026-03-01
 source: "Healthcare attractor state derivation using vault knowledge + 2026 industry research; Rumelt Good Strategy Bad Strategy; Devoted Health analysis; CMS data; OECD comparisons; Singapore model"
 confidence: likely
+related_claims:
+  - divergence-prevention-first-cost-reduction-vs-cost-redistribution
+  - medicare-advantage-crossed-majority-enrollment-in-2023-marking-structural-transformation-from-supplement-to-dominant-program
 ---
 
 # the healthcare attractor state is a prevention-first system where aligned payment continuous monitoring and AI-augmented care delivery create a flywheel that profits from health rather than sickness

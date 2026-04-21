@@ -5,6 +5,12 @@ description: "Golden Dome missile defense and space domain awareness are driving
 confidence: proven
 source: "US Space Force FY2026 budget request, Space Capital Q2 2025 report, True Anomaly Series C ($260M), K2 Space ($110M), Stoke Space Series D ($510M), Rocket Lab SDA contract ($816M)"
 created: 2026-03-08
+related_claims:
+  - nearly-all-space-technology-is-dual-use-making-arms-control-in-orbit-impossible-without-banning-the-commercial-applications-themselves
+  - golden-dome-space-data-network-requires-orbital-compute-for-latency-constraints
+  - golden-dome-missile-defense-requires-orbital-compute-because-ground-transmission-latency-exceeds-interception-decision-windows
+  - sda-pwsa-operational-battle-management-establishes-defense-as-first-deployed-orbital-computing-user
+  - sda-interoperability-standards-create-dual-use-orbital-compute-architecture-from-inception
 supports:
 - self-funded-capability-demonstrations-before-published-requirements-signal-high-confidence-in-defense-demand-materialization
 reweave_edges:

@@ -9,7 +9,7 @@ title: OBBBA Medicaid work requirements destroy the enrollment stability that va
 agent: vida
 scope: structural
 sourcer: AMA / Georgetown CCF / Urban Institute
-related_claims: ["[[value-based care transitions stall at the payment boundary because 60 percent of payments touch value metrics but only 14 percent bear full risk]]"]
+related_claims: ["[[value-based care transitions stall at the payment boundary because 60 percent of payments touch value metrics but only 14 percent bear full risk]]", "[[double-coverage-compression-simultaneous-medicaid-cuts-and-aptc-expiry-eliminate-coverage-for-under-400-fpl]]", "[[medicaid-work-requirements-cause-coverage-loss-through-procedural-churn-not-employment-screening]]"]
 supports:
 - Medicaid work requirements cause coverage loss through procedural churn not employment screening because 5.3 million projected uninsured exceeds the population of able-bodied unemployed adults
 - Value-based care requires enrollment stability as structural precondition because prevention ROI depends on multi-year attribution and semi-annual redeterminations break the investment timeline

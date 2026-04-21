@@ -8,6 +8,9 @@ created: 2026-03-07
 related:
 - capability-scaling-increases-error-incoherence-on-difficult-tasks-inverting-the-expected-relationship-between-model-size-and-behavioral-predictability
 - frontier-ai-failures-shift-from-systematic-bias-to-incoherent-variance-as-task-complexity-and-reasoning-length-increase
+- frontier-ai-safety-verdicts-rely-on-deployment-track-record-not-evaluation-confidence
+- benchmark-based-ai-capability-metrics-overstate-real-world-autonomous-performance-because-automated-scoring-excludes-production-readiness-requirements
+- inference-time-compute-creates-non-monotonic-safety-scaling-where-extended-reasoning-degrades-alignment
 reweave_edges:
 - capability-scaling-increases-error-incoherence-on-difficult-tasks-inverting-the-expected-relationship-between-model-size-and-behavioral-predictability|related|2026-04-03
 - frontier-ai-failures-shift-from-systematic-bias-to-incoherent-variance-as-task-complexity-and-reasoning-length-increase|related|2026-04-03

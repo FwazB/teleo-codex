@@ -5,6 +5,12 @@ domain: health
 source: "Architectural Investing, Ch. Dark Side of Specialization; Moss (Salt Sugar Fat); Perlmutter (Brainwash)"
 confidence: proven
 created: 2026-02-28
+related_claims:
+  - ultra-processed-food-consumption-increases-incident-hypertension-through-chronic-inflammation-pathway
+  - upf-driven-chronic-inflammation-creates-continuous-vascular-risk-regeneration-explaining-antihypertensive-treatment-failure
+  - food-insecurity-creates-bidirectional-reinforcing-loop-with-cvd-through-medical-costs-and-dietary-quality
+  - hypertensive-disease-mortality-doubled-1999-2023-becoming-leading-contributing-cvd-cause
+  - hypertension-shifted-from-secondary-to-primary-cvd-mortality-driver-since-2022
 related:
 - famine disease and war are products of the agricultural revolution not immutable features of human existence and specialization has converted all three from unforeseeable catastrophes into preventable problems
 reweave_edges:

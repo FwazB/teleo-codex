@@ -9,7 +9,7 @@ title: Futarchy governance quality degrades on low-salience operational decision
 agent: rio
 scope: functional
 sourcer: "@m3taversal"
-related: ["futarchy-excels-at-relative-selection-but-fails-at-absolute-prediction-because-ordinal-ranking-works-while-cardinal-estimation-requires-calibration", "MetaDAOs futarchy implementation shows limited trading volume in uncontested decisions", "futarchy-governed DAOs converge on traditional corporate governance scaffolding for treasury operations because market mechanisms alone cannot provide operational security and legal compliance", "futarchy-clob-liquidity-fragmentation-creates-wide-spreads-because-pricing-counterfactual-governance-outcomes-has-inherent-uncertainty", "futarchy adoption faces friction from token price psychology proposal complexity and liquidity requirements"]
+related: ["futarchy-excels-at-relative-selection-but-fails-at-absolute-prediction-because-ordinal-ranking-works-while-cardinal-estimation-requires-calibration", "MetaDAOs futarchy implementation shows limited trading volume in uncontested decisions", "futarchy-governed DAOs converge on traditional corporate governance scaffolding for treasury operations because market mechanisms alone cannot provide operational security and legal compliance", "futarchy-clob-liquidity-fragmentation-creates-wide-spreads-because-pricing-counterfactual-governance-outcomes-has-inherent-uncertainty", "futarchy adoption faces friction from token price psychology proposal complexity and liquidity requirements", "divergence-futarchy-low-adoption-feature-or-bug"]
 ---
 
 # Futarchy governance quality degrades on low-salience operational decisions because thin markets lack trader participation

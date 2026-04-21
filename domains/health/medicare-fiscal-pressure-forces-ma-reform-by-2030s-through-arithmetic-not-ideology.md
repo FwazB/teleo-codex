@@ -5,6 +5,8 @@ domain: health
 confidence: medium
 source: 2026-02-01-cms-2027-advance-notice-ma-rates
 created: 2026-03-16
+related_claims:
+  - medicare-advantage-crossed-majority-enrollment-in-2023-marking-structural-transformation-from-supplement-to-dominant-program
 ---
 Medicare Advantage (MA) reform will be forced by fiscal arithmetic, not ideology, by the 2030s.
 

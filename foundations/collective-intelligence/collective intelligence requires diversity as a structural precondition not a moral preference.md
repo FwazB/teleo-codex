@@ -6,6 +6,8 @@ domain: collective-intelligence
 created: 2026-02-16
 confidence: proven
 source: "TeleoHumanity Manifesto, Chapter 4"
+related:
+- multi-agent-systems-amplify-provider-level-biases-through-recursive-reasoning-requiring-provider-diversity-for-collective-intelligence
 supports:
 - human ideas naturally converge toward similarity over social learning chains making AI a net diversity injector rather than a homogenizer under high-exposure conditions
 reweave_edges:

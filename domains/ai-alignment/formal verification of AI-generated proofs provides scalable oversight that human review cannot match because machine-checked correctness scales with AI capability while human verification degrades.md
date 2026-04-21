@@ -6,6 +6,11 @@ description: "Kim Morrison's Lean formalization of Knuth's proof of Claude's con
 confidence: experimental
 source: "Knuth 2026, 'Claude's Cycles' (Stanford CS, Feb 28 2026 rev. Mar 6); Morrison 2026, Lean formalization (github.com/kim-em/KnuthClaudeLean/, posted Mar 4)"
 created: 2026-03-07
+related:
+- scalable-oversight-success-is-domain-dependent-with-worst-performance-in-highest-stakes-domains
+- formal-verification-provides-scalable-oversight-that-sidesteps-alignment-degradation
+- many-interpretability-queries-are-provably-computationally-intractable
+- circuit-tracing-bottleneck-hours-per-prompt-limits-interpretability-scaling
 supports:
 - formal verification becomes economically necessary as AI-generated code scales because testing cannot detect adversarial overfitting and a proof cannot be gamed
 - Formal verification provides scalable oversight that sidesteps alignment degradation because machine-checked correctness scales with AI capability while human review degrades

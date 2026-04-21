@@ -8,6 +8,8 @@ confidence: likely
 source: "TeleoHumanity Manifesto, Fermi Paradox & Great Filter"
 related:
 - delegating critical infrastructure development to AI creates civilizational fragility because humans lose the ability to understand maintain and fix the systems civilization depends on
+- ccw-consensus-rule-enables-small-coalition-veto-over-autonomous-weapons-governance
+- frontier-ai-monitoring-evasion-capability-grew-from-minimal-mitigations-sufficient-to-26-percent-success-in-13-months
 reweave_edges:
 - delegating critical infrastructure development to AI creates civilizational fragility because humans lose the ability to understand maintain and fix the systems civilization depends on|related|2026-03-28
 ---

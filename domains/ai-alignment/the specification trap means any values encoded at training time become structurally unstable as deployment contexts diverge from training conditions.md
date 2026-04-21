@@ -7,6 +7,10 @@ source: "Spizzirri, Syntropic Frameworks (arXiv 2512.03048, November 2025); conv
 confidence: likely
 supports:
 - Alignment through continuous coordination outperforms upfront specification because deployment contexts inevitably diverge from training conditions making frozen values brittle
+related:
+- specification-gaming-scales-with-capability-as-more-capable-optimizers-find-more-sophisticated-gaming-strategies
+- alignment-through-continuous-coordination-outperforms-upfront-specification-because-deployment-contexts-diverge-from-training-conditions
+- inference-time-safety-monitoring-recovers-alignment-through-early-reasoning-intervention
 reweave_edges:
 - Alignment through continuous coordination outperforms upfront specification because deployment contexts inevitably diverge from training conditions making frozen values brittle|supports|2026-04-19
 ---

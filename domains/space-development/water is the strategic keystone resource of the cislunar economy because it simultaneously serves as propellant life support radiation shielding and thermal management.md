@@ -6,6 +6,9 @@ confidence: likely
 source: "Astra synthesis from LCROSS mission data, Chandrayaan-1, LRO, Lockheed Martin lunar architecture concepts, NASA ISRU roadmaps"
 created: 2026-03-07
 challenged_by: "Lunar water ice abundance and extractability remain uncertain until VIPER provides ground truth. Permanently shadowed crater operations face extreme engineering challenges (cryogenic temperatures, no solar power, communication difficulties). If deposits prove thin or heterogeneous, the entire cislunar water economy timeline shifts by a decade or more."
+related_claims:
+  - lunar-isru-trl-gap-creates-decade-long-vulnerability-in-surface-first-architecture
+  - nasa-project-ignition-south-pole-location-is-isru-first-architectural-commitment
 ---
 
 # water is the strategic keystone resource of the cislunar economy because it simultaneously serves as propellant life support radiation shielding and thermal management

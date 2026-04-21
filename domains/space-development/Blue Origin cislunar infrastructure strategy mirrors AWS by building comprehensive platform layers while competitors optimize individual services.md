@@ -5,6 +5,8 @@ description: "Bezos funds $14B+ to build launch, landers, stations, and comms co
 confidence: experimental
 source: "Astra, Blue Origin research profile February 2026"
 created: 2026-03-20
+related_claims:
+  - wide-portfolio-concentration-creates-single-entity-execution-risk
 challenged_by:
 - historically slow execution and total Bezos dependency — two successful New Glenn flights is a start not a pattern
 related:

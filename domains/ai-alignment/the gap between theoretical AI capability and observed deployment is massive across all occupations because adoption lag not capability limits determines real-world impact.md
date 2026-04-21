@@ -6,6 +6,9 @@ description: "Anthropic's own usage data shows Computer & Math at 96% theoretica
 confidence: likely
 source: "Massenkoff & McCrory 2026, Anthropic Economic Index (Claude usage data Aug-Nov 2025) + Eloundou et al. 2023 theoretical feasibility ratings"
 created: 2026-03-08
+related:
+- ai-tools-reduced-experienced-developer-productivity-in-rct-conditions-despite-predicted-speedup-suggesting-capability-deployment-does-not-translate-to-autonomy
+- divergence-ai-labor-displacement-substitution-vs-complementarity
 ---
 
 # The gap between theoretical AI capability and observed deployment is massive across all occupations because adoption lag not capability limits determines real-world impact

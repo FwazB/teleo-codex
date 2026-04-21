@@ -5,6 +5,13 @@ domain: health
 created: 2026-02-17
 source: "HCP-LAN 2022-2025 measurement; IMO Health VBC Update June 2025; Grand View Research VBC market analysis; Larsson et al NEJM Catalyst 2022"
 confidence: likely
+related_claims:
+  - double-coverage-compression-simultaneous-medicaid-cuts-and-aptc-expiry-eliminate-coverage-for-under-400-fpl
+  - medicaid-work-requirements-cause-coverage-loss-through-procedural-churn-not-employment-screening
+  - upf-driven-chronic-inflammation-creates-continuous-vascular-risk-regeneration-explaining-antihypertensive-treatment-failure
+  - medically-tailored-meals-achieve-pharmacotherapy-scale-bp-reduction-in-food-insecure-hypertensive-patients
+  - hypertension-shifted-from-secondary-to-primary-cvd-mortality-driver-since-2022
+  - uspstf-glp1-policy-gap-leaves-aca-mandatory-coverage-dormant
 related:
 - federal-budget-scoring-methodology-systematically-undervalues-preventive-interventions-because-10-year-window-excludes-long-term-savings
 - home-based-care-could-capture-265-billion-in-medicare-spending-by-2025-through-hospital-at-home-remote-monitoring-and-post-acute-shift

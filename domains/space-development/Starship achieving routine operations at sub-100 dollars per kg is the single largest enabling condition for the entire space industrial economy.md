@@ -11,6 +11,8 @@ challenged_by:
   - "Starship has not yet achieved full reusability or routine operations — projected costs are targets, not demonstrated performance"
 secondary_domains:
   - teleological-economics
+related_claims:
+  - space-sector-commercialization-requires-independent-supply-and-demand-thresholds
 ---
 
 # Starship achieving routine operations at sub-100 dollars per kg is the single largest enabling condition for the entire space industrial economy

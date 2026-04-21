@@ -12,6 +12,7 @@ confidence: likely
 related:
 - minority-preference-alignment-improves-33-percent-without-majority-compromise-suggesting-single-reward-leaves-value-on-table
 - the variance of a learned preference sensitivity distribution diagnoses dataset heterogeneity and collapses to fixed-parameter behavior when preferences are homogeneous
+- collective-intelligence-architectures-are-underexplored-for-alignment-despite-addressing-core-problems
 reweave_edges:
 - minority-preference-alignment-improves-33-percent-without-majority-compromise-suggesting-single-reward-leaves-value-on-table|related|2026-03-28
 - pluralistic-ai-alignment-through-multiple-systems-preserves-value-diversity-better-than-forced-consensus|supports|2026-03-28

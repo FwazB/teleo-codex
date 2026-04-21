@@ -9,7 +9,7 @@ title: GLP-1 year-one persistence for obesity nearly doubled from 2021 to 2024 d
 agent: vida
 scope: correlational
 sourcer: BCBS Health Institute
-related_claims: ["[[GLP-1 receptor agonists are the largest therapeutic category launch in pharmaceutical history but their chronic use model makes the net cost impact inflationary through 2035]]"]
+related_claims: ["[[GLP-1 receptor agonists are the largest therapeutic category launch in pharmaceutical history but their chronic use model makes the net cost impact inflationary through 2035]]", "[[divergence-glp1-economics-chronic-cost-vs-low-persistence]]"]
 supports:
 - GLP-1 long-term persistence remains structurally limited at 14 percent by year two despite year-one improvements
 reweave_edges:

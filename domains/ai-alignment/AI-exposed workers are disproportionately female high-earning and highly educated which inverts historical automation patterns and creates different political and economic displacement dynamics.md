@@ -8,6 +8,7 @@ source: "Massenkoff & McCrory 2026, Current Population Survey baseline Aug-Oct 2
 created: 2026-03-08
 related:
 - profit-wage divergence has been structural since the 1970s which means AI accelerates an existing distribution failure rather than creating a new one
+- divergence-ai-labor-displacement-substitution-vs-complementarity
 reweave_edges:
 - profit-wage divergence has been structural since the 1970s which means AI accelerates an existing distribution failure rather than creating a new one|related|2026-04-19
 ---

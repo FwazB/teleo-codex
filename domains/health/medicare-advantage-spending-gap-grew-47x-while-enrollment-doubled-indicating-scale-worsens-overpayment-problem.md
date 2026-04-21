@@ -5,6 +5,8 @@ description: "Federal MA overpayment increased from $18B (2015) to $84B (2025) w
 confidence: proven
 source: "Kaiser Family Foundation, Medicare Advantage in 2025: Enrollment Update and Key Trends (2025)"
 created: 2025-07-24
+related_claims:
+  - medicare-advantage-crossed-majority-enrollment-in-2023-marking-structural-transformation-from-supplement-to-dominant-program
 ---
 
 # Medicare Advantage spending gap grew 4.7x while enrollment doubled indicating scale worsens overpayment problem

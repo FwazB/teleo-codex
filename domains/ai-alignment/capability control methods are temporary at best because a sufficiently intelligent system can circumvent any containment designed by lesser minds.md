@@ -5,6 +5,12 @@ domain: ai-alignment
 created: 2026-02-16
 source: "Bostrom, Superintelligence: Paths, Dangers, Strategies (2014)"
 confidence: likely
+related:
+- specification-gaming-scales-with-capability-as-more-capable-optimizers-find-more-sophisticated-gaming-strategies
+- high-capability-models-show-early-step-hedging-as-proto-gaming-behavior
+- trajectory-monitoring-dual-edge-geometric-concentration
+- inference-time-compute-creates-non-monotonic-safety-scaling-where-extended-reasoning-degrades-alignment
+- situationally-aware-models-do-not-systematically-game-early-step-monitors-at-current-capabilities
 ---
 
 Bostrom divides control methods into two categories: capability control (limiting what the superintelligence can do) and motivation selection (shaping what it wants to do). His analysis reveals that capability control is fundamentally temporary -- it can serve as an auxiliary measure during development but cannot constrain a mature superintelligence.

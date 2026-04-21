@@ -5,6 +5,9 @@ description: "61 nations signed bilateral accords establishing resource extracti
 confidence: likely
 source: "Artemis Accords text (2020), signatory count (61 as of January 2026), US State Department bilateral framework, comparison with Moon Agreement ratification failure"
 created: 2026-03-08
+related_claims:
+  - nearly-all-space-technology-is-dual-use-making-arms-control-in-orbit-impossible-without-banning-the-commercial-applications-themselves
+  - gateway-cancellation-sets-precedent-for-unilateral-voiding-of-multilateral-space-commitments
 challenged_by:
 - The Accords may be less durable than treaties because they lack binding enforcement. If a signatory violates safety zone norms or resource extraction principles, no mechanism compels compliance. The bilateral structure also means each agreement is slightly different, creating potential inconsistencies that multilateral treaties avoid. And the China/Russia exclusion creates a bifurcated governance regime that could escalate into resource conflicts at contested sites like the lunar south pole.
 supports:

@@ -5,6 +5,7 @@ domain: health
 created: 2026-02-17
 source: "OpenEvidence USMLE 100%; GPT-4 vs ED physicians (PMC 2024); UVA/Stanford/Harvard randomized trial (Stanford HAI 2025)"
 confidence: likely
+related_claims: ["[[divergence-human-ai-clinical-collaboration-enhance-or-degrade]]"]
 related:
 - LLM anchoring bias causes clinical AI to reinforce physician initial assessments rather than challenge them because the physician's plan becomes the anchor that shapes all subsequent AI reasoning
 - Medical benchmark performance does not predict clinical safety as USMLE scores correlate only 0.61 with harm rates

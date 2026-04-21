@@ -5,6 +5,15 @@ description: Food insecurity programs return 85 percent ROI and housing programs
 confidence: likely
 source: "Health Affairs Scholar food/housing ROI meta-analysis 2025; PMC Z-code documentation rates 2024; SAGE Journals integrated SDOH model 6.9:1 ROI 2025; National Academies social isolation 2023"
 created: 2026-02-17
+related_claims:
+  - snap-reduces-antihypertensive-nonadherence-through-food-medication-trade-off-relief
+  - snap-benefit-loss-causes-measurable-mortality-through-food-insecurity-pathway
+  - obbba-snap-cuts-largest-food-assistance-reduction-history-186b-through-2034
+  - medically-tailored-meals-achieve-pharmacotherapy-scale-bp-reduction-in-food-insecure-hypertensive-patients
+  - rural-food-insecure-populations-show-higher-enrollment-in-food-assistance-interventions-than-urban-counterparts
+  - wealth-stratified-glp1-access-creates-disease-progression-disparity-with-lowest-income-black-patients-treated-at-13-percent-higher-bmi
+  - medicaid-coverage-expansion-eliminates-racial-glp1-prescribing-disparities-through-structural-access-not-provider-bias
+  - tailored-digital-health-interventions-achieve-sustained-bp-reduction-in-disparity-populations-but-effect-requires-population-specific-design
 related: ["SDOH interventions show strong ROI but adoption stalls because Z-code documentation remains below 3 percent and no operational infrastructure connects screening to action"]
 ---
 

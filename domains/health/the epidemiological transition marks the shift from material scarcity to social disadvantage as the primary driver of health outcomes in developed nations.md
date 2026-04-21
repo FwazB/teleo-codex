@@ -5,6 +5,9 @@ domain: health
 source: "Architectural Investing, Ch. Epidemiological Transition; Wilkinson (1994)"
 confidence: likely
 created: 2026-02-28
+related_claims:
+  - us-cardiovascular-mortality-gains-reversing-after-decades-of-improvement-across-major-conditions
+  - ultra-processed-food-consumption-increases-incident-hypertension-through-chronic-inflammation-pathway
 related:
 - us-healthcare-ranks-last-among-peer-nations-despite-highest-spending-because-access-and-equity-failures-override-clinical-quality
 reweave_edges:

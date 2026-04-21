@@ -6,6 +6,10 @@ description: "92% of US health systems deploying AI scribes by March 2025 — a 
 confidence: proven
 source: "Bessemer Venture Partners, State of Health AI 2026 (bvp.com/atlas/state-of-health-ai-2026)"
 created: 2026-03-07
+related_claims:
+  - no-regulatory-body-globally-has-established-mandatory-hallucination-rate-benchmarks-for-clinical-ai-despite-evidence-base
+  - ambient-ai-scribes-create-three-party-liability-exposure-outside-fda-oversight
+  - ambient-ai-scribes-face-wiretapping-litigation-for-consent-violations
 related:
 - AI-native health companies achieve 3-5x the revenue productivity of traditional health services because AI eliminates the linear scaling constraint between headcount and output
 reweave_edges:

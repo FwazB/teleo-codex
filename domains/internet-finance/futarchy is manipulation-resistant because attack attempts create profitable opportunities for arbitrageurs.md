@@ -7,6 +7,7 @@ confidence: likely
 source: "Governance - Meritocratic Voting + Futarchy"
 related:
 - insider-trading-in-futarchy-improves-governance-by-accelerating-ground-truth-incorporation-into-conditional-markets
+- polymarket-insider-trading-rules-updated-in-response-to-p2p-me-case
 ---
 
 # futarchy is manipulation-resistant because attack attempts create profitable opportunities for arbitrageurs

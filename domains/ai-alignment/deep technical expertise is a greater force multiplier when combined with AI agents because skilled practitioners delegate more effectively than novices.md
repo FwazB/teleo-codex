@@ -5,6 +5,9 @@ description: "AI agents amplify existing expertise rather than replacing it beca
 confidence: likely
 source: "Andrej Karpathy (@karpathy) and Simon Willison (@simonw), practitioner observations Feb-Mar 2026"
 created: 2026-03-09
+related:
+- ai-agents-shift-research-bottleneck-from-execution-to-ideation-because-agents-implement-well-scoped-ideas-but-fail-at-creative-experiment-design
+- ai-tools-reduced-experienced-developer-productivity-in-rct-conditions-despite-predicted-speedup-suggesting-capability-deployment-does-not-translate-to-autonomy
 ---
 
 # Deep technical expertise is a greater force multiplier when combined with AI agents because skilled practitioners delegate more effectively than novices

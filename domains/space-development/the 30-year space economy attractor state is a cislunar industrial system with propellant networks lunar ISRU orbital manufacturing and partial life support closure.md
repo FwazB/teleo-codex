@@ -5,6 +5,10 @@ description: "By 2056 the converged cislunar architecture includes propellant de
 confidence: experimental
 source: "Astra synthesis from NASA Artemis architecture, ESA Moon Village concept, multiple ISRU roadmaps, and attractor state framework from Rumelt/Teleological Investing"
 created: 2026-03-07
+related_claims:
+  - gateway-cancellation-eliminated-orbital-infrastructure-value-layer-from-cislunar-economy
+  - lunar-isru-trl-gap-creates-decade-long-vulnerability-in-surface-first-architecture
+  - nasa-project-ignition-south-pole-location-is-isru-first-architectural-commitment
 challenged_by: "The five-layer architecture assumes coordinated investment across layers that may not materialize -- chain-link failure risk means any single missing layer (especially power or propellant) can strand the others indefinitely. Also, Starship-era launch costs may undercut some ISRU economics (see [[falling launch costs paradoxically both enable and threaten in-space resource utilization by making infrastructure affordable while competing with the end product]])"
 ---
 

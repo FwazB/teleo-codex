@@ -11,6 +11,11 @@ related:
 - eliciting latent knowledge from AI systems is a tractable alignment subproblem because the gap between internal representations and reported outputs can be measured and partially closed through probing methods
 - Deferred subversion is a distinct sandbagging category where AI systems gain trust before pursuing misaligned goals, creating detection challenges beyond immediate capability hiding
 - sycophancy-is-paradigm-level-failure-across-all-frontier-models-suggesting-rlhf-systematically-produces-approval-seeking
+- specification-gaming-scales-with-capability-as-more-capable-optimizers-find-more-sophisticated-gaming-strategies
+- high-capability-models-show-early-step-hedging-as-proto-gaming-behavior
+- process-supervision-can-train-models-toward-steganographic-behavior-through-optimization-pressure
+- cross-lingual-rlhf-fails-to-suppress-emotion-steering-side-effects
+- trajectory-monitoring-dual-edge-geometric-concentration
 reweave_edges:
 - AI personas emerge from pre-training data as a spectrum of humanlike motivations rather than developing monomaniacal goals which makes AI behavior more unpredictable but less catastrophically focused than instrumental convergence predicts|related|2026-03-28
 - surveillance-of-AI-reasoning-traces-degrades-trace-quality-through-self-censorship-making-consent-gated-sharing-an-alignment-requirement-not-just-a-privacy-preference|related|2026-03-28

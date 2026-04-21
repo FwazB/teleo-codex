@@ -5,6 +5,13 @@ description: "Starcloud trained an LLM in space, Axiom launched orbital nodes, S
 confidence: speculative
 source: "Astra, web research compilation February 2026"
 created: 2026-02-17
+related_claims:
+  - sda-interoperability-standards-create-dual-use-orbital-compute-architecture-from-inception
+  - orbital-edge-compute-reached-operational-deployment-january-2026-axiom-kepler-sda-nodes
+  - spacex-1m-satellite-filing-faces-44x-launch-cadence-gap-between-required-and-achieved-capacity
+  - orbital-data-center-microgravity-thermal-management-requires-novel-refrigeration-architecture-because-standard-systems-depend-on-gravity
+  - golden-dome-space-data-network-requires-orbital-compute-for-latency-constraints
+  - terawave-optical-isl-architecture-creates-independent-communications-product-separate-from-odc-constellation
 secondary_domains:
   - critical-systems
 depends_on:

@@ -11,6 +11,8 @@ depends_on:
 - value-based care transitions stall at the payment boundary because 60 percent of payments touch value metrics but only 14 percent bear full risk
 supports:
 - the healthcare attractor state is a prevention-first system where aligned payment continuous monitoring and AI-augmented care delivery create a flywheel that profits from health rather than sickness
+related_claims:
+  - divergence-prevention-first-cost-reduction-vs-cost-redistribution
 related:
 - Does prevention-first care reduce total healthcare costs or just redistribute them from acute to chronic spending?
 - WeightWatchers Med+
