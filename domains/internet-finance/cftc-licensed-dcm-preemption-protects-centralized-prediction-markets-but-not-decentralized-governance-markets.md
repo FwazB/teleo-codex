@@ -31,3 +31,10 @@ The 3rd Circuit's 'DCM trading field preemption' theory provides the specific le
 **Source:** MultiState legislative tracking, March 2026
 
 The Curtis-Schiff bill shows that CFTC DCM preemption is vulnerable to Congressional override—the legislative branch can redefine sports contracts as gambling products requiring state licenses, effectively nullifying CFTC exclusive jurisdiction through statutory redefinition rather than waiting for judicial interpretation.
+
+
+## Challenging Evidence
+
+**Source:** Judge Nelson, Ninth Circuit oral arguments April 16, 2026
+
+Judge Nelson's Rule 40.11 paradox argument directly challenges DCM preemption logic: CFR Rule 40.11 prohibits DCMs from listing gaming contracts unless CFTC grants exception. If sports event contracts are gaming contracts (Nelson: 'You go to a casino to make sports bets'), then CFTC's own rules forbid rather than authorize them on DCMs, eliminating the preemption shield. This creates structural contradiction where the same CFTC framework that prediction markets cite for federal preemption simultaneously prohibits their core product. Nevada's attorney characterized sports event contracts as functionally identical to sports books, strengthening gaming classification argument.
