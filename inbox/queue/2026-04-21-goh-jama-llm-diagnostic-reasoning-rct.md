@@ -49,7 +49,7 @@ tags: [clinical-ai, LLM, diagnostic-reasoning, RCT, physician-performance, human
 - [[medical LLM benchmark performance does not translate to clinical impact because physicians with and without AI access achieve similar diagnostic accuracy in randomized trials]] — this is the same study referenced in the existing KB claim! The Goh 2024 study IS the grounding evidence for this KB claim.
 
 **Extraction hints:**
-- The existing KB claim [[medical LLM benchmark performance does not translate to clinical impact...]] may already be grounded in Goh 2024. Check whether the existing claim file references this PMID before extracting.
+- The existing KB claim medical LLM benchmark performance does not translate to clinical impact... may already be grounded in Goh 2024. Check whether the existing claim file references this PMID before extracting.
 - The "integration failure" concept — AI alone outperforms human-AI team because humans fail to extract AI capability — is worth adding to the existing claim as enrichment
 - The management reasoning companion RCT (AI DOES improve treatment planning but NOT diagnosis) is worth noting as a scope qualifier
 
