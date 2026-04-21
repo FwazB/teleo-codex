@@ -11,7 +11,7 @@ sourced_from: internet-finance/2026-04-21-norton-rose-cftc-anprm-comprehensive-a
 scope: structural
 sourcer: Norton Rose Fulbright
 supports: ["prophetx-section-4c-conditions-based-framework-codifies-federal-preemption-through-uniform-standards"]
-related: ["cftc-licensed-dcm-preemption-protects-centralized-prediction-markets-but-not-decentralized-governance-markets", "prophetx-section-4c-conditions-based-framework-codifies-federal-preemption-through-uniform-standards", "section-4c-authorization-is-more-legally-durable-than-field-preemption-for-prediction-market-sports-contracts"]
+related: ["cftc-licensed-dcm-preemption-protects-centralized-prediction-markets-but-not-decentralized-governance-markets", "prophetx-section-4c-conditions-based-framework-codifies-federal-preemption-through-uniform-standards", "section-4c-authorization-is-more-legally-durable-than-field-preemption-for-prediction-market-sports-contracts", "prophetx-section-4c-conditions-framework-codifies-sports-contract-preemption"]
 ---
 
 # ProphetX Section 4(c) conditions-based framework proposes codifying federal preemption for sports contracts through uniform standards that convert no-action relief into binding requirements
@@ -24,3 +24,10 @@ ProphetX, the first purpose-built sports prediction DCM (filed CFTC applications
 **Source:** ProphetX CFTC ANPRM comments, April 2026
 
 The Section 4(c) framework would codify CFTC staff no-action relief for technology vendors into binding requirements, creating uniform federal standards for consumer protection, anti-manipulation mechanisms, and league partnership requirements
+
+
+## Extending Evidence
+
+**Source:** ProphetX CFTC ANPRM comments, April 2026
+
+ProphetX filed CFTC applications in November 2025 to register as both a DCM and DCO, making it the first U.S. exchange purpose-built for sports event contracts. This represents a regulatory compliance-first approach distinct from Kalshi/Polymarket's 'operate and litigate' strategy.
