@@ -58,3 +58,10 @@ Norton Rose Fulbright analysis reveals comment composition breakdown: 800+ total
 **Source:** Indian Gaming Association ANPRM comments, April 2026
 
 Tribal gaming coalition represents $40B+ annual industry with federal treaty protections and direct congressional access across both parties. IGA Chairman called CFTC preemption 'the largest threat in 30+ years of IGRA,' signaling maximum political mobilization.
+
+
+## Extending Evidence
+
+**Source:** Norton Rose Fulbright ANPRM analysis (April 2026)
+
+Norton Rose analysis provides detailed comment composition breakdown: 800+ total submissions as of April 19, 2026, with only 19 filed before April 2. Sharp surge after April 2 coincides with CFTC suing three states, raising public visibility. Submitters include state gaming commissions, tribal gaming operators, prediction market operators (Kalshi, Polymarket, ProphetX), law firms, academics (Seton Hall), and private retail citizens. Dominant tonal split: institutional skews negative, industry skews self-regulatory positive, retail skews skeptical. This retail citizen participation (predominantly skeptical) represents a new dynamic beyond the institutional/industry battle.

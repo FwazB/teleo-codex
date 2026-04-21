@@ -66,3 +66,10 @@ Tribal gaming industry opposition to CFTC ANPRM treats all prediction markets as
 **Source:** Curtis-Schiff Prediction Markets Are Gambling Act, March 2026
 
 Curtis-Schiff bill explicitly targets CFTC-registered platforms for sports/casino contracts but does NOT address on-chain futarchy governance markets, confirming that the regulatory conflation exists at the centralized platform level but leaves decentralized governance in a regulatory gap
+
+
+## Supporting Evidence
+
+**Source:** Norton Rose Fulbright ANPRM analysis (April 2026)
+
+Norton Rose analysis shows ANPRM comment record lacks futarchy governance market distinction. The six core topics cover manipulation susceptibility, public interest standards, inside information, contract classification, cost-benefit analysis, and SEC jurisdiction—but no explicit treatment of governance markets as distinct from event betting. The 'economic purpose' test revival and questions about distinguishing 'gaming' from 'legitimate derivatives' create a framework that treats all prediction markets as a single category, with no recognition of governance use cases.
