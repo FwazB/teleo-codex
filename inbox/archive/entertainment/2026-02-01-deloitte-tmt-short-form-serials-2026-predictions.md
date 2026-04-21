@@ -7,9 +7,12 @@ date: 2026-01-15
 domain: entertainment
 secondary_domains: []
 format: report
-status: unprocessed
+status: processed
+processed_by: clay
+processed_date: 2026-04-21
 priority: medium
 tags: [microdrama, short-form, Deloitte, streaming, independent-studios, market-growth, narrative-compression]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
