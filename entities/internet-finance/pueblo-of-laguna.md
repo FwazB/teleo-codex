@@ -1,19 +1,21 @@
 # Pueblo of Laguna
 
-**Type:** Tribal nation with gaming operations
-**Domain:** Tribal gaming
+**Type:** Tribal Nation  
+**Domain:** Internet Finance (Regulatory Stakeholder)  
 **Status:** Active
 
 ## Overview
 
-The Pueblo of Laguna is a federally recognized Native American tribe operating gaming facilities under IGRA.
-
-## Regulatory Positions
-
-### CFTC Prediction Markets (2026)
-
-Filed comments on the CFTC's ANPRM citing revenue losses from unregulated prediction market activity, arguing that CFTC preemption threatens tribal gaming exclusivity.
+Pueblo of Laguna is a federally recognized tribal nation that operates gaming facilities under the Indian Gaming Regulatory Act (IGRA). The tribe filed comments in the CFTC's 2026 ANPRM on prediction markets, citing revenue losses from unregulated prediction market activity.
 
 ## Timeline
 
-- **2026-04-20** — Filed ANPRM comments opposing CFTC prediction market framework
+- **2026-04-20** — Filed ANPRM comments citing revenue losses from unregulated prediction market activity threatening tribal gaming exclusivity
+
+## Regulatory Position
+
+Opposed to CFTC prediction market preemption framework on grounds that federal preemption of state gambling laws undermines state-tribal gaming compacts negotiated under IGRA.
+
+## Sources
+
+- Yogonet International, 2026-04-20
