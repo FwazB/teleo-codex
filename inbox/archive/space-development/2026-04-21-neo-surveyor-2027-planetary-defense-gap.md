@@ -7,9 +7,12 @@ date: 2026-04-01
 domain: space-development
 secondary_domains: []
 format: article
-status: unprocessed
+status: processed
+processed_by: astra
+processed_date: 2026-04-21
 priority: medium
 tags: [NEO-Surveyor, planetary-defense, asteroid-detection, space-telescope, NASA, Falcon-9]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
