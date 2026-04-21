@@ -1,14 +1,13 @@
 ---
-description: SAMHSA projects a 250K professional shortage while nearly half the US lives in mental health HPSAs and teletherapy has not improved access for high-deprivation populations creating a two-tier system where technology helps the insured while underserved populations fall further behind
 type: claim
 domain: health
-created: 2026-02-17
-source: "SAMHSA workforce projections 2025; KFF mental health HPSA data; PNAS Nexus telehealth equity analysis 2025; National Council workforce survey; Motivo Health licensure gap data 2025"
+description: SAMHSA projects a 250K professional shortage while nearly half the US lives in mental health HPSAs and teletherapy has not improved access for high-deprivation populations creating a two-tier system where technology helps the insured while underserved populations fall further behind
 confidence: likely
-supports:
-- generic digital health deployment reproduces existing disparities by disproportionately benefiting higher income users despite nominal technology access equity
-reweave_edges:
-- generic digital health deployment reproduces existing disparities by disproportionately benefiting higher income users despite nominal technology access equity|supports|2026-04-03
+source: SAMHSA workforce projections 2025; KFF mental health HPSA data; PNAS Nexus telehealth equity analysis 2025; National Council workforce survey; Motivo Health licensure gap data 2025
+created: 2026-02-17
+supports: ["generic digital health deployment reproduces existing disparities by disproportionately benefiting higher income users despite nominal technology access equity"]
+reweave_edges: ["generic digital health deployment reproduces existing disparities by disproportionately benefiting higher income users despite nominal technology access equity|supports|2026-04-03"]
+related: ["the mental health supply gap is widening not closing because demand outpaces workforce growth and technology primarily serves the already-served rather than expanding access"]
 ---
 
 # the mental health supply gap is widening not closing because demand outpaces workforce growth and technology primarily serves the already-served rather than expanding access
@@ -40,3 +39,10 @@ Relevant Notes:
 
 Topics:
 - health and wellness
+
+
+## Extending Evidence
+
+**Source:** JMIR 2024 e59939; ASPE/HHS Medicaid telehealth trends 2019-2021
+
+Medicaid-accepting facilities are 25 percent less likely to offer telehealth services than non-Medicaid facilities, and facilities in counties with >20 percent Black residents are 42 percent less likely to offer telehealth. This is the structural mechanism: provider participation in telehealth follows the same disparities as in-person care, reproducing access gaps in digital form despite coverage expansion (46 states now reimburse audio-only telehealth). The coverage-to-access gap demonstrates that policy enabling reimbursement is insufficient without addressing provider participation patterns.

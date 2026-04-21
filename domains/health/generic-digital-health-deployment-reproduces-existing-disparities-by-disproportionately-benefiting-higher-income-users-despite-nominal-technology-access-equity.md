@@ -11,12 +11,8 @@ attribution:
   sourcer:
     - handle: "adepoju-et-al."
       context: "Adepoju et al. 2024, PMC11450565"
-related:
-- Tailored digital health interventions achieve clinically significant systolic BP reductions at 12 months in US populations experiencing health disparities, but the effect is conditional on design specificity for these populations rather than generic deployment
-- Rural food-insecure populations enrolled in food assistance interventions at 81 percent versus 53 percent in urban settings, suggesting rural populations may be more receptive to food-based health interventions due to more severe baseline food access constraints
-reweave_edges:
-- Tailored digital health interventions achieve clinically significant systolic BP reductions at 12 months in US populations experiencing health disparities, but the effect is conditional on design specificity for these populations rather than generic deployment|related|2026-04-07
-- Rural food-insecure populations enrolled in food assistance interventions at 81 percent versus 53 percent in urban settings, suggesting rural populations may be more receptive to food-based health interventions due to more severe baseline food access constraints|related|2026-04-17
+related: ["Tailored digital health interventions achieve clinically significant systolic BP reductions at 12 months in US populations experiencing health disparities, but the effect is conditional on design specificity for these populations rather than generic deployment", "Rural food-insecure populations enrolled in food assistance interventions at 81 percent versus 53 percent in urban settings, suggesting rural populations may be more receptive to food-based health interventions due to more severe baseline food access constraints", "generic-digital-health-deployment-reproduces-existing-disparities-by-disproportionately-benefiting-higher-income-users-despite-nominal-technology-access-equity"]
+reweave_edges: ["Tailored digital health interventions achieve clinically significant systolic BP reductions at 12 months in US populations experiencing health disparities, but the effect is conditional on design specificity for these populations rather than generic deployment|related|2026-04-07", "Rural food-insecure populations enrolled in food assistance interventions at 81 percent versus 53 percent in urban settings, suggesting rural populations may be more receptive to food-based health interventions due to more severe baseline food access constraints|related|2026-04-17"]
 ---
 
 # Generic digital health deployment reproduces existing disparities by disproportionately benefiting higher-income, higher-education users despite nominal technology access equity, because health literacy and navigation barriers concentrate digital health benefits upward
@@ -32,3 +28,9 @@ Relevant Notes:
 
 Topics:
 - [[_map]]
+
+## Extending Evidence
+
+**Source:** JMIR 2024 e59939
+
+FQHCs adopting telemental health showed 5-7 percent increase in visit rates among Medicaid and low-income groups, demonstrating that institutional deployment context matters. However, standalone apps (BetterHelp, Headspace, Calm) cost $260-400/month with no Medicaid coverage and predominantly serve insured/higher-income/younger/White users. Text therapy (Talkspace, BetterHelp messaging) costs $65-100/week with virtually no Medicaid coverage in any state. The disparity is structural: commercial apps optimize for paying customers, while safety-net institutions lack resources to deploy digital tools at scale.
