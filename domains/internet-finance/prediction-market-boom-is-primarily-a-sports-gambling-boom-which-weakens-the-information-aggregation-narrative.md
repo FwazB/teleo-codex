@@ -66,3 +66,10 @@ Nevada characterized sports event contracts as functionally identical to sportsb
 **Source:** Norton Rose Fulbright ANPRM analysis, state gaming commission submissions
 
 State gaming commissions' ANPRM comments cite that during NFL season, approximately 90% of Kalshi contracts involved sports, making the 'derivatives not gambling' distinction hard to maintain. American Gaming Association data shows $600M+ in state tax revenue losses attributed to prediction market sports betting. Arizona filed first-ever criminal charges March 17; eleven states with enforcement actions. This empirical evidence from regulatory filings confirms the sports gambling dominance pattern.
+
+
+## Supporting Evidence
+
+**Source:** Bloomberg Law, April 17, 2026
+
+Total prediction market trading volume exceeded $6.5 billion in first two weeks of April 2026. The Masters golf market alone reached $460M. This scale data confirms sports betting dominates prediction market volume, not governance or information aggregation use cases.

@@ -73,3 +73,10 @@ ProphetX's ANPRM comments focus exclusively on sports event contracts and consum
 **Source:** ProphetX CFTC ANPRM comments, April 2026
 
 ProphetX's Section 4(c) proposal recommends codifying best practices including consumer protection standards, anti-manipulation mechanisms, and league partnership requirements. This represents a constructive operator submission proposing specific regulatory mechanisms rather than just defending status quo, but still operates within the event-betting framework without addressing governance market distinctions.
+
+
+## Extending Evidence
+
+**Source:** Bloomberg Law, April 17, 2026
+
+Nevada's legal argument at Ninth Circuit characterized sports event contracts as 'functionally identical to sportsbooks,' and this framing appeared persuasive to all three judges. The absence of a governance market distinction in legal discourse means prediction markets are being evaluated purely through gambling framework, with no conceptual space for decision market differentiation.
