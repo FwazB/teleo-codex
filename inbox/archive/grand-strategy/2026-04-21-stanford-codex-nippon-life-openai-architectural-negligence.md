@@ -7,10 +7,13 @@ date: 2026-03-07
 domain: grand-strategy
 secondary_domains: [ai-alignment]
 format: article
-status: unprocessed
+status: processed
+processed_by: leo
+processed_date: 2026-04-21
 priority: high
 tags: [architectural-negligence, openai, nippon-life, product-liability, AI-governance, UPL, voluntary-constraints, design-defect]
 flagged_for_theseus: ["architectural negligence as AI governance mechanism — first judicial test of whether ToS disclaimers vs. architectural safeguards are legally distinguishable"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
