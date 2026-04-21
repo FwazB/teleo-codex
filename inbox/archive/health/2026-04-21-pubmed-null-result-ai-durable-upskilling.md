@@ -7,9 +7,12 @@ date: 2026-04-21
 domain: health
 secondary_domains: [ai-alignment]
 format: null-result
-status: unprocessed
+status: processed
+processed_by: vida
+processed_date: 2026-04-21
 priority: medium
 tags: [clinical-ai, deskilling, never-skilling, null-result, physician-skills, calibration]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
