@@ -38,3 +38,10 @@ This distinguishes futarchy from rigid governance systems where prior decisions 
 
 [[futarchy-governed-liquidation-is-the-enforcement-mechanism-that-makes-unruggable-ICOs-credible-because-investors-can-force-full-treasury-return-when-teams-materially-misrepresent.md]]
 [[decision-markets-make-majority-theft-unprofitable-through-conditional-token-arbitrage.md]]
+
+
+## Supporting Evidence
+
+**Source:** Blockworks, January 6, 2026
+
+The MetaDAO omnibus proposal itself passed through futarchy governance, demonstrating the mechanism successfully governing its own strategic reset including fee restructure, liquidity migration, and token burn decisions.

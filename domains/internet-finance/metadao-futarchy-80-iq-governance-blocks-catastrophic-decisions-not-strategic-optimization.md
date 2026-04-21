@@ -17,3 +17,10 @@ related: ["metadao-empirical-results-show-smaller-participants-gaining-influence
 # MetaDAO futarchy functions as 80 IQ governance capable of blocking catastrophic decisions but not sophisticated enough to replace executive judgment on complex strategy
 
 Kollan House characterizes MetaDAO's current futarchy implementation as '~80 IQ' governance — good enough to block obviously bad decisions and filter for product-market fit, but not yet sophisticated enough to replace C-suite judgment on complex strategic decisions. This is the first honest public assessment of futarchy's current limitations from an insider building production systems. The mechanism currently functions as a 'sanity filter' on major decisions rather than a comprehensive governance system. House's long-term roadmap focuses on improving market design (thicker liquidity, longer time horizons, better calibration) to increase the 'IQ' of futarchy decisions. This framing is critical for calibrating expectations: futarchy solves trustless joint ownership and blocks catastrophic decisions NOW, but strategic optimization requires further mechanism maturity. The 100% above-ICO price record for curated launches supports this: futarchy successfully filters for viable projects (sanity check) but doesn't claim to optimize complex strategic tradeoffs.
+
+
+## Supporting Evidence
+
+**Source:** Blockworks via agent notes, January 6, 2026
+
+Kollan House characterized current futarchy as '~80 IQ' — good enough to block catastrophic decisions, not yet sophisticated enough to replace C-suite judgment. The reset prepares the platform for throughput scale, not a mechanism rethink.
