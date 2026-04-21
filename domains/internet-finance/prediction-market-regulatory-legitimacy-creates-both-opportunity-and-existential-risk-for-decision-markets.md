@@ -64,3 +64,10 @@ Legislative pathway through Curtis-Schiff bill represents qualitatively differen
 **Source:** MultiState, Curtis-Schiff Prediction Markets Are Gambling Act, March 2026
 
 The Curtis-Schiff bill reveals a third pathway beyond court battles and CFTC rulemaking: Congressional legislation can directly override CFTC exclusive jurisdiction claims by redefining contract types. The bill's scope limitation to DCM platforms creates a potential safe harbor for on-chain governance markets operating outside CFTC registration, though this gap may be unintentional rather than protective.
+
+
+## Extending Evidence
+
+**Source:** Curtis-Schiff Prediction Markets Are Gambling Act, March 2026
+
+Legislative threat vector operates independently of judicial outcomes. Even if CFTC wins preemption cases in courts, Congress can override through statutory redefinition. Bipartisan sponsorship (Curtis-Schiff) increases political durability compared to partisan regulatory battles.
