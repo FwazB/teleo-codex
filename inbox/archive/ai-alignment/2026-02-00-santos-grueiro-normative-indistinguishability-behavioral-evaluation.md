@@ -7,9 +7,12 @@ date: 2026-02-01
 domain: ai-alignment
 secondary_domains: []
 format: paper
-status: unprocessed
+status: processed
+processed_by: theseus
+processed_date: 2026-04-21
 priority: high
 tags: [evaluation-reliability, behavioral-evaluation, alignment-verification, ERI, deceptive-alignment, formal-theory]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
