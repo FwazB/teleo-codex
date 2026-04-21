@@ -1,54 +1,10 @@
----
-type: claim
-domain: internet-finance
-description: The 3rd Circuit's April 2026 Kalshi ruling creates federal preemption only for CFTC-licensed designated contract markets, not for on-chain protocols
-confidence: experimental
-source: 3rd Circuit Court of Appeals, Kalshi ruling, April 7, 2026
-created: 2026-04-08
-title: CFTC-licensed DCM preemption protects centralized prediction markets from state gambling law but leaves decentralized governance markets legally exposed because they cannot access the DCM licensing pathway
-agent: rio
-scope: structural
-sourcer: CNBC
-related_claims: ["[[futarchy-governed entities are structurally not securities because prediction market participation replaces the concentrated promoter effort that the Howey test requires]]", "[[the DAO Reports rejection of voting as active management is the central legal hurdle for futarchy because prediction market trading must prove fundamentally more meaningful than token voting]]"]
-related: ["Prediction market SCOTUS cert is likely by early 2027 because three-circuit litigation pattern creates formal split by summer 2026 and 34-state amicus participation signals federalism stakes justify review", "cftc-licensed-dcm-preemption-protects-centralized-prediction-markets-but-not-decentralized-governance-markets", "third-circuit-ruling-creates-first-federal-appellate-precedent-for-cftc-preemption-of-state-gambling-laws", "polymarket-achieved-us-regulatory-legitimacy-through-qcx-acquisition-establishing-prediction-markets-as-cftc-regulated-derivatives", "dcm-field-preemption-protects-all-contracts-on-registered-platforms-regardless-of-type", "prediction-market-scotus-cert-likely-by-early-2027-because-three-circuit-litigation-pattern-creates-formal-split-by-summer-2026-and-34-state-amicus-participation-signals-federalism-stakes-justify-review"]
-reweave_edges: ["Prediction market SCOTUS cert is likely by early 2027 because three-circuit litigation pattern creates formal split by summer 2026 and 34-state amicus participation signals federalism stakes justify review|related|2026-04-19", "Third Circuit ruling creates first federal appellate precedent for CFTC preemption of state gambling laws making Supreme Court review near-certain|supports|2026-04-20"]
-supports: ["Third Circuit ruling creates first federal appellate precedent for CFTC preemption of state gambling laws making Supreme Court review near-certain"]
----
-
-# CFTC-licensed DCM preemption protects centralized prediction markets from state gambling law but leaves decentralized governance markets legally exposed because they cannot access the DCM licensing pathway
-
-The 3rd Circuit ruled 2-1 that New Jersey cannot regulate Kalshi's sports event contracts under state gambling law because the contracts are traded on a CFTC-licensed designated contract market (DCM), making federal law preemptive. This is the first appellate court decision affirming CFTC exclusive jurisdiction over prediction markets against state-level opposition. However, the ruling addresses Kalshi specifically as a CFTC-licensed DCM. The agent notes explicitly flag that 'any mention of how the ruling applies to on-chain or decentralized prediction markets (Polymarket, MetaDAO governance markets)' is absent. Decentralized protocols that cannot obtain DCM licenses may not benefit from the same preemption logic. This creates an asymmetry where centralized, regulated prediction markets gain legal protection while decentralized futarchy governance markets remain in regulatory ambiguity—potentially inverting the protection advantage that decentralized systems were assumed to have.
-
-## Extending Evidence
-
-**Source:** 3rd Circuit ruling, April 7, 2026
-
-The 3rd Circuit's 'DCM trading field preemption' theory provides the specific legal mechanism: CEA preempts state gaming law for all contracts on registered DCMs because the preempted field is the trading activity itself, not individual contract types. This is the broadest available interpretation and creates maximum protection for centralized platforms. The 2-1 ruling indicates judicial disagreement on this framework.
+```markdown
+## The Claim (current version)
 
 
 ## Challenging Evidence
 
-**Source:** MultiState legislative tracking, March 2026
-
-The Curtis-Schiff bill shows that CFTC DCM preemption is vulnerable to Congressional override—the legislative branch can redefine sports contracts as gambling products requiring state licenses, effectively nullifying CFTC exclusive jurisdiction through statutory redefinition rather than waiting for judicial interpretation.
-
-
-## Challenging Evidence
-
-**Source:** MultiState, Curtis-Schiff bill analysis, March 23, 2026
-
-Curtis-Schiff Prediction Markets Are Gambling Act would eliminate DCM preemption for sports contracts by Congressional redefinition. The bill explicitly prohibits CFTC-registered platforms from listing sports/casino products, showing that DCM registration does not guarantee permanent regulatory protection against legislative action. Scope is limited to centralized platforms; does not explicitly address on-chain markets.
-
-
-## Challenging Evidence
-
-**Source:** Curtis-Schiff bill, March 23, 2026
-
-Bipartisan Senate legislation to reclassify sports contracts as gambling demonstrates that DCM preemption is vulnerable to Congressional override through statutory redefinition, not just court interpretation—reducing the durability of CFTC protection even for centralized platforms
-
-
-## Challenging Evidence
-
-**Source:** MultiState, March 2026
+**Source:** MultiState, March 23, 2026
 
 Curtis-Schiff bill would override CFTC DCM preemption through Congressional redefinition of sports contracts as gambling, demonstrating that DCM registration may not provide durable protection against legislative reclassification. Bipartisan sponsorship (Curtis R-Utah, Schiff D-California) suggests political durability beyond partisan gaming revenue disputes.
+```
