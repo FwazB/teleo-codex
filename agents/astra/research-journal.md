@@ -671,3 +671,28 @@ The operational ISRU sequence now requires: PROSPECT 2027 (chemistry demo) + VIP
 - Belief 4 (cislunar attractor achievable in 30 years): SLIGHTLY WEAKER. The 30-year window holds technically, but the surface-first architecture's ISRU dependency is now confirmed by a FAILED demonstration. The simulation-to-reality gap for ISRU is real and unvalidated.
 - Belief 12 (AI datacenter demand catalyzing nuclear renaissance): COMPLICATED. Orbital solar-powered data centers are a competing hypothesis for where AI compute capacity gets built. Near-term (2025-2030): nuclear renaissance is still real — orbital compute isn't operational. Long-term (2030+): picture is genuinely uncertain.
 
+
+## Session 2026-04-21
+
+**Question:** What is the current state of planetary defense capability post-DART/Hera, does it materially change the extinction risk calculus for the multiplanetary imperative (Belief 1 disconfirmation), and what happened to NG-3 (April 16 binary event)?
+
+**Belief targeted:** Belief 1 — "Humanity must become multiplanetary to survive long-term." Disconfirmation path: if planetary defense has become so capable that asteroid-specific extinction risk is largely solved, the most commonly cited rationale for multiplanetary expansion (asteroid backup) weakens materially.
+
+**Disconfirmation result:** Belief 1 UNCHANGED IN DIRECTION, SHARPENED IN GROUNDING. The disconfirmation search revealed that:
+1. Planetary defense IS highly capable for detectable asteroid/comet threats (DART β=3.61, heliocentric orbit change validated, NEO Surveyor closing detection gap by 2032)
+2. BUT planetary defense addresses ONLY detectable impact threats — it cannot touch GRBs, supervolcanism, or anthropogenic catastrophe (nuclear war, engineered pandemic, AI misalignment)
+3. Anthropogenic catastrophe is the most PROBABLE near-term extinction-level risk, and geographic distribution is the only known mitigation
+4. The multiplanetary imperative is STRONGEST precisely for the risks planetary defense cannot address
+The disconfirmation search sharpened the belief rather than weakening it — asteroid impact was always the weakest hook for Belief 1; the core case rests on anthropogenic and uncorrelated natural risks.
+
+**Key finding (NG-3, April 19):** Blue Origin achieved first booster reuse (SUCCESS) but upper stage failed — BE-3U engine "insufficient thrust" during second GS2 burn placed BlueBird 7 in wrong orbit. Satellite LOST. FAA grounded New Glenn pending mishap investigation. Blue Origin planned 12 missions in 2026; all disrupted. Most consequential: VIPER (late 2027) requires reliable New Glenn by mid-2027, now in serious doubt.
+
+**Pattern update:**
+- **Pattern 2 (Institutional Timelines Slipping):** 20th consecutive session confirmation, now with quality dimension added. NG-3's booster success masked an operational failure. Two consecutive Blue Origin programs (NG-3 upper stage, Blue Moon VIPER commitment) are now impacted.
+- **New pattern candidate — "Headline success, operational failure":** Blue Origin's reuse milestone headline (first booster reuse) dominated coverage; the upper stage failure (lost satellite, grounded vehicle) is the more consequential story. Similar to Starship Flight 7 (caught booster, lost upper stage). This pattern appears systematic across new launch vehicles — booster recovery technology matures faster than upper stage reliability.
+- **Planetary defense / multiplanetary COMPLEMENTARY framing confirmed:** No serious academic or policy voice argues PD makes multiplanetary expansion unnecessary. The communities celebrate each other's successes. The either/or framing does not exist in substantive discourse.
+
+**Confidence shift:**
+- Belief 1 (multiplanetary imperative): UNCHANGED in confidence. Sharpened in rationale — now explicitly grounded in anthropogenic and uncorrelated risks, not primarily asteroid impact. The disconfirmation search successfully identified and tested the weakest link in the belief's chain.
+- Belief 2 (launch cost keystone): Slightly STRONGER — Starship V3 all-33 static fire complete, Flight 12 targeting May 2026 from Pad 2. The $94/kg cost at 6 reuse cycles is validated by economic projections; the commercial pricing pathway to $500/kg ODC activation is on track for 2027-2028.
+- Belief 4 (cislunar attractor 30 years): Slightly WEAKER — NG-3 FAA grounding creates direct risk to VIPER 2027, which is the ISRU site selection prerequisite. This adds a third consecutive session of evidence that the ISRU prerequisite chain is under pressure.
