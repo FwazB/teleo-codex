@@ -73,3 +73,10 @@ ProphetX's ANPRM comments focus exclusively on sports event contracts and consum
 **Source:** ProphetX CFTC ANPRM comments, April 2026
 
 ProphetX's Section 4(c) proposal recommends codifying best practices including consumer protection standards, anti-manipulation mechanisms, and league partnership requirements. This represents a constructive operator submission proposing specific regulatory mechanisms rather than just defending status quo, but still operates within the event-betting framework without addressing governance market distinctions.
+
+
+## Extending Evidence
+
+**Source:** CFTC ANPRM tribal gaming comments, April 2026
+
+Tribal gaming stakeholders (IGA, California Nations Indian Gaming Association, Pueblo of Laguna) filed ANPRM comments exclusively focused on sports betting threat to IGRA compacts, with zero mention of governance markets or futarchy use cases. This confirms the comment record conflates all prediction markets with gambling.
