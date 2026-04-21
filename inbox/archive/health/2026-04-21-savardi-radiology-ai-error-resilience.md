@@ -7,9 +7,12 @@ date: 2025-01-29
 domain: health
 secondary_domains: [ai-alignment]
 format: journal-article
-status: unprocessed
+status: processed
+processed_by: vida
+processed_date: 2026-04-21
 priority: medium
 tags: [clinical-ai, deskilling, automation-bias, radiology, error-resilience, medical-education]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
