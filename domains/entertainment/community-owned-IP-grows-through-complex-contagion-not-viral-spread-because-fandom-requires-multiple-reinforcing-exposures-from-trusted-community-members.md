@@ -1,14 +1,13 @@
 ---
 type: claim
 domain: entertainment
-secondary_domains: [cultural-dynamics]
-description: "Community-owned IP grows through complex contagion dynamics (multiple reinforcing exposures from trusted sources) not simple viral spread, which is why community infrastructure outperforms marketing spend for IP development"
+description: Community-owned IP grows through complex contagion dynamics (multiple reinforcing exposures from trusted sources) not simple viral spread, which is why community infrastructure outperforms marketing spend for IP development
 confidence: experimental
-source: "Clay — synthesis of Centola's complex contagion theory (2018) with Claynosaurz progressive validation data and fanchise management framework"
+source: Clay — synthesis of Centola's complex contagion theory (2018) with Claynosaurz progressive validation data and fanchise management framework
 created: 2026-04-03
-depends_on:
-  - "progressive validation through community building reduces development risk by proving audience demand before production investment"
-  - "fanchise management is a stack of increasing fan engagement from content extensions through co-creation and co-ownership"
+secondary_domains: ["cultural-dynamics"]
+depends_on: ["progressive validation through community building reduces development risk by proving audience demand before production investment", "fanchise management is a stack of increasing fan engagement from content extensions through co-creation and co-ownership"]
+related: ["community-owned-IP-grows-through-complex-contagion-not-viral-spread-because-fandom-requires-multiple-reinforcing-exposures-from-trusted-community-members", "ideological adoption is a complex contagion requiring multiple reinforcing exposures from trusted sources not simple viral spread through weak ties", "community-owned-ip-theory-preserves-concentrated-creative-execution-through-strategic-operational-separation", "progressive validation through community building reduces development risk by proving audience demand before production investment"]
 ---
 
 # Community-owned IP grows through complex contagion not viral spread because fandom requires multiple reinforcing exposures from trusted community members
@@ -45,3 +44,10 @@ Relevant Notes:
 Topics:
 - domains/entertainment/_map
 - foundations/cultural-dynamics/_map
+
+
+## Supporting Evidence
+
+**Source:** CoinDesk Research Q1 2026
+
+Pudgy Penguins' expansion strategy demonstrates complex contagion through multiple reinforcing touchpoints: physical toys in retail (2M+ sold), animated series on YouTube, mobile and browser games, children's books, and financial products. Each vector provides a different exposure mechanism that reinforces the others, rather than relying on single viral spread.

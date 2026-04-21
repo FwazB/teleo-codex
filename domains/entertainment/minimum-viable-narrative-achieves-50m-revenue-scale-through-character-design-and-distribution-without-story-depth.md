@@ -24,3 +24,10 @@ Pudgy Penguins achieved ~$50M revenue in 2025 with minimal narrative investment,
 **Source:** CoinDesk, March 10, 2026 - Pudgy World launch coverage
 
 Pudgy World launch (March 2026) adds plot-based quests, 12 towns, and narrative world-building on top of Pudgy Penguins' existing character-first distribution model. This represents progression from minimum viable narrative toward richer narrative infrastructure while maintaining the same community IP foundation. Revenue target increased from $50M (2025) to $120M (2026), suggesting narrative depth addition may amplify commercial value.
+
+
+## Extending Evidence
+
+**Source:** CoinDesk Research Q1 2026, PitchBook data
+
+Pudgy Penguins reached $50M actual revenue in 2025 and is targeting $120M in 2026, demonstrating that minimum viable narrative can scale beyond initial commercial validation. The company is now preparing for a 2027 IPO, indicating institutional capital markets view the model as viable at public company scale. The multi-vector expansion includes 2M+ toys sold across 3,100 Walmart locations, animated series, mobile game, browser game, children's books through Random House, and a Visa card product.
