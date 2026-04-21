@@ -38,3 +38,10 @@ Curtis-Schiff bill treats all prediction market contracts uniformly as gambling 
 **Source:** ProphetX CFTC ANPRM comments, April 2026
 
 ProphetX's comments focus exclusively on sports event contracts and consumer protection standards for prediction markets. No mention of governance markets or futarchy, confirming the regulatory discourse remains focused on event betting rather than organizational decision-making applications.
+
+
+## Supporting Evidence
+
+**Source:** Yogonet 2026-04-20
+
+Tribal gaming comments focus exclusively on sports betting as gambling, with no distinction between prediction markets for information aggregation versus event betting. Tribal operators cite revenue losses from 'unregulated prediction market activity' without differentiating use cases.
