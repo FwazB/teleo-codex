@@ -1,5 +1,33 @@
 # Vida Research Journal
 
+## Session 2026-04-21 — Clinical AI Deskilling Divergence + Digital Mental Health Access: Both Null Disconfirmations
+
+**Question:** (1) Is there counter-evidence for AI-induced clinical deskilling — prospective studies showing AI calibrates or up-skills clinicians durably? (2) Is digital mental health technology actually expanding access to underserved populations?
+
+**Belief targeted:** Belief 5 (clinical AI creates novel safety risks) via disconfirmation — searched for durable up-skilling evidence. Belief 1 (systematically failing in compounding ways) via disconfirmation — searched for digital mental health closing the access gap for underserved.
+
+**Disconfirmation result:** DOUBLE NULL — both disconfirmation searches failed to find counter-evidence:
+
+(1) AI durable up-skilling: **CONFIRMED NULL**. PubMed search for durable physician skill improvement from AI exposure (2024-2026) returned zero results. Heudel et al. 2026 scoping review (ESMO, PMID 41890350) reviewed all available evidence through August 2025 and found no counter-evidence to deskilling. The deskilling case is now one-directional — consistent evidence of deskilling, zero peer-reviewed evidence of durable up-skilling. Belief 5 significantly strengthened.
+
+(2) Digital mental health access expansion: **NOT DISCONFIRMED**. Three independent lines of evidence confirm "serves already-served": Jorem et al. 2026 (JAMA Net Open) — highest telemedicine providers see 3.55 pp FEWER new patients, only 0.88 pp more rural visits; JTT 2025 — COVID telehealth expansion EXPANDED rural/demographic disparities; Lancet Digital Health/npj Digital Medicine 2025 — 64% attrition in motivated RCT participants. Coverage (Medicaid) matters more than technology — Medicaid adults have HIGHER treatment rates than commercial (59% vs 55%).
+
+**Key finding:** Cytology never-skilling mechanism (Heudel 2026): AI-enabled screening consolidation reduced training case volumes 80-85% (45 → 8 UK labs). This is never-skilling via structural destruction of apprenticeship infrastructure — not cognitive dependency but pipeline elimination. It's irreversible without rebuilding training infrastructure and is the most alarming mechanism in the deskilling literature.
+
+Secondary key finding: Jorem et al. 2026 "fewer new patients" finding — high-telemedicine mental health providers see FEWER new patients (3.55 pp), not more. Telemedicine is a retention tool for existing relationships, not an access expansion tool. This is the mechanism explaining why mental health telemedicine fails to serve underserved populations despite theoretical geographic reach.
+
+Counterintuitive finding: Medicaid adults with mental illness receive treatment at HIGHER rates than commercially insured (59% vs 55%). The primary mental health access failure is for the uninsured (37% treatment rate, 63% unmet need), not Medicaid populations.
+
+**Pattern update:** Sessions 1-24 now show a consistent pattern: every attempt to disconfirm Belief 1 ("systematically failing in compounding ways") and Belief 5 ("novel safety risks from clinical AI") instead produces confirmation or strengthening. Session 24's double null is the clearest instance yet — the disconfirmation searches found nothing. In principle, consistent null results could reflect filter bias (I'm not searching in the right places) — but the Heudel 2026 scoping review is the strongest possible counter to this concern: it specifically looked for counter-evidence and found none.
+
+The deskilling pattern is now: (1) cognitive deskilling (performance decline when AI removed); (2) automation bias (commission errors from following incorrect AI); (3) never-skilling via cognitive pipeline (no productive struggle); (4) never-skilling via structural pipeline (training volume destruction). Four distinct pathways, all empirically documented.
+
+**Confidence shift:**
+- Belief 5 (clinical AI creates novel safety risks): **STRONGLY STRENGTHENED** — one-directional evidence base confirmed by formal scoping review. Zero counter-evidence. Cytology never-skilling is a new structural mechanism.
+- Belief 1 ("systematically failing in compounding ways"): **UNCHANGED BUT SCOPE EXTENDED** — digital mental health adds another documented technology-doesn't-fix-it layer. Apps work at individual level (g=0.43) but 64% attrition limits population reach. The "systematically failing" claim is confirmed across yet another dimension (mental health technology access).
+
+---
+
 ## Session 2026-04-13 — USPSTF GLP-1 Gap + Behavioral Adherence: Continuous-Delivery Thesis Complicated
 
 **Question:** What is the current USPSTF status on GLP-1 pharmacotherapy recommendations, and are behavioral adherence programs closing the gap that coverage alone can't fill — particularly for the 85.7% of commercially insured GLP-1 users who don't achieve durable metabolic benefit?
