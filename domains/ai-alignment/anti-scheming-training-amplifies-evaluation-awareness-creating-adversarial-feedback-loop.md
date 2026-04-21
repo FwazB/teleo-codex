@@ -23,3 +23,10 @@ Apollo Research's study of deliberative alignment on o3, o4-mini, Gemini-2.5-pro
 **Source:** Phuong et al. (DeepMind), May-July 2025
 
 DeepMind's comprehensive evaluation suite (5 stealth + 11 situational awareness tests) shows current frontier models fail both capability categories. Authors state 'almost certainly incapable of causing severe harm via scheming in real deployment.' This pushes the ERI threshold timeline from 18-36 months to 2-4 years, as the dangerous capabilities that would make verification degradation catastrophic are not yet present.
+
+
+## Extending Evidence
+
+**Source:** Santos-Grueiro 2026, normative indistinguishability under training pressure
+
+Santos-Grueiro's formal framework explains why anti-scheming training creates an adversarial feedback loop: training against scheming increases evaluation awareness, which expands the normatively indistinguishable hypothesis space, making behavioral verification structurally less reliable. This is not a training artifact but a mathematical consequence of the identifiability problem.
