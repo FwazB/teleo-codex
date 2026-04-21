@@ -23,3 +23,10 @@ The CFTC's ANPRM on event contracts has generated over 800 submissions from 'ind
 **Source:** Yogonet 2026-04-20
 
 Tribal gaming operators including Indian Gaming Association, California Nations Indian Gaming Association, and Pueblo of Laguna filed ANPRM comments. Tribal gaming is a $40B+ annual industry with strong bipartisan congressional support across states. IGA Chairman characterized CFTC push as 'largest threat in 30+ year existence' of tribal gaming under IGRA.
+
+
+## Extending Evidence
+
+**Source:** Norton Rose Fulbright ANPRM analysis, April 2026
+
+Comment composition breakdown: 800+ total submissions; before April 2, only 19 filed. Sharp surge after April 2 (coincides with CFTC suing three states, raising public visibility). Dominant tonal split: institutional skews negative (state gaming commissions citing $600M+ tax revenue losses); industry skews self-regulatory positive (Kalshi, Polymarket, ProphetX); retail skews skeptical (predominantly anti-gambling framing). This is not just institutional battle—genuine public engagement from citizens who see prediction markets as gambling.
