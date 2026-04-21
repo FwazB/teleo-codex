@@ -52,3 +52,10 @@ Tribal gaming comments focus exclusively on sports betting as gambling, with no 
 **Source:** Norton Rose Fulbright ANPRM comprehensive analysis, April 21, 2026
 
 Norton Rose analysis of 800+ ANPRM submissions (as of April 19, 2026) confirms no futarchy governance market distinction in comment record. Submitters include state gaming commissions, tribal gaming operators, prediction market operators (Kalshi, Polymarket, ProphetX), law firms, academics (Seton Hall), and retail citizens. All discussion focuses on event betting—sports, elections, entertainment. Zero submissions address organizational governance use cases.
+
+
+## Supporting Evidence
+
+**Source:** Norton Rose Fulbright ANPRM comprehensive analysis, April 21 2026
+
+Norton Rose analysis of 800+ ANPRM comments shows submitters include state gaming commissions, tribal gaming operators, prediction market operators, but zero submissions distinguishing governance markets from event betting. The six core ANPRM topics (DCM principles, public interest standards, inside information, contract classification, cost-benefit, SEC jurisdiction) contain no questions about organizational governance use cases. Comment composition breakdown: institutional skews negative, industry skews self-regulatory positive, retail skews skeptical—all framing prediction markets as gambling or financial speculation, not governance infrastructure.

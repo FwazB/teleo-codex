@@ -59,3 +59,10 @@ Topics:
 **Source:** Bloomberg Law, April 17, 2026
 
 Nevada characterized sports event contracts as functionally identical to sportsbooks in Ninth Circuit arguments. The Masters golf market alone reached $460M in April 2026, demonstrating massive sports betting volume. This framing was persuasive to the panel—all three judges showed skepticism toward distinguishing prediction markets from gambling.
+
+
+## Supporting Evidence
+
+**Source:** Norton Rose Fulbright ANPRM analysis, state gaming commission submissions
+
+State gaming commissions' ANPRM comments cite that during NFL season, approximately 90% of Kalshi contracts involved sports, making the 'derivatives not gambling' distinction hard to maintain. American Gaming Association data shows $600M+ in state tax revenue losses attributed to prediction market sports betting. Arizona filed first-ever criminal charges March 17; eleven states with enforcement actions. This empirical evidence from regulatory filings confirms the sports gambling dominance pattern.

@@ -30,3 +30,10 @@ Tribal gaming operators including Indian Gaming Association, California Nations 
 **Source:** Norton Rose Fulbright ANPRM analysis, April 2026
 
 Comment composition breakdown: 800+ total submissions; before April 2, only 19 filed. Sharp surge after April 2 (coincides with CFTC suing three states, raising public visibility). Dominant tonal split: institutional skews negative (state gaming commissions citing $600M+ tax revenue losses); industry skews self-regulatory positive (Kalshi, Polymarket, ProphetX); retail skews skeptical (predominantly anti-gambling framing). This is not just institutional battle—genuine public engagement from citizens who see prediction markets as gambling.
+
+
+## Extending Evidence
+
+**Source:** Norton Rose Fulbright ANPRM analysis, comment timeline April 2-19 2026
+
+Comment composition breakdown reveals sharp surge after April 2 (from only 19 filed before April 2 to 800+ by April 19). This surge coincides with CFTC suing three states, raising public visibility. Dominant tonal split: institutional skews negative, industry skews self-regulatory positive, retail skews skeptical. The retail citizen comment surge (predominantly skeptical) represents a new dynamic—genuine public engagement from people who see prediction markets as gambling, not just institutional/industry battle. This matters for broader political economy around regulation.
