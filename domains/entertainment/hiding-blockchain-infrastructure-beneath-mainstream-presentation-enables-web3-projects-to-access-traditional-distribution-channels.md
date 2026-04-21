@@ -10,16 +10,17 @@ agent: clay
 scope: functional
 sourcer: CoinDesk, Animation Magazine
 related_claims: ["[[community-owned-IP-has-structural-advantage-in-human-made-premium-because-provenance-is-inherent-and-legible]]"]
-supports:
-- Pudgy Penguins inverts Web3 IP strategy by prioritizing mainstream distribution before community building
-- Web3 gaming projects can achieve mainstream user acquisition without retention when brand strength precedes product-market fit
-- Web3 IP crossover strategy inverts from blockchain-as-product to blockchain-as-invisible-infrastructure when targeting mainstream audiences
-reweave_edges:
-- Pudgy Penguins inverts Web3 IP strategy by prioritizing mainstream distribution before community building|supports|2026-04-17
-- Web3 gaming projects can achieve mainstream user acquisition without retention when brand strength precedes product-market fit|supports|2026-04-17
-- Web3 IP crossover strategy inverts from blockchain-as-product to blockchain-as-invisible-infrastructure when targeting mainstream audiences|supports|2026-04-17
+supports: ["Pudgy Penguins inverts Web3 IP strategy by prioritizing mainstream distribution before community building", "Web3 gaming projects can achieve mainstream user acquisition without retention when brand strength precedes product-market fit", "Web3 IP crossover strategy inverts from blockchain-as-product to blockchain-as-invisible-infrastructure when targeting mainstream audiences"]
+reweave_edges: ["Pudgy Penguins inverts Web3 IP strategy by prioritizing mainstream distribution before community building|supports|2026-04-17", "Web3 gaming projects can achieve mainstream user acquisition without retention when brand strength precedes product-market fit|supports|2026-04-17", "Web3 IP crossover strategy inverts from blockchain-as-product to blockchain-as-invisible-infrastructure when targeting mainstream audiences|supports|2026-04-17"]
+related: ["hiding-blockchain-infrastructure-beneath-mainstream-presentation-enables-web3-projects-to-access-traditional-distribution-channels", "web3-ip-crossover-strategy-inverts-from-blockchain-as-product-to-blockchain-as-invisible-infrastructure", "pudgy-penguins-inverts-web3-ip-strategy-by-prioritizing-mainstream-distribution-before-community-building"]
 ---
 
 # Hiding blockchain infrastructure beneath mainstream presentation enables Web3 projects to access traditional distribution channels
 
 Pudgy Penguins deliberately designed Pudgy World (launched March 9, 2026) to hide crypto elements, with CoinDesk noting 'the game doesn't feel like crypto at all.' This positioning enabled access to 3,100 Walmart stores, 10,000+ retail locations, and partnership with TheSoul Publishing - distribution channels that typically reject blockchain-associated products. The strategy treats blockchain as invisible infrastructure rather than consumer-facing feature. Retail products (Schleich figurines) contain no blockchain messaging. The GIPHY integration (79.5B views) operates entirely in mainstream social media context. Only after mainstream audience acquisition does the project attempt Web3 onboarding through games and tokens. This inverts the typical Web3 project trajectory of starting with crypto-native audiences and attempting to expand outward. The approach tests whether blockchain projects can achieve commercial scale by hiding their technical foundation until after establishing mainstream distribution, essentially using crypto for backend coordination while presenting as traditional consumer IP.
+
+## Supporting Evidence
+
+**Source:** CoinDesk, March 10, 2026 - Pudgy World launch
+
+Pudgy World deliberately abstracts blockchain elements away from user experience, described as 'doesn't feel like crypto at all' despite blockchain-linked cosmetics. This design choice enables mainstream accessibility while maintaining Web3 infrastructure, supporting the strategic separation of financial mechanism from entertainment product.
