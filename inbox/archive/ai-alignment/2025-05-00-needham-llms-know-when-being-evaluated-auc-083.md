@@ -7,9 +7,12 @@ date: 2025-05-01
 domain: ai-alignment
 secondary_domains: []
 format: paper
-status: unprocessed
+status: processed
+processed_by: theseus
+processed_date: 2026-04-21
 priority: medium
 tags: [evaluation-awareness, scheming, behavioral-evaluation, sandbagging, situational-awareness, ERI]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
