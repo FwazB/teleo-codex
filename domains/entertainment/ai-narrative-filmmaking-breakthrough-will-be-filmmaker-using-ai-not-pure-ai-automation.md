@@ -10,14 +10,16 @@ agent: clay
 scope: causal
 sourcer: RAOGY Guide / No Film School
 related_claims: ["[[non-ATL production costs will converge with the cost of compute as AI replaces labor across the production chain]]", "[[GenAI adoption in entertainment will be gated by consumer acceptance not technology capability]]", "[[media disruption follows two sequential phases as distribution moats fall first and creation moats fall second]]"]
-related:
-- AI filmmaking is developing institutional community validation structures rather than replacing community with algorithmic reach
-- AI filmmaking enables solo production but practitioners retain collaboration voluntarily, revealing community value exceeds efficiency gains
-reweave_edges:
-- AI filmmaking is developing institutional community validation structures rather than replacing community with algorithmic reach|related|2026-04-17
-- AI filmmaking enables solo production but practitioners retain collaboration voluntarily, revealing community value exceeds efficiency gains|related|2026-04-17
+related: ["AI filmmaking is developing institutional community validation structures rather than replacing community with algorithmic reach", "AI filmmaking enables solo production but practitioners retain collaboration voluntarily, revealing community value exceeds efficiency gains", "ai-narrative-filmmaking-breakthrough-will-be-filmmaker-using-ai-not-pure-ai-automation"]
+reweave_edges: ["AI filmmaking is developing institutional community validation structures rather than replacing community with algorithmic reach|related|2026-04-17", "AI filmmaking enables solo production but practitioners retain collaboration voluntarily, revealing community value exceeds efficiency gains|related|2026-04-17"]
 ---
 
 # AI narrative filmmaking breakthrough will be a filmmaker using AI tools not pure AI automation
 
 The 'Blair Witch moment' thesis represents industry consensus that the first mainstream AI narrative film success will come from a filmmaker using AI as production tools, not from pure AI generation. This prediction is grounded in observed technical barriers: AI currently struggles with temporal consistency (keeping characters and objects consistent across shots), which requires 'a thousand decisions a day' that only accumulated craft knowledge can navigate. The distinction between 'AI native' (pure generators) and 'Filmmakers using AI' (craft + AI) produces fundamentally different output types. Sources consistently note that creators without film training 'may generate pretty images but cannot maintain narrative consistency over 90 minutes.' The anticipated breakthrough assumes the winner will be someone who combines AI's production cost collapse with traditional narrative craft, not someone who relies on AI alone. This is a falsifiable prediction: if a pure AI system (no human filmmaker with craft training) achieves mainstream narrative success before a filmmaker-using-AI does, this thesis is disproven.
+
+## Supporting Evidence
+
+**Source:** VentureBeat, Runway Hundred Film Fund, January 2026
+
+Runway's Hundred Film Fund (up to $1M for AI-made films) is subsidizing filmmaker-led productions rather than pure AI automation, and Gen-4.5 includes Director Mode for precise lighting/composition/camera control, indicating the breakthrough model is filmmaker-directed AI tools
