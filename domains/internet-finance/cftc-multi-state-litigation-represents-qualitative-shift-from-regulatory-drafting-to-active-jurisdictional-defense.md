@@ -37,3 +37,10 @@ Nevada's Gaming Control Board filed a civil enforcement action in Carson City Di
 **Source:** MultiState legislative tracking (March 2026)
 
 The Curtis-Schiff bill filed three weeks after Arizona criminal charges (March 17) suggests coordination between state enforcement actions and federal legislative efforts. The timing during peak state-federal jurisdictional conflict indicates a multi-front strategy: states pursue criminal charges while Congress pursues legislative redefinition of CFTC authority.
+
+
+## Extending Evidence
+
+**Source:** Curtis-Schiff bill timing, March 2026
+
+The CFTC's litigation defense strategy now faces a legislative end-run: the Curtis-Schiff bill filed three weeks after Arizona criminal charges would codify state gaming commissions' position into federal law, making court victories on preemption potentially moot if Congress redefines the jurisdictional boundary. The bipartisan sponsorship suggests legislative durability beyond partisan gaming revenue fights.
