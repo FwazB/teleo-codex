@@ -59,3 +59,10 @@ ProphetX's Section 4(c) proposal represents a regulatory hedge against adverse S
 **Source:** casino.org, April 20, 2026; Ninth Circuit oral arguments April 16, 2026
 
 Ninth Circuit oral arguments held April 16, 2026 with ruling expected 'in the coming days' per casino.org April 20 article. Judge Nelson's exact language on Rule 40.11: '40.11 says any regulated entity shall not list for trading gaming contracts. It prohibits it from going on. The only way to get around it is if you get permission first.' Panel composition (Nelson, Bade, Lee - all Trump first-term appointees) showed marked skepticism despite being 'friendly' circuit. Multiple states (e.g., Arizona) have filed to delay their own cases pending this ruling, confirming its dispositive significance. Timeline compressed from typical 60-120 day window to imminent ruling.
+
+
+## Extending Evidence
+
+**Source:** casino.org, April 20, 2026, oral argument coverage
+
+Ninth Circuit oral arguments on April 16, 2026 showed all three judges (Nelson, Bade, Lee) expressing skepticism toward CFTC preemption. Judge Nelson directly challenged CFTC's position on Rule 40.11, stating: '40.11 says any regulated entity shall not list for trading gaming contracts. It prohibits it from going on. The only way to get around it is if you get permission first.' When CFTC attorney argued sports contracts aren't 'involving gaming,' Nelson replied: 'You go to a casino to make sports bets.' The article published April 20 stated ruling expected 'in the coming days' rather than typical 60-120 day window, suggesting imminent circuit split confirmation with Third Circuit's pro-preemption stance.

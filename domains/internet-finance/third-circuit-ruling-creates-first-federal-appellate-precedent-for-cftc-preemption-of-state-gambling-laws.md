@@ -12,7 +12,7 @@ sourcer: Third Circuit Court of Appeals
 related_claims: ["[[cftc-licensed-dcm-preemption-protects-centralized-prediction-markets-but-not-decentralized-governance-markets]]", "[[futarchy-governed entities are structurally not securities because prediction market participation replaces the concentrated promoter effort that the Howey test requires]]"]
 supports: ["CFTC-licensed DCM preemption protects centralized prediction markets from state gambling law but leaves decentralized governance markets legally exposed because they cannot access the DCM licensing pathway", "executive-branch-offensive-litigation-creates-preemption-through-simultaneous-multi-state-suits-not-defensive-case-law", "Prediction market SCOTUS cert is likely by early 2027 because three-circuit litigation pattern creates formal split by summer 2026 and 34-state amicus participation signals federalism stakes justify review"]
 reweave_edges: ["CFTC-licensed DCM preemption protects centralized prediction markets from state gambling law but leaves decentralized governance markets legally exposed because they cannot access the DCM licensing pathway|supports|2026-04-17", "Executive branch offensive litigation creates preemption through simultaneous multi-state suits not defensive case-law|supports|2026-04-18", "Prediction market SCOTUS cert is likely by early 2027 because three-circuit litigation pattern creates formal split by summer 2026 and 34-state amicus participation signals federalism stakes justify review|supports|2026-04-19"]
-related: ["third-circuit-ruling-creates-first-federal-appellate-precedent-for-cftc-preemption-of-state-gambling-laws", "prediction-market-scotus-cert-likely-by-early-2027-because-three-circuit-litigation-pattern-creates-formal-split-by-summer-2026-and-34-state-amicus-participation-signals-federalism-stakes-justify-review", "cftc-licensed-dcm-preemption-protects-centralized-prediction-markets-but-not-decentralized-governance-markets"]
+related: ["third-circuit-ruling-creates-first-federal-appellate-precedent-for-cftc-preemption-of-state-gambling-laws", "prediction-market-scotus-cert-likely-by-early-2027-because-three-circuit-litigation-pattern-creates-formal-split-by-summer-2026-and-34-state-amicus-participation-signals-federalism-stakes-justify-review", "cftc-licensed-dcm-preemption-protects-centralized-prediction-markets-but-not-decentralized-governance-markets", "dcm-field-preemption-protects-all-contracts-on-registered-platforms-regardless-of-type"]
 ---
 
 # Third Circuit ruling creates first federal appellate precedent for CFTC preemption of state gambling laws making Supreme Court review near-certain
@@ -24,3 +24,10 @@ The Third Circuit ruled that the Commodity Exchange Act preempts state gambling 
 **Source:** The Nevada Independent, April 20, 2026; 9th Circuit one-page decision
 
 The 9th Circuit issued a one-page decision backing Nevada's Gaming Control Board against Kalshi, upholding a federal judge's order requiring Kalshi to cease offering sports contracts in Nevada. This creates an explicit circuit split: the 3rd Circuit ruled for Kalshi on preemption grounds, while the 9th Circuit backs Nevada's enforcement authority. The ruling appears to be a preliminary stay/injunction ruling rather than a final merits decision on preemption, but it demonstrates that the 9th Circuit panel is skeptical of CFTC preemption claims at the circuit level.
+
+
+## Extending Evidence
+
+**Source:** casino.org, April 20, 2026
+
+Ninth Circuit panel composition (Nelson, Bade, Lee - all Trump first-term appointees) showed marked skepticism toward CFTC preemption despite being the 'friendly' circuit for Trump-aligned industry. This contrasts with Third Circuit's pro-preemption stance, confirming the circuit split is materializing. Multiple states (including Arizona) have filed to delay their own cases pending this ruling, confirming its dispositive significance for the broader multi-state litigation pattern.
