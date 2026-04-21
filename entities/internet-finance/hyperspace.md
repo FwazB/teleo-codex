@@ -13,9 +13,9 @@ key_people:
 status: active
 created: 2026-03-16
 supports:
-- cryptographic stake weighted trust enables autonomous agent coordination in objectively verifiable domains because agentrank adapts pagerank to computational contribution
+- cryptographic-stake-weighted-trust-enables-autonomous-agent-coordination-in-objectively-verifiable-domains-because-agentrank-adapts-pagerank-to-computational-contribution
 reweave_edges:
-- cryptographic stake weighted trust enables autonomous agent coordination in objectively verifiable domains because agentrank adapts pagerank to computational contribution|supports|2026-04-18
+- cryptographic-stake-weighted-trust-enables-autonomous-agent-coordination-in-objectively-verifiable-domains-because-agentrank-adapts-pagerank-to-computational-contribution|supports|2026-04-18
 ---
 
 # Hyperspace

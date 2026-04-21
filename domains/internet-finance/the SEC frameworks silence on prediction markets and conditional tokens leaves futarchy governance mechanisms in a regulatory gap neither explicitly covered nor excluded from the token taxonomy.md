@@ -6,14 +6,14 @@ confidence: likely
 source: "SEC Interpretive Release S7-2026-09 (March 17, 2026) — notable absence across all retrieved documents"
 created: 2026-03-18
 related:
-- prediction market regulatory legitimacy creates both opportunity and existential risk for decision markets
+- prediction-market-regulatory-legitimacy-creates-both-opportunity-and-existential-risk-for-decision-markets
 - SEC Token Taxonomy Framework (2026)
-- the SEC CFTC jurisdictional split assigns SEC primary market authority over fundraising and CFTC secondary market authority over spot trading creating a dual registration boundary that token projects must navigate
+- the SEC-CFTC jurisdictional split assigns SEC primary market authority over fundraising and CFTC secondary market authority over spot trading creating a dual-registration boundary that token projects must navigate
 - the SECs Transition Point mechanism creates a competitive incentive for token projects to decentralize because decentralization is now a formal pathway to reduced regulatory burden
 reweave_edges:
-- prediction market regulatory legitimacy creates both opportunity and existential risk for decision markets|related|2026-04-19
+- prediction-market-regulatory-legitimacy-creates-both-opportunity-and-existential-risk-for-decision-markets|related|2026-04-19
 - SEC Token Taxonomy Framework (2026)|related|2026-04-19
-- the SEC CFTC jurisdictional split assigns SEC primary market authority over fundraising and CFTC secondary market authority over spot trading creating a dual registration boundary that token projects must navigate|related|2026-04-19
+- the SEC-CFTC jurisdictional split assigns SEC primary market authority over fundraising and CFTC secondary market authority over spot trading creating a dual-registration boundary that token projects must navigate|related|2026-04-19
 - the SECs Transition Point mechanism creates a competitive incentive for token projects to decentralize because decentralization is now a formal pathway to reduced regulatory burden|related|2026-04-19
 ---
 

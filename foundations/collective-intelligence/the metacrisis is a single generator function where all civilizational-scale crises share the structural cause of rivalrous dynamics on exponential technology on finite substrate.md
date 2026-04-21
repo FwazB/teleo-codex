@@ -6,9 +6,9 @@ confidence: experimental
 source: "Daniel Schmachtenberger and Liv Boeree, Win-Win podcast (2024); Daniel Schmachtenberger, various public lectures (2019-2024)"
 created: 2026-04-04
 supports:
-- three independent intellectual traditions converge on the same attractor analysis where coordination without centralization is the only viable path between collapse and authoritarian lock in
+- three independent intellectual traditions converge on the same attractor analysis where coordination without centralization is the only viable path between collapse and authoritarian lock-in
 reweave_edges:
-- three independent intellectual traditions converge on the same attractor analysis where coordination without centralization is the only viable path between collapse and authoritarian lock in|supports|2026-04-17
+- three independent intellectual traditions converge on the same attractor analysis where coordination without centralization is the only viable path between collapse and authoritarian lock-in|supports|2026-04-17
 ---
 
 # The metacrisis is a single generator function where all civilizational-scale crises share the structural cause of rivalrous dynamics on exponential technology on finite substrate

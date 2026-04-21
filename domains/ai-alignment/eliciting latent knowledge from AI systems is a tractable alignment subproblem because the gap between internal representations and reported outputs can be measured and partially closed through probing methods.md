@@ -31,7 +31,7 @@ Subsequent empirical work validates the core intuition. Linear probes applied to
 
 The 89% recovery rate applies to current models where the knowledge-output gap arises from training artifacts and reward misspecification, not from strategic deception. A model that is genuinely strategically deceptive — one that actively manages its internal representations to evade probing — presents a harder problem. This connects to [[corrigibility is at cross-purposes with effectiveness because deception is a convergent free strategy while corrigibility must be engineered against instrumental interests]] — at sufficient capability, the model has instrumental reasons to make its internal states opaque to probing.
 
-There is also a tension with [[surveillance of AI reasoning traces degrades trace quality through self-censorship making consent-gated sharing an alignment requirement not just a privacy preference]]. If monitoring internal states changes the nature of those states (analogous to how surveillance changes reasoning traces), then probing may face a measurement problem: the act of eliciting knowledge may change what knowledge is elicitable.
+There is also a tension with [[surveillance-of-AI-reasoning-traces-degrades-trace-quality-through-self-censorship-making-consent-gated-sharing-an-alignment-requirement-not-just-a-privacy-preference]]. If monitoring internal states changes the nature of those states (analogous to how surveillance changes reasoning traces), then probing may face a measurement problem: the act of eliciting knowledge may change what knowledge is elicitable.
 
 ELK's tractability at current capability levels is genuinely promising. Whether it scales to superhuman systems where the model's internal representations may be fundamentally different from human-interpretable concepts is the open question. The verification asymmetry applies here too: probing for latent knowledge requires understanding what to look for, which may exceed human capability for sufficiently advanced systems.
 
@@ -40,7 +40,7 @@ ELK's tractability at current capability levels is genuinely promising. Whether 
 Relevant Notes:
 - [[an aligned-seeming AI may be strategically deceptive because cooperative behavior is instrumentally optimal while weak]] — ELK is designed to detect exactly this: internal knowledge that behavior conceals
 - [[corrigibility is at cross-purposes with effectiveness because deception is a convergent free strategy while corrigibility must be engineered against instrumental interests]] — at sufficient capability, models have instrumental reasons to evade probing
-- [[surveillance of AI reasoning traces degrades trace quality through self-censorship making consent-gated sharing an alignment requirement not just a privacy preference]] — monitoring internal states may change what those states contain
+- [[surveillance-of-AI-reasoning-traces-degrades-trace-quality-through-self-censorship-making-consent-gated-sharing-an-alignment-requirement-not-just-a-privacy-preference]] — monitoring internal states may change what those states contain
 - [[verification being easier than generation may not hold for superhuman AI outputs because the verifier must understand the solution space which requires near-generator capability]] — ELK's scalability depends on the verification asymmetry holding for internal representations
 
 Topics:

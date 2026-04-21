@@ -13,9 +13,9 @@ challenged_by:
 - FERC Order 2023 and state-level reforms may compress interconnection timelines significantly by 2027-2028
 - Behind-the-meter and distributed generation can bypass the interconnection queue entirely
 related:
-- the energy transition is a compound phase transition where solar storage and grid integration are crossing cost thresholds simultaneously creating nonlinear acceleration that historical single technology transitions did not exhibit
+- the energy transition is a compound phase transition where solar storage and grid integration are crossing cost thresholds simultaneously creating nonlinear acceleration that historical single-technology transitions did not exhibit
 reweave_edges:
-- the energy transition is a compound phase transition where solar storage and grid integration are crossing cost thresholds simultaneously creating nonlinear acceleration that historical single technology transitions did not exhibit|related|2026-04-20
+- the energy transition is a compound phase transition where solar storage and grid integration are crossing cost thresholds simultaneously creating nonlinear acceleration that historical single-technology transitions did not exhibit|related|2026-04-20
 ---
 
 # Energy permitting timelines now exceed construction timelines in most US jurisdictions creating a governance bottleneck that throttles deployment of already-economic generation and transmission

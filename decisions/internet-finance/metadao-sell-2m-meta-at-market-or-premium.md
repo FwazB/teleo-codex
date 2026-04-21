@@ -28,10 +28,10 @@ tags: [metadao, fundraise, otc, market-sale, passed]
 tracked_by: rio
 created: 2026-03-24
 related:
-- "{'MetaDAO': 'Fund META Market Making'}"
-- "MetaDAO: Fund META Market Making"
+- "metadao-fund-meta-market-making"
+- "metadao-fund-meta-market-making"
 reweave_edges:
-- "{'MetaDAO': 'Fund META Market Making|related|2026-04-18'}"
+- "metadao-fund-meta-market-making|related|2026-04-18'}"
 - "MetaDAO: Fund META Market Making|related|2026-04-19"
 ---
 

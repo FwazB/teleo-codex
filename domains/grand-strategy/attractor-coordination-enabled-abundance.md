@@ -13,12 +13,12 @@ depends_on:
 - futarchy solves trustless joint ownership not just better decision-making
 - humanity is a superorganism that can communicate but not yet think
 supports:
-- three independent intellectual traditions converge on coordination without centralization as the only viable path between uncoordinated collapse and authoritarian capture
+- three independent intellectual traditions converge on coordination-without-centralization as the only viable path between uncoordinated collapse and authoritarian capture
 related:
-- attractor post scarcity multiplanetary
+- attractor-post-scarcity-multiplanetary
 reweave_edges:
-- three independent intellectual traditions converge on coordination without centralization as the only viable path between uncoordinated collapse and authoritarian capture|supports|2026-04-17
-- attractor post scarcity multiplanetary|related|2026-04-17
+- three independent intellectual traditions converge on coordination-without-centralization as the only viable path between uncoordinated collapse and authoritarian capture|supports|2026-04-17
+- attractor-post-scarcity-multiplanetary|related|2026-04-17
 ---
 
 # Coordination-Enabled Abundance is the gateway positive attractor because it is the only civilizational configuration that can navigate between Molochian Exhaustion and Authoritarian Lock-in by solving multipolar traps without centralizing control

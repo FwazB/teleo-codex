@@ -13,9 +13,9 @@ challenged_by:
 - Nuclear SMRs and modular gas turbines may provide faster power deployment than traditional grid construction
 - Efficiency improvements in inference hardware may reduce power demand growth below current projections
 related:
-- small modular reactors could break nuclears construction cost curse by shifting from bespoke site built projects to factory manufactured standardized units but no SMR has yet operated commercially
+- small modular reactors could break nuclears construction cost curse by shifting from bespoke site-built projects to factory-manufactured standardized units but no SMR has yet operated commercially
 reweave_edges:
-- small modular reactors could break nuclears construction cost curse by shifting from bespoke site built projects to factory manufactured standardized units but no SMR has yet operated commercially|related|2026-04-19
+- small modular reactors could break nuclears construction cost curse by shifting from bespoke site-built projects to factory-manufactured standardized units but no SMR has yet operated commercially|related|2026-04-19
 ---
 
 # AI datacenter power demand creates a 5-10 year infrastructure lag because grid construction and interconnection cannot match the pace of chip design cycles

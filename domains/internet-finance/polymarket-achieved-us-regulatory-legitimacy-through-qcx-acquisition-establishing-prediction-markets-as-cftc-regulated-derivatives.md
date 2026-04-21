@@ -9,7 +9,7 @@ created: 2026-03-11
 supports:
 - The CFTC's multi-state litigation posture represents a qualitative shift from regulatory rule-drafting to active jurisdictional defense of prediction markets
 - QCX
-- Trump Jr. dual investment creates political legitimacy risk for prediction market preemption regardless of legal merit
+- trump-jr-dual-investment-creates-political-legitimacy-risk-for-prediction-market-preemption-regardless-of-legal-merit
 related:
 - CFTC-licensed DCM preemption protects centralized prediction markets from state gambling law but leaves decentralized governance markets legally exposed because they cannot access the DCM licensing pathway
 - Prediction market SCOTUS cert is likely by early 2027 because three-circuit litigation pattern creates formal split by summer 2026 and 34-state amicus participation signals federalism stakes justify review
@@ -21,7 +21,7 @@ reweave_edges:
 - Prediction market SCOTUS cert is likely by early 2027 because three-circuit litigation pattern creates formal split by summer 2026 and 34-state amicus participation signals federalism stakes justify review|related|2026-04-19
 - QCX|supports|2026-04-19
 - Third Circuit ruling creates first federal appellate precedent for CFTC preemption of state gambling laws making Supreme Court review near-certain|related|2026-04-20
-- Trump Jr. dual investment creates political legitimacy risk for prediction market preemption regardless of legal merit|supports|2026-04-20
+- trump-jr-dual-investment-creates-political-legitimacy-risk-for-prediction-market-preemption-regardless-of-legal-merit|supports|2026-04-20
 - Trump Jr.'s dual investment in Kalshi and Polymarket creates a structural conflict of interest that undermines prediction market regulatory legitimacy regardless of legal merit|related|2026-04-20
 ---
 

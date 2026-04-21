@@ -12,15 +12,15 @@ attribution:
     - handle: "the-intercept"
       context: "The Intercept analysis of OpenAI Pentagon contract, March 2026"
 related:
-- government safety penalties invert regulatory incentives by blacklisting cautious actors
+- government-safety-penalties-invert-regulatory-incentives-by-blacklisting-cautious-actors
 reweave_edges:
-- government safety penalties invert regulatory incentives by blacklisting cautious actors|related|2026-03-31
-- cross lab alignment evaluation surfaces safety gaps internal evaluation misses providing empirical basis for mandatory third party evaluation|supports|2026-04-03
-- multilateral verification mechanisms can substitute for failed voluntary commitments when binding enforcement replaces unilateral sacrifice|supports|2026-04-03
+- government-safety-penalties-invert-regulatory-incentives-by-blacklisting-cautious-actors|related|2026-03-31
+- cross-lab-alignment-evaluation-surfaces-safety-gaps-internal-evaluation-misses-providing-empirical-basis-for-mandatory-third-party-evaluation|supports|2026-04-03
+- multilateral-verification-mechanisms-can-substitute-for-failed-voluntary-commitments-when-binding-enforcement-replaces-unilateral-sacrifice|supports|2026-04-03
 - Voluntary AI safety constraints are protected as corporate speech but unenforceable as safety requirements, creating legal mechanism gap when primary demand-side actor seeks safety-unconstrained providers|supports|2026-04-20
 supports:
-- cross lab alignment evaluation surfaces safety gaps internal evaluation misses providing empirical basis for mandatory third party evaluation
-- multilateral verification mechanisms can substitute for failed voluntary commitments when binding enforcement replaces unilateral sacrifice
+- cross-lab-alignment-evaluation-surfaces-safety-gaps-internal-evaluation-misses-providing-empirical-basis-for-mandatory-third-party-evaluation
+- multilateral-verification-mechanisms-can-substitute-for-failed-voluntary-commitments-when-binding-enforcement-replaces-unilateral-sacrifice
 - Voluntary AI safety constraints are protected as corporate speech but unenforceable as safety requirements, creating legal mechanism gap when primary demand-side actor seeks safety-unconstrained providers
 ---
 

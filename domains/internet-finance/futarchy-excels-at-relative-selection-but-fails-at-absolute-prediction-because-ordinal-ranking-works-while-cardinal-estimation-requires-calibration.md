@@ -9,11 +9,11 @@ created: 2025-06-12
 depends_on:
 - MetaDAOs futarchy implementation shows limited trading volume in uncontested decisions.md
 related:
-- futarchy variance creates portfolio problem because mechanism selects both top performers and worst performers simultaneously
-- play money futarchy attracts participation but produces uncalibrated predictions because absence of downside risk removes selection pressure
+- futarchy-variance-creates-portfolio-problem-because-mechanism-selects-both-top-performers-and-worst-performers-simultaneously
+- play-money-futarchy-attracts-participation-but-produces-uncalibrated-predictions-because-absence-of-downside-risk-removes-selection-pressure
 reweave_edges:
-- futarchy variance creates portfolio problem because mechanism selects both top performers and worst performers simultaneously|related|2026-04-18
-- play money futarchy attracts participation but produces uncalibrated predictions because absence of downside risk removes selection pressure|related|2026-04-19
+- futarchy-variance-creates-portfolio-problem-because-mechanism-selects-both-top-performers-and-worst-performers-simultaneously|related|2026-04-18
+- play-money-futarchy-attracts-participation-but-produces-uncalibrated-predictions-because-absence-of-downside-risk-removes-selection-pressure|related|2026-04-19
 ---
 
 # Futarchy excels at relative selection but fails at absolute prediction because ordinal ranking works while cardinal estimation requires calibration

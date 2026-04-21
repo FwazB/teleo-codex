@@ -7,10 +7,10 @@ source: "Variety (Todd Spangler), 2024-08-01 first major trade coverage of indie
 created: 2026-03-11
 supports:
 - Dropout
-- Critical Role Beacon
+- critical-role-beacon
 reweave_edges:
 - Dropout|supports|2026-04-04
-- Critical Role Beacon|supports|2026-04-17
+- critical-role-beacon|supports|2026-04-17
 ---
 
 # Indie streaming platforms emerged as category by 2024 with convergent structural patterns across content verticals

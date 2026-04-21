@@ -13,10 +13,10 @@ related_claims: ["[[designing coordination rules is categorically different from
 supports:
 - Collaborative fiction exhibits a fundamental tradeoff between editorial distribution and narrative coherence where distributed authorship produces scalable worldbuilding while coherent linear narrative requires concentrated editorial authority
 related:
-- Nonlinear narrative structures may be the natural form for community-governed IP because distributed authorship favors worldbuilding over linear plot
+- nonlinear-narrative-structures-may-be-the-natural-form-for-community-governed-ip-because-distributed-authorship-favors-worldbuilding-over-linear-plot
 reweave_edges:
 - Collaborative fiction exhibits a fundamental tradeoff between editorial distribution and narrative coherence where distributed authorship produces scalable worldbuilding while coherent linear narrative requires concentrated editorial authority|supports|2026-04-17
-- Nonlinear narrative structures may be the natural form for community-governed IP because distributed authorship favors worldbuilding over linear plot|related|2026-04-17
+- nonlinear-narrative-structures-may-be-the-natural-form-for-community-governed-ip-because-distributed-authorship-favors-worldbuilding-over-linear-plot|related|2026-04-17
 ---
 
 # Narrative protocols (standardized format plus community voting plus organizational center plus open licensing plus scalable contributions plus passive theme) can replace editorial authority for worldbuilding but not for linear narrative

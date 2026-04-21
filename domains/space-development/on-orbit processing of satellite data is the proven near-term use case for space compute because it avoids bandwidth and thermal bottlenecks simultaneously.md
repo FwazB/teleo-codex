@@ -9,10 +9,10 @@ depends_on:
 - space-based computing at datacenter scale is blocked by thermal physics because radiative cooling in vacuum requires surface areas that grow faster than compute density
 - the space manufacturing killer app sequence is pharmaceuticals now ZBLAN fiber in 3-5 years and bioprinted organs in 15-25 years each catalyzing the next tier of orbital infrastructure
 supports:
-- solar irradiance in LEO delivers 8 10x ground based solar power with near continuous availability in sun synchronous orbits making orbital compute power abundant where terrestrial facilities are power starved
+- solar irradiance in LEO delivers 8-10x ground-based solar power with near-continuous availability in sun-synchronous orbits making orbital compute power-abundant where terrestrial facilities are power-starved
 - Orbital edge compute for space-to-space relay reached operational deployment (TRL 9) in January 2026 with SDA-compatible nodes, validating inference-class processing as the first commercially viable orbital compute use case
 reweave_edges:
-- solar irradiance in LEO delivers 8 10x ground based solar power with near continuous availability in sun synchronous orbits making orbital compute power abundant where terrestrial facilities are power starved|supports|2026-04-04
+- solar irradiance in LEO delivers 8-10x ground-based solar power with near-continuous availability in sun-synchronous orbits making orbital compute power-abundant where terrestrial facilities are power-starved|supports|2026-04-04
 - Orbital edge compute for space-to-space relay reached operational deployment (TRL 9) in January 2026 with SDA-compatible nodes, validating inference-class processing as the first commercially viable orbital compute use case|supports|2026-04-17
 - Planet Labs' partnership with Google on Project Suncatcher as an ODC manufacturing and operations partner demonstrates that LEO satellite operational expertise transfers from Earth observation to orbital compute with minimal architectural change|related|2026-04-17
 related:

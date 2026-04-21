@@ -6,9 +6,9 @@ source: "Architectural Investing, Ch. Epidemiological Transition; Wilkinson (199
 confidence: likely
 created: 2026-02-28
 related:
-- us healthcare ranks last among peer nations despite highest spending because access and equity failures override clinical quality
+- us-healthcare-ranks-last-among-peer-nations-despite-highest-spending-because-access-and-equity-failures-override-clinical-quality
 reweave_edges:
-- us healthcare ranks last among peer nations despite highest spending because access and equity failures override clinical quality|related|2026-04-04
+- us-healthcare-ranks-last-among-peer-nations-despite-highest-spending-because-access-and-equity-failures-override-clinical-quality|related|2026-04-04
 - after a threshold of material development relative deprivation replaces absolute deprivation as the primary driver of health outcomes|supports|2026-04-17
 supports:
 - after a threshold of material development relative deprivation replaces absolute deprivation as the primary driver of health outcomes

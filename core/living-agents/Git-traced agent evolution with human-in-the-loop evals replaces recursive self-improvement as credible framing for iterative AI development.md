@@ -8,9 +8,9 @@ source: "Boardy AI conversation with Cory, March 2026"
 confidence: likely
 tradition: "AI development, startup messaging, version control as governance"
 related:
-- iterative agent self improvement produces compounding capability gains when evaluation is structurally separated from generation
+- iterative agent self-improvement produces compounding capability gains when evaluation is structurally separated from generation
 reweave_edges:
-- iterative agent self improvement produces compounding capability gains when evaluation is structurally separated from generation|related|2026-03-28
+- iterative agent self-improvement produces compounding capability gains when evaluation is structurally separated from generation|related|2026-03-28
 ---
 
 # Git-traced agent evolution with human-in-the-loop evals replaces recursive self-improvement as credible framing for iterative AI development

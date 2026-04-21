@@ -84,6 +84,6 @@ Relevant Notes:
 - [[Markov blankets enable complex systems to maintain identity while interacting with environment through nested statistical boundaries]] — the architectural pattern for federated meaning
 
 Topics:
-- [[collective-intelligence/_map]]
-- [[teleohumanity/_map]]
-- [[ai-alignment/_map]]
+- [[_map]]
+- [[_map]]
+- [[_map]]

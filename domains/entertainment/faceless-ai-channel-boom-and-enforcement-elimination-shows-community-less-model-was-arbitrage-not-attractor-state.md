@@ -11,11 +11,11 @@ scope: structural
 sourcer: MilX, ScaleLab, Flocker, Fliki
 related_claims: ["[[the media attractor state is community-filtered IP with AI-collapsed production costs where content becomes a loss leader for the scarce complements of fandom community and ownership]]", "[[attractor states provide gravitational reference points for capital allocation during structural industry change]]"]
 supports:
-- Community-less AI content was economically viable as short-term arbitrage but structurally unstable due to platform enforcement
-- Platform enforcement of human creativity requirements structurally validates community as sustainable moat in AI content era
+- community-less-ai-content-was-economically-viable-as-short-term-arbitrage-but-structurally-unstable-due-to-platform-enforcement
+- platform-enforcement-of-human-creativity-requirements-structurally-validates-community-as-sustainable-moat-in-ai-content-era
 reweave_edges:
-- Community-less AI content was economically viable as short-term arbitrage but structurally unstable due to platform enforcement|supports|2026-04-17
-- Platform enforcement of human creativity requirements structurally validates community as sustainable moat in AI content era|supports|2026-04-17
+- community-less-ai-content-was-economically-viable-as-short-term-arbitrage-but-structurally-unstable-due-to-platform-enforcement|supports|2026-04-17
+- platform-enforcement-of-human-creativity-requirements-structurally-validates-community-as-sustainable-moat-in-ai-content-era|supports|2026-04-17
 ---
 
 # Faceless AI channel boom and enforcement elimination shows community-less model was arbitrage not attractor state

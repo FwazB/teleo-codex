@@ -11,10 +11,10 @@ scope: structural
 sourcer: Hollywood Reporter, Deadline
 related_claims: ["[[the media attractor state is community-filtered IP with AI-collapsed production costs where content becomes a loss leader for the scarce complements of fandom community and ownership]]", "[[progressive validation through community building reduces development risk by proving audience demand before production investment]]"]
 related:
-- AI filmmaking enables solo production but practitioners retain collaboration voluntarily, revealing community value exceeds efficiency gains
+- ai-filmmaking-enables-solo-production-but-practitioners-retain-collaboration-voluntarily-revealing-community-value-exceeds-efficiency-gains
 - Community building is more valuable than individual film brands in AI-enabled filmmaking because audience is the sustainable asset
 reweave_edges:
-- AI filmmaking enables solo production but practitioners retain collaboration voluntarily, revealing community value exceeds efficiency gains|related|2026-04-17
+- ai-filmmaking-enables-solo-production-but-practitioners-retain-collaboration-voluntarily-revealing-community-value-exceeds-efficiency-gains|related|2026-04-17
 - Community building is more valuable than individual film brands in AI-enabled filmmaking because audience is the sustainable asset|related|2026-04-17
 ---
 

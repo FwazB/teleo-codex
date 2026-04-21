@@ -10,11 +10,11 @@ related:
 - the price of anarchy quantifies the gap between cooperative optimum and competitive equilibrium and applying this framework to civilizational coordination failures offers a quantitative lens though operationalizing it at scale remains unproven
 - a misaligned context cannot develop aligned AI because the competitive dynamics building AI optimize for deployment speed not safety making system alignment prerequisite for AI alignment
 supports:
-- the metacrisis is a single generator function where all civilizational scale crises share the structural cause of rivalrous dynamics on exponential technology on finite substrate
-- three independent intellectual traditions converge on coordination without centralization as the only viable path between uncoordinated collapse and authoritarian capture
+- the metacrisis is a single generator function where all civilizational-scale crises share the structural cause of rivalrous dynamics on exponential technology on finite substrate
+- three independent intellectual traditions converge on coordination-without-centralization as the only viable path between uncoordinated collapse and authoritarian capture
 reweave_edges:
-- the metacrisis is a single generator function where all civilizational scale crises share the structural cause of rivalrous dynamics on exponential technology on finite substrate|supports|2026-04-17
-- three independent intellectual traditions converge on coordination without centralization as the only viable path between uncoordinated collapse and authoritarian capture|supports|2026-04-17
+- the metacrisis is a single generator function where all civilizational-scale crises share the structural cause of rivalrous dynamics on exponential technology on finite substrate|supports|2026-04-17
+- three independent intellectual traditions converge on coordination-without-centralization as the only viable path between uncoordinated collapse and authoritarian capture|supports|2026-04-17
 ---
 
 # Three independent intellectual traditions converge on the same attractor analysis where coordination without centralization is the only viable path between collapse and authoritarian lock-in

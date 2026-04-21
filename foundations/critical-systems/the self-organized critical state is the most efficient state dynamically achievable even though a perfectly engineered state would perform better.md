@@ -7,9 +7,9 @@ source: "Bak, How Nature Works (1996)"
 confidence: likely
 tradition: "self-organized criticality, complexity science, statistical physics"
 related:
-- positive feedback loops amplify deviations from equilibrium while negative feedback loops dampen them and the balance between the two determines whether systems stabilize self correct or run away
+- positive feedback loops amplify deviations from equilibrium while negative feedback loops dampen them and the balance between the two determines whether systems stabilize self-correct or run away
 reweave_edges:
-- positive feedback loops amplify deviations from equilibrium while negative feedback loops dampen them and the balance between the two determines whether systems stabilize self correct or run away|related|2026-04-19
+- positive feedback loops amplify deviations from equilibrium while negative feedback loops dampen them and the balance between the two determines whether systems stabilize self-correct or run away|related|2026-04-19
 ---
 
 # the self-organized critical state is the most efficient state dynamically achievable even though a perfectly engineered state would perform better

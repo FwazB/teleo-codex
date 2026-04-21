@@ -8,12 +8,12 @@ source: "Messari (@0xWeiler valuation thread, Mar 2026), CertiK 2025 report, Pin
 created: 2026-03-26
 related:
 - Augur
-- prediction market regulatory legitimacy creates both opportunity and existential risk for decision markets
-- Prediction markets are spectator sports while decision markets require skin in the game creating fundamentally different cold start dynamics
+- prediction-market-regulatory-legitimacy-creates-both-opportunity-and-existential-risk-for-decision-markets
+- prediction-markets-are-spectator-sports-while-decision-markets-require-skin-in-the-game-creating-fundamentally-different-cold-start-dynamics
 reweave_edges:
 - Augur|related|2026-04-17
-- prediction market regulatory legitimacy creates both opportunity and existential risk for decision markets|related|2026-04-19
-- Prediction markets are spectator sports while decision markets require skin in the game creating fundamentally different cold start dynamics|related|2026-04-19
+- prediction-market-regulatory-legitimacy-creates-both-opportunity-and-existential-risk-for-decision-markets|related|2026-04-19
+- prediction-markets-are-spectator-sports-while-decision-markets-require-skin-in-the-game-creating-fundamentally-different-cold-start-dynamics|related|2026-04-19
 ---
 
 # Prediction market growth builds infrastructure for decision markets but the conversion is not happening

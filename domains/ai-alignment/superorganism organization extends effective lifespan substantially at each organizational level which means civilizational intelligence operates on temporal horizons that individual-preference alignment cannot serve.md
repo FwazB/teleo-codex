@@ -55,5 +55,5 @@ Relevant Notes:
 - [[pluralistic alignment must accommodate irreducibly diverse values simultaneously rather than converging on a single aligned state]] — Klassen's temporal pluralism (NeurIPS 2024) is directly relevant: alignment can be distributed over time rather than resolved in a single decision, which is a civilizational-scale version of the temporal mismatch argued here
 
 Topics:
-- [[ai-alignment/_map]]
+- [[_map]]
 - [[foundations/collective-intelligence/_map]]

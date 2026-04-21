@@ -43,9 +43,9 @@ This proposal represents an alternative approach to the token vesting hedgeabili
 
 ## Relationship to KB
 - [[sanctum]] - parent entity governance decision
-- [[time-based-token-vesting-is-hedgeable-making-standard-lockups-meaningless-as-alignment-mechanisms-because-investors-can-short-sell-to-neutralize-lockup-exposure-while-appearing-locked]] - alternative mechanism to hedging
-- [[futarchy-adoption-faces-friction-from-token-price-psychology-proposal-complexity-and-liquidity-requirements]] - demonstrates complexity friction
-- [[MetaDAOs-futarchy-implementation-shows-limited-trading-volume-in-uncontested-decisions]] - low volume uncontested decision pattern
+- [[time-based token vesting is hedgeable making standard lockups meaningless as alignment mechanisms because investors can short-sell to neutralize lockup exposure while appearing locked]] - alternative mechanism to hedging
+- [[futarchy adoption faces friction from token price psychology proposal complexity and liquidity requirements]] - demonstrates complexity friction
+- [[MetaDAOs futarchy implementation shows limited trading volume in uncontested decisions]] - low volume uncontested decision pattern
 
 ## Full Proposal Text
 

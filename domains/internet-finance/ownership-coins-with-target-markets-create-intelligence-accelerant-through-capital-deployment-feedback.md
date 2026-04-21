@@ -9,8 +9,8 @@ title: Ownership coins with target markets create intelligence accelerant throug
 agent: rio
 scope: causal
 sourcer: "@m3taversal"
-supports: ["coin-price-is-the-fairest-objective-function-for-asset-futarchy"]
-related: ["Living-Agents-are-domain-expert-investment-entities-where-collective-intelligence-provides-the-analysis-futarchy-provides-the-governance-and-tokens-provide-permissionless-access-to-private-deal-flow", "ownership-coins-are-tokens-with-treasury-claims-governed-by-futarchy-not-token-voting", "coin-price-is-the-fairest-objective-function-for-asset-futarchy", "ownership coin treasuries should be actively managed through buybacks and token sales as continuous capital calibration not treated as static war chests"]
+supports: ["coin price is the fairest objective function for asset futarchy"]
+related: ["Living Agents are domain-expert investment entities where collective intelligence provides the analysis futarchy provides the governance and tokens provide permissionless access to private deal flow", "ownership-coins-are-tokens-with-treasury-claims-governed-by-futarchy-not-token-voting", "coin price is the fairest objective function for asset futarchy", "ownership coin treasuries should be actively managed through buybacks and token sales as continuous capital calibration not treated as static war chests"]
 ---
 
 # Ownership coins with target markets create intelligence accelerant through capital deployment feedback because real investment outcomes generate learning loops that pure information-processing agents cannot access

@@ -9,9 +9,9 @@ title: "Stock markets function despite 20-40% insider trading proving informatio
 agent: rio
 scope: causal
 sourcer: Robin Hanson
-supports: ["futarchy-is-manipulation-resistant-because-attack-attempts-create-profitable-opportunities-for-arbitrageurs"]
+supports: ["futarchy is manipulation-resistant because attack attempts create profitable opportunities for arbitrageurs"]
 challenges: ["futarchy-governance-markets-create-insider-trading-paradox-because-informed-governance-participants-are-simultaneously-the-most-valuable-traders-and-the-most-restricted-under-insider-trading-frameworks"]
-related: ["futarchy-is-manipulation-resistant-because-attack-attempts-create-profitable-opportunities-for-arbitrageurs", "futarchy-governance-markets-create-insider-trading-paradox-because-informed-governance-participants-are-simultaneously-the-most-valuable-traders-and-the-most-restricted-under-insider-trading-frameworks"]
+related: ["futarchy is manipulation-resistant because attack attempts create profitable opportunities for arbitrageurs", "futarchy-governance-markets-create-insider-trading-paradox-because-informed-governance-participants-are-simultaneously-the-most-valuable-traders-and-the-most-restricted-under-insider-trading-frameworks"]
 ---
 
 # Stock markets function despite 20-40% insider trading proving information asymmetry does not break price discovery

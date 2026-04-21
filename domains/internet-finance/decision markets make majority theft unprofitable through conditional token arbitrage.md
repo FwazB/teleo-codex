@@ -7,11 +7,9 @@ source: "Heavey, Futarchy as Trustless Joint Ownership (2024)"
 confidence: proven
 tradition: "futarchy, mechanism design, DAO governance"
 related:
-- DeFi insurance hybrid claims assessment routes clear exploits to automation and ambiguous disputes to governance, resolving the speed-fairness tradeoff
-- MetaDAO futarchy has a perfect OTC pricing record rejecting every below market deal and accepting every at or above market deal across 9 documented proposals
+- defi-insurance-hybrid-claims-assessment-routes-clear-exploits-to-automation-and-ambiguous-disputes-to-governance-resolving-the-speed-fairness-tradeoff
 reweave_edges:
-- DeFi insurance hybrid claims assessment routes clear exploits to automation and ambiguous disputes to governance, resolving the speed-fairness tradeoff|related|2026-04-18
-- MetaDAO futarchy has a perfect OTC pricing record rejecting every below market deal and accepting every at or above market deal across 9 documented proposals|related|2026-04-21
+- defi-insurance-hybrid-claims-assessment-routes-clear-exploits-to-automation-and-ambiguous-disputes-to-governance-resolving-the-speed-fairness-tradeoff|related|2026-04-18
 ---
 
 Decision markets create a mechanism where attempting to steal from minority holders becomes a losing trade. The four conditional tokens (fABC, pABC, pUSD, fUSD) establish a constraint: for a treasury-raiding proposal to pass, pABC/pUSD must trade higher than fABC/fUSD. But from any rational perspective, 1 fABC is worth 1 ABC (DAO continues normally) while 1 pABC is worth 0 (DAO becomes empty after raid).

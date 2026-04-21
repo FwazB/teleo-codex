@@ -6,15 +6,15 @@ created: 2026-03-04
 confidence: likely
 source: "MetaDAO Terms of Service, Founder/Operator Legal Pack, inbox research files, web research"
 related:
-- Futarchy Labs
-- Metaplex Genesis
-- Pantera Capital
-- umia brings futarchy governance to ethereum creating the first direct cross chain competitor to metadaos solana implementation
+- futarchy-labs
+- metaplex-genesis
+- pantera-capital
+- umia-brings-futarchy-governance-to-ethereum-creating-the-first-direct-cross-chain-competitor-to-metadaos-solana-implementation
 reweave_edges:
-- Futarchy Labs|related|2026-04-18
-- Metaplex Genesis|related|2026-04-18
-- Pantera Capital|related|2026-04-19
-- umia brings futarchy governance to ethereum creating the first direct cross chain competitor to metadaos solana implementation|related|2026-04-20
+- futarchy-labs|related|2026-04-18
+- metaplex-genesis|related|2026-04-18
+- pantera-capital|related|2026-04-19
+- umia-brings-futarchy-governance-to-ethereum-creating-the-first-direct-cross-chain-competitor-to-metadaos-solana-implementation|related|2026-04-20
 ---
 
 # MetaDAO is the futarchy launchpad on Solana where projects raise capital through unruggable ICOs governed by conditional markets creating the first platform for ownership coins at scale

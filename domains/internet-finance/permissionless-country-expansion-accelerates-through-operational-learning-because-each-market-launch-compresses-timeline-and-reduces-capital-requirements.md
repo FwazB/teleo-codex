@@ -11,11 +11,11 @@ scope: causal
 sourcer: "@Thedonkey"
 related_claims: ["[[internet-capital-markets-compress-fundraising-timelines]]", "[[cryptos primary use case is capital formation not payments or store of value because permissionless token issuance solves the fundraising bottleneck that solo founders and small teams face]]"]
 supports:
-- permissionless community expansion reduces market entry costs 100x through incentivized circles versus local teams
-- permissionless geographic expansion achieves 100x cost reduction through community leader revenue share replacing local teams
+- permissionless-community-expansion-reduces-market-entry-costs-100x-through-incentivized-circles-versus-local-teams
+- permissionless-geographic-expansion-achieves-100x-cost-reduction-through-community-leader-revenue-share-replacing-local-teams
 reweave_edges:
-- permissionless community expansion reduces market entry costs 100x through incentivized circles versus local teams|supports|2026-04-19
-- permissionless geographic expansion achieves 100x cost reduction through community leader revenue share replacing local teams|supports|2026-04-19
+- permissionless-community-expansion-reduces-market-entry-costs-100x-through-incentivized-circles-versus-local-teams|supports|2026-04-19
+- permissionless-geographic-expansion-achieves-100x-cost-reduction-through-community-leader-revenue-share-replacing-local-teams|supports|2026-04-19
 ---
 
 # Permissionless country expansion accelerates through operational learning because each market launch compresses timeline and reduces capital requirements

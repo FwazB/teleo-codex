@@ -22,12 +22,12 @@ supports:
 - "{'MetaDAO': 'Appoint Nallok and Proph3t Benevolent Dictators for Three Months'}"
 - "MetaDAO: Appoint Nallok and Proph3t Benevolent Dictators for Three Months"
 related:
-- "{'MetaDAO': 'Develop Multi-Option Proposals?'}"
-- "MetaDAO: Develop Multi-Option Proposals?"
+- "metadao-develop-multi-option-proposals"
+- "metadao-develop-multi-option-proposals"
 reweave_edges:
 - Convex founder compensation with market cap milestones creates stronger alignment than linear vesting because payout utility must exceed reservation wage utility plus effort cost|supports|2026-04-18
 - "{'MetaDAO': 'Appoint Nallok and Proph3t Benevolent Dictators for Three Months|supports|2026-04-18'}"
-- "{'MetaDAO': 'Develop Multi-Option Proposals?|related|2026-04-18'}"
+- "metadao-develop-multi-option-proposals|related|2026-04-18'}"
 - "MetaDAO: Appoint Nallok and Proph3t Benevolent Dictators for Three Months|supports|2026-04-19"
 - "MetaDAO: Develop Multi-Option Proposals?|related|2026-04-19"
 ---

@@ -8,7 +8,7 @@ created: 2026-03-08
 challenged_by:
 - Timeline slippage threatens a gap in continuous human orbital presence (unbroken since November 2000). Axiom's September 2024 cash crisis and down round shows how fragile commercial station timelines are. If none of the four achieve operational capability before ISS deorbits in 2031, the US could face its first period without permanent crewed LEO presence in 25 years.
 supports:
-- Vast is building the first commercial space station with Haven 1 launching 2027 funded by Jed McCaleb 1B personal commitment and targeting artificial gravity stations by the 2030s
+- Vast is building the first commercial space station with Haven-1 launching 2027 funded by Jed McCaleb 1B personal commitment and targeting artificial gravity stations by the 2030s
 - Commercial space station market has stratified into three tiers by development phase with manufacturing-ready programs holding structural advantage over design-phase competitors
 - Commercial station capital concentrates in the strongest contender rather than diversifying across the sector when government anchor customer commitments are uncertain
 - No commercial space station has announced a firm launch date as of March 2026, despite ISS 2030 retirement representing a hard operational deadline
@@ -16,7 +16,7 @@ supports:
 - NASA CLD Phase 2 funding freeze creates existential risk for design-phase programs that lack private capital to self-fund manufacturing transition
 - The NASA Authorization Act 2026 overlap mandate is the first policy-engineered mandatory Gate 2 mechanism for commercial space station formation
 reweave_edges:
-- Vast is building the first commercial space station with Haven 1 launching 2027 funded by Jed McCaleb 1B personal commitment and targeting artificial gravity stations by the 2030s|supports|2026-04-04
+- Vast is building the first commercial space station with Haven-1 launching 2027 funded by Jed McCaleb 1B personal commitment and targeting artificial gravity stations by the 2030s|supports|2026-04-04
 - Anchor customer uncertainty is now the binding constraint for commercial station programs not technical capability or launch costs|related|2026-04-07
 - Commercial space station market has stratified into three tiers by development phase with manufacturing-ready programs holding structural advantage over design-phase competitors|supports|2026-04-10
 - Commercial station capital concentrates in the strongest contender rather than diversifying across the sector when government anchor customer commitments are uncertain|supports|2026-04-10

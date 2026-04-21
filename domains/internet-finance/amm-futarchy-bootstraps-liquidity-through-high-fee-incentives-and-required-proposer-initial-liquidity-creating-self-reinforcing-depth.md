@@ -6,12 +6,12 @@ confidence: experimental
 source: "MetaDAO AMM proposal by joebuild, 2024-01-24"
 created: 2024-01-24
 related:
-- amm futarchy reduces state rent costs from 135 225 sol annually to near zero by replacing clob market pairs
-- high fee amms create lp incentive and manipulation deterrent simultaneously by making passive provision profitable and active trading expensive
+- amm-futarchy-reduces-state-rent-costs-from-135-225-sol-annually-to-near-zero-by-replacing-clob-market-pairs
+- high-fee-amms-create-lp-incentive-and-manipulation-deterrent-simultaneously-by-making-passive-provision-profitable-and-active-trading-expensive
 - Reclaimable OpenBook market rent reduces futarchy proposal friction because the ~4 SOL creation cost previously deterred marginal proposals
 reweave_edges:
-- amm futarchy reduces state rent costs from 135 225 sol annually to near zero by replacing clob market pairs|related|2026-04-04
-- high fee amms create lp incentive and manipulation deterrent simultaneously by making passive provision profitable and active trading expensive|related|2026-04-18
+- amm-futarchy-reduces-state-rent-costs-from-135-225-sol-annually-to-near-zero-by-replacing-clob-market-pairs|related|2026-04-04
+- high-fee-amms-create-lp-incentive-and-manipulation-deterrent-simultaneously-by-making-passive-provision-profitable-and-active-trading-expensive|related|2026-04-18
 - Reclaimable OpenBook market rent reduces futarchy proposal friction because the ~4 SOL creation cost previously deterred marginal proposals|related|2026-04-19
 ---
 

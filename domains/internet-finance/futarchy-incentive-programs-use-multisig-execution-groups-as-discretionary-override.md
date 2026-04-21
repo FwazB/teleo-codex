@@ -6,15 +6,15 @@ confidence: experimental
 source: Drift Futarchy proposal execution structure
 created: 2026-03-15
 supports:
-- "{'Drift': 'Futarchy Proposal - Welcome the Futarchs'}"
-- "Drift: Futarchy Proposal - Welcome the Futarchs"
+- "drift-futarchy-proposal-welcome-the-futarchs"
+- "drift-futarchy-proposal-welcome-the-futarchs"
 related:
-- futarchy proposer incentives require delayed vesting to prevent gaming
-- futarchy retroactive rewards bootstrap participation through endowment effect
+- futarchy-proposer-incentives-require-delayed-vesting-to-prevent-gaming
+- futarchy-retroactive-rewards-bootstrap-participation-through-endowment-effect
 reweave_edges:
-- "{'Drift': 'Futarchy Proposal - Welcome the Futarchs|supports|2026-04-18'}"
-- futarchy proposer incentives require delayed vesting to prevent gaming|related|2026-04-18
-- futarchy retroactive rewards bootstrap participation through endowment effect|related|2026-04-18
+- "drift-futarchy-proposal-welcome-the-futarchs|supports|2026-04-18'}"
+- futarchy-proposer-incentives-require-delayed-vesting-to-prevent-gaming|related|2026-04-18
+- futarchy-retroactive-rewards-bootstrap-participation-through-endowment-effect|related|2026-04-18
 - "Drift: Futarchy Proposal - Welcome the Futarchs|supports|2026-04-19"
 ---
 

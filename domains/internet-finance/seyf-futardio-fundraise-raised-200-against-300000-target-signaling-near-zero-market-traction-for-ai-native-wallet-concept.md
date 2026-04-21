@@ -13,10 +13,10 @@ challenged_by:
 secondary_domains:
   - mechanisms
 supports:
-- Etnl.io
+- etnlio
 - Seyf
 reweave_edges:
-- Etnl.io|supports|2026-04-18
+- etnlio|supports|2026-04-18
 - Seyf|supports|2026-04-19
 ---
 

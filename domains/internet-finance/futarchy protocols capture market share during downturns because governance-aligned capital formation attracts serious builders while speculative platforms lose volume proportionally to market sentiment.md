@@ -10,10 +10,10 @@ challenged_by:
 - Revenue correlated with broader market sentiment means sustained downturn could compress futarchy adoption alongside everything else
 related:
 - Futarchy governance scaling constraint is trader sophistication not launch volume because governance markets are only as good as the people trading them
-- Futarchy ICO capital inflows concentrate in final 24 hours creating massive acceleration into close
+- futarchy-ico-capital-inflows-concentrate-in-final-24-hours-creating-massive-acceleration-into-close
 reweave_edges:
 - Futarchy governance scaling constraint is trader sophistication not launch volume because governance markets are only as good as the people trading them|related|2026-04-19
-- Futarchy ICO capital inflows concentrate in final 24 hours creating massive acceleration into close|related|2026-04-19
+- futarchy-ico-capital-inflows-concentrate-in-final-24-hours-creating-massive-acceleration-into-close|related|2026-04-19
 ---
 
 # Futarchy protocols capture market share during downturns because governance-aligned capital formation attracts serious builders while speculative platforms lose volume proportionally to market sentiment

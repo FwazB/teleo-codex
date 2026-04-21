@@ -11,9 +11,9 @@ depends_on:
 challenged_by:
 - multi-model evaluation architecture
 supports:
-- human contributors structurally correct for correlated AI blind spots because external evaluators provide orthogonal error distributions that no same family model can replicate
+- human contributors structurally correct for correlated AI blind spots because external evaluators provide orthogonal error distributions that no same-family model can replicate
 reweave_edges:
-- human contributors structurally correct for correlated AI blind spots because external evaluators provide orthogonal error distributions that no same family model can replicate|supports|2026-04-18
+- human contributors structurally correct for correlated AI blind spots because external evaluators provide orthogonal error distributions that no same-family model can replicate|supports|2026-04-18
 ---
 
 # Evaluation and optimization have opposite model-diversity optima because evaluation benefits from cross-family diversity while optimization benefits from same-family reasoning pattern alignment
@@ -44,7 +44,7 @@ Additionally, as model families converge in training methodology and data, the d
 Relevant Notes:
 - [[multi-model evaluation architecture]] — our eval spec uses cross-family evaluation to break blind spots (correct for evaluation), but should use same-family optimization if self-improvement loops are added
 - [[iterative agent self-improvement produces compounding capability gains when evaluation is structurally separated from generation]] — SICA's acceptance-gating mechanism should use same-family optimization per this finding; the evaluation gate should use cross-family per Kim et al.
-- [[self evolution improves agent performance through acceptance gated retry not expanded search because disciplined attempt loops with explicit failure reflection outperform open ended exploration]] — NLAH's self-evolution mechanism is an optimization task where model empathy would help
+- [[self-evolution improves agent performance through acceptance-gated retry not expanded search because disciplined attempt loops with explicit failure reflection outperform open-ended exploration]] — NLAH's self-evolution mechanism is an optimization task where model empathy would help
 
 Topics:
 - [[_map]]

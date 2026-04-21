@@ -26,11 +26,11 @@ tracked_by: rio
 created: 2026-03-11
 source_archive: "inbox/archive/2026-03-03-futardio-launch-mycorealms.md"
 supports:
-- myco realms demonstrates futarchy governed physical infrastructure through 125k mushroom farm raise with market controlled capex deployment
+- myco-realms-demonstrates-futarchy-governed-physical-infrastructure-through-125k-mushroom-farm-raise-with-market-controlled-capex-deployment
 - "{'MycoRealms': 'Futardio ICO Launch'}"
 - "MycoRealms: Futardio ICO Launch"
 reweave_edges:
-- myco realms demonstrates futarchy governed physical infrastructure through 125k mushroom farm raise with market controlled capex deployment|supports|2026-04-18
+- myco-realms-demonstrates-futarchy-governed-physical-infrastructure-through-125k-mushroom-farm-raise-with-market-controlled-capex-deployment|supports|2026-04-18
 - "{'MycoRealms': 'Futardio ICO Launch|supports|2026-04-18'}"
 - "MycoRealms: Futardio ICO Launch|supports|2026-04-19"
 ---

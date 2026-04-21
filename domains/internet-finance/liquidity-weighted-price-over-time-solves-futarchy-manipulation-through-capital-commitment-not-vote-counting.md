@@ -6,11 +6,11 @@ confidence: experimental
 source: "MetaDAO AMM proposal CF9QUBS251FnNGZHLJ4WbB2CVRi5BtqJbCqMi47NX1PG, 2024-01-24"
 created: 2026-03-11
 related:
-- amm futarchy reduces state rent costs by 99 percent versus clob by eliminating orderbook storage requirements
-- liquidity weighted price over time solves futarchy manipulation through wash trading costs because high fees make price movement expensive
+- amm-futarchy-reduces-state-rent-costs-by-99-percent-versus-clob-by-eliminating-orderbook-storage-requirements
+- liquidity-weighted-price-over-time-solves-futarchy-manipulation-through-wash-trading-costs-because-high-fees-make-price-movement-expensive
 reweave_edges:
-- amm futarchy reduces state rent costs by 99 percent versus clob by eliminating orderbook storage requirements|related|2026-04-04
-- liquidity weighted price over time solves futarchy manipulation through wash trading costs because high fees make price movement expensive|related|2026-04-18
+- amm-futarchy-reduces-state-rent-costs-by-99-percent-versus-clob-by-eliminating-orderbook-storage-requirements|related|2026-04-04
+- liquidity-weighted-price-over-time-solves-futarchy-manipulation-through-wash-trading-costs-because-high-fees-make-price-movement-expensive|related|2026-04-18
 ---
 
 # Liquidity-weighted price over time solves futarchy manipulation through capital commitment not vote counting

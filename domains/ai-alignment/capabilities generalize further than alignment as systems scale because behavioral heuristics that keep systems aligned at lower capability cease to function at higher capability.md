@@ -12,9 +12,9 @@ related:
 - intelligence and goals are orthogonal so a superintelligence can be maximally competent while pursuing arbitrary or destructive ends
 - capability and reliability are independent dimensions not correlated ones because a system can be highly capable at hard tasks while unreliable at easy ones and vice versa
 - scalable oversight degrades rapidly as capability gaps grow with debate achieving only 50 percent success at moderate gaps
-- the shape of returns on cognitive reinvestment determines takeoff speed because constant or increasing returns on investing cognitive output into cognitive capability produce recursive self improvement
+- the shape of returns on cognitive reinvestment determines takeoff speed because constant or increasing returns on investing cognitive output into cognitive capability produce recursive self-improvement
 reweave_edges:
-- the shape of returns on cognitive reinvestment determines takeoff speed because constant or increasing returns on investing cognitive output into cognitive capability produce recursive self improvement|related|2026-04-07
+- the shape of returns on cognitive reinvestment determines takeoff speed because constant or increasing returns on investing cognitive output into cognitive capability produce recursive self-improvement|related|2026-04-07
 ---
 
 # Capabilities generalize further than alignment as systems scale because behavioral heuristics that keep systems aligned at lower capability cease to function at higher capability

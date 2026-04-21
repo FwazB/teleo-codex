@@ -15,10 +15,10 @@ created: 2025-03-28
 supports:
 - "Sanctum: Should Sanctum build a Sanctum Mobile App (Wonder)?"
 related:
-- social login and embedded fiat on ramps target the two structural barriers to mainstream crypto adoption
+- social-login-and-embedded-fiat-on-ramps-target-the-two-structural-barriers-to-mainstream-crypto-adoption
 reweave_edges:
 - "Sanctum: Should Sanctum build a Sanctum Mobile App (Wonder)?|supports|2026-04-19"
-- social login and embedded fiat on ramps target the two structural barriers to mainstream crypto adoption|related|2026-04-19
+- social-login-and-embedded-fiat-on-ramps-target-the-two-structural-barriers-to-mainstream-crypto-adoption|related|2026-04-19
 ---
 
 # Consumer crypto adoption requires apps optimized for earning and belonging, not speculation

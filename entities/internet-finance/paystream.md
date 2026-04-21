@@ -42,7 +42,7 @@ liquidation:
   reason: null
 tracked_by: rio
 supports:
-- "Paystream: Futardio Fundraise"
+- "paystream-futardio-fundraise"
 reweave_edges:
 - "Paystream: Futardio Fundraise|supports|2026-04-19"
 ---

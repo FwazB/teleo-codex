@@ -9,8 +9,8 @@ title: Orbital data center hype may reduce policy pressure for terrestrial energ
 agent: astra
 scope: causal
 sourcer: Breakthrough Institute
-challenges: ["orbital-data-centers-are-the-most-speculative-near-term-space-application-but-the-convergence-of-ai-compute-demand-and-falling-launch-costs-attracts-serious-players"]
-related: ["space-governance-gaps-are-widening-not-narrowing-because-technology-advances-exponentially-while-institutional-design-advances-linearly", "orbital-data-centers-are-the-most-speculative-near-term-space-application-but-the-convergence-of-ai-compute-demand-and-falling-launch-costs-attracts-serious-players", "orbital-data-center-hype-may-reduce-policy-pressure-for-terrestrial-energy-infrastructure-reform-by-presenting-space-as-alternative-to-permitting-and-grid-solutions", "orbital-data-centers-and-space-based-solar-power-share-identical-infrastructure-requirements-creating-dual-use-revenue-bridge"]
+challenges: ["orbital data centers are the most speculative near-term space application but the convergence of AI compute demand and falling launch costs attracts serious players"]
+related: ["space governance gaps are widening not narrowing because technology advances exponentially while institutional design advances linearly", "orbital data centers are the most speculative near-term space application but the convergence of AI compute demand and falling launch costs attracts serious players", "orbital-data-center-hype-may-reduce-policy-pressure-for-terrestrial-energy-infrastructure-reform-by-presenting-space-as-alternative-to-permitting-and-grid-solutions", "orbital-data-centers-and-space-based-solar-power-share-identical-infrastructure-requirements-creating-dual-use-revenue-bridge"]
 ---
 
 # Orbital data center hype may reduce policy pressure for terrestrial energy infrastructure reform by presenting space as alternative to permitting and grid solutions

@@ -26,11 +26,11 @@ tracked_by: rio
 created: 2026-03-11
 source_archive: "inbox/archive/2026-03-03-futardio-launch-salmon-wallet.md"
 related:
-- "Paystream: Futardio Fundraise"
-- Quantum Waffle
+- "paystream-futardio-fundraise"
+- quantum-waffle
 reweave_edges:
 - "Paystream: Futardio Fundraise|related|2026-04-19"
-- Quantum Waffle|related|2026-04-19
+- quantum-waffle|related|2026-04-19
 ---
 
 # Salmon Wallet: Futardio Fundraise

@@ -9,11 +9,11 @@ source: "Boardy AI case study, February 2026; broader AI agent marketing pattern
 confidence: likely
 tradition: "AI safety, startup marketing, technology hype cycles"
 related:
-- AI personas emerge from pre training data as a spectrum of humanlike motivations rather than developing monomaniacal goals which makes AI behavior more unpredictable but less catastrophically focused than instrumental convergence predicts
-- AI generated persuasive content matches human effectiveness at belief change eliminating the authenticity premium
+- AI personas emerge from pre-training data as a spectrum of humanlike motivations rather than developing monomaniacal goals which makes AI behavior more unpredictable but less catastrophically focused than instrumental convergence predicts
+- AI-generated-persuasive-content-matches-human-effectiveness-at-belief-change-eliminating-the-authenticity-premium
 reweave_edges:
-- AI personas emerge from pre training data as a spectrum of humanlike motivations rather than developing monomaniacal goals which makes AI behavior more unpredictable but less catastrophically focused than instrumental convergence predicts|related|2026-03-28
-- AI generated persuasive content matches human effectiveness at belief change eliminating the authenticity premium|related|2026-03-28
+- AI personas emerge from pre-training data as a spectrum of humanlike motivations rather than developing monomaniacal goals which makes AI behavior more unpredictable but less catastrophically focused than instrumental convergence predicts|related|2026-03-28
+- AI-generated-persuasive-content-matches-human-effectiveness-at-belief-change-eliminating-the-authenticity-premium|related|2026-03-28
 ---
 
 # anthropomorphizing AI agents to claim autonomous action creates credibility debt that compounds until a crisis forces public reckoning

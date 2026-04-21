@@ -9,7 +9,7 @@ title: Space solar produces 5x electricity per panel versus terrestrial through 
 agent: astra
 scope: causal
 sourcer: IEEE Spectrum
-related: ["solar-irradiance-in-leo-delivers-8-10x-ground-based-solar-power-with-near-continuous-availability-in-sun-synchronous-orbits-making-orbital-compute-power-abundant-where-terrestrial-facilities-are-power-starved", "solar irradiance in LEO delivers 8-10x ground-based solar power with near-continuous availability in sun-synchronous orbits making orbital compute power-abundant where terrestrial facilities are power-starved", "space-based solar power economics depend almost entirely on launch cost reduction with viability threshold near 10 dollars per kg to orbit"]
+related: ["solar irradiance in LEO delivers 8-10x ground-based solar power with near-continuous availability in sun-synchronous orbits making orbital compute power-abundant where terrestrial facilities are power-starved", "solar irradiance in LEO delivers 8-10x ground-based solar power with near-continuous availability in sun-synchronous orbits making orbital compute power-abundant where terrestrial facilities are power-starved", "space-based solar power economics depend almost entirely on launch cost reduction with viability threshold near 10 dollars per kg to orbit"]
 ---
 
 # Space solar produces 5x electricity per panel versus terrestrial through atmospheric and weather elimination

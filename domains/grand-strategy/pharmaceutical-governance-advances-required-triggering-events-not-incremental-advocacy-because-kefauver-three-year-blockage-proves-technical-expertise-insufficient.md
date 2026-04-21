@@ -12,13 +12,13 @@ attribution:
     - handle: "leo"
       context: "FDA regulatory history 1906-1962, documented in congressional record and pharmaceutical regulatory scholarship"
 supports:
-- pharmaceutical governance advances required triggering events not incremental advocacy because kefauver three year blockage preceded thalidomide breakthrough
-- triggering event architecture requires three components infrastructure disaster champion as confirmed by pharmaceutical and arms control cases
-- triggering event architecture requires three components infrastructure disaster champion confirmed across pharmaceutical and arms control domains
+- pharmaceutical-governance-advances-required-triggering-events-not-incremental-advocacy-because-kefauver-three-year-blockage-preceded-thalidomide-breakthrough
+- triggering-event-architecture-requires-three-components-infrastructure-disaster-champion-as-confirmed-by-pharmaceutical-and-arms-control-cases
+- triggering-event-architecture-requires-three-components-infrastructure-disaster-champion-confirmed-across-pharmaceutical-and-arms-control-domains
 reweave_edges:
-- pharmaceutical governance advances required triggering events not incremental advocacy because kefauver three year blockage preceded thalidomide breakthrough|supports|2026-04-19
-- triggering event architecture requires three components infrastructure disaster champion as confirmed by pharmaceutical and arms control cases|supports|2026-04-20
-- triggering event architecture requires three components infrastructure disaster champion confirmed across pharmaceutical and arms control domains|supports|2026-04-20
+- pharmaceutical-governance-advances-required-triggering-events-not-incremental-advocacy-because-kefauver-three-year-blockage-preceded-thalidomide-breakthrough|supports|2026-04-19
+- triggering-event-architecture-requires-three-components-infrastructure-disaster-champion-as-confirmed-by-pharmaceutical-and-arms-control-cases|supports|2026-04-20
+- triggering-event-architecture-requires-three-components-infrastructure-disaster-champion-confirmed-across-pharmaceutical-and-arms-control-domains|supports|2026-04-20
 ---
 
 # Pharmaceutical governance advances required triggering events not incremental advocacy because Kefauver's three-year blockage proves technical expertise and political will are insufficient without disaster

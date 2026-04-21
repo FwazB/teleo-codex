@@ -12,10 +12,10 @@ sourcer: NPR
 related_claims: ["[[cftc-licensed-dcm-preemption-protects-centralized-prediction-markets-but-not-decentralized-governance-markets]]", "[[futarchy-based fundraising creates regulatory separation because there are no beneficial owners and investment decisions emerge from market forces not centralized control]]"]
 supports:
 - Trump Jr.'s dual investment in Kalshi and Polymarket creates a structural conflict of interest that undermines prediction market regulatory legitimacy regardless of legal merit
-- Truth Predict
+- truth-predict
 reweave_edges:
 - Trump Jr.'s dual investment in Kalshi and Polymarket creates a structural conflict of interest that undermines prediction market regulatory legitimacy regardless of legal merit|supports|2026-04-20
-- Truth Predict|supports|2026-04-20
+- truth-predict|supports|2026-04-20
 ---
 
 # Trump Jr. dual investment creates political legitimacy risk for prediction market preemption regardless of legal merit

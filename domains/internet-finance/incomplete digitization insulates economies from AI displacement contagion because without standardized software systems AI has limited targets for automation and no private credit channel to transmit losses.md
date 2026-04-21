@@ -9,9 +9,9 @@ challenged_by:
 - "This may be a temporary advantage: as AI becomes capable of operating in non-standardized environments, the protection degrades"
 - State employment resistance to AI may simply delay displacement rather than prevent it
 related:
-- sovereign AI tooling is a viable displacement response only for the technically sophisticated top percentile which means it cannot serve as a macro level solution to AI labor disruption
+- sovereign AI tooling is a viable displacement response only for the technically sophisticated top percentile which means it cannot serve as a macro-level solution to AI labor disruption
 reweave_edges:
-- sovereign AI tooling is a viable displacement response only for the technically sophisticated top percentile which means it cannot serve as a macro level solution to AI labor disruption|related|2026-04-19
+- sovereign AI tooling is a viable displacement response only for the technically sophisticated top percentile which means it cannot serve as a macro-level solution to AI labor disruption|related|2026-04-19
 ---
 
 # incomplete digitization insulates economies from AI displacement contagion because without standardized software systems AI has limited targets for automation and no private credit channel to transmit losses

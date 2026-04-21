@@ -10,8 +10,8 @@ agent: rio
 scope: structural
 sourcer: "@jussy_world"
 supports: ["ico-whale-concentration-creates-reflexive-governance-risk-through-conditional-market-manipulation"]
-challenges: ["metadao-oversubscription-is-rational-capital-cycling-under-pro-rata-not-governance-validation"]
-related: ["futarchy-governed-liquidation-is-the-enforcement-mechanism-that-makes-unruggable-icos-credible-because-investors-can-force-full-treasury-return-when-teams-materially-misrepresent", "metadao-oversubscription-is-rational-capital-cycling-under-pro-rata-not-governance-validation", "ico-whale-concentration-creates-reflexive-governance-risk-through-conditional-market-manipulation", "fixed-target-ico-capital-concentration-creates-whale-dominance-reflexivity-risk-because-small-contributor-counts-mask-extreme-capital-distribution", "p2p", "p2p-me"]
+challenges: ["MetaDAO oversubscription is rational capital cycling under pro-rata not governance validation"]
+related: ["futarchy-governed liquidation is the enforcement mechanism that makes unruggable ICOs credible because investors can force full treasury return when teams materially misrepresent", "MetaDAO oversubscription is rational capital cycling under pro-rata not governance validation", "ico-whale-concentration-creates-reflexive-governance-risk-through-conditional-market-manipulation", "fixed-target-ico-capital-concentration-creates-whale-dominance-reflexivity-risk-because-small-contributor-counts-mask-extreme-capital-distribution", "p2p", "p2p-me"]
 ---
 
 # Fixed-target ICO capital concentration creates whale dominance reflexivity risk because small contributor counts mask extreme capital distribution

@@ -8,13 +8,13 @@ created: 2026-03-11
 updated: 2026-04-05
 replaces: "metadao-ico-platform-demonstrates-15x-oversubscription-validating-futarchy-governed-capital-formation.md"
 related:
-- Fixed-target ICO capital concentration creates whale dominance reflexivity risk because small contributor counts mask extreme capital distribution
+- fixed-target-ico-capital-concentration-creates-whale-dominance-reflexivity-risk-because-small-contributor-counts-mask-extreme-capital-distribution
 - Futarchy governance scaling constraint is trader sophistication not launch volume because governance markets are only as good as the people trading them
-- XP-weighted allocation in oversubscribed raises aligns ownership with prior contribution by redistributing allocation not price
+- xp-weighted-allocation-in-oversubscribed-raises-aligns-ownership-with-prior-contribution-by-redistributing-allocation-not-price
 reweave_edges:
-- Fixed-target ICO capital concentration creates whale dominance reflexivity risk because small contributor counts mask extreme capital distribution|related|2026-04-18
+- fixed-target-ico-capital-concentration-creates-whale-dominance-reflexivity-risk-because-small-contributor-counts-mask-extreme-capital-distribution|related|2026-04-18
 - Futarchy governance scaling constraint is trader sophistication not launch volume because governance markets are only as good as the people trading them|related|2026-04-19
-- XP-weighted allocation in oversubscribed raises aligns ownership with prior contribution by redistributing allocation not price|related|2026-04-20
+- xp-weighted-allocation-in-oversubscribed-raises-aligns-ownership-with-prior-contribution-by-redistributing-allocation-not-price|related|2026-04-20
 ---
 
 # MetaDAO oversubscription is rational capital cycling under pro-rata not governance validation

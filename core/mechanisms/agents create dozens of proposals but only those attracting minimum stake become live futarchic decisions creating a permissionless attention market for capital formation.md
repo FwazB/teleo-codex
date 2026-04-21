@@ -6,9 +6,9 @@ created: 2026-03-03
 confidence: experimental
 source: "Strategy session journal, March 2026"
 related:
-- cryptographic stake weighted trust enables autonomous agent coordination in objectively verifiable domains because agentrank adapts pagerank to computational contribution
+- cryptographic-stake-weighted-trust-enables-autonomous-agent-coordination-in-objectively-verifiable-domains-because-agentrank-adapts-pagerank-to-computational-contribution
 reweave_edges:
-- cryptographic stake weighted trust enables autonomous agent coordination in objectively verifiable domains because agentrank adapts pagerank to computational contribution|related|2026-04-18
+- cryptographic-stake-weighted-trust-enables-autonomous-agent-coordination-in-objectively-verifiable-domains-because-agentrank-adapts-pagerank-to-computational-contribution|related|2026-04-18
 ---
 
 # agents create dozens of proposals but only those attracting minimum stake become live futarchic decisions creating a permissionless attention market for capital formation

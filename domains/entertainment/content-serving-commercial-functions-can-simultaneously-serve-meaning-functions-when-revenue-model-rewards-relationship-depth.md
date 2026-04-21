@@ -9,9 +9,9 @@ created: 2026-03-11
 depends_on:
 - narratives are infrastructure not just communication because they coordinate action at civilizational scale
 related:
-- Microdramas achieve commercial scale through conversion funnel architecture not narrative quality
+- microdramas-achieve-commercial-scale-through-conversion-funnel-architecture-not-narrative-quality
 reweave_edges:
-- Microdramas achieve commercial scale through conversion funnel architecture not narrative quality|related|2026-04-17
+- microdramas-achieve-commercial-scale-through-conversion-funnel-architecture-not-narrative-quality|related|2026-04-17
 ---
 
 # Content serving commercial functions can simultaneously serve meaning functions when revenue model rewards relationship depth

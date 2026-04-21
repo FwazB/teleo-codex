@@ -7,11 +7,11 @@ source: "Anthropic RSP v3.0 (Feb 24, 2026); TIME exclusive (Feb 25, 2026); Jared
 confidence: likely
 supports:
 - Anthropic
-- voluntary safety constraints without external enforcement are statements of intent not binding governance
+- voluntary-safety-constraints-without-external-enforcement-are-statements-of-intent-not-binding-governance
 - Corporate AI safety governance under government pressure operates as a three-track sequential stack where each track's structural ceiling necessitates the next track because voluntary ethics fails to competitive dynamics, litigation protects speech rights without compelling acceptance, and electoral investment faces the legislative ceiling
 reweave_edges:
 - Anthropic|supports|2026-03-28
-- voluntary safety constraints without external enforcement are statements of intent not binding governance|supports|2026-03-31
+- voluntary-safety-constraints-without-external-enforcement-are-statements-of-intent-not-binding-governance|supports|2026-03-31
 - Anthropic's internal resource allocation shows 6-8% safety-only headcount when dual-use research is excluded, revealing a material gap between public safety positioning and credible commitment|related|2026-04-09
 - Corporate AI safety governance under government pressure operates as a three-track sequential stack where each track's structural ceiling necessitates the next track because voluntary ethics fails to competitive dynamics, litigation protects speech rights without compelling acceptance, and electoral investment faces the legislative ceiling|supports|2026-04-20
 related:

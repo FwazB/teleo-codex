@@ -10,9 +10,9 @@ depends_on:
 - the epidemiological transition marks the shift from material scarcity to social disadvantage as the primary driver of health outcomes in developed nations
 - optimization for efficiency without regard for resilience creates systemic fragility because interconnected systems transmit and amplify local failures into cascading breakdowns
 related:
-- attractor post scarcity multiplanetary
+- attractor-post-scarcity-multiplanetary
 reweave_edges:
-- attractor post scarcity multiplanetary|related|2026-04-17
+- attractor-post-scarcity-multiplanetary|related|2026-04-17
 ---
 
 # Comfortable Stagnation is the most insidious negative civilizational attractor because material comfort sufficient to prevent mobilization masks accumulating existential vulnerabilities producing civilizational decay through contentment rather than crisis

@@ -9,9 +9,9 @@ depends_on:
 - creator and corporate media economies are zero-sum because total media time is stagnant and every marginal hour shifts between them
 - social video is already 25 percent of all video consumption and growing because dopamine-optimized formats match generational attention patterns
 related:
-- in game creators represent alternative distribution ecosystems outside traditional media and platform creator models
+- in-game-creators-represent-alternative-distribution-ecosystems-outside-traditional-media-and-platform-creator-models
 reweave_edges:
-- in game creators represent alternative distribution ecosystems outside traditional media and platform creator models|related|2026-04-04
+- in-game-creators-represent-alternative-distribution-ecosystems-outside-traditional-media-and-platform-creator-models|related|2026-04-04
 - Hollywood studios now negotiate deals on creator terms rather than studio terms because creators control distribution access and audience relationships that studios need|supports|2026-04-17
 supports:
 - Hollywood studios now negotiate deals on creator terms rather than studio terms because creators control distribution access and audience relationships that studios need

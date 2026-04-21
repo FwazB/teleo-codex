@@ -11,9 +11,9 @@ scope: structural
 sourcer: SpaceNews Staff
 related_claims: ["[[launch cost reduction is the keystone variable that unlocks every downstream space industry at specific price thresholds]]", "[[the space launch cost trajectory is a phase transition not a gradual decline analogous to sail-to-steam in maritime transport]]"]
 supports:
-- Space Pioneer
+- space-pioneer
 reweave_edges:
-- Space Pioneer|supports|2026-04-17
+- space-pioneer|supports|2026-04-17
 ---
 
 # Chinese commercial launch vehicles have failed on debut at higher rates than Chinese state launch, creating a meaningful gap between China's strategic space ambitions and commercial launch capability

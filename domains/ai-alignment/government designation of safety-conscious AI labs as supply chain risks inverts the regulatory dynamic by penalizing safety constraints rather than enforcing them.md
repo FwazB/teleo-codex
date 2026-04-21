@@ -13,12 +13,12 @@ related:
 reweave_edges:
 - AI investment concentration where 58 percent of funding flows to megarounds and two companies capture 14 percent of all global venture capital creates a structural oligopoly that alignment governance must account for|related|2026-03-28
 - UK AI Safety Institute|related|2026-03-28
-- government safety penalties invert regulatory incentives by blacklisting cautious actors|supports|2026-03-31
+- government-safety-penalties-invert-regulatory-incentives-by-blacklisting-cautious-actors|supports|2026-03-31
 - The legislative ceiling on military AI governance operates through statutory scope definition replicating contracting-level strategic interest inversion because any mandatory framework must either bind DoD (triggering national security opposition) or exempt DoD (preserving the legal mechanism gap)|related|2026-04-18
 - Strategic interest alignment determines whether national security framing enables or undermines mandatory governance — aligned interests enable mandatory mechanisms (space) while conflicting interests undermine voluntary constraints (AI military deployment)|related|2026-04-19
 - Corporate AI safety governance under government pressure operates as a three-track sequential stack where each track's structural ceiling necessitates the next track because voluntary ethics fails to competitive dynamics, litigation protects speech rights without compelling acceptance, and electoral investment faces the legislative ceiling|supports|2026-04-20
 supports:
-- government safety penalties invert regulatory incentives by blacklisting cautious actors
+- government-safety-penalties-invert-regulatory-incentives-by-blacklisting-cautious-actors
 - Corporate AI safety governance under government pressure operates as a three-track sequential stack where each track's structural ceiling necessitates the next track because voluntary ethics fails to competitive dynamics, litigation protects speech rights without compelling acceptance, and electoral investment faces the legislative ceiling
 ---
 

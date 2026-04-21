@@ -11,11 +11,11 @@ scope: structural
 sourcer: AIBM/Ipsos
 related_claims: ["prediction-market-regulatory-legitimacy-creates-both-opportunity-and-existential-risk-for-decision-markets.md", "cftc-licensed-dcm-preemption-protects-centralized-prediction-markets-but-not-decentralized-governance-markets.md", "futarchy-governance-markets-risk-regulatory-capture-by-anti-gambling-frameworks-because-the-event-betting-and-organizational-governance-use-cases-are-conflated-in-current-policy-discourse.md"]
 related:
-- Congressional insider trading legislation for prediction markets treats them as financial instruments not gambling strengthening DCM regulatory legitimacy
-- Prediction market social acceptability framing accelerates adoption by lowering stigma barrier compared to sports betting
+- congressional-insider-trading-legislation-for-prediction-markets-treats-them-as-financial-instruments-not-gambling-strengthening-dcm-regulatory-legitimacy
+- prediction-market-social-acceptability-framing-accelerates-adoption-by-lowering-stigma-barrier-compared-to-sports-betting
 reweave_edges:
-- Congressional insider trading legislation for prediction markets treats them as financial instruments not gambling strengthening DCM regulatory legitimacy|related|2026-04-18
-- Prediction market social acceptability framing accelerates adoption by lowering stigma barrier compared to sports betting|related|2026-04-19
+- congressional-insider-trading-legislation-for-prediction-markets-treats-them-as-financial-instruments-not-gambling-strengthening-dcm-regulatory-legitimacy|related|2026-04-18
+- prediction-market-social-acceptability-framing-accelerates-adoption-by-lowering-stigma-barrier-compared-to-sports-betting|related|2026-04-19
 - Prediction markets face political sustainability risk from gambling perception despite legal defensibility because 61% public classification as gambling creates durable legislative pressure that survives federal preemption victories|supports|2026-04-19
 supports:
 - Prediction markets face political sustainability risk from gambling perception despite legal defensibility because 61% public classification as gambling creates durable legislative pressure that survives federal preemption victories

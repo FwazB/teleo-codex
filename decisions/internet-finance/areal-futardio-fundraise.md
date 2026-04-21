@@ -16,13 +16,13 @@ tracked_by: rio
 created: 2026-03-24
 source_archive: "inbox/archive/2026-03-05-futardio-launch-areal-finance.md"
 related:
-- areal proposes unified rwa liquidity through index token aggregating yield across project tokens
-- areal targets smb rwa tokenization as underserved market versus equity and large financial instruments
+- areal-proposes-unified-rwa-liquidity-through-index-token-aggregating-yield-across-project-tokens
+- areal-targets-smb-rwa-tokenization-as-underserved-market-versus-equity-and-large-financial-instruments
 - "{'Cloak': 'Futardio ICO Launch'}"
 - "Cloak: Futardio ICO Launch"
 reweave_edges:
-- areal proposes unified rwa liquidity through index token aggregating yield across project tokens|related|2026-04-04
-- areal targets smb rwa tokenization as underserved market versus equity and large financial instruments|related|2026-04-04
+- areal-proposes-unified-rwa-liquidity-through-index-token-aggregating-yield-across-project-tokens|related|2026-04-04
+- areal-targets-smb-rwa-tokenization-as-underserved-market-versus-equity-and-large-financial-instruments|related|2026-04-04
 - "{'Cloak': 'Futardio ICO Launch|related|2026-04-17'}"
 - "{'Cloak': 'Futardio ICO Launch|related|2026-04-18'}"
 - "Cloak: Futardio ICO Launch|related|2026-04-19"

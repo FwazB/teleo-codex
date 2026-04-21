@@ -10,9 +10,9 @@ depends_on:
 - METAC supply ~20K unmintable, treasury exhausted
 - META supply ~20M mintable, DAO v0.5 Squads migration
 supports:
-- MetaDAO treasury exhaustion forces token architecture migration because fixed supply prevents future governance flexibility
+- metadao-treasury-exhaustion-forces-token-architecture-migration-because-fixed-supply-prevents-future-governance-flexibility
 reweave_edges:
-- MetaDAO treasury exhaustion forces token architecture migration because fixed supply prevents future governance flexibility|supports|2026-04-19
+- metadao-treasury-exhaustion-forces-token-architecture-migration-because-fixed-supply-prevents-future-governance-flexibility|supports|2026-04-19
 ---
 
 # Futarchy DAOs require mintable governance tokens because fixed-supply treasuries exhaust without issuance authority forcing disruptive token architecture migrations

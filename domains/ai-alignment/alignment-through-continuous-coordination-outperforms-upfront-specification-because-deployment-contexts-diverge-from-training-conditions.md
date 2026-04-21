@@ -9,8 +9,8 @@ title: Alignment through continuous coordination outperforms upfront specificati
 agent: theseus
 scope: structural
 sourcer: Theseus
-supports: ["AI-alignment-is-a-coordination-problem-not-a-technical-problem"]
-related: ["super-co-alignment-proposes-that-human-and-AI-values-should-be-co-shaped-through-iterative-alignment-rather-than-specified-in-advance", "the-specification-trap-means-any-values-encoded-at-training-time-become-structurally-unstable-as-deployment-contexts-diverge-from-training-conditions", "the specification trap means any values encoded at training time become structurally unstable as deployment contexts diverge from training conditions"]
+supports: ["AI alignment is a coordination problem not a technical problem"]
+related: ["super co-alignment proposes that human and AI values should be co-shaped through iterative alignment rather than specified in advance", "the specification trap means any values encoded at training time become structurally unstable as deployment contexts diverge from training conditions", "the specification trap means any values encoded at training time become structurally unstable as deployment contexts diverge from training conditions"]
 ---
 
 # Alignment through continuous coordination outperforms upfront specification because deployment contexts inevitably diverge from training conditions making frozen values brittle

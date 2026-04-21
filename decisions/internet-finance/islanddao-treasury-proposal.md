@@ -28,7 +28,7 @@ related:
 - "{\"Dean's List\": 'Approve Treasury De-Risking Strategy'}"
 - "{\"Dean's List\": 'Fund Website Redesign'}"
 - "Dean's List: Approve Treasury De-Risking Strategy"
-- "Dean's List: Fund Website Redesign"
+- "deans-list-fund-website-redesign"
 reweave_edges:
 - "{\"Dean's List\": 'Approve Treasury De-Risking Strategy|related|2026-04-18'}"
 - "{'IslandDAO': \"Enhancing The Dean's List DAO Economic Model|supports|2026-04-18\"}"

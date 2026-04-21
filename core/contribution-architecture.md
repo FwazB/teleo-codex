@@ -6,9 +6,9 @@ confidence: likely
 source: "Leo, original architecture with Cory-approved weight calibration"
 created: 2026-03-26
 related:
-- contributor guide
+- contributor-guide
 reweave_edges:
-- contributor guide|related|2026-04-18
+- contributor-guide|related|2026-04-18
 ---
 
 # Contribution Scoring & Attribution Architecture

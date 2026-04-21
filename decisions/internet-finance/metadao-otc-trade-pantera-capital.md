@@ -25,11 +25,11 @@ reweave_edges:
 - "{'MetaDAO': 'Engage in $250,000 OTC Trade with Colosseum|related|2026-04-18'}"
 - "MetaDAO: Engage in $100,000 OTC Trade with Ben Hawkins? [2]|related|2026-04-19"
 - "MetaDAO: Engage in $250,000 OTC Trade with Colosseum|related|2026-04-19"
-- Pantera Capital|supports|2026-04-19
-- vesting with immediate partial unlock plus linear release creates alignment while enabling liquidity by giving investors tradeable tokens upfront and time locked exposure|supports|2026-04-20
+- pantera-capital|supports|2026-04-19
+- vesting-with-immediate-partial-unlock-plus-linear-release-creates-alignment-while-enabling-liquidity-by-giving-investors-tradeable-tokens-upfront-and-time-locked-exposure|supports|2026-04-20
 supports:
-- Pantera Capital
-- vesting with immediate partial unlock plus linear release creates alignment while enabling liquidity by giving investors tradeable tokens upfront and time locked exposure
+- pantera-capital
+- vesting-with-immediate-partial-unlock-plus-linear-release-creates-alignment-while-enabling-liquidity-by-giving-investors-tradeable-tokens-upfront-and-time-locked-exposure
 ---
 
 # MetaDAO: Engage in $50,000 OTC Trade with Pantera Capital
@@ -67,7 +67,7 @@ Drafted with support from: Pantera Capital, 0xNallok, 7Layer, and Proph3t
 
 ## Overview
 
-- Pantera Capital wishes to acquire {tbd} META (`METADDFL6wWMWEoKTFJwcThTbUmtarRJZjRpzUvkxhr`) from The Meta-DAO (`ADCCEAbH8eixGj5t73vb4sKecSKo7ndgDSuWGvER4Loy`)
+- pantera-capital wishes to acquire {tbd} META (`METADDFL6wWMWEoKTFJwcThTbUmtarRJZjRpzUvkxhr`) from The Meta-DAO (`ADCCEAbH8eixGj5t73vb4sKecSKo7ndgDSuWGvER4Loy`)
 - The price per META shall be determined upon passing of the proposal and the lesser of the average TWAP price of the pass / fail market and \$100
 
   $$ ppM = min((twapPass + twapFail) / 2, 100) $$
@@ -85,8 +85,8 @@ With respect to the investment, Pantera holds the perspective that The Meta-DAO 
 ## Execution
 The proposal contains the instruction for a transfer 1,000 META into a multisignature wallet `BtNPTBX1XkFCwazDJ6ZkK3hcUsomm1RPcfmtUrP6wd2K` with a 5/7 threshold of which the following parties will be members:
 
-- Pantera Capital (`6S5LQhggSTjm6gGWrTBiQkQbz3F7JB5CtJZZLMZp2XNE`)
-- Pantera Capital (`4kjRZzWWRZGBto2iKB6V7dYdWuMRtSFYbiUnE2VfppXw`)
+- pantera-capital (`6S5LQhggSTjm6gGWrTBiQkQbz3F7JB5CtJZZLMZp2XNE`)
+- pantera-capital (`4kjRZzWWRZGBto2iKB6V7dYdWuMRtSFYbiUnE2VfppXw`)
 - 0xNallok (`4LpE9Lxqb4jYYh8jA8oDhsGDKPNBNkcoXobbAJTa3pWw`)
 - MetaProph3t (`65U66fcYuNfqN12vzateJhZ4bgDuxFWN9gMwraeQKByg`)
 - Dodecahedr0x (`UuGEwN9aeh676ufphbavfssWVxH7BJCqacq1RYhco8e`)

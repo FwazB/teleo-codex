@@ -23,9 +23,9 @@ related:
 reweave_edges:
 - "{'MetaDAO': 'Fund Futarchy Applications Research — Dr. Robin Hanson, George Mason University|related|2026-04-18'}"
 - "MetaDAO: Fund Futarchy Applications Research — Dr. Robin Hanson, George Mason University|related|2026-04-19"
-- Robin Hanson|supports|2026-04-19
+- robin-hanson|supports|2026-04-19
 supports:
-- Robin Hanson
+- robin-hanson
 ---
 
 # MetaDAO: Hire Robin Hanson as Advisor

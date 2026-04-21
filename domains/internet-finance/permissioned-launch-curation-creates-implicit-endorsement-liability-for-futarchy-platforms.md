@@ -12,7 +12,7 @@ attribution:
     - handle: "m3taversal"
       context: "@m3taversal via Telegram, responding to @jabranthelawyer and @metaproph3t Twitter discussion"
 related:
-- futarchy governed permissionless launches require brand separation to manage reputational liability because failed projects on a curated platform damage the platforms credibility
+- futarchy-governed permissionless launches require brand separation to manage reputational liability because failed projects on a curated platform damage the platforms credibility
 supports:
 - Permissioned launchpad curation creates implicit due diligence liability through intervention precedent because each curatorial decision becomes evidence of gatekeeper responsibility
 reweave_edges:

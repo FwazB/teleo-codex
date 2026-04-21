@@ -9,13 +9,13 @@ tradition: "futarchy, behavioral economics, market microstructure"
 related:
 - Is futarchy's low participation in uncontested decisions efficient disuse or a sign of structural adoption barriers?
 - Futarchy requires quantifiable exogenous KPIs as a deployment constraint because most DAO proposals lack measurable objectives
-- Futarchy governance overhead increases decision friction because every significant action requires conditional market consensus preventing fast pivots
-- Futarchy governance quality degrades on low-salience operational decisions because thin markets lack trader participation
+- futarchy-governance-overhead-increases-decision-friction-because-every-significant-action-requires-conditional-market-consensus-preventing-fast-pivots
+- futarchy-governance-quality-degrades-on-low-salience-operational-decisions-because-thin-markets-lack-trader-participation
 reweave_edges:
 - Is futarchy's low participation in uncontested decisions efficient disuse or a sign of structural adoption barriers?|related|2026-04-18
 - Futarchy requires quantifiable exogenous KPIs as a deployment constraint because most DAO proposals lack measurable objectives|related|2026-04-18
-- Futarchy governance overhead increases decision friction because every significant action requires conditional market consensus preventing fast pivots|related|2026-04-19
-- Futarchy governance quality degrades on low-salience operational decisions because thin markets lack trader participation|related|2026-04-19
+- futarchy-governance-overhead-increases-decision-friction-because-every-significant-action-requires-conditional-market-consensus-preventing-fast-pivots|related|2026-04-19
+- futarchy-governance-quality-degrades-on-low-salience-operational-decisions-because-thin-markets-lack-trader-participation|related|2026-04-19
 ---
 
 Futarchy faces three concrete adoption barriers that compound to limit participation: token price psychology, proposal creation difficulty, and liquidity requirements. These aren't theoretical concerns but observed friction in MetaDAO's implementation.

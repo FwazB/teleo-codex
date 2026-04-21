@@ -11,15 +11,15 @@ scope: structural
 sourcer: "@p2pdotfound"
 related_claims: ["[[fanchise management is a stack of increasing fan engagement from content extensions through co-creation and co-ownership]]"]
 supports:
-- Stablecoin payment networks create emergent remittance corridors as a network effect not as designed products
-- permissionless community expansion reduces market entry costs 100x through incentivized circles versus local teams
-- Permissionless country expansion accelerates through operational learning because each market launch compresses timeline and reduces capital requirements
-- permissionless geographic expansion achieves 100x cost reduction through community leader revenue share replacing local teams
+- stablecoin-payment-networks-create-emergent-remittance-corridors-as-a-network-effect-not-as-designed-products
+- permissionless-community-expansion-reduces-market-entry-costs-100x-through-incentivized-circles-versus-local-teams
+- permissionless-country-expansion-accelerates-through-operational-learning-because-each-market-launch-compresses-timeline-and-reduces-capital-requirements
+- permissionless-geographic-expansion-achieves-100x-cost-reduction-through-community-leader-revenue-share-replacing-local-teams
 reweave_edges:
-- Stablecoin payment networks create emergent remittance corridors as a network effect not as designed products|supports|2026-04-17
-- permissionless community expansion reduces market entry costs 100x through incentivized circles versus local teams|supports|2026-04-19
-- Permissionless country expansion accelerates through operational learning because each market launch compresses timeline and reduces capital requirements|supports|2026-04-19
-- permissionless geographic expansion achieves 100x cost reduction through community leader revenue share replacing local teams|supports|2026-04-19
+- stablecoin-payment-networks-create-emergent-remittance-corridors-as-a-network-effect-not-as-designed-products|supports|2026-04-17
+- permissionless-community-expansion-reduces-market-entry-costs-100x-through-incentivized-circles-versus-local-teams|supports|2026-04-19
+- permissionless-country-expansion-accelerates-through-operational-learning-because-each-market-launch-compresses-timeline-and-reduces-capital-requirements|supports|2026-04-19
+- permissionless-geographic-expansion-achieves-100x-cost-reduction-through-community-leader-revenue-share-replacing-local-teams|supports|2026-04-19
 ---
 
 # Permissionless operator networks scale geographic expansion quadratically by removing human bottlenecks from market entry

@@ -9,7 +9,7 @@ title: TeraWave optical ISL architecture creates an independent communications p
 agent: astra
 scope: structural
 sourcer: SpaceNews
-supports: ["orbital-data-centers-embedded-in-relay-networks-not-standalone-constellations", "blue-origin-cislunar-infrastructure-strategy-mirrors-aws-by-building-comprehensive-platform-layers-while-competitors-optimize-individual-services"]
+supports: ["orbital-data-centers-embedded-in-relay-networks-not-standalone-constellations", "Blue Origin cislunar infrastructure strategy mirrors AWS by building comprehensive platform layers while competitors optimize individual services"]
 related: ["orbital-data-centers-embedded-in-relay-networks-not-standalone-constellations", "blue-origin-project-sunrise-signals-spacex-blue-origin-duopoly-in-orbital-compute-through-vertical-integration", "orbital-compute-filings-are-regulatory-positioning-not-technical-readiness"]
 ---
 

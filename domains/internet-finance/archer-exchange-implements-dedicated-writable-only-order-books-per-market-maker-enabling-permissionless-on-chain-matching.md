@@ -6,10 +6,10 @@ confidence: experimental
 source: "Dhrumil (@mmdhrumil), Archer Exchange co-founder, X archive 2026-03-09"
 created: 2026-03-11
 supports:
-- Archer Exchange
+- archer-exchange
 - Dhrumil
 reweave_edges:
-- Archer Exchange|supports|2026-04-04
+- archer-exchange|supports|2026-04-04
 - Dhrumil|supports|2026-04-18
 ---
 
@@ -24,7 +24,7 @@ Dhrumil describes this as "fully on-chain matching" with "dedicated, writable-on
 The design was explicitly "inspired by observation that 'prop AMMs did extremely well'" — suggesting that giving market makers dedicated state control (similar to how proprietary AMM pools control their own liquidity) enables better performance than shared order book architectures.
 
 ## Evidence
-- Archer Exchange architecture: dedicated per-MM order books, on-chain matching, competitive quotes
+- archer-exchange architecture: dedicated per-MM order books, on-chain matching, competitive quotes
 - Design rationale: "prop AMMs did extremely well" observation driving architecture decisions
 - Positioning: infrastructure layer for Solana DeFi execution quality
 - Source: Direct statement from co-founder on architecture and design philosophy

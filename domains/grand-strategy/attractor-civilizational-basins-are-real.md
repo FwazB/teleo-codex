@@ -10,9 +10,9 @@ depends_on:
 - industries are need-satisfaction systems and the attractor state is the configuration that most efficiently satisfies underlying human needs given available technology
 - complex systems drive themselves to the critical state without external tuning because energy input and dissipation naturally select for the critical slope
 related:
-- attractor post scarcity multiplanetary
+- attractor-post-scarcity-multiplanetary
 reweave_edges:
-- attractor post scarcity multiplanetary|related|2026-04-17
+- attractor-post-scarcity-multiplanetary|related|2026-04-17
 ---
 
 # civilizational attractor states exist as macro-scale basins with the same formal properties as industry attractors but gated by coordination capacity rather than technology alone

@@ -26,8 +26,8 @@ key_metrics:
     proposal_length: "3 days"
 source_archive: "inbox/archive/2025-10-15-futardio-proposal-lets-get-futarded.md"
 related:
-- "Coal: Cut emissions by 50%?"
-- "COAL: Meta-PoW: The ORE Treasury Protocol"
+- "coal-cut-emissions-by-50"
+- "coal-meta-pow-the-ore-treasury-protocol"
 reweave_edges:
 - "Coal: Cut emissions by 50%?|related|2026-04-19"
 - "COAL: Meta-PoW: The ORE Treasury Protocol|related|2026-04-19"

@@ -6,7 +6,7 @@ confidence: experimental
 source: "Tubefilter, 'Creators are building their own streaming services via Vimeo Streaming', April 25, 2025; Sam Reich (Dropout CEO) statement"
 created: 2026-03-11
 depends_on:
-- creator-owned streaming infrastructure has reached commercial scale with $430M annual creator revenue across 13M subscribers
+- creator-owned-streaming-infrastructure-has-reached-commercial-scale-with-430M-annual-creator-revenue-across-13M-subscribers
 challenged_by:
 - Dropout is an unusually strong brand with exceptional subscriber loyalty — most creators cannot replicate this revenue mix
 supports:
@@ -45,7 +45,7 @@ Dropout's $80-90 ARPU (annual revenue per user) provides quantitative comparison
 ---
 
 Relevant Notes:
-- creator-owned streaming infrastructure has reached commercial scale with $430M annual creator revenue across 13M subscribers — context for the revenue model: owned infrastructure is now accessible to creators at Dropout's scale
+- creator-owned-streaming-infrastructure-has-reached-commercial-scale-with-430M-annual-creator-revenue-across-13M-subscribers — context for the revenue model: owned infrastructure is now accessible to creators at Dropout's scale
 - [[streaming churn may be permanently uneconomic because maintenance marketing consumes up to half of average revenue per user]] — the subscription model at Dropout appears to avoid the churn trap that afflicts corporate streaming, suggesting a structural difference in subscriber motivation
 - [[creator and corporate media economies are zero-sum because total media time is stagnant and every marginal hour shifts between them]] — Dropout's revenue mix evidences the economic reallocation from platform-mediated to creator-owned distribution
 - [[when profits disappear at one layer of a value chain they emerge at an adjacent layer through the conservation of attractive profits]] — value migrated from ad-supported platform distribution to direct subscription relationships

@@ -6,11 +6,11 @@ created: 2026-02-16
 confidence: proven
 source: "Understanding Markov Blankets: The Mathematics of Biological Organization"
 supports:
-- active inference operates at every scale of biological organization from cells to societies
-- nested markov blankets enable hierarchical organization where each level minimizes prediction error while participating in higher level dynamics
+- active-inference-operates-at-every-scale-of-biological-organization-from-cells-to-societies
+- nested-markov-blankets-enable-hierarchical-organization-where-each-level-minimizes-prediction-error-while-participating-in-higher-level-dynamics
 reweave_edges:
-- active inference operates at every scale of biological organization from cells to societies|supports|2026-04-04
-- nested markov blankets enable hierarchical organization where each level minimizes prediction error while participating in higher level dynamics|supports|2026-04-18
+- active-inference-operates-at-every-scale-of-biological-organization-from-cells-to-societies|supports|2026-04-04
+- nested-markov-blankets-enable-hierarchical-organization-where-each-level-minimizes-prediction-error-while-participating-in-higher-level-dynamics|supports|2026-04-18
 ---
 
 # Markov blankets enable complex systems to maintain identity while interacting with environment through nested statistical boundaries

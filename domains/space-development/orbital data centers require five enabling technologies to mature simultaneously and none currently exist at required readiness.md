@@ -9,15 +9,15 @@ depends_on:
 - space-based computing at datacenter scale is blocked by thermal physics because radiative cooling in vacuum requires surface areas that grow faster than compute density
 - Starship achieving routine operations at sub-100 dollars per kg is the single largest enabling condition for the entire space industrial economy
 challenges:
-- Starcloud is the first company to operate a datacenter grade GPU in orbit but faces an existential dependency on SpaceX for launches while SpaceX builds a competing million satellite constellation
+- Starcloud is the first company to operate a datacenter-grade GPU in orbit but faces an existential dependency on SpaceX for launches while SpaceX builds a competing million-satellite constellation
 reweave_edges:
-- Starcloud is the first company to operate a datacenter grade GPU in orbit but faces an existential dependency on SpaceX for launches while SpaceX builds a competing million satellite constellation|challenges|2026-04-04
-- orbital compute hardware cannot be serviced making every component either radiation hardened redundant or disposable with failed hardware becoming debris or requiring expensive deorbit|related|2026-04-04
-- Google Project Suncatcher|related|2026-04-11
+- Starcloud is the first company to operate a datacenter-grade GPU in orbit but faces an existential dependency on SpaceX for launches while SpaceX builds a competing million-satellite constellation|challenges|2026-04-04
+- orbital compute hardware cannot be serviced making every component either radiation-hardened redundant or disposable with failed hardware becoming debris or requiring expensive deorbit|related|2026-04-04
+- google-project-suncatcher|related|2026-04-11
 - Google's Project Suncatcher research identifies $200/kg launch cost as the enabling threshold for gigawatt-scale orbital AI compute constellations, validating the tier-specific model where constellation-scale ODC requires Starship-class economics while proof-of-concept operates on Falcon 9|supports|2026-04-11
 related:
-- orbital compute hardware cannot be serviced making every component either radiation hardened redundant or disposable with failed hardware becoming debris or requiring expensive deorbit
-- Google Project Suncatcher
+- orbital compute hardware cannot be serviced making every component either radiation-hardened redundant or disposable with failed hardware becoming debris or requiring expensive deorbit
+- google-project-suncatcher
 supports:
 - Google's Project Suncatcher research identifies $200/kg launch cost as the enabling threshold for gigawatt-scale orbital AI compute constellations, validating the tier-specific model where constellation-scale ODC requires Starship-class economics while proof-of-concept operates on Falcon 9
 ---
@@ -39,7 +39,7 @@ The viability of orbital data centers at commercially meaningful scale depends o
 The probability of all five maturing on compatible timelines is the product of their individual probabilities -- substantially lower than any single probability.
 
 ## Evidence
-- Google Project Suncatcher feasibility analysis (2035 cost-competitiveness projection)
+- google-project-suncatcher feasibility analysis (2035 cost-competitiveness projection)
 - Current TRL assessments across all five technology areas
 - Falcon 9 pricing at ~$2,720/kg vs required $100-200/kg
 

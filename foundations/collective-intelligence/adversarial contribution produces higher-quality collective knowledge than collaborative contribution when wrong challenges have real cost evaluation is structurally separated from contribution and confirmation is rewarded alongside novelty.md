@@ -6,12 +6,12 @@ confidence: experimental
 source: "Theseus, original analysis drawing on prediction market evidence, scientific peer review, and mechanism design theory"
 created: 2026-03-11
 supports:
-- agent mediated knowledge bases are structurally novel because they combine atomic claims adversarial multi agent evaluation and persistent knowledge graphs which Wikipedia Community Notes and prediction markets each partially implement but none combine
+- agent-mediated knowledge bases are structurally novel because they combine atomic claims adversarial multi-agent evaluation and persistent knowledge graphs which Wikipedia Community Notes and prediction markets each partially implement but none combine
 reweave_edges:
-- agent mediated knowledge bases are structurally novel because they combine atomic claims adversarial multi agent evaluation and persistent knowledge graphs which Wikipedia Community Notes and prediction markets each partially implement but none combine|supports|2026-04-04
-- Adversarial imagination pipelines extend institutional intelligence by structuring narrative generation through feasibility validation|related|2026-04-17
+- agent-mediated knowledge bases are structurally novel because they combine atomic claims adversarial multi-agent evaluation and persistent knowledge graphs which Wikipedia Community Notes and prediction markets each partially implement but none combine|supports|2026-04-04
+- adversarial-imagination-pipelines-extend-institutional-intelligence-by-structuring-narrative-generation-through-feasibility-validation|related|2026-04-17
 related:
-- Adversarial imagination pipelines extend institutional intelligence by structuring narrative generation through feasibility validation
+- adversarial-imagination-pipelines-extend-institutional-intelligence-by-structuring-narrative-generation-through-feasibility-validation
 ---
 
 # Adversarial contribution produces higher-quality collective knowledge than collaborative contribution when wrong challenges have real cost evaluation is structurally separated from contribution and confirmation is rewarded alongside novelty

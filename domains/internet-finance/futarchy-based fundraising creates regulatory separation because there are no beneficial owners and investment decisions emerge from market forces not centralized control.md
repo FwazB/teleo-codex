@@ -6,9 +6,9 @@ created: 2026-02-28
 confidence: experimental
 source: "LivingIP Master Plan"
 related:
-- governance first capital second sequencing prevents token capture of protocol development because early capital injection selects for financialized governance participants
+- governance-first-capital-second-sequencing-prevents-token-capture-of-protocol-development-because-early-capital-injection-selects-for-financialized-governance-participants
 reweave_edges:
-- governance first capital second sequencing prevents token capture of protocol development because early capital injection selects for financialized governance participants|related|2026-04-18
+- governance-first-capital-second-sequencing-prevents-token-capture-of-protocol-development-because-early-capital-injection-selects-for-financialized-governance-participants|related|2026-04-18
 ---
 
 # futarchy-based fundraising creates regulatory separation because there are no beneficial owners and investment decisions emerge from market forces not centralized control

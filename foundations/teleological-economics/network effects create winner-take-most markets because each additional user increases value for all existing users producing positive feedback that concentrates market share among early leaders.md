@@ -6,9 +6,9 @@ confidence: proven
 source: "Katz & Shapiro (1985); Arthur, Increasing Returns (1994); Shapiro & Varian, Information Rules (1999); Parker, Van Alstyne & Choudary, Platform Revolution (2016)"
 created: 2026-03-07
 supports:
-- platform economics creates winner take most markets through cross side network effects where the platform that reaches critical mass on any side locks in the entire ecosystem because multi sided markets tip faster than single sided ones
+- platform economics creates winner-take-most markets through cross-side network effects where the platform that reaches critical mass on any side locks in the entire ecosystem because multi-sided markets tip faster than single-sided ones
 reweave_edges:
-- platform economics creates winner take most markets through cross side network effects where the platform that reaches critical mass on any side locks in the entire ecosystem because multi sided markets tip faster than single sided ones|supports|2026-04-19
+- platform economics creates winner-take-most markets through cross-side network effects where the platform that reaches critical mass on any side locks in the entire ecosystem because multi-sided markets tip faster than single-sided ones|supports|2026-04-19
 ---
 
 # network effects create winner-take-most markets because each additional user increases value for all existing users producing positive feedback that concentrates market share among early leaders

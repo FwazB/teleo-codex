@@ -12,11 +12,11 @@ depends_on:
 supports:
 - "Solomon: DP-00001 — Treasury Subcommittee and Legal Budget"
 related:
-- solana defi will overtake hyperliquid within two years through composability advantage compounding
+- solana-defi-will-overtake-hyperliquid-within-two-years-through-composability-advantage-compounding
 - "Solomon: Futardio ICO Launch"
 - "Solomon: DP-00002 — SOLO Acquisition and Restricted Incentives Reserve"
 reweave_edges:
-- solana defi will overtake hyperliquid within two years through composability advantage compounding|related|2026-04-19
+- solana-defi-will-overtake-hyperliquid-within-two-years-through-composability-advantage-compounding|related|2026-04-19
 - "Solomon: Futardio ICO Launch|related|2026-04-19"
 - "Solomon: DP-00002 — SOLO Acquisition and Restricted Incentives Reserve|related|2026-04-19"
 - "Solomon: DP-00001 — Treasury Subcommittee and Legal Budget|supports|2026-04-19"

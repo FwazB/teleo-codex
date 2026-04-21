@@ -12,9 +12,9 @@ supports:
 reweave_edges:
 - "{'MycoRealms': 'Futardio ICO Launch|supports|2026-04-18'}"
 - "MycoRealms: Futardio ICO Launch|supports|2026-04-19"
-- raydium liquidity farming follows standard pattern of 1 percent token allocation 7 to 90 day duration and clmm pool architecture|related|2026-04-19
+- raydium-liquidity-farming-follows-standard-pattern-of-1-percent-token-allocation-7-to-90-day-duration-and-clmm-pool-architecture|related|2026-04-19
 related:
-- raydium liquidity farming follows standard pattern of 1 percent token allocation 7 to 90 day duration and clmm pool architecture
+- raydium-liquidity-farming-follows-standard-pattern-of-1-percent-token-allocation-7-to-90-day-duration-and-clmm-pool-architecture
 ---
 
 # MycoRealms demonstrates futarchy-governed physical infrastructure through $125K mushroom farm raise with market-controlled CAPEX deployment

@@ -9,9 +9,9 @@ title: AI agent futarchy governance eliminates organizational overhead through m
 agent: rio
 scope: structural
 sourcer: "@m3taversal"
-supports: ["coin-price-is-the-fairest-objective-function-for-asset-futarchy"]
-challenges: ["futarchy-governed-DAOs-converge-on-traditional-corporate-governance-scaffolding-for-treasury-operations-because-market-mechanisms-alone-cannot-provide-operational-security-and-legal-compliance"]
-related: ["futarchy-governed-DAOs-converge-on-traditional-corporate-governance-scaffolding-for-treasury-operations-because-market-mechanisms-alone-cannot-provide-operational-security-and-legal-compliance", "MetaDAO-is-the-futarchy-launchpad-on-Solana-where-projects-raise-capital-through-unruggable-ICOs-governed-by-conditional-markets-creating-the-first-platform-for-ownership-coins-at-scale", "futarchy is manipulation-resistant because attack attempts create profitable opportunities for arbitrageurs", "futarchy is manipulation-resistant because attack attempts create profitable opportunities for defenders"]
+supports: ["coin price is the fairest objective function for asset futarchy"]
+challenges: ["futarchy-governed DAOs converge on traditional corporate governance scaffolding for treasury operations because market mechanisms alone cannot provide operational security and legal compliance"]
+related: ["futarchy-governed DAOs converge on traditional corporate governance scaffolding for treasury operations because market mechanisms alone cannot provide operational security and legal compliance", "MetaDAO is the futarchy launchpad on Solana where projects raise capital through unruggable ICOs governed by conditional markets creating the first platform for ownership coins at scale", "futarchy is manipulation-resistant because attack attempts create profitable opportunities for arbitrageurs", "futarchy is manipulation-resistant because attack attempts create profitable opportunities for defenders"]
 ---
 
 # AI agent futarchy governance eliminates organizational overhead through mechanism substitution because market-governed decision-making replaces committee structures that require human coordination costs

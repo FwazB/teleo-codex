@@ -44,5 +44,5 @@ Relevant Notes:
 - [[collective superintelligence is the alternative to monolithic AI controlled by a few]] — alignment implication: distributed architectures match the structure of Agora
 
 Topics:
-- [[ai-alignment/_map]]
+- [[_map]]
 - [[foundations/collective-intelligence/_map]]

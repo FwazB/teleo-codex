@@ -7,13 +7,13 @@ source: "Architectural Investing, Ch. Dark Side of Specialization; Harari (Sapie
 confidence: likely
 created: 2026-02-28
 related:
-- family caregiving functions as poverty transmission mechanism forcing debt savings depletion and food insecurity on working age population
+- family-caregiving-functions-as-poverty-transmission-mechanism-forcing-debt-savings-depletion-and-food-insecurity-on-working-age-population
 - after a threshold of material development relative deprivation replaces absolute deprivation as the primary driver of health outcomes
-- unpaid family caregiving provides 870 billion annually representing 16 percent of total us health economy invisible to policy models
+- unpaid-family-caregiving-provides-870-billion-annually-representing-16-percent-of-total-us-health-economy-invisible-to-policy-models
 reweave_edges:
-- family caregiving functions as poverty transmission mechanism forcing debt savings depletion and food insecurity on working age population|related|2026-03-28
+- family-caregiving-functions-as-poverty-transmission-mechanism-forcing-debt-savings-depletion-and-food-insecurity-on-working-age-population|related|2026-03-28
 - after a threshold of material development relative deprivation replaces absolute deprivation as the primary driver of health outcomes|related|2026-04-17
-- unpaid family caregiving provides 870 billion annually representing 16 percent of total us health economy invisible to policy models|related|2026-04-17
+- unpaid-family-caregiving-provides-870-billion-annually-representing-16-percent-of-total-us-health-economy-invisible-to-policy-models|related|2026-04-17
 ---
 
 # modernization dismantles family and community structures replacing them with market and state relationships that increase individual freedom but erode psychosocial foundations of wellbeing

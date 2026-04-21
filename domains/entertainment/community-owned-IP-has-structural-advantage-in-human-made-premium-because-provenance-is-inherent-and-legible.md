@@ -76,7 +76,7 @@ The Warner-Paramount merger crystallizes legacy media into three corporate entit
 ---
 
 Relevant Notes:
-- [[human-made is becoming a premium label analogous to organic as AI-generated content becomes dominant]]
+- [[human-made-is-becoming-a-premium-label-analogous-to-organic-as-AI-generated-content-becomes-dominant]]
 - [[the media attractor state is community-filtered IP with AI-collapsed production costs where content becomes a loss leader for the scarce complements of fandom community and ownership]]
 - [[entertainment IP should be treated as a multi-sided platform that enables fan creation rather than a unidirectional broadcast asset]]
 - [[progressive validation through community building reduces development risk by proving audience demand before production investment]]

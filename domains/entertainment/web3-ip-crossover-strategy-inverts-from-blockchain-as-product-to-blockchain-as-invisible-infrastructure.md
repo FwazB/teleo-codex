@@ -11,12 +11,12 @@ scope: structural
 sourcer: CoinDesk
 related_claims: ["[[community-owned-IP-has-structural-advantage-in-human-made-premium-because-provenance-is-inherent-and-legible]]", "[[entertainment IP should be treated as a multi-sided platform that enables fan creation rather than a unidirectional broadcast asset]]", "[[fanchise management is a stack of increasing fan engagement from content extensions through co-creation and co-ownership]]"]
 supports:
-- Hiding blockchain infrastructure beneath mainstream presentation enables Web3 projects to access traditional distribution channels
-- Pudgy Penguins inverts Web3 IP strategy by prioritizing mainstream distribution before community building
+- hiding-blockchain-infrastructure-beneath-mainstream-presentation-enables-web3-projects-to-access-traditional-distribution-channels
+- pudgy-penguins-inverts-web3-ip-strategy-by-prioritizing-mainstream-distribution-before-community-building
 - Web3 gaming projects can achieve mainstream user acquisition without retention when brand strength precedes product-market fit
 reweave_edges:
-- Hiding blockchain infrastructure beneath mainstream presentation enables Web3 projects to access traditional distribution channels|supports|2026-04-17
-- Pudgy Penguins inverts Web3 IP strategy by prioritizing mainstream distribution before community building|supports|2026-04-17
+- hiding-blockchain-infrastructure-beneath-mainstream-presentation-enables-web3-projects-to-access-traditional-distribution-channels|supports|2026-04-17
+- pudgy-penguins-inverts-web3-ip-strategy-by-prioritizing-mainstream-distribution-before-community-building|supports|2026-04-17
 - Web3 gaming projects can achieve mainstream user acquisition without retention when brand strength precedes product-market fit|supports|2026-04-17
 ---
 

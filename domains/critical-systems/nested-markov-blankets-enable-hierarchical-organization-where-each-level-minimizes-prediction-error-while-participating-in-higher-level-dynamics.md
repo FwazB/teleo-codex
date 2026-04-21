@@ -31,10 +31,10 @@ This architecture has direct implications for artificial systems: multi-agent AI
 ---
 
 Relevant Notes:
-- [[markov-blankets-enable-complex-systems-to-maintain-identity-while-interacting-with-environment-through-nested-statistical-boundaries]]
+- [[Markov blankets enable complex systems to maintain identity while interacting with environment through nested statistical boundaries]]
 - [[living-agents-mirror-biological-markov-blanket-organization]]
-- [[emergence-is-the-fundamental-pattern-of-intelligence-from-ant-colonies-to-brains-to-civilizations]]
+- [[emergence is the fundamental pattern of intelligence from ant colonies to brains to civilizations]]
 
 Topics:
-- [[critical-systems/_map]]
-- [[collective-intelligence/_map]]
+- [[_map]]
+- [[_map]]

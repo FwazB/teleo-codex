@@ -7,10 +7,10 @@ source: "Heavey, Futarchy as Trustless Joint Ownership (2024)"
 confidence: likely
 tradition: "futarchy, mechanism design, DAO governance"
 related:
-- Ownership coins require dual-mechanism architecture because futarchy governance provides downside protection while legal wrappers provide upside claims
+- ownership-coins-require-dual-mechanism-architecture-because-futarchy-governance-provides-downside-protection-while-legal-wrappers-provide-upside-claims
 - Ownership coins solve minority investor protection through conditional market forced buyouts not governance quality
 reweave_edges:
-- Ownership coins require dual-mechanism architecture because futarchy governance provides downside protection while legal wrappers provide upside claims|related|2026-04-19
+- ownership-coins-require-dual-mechanism-architecture-because-futarchy-governance-provides-downside-protection-while-legal-wrappers-provide-upside-claims|related|2026-04-19
 - Ownership coins solve minority investor protection through conditional market forced buyouts not governance quality|related|2026-04-19
 ---
 

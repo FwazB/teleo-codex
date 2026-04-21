@@ -7,9 +7,9 @@ created: 2026-03-02
 confidence: likely
 source: "Arrow's impossibility theorem; value pluralism (Isaiah Berlin); LivingIP design principles"
 supports:
-- pluralistic ai alignment through multiple systems preserves value diversity better than forced consensus
+- pluralistic-ai-alignment-through-multiple-systems-preserves-value-diversity-better-than-forced-consensus
 reweave_edges:
-- pluralistic ai alignment through multiple systems preserves value diversity better than forced consensus|supports|2026-03-28
+- pluralistic-ai-alignment-through-multiple-systems-preserves-value-diversity-better-than-forced-consensus|supports|2026-03-28
 ---
 
 # some disagreements are permanently irreducible because they stem from genuine value differences not information gaps and systems must map rather than eliminate them

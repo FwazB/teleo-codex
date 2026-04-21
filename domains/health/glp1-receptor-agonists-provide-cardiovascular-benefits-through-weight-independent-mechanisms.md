@@ -13,9 +13,9 @@ related_claims: ["[[GLP-1 receptor agonists are the largest therapeutic category
 supports:
 - GLP-1 receptor agonism provides weight-independent cardioprotective benefits in HFpEF through attenuated cardiac fibrosis and reverse lipid transport
 related:
-- acc 2025 distinguishes glp1 symptom improvement from mortality reduction in hfpef
+- acc-2025-distinguishes-glp1-symptom-improvement-from-mortality-reduction-in-hfpef
 reweave_edges:
-- acc 2025 distinguishes glp1 symptom improvement from mortality reduction in hfpef|related|2026-04-12
+- acc-2025-distinguishes-glp1-symptom-improvement-from-mortality-reduction-in-hfpef|related|2026-04-12
 - GLP-1 receptor agonism provides weight-independent cardioprotective benefits in HFpEF through attenuated cardiac fibrosis and reverse lipid transport|supports|2026-04-12
 ---
 

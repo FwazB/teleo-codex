@@ -10,10 +10,10 @@ depends_on:
 - "DAS NYC keynote (March 25 2026): 'The Token Problem and Proposed Solutions'"
 - "Standard token launch practice: 12-36 month cliff + linear unlock vesting schedules"
 related:
-- Institutional holder redemption windows signal conviction through revealed preference not lockup duration
+- institutional-holder-redemption-windows-signal-conviction-through-revealed-preference-not-lockup-duration
 - Token vesting against volume milestones solves the country lead coordination problem by aligning incentives with the regulatory operational and execution risk of launching new markets
 reweave_edges:
-- Institutional holder redemption windows signal conviction through revealed preference not lockup duration|related|2026-04-19
+- institutional-holder-redemption-windows-signal-conviction-through-revealed-preference-not-lockup-duration|related|2026-04-19
 - Token vesting against volume milestones solves the country lead coordination problem by aligning incentives with the regulatory operational and execution risk of launching new markets|related|2026-04-20
 ---
 

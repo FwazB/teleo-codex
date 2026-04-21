@@ -6,9 +6,9 @@ confidence: proven
 source: "Simio / WinterSim 2018, Resource Scheduling in Non-Stationary Service Systems"
 created: 2026-03-11
 supports:
-- time varying arrival rates require dynamic staffing not constant max workers
+- time-varying-arrival-rates-require-dynamic-staffing-not-constant-max-workers
 reweave_edges:
-- time varying arrival rates require dynamic staffing not constant max workers|supports|2026-04-20
+- time-varying-arrival-rates-require-dynamic-staffing-not-constant-max-workers|supports|2026-04-20
 ---
 
 # Non-stationary service systems require dynamic worker allocation because fixed staffing wastes capacity during low demand and creates bottlenecks during peaks

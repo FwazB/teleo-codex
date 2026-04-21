@@ -11,9 +11,9 @@ scope: structural
 sourcer: futard.io
 related_claims: ["MetaDAO empirical results show smaller participants gaining influence through futarchy", "[[futarchy-governed-meme-coins-attract-speculative-capital-at-scale]]", "[[futardio-cult-raised-11-4-million-in-one-day-through-futarchy-governed-meme-coin-launch]]"]
 related:
-- Futarchy ICO capital inflows concentrate in final 24 hours creating massive acceleration into close
+- futarchy-ico-capital-inflows-concentrate-in-final-24-hours-creating-massive-acceleration-into-close
 reweave_edges:
-- Futarchy ICO capital inflows concentrate in final 24 hours creating massive acceleration into close|related|2026-04-19
+- futarchy-ico-capital-inflows-concentrate-in-final-24-hours-creating-massive-acceleration-into-close|related|2026-04-19
 ---
 
 # Futardio platform shows bimodal launch distribution where most projects refund but viral community-resonant projects raise 100x+ targets, indicating futarchy selects for community signal rather than team credentials

@@ -11,12 +11,12 @@ scope: structural
 sourcer: a16z crypto
 related_claims: ["[[community-owned-IP-has-structural-advantage-in-human-made-premium-because-provenance-is-inherent-and-legible]]", "[[fanchise management is a stack of increasing fan engagement from content extensions through co-creation and co-ownership]]"]
 related:
-- Community-owned IP is community-branded but not community-governed in flagship Web3 projects
-- External showrunner partnerships complicate community IP editorial authority by splitting creative control between founding team and studio professionals
+- community-owned-ip-is-community-branded-but-not-community-governed-in-flagship-web3-projects
+- external-showrunner-partnerships-complicate-community-ip-editorial-authority-by-splitting-creative-control-between-founding-team-and-studio-professionals
 - NFT holder royalties from IP licensing create permanent financial skin-in-the-game that aligns holder interests with IP quality without requiring governance participation
 reweave_edges:
-- Community-owned IP is community-branded but not community-governed in flagship Web3 projects|related|2026-04-17
-- External showrunner partnerships complicate community IP editorial authority by splitting creative control between founding team and studio professionals|related|2026-04-17
+- community-owned-ip-is-community-branded-but-not-community-governed-in-flagship-web3-projects|related|2026-04-17
+- external-showrunner-partnerships-complicate-community-ip-editorial-authority-by-splitting-creative-control-between-founding-team-and-studio-professionals|related|2026-04-17
 - NFT holder royalties from IP licensing create permanent financial skin-in-the-game that aligns holder interests with IP quality without requiring governance participation|related|2026-04-17
 ---
 

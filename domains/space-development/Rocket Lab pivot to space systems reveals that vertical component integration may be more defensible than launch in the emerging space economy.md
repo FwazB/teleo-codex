@@ -8,11 +8,11 @@ created: 2026-03-20
 challenged_by:
 - $38.6B market cap at ~48x forward revenue may price in success before Neutron proves viable
 related:
-- spacetech series a funding gap is the structural bottleneck because specialized vcs concentrate at seed while generalists lack domain expertise for hardware companies
-- singapore national space agency signals that small states with existing precision manufacturing and ai capabilities can enter space through downstream niches without launch capability
+- spacetech-series-a-funding-gap-is-the-structural-bottleneck-because-specialized-vcs-concentrate-at-seed-while-generalists-lack-domain-expertise-for-hardware-companies
+- singapore-national-space-agency-signals-that-small-states-with-existing-precision-manufacturing-and-ai-capabilities-can-enter-space-through-downstream-niches-without-launch-capability
 reweave_edges:
-- spacetech series a funding gap is the structural bottleneck because specialized vcs concentrate at seed while generalists lack domain expertise for hardware companies|related|2026-04-04
-- singapore national space agency signals that small states with existing precision manufacturing and ai capabilities can enter space through downstream niches without launch capability|related|2026-04-17
+- spacetech-series-a-funding-gap-is-the-structural-bottleneck-because-specialized-vcs-concentrate-at-seed-while-generalists-lack-domain-expertise-for-hardware-companies|related|2026-04-04
+- singapore-national-space-agency-signals-that-small-states-with-existing-precision-manufacturing-and-ai-capabilities-can-enter-space-through-downstream-niches-without-launch-capability|related|2026-04-17
 ---
 
 # Rocket Lab pivot to space systems reveals that vertical component integration may be more defensible than launch in the emerging space economy

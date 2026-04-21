@@ -7,11 +7,11 @@ source: "Corless, King, Shorten, Wirth (SIAM 2016) - AIMD Dynamics and Distribut
 created: 2026-03-11
 secondary_domains: [mechanisms, collective-intelligence]
 supports:
-- aimd congestion control generalizes to distributed resource allocation because queue dynamics are structurally identical across networks and compute pipelines
-- aimd scaling solves variable load expensive compute coordination without prediction
+- aimd-congestion-control-generalizes-to-distributed-resource-allocation-because-queue-dynamics-are-structurally-identical-across-networks-and-compute-pipelines
+- aimd-scaling-solves-variable-load-expensive-compute-coordination-without-prediction
 reweave_edges:
-- aimd congestion control generalizes to distributed resource allocation because queue dynamics are structurally identical across networks and compute pipelines|supports|2026-04-04
-- aimd scaling solves variable load expensive compute coordination without prediction|supports|2026-04-04
+- aimd-congestion-control-generalizes-to-distributed-resource-allocation-because-queue-dynamics-are-structurally-identical-across-networks-and-compute-pipelines|supports|2026-04-04
+- aimd-scaling-solves-variable-load-expensive-compute-coordination-without-prediction|supports|2026-04-04
 ---
 
 # AIMD converges to fair resource allocation without global coordination through local congestion signals

@@ -15,9 +15,9 @@ challenged_by:
 - Theoretical mechanism — Umia has not launched yet. No empirical evidence of quantum markets operating in production. MetaDAO has 2+ years of live data.
 - "Full reversion of non-winning markets may create perverse incentives: traders may avoid proposals likely to lose even if the information is valuable, reducing information quality on minority proposals."
 supports:
-- umia brings futarchy governance to ethereum creating the first direct cross chain competitor to metadaos solana implementation
+- umia-brings-futarchy-governance-to-ethereum-creating-the-first-direct-cross-chain-competitor-to-metadaos-solana-implementation
 reweave_edges:
-- umia brings futarchy governance to ethereum creating the first direct cross chain competitor to metadaos solana implementation|supports|2026-04-20
+- umia-brings-futarchy-governance-to-ethereum-creating-the-first-direct-cross-chain-competitor-to-metadaos-solana-implementation|supports|2026-04-20
 ---
 
 # Quantum markets could address futarchy capital inefficiency by sharing liquidity across all proposals instead of bootstrapping new markets per decision

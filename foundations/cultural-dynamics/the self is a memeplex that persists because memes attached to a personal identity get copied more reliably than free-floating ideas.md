@@ -6,9 +6,9 @@ confidence: experimental
 source: "Blackmore 1999 The Meme Machine; Dennett 1991 Consciousness Explained; Henrich 2016 The Secret of Our Success"
 created: 2026-03-08
 related:
-- identity protective cognition causes people to reject evidence that threatens their group identity even when they have the cognitive capacity to evaluate it correctly
+- identity-protective cognition causes people to reject evidence that threatens their group identity even when they have the cognitive capacity to evaluate it correctly
 reweave_edges:
-- identity protective cognition causes people to reject evidence that threatens their group identity even when they have the cognitive capacity to evaluate it correctly|related|2026-04-18
+- identity-protective cognition causes people to reject evidence that threatens their group identity even when they have the cognitive capacity to evaluate it correctly|related|2026-04-18
 ---
 
 # the self is a memeplex that persists because memes attached to a personal identity get copied more reliably than free-floating ideas
@@ -35,4 +35,4 @@ Relevant Notes:
 
 Topics:
 - [[memetics and cultural evolution]]
-- [[cultural-dynamics/_map]]
+- [[_map]]

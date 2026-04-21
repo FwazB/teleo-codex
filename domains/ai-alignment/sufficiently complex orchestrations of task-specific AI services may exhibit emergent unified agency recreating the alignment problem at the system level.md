@@ -13,10 +13,10 @@ related:
 - multi agent deployment exposes emergent security vulnerabilities invisible to single agent evaluation because cross agent propagation identity spoofing and unauthorized compliance arise only in realistic multi party environments
 - capabilities generalize further than alignment as systems scale because behavioral heuristics that keep systems aligned at lower capability cease to function at higher capability
 - distributed superintelligence may be less stable and more dangerous than unipolar because resource competition between superintelligent agents creates worse coordination failures than a single misaligned system
-- recursive society of thought spawning enables fractal coordination where sub perspectives generate their own subordinate societies that expand when complexity demands and collapse when the problem resolves
+- recursive society-of-thought spawning enables fractal coordination where sub-perspectives generate their own subordinate societies that expand when complexity demands and collapse when the problem resolves
 reweave_edges:
 - distributed superintelligence may be less stable and more dangerous than unipolar because resource competition between superintelligent agents creates worse coordination failures than a single misaligned system|related|2026-04-06
-- recursive society of thought spawning enables fractal coordination where sub perspectives generate their own subordinate societies that expand when complexity demands and collapse when the problem resolves|related|2026-04-17
+- recursive society-of-thought spawning enables fractal coordination where sub-perspectives generate their own subordinate societies that expand when complexity demands and collapse when the problem resolves|related|2026-04-17
 ---
 
 # Sufficiently complex orchestrations of task-specific AI services may exhibit emergent unified agency recreating the alignment problem at the system level
@@ -29,7 +29,7 @@ The mechanism is well-understood from complex systems theory. Ant colonies exhib
 
 For our collective architecture, this is the most important challenge to address. [[AGI may emerge as a patchwork of coordinating sub-AGI agents rather than a single monolithic system]] — the DeepMind "Patchwork AGI" hypothesis describes exactly this emergence pathway. The question is whether architectural constraints (sandboxing, capability limits, structured interfaces) can prevent emergent agency, or whether emergent agency is an inevitable consequence of sufficient capability composition.
 
-[[multi agent deployment exposes emergent security vulnerabilities invisible to single agent evaluation because cross agent propagation identity spoofing and unauthorized compliance arise only in realistic multi party environments]] — empirical evidence from multi-agent security research confirms that system-level behaviors are invisible at the component level. If security vulnerabilities emerge from composition, agency may too.
+[[multi-agent deployment exposes emergent security vulnerabilities invisible to single-agent evaluation because cross-agent propagation identity spoofing and unauthorized compliance arise only in realistic multi-party environments]] — empirical evidence from multi-agent security research confirms that system-level behaviors are invisible at the component level. If security vulnerabilities emerge from composition, agency may too.
 
 Three possible responses from the collective architecture position:
 

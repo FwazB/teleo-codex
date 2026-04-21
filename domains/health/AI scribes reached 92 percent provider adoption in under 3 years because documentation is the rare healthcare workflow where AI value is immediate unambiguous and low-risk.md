@@ -7,9 +7,9 @@ confidence: proven
 source: "Bessemer Venture Partners, State of Health AI 2026 (bvp.com/atlas/state-of-health-ai-2026)"
 created: 2026-03-07
 related:
-- AI native health companies achieve 3 5x the revenue productivity of traditional health services because AI eliminates the linear scaling constraint between headcount and output
+- AI-native health companies achieve 3-5x the revenue productivity of traditional health services because AI eliminates the linear scaling constraint between headcount and output
 reweave_edges:
-- AI native health companies achieve 3 5x the revenue productivity of traditional health services because AI eliminates the linear scaling constraint between headcount and output|related|2026-03-28
+- AI-native health companies achieve 3-5x the revenue productivity of traditional health services because AI eliminates the linear scaling constraint between headcount and output|related|2026-03-28
 ---
 
 # AI scribes reached 92 percent provider adoption in under 3 years because documentation is the rare healthcare workflow where AI value is immediate unambiguous and low-risk

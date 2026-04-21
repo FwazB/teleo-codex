@@ -16,7 +16,7 @@ key_metrics:
   governance_platform: "futardio"
 supports:
 - "{'coal': \"Let's get Futarded\"}"
-- "coal: Let's get Futarded"
+- "coal-lets-get-futarded"
 reweave_edges:
 - "{'coal': \"Let's get Futarded|supports|2026-04-18\"}"
 - "coal: Let's get Futarded|supports|2026-04-19"

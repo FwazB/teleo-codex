@@ -50,10 +50,10 @@ liquidation:
 
 tracked_by: rio
 supports:
-- "{'Avici': 'Futardio Launch'}"
-- "Avici: Futardio Launch"
+- "avici-futardio-launch"
+- "avici-futardio-launch"
 reweave_edges:
-- "{'Avici': 'Futardio Launch|supports|2026-04-18'}"
+- "avici-futardio-launch|supports|2026-04-18'}"
 - "Avici: Futardio Launch|supports|2026-04-19"
 ---
 

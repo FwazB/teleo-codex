@@ -13,10 +13,10 @@ attribution:
       context: "Leo synthesis from documented internet governance history (IETF/W3C archives, DeNardis, Mueller)"
 related:
 - Post-2008 financial regulation achieved partial international success (Basel III, FSB) despite high competitive stakes because commercial network effects made compliance self-enforcing through correspondent banking relationships and financial flows provided verifiable compliance mechanisms
-- internet social governance failed because harms are abstract and non attributable commercial stakes were peak at governance attempt and sovereignty conflicts prevent consensus
+- internet-social-governance-failed-because-harms-are-abstract-and-non-attributable-commercial-stakes-were-peak-at-governance-attempt-and-sovereignty-conflicts-prevent-consensus
 reweave_edges:
 - Post-2008 financial regulation achieved partial international success (Basel III, FSB) despite high competitive stakes because commercial network effects made compliance self-enforcing through correspondent banking relationships and financial flows provided verifiable compliance mechanisms|related|2026-04-17
-- internet social governance failed because harms are abstract and non attributable commercial stakes were peak at governance attempt and sovereignty conflicts prevent consensus|related|2026-04-18
+- internet-social-governance-failed-because-harms-are-abstract-and-non-attributable-commercial-stakes-were-peak-at-governance-attempt-and-sovereignty-conflicts-prevent-consensus|related|2026-04-18
 ---
 
 # Internet technical governance succeeded through network effects and low commercial stakes at inception creating self-enforcing coordination impossible to replicate for AI

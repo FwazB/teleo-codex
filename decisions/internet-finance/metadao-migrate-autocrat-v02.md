@@ -18,11 +18,11 @@ summary: "Upgrade Autocrat to v0.2 with reclaimable rent, conditional token merg
 tags: ["futarchy", "autocrat", "mechanism-upgrade", "solana"]
 source_archive: "inbox/archive/2024-03-28-futardio-proposal-migrate-autocrat-program-to-v02.md"
 related:
-- metadao autocrat migration accepted counterparty risk from unverifiable builds prioritizing iteration speed over security guarantees
+- metadao-autocrat-migration-accepted-counterparty-risk-from-unverifiable-builds-prioritizing-iteration-speed-over-security-guarantees
 - "{'MetaDAO': 'Migrate Autocrat Program to v0.1'}"
 - "MetaDAO: Migrate Autocrat Program to v0.1"
 reweave_edges:
-- metadao autocrat migration accepted counterparty risk from unverifiable builds prioritizing iteration speed over security guarantees|related|2026-04-18
+- metadao-autocrat-migration-accepted-counterparty-risk-from-unverifiable-builds-prioritizing-iteration-speed-over-security-guarantees|related|2026-04-18
 - "{'MetaDAO': 'Migrate Autocrat Program to v0.1|related|2026-04-18'}"
 - "MetaDAO: Migrate Autocrat Program to v0.1|related|2026-04-19"
 ---

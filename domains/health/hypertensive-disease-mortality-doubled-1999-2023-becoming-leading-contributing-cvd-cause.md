@@ -11,11 +11,11 @@ scope: causal
 sourcer: Yan et al. / JACC
 related_claims: ["[[Big Food companies engineer addictive products by hacking evolutionary reward pathways creating a noncommunicable disease epidemic more deadly than the famines specialization eliminated]]", "[[GLP-1 receptor agonists are the largest therapeutic category launch in pharmaceutical history but their chronic use model makes the net cost impact inflationary through 2035]]"]
 supports:
-- us cvd mortality bifurcating ischemic declining heart failure hypertension worsening
+- us-cvd-mortality-bifurcating-ischemic-declining-heart-failure-hypertension-worsening
 - Hypertension became the primary contributing cardiovascular cause of death in the US since 2022 marking a shift from acute ischemia to chronic metabolic disease as the dominant CVD mortality driver
 - US hypertension-related cardiovascular mortality nearly doubled from 2000 to 2019 while treatment and control rates stagnated for 15 years demonstrating structural access failure not drug unavailability
 reweave_edges:
-- us cvd mortality bifurcating ischemic declining heart failure hypertension worsening|supports|2026-04-04
+- us-cvd-mortality-bifurcating-ischemic-declining-heart-failure-hypertension-worsening|supports|2026-04-04
 - Hypertension became the primary contributing cardiovascular cause of death in the US since 2022 marking a shift from acute ischemia to chronic metabolic disease as the dominant CVD mortality driver|supports|2026-04-07
 - US hypertension-related cardiovascular mortality nearly doubled from 2000 to 2019 while treatment and control rates stagnated for 15 years demonstrating structural access failure not drug unavailability|supports|2026-04-10
 ---

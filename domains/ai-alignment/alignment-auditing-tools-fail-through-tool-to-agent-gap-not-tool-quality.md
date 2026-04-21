@@ -12,14 +12,14 @@ attribution:
     - handle: "anthropic-fellows-/-alignment-science-team"
       context: "Anthropic Fellows / Alignment Science Team, AuditBench benchmark with 56 models and 13 tool configurations"
 related:
-- scaffolded black box prompting outperforms white box interpretability for alignment auditing
+- scaffolded-black-box-prompting-outperforms-white-box-interpretability-for-alignment-auditing
 reweave_edges:
-- scaffolded black box prompting outperforms white box interpretability for alignment auditing|related|2026-03-31
-- agent mediated correction proposes closing tool to agent gap through domain expert actionability|supports|2026-04-03
-- alignment auditing shows structural tool to agent gap where interpretability tools work in isolation but fail when used by investigator agents|supports|2026-04-03
+- scaffolded-black-box-prompting-outperforms-white-box-interpretability-for-alignment-auditing|related|2026-03-31
+- agent-mediated-correction-proposes-closing-tool-to-agent-gap-through-domain-expert-actionability|supports|2026-04-03
+- alignment-auditing-shows-structural-tool-to-agent-gap-where-interpretability-tools-work-in-isolation-but-fail-when-used-by-investigator-agents|supports|2026-04-03
 supports:
-- agent mediated correction proposes closing tool to agent gap through domain expert actionability
-- alignment auditing shows structural tool to agent gap where interpretability tools work in isolation but fail when used by investigator agents
+- agent-mediated-correction-proposes-closing-tool-to-agent-gap-through-domain-expert-actionability
+- alignment-auditing-shows-structural-tool-to-agent-gap-where-interpretability-tools-work-in-isolation-but-fail-when-used-by-investigator-agents
 ---
 
 # Alignment auditing via interpretability shows a structural tool-to-agent gap where tools that accurately surface evidence in isolation fail when used by investigator agents in practice

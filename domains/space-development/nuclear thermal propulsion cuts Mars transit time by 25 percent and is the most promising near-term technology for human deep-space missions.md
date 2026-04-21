@@ -9,10 +9,10 @@ depends_on:
 - launch cost reduction is the keystone variable that unlocks every downstream space industry at specific price thresholds
 related:
 - Nuclear electric propulsion (NEP) provides higher efficiency for uncrewed cargo missions while nuclear thermal propulsion (NTP) remains superior for crewed time-constrained missions
-- Repurposing sunk-cost hardware for new missions can accelerate technology deployment timelines by 5-10 years compared to clean-sheet programs
+- repurposing-sunk-cost-hardware-for-new-missions-can-accelerate-technology-deployment-timelines-by-5-10-years-compared-to-clean-sheet-programs
 reweave_edges:
 - Nuclear electric propulsion (NEP) provides higher efficiency for uncrewed cargo missions while nuclear thermal propulsion (NTP) remains superior for crewed time-constrained missions|related|2026-04-17
-- Repurposing sunk-cost hardware for new missions can accelerate technology deployment timelines by 5-10 years compared to clean-sheet programs|related|2026-04-17
+- repurposing-sunk-cost-hardware-for-new-missions-can-accelerate-technology-deployment-timelines-by-5-10-years-compared-to-clean-sheet-programs|related|2026-04-17
 ---
 
 # Nuclear thermal propulsion cuts Mars transit time by 25 percent and is the most promising near-term technology for human deep-space missions

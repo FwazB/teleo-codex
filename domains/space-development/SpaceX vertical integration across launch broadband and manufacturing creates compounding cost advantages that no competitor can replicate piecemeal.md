@@ -9,13 +9,13 @@ challenged_by:
 - The flywheel thesis assumes Starlink revenue growth continues and that the broadband market sustains the cadence needed for reusability learning. Starlink faces regulatory barriers in several countries, spectrum allocation conflicts, and potential competition from non-LEO broadband (5G/6G terrestrial expansion). If Starlink growth plateaus, the flywheel loses its demand driver. Also, the xAI merger introduces execution complexity that could distract from launch operations.
 related:
 - Blue Origin's concurrent announcement of Project Sunrise (51,600 satellites) and New Glenn production ramp while NG-3 slips 6 weeks illustrates the gap between ambitious strategic vision and operational execution capability
-- varda vertical integration reduces space manufacturing access costs
+- varda-vertical-integration-reduces-space-manufacturing-access-costs
 - Apollo heritage in team composition creates compounding institutional knowledge advantages because GM and Goodyear's 50-year lunar mobility experience reduces technical risk in ways that cannot be replicated through documentation alone
 - New Glenn's 7-meter commercial fairing creates a temporary monopoly on large-format satellite launches until Starship enters commercial service
 - Wide portfolio concentration across multiple domains creates single-entity execution risk distinct from single-player dependency
 reweave_edges:
 - Blue Origin's concurrent announcement of Project Sunrise (51,600 satellites) and New Glenn production ramp while NG-3 slips 6 weeks illustrates the gap between ambitious strategic vision and operational execution capability|related|2026-04-04
-- varda vertical integration reduces space manufacturing access costs|related|2026-04-04
+- varda-vertical-integration-reduces-space-manufacturing-access-costs|related|2026-04-04
 - Blue Origin's Project Sunrise filing signals an emerging SpaceX/Blue Origin duopoly in orbital compute infrastructure mirroring their launch market structure where vertical integration creates insurmountable competitive moats|supports|2026-04-12
 - Apollo heritage in team composition creates compounding institutional knowledge advantages because GM and Goodyear's 50-year lunar mobility experience reduces technical risk in ways that cannot be replicated through documentation alone|related|2026-04-17
 - New Glenn's 7-meter commercial fairing creates a temporary monopoly on large-format satellite launches until Starship enters commercial service|related|2026-04-17

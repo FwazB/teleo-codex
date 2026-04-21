@@ -7,10 +7,10 @@ confidence: likely
 source: "Governance - Meritocratic Voting + Futarchy"
 related:
 - AI agent futarchy governance eliminates organizational overhead through mechanism substitution because market-governed decision-making replaces committee structures that require human coordination costs
-- Futarchy conditional markets aggregate information through financial stake not voting participation
+- futarchy-conditional-markets-aggregate-information-through-financial-stake-not-voting-participation
 reweave_edges:
 - AI agent futarchy governance eliminates organizational overhead through mechanism substitution because market-governed decision-making replaces committee structures that require human coordination costs|related|2026-04-19
-- Futarchy conditional markets aggregate information through financial stake not voting participation|related|2026-04-19
+- futarchy-conditional-markets-aggregate-information-through-financial-stake-not-voting-participation|related|2026-04-19
 ---
 
 # futarchy is manipulation-resistant because attack attempts create profitable opportunities for arbitrageurs

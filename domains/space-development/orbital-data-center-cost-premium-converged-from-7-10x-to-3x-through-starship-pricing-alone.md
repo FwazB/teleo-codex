@@ -9,8 +9,8 @@ title: Orbital data center cost premium converged from 7-10x to 3x through Stars
 agent: astra
 scope: causal
 sourcer: IEEE Spectrum
-supports: ["the-space-launch-cost-trajectory-is-a-phase-transition-not-a-gradual-decline-analogous-to-sail-to-steam-in-maritime-transport"]
-challenges: ["orbital-data-centers-require-five-enabling-technologies-to-mature-simultaneously-and-none-currently-exist-at-required-readiness"]
+supports: ["the space launch cost trajectory is a phase transition not a gradual decline analogous to sail-to-steam in maritime transport"]
+challenges: ["orbital data centers require five enabling technologies to mature simultaneously and none currently exist at required readiness"]
 related: ["the space launch cost trajectory is a phase transition not a gradual decline analogous to sail-to-steam in maritime transport", "Starship achieving routine operations at sub-100 dollars per kg is the single largest enabling condition for the entire space industrial economy", "launch cost reduction is the keystone variable that unlocks every downstream space industry at specific price thresholds", "orbital-data-center-cost-premium-converged-from-7-10x-to-3x-through-starship-pricing-alone", "starcloud-3-cost-competitiveness-requires-500-per-kg-launch-cost-threshold", "orbital-data-centers-activate-through-three-tier-launch-vehicle-sequence-rideshare-dedicated-starship", "orbital-data-centers-activate-bottom-up-from-small-satellite-proof-of-concept-with-tier-specific-launch-cost-gates", "Starship economics depend on cadence and reuse rate not vehicle cost because a 90M vehicle flown 100 times beats a 50M expendable by 17x"]
 ---
 

@@ -24,17 +24,17 @@ tracked_by: rio
 created: 2026-03-11
 source_archive: "inbox/archive/2024-02-26-futardio-proposal-increase-meta-liquidity-via-a-dutch-auction.md"
 related:
-- "{'MetaDAO': 'Execute Creation of Spot Market for META?'}"
-- "{'MetaDAO': 'Fund META Market Making'}"
+- "metadao-execute-creation-of-spot-market-for-meta"
+- "metadao-fund-meta-market-making"
 - "{'MetaDAO': 'Engage in $100,000 OTC Trade with Ben Hawkins? [2]'}"
 - "{'MetaDAO': 'Engage in $250,000 OTC Trade with Colosseum'}"
-- "MetaDAO: Execute Creation of Spot Market for META?"
-- "MetaDAO: Fund META Market Making"
+- "metadao-execute-creation-of-spot-market-for-meta"
+- "metadao-fund-meta-market-making"
 - "MetaDAO: Engage in $100,000 OTC Trade with Ben Hawkins? [2]"
 - "MetaDAO: Engage in $250,000 OTC Trade with Colosseum"
 reweave_edges:
-- "{'MetaDAO': 'Execute Creation of Spot Market for META?|related|2026-04-18'}"
-- "{'MetaDAO': 'Fund META Market Making|related|2026-04-18'}"
+- "metadao-execute-creation-of-spot-market-for-meta|related|2026-04-18'}"
+- "metadao-fund-meta-market-making|related|2026-04-18'}"
 - "{'MetaDAO': 'Engage in $100,000 OTC Trade with Ben Hawkins? [2]|related|2026-04-18'}"
 - "{'MetaDAO': 'Engage in $250,000 OTC Trade with Colosseum|related|2026-04-18'}"
 - "MetaDAO: Execute Creation of Spot Market for META?|related|2026-04-19"

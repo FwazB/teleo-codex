@@ -11,9 +11,9 @@ depends_on:
 - Ars Contexta 3-space separation (self/notes/ops)
 - "Teleo codex operational evidence: MEMORY.md vs claims vs musings"
 related:
-- contributor guide
+- contributor-guide
 reweave_edges:
-- contributor guide|related|2026-04-18
+- contributor-guide|related|2026-04-18
 ---
 
 # Conversational memory and organizational knowledge are fundamentally different problems sharing some infrastructure because identical formats mask divergent governance lifecycle and quality requirements

@@ -11,9 +11,9 @@ scope: structural
 sourcer: MetaDAO
 related_claims: ["[[futarchy-governed DAOs converge on traditional corporate governance scaffolding for treasury operations because market mechanisms alone cannot provide operational security and legal compliance]]"]
 related:
-- Futarchy fundraising eliminates founder treasury control creating continuous market accountability versus traditional raise autonomy
+- futarchy-fundraising-eliminates-founder-treasury-control-creating-continuous-market-accountability-versus-traditional-raise-autonomy
 reweave_edges:
-- Futarchy fundraising eliminates founder treasury control creating continuous market accountability versus traditional raise autonomy|related|2026-04-19
+- futarchy-fundraising-eliminates-founder-treasury-control-creating-continuous-market-accountability-versus-traditional-raise-autonomy|related|2026-04-19
 ---
 
 # Futarchy governance requires traditional operational scaffolding for treasury security because market mechanisms alone cannot provide legal compliance and custody infrastructure

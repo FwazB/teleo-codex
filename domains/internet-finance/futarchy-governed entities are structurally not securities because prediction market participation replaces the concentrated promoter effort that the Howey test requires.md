@@ -6,11 +6,11 @@ created: 2026-03-05
 confidence: experimental
 source: "SEC Report on The DAO (2017), Howey test framework, MetaDAO ecosystem analysis, Seedplex regulatory analysis, March 2026"
 challenges:
-- Permissioned futarchy ICOs are securities at launch regardless of governance mechanism because team effort dominates early value creation
+- permissioned-futarchy-icos-are-securities-at-launch-regardless-of-governance-mechanism-because-team-effort-dominates-early-value-creation
 related:
 - the SECs treatment of staking rewards as service payments establishes that mechanical participation in network consensus is not an investment contract
 reweave_edges:
-- Permissioned futarchy ICOs are securities at launch regardless of governance mechanism because team effort dominates early value creation|challenges|2026-04-19
+- permissioned-futarchy-icos-are-securities-at-launch-regardless-of-governance-mechanism-because-team-effort-dominates-early-value-creation|challenges|2026-04-19
 - the SECs treatment of staking rewards as service payments establishes that mechanical participation in network consensus is not an investment contract|related|2026-04-19
 ---
 

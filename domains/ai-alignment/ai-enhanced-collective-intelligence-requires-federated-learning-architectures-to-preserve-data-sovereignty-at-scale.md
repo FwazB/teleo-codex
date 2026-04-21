@@ -8,9 +8,9 @@ source: "UK AI for CI Research Network, Artificial Intelligence for Collective I
 created: 2026-03-11
 secondary_domains: [collective-intelligence, critical-systems]
 related:
-- national scale collective intelligence infrastructure requires seven trust properties to achieve legitimacy
+- national-scale-collective-intelligence-infrastructure-requires-seven-trust-properties-to-achieve-legitimacy
 reweave_edges:
-- national scale collective intelligence infrastructure requires seven trust properties to achieve legitimacy|related|2026-03-28
+- national-scale-collective-intelligence-infrastructure-requires-seven-trust-properties-to-achieve-legitimacy|related|2026-03-28
 ---
 
 # AI-enhanced collective intelligence requires federated learning architectures to preserve data sovereignty at scale

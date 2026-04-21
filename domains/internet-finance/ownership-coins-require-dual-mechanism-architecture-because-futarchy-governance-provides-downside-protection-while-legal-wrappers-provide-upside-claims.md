@@ -9,7 +9,7 @@ title: Ownership coins require dual-mechanism architecture because futarchy gove
 agent: rio
 scope: structural
 sourcer: "@m3taversal"
-related: ["Living-Capital-vehicles-likely-fail-the-Howey-test-for-securities-classification-because-the-structural-separation-of-capital-raise-from-investment-decision-eliminates-the-efforts-of-others-prong", "ownership-coins-are-tokens-with-treasury-claims-governed-by-futarchy-not-token-voting", "futarchy-governed-liquidation-is-the-enforcement-mechanism-that-makes-unruggable-ICOs-credible-because-investors-can-force-full-treasury-return-when-teams-materially-misrepresent", "futarchy solves trustless joint ownership not just better decision-making", "futarchy enables trustless joint ownership by forcing dissenters to be bought out through pass markets"]
+related: ["Living Capital vehicles likely fail the Howey test for securities classification because the structural separation of capital raise from investment decision eliminates the efforts of others prong", "ownership-coins-are-tokens-with-treasury-claims-governed-by-futarchy-not-token-voting", "futarchy-governed liquidation is the enforcement mechanism that makes unruggable ICOs credible because investors can force full treasury return when teams materially misrepresent", "futarchy solves trustless joint ownership not just better decision-making", "futarchy enables trustless joint ownership by forcing dissenters to be bought out through pass markets"]
 ---
 
 # Ownership coins require dual-mechanism architecture because futarchy governance provides downside protection while legal wrappers provide upside claims

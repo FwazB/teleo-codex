@@ -16,8 +16,8 @@ tracked_by: rio
 created: 2026-03-24
 source_archive: "inbox/archive/2024-11-18-futardio-proposal-adopt-a-sublinear-supply-function.md"
 related:
-- "Coal: Cut emissions by 50%?"
-- "COAL: Meta-PoW: The ORE Treasury Protocol"
+- "coal-cut-emissions-by-50"
+- "coal-meta-pow-the-ore-treasury-protocol"
 - "ORE: Increase ORE-SOL LP boost multiplier to 6x"
 reweave_edges:
 - "Coal: Cut emissions by 50%?|related|2026-04-19"

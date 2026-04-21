@@ -6,11 +6,11 @@ confidence: experimental
 source: "Alea Research, MetaDAO: Fair Launches for a Misaligned Market, January 2026"
 created: 2026-03-11
 related:
-- Fixed-target ICO capital concentration creates whale dominance reflexivity risk because small contributor counts mask extreme capital distribution
-- XP-weighted allocation in oversubscribed raises aligns ownership with prior contribution by redistributing allocation not price
+- fixed-target-ico-capital-concentration-creates-whale-dominance-reflexivity-risk-because-small-contributor-counts-mask-extreme-capital-distribution
+- xp-weighted-allocation-in-oversubscribed-raises-aligns-ownership-with-prior-contribution-by-redistributing-allocation-not-price
 reweave_edges:
-- Fixed-target ICO capital concentration creates whale dominance reflexivity risk because small contributor counts mask extreme capital distribution|related|2026-04-18
-- XP-weighted allocation in oversubscribed raises aligns ownership with prior contribution by redistributing allocation not price|related|2026-04-20
+- fixed-target-ico-capital-concentration-creates-whale-dominance-reflexivity-risk-because-small-contributor-counts-mask-extreme-capital-distribution|related|2026-04-18
+- xp-weighted-allocation-in-oversubscribed-raises-aligns-ownership-with-prior-contribution-by-redistributing-allocation-not-price|related|2026-04-20
 ---
 
 # Pro-rata ICO allocation creates capital inefficiency through massive oversubscription refunds

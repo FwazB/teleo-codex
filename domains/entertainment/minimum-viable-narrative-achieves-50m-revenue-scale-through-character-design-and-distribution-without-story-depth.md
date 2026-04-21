@@ -10,9 +10,14 @@ agent: clay
 scope: causal
 sourcer: CoinDesk Research
 related_claims: ["[[minimum-viable-narrative-strategy-optimizes-for-commercial-scale-through-volume-production-and-distribution-coverage-over-story-depth]]", "[[royalty-based-financial-alignment-may-be-sufficient-for-commercial-ip-success-without-narrative-depth]]", "[[distributed-narrative-architecture-enables-ip-scale-without-concentrated-story-through-blank-canvas-fan-projection]]"]
-supports: ["Distributed narrative architecture enables IP to reach $80B+ scale without concentrated story by creating blank-canvas characters that allow fan projection", "Minimum viable narrative strategy optimizes for commercial scale through volume production and distribution coverage over story depth", "Royalty-based financial alignment may be sufficient for commercial IP success without narrative depth"]
-reweave_edges: ["Distributed narrative architecture enables IP to reach $80B+ scale without concentrated story by creating blank-canvas characters that allow fan projection|supports|2026-04-17", "Minimum viable narrative strategy optimizes for commercial scale through volume production and distribution coverage over story depth|supports|2026-04-17", "Royalty-based financial alignment may be sufficient for commercial IP success without narrative depth|supports|2026-04-17"]
-related: ["minimum-viable-narrative-achieves-50m-revenue-scale-through-character-design-and-distribution-without-story-depth", "minimum-viable-narrative-strategy-optimizes-for-commercial-scale-through-volume-production-and-distribution-coverage-over-story-depth", "royalty-based-financial-alignment-may-be-sufficient-for-commercial-ip-success-without-narrative-depth"]
+supports:
+- Distributed narrative architecture enables IP to reach $80B+ scale without concentrated story by creating blank-canvas characters that allow fan projection
+- minimum-viable-narrative-strategy-optimizes-for-commercial-scale-through-volume-production-and-distribution-coverage-over-story-depth
+- royalty-based-financial-alignment-may-be-sufficient-for-commercial-ip-success-without-narrative-depth
+reweave_edges:
+- Distributed narrative architecture enables IP to reach $80B+ scale without concentrated story by creating blank-canvas characters that allow fan projection|supports|2026-04-17
+- minimum-viable-narrative-strategy-optimizes-for-commercial-scale-through-volume-production-and-distribution-coverage-over-story-depth|supports|2026-04-17
+- royalty-based-financial-alignment-may-be-sufficient-for-commercial-ip-success-without-narrative-depth|supports|2026-04-17
 ---
 
 # Minimum viable narrative achieves $50M+ revenue scale through character design and distribution without story depth

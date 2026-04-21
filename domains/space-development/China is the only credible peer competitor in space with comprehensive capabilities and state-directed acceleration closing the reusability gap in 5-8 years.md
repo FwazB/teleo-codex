@@ -9,12 +9,12 @@ challenged_by:
 - China's reusability timeline may be optimistic given that Long March 12A first-stage recovery failed in December 2025
 related:
 - Chinese commercial launch vehicles have failed on debut at higher rates than Chinese state launch, creating a meaningful gap between China's strategic space ambitions and commercial launch capability
-- singapore national space agency signals that small states with existing precision manufacturing and ai capabilities can enter space through downstream niches without launch capability
-- Space Pioneer
+- singapore-national-space-agency-signals-that-small-states-with-existing-precision-manufacturing-and-ai-capabilities-can-enter-space-through-downstream-niches-without-launch-capability
+- space-pioneer
 reweave_edges:
 - Chinese commercial launch vehicles have failed on debut at higher rates than Chinese state launch, creating a meaningful gap between China's strategic space ambitions and commercial launch capability|related|2026-04-10
-- singapore national space agency signals that small states with existing precision manufacturing and ai capabilities can enter space through downstream niches without launch capability|related|2026-04-17
-- Space Pioneer|related|2026-04-17
+- singapore-national-space-agency-signals-that-small-states-with-existing-precision-manufacturing-and-ai-capabilities-can-enter-space-through-downstream-niches-without-launch-capability|related|2026-04-17
+- space-pioneer|related|2026-04-17
 ---
 
 # China is the only credible peer competitor in space with comprehensive capabilities and state-directed acceleration closing the reusability gap in 5-8 years

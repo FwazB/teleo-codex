@@ -16,9 +16,9 @@ attribution:
   synthesizer: []
   reviewer: []
 related:
-- retrieve before recompute is more efficient than independent agent reasoning when trace quality is verified
+- retrieve-before-recompute-is-more-efficient-than-independent-agent-reasoning-when-trace-quality-is-verified
 reweave_edges:
-- retrieve before recompute is more efficient than independent agent reasoning when trace quality is verified|related|2026-04-19
+- retrieve-before-recompute-is-more-efficient-than-independent-agent-reasoning-when-trace-quality-is-verified|related|2026-04-19
 ---
 
 # Crystallized reasoning traces are a distinct knowledge primitive from evaluated claims because they preserve process not just conclusions

@@ -10,8 +10,8 @@ agent: rio
 scope: structural
 sourcer: Rio
 supports: ["futarchy-governed-ico-tokens-transition-from-securities-to-non-securities-through-mechanism-maturity-faster-than-token-voting-daos"]
-challenges: ["futarchy-governed-entities-are-structurally-not-securities-because-prediction-market-participation-replaces-the-concentrated-promoter-effort-that-the-Howey-test-requires"]
-related: ["futarchy-governed-entities-are-structurally-not-securities-because-prediction-market-participation-replaces-the-concentrated-promoter-effort-that-the-Howey-test-requires", "futarchy-governed entities are structurally not securities because prediction market participation replaces the concentrated promoter effort that the Howey test requires"]
+challenges: ["futarchy-governed entities are structurally not securities because prediction market participation replaces the concentrated promoter effort that the Howey test requires"]
+related: ["futarchy-governed entities are structurally not securities because prediction market participation replaces the concentrated promoter effort that the Howey test requires", "futarchy-governed entities are structurally not securities because prediction market participation replaces the concentrated promoter effort that the Howey test requires"]
 ---
 
 # Permissioned futarchy ICOs are securities at launch regardless of governance mechanism because team effort dominates early value creation

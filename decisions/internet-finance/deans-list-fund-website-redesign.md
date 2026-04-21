@@ -34,7 +34,7 @@ related:
 - "IslandDAO: Enhancing The Dean's List DAO Economic Model"
 - "IslandDAO: Reward the University of Waterloo Blockchain Club with 1 Million $DEAN Tokens"
 - "Dean's List: ThailandDAO Event Promotion to Boost Governance Engagement"
-- "Dean's List: Update Liquidity Fee Structure"
+- "deans-list-update-liquidity-fee-structure"
 reweave_edges:
 - "{'IslandDAO': \"Enhancing The Dean's List DAO Economic Model|related|2026-04-18\"}"
 - "{'IslandDAO': 'Reward the University of Waterloo Blockchain Club with 1 Million $DEAN Tokens|related|2026-04-18'}"

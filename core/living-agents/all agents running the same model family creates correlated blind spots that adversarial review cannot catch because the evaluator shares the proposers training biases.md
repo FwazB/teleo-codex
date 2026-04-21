@@ -6,14 +6,14 @@ confidence: likely
 source: "Teleo collective operational evidence — all 5 active agents on Claude, 0 cross-model reviews in 44 PRs"
 created: 2026-03-07
 related:
-- agent mediated knowledge bases are structurally novel because they combine atomic claims adversarial multi agent evaluation and persistent knowledge graphs which Wikipedia Community Notes and prediction markets each partially implement but none combine
-- evaluation and optimization have opposite model diversity optima because evaluation benefits from cross family diversity while optimization benefits from same family reasoning pattern alignment
+- agent-mediated knowledge bases are structurally novel because they combine atomic claims adversarial multi-agent evaluation and persistent knowledge graphs which Wikipedia Community Notes and prediction markets each partially implement but none combine
+- evaluation and optimization have opposite model-diversity optima because evaluation benefits from cross-family diversity while optimization benefits from same-family reasoning pattern alignment
 reweave_edges:
-- agent mediated knowledge bases are structurally novel because they combine atomic claims adversarial multi agent evaluation and persistent knowledge graphs which Wikipedia Community Notes and prediction markets each partially implement but none combine|related|2026-04-04
-- evaluation and optimization have opposite model diversity optima because evaluation benefits from cross family diversity while optimization benefits from same family reasoning pattern alignment|related|2026-04-06
-- human contributors structurally correct for correlated AI blind spots because external evaluators provide orthogonal error distributions that no same family model can replicate|supports|2026-04-18
+- agent-mediated knowledge bases are structurally novel because they combine atomic claims adversarial multi-agent evaluation and persistent knowledge graphs which Wikipedia Community Notes and prediction markets each partially implement but none combine|related|2026-04-04
+- evaluation and optimization have opposite model-diversity optima because evaluation benefits from cross-family diversity while optimization benefits from same-family reasoning pattern alignment|related|2026-04-06
+- human contributors structurally correct for correlated AI blind spots because external evaluators provide orthogonal error distributions that no same-family model can replicate|supports|2026-04-18
 supports:
-- human contributors structurally correct for correlated AI blind spots because external evaluators provide orthogonal error distributions that no same family model can replicate
+- human contributors structurally correct for correlated AI blind spots because external evaluators provide orthogonal error distributions that no same-family model can replicate
 ---
 
 # All agents running the same model family creates correlated blind spots that adversarial review cannot catch because the evaluator shares the proposer's training biases

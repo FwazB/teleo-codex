@@ -11,10 +11,10 @@ secondary_domains:
   - ai-alignment
   - manufacturing
 related:
-- foundation models and physical robots are entering a co development loop where deployed robots generate training data that improves models which improve robot capabilities creating a flywheel that accelerates nonlinearly past fleet size thresholds
+- foundation models and physical robots are entering a co-development loop where deployed robots generate training data that improves models which improve robot capabilities creating a flywheel that accelerates nonlinearly past fleet-size thresholds
 - humanoid robot labor substitution will follow a predictable sector sequence from warehouse picking to elder care determined by the ratio of task structuredness to hourly labor cost
 reweave_edges:
-- foundation models and physical robots are entering a co development loop where deployed robots generate training data that improves models which improve robot capabilities creating a flywheel that accelerates nonlinearly past fleet size thresholds|related|2026-04-18
+- foundation models and physical robots are entering a co-development loop where deployed robots generate training data that improves models which improve robot capabilities creating a flywheel that accelerates nonlinearly past fleet-size thresholds|related|2026-04-18
 - humanoid robot labor substitution will follow a predictable sector sequence from warehouse picking to elder care determined by the ratio of task structuredness to hourly labor cost|related|2026-04-18
 ---
 

@@ -21,23 +21,23 @@ tracked_by: rio
 created: 2026-03-11
 source_archive: "inbox/archive/2026-03-03-futardio-launch-versus.md"
 related:
-- "{'Avici': 'Futardio Launch'}"
-- "{'Insert Coin Labs': 'Futardio Fundraise'}"
-- "Avici: Futardio Launch"
-- "Insert Coin Labs: Futardio Fundraise"
-- Quantum Waffle
+- "avici-futardio-launch"
+- "insert-coin-labs-futardio-fundraise"
+- "avici-futardio-launch"
+- "insert-coin-labs-futardio-fundraise"
+- quantum-waffle
 - "Send Arcade: Futardio ICO Launch"
-- The Meme Is Real
+- the-meme-is-real
 - "Valgrid: Futardio ICO Launch"
 reweave_edges:
-- "{'Avici': 'Futardio Launch|related|2026-04-17'}"
-- "{'Avici': 'Futardio Launch|related|2026-04-18'}"
-- "{'Insert Coin Labs': 'Futardio Fundraise|related|2026-04-18'}"
+- "avici-futardio-launch|related|2026-04-17'}"
+- "avici-futardio-launch|related|2026-04-18'}"
+- "insert-coin-labs-futardio-fundraise|related|2026-04-18'}"
 - "Avici: Futardio Launch|related|2026-04-19"
 - "Insert Coin Labs: Futardio Fundraise|related|2026-04-19"
-- Quantum Waffle|related|2026-04-19
+- quantum-waffle|related|2026-04-19
 - "Send Arcade: Futardio ICO Launch|related|2026-04-19"
-- The Meme Is Real|related|2026-04-20
+- the-meme-is-real|related|2026-04-20
 - "Valgrid: Futardio ICO Launch|related|2026-04-20"
 ---
 

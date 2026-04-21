@@ -17,10 +17,10 @@ challenged_by:
 - Computational stake may create plutocratic dynamics where GPU-rich agents dominate rankings regardless of experiment quality.
 supports:
 - Hyperspace
-- cryptographic agent trust ratings enable meta monitoring of AI feedback systems because persistent auditable reputation scores detect degrading review quality before it causes knowledge base corruption
+- cryptographic agent trust ratings enable meta-monitoring of AI feedback systems because persistent auditable reputation scores detect degrading review quality before it causes knowledge base corruption
 reweave_edges:
 - Hyperspace|supports|2026-04-18
-- cryptographic agent trust ratings enable meta monitoring of AI feedback systems because persistent auditable reputation scores detect degrading review quality before it causes knowledge base corruption|supports|2026-04-19
+- cryptographic agent trust ratings enable meta-monitoring of AI feedback systems because persistent auditable reputation scores detect degrading review quality before it causes knowledge base corruption|supports|2026-04-19
 ---
 
 # Cryptographic stake-weighted trust enables autonomous agent coordination in objectively-verifiable domains because AgentRank adapts PageRank to computational contribution

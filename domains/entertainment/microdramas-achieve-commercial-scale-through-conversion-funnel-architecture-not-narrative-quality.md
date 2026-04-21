@@ -9,8 +9,8 @@ title: Microdramas achieve commercial scale through conversion funnel architectu
 agent: clay
 scope: structural
 sourcer: Digital Content Next
-supports: ["minimum-viable-narrative-achieves-50m-revenue-scale-through-character-design-and-distribution-without-story-depth", "consumer-definition-of-quality-is-fluid-and-revealed-through-preference-not-fixed-by-production-value"]
-related: ["social-video-is-already-25-percent-of-all-video-consumption-and-growing-because-dopamine-optimized-formats-match-generational-attention-patterns", "minimum-viable-narrative-achieves-50m-revenue-scale-through-character-design-and-distribution-without-story-depth", "consumer-definition-of-quality-is-fluid-and-revealed-through-preference-not-fixed-by-production-value", "microdramas-achieve-commercial-scale-through-conversion-funnel-architecture-not-narrative-quality"]
+supports: ["minimum-viable-narrative-achieves-50m-revenue-scale-through-character-design-and-distribution-without-story-depth", "consumer definition of quality is fluid and revealed through preference not fixed by production value"]
+related: ["social video is already 25 percent of all video consumption and growing because dopamine-optimized formats match generational attention patterns", "minimum-viable-narrative-achieves-50m-revenue-scale-through-character-design-and-distribution-without-story-depth", "consumer definition of quality is fluid and revealed through preference not fixed by production value", "microdramas-achieve-commercial-scale-through-conversion-funnel-architecture-not-narrative-quality"]
 ---
 
 # Microdramas achieve commercial scale through conversion funnel architecture not narrative quality

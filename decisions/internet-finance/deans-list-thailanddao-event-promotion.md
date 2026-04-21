@@ -27,14 +27,14 @@ tracked_by: rio
 created: 2026-03-11
 source_archive: "inbox/archive/2024-06-22-futardio-proposal-thailanddao-event-promotion-to-boost-deans-list-dao-engageme.md"
 supports:
-- dao event perks as governance incentives create plutocratic access structures that may reduce rather than increase participation
+- dao-event-perks-as-governance-incentives-create-plutocratic-access-structures-that-may-reduce-rather-than-increase-participation
 related:
 - "{\"Dean's List\": 'Fund Website Redesign'}"
 - "{'IslandDAO': 'Reward the University of Waterloo Blockchain Club with 1 Million $DEAN Tokens'}"
-- "Dean's List: Fund Website Redesign"
+- "deans-list-fund-website-redesign"
 - "IslandDAO: Reward the University of Waterloo Blockchain Club with 1 Million $DEAN Tokens"
 reweave_edges:
-- dao event perks as governance incentives create plutocratic access structures that may reduce rather than increase participation|supports|2026-04-18
+- dao-event-perks-as-governance-incentives-create-plutocratic-access-structures-that-may-reduce-rather-than-increase-participation|supports|2026-04-18
 - "{\"Dean's List\": 'Fund Website Redesign|related|2026-04-18'}"
 - "{'IslandDAO': 'Reward the University of Waterloo Blockchain Club with 1 Million $DEAN Tokens|related|2026-04-18'}"
 - "Dean's List: Fund Website Redesign|related|2026-04-19"

@@ -6,11 +6,11 @@ confidence: proven
 source: "Space Foundation Space Report Q4 2024, SIA State of the Satellite Industry 2024, McKinsey space economy projections, Morgan Stanley space forecast"
 created: 2026-03-08
 related:
-- spacetech series a funding gap is the structural bottleneck because specialized vcs concentrate at seed while generalists lack domain expertise for hardware companies
-- singapore national space agency signals that small states with existing precision manufacturing and ai capabilities can enter space through downstream niches without launch capability
+- spacetech-series-a-funding-gap-is-the-structural-bottleneck-because-specialized-vcs-concentrate-at-seed-while-generalists-lack-domain-expertise-for-hardware-companies
+- singapore-national-space-agency-signals-that-small-states-with-existing-precision-manufacturing-and-ai-capabilities-can-enter-space-through-downstream-niches-without-launch-capability
 reweave_edges:
-- spacetech series a funding gap is the structural bottleneck because specialized vcs concentrate at seed while generalists lack domain expertise for hardware companies|related|2026-04-04
-- singapore national space agency signals that small states with existing precision manufacturing and ai capabilities can enter space through downstream niches without launch capability|related|2026-04-17
+- spacetech-series-a-funding-gap-is-the-structural-bottleneck-because-specialized-vcs-concentrate-at-seed-while-generalists-lack-domain-expertise-for-hardware-companies|related|2026-04-04
+- singapore-national-space-agency-signals-that-small-states-with-existing-precision-manufacturing-and-ai-capabilities-can-enter-space-through-downstream-niches-without-launch-capability|related|2026-04-17
 ---
 
 # the space economy reached 613 billion in 2024 and is converging on 1 trillion by 2032 making it a major global industry not a speculative frontier

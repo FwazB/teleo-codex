@@ -13,9 +13,9 @@ supports:
 - vault artifacts constitute agent identity rather than merely augmenting it because agents with zero experiential continuity between sessions have strong connectedness through shared artifacts but zero psychological continuity
 reweave_edges:
 - vault artifacts constitute agent identity rather than merely augmenting it because agents with zero experiential continuity between sessions have strong connectedness through shared artifacts but zero psychological continuity|supports|2026-04-03
-- vocabulary is architecture because domain native schema terms eliminate the per interaction translation tax that causes knowledge system abandonment|related|2026-04-03
+- vocabulary is architecture because domain-native schema terms eliminate the per-interaction translation tax that causes knowledge system abandonment|related|2026-04-03
 related:
-- vocabulary is architecture because domain native schema terms eliminate the per interaction translation tax that causes knowledge system abandonment
+- vocabulary is architecture because domain-native schema terms eliminate the per-interaction translation tax that causes knowledge system abandonment
 ---
 
 # vault structure is a stronger determinant of agent behavior than prompt engineering because different knowledge graph architectures produce different reasoning patterns from identical model weights

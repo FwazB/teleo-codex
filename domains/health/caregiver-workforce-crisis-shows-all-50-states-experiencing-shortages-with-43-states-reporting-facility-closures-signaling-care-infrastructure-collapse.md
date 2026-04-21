@@ -7,9 +7,9 @@ confidence: proven
 source: "AARP 2025 Caregiving Report"
 created: 2026-03-11
 supports:
-- family caregiving functions as poverty transmission mechanism forcing debt savings depletion and food insecurity on working age population
+- family-caregiving-functions-as-poverty-transmission-mechanism-forcing-debt-savings-depletion-and-food-insecurity-on-working-age-population
 reweave_edges:
-- family caregiving functions as poverty transmission mechanism forcing debt savings depletion and food insecurity on working age population|supports|2026-03-28
+- family-caregiving-functions-as-poverty-transmission-mechanism-forcing-debt-savings-depletion-and-food-insecurity-on-working-age-population|supports|2026-03-28
 ---
 
 # Caregiver workforce crisis shows all 50 states experiencing shortages with 43 states reporting facility closures signaling care infrastructure collapse

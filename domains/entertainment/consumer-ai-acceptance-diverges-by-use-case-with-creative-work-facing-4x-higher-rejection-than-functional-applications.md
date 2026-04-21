@@ -7,10 +7,10 @@ source: "Goldman Sachs survey (August 2025) via eMarketer; Billion Dollar Boy su
 created: 2026-03-11
 secondary_domains: ["cultural-dynamics"]
 supports:
-- gen z hostility to ai generated advertising is stronger than millennials and widening making gen z a negative leading indicator for ai content acceptance
+- gen-z-hostility-to-ai-generated-advertising-is-stronger-than-millennials-and-widening-making-gen-z-a-negative-leading-indicator-for-ai-content-acceptance
 - Consumer enthusiasm for AI-generated creator content collapsed from 60% to 26% in two years, ending AI's novelty premium and establishing transparency and creative quality as primary trust signals
 reweave_edges:
-- gen z hostility to ai generated advertising is stronger than millennials and widening making gen z a negative leading indicator for ai content acceptance|supports|2026-04-04
+- gen-z-hostility-to-ai-generated-advertising-is-stronger-than-millennials-and-widening-making-gen-z-a-negative-leading-indicator-for-ai-content-acceptance|supports|2026-04-04
 - Consumer enthusiasm for AI-generated creator content collapsed from 60% to 26% in two years, ending AI's novelty premium and establishing transparency and creative quality as primary trust signals|supports|2026-04-17
 ---
 

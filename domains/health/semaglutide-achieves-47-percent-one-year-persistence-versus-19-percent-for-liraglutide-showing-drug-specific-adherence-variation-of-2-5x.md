@@ -6,11 +6,11 @@ confidence: likely
 source: "Journal of Managed Care & Specialty Pharmacy, Real-world Persistence and Adherence to GLP-1 RAs Among Obese Commercially Insured Adults Without Diabetes, 2024-08-01"
 created: 2026-03-11
 related:
-- semaglutide reduces kidney disease progression 24 percent and delays dialysis creating largest per patient cost savings
+- semaglutide-reduces-kidney-disease-progression-24-percent-and-delays-dialysis-creating-largest-per-patient-cost-savings
 - GLP-1 long-term persistence remains structurally limited at 14 percent by year two despite year-one improvements
 - GLP-1 year-one persistence for obesity nearly doubled from 2021 to 2024 driven by supply normalization and improved patient management
 reweave_edges:
-- semaglutide reduces kidney disease progression 24 percent and delays dialysis creating largest per patient cost savings|related|2026-04-04
+- semaglutide-reduces-kidney-disease-progression-24-percent-and-delays-dialysis-creating-largest-per-patient-cost-savings|related|2026-04-04
 - GLP-1 long-term persistence remains structurally limited at 14 percent by year two despite year-one improvements|related|2026-04-09
 - GLP-1 year-one persistence for obesity nearly doubled from 2021 to 2024 driven by supply normalization and improved patient management|related|2026-04-09
 ---

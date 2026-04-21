@@ -7,9 +7,9 @@ source: "Bak, How Nature Works (1996)"
 confidence: proven
 tradition: "self-organized criticality, complexity science, statistical physics"
 related:
-- complex adaptive systems are defined by four properties that distinguish them from merely complicated systems agents with schemata adaptation through feedback nonlinear interactions and emergent macro patterns
+- complex adaptive systems are defined by four properties that distinguish them from merely complicated systems agents with schemata adaptation through feedback nonlinear interactions and emergent macro-patterns
 reweave_edges:
-- complex adaptive systems are defined by four properties that distinguish them from merely complicated systems agents with schemata adaptation through feedback nonlinear interactions and emergent macro patterns|related|2026-04-18
+- complex adaptive systems are defined by four properties that distinguish them from merely complicated systems agents with schemata adaptation through feedback nonlinear interactions and emergent macro-patterns|related|2026-04-18
 ---
 
 # chaos produces randomness not complexity because chaotic systems have no memory and cannot accumulate structure over time

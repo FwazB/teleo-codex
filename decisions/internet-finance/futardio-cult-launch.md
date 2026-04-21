@@ -16,18 +16,18 @@ tracked_by: rio
 created: 2026-03-24
 source_archive: "inbox/archive/2026-03-03-futardio-launch-futardio-cult.md"
 related:
-- "{'Avici': 'Futardio Launch'}"
+- "avici-futardio-launch"
 - "{'Futarchy Arena': 'Futardio ICO Launch'}"
 - "{'Loyal': 'Futardio ICO Launch'}"
 - "{'MycoRealms': 'Futardio ICO Launch'}"
-- "Avici: Futardio Launch"
+- "avici-futardio-launch"
 - "Futarchy Arena: Futardio ICO Launch"
 - "Loyal: Futardio ICO Launch"
 - "MycoRealms: Futardio ICO Launch"
-- seyf futardio fundraise raised 200 against 300000 target signaling near zero market traction for ai native wallet concept
+- seyf-futardio-fundraise-raised-200-against-300000-target-signaling-near-zero-market-traction-for-ai-native-wallet-concept
 reweave_edges:
-- "{'Avici': 'Futardio Launch|related|2026-04-17'}"
-- "{'Avici': 'Futardio Launch|related|2026-04-18'}"
+- "avici-futardio-launch|related|2026-04-17'}"
+- "avici-futardio-launch|related|2026-04-18'}"
 - "{'Futarchy Arena': 'Futardio ICO Launch|related|2026-04-18'}"
 - "{'Loyal': 'Futardio ICO Launch|related|2026-04-18'}"
 - "{'MycoRealms': 'Futardio ICO Launch|related|2026-04-18'}"
@@ -35,7 +35,7 @@ reweave_edges:
 - "Futarchy Arena: Futardio ICO Launch|related|2026-04-19"
 - "Loyal: Futardio ICO Launch|related|2026-04-19"
 - "MycoRealms: Futardio ICO Launch|related|2026-04-19"
-- seyf futardio fundraise raised 200 against 300000 target signaling near zero market traction for ai native wallet concept|related|2026-04-19
+- seyf-futardio-fundraise-raised-200-against-300000-target-signaling-near-zero-market-traction-for-ai-native-wallet-concept|related|2026-04-19
 ---
 
 # Futardio Cult: Futardio Launch

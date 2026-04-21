@@ -8,9 +8,9 @@ created: 2026-02-17
 depends_on:
 - Commonwealth Fusion Systems is the best-capitalized private fusion company with 2.86B raised and the clearest technical moat from HTS magnets but faces a decade-long gap between SPARC demonstration and commercial revenue
 related:
-- plasma facing materials science is the binding constraint on commercial fusion because no facility exists to test materials under fusion relevant neutron bombardment for the years needed to qualify them
+- plasma-facing materials science is the binding constraint on commercial fusion because no facility exists to test materials under fusion-relevant neutron bombardment for the years needed to qualify them
 reweave_edges:
-- plasma facing materials science is the binding constraint on commercial fusion because no facility exists to test materials under fusion relevant neutron bombardment for the years needed to qualify them|related|2026-04-19
+- plasma-facing materials science is the binding constraint on commercial fusion because no facility exists to test materials under fusion-relevant neutron bombardment for the years needed to qualify them|related|2026-04-19
 ---
 
 # Tritium self-sufficiency is undemonstrated and may constrain fusion fleet expansion because global supply is 25 kg decaying at 5 percent annually while each plant consumes 55 kg per year

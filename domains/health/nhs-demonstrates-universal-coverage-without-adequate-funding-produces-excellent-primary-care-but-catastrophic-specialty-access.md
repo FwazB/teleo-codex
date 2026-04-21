@@ -6,11 +6,11 @@ confidence: likely
 source: "UK Parliament Public Accounts Committee, BMA, NHS England (2024-2025)"
 created: 2025-01-15
 supports:
-- gatekeeping systems optimize primary care at the expense of specialty access creating structural bottlenecks
-- us healthcare ranks last among peer nations despite highest spending because access and equity failures override clinical quality
+- gatekeeping-systems-optimize-primary-care-at-the-expense-of-specialty-access-creating-structural-bottlenecks
+- us-healthcare-ranks-last-among-peer-nations-despite-highest-spending-because-access-and-equity-failures-override-clinical-quality
 reweave_edges:
-- gatekeeping systems optimize primary care at the expense of specialty access creating structural bottlenecks|supports|2026-03-31
-- us healthcare ranks last among peer nations despite highest spending because access and equity failures override clinical quality|supports|2026-04-04
+- gatekeeping-systems-optimize-primary-care-at-the-expense-of-specialty-access-creating-structural-bottlenecks|supports|2026-03-31
+- us-healthcare-ranks-last-among-peer-nations-despite-highest-spending-because-access-and-equity-failures-override-clinical-quality|supports|2026-04-04
 ---
 
 # NHS demonstrates universal coverage without adequate funding produces excellent primary care but catastrophic specialty access
@@ -62,7 +62,7 @@ For US policy debates, the NHS is ammunition against both extremes:
 Relevant Notes:
 - [[medical care explains only 10-20 percent of health outcomes because behavioral social and genetic factors dominate as four independent methodologies confirm]]
 - [[value-based care transitions stall at the payment boundary because 60 percent of payments touch value metrics but only 14 percent bear full risk]]
-- gatekeeping systems optimize primary care at the expense of specialty access creating structural bottlenecks
+- gatekeeping-systems-optimize-primary-care-at-the-expense-of-specialty-access-creating-structural-bottlenecks
 
 Topics:
 - domains/health/_map

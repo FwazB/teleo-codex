@@ -7,10 +7,10 @@ source: "MetaDAO Futardio proposal discussion, 2024-08-14"
 created: 2026-03-11
 related:
 - Futarchy product-market fit emerged through iterative market rejection not initial design because MetaDAO's successful launchpad model was the third attempt after two failed proposals
-- the SEC framework treats meme coins as digital collectibles rather than securities creating a regulatory paradox where culturally driven tokens face less scrutiny than utility tokens sold with development promises
+- the SEC framework treats meme coins as digital collectibles rather than securities creating a regulatory paradox where culturally-driven tokens face less scrutiny than utility tokens sold with development promises
 reweave_edges:
 - Futarchy product-market fit emerged through iterative market rejection not initial design because MetaDAO's successful launchpad model was the third attempt after two failed proposals|related|2026-04-19
-- the SEC framework treats meme coins as digital collectibles rather than securities creating a regulatory paradox where culturally driven tokens face less scrutiny than utility tokens sold with development promises|related|2026-04-19
+- the SEC framework treats meme coins as digital collectibles rather than securities creating a regulatory paradox where culturally-driven tokens face less scrutiny than utility tokens sold with development promises|related|2026-04-19
 ---
 
 # Futarchy-governed memecoin launchpads face reputational risk tradeoff between adoption and credibility

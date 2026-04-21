@@ -9,9 +9,9 @@ title: Orbital data centers require ~1,200 square meters of radiator per megawat
 agent: astra
 scope: structural
 sourcer: TechBuzz AI / EE Times
-supports: ["power-is-the-binding-constraint-on-all-space-operations-because-every-capability-from-isru-to-manufacturing-to-life-support-is-power-limited", "orbital-radiators-are-binding-constraint-on-odc-power-density-not-just-cooling-solution"]
+supports: ["power is the binding constraint on all space operations because every capability from ISRU to manufacturing to life support is power-limited", "orbital-radiators-are-binding-constraint-on-odc-power-density-not-just-cooling-solution"]
 challenges: ["orbital-data-center-thermal-management-is-scale-dependent-engineering-not-physics-constraint"]
-related: ["orbital-data-center-thermal-management-is-scale-dependent-engineering-not-physics-constraint", "power-is-the-binding-constraint-on-all-space-operations-because-every-capability-from-isru-to-manufacturing-to-life-support-is-power-limited", "orbital-radiators-are-binding-constraint-on-odc-power-density-not-just-cooling-solution", "space-based computing at datacenter scale is blocked by thermal physics because radiative cooling in vacuum requires surface areas that grow faster than compute density"]
+related: ["orbital-data-center-thermal-management-is-scale-dependent-engineering-not-physics-constraint", "power is the binding constraint on all space operations because every capability from ISRU to manufacturing to life support is power-limited", "orbital-radiators-are-binding-constraint-on-odc-power-density-not-just-cooling-solution", "space-based computing at datacenter scale is blocked by thermal physics because radiative cooling in vacuum requires surface areas that grow faster than compute density"]
 ---
 
 # Orbital data centers require ~1,200 square meters of radiator per megawatt of waste heat, creating a physics-based scaling ceiling where 1 GW compute demands 1.2 km² of radiator area

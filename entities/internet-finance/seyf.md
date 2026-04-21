@@ -17,9 +17,9 @@ key_metrics:
   platform: "futardio"
 source_archive: "inbox/archive/2026-03-05-futardio-launch-seyf.md"
 supports:
-- seyf futardio fundraise raised 200 against 300000 target signaling near zero market traction for ai native wallet concept
+- seyf-futardio-fundraise-raised-200-against-300000-target-signaling-near-zero-market-traction-for-ai-native-wallet-concept
 reweave_edges:
-- seyf futardio fundraise raised 200 against 300000 target signaling near zero market traction for ai native wallet concept|supports|2026-04-19
+- seyf-futardio-fundraise-raised-200-against-300000-target-signaling-near-zero-market-traction-for-ai-native-wallet-concept|supports|2026-04-19
 ---
 
 # Seyf

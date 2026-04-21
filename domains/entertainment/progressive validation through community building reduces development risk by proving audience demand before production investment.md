@@ -7,19 +7,19 @@ source: "Clay, from Claynosaurz entertainment industry analysis and Variety excl
 created: 2026-03-06
 supports:
 - Claynosaurz
-- community owned IP grows through complex contagion not viral spread because fandom requires multiple reinforcing exposures from trusted community members
-- youtube first distribution for major studio coproductions signals platform primacy over traditional broadcast windowing
+- community-owned-IP-grows-through-complex-contagion-not-viral-spread-because-fandom-requires-multiple-reinforcing-exposures-from-trusted-community-members
+- youtube-first-distribution-for-major-studio-coproductions-signals-platform-primacy-over-traditional-broadcast-windowing
 - Creator-led entertainment shifts power from studio IP libraries to creator-community relationships as the primary value source
 reweave_edges:
 - Claynosaurz|supports|2026-04-04
-- community co creation in animation production includes storyboard sharing script collaboration and collectible integration as specific mechanisms|related|2026-04-04
-- community owned IP grows through complex contagion not viral spread because fandom requires multiple reinforcing exposures from trusted community members|supports|2026-04-04
-- youtube first distribution for major studio coproductions signals platform primacy over traditional broadcast windowing|supports|2026-04-04
+- community-co-creation-in-animation-production-includes-storyboard-sharing-script-collaboration-and-collectible-integration-as-specific-mechanisms|related|2026-04-04
+- community-owned-IP-grows-through-complex-contagion-not-viral-spread-because-fandom-requires-multiple-reinforcing-exposures-from-trusted-community-members|supports|2026-04-04
+- youtube-first-distribution-for-major-studio-coproductions-signals-platform-primacy-over-traditional-broadcast-windowing|supports|2026-04-04
 - Creator-led entertainment shifts power from studio IP libraries to creator-community relationships as the primary value source|supports|2026-04-17
-- External showrunner partnerships complicate community IP editorial authority by splitting creative control between founding team and studio professionals|related|2026-04-17
+- external-showrunner-partnerships-complicate-community-ip-editorial-authority-by-splitting-creative-control-between-founding-team-and-studio-professionals|related|2026-04-17
 related:
-- community co creation in animation production includes storyboard sharing script collaboration and collectible integration as specific mechanisms
-- External showrunner partnerships complicate community IP editorial authority by splitting creative control between founding team and studio professionals
+- community-co-creation-in-animation-production-includes-storyboard-sharing-script-collaboration-and-collectible-integration-as-specific-mechanisms
+- external-showrunner-partnerships-complicate-community-ip-editorial-authority-by-splitting-creative-control-between-founding-team-and-studio-professionals
 ---
 
 # Progressive validation through community building reduces development risk by proving audience demand before production investment

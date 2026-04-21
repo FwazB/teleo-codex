@@ -12,10 +12,10 @@ sourcer: Variety Staff
 related_claims: ["[[the media attractor state is community-filtered IP with AI-collapsed production costs where content becomes a loss leader for the scarce complements of fandom community and ownership]]", "[[fanchise management is a stack of increasing fan engagement from content extensions through co-creation and co-ownership]]"]
 related:
 - Community-owned IP theory preserves concentrated creative execution by separating strategic funding decisions from operational creative development
-- Nonlinear narrative structures may be the natural form for community-governed IP because distributed authorship favors worldbuilding over linear plot
+- nonlinear-narrative-structures-may-be-the-natural-form-for-community-governed-ip-because-distributed-authorship-favors-worldbuilding-over-linear-plot
 reweave_edges:
 - Community-owned IP theory preserves concentrated creative execution by separating strategic funding decisions from operational creative development|related|2026-04-17
-- Nonlinear narrative structures may be the natural form for community-governed IP because distributed authorship favors worldbuilding over linear plot|related|2026-04-17
+- nonlinear-narrative-structures-may-be-the-natural-form-for-community-governed-ip-because-distributed-authorship-favors-worldbuilding-over-linear-plot|related|2026-04-17
 ---
 
 # External showrunner partnerships complicate community IP editorial authority by splitting creative control between founding team and studio professionals

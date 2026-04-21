@@ -8,11 +8,11 @@ created: 2026-03-11
 secondary_domains:
   - cultural-dynamics
 related:
-- creators became primary distribution layer for under 35 news consumption by 2025 surpassing traditional channels
+- creators-became-primary-distribution-layer-for-under-35-news-consumption-by-2025-surpassing-traditional-channels
 - Algorithmic discovery breakdown shifts creator leverage from scale to community trust because reach becomes unpredictable while direct relationships remain stable
 - Creator IP that persists independent of the creator's personal brand is the emerging structural advantage in the creator economy because it enables revenue streams that survive beyond individual creator burnout or platform shifts
 reweave_edges:
-- creators became primary distribution layer for under 35 news consumption by 2025 surpassing traditional channels|related|2026-04-04
+- creators-became-primary-distribution-layer-for-under-35-news-consumption-by-2025-surpassing-traditional-channels|related|2026-04-04
 - Algorithmic discovery breakdown shifts creator leverage from scale to community trust because reach becomes unpredictable while direct relationships remain stable|related|2026-04-17
 - Creator IP that persists independent of the creator's personal brand is the emerging structural advantage in the creator economy because it enables revenue streams that survive beyond individual creator burnout or platform shifts|related|2026-04-17
 ---

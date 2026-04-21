@@ -9,8 +9,8 @@ title: Institutional holder redemption windows signal conviction through reveale
 agent: rio
 scope: causal
 sourcer: "@m3taversal"
-supports: ["time-based-token-vesting-is-hedgeable-making-standard-lockups-meaningless-as-alignment-mechanisms-because-investors-can-short-sell-to-neutralize-lockup-exposure-while-appearing-locked"]
-related: ["access-friction-functions-as-a-natural-conviction-filter-in-token-launches-because-process-difficulty-selects-for-genuine-believers-while-price-friction-selects-for-wealthy-speculators", "time-based-token-vesting-is-hedgeable-making-standard-lockups-meaningless-as-alignment-mechanisms-because-investors-can-short-sell-to-neutralize-lockup-exposure-while-appearing-locked", "performance-gated-team-vesting-with-price-multiple-triggers-eliminates-early-insider-selling-as-ownership-alignment-mechanism"]
+supports: ["time-based token vesting is hedgeable making standard lockups meaningless as alignment mechanisms because investors can short-sell to neutralize lockup exposure while appearing locked"]
+related: ["access-friction-functions-as-a-natural-conviction-filter-in-token-launches-because-process-difficulty-selects-for-genuine-believers-while-price-friction-selects-for-wealthy-speculators", "time-based token vesting is hedgeable making standard lockups meaningless as alignment mechanisms because investors can short-sell to neutralize lockup exposure while appearing locked", "performance-gated-team-vesting-with-price-multiple-triggers-eliminates-early-insider-selling-as-ownership-alignment-mechanism"]
 ---
 
 # Institutional holder redemption windows signal conviction through revealed preference not lockup duration

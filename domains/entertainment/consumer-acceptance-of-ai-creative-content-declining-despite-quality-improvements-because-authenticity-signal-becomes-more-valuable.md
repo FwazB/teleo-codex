@@ -8,17 +8,17 @@ created: 2026-03-11
 depends_on:
 - GenAI adoption in entertainment will be gated by consumer acceptance not technology capability
 supports:
-- consumer ai acceptance diverges by use case with creative work facing 4x higher rejection than functional applications
+- consumer-ai-acceptance-diverges-by-use-case-with-creative-work-facing-4x-higher-rejection-than-functional-applications
 - Consumer enthusiasm for AI-generated creator content collapsed from 60% to 26% in two years, ending AI's novelty premium and establishing transparency and creative quality as primary trust signals
 - Imperfection becomes an epistemological signal of human presence in AI content floods rather than an aesthetic preference
 reweave_edges:
-- consumer ai acceptance diverges by use case with creative work facing 4x higher rejection than functional applications|supports|2026-04-04
-- transparent AI content succeeds through metaphor reframing not quality improvement because changing the frame changes which conclusions feel natural|related|2026-04-04
+- consumer-ai-acceptance-diverges-by-use-case-with-creative-work-facing-4x-higher-rejection-than-functional-applications|supports|2026-04-04
+- transparent-AI-content-succeeds-through-metaphor-reframing-not-quality-improvement-because-changing-the-frame-changes-which-conclusions-feel-natural|related|2026-04-04
 - C2PA content credentials face an infrastructure-behavior gap where platform adoption grows but user engagement with provenance signals remains near zero|related|2026-04-17
 - Consumer enthusiasm for AI-generated creator content collapsed from 60% to 26% in two years, ending AI's novelty premium and establishing transparency and creative quality as primary trust signals|supports|2026-04-17
 - Imperfection becomes an epistemological signal of human presence in AI content floods rather than an aesthetic preference|supports|2026-04-17
 related:
-- transparent AI content succeeds through metaphor reframing not quality improvement because changing the frame changes which conclusions feel natural
+- transparent-AI-content-succeeds-through-metaphor-reframing-not-quality-improvement-because-changing-the-frame-changes-which-conclusions-feel-natural
 - C2PA content credentials face an infrastructure-behavior gap where platform adoption grows but user engagement with provenance signals remains near zero
 ---
 

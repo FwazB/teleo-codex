@@ -13,9 +13,9 @@ supports:
 - whether AI knowledge codification concentrates or distributes depends on infrastructure openness because the same extraction mechanism produces digital feudalism under proprietary control and collective intelligence under commons governance
 reweave_edges:
 - whether AI knowledge codification concentrates or distributes depends on infrastructure openness because the same extraction mechanism produces digital feudalism under proprietary control and collective intelligence under commons governance|supports|2026-04-07
-- attractor digital feudalism|related|2026-04-17
+- attractor-digital-feudalism|related|2026-04-17
 related:
-- attractor digital feudalism
+- attractor-digital-feudalism
 ---
 
 # The current AI transition is agentic Taylorism — humanity is feeding its knowledge into AI through usage just as greater Taylorism extracted knowledge from workers to managers and the knowledge transfer is a byproduct of labor not an intentional act

@@ -6,9 +6,9 @@ confidence: likely
 source: "Citadel Securities (Frank Flight) via Fortune, Feb 2026; Engels' Pause is a well-documented economic phenomenon with data from BLS, FRED, and multiple economic studies since Piketty (2014)"
 created: 2026-03-08
 related:
-- technological diffusion follows S curves not exponentials because physical constraints on compute expansion create diminishing marginal returns that plateau adoption before full labor substitution
+- technological diffusion follows S-curves not exponentials because physical constraints on compute expansion create diminishing marginal returns that plateau adoption before full labor substitution
 reweave_edges:
-- technological diffusion follows S curves not exponentials because physical constraints on compute expansion create diminishing marginal returns that plateau adoption before full labor substitution|related|2026-04-19
+- technological diffusion follows S-curves not exponentials because physical constraints on compute expansion create diminishing marginal returns that plateau adoption before full labor substitution|related|2026-04-19
 ---
 
 # Profit-wage divergence has been structural since the 1970s which means AI accelerates an existing distribution failure rather than creating a new one

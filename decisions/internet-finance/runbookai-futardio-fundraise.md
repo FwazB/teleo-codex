@@ -20,20 +20,20 @@ key_metrics:
   duration: "1 day"
 source_archive: "inbox/archive/2026-03-05-futardio-launch-runbookai.md"
 related:
-- "{'Git3': 'Futardio Fundraise'}"
-- "{'Insert Coin Labs': 'Futardio Fundraise'}"
-- MILO AI Agent
-- "Git3: Futardio Fundraise"
-- "Insert Coin Labs: Futardio Fundraise"
-- The Meme Is Real
+- "git3-futardio-fundraise"
+- "insert-coin-labs-futardio-fundraise"
+- milo-ai-agent
+- "git3-futardio-fundraise"
+- "insert-coin-labs-futardio-fundraise"
+- the-meme-is-real
 - "Valgrid: Futardio ICO Launch"
 reweave_edges:
-- "{'Git3': 'Futardio Fundraise|related|2026-04-18'}"
-- "{'Insert Coin Labs': 'Futardio Fundraise|related|2026-04-18'}"
-- MILO AI Agent|related|2026-04-18
+- "git3-futardio-fundraise|related|2026-04-18'}"
+- "insert-coin-labs-futardio-fundraise|related|2026-04-18'}"
+- milo-ai-agent|related|2026-04-18
 - "Git3: Futardio Fundraise|related|2026-04-19"
 - "Insert Coin Labs: Futardio Fundraise|related|2026-04-19"
-- The Meme Is Real|related|2026-04-20
+- the-meme-is-real|related|2026-04-20
 - "Valgrid: Futardio ICO Launch|related|2026-04-20"
 ---
 

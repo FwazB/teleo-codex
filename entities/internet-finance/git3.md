@@ -20,10 +20,10 @@ tracked_by: rio
 created: 2026-03-11
 source_archive: "inbox/archive/2026-03-05-futardio-launch-git3.md"
 supports:
-- "{'Git3': 'Futardio Fundraise'}"
-- "Git3: Futardio Fundraise"
+- "git3-futardio-fundraise"
+- "git3-futardio-fundraise"
 reweave_edges:
-- "{'Git3': 'Futardio Fundraise|supports|2026-04-18'}"
+- "git3-futardio-fundraise|supports|2026-04-18'}"
 - "Git3: Futardio Fundraise|supports|2026-04-19"
 ---
 

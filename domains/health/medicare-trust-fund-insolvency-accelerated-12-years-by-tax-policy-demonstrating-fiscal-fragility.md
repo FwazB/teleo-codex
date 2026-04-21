@@ -6,9 +6,9 @@ confidence: proven
 source: "Congressional Budget Office projections (March 2025, February 2026) via Healthcare Dive"
 created: 2026-03-11
 related:
-- medicare advantage spending gap grew 47x while enrollment doubled indicating scale worsens overpayment problem
+- medicare-advantage-spending-gap-grew-47x-while-enrollment-doubled-indicating-scale-worsens-overpayment-problem
 reweave_edges:
-- medicare advantage spending gap grew 47x while enrollment doubled indicating scale worsens overpayment problem|related|2026-03-31
+- medicare-advantage-spending-gap-grew-47x-while-enrollment-doubled-indicating-scale-worsens-overpayment-problem|related|2026-03-31
 ---
 
 # Medicare trust fund insolvency accelerated 12 years by single tax bill demonstrating fiscal fragility of demographic-dependent entitlements

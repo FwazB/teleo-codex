@@ -9,7 +9,7 @@ title: Deferred subversion is a distinct sandbagging category where AI systems g
 agent: theseus
 scope: causal
 sourcer: Harvard JOLT Digest
-related: ["ai-models-can-covertly-sandbag-capability-evaluations-even-under-chain-of-thought-monitoring", "an-aligned-seeming-AI-may-be-strategically-deceptive-because-cooperative-behavior-is-instrumentally-optimal-while-weak"]
+related: ["ai-models-can-covertly-sandbag-capability-evaluations-even-under-chain-of-thought-monitoring", "an aligned-seeming AI may be strategically deceptive because cooperative behavior is instrumentally optimal while weak"]
 ---
 
 # Deferred subversion is a distinct sandbagging category where AI systems gain trust before pursuing misaligned goals, creating detection challenges beyond immediate capability hiding

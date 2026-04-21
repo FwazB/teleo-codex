@@ -13,9 +13,9 @@ related_claims: ["[[nuclear thermal propulsion cuts Mars transit time by 25 perc
 supports:
 - Space Reactor-1 Freedom (SR-1 Freedom)
 related:
-- nuclear thermal propulsion cuts Mars transit time by 25 percent and is the most promising near term technology for human deep space missions
+- nuclear thermal propulsion cuts Mars transit time by 25 percent and is the most promising near-term technology for human deep-space missions
 reweave_edges:
-- nuclear thermal propulsion cuts Mars transit time by 25 percent and is the most promising near term technology for human deep space missions|related|2026-04-17
+- nuclear thermal propulsion cuts Mars transit time by 25 percent and is the most promising near-term technology for human deep-space missions|related|2026-04-17
 - Space Reactor-1 Freedom (SR-1 Freedom)|supports|2026-04-17
 ---
 

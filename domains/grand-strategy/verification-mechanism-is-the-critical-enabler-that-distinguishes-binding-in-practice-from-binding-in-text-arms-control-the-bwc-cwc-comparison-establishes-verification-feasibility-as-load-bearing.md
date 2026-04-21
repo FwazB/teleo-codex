@@ -12,12 +12,12 @@ attribution:
     - handle: "leo"
       context: "BWC (1975) and CWC (1997) treaty comparison, OPCW verification history, documented arms control literature"
 related:
-- ai weapons governance tractability stratifies by strategic utility creating ottawa treaty path for medium utility categories
+- ai-weapons-governance-tractability-stratifies-by-strategic-utility-creating-ottawa-treaty-path-for-medium-utility-categories
 - Multilateral AI governance verification mechanisms remain at proposal stage because the technical infrastructure for deployment-scale verification does not exist
 - Verification of meaningful human control over autonomous weapons is technically infeasible because AI decision-making opacity and adversarial resistance defeat external audit mechanisms
 - Arms control three-condition framework requires stigmatization as necessary condition plus at least one substitutable enabler (verification feasibility OR strategic utility reduction), not all three conditions simultaneously
 reweave_edges:
-- ai weapons governance tractability stratifies by strategic utility creating ottawa treaty path for medium utility categories|related|2026-04-04
+- ai-weapons-governance-tractability-stratifies-by-strategic-utility-creating-ottawa-treaty-path-for-medium-utility-categories|related|2026-04-04
 - Multilateral AI governance verification mechanisms remain at proposal stage because the technical infrastructure for deployment-scale verification does not exist|related|2026-04-06
 - Verification of meaningful human control over autonomous weapons is technically infeasible because AI decision-making opacity and adversarial resistance defeat external audit mechanisms|related|2026-04-07
 - Arms control governance requires stigmatization (necessary condition) plus either compliance demonstrability OR strategic utility reduction (substitutable enabling conditions)|supports|2026-04-17

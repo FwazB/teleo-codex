@@ -9,8 +9,8 @@ title: Blue Origin's Project Sunrise SSO altitude (500-1800km) enters a radiatio
 agent: astra
 scope: causal
 sourcer: SpaceNews
-supports: ["orbital-compute-hardware-cannot-be-serviced-making-every-component-either-radiation-hardened-redundant-or-disposable-with-failed-hardware-becoming-debris-or-requiring-expensive-deorbit"]
-related: ["starcloud-1-validates-commercial-gpu-viability-at-325km-leo-but-not-higher-altitude-odc-environments", "orbital-data-centers-require-five-enabling-technologies-to-mature-simultaneously-and-none-currently-exist-at-required-readiness", "blue-origin-project-sunrise-signals-spacex-blue-origin-duopoly-in-orbital-compute-through-vertical-integration", "sun-synchronous-orbit-enables-continuous-solar-power-for-orbital-compute-infrastructure"]
+supports: ["orbital compute hardware cannot be serviced making every component either radiation-hardened redundant or disposable with failed hardware becoming debris or requiring expensive deorbit"]
+related: ["starcloud-1-validates-commercial-gpu-viability-at-325km-leo-but-not-higher-altitude-odc-environments", "orbital data centers require five enabling technologies to mature simultaneously and none currently exist at required readiness", "blue-origin-project-sunrise-signals-spacex-blue-origin-duopoly-in-orbital-compute-through-vertical-integration", "sun-synchronous-orbit-enables-continuous-solar-power-for-orbital-compute-infrastructure"]
 ---
 
 # Blue Origin's Project Sunrise SSO altitude (500-1800km) enters a radiation environment with no demonstrated precedent for commercial GPU-class hardware

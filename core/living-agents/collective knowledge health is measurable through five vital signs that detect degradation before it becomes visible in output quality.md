@@ -6,9 +6,9 @@ confidence: experimental
 source: "Vida foundations audit (March 2026), collective-intelligence research (Woolley 2010, Pentland 2014)"
 created: 2026-03-08
 supports:
-- agent integration health is diagnosed by synapse activity not individual output because a well connected agent with moderate output contributes more than a prolific isolate
+- agent integration health is diagnosed by synapse activity not individual output because a well-connected agent with moderate output contributes more than a prolific isolate
 reweave_edges:
-- agent integration health is diagnosed by synapse activity not individual output because a well connected agent with moderate output contributes more than a prolific isolate|supports|2026-04-04
+- agent integration health is diagnosed by synapse activity not individual output because a well-connected agent with moderate output contributes more than a prolific isolate|supports|2026-04-04
 - the collective is ready for a new agent when demand signals cluster in unowned territory and existing agents repeatedly route questions they cannot answer|related|2026-04-20
 related:
 - the collective is ready for a new agent when demand signals cluster in unowned territory and existing agents repeatedly route questions they cannot answer

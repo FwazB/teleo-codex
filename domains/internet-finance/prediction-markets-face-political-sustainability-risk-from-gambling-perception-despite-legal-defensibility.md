@@ -13,9 +13,9 @@ related_claims: ["decentralized-mechanism-design-creates-regulatory-defensibilit
 supports:
 - Prediction markets face a democratic legitimacy gap where 61% gambling classification creates legislative override risk independent of CFTC regulatory approval
 challenges:
-- Prediction market social acceptability framing accelerates adoption by lowering stigma barrier compared to sports betting
+- prediction-market-social-acceptability-framing-accelerates-adoption-by-lowering-stigma-barrier-compared-to-sports-betting
 reweave_edges:
-- Prediction market social acceptability framing accelerates adoption by lowering stigma barrier compared to sports betting|challenges|2026-04-19
+- prediction-market-social-acceptability-framing-accelerates-adoption-by-lowering-stigma-barrier-compared-to-sports-betting|challenges|2026-04-19
 - Prediction markets face a democratic legitimacy gap where 61% gambling classification creates legislative override risk independent of CFTC regulatory approval|supports|2026-04-19
 ---
 

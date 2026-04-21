@@ -11,9 +11,9 @@ depends_on:
 - collective action fails by default because rational individuals free-ride on group efforts when they cannot be excluded from benefits regardless of contribution
 - the alignment tax creates a structural race to the bottom because safety training costs capability and rational competitors skip it
 related:
-- attractor comfortable stagnation
+- attractor-comfortable-stagnation
 reweave_edges:
-- attractor comfortable stagnation|related|2026-04-17
+- attractor-comfortable-stagnation|related|2026-04-17
 ---
 
 # Molochian Exhaustion is a stable negative civilizational attractor where competitive dynamics between rational actors systematically destroy shared value and it is the default basin humanity occupies when coordination mechanisms cannot scale with technological capability

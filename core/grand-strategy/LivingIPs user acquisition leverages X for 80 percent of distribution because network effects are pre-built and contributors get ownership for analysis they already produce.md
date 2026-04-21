@@ -6,9 +6,9 @@ created: 2026-02-28
 confidence: likely
 source: "LivingIP Master Plan"
 related:
-- the fanchise engagement ladder from content to co ownership is a domain general pattern for converting passive users into active stakeholders that applies beyond entertainment to investment communities and knowledge collectives
+- the fanchise engagement ladder from content to co-ownership is a domain-general pattern for converting passive users into active stakeholders that applies beyond entertainment to investment communities and knowledge collectives
 reweave_edges:
-- the fanchise engagement ladder from content to co ownership is a domain general pattern for converting passive users into active stakeholders that applies beyond entertainment to investment communities and knowledge collectives|related|2026-04-20
+- the fanchise engagement ladder from content to co-ownership is a domain-general pattern for converting passive users into active stakeholders that applies beyond entertainment to investment communities and knowledge collectives|related|2026-04-20
 ---
 
 # LivingIPs user acquisition leverages X for 80 percent of distribution because network effects are pre-built and contributors get ownership for analysis they already produce

@@ -29,9 +29,9 @@ The integration with Tinbergen's four research questions (mechanism, development
 ---
 
 Relevant Notes:
-- [[markov-blankets-enable-complex-systems-to-maintain-identity-while-interacting-with-environment-through-nested-statistical-boundaries]]
-- [[emergence-is-the-fundamental-pattern-of-intelligence-from-ant-colonies-to-brains-to-civilizations]]
+- [[Markov blankets enable complex systems to maintain identity while interacting with environment through nested statistical boundaries]]
+- [[emergence is the fundamental pattern of intelligence from ant colonies to brains to civilizations]]
 
 Topics:
-- [[critical-systems/_map]]
-- [[collective-intelligence/_map]]
+- [[_map]]
+- [[_map]]

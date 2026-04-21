@@ -16,27 +16,27 @@ tracked_by: rio
 created: 2026-03-11
 source_archive: "inbox/archive/2024-05-30-futardio-proposal-drift-futarchy-proposal-welcome-the-futarchs.md"
 supports:
-- futarchy incentive programs use multisig execution groups as discretionary override
-- futarchy retroactive rewards bootstrap participation through endowment effect
+- futarchy-incentive-programs-use-multisig-execution-groups-as-discretionary-override
+- futarchy-retroactive-rewards-bootstrap-participation-through-endowment-effect
 related:
 - "{'Drift': 'Allocate 50,000 DRIFT to fund the Drift AI Agent request for grant'}"
 - "{'Drift': 'Fund Artemis Labs Data and Analytics Dashboards'}"
-- "{'Drift': 'Fund The Drift Superteam Earn Creator Competition'}"
-- "{'Drift': 'Fund The Drift Working Group?'}"
+- "drift-fund-the-drift-superteam-earn-creator-competition"
+- "drift-fund-the-drift-working-group"
 - "{'Drift': 'Initialize the Drift Foundation Grant Program'}"
-- "{'Drift': 'Prioritize Listing META?'}"
-- futarchy proposer incentives require delayed vesting to prevent gaming
+- "drift-prioritize-listing-meta"
+- futarchy-proposer-incentives-require-delayed-vesting-to-prevent-gaming
 - "Drift: Allocate 50,000 DRIFT to fund the Drift AI Agent request for grant"
 reweave_edges:
 - "{'Drift': 'Allocate 50,000 DRIFT to fund the Drift AI Agent request for grant|related|2026-04-18'}"
 - "{'Drift': 'Fund Artemis Labs Data and Analytics Dashboards|related|2026-04-18'}"
-- "{'Drift': 'Fund The Drift Superteam Earn Creator Competition|related|2026-04-18'}"
-- "{'Drift': 'Fund The Drift Working Group?|related|2026-04-18'}"
+- "drift-fund-the-drift-superteam-earn-creator-competition|related|2026-04-18'}"
+- "drift-fund-the-drift-working-group|related|2026-04-18'}"
 - "{'Drift': 'Initialize the Drift Foundation Grant Program|related|2026-04-18'}"
-- "{'Drift': 'Prioritize Listing META?|related|2026-04-18'}"
-- futarchy incentive programs use multisig execution groups as discretionary override|supports|2026-04-18
-- futarchy proposer incentives require delayed vesting to prevent gaming|related|2026-04-18
-- futarchy retroactive rewards bootstrap participation through endowment effect|supports|2026-04-18
+- "drift-prioritize-listing-meta|related|2026-04-18'}"
+- futarchy-incentive-programs-use-multisig-execution-groups-as-discretionary-override|supports|2026-04-18
+- futarchy-proposer-incentives-require-delayed-vesting-to-prevent-gaming|related|2026-04-18
+- futarchy-retroactive-rewards-bootstrap-participation-through-endowment-effect|supports|2026-04-18
 - "Drift: Allocate 50,000 DRIFT to fund the Drift AI Agent request for grant|related|2026-04-19"
 ---
 

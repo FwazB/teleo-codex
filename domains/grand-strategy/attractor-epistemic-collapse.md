@@ -10,9 +10,9 @@ depends_on:
 - optimization for efficiency without regard for resilience creates systemic fragility because interconnected systems transmit and amplify local failures into cascading breakdowns
 - AI is collapsing the knowledge-producing communities it depends on creating a self-undermining loop that collective intelligence can break
 related:
-- attractor digital feudalism
+- attractor-digital-feudalism
 reweave_edges:
-- attractor digital feudalism|related|2026-04-17
+- attractor-digital-feudalism|related|2026-04-17
 - social media uniquely degrades democracy because it fractures the electorate itself rather than merely influencing policy making the regulatory body incapable of regulating its own degradation|supports|2026-04-19
 supports:
 - social media uniquely degrades democracy because it fractures the electorate itself rather than merely influencing policy making the regulatory body incapable of regulating its own degradation

@@ -23,7 +23,7 @@ related:
 - "{'IslandDAO': \"Treasury Proposal (Dean's List Proposal)\"}"
 - "IslandDAO: Implement 3-Week Vesting for DAO Payments"
 - "IslandDAO: Reward the University of Waterloo Blockchain Club with 1 Million $DEAN Tokens"
-- "Dean's List: Update Liquidity Fee Structure"
+- "deans-list-update-liquidity-fee-structure"
 reweave_edges:
 - "{\"Dean's List\": 'Approve Treasury De-Risking Strategy|related|2026-04-18'}"
 - "{'IslandDAO': 'Implement 3-Week Vesting for DAO Payments|related|2026-04-18'}"

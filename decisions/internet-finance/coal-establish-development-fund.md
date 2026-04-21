@@ -16,9 +16,9 @@ tracked_by: rio
 created: 2026-03-11
 source_archive: "inbox/archive/2024-12-05-futardio-proposal-establish-development-fund.md"
 related:
-- "Coal: Cut emissions by 50%?"
-- "coal: Let's get Futarded"
-- "COAL: Meta-PoW: The ORE Treasury Protocol"
+- "coal-cut-emissions-by-50"
+- "coal-lets-get-futarded"
+- "coal-meta-pow-the-ore-treasury-protocol"
 reweave_edges:
 - "Coal: Cut emissions by 50%?|related|2026-04-19"
 - "coal: Let's get Futarded|related|2026-04-19"

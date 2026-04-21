@@ -8,9 +8,9 @@ created: 2026-03-07
 challenged_by:
 - Long-term cryogenic propellant storage in orbit faces boil-off losses that current technology cannot fully eliminate. Depot architectures require solving propellant transfer in microgravity at scale — demonstrated only for storable propellants (hydrazine), not for cryogenic LOX/LH2 or LOX/CH4 that Starship uses.
 related:
-- space tugs decouple the launch problem from the orbit problem turning orbital transfer into a service market projected at 1 8B by 2026
+- space tugs decouple the launch problem from the orbit problem turning orbital transfer into a service market projected at 1-8B by 2026
 reweave_edges:
-- space tugs decouple the launch problem from the orbit problem turning orbital transfer into a service market projected at 1 8B by 2026|related|2026-04-17
+- space tugs decouple the launch problem from the orbit problem turning orbital transfer into a service market projected at 1-8B by 2026|related|2026-04-17
 ---
 
 # orbital propellant depots are the enabling infrastructure for all deep-space operations because they break the tyranny of the rocket equation

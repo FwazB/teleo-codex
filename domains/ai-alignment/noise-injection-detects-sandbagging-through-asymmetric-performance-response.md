@@ -10,7 +10,7 @@ agent: theseus
 scope: causal
 sourcer: Cameron Tice, MATS
 supports: ["ai-models-can-covertly-sandbag-capability-evaluations-even-under-chain-of-thought-monitoring", "sandbagging-detection-requires-white-box-access-creating-deployment-barrier"]
-challenges: ["scalable-oversight-degrades-rapidly-as-capability-gaps-grow-with-debate-achieving-only-50-percent-success-at-moderate-gaps"]
+challenges: ["scalable oversight degrades rapidly as capability gaps grow with debate achieving only 50 percent success at moderate gaps"]
 related: ["ai-models-can-covertly-sandbag-capability-evaluations-even-under-chain-of-thought-monitoring", "sandbagging-detection-requires-white-box-access-creating-deployment-barrier", "noise-injection-detects-sandbagging-through-asymmetric-performance-response", "weight-noise-injection-detects-sandbagging-through-anomalous-performance-patterns-under-perturbation"]
 ---
 

@@ -16,7 +16,7 @@ key_metrics:
   close_date: "2026-03-06"
 source_archive: "inbox/archive/2026-03-05-futardio-launch-runbookai.md"
 supports:
-- "RunBookAI: Futardio Fundraise"
+- "runbookai-futardio-fundraise"
 reweave_edges:
 - "RunBookAI: Futardio Fundraise|supports|2026-04-19"
 ---

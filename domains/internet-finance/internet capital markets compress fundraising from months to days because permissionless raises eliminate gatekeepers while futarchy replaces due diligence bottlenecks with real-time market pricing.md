@@ -10,13 +10,13 @@ depends_on:
 - "[[agents create dozens of proposals but only those attracting minimum stake become live futarchic decisions creating a permissionless attention market for capital formation]]"
 - "[[futarchy-governed permissionless launches require brand separation to manage reputational liability because failed projects on a curated platform damage the platforms credibility]]"
 related:
-- Curated MetaDAO ICOs achieved higher committed capital than permissionless launches through pre-launch validation
-- Futarchy ICO capital inflows concentrate in final 24 hours creating massive acceleration into close
-- seyf futardio fundraise raised 200 against 300000 target signaling near zero market traction for ai native wallet concept
+- curated-metadao-icos-achieved-higher-committed-capital-than-permissionless-launches-through-pre-launch-validation
+- futarchy-ico-capital-inflows-concentrate-in-final-24-hours-creating-massive-acceleration-into-close
+- seyf-futardio-fundraise-raised-200-against-300000-target-signaling-near-zero-market-traction-for-ai-native-wallet-concept
 reweave_edges:
-- Curated MetaDAO ICOs achieved higher committed capital than permissionless launches through pre-launch validation|related|2026-04-19
-- Futarchy ICO capital inflows concentrate in final 24 hours creating massive acceleration into close|related|2026-04-19
-- seyf futardio fundraise raised 200 against 300000 target signaling near zero market traction for ai native wallet concept|related|2026-04-19
+- curated-metadao-icos-achieved-higher-committed-capital-than-permissionless-launches-through-pre-launch-validation|related|2026-04-19
+- futarchy-ico-capital-inflows-concentrate-in-final-24-hours-creating-massive-acceleration-into-close|related|2026-04-19
+- seyf-futardio-fundraise-raised-200-against-300000-target-signaling-near-zero-market-traction-for-ai-native-wallet-concept|related|2026-04-19
 ---
 
 # Internet capital markets compress fundraising from months to days because permissionless raises eliminate gatekeepers while futarchy replaces due diligence bottlenecks with real-time market pricing

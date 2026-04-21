@@ -49,4 +49,4 @@ Relevant Notes:
 - [[medical care explains only 10-20 percent of health outcomes because behavioral social and genetic factors dominate as four independent methodologies confirm]]
 
 Topics:
-- [[health/_map]]
+- [[_map]]

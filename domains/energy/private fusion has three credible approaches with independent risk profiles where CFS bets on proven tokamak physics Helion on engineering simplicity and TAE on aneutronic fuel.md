@@ -12,9 +12,9 @@ depends_on:
 challenged_by:
 - all three could fail for unrelated reasons making fusion portfolio theory moot; Tokamak Energy (UK, spherical tokamak, HTS magnets) and Zap Energy (sheared-flow Z-pinch, no magnets) are also credible contenders; government programs (ITER successor, Chinese CFETR) may solve fusion before any private company
 related:
-- Helion and CFS represent genuinely different fusion bets where Helion's field reversed configuration trades plasma physics risk for engineering simplicity while CFS's tokamak trades engineering complexity for plasma physics confidence
+- Helion and CFS represent genuinely different fusion bets where Helion's field-reversed configuration trades plasma physics risk for engineering simplicity while CFS's tokamak trades engineering complexity for plasma physics confidence
 reweave_edges:
-- Helion and CFS represent genuinely different fusion bets where Helion's field reversed configuration trades plasma physics risk for engineering simplicity while CFS's tokamak trades engineering complexity for plasma physics confidence|related|2026-04-17
+- Helion and CFS represent genuinely different fusion bets where Helion's field-reversed configuration trades plasma physics risk for engineering simplicity while CFS's tokamak trades engineering complexity for plasma physics confidence|related|2026-04-17
 ---
 
 # Private fusion has three credible approaches with independent risk profiles where CFS bets on proven tokamak physics Helion on engineering simplicity and TAE on aneutronic fuel

@@ -6,9 +6,9 @@ created: 2026-02-16
 confidence: proven
 source: "Governance - Meritocratic Voting + Futarchy"
 related:
-- Futarchy governance quality degrades on low-salience operational decisions because thin markets lack trader participation
+- futarchy-governance-quality-degrades-on-low-salience-operational-decisions-because-thin-markets-lack-trader-participation
 reweave_edges:
-- Futarchy governance quality degrades on low-salience operational decisions because thin markets lack trader participation|related|2026-04-19
+- futarchy-governance-quality-degrades-on-low-salience-operational-decisions-because-thin-markets-lack-trader-participation|related|2026-04-19
 ---
 
 # MetaDAOs futarchy implementation shows limited trading volume in uncontested decisions

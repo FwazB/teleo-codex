@@ -10,10 +10,10 @@ depends_on:
 - 97% pass likelihood indicates market consensus that override is value-positive
 related:
 - Futarchy network effects emerge from governance lock-in not brand because conditional market treasury governance creates switching costs
-- Institutional holder redemption windows signal conviction through revealed preference not lockup duration
+- institutional-holder-redemption-windows-signal-conviction-through-revealed-preference-not-lockup-duration
 reweave_edges:
 - Futarchy network effects emerge from governance lock-in not brand because conditional market treasury governance creates switching costs|related|2026-04-19
-- Institutional holder redemption windows signal conviction through revealed preference not lockup duration|related|2026-04-19
+- institutional-holder-redemption-windows-signal-conviction-through-revealed-preference-not-lockup-duration|related|2026-04-19
 ---
 
 # Futarchy can override its own prior decisions when new evidence emerges because conditional markets re-evaluate proposals against current information not historical commitments

@@ -12,9 +12,9 @@ challenged_by:
 - Stablecoin volume ($200B+ monthly) dwarfs token launch volume, suggesting payments IS the primary use case by revealed preference
 - Bitcoin's $1T+ market cap as store of value suggests digital gold IS the primary use case by capital allocation
 related:
-- Shayon Sengupta
+- shayon-sengupta
 reweave_edges:
-- Shayon Sengupta|related|2026-04-19
+- shayon-sengupta|related|2026-04-19
 ---
 
 # Cryptos primary use case is capital formation not payments or store of value because permissionless token issuance solves the fundraising bottleneck that solo founders and small teams face

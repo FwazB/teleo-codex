@@ -16,15 +16,15 @@ tracked_by: rio
 created: 2026-03-11
 source_archive: "inbox/archive/2024-12-19-futardio-proposal-allocate-50000-drift-to-fund-the-drift-ai-agent-request-for.md"
 related:
-- "{'Drift': 'Fund The Drift Superteam Earn Creator Competition'}"
-- "{'Drift': 'Fund The Drift Working Group?'}"
+- "drift-fund-the-drift-superteam-earn-creator-competition"
+- "drift-fund-the-drift-working-group"
 - "{'Drift': 'Initialize the Drift Foundation Grant Program'}"
-- "Drift: Fund The Drift Superteam Earn Creator Competition"
-- "Drift: Fund The Drift Working Group?"
+- "drift-fund-the-drift-superteam-earn-creator-competition"
+- "drift-fund-the-drift-working-group"
 - "Drift: Initialize the Drift Foundation Grant Program"
 reweave_edges:
-- "{'Drift': 'Fund The Drift Superteam Earn Creator Competition|related|2026-04-18'}"
-- "{'Drift': 'Fund The Drift Working Group?|related|2026-04-18'}"
+- "drift-fund-the-drift-superteam-earn-creator-competition|related|2026-04-18'}"
+- "drift-fund-the-drift-working-group|related|2026-04-18'}"
 - "{'Drift': 'Initialize the Drift Foundation Grant Program|related|2026-04-18'}"
 - "Drift: Fund The Drift Superteam Earn Creator Competition|related|2026-04-19"
 - "Drift: Fund The Drift Working Group?|related|2026-04-19"

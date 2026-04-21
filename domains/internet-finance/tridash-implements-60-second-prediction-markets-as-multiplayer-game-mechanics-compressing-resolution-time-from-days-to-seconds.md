@@ -7,17 +7,17 @@ source: "TriDash project description via futard.io launch, 2026-03-05"
 created: 2026-03-11
 secondary_domains: [entertainment]
 related:
-- House mode betting addresses prediction market cold-start by letting protocol take counterparty risk when player liquidity is insufficient
-- house mode betting against protocol enables prediction markets to function with uneven liquidity by having the platform take counterparty risk
-- solana defi will overtake hyperliquid within two years through composability advantage compounding
+- house-mode-betting-addresses-prediction-market-cold-start-by-letting-protocol-take-counterparty-risk-when-player-liquidity-is-insufficient
+- house-mode-betting-against-protocol-enables-prediction-markets-to-function-with-uneven-liquidity-by-having-the-platform-take-counterparty-risk
+- solana-defi-will-overtake-hyperliquid-within-two-years-through-composability-advantage-compounding
 - "TriDash: Futardio ICO Launch"
-- TriDash tests whether 60-second prediction market resolution enables faster feedback or primarily measures price noise
+- tridash-tests-whether-60-second-prediction-market-resolution-enables-faster-feedback-or-primarily-measures-price-noise
 reweave_edges:
-- House mode betting addresses prediction market cold-start by letting protocol take counterparty risk when player liquidity is insufficient|related|2026-04-18
-- house mode betting against protocol enables prediction markets to function with uneven liquidity by having the platform take counterparty risk|related|2026-04-18
-- solana defi will overtake hyperliquid within two years through composability advantage compounding|related|2026-04-19
+- house-mode-betting-addresses-prediction-market-cold-start-by-letting-protocol-take-counterparty-risk-when-player-liquidity-is-insufficient|related|2026-04-18
+- house-mode-betting-against-protocol-enables-prediction-markets-to-function-with-uneven-liquidity-by-having-the-platform-take-counterparty-risk|related|2026-04-18
+- solana-defi-will-overtake-hyperliquid-within-two-years-through-composability-advantage-compounding|related|2026-04-19
 - "TriDash: Futardio ICO Launch|related|2026-04-20"
-- TriDash tests whether 60-second prediction market resolution enables faster feedback or primarily measures price noise|related|2026-04-20
+- tridash-tests-whether-60-second-prediction-market-resolution-enables-faster-feedback-or-primarily-measures-price-noise|related|2026-04-20
 ---
 
 # TriDash implements 60-second prediction markets as multiplayer game mechanics compressing resolution time from days to seconds
@@ -50,9 +50,9 @@ The reliance on house mode during early stages indicates that peer-to-peer liqui
 ---
 
 Relevant Notes:
-- [[futarchy-adoption-faces-friction-from-token-price-psychology-proposal-complexity-and-liquidity-requirements]]
-- [[MetaDAO-is-the-futarchy-launchpad-on-Solana-where-projects-raise-capital-through-unruggable-ICOs-governed-by-conditional-markets-creating-the-first-platform-for-ownership-coins-at-scale]]
+- [[futarchy adoption faces friction from token price psychology proposal complexity and liquidity requirements]]
+- [[MetaDAO is the futarchy launchpad on Solana where projects raise capital through unruggable ICOs governed by conditional markets creating the first platform for ownership coins at scale]]
 
 Topics:
-- [[internet-finance/_map]]
-- [[entertainment/_map]]
+- [[_map]]
+- [[_map]]

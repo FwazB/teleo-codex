@@ -47,8 +47,8 @@ Demonstrates futarchy-governed treasury operations addressing sell pressure dyna
 
 ## Relationship to KB
 - [[deans-list]] - treasury governance decision
-- [[time-based-token-vesting-is-hedgeable-making-standard-lockups-meaningless-as-alignment-mechanisms-because-investors-can-short-sell-to-neutralize-lockup-exposure-while-appearing-locked]] - vesting as sell pressure management
-- [[futarchy-adoption-faces-friction-from-token-price-psychology-proposal-complexity-and-liquidity-requirements]] - proposal complexity example
+- [[time-based token vesting is hedgeable making standard lockups meaningless as alignment mechanisms because investors can short-sell to neutralize lockup exposure while appearing locked]] - vesting as sell pressure management
+- [[futarchy adoption faces friction from token price psychology proposal complexity and liquidity requirements]] - proposal complexity example
 
 ## Full Proposal Text
 

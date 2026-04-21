@@ -6,9 +6,9 @@ created: 2026-02-16
 confidence: likely
 source: "TeleoHumanity Manifesto, Chapter 4"
 related:
-- complex adaptive systems are defined by four properties that distinguish them from merely complicated systems agents with schemata adaptation through feedback nonlinear interactions and emergent macro patterns
+- complex adaptive systems are defined by four properties that distinguish them from merely complicated systems agents with schemata adaptation through feedback nonlinear interactions and emergent macro-patterns
 reweave_edges:
-- complex adaptive systems are defined by four properties that distinguish them from merely complicated systems agents with schemata adaptation through feedback nonlinear interactions and emergent macro patterns|related|2026-04-18
+- complex adaptive systems are defined by four properties that distinguish them from merely complicated systems agents with schemata adaptation through feedback nonlinear interactions and emergent macro-patterns|related|2026-04-18
 ---
 
 # emergence is the fundamental pattern of intelligence from ant colonies to brains to civilizations

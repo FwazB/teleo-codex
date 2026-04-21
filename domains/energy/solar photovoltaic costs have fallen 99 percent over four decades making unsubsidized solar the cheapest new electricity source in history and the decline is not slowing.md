@@ -12,9 +12,9 @@ challenged_by:
 - Grid integration costs rise as solar penetration increases, partially offsetting generation cost declines
 - Polysilicon supply chain concentration in China creates geopolitical risk to continued cost decline
 supports:
-- the energy transition is a compound phase transition where solar storage and grid integration are crossing cost thresholds simultaneously creating nonlinear acceleration that historical single technology transitions did not exhibit
+- the energy transition is a compound phase transition where solar storage and grid integration are crossing cost thresholds simultaneously creating nonlinear acceleration that historical single-technology transitions did not exhibit
 reweave_edges:
-- the energy transition is a compound phase transition where solar storage and grid integration are crossing cost thresholds simultaneously creating nonlinear acceleration that historical single technology transitions did not exhibit|supports|2026-04-20
+- the energy transition is a compound phase transition where solar storage and grid integration are crossing cost thresholds simultaneously creating nonlinear acceleration that historical single-technology transitions did not exhibit|supports|2026-04-20
 ---
 
 # Solar photovoltaic costs have fallen 99 percent over four decades making unsubsidized solar the cheapest new electricity source in history and the decline is not slowing

@@ -34,4 +34,4 @@ Relevant Notes:
 
 Topics:
 - [[memetics and cultural evolution]]
-- [[cultural-dynamics/_map]]
+- [[_map]]

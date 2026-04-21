@@ -18,7 +18,7 @@ source_archive: "inbox/archive/2024-06-08-futardio-proposal-reward-the-universit
 related:
 - "{\"Dean's List\": 'Fund Website Redesign'}"
 - "{\"Dean's List\": 'ThailandDAO Event Promotion to Boost Governance Engagement'}"
-- "Dean's List: Fund Website Redesign"
+- "deans-list-fund-website-redesign"
 - "Dean's List: ThailandDAO Event Promotion to Boost Governance Engagement"
 reweave_edges:
 - "{\"Dean's List\": 'Fund Website Redesign|related|2026-04-18'}"

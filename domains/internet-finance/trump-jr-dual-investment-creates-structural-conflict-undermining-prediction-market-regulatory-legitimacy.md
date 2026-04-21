@@ -13,16 +13,16 @@ related_claims: ["decentralized-mechanism-design-creates-regulatory-defensibilit
 related:
 - The CFTC's multi-state litigation posture represents a qualitative shift from regulatory rule-drafting to active jurisdictional defense of prediction markets
 - Democratic demand for CFTC enforcement of existing war-bet rules creates a regulatory dilemma where enforcing expands offshore jurisdiction while refusing creates political ammunition
-- Executive branch offensive litigation creates preemption through simultaneous multi-state suits not defensive case-law
-- Truth Predict
+- executive-branch-offensive-litigation-creates-preemption-through-simultaneous-multi-state-suits-not-defensive-case-law
+- truth-predict
 reweave_edges:
 - The CFTC's multi-state litigation posture represents a qualitative shift from regulatory rule-drafting to active jurisdictional defense of prediction markets|related|2026-04-17
 - Democratic demand for CFTC enforcement of existing war-bet rules creates a regulatory dilemma where enforcing expands offshore jurisdiction while refusing creates political ammunition|related|2026-04-18
-- Executive branch offensive litigation creates preemption through simultaneous multi-state suits not defensive case-law|related|2026-04-18
-- Trump Jr. dual investment creates political legitimacy risk for prediction market preemption regardless of legal merit|supports|2026-04-20
-- Truth Predict|related|2026-04-20
+- executive-branch-offensive-litigation-creates-preemption-through-simultaneous-multi-state-suits-not-defensive-case-law|related|2026-04-18
+- trump-jr-dual-investment-creates-political-legitimacy-risk-for-prediction-market-preemption-regardless-of-legal-merit|supports|2026-04-20
+- truth-predict|related|2026-04-20
 supports:
-- Trump Jr. dual investment creates political legitimacy risk for prediction market preemption regardless of legal merit
+- trump-jr-dual-investment-creates-political-legitimacy-risk-for-prediction-market-preemption-regardless-of-legal-merit
 ---
 
 # Trump Jr.'s dual investment in Kalshi and Polymarket creates a structural conflict of interest that undermines prediction market regulatory legitimacy regardless of legal merit

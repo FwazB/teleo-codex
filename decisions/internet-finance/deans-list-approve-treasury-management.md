@@ -20,7 +20,7 @@ supports:
 - "IslandDAO: Treasury Proposal (Dean's List Proposal)"
 related:
 - "{\"Dean's List\": 'Update Liquidity Fee Structure'}"
-- "Dean's List: Update Liquidity Fee Structure"
+- "deans-list-update-liquidity-fee-structure"
 reweave_edges:
 - "{\"Dean's List\": 'Update Liquidity Fee Structure|related|2026-04-18'}"
 - "{'IslandDAO': \"Treasury Proposal (Dean's List Proposal)|supports|2026-04-18\"}"

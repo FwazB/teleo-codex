@@ -6,9 +6,9 @@ confidence: likely
 source: "SEC-CFTC MOU (March 11, 2026); SEC Interpretive Release S7-2026-09"
 created: 2026-03-18
 related:
-- the SEC CFTC jurisdictional split assigns SEC primary market authority over fundraising and CFTC secondary market authority over spot trading creating a dual registration boundary that token projects must navigate
+- the SEC-CFTC jurisdictional split assigns SEC primary market authority over fundraising and CFTC secondary market authority over spot trading creating a dual-registration boundary that token projects must navigate
 reweave_edges:
-- the SEC CFTC jurisdictional split assigns SEC primary market authority over fundraising and CFTC secondary market authority over spot trading creating a dual registration boundary that token projects must navigate|related|2026-04-19
+- the SEC-CFTC jurisdictional split assigns SEC primary market authority over fundraising and CFTC secondary market authority over spot trading creating a dual-registration boundary that token projects must navigate|related|2026-04-19
 ---
 
 # The SEC's Transition Point mechanism creates a competitive incentive for token projects to decentralize because decentralization is now a formal pathway to reduced regulatory burden

@@ -18,13 +18,13 @@ summary: "Launch permissioned launchpad for futarchy DAOs — 'unruggable ICOs' 
 tags: ["futarchy", "launchpad", "unruggable-ico", "capital-formation", "futardio"]
 source_archive: "inbox/archive/2025-02-26-futardio-proposal-release-a-launchpad.md"
 related:
-- "{'MetaDAO': 'Approve Q3 Roadmap?'}"
+- "metadao-approve-q3-roadmap"
 - "{'MetaDAO': 'Develop Futarchy as a Service (FaaS)'}"
-- "MetaDAO: Approve Q3 Roadmap?"
+- "metadao-approve-q3-roadmap"
 - "MetaDAO: Develop Futarchy as a Service (FaaS)"
 - "Omnipair: OMFG-004 — Strategic Ecosystem Investment"
 reweave_edges:
-- "{'MetaDAO': 'Approve Q3 Roadmap?|related|2026-04-18'}"
+- "metadao-approve-q3-roadmap|related|2026-04-18'}"
 - "{'MetaDAO': 'Develop Futarchy as a Service (FaaS)|related|2026-04-18'}"
 - "MetaDAO: Approve Q3 Roadmap?|related|2026-04-19"
 - "MetaDAO: Develop Futarchy as a Service (FaaS)|related|2026-04-19"

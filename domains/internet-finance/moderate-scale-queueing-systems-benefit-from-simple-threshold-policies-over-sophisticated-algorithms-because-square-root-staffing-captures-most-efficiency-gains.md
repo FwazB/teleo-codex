@@ -8,24 +8,24 @@ created: 2026-03-11
 depends_on:
 - square-root-staffing-principle-achieves-economies-of-scale-in-queueing-systems-by-operating-near-full-utilization-with-manageable-delays.md
 supports:
-- halfin whitt qed regime enables systems to operate near full utilization while maintaining service quality through utilization approaching one at rate one over square root n
-- optimal queue policies have threshold structure making simple rules near optimal
+- halfin-whitt-qed-regime-enables-systems-to-operate-near-full-utilization-while-maintaining-service-quality-through-utilization-approaching-one-at-rate-one-over-square-root-n
+- optimal-queue-policies-have-threshold-structure-making-simple-rules-near-optimal
 related:
-- hysteresis in autoscaling prevents oscillation by using asymmetric thresholds for scale up and scale down
-- littles law provides minimum worker capacity floor for pipeline systems but requires buffer margin for variance
-- multi server queueing systems exhibit economies of scale because safety margin grows sublinearly with system size
-- non stationary service systems require dynamic worker allocation because fixed staffing wastes capacity during low demand and creates bottlenecks during peaks
-- pipeline state space size determines whether exact mdp solution or threshold heuristics are optimal
-- square root staffing principle provisions servers as base load plus beta times square root of base load where beta is quality of service parameter
+- hysteresis-in-autoscaling-prevents-oscillation-by-using-asymmetric-thresholds-for-scale-up-and-scale-down
+- littles-law-provides-minimum-worker-capacity-floor-for-pipeline-systems-but-requires-buffer-margin-for-variance
+- multi-server-queueing-systems-exhibit-economies-of-scale-because-safety-margin-grows-sublinearly-with-system-size
+- non-stationary-service-systems-require-dynamic-worker-allocation-because-fixed-staffing-wastes-capacity-during-low-demand-and-creates-bottlenecks-during-peaks
+- pipeline-state-space-size-determines-whether-exact-mdp-solution-or-threshold-heuristics-are-optimal
+- square-root-staffing-principle-provisions-servers-as-base-load-plus-beta-times-square-root-of-base-load-where-beta-is-quality-of-service-parameter
 reweave_edges:
-- halfin whitt qed regime enables systems to operate near full utilization while maintaining service quality through utilization approaching one at rate one over square root n|supports|2026-04-18
-- hysteresis in autoscaling prevents oscillation by using asymmetric thresholds for scale up and scale down|related|2026-04-18
-- littles law provides minimum worker capacity floor for pipeline systems but requires buffer margin for variance|related|2026-04-18
-- multi server queueing systems exhibit economies of scale because safety margin grows sublinearly with system size|related|2026-04-18
-- non stationary service systems require dynamic worker allocation because fixed staffing wastes capacity during low demand and creates bottlenecks during peaks|related|2026-04-18
-- optimal queue policies have threshold structure making simple rules near optimal|supports|2026-04-19
-- pipeline state space size determines whether exact mdp solution or threshold heuristics are optimal|related|2026-04-19
-- square root staffing principle provisions servers as base load plus beta times square root of base load where beta is quality of service parameter|related|2026-04-19
+- halfin-whitt-qed-regime-enables-systems-to-operate-near-full-utilization-while-maintaining-service-quality-through-utilization-approaching-one-at-rate-one-over-square-root-n|supports|2026-04-18
+- hysteresis-in-autoscaling-prevents-oscillation-by-using-asymmetric-thresholds-for-scale-up-and-scale-down|related|2026-04-18
+- littles-law-provides-minimum-worker-capacity-floor-for-pipeline-systems-but-requires-buffer-margin-for-variance|related|2026-04-18
+- multi-server-queueing-systems-exhibit-economies-of-scale-because-safety-margin-grows-sublinearly-with-system-size|related|2026-04-18
+- non-stationary-service-systems-require-dynamic-worker-allocation-because-fixed-staffing-wastes-capacity-during-low-demand-and-creates-bottlenecks-during-peaks|related|2026-04-18
+- optimal-queue-policies-have-threshold-structure-making-simple-rules-near-optimal|supports|2026-04-19
+- pipeline-state-space-size-determines-whether-exact-mdp-solution-or-threshold-heuristics-are-optimal|related|2026-04-19
+- square-root-staffing-principle-provisions-servers-as-base-load-plus-beta-times-square-root-of-base-load-where-beta-is-quality-of-service-parameter|related|2026-04-19
 ---
 
 # Moderate-scale queueing systems benefit from simple threshold policies over sophisticated algorithms because square-root staffing captures most efficiency gains

@@ -17,7 +17,7 @@ created: 2026-03-24
 source_archive: "inbox/archive/2026-03-06-futardio-launch-lobsterfutarchy.md"
 related:
 - "SizeMatters: Futardio ICO Launch"
-- "Superclaw: Futardio Fundraise"
+- "superclaw-futardio-fundraise"
 reweave_edges:
 - "SizeMatters: Futardio ICO Launch|related|2026-04-19"
 - "Superclaw: Futardio Fundraise|related|2026-04-19"

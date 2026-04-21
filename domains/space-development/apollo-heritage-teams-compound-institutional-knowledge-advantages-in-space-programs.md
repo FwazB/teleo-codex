@@ -11,11 +11,11 @@ scope: causal
 sourcer: Lunar Outpost, Lockheed Martin
 related_claims: ["[[SpaceX vertical integration across launch broadband and manufacturing creates compounding cost advantages that no competitor can replicate piecemeal]]"]
 supports:
-- Lunar Outpost
+- lunar-outpost
 related:
 - Single-provider LTV selection creates program-level concentration risk for Artemis crewed operations because no backup mobility system exists if Lunar Dawn encounters technical or schedule problems
 reweave_edges:
-- Lunar Outpost|supports|2026-04-17
+- lunar-outpost|supports|2026-04-17
 - Single-provider LTV selection creates program-level concentration risk for Artemis crewed operations because no backup mobility system exists if Lunar Dawn encounters technical or schedule problems|related|2026-04-17
 ---
 

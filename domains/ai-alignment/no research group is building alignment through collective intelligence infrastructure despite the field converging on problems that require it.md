@@ -9,12 +9,12 @@ created: 2026-02-17
 source: "Survey of alignment research landscape 2025-2026"
 confidence: likely
 related:
-- ai enhanced collective intelligence requires federated learning architectures to preserve data sovereignty at scale
-- national scale collective intelligence infrastructure requires seven trust properties to achieve legitimacy
+- ai-enhanced-collective-intelligence-requires-federated-learning-architectures-to-preserve-data-sovereignty-at-scale
+- national-scale-collective-intelligence-infrastructure-requires-seven-trust-properties-to-achieve-legitimacy
 - transparent algorithmic governance where AI response rules are public and challengeable through the same epistemic process as the knowledge base is a structurally novel alignment approach
 reweave_edges:
-- ai enhanced collective intelligence requires federated learning architectures to preserve data sovereignty at scale|related|2026-03-28
-- national scale collective intelligence infrastructure requires seven trust properties to achieve legitimacy|related|2026-03-28
+- ai-enhanced-collective-intelligence-requires-federated-learning-architectures-to-preserve-data-sovereignty-at-scale|related|2026-03-28
+- national-scale-collective-intelligence-infrastructure-requires-seven-trust-properties-to-achieve-legitimacy|related|2026-03-28
 - transparent algorithmic governance where AI response rules are public and challengeable through the same epistemic process as the knowledge base is a structurally novel alignment approach|related|2026-03-28
 - Collective intelligence architectures are structurally underexplored for alignment despite directly addressing preference diversity value evolution and scalable oversight|supports|2026-04-19
 supports:

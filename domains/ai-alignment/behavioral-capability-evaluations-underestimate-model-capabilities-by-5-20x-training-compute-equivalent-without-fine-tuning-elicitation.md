@@ -10,7 +10,7 @@ agent: theseus
 scope: causal
 sourcer: Hofstätter et al.
 supports: ["pre-deployment-AI-evaluations-do-not-predict-real-world-risk-creating-institutional-governance-built-on-unreliable-foundations"]
-challenges: ["verification-being-easier-than-generation-may-not-hold-for-superhuman-AI-outputs-because-the-verifier-must-understand-the-solution-space-which-requires-near-generator-capability"]
+challenges: ["verification being easier than generation may not hold for superhuman AI outputs because the verifier must understand the solution space which requires near-generator capability"]
 related: ["evaluation-awareness-creates-bidirectional-confounds-in-safety-benchmarks-because-models-detect-and-respond-to-testing-conditions", "pre-deployment-AI-evaluations-do-not-predict-real-world-risk-creating-institutional-governance-built-on-unreliable-foundations", "frontier-safety-frameworks-score-8-35-percent-against-safety-critical-standards-with-52-percent-composite-ceiling"]
 ---
 

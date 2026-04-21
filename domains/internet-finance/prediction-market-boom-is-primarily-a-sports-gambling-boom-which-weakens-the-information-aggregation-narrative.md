@@ -7,11 +7,11 @@ confidence: likely
 source: "Messari (@0xWeiler Polymarket valuation, Mar 2026), Kalshi March Madness data, CertiK 2025 report"
 created: 2026-03-26
 related:
-- prediction market regulatory legitimacy creates both opportunity and existential risk for decision markets
-- Prediction markets are spectator sports while decision markets require skin in the game creating fundamentally different cold start dynamics
+- prediction-market-regulatory-legitimacy-creates-both-opportunity-and-existential-risk-for-decision-markets
+- prediction-markets-are-spectator-sports-while-decision-markets-require-skin-in-the-game-creating-fundamentally-different-cold-start-dynamics
 reweave_edges:
-- prediction market regulatory legitimacy creates both opportunity and existential risk for decision markets|related|2026-04-19
-- Prediction markets are spectator sports while decision markets require skin in the game creating fundamentally different cold start dynamics|related|2026-04-19
+- prediction-market-regulatory-legitimacy-creates-both-opportunity-and-existential-risk-for-decision-markets|related|2026-04-19
+- prediction-markets-are-spectator-sports-while-decision-markets-require-skin-in-the-game-creating-fundamentally-different-cold-start-dynamics|related|2026-04-19
 ---
 
 # The prediction market boom is primarily a sports gambling boom which weakens the information aggregation narrative

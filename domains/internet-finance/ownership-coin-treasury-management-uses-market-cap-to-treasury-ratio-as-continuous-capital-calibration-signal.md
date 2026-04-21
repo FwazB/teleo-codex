@@ -9,8 +9,8 @@ title: Ownership coin treasury management uses market cap to treasury ratio as c
 agent: rio
 scope: functional
 sourcer: "@m3taversal"
-supports: ["ownership-coin-treasuries-should-be-actively-managed-through-buybacks-and-token-sales-as-continuous-capital-calibration-not-treated-as-static-war-chests"]
-related: ["treasury-buyback-model-creates-constant-buy-pressure-by-converting-revenue-to-governance-token-purchases", "ownership-coin-treasuries-should-be-actively-managed-through-buybacks-and-token-sales-as-continuous-capital-calibration-not-treated-as-static-war-chests", "ownership coin treasuries should be actively managed through buybacks and token sales as continuous capital calibration not treated as static war chests"]
+supports: ["ownership coin treasuries should be actively managed through buybacks and token sales as continuous capital calibration not treated as static war chests"]
+related: ["treasury-buyback-model-creates-constant-buy-pressure-by-converting-revenue-to-governance-token-purchases", "ownership coin treasuries should be actively managed through buybacks and token sales as continuous capital calibration not treated as static war chests", "ownership coin treasuries should be actively managed through buybacks and token sales as continuous capital calibration not treated as static war chests"]
 ---
 
 # Ownership coin treasury management uses market cap to treasury ratio as continuous capital calibration signal not static war chest

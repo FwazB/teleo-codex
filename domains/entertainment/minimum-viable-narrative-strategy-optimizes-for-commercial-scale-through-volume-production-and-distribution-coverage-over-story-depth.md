@@ -11,14 +11,14 @@ scope: structural
 sourcer: Animation Magazine, CoinDesk, kidscreen
 related_claims: ["[[fanchise management is a stack of increasing fan engagement from content extensions through co-creation and co-ownership]]", "[[progressive validation through community building reduces development risk by proving audience demand before production investment]]", "[[media disruption follows two sequential phases as distribution moats fall first and creation moats fall second]]"]
 supports:
-- Microdramas achieve commercial scale through conversion funnel architecture not narrative quality
-- Royalty-based financial alignment may be sufficient for commercial IP success without narrative depth
+- microdramas-achieve-commercial-scale-through-conversion-funnel-architecture-not-narrative-quality
+- royalty-based-financial-alignment-may-be-sufficient-for-commercial-ip-success-without-narrative-depth
 related:
 - Distributed narrative architecture enables IP to reach $80B+ scale without concentrated story by creating blank-canvas characters that allow fan projection
 reweave_edges:
 - Distributed narrative architecture enables IP to reach $80B+ scale without concentrated story by creating blank-canvas characters that allow fan projection|related|2026-04-17
-- Microdramas achieve commercial scale through conversion funnel architecture not narrative quality|supports|2026-04-17
-- Royalty-based financial alignment may be sufficient for commercial IP success without narrative depth|supports|2026-04-17
+- microdramas-achieve-commercial-scale-through-conversion-funnel-architecture-not-narrative-quality|supports|2026-04-17
+- royalty-based-financial-alignment-may-be-sufficient-for-commercial-ip-success-without-narrative-depth|supports|2026-04-17
 ---
 
 # Minimum viable narrative strategy optimizes for commercial scale through volume production and distribution coverage over story depth

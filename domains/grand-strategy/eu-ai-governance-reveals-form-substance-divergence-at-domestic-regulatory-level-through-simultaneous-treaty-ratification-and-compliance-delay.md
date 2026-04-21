@@ -11,9 +11,9 @@ scope: structural
 sourcer: Council of the European Union / European Parliament
 related_claims: ["[[binding-international-ai-governance-achieves-legal-form-through-scope-stratification-excluding-high-stakes-applications]]", "[[mandatory-legislative-governance-closes-technology-coordination-gap-while-voluntary-governance-widens-it]]", "[[eu-ai-act-article-2-3-national-security-exclusion-confirms-legislative-ceiling-is-cross-jurisdictional]]"]
 supports:
-- International AI governance form-substance divergence enables simultaneous treaty ratification and domestic implementation weakening
+- international-ai-governance-form-substance-divergence-enables-simultaneous-treaty-ratification-and-domestic-implementation-weakening
 reweave_edges:
-- International AI governance form-substance divergence enables simultaneous treaty ratification and domestic implementation weakening|supports|2026-04-18
+- international-ai-governance-form-substance-divergence-enables-simultaneous-treaty-ratification-and-domestic-implementation-weakening|supports|2026-04-18
 ---
 
 # EU AI governance reveals form-substance divergence at domestic regulatory level through simultaneous treaty ratification and compliance delay

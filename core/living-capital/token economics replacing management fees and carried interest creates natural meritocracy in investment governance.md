@@ -6,9 +6,9 @@ created: 2026-02-16
 confidence: experimental
 source: "Living Capital"
 related:
-- governance first capital second sequencing prevents token capture of protocol development because early capital injection selects for financialized governance participants
+- governance-first-capital-second-sequencing-prevents-token-capture-of-protocol-development-because-early-capital-injection-selects-for-financialized-governance-participants
 reweave_edges:
-- governance first capital second sequencing prevents token capture of protocol development because early capital injection selects for financialized governance participants|related|2026-04-18
+- governance-first-capital-second-sequencing-prevents-token-capture-of-protocol-development-because-early-capital-injection-selects-for-financialized-governance-participants|related|2026-04-18
 ---
 
 # token economics replacing management fees and carried interest creates natural meritocracy in investment governance

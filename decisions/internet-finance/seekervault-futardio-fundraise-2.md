@@ -19,7 +19,7 @@ related:
 - "{'Cloak': 'Futardio ICO Launch'}"
 - "Cloak: Futardio ICO Launch"
 - "Open Music: Futardio ICO Launch"
-- "SeekerVault: Futardio Fundraise"
+- "seekervault-futardio-fundraise"
 - "SizeMatters: Futardio ICO Launch"
 reweave_edges:
 - "{'Cloak': 'Futardio ICO Launch|related|2026-04-17'}"

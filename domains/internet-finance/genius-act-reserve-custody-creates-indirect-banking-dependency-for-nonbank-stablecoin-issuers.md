@@ -11,14 +11,14 @@ scope: structural
 sourcer: Nellie Liang, Brookings Institution
 related_claims: ["internet-finance-is-an-industry-transition-from-traditional-finance-where-the-attractor-state-replaces-intermediaries-with-programmable-coordination-and-market-tested-governance"]
 supports:
-- National trust charters enable crypto exchanges to bypass congressional gridlock through federal banking infrastructure
+- national-trust-charters-enable-crypto-exchanges-to-bypass-congressional-gridlock-through-federal-banking-infrastructure
 related:
 - GENIUS Act freeze/seize requirement creates mandatory control surface that conflicts with autonomous smart contract payment coordination
-- GENIUS Act public company restriction creates asymmetric Big Tech barrier while permitting private non-financial issuers
+- genius-act-public-company-restriction-creates-asymmetric-big-tech-barrier-while-permitting-private-non-financial-issuers
 reweave_edges:
 - GENIUS Act freeze/seize requirement creates mandatory control surface that conflicts with autonomous smart contract payment coordination|related|2026-04-18
-- GENIUS Act public company restriction creates asymmetric Big Tech barrier while permitting private non-financial issuers|related|2026-04-18
-- National trust charters enable crypto exchanges to bypass congressional gridlock through federal banking infrastructure|supports|2026-04-18
+- genius-act-public-company-restriction-creates-asymmetric-big-tech-barrier-while-permitting-private-non-financial-issuers|related|2026-04-18
+- national-trust-charters-enable-crypto-exchanges-to-bypass-congressional-gridlock-through-federal-banking-infrastructure|supports|2026-04-18
 ---
 
 # GENIUS Act reserve custody rules create indirect banking system dependency for nonbank stablecoin issuers without requiring bank charter

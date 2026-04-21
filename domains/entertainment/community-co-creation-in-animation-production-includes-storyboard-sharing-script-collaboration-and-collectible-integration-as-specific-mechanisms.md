@@ -14,9 +14,9 @@ supports:
 reweave_edges:
 - Claynosaurz|supports|2026-04-04
 - Creator-led entertainment shifts power from studio IP libraries to creator-community relationships as the primary value source|supports|2026-04-17
-- External showrunner partnerships complicate community IP editorial authority by splitting creative control between founding team and studio professionals|related|2026-04-17
+- external-showrunner-partnerships-complicate-community-ip-editorial-authority-by-splitting-creative-control-between-founding-team-and-studio-professionals|related|2026-04-17
 related:
-- External showrunner partnerships complicate community IP editorial authority by splitting creative control between founding team and studio professionals
+- external-showrunner-partnerships-complicate-community-ip-editorial-authority-by-splitting-creative-control-between-founding-team-and-studio-professionals
 ---
 
 # Community co-creation in animation production includes storyboard sharing, script collaboration, and collectible integration as specific mechanisms

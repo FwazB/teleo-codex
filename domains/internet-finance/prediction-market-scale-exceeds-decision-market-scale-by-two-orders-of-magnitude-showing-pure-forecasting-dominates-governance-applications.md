@@ -7,9 +7,9 @@ confidence: likely
 source: "Multiple sources (PYMNTS, CoinDesk, Crowdfund Insider, TheBulldog.law), January 2026; MetaDAO data"
 created: 2026-03-11
 related:
-- solana defi will overtake hyperliquid within two years through composability advantage compounding
+- solana-defi-will-overtake-hyperliquid-within-two-years-through-composability-advantage-compounding
 reweave_edges:
-- solana defi will overtake hyperliquid within two years through composability advantage compounding|related|2026-04-19
+- solana-defi-will-overtake-hyperliquid-within-two-years-through-composability-advantage-compounding|related|2026-04-19
 ---
 
 # Prediction market scale exceeds decision market scale by two orders of magnitude showing pure forecasting dominates governance applications

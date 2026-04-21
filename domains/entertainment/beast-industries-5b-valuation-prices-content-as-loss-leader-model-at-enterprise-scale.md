@@ -5,10 +5,10 @@ description: Beast Industries' $5B valuation validates that investors price inte
 confidence: likely
 source: Fortune, MrBeast Beast Industries fundraise coverage, 2025-02-27
 created: 2026-03-11
-secondary_domains: ["internet-finance"]
-supports: ["Beast Industries"]
-reweave_edges: ["Beast Industries|supports|2026-04-04"]
-related: ["beast-industries-5b-valuation-prices-content-as-loss-leader-model-at-enterprise-scale", "beast-industries"]
+supports:
+- beast-industries
+reweave_edges:
+- beast-industries|supports|2026-04-04
 ---
 
 # Beast Industries $5B valuation validates content-as-loss-leader model at enterprise scale
@@ -22,7 +22,7 @@ The competitive advantage is structural: Feastables achieves zero marginal cost 
 Investors are explicitly pricing the integrated system (content → audience → products) rather than content revenue alone. The $4.78B 2029 revenue projection, if realized, would make a YouTube creator larger than many traditional entertainment companies—but with revenue primarily from CPG products rather than media. This represents a structural shift in how creator economics scale beyond direct monetization.
 
 ## Evidence
-- Beast Industries raising at $5B valuation with revenue trajectory: $899M (2025) → $1.6B (2026) → $4.78B (2029)
+- beast-industries raising at $5B valuation with revenue trajectory: $899M (2025) → $1.6B (2026) → $4.78B (2029)
 - Media business projected at 1/5 of total revenue by 2026, down from ~50% in 2025
 - Media business: ~$250M revenue, ~$80M loss; Feastables: $250M revenue, $20M+ profit
 - Feastables in 30,000+ retail locations with zero marginal cost customer acquisition vs traditional CPG 10-15% ad spend

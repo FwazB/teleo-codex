@@ -18,14 +18,14 @@ source_archive: "inbox/archive/2024-07-09-futardio-proposal-initialize-the-drift
 related:
 - "{'Drift': 'Allocate 50,000 DRIFT to fund the Drift AI Agent request for grant'}"
 - "{'Drift': 'Fund Artemis Labs Data and Analytics Dashboards'}"
-- "{'Drift': 'Fund The Drift Working Group?'}"
+- "drift-fund-the-drift-working-group"
 - "Drift: Allocate 50,000 DRIFT to fund the Drift AI Agent request for grant"
 - "Drift: Fund Artemis Labs Data and Analytics Dashboards"
-- "Drift: Fund The Drift Working Group?"
+- "drift-fund-the-drift-working-group"
 reweave_edges:
 - "{'Drift': 'Allocate 50,000 DRIFT to fund the Drift AI Agent request for grant|related|2026-04-18'}"
 - "{'Drift': 'Fund Artemis Labs Data and Analytics Dashboards|related|2026-04-18'}"
-- "{'Drift': 'Fund The Drift Working Group?|related|2026-04-18'}"
+- "drift-fund-the-drift-working-group|related|2026-04-18'}"
 - "Drift: Allocate 50,000 DRIFT to fund the Drift AI Agent request for grant|related|2026-04-19"
 - "Drift: Fund Artemis Labs Data and Analytics Dashboards|related|2026-04-19"
 - "Drift: Fund The Drift Working Group?|related|2026-04-19"

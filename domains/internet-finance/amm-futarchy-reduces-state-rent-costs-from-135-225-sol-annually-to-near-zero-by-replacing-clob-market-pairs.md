@@ -6,10 +6,10 @@ confidence: proven
 source: "MetaDAO proposal by joebuild, 2024-01-24"
 created: 2024-01-24
 supports:
-- amm futarchy reduces state rent costs by 99 percent versus clob by eliminating orderbook storage requirements
+- amm-futarchy-reduces-state-rent-costs-by-99-percent-versus-clob-by-eliminating-orderbook-storage-requirements
 - Reclaimable OpenBook market rent reduces futarchy proposal friction because the ~4 SOL creation cost previously deterred marginal proposals
 reweave_edges:
-- amm futarchy reduces state rent costs by 99 percent versus clob by eliminating orderbook storage requirements|supports|2026-04-04
+- amm-futarchy-reduces-state-rent-costs-by-99-percent-versus-clob-by-eliminating-orderbook-storage-requirements|supports|2026-04-04
 - Reclaimable OpenBook market rent reduces futarchy proposal friction because the ~4 SOL creation cost previously deterred marginal proposals|supports|2026-04-19
 ---
 

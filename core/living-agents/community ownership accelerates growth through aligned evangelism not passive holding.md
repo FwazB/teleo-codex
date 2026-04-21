@@ -7,9 +7,9 @@ source: "MetaDAO Launchpad"
 confidence: likely
 tradition: "mechanism design, network effects, token economics"
 supports:
-- Community anchored in genuine engagement sustains economic value through market cycles while speculation-anchored communities collapse
+- community-anchored-in-genuine-engagement-sustains-economic-value-through-market-cycles-while-speculation-anchored-communities-collapse
 reweave_edges:
-- Community anchored in genuine engagement sustains economic value through market cycles while speculation-anchored communities collapse|supports|2026-04-17
+- community-anchored-in-genuine-engagement-sustains-economic-value-through-market-cycles-while-speculation-anchored-communities-collapse|supports|2026-04-17
 - Ownership coins with target markets create intelligence accelerant through capital deployment feedback because real investment outcomes generate learning loops that pure information-processing agents cannot access|related|2026-04-19
 related:
 - Ownership coins with target markets create intelligence accelerant through capital deployment feedback because real investment outcomes generate learning loops that pure information-processing agents cannot access

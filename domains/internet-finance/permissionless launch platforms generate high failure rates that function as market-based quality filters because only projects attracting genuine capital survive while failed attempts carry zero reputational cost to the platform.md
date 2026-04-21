@@ -6,9 +6,9 @@ confidence: experimental
 source: "Pine Analytics (@PineAnalytics) futard.io launch metrics, Mar 2026"
 created: 2026-03-08
 related:
-- Curated MetaDAO ICOs achieved higher committed capital than permissionless launches through pre-launch validation
+- curated-metadao-icos-achieved-higher-committed-capital-than-permissionless-launches-through-pre-launch-validation
 reweave_edges:
-- Curated MetaDAO ICOs achieved higher committed capital than permissionless launches through pre-launch validation|related|2026-04-19
+- curated-metadao-icos-achieved-higher-committed-capital-than-permissionless-launches-through-pre-launch-validation|related|2026-04-19
 ---
 
 # Permissionless launch platforms generate high failure rates that function as market-based quality filters because only projects attracting genuine capital survive while failed attempts carry zero reputational cost to the platform

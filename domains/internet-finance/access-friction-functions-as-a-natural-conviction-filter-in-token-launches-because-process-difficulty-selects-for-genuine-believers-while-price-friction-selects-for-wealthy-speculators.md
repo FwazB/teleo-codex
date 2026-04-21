@@ -14,9 +14,9 @@ challenged_by:
 - "Survivorship bias: we only observe the friction-gated assets that succeeded. The majority of friction-gated assets (ordinals that went to zero, early DeFi protocols) produced terrible outcomes."
 - Access friction may simply correlate with early timing, and early timing in bull markets produces outsized returns regardless of friction mechanism.
 related:
-- social login and embedded fiat on ramps target the two structural barriers to mainstream crypto adoption
+- social-login-and-embedded-fiat-on-ramps-target-the-two-structural-barriers-to-mainstream-crypto-adoption
 reweave_edges:
-- social login and embedded fiat on ramps target the two structural barriers to mainstream crypto adoption|related|2026-04-19
+- social-login-and-embedded-fiat-on-ramps-target-the-two-structural-barriers-to-mainstream-crypto-adoption|related|2026-04-19
 ---
 
 # Access friction functions as a natural conviction filter in token launches because process difficulty selects for genuine believers while price friction selects for wealthy speculators

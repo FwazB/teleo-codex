@@ -6,15 +6,15 @@ confidence: experimental
 source: "Teleo collective operational evidence — belief files cite 3+ claims, positions cite beliefs, wiki links connect the graph"
 created: 2026-03-07
 related:
-- graph traversal through curated wiki links replicates spreading activation from cognitive science because progressive disclosure implements decay based context loading and queries evolve during search through the berrypicking effect
+- graph traversal through curated wiki links replicates spreading activation from cognitive science because progressive disclosure implements decay-based context loading and queries evolve during search through the berrypicking effect
 - undiscovered public knowledge exists as implicit connections across disconnected research domains and systematic graph traversal can surface hypotheses that no individual researcher has formulated
 - collective knowledge health is measurable through five vital signs that detect degradation before it becomes visible in output quality
-- contributor guide
+- contributor-guide
 reweave_edges:
-- graph traversal through curated wiki links replicates spreading activation from cognitive science because progressive disclosure implements decay based context loading and queries evolve during search through the berrypicking effect|related|2026-04-03
+- graph traversal through curated wiki links replicates spreading activation from cognitive science because progressive disclosure implements decay-based context loading and queries evolve during search through the berrypicking effect|related|2026-04-03
 - undiscovered public knowledge exists as implicit connections across disconnected research domains and systematic graph traversal can surface hypotheses that no individual researcher has formulated|related|2026-04-07
 - collective knowledge health is measurable through five vital signs that detect degradation before it becomes visible in output quality|related|2026-04-18
-- contributor guide|related|2026-04-18
+- contributor-guide|related|2026-04-18
 ---
 
 # Wiki-link graphs create auditable reasoning chains because every belief must cite claims and every position must cite beliefs making the path from evidence to conclusion traversable

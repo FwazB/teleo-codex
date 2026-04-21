@@ -11,12 +11,12 @@ scope: structural
 sourcer: Council of Europe, civil society organizations, GPPi
 related_claims: ["eu-ai-act-article-2-3-national-security-exclusion-confirms-legislative-ceiling-is-cross-jurisdictional.md", "the-legislative-ceiling-on-military-ai-governance-is-conditional-not-absolute-cwc-proves-binding-governance-without-carveouts-is-achievable-but-requires-three-currently-absent-conditions.md", "international-ai-governance-stepping-stone-theory-fails-because-strategic-actors-opt-out-at-non-binding-stage.md"]
 related:
-- EU AI governance reveals form-substance divergence at domestic regulatory level through simultaneous treaty ratification and compliance delay
-- International AI governance form-substance divergence enables simultaneous treaty ratification and domestic implementation weakening
+- eu-ai-governance-reveals-form-substance-divergence-at-domestic-regulatory-level-through-simultaneous-treaty-ratification-and-compliance-delay
+- international-ai-governance-form-substance-divergence-enables-simultaneous-treaty-ratification-and-domestic-implementation-weakening
 - International AI governance stepping-stone theory (voluntary → non-binding → binding) fails because strategic actors with frontier AI capabilities opt out even at the non-binding declaration stage
 reweave_edges:
-- EU AI governance reveals form-substance divergence at domestic regulatory level through simultaneous treaty ratification and compliance delay|related|2026-04-18
-- International AI governance form-substance divergence enables simultaneous treaty ratification and domestic implementation weakening|related|2026-04-18
+- eu-ai-governance-reveals-form-substance-divergence-at-domestic-regulatory-level-through-simultaneous-treaty-ratification-and-compliance-delay|related|2026-04-18
+- international-ai-governance-form-substance-divergence-enables-simultaneous-treaty-ratification-and-domestic-implementation-weakening|related|2026-04-18
 - International AI governance stepping-stone theory (voluntary → non-binding → binding) fails because strategic actors with frontier AI capabilities opt out even at the non-binding declaration stage|related|2026-04-18
 ---
 

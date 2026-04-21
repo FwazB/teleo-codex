@@ -10,14 +10,14 @@ depends_on:
 - technology advances exponentially but coordination mechanisms evolve linearly creating a widening gap
 - multipolar failure from competing aligned AI systems may pose greater existential risk than any single misaligned superintelligence
 supports:
-- attractor digital feudalism
+- attractor-digital-feudalism
 related:
-- attractor civilizational basins are real
-- attractor comfortable stagnation
+- attractor-civilizational-basins-are-real
+- attractor-comfortable-stagnation
 reweave_edges:
-- attractor civilizational basins are real|related|2026-04-17
-- attractor comfortable stagnation|related|2026-04-17
-- attractor digital feudalism|supports|2026-04-17
+- attractor-civilizational-basins-are-real|related|2026-04-17
+- attractor-comfortable-stagnation|related|2026-04-17
+- attractor-digital-feudalism|supports|2026-04-17
 ---
 
 # Authoritarian Lock-in is a stable negative civilizational attractor because centralized control eliminates the coordination problem by eliminating the need for coordination but AI makes this basin dramatically easier to fall into than at any previous point in history

@@ -11,14 +11,14 @@ scope: structural
 sourcer: Lunar Outpost, Lockheed Martin
 related_claims: ["[[commercial space stations are the next infrastructure bet as ISS retirement creates a void that 4 companies are racing to fill by 2030]]"]
 supports:
-- Lunar Outpost
+- lunar-outpost
 related:
 - Apollo heritage in team composition creates compounding institutional knowledge advantages because GM and Goodyear's 50-year lunar mobility experience reduces technical risk in ways that cannot be replicated through documentation alone
-- Blue Moon Mark 2
+- blue-moon-mark-2
 reweave_edges:
 - Apollo heritage in team composition creates compounding institutional knowledge advantages because GM and Goodyear's 50-year lunar mobility experience reduces technical risk in ways that cannot be replicated through documentation alone|related|2026-04-17
-- Blue Moon Mark 2|related|2026-04-17
-- Lunar Outpost|supports|2026-04-17
+- blue-moon-mark-2|related|2026-04-17
+- lunar-outpost|supports|2026-04-17
 ---
 
 # Single-provider LTV selection creates program-level concentration risk for Artemis crewed operations because no backup mobility system exists if Lunar Dawn encounters technical or schedule problems

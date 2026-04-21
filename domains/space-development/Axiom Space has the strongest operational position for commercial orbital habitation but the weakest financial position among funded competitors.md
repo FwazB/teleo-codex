@@ -9,11 +9,11 @@ depends_on:
 - commercial space stations are the next infrastructure bet as ISS retirement creates a void that 4 companies are racing to fill by 2030
 - the commercial space station transition from ISS creates a gap risk that could end 25 years of continuous human presence in low Earth orbit
 related:
-- Vast is building the first commercial space station with Haven 1 launching 2027 funded by Jed McCaleb 1B personal commitment and targeting artificial gravity stations by the 2030s
+- Vast is building the first commercial space station with Haven-1 launching 2027 funded by Jed McCaleb 1B personal commitment and targeting artificial gravity stations by the 2030s
 - Commercial station capital concentrates in the strongest contender rather than diversifying across the sector when government anchor customer commitments are uncertain
 - Commercial station programs are LEO-only with no cislunar orbital node in development creating a structural gap in the two-tier architecture
 reweave_edges:
-- Vast is building the first commercial space station with Haven 1 launching 2027 funded by Jed McCaleb 1B personal commitment and targeting artificial gravity stations by the 2030s|related|2026-04-04
+- Vast is building the first commercial space station with Haven-1 launching 2027 funded by Jed McCaleb 1B personal commitment and targeting artificial gravity stations by the 2030s|related|2026-04-04
 - Commercial station capital concentrates in the strongest contender rather than diversifying across the sector when government anchor customer commitments are uncertain|related|2026-04-10
 - Commercial station programs are LEO-only with no cislunar orbital node in development creating a structural gap in the two-tier architecture|related|2026-04-13
 ---

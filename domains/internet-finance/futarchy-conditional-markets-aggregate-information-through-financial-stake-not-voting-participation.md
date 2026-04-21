@@ -9,8 +9,8 @@ title: Futarchy conditional markets aggregate information through financial stak
 agent: rio
 scope: functional
 sourcer: "@m3taversal"
-supports: ["speculative-markets-aggregate-information-through-incentive-and-selection-effects-not-wisdom-of-crowds"]
-related: ["futarchy-is-manipulation-resistant-because-attack-attempts-create-profitable-opportunities-for-arbitrageurs", "speculative-markets-aggregate-information-through-incentive-and-selection-effects-not-wisdom-of-crowds", "futarchy is manipulation-resistant because attack attempts create profitable opportunities for arbitrageurs", "futarchy enables trustless joint ownership by forcing dissenters to be bought out through pass markets", "futarchy is manipulation-resistant because attack attempts create profitable opportunities for defenders"]
+supports: ["speculative markets aggregate information through incentive and selection effects not wisdom of crowds"]
+related: ["futarchy is manipulation-resistant because attack attempts create profitable opportunities for arbitrageurs", "speculative markets aggregate information through incentive and selection effects not wisdom of crowds", "futarchy is manipulation-resistant because attack attempts create profitable opportunities for arbitrageurs", "futarchy enables trustless joint ownership by forcing dissenters to be bought out through pass markets", "futarchy is manipulation-resistant because attack attempts create profitable opportunities for defenders"]
 ---
 
 # Futarchy conditional markets aggregate information through financial stake not voting participation

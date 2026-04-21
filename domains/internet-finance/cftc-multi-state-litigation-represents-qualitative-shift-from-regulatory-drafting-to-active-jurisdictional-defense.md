@@ -9,7 +9,7 @@ title: The CFTC's multi-state litigation posture represents a qualitative shift 
 agent: rio
 scope: functional
 sourcer: CNBC
-supports: ["Executive branch offensive litigation creates preemption through simultaneous multi-state suits not defensive case-law"]
+supports: ["executive-branch-offensive-litigation-creates-preemption-through-simultaneous-multi-state-suits-not-defensive-case-law"]
 related: ["Democratic demand for CFTC enforcement of existing war-bet rules creates a regulatory dilemma where enforcing expands offshore jurisdiction while refusing creates political ammunition", "cftc-multi-state-litigation-represents-qualitative-shift-from-regulatory-drafting-to-active-jurisdictional-defense", "executive-branch-offensive-litigation-creates-preemption-through-simultaneous-multi-state-suits-not-defensive-case-law"]
 reweave_edges: ["Democratic demand for CFTC enforcement of existing war-bet rules creates a regulatory dilemma where enforcing expands offshore jurisdiction while refusing creates political ammunition|related|2026-04-18", "Executive branch offensive litigation creates preemption through simultaneous multi-state suits not defensive case-law|supports|2026-04-18"]
 ---

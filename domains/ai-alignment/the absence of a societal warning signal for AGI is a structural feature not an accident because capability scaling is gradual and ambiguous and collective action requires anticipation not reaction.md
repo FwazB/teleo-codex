@@ -9,9 +9,9 @@ related:
 - AI alignment is a coordination problem not a technical problem
 - COVID proved humanity cannot coordinate even when the threat is visible and universal
 - voluntary safety pledges cannot survive competitive pressure because unilateral commitments are structurally punished when competitors advance without equivalent constraints
-- technological development draws from an urn containing civilization destroying capabilities and only preventive governance can avoid black ball technologies
+- technological development draws from an urn containing civilization-destroying capabilities and only preventive governance can avoid black ball technologies
 reweave_edges:
-- technological development draws from an urn containing civilization destroying capabilities and only preventive governance can avoid black ball technologies|related|2026-04-17
+- technological development draws from an urn containing civilization-destroying capabilities and only preventive governance can avoid black ball technologies|related|2026-04-17
 ---
 
 # The absence of a societal warning signal for AGI is a structural feature not an accident because capability scaling is gradual and ambiguous and collective action requires anticipation not reaction

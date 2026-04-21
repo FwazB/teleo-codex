@@ -11,9 +11,9 @@ scope: structural
 sourcer: "@axiomspace"
 related_claims: ["[[commercial-odc-interoperability-with-sda-standards-reflects-deliberate-dual-use-orbital-compute-architecture]]", "[[military-commercial-space-architecture-convergence-creates-dual-use-orbital-infrastructure]]", "[[defense spending is the new catalyst for space investment with US Space Force budget jumping 39 percent in one year to 40 billion]]", "[[space governance gaps are widening not narrowing because technology advances exponentially while institutional design advances linearly]]"]
 supports:
-- Satellite bus platforms are architecturally agnostic between defense and commercial applications enabling dual-use business models
+- satellite-bus-platforms-are-architecturally-agnostic-between-defense-and-commercial-applications-enabling-dual-use-business-models
 reweave_edges:
-- Satellite bus platforms are architecturally agnostic between defense and commercial applications enabling dual-use business models|supports|2026-04-17
+- satellite-bus-platforms-are-architecturally-agnostic-between-defense-and-commercial-applications-enabling-dual-use-business-models|supports|2026-04-17
 ---
 
 # SDA Tranche 1 interoperability standards built into commercial ODC nodes from day one create deliberate dual-use architecture where defense requirements shape commercial orbital compute development

@@ -9,8 +9,8 @@ title: MetaDAO was launched as a production test of futarchy to solve token voti
 agent: rio
 scope: causal
 sourcer: "@m3taversal"
-supports: ["futarchy-implementations-must-simplify-theoretical-mechanisms-for-production-adoption-because-original-designs-include-impractical-elements-that-academics-tolerate-but-users-reject"]
-related: ["token-voting-DAOs-offer-no-minority-protection-beyond-majority-goodwill", "MetaDAO is the futarchy launchpad on Solana where projects raise capital through unruggable ICOs governed by conditional markets creating the first platform for ownership coins at scale", "futarchy-implementations-must-simplify-theoretical-mechanisms-for-production-adoption-because-original-designs-include-impractical-elements-that-academics-tolerate-but-users-reject", "proph3t", "metadao-gmu-futarchy-research", "futarchy implementations must simplify theoretical mechanisms for production adoption because original designs include impractical elements that academics tolerate but users reject"]
+supports: ["futarchy implementations must simplify theoretical mechanisms for production adoption because original designs include impractical elements that academics tolerate but users reject"]
+related: ["token voting DAOs offer no minority protection beyond majority goodwill", "MetaDAO is the futarchy launchpad on Solana where projects raise capital through unruggable ICOs governed by conditional markets creating the first platform for ownership coins at scale", "futarchy implementations must simplify theoretical mechanisms for production adoption because original designs include impractical elements that academics tolerate but users reject", "proph3t", "metadao-gmu-futarchy-research", "futarchy implementations must simplify theoretical mechanisms for production adoption because original designs include impractical elements that academics tolerate but users reject"]
 ---
 
 # MetaDAO was launched as a production test of futarchy to solve token voting dysfunction

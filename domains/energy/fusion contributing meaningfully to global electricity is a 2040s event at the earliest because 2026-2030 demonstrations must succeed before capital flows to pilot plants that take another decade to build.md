@@ -11,21 +11,21 @@ related:
 - AI datacenter power demand is creating a fusion buyer market before the technology exists with Google and Eni committing over 1.5 billion dollars in PPAs for unbuilt plants using undemonstrated technology
 - AI datacenter power demand is creating a fusion buyer market before the technology exists with Google and Eni signing PPAs for unbuilt plants using undemonstrated technology
 - CFS magnet pancake production achieved a 30x speedup from 30 days to 1 day per unit suggesting fusion component manufacturing can follow industrial learning curves even if system integration remains unproven
-- Helion and CFS represent genuinely different fusion bets where Helion's field reversed configuration trades plasma physics risk for engineering simplicity while CFS's tokamak trades engineering complexity for plasma physics confidence
-- SPARC construction velocity from 30 days per magnet pancake to 1 per day demonstrates that fusion manufacturing learning curves follow industrial scaling patterns not physics experiment timelines
-- fusions attractor state is 5 15 percent of global generation by 2055 as firm dispatchable complement to renewables not as baseload replacement for fission
-- long duration energy storage beyond 8 hours remains unsolved at scale and is the binding constraint on a fully renewable grid
-- plasma facing materials science is the binding constraint on commercial fusion because no facility exists to test materials under fusion relevant neutron bombardment for the years needed to qualify them
+- Helion and CFS represent genuinely different fusion bets where Helion's field-reversed configuration trades plasma physics risk for engineering simplicity while CFS's tokamak trades engineering complexity for plasma physics confidence
+- SPARC construction velocity from 30 days per magnet pancake to 1 per day demonstrates that fusion manufacturing learning curves follow industrial scaling patterns not physics-experiment timelines
+- fusions attractor state is 5-15 percent of global generation by 2055 as firm dispatchable complement to renewables not as baseload replacement for fission
+- long-duration energy storage beyond 8 hours remains unsolved at scale and is the binding constraint on a fully renewable grid
+- plasma-facing materials science is the binding constraint on commercial fusion because no facility exists to test materials under fusion-relevant neutron bombardment for the years needed to qualify them
 - private fusion has three credible approaches with independent risk profiles where CFS bets on proven tokamak physics Helion on engineering simplicity and TAE on aneutronic fuel
 reweave_edges:
 - AI datacenter power demand is creating a fusion buyer market before the technology exists with Google and Eni committing over 1.5 billion dollars in PPAs for unbuilt plants using undemonstrated technology|related|2026-04-17
 - AI datacenter power demand is creating a fusion buyer market before the technology exists with Google and Eni signing PPAs for unbuilt plants using undemonstrated technology|related|2026-04-17
 - CFS magnet pancake production achieved a 30x speedup from 30 days to 1 day per unit suggesting fusion component manufacturing can follow industrial learning curves even if system integration remains unproven|related|2026-04-17
-- Helion and CFS represent genuinely different fusion bets where Helion's field reversed configuration trades plasma physics risk for engineering simplicity while CFS's tokamak trades engineering complexity for plasma physics confidence|related|2026-04-17
-- SPARC construction velocity from 30 days per magnet pancake to 1 per day demonstrates that fusion manufacturing learning curves follow industrial scaling patterns not physics experiment timelines|related|2026-04-17
-- fusions attractor state is 5 15 percent of global generation by 2055 as firm dispatchable complement to renewables not as baseload replacement for fission|related|2026-04-18
-- long duration energy storage beyond 8 hours remains unsolved at scale and is the binding constraint on a fully renewable grid|related|2026-04-18
-- plasma facing materials science is the binding constraint on commercial fusion because no facility exists to test materials under fusion relevant neutron bombardment for the years needed to qualify them|related|2026-04-19
+- Helion and CFS represent genuinely different fusion bets where Helion's field-reversed configuration trades plasma physics risk for engineering simplicity while CFS's tokamak trades engineering complexity for plasma physics confidence|related|2026-04-17
+- SPARC construction velocity from 30 days per magnet pancake to 1 per day demonstrates that fusion manufacturing learning curves follow industrial scaling patterns not physics-experiment timelines|related|2026-04-17
+- fusions attractor state is 5-15 percent of global generation by 2055 as firm dispatchable complement to renewables not as baseload replacement for fission|related|2026-04-18
+- long-duration energy storage beyond 8 hours remains unsolved at scale and is the binding constraint on a fully renewable grid|related|2026-04-18
+- plasma-facing materials science is the binding constraint on commercial fusion because no facility exists to test materials under fusion-relevant neutron bombardment for the years needed to qualify them|related|2026-04-19
 - private fusion has three credible approaches with independent risk profiles where CFS bets on proven tokamak physics Helion on engineering simplicity and TAE on aneutronic fuel|related|2026-04-19
 ---
 

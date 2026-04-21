@@ -8,9 +8,9 @@ created: 2026-03-20
 challenged_by:
 - advanced fission SMRs may fill the firm dispatchable niche before fusion arrives, making fusion commercially unnecessary
 related:
-- long duration energy storage beyond 8 hours remains unsolved at scale and is the binding constraint on a fully renewable grid
+- long-duration energy storage beyond 8 hours remains unsolved at scale and is the binding constraint on a fully renewable grid
 reweave_edges:
-- long duration energy storage beyond 8 hours remains unsolved at scale and is the binding constraint on a fully renewable grid|related|2026-04-18
+- long-duration energy storage beyond 8 hours remains unsolved at scale and is the binding constraint on a fully renewable grid|related|2026-04-18
 ---
 
 # Fusion's attractor state is 5-15 percent of global generation by 2055 as firm dispatchable complement to renewables not as baseload replacement for fission

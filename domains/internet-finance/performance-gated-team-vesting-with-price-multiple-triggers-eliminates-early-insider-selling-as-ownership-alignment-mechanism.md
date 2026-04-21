@@ -12,10 +12,10 @@ sourcer: Pine Analytics
 related_claims: ["[[ownership alignment turns network effects from extractive to generative]]", "[[time-based token vesting is hedgeable making standard lockups meaningless as alignment mechanisms because investors can short-sell to neutralize lockup exposure while appearing locked]]", "[[token economics replacing management fees and carried interest creates natural meritocracy in investment governance]]"]
 related:
 - Token vesting against volume milestones solves the country lead coordination problem by aligning incentives with the regulatory operational and execution risk of launching new markets
-- XP-weighted allocation in oversubscribed raises aligns ownership with prior contribution by redistributing allocation not price
+- xp-weighted-allocation-in-oversubscribed-raises-aligns-ownership-with-prior-contribution-by-redistributing-allocation-not-price
 reweave_edges:
 - Token vesting against volume milestones solves the country lead coordination problem by aligning incentives with the regulatory operational and execution risk of launching new markets|related|2026-04-20
-- XP-weighted allocation in oversubscribed raises aligns ownership with prior contribution by redistributing allocation not price|related|2026-04-20
+- xp-weighted-allocation-in-oversubscribed-raises-aligns-ownership-with-prior-contribution-by-redistributing-allocation-not-price|related|2026-04-20
 ---
 
 # Performance-gated team vesting with price-multiple triggers eliminates early insider selling as ownership alignment mechanism

@@ -11,9 +11,9 @@ scope: structural
 sourcer: "Air & Space Forces Magazine"
 related_claims: ["[[defense spending is the new catalyst for space investment with US Space Force budget jumping 39 percent in one year to 40 billion]]", "[[governments are transitioning from space system builders to space service buyers which structurally advantages nimble commercial providers]]", "[[space governance gaps are widening not narrowing because technology advances exponentially while institutional design advances linearly]]"]
 related:
-- Self-funded capability demonstrations before published requirements signal high confidence in defense demand materialization
+- self-funded-capability-demonstrations-before-published-requirements-signal-high-confidence-in-defense-demand-materialization
 reweave_edges:
-- Self-funded capability demonstrations before published requirements signal high confidence in defense demand materialization|related|2026-04-17
+- self-funded-capability-demonstrations-before-published-requirements-signal-high-confidence-in-defense-demand-materialization|related|2026-04-17
 ---
 
 # IDIQ contract vehicles create procurement readiness without procurement commitment by pre-qualifying vendors before requirements exist

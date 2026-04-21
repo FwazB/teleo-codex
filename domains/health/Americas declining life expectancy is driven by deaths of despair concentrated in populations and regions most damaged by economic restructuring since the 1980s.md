@@ -6,10 +6,10 @@ source: "Architectural Investing, Ch. Epidemiological Transition; JAMA 2019"
 confidence: proven
 created: 2026-02-28
 related:
-- hypertension related cvd mortality doubled 2000 2023 despite available treatment indicating behavioral sdoh failure
+- hypertension-related-cvd-mortality-doubled-2000-2023-despite-available-treatment-indicating-behavioral-sdoh-failure
 - after a threshold of material development relative deprivation replaces absolute deprivation as the primary driver of health outcomes
 reweave_edges:
-- hypertension related cvd mortality doubled 2000 2023 despite available treatment indicating behavioral sdoh failure|related|2026-03-31
+- hypertension-related-cvd-mortality-doubled-2000-2023-despite-available-treatment-indicating-behavioral-sdoh-failure|related|2026-03-31
 - after a threshold of material development relative deprivation replaces absolute deprivation as the primary driver of health outcomes|related|2026-04-17
 ---
 

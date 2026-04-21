@@ -6,11 +6,11 @@ confidence: proven
 source: "Liu et al. (NC State), 'Modeling and Simulation of Nonstationary Non-Poisson Arrival Processes' (2019)"
 created: 2026-03-11
 supports:
-- non stationary service systems require dynamic worker allocation because fixed staffing wastes capacity during low demand and creates bottlenecks during peaks
-- time varying arrival rates require dynamic staffing not constant max workers
+- non-stationary-service-systems-require-dynamic-worker-allocation-because-fixed-staffing-wastes-capacity-during-low-demand-and-creates-bottlenecks-during-peaks
+- time-varying-arrival-rates-require-dynamic-staffing-not-constant-max-workers
 reweave_edges:
-- non stationary service systems require dynamic worker allocation because fixed staffing wastes capacity during low demand and creates bottlenecks during peaks|supports|2026-04-18
-- time varying arrival rates require dynamic staffing not constant max workers|supports|2026-04-20
+- non-stationary-service-systems-require-dynamic-worker-allocation-because-fixed-staffing-wastes-capacity-during-low-demand-and-creates-bottlenecks-during-peaks|supports|2026-04-18
+- time-varying-arrival-rates-require-dynamic-staffing-not-constant-max-workers|supports|2026-04-20
 ---
 
 # Constant rate approximation of time-varying arrivals causes systematic staffing errors

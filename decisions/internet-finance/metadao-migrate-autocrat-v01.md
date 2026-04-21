@@ -15,16 +15,16 @@ summary: "Upgrade Autocrat program to v0.1 with configurable proposal durations 
 tracked_by: rio
 created: 2026-03-11
 supports:
-- metadao autocrat migration accepted counterparty risk from unverifiable builds prioritizing iteration speed over security guarantees
-- metadao autocrat v01 reduces proposal duration to three days enabling faster governance iteration
+- metadao-autocrat-migration-accepted-counterparty-risk-from-unverifiable-builds-prioritizing-iteration-speed-over-security-guarantees
+- metadao-autocrat-v01-reduces-proposal-duration-to-three-days-enabling-faster-governance-iteration
 - "{'MetaDAO': 'Migrate Autocrat Program to v0.1'}"
 - "MetaDAO: Migrate Autocrat Program to v0.1"
 related:
 - "{'MetaDAO': 'Migrate Autocrat Program to v0.2'}"
 - "MetaDAO: Migrate Autocrat Program to v0.2"
 reweave_edges:
-- metadao autocrat migration accepted counterparty risk from unverifiable builds prioritizing iteration speed over security guarantees|supports|2026-04-18
-- metadao autocrat v01 reduces proposal duration to three days enabling faster governance iteration|supports|2026-04-18
+- metadao-autocrat-migration-accepted-counterparty-risk-from-unverifiable-builds-prioritizing-iteration-speed-over-security-guarantees|supports|2026-04-18
+- metadao-autocrat-v01-reduces-proposal-duration-to-three-days-enabling-faster-governance-iteration|supports|2026-04-18
 - "{'MetaDAO': 'Migrate Autocrat Program to v0.2|related|2026-04-18'}"
 - "{'MetaDAO': 'Migrate Autocrat Program to v0.1|supports|2026-04-18'}"
 - "MetaDAO: Migrate Autocrat Program to v0.2|related|2026-04-19"

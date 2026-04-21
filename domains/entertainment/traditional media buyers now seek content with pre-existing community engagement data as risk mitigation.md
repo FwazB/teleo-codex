@@ -7,17 +7,17 @@ source: "Clay, from Variety exclusive on Mediawan Kids & Family / Claynosaurz an
 created: 2026-03-06
 supports:
 - Claynosaurz
-- youtube first distribution for major studio coproductions signals platform primacy over traditional broadcast windowing
+- youtube-first-distribution-for-major-studio-coproductions-signals-platform-primacy-over-traditional-broadcast-windowing
 - Community building is more valuable than individual film brands in AI-enabled filmmaking because audience is the sustainable asset
 - Creator-led entertainment shifts power from studio IP libraries to creator-community relationships as the primary value source
 reweave_edges:
 - Claynosaurz|supports|2026-04-04
-- community co creation in animation production includes storyboard sharing script collaboration and collectible integration as specific mechanisms|related|2026-04-04
-- youtube first distribution for major studio coproductions signals platform primacy over traditional broadcast windowing|supports|2026-04-04
+- community-co-creation-in-animation-production-includes-storyboard-sharing-script-collaboration-and-collectible-integration-as-specific-mechanisms|related|2026-04-04
+- youtube-first-distribution-for-major-studio-coproductions-signals-platform-primacy-over-traditional-broadcast-windowing|supports|2026-04-04
 - Community building is more valuable than individual film brands in AI-enabled filmmaking because audience is the sustainable asset|supports|2026-04-17
 - Creator-led entertainment shifts power from studio IP libraries to creator-community relationships as the primary value source|supports|2026-04-17
 related:
-- community co creation in animation production includes storyboard sharing script collaboration and collectible integration as specific mechanisms
+- community-co-creation-in-animation-production-includes-storyboard-sharing-script-collaboration-and-collectible-integration-as-specific-mechanisms
 ---
 
 # Traditional media buyers now seek content with pre-existing community engagement data as risk mitigation

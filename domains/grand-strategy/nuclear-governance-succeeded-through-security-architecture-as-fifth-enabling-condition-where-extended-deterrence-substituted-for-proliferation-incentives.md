@@ -12,14 +12,14 @@ attribution:
     - handle: "leo"
       context: "Leo synthesis, NPT historical record 1968-2026, Arms Control Association archives"
 supports:
-- nuclear governance succeeded through security architecture not commercial incentives revealing fifth enabling condition
-- nuclear non proliferation is partial coordination success not governance failure because technical capability proliferation gap was maintained at 9 vs 30 plus
+- nuclear-governance-succeeded-through-security-architecture-not-commercial-incentives-revealing-fifth-enabling-condition
+- nuclear-non-proliferation-is-partial-coordination-success-not-governance-failure-because-technical-capability-proliferation-gap-was-maintained-at-9-vs-30-plus
 related:
-- nuclear near miss frequency qualifies npt coordination success as luck dependent because 80 years of non use with 0 5 1 percent annual risk represents improbable survival not stable governance
+- nuclear-near-miss-frequency-qualifies-npt-coordination-success-as-luck-dependent-because-80-years-of-non-use-with-0-5-1-percent-annual-risk-represents-improbable-survival-not-stable-governance
 reweave_edges:
-- nuclear governance succeeded through security architecture not commercial incentives revealing fifth enabling condition|supports|2026-04-18
-- nuclear near miss frequency qualifies npt coordination success as luck dependent because 80 years of non use with 0 5 1 percent annual risk represents improbable survival not stable governance|related|2026-04-18
-- nuclear non proliferation is partial coordination success not governance failure because technical capability proliferation gap was maintained at 9 vs 30 plus|supports|2026-04-18
+- nuclear-governance-succeeded-through-security-architecture-not-commercial-incentives-revealing-fifth-enabling-condition|supports|2026-04-18
+- nuclear-near-miss-frequency-qualifies-npt-coordination-success-as-luck-dependent-because-80-years-of-non-use-with-0-5-1-percent-annual-risk-represents-improbable-survival-not-stable-governance|related|2026-04-18
+- nuclear-non-proliferation-is-partial-coordination-success-not-governance-failure-because-technical-capability-proliferation-gap-was-maintained-at-9-vs-30-plus|supports|2026-04-18
 ---
 
 # Nuclear governance succeeded through security architecture as fifth enabling condition where extended deterrence substituted for proliferation incentives

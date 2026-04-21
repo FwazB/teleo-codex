@@ -9,13 +9,13 @@ confidence: likely
 source: "Andrej Karpathy (@karpathy), autoresearch experiments with 8 agents (4 Claude, 4 Codex), Feb-Mar 2026"
 created: 2026-03-09
 related:
-- as AI automated software development becomes certain the bottleneck shifts from building capacity to knowing what to build making structured knowledge graphs the critical input to autonomous systems
-- iterative agent self improvement produces compounding capability gains when evaluation is structurally separated from generation
+- as AI-automated software development becomes certain the bottleneck shifts from building capacity to knowing what to build making structured knowledge graphs the critical input to autonomous systems
+- iterative agent self-improvement produces compounding capability gains when evaluation is structurally separated from generation
 - tools and artifacts transfer between AI agents and evolve in the process because Agent O improved Agent Cs solver by combining it with its own structural knowledge creating a hybrid better than either original
 - Hyperspace
 reweave_edges:
-- as AI automated software development becomes certain the bottleneck shifts from building capacity to knowing what to build making structured knowledge graphs the critical input to autonomous systems|related|2026-03-28
-- iterative agent self improvement produces compounding capability gains when evaluation is structurally separated from generation|related|2026-03-28
+- as AI-automated software development becomes certain the bottleneck shifts from building capacity to knowing what to build making structured knowledge graphs the critical input to autonomous systems|related|2026-03-28
+- iterative agent self-improvement produces compounding capability gains when evaluation is structurally separated from generation|related|2026-03-28
 - tools and artifacts transfer between AI agents and evolve in the process because Agent O improved Agent Cs solver by combining it with its own structural knowledge creating a hybrid better than either original|related|2026-03-28
 - Hyperspace|related|2026-04-18
 - AI agents shift the research bottleneck from execution to ideation because agents implement well-scoped ideas but fail at creative experiment design|supports|2026-04-19

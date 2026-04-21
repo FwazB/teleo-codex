@@ -6,15 +6,15 @@ confidence: experimental
 source: Drift Futarchy proposal, endowment effect literature
 created: 2026-03-15
 supports:
-- "{'Drift': 'Futarchy Proposal - Welcome the Futarchs'}"
-- "Drift: Futarchy Proposal - Welcome the Futarchs"
+- "drift-futarchy-proposal-welcome-the-futarchs"
+- "drift-futarchy-proposal-welcome-the-futarchs"
 related:
-- futarchy incentive programs use multisig execution groups as discretionary override
-- futarchy proposer incentives require delayed vesting to prevent gaming
+- futarchy-incentive-programs-use-multisig-execution-groups-as-discretionary-override
+- futarchy-proposer-incentives-require-delayed-vesting-to-prevent-gaming
 reweave_edges:
-- "{'Drift': 'Futarchy Proposal - Welcome the Futarchs|supports|2026-04-18'}"
-- futarchy incentive programs use multisig execution groups as discretionary override|related|2026-04-18
-- futarchy proposer incentives require delayed vesting to prevent gaming|related|2026-04-18
+- "drift-futarchy-proposal-welcome-the-futarchs|supports|2026-04-18'}"
+- futarchy-incentive-programs-use-multisig-execution-groups-as-discretionary-override|related|2026-04-18
+- futarchy-proposer-incentives-require-delayed-vesting-to-prevent-gaming|related|2026-04-18
 - "Drift: Futarchy Proposal - Welcome the Futarchs|supports|2026-04-19"
 ---
 

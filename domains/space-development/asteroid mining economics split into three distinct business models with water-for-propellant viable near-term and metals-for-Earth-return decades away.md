@@ -9,11 +9,11 @@ challenged_by:
 - falling launch costs may undercut Model A economics if Earth-launched water becomes cheaper than asteroid-derived water
 related:
 - asteroid mining and orbital habitats should be prioritized over planetary colonization because gravity wells are the binding constraint on opening the solar system to humanity
-- lunar resource extraction economics require equipment mass ratios under 50 tons per ton of mined material at projected 1M per ton delivery costs
+- lunar-resource-extraction-economics-require-equipment-mass-ratios-under-50-tons-per-ton-of-mined-material-at-projected-1M-per-ton-delivery-costs
 - the asteroid precious metals price paradox means mining success at scale collapses the prices that justify the mining
 reweave_edges:
 - asteroid mining and orbital habitats should be prioritized over planetary colonization because gravity wells are the binding constraint on opening the solar system to humanity|related|2026-04-04
-- lunar resource extraction economics require equipment mass ratios under 50 tons per ton of mined material at projected 1M per ton delivery costs|related|2026-04-04
+- lunar-resource-extraction-economics-require-equipment-mass-ratios-under-50-tons-per-ton-of-mined-material-at-projected-1M-per-ton-delivery-costs|related|2026-04-04
 - the asteroid precious metals price paradox means mining success at scale collapses the prices that justify the mining|related|2026-04-04
 ---
 

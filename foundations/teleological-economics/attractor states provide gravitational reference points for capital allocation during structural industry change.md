@@ -7,9 +7,9 @@ source: "Architectural Investing (now Teleological Investing) book outline; Rume
 confidence: likely
 tradition: "Teleological Investing, complexity economics"
 related:
-- attractor civilizational basins are real
+- attractor-civilizational-basins-are-real
 reweave_edges:
-- attractor civilizational basins are real|related|2026-04-17
+- attractor-civilizational-basins-are-real|related|2026-04-17
 ---
 
 # attractor states provide gravitational reference points for capital allocation during structural industry change

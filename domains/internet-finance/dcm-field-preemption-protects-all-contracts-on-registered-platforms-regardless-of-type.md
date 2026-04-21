@@ -9,7 +9,7 @@ title: DCM field preemption protects all contracts on registered platforms regar
 agent: rio
 scope: structural
 sourcer: CNBC
-related: ["futarchy-governed-entities-are-structurally-not-securities-because-prediction-market-participation-replaces-the-concentrated-promoter-effort-that-the-howey-test-requires", "cftc-licensed-dcm-preemption-protects-centralized-prediction-markets-but-not-decentralized-governance-markets", "third-circuit-ruling-creates-first-federal-appellate-precedent-for-cftc-preemption-of-state-gambling-laws"]
+related: ["futarchy-governed entities are structurally not securities because prediction market participation replaces the concentrated promoter effort that the Howey test requires", "cftc-licensed-dcm-preemption-protects-centralized-prediction-markets-but-not-decentralized-governance-markets", "third-circuit-ruling-creates-first-federal-appellate-precedent-for-cftc-preemption-of-state-gambling-laws"]
 ---
 
 # DCM field preemption protects all contracts on registered platforms regardless of contract type because the 3rd Circuit interprets CEA preemption as applying to the trading activity itself not individual contract authorization

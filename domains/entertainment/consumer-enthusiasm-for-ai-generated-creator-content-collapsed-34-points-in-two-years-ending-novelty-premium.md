@@ -13,9 +13,9 @@ related_claims: ["[[human-made-is-becoming-a-premium-label-analogous-to-organic-
 supports:
 - Three major platform institutions converged on human-creativity-as-quality-floor commitments within 60 days (Jan-Feb 2026), establishing institutional consensus that AI-only content is commercially unviable
 challenges:
-- Faceless AI channel boom and enforcement elimination shows community-less model was arbitrage not attractor state
+- faceless-ai-channel-boom-and-enforcement-elimination-shows-community-less-model-was-arbitrage-not-attractor-state
 reweave_edges:
-- Faceless AI channel boom and enforcement elimination shows community-less model was arbitrage not attractor state|challenges|2026-04-17
+- faceless-ai-channel-boom-and-enforcement-elimination-shows-community-less-model-was-arbitrage-not-attractor-state|challenges|2026-04-17
 - Three major platform institutions converged on human-creativity-as-quality-floor commitments within 60 days (Jan-Feb 2026), establishing institutional consensus that AI-only content is commercially unviable|supports|2026-04-17
 ---
 

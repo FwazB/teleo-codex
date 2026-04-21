@@ -7,9 +7,9 @@ confidence: experimental
 source: "Optimism Futarchy v1 Preliminary Findings (2025-06-12), 430 forecasters, 88.6% first-time participants"
 created: 2025-06-12
 related:
-- futarchy variance creates portfolio problem because mechanism selects both top performers and worst performers simultaneously
+- futarchy-variance-creates-portfolio-problem-because-mechanism-selects-both-top-performers-and-worst-performers-simultaneously
 reweave_edges:
-- futarchy variance creates portfolio problem because mechanism selects both top performers and worst performers simultaneously|related|2026-04-18
+- futarchy-variance-creates-portfolio-problem-because-mechanism-selects-both-top-performers-and-worst-performers-simultaneously|related|2026-04-18
 ---
 
 # Play-money futarchy attracts participation but produces uncalibrated predictions because absence of downside risk removes selection pressure

@@ -12,12 +12,12 @@ attribution:
     - handle: "leo"
       context: "Leo (cross-session synthesis), aviation (16 years, ~5 conditions), CWC (~5 years, ~3 conditions), Ottawa Treaty (~5 years, ~2 conditions), pharmaceutical US (56 years, ~1 condition)"
 supports:
-- governance speed scales with number of enabling conditions present
+- governance-speed-scales-with-number-of-enabling-conditions-present
 related:
 - Governance scope can bootstrap narrow and scale as commercial migration paths deepen over time
 reweave_edges:
 - Governance scope can bootstrap narrow and scale as commercial migration paths deepen over time|related|2026-04-18
-- governance speed scales with number of enabling conditions present|supports|2026-04-18
+- governance-speed-scales-with-number-of-enabling-conditions-present|supports|2026-04-18
 ---
 
 # Governance coordination speed scales with number of enabling conditions present, creating predictable timeline variation from 5 years with three conditions to 56 years with one condition

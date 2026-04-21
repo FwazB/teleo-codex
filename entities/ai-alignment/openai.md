@@ -24,17 +24,17 @@ created: 2026-03-16
 last_updated: 2026-03-16
 related:
 - Anthropic
-- Dario Amodei
-- Google DeepMind
+- dario-amodei
+- google-deepmind
 - Safe Superintelligence Inc.
-- Thinking Machines Lab
+- thinking-machines-lab
 - xAI
 reweave_edges:
 - Anthropic|related|2026-03-28
-- Dario Amodei|related|2026-03-28
-- Google DeepMind|related|2026-03-28
+- dario-amodei|related|2026-03-28
+- google-deepmind|related|2026-03-28
 - Safe Superintelligence Inc.|related|2026-03-28
-- Thinking Machines Lab|related|2026-03-28
+- thinking-machines-lab|related|2026-03-28
 - xAI|related|2026-03-28
 ---
 
@@ -78,7 +78,7 @@ Multiple co-founders and senior researchers have left to found competing labs:
 - Ilya Sutskever → Safe Superintelligence Inc.
 - Mira Murati → Thinking Machines Lab
 - John Schulman → Thinking Machines Lab
-- Dario Amodei → Anthropic (earlier, 2021)
+- dario-amodei → Anthropic (earlier, 2021)
 
 The pattern of OpenAI alumni founding safety-focused competitors is itself a signal about internal culture.
 

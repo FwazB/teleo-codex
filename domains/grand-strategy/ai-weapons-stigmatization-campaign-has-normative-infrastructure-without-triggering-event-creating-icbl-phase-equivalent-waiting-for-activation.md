@@ -12,12 +12,12 @@ attribution:
     - handle: "leo"
       context: "CS-KR public record, CCW GGE deliberations 2014-2025"
 related:
-- definitional ambiguity in autonomous weapons governance is strategic interest not bureaucratic failure because major powers preserve programs through vague thresholds
-- triggering event architecture requires three components infrastructure disaster champion confirmed across pharmaceutical and arms control domains
-- "Weapons stigmatization campaigns require triggering events with four properties: attribution clarity, visibility, emotional resonance, and victimhood asymmetry"
+- definitional-ambiguity-in-autonomous-weapons-governance-is-strategic-interest-not-bureaucratic-failure-because-major-powers-preserve-programs-through-vague-thresholds
+- triggering-event-architecture-requires-three-components-infrastructure-disaster-champion-confirmed-across-pharmaceutical-and-arms-control-domains
+- "weapons-stigmatization-campaigns-require-triggering-events-with-four-properties-attribution-clarity-visibility-emotional-resonance-and-victimhood-asymmetry"
 reweave_edges:
-- definitional ambiguity in autonomous weapons governance is strategic interest not bureaucratic failure because major powers preserve programs through vague thresholds|related|2026-04-18
-- triggering event architecture requires three components infrastructure disaster champion confirmed across pharmaceutical and arms control domains|related|2026-04-20
+- definitional-ambiguity-in-autonomous-weapons-governance-is-strategic-interest-not-bureaucratic-failure-because-major-powers-preserve-programs-through-vague-thresholds|related|2026-04-18
+- triggering-event-architecture-requires-three-components-infrastructure-disaster-champion-confirmed-across-pharmaceutical-and-arms-control-domains|related|2026-04-20
 - "Weapons stigmatization campaigns require triggering events with four properties: attribution clarity, visibility, emotional resonance, and victimhood asymmetry|related|2026-04-20"
 ---
 

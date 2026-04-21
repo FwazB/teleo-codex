@@ -11,7 +11,7 @@ scope: causal
 sourcer: "@m3taversal"
 supports: ["permissioned-launch-curation-creates-implicit-endorsement-liability-for-futarchy-platforms"]
 challenges: ["futardio-cult-raised-11-4-million-in-one-day-through-futarchy-governed-meme-coin-launch"]
-related: ["futardio-cult-raised-11-4-million-in-one-day-through-futarchy-governed-meme-coin-launch", "metadao-oversubscription-is-rational-capital-cycling-under-pro-rata-not-governance-validation", "permissioned-launch-curation-creates-implicit-endorsement-liability-for-futarchy-platforms", "MetaDAO is the futarchy launchpad on Solana where projects raise capital through unruggable ICOs governed by conditional markets creating the first platform for ownership coins at scale", "internet capital markets compress fundraising from months to days because permissionless raises eliminate gatekeepers while futarchy replaces due diligence bottlenecks with real-time market pricing"]
+related: ["futardio-cult-raised-11-4-million-in-one-day-through-futarchy-governed-meme-coin-launch", "MetaDAO oversubscription is rational capital cycling under pro-rata not governance validation", "permissioned-launch-curation-creates-implicit-endorsement-liability-for-futarchy-platforms", "MetaDAO is the futarchy launchpad on Solana where projects raise capital through unruggable ICOs governed by conditional markets creating the first platform for ownership coins at scale", "internet capital markets compress fundraising from months to days because permissionless raises eliminate gatekeepers while futarchy replaces due diligence bottlenecks with real-time market pricing"]
 ---
 
 # Curated MetaDAO ICOs achieved higher committed capital than permissionless launches through pre-launch validation
