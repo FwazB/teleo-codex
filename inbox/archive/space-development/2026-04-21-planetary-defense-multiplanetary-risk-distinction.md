@@ -7,9 +7,12 @@ date: 2026-03-12
 domain: space-development
 secondary_domains: []
 format: article
-status: unprocessed
+status: processed
+processed_by: astra
+processed_date: 2026-04-21
 priority: medium
 tags: [planetary-defense, multiplanetary-imperative, extinction-risk, asteroid, GRB, supervolcanism, anthropogenic-risk, DART, Hera]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
