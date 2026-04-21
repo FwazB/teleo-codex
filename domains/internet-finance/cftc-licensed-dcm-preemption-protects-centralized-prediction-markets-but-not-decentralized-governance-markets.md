@@ -31,3 +31,10 @@ The 3rd Circuit's 'DCM trading field preemption' theory provides the specific le
 **Source:** MultiState legislative tracking, March 2026
 
 The Curtis-Schiff bill shows that CFTC DCM preemption is vulnerable to Congressional override—the legislative branch can redefine sports contracts as gambling products requiring state licenses, effectively nullifying CFTC exclusive jurisdiction through statutory redefinition rather than waiting for judicial interpretation.
+
+
+## Challenging Evidence
+
+**Source:** Curtis-Schiff Prediction Markets Are Gambling Act, March 23, 2026
+
+The Curtis-Schiff bill would legislatively override CFTC DCM preemption for sports contracts by redefining them as gambling products requiring state gaming licenses. This demonstrates that CFTC registration provides only regulatory defense against agency interpretation, not against Congressional redefinition. The bill's explicit scope limitation to DCM platforms suggests decentralized governance markets may remain outside legislative reach, but centralized platforms face existential legislative risk regardless of CFTC registration status.

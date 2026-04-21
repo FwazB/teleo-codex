@@ -45,3 +45,10 @@ Curtis-Schiff Prediction Markets Are Gambling Act (March 2026) explicitly define
 **Source:** MultiState legislative tracking, Curtis-Schiff bill March 23, 2026
 
 The Curtis-Schiff Prediction Markets Are Gambling Act (March 2026) demonstrates the conflation risk materializing as actual bipartisan federal legislation. The bill makes no distinction between sports betting and governance markets, treating all prediction market contracts on CFTC-registered platforms as gambling products. The bipartisan sponsorship (Curtis R-Utah, Schiff D-California) shows the anti-gambling framework has political durability beyond partisan positioning.
+
+
+## Supporting Evidence
+
+**Source:** Curtis-Schiff bill text, March 23, 2026
+
+The Curtis-Schiff Prediction Markets Are Gambling Act explicitly conflates sports betting and prediction markets by defining all sports event contracts on CFTC platforms as gambling products, demonstrating that the conflation risk is not theoretical but has materialized as bipartisan federal legislation. The bill's scope limitation (DCM platforms only, no mention of on-chain governance markets) suggests the conflation is incomplete but creates precedent risk.
