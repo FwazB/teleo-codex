@@ -7,9 +7,10 @@ date: 2026-03-02
 domain: health
 secondary_domains: []
 format: journal-article
-status: unprocessed
+status: null-result
 priority: high
 tags: [mental-health, telehealth, access-equity, rural-health, treatment-gap, mental-health-workforce]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
