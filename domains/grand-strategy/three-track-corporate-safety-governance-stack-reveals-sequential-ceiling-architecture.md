@@ -38,3 +38,10 @@ This suggests a testable prediction: other AI safety-focused companies facing go
 **Source:** DC Circuit April 8, 2026 and N.D. California parallel injunction
 
 DC Circuit ruling reveals Track 1 (voluntary constraints) has no constitutional floor to complement its legislative ceiling. The split-injunction outcome (civil jurisdiction protects, military jurisdiction does not) shows the ceiling architecture operates at both legislative scope definition and judicial enforcement levels.
+
+
+## Extending Evidence
+
+**Source:** Stanford CodeX, Nippon Life v. OpenAI analysis
+
+Product liability represents a fourth governance track not captured in the voluntary-legislative-judicial framework. The Nippon Life case shows tort law can impose architectural requirements through design defect doctrine, operating independently of voluntary commitments, legislative mandates, or constitutional challenges. This track uses existing common law rather than requiring new statutes, potentially bypassing legislative ceiling effects.

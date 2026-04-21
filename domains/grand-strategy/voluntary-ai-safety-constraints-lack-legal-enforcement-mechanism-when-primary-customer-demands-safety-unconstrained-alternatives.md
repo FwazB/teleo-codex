@@ -31,3 +31,10 @@ DC Circuit April 8, 2026 ruling demonstrates voluntary constraints lack not only
 **Source:** EO 14292, OSTP deadline miss through April 2026
 
 The DURC/PEPP case extends beyond voluntary constraints lacking enforcement—it shows that even mandatory oversight frameworks can be eliminated through executive action without replacement, creating governance absence rather than merely unenforced rules. The seven-month delay past the 120-day deadline suggests the absence may be indefinite.
+
+
+## Extending Evidence
+
+**Source:** Stanford CodeX analysis, March 7, 2026
+
+Nippon Life v. OpenAI (filed March 4, 2026) tests whether product liability doctrine can create mandatory enforcement through design defect theory. OpenAI's October 2024 ToS disclaimer warning against litigation use is characterized as a 'behavioral patch' that failed to prevent foreseeable harm. If the court accepts that architectural safeguards (surfacing epistemic limitations at point of output) are legally distinct from contractual disclaimers, it creates tort-based enforcement without requiring new legislation or voluntary compliance.
