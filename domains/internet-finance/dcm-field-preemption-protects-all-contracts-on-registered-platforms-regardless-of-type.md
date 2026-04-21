@@ -22,3 +22,10 @@ The 3rd Circuit ruled that New Jersey cannot regulate Kalshi under state gaming 
 **Source:** MultiState, Curtis-Schiff bill provisions, March 2026
 
 The Curtis-Schiff Prediction Markets Are Gambling Act demonstrates that Congressional legislation can override field preemption by explicitly defining sports event contracts as gambling products requiring state gaming licenses rather than CFTC registration. If passed, this would eliminate DCM field preemption for sports contracts through statutory redefinition, showing that CFTC registration does not provide absolute protection against legislative reclassification.
+
+
+## Challenging Evidence
+
+**Source:** casino.org, April 20, 2026; Ninth Circuit oral arguments April 16, 2026
+
+Ninth Circuit panel's April 16, 2026 oral arguments revealed judicial skepticism toward blanket DCM preemption theory. Judge Nelson's Rule 40.11 questioning suggests the court may rule that CFTC authorization does not preempt state gaming laws when the CFTC's own rules prohibit the contract type. This would create a boundary condition: DCM registration provides preemption only for contract types the CFTC affirmatively permits, not for all contracts listed on a registered platform. Nevada's position that sports event contracts are functionally identical to sports books was not challenged by the panel.
