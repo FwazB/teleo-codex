@@ -31,3 +31,10 @@ Kollan House characterized current futarchy as '~80 IQ' — good enough to block
 **Source:** Blockworks, January 6, 2026
 
 Kollan House characterized current futarchy as '~80 IQ' — good enough to block catastrophic decisions, not yet sophisticated enough to replace C-suite judgment. The omnibus proposal itself PASSED through futarchy governance, demonstrating the mechanism is self-governing its own strategic decisions rather than failing.
+
+
+## Supporting Evidence
+
+**Source:** Blockworks, January 6, 2026
+
+Kollan House characterized current futarchy as '~80 IQ' — good enough to block catastrophic decisions, not yet sophisticated enough to replace C-suite judgment. The 2026 reset prepares the platform for throughput scale, not a mechanism rethink, confirming futarchy's current role as downside protection rather than strategic optimization.
