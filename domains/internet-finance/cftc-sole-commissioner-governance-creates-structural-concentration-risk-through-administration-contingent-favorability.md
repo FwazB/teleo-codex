@@ -11,7 +11,7 @@ sourced_from: internet-finance/2026-04-21-norton-rose-cftc-anprm-comprehensive-a
 scope: structural
 sourcer: Norton Rose Fulbright
 supports: ["prediction-market-regulatory-legitimacy-creates-both-opportunity-and-existential-risk-for-decision-markets"]
-related: ["cftc-licensed-dcm-preemption-protects-centralized-prediction-markets-but-not-decentralized-governance-markets", "prediction-market-regulatory-legitimacy-creates-both-opportunity-and-existential-risk-for-decision-markets"]
+related: ["cftc-licensed-dcm-preemption-protects-centralized-prediction-markets-but-not-decentralized-governance-markets", "prediction-market-regulatory-legitimacy-creates-both-opportunity-and-existential-risk-for-decision-markets", "cftc-sole-commissioner-governance-creates-structural-concentration-risk-through-administration-contingent-favorability"]
 ---
 
 # CFTC sole-commissioner governance during prediction market rulemaking creates structural concentration risk because all regulatory decisions affecting a projected trillion-dollar market flow through one person with prior Kalshi board membership making current regulatory favorability administration-contingent rather than institutionally durable
@@ -24,3 +24,10 @@ Chairman Michael Selig is the sole sitting CFTC commissioner during the most con
 **Source:** Norton Rose Fulbright ANPRM analysis, April 17 2026 House testimony
 
 Chairman Selig testified April 17 (House Agriculture Committee) stating 'CFTC will no longer sit idly by while overzealous state governments undermine the agency's exclusive jurisdiction' and warned unregulated prediction markets could be 'the next FTX.' He hired David Miller (former CIA/SDNY) as Enforcement Director specifically for prediction markets. Norton Rose notes Selig is the 'sole sitting CFTC commissioner' making all major prediction market regulatory decisions flow through one person with prior Kalshi board membership. Timeline confirms no proposed rule before mid-2026, NPRM likely late 2026/early 2027, final rule 2027-2028—all under Selig's sole authority.
+
+
+## Supporting Evidence
+
+**Source:** Norton Rose Fulbright ANPRM analysis, April 2026
+
+Chairman Selig testified April 17, 2026 to House Agriculture Committee stating 'CFTC will no longer sit idly by while overzealous state governments undermine the agency's exclusive jurisdiction' and 'warned unregulated prediction markets could be the next FTX.' He hired David Miller (former CIA/SDNY) as Enforcement Director specifically for prediction markets. Norton Rose Fulbright analysis notes Selig is the 'sole sitting CFTC commissioner' with 'prior Kalshi board membership,' creating 'structural concentration risk' where 'all major prediction market regulatory decisions flow through one person.' Analysis concludes 'regulatory favorability is administration-contingent, not institutionally durable.'

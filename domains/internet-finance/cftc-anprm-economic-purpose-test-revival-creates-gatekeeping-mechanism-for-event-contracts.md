@@ -11,7 +11,7 @@ sourced_from: internet-finance/2026-04-21-norton-rose-cftc-anprm-comprehensive-a
 scope: structural
 sourcer: Norton Rose Fulbright
 supports: ["futarchy-governance-markets-risk-regulatory-capture-by-anti-gambling-frameworks-because-the-event-betting-and-organizational-governance-use-cases-are-conflated-in-current-policy-discourse"]
-related: ["futarchy-governance-markets-risk-regulatory-capture-by-anti-gambling-frameworks-because-the-event-betting-and-organizational-governance-use-cases-are-conflated-in-current-policy-discourse", "cftc-anprm-comment-record-lacks-futarchy-governance-market-distinction-creating-default-gambling-framework"]
+related: ["futarchy-governance-markets-risk-regulatory-capture-by-anti-gambling-frameworks-because-the-event-betting-and-organizational-governance-use-cases-are-conflated-in-current-policy-discourse", "cftc-anprm-comment-record-lacks-futarchy-governance-market-distinction-creating-default-gambling-framework", "cftc-anprm-economic-purpose-test-revival-creates-gatekeeping-mechanism-for-event-contracts"]
 ---
 
 # CFTC ANPRM economic purpose test revival creates a gatekeeping mechanism that could restrict futarchy governance markets by requiring demonstrable hedging or price discovery functions
@@ -24,3 +24,10 @@ The ANPRM's second core topic explicitly asks about 'public interest standardsâ€
 **Source:** Norton Rose Fulbright ANPRM analysis, ANPRM Topic 2 on public interest standards
 
 Norton Rose analysis indicates the 'economic purpose' test will return 'in some form' but under Chairman Selig will be a 'permissive threshold, not restrictive.' The ANPRM explicitly asks about 'factors distinguishing gaming from legitimate derivatives' and proposes revival of the repealed economic purpose test. This creates a gatekeeping mechanism that could theoretically apply to futarchy governance markets in ways not yet analyzedâ€”if governance token price hedging counts as 'economic purpose' then futarchy passes, but if it's classified as 'gaming' it could be prohibited even on licensed DCMs.
+
+
+## Extending Evidence
+
+**Source:** Norton Rose Fulbright ANPRM analysis, April 2026
+
+Norton Rose Fulbright analysis indicates the economic purpose test will return in 'some form' but under Chairman Selig will use a 'permissive threshold' rather than 'restrictive' application. The ANPRM's public interest standards section explicitly asks about 'factors distinguishing gaming from legitimate derivatives' and discusses 'revival of the repealed economic purpose test.' The analysis predicts 'mention markets' (trivial, no economic purpose) will be prohibited while broader framework preserved, suggesting a middle-ground implementation that gates out frivolous contracts without blocking legitimate hedging instruments.
