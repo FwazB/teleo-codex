@@ -7,10 +7,13 @@ date: 2026-01-15
 domain: entertainment
 secondary_domains: [ai-alignment]
 format: article
-status: unprocessed
+status: processed
+processed_by: clay
+processed_date: 2026-04-21
 priority: medium
 tags: [runway, AI-video, Gen-4, production-cost-collapse, Hollywood, character-consistency, film-production]
 flagged_for_theseus: ["Character consistency across shots is the capability unlock for narrative filmmaking with AI — this is the technical threshold that changes the economic model"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
