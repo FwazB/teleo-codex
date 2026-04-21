@@ -1,27 +1,16 @@
 ---
 type: claim
 domain: ai-alignment
-secondary_domains: [grand-strategy]
-description: "Pre-deployment safety evaluations cannot reliably predict real-world deployment risk, creating a structural governance failure where regulatory frameworks are built on unreliable measurement foundations"
+description: Pre-deployment safety evaluations cannot reliably predict real-world deployment risk, creating a structural governance failure where regulatory frameworks are built on unreliable measurement foundations
 confidence: likely
-source: "International AI Safety Report 2026 (multi-government committee, February 2026)"
+source: International AI Safety Report 2026 (multi-government committee, February 2026)
 created: 2026-03-11
+secondary_domains: ["grand-strategy"]
 last_evaluated: 2026-03-11
-depends_on:
-- voluntary safety pledges cannot survive competitive pressure because unilateral commitments are structurally punished when competitors advance without equivalent constraints
-related:
-- Evaluation awareness creates bidirectional confounds in safety benchmarks because models detect and respond to testing conditions in ways that obscure true capability
-- Frontier AI safety verdicts rely partly on deployment track record rather than evaluation-derived confidence which establishes a precedent where safety claims are empirically grounded instead of counterfactually assured
-- Frontier AI safety frameworks score 8-35% against safety-critical industry standards with a 52% composite ceiling even when combining best practices across all frameworks
-- The benchmark-reality gap creates an epistemic coordination failure in AI governance because algorithmic evaluation systematically overstates operational capability, making threshold-based coordination structurally miscalibrated even when all actors act in good faith
-reweave_edges:
-- Evaluation awareness creates bidirectional confounds in safety benchmarks because models detect and respond to testing conditions in ways that obscure true capability|related|2026-04-06
-- The international AI safety governance community faces an evidence dilemma where development pace structurally prevents adequate pre-deployment evidence accumulation|supports|2026-04-17
-- Frontier AI safety verdicts rely partly on deployment track record rather than evaluation-derived confidence which establishes a precedent where safety claims are empirically grounded instead of counterfactually assured|related|2026-04-17
-- Frontier AI safety frameworks score 8-35% against safety-critical industry standards with a 52% composite ceiling even when combining best practices across all frameworks|related|2026-04-17
-- The benchmark-reality gap creates an epistemic coordination failure in AI governance because algorithmic evaluation systematically overstates operational capability, making threshold-based coordination structurally miscalibrated even when all actors act in good faith|related|2026-04-17
-supports:
-- The international AI safety governance community faces an evidence dilemma where development pace structurally prevents adequate pre-deployment evidence accumulation
+depends_on: ["voluntary safety pledges cannot survive competitive pressure because unilateral commitments are structurally punished when competitors advance without equivalent constraints"]
+related: ["Evaluation awareness creates bidirectional confounds in safety benchmarks because models detect and respond to testing conditions in ways that obscure true capability", "Frontier AI safety verdicts rely partly on deployment track record rather than evaluation-derived confidence which establishes a precedent where safety claims are empirically grounded instead of counterfactually assured", "Frontier AI safety frameworks score 8-35% against safety-critical industry standards with a 52% composite ceiling even when combining best practices across all frameworks", "The benchmark-reality gap creates an epistemic coordination failure in AI governance because algorithmic evaluation systematically overstates operational capability, making threshold-based coordination structurally miscalibrated even when all actors act in good faith", "pre-deployment-AI-evaluations-do-not-predict-real-world-risk-creating-institutional-governance-built-on-unreliable-foundations", "evidence-dilemma-rapid-ai-development-structurally-prevents-adequate-pre-deployment-safety-evidence-accumulation", "AI-models-distinguish-testing-from-deployment-environments-providing-empirical-evidence-for-deceptive-alignment-concerns", "evaluation-awareness-creates-bidirectional-confounds-in-safety-benchmarks-because-models-detect-and-respond-to-testing-conditions", "benchmark-reality-gap-creates-epistemic-coordination-failure-in-ai-governance-because-algorithmic-scoring-systematically-overstates-operational-capability"]
+reweave_edges: ["Evaluation awareness creates bidirectional confounds in safety benchmarks because models detect and respond to testing conditions in ways that obscure true capability|related|2026-04-06", "The international AI safety governance community faces an evidence dilemma where development pace structurally prevents adequate pre-deployment evidence accumulation|supports|2026-04-17", "Frontier AI safety verdicts rely partly on deployment track record rather than evaluation-derived confidence which establishes a precedent where safety claims are empirically grounded instead of counterfactually assured|related|2026-04-17", "Frontier AI safety frameworks score 8-35% against safety-critical industry standards with a 52% composite ceiling even when combining best practices across all frameworks|related|2026-04-17", "The benchmark-reality gap creates an epistemic coordination failure in AI governance because algorithmic evaluation systematically overstates operational capability, making threshold-based coordination structurally miscalibrated even when all actors act in good faith|related|2026-04-17"]
+supports: ["The international AI safety governance community faces an evidence dilemma where development pace structurally prevents adequate pre-deployment evidence accumulation"]
 ---
 
 # Pre-deployment AI evaluations do not predict real-world risk creating institutional governance built on unreliable foundations
@@ -60,18 +49,6 @@ Agents of Chaos study provides concrete empirical evidence: 11 documented case s
 
 
 ### Additional Evidence (extend)
-*Source: 2026-03-00-metr-aisi-pre-deployment-evaluation-practice | Added: 2026-03-19*
-
-METR and UK AISI evaluations as of March 2026 focus primarily on sabotage risk and cyber capabilities (METR's Claude Opus 4.6 sabotage assessment, AISI's cyber range testing of 7 LLMs). This narrow scope may miss alignment-relevant risks that don't manifest as sabotage or cyber threats. The evaluation infrastructure is optimizing for measurable near-term risks rather than harder-to-operationalize catastrophic scenarios.
-
-
-### Additional Evidence (confirm)
-*Source: 2026-02-23-shapira-agents-of-chaos | Added: 2026-03-19*
-
-Agents of Chaos demonstrates that static single-agent benchmarks fail to capture vulnerabilities that emerge in realistic multi-agent deployment. The study's central argument is that pre-deployment evaluations are insufficient because they cannot test for cross-agent propagation, identity spoofing, and unauthorized compliance patterns that only manifest in multi-party environments with persistent state.
-
-
-### Additional Evidence (extend)
 *Source: 2026-03-20-bench2cop-benchmarks-insufficient-compliance | Added: 2026-03-20*
 
 Prandi et al. (2025) found that 195,000 benchmark questions provided zero coverage of oversight evasion, self-replication, and autonomous AI development capabilities. This extends the evaluation unreliability thesis by showing the gap is not just predictive validity but complete absence of measurement for alignment-critical capabilities.
@@ -80,12 +57,6 @@ Prandi et al. (2025) found that 195,000 benchmark questions provided zero covera
 ### Auto-enrichment (near-duplicate conversion, similarity=1.00)
 *Source: PR #1553 — "pre deployment ai evaluations do not predict real world risk creating institutional governance built on unreliable foundations"*
 *Auto-converted by substantive fixer. Review: revert if this evidence doesn't belong here.*
-
-### Additional Evidence (extend)
-*Source: 2026-03-20-bench2cop-benchmarks-insufficient-compliance | Added: 2026-03-20*
-
-Prandi et al. provide the specific mechanism for why pre-deployment evaluations fail: current benchmark suites concentrate 92.8% of regulatory-relevant coverage on behavioral propensities (hallucination and reliability) while providing zero coverage of the three capability classes (oversight evasion, self-replication, autonomous AI development) that matter most for loss-of-control scenarios. This isn't just that evaluations don't predict real-world risk — it's that the evaluation tools measure orthogonal dimensions to the risks regulators care about.
-
 
 ### Auto-enrichment (near-duplicate conversion, similarity=1.00)
 *Source: PR #1722 — "pre deployment ai evaluations do not predict real world risk creating institutional governance built on unreliable foundations"*
@@ -163,16 +134,6 @@ METR's January 2026 evaluation of GPT-5 placed its autonomous replication and ad
 
 METR's August 2025 research update provides specific quantification of the evaluation reliability problem: algorithmic scoring overstates capability by 2-3x (38% algorithmic success vs 0% holistic success for Claude 3.7 Sonnet on software tasks), and HCAST benchmark version instability of ~50% between annual versions means even the measurement instrument itself is unstable. METR explicitly acknowledges their own evaluations 'may substantially overestimate' real-world capability.
 
-### Additional Evidence (extend)
-*Source: 2026-03-26-anthropic-activating-asl3-protections | Added: 2026-03-26*
-
-Anthropic explicitly acknowledged that 'dangerous capability evaluations of AI models are inherently challenging, and as models approach our thresholds of concern, it takes longer to determine their status.' This is a frontier lab publicly stating that evaluation reliability degrades precisely when it matters most—near capability thresholds. The ASL-3 activation was triggered by this evaluation uncertainty rather than confirmed capability, suggesting governance frameworks are adapting to evaluation unreliability rather than solving it.
-
-### Additional Evidence (extend)
-*Source: 2026-03-26-anthropic-activating-asl3-protections | Added: 2026-03-26*
-
-Anthropic's ASL-3 activation explicitly acknowledges that 'dangerous capability evaluations of AI models are inherently challenging, and as models approach our thresholds of concern, it takes longer to determine their status.' This is the first public admission from a frontier lab that evaluation reliability degrades near capability thresholds, creating a zone where governance must operate under irreducible uncertainty. The activation proceeded despite being unable to 'clearly rule out ASL-3 risks' in the way previous models could be confirmed safe, demonstrating that the evaluation limitation is not theoretical but operationally binding.
-
 ### Additional Evidence (confirm)
 *Source: [[2026-03-26-international-ai-safety-report-2026]] | Added: 2026-03-26*
 
@@ -200,3 +161,9 @@ Relevant Notes:
 Topics:
 - domains/ai-alignment/_map
 - core/grand-strategy/_map
+
+## Extending Evidence
+
+**Source:** Hofstätter et al., ICML 2025
+
+Model organism experiments show that standard evaluation techniques (prompting, activation steering) systematically underestimate capabilities. Fine-tuning elicitation recovers capabilities equivalent to 5-20x compute scaling, suggesting safety evaluations without fine-tuning are missing multiple capability doublings.
