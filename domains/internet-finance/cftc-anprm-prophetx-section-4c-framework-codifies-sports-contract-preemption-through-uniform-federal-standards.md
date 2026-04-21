@@ -17,3 +17,10 @@ related: ["cftc-licensed-dcm-preemption-protects-centralized-prediction-markets-
 # ProphetX Section 4(c) conditions-based framework proposes codified sports contract preemption through uniform federal standards replacing ad-hoc no-action relief
 
 ProphetX, the first purpose-built sports prediction DCM to file CFTC applications (November 2025), proposed a Section 4(c) conditions-based framework that would codify federal preemption for sports contracts through uniform standards. The framework converts the heightened compliance requirements from the Staff Advisory (league engagement, official data feeds, restricted participant lists) into binding regulatory conditions rather than discretionary no-action relief. This matters because it addresses the legal ambiguity threatening prediction market operators: instead of case-by-case staff letters, operators would have a clear statutory pathway. Norton Rose analysis indicates this proposal is 'the most constructive operator submission' and 'may shape the final rule structure.' The framework resolves the tension between state gambling enforcement (11 states with active actions, Arizona criminal charges) and federal preemption by creating explicit federal standards that preempt state law when met.
+
+
+## Extending Evidence
+
+**Source:** ProphetX CFTC ANPRM comments, April 2026
+
+ProphetX's Section 4(c) proposal is architecturally more durable than field preemption because it provides explicit CFTC permission that directly overrides Rule 40.11's 'shall not list' prohibition, rather than arguing around it through implicit preemption. If 9th Circuit rejects preemption, Section 4(c) provides fallback path.
