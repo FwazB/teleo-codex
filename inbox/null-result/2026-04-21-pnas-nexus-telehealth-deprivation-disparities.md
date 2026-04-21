@@ -7,9 +7,10 @@ date: 2025-02-01
 domain: health
 secondary_domains: []
 format: journal-article
-status: unprocessed
+status: null-result
 priority: high
 tags: [telehealth, mental-health, access-equity, deprivation, disparity, primary-care, psychiatry]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
