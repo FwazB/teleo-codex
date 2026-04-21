@@ -38,3 +38,10 @@ Ninth Circuit panel composition (Nelson, Bade, Lee - all Trump first-term appoin
 **Source:** casino.org, April 20, 2026
 
 Ninth Circuit ruling (expected imminently as of April 20, 2026) will create formal circuit split with Third Circuit precedent. Nevada's position characterized sports event contracts as functionally identical to sports books, focusing on consumer protection and tax revenue arguments. Panel skepticism across all three judges suggests Ninth Circuit will rule for Nevada, directly contradicting Third Circuit's preemption holding and making SCOTUS cert petition nearly certain.
+
+
+## Challenging Evidence
+
+**Source:** Bloomberg Law, April 17, 2026
+
+Ninth Circuit panel (all Trump first-term appointees) showed marked skepticism toward the same CFTC preemption arguments that succeeded in Third Circuit. This indicates the legal argument has genuine structural weaknesses independent of political alignment. Pattern update: political alignment doesn't override legal reasoning when the argument has structural weaknesses — even Trump-appointed judges in expected-friendly circuit applying hostile legal reasoning.
