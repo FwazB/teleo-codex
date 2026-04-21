@@ -17,3 +17,10 @@ related: ["shared-liquidity-amms-could-solve-futarchy-capital-inefficiency-by-ro
 # MetaDAO Futarchy AMM eliminated locked-capital requirement for governance proposals through spot liquidity borrowing enabling uncapped raises
 
 MetaDAO's Futarchy AMM innovation borrows spot liquidity from existing token pools rather than requiring proposers to lock capital for governance markets. Old system required ~$150,000 locked capital to create a governance proposal. New system eliminates this lockup requirement entirely by borrowing liquidity from existing AMM pools. This enables uncapped raises where excess funds above the minimum target go into automatic market support at ICO price. Founders can configure spending limits that are only adjustable through proposals. Result: dramatically lowers barrier to proposal creation while enabling permissionless scaling. House notes this was critical for the platform's transition from curated to permissionless launches. The mechanism addresses the capital efficiency problem that plagued earlier futarchy implementations where every proposal required bootstrapping new market liquidity.
+
+
+## Supporting Evidence
+
+**Source:** Blockworks, January 6, 2026
+
+The new Futarchy AMM eliminated the prior ~$150,000 locked-capital requirement to raise a governance proposal by borrowing spot liquidity from existing pools. This enables uncapped raises versus the old capped model, with excess funds above the minimum going into automatic market support at the ICO price. Configurable spending limits for founders are adjustable only through proposals.

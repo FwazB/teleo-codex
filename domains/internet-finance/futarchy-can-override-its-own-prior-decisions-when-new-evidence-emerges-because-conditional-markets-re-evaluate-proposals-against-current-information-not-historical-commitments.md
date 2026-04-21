@@ -45,3 +45,10 @@ This distinguishes futarchy from rigid governance systems where prior decisions 
 **Source:** Blockworks, January 6, 2026
 
 The MetaDAO omnibus proposal itself passed through futarchy governance, demonstrating the mechanism successfully governing its own strategic reset including fee restructure, liquidity migration, and token burn decisions.
+
+
+## Supporting Evidence
+
+**Source:** Blockworks, January 6, 2026
+
+The omnibus proposal retroactively changed the fee structure from 50/50 split to 100% MetaDAO retention, with mutual agreement from project teams. This demonstrates futarchy's ability to revise prior economic arrangements when new information (revenue decline from ICO cadence slowdown) emerges.
