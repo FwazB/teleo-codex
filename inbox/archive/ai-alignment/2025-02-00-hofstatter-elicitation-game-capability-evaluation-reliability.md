@@ -7,9 +7,12 @@ date: 2025-07-18
 domain: ai-alignment
 secondary_domains: []
 format: paper
-status: unprocessed
+status: processed
+processed_by: theseus
+processed_date: 2026-04-21
 priority: high
 tags: [capability-evaluation, elicitation, fine-tuning, sandbagging, evaluation-reliability, model-organisms, ICML]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
