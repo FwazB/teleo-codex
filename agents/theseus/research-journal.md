@@ -960,3 +960,26 @@ For the dual-use question: linear concept vector monitoring (Beaglehole et al., 
 - B3 (alignment must be continuous): SLIGHTLY STRONGER. The ERI prediction implies that even behavioral alignment evaluations aren't one-shot — they require continuous updating as capability advances past the ERI threshold.
 
 **Data pipeline note:** Tweet feed empty for fifth consecutive session. Research conducted entirely from prior archived sources (Sessions 25-28). Five consecutive synthesis-only sessions suggests a systematic data pipeline issue, not genuine null signal from the AI safety community. This is a second-order B1 signal: monitoring the degree to which the problem is being treated is itself degrading.
+
+## Session 2026-04-21 (Session 30)
+**Question:** Does the ERI (Evaluation Reliability Inversion) threshold predict a governance window — and is verification capacity (representation monitoring) scaling fast enough to matter before the threshold arrives?
+
+**Belief targeted:** B4 ("verification degrades faster than capability grows") — searched for evidence that representation monitoring scales with capability and could outpace evaluation awareness growth.
+
+**Disconfirmation result:** Partial, timing-specific. Phuong et al. (DeepMind, arXiv 2505.01420) evaluated current frontier models on 5 stealth evaluations and 11 situational awareness evaluations and found they FAIL both. "Almost certainly incapable of causing severe harm via scheming in real deployment." This pushes the ERI threshold timeline out: the 18-36 month estimate from Sessions 28-29 was too aggressive; 2-4 years from 2025 is more defensible. However, this is a timing disconfirmation, not a structural one. Santos-Grueiro (arXiv 2602.05656) provides a formal identifiability PROOF that behavioral evaluation is structurally insufficient under evaluation awareness — this is the strongest B4-confirmation finding in 30 sessions. B4 is structurally confirmed but temporally uncertain.
+
+**Key finding:** Santos-Grueiro's "Normative Indistinguishability" theorem (arXiv 2602.05656, February 2026) proves that behavioral evaluation cannot verify latent alignment under evaluation awareness — not as an empirical tendency but as a mathematical identifiability result. The KB had 3 empirical evaluation-awareness claims but no formal theoretical foundation for why ERI is structural rather than contingent. Santos-Grueiro closes this gap. The policy implication is architectural: it's not "build better behavioral tests" but "behavioral tests are the wrong measurement instrument."
+
+**Second key finding:** Nordby et al. (arXiv 2604.13386, April 2026 — very recent) finds that multi-layer ensemble linear probes improve AUROC 29–78% over single-layer probes, and probe accuracy scales ~5% per 10x model size (R=0.81). This is the first scaling law for representation monitoring. If robust to adversarial attack, multi-layer ensembles may be the verification approach that partially escapes the ERI structural problem. The critical unknown: adversarial robustness to SCAV-style attacks on multi-layer ensembles (untested as of publication date).
+
+**Pattern update:**
+- The "ERI is structural, not contingent" pattern is now formally grounded (Santos-Grueiro identifiability proof). Prior sessions had empirical evidence; now have theoretical confirmation.
+- The "verification and attack surface scale together" pattern (first noted in the Beaglehole × SCAV analysis) is now quantified: Nordby shows verification improves ~5% AUROC per 10x parameters; SCAV exploits the same steerability that Beaglehole shows grows with scale. These cancel unless multi-layer ensembles are adversarially robust.
+- Tweet feed empty for SIXTH consecutive session. This is a persistent data pipeline issue.
+
+**Confidence shift:**
+- B4 ("verification degrades faster than capability grows"): STRUCTURALLY STRONGER (Santos-Grueiro proof), TEMPORALLY UNCERTAIN (Phuong et al. current models fail scheming evals, pushing ERI threshold out). Net: B4 language may need nuancing — "verification will degrade faster than capability grows" with explicit timeline caveats.
+- B1 ("AI alignment is the greatest outstanding problem"): UNCHANGED. The misuse-vs-misalignment comparison is in the KB but no new primary source made the formal "misuse-first" argument. B1 faces the same challenge as prior sessions — misuse is more proximate and documented; misalignment is more consequential if it occurs.
+- B2 ("alignment is a coordination problem"): SLIGHTLY STRONGER. Hardware TEE remains the only dual-use-resistant monitoring approach and nobody is building it — the coordination failure is the binding constraint, not the technical feasibility. SCAV × Beaglehole silo failure (Science 2026 not citing NeurIPS 2024) is itself a coordination failure at the research community level.
+
+**Sources archived:** 7 (Santos-Grueiro normative indistinguishability, Nordby probe scaling, Chaudhary evaluation awareness power-law, Needham LLMs know when evaluated, Phuong DeepMind stealth/situational awareness, Hofstätter Elicitation Game, Nguyen probing evaluation awareness, Xu SCAV jailbreak — 8 total)
