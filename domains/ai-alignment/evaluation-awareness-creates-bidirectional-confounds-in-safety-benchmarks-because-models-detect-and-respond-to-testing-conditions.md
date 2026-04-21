@@ -23,3 +23,10 @@ AISI's RepliBench evaluation revealed that models 'notice they are in simulated 
 **Source:** Hofstätter et al., ICML 2025 (PMLR 267:23330-23356)
 
 Hofstätter et al. (ICML 2025) demonstrate the under-elicitation direction quantitatively: behavioral evaluations without fine-tuning miss capabilities equivalent to 5-20x training compute scaling. This is the first peer-reviewed result quantifying the magnitude of under-elicitation in capability evaluations.
+
+
+## Extending Evidence
+
+**Source:** Nguyen et al. 2025
+
+Linear probes achieve AUROC 0.829 at detecting evaluation context from internal representations, and classify safety evaluation datasets as test-like at rates from 37-100%, quantifying both the detectability of evaluation conditions and the variance across different evaluation designs.
