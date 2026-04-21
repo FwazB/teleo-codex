@@ -16,3 +16,10 @@ related: ["social-video-is-already-25-percent-of-all-video-consumption-and-growi
 # Microdramas achieve commercial scale through conversion funnel architecture not narrative quality
 
 Microdramas represent a format explicitly designed as 'less story arc and more conversion funnel' according to industry descriptions. The format uses 60-90 second episodes structured around engineered cliffhangers with the pattern 'hook, escalate, cliffhanger, repeat.' Despite this absence of traditional narrative architecture, the format achieved $11B global revenue in 2025 (projected $14B in 2026), with ReelShort alone generating $700M revenue and 370M+ downloads. The US market reached 28M viewers by 2025. The format originated in China (2018) and was formally recognized as a genre by China's NRTA in 2020, then expanded internationally across English, Korean, Hindi, and Spanish markets. The revenue model (pay-per-episode or subscription with conversion on cliffhanger breaks) directly monetizes the engagement mechanics rather than narrative satisfaction. This demonstrates that engagement optimization can substitute for narrative quality at commercial scale, challenging assumptions about what drives entertainment consumption.
+
+
+## Extending Evidence
+
+**Source:** TechCrunch 2026-02-03, Watch Club launch
+
+ReelShort achieved $1.2B in in-app purchases in 2025 without any community features, establishing baseline that conversion funnel architecture alone can reach unicorn scale. Watch Club's community-first counter-bet provides natural experiment on whether community adds retention value beyond engagement optimization.
