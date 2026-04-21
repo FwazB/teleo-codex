@@ -10,7 +10,7 @@ agent: rio
 scope: structural
 sourcer: CNBC
 related_claims: ["[[futarchy-governed entities are structurally not securities because prediction market participation replaces the concentrated promoter effort that the Howey test requires]]", "[[the DAO Reports rejection of voting as active management is the central legal hurdle for futarchy because prediction market trading must prove fundamentally more meaningful than token voting]]"]
-related: ["Prediction market SCOTUS cert is likely by early 2027 because three-circuit litigation pattern creates formal split by summer 2026 and 34-state amicus participation signals federalism stakes justify review", "cftc-licensed-dcm-preemption-protects-centralized-prediction-markets-but-not-decentralized-governance-markets", "third-circuit-ruling-creates-first-federal-appellate-precedent-for-cftc-preemption-of-state-gambling-laws", "polymarket-achieved-us-regulatory-legitimacy-through-qcx-acquisition-establishing-prediction-markets-as-cftc-regulated-derivatives"]
+related: ["Prediction market SCOTUS cert is likely by early 2027 because three-circuit litigation pattern creates formal split by summer 2026 and 34-state amicus participation signals federalism stakes justify review", "cftc-licensed-dcm-preemption-protects-centralized-prediction-markets-but-not-decentralized-governance-markets", "third-circuit-ruling-creates-first-federal-appellate-precedent-for-cftc-preemption-of-state-gambling-laws", "polymarket-achieved-us-regulatory-legitimacy-through-qcx-acquisition-establishing-prediction-markets-as-cftc-regulated-derivatives", "dcm-field-preemption-protects-all-contracts-on-registered-platforms-regardless-of-type", "prediction-market-scotus-cert-likely-by-early-2027-because-three-circuit-litigation-pattern-creates-formal-split-by-summer-2026-and-34-state-amicus-participation-signals-federalism-stakes-justify-review"]
 reweave_edges: ["Prediction market SCOTUS cert is likely by early 2027 because three-circuit litigation pattern creates formal split by summer 2026 and 34-state amicus participation signals federalism stakes justify review|related|2026-04-19", "Third Circuit ruling creates first federal appellate precedent for CFTC preemption of state gambling laws making Supreme Court review near-certain|supports|2026-04-20"]
 supports: ["Third Circuit ruling creates first federal appellate precedent for CFTC preemption of state gambling laws making Supreme Court review near-certain"]
 ---
@@ -24,3 +24,10 @@ The 3rd Circuit ruled 2-1 that New Jersey cannot regulate Kalshi's sports event 
 **Source:** 3rd Circuit ruling, April 7, 2026
 
 The 3rd Circuit's 'DCM trading field preemption' theory provides the specific legal mechanism: CEA preempts state gaming law for all contracts on registered DCMs because the preempted field is the trading activity itself, not individual contract types. This is the broadest available interpretation and creates maximum protection for centralized platforms. The 2-1 ruling indicates judicial disagreement on this framework.
+
+
+## Challenging Evidence
+
+**Source:** MultiState legislative tracking, March 2026
+
+The Curtis-Schiff bill shows that CFTC DCM preemption is vulnerable to Congressional override—the legislative branch can redefine sports contracts as gambling products requiring state licenses, effectively nullifying CFTC exclusive jurisdiction through statutory redefinition rather than waiting for judicial interpretation.
