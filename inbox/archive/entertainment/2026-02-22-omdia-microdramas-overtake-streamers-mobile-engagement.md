@@ -7,9 +7,12 @@ date: 2026-02-22
 domain: entertainment
 secondary_domains: []
 format: report-summary
-status: unprocessed
+status: processed
+processed_by: clay
+processed_date: 2026-04-21
 priority: high
 tags: [microdrama, streaming, engagement, mobile, attention-displacement, ReelShort, DramaBox]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
