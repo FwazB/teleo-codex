@@ -7,9 +7,12 @@ date: 2026-04-01
 domain: entertainment
 secondary_domains: [internet-finance]
 format: research-report
-status: unprocessed
+status: processed
+processed_by: clay
+processed_date: 2026-04-21
 priority: high
 tags: [pudgy-penguins, IP, revenue, IPO, DreamWorks, Pokemon, Disney, community-IP, minimum-viable-narrative]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
