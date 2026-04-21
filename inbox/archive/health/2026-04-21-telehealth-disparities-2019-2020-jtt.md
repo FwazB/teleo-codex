@@ -7,9 +7,12 @@ date: 2025-07-01
 domain: health
 secondary_domains: []
 format: journal-article
-status: unprocessed
+status: processed
+processed_by: vida
+processed_date: 2026-04-21
 priority: medium
 tags: [telehealth, mental-health, access-equity, rural-health, disparity, Medicare]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
