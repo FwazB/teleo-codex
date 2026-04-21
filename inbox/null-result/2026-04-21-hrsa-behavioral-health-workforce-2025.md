@@ -7,9 +7,10 @@ date: 2025-01-01
 domain: health
 secondary_domains: []
 format: government-report
-status: unprocessed
+status: null-result
 priority: high
 tags: [mental-health, workforce-shortage, rural-health, psychiatry, HPSA, access]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
