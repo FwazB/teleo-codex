@@ -1,8 +1,10 @@
 ---
+type: claim
 id: personbyte-limit-constrains-product-complexity-to-network-size
 title: "The personbyte limit means product complexity is constrained by the size and coordination quality of the knowledge network that produces it"
 status: published
 confidence: established
+description: "Individual knowledge capacity is finite so product complexity tracks social coordination quality — the reason Taylor's scientific management was necessary"
 domain: mechanisms
 importance: null
 source: "Hidalgo 2015 Why Information Grows"

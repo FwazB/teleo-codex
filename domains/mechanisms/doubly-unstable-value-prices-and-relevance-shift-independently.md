@@ -1,8 +1,10 @@
 ---
+type: claim
 id: doubly-unstable-value-prices-and-relevance-shift-independently
 title: "The value of products and technologies is doubly unstable because market prices fluctuate AND the underlying relevance of knowledge shifts with the technological landscape"
 status: published
 confidence: likely
+description: "The Phaistos disk — printing invented 2500 years before Gutenberg — shows context determines value independently of the innovation itself"
 domain: mechanisms
 importance: null
 source: "Hidalgo 2015 Why Information Grows; Diamond 1997 Guns Germs and Steel; Mandelbrot 2004 The Misbehavior of Markets"

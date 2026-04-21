@@ -1,8 +1,10 @@
 ---
+type: claim
 id: products-are-crystals-of-imagination-embodying-knowledge-beyond-creators
 title: "Products are physical embodiments of knowledge and imagination that propagate human capabilities beyond the creators presence and lifetime"
 status: published
 confidence: established
+description: "Hidalgo's information theory of value: a Ferrari and its wreckage contain identical atoms, the difference is entirely informational"
 domain: mechanisms
 importance: null
 source: "Hidalgo 2015 Why Information Grows"

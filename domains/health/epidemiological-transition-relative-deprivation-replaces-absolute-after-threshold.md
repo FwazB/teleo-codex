@@ -1,8 +1,10 @@
 ---
+type: claim
 id: epidemiological-transition-relative-deprivation-replaces-absolute-after-threshold
 title: "After societies cross a material wealth threshold the primary determinant of health shifts from absolute deprivation to relative social deprivation"
 status: published
 confidence: established
+description: "US life expectancy reversed post-2014 despite being the richest nation with drug overdoses up 387 percent and suicide up 38 percent among midlife adults"
 domain: health
 importance: null
 source: "Wilkinson 1994 The Epidemiological Transition; Woolf 2019 JAMA Life Expectancy and Mortality Rates"

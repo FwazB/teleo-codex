@@ -1,8 +1,10 @@
 ---
+type: claim
 id: clockwork-worldview-built-institutions-for-world-that-no-longer-exists
 title: "Our institutional structures are built on a clockwork worldview adapted to a stable linear world that technological progress has destroyed"
 status: published
 confidence: likely
+description: "S&P 500 company lifespan fell from 61 to 18 years as rapid progress enabled by clockwork institutions undermined their own foundations"
 domain: grand-strategy
 importance: null
 source: "Gaddis 2018 On Grand Strategy; McChrystal 2015 Team of Teams; Weaver 1948 Science and Complexity; Abdalla 2021 Architectural Investing"

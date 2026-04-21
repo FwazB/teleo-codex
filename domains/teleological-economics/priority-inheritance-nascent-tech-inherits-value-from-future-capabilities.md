@@ -1,8 +1,10 @@
 ---
+type: claim
 id: priority-inheritance-nascent-tech-inherits-value-from-future-capabilities
 title: "Nascent technologies inherit strategic value from the future capabilities they are prerequisites for just as low-priority threads inherit priority from high-priority threads they block"
 status: published
 confidence: speculative
+description: "Original concept from Abdalla 2021: stepping-stone technologies carry embedded optionality from futures they enable, analogous to CS priority inheritance"
 domain: teleological-economics
 importance: null
 source: "Abdalla 2021 Architectural Investing; Hidalgo 2015 Why Information Grows product space analysis"

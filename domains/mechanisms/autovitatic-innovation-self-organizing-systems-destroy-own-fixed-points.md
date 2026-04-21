@@ -1,8 +1,10 @@
 ---
+type: claim
 id: autovitatic-innovation-self-organizing-systems-destroy-own-fixed-points
 title: "Self-organizing systems systematically destroy their own stable states through the very activities that maintain them"
 status: published
 confidence: likely
+description: "Friston's autovitiation formalizes Minsky and Henderson-Clark: the activities that maintain a system are the same activities that destroy its stable states"
 domain: mechanisms
 importance: null
 source: "Friston 2012 Active Inference; Minsky 1986 Stabilizing an Unstable Economy; Henderson and Clark 1990 Architectural Innovation"
