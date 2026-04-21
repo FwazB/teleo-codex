@@ -38,3 +38,10 @@ Curtis-Schiff bipartisan bill demonstrates that the regulatory capture risk exte
 **Source:** MultiState legislative tracking, March 23, 2026
 
 Curtis-Schiff Prediction Markets Are Gambling Act (March 2026) explicitly defines sports event contracts as gambling products requiring state gaming licenses rather than CFTC-regulated derivatives, with bipartisan Senate sponsorship including Republican Curtis (Utah) suggesting opposition extends beyond partisan lines. Bill targets CFTC-registered DCM platforms but does not explicitly address on-chain futarchy governance markets, creating potential scope distinction.
+
+
+## Supporting Evidence
+
+**Source:** MultiState legislative tracking, March 2026
+
+Curtis-Schiff Prediction Markets Are Gambling Act (March 2026) demonstrates active legislative conflation—bill would prohibit CFTC-registered platforms from listing sports contracts by defining them as gambling products. Bipartisan sponsorship (Republican Utah, Democrat California) shows political durability of gambling framework application.

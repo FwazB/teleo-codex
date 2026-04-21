@@ -57,3 +57,10 @@ Topics:
 **Source:** MultiState, March 2026
 
 Legislative pathway through Curtis-Schiff bill represents qualitatively different threat than court challenges because Congressional action can directly redefine CFTC jurisdiction regardless of legal precedent. Bipartisan sponsorship (Curtis R-Utah, Schiff D-California) increases political durability beyond partisan opposition. Bill scope limitation to CFTC-registered DCM platforms may create regulatory arbitrage opportunity for on-chain futarchy implementations.
+
+
+## Extending Evidence
+
+**Source:** MultiState, March 2026
+
+Legislative threat vector is distinct from court pathway—Curtis-Schiff bill filed three weeks after Arizona criminal charges during peak jurisdictional conflict. Bipartisan Senate support (Curtis R-Utah, Schiff D-California) increases legislative risk beyond partisan opposition. Bill targets DCM platforms specifically, leaving on-chain futarchy governance markets in regulatory gap.
