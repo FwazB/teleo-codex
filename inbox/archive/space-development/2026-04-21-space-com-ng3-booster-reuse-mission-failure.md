@@ -7,9 +7,12 @@ date: 2026-04-19
 domain: space-development
 secondary_domains: []
 format: article
-status: unprocessed
+status: processed
+processed_by: astra
+processed_date: 2026-04-21
 priority: high
 tags: [new-glenn, blue-origin, launch-vehicle, reusability, upper-stage-failure, FAA, VIPER, pattern-2]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
