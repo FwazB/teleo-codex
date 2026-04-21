@@ -11,6 +11,8 @@ supports:
 - asteroid mining and orbital habitats should be prioritized over planetary colonization because gravity wells are the binding constraint on opening the solar system to humanity
 reweave_edges:
 - asteroid mining and orbital habitats should be prioritized over planetary colonization because gravity wells are the binding constraint on opening the solar system to humanity|supports|2026-04-04
+sourced_from:
+- inbox/archive/2026-02-17-astra-space-asteroid-mining.md
 ---
 
 # Ten percent of near-Earth asteroids are more energetically accessible than the lunar surface with some requiring less delta-v than a soft Moon landing

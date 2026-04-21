@@ -11,6 +11,8 @@ depends_on:
   - "specifying human values in code is intractable because our goals contain hidden complexity comparable to visual perception"
 challenged_by:
   - "corrigibility is at cross-purposes with effectiveness because deception is a convergent free strategy while corrigibility must be engineered against instrumental interests"
+sourced_from:
+- inbox/archive/2019-10-08-russell-human-compatible.md
 ---
 
 # Inverse reinforcement learning with objective uncertainty produces provably safe behavior because an AI system that knows it doesnt know the human reward function will defer to humans and accept shutdown rather than persist in potentially wrong actions

@@ -30,6 +30,8 @@ reweave_edges:
 related:
 - All three major clinical AI regulatory tracks converged on adoption acceleration rather than safety evaluation in Q1 2026
 - {'The clinical AI safety gap is doubly structural': "FDA enforcement discretion removes pre-deployment safety requirements while MAUDE's lack of AI-specific fields means post-market surveillance cannot detect AI-attributable harm"}
+sourced_from:
+- inbox/archive/health/2026-01-xx-ecri-2026-health-tech-hazards-ai-chatbot-misuse-top-hazard.md
 ---
 
 # Clinical AI deregulation is occurring during active harm accumulation not after evidence of safety as demonstrated by simultaneous FDA enforcement discretion expansion and ECRI top hazard designation in January 2026

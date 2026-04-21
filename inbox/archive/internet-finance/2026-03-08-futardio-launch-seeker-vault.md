@@ -13,6 +13,9 @@ processed_by: rio
 processed_date: 2026-03-11
 extraction_model: "anthropic/claude-sonnet-4.5"
 extraction_notes: "Futardio fundraise for SeekerVault. Failed to reach funding target (4.2% subscription). No novel claims about futarchy mechanisms or market dynamics — straightforward failed raise. Entity data only."
+claims_extracted:
+- "protocol-specific-first-loss-staking-creates-stronger-defi-insurance-underwriting-incentives-than-socialized-coverage-pools-because-stakers-bear-concentrated-losses-on-protocols-they-select"
+- "defi-insurance-hybrid-claims-assessment-routes-clear-exploits-to-automation-and-ambiguous-disputes-to-governance-resolving-the-speed-fairness-tradeoff"
 ---
 
 ## Launch Details

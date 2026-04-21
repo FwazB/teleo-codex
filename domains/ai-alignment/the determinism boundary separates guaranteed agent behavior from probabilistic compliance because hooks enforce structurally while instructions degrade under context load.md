@@ -14,6 +14,8 @@ related:
 - trust asymmetry between agent and enforcement system is an irreducible structural feature not a solvable problem because the mechanism that creates the asymmetry is the same mechanism that makes enforcement necessary
 reweave_edges:
 - trust asymmetry between agent and enforcement system is an irreducible structural feature not a solvable problem because the mechanism that creates the asymmetry is the same mechanism that makes enforcement necessary|related|2026-04-03
+sourced_from:
+- inbox/archive/2026-03-11-cornelius-determinism-boundary.md
 ---
 
 # The determinism boundary separates guaranteed agent behavior from probabilistic compliance because hooks enforce structurally while instructions degrade under context load

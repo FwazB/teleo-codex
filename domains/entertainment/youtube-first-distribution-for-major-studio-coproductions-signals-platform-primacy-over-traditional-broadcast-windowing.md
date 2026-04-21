@@ -8,6 +8,8 @@ created: 2026-02-20
 depends_on:
   - "traditional media buyers now seek content with pre-existing community engagement data as risk mitigation"
   - "progressive validation through community building reduces development risk by proving audience demand before production investment"
+sourced_from:
+- inbox/archive/entertainment/2025-06-02-kidscreen-mediawan-claynosaurz-animated-series.md
 ---
 
 # YouTube-first distribution for major studio coproductions may signal shifting distribution strategy when community validation exists

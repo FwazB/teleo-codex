@@ -12,6 +12,8 @@ related:
 - auction theory reveals that allocation mechanism design determines price discovery efficiency and revenue because different auction formats produce different outcomes depending on bidder information structure and risk preferences
 reweave_edges:
 - auction theory reveals that allocation mechanism design determines price discovery efficiency and revenue because different auction formats produce different outcomes depending on bidder information structure and risk preferences|related|2026-04-04
+sourced_from:
+- inbox/archive/internet-finance/2024-01-doppler-whitepaper-liquidity-bootstrapping.md
 ---
 
 # dutch-auction dynamic bonding curves solve the token launch pricing problem by combining descending price discovery with ascending supply curves eliminating the instantaneous arbitrage that has cost token deployers over 100 million dollars on Ethereum

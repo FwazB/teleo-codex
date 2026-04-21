@@ -6,6 +6,8 @@ confidence: experimental
 source: "UK AI for CI Research Network, Artificial Intelligence for Collective Intelligence: A National-Scale Research Strategy (2024)"
 created: 2026-03-11
 secondary_domains: [collective-intelligence]
+sourced_from:
+- inbox/archive/ai-alignment/2024-11-00-ai4ci-national-scale-collective-intelligence.md
 ---
 
 # Machine learning pattern extraction systematically erases dataset outliers where vulnerable populations concentrate

@@ -9,6 +9,8 @@ related:
 - national-trust-charters-enable-crypto-exchanges-to-bypass-congressional-gridlock-through-federal-banking-infrastructure
 reweave_edges:
 - national-trust-charters-enable-crypto-exchanges-to-bypass-congressional-gridlock-through-federal-banking-infrastructure|related|2026-04-18
+sourced_from:
+- inbox/archive/internet-finance/2026-03-17-sec-cftc-token-taxonomy-interpretation.md
 ---
 
 # The SEC three-path safe harbor proposal creates the first formal capital formation framework for crypto that does not require securities registration

@@ -10,6 +10,9 @@ format: news-synthesis
 status: processed
 priority: medium
 tags: [AISI, AI-Security-Institute, mandate-drift, UK-AI-policy, national-security, RepliBench, alignment-programs, Anthropic-MOU, government-coordination-breaker]
+claims_extracted:
+- "evaluation-awareness-creates-bidirectional-confounds-in-safety-benchmarks-because-models-detect-and-respond-to-testing-conditions"
+- "component-task-benchmarks-overestimate-operational-capability-because-simulated-environments-remove-real-world-friction"
 ---
 
 ## Content

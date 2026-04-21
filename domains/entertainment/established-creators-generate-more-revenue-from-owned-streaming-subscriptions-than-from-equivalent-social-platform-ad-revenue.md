@@ -18,6 +18,8 @@ reweave_edges:
 related:
 - Creator-owned subscription and product revenue will surpass ad-deal revenue by 2027 because direct audience relationships produce higher retention and stability than platform-mediated monetization
 - Zero-percent revenue share models structurally pressure the creator platform sector toward lower extraction rates by forcing incumbents to compete on take rate rather than features
+sourced_from:
+- inbox/archive/entertainment/2025-04-25-tubefilter-vimeo-creator-streaming-services.md
 ---
 
 # established creators generate more revenue from owned streaming subscriptions than from equivalent social platform ad revenue

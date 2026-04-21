@@ -16,6 +16,9 @@ related:
 reweave_edges:
 - Token vesting against volume milestones solves the country lead coordination problem by aligning incentives with the regulatory operational and execution risk of launching new markets|related|2026-04-20
 - xp-weighted-allocation-in-oversubscribed-raises-aligns-ownership-with-prior-contribution-by-redistributing-allocation-not-price|related|2026-04-20
+sourced_from:
+- inbox/archive/internet-finance/2026-03-15-pineanalytics-p2p-metadao-ico-analysis.md
+- inbox/archive/internet-finance/2026-03-25-pine-analytics-p2p-me-ico-analysis.md
 ---
 
 # Performance-gated team vesting with price-multiple triggers eliminates early insider selling as ownership alignment mechanism

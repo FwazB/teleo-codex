@@ -24,6 +24,8 @@ supports:
 - governance-speed-scales-with-number-of-enabling-conditions-present
 - internet-technical-governance-succeeded-through-network-effects-and-low-commercial-stakes-at-inception-creating-self-enforcing-coordination-impossible-to-replicate-for-ai
 - Triggering events are sufficient to eventually produce domestic regulatory governance but cannot produce international treaty governance when Conditions 2, 3, and 4 are absent — demonstrated by COVID-19 producing domestic health governance reforms across major economies while failing to produce a binding international pandemic treaty 6 years after the largest triggering event in modern history
+sourced_from:
+- inbox/archive/grand-strategy/2026-04-01-leo-enabling-conditions-technology-governance-coupling-synthesis.md
 ---
 
 # Technology-governance coordination gaps close when four enabling conditions are present: visible triggering events, commercial network effects, low competitive stakes at inception, or physical manifestation

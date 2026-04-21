@@ -22,6 +22,8 @@ reweave_edges:
 - large language models encode social intelligence as compressed cultural ratchet not abstract reasoning because every parameter is a residue of communicative exchange and reasoning manifests as multi-perspective dialogue not calculation|related|2026-04-17
 supports:
 - representative-sampling-and-deliberative-mechanisms-should-replace-convenience-platforms-for-ai-alignment-feedback
+sourced_from:
+- inbox/archive/ai-alignment/2024-04-00-conitzer-social-choice-guide-alignment.md
 ---
 
 # RLHF is implicit social choice without normative scrutiny

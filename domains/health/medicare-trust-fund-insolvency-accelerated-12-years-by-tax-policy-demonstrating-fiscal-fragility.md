@@ -9,6 +9,9 @@ related:
 - medicare-advantage-spending-gap-grew-47x-while-enrollment-doubled-indicating-scale-worsens-overpayment-problem
 reweave_edges:
 - medicare-advantage-spending-gap-grew-47x-while-enrollment-doubled-indicating-scale-worsens-overpayment-problem|related|2026-03-31
+sourced_from:
+- inbox/archive/health/2026-02-23-cbo-medicare-trust-fund-2040-insolvency.md
+- inbox/archive/health/2026-03-22-openevidence-sutter-health-epic-integration.md
 ---
 
 # Medicare trust fund insolvency accelerated 12 years by single tax bill demonstrating fiscal fragility of demographic-dependent entitlements

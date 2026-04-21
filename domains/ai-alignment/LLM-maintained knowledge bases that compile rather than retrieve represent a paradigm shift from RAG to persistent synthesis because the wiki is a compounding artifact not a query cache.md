@@ -12,6 +12,8 @@ related:
 - agent-native retrieval converges on filesystem abstractions over embedding search because grep cat ls and find are all an agent needs to navigate structured knowledge
 reweave_edges:
 - agent-native retrieval converges on filesystem abstractions over embedding search because grep cat ls and find are all an agent needs to navigate structured knowledge|related|2026-04-17
+sourced_from:
+- inbox/archive/2026-04-02-karpathy-llm-knowledge-base-gist.md
 ---
 
 # LLM-maintained knowledge bases that compile rather than retrieve represent a paradigm shift from RAG to persistent synthesis because the wiki is a compounding artifact not a query cache

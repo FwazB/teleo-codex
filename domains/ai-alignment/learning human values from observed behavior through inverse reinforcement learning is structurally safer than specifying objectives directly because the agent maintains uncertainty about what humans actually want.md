@@ -10,6 +10,8 @@ related:
   - "RLHF and DPO both fail at preference diversity because they assume a single reward function can capture context-dependent human values"
   - "intelligence and goals are orthogonal so a superintelligence can be maximally competent while pursuing arbitrary or destructive ends"
   - "pluralistic AI alignment through multiple systems preserves value diversity better than forced consensus"
+sourced_from:
+- inbox/archive/bostrom-russell-drexler-alignment-foundations.md
 ---
 
 # Learning human values from observed behavior through inverse reinforcement learning is structurally safer than specifying objectives directly because the agent maintains uncertainty about what humans actually want

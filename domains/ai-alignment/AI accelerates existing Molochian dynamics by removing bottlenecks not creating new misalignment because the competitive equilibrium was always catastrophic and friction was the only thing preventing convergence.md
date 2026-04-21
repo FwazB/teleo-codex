@@ -24,6 +24,8 @@ reweave_edges:
 - technological development draws from an urn containing civilization-destroying capabilities and only preventive governance can avoid black ball technologies|related|2026-04-17
 - global capitalism functions as a misaligned optimizer that produces outcomes no participant would choose because individual rationality aggregates into collective irrationality without coordination mechanisms|related|2026-04-18
 - indigenous restraint technologies like the Sabbath are historical precedents for binding the maximum power principle through social technology|related|2026-04-18
+sourced_from:
+- inbox/archive/2014-07-30-scott-alexander-meditations-on-moloch.md
 ---
 
 # AI accelerates existing Molochian dynamics by removing bottlenecks not creating new misalignment because the competitive equilibrium was always catastrophic and friction was the only thing preventing convergence

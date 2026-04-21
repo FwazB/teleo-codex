@@ -26,6 +26,8 @@ reweave_edges:
 - optimal-queue-policies-have-threshold-structure-making-simple-rules-near-optimal|supports|2026-04-19
 - pipeline-state-space-size-determines-whether-exact-mdp-solution-or-threshold-heuristics-are-optimal|related|2026-04-19
 - square-root-staffing-principle-provisions-servers-as-base-load-plus-beta-times-square-root-of-base-load-where-beta-is-quality-of-service-parameter|related|2026-04-19
+sourced_from:
+- inbox/archive/internet-finance/2018-00-00-siam-economies-of-scale-halfin-whitt-regime.md
 ---
 
 # Moderate-scale queueing systems benefit from simple threshold policies over sophisticated algorithms because square-root staffing captures most efficiency gains

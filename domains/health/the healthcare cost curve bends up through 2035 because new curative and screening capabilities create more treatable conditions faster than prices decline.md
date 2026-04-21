@@ -5,6 +5,8 @@ domain: health
 created: 2026-02-17
 source: "Innovu chronic disease cost projection 2030; PwC future of health 2025; Stanford FSI NCD cost projection; American Heart Association CVD cost projection through 2035; KFF Medicare GLP-1 modeling"
 confidence: likely
+sourced_from:
+- inbox/archive/health/2026-01-21-aha-2026-heart-disease-stroke-statistics-update.md
 ---
 
 # the healthcare cost curve bends up through 2035 because new curative and screening capabilities create more treatable conditions faster than prices decline

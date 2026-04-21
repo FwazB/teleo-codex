@@ -21,6 +21,9 @@ reweave_edges:
 - Distributed narrative architecture enables IP to reach $80B+ scale without concentrated story by creating blank-canvas characters that allow fan projection|related|2026-04-17
 - minimum-viable-narrative-strategy-optimizes-for-commercial-scale-through-volume-production-and-distribution-coverage-over-story-depth|related|2026-04-17
 - NFT holder royalties from IP licensing create permanent financial skin-in-the-game that aligns holder interests with IP quality without requiring governance participation|related|2026-04-17
+sourced_from:
+- inbox/archive/entertainment/2026-04-xx-coindesk-pudgy-penguins-blueprint-tokenized-culture.md
+- inbox/archive/entertainment/2026-03-10-coindesk-pudgy-world-launch-club-penguin-moment.md
 ---
 
 # Royalty-based financial alignment may be sufficient for commercial IP success without narrative depth

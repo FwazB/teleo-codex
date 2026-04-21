@@ -15,6 +15,8 @@ related:
 reweave_edges:
 - institutional-holder-redemption-windows-signal-conviction-through-revealed-preference-not-lockup-duration|related|2026-04-19
 - Token vesting against volume milestones solves the country lead coordination problem by aligning incentives with the regulatory operational and execution risk of launching new markets|related|2026-04-20
+sourced_from:
+- inbox/archive/internet-finance/2026-03-09-theiaresearch-x-archive.md
 ---
 
 # Time-based token vesting is hedgeable making standard lockups meaningless as alignment mechanisms because investors can short-sell to neutralize lockup exposure while appearing locked

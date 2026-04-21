@@ -34,6 +34,11 @@ reweave_edges:
 related:
 - Anchor customer uncertainty is now the binding constraint for commercial station programs not technical capability or launch costs
 - "{'Space sector commercialization requires two independent thresholds': 'a supply-side launch cost gate and a demand-side market formation gate'}"
+sourced_from:
+- inbox/archive/2026-02-17-astra-space-habitation-settlements.md
+- inbox/archive/space-development/2026-04-03-mit-tech-review-four-things-data-centers-space.md
+- inbox/archive/general/2026-01-12-mechanistic-interpretability-mit-breakthrough-2026.md
+- inbox/archive/space-development/2026-02-12-axiom-350m-series-c-commercial-station-capital.md
 ---
 
 # commercial space stations are the next infrastructure bet as ISS retirement creates a void that 4 companies are racing to fill by 2030

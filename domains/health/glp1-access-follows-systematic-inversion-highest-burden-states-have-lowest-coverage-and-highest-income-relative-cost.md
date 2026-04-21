@@ -16,6 +16,8 @@ supports:
 reweave_edges:
 - Medicaid coverage expansion for GLP-1s reduces racial prescribing disparities from 49 percent to near-parity because insurance policy is the primary structural driver not provider bias|supports|2026-04-14
 - Wealth stratification in GLP-1 access creates a disease progression disparity where lowest-income Black patients receive treatment at BMI 39.4 versus 35.0 for highest-income patients|supports|2026-04-14
+sourced_from:
+- inbox/archive/health/2026-04-13-kff-glp1-access-inversion-by-state-income.md
 ---
 
 # GLP-1 access follows systematic inversion where states with highest obesity prevalence have both lowest Medicaid coverage rates and highest income-relative out-of-pocket costs

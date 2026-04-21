@@ -6,6 +6,8 @@ created: 2026-02-16
 source: "Galaxy Research, State of Onchain Futarchy (2025)"
 confidence: proven
 tradition: "futarchy, mechanism design, prediction markets"
+sourced_from:
+- inbox/archive/internet-finance/2026-03-24-gg-research-futarchy-vs-grants-council-optimism-experiment.md
 ---
 
 The 2024 US election provided empirical vindication for prediction markets versus traditional polling. Polymarket's markets proved more accurate, more responsive to new information, and more democratically accessible than centralized polling operations. This success directly catalyzed renewed interest in applying futarchy to DAO governance—if markets outperform polls for election prediction, the same logic suggests they should outperform token voting for organizational decisions.

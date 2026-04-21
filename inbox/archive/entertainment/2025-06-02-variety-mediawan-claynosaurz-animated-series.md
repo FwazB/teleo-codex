@@ -13,6 +13,9 @@ processed_date: 2026-04-14
 priority: high
 tags: [claynosaurz, community-owned-ip, animation, mediawan, traditional-media, pre-existing-community]
 extraction_model: "anthropic/claude-sonnet-4.5"
+claims_extracted:
+- "progressive validation through community building reduces development risk by proving audience demand before production investment"
+- "traditional media buyers now seek content with pre-existing community engagement data as risk mitigation"
 ---
 
 ## Content

@@ -13,6 +13,9 @@ processed_date: 2026-04-06
 priority: medium
 tags: [Apex-Space, Project-Shadow, Golden-Dome, interceptor, space-based-interceptor, dual-use, Aetherflux, Nova-bus, self-funded, demonstration, Space-Force, June-2026]
 extraction_model: "anthropic/claude-sonnet-4.5"
+claims_extracted:
+- "satellite-bus-platforms-are-architecturally-agnostic-between-defense-and-commercial-applications-enabling-dual-use-business-models"
+- "self-funded-capability-demonstrations-before-published-requirements-signal-high-confidence-in-defense-demand-materialization"
 ---
 
 ## Content

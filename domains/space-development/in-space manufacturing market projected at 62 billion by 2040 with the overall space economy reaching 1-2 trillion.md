@@ -10,6 +10,8 @@ secondary_domains:
 depends_on:
   - "the space economy reached 613 billion in 2024 and is converging on 1 trillion by 2032 making it a major global industry not a speculative frontier"
   - "Starship achieving routine operations at sub-100 dollars per kg is the single largest enabling condition for the entire space industrial economy"
+sourced_from:
+- inbox/archive/2026-02-17-astra-space-economy-market.md
 ---
 
 # In-space manufacturing market projected at 62 billion by 2040 with the overall space economy reaching 1-2 trillion

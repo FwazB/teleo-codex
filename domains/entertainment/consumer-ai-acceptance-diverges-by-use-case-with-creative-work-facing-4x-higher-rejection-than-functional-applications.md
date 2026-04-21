@@ -12,6 +12,8 @@ supports:
 reweave_edges:
 - gen-z-hostility-to-ai-generated-advertising-is-stronger-than-millennials-and-widening-making-gen-z-a-negative-leading-indicator-for-ai-content-acceptance|supports|2026-04-04
 - Consumer enthusiasm for AI-generated creator content collapsed from 60% to 26% in two years, ending AI's novelty premium and establishing transparency and creative quality as primary trust signals|supports|2026-04-17
+sourced_from:
+- inbox/archive/entertainment/2025-07-01-emarketer-consumers-rejecting-ai-creator-content.md
 ---
 
 # Consumer AI acceptance diverges by use case with creative work facing 4x higher rejection than functional applications

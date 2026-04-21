@@ -9,6 +9,8 @@ related:
 - efficiency optimization converts resilience into fragility across five independent infrastructure domains through the same Molochian mechanism
 reweave_edges:
 - efficiency optimization converts resilience into fragility across five independent infrastructure domains through the same Molochian mechanism|related|2026-04-18
+sourced_from:
+- inbox/archive/general/2026-02-16-noahopinion-updated-thoughts-ai-risk.md
 ---
 
 # delegating critical infrastructure development to AI creates civilizational fragility because humans lose the ability to understand maintain and fix the systems civilization depends on

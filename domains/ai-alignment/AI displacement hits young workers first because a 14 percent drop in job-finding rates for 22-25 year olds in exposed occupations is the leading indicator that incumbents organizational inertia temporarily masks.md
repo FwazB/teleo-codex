@@ -10,6 +10,8 @@ related:
 - Does AI substitute for human labor or complement it — and at what phase does the pattern shift?
 reweave_edges:
 - Does AI substitute for human labor or complement it — and at what phase does the pattern shift?|related|2026-04-17
+sourced_from:
+- inbox/archive/ai-alignment/2026-03-05-anthropic-labor-market-impacts.md
 ---
 
 # AI displacement hits young workers first because a 14 percent drop in job-finding rates for 22-25 year olds in exposed occupations is the leading indicator that incumbents organizational inertia temporarily masks

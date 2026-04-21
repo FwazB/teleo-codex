@@ -13,6 +13,9 @@ processed_date: 2026-04-14
 priority: medium
 tags: [orbital-data-centers, skepticism, radiation, cost, policy, energy-transition]
 extraction_model: "anthropic/claude-sonnet-4.5"
+claims_extracted:
+- "radiation-hardening-imposes-30-50-percent-cost-premium-and-20-30-percent-performance-penalty-on-orbital-compute-hardware"
+- "orbital-data-center-hype-may-reduce-policy-pressure-for-terrestrial-energy-infrastructure-reform-by-presenting-space-as-alternative-to-permitting-and-grid-solutions"
 ---
 
 ## Content

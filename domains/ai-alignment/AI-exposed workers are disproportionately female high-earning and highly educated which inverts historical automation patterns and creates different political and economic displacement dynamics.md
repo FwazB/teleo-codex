@@ -11,6 +11,8 @@ related:
 - divergence-ai-labor-displacement-substitution-vs-complementarity
 reweave_edges:
 - profit-wage divergence has been structural since the 1970s which means AI accelerates an existing distribution failure rather than creating a new one|related|2026-04-19
+sourced_from:
+- inbox/archive/ai-alignment/2026-03-05-anthropic-labor-market-impacts.md
 ---
 
 # AI-exposed workers are disproportionately female high-earning and highly educated which inverts historical automation patterns and creates different political and economic displacement dynamics

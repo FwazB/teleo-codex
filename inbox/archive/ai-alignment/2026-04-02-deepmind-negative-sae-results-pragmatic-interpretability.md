@@ -13,6 +13,8 @@ processed_date: 2026-04-02
 priority: high
 tags: [sparse-autoencoders, mechanistic-interpretability, deepmind, harmful-intent-detection, pragmatic-interpretability, negative-results]
 extraction_model: "anthropic/claude-sonnet-4.5"
+claims_extracted:
+- "mechanistic-interpretability-tools-fail-at-safety-critical-tasks-at-frontier-scale"
 ---
 
 ## Content

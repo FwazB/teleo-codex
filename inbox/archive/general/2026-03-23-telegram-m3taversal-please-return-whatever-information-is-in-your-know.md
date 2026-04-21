@@ -13,6 +13,8 @@ intake_tier: directed
 rationale: "please return whatever information is in your knowledge base about it. I want to see the text from the decision market entity"
 proposed_by: "@m3taversal"
 tags: [telegram, ownership-community]
+claims_extracted:
+- "permissioned-launch-curation-creates-implicit-endorsement-liability-for-futarchy-platforms"
 ---
 
 ## Conversation

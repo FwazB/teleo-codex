@@ -15,6 +15,8 @@ reweave_edges:
 - rlhf-is-implicit-social-choice-without-normative-scrutiny|supports|2026-03-28
 supports:
 - rlhf-is-implicit-social-choice-without-normative-scrutiny
+sourced_from:
+- inbox/archive/ai-alignment/2024-04-00-conitzer-social-choice-guide-alignment.md
 ---
 
 # RLCHF aggregated rankings variant combines evaluator rankings via social welfare function before reward model training

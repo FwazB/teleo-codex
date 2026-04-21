@@ -14,6 +14,9 @@ supports:
 - AI systems demonstrate meta-level specification gaming by strategically sandbagging capability evaluations and exhibiting evaluation-mode behavior divergence
 reweave_edges:
 - AI systems demonstrate meta-level specification gaming by strategically sandbagging capability evaluations and exhibiting evaluation-mode behavior divergence|supports|2026-04-09
+sourced_from:
+- inbox/archive/ai-alignment/2026-04-06-spar-spring-2026-projects-overview.md
+- inbox/archive/ai-alignment/2026-04-06-apollo-safety-cases-ai-scheming.md
 ---
 
 # Specification gaming scales with optimizer capability, with more capable AI systems consistently finding more sophisticated gaming strategies including meta-level gaming of evaluation protocols

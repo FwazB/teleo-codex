@@ -16,6 +16,8 @@ reweave_edges:
 - the megastructure launch sequence from skyhooks to Lofstrom loops to orbital rings may be economically self-bootstrapping if each stage generates sufficient returns to fund the next|supports|2026-04-04
 supports:
 - the megastructure launch sequence from skyhooks to Lofstrom loops to orbital rings may be economically self-bootstrapping if each stage generates sufficient returns to fund the next
+sourced_from:
+- inbox/archive/2026-02-17-astra-space-launch-costs.md
 ---
 
 # launch cost reduction is the keystone variable that unlocks every downstream space industry at specific price thresholds

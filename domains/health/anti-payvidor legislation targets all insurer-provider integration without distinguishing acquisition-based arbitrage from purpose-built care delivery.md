@@ -5,6 +5,8 @@ domain: health
 created: 2026-02-20
 source: "POP Act H.R.5433/S.2836 September 2025; Break Up Big Medicine Act Warren/Hawley February 2026; Frier Levitt POP Act analysis 2025; Sheppard Health Law analysis 2025; AJMC analysis February 2026; On Healthcare Tech impact analysis February 2026"
 confidence: proven
+sourced_from:
+- inbox/archive/health/2026-03-22-openevidence-sutter-health-epic-integration.md
 ---
 
 # anti-payvidor legislation targets all insurer-provider integration without distinguishing acquisition-based arbitrage from purpose-built care delivery

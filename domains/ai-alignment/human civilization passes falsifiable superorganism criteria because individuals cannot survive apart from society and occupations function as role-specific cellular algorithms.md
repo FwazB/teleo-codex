@@ -11,6 +11,8 @@ depends_on:
   - "intelligence is a property of networks not individuals"
 challenged_by:
   - "A commenter (Hubert Mulkens, May 2025) argues Agora confuses auto-organization with life, noting life requires self-sustaining metabolism, growth, and reproduction — criteria Agora may not meet"
+sourced_from:
+- inbox/archive/ai-alignment/2025-02-06-timventura-byron-reese-agora-superorganism.md
 ---
 
 # human civilization passes falsifiable superorganism criteria because individuals cannot survive apart from society and occupations function as role-specific cellular algorithms

@@ -11,6 +11,8 @@ supports:
 reweave_edges:
 - archer-exchange|supports|2026-04-04
 - Dhrumil|supports|2026-04-18
+sourced_from:
+- inbox/archive/internet-finance/2026-03-09-mmdhrumil-x-archive.md
 ---
 
 # Archer Exchange implements dedicated writable-only-by-you order books per market maker enabling permissionless on-chain matching

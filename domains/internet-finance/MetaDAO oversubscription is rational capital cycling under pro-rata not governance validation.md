@@ -15,6 +15,9 @@ reweave_edges:
 - fixed-target-ico-capital-concentration-creates-whale-dominance-reflexivity-risk-because-small-contributor-counts-mask-extreme-capital-distribution|related|2026-04-18
 - Futarchy governance scaling constraint is trader sophistication not launch volume because governance markets are only as good as the people trading them|related|2026-04-19
 - xp-weighted-allocation-in-oversubscribed-raises-aligns-ownership-with-prior-contribution-by-redistributing-allocation-not-price|related|2026-04-20
+sourced_from:
+- inbox/archive/internet-finance/2026-03-15-pineanalytics-p2p-metadao-ico-analysis.md
+- inbox/archive/internet-finance/2026-03-25-pine-analytics-p2p-me-ico-analysis.md
 ---
 
 # MetaDAO oversubscription is rational capital cycling under pro-rata not governance validation

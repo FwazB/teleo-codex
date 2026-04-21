@@ -19,6 +19,8 @@ reweave_edges:
 - kepler-communications|supports|2026-04-17
 - SDA Tranche 1 interoperability standards built into commercial ODC nodes from day one create deliberate dual-use architecture where defense requirements shape commercial orbital compute development|supports|2026-04-17
 - TeraWave optical ISL architecture creates an independent communications product that can serve customers beyond Project Sunrise|related|2026-04-17
+sourced_from:
+- inbox/archive/space-development/2026-01-11-axiom-kepler-first-odc-nodes-leo.md
 ---
 
 # Orbital edge compute for space-to-space relay reached operational deployment (TRL 9) in January 2026 with SDA-compatible nodes, validating inference-class processing as the first commercially viable orbital compute use case

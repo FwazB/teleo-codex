@@ -13,6 +13,8 @@ intake_tier: directed
 rationale: "glad your able to actually read the article this time"
 proposed_by: "@m3taversal"
 tags: [telegram, ownership-community]
+claims_extracted:
+- "permissioned-launch-curation-creates-implicit-endorsement-liability-for-futarchy-platforms"
 ---
 
 ## Conversation

@@ -13,6 +13,9 @@ processed_date: 2026-04-13
 priority: medium
 tags: [claynosaurz, mediawan, animated-series, community-ip, web3, kids-animation, concentrated-actor]
 extraction_model: "anthropic/claude-sonnet-4.5"
+claims_extracted:
+- "progressive validation through community building reduces development risk by proving audience demand before production investment"
+- "traditional media buyers now seek content with pre-existing community engagement data as risk mitigation"
 ---
 
 ## Content

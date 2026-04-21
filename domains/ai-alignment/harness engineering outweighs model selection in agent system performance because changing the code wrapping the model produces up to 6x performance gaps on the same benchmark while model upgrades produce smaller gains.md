@@ -8,6 +8,8 @@ source: "Stanford/MIT, 'Meta-Harness: End-to-End Optimization of Model Harnesses
 created: 2026-04-05
 depends_on:
   - "self-optimizing agent harnesses outperform hand-engineered ones because automated failure mining and iterative refinement explore more of the harness design space than human engineers can"
+sourced_from:
+- inbox/archive/2026-03-28-stanford-meta-harness.md
 ---
 
 # Harness engineering outweighs model selection in agent system performance because changing the code wrapping the model produces up to 6x performance gaps on the same benchmark while model upgrades produce smaller gains

@@ -11,6 +11,10 @@ tags: [futardio, metadao, futarchy, solana, governance]
 event_type: proposal
 derived_items:
   - "decisions/internet-finance/metadao-fundraise-2.md"
+claims_extracted:
+- "shared-liquidity-amms-could-solve-futarchy-capital-inefficiency-by-routing-base-pair-deposits-into-all-derived-conditional-token-markets"
+- "memecoin-governance-is-ideal-futarchy-use-case-because-single-objective-function-eliminates-long-term-tradeoff-ambiguity"
+- "futarchy-governed-memecoin-launchpads-face-reputational-risk-tradeoff-between-adoption-and-credibility"
 ---
 
 ## Proposal Details

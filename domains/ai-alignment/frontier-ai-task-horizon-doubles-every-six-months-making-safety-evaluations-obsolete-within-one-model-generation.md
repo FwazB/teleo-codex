@@ -19,6 +19,8 @@ related:
 reweave_edges:
 - Current frontier models evaluate at ~17x below METR's catastrophic risk threshold for autonomous AI R&D capability|supports|2026-04-06
 - Frontier AI monitoring evasion capability grew from 'minimal mitigations sufficient' to 26% evasion success in 13 months across Claude generations|related|2026-04-06
+sourced_from:
+- inbox/archive/ai-alignment/2026-01-29-metr-time-horizon-1-1.md
 ---
 
 # Frontier AI autonomous task completion capability doubles every 6 months, making safety evaluations structurally obsolete within a single model generation

@@ -29,6 +29,9 @@ supports:
 - Blue Origin's Project Sunrise filing signals an emerging SpaceX/Blue Origin duopoly in orbital compute infrastructure mirroring their launch market structure where vertical integration creates insurmountable competitive moats
 - Vertical integration is the primary mechanism by which commercial space companies bypass the demand threshold problem by creating captive internal demand rather than waiting for independent commercial demand to emerge
 - Vertical integration solves the demand threshold problem in commercial space by creating captive internal demand rather than waiting for independent commercial markets to emerge
+sourced_from:
+- inbox/archive/2026-02-17-astra-spacex-research.md
+- inbox/archive/space-development/2025-11-02-starcloud-h100-first-ai-workload-orbit.md
 ---
 
 # SpaceX vertical integration across launch broadband and manufacturing creates compounding cost advantages that no competitor can replicate piecemeal

@@ -11,6 +11,9 @@ attribution:
   sourcer:
     - handle: "american-heart-association"
       context: "American Heart Association Hypertension journal systematic review, 2024"
+sourced_from:
+- inbox/archive/health/2024-06-xx-aha-hypertension-sdoh-systematic-review-57-studies.md
+- inbox/archive/health/2026-01-21-aha-2026-heart-disease-stroke-statistics-update.md
 ---
 
 # Racial disparities in hypertension persist even after controlling for income and neighborhood poverty, indicating structural racism operates through additional mechanisms not captured by standard SDOH measures

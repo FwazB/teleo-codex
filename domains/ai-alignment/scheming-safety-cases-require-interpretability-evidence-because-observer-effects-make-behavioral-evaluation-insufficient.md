@@ -14,6 +14,9 @@ supports:
 - Behavioral evaluation is structurally insufficient for latent alignment verification under evaluation awareness because normative indistinguishability creates an identifiability problem not a measurement problem
 reweave_edges:
 - Behavioral evaluation is structurally insufficient for latent alignment verification under evaluation awareness because normative indistinguishability creates an identifiability problem not a measurement problem|supports|2026-04-21
+sourced_from:
+- inbox/archive/ai-alignment/2026-04-06-spar-spring-2026-projects-overview.md
+- inbox/archive/ai-alignment/2026-04-06-apollo-safety-cases-ai-scheming.md
 ---
 
 # Scheming safety cases require interpretability evidence because observer effects make behavioral evaluation insufficient

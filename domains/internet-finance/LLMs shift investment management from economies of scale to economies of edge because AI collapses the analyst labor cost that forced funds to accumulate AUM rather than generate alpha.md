@@ -9,6 +9,9 @@ depends_on:
   - "[[giving away the intelligence layer to capture value on capital flow is the business model because domain expertise is the distribution mechanism not the revenue source]]"
   - "[[Living Agents are domain-expert investment entities where collective intelligence provides the analysis futarchy provides the governance and tokens provide permissionless access to private deal flow]]"
   - "[[token economics replacing management fees and carried interest creates natural meritocracy in investment governance]]"
+sourced_from:
+- inbox/archive/internet-finance/2026-02-17-theiaresearch-investment-manager-of-the-future.md
+- inbox/archive/internet-finance/2026-02-12-theiaresearch-2025-annual-letter.md
 ---
 
 # LLMs shift investment management from economies of scale to economies of edge because AI collapses the analyst labor cost that forced funds to accumulate AUM rather than generate alpha

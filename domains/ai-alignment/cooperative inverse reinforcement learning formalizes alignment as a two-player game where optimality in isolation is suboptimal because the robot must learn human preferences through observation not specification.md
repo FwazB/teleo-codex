@@ -12,6 +12,8 @@ depends_on:
   - "specifying human values in code is intractable because our goals contain hidden complexity comparable to visual perception"
 challenged_by:
   - "corrigibility is at cross-purposes with effectiveness because deception is a convergent free strategy while corrigibility must be engineered against instrumental interests"
+sourced_from:
+- inbox/archive/2019-10-08-russell-human-compatible.md
 ---
 
 # Cooperative inverse reinforcement learning formalizes alignment as a two-player game where optimality in isolation is suboptimal because the robot must learn human preferences through observation not specification

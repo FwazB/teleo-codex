@@ -21,6 +21,8 @@ reweave_edges:
 - profit-wage divergence has been structural since the 1970s which means AI accelerates an existing distribution failure rather than creating a new one|related|2026-04-19
 - sovereign AI tooling is a viable displacement response only for the technically sophisticated top percentile which means it cannot serve as a macro-level solution to AI labor disruption|related|2026-04-19
 - technological diffusion follows S-curves not exponentials because physical constraints on compute expansion create diminishing marginal returns that plateau adoption before full labor substitution|related|2026-04-19
+sourced_from:
+- inbox/archive/internet-finance/2026-02-22-citriniresearch-2028-global-intelligence-crisis.md
 ---
 
 # AI labor displacement operates as a self-funding feedback loop because companies substitute AI for labor as OpEx not CapEx meaning falling aggregate demand does not slow AI adoption

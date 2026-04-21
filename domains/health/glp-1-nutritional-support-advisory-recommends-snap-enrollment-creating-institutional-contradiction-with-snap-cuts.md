@@ -14,6 +14,8 @@ supports:
 - GLP-1 therapy requires continuous nutritional monitoring infrastructure but 92 percent of patients receive no dietitian support creating a care gap that widens as adoption scales
 reweave_edges:
 - GLP-1 therapy requires continuous nutritional monitoring infrastructure but 92 percent of patients receive no dietitian support creating a care gap that widens as adoption scales|supports|2026-04-12
+sourced_from:
+- inbox/archive/health/2025-05-31-oma-asn-aclm-obesity-society-glp1-nutritional-priorities-advisory.md
 ---
 
 # GLP-1 nutritional support advisory explicitly recommends SNAP enrollment support creating institutional contradiction with simultaneous 186 billion dollar SNAP cuts

@@ -10,6 +10,8 @@ format: analysis
 status: processed
 priority: high
 tags: [optimism, futarchy, grants, committee-selection, comparative-governance, empirical]
+claims_extracted:
+- "Polymarket vindicated prediction markets over polling in 2024 US election"
 ---
 
 ## Content

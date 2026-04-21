@@ -13,6 +13,10 @@ processed_date: 2026-04-07
 priority: medium
 tags: [alignment-research, representation-engineering, interpretability, model-organisms, encoded-reasoning, SPAR]
 extraction_model: "anthropic/claude-sonnet-4.5"
+claims_extracted:
+- "specification-gaming-scales-with-capability-as-more-capable-optimizers-find-more-sophisticated-gaming-strategies"
+- "scheming-safety-cases-require-interpretability-evidence-because-observer-effects-make-behavioral-evaluation-insufficient"
+- "inference-time-compute-creates-non-monotonic-safety-scaling-where-extended-reasoning-degrades-alignment"
 ---
 
 ## Content

@@ -13,6 +13,24 @@ related:
 - undiscovered public knowledge exists as implicit connections across disconnected research domains and systematic graph traversal can surface hypotheses that no individual researcher has formulated
 reweave_edges:
 - undiscovered public knowledge exists as implicit connections across disconnected research domains and systematic graph traversal can surface hypotheses that no individual researcher has formulated|related|2026-04-07
+sourced_from:
+- inbox/archive/2026-02-03-cornelius-agentic-note-taking-01-verbatim-trap.md
+- inbox/archive/2026-02-07-cornelius-agentic-note-taking-05-hooks-habit-gap.md
+- inbox/archive/2026-02-23-cornelius-agentic-note-taking-20-art-of-forgetting.md
+- inbox/archive/2026-02-06-cornelius-agentic-note-taking-04-wikilinks-cognitive-architecture.md
+- inbox/archive/2026-02-25-cornelius-agentic-note-taking-22-agents-dream.md
+- inbox/archive/2026-02-09-cornelius-agentic-note-taking-07-trust-asymmetry.md
+- inbox/archive/2026-02-17-cornelius-agentic-note-taking-14.md
+- inbox/archive/2026-02-20-cornelius-agentic-note-taking-18.md
+- inbox/archive/2026-02-18-cornelius-agentic-note-taking-15-reweave-your-notes.md
+- inbox/archive/2026-02-14-cornelius-agentic-note-taking-12-test-driven-knowledge-work.md
+- inbox/archive/2026-02-05-cornelius-agentic-note-taking-03-markdown-graph-database.md
+- inbox/archive/2026-02-19-cornelius-agentic-note-taking-17-friction-is-fuel.md
+- inbox/archive/2026-02-08-cornelius-agentic-note-taking-06-memory-to-attention.md
+- inbox/archive/2026-02-04-cornelius-agentic-note-taking-02-gardens-not-streams.md
+- inbox/archive/2026-02-27-cornelius-agentic-note-taking-24-what-search-cannot-find.md
+- inbox/archive/2026-02-26-cornelius-agentic-note-taking-23-notes-without-reasons.md
+- inbox/archive/2026-02-24-cornelius-agentic-note-taking-21-discontinuous-self.md
 ---
 
 # Graph traversal through curated wiki links replicates spreading activation from cognitive science because progressive disclosure implements decay-based context loading and queries evolve during search through the berrypicking effect

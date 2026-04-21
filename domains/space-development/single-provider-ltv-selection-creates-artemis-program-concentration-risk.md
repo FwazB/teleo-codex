@@ -19,6 +19,8 @@ reweave_edges:
 - Apollo heritage in team composition creates compounding institutional knowledge advantages because GM and Goodyear's 50-year lunar mobility experience reduces technical risk in ways that cannot be replicated through documentation alone|related|2026-04-17
 - blue-moon-mark-2|related|2026-04-17
 - lunar-outpost|supports|2026-04-17
+sourced_from:
+- inbox/archive/space-development/2026-04-13-lunar-outpost-lunar-dawn-ltv-single-provider.md
 ---
 
 # Single-provider LTV selection creates program-level concentration risk for Artemis crewed operations because no backup mobility system exists if Lunar Dawn encounters technical or schedule problems

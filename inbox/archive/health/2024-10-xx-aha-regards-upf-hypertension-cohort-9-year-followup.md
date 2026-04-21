@@ -13,6 +13,9 @@ processed_date: 2026-04-04
 priority: high
 tags: [ultra-processed-food, hypertension, REGARDS-cohort, food-environment, chronic-inflammation, CVD, SDOH, mechanism]
 extraction_model: "anthropic/claude-sonnet-4.5"
+claims_extracted:
+- "upf-driven-chronic-inflammation-creates-continuous-vascular-risk-regeneration-explaining-antihypertensive-treatment-failure"
+- "ultra-processed-food-consumption-increases-incident-hypertension-through-chronic-inflammation-pathway"
 ---
 
 ## Content

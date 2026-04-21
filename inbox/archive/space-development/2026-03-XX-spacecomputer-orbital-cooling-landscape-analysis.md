@@ -13,6 +13,9 @@ processed_date: 2026-04-02
 priority: high
 tags: [orbital-data-center, thermal-management, cooling, physics, engineering-analysis]
 extraction_model: "anthropic/claude-sonnet-4.5"
+claims_extracted:
+- "arctic and nuclear-powered data centers solve the same power and cooling constraints as orbital compute without launch costs radiation or bandwidth limitations"
+- "aesthetic-futurism-in-deeptech-vc-kills-companies-through-narrative-shifts-not-technology-failure-because-investors-skip-engineering-arithmetic-for-vision-driven-bets"
 ---
 
 ## Content

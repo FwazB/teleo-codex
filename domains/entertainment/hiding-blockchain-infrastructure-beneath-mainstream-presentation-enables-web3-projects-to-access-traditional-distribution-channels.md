@@ -18,6 +18,8 @@ reweave_edges:
 - pudgy-penguins-inverts-web3-ip-strategy-by-prioritizing-mainstream-distribution-before-community-building|supports|2026-04-17
 - Web3 gaming projects can achieve mainstream user acquisition without retention when brand strength precedes product-market fit|supports|2026-04-17
 - Web3 IP crossover strategy inverts from blockchain-as-product to blockchain-as-invisible-infrastructure when targeting mainstream audiences|supports|2026-04-17
+sourced_from:
+- inbox/archive/entertainment/2026-04-12-coindesk-pudgy-world-hiding-crypto.md
 ---
 
 # Hiding blockchain infrastructure beneath mainstream presentation enables Web3 projects to access traditional distribution channels

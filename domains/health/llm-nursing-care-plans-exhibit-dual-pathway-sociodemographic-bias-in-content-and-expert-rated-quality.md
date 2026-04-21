@@ -16,6 +16,8 @@ supports:
 reweave_edges:
 - Clinical AI that reinforces physician plans amplifies existing demographic biases at population scale because both physician behavior and LLM training data encode historical inequities|supports|2026-04-07
 - LLM clinical recommendations exhibit systematic sociodemographic bias across all model architectures because training data encodes historical healthcare inequities|supports|2026-04-07
+sourced_from:
+- inbox/archive/health/2025-01-01-jmir-e78132-llm-nursing-care-plan-sociodemographic-bias.md
 ---
 
 # LLM-generated nursing care plans exhibit dual-pathway sociodemographic bias affecting both plan content and expert-rated clinical quality

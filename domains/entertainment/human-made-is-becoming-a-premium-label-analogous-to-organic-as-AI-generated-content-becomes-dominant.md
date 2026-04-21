@@ -7,6 +7,8 @@ confidence: likely
 source: "Multi-source synthesis: WordStream, PrismHaus, Monigle, EY 2026 trend reports"
 created: 2026-01-01
 depends_on: ["consumer definition of quality is fluid and revealed through preference not fixed by production value", "GenAI adoption in entertainment will be gated by consumer acceptance not technology capability"]
+sourced_from:
+- inbox/archive/entertainment/2026-01-01-multiple-human-made-premium-brand-positioning.md
 ---
 
 # Human-made is becoming a premium label analogous to organic as AI-generated content becomes dominant

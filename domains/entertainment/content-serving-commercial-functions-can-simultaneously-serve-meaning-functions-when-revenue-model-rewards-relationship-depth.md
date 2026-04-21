@@ -12,6 +12,8 @@ related:
 - microdramas-achieve-commercial-scale-through-conversion-funnel-architecture-not-narrative-quality
 reweave_edges:
 - microdramas-achieve-commercial-scale-through-conversion-funnel-architecture-not-narrative-quality|related|2026-04-17
+sourced_from:
+- inbox/archive/entertainment/2024-10-01-jams-eras-tour-worldbuilding-prismatic-liveness.md
 ---
 
 # Content serving commercial functions can simultaneously serve meaning functions when revenue model rewards relationship depth

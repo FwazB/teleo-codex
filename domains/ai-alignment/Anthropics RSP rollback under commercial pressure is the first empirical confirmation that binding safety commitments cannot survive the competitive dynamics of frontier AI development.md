@@ -24,6 +24,8 @@ reweave_edges:
 related:
 - cross-lab-alignment-evaluation-surfaces-safety-gaps-internal-evaluation-misses-providing-empirical-basis-for-mandatory-third-party-evaluation
 - Frontier AI labs allocate 6-15% of research headcount to safety versus 60-75% to capabilities with the ratio declining since 2024 as capabilities teams grow faster than safety teams
+sourced_from:
+- inbox/archive/ai-alignment/2026-03-16-theseus-ai-industry-landscape-briefing.md
 ---
 
 # Anthropic's RSP rollback under commercial pressure is the first empirical confirmation that binding safety commitments cannot survive the competitive dynamics of frontier AI development

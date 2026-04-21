@@ -12,6 +12,8 @@ related:
 reweave_edges:
 - littles-law-provides-minimum-worker-capacity-floor-for-pipeline-systems-but-requires-buffer-margin-for-variance|related|2026-04-18
 - moderate-scale-queueing-systems-benefit-from-simple-threshold-policies-over-sophisticated-algorithms-because-square-root-staffing-captures-most-efficiency-gains|supports|2026-04-18
+sourced_from:
+- inbox/archive/internet-finance/2019-00-00-whitt-what-you-should-know-about-queueing-models.md
 ---
 
 # Multi-server queueing systems exhibit economies of scale because safety margin grows sublinearly with system size

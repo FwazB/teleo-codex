@@ -18,6 +18,8 @@ processed_by: rio
 processed_date: 2026-03-23
 enrichments_applied: ["MetaDAO is the futarchy launchpad on Solana where projects raise capital through unruggable ICOs governed by conditional markets creating the first platform for ownership coins at scale.md", "metadao-ico-platform-demonstrates-15x-oversubscription-validating-futarchy-governed-capital-formation.md", "ownership coins primary value proposition is investor protection not governance quality because anti-rug enforcement through market-governed liquidation creates credible exit guarantees that no amount of decision optimization can match.md"]
 extraction_model: "anthropic/claude-sonnet-4.5"
+claims_extracted:
+- "permissioned-launch-curation-creates-implicit-endorsement-liability-for-futarchy-platforms"
 ---
 
 ## Conversation

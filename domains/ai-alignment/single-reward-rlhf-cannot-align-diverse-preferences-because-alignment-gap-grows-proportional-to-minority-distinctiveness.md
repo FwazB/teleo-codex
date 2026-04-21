@@ -22,6 +22,8 @@ reweave_edges:
 related:
 - rlhf-is-implicit-social-choice-without-normative-scrutiny
 - RLHF safety training fails to uniformly suppress dangerous representations across language contexts as demonstrated by emotion steering in multilingual models activating semantically aligned tokens in languages where safety constraints were not enforced
+sourced_from:
+- inbox/archive/ai-alignment/2024-02-00-chakraborty-maxmin-rlhf.md
 ---
 
 # Single-reward RLHF cannot align diverse preferences because alignment gap grows proportional to minority distinctiveness and inversely to representation

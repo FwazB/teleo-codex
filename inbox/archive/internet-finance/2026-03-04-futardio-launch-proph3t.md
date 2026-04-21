@@ -13,6 +13,9 @@ processed_by: rio
 processed_date: 2026-03-11
 extraction_model: "anthropic/claude-sonnet-4.5"
 extraction_notes: "This is a failed futarchy-governed fundraise launch announcement with minimal substantive content. The source contains only factual launch parameters (target amount, dates, addresses) and low-quality marketing copy ('hodl', 'its not an odinary meme'). No evidence of actual fundraising performance, market dynamics, or mechanism insights. The 'Refunding' status indicates the raise failed to meet its target. No arguable claims can be extracted - this is purely archival data documenting a single failed launch event. The existing claim 'futardio-cult-raised-11-4-million-in-one-day-through-futarchy-governed-meme-coin-launch.md' already covers successful futarchy meme launches; this failed case provides no new insight about the mechanism's performance or adoption."
+claims_extracted:
+- "shared-liquidity-amms-could-solve-futarchy-capital-inefficiency-by-routing-base-pair-deposits-into-all-derived-conditional-token-markets"
+- "futarchy-governed permissionless launches require brand separation to manage reputational liability because failed projects on a curated platform damage the platforms credibility"
 ---
 
 ## Launch Details

@@ -13,6 +13,8 @@ related:
 - Futarchy product-market fit emerged through iterative market rejection not initial design because MetaDAO's successful launchpad model was the third attempt after two failed proposals
 reweave_edges:
 - Futarchy product-market fit emerged through iterative market rejection not initial design because MetaDAO's successful launchpad model was the third attempt after two failed proposals|related|2026-04-19
+sourced_from:
+- inbox/archive/internet-finance/2026-03-09-metanallok-x-archive.md
 ---
 
 # Futarchy implementations must simplify theoretical mechanisms for production adoption because original designs include impractical elements that academics tolerate but users reject

@@ -8,6 +8,9 @@ source: "Kevin Gu (@kevingu), AutoAgent open-source library (April 2026, 5.6K li
 created: 2026-04-05
 depends_on:
   - "multi-agent coordination delivers value only when three conditions hold simultaneously natural parallelism context overflow and adversarial verification value"
+sourced_from:
+- inbox/archive/2026-04-02-kevin-gu-autoagent.md
+- inbox/archive/2026-03-31-gauri-gupta-auto-harness.md
 ---
 
 # Self-optimizing agent harnesses outperform hand-engineered ones because automated failure mining and iterative refinement explore more of the harness design space than human engineers can

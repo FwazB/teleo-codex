@@ -14,6 +14,10 @@ priority: high
 tags: [orbital-data-center, ODC, Axiom-Space, Kepler-Communications, OISL, AI-inferencing, first-operational, LEO, small-satellite]
 flagged_for_theseus: ["AI inferencing now happening in orbit as operational (not demo) infrastructure — what are the implications for where AI compute runs at civilizational scale?"]
 extraction_model: "anthropic/claude-sonnet-4.5"
+claims_extracted:
+- "sda-interoperability-standards-create-dual-use-orbital-compute-architecture-from-inception"
+- "orbital-data-centers-embedded-in-relay-networks-not-standalone-constellations"
+- "orbital-edge-compute-reached-operational-deployment-january-2026-axiom-kepler-sda-nodes"
 ---
 
 ## Content

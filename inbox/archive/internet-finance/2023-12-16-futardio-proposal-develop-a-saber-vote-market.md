@@ -14,6 +14,8 @@ processed_date: 2026-03-11
 enrichments_applied: ["MetaDAOs-Autocrat-program-implements-futarchy-through-conditional-token-markets-where-proposals-create-parallel-pass-and-fail-universes-settled-by-time-weighted-average-price-over-a-three-day-window.md", "MetaDAO-is-the-futarchy-launchpad-on-Solana-where-projects-raise-capital-through-unruggable-ICOs-governed-by-conditional-markets-creating-the-first-platform-for-ownership-coins-at-scale.md", "futarchy-adoption-faces-friction-from-token-price-psychology-proposal-complexity-and-liquidity-requirements.md"]
 extraction_model: "anthropic/claude-sonnet-4.5"
 extraction_notes: "Primary extraction: decision_market entity for passed proposal. Three enrichments to existing futarchy mechanism claims with operational detail. Created new Saber entity. No novel claims—all insights enrich existing mechanism understanding. Proposal demonstrates MetaDAO's business model evolution from launchpad to infrastructure provider, with detailed financial modeling based on Curve/Aura benchmarks."
+claims_extracted:
+- "shared-liquidity-amms-could-solve-futarchy-capital-inefficiency-by-routing-base-pair-deposits-into-all-derived-conditional-token-markets"
 ---
 
 ## Proposal Details

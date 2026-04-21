@@ -14,6 +14,9 @@ related:
 reweave_edges:
 - Futarchy network effects emerge from governance lock-in not brand because conditional market treasury governance creates switching costs|related|2026-04-19
 - institutional-holder-redemption-windows-signal-conviction-through-revealed-preference-not-lockup-duration|related|2026-04-19
+sourced_from:
+- inbox/archive/internet-finance/2026-03-03-ranger-finance-liquidation-proposal.md
+- inbox/archive/internet-finance/2026-03-03-metadaoproject-ranger-liquidation-announcement.md
 ---
 
 # Futarchy can override its own prior decisions when new evidence emerges because conditional markets re-evaluate proposals against current information not historical commitments

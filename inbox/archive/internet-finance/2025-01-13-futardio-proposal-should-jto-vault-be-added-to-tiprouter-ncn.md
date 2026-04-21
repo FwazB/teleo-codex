@@ -12,6 +12,9 @@ event_type: proposal
 processed_by: rio
 processed_date: 2026-03-15
 extraction_model: "anthropic/claude-sonnet-4.5"
+claims_extracted:
+- "protocol-specific-first-loss-staking-creates-stronger-defi-insurance-underwriting-incentives-than-socialized-coverage-pools-because-stakers-bear-concentrated-losses-on-protocols-they-select"
+- "defi-insurance-hybrid-claims-assessment-routes-clear-exploits-to-automation-and-ambiguous-disputes-to-governance-resolving-the-speed-fairness-tradeoff"
 ---
 
 ## Proposal Details

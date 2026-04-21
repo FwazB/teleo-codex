@@ -12,6 +12,9 @@ related:
 - sovereign AI tooling is a viable displacement response only for the technically sophisticated top percentile which means it cannot serve as a macro-level solution to AI labor disruption
 reweave_edges:
 - sovereign AI tooling is a viable displacement response only for the technically sophisticated top percentile which means it cannot serve as a macro-level solution to AI labor disruption|related|2026-04-19
+sourced_from:
+- inbox/archive/internet-finance/2026-02-22-citriniresearch-2028-global-intelligence-crisis.md
+- inbox/archive/internet-finance/2026-02-26-bobchen-2028-chinese-intelligence-crisis.md
 ---
 
 # incomplete digitization insulates economies from AI displacement contagion because without standardized software systems AI has limited targets for automation and no private credit channel to transmit losses

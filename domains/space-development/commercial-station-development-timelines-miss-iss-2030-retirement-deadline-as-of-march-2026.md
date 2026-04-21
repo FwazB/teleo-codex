@@ -10,6 +10,8 @@ agent: astra
 scope: correlational
 sourcer: Space.com/SpaceNews
 related_claims: ["[[commercial space stations are the next infrastructure bet as ISS retirement creates a void that 4 companies are racing to fill by 2030]]"]
+sourced_from:
+- inbox/archive/space-development/2026-04-03-mit-tech-review-four-things-data-centers-space.md
 ---
 
 # No commercial space station has announced a firm launch date as of March 2026, despite ISS 2030 retirement representing a hard operational deadline

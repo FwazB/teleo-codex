@@ -9,6 +9,8 @@ supports:
 - moderate-scale-queueing-systems-benefit-from-simple-threshold-policies-over-sophisticated-algorithms-because-square-root-staffing-captures-most-efficiency-gains
 reweave_edges:
 - moderate-scale-queueing-systems-benefit-from-simple-threshold-policies-over-sophisticated-algorithms-because-square-root-staffing-captures-most-efficiency-gains|supports|2026-04-18
+sourced_from:
+- inbox/archive/internet-finance/2019-00-00-whitt-what-you-should-know-about-queueing-models.md
 ---
 
 # Square-root staffing principle provisions servers as base load plus beta times square root of base load where beta is quality-of-service parameter

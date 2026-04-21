@@ -7,6 +7,8 @@ source: "Astra, Space Ambition 'The Arithmetic of Ambition' February 2026; Andre
 created: 2026-03-23
 secondary_domains: ["manufacturing", "energy"]
 challenged_by: ["some aesthetic-futurism bets (SpaceX, Tesla) succeeded precisely because conventional analysis would have rejected them"]
+sourced_from:
+- inbox/archive/space-development/2026-03-XX-spacecomputer-orbital-cooling-landscape-analysis.md
 ---
 
 # Aesthetic futurism in deeptech VC kills companies through narrative shifts not technology failure because investors skip engineering arithmetic for vision-driven bets

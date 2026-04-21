@@ -14,6 +14,10 @@ sourced_via: "Theseus research agent — 33 web searches synthesized from MIT Te
 processed_by: theseus
 processed_date: 2026-03-19
 extraction_model: "anthropic/claude-sonnet-4.5"
+claims_extracted:
+- "AI investment concentration where 58 percent of funding flows to megarounds and two companies capture 14 percent of all global venture capital creates a structural oligopoly that alignment governance must account for"
+- "Anthropics RSP rollback under commercial pressure is the first empirical confirmation that binding safety commitments cannot survive the competitive dynamics of frontier AI development"
+- "AI talent circulation between frontier labs transfers alignment culture not just capability because researchers carry safety methodologies and institutional norms to their new organizations"
 ---
 
 # AI Industry Landscape Briefing — March 2026

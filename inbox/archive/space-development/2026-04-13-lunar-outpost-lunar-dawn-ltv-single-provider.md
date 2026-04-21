@@ -13,6 +13,8 @@ processed_date: 2026-04-13
 priority: medium
 tags: [LTV, NASA, lunar-terrain-vehicle, Lunar-Outpost, Lockheed-Martin, GM, Goodyear, MDA-Space, Artemis, Project-Ignition]
 extraction_model: "anthropic/claude-sonnet-4.5"
+claims_extracted:
+- "single-provider-ltv-selection-creates-artemis-program-concentration-risk"
 ---
 
 ## Content

@@ -11,6 +11,15 @@ tags: [futarchy, solana, governance, zklsol]
 event_type: proposal
 derived_items:
   - "decisions/internet-finance/zklsol-restructuring-proposal.md"
+claims_extracted:
+- "shared-liquidity-amms-could-solve-futarchy-capital-inefficiency-by-routing-base-pair-deposits-into-all-derived-conditional-token-markets"
+- "token-migration-fees-distributed-to-staked-nft-holders-create-revenue-sharing-without-direct-dao-treasury-capture"
+- "treasury-buyback-model-creates-constant-buy-pressure-by-converting-revenue-to-governance-token-purchases"
+- "dao-event-perks-as-governance-incentives-create-plutocratic-access-structures-that-may-reduce-rather-than-increase-participation"
+- "token-migration-projected-revenue-assumes-linear-adoption-without-accounting-for-market-saturation-or-competitive-dynamics"
+- "memecoin-governance-is-ideal-futarchy-use-case-because-single-objective-function-eliminates-long-term-tradeoff-ambiguity"
+- "futuredao-token-migrator-enables-community-takeovers-through-structured-on-chain-migration-with-presale-fundraising-and-conditional-success-thresholds"
+- "futarchy-governed-memecoin-launchpads-face-reputational-risk-tradeoff-between-adoption-and-credibility"
 ---
 
 ## Proposal Details

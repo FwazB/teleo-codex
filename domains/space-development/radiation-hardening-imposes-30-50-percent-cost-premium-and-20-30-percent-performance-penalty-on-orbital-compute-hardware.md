@@ -11,6 +11,8 @@ scope: structural
 sourcer: Breakthrough Institute
 challenges: ["modern AI accelerators are more radiation-tolerant than expected because Google TPU testing showed no hard failures up to 15 krad suggesting consumer chips may survive LEO environments"]
 related: ["orbital-data-centers-require-1200-square-meters-of-radiator-per-megawatt-creating-physics-based-scaling-ceiling", "orbital-data-center-cost-premium-converged-from-7-10x-to-3x-through-starship-pricing-alone"]
+sourced_from:
+- inbox/archive/space-development/2026-02-xx-breakthrough-institute-odc-skepticism.md
 ---
 
 # Radiation hardening imposes 30-50 percent cost premium and 20-30 percent performance penalty on orbital compute hardware

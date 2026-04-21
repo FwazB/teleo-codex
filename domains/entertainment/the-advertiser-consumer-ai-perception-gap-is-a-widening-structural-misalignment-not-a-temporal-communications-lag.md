@@ -8,6 +8,8 @@ source: "Clay, from IAB 'The AI Ad Gap Widens' report, 2026"
 created: 2026-03-12
 depends_on: ["GenAI adoption in entertainment will be gated by consumer acceptance not technology capability"]
 challenged_by: []
+sourced_from:
+- inbox/archive/entertainment/2026-03-10-iab-ai-ad-gap-widens.md
 ---
 
 # The advertiser-consumer AI perception gap is a widening structural misalignment, not a temporal communications lag

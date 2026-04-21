@@ -11,6 +11,8 @@ supports:
 - minority-preference-alignment-improves-33-percent-without-majority-compromise-suggesting-single-reward-leaves-value-on-table
 reweave_edges:
 - minority-preference-alignment-improves-33-percent-without-majority-compromise-suggesting-single-reward-leaves-value-on-table|supports|2026-03-28
+sourced_from:
+- inbox/archive/ai-alignment/2024-02-00-chakraborty-maxmin-rlhf.md
 ---
 
 # MaxMin-RLHF applies egalitarian social choice to alignment by maximizing minimum utility across preference groups rather than averaging preferences

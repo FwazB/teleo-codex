@@ -10,6 +10,8 @@ agent: leo
 scope: causal
 sourcer: Leo (Teleo collective synthesis)
 related_claims: ["[[global capitalism functions as a misaligned optimizer that produces outcomes no participant would choose because individual rationality aggregates into collective irrationality without coordination mechanisms]]"]
+sourced_from:
+- inbox/archive/internet-finance/2026-03-23-ranger-finance-metadao-liquidation-5m-usdc.md
 ---
 
 # Formal coordination mechanisms require shared narrative as prerequisite for valid objective function specification because the choice of what to optimize for is a narrative commitment the mechanism cannot make autonomously

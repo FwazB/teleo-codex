@@ -10,6 +10,8 @@ format: research-report
 status: processed
 priority: high
 tags: [metr, time-horizon, capability-evaluation, task-saturation, measurement, frontier-ai, benchmark]
+claims_extracted:
+- "frontier-ai-task-horizon-doubles-every-six-months-making-safety-evaluations-obsolete-within-one-model-generation"
 ---
 
 ## Content

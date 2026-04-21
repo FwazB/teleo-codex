@@ -14,6 +14,8 @@ processed_date: 2026-03-11
 enrichments_applied: ["futarchy-governed-meme-coins-attract-speculative-capital-at-scale.md", "MetaDAO is the futarchy launchpad on Solana where projects raise capital through unruggable ICOs governed by conditional markets creating the first platform for ownership coins at scale.md", "performance-unlocked-team-tokens-with-price-multiple-triggers-and-twap-settlement-create-long-term-alignment-without-initial-dilution.md"]
 extraction_model: "anthropic/claude-sonnet-4.5"
 extraction_notes: "First futarchy-governed physical infrastructure project on Futardio. Raise failed to meet $200K minimum within 24-hour window, triggering automatic refunds. No novel claims extracted—all insights enrich existing claims about futarchy governance extending beyond digital assets and performance-based token unlocks. Created new entity for MycoRealms as significant real-world futarchy application despite failed raise."
+claims_extracted:
+- "myco-realms-demonstrates-futarchy-governed-physical-infrastructure-through-125k-mushroom-farm-raise-with-market-controlled-capex-deployment"
 ---
 
 ## Launch Details

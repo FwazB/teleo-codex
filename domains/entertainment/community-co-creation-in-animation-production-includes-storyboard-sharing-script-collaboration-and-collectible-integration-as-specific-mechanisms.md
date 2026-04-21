@@ -17,6 +17,8 @@ reweave_edges:
 - external-showrunner-partnerships-complicate-community-ip-editorial-authority-by-splitting-creative-control-between-founding-team-and-studio-professionals|related|2026-04-17
 related:
 - external-showrunner-partnerships-complicate-community-ip-editorial-authority-by-splitting-creative-control-between-founding-team-and-studio-professionals
+sourced_from:
+- inbox/archive/entertainment/2025-06-02-kidscreen-mediawan-claynosaurz-animated-series.md
 ---
 
 # Community co-creation in animation production includes storyboard sharing, script collaboration, and collectible integration as specific mechanisms

@@ -7,6 +7,8 @@ source: "MemPO (Tsinghua and Alibaba, arXiv:2603.00680), cited in Cornelius (@mo
 created: 2026-03-30
 depends_on:
   - "long context is not memory because memory requires incremental knowledge accumulation and stateful change not stateless input processing"
+sourced_from:
+- inbox/archive/2026-03-16-cornelius-field-report-4-context-memory.md
 ---
 
 # Reinforcement learning trained memory management outperforms hand-coded heuristics because the agent learns when compression is safe and the advantage widens with complexity

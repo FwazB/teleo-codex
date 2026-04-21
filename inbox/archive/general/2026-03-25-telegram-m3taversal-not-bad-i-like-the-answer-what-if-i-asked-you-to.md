@@ -13,6 +13,8 @@ intake_tier: directed
 rationale: "Not bad, I like the answer. What if I asked you to answer in 1 sentence?"
 proposed_by: "@m3taversal"
 tags: [telegram, ownership-community]
+claims_extracted:
+- "permissioned-launch-curation-creates-implicit-endorsement-liability-for-futarchy-platforms"
 ---
 
 ## Conversation

@@ -18,6 +18,8 @@ processed_date: 2026-03-18
 enrichments_applied: ["futarchy-clob-liquidity-fragmentation-creates-wide-spreads-because-pricing-counterfactual-governance-outcomes-has-inherent-uncertainty.md"]
 extraction_model: "anthropic/claude-sonnet-4.5"
 created: 2026-03-18
+claims_extracted:
+- "permissioned-launch-curation-creates-implicit-endorsement-liability-for-futarchy-platforms"
 ---
 
 ## Conversation

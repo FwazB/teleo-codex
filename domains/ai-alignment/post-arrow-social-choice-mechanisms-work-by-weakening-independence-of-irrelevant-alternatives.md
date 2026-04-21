@@ -6,6 +6,8 @@ description: "Practical voting methods like Borda Count and Ranked Pairs avoid A
 confidence: proven
 source: "Conitzer et al. (2024), 'Social Choice Should Guide AI Alignment' (ICML 2024)"
 created: 2026-03-11
+sourced_from:
+- inbox/archive/ai-alignment/2024-04-00-conitzer-social-choice-guide-alignment.md
 ---
 
 # Post-Arrow social choice mechanisms work by weakening independence of irrelevant alternatives

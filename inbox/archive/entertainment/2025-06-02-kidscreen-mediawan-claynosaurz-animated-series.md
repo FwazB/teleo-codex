@@ -14,6 +14,12 @@ processed_by: clay
 processed_date: 2026-03-15
 enrichments_applied: ["youtube-first-distribution-for-major-studio-coproductions-signals-platform-primacy-over-traditional-broadcast-windowing.md"]
 extraction_model: "anthropic/claude-sonnet-4.5"
+claims_extracted:
+- "progressive validation through community building reduces development risk by proving audience demand before production investment"
+- "external-showrunner-partnerships-complicate-community-ip-editorial-authority-by-splitting-creative-control-between-founding-team-and-studio-professionals"
+- "youtube-first-distribution-for-major-studio-coproductions-signals-platform-primacy-over-traditional-broadcast-windowing"
+- "traditional media buyers now seek content with pre-existing community engagement data as risk mitigation"
+- "community-co-creation-in-animation-production-includes-storyboard-sharing-script-collaboration-and-collectible-integration-as-specific-mechanisms"
 ---
 
 ## Content

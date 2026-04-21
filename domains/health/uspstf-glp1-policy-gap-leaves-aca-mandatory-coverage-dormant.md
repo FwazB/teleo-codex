@@ -11,6 +11,8 @@ scope: structural
 sourcer: USPSTF
 related_claims: ["[[GLP-1 receptor agonists are the largest therapeutic category launch in pharmaceutical history but their chronic use model makes the net cost impact inflationary through 2035]]", "[[value-based care transitions stall at the payment boundary because 60 percent of payments touch value metrics but only 14 percent bear full risk]]"]
 related: ["uspstf-glp1-policy-gap-leaves-aca-mandatory-coverage-dormant", "acc-2025-distinguishes-glp1-symptom-improvement-from-mortality-reduction-in-hfpef", "glp-1-population-mortality-impact-delayed-20-years-by-access-and-adherence-constraints", "glp1-year-one-persistence-doubled-2021-2024-supply-normalization", "glp1-access-follows-systematic-inversion-highest-burden-states-have-lowest-coverage-and-highest-income-relative-cost"]
+sourced_from:
+- inbox/archive/health/2026-04-13-uspstf-2018-b-recommendation-glp1-pharmacotherapy-gap.md
 ---
 
 # The USPSTF's 2018 adult obesity B recommendation predates therapeutic-dose GLP-1 agonists and remains unupdated, leaving the ACA mandatory coverage mechanism dormant for the drug class most likely to change obesity outcomes

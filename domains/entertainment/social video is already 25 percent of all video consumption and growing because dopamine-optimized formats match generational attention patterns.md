@@ -5,6 +5,8 @@ description: "Triangulating Nielsen Activate eMarketer and MIDG data social vide
 confidence: likely
 source: "Doug Shapiro, 'Social Video is Eating the World', The Mediator (Substack)"
 created: 2026-03-01
+sourced_from:
+- inbox/archive/general/shapiro-social-video-eating-world.md
 ---
 
 # social video is already 25 percent of all video consumption and growing because dopamine-optimized formats match generational attention patterns

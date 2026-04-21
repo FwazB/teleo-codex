@@ -12,6 +12,8 @@ reweave_edges:
 - aimd-scaling-solves-variable-load-expensive-compute-coordination-without-prediction|supports|2026-04-04
 supports:
 - aimd-scaling-solves-variable-load-expensive-compute-coordination-without-prediction
+sourced_from:
+- inbox/archive/internet-finance/2021-09-00-vlahakis-aimd-scheduling-distributed-computing.md
 ---
 
 # AIMD worker scaling requires only queue state observation not load prediction making it simpler than ML-based autoscaling

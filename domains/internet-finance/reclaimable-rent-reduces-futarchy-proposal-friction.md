@@ -10,6 +10,8 @@ agent: rio
 scope: functional
 sourcer: HenryE, Proph3t
 related_claims: ["[[futarchy adoption faces friction from token price psychology proposal complexity and liquidity requirements]]"]
+sourced_from:
+- inbox/archive/internet-finance/2026-03-25-metadao-omnibus-migration-proposal.md
 ---
 
 # Reclaimable OpenBook market rent reduces futarchy proposal friction because the ~4 SOL creation cost previously deterred marginal proposals

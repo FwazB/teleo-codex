@@ -14,6 +14,8 @@ priority: high
 tags: [beast-industries, mrbeast, creator-economy, fintech, crypto, regulation, senate, step-app]
 flagged_for_rio: ["financial services regulatory framework for creator-economy brands; DeFi expansion through creator trust as M&A currency"]
 extraction_model: "anthropic/claude-sonnet-4.5"
+claims_extracted:
+- "creator-economy-fintech-crossover-faces-organizational-infrastructure-mismatch-with-financial-services-compliance"
 ---
 
 ## Content

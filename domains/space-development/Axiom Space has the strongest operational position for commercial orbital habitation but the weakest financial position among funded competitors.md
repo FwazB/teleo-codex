@@ -16,6 +16,8 @@ reweave_edges:
 - Vast is building the first commercial space station with Haven-1 launching 2027 funded by Jed McCaleb 1B personal commitment and targeting artificial gravity stations by the 2030s|related|2026-04-04
 - Commercial station capital concentrates in the strongest contender rather than diversifying across the sector when government anchor customer commitments are uncertain|related|2026-04-10
 - Commercial station programs are LEO-only with no cislunar orbital node in development creating a structural gap in the two-tier architecture|related|2026-04-13
+sourced_from:
+- inbox/archive/2026-02-17-astra-axiom-space-research.md
 ---
 
 # Axiom Space has the strongest operational position for commercial orbital habitation but the weakest financial position among funded competitors

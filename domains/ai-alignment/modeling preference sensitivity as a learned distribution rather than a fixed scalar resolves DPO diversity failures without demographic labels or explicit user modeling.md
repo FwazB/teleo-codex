@@ -13,6 +13,9 @@ supports:
 - the variance of a learned preference sensitivity distribution diagnoses dataset heterogeneity and collapses to fixed-parameter behavior when preferences are homogeneous
 reweave_edges:
 - the variance of a learned preference sensitivity distribution diagnoses dataset heterogeneity and collapses to fixed-parameter behavior when preferences are homogeneous|supports|2026-03-28
+sourced_from:
+- inbox/archive/ai-alignment/2026-01-00-mixdpo-preference-strength-pluralistic.md
+- inbox/archive/ai-alignment/2025-11-00-operationalizing-pluralistic-values-llm-alignment.md
 ---
 
 # modeling preference sensitivity as a learned distribution rather than a fixed scalar resolves DPO diversity failures without demographic labels or explicit user modeling

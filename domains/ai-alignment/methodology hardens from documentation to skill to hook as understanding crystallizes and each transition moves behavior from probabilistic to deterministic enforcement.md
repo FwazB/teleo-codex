@@ -13,6 +13,9 @@ supports:
 - trust asymmetry between agent and enforcement system is an irreducible structural feature not a solvable problem because the mechanism that creates the asymmetry is the same mechanism that makes enforcement necessary
 reweave_edges:
 - trust asymmetry between agent and enforcement system is an irreducible structural feature not a solvable problem because the mechanism that creates the asymmetry is the same mechanism that makes enforcement necessary|supports|2026-04-03
+sourced_from:
+- inbox/archive/2026-03-11-cornelius-determinism-boundary.md
+- inbox/archive/2026-02-07-cornelius-agentic-note-taking-05-hooks-habit-gap.md
 ---
 
 # Methodology hardens from documentation to skill to hook as understanding crystallizes and each transition moves behavior from probabilistic to deterministic enforcement

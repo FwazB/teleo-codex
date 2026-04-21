@@ -14,6 +14,8 @@ processed_date: 2026-03-11
 enrichments_applied: ["MetaDAOs-futarchy-implementation-shows-limited-trading-volume-in-uncontested-decisions.md", "futarchy-adoption-faces-friction-from-token-price-psychology-proposal-complexity-and-liquidity-requirements.md"]
 extraction_model: "anthropic/claude-sonnet-4.5"
 extraction_notes: "Primary extraction: decision_market entity for LST Vote Market proposal. No novel claims—the proposal illustrates existing claims about futarchy complexity and speculative financial modeling. Enriched two existing claims with concrete evidence from this proposal's structure and financial projections. Key factual data about Marinade TVL and market sizing preserved in source archive."
+claims_extracted:
+- "shared-liquidity-amms-could-solve-futarchy-capital-inefficiency-by-routing-base-pair-deposits-into-all-derived-conditional-token-markets"
 ---
 
 ## Proposal Details

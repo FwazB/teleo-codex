@@ -18,6 +18,8 @@ reweave_edges:
 - community-anchored-in-genuine-engagement-sustains-economic-value-through-market-cycles-while-speculation-anchored-communities-collapse|related|2026-04-17
 - hiding-blockchain-infrastructure-beneath-mainstream-presentation-enables-web3-projects-to-access-traditional-distribution-channels|related|2026-04-17
 - Web3 IP crossover strategy inverts from blockchain-as-product to blockchain-as-invisible-infrastructure when targeting mainstream audiences|related|2026-04-17
+sourced_from:
+- inbox/archive/entertainment/2026-04-12-coindesk-pudgy-world-hiding-crypto.md
 ---
 
 # Web3 gaming projects can achieve mainstream user acquisition without retention when brand strength precedes product-market fit

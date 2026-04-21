@@ -13,6 +13,8 @@ intake_tier: directed
 rationale: "ok so now all 3 posts are in the Teleo codex inbox for ingestion, correct?"
 proposed_by: "@m3taversal"
 tags: [telegram, ownership-community]
+claims_extracted:
+- "permissioned-launch-curation-creates-implicit-endorsement-liability-for-futarchy-platforms"
 ---
 
 ## Conversation

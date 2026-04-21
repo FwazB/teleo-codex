@@ -12,6 +12,8 @@ related:
 - Creator-owned subscription and product revenue will surpass ad-deal revenue by 2027 because direct audience relationships produce higher retention and stability than platform-mediated monetization
 reweave_edges:
 - Creator-owned subscription and product revenue will surpass ad-deal revenue by 2027 because direct audience relationships produce higher retention and stability than platform-mediated monetization|related|2026-04-17
+sourced_from:
+- inbox/archive/entertainment/2025-04-25-tubefilter-vimeo-creator-streaming-services.md
 ---
 
 # creator-owned streaming infrastructure has reached commercial scale with $430M annual creator revenue across 13M subscribers

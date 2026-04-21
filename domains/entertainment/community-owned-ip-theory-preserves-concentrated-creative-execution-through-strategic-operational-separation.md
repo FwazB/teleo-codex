@@ -18,6 +18,8 @@ reweave_edges:
 - community-owned-ip-is-community-branded-but-not-community-governed-in-flagship-web3-projects|related|2026-04-17
 - external-showrunner-partnerships-complicate-community-ip-editorial-authority-by-splitting-creative-control-between-founding-team-and-studio-professionals|related|2026-04-17
 - NFT holder royalties from IP licensing create permanent financial skin-in-the-game that aligns holder interests with IP quality without requiring governance participation|related|2026-04-17
+sourced_from:
+- inbox/archive/entertainment/2026-04-12-a16z-community-owned-characters-framework.md
 ---
 
 # Community-owned IP theory preserves concentrated creative execution by separating strategic funding decisions from operational creative development

@@ -14,6 +14,8 @@ processed_by: theseus
 processed_date: 2026-03-29
 extraction_model: "anthropic/claude-sonnet-4.5"
 extraction_notes: "LLM returned 0 claims, 0 rejected by validator"
+claims_extracted:
+- "eu-ai-act-extraterritorial-enforcement-creates-binding-governance-alternative-to-us-voluntary-commitments"
 ---
 
 ## Content

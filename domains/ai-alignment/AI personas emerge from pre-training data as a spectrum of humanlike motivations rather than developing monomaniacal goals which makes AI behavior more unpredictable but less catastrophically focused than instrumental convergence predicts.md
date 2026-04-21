@@ -5,6 +5,9 @@ domain: ai-alignment
 created: 2026-03-07
 source: "Dario Amodei, 'The Adolescence of Technology' (darioamodei.com, 2026)"
 confidence: experimental
+sourced_from:
+- inbox/archive/general/2026-00-00-darioamodei-adolescence-of-technology.md
+- inbox/archive/general/2026-03-27-dario-amodei-urgency-interpretability.md
 ---
 
 # AI personas emerge from pre-training data as a spectrum of humanlike motivations rather than developing monomaniacal goals which makes AI behavior more unpredictable but less catastrophically focused than instrumental convergence predicts

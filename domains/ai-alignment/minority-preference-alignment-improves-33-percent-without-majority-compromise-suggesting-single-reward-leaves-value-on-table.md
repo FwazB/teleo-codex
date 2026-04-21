@@ -13,6 +13,8 @@ supports:
 reweave_edges:
 - maxmin-rlhf-applies-egalitarian-social-choice-to-alignment-by-maximizing-minimum-utility-across-preference-groups|supports|2026-03-28
 - single-reward-rlhf-cannot-align-diverse-preferences-because-alignment-gap-grows-proportional-to-minority-distinctiveness|supports|2026-03-28
+sourced_from:
+- inbox/archive/ai-alignment/2024-02-00-chakraborty-maxmin-rlhf.md
 ---
 
 # Minority preference alignment improves 33% without majority compromise suggesting single-reward RLHF leaves value on table for all groups

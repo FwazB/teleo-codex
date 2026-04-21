@@ -10,6 +10,8 @@ format: blog-post
 status: processed
 priority: high
 tags: [sabotage-evaluation, Claude-Opus-4-6, evaluation-awareness, sandbagging, misaligned-behaviors, METR, Anthropic, capability-overhang, B1-disconfirmation, detection-reliability]
+claims_extracted:
+- "frontier-ai-safety-verdicts-rely-on-deployment-track-record-not-evaluation-confidence"
 ---
 
 ## Content

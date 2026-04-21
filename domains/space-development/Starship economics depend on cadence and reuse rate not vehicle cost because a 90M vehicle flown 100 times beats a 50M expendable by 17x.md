@@ -6,6 +6,8 @@ confidence: likely
 source: "Astra synthesis from SpaceX Starship specifications, Falcon 9 reuse cadence trajectory (31→61→96→134→167 launches 2021-2025), Citi space economy analysis, propellant and ground ops cost estimates"
 created: 2026-03-08
 challenged_by: "No commercial Starship payload has flown yet as of early 2026. The cadence projections extrapolate from Falcon 9's trajectory, but Starship is a fundamentally different and more complex vehicle. Achieving airline-like turnaround requires solving upper-stage reuse, which no vehicle has demonstrated. The optimistic end ($10-20/kg) may require operational perfection that no complex system achieves."
+sourced_from:
+- inbox/archive/2026-02-17-astra-spacex-research.md
 ---
 
 # Starship economics depend on cadence and reuse rate not vehicle cost because a 90M vehicle flown 100 times beats a 50M expendable by 17x

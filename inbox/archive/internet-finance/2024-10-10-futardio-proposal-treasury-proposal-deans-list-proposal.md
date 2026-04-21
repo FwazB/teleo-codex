@@ -13,6 +13,15 @@ processed_by: rio
 processed_date: 2026-03-11
 extraction_model: "anthropic/claude-sonnet-4.5"
 extraction_notes: "Governance proposal with detailed treasury management framework. Created decision_market entity for the proposal and updated parent entity timeline. No novel claims - this is operational governance implementing existing futarchy mechanisms. Risk scoring framework is specific to this DAO's treasury management, not a general claim about futarchy design."
+claims_extracted:
+- "shared-liquidity-amms-could-solve-futarchy-capital-inefficiency-by-routing-base-pair-deposits-into-all-derived-conditional-token-markets"
+- "token-migration-fees-distributed-to-staked-nft-holders-create-revenue-sharing-without-direct-dao-treasury-capture"
+- "treasury-buyback-model-creates-constant-buy-pressure-by-converting-revenue-to-governance-token-purchases"
+- "dao-event-perks-as-governance-incentives-create-plutocratic-access-structures-that-may-reduce-rather-than-increase-participation"
+- "token-migration-projected-revenue-assumes-linear-adoption-without-accounting-for-market-saturation-or-competitive-dynamics"
+- "memecoin-governance-is-ideal-futarchy-use-case-because-single-objective-function-eliminates-long-term-tradeoff-ambiguity"
+- "futuredao-token-migrator-enables-community-takeovers-through-structured-on-chain-migration-with-presale-fundraising-and-conditional-success-thresholds"
+- "futarchy-governed-memecoin-launchpads-face-reputational-risk-tradeoff-between-adoption-and-credibility"
 ---
 
 ## Proposal Details

@@ -13,6 +13,8 @@ processed_date: 2026-04-20
 priority: high
 tags: [cftc, selig, anprm, prediction-markets, congress, regulation, gaming-classification]
 extraction_model: "anthropic/claude-sonnet-4.5"
+claims_extracted:
+- "cftc-gaming-classification-silence-signals-rule-40-11-structural-contradiction"
 ---
 
 ## Content

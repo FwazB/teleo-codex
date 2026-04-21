@@ -8,6 +8,8 @@ created: 2026-02-17
 depends_on:
   - "SpaceX vertical integration across launch broadband and manufacturing creates compounding cost advantages that no competitor can replicate piecemeal"
   - "Rocket Lab pivot to space systems reveals that vertical component integration may be more defensible than launch in the emerging space economy"
+sourced_from:
+- inbox/archive/2026-02-17-astra-spacex-research.md
 ---
 
 # The small-sat dedicated launch market faces a structural paradox because SpaceX rideshare at 5000-6000 per kg undercuts most dedicated small launchers on price

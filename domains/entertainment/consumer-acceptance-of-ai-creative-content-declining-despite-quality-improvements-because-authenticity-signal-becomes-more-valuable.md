@@ -20,6 +20,8 @@ reweave_edges:
 related:
 - transparent-AI-content-succeeds-through-metaphor-reframing-not-quality-improvement-because-changing-the-frame-changes-which-conclusions-feel-natural
 - C2PA content credentials face an infrastructure-behavior gap where platform adoption grows but user engagement with provenance signals remains near zero
+sourced_from:
+- inbox/archive/entertainment/2025-07-01-emarketer-consumers-rejecting-ai-creator-content.md
 ---
 
 # Consumer acceptance of AI creative content is declining despite improving quality because the authenticity signal itself becomes more valuable as AI-human distinction erodes

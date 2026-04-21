@@ -5,6 +5,8 @@ domain: health
 created: 2026-02-17
 source: "SDOH/VBC research synthesis February 2026; Healthcare Dive Optum pricing study; DOJ antitrust investigations 2025; Devoted Health star ratings 2026"
 confidence: likely
+sourced_from:
+- inbox/archive/health/2026-03-22-openevidence-sutter-health-epic-integration.md
 ---
 
 # four competing payer-provider models are converging toward value-based care with vertical integration dominant today but aligned partnership potentially more durable

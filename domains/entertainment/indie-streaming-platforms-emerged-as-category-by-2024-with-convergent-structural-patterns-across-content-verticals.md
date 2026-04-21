@@ -11,6 +11,8 @@ supports:
 reweave_edges:
 - Dropout|supports|2026-04-04
 - critical-role-beacon|supports|2026-04-17
+sourced_from:
+- inbox/archive/entertainment/2024-08-01-variety-indie-streaming-dropout-nebula-critical-role.md
 ---
 
 # Indie streaming platforms emerged as category by 2024 with convergent structural patterns across content verticals

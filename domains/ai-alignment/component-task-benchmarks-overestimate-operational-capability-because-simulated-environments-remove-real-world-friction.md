@@ -14,6 +14,8 @@ supports:
 - Bio capability benchmarks measure text-accessible knowledge stages of bioweapon development but cannot evaluate somatic tacit knowledge, physical infrastructure access, or iterative laboratory failure recovery making high benchmark scores insufficient evidence for operational bioweapon development capability
 reweave_edges:
 - Bio capability benchmarks measure text-accessible knowledge stages of bioweapon development but cannot evaluate somatic tacit knowledge, physical infrastructure access, or iterative laboratory failure recovery making high benchmark scores insufficient evidence for operational bioweapon development capability|supports|2026-04-17
+sourced_from:
+- inbox/archive/general/2025-02-13-aisi-renamed-ai-security-institute-mandate-drift.md
 ---
 
 # Component task benchmarks overestimate operational capability because simulated environments remove real-world friction that prevents end-to-end execution

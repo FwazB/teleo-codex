@@ -13,6 +13,8 @@ processed_date: 2026-04-02
 priority: medium
 tags: [mechanistic-interpretability, circuit-tracing, anthropic, claude-haiku, cross-layer-transcoders, attribution-graphs, production-scale]
 extraction_model: "anthropic/claude-sonnet-4.5"
+claims_extracted:
+- "mechanistic-interpretability-traces-reasoning-pathways-but-cannot-detect-deceptive-alignment"
 ---
 
 ## Content

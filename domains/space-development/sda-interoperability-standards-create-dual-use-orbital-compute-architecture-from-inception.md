@@ -14,6 +14,8 @@ supports:
 - satellite-bus-platforms-are-architecturally-agnostic-between-defense-and-commercial-applications-enabling-dual-use-business-models
 reweave_edges:
 - satellite-bus-platforms-are-architecturally-agnostic-between-defense-and-commercial-applications-enabling-dual-use-business-models|supports|2026-04-17
+sourced_from:
+- inbox/archive/space-development/2026-01-11-axiom-kepler-first-odc-nodes-leo.md
 ---
 
 # SDA Tranche 1 interoperability standards built into commercial ODC nodes from day one create deliberate dual-use architecture where defense requirements shape commercial orbital compute development

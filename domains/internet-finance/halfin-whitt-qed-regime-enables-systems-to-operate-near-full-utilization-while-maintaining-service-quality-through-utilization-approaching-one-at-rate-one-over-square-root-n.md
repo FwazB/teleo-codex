@@ -5,6 +5,8 @@ description: "Quality-and-Efficiency-Driven regime allows high utilization witho
 confidence: proven
 source: "Ward Whitt, What You Should Know About Queueing Models (2019)"
 created: 2026-03-11
+sourced_from:
+- inbox/archive/internet-finance/2019-00-00-whitt-what-you-should-know-about-queueing-models.md
 ---
 
 # Halfin-Whitt QED regime enables systems to operate near full utilization while maintaining service quality through utilization approaching one at rate one over square root n

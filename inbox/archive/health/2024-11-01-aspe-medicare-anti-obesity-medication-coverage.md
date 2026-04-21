@@ -14,6 +14,8 @@ processed_by: vida
 processed_date: 2026-03-16
 enrichments_applied: ["federal-budget-scoring-methodology-systematically-undervalues-preventive-interventions-because-10-year-window-excludes-long-term-savings.md"]
 extraction_model: "anthropic/claude-sonnet-4.5"
+claims_extracted:
+- "federal-budget-scoring-methodology-systematically-undervalues-preventive-interventions-because-10-year-window-excludes-long-term-savings"
 ---
 
 ## Content

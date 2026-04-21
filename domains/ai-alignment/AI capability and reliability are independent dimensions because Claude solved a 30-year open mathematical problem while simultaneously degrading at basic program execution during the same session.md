@@ -14,6 +14,8 @@ related:
 reweave_edges:
 - capability-scaling-increases-error-incoherence-on-difficult-tasks-inverting-the-expected-relationship-between-model-size-and-behavioral-predictability|related|2026-04-03
 - frontier-ai-failures-shift-from-systematic-bias-to-incoherent-variance-as-task-complexity-and-reasoning-length-increase|related|2026-04-03
+sourced_from:
+- inbox/archive/ai-alignment/2026-02-28-knuth-claudes-cycles.md
 ---
 
 # AI capability and reliability are independent dimensions because Claude solved a 30-year open mathematical problem while simultaneously degrading at basic program execution during the same session

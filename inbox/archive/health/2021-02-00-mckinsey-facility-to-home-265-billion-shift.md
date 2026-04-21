@@ -14,6 +14,8 @@ processed_by: vida
 processed_date: 2026-03-16
 enrichments_applied: ["home-based-care-could-capture-265-billion-in-medicare-spending-by-2025-through-hospital-at-home-remote-monitoring-and-post-acute-shift.md", "rpm-technology-stack-enables-facility-to-home-care-migration-through-ai-middleware-that-converts-continuous-data-into-clinical-utility.md"]
 extraction_model: "anthropic/claude-sonnet-4.5"
+claims_extracted:
+- "home-based-care-could-capture-265-billion-in-medicare-spending-by-2025-through-hospital-at-home-remote-monitoring-and-post-acute-shift"
 ---
 
 ## Content

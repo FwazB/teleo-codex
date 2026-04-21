@@ -10,6 +10,8 @@ related:
 - futarchy-variance-creates-portfolio-problem-because-mechanism-selects-both-top-performers-and-worst-performers-simultaneously
 reweave_edges:
 - futarchy-variance-creates-portfolio-problem-because-mechanism-selects-both-top-performers-and-worst-performers-simultaneously|related|2026-04-18
+sourced_from:
+- inbox/archive/internet-finance/2025-06-12-optimism-futarchy-v1-preliminary-findings.md
 ---
 
 # Play-money futarchy attracts participation but produces uncalibrated predictions because absence of downside risk removes selection pressure

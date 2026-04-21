@@ -11,6 +11,8 @@ attribution:
   sourcer:
     - handle: "leo-(cross-domain-synthesis)"
       context: "EU AI Act (Regulation 2024/1689) Article 2.3, GDPR Article 2.2(a) precedent, France/Germany member state lobbying record"
+sourced_from:
+- inbox/archive/grand-strategy/2026-03-30-leo-eu-ai-act-article2-national-security-exclusion-legislative-ceiling.md
 ---
 
 # The EU AI Act's Article 2.3 blanket national security exclusion suggests the legislative ceiling is cross-jurisdictional — even the world's most ambitious binding AI safety regulation explicitly carves out military and national security AI regardless of the type of entity deploying it

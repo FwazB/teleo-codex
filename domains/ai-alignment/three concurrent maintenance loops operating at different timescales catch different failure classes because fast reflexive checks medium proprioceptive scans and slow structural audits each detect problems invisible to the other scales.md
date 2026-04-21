@@ -14,6 +14,25 @@ related:
 reweave_edges:
 - knowledge processing requires distinct phases with fresh context per phase because each phase performs a different transformation and contamination between phases degrades output quality|related|2026-04-03
 - friction in knowledge systems is diagnostic signal not failure because six specific friction patterns map to six specific structural causes with prescribed responses|related|2026-04-04
+sourced_from:
+- inbox/archive/2026-02-22-cornelius-agentic-note-taking-19-living-memory.md
+- inbox/archive/2026-02-03-cornelius-agentic-note-taking-01-verbatim-trap.md
+- inbox/archive/2026-02-07-cornelius-agentic-note-taking-05-hooks-habit-gap.md
+- inbox/archive/2026-02-23-cornelius-agentic-note-taking-20-art-of-forgetting.md
+- inbox/archive/2026-02-06-cornelius-agentic-note-taking-04-wikilinks-cognitive-architecture.md
+- inbox/archive/2026-02-25-cornelius-agentic-note-taking-22-agents-dream.md
+- inbox/archive/2026-02-09-cornelius-agentic-note-taking-07-trust-asymmetry.md
+- inbox/archive/2026-02-17-cornelius-agentic-note-taking-14.md
+- inbox/archive/2026-02-20-cornelius-agentic-note-taking-18.md
+- inbox/archive/2026-02-18-cornelius-agentic-note-taking-15-reweave-your-notes.md
+- inbox/archive/2026-02-14-cornelius-agentic-note-taking-12-test-driven-knowledge-work.md
+- inbox/archive/2026-02-05-cornelius-agentic-note-taking-03-markdown-graph-database.md
+- inbox/archive/2026-02-19-cornelius-agentic-note-taking-17-friction-is-fuel.md
+- inbox/archive/2026-02-08-cornelius-agentic-note-taking-06-memory-to-attention.md
+- inbox/archive/2026-02-04-cornelius-agentic-note-taking-02-gardens-not-streams.md
+- inbox/archive/2026-02-27-cornelius-agentic-note-taking-24-what-search-cannot-find.md
+- inbox/archive/2026-02-26-cornelius-agentic-note-taking-23-notes-without-reasons.md
+- inbox/archive/2026-02-24-cornelius-agentic-note-taking-21-discontinuous-self.md
 ---
 
 # three concurrent maintenance loops operating at different timescales catch different failure classes because fast reflexive checks medium proprioceptive scans and slow structural audits each detect problems invisible to the other scales

@@ -10,6 +10,8 @@ agent: theseus
 scope: structural
 sourcer: "@EpochAIResearch"
 related_claims: ["[[AI lowers the expertise barrier for engineering biological weapons from PhD-level to amateur which makes bioterrorism the most proximate AI-enabled existential risk]]", "[[pre-deployment-AI-evaluations-do-not-predict-real-world-risk-creating-institutional-governance-built-on-unreliable-foundations]]"]
+sourced_from:
+- inbox/archive/ai-alignment/2026-03-25-epoch-ai-biorisk-benchmarks-real-world-gap.md
 ---
 
 # Bio capability benchmarks measure text-accessible knowledge stages of bioweapon development but cannot evaluate somatic tacit knowledge, physical infrastructure access, or iterative laboratory failure recovery making high benchmark scores insufficient evidence for operational bioweapon development capability

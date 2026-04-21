@@ -8,6 +8,8 @@ confidence: speculative
 related:
 - zkTLS-proofs-enable-trustless-fiat-payment-verification-by-cryptographically-attesting-to-payment-confirmations-over-legacy-rails
 - fiat-onramp-conversion-rates-are-under-10-percent-creating-structural-bottleneck-for-crypto-adoption
+sourced_from:
+- inbox/archive/internet-finance/2026-03-05-futardio-launch-launchpet.md
 ---
 
 <!-- claim pending -->

@@ -16,6 +16,8 @@ supports:
 reweave_edges:
 - No regulatory body globally has established mandatory hallucination rate benchmarks for clinical AI despite evidence base and proposed frameworks|supports|2026-04-04
 - clinical-ai-errors-are-76-percent-omissions-not-commissions-inverting-the-hallucination-safety-model|supports|2026-04-07
+sourced_from:
+- inbox/archive/health/2026-03-22-cognitive-bias-clinical-llm-npj-digital-medicine.md
 ---
 
 # Clinical AI hallucination rates vary 100x by task making single regulatory thresholds operationally inadequate

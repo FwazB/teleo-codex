@@ -5,6 +5,8 @@ description: "Knuth's Claude's Cycles paper demonstrates a three-role collaborat
 confidence: experimental
 source: "Knuth 2026, 'Claude's Cycles' (Stanford CS, Feb 28 2026 rev. Mar 6)"
 created: 2026-03-07
+sourced_from:
+- inbox/archive/ai-alignment/2026-02-28-knuth-claudes-cycles.md
 ---
 
 # human-AI mathematical collaboration succeeds through role specialization where AI explores solution spaces humans provide strategic direction and mathematicians verify correctness

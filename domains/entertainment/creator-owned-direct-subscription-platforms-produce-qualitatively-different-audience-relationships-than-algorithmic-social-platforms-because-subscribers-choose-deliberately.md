@@ -8,6 +8,8 @@ created: 2026-03-11
 depends_on:
   - "creator-owned streaming infrastructure has reached commercial scale with $430M annual creator revenue across 13M subscribers"
   - "established creators generate more revenue from owned streaming subscriptions than from equivalent social platform ad revenue"
+sourced_from:
+- inbox/archive/entertainment/2025-04-25-tubefilter-vimeo-creator-streaming-services.md
 ---
 
 # creator-owned direct subscription platforms produce qualitatively different audience relationships than algorithmic social platforms because subscribers choose deliberately

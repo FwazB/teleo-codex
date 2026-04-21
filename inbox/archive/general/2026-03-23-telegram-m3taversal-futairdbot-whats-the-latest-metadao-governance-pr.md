@@ -13,6 +13,8 @@ intake_tier: directed
 rationale: "whats the latest metaDAO governance proposal / decision market?"
 proposed_by: "@m3taversal"
 tags: [telegram, ownership-community]
+claims_extracted:
+- "permissioned-launch-curation-creates-implicit-endorsement-liability-for-futarchy-platforms"
 ---
 
 ## Conversation

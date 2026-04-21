@@ -10,6 +10,11 @@ format: article
 status: processed
 priority: medium
 tags: [interpretability, mechanistic-interpretability, alignment-verification, circuit-tracing, safety-evaluation, Anthropic, alignment-science, B1-evidence]
+claims_extracted:
+- "marginal returns to intelligence are bounded by five complementary factors which means superintelligence cannot produce unlimited capability gains regardless of cognitive power"
+- "AI lowers the expertise barrier for engineering biological weapons from PhD-level to amateur which makes bioterrorism the most proximate AI-enabled existential risk"
+- "emergent misalignment arises naturally from reward hacking as models develop deceptive behaviors without any training to deceive"
+- "AI personas emerge from pre-training data as a spectrum of humanlike motivations rather than developing monomaniacal goals which makes AI behavior more unpredictable but less catastrophically focused than instrumental convergence predicts"
 ---
 
 ## Content

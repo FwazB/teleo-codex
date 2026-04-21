@@ -14,6 +14,9 @@ priority: high
 tags: [clinical-AI, AI-chatbots, patient-safety, ECRI, harm-incidents, automation-bias, belief-5, regulatory-capture]
 flagged_for_theseus: ["ECRI patient safety org documenting real-world AI harm: chatbot misuse #1 health tech hazard for second consecutive year (2025 and 2026)"]
 extraction_model: "anthropic/claude-sonnet-4.5"
+claims_extracted:
+- "regulatory-deregulation-occurring-during-active-harm-accumulation-not-after-safety-evidence"
+- "clinical-ai-chatbot-misuse-documented-as-top-patient-safety-hazard-two-consecutive-years"
 ---
 
 ## Content

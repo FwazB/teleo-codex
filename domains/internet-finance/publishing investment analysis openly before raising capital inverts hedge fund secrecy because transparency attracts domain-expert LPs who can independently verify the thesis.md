@@ -6,6 +6,8 @@ confidence: likely
 source: "rio, derived from Aschenbrenner/SA LP (Fortune Oct 2025), Peter Thiel/Founders Fund ('Zero to One'), George Soros (reflexivity writings), Michael Burry (blog posts)"
 created: 2026-03-07
 secondary_domains: [living-capital]
+sourced_from:
+- inbox/archive/internet-finance/2026-03-05-aschenbrenner-situational-awareness-research.md
 ---
 
 # Publishing investment analysis openly before raising capital inverts hedge fund secrecy because transparency attracts domain-expert LPs who can independently verify the thesis

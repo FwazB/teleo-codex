@@ -13,6 +13,8 @@ processed_date: 2026-04-07
 priority: high
 tags: [regulation, clarity-act, stablecoins, coinbase, trust-charter, securities, tokenized-assets]
 extraction_model: "anthropic/claude-sonnet-4.5"
+claims_extracted:
+- "national-trust-charters-enable-crypto-exchanges-to-bypass-congressional-gridlock-through-federal-banking-infrastructure"
 ---
 
 ## Content

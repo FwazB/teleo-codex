@@ -15,6 +15,8 @@ related:
 reweave_edges:
 - Advisory futarchy avoids selection distortion by decoupling prediction from execution because non-binding markets cannot create the approval-signals-prosperity correlation that Rasmont identifies|related|2026-04-17
 - play-money-futarchy-attracts-participation-but-produces-uncalibrated-predictions-because-absence-of-downside-risk-removes-selection-pressure|related|2026-04-19
+sourced_from:
+- inbox/archive/internet-finance/2025-06-12-optimism-futarchy-v1-preliminary-findings.md
 ---
 
 # Domain expertise loses to trading skill in futarchy markets because prediction accuracy requires calibration not just knowledge

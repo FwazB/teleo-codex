@@ -14,6 +14,8 @@ reweave_edges:
 - AI narrative filmmaking breakthrough will be a filmmaker using AI tools not pure AI automation|related|2026-04-17
 - AI production cost decline of 60% annually makes feature-film quality accessible at consumer price points by 2029|supports|2026-04-17
 - ip-rights-management-becomes-dominant-cost-in-content-production-as-technical-costs-approach-zero|supports|2026-04-17
+sourced_from:
+- inbox/archive/general/shapiro-ai-use-cases-hollywood.md
 ---
 
 # Non-ATL production costs will converge with the cost of compute as AI replaces labor across the production chain

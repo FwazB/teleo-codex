@@ -14,6 +14,8 @@ related:
 - self-funded-capability-demonstrations-before-published-requirements-signal-high-confidence-in-defense-demand-materialization
 reweave_edges:
 - self-funded-capability-demonstrations-before-published-requirements-signal-high-confidence-in-defense-demand-materialization|related|2026-04-17
+sourced_from:
+- inbox/archive/space-development/2025-12-17-airandspaceforces-apex-project-shadow-golden-dome-interceptor.md
 ---
 
 # Satellite bus platforms are architecturally agnostic between defense and commercial applications enabling dual-use business models

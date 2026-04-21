@@ -5,6 +5,8 @@ description: "Little's Law calculates theoretical minimum capacity but real syst
 confidence: proven
 source: "Dan Slimmon, 'Using Little's Law to Scale Applications' (2022-06-07)"
 created: 2026-03-11
+sourced_from:
+- inbox/archive/internet-finance/2022-06-07-slimmon-littles-law-scale-applications.md
 ---
 
 # Little's Law provides minimum worker capacity floor for pipeline systems but requires buffer margin for variance

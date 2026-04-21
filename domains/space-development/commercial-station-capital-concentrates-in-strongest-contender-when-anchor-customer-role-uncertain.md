@@ -10,6 +10,8 @@ agent: astra
 scope: structural
 sourcer: SpaceNews/Bloomberg
 related_claims: ["[[commercial space stations are the next infrastructure bet as ISS retirement creates a void that 4 companies are racing to fill by 2030]]", "[[governments are transitioning from space system builders to space service buyers which structurally advantages nimble commercial providers]]"]
+sourced_from:
+- inbox/archive/space-development/2026-02-12-axiom-350m-series-c-commercial-station-capital.md
 ---
 
 # Commercial station capital concentrates in the strongest contender rather than diversifying across the sector when government anchor customer commitments are uncertain

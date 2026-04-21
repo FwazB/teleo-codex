@@ -20,6 +20,8 @@ related:
 - Creator-owned subscription and product revenue will surpass ad-deal revenue by 2027 because direct audience relationships produce higher retention and stability than platform-mediated monetization
 - Creator platform competition is converging on all-in-one owned distribution infrastructure where newsletter, podcast, and subscription bundling becomes the default business model
 - Zero-percent revenue share models structurally pressure the creator platform sector toward lower extraction rates by forcing incumbents to compete on take rate rather than features
+sourced_from:
+- inbox/archive/entertainment/2024-08-01-variety-indie-streaming-dropout-nebula-critical-role.md
 ---
 
 # Creator-owned streaming uses dual-platform strategy with free tier for acquisition and owned platform for monetization

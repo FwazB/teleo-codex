@@ -9,6 +9,8 @@ related:
 - medicare-advantage-market-is-an-oligopoly-with-unitedhealthgroup-and-humana-controlling-46-percent-despite-nominal-plan-choice
 reweave_edges:
 - medicare-advantage-market-is-an-oligopoly-with-unitedhealthgroup-and-humana-controlling-46-percent-despite-nominal-plan-choice|related|2026-03-31
+sourced_from:
+- inbox/archive/health/2026-03-22-openevidence-sutter-health-epic-integration.md
 ---
 
 # CMS 2027 chart review exclusion targets vertical integration profit arbitrage by removing upcoded diagnoses from MA risk scoring

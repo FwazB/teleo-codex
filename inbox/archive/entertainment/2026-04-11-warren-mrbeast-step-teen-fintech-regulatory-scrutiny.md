@@ -14,6 +14,10 @@ priority: high
 tags: [mrbeast, beast-industries, step-fintech, community-trust, regulatory-risk, content-to-commerce, cross-domain-rio]
 flagged_for_rio: ["community trust as financial distribution mechanism creates regulatory exposure when targeting minors — what's the legal architecture of content-community-to-fintech stacks?"]
 extraction_model: "anthropic/claude-sonnet-4.5"
+claims_extracted:
+- "creator-economy-fintech-crossover-faces-organizational-infrastructure-mismatch-with-financial-services-compliance"
+- "creator-economy-fintech-faces-novel-regulatory-surface-from-fiduciary-standards-where-entertainment-brands-built-trust-with-minors"
+- "community-trust-as-financial-distribution-creates-regulatory-responsibility-proportional-to-audience-vulnerability"
 ---
 
 ## Content

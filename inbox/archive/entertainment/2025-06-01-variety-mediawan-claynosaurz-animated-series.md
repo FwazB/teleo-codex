@@ -14,6 +14,9 @@ processed_by: clay
 processed_date: 2026-03-15
 enrichments_applied: ["community-co-creation-in-animation-production-includes-storyboard-sharing-script-collaboration-and-collectible-integration-as-specific-mechanisms.md"]
 extraction_model: "anthropic/claude-sonnet-4.5"
+claims_extracted:
+- "progressive validation through community building reduces development risk by proving audience demand before production investment"
+- "traditional media buyers now seek content with pre-existing community engagement data as risk mitigation"
 ---
 
 ## Content

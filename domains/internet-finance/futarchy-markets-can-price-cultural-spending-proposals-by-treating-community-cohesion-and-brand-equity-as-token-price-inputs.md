@@ -14,6 +14,8 @@ related:
 reweave_edges:
 - "{'NFA.space': 'Futardio ICO Launch|related|2026-04-18'}"
 - "NFA.space: Futardio ICO Launch|related|2026-04-19"
+sourced_from:
+- inbox/archive/internet-finance/2024-07-18-futardio-proposal-approve-budget-for-champions-nft-collection-design.md
 ---
 
 # futarchy markets can price cultural spending proposals by treating community cohesion and brand equity as token price inputs

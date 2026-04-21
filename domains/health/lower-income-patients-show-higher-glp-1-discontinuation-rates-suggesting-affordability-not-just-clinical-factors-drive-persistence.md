@@ -24,6 +24,8 @@ reweave_edges:
 supports:
 - GLP-1 access structure is inverted relative to clinical need because populations with highest obesity prevalence and cardiometabolic risk face the highest barriers creating an equity paradox where the most effective cardiovascular intervention will disproportionately benefit already-advantaged populations
 - GLP-1 access follows systematic inversion where states with highest obesity prevalence have both lowest Medicaid coverage rates and highest income-relative out-of-pocket costs
+sourced_from:
+- inbox/archive/health/2024-08-01-jmcp-glp1-persistence-adherence-commercial-populations.md
 ---
 
 # Lower-income patients show higher GLP-1 discontinuation rates suggesting affordability not just clinical factors drive persistence

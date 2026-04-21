@@ -9,6 +9,9 @@ related:
 - non-ATL production costs will converge with the cost of compute as AI replaces labor across the production chain
 reweave_edges:
 - non-ATL production costs will converge with the cost of compute as AI replaces labor across the production chain|related|2026-04-04
+sourced_from:
+- inbox/archive/general/shapiro-genai-creative-tool.md
+- inbox/archive/general/shapiro-how-far-will-ai-video-go.md
 ---
 
 # GenAI is simultaneously sustaining and disruptive depending on whether users pursue progressive syntheticization or progressive control

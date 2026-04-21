@@ -12,6 +12,8 @@ related:
 reweave_edges:
 - marginal returns to intelligence are bounded by five complementary factors which means superintelligence cannot produce unlimited capability gains regardless of cognitive power|related|2026-03-28
 - AI makes authoritarian lock-in dramatically easier by solving the information processing constraint that historically caused centralized control to fail|related|2026-04-03
+sourced_from:
+- inbox/archive/general/2026-03-02-noahopinion-superintelligence-already-here.md
 ---
 
 # three conditions gate AI takeover risk autonomy robotics and production chain control and current AI satisfies none of them which bounds near-term catastrophic risk despite superhuman cognitive capabilities

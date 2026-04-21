@@ -8,6 +8,8 @@ created: 2026-03-09
 depends_on:
   - "@oxranga: 'stablecoin flows > TVL' as metric framework"
   - "DeFi industry standard: TVL as primary protocol health metric"
+sourced_from:
+- inbox/archive/internet-finance/2026-03-09-oxranga-x-archive.md
 ---
 
 # Stablecoin flow velocity is a better predictor of DeFi protocol health than static TVL because flows measure capital utilization while TVL only measures capital parked

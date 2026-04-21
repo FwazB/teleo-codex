@@ -8,6 +8,8 @@ source: "Theseus, from Doshi & Hauser (2025), 'How AI Ideas Affect the Creativit
 created: 2026-03-11
 depends_on:
   - "high AI exposure increases collective idea diversity without improving individual creative quality creating an asymmetry between group and individual effects"
+sourced_from:
+- inbox/archive/ai-alignment/2025-01-00-doshi-hauser-ai-ideas-creativity-diversity.md
 ---
 
 # task difficulty moderates AI idea adoption more than source disclosure with difficult problems generating AI reliance regardless of whether the source is labeled

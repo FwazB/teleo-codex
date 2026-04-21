@@ -10,6 +10,8 @@ supports:
 - QCX
 reweave_edges:
 - QCX|supports|2026-04-19
+sourced_from:
+- inbox/archive/internet-finance/2026-01-20-polymarket-cftc-approval-qcx-acquisition.md
 ---
 
 # Polymarket-Kalshi duopoly emerging as dominant US prediction market structure with complementary regulatory models

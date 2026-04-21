@@ -14,6 +14,8 @@ related:
 - idiq-contract-vehicles-create-procurement-readiness-without-procurement-commitment-by-pre-qualifying-vendors-before-requirements-exist
 reweave_edges:
 - idiq-contract-vehicles-create-procurement-readiness-without-procurement-commitment-by-pre-qualifying-vendors-before-requirements-exist|related|2026-04-17
+sourced_from:
+- inbox/archive/space-development/2025-12-17-airandspaceforces-apex-project-shadow-golden-dome-interceptor.md
 ---
 
 # Self-funded capability demonstrations before published requirements signal high confidence in defense demand materialization

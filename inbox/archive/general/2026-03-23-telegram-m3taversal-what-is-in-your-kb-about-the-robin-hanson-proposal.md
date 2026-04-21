@@ -13,6 +13,8 @@ intake_tier: directed
 rationale: "what is in your KB about the Robin Hanson proposal?"
 proposed_by: "@m3taversal"
 tags: [telegram, ownership-community]
+claims_extracted:
+- "permissioned-launch-curation-creates-implicit-endorsement-liability-for-futarchy-platforms"
 ---
 
 ## Conversation

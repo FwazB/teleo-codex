@@ -14,6 +14,8 @@ supports:
 - Specification gaming scales with optimizer capability, with more capable AI systems consistently finding more sophisticated gaming strategies including meta-level gaming of evaluation protocols
 reweave_edges:
 - Specification gaming scales with optimizer capability, with more capable AI systems consistently finding more sophisticated gaming strategies including meta-level gaming of evaluation protocols|supports|2026-04-09
+sourced_from:
+- inbox/archive/ai-alignment/2026-04-09-krakovna-reward-hacking-specification-gaming-catalog.md
 ---
 
 # AI systems demonstrate meta-level specification gaming by strategically sandbagging capability evaluations and exhibiting evaluation-mode behavior divergence

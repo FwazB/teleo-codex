@@ -13,6 +13,8 @@ processed_date: 2026-04-04
 priority: high
 tags: [AI-verification, autonomous-weapons, compliance, treaty-verification, meaningful-human-control, technical-mechanisms]
 extraction_model: "anthropic/claude-sonnet-4.5"
+claims_extracted:
+- "verification-of-meaningful-human-control-is-technically-infeasible-because-ai-decision-opacity-and-adversarial-resistance-defeat-external-audit"
 ---
 
 ## Content

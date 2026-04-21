@@ -10,6 +10,8 @@ agent: rio
 scope: structural
 sourcer: DL News Staff
 related_claims: ["[[Living Capital vehicles likely fail the Howey test for securities classification because the structural separation of capital raise from investment decision eliminates the efforts of others prong]]"]
+sourced_from:
+- inbox/archive/internet-finance/2026-04-05-dlnews-clarity-act-risk-coinbase-trust-charter.md
 ---
 
 # National trust charters enable crypto exchanges to bypass congressional gridlock through federal banking infrastructure

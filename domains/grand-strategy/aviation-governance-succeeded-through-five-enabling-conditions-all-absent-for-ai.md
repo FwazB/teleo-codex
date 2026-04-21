@@ -22,6 +22,8 @@ reweave_edges:
 supports:
 - governance-speed-scales-with-number-of-enabling-conditions-present
 - internet-social-governance-failed-because-harms-are-abstract-and-non-attributable-commercial-stakes-were-peak-at-governance-attempt-and-sovereignty-conflicts-prevent-consensus
+sourced_from:
+- inbox/archive/grand-strategy/2026-04-01-leo-aviation-governance-icao-coordination-success.md
 ---
 
 # Aviation governance succeeded through five enabling conditions that are all absent for AI: airspace sovereignty assertion, visible catastrophic failure, commercial interoperability necessity, low competitive stakes at inception, and physical infrastructure chokepoints

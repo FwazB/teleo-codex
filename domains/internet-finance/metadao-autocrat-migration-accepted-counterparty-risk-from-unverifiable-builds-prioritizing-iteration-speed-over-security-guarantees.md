@@ -15,6 +15,8 @@ reweave_edges:
 - metadao-autocrat-v01-reduces-proposal-duration-to-three-days-enabling-faster-governance-iteration|related|2026-04-18
 - "{'MetaDAO': 'Migrate Autocrat Program to v0.1|related|2026-04-18'}"
 - "MetaDAO: Migrate Autocrat Program to v0.1|related|2026-04-19"
+sourced_from:
+- inbox/archive/internet-finance/2023-12-03-futardio-proposal-migrate-autocrat-program-to-v01.md
 ---
 
 # MetaDAO Autocrat migration accepted counterparty risk from unverifiable builds prioritizing iteration speed over security guarantees

@@ -14,6 +14,8 @@ supports:
 - eu-ai-governance-reveals-form-substance-divergence-at-domestic-regulatory-level-through-simultaneous-treaty-ratification-and-compliance-delay
 reweave_edges:
 - eu-ai-governance-reveals-form-substance-divergence-at-domestic-regulatory-level-through-simultaneous-treaty-ratification-and-compliance-delay|supports|2026-04-18
+sourced_from:
+- inbox/archive/grand-strategy/2026-04-06-eu-ai-act-omnibus-vii-delays-march-2026.md
 ---
 
 # International AI governance form-substance divergence enables simultaneous treaty ratification and domestic implementation weakening

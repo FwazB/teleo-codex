@@ -7,6 +7,8 @@ source: "Citrini Research '2028 Global Intelligence Crisis' (Feb 2026); private 
 created: 2026-03-05
 depends_on:
   - "[[optimization for efficiency without regard for resilience creates systemic fragility because interconnected systems transmit and amplify local failures into cascading breakdowns]]"
+sourced_from:
+- inbox/archive/internet-finance/2026-02-22-citriniresearch-2028-global-intelligence-crisis.md
 ---
 
 # private credits permanent capital is structurally exposed to AI disruption through insurance-company funding vehicles that channel policyholder savings into PE-backed software debt

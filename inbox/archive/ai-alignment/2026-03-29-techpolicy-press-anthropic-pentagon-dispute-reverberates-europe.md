@@ -11,6 +11,8 @@ status: processed
 priority: medium
 tags: [Anthropic, Pentagon, EU-AI-Act, Europe, governance, international-reverberations, use-based-constraints, transatlantic]
 flagged_for_leo: ["cross-domain governance architecture: does EU AI Act provide stronger use-based safety constraints than US approach? Does the dispute create precedent for EU governments demanding similar constraint removals?"]
+claims_extracted:
+- "eu-ai-act-extraterritorial-enforcement-creates-binding-governance-alternative-to-us-voluntary-commitments"
 ---
 
 ## Content

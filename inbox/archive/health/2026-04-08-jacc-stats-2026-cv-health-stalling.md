@@ -13,6 +13,8 @@ processed_date: 2026-04-08
 priority: high
 tags: [cardiovascular, hypertension, heart-failure, mortality, epidemiology, US-health, disparities]
 extraction_model: "anthropic/claude-sonnet-4.5"
+claims_extracted:
+- "hypertension-related-cvd-mortality-doubled-2000-2023-despite-available-treatment-indicating-behavioral-sdoh-failure"
 ---
 
 ## Content

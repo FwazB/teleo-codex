@@ -13,6 +13,8 @@ processed_date: 2026-04-11
 priority: medium
 tags: [metadao, futardio, futarchy, solana, platform-stats, mechanism-design]
 extraction_model: "anthropic/claude-sonnet-4.5"
+claims_extracted:
+- "futardio-platform-shows-bimodal-launch-distribution-where-most-projects-refund-but-viral-community-resonant-projects-raise-100x-targets"
 ---
 
 ## Content

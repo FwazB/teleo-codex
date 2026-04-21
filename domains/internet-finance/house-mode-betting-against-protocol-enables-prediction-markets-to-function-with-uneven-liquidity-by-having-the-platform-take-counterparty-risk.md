@@ -14,6 +14,37 @@ reweave_edges:
 related:
 - tridash-implements-60-second-prediction-markets-as-multiplayer-game-mechanics-compressing-resolution-time-from-days-to-seconds
 - tridash-tests-whether-60-second-prediction-market-resolution-enables-faster-feedback-or-primarily-measures-price-noise
+sourced_from:
+- inbox/archive/internet-finance/2026-03-05-futardio-launch-tridash.md
+- inbox/archive/2026-01-12-futardio-proposal-rngr-2m-buyback.md
+- inbox/archive/internet-finance/2024-11-21-futardio-proposal-should-metadao-create-futardio.md
+- inbox/archive/internet-finance/2026-03-05-futardio-launch-git3.md
+- inbox/archive/internet-finance/2025-02-10-futardio-proposal-addy-dao-proposal.md
+- inbox/archive/2026-03-11-futardio-launch-git3.md
+- inbox/archive/2026-03-05-futardio-launch-tridash.md
+- inbox/archive/2026-01-16-futardio-proposal-zkfg-200k-buyback.md
+- inbox/archive/internet-finance/2024-05-27-futardio-proposal-proposal-1.md
+- inbox/archive/2026-03-05-futardio-launch-git3.md
+- inbox/archive/2024-03-03-futardio-proposal-burn-993-of-meta-in-treasury.md
+- inbox/archive/internet-finance/2026-03-11-futardio-launch-git3.md
+- inbox/archive/2024-05-27-futardio-proposal-proposal-1.md
+- inbox/archive/2025-10-15-futardio-proposal-lets-get-futarded.md
+- inbox/archive/2026-03-03-futardio-launch-futardio-cult.md
+- inbox/archive/2024-11-13-futardio-proposal-cut-emissions-by-50.md
+- inbox/archive/internet-finance/2024-03-03-futardio-proposal-burn-993-of-meta-in-treasury.md
+- inbox/archive/2026-03-05-futardio-launch-seyf.md
+- inbox/archive/2024-10-30-futardio-proposal-swap-150000-into-isc.md
+- inbox/archive/internet-finance/2024-07-04-futardio-proposal-proposal-3.md
+- inbox/archive/internet-finance/2026-01-01-futardio-launch-git3.md
+- inbox/archive/internet-finance/2025-03-05-futardio-proposal-proposal-1.md
+- inbox/archive/internet-finance/2026-03-05-futardio-launch-seyf.md
+- inbox/archive/internet-finance/2025-10-15-futardio-proposal-lets-get-futarded.md
+- inbox/archive/2024-11-21-futardio-proposal-should-metadao-create-futardio.md
+- inbox/archive/2026-03-03-futardio-launch-the-meme-is-real.md
+- inbox/archive/internet-finance/2024-10-30-futardio-proposal-swap-150000-into-isc.md
+- inbox/archive/internet-finance/2026-02-25-futardio-launch-rock-game.md
+- inbox/archive/internet-finance/2025-03-05-futardio-proposal-proposal-3.md
+- inbox/archive/internet-finance/2026-03-03-futardio-launch-the-meme-is-real.md
 ---
 
 # House mode betting against protocol enables prediction markets to function with uneven liquidity by having the platform take counterparty risk

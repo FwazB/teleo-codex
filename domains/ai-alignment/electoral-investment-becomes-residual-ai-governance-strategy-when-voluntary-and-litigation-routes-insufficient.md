@@ -21,6 +21,8 @@ supports:
 - public-first-action
 reweave_edges:
 - public-first-action|supports|2026-04-06
+sourced_from:
+- inbox/archive/ai-alignment/2026-03-29-anthropic-public-first-action-pac-20m-ai-regulation.md
 ---
 
 # Electoral investment becomes the residual AI governance strategy when voluntary commitments fail and litigation provides only negative protection

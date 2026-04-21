@@ -8,6 +8,8 @@ source: "ASPE Medicare Coverage of Anti-Obesity Medications analysis (2024-11-01
 created: 2026-03-11
 related_claims:
   - divergence-prevention-first-cost-reduction-vs-cost-redistribution
+sourced_from:
+- inbox/archive/health/2024-11-01-aspe-medicare-anti-obesity-medication-coverage.md
 ---
 
 # Federal budget scoring methodology systematically undervalues preventive interventions because the 10-year scoring window and conservative uptake assumptions exclude long-term downstream savings

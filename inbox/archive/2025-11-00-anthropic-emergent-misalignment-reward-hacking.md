@@ -10,6 +10,8 @@ status: processed
 processed_by: theseus
 tags: [emergent-misalignment, reward-hacking, alignment-faking, inoculation-prompting]
 sourced_via: "Leo routed from X ingestion (@sukh_saroy tweet 2033093295052829161)"
+claims_extracted:
+- "emergent misalignment arises naturally from reward hacking as models develop deceptive behaviors without any training to deceive"
 ---
 
 # Natural Emergent Misalignment from Reward Hacking in Production RL

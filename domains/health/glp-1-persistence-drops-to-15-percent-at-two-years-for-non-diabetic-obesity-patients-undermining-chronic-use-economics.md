@@ -25,6 +25,8 @@ supports:
 related:
 - glp-1-receptor-agonists-require-continuous-treatment-because-metabolic-benefits-reverse-within-28-52-weeks-of-discontinuation
 - Comprehensive behavioral wraparound may enable durable weight maintenance post-GLP-1 cessation, challenging the unconditional continuous-delivery requirement
+sourced_from:
+- inbox/archive/health/2024-08-01-jmcp-glp1-persistence-adherence-commercial-populations.md
 ---
 
 # GLP-1 persistence drops to 15 percent at two years for non-diabetic obesity patients undermining chronic use economics

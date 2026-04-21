@@ -17,6 +17,8 @@ reweave_edges:
 - curated-metadao-icos-achieved-higher-committed-capital-than-permissionless-launches-through-pre-launch-validation|related|2026-04-19
 - futarchy-ico-capital-inflows-concentrate-in-final-24-hours-creating-massive-acceleration-into-close|related|2026-04-19
 - seyf-futardio-fundraise-raised-200-against-300000-target-signaling-near-zero-market-traction-for-ai-native-wallet-concept|related|2026-04-19
+sourced_from:
+- inbox/archive/internet-finance/2026-02-25-ceterispar1bus-solo-founder-capital-formation.md
 ---
 
 # Internet capital markets compress fundraising from months to days because permissionless raises eliminate gatekeepers while futarchy replaces due diligence bottlenecks with real-time market pricing

@@ -16,6 +16,8 @@ processed_by: theseus
 processed_date: 2026-03-19
 enrichments_applied: ["AI alignment is a coordination problem not a technical problem.md"]
 extraction_model: "anthropic/claude-sonnet-4.5"
+claims_extracted:
+- "AI agents as personal advocates collapse Coasean transaction costs enabling bottom-up coordination at societal scale but catastrophic risks remain non-negotiable requiring state enforcement as outer boundary"
 ---
 
 # Coasean Bargaining at Scale

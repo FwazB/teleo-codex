@@ -5,6 +5,8 @@ description: "UHG and Humana enroll 15.6M beneficiaries (46% market share) with 
 confidence: proven
 source: "Kaiser Family Foundation, Medicare Advantage in 2025: Enrollment Update and Key Trends (2025)"
 created: 2025-07-24
+sourced_from:
+- inbox/archive/health/2025-07-24-kff-medicare-advantage-2025-enrollment-update.md
 ---
 
 # Medicare Advantage market is an oligopoly with UnitedHealthGroup and Humana controlling 46 percent despite nominal plan choice

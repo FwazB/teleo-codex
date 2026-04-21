@@ -12,6 +12,8 @@ related:
 reweave_edges:
 - user questions are an irreplaceable free energy signal for knowledge agents because they reveal functional uncertainty that model introspection cannot detect|related|2026-03-28
 - agent-native retrieval converges on filesystem abstractions over embedding search because grep cat ls and find are all an agent needs to navigate structured knowledge|related|2026-04-17
+sourced_from:
+- inbox/archive/foundations/2010-02-00-friston-free-energy-principle-unified-brain-theory.md
 ---
 
 # agent research direction selection is epistemic foraging where the optimal strategy is to seek observations that maximally reduce model uncertainty rather than confirm existing beliefs

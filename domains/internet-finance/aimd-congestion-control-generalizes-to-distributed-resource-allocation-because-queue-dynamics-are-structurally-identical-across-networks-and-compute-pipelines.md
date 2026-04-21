@@ -12,6 +12,8 @@ reweave_edges:
 - aimd-worker-scaling-requires-only-queue-state-observation-not-load-prediction-making-it-simpler-than-ml-based-autoscaling|related|2026-04-04
 related:
 - aimd-worker-scaling-requires-only-queue-state-observation-not-load-prediction-making-it-simpler-than-ml-based-autoscaling
+sourced_from:
+- inbox/archive/internet-finance/2021-09-00-vlahakis-aimd-scheduling-distributed-computing.md
 ---
 
 # AIMD congestion control generalizes to distributed resource allocation because queue dynamics are structurally identical across networks and compute pipelines

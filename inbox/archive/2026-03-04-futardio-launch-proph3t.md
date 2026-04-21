@@ -11,6 +11,9 @@ tags: [futardio, metadao, futarchy, solana]
 event_type: launch
 derived_items:
   - "entities/internet-finance/proph3t.md"
+claims_extracted:
+- "shared-liquidity-amms-could-solve-futarchy-capital-inefficiency-by-routing-base-pair-deposits-into-all-derived-conditional-token-markets"
+- "futarchy-governed permissionless launches require brand separation to manage reputational liability because failed projects on a curated platform damage the platforms credibility"
 ---
 
 ## Launch Details

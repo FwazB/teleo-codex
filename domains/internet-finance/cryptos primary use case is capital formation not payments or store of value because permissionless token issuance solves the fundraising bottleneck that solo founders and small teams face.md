@@ -15,6 +15,8 @@ related:
 - shayon-sengupta
 reweave_edges:
 - shayon-sengupta|related|2026-04-19
+sourced_from:
+- inbox/archive/internet-finance/2026-02-25-ceterispar1bus-solo-founder-capital-formation.md
 ---
 
 # Cryptos primary use case is capital formation not payments or store of value because permissionless token issuance solves the fundraising bottleneck that solo founders and small teams face

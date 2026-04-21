@@ -5,6 +5,9 @@ domain: internet-finance
 created: 2026-03-03
 confidence: experimental
 source: "Strategy session journal, March 2026; enriched with trader recruitment mechanism and Omnipair valuation analysis, March 2026"
+sourced_from:
+- inbox/archive/internet-finance/2026-02-16-kyojindoteth-omnipair-live.md
+- inbox/archive/internet-finance/2026-03-09-rakka-omnipair-conversation.md
 ---
 
 # permissionless leverage on metaDAO ecosystem tokens catalyzes trading volume and price discovery that strengthens governance by making futarchy markets more liquid

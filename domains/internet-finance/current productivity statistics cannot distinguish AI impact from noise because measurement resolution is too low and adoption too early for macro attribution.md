@@ -12,6 +12,8 @@ related:
 - macro AI productivity gains remain statistically undetectable despite clear micro-level benefits because coordination costs verification tax and workslop absorb individual-level improvements before they reach aggregate measures
 reweave_edges:
 - macro AI productivity gains remain statistically undetectable despite clear micro-level benefits because coordination costs verification tax and workslop absorb individual-level improvements before they reach aggregate measures|related|2026-04-06
+sourced_from:
+- inbox/archive/internet-finance/2026-02-27-noahopinion-roundup-78-roboliberalism.md
 ---
 
 # current productivity statistics cannot distinguish AI impact from noise because measurement resolution is too low and adoption too early for macro attribution

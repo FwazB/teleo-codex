@@ -13,6 +13,13 @@ processed_date: 2026-04-04
 priority: high
 tags: [cardiovascular-disease, mortality-trends, heart-failure, hypertension, ischemic-heart-disease, US-statistics, belief-1, belief-3, CVD-stagnation, bifurcation]
 extraction_model: "anthropic/claude-sonnet-4.5"
+claims_extracted:
+- "five-adverse-sdoh-independently-predict-hypertension-risk-food-insecurity-unemployment-poverty-low-education-inadequate-insurance"
+- "the healthcare cost curve bends up through 2035 because new curative and screening capabilities create more treatable conditions faster than prices decline"
+- "ultra-processed-food-consumption-increases-incident-hypertension-through-chronic-inflammation-pathway"
+- "racial-disparities-in-hypertension-persist-after-controlling-for-income-and-neighborhood-indicating-structural-racism-operates-through-unmeasured-mechanisms"
+- "hypertension-shifted-from-secondary-to-primary-cvd-mortality-driver-since-2022"
+- "us-cvd-mortality-bifurcating-ischemic-declining-heart-failure-hypertension-worsening"
 ---
 
 ## Content

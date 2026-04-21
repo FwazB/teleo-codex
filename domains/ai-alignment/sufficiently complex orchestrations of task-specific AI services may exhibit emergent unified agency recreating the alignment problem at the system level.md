@@ -17,6 +17,8 @@ related:
 reweave_edges:
 - distributed superintelligence may be less stable and more dangerous than unipolar because resource competition between superintelligent agents creates worse coordination failures than a single misaligned system|related|2026-04-06
 - recursive society-of-thought spawning enables fractal coordination where sub-perspectives generate their own subordinate societies that expand when complexity demands and collapse when the problem resolves|related|2026-04-17
+sourced_from:
+- inbox/archive/bostrom-russell-drexler-alignment-foundations.md
 ---
 
 # Sufficiently complex orchestrations of task-specific AI services may exhibit emergent unified agency recreating the alignment problem at the system level

@@ -9,6 +9,8 @@ related:
 - Creator IP that persists independent of the creator's personal brand is the emerging structural advantage in the creator economy because it enables revenue streams that survive beyond individual creator burnout or platform shifts
 reweave_edges:
 - Creator IP that persists independent of the creator's personal brand is the emerging structural advantage in the creator economy because it enables revenue streams that survive beyond individual creator burnout or platform shifts|related|2026-04-17
+sourced_from:
+- inbox/archive/general/shapiro-ip-as-platform.md
 ---
 
 # entertainment IP should be treated as a multi-sided platform that enables fan creation rather than a unidirectional broadcast asset

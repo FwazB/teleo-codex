@@ -11,6 +11,8 @@ tags: [futardio, metadao, futarchy, solana, governance]
 event_type: proposal
 derived_items:
   - "decisions/internet-finance/deans-list-enhancing-economic-model.md"
+claims_extracted:
+- "treasury-buyback-model-creates-constant-buy-pressure-by-converting-revenue-to-governance-token-purchases"
 ---
 
 ## Proposal Details

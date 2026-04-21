@@ -15,6 +15,8 @@ supports:
 - frontier-ai-failures-shift-from-systematic-bias-to-incoherent-variance-as-task-complexity-and-reasoning-length-increase
 reweave_edges:
 - frontier-ai-failures-shift-from-systematic-bias-to-incoherent-variance-as-task-complexity-and-reasoning-length-increase|supports|2026-04-03
+sourced_from:
+- inbox/archive/ai-alignment/2026-03-30-anthropic-hot-mess-of-ai-misalignment-scale-incoherence.md
 ---
 
 # Capability scaling increases error incoherence on difficult tasks inverting the expected relationship between model size and behavioral predictability

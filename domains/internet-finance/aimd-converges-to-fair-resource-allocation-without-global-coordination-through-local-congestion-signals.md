@@ -12,6 +12,8 @@ supports:
 reweave_edges:
 - aimd-congestion-control-generalizes-to-distributed-resource-allocation-because-queue-dynamics-are-structurally-identical-across-networks-and-compute-pipelines|supports|2026-04-04
 - aimd-scaling-solves-variable-load-expensive-compute-coordination-without-prediction|supports|2026-04-04
+sourced_from:
+- inbox/archive/internet-finance/2016-00-00-corless-aimd-dynamics-distributed-resource-allocation.md
 ---
 
 # AIMD converges to fair resource allocation without global coordination through local congestion signals

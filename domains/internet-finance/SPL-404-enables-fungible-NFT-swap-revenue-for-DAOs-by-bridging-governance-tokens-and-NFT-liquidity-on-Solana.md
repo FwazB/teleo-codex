@@ -7,6 +7,8 @@ source: "Rio; FutureDAO Champions NFT Collection proposal (2024-07-18, passed 20
 created: 2026-03-12
 depends_on:
   - "MetaDAO is the futarchy launchpad on Solana where projects raise capital through unruggable ICOs governed by conditional markets creating the first platform for ownership coins at scale"
+sourced_from:
+- inbox/archive/internet-finance/2024-07-18-futardio-proposal-approve-budget-for-champions-nft-collection-design.md
 ---
 
 # SPL 404 enables fungible-NFT swap revenue for DAOs by bridging governance tokens and NFT liquidity on Solana

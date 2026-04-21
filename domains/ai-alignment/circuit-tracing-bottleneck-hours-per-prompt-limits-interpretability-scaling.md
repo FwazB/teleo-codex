@@ -14,6 +14,8 @@ supports:
 - SPAR Automating Circuit Interpretability with Agents
 reweave_edges:
 - SPAR Automating Circuit Interpretability with Agents|supports|2026-04-08
+sourced_from:
+- inbox/archive/ai-alignment/2025-05-29-anthropic-circuit-tracing-open-source.md
 ---
 
 # Circuit tracing requires hours of human effort per prompt which creates a fundamental bottleneck preventing interpretability from scaling to production safety applications

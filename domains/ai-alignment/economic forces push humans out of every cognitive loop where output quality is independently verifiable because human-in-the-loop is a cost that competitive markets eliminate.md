@@ -5,6 +5,8 @@ domain: ai-alignment
 created: 2026-03-06
 source: "Noah Smith, 'Updated thoughts on AI risk' (Noahopinion, Feb 16, 2026); 'Superintelligence is already here, today' (Mar 2, 2026)"
 confidence: likely
+sourced_from:
+- inbox/archive/general/2026-02-16-noahopinion-updated-thoughts-ai-risk.md
 ---
 
 # economic forces push humans out of every cognitive loop where output quality is independently verifiable because human-in-the-loop is a cost that competitive markets eliminate

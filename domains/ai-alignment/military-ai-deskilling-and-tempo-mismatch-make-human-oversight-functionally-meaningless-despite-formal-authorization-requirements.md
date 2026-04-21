@@ -15,6 +15,8 @@ supports:
 - approval fatigue drives agent architecture toward structural safety because humans cannot meaningfully evaluate 100 permission requests per hour
 reweave_edges:
 - approval fatigue drives agent architecture toward structural safety because humans cannot meaningfully evaluate 100 permission requests per hour|supports|2026-04-03
+sourced_from:
+- inbox/archive/health/2026-04-13-frontiers-medicine-2026-deskilling-neurological-mechanism.md
 ---
 
 # In military AI contexts, automation bias and deskilling produce functionally meaningless human oversight where operators nominally in the loop lack the judgment capacity to override AI recommendations, making human authorization requirements insufficient without competency and tempo standards

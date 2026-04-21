@@ -5,6 +5,8 @@ description: "Japan at 28.4 percent elderly with 6M aged 85-plus growing to 10M 
 confidence: proven
 source: "PMC/JMA Journal Japan LTCI paper (2021) demographic data"
 created: 2026-03-11
+sourced_from:
+- inbox/archive/health/2021-02-00-pmc-japan-ltci-past-present-future.md
 ---
 
 # Japan's demographic trajectory provides a 20-year preview of US long-term care challenges

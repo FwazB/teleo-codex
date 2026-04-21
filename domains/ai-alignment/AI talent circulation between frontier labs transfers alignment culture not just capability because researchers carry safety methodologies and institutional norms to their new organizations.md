@@ -5,6 +5,8 @@ description: "The 2024-2026 wave of researcher departures from OpenAI to safety-
 confidence: experimental
 source: "CNBC, TechCrunch, Fortune reporting on AI lab departures (2024-2026); theseus AI industry landscape research (Mar 2026)"
 created: 2026-03-16
+sourced_from:
+- inbox/archive/ai-alignment/2026-03-16-theseus-ai-industry-landscape-briefing.md
 ---
 
 # AI talent circulation between frontier labs transfers alignment culture not just capability because researchers carry safety methodologies and institutional norms to their new organizations

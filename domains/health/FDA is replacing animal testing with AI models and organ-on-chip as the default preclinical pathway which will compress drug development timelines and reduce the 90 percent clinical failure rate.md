@@ -5,6 +5,8 @@ description: "FDA's April 2025 roadmap aims to make animal studies 'the exceptio
 confidence: experimental
 source: "Bessemer Venture Partners, State of Health AI 2026 (bvp.com/atlas/state-of-health-ai-2026); FDA Strategic Roadmap April 2025"
 created: 2026-03-07
+sourced_from:
+- inbox/archive/health/2026-01-01-bvp-state-of-health-ai-2026.md
 ---
 
 # FDA is replacing animal testing with AI models and organ-on-chip as the default preclinical pathway which will compress drug development timelines and reduce the 90 percent clinical failure rate

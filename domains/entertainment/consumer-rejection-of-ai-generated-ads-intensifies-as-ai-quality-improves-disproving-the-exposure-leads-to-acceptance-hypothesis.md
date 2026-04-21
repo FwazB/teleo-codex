@@ -12,6 +12,8 @@ related:
 - consumer-ai-acceptance-diverges-by-use-case-with-creative-work-facing-4x-higher-rejection-than-functional-applications
 reweave_edges:
 - consumer-ai-acceptance-diverges-by-use-case-with-creative-work-facing-4x-higher-rejection-than-functional-applications|related|2026-04-04
+sourced_from:
+- inbox/archive/entertainment/2026-03-10-iab-ai-ad-gap-widens.md
 ---
 
 # Consumer rejection of AI-generated ads intensifies as AI quality improves, disproving the exposure-leads-to-acceptance hypothesis

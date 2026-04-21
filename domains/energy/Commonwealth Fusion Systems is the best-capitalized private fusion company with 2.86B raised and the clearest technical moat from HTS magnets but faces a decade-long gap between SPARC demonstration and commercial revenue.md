@@ -27,6 +27,8 @@ reweave_edges:
 - private fusion has three credible approaches with independent risk profiles where CFS bets on proven tokamak physics Helion on engineering simplicity and TAE on aneutronic fuel|supports|2026-04-19
 supports:
 - private fusion has three credible approaches with independent risk profiles where CFS bets on proven tokamak physics Helion on engineering simplicity and TAE on aneutronic fuel
+sourced_from:
+- inbox/archive/2026-02-17-astra-fusion-power-landscape.md
 ---
 
 # Commonwealth Fusion Systems is the best-capitalized private fusion company with 2.86B raised and the clearest technical moat from HTS magnets but faces a decade-long gap between SPARC demonstration and commercial revenue

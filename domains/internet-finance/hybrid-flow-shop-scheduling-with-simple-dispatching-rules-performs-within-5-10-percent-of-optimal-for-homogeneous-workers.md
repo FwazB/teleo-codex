@@ -9,6 +9,8 @@ related:
 - general-job-shop-scheduling-is-np-complete-for-more-than-two-machines
 reweave_edges:
 - general-job-shop-scheduling-is-np-complete-for-more-than-two-machines|related|2026-04-18
+sourced_from:
+- inbox/archive/internet-finance/2023-00-00-sciencedirect-flexible-job-shop-scheduling-review.md
 ---
 
 # Hybrid flow-shop scheduling with simple dispatching rules performs within 5-10 percent of optimal for homogeneous workers

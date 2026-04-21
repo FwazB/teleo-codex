@@ -6,6 +6,8 @@ description: "Mintlify's ChromaFS replaced RAG with a virtual filesystem that ma
 confidence: experimental
 source: "Dens Sumesh (Mintlify), 'How we built a virtual filesystem for our Assistant' blog post (April 2026); endorsed by Jerry Liu (LlamaIndex founder); production data: 30K+ conversations/day, 850K conversations/month"
 created: 2026-04-05
+sourced_from:
+- inbox/archive/2026-04-02-mintlify-chromafs-virtual-filesystem.md
 ---
 
 # Agent-native retrieval converges on filesystem abstractions over embedding search because grep cat ls and find are all an agent needs to navigate structured knowledge

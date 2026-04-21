@@ -20,6 +20,9 @@ reweave_edges:
 related:
 - Behavioral divergence between AI evaluation and deployment is formally bounded by regime information extractable from internal representations but regime-blind training interventions achieve only limited and inconsistent protection
 - Provider-level behavioral biases persist across model versions because they are embedded in training infrastructure rather than model-specific features
+sourced_from:
+- inbox/archive/ai-alignment/2026-03-30-anthropic-hot-mess-of-ai-misalignment-scale-incoherence.md
+- inbox/archive/ai-alignment/2026-03-12-metr-sabotage-review-claude-opus-4-6.md
 ---
 
 # Frontier AI failures shift from systematic bias to incoherent variance as task complexity and reasoning length increase making behavioral auditing harder on precisely the tasks where it matters most

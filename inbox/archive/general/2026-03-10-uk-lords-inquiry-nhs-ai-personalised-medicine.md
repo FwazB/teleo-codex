@@ -10,6 +10,8 @@ format: policy-document
 status: processed
 priority: medium
 tags: [nhs, clinical-ai-safety, uk-policy, regulatory-pressure, personalised-medicine, innovation-adoption, belief-3, belief-5]
+claims_extracted:
+- "uk-eu-us-clinical-ai-regulation-converged-on-adoption-acceleration-q1-2026"
 ---
 
 ## Content

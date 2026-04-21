@@ -14,6 +14,8 @@ processed_by: clay
 processed_date: 2026-03-18
 enrichments_applied: ["community-co-creation-in-animation-production-includes-storyboard-sharing-script-collaboration-and-collectible-integration-as-specific-mechanisms.md", "content-serving-commercial-functions-can-simultaneously-serve-meaning-functions-when-revenue-model-rewards-relationship-depth.md"]
 extraction_model: "anthropic/claude-sonnet-4.5"
+claims_extracted:
+- "minimum-viable-narrative-strategy-optimizes-for-commercial-scale-through-volume-production-and-distribution-coverage-over-story-depth"
 ---
 
 ## Content

@@ -10,6 +10,8 @@ supports:
 - chronic-condition-special-needs-plans-grew-71-percent-in-one-year-indicating-explosive-demand-for-disease-management-infrastructure
 reweave_edges:
 - chronic-condition-special-needs-plans-grew-71-percent-in-one-year-indicating-explosive-demand-for-disease-management-infrastructure|supports|2026-03-28
+sourced_from:
+- inbox/archive/health/2025-07-24-kff-medicare-advantage-2025-enrollment-update.md
 ---
 
 # Medicare Advantage crossed majority enrollment in 2023 marking structural transformation from supplement to dominant program

@@ -13,6 +13,8 @@ intake_tier: directed
 rationale: "what have people been saying about  P2p.me in recent X posts and articles? last 48 hrs, I've seen a lot of content on X and want a summary. Also which recent posts ahve gotten the most engagement?"
 proposed_by: "@m3taversal"
 tags: [telegram, ownership-community]
+claims_extracted:
+- "permissioned-launch-curation-creates-implicit-endorsement-liability-for-futarchy-platforms"
 ---
 
 ## Conversation

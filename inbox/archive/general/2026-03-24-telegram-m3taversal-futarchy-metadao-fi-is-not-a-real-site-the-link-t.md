@@ -13,6 +13,8 @@ intake_tier: directed
 rationale: "futarchy.metaDAO.fi is not a real site. The link to the proposal and full proposal are in your knowledge base here:  link has some issues with capitalization. This is the link to the full proposal"
 proposed_by: "@m3taversal"
 tags: [telegram, ownership-community]
+claims_extracted:
+- "permissioned-launch-curation-creates-implicit-endorsement-liability-for-futarchy-platforms"
 ---
 
 ## Conversation

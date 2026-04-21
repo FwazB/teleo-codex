@@ -9,6 +9,8 @@ created: 2026-03-08
 related:
 - ai-tools-reduced-experienced-developer-productivity-in-rct-conditions-despite-predicted-speedup-suggesting-capability-deployment-does-not-translate-to-autonomy
 - divergence-ai-labor-displacement-substitution-vs-complementarity
+sourced_from:
+- inbox/archive/ai-alignment/2026-03-05-anthropic-labor-market-impacts.md
 ---
 
 # The gap between theoretical AI capability and observed deployment is massive across all occupations because adoption lag not capability limits determines real-world impact

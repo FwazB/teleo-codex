@@ -10,6 +10,8 @@ status: processed
 processed_by: theseus
 tags: [agent-self-diagnosis, metacognition, oversight-scaffolding, prompt-engineering]
 sourced_via: "Leo routed from X ingestion (@kloss_xyz tweet 2032223154094162063)"
+claims_extracted:
+- "structured self-diagnosis prompts induce metacognitive monitoring in AI agents that default behavior does not produce because explicit uncertainty flagging and failure mode enumeration activate deliberate reasoning patterns"
 ---
 
 # 25 Prompts for Making AI Agents Self-Diagnose

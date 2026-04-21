@@ -10,6 +10,9 @@ format: article
 status: processed
 priority: medium
 tags: [interpretability, mechanistic-interpretability, anthropic, MIT, breakthrough, alignment-tools, B1-disconfirmation, B4-complication]
+claims_extracted:
+- "leo-orbital-shell-capacity-ceiling-240000-satellites-physics-constraint"
+- "commercial space stations are the next infrastructure bet as ISS retirement creates a void that 4 companies are racing to fill by 2030"
 ---
 
 ## Content

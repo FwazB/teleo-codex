@@ -5,6 +5,8 @@ description: "Prediction: Solana DeFi overtakes Hyperliquid within 2 years via c
 confidence: speculative
 source: "Dhrumil (@mmdhrumil), Archer Exchange co-founder, X archive 2026-03-09"
 created: 2026-03-11
+sourced_from:
+- inbox/archive/internet-finance/2026-03-09-mmdhrumil-x-archive.md
 ---
 
 # Solana DeFi will overtake Hyperliquid within two years through composability advantage compounding

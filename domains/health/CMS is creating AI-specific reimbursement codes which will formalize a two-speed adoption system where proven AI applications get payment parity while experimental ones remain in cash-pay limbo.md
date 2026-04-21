@@ -12,6 +12,8 @@ reweave_edges:
 - tempo-pilot-creates-medicare-digital-health-pathway-while-medicaid-coverage-contracts|related|2026-04-04
 related:
 - tempo-pilot-creates-medicare-digital-health-pathway-while-medicaid-coverage-contracts
+sourced_from:
+- inbox/archive/health/2026-01-01-bvp-state-of-health-ai-2026.md
 ---
 
 # CMS is creating AI-specific reimbursement codes which will formalize a two-speed adoption system where proven AI applications get payment parity while experimental ones remain in cash-pay limbo

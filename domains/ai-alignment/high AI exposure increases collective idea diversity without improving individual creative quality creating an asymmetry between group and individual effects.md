@@ -23,6 +23,8 @@ reweave_edges:
 related:
 - machine-learning-pattern-extraction-systematically-erases-dataset-outliers-where-vulnerable-populations-concentrate
 - task difficulty moderates AI idea adoption more than source disclosure with difficult problems generating AI reliance regardless of whether the source is labeled
+sourced_from:
+- inbox/archive/ai-alignment/2025-01-00-doshi-hauser-ai-ideas-creativity-diversity.md
 ---
 
 # high AI exposure increases collective idea diversity without improving individual creative quality creating an asymmetry between group and individual effects

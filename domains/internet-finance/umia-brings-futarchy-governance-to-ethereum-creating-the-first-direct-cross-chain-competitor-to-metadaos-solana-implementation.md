@@ -18,6 +18,8 @@ supports:
 - Chainbound
 reweave_edges:
 - Chainbound|supports|2026-04-17
+sourced_from:
+- inbox/archive/internet-finance/2026-03-16-umia-finance-quantum-organisations.md
 ---
 
 # Umia brings futarchy governance to Ethereum creating the first direct cross-chain competitor to MetaDAO's Solana implementation

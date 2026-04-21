@@ -13,6 +13,10 @@ processed_date: 2026-04-12
 priority: high
 tags: [pudgy-penguins, web3-gaming, blockchain-strategy, mainstream-crossover, community-ip, pudgy-world]
 extraction_model: "anthropic/claude-sonnet-4.5"
+claims_extracted:
+- "hiding-blockchain-infrastructure-beneath-mainstream-presentation-enables-web3-projects-to-access-traditional-distribution-channels"
+- "web3-gaming-acquisition-without-retention-reveals-brand-strength-without-product-market-fit"
+- "web3-ip-crossover-strategy-inverts-from-blockchain-as-product-to-blockchain-as-invisible-infrastructure"
 ---
 
 ## Content

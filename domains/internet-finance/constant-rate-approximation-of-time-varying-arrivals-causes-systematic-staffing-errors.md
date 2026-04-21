@@ -11,6 +11,8 @@ supports:
 reweave_edges:
 - non-stationary-service-systems-require-dynamic-worker-allocation-because-fixed-staffing-wastes-capacity-during-low-demand-and-creates-bottlenecks-during-peaks|supports|2026-04-18
 - time-varying-arrival-rates-require-dynamic-staffing-not-constant-max-workers|supports|2026-04-20
+sourced_from:
+- inbox/archive/internet-finance/2019-00-00-liu-modeling-nonstationary-non-poisson-arrival-processes.md
 ---
 
 # Constant rate approximation of time-varying arrivals causes systematic staffing errors

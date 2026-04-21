@@ -10,6 +10,8 @@ format: website
 status: processed
 priority: high
 tags: [futarchy, metadao-ecosystem, permissionless-launchpad, governance, capital-formation, omfg, leverage]
+claims_extracted:
+- "futarchy-governed permissionless launches require brand separation to manage reputational liability because failed projects on a curated platform damage the platforms credibility"
 ---
 
 ## Content

@@ -18,6 +18,8 @@ related:
 reweave_edges:
 - Governance scope can bootstrap narrow and scale as commercial migration paths deepen over time|related|2026-04-18
 - governance-speed-scales-with-number-of-enabling-conditions-present|supports|2026-04-18
+sourced_from:
+- inbox/archive/grand-strategy/2026-04-01-leo-enabling-conditions-technology-governance-coupling-synthesis.md
 ---
 
 # Governance coordination speed scales with number of enabling conditions present, creating predictable timeline variation from 5 years with three conditions to 56 years with one condition

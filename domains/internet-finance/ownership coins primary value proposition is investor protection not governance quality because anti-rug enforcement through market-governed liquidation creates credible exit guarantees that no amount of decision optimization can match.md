@@ -19,6 +19,8 @@ reweave_edges:
 - Ownership coins solve minority investor protection through conditional market forced buyouts not governance quality|supports|2026-04-19
 supports:
 - Ownership coins solve minority investor protection through conditional market forced buyouts not governance quality
+sourced_from:
+- inbox/archive/internet-finance/2026-03-09-metaproph3t-x-archive.md
 ---
 
 # Ownership coins primary value proposition is investor protection not governance quality because anti-rug enforcement through market-governed liquidation creates credible exit guarantees that no amount of decision optimization can match

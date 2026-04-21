@@ -5,6 +5,8 @@ description: "The SEC formally decoupled the asset from the investment contract 
 confidence: proven
 source: "SEC Interpretive Release S7-2026-09 (March 17, 2026); Chairman Atkins remarks"
 created: 2026-03-18
+sourced_from:
+- inbox/archive/internet-finance/2026-03-17-sec-cftc-token-taxonomy-interpretation.md
 ---
 
 # The SEC's distinction between the crypto asset and the investment contract means tokens are not inherently securities and only the surrounding transaction structure can create securities obligations

@@ -14,6 +14,8 @@ related:
 - AI-native health companies achieve 3-5x the revenue productivity of traditional health services because AI eliminates the linear scaling constraint between headcount and output
 reweave_edges:
 - AI-native health companies achieve 3-5x the revenue productivity of traditional health services because AI eliminates the linear scaling constraint between headcount and output|related|2026-03-28
+sourced_from:
+- inbox/archive/health/2026-01-01-bvp-state-of-health-ai-2026.md
 ---
 
 # AI scribes reached 92 percent provider adoption in under 3 years because documentation is the rare healthcare workflow where AI value is immediate unambiguous and low-risk

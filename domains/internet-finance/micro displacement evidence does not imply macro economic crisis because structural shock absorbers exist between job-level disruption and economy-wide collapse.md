@@ -8,6 +8,8 @@ created: 2026-03-06
 challenges:
   - "[[AI labor displacement operates as a self-funding feedback loop because companies substitute AI for labor as OpEx not CapEx meaning falling aggregate demand does not slow AI adoption]]"
   - "[[white-collar displacement has lagged but deeper consumption impact than blue-collar because top-decile earners drive disproportionate consumer spending and their savings buffers mask the damage for quarters]]"
+sourced_from:
+- inbox/archive/internet-finance/2026-02-24-noahopinion-citrini-scary-bedtime-story.md
 ---
 
 # micro displacement evidence does not imply macro economic crisis because structural shock absorbers exist between job-level disruption and economy-wide collapse

@@ -10,6 +10,10 @@ agent: theseus
 scope: structural
 sourcer: TechPolicy.Press
 related_claims: ["[[voluntary safety pledges cannot survive competitive pressure because unilateral commitments are structurally punished when competitors advance without equivalent constraints]]", "[[government designation of safety-conscious AI labs as supply chain risks inverts the regulatory dynamic by penalizing safety constraints rather than enforcing them]]"]
+sourced_from:
+- inbox/archive/ai-alignment/2026-03-30-techpolicy-press-anthropic-pentagon-european-capitals.md
+- inbox/archive/ai-alignment/2026-03-29-techpolicy-press-anthropic-pentagon-dispute-reverberates-europe.md
+- inbox/archive/ai-alignment/2026-03-29-techpolicy-press-anthropic-pentagon-timeline.md
 ---
 
 # EU AI Act extraterritorial enforcement can create binding governance constraints on US AI labs through market access requirements when domestic voluntary commitments fail

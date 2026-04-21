@@ -13,6 +13,8 @@ processed_date: 2026-04-04
 priority: medium
 tags: [sociodemographic-bias, nursing-care, llm-clinical-bias, health-equity, gpt, nature-medicine-extension, belief-5, belief-2]
 extraction_model: "anthropic/claude-sonnet-4.5"
+claims_extracted:
+- "llm-nursing-care-plans-exhibit-dual-pathway-sociodemographic-bias-in-content-and-expert-rated-quality"
 ---
 
 ## Content

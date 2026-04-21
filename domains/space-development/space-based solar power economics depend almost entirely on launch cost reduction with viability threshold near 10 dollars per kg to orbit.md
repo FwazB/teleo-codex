@@ -10,6 +10,8 @@ secondary_domains:
 depends_on:
   - "Starship achieving routine operations at sub-100 dollars per kg is the single largest enabling condition for the entire space industrial economy"
   - "power is the binding constraint on all space operations because every capability from ISRU to manufacturing to life support is power-limited"
+sourced_from:
+- inbox/archive/2026-02-17-astra-space-manufacturing-power.md
 ---
 
 # Space-based solar power economics depend almost entirely on launch cost reduction with viability threshold near 10 dollars per kg to orbit

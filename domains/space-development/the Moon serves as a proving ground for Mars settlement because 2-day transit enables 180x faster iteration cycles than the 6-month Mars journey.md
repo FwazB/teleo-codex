@@ -17,6 +17,8 @@ reweave_edges:
 - Lunar ISRU at TRL 3-4 creates a 7-12 year gap before operational propellant production making the surface-first architecture vulnerable to development delays with no backup propellant mechanism|related|2026-04-13
 - blue-moon-mark-2|related|2026-04-17
 - lunar-outpost|related|2026-04-17
+sourced_from:
+- inbox/archive/2026-02-17-astra-space-habitation-settlements.md
 ---
 
 # The Moon serves as a proving ground for Mars settlement because 2-day transit enables 180x faster iteration cycles than the 6-month Mars journey

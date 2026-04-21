@@ -23,6 +23,8 @@ reweave_edges:
 - Third Circuit ruling creates first federal appellate precedent for CFTC preemption of state gambling laws making Supreme Court review near-certain|related|2026-04-20
 - trump-jr-dual-investment-creates-political-legitimacy-risk-for-prediction-market-preemption-regardless-of-legal-merit|supports|2026-04-20
 - Trump Jr.'s dual investment in Kalshi and Polymarket creates a structural conflict of interest that undermines prediction market regulatory legitimacy regardless of legal merit|related|2026-04-20
+sourced_from:
+- inbox/archive/internet-finance/2026-01-20-polymarket-cftc-approval-qcx-acquisition.md
 ---
 
 # Polymarket achieved US regulatory legitimacy through $112M QCX acquisition establishing prediction markets as CFTC-regulated derivatives though federal-state classification conflict remains unresolved

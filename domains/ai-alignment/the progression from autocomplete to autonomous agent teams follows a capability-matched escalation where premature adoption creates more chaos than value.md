@@ -10,6 +10,8 @@ related:
 - as AI-automated software development becomes certain the bottleneck shifts from building capacity to knowing what to build making structured knowledge graphs the critical input to autonomous systems
 reweave_edges:
 - as AI-automated software development becomes certain the bottleneck shifts from building capacity to knowing what to build making structured knowledge graphs the critical input to autonomous systems|related|2026-03-28
+sourced_from:
+- inbox/archive/ai-alignment/2026-03-09-karpathy-x-archive.md
 ---
 
 # The progression from autocomplete to autonomous agent teams follows a capability-matched escalation where premature adoption creates more chaos than value

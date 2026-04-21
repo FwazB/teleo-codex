@@ -9,6 +9,8 @@ supports:
 - time-varying-arrival-rates-require-dynamic-staffing-not-constant-max-workers
 reweave_edges:
 - time-varying-arrival-rates-require-dynamic-staffing-not-constant-max-workers|supports|2026-04-20
+sourced_from:
+- inbox/archive/internet-finance/2018-00-00-simio-resource-scheduling-non-stationary-service-systems.md
 ---
 
 # Non-stationary service systems require dynamic worker allocation because fixed staffing wastes capacity during low demand and creates bottlenecks during peaks

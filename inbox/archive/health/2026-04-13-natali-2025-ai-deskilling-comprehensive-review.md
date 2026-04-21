@@ -14,6 +14,10 @@ priority: high
 tags: [clinical-ai, deskilling, automation-bias, medical-education, ai-safety, cross-specialty]
 flagged_for_theseus: ["Cross-specialty deskilling evidence body directly relevant to AI safety in high-stakes domains; neurological mechanism proposed; automation bias in medical context"]
 extraction_model: "anthropic/claude-sonnet-4.5"
+claims_extracted:
+- "clinical-ai-creates-three-distinct-skill-failure-modes-deskilling-misskilling-neverskilling"
+- "ai-induced-deskilling-follows-consistent-cross-specialty-pattern-in-medicine"
+- "never-skilling-is-structurally-invisible-because-it-lacks-pre-ai-baseline-requiring-prospective-competency-assessment"
 ---
 
 ## Content

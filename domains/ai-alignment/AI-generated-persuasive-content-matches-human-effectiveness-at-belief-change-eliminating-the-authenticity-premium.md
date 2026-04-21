@@ -7,6 +7,8 @@ confidence: likely
 source: "International AI Safety Report 2026 (multi-government committee, February 2026)"
 created: 2026-03-11
 last_evaluated: 2026-03-11
+sourced_from:
+- inbox/archive/ai-alignment/2026-02-00-international-ai-safety-report-2026.md
 ---
 
 # AI-generated persuasive content matches human effectiveness at belief change eliminating the authenticity premium

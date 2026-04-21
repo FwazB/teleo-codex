@@ -14,6 +14,10 @@ related:
 reweave_edges:
 - Futarchy governance scaling constraint is trader sophistication not launch volume because governance markets are only as good as the people trading them|related|2026-04-19
 - futarchy-ico-capital-inflows-concentrate-in-final-24-hours-creating-massive-acceleration-into-close|related|2026-04-19
+sourced_from:
+- inbox/archive/internet-finance/2026-03-03-pineanalytics-metadao-q4-2025-quarterly-report.md
+- inbox/archive/internet-finance/2026-03-15-pineanalytics-p2p-metadao-ico-analysis.md
+- inbox/archive/internet-finance/2026-03-25-pine-analytics-p2p-me-ico-analysis.md
 ---
 
 # Futarchy protocols capture market share during downturns because governance-aligned capital formation attracts serious builders while speculative platforms lose volume proportionally to market sentiment

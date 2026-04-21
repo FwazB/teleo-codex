@@ -5,6 +5,8 @@ description: "Quality in entertainment is a weighted combination of attributes r
 confidence: likely
 source: "Clay, from Doug Shapiro's 'What is Scarce When Quality is Abundant' (The Mediator, October 2023)"
 created: 2026-03-06
+sourced_from:
+- inbox/archive/general/shapiro-scarce-when-quality-abundant.md
 ---
 
 # Consumer definition of quality is fluid and revealed through preference not fixed by production value

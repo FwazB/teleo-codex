@@ -5,6 +5,8 @@ description: "AI coding agents produce functional code that developers did not w
 confidence: likely
 source: "Simon Willison (@simonw), Agentic Engineering Patterns guide chapter, Feb 2026"
 created: 2026-03-09
+sourced_from:
+- inbox/archive/ai-alignment/2026-03-09-simonw-x-archive.md
 ---
 
 # Agent-generated code creates cognitive debt that compounds when developers cannot understand what was produced on their behalf

@@ -17,6 +17,8 @@ related:
 - social-login-and-embedded-fiat-on-ramps-target-the-two-structural-barriers-to-mainstream-crypto-adoption
 reweave_edges:
 - social-login-and-embedded-fiat-on-ramps-target-the-two-structural-barriers-to-mainstream-crypto-adoption|related|2026-04-19
+sourced_from:
+- inbox/archive/internet-finance/2026-03-16-cryptotomyt-friction-is-bullish.md
 ---
 
 # Access friction functions as a natural conviction filter in token launches because process difficulty selects for genuine believers while price friction selects for wealthy speculators

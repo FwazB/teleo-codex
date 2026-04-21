@@ -13,6 +13,8 @@ processed_date: 2026-04-12
 priority: medium
 tags: [pudgy-penguins, lil-pudgys, animation, thesoul-publishing, youtube, web3-ip, narrative-investment, character-development]
 extraction_model: "anthropic/claude-sonnet-4.5"
+claims_extracted:
+- "minimum-viable-narrative-strategy-optimizes-for-commercial-scale-through-volume-production-and-distribution-coverage-over-story-depth"
 ---
 
 ## Content

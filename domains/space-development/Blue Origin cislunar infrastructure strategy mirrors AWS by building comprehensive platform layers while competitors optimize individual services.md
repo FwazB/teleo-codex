@@ -22,6 +22,8 @@ reweave_edges:
 - Wide portfolio concentration across multiple domains creates single-entity execution risk distinct from single-player dependency|related|2026-04-17
 supports:
 - Blue Origin's Project Sunrise filing signals an emerging SpaceX/Blue Origin duopoly in orbital compute infrastructure mirroring their launch market structure where vertical integration creates insurmountable competitive moats
+sourced_from:
+- inbox/archive/2026-02-17-astra-blue-origin-research.md
 ---
 
 # Blue Origin cislunar infrastructure strategy mirrors AWS by building comprehensive platform layers while competitors optimize individual services

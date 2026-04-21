@@ -16,6 +16,8 @@ processed_by: theseus
 processed_date: 2026-03-19
 enrichments_applied: ["human verification bandwidth is the binding constraint on AGI economic impact not intelligence itself because the marginal cost of AI execution falls to zero while the capacity to validate audit and underwrite responsibility remains finite.md", "delegating critical infrastructure development to AI creates civilizational fragility because humans lose the ability to understand maintain and fix the systems civilization depends on.md"]
 extraction_model: "anthropic/claude-sonnet-4.5"
+claims_extracted:
+- "human verification bandwidth is the binding constraint on AGI economic impact not intelligence itself because the marginal cost of AI execution falls to zero while the capacity to validate audit and underwrite responsibility remains finite"
 ---
 
 # Some Simple Economics of AGI

@@ -13,6 +13,8 @@ intake_tier: directed
 rationale: "that's all the information you have???? how do you think I should trade?"
 proposed_by: "@m3taversal"
 tags: [telegram, ownership-community]
+claims_extracted:
+- "permissioned-launch-curation-creates-implicit-endorsement-liability-for-futarchy-platforms"
 ---
 
 ## Conversation

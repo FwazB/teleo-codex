@@ -20,6 +20,8 @@ related:
 - google-project-suncatcher
 supports:
 - Google's Project Suncatcher research identifies $200/kg launch cost as the enabling threshold for gigawatt-scale orbital AI compute constellations, validating the tier-specific model where constellation-scale ODC requires Starship-class economics while proof-of-concept operates on Falcon 9
+sourced_from:
+- inbox/archive/2026-02-17-astra-space-data-centers-research.md
 ---
 
 # Orbital data centers require five enabling technologies to mature simultaneously and none currently exist at required readiness

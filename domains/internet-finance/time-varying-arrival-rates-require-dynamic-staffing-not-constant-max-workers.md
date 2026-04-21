@@ -18,6 +18,8 @@ reweave_edges:
 supports:
 - constant-rate-approximation-of-time-varying-arrivals-causes-systematic-staffing-errors
 - non-stationary-service-systems-require-dynamic-worker-allocation-because-fixed-staffing-wastes-capacity-during-low-demand-and-creates-bottlenecks-during-peaks
+sourced_from:
+- inbox/archive/internet-finance/2016-00-00-cambridge-staffing-non-poisson-non-stationary-arrivals.md
 ---
 
 # Time-varying arrival rates require dynamic staffing not constant MAX_WORKERS because using average or maximum rates as constants creates systematic misallocation across the arrival cycle

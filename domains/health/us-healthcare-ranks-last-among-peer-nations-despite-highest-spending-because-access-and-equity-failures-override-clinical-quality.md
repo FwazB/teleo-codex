@@ -9,6 +9,8 @@ supports:
 - The US has the world's largest healthspan-lifespan gap (12.4 years) despite highest per-capita healthcare spending, indicating structural system failure rather than resource scarcity
 reweave_edges:
 - The US has the world's largest healthspan-lifespan gap (12.4 years) despite highest per-capita healthcare spending, indicating structural system failure rather than resource scarcity|supports|2026-04-07
+sourced_from:
+- inbox/archive/health/2024-09-19-commonwealth-fund-mirror-mirror-2024.md
 ---
 
 # US healthcare ranks last among peer nations despite highest spending because access and equity failures override clinical quality

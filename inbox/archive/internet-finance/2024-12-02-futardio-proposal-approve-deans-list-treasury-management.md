@@ -13,6 +13,8 @@ processed_by: rio
 processed_date: 2026-03-16
 enrichments_applied: ["futarchy-markets-can-price-cultural-spending-proposals-by-treating-community-cohesion-and-brand-equity-as-token-price-inputs.md", "futarchy-proposals-with-favorable-economics-can-fail-due-to-participation-friction-not-market-disagreement.md"]
 extraction_model: "anthropic/claude-sonnet-4.5"
+claims_extracted:
+- "treasury-buyback-model-creates-constant-buy-pressure-by-converting-revenue-to-governance-token-purchases"
 ---
 
 ## Proposal Details

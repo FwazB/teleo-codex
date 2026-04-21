@@ -8,6 +8,8 @@ created: 2026-03-10
 last_evaluated: 2026-03-10
 depends_on: ["pace-restructures-costs-from-acute-to-chronic-spending-without-reducing-total-expenditure-challenging-prevention-saves-money-narrative"]
 challenged_by: []
+sourced_from:
+- inbox/archive/health/2014-00-00-aspe-pace-effect-costs-nursing-home-mortality.md
 ---
 
 # PACE averts long-term institutionalization through integrated community-based care, not cost reduction

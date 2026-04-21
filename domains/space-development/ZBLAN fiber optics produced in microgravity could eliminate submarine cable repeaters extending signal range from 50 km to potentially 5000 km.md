@@ -8,6 +8,8 @@ created: 2026-02-17
 depends_on:
   - "microgravity eliminates convection sedimentation and container effects producing measurably superior materials across fiber optics pharmaceuticals and semiconductors"
   - "the space manufacturing killer app sequence is pharmaceuticals now ZBLAN fiber in 3-5 years and bioprinted organs in 15-25 years each catalyzing the next tier of orbital infrastructure"
+sourced_from:
+- inbox/archive/2026-02-17-astra-microgravity-manufacturing-deep-dive.md
 ---
 
 # ZBLAN fiber optics produced in microgravity could eliminate submarine cable repeaters extending signal range from 50 km to potentially 5000 km

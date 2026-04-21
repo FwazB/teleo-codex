@@ -7,6 +7,8 @@ source: "Bloch '2028 Global Intelligence Boom' (Feb 2026); historical technology
 created: 2026-03-05
 challenged_by:
   - "Citrini argues productivity gains flow to capital/compute owners, not through households — 'the output is still there but it's no longer routing through households' — making this deflation structurally different from prior cycles"
+sourced_from:
+- inbox/archive/internet-finance/2026-02-22-michaelxbloch-2028-global-intelligence-boom.md
 ---
 
 # technology-driven deflation is categorically different from demand-driven deflation because falling production costs expand purchasing power and unlock new demand while falling demand creates contraction spirals

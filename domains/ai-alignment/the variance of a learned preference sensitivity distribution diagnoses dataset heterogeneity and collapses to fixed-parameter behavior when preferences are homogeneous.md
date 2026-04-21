@@ -8,6 +8,9 @@ created: 2026-03-11
 depends_on:
   - "modeling preference sensitivity as a learned distribution rather than a fixed scalar resolves DPO diversity failures without demographic labels or explicit user modeling"
   - "RLHF and DPO both fail at preference diversity because they assume a single reward function can capture context-dependent human values"
+sourced_from:
+- inbox/archive/ai-alignment/2026-01-00-mixdpo-preference-strength-pluralistic.md
+- inbox/archive/ai-alignment/2025-11-00-operationalizing-pluralistic-values-llm-alignment.md
 ---
 
 # the variance of a learned preference sensitivity distribution diagnoses dataset heterogeneity and collapses to fixed-parameter behavior when preferences are homogeneous

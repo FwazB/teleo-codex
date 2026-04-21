@@ -9,6 +9,8 @@ related:
 - square-root-staffing-principle-provisions-servers-as-base-load-plus-beta-times-square-root-of-base-load-where-beta-is-quality-of-service-parameter
 reweave_edges:
 - square-root-staffing-principle-provisions-servers-as-base-load-plus-beta-times-square-root-of-base-load-where-beta-is-quality-of-service-parameter|related|2026-04-19
+sourced_from:
+- inbox/archive/internet-finance/2016-00-00-cambridge-staffing-non-poisson-non-stationary-arrivals.md
 ---
 
 # Square-root staffing formula requires peakedness adjustment for non-Poisson arrivals because bursty processes need proportionally more safety capacity than the Poisson baseline predicts

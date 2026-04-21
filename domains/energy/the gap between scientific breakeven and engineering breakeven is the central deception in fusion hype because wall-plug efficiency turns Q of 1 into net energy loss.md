@@ -6,6 +6,8 @@ confidence: likely
 source: "Astra, fusion power landscape research February 2026; Proxima Fusion Q analysis"
 created: 2026-03-20
 challenged_by: ["CFS SPARC targeting Q~11 may be sufficient for engineering breakeven at ARC given efficient power conversion"]
+sourced_from:
+- inbox/archive/2026-02-17-astra-fusion-power-landscape.md
 ---
 
 # The gap between scientific breakeven and engineering breakeven is the central deception in fusion hype because wall-plug efficiency turns Q of 1 into net energy loss

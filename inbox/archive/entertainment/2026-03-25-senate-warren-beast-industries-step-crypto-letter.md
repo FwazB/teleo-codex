@@ -14,6 +14,9 @@ priority: medium
 tags: [Beast-Industries, MrBeast, Step, Senate, Warren, regulatory, crypto, fintech, teen-banking, Evolve-Bank]
 flagged_for_rio: ["Regulatory risk for creator-owned fintech — Evolve Bank AML exposure is the specific risk vector"]
 extraction_model: "anthropic/claude-sonnet-4.5"
+claims_extracted:
+- "creator-economy-fintech-crossover-faces-organizational-infrastructure-mismatch-with-financial-services-compliance"
+- "creator-economy-fintech-faces-novel-regulatory-surface-from-fiduciary-standards-where-entertainment-brands-built-trust-with-minors"
 ---
 
 ## Content

@@ -14,6 +14,8 @@ supports:
 - Ultra-processed food consumption increases incident hypertension risk by 23% over 9 years through a chronic inflammation pathway that establishes food environment as a mechanistic driver not merely a poverty correlate
 reweave_edges:
 - Ultra-processed food consumption increases incident hypertension risk by 23% over 9 years through a chronic inflammation pathway that establishes food environment as a mechanistic driver not merely a poverty correlate|supports|2026-04-07
+sourced_from:
+- inbox/archive/health/2024-10-xx-aha-regards-upf-hypertension-cohort-9-year-followup.md
 ---
 
 # Ultra-processed food diets generate continuous inflammatory vascular damage that partially counteracts antihypertensive pharmacology explaining why 76.6% of treated patients fail to achieve blood pressure control

@@ -8,6 +8,8 @@ confidence: likely
 related_claims:
   - generative-ai-medical-devices-require-new-regulatory-frameworks-because-non-determinism-continuous-updates-and-inherent-hallucination-are-architectural-properties
   - medical-benchmark-performance-does-not-predict-clinical-safety-as-usmle-scores-correlate-only-0-61-with-harm-rates
+sourced_from:
+- inbox/archive/health/2026-03-22-openevidence-sutter-health-epic-integration.md
 ---
 
 # OpenEvidence became the fastest-adopted clinical technology in history reaching 40 percent of US physicians daily within two years

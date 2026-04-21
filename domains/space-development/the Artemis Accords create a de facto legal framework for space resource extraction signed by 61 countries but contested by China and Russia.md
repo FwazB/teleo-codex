@@ -8,6 +8,8 @@ created: 2026-02-17
 depends_on:
   - "the Outer Space Treaty created a constitutional framework for space but left resource rights property and settlement governance deliberately ambiguous"
   - "the Artemis Accords replace multilateral treaty-making with bilateral norm-setting to create governance through coalition practice rather than universal consensus"
+sourced_from:
+- inbox/archive/2026-02-17-astra-space-governance-regulation.md
 ---
 
 # The Artemis Accords create a de facto legal framework for space resource extraction signed by 61 countries but contested by China and Russia

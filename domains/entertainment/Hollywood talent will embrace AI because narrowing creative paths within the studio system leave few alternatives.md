@@ -15,6 +15,8 @@ reweave_edges:
 - AI narrative filmmaking breakthrough will be a filmmaker using AI tools not pure AI automation|related|2026-04-17
 - AI production cost decline of 60% annually makes feature-film quality accessible at consumer price points by 2029|related|2026-04-17
 - ip-rights-management-becomes-dominant-cost-in-content-production-as-technical-costs-approach-zero|related|2026-04-17
+sourced_from:
+- inbox/archive/general/shapiro-hollywood-talent-embrace-ai.md
 ---
 
 # Hollywood talent will embrace AI because narrowing creative paths within the studio system leave few alternatives

@@ -13,6 +13,8 @@ processed_date: 2026-04-04
 priority: medium
 tags: [cognitive-bias, llm, clinical-ai, anchoring-bias, framing-bias, automation-bias, confirmation-bias, npj-digital-medicine]
 extraction_model: "anthropic/claude-sonnet-4.5"
+claims_extracted:
+- "clinical-ai-hallucination-rates-vary-100x-by-task-making-single-regulatory-thresholds-operationally-inadequate"
 ---
 
 ## Content

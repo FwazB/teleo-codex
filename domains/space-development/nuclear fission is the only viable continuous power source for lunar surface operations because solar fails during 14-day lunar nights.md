@@ -13,6 +13,8 @@ related:
 - Heat-based helium-3 extraction on the lunar surface faces a fundamental power-mobility dilemma that makes large-scale extraction impractical with current technology
 reweave_edges:
 - Heat-based helium-3 extraction on the lunar surface faces a fundamental power-mobility dilemma that makes large-scale extraction impractical with current technology|related|2026-04-17
+sourced_from:
+- inbox/archive/2026-02-17-astra-space-manufacturing-power.md
 ---
 
 # Nuclear fission is the only viable continuous power source for lunar surface operations because solar fails during 14-day lunar nights

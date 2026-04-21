@@ -9,6 +9,9 @@ related:
 - the shape of returns on cognitive reinvestment determines takeoff speed because constant or increasing returns on investing cognitive output into cognitive capability produce recursive self-improvement
 reweave_edges:
 - the shape of returns on cognitive reinvestment determines takeoff speed because constant or increasing returns on investing cognitive output into cognitive capability produce recursive self-improvement|related|2026-04-07
+sourced_from:
+- inbox/archive/general/2026-00-00-darioamodei-machines-of-loving-grace.md
+- inbox/archive/general/2026-03-27-dario-amodei-urgency-interpretability.md
 ---
 
 # marginal returns to intelligence are bounded by five complementary factors which means superintelligence cannot produce unlimited capability gains regardless of cognitive power

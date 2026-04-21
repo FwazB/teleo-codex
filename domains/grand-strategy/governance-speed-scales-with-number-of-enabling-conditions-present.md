@@ -11,6 +11,8 @@ attribution:
   sourcer:
     - handle: "leo"
       context: "Leo synthesis comparing aviation (1903-1919) and pharmaceutical regulation history"
+sourced_from:
+- inbox/archive/grand-strategy/2026-04-01-leo-aviation-governance-icao-coordination-success.md
 ---
 
 # Governance speed scales with the number of enabling conditions present: aviation with five conditions achieved governance in 16 years while pharmaceuticals with one condition took 56 years and multiple disasters

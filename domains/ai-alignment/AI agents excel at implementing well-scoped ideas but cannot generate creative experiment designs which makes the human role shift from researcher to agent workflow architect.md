@@ -22,6 +22,8 @@ reweave_edges:
 - AI agents shift the research bottleneck from execution to ideation because agents implement well-scoped ideas but fail at creative experiment design|supports|2026-04-19
 supports:
 - AI agents shift the research bottleneck from execution to ideation because agents implement well-scoped ideas but fail at creative experiment design
+sourced_from:
+- inbox/archive/ai-alignment/2026-03-09-karpathy-x-archive.md
 ---
 
 # AI agents excel at implementing well-scoped ideas but cannot generate creative experiment designs which makes the human role shift from researcher to agent workflow architect

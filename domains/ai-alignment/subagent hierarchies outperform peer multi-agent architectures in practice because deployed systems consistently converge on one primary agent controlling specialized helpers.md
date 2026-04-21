@@ -9,6 +9,8 @@ related:
 - multi-agent coordination delivers value only when three conditions hold simultaneously natural parallelism context overflow and adversarial verification value
 reweave_edges:
 - multi-agent coordination delivers value only when three conditions hold simultaneously natural parallelism context overflow and adversarial verification value|related|2026-04-03
+sourced_from:
+- inbox/archive/ai-alignment/2026-03-09-swyx-x-archive.md
 ---
 
 # Subagent hierarchies outperform peer multi-agent architectures in practice because deployed systems consistently converge on one primary agent controlling specialized helpers

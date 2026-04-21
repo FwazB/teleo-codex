@@ -13,6 +13,8 @@ processed_date: 2026-04-04
 priority: medium
 tags: [NHS, UK, AI-adoption, personalised-medicine, Lords-inquiry, regulatory, adoption-failure, belief-5]
 extraction_model: "anthropic/claude-sonnet-4.5"
+claims_extracted:
+- "uk-eu-us-clinical-ai-regulation-converged-on-adoption-acceleration-q1-2026"
 ---
 
 ## Content

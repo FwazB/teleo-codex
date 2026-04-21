@@ -13,6 +13,11 @@ tags: [metadao, ICO, p2p, ownership-coins, futarchy, valuation, governance, filt
 processed_by: rio
 processed_date: 2026-03-18
 extraction_model: "anthropic/claude-sonnet-4.5"
+claims_extracted:
+- "MetaDAO oversubscription is rational capital cycling under pro-rata not governance validation"
+- "performance-gated-team-vesting-with-price-multiple-triggers-eliminates-early-insider-selling-as-ownership-alignment-mechanism"
+- "futarchy protocols capture market share during downturns because governance-aligned capital formation attracts serious builders while speculative platforms lose volume proportionally to market sentiment"
+- "prediction-market-growth-builds-infrastructure-for-decision-markets-but-conversion-is-not-happening"
 ---
 
 ## Content

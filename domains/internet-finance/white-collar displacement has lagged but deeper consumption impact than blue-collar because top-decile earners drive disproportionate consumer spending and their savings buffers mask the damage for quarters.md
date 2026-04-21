@@ -9,6 +9,8 @@ supports:
 - profit-wage divergence has been structural since the 1970s which means AI accelerates an existing distribution failure rather than creating a new one
 reweave_edges:
 - profit-wage divergence has been structural since the 1970s which means AI accelerates an existing distribution failure rather than creating a new one|supports|2026-04-19
+sourced_from:
+- inbox/archive/internet-finance/2026-02-22-citriniresearch-2028-global-intelligence-crisis.md
 ---
 
 # white-collar displacement has lagged but deeper consumption impact than blue-collar because top-decile earners drive disproportionate consumer spending and their savings buffers mask the damage for quarters

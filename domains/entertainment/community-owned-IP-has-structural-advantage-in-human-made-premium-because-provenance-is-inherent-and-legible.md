@@ -14,6 +14,8 @@ related:
 - C2PA content credentials represent an infrastructure solution to authenticity verification that may supersede audience heuristics
 reweave_edges:
 - C2PA content credentials represent an infrastructure solution to authenticity verification that may supersede audience heuristics|related|2026-04-17
+sourced_from:
+- inbox/archive/entertainment/2026-01-01-multiple-human-made-premium-brand-positioning.md
 ---
 
 # Community-owned IP has structural advantage in human-made premium because provenance is inherent and legible

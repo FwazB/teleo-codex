@@ -11,6 +11,9 @@ tags: [futardio, metadao, futarchy, solana]
 event_type: launch
 derived_items:
   - "decisions/internet-finance/launchpet-futardio-fundraise.md"
+claims_extracted:
+- "prosocial-fee-allocation-in-crypto-platforms-functions-as-a-retention-mechanism-by-attaching-charitable-identity-to-speculative-trading"
+- "algorithm-driven-social-feeds-create-attention-to-liquidity-conversion-in-meme-token-markets"
 ---
 
 ## Launch Details

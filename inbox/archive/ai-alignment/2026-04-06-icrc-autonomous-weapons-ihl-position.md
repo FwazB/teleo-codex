@@ -15,6 +15,8 @@ tags: [IHL, autonomous-weapons, LAWS, governance, military-AI, ICRC, legal-frame
 flagged_for_astra: ["Military AI / LAWS governance intersects Astra's robotics domain"]
 flagged_for_leo: ["International governance layer — IHL inadequacy argument from independent legal institution"]
 extraction_model: "anthropic/claude-sonnet-4.5"
+claims_extracted:
+- "international-humanitarian-law-and-ai-alignment-converge-on-explainability-requirements"
 ---
 
 ## Content

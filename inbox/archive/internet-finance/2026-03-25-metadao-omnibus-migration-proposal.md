@@ -10,6 +10,8 @@ format: tweet
 status: processed
 priority: medium
 tags: [metadao, dao-program, governance, migration, autocrat, on-chain, squads, 01resolved]
+claims_extracted:
+- "reclaimable-rent-reduces-futarchy-proposal-friction"
 ---
 
 ## Content

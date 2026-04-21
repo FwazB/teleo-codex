@@ -10,6 +10,8 @@ secondary_domains:
 depends_on:
   - "microgravity eliminates convection sedimentation and container effects producing measurably superior materials across fiber optics pharmaceuticals and semiconductors"
   - "the space manufacturing killer app sequence is pharmaceuticals now ZBLAN fiber in 3-5 years and bioprinted organs in 15-25 years each catalyzing the next tier of orbital infrastructure"
+sourced_from:
+- inbox/archive/2026-02-17-astra-microgravity-manufacturing-deep-dive.md
 ---
 
 # Orbital bioprinting enables tissue and organ fabrication impossible under gravity because structures collapse without scaffolding on Earth

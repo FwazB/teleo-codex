@@ -9,6 +9,12 @@ related:
 - daily-content-cadence-with-diminishing-returns-triggered-format-pivots-compounds-attention-more-effectively-than-static-formats
 reweave_edges:
 - daily-content-cadence-with-diminishing-returns-triggered-format-pivots-compounds-attention-more-effectively-than-static-formats|related|2026-04-04
+sourced_from:
+- inbox/archive/2026-03-10-cornelius-your-notes-are-the-moat.md
+- inbox/archive/2026-03-01-cornelius-how-students-should-take-notes-with-ai.md
+- inbox/archive/2026-03-07-cornelius-how-x-creators-should-take-notes-with-ai.md
+- inbox/archive/2026-03-06-cornelius-how-traders-should-take-notes-with-ai.md
+- inbox/archive/2026-03-05-cornelius-how-companies-should-take-notes-with-ai.md
 ---
 
 # Long-form articles on short-form platforms generate disproportionate bookmark-to-like ratios functioning as reference documents not entertainment

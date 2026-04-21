@@ -13,6 +13,8 @@ processed_by: rio
 processed_date: 2026-03-16
 enrichments_applied: ["myco-realms-demonstrates-futarchy-governed-physical-infrastructure-through-125k-mushroom-farm-raise-with-market-controlled-capex-deployment.md", "performance-unlocked-team-tokens-with-price-multiple-triggers-and-twap-settlement-create-long-term-alignment-without-initial-dilution.md"]
 extraction_model: "anthropic/claude-sonnet-4.5"
+claims_extracted:
+- "myco-realms-demonstrates-futarchy-governed-physical-infrastructure-through-125k-mushroom-farm-raise-with-market-controlled-capex-deployment"
 ---
 
 ## Launch Details

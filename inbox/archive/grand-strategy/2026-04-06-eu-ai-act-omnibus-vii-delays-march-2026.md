@@ -13,6 +13,9 @@ processed_date: 2026-04-06
 priority: medium
 tags: [eu-ai-act, domestic-governance, compliance-delay, omnibus, governance-laundering]
 extraction_model: "anthropic/claude-sonnet-4.5"
+claims_extracted:
+- "eu-ai-governance-reveals-form-substance-divergence-at-domestic-regulatory-level-through-simultaneous-treaty-ratification-and-compliance-delay"
+- "international-ai-governance-form-substance-divergence-enables-simultaneous-treaty-ratification-and-domestic-implementation-weakening"
 ---
 
 ## Content

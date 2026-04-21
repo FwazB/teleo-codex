@@ -9,6 +9,8 @@ related:
 - curated-metadao-icos-achieved-higher-committed-capital-than-permissionless-launches-through-pre-launch-validation
 reweave_edges:
 - curated-metadao-icos-achieved-higher-committed-capital-than-permissionless-launches-through-pre-launch-validation|related|2026-04-19
+sourced_from:
+- inbox/archive/internet-finance/2026-03-17-sec-cftc-token-taxonomy-interpretation.md
 ---
 
 # The SEC framework treats meme coins as digital collectibles rather than securities creating a regulatory paradox where culturally-driven tokens face less scrutiny than utility tokens sold with development promises

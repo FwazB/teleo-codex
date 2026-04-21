@@ -5,6 +5,8 @@ description: Configurable proposal slots with three-day default compress feedbac
 confidence: experimental
 source: MetaDAO Autocrat v0.1 proposal, December 2023
 created: 2026-03-15
+sourced_from:
+- inbox/archive/internet-finance/2023-12-03-futardio-proposal-migrate-autocrat-program-to-v01.md
 ---
 
 # MetaDAO Autocrat v0.1 reduces proposal duration to three days enabling faster governance iteration

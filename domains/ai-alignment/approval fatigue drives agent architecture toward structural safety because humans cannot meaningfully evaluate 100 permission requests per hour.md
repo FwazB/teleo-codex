@@ -12,6 +12,8 @@ related:
 - deterministic policy engines operating below the LLM layer cannot be circumverted by prompt injection making them essential for adversarial-grade AI agent control
 reweave_edges:
 - deterministic policy engines operating below the LLM layer cannot be circumverted by prompt injection making them essential for adversarial-grade AI agent control|related|2026-04-19
+sourced_from:
+- inbox/archive/2026-03-15-cornelius-field-report-3-safety.md
 ---
 
 # Approval fatigue drives agent architecture toward structural safety because humans cannot meaningfully evaluate 100 permission requests per hour

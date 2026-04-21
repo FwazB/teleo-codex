@@ -11,6 +11,8 @@ supports:
 - formal verification becomes economically necessary as AI-generated code scales because testing cannot detect adversarial overfitting and a proof cannot be gamed
 reweave_edges:
 - formal verification becomes economically necessary as AI-generated code scales because testing cannot detect adversarial overfitting and a proof cannot be gamed|supports|2026-03-28
+sourced_from:
+- inbox/archive/ai-alignment/2026-02-24-catalini-simple-economics-agi.md
 ---
 
 # human verification bandwidth is the binding constraint on AGI economic impact not intelligence itself because the marginal cost of AI execution falls to zero while the capacity to validate audit and underwrite responsibility remains finite

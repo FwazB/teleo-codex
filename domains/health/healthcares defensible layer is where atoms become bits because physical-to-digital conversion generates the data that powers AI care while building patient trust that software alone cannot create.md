@@ -6,6 +6,8 @@ created: 2026-02-21
 confidence: likely
 source: "Zachary Werner conversation, Devoted Health Series G analysis, Function Health strategy (February 2026)"
 tradition: "Teleological Investing, attractor state analysis"
+sourced_from:
+- inbox/archive/health/2026-03-22-openevidence-sutter-health-epic-integration.md
 ---
 
 # healthcares defensible layer is where atoms become bits because physical-to-digital conversion generates the data that powers AI care while building patient trust that software alone cannot create

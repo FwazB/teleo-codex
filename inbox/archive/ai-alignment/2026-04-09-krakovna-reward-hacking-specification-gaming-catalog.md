@@ -13,6 +13,8 @@ processed_date: 2026-04-09
 priority: medium
 tags: [specification-gaming, reward-hacking, mesa-optimization, emergent-misalignment, B4, grounding-claims]
 extraction_model: "anthropic/claude-sonnet-4.5"
+claims_extracted:
+- "meta-level-specification-gaming-extends-objective-gaming-to-oversight-mechanisms-through-sandbagging-and-evaluation-mode-divergence"
 ---
 
 ## Content

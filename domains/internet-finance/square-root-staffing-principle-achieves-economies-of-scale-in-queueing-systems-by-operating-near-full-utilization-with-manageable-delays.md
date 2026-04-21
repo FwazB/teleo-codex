@@ -15,6 +15,8 @@ reweave_edges:
 - moderate-scale-queueing-systems-benefit-from-simple-threshold-policies-over-sophisticated-algorithms-because-square-root-staffing-captures-most-efficiency-gains|supports|2026-04-18
 - multi-server-queueing-systems-exhibit-economies-of-scale-because-safety-margin-grows-sublinearly-with-system-size|supports|2026-04-18
 - square-root-staffing-principle-provisions-servers-as-base-load-plus-beta-times-square-root-of-base-load-where-beta-is-quality-of-service-parameter|supports|2026-04-19
+sourced_from:
+- inbox/archive/internet-finance/2018-00-00-siam-economies-of-scale-halfin-whitt-regime.md
 ---
 
 # Square-root staffing principle achieves economies of scale in queueing systems by operating near full utilization with manageable delays

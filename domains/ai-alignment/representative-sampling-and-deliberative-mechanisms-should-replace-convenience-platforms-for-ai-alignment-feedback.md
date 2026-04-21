@@ -6,6 +6,8 @@ description: "AI alignment feedback should use citizens assemblies or representa
 confidence: likely
 source: "Conitzer et al. (2024), 'Social Choice Should Guide AI Alignment' (ICML 2024)"
 created: 2026-03-11
+sourced_from:
+- inbox/archive/ai-alignment/2024-04-00-conitzer-social-choice-guide-alignment.md
 ---
 
 # Representative sampling and deliberative mechanisms should replace convenience platforms for AI alignment feedback

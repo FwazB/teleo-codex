@@ -13,6 +13,8 @@ processed_date: 2026-04-12
 priority: medium
 tags: [community-owned-ip, a16z, governance, creative-governance, web3-ip, theory, cryptopunks, decentralized-media]
 extraction_model: "anthropic/claude-sonnet-4.5"
+claims_extracted:
+- "community-owned-ip-theory-preserves-concentrated-creative-execution-through-strategic-operational-separation"
 ---
 
 ## Content

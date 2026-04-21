@@ -5,6 +5,8 @@ description: "MDP research shows threshold policies are provably optimal for mos
 confidence: proven
 source: "Li et al., 'An Overview for Markov Decision Processes in Queues and Networks' (2019)"
 created: 2026-03-11
+sourced_from:
+- inbox/archive/internet-finance/2019-07-00-li-overview-mdp-queues-networks.md
 ---
 
 # Optimal queue policies have threshold structure making simple rules near-optimal

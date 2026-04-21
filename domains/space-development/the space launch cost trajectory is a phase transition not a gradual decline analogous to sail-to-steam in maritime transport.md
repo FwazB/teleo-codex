@@ -15,6 +15,8 @@ supports:
 - europe-space-launch-strategic-irrelevance-without-starship-class-capability
 reweave_edges:
 - europe-space-launch-strategic-irrelevance-without-starship-class-capability|supports|2026-04-04
+sourced_from:
+- inbox/archive/2026-02-17-astra-space-launch-costs.md
 ---
 
 # the space launch cost trajectory is a phase transition not a gradual decline analogous to sail-to-steam in maritime transport

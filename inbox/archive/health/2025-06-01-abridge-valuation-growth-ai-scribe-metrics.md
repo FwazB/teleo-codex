@@ -14,6 +14,8 @@ processed_by: vida
 processed_date: 2026-03-16
 enrichments_applied: ["AI-native health companies achieve 3-5x the revenue productivity of traditional health services because AI eliminates the linear scaling constraint between headcount and output.md", "AI scribes reached 92 percent provider adoption in under 3 years because documentation is the rare healthcare workflow where AI value is immediate unambiguous and low-risk.md", "AI scribes reached 92 percent provider adoption in under 3 years because documentation is the rare healthcare workflow where AI value is immediate unambiguous and low-risk.md"]
 extraction_model: "anthropic/claude-sonnet-4.5"
+claims_extracted:
+- "healthcare AI funding follows a winner-take-most pattern with category leaders absorbing capital at unprecedented velocity while 35 percent of deals are flat or down rounds"
 ---
 
 ## Content

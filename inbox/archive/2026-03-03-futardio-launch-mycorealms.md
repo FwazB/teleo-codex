@@ -12,6 +12,8 @@ event_type: launch
 derived_items:
   - "decisions/internet-finance/mycorealms-futardio-fundraise.md"
   - "entities/internet-finance/mycorealms.md"
+claims_extracted:
+- "myco-realms-demonstrates-futarchy-governed-physical-infrastructure-through-125k-mushroom-farm-raise-with-market-controlled-capex-deployment"
 ---
 
 ## Launch Details

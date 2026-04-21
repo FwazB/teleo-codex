@@ -7,6 +7,8 @@ source: "Kaiser Family Foundation, Medicare Advantage in 2025: Enrollment Update
 created: 2025-07-24
 related_claims:
   - medicare-advantage-crossed-majority-enrollment-in-2023-marking-structural-transformation-from-supplement-to-dominant-program
+sourced_from:
+- inbox/archive/health/2025-07-24-kff-medicare-advantage-2025-enrollment-update.md
 ---
 
 # Medicare Advantage spending gap grew 4.7x while enrollment doubled indicating scale worsens overpayment problem

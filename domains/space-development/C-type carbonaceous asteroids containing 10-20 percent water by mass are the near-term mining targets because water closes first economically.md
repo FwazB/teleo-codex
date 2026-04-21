@@ -10,6 +10,8 @@ secondary_domains:
 depends_on:
   - "asteroid mining economics split into three distinct business models with water-for-propellant viable near-term and metals-for-Earth-return decades away"
   - "water is the strategic keystone resource of the cislunar economy because it simultaneously serves as propellant life support radiation shielding and thermal management"
+sourced_from:
+- inbox/archive/2026-02-17-astra-space-asteroid-mining.md
 ---
 
 # C-type carbonaceous asteroids containing 10-20 percent water by mass are the near-term mining targets because water closes first economically

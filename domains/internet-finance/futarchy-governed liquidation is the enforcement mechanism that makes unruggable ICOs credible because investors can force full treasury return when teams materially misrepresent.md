@@ -18,6 +18,10 @@ reweave_edges:
 - "Ranger: Liquidate Ranger Finance|supports|2026-04-19"
 supports:
 - "Ranger: Liquidate Ranger Finance"
+sourced_from:
+- inbox/archive/internet-finance/2026-03-03-ranger-finance-liquidation-proposal.md
+- inbox/archive/internet-finance/2026-03-03-metadaoproject-ranger-liquidation-announcement.md
+- inbox/archive/internet-finance/2026-03-23-ranger-finance-metadao-liquidation-5m-usdc.md
 ---
 
 # Futarchy-governed liquidation is the enforcement mechanism that makes unruggable ICOs credible because investors can force full treasury return when teams materially misrepresent

@@ -25,6 +25,8 @@ reweave_edges:
 - Arms control governance requires stigmatization (necessary condition) plus either compliance demonstrability OR strategic utility reduction (substitutable enabling conditions)|supports|2026-04-17
 - definitional-ambiguity-in-autonomous-weapons-governance-is-strategic-interest-not-bureaucratic-failure-because-major-powers-preserve-programs-through-vague-thresholds|related|2026-04-18
 - Venue bypass procedural innovation enables middle-power-led norm formation by routing negotiations outside great-power-veto machinery, as demonstrated by Axworthy's Ottawa Process|supports|2026-04-20
+sourced_from:
+- inbox/archive/grand-strategy/2026-03-31-leo-ai-weapons-strategic-utility-differentiation-governance-pathway.md
 ---
 
 # AI weapons governance tractability stratifies by strategic utility — high-utility targeting AI faces firm legislative ceiling while medium-utility loitering munitions and autonomous naval mines follow Ottawa Treaty path where stigmatization plus low strategic exclusivity enables binding instruments outside CCW

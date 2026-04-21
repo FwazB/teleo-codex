@@ -13,6 +13,8 @@ supports:
 - metadao-treasury-exhaustion-forces-token-architecture-migration-because-fixed-supply-prevents-future-governance-flexibility
 reweave_edges:
 - metadao-treasury-exhaustion-forces-token-architecture-migration-because-fixed-supply-prevents-future-governance-flexibility|supports|2026-04-19
+sourced_from:
+- inbox/archive/internet-finance/2025-08-07-futardio-proposal-migrate-meta-token.md
 ---
 
 # Futarchy DAOs require mintable governance tokens because fixed-supply treasuries exhaust without issuance authority forcing disruptive token architecture migrations

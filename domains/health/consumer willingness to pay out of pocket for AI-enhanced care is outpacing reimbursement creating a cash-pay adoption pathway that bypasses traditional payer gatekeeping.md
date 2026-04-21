@@ -10,6 +10,8 @@ related:
 - CMS is creating AI-specific reimbursement codes which will formalize a two-speed adoption system where proven AI applications get payment parity while experimental ones remain in cash-pay limbo
 reweave_edges:
 - CMS is creating AI-specific reimbursement codes which will formalize a two-speed adoption system where proven AI applications get payment parity while experimental ones remain in cash-pay limbo|related|2026-03-28
+sourced_from:
+- inbox/archive/health/2026-01-01-bvp-state-of-health-ai-2026.md
 ---
 
 # consumer willingness to pay out of pocket for AI-enhanced care is outpacing reimbursement creating a cash-pay adoption pathway that bypasses traditional payer gatekeeping

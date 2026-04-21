@@ -9,6 +9,8 @@ supports:
 - taylor-swift
 reweave_edges:
 - taylor-swift|supports|2026-04-04
+sourced_from:
+- inbox/archive/entertainment/2025-05-01-ainvest-taylor-swift-catalog-buyback-ip-ownership.md
 ---
 
 # Direct-to-theater distribution bypasses studio intermediaries when creators control sufficient audience scale

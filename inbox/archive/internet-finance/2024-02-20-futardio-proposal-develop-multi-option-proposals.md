@@ -14,6 +14,8 @@ processed_date: 2026-03-11
 enrichments_applied: ["futarchy-implementations-must-simplify-theoretical-mechanisms-for-production-adoption-because-original-designs-include-impractical-elements-that-academics-tolerate-but-users-reject.md", "futarchy-adoption-faces-friction-from-token-price-psychology-proposal-complexity-and-liquidity-requirements.md", "MetaDAOs-Autocrat-program-implements-futarchy-through-conditional-token-markets-where-proposals-create-parallel-pass-and-fail-universes-settled-by-time-weighted-average-price-over-a-three-day-window.md"]
 extraction_model: "anthropic/claude-sonnet-4.5"
 extraction_notes: "Failed proposal for multi-modal futarchy functionality. Primary extraction value is in enriching existing mechanism claims about futarchy implementation complexity and architectural evolution. Created decision_market entity and person entity for agrippa (significant contributor to Solana governance infrastructure). No novel claims warranted - the proposal articulates known challenges (complexity, liquidity) rather than introducing new theoretical insights."
+claims_extracted:
+- "shared-liquidity-amms-could-solve-futarchy-capital-inefficiency-by-routing-base-pair-deposits-into-all-derived-conditional-token-markets"
 ---
 
 ## Proposal Details

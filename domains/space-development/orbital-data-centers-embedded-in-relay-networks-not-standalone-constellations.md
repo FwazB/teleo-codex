@@ -19,6 +19,8 @@ reweave_edges:
 - kepler-communications|supports|2026-04-17
 - Orbital edge compute for space-to-space relay reached operational deployment (TRL 9) in January 2026 with SDA-compatible nodes, validating inference-class processing as the first commercially viable orbital compute use case|supports|2026-04-17
 - Planet Labs' partnership with Google on Project Suncatcher as an ODC manufacturing and operations partner demonstrates that LEO satellite operational expertise transfers from Earth observation to orbital compute with minimal architectural change|related|2026-04-17
+sourced_from:
+- inbox/archive/space-development/2026-01-11-axiom-kepler-first-odc-nodes-leo.md
 ---
 
 # Orbital data centers are emerging as embedded compute nodes in satellite relay networks rather than standalone constellations because processing at the relay node reduces downlink requirements

@@ -5,6 +5,8 @@ description: "MECW study tested 11 frontier models and all fell >99% short of ad
 confidence: experimental
 source: "MECW study (cited in Cornelius FR4, March 2026); Augment Code 556:1 ratio analysis; Chroma context cliff study; corroborated by ETH Zurich AGENTbench"
 created: 2026-03-30
+sourced_from:
+- inbox/archive/2026-03-13-cornelius-field-report-1-harness.md
 ---
 
 # Effective context window capacity falls more than 99 percent short of advertised maximum across all tested models because complex reasoning degrades catastrophically with scale

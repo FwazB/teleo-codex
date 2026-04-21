@@ -13,6 +13,8 @@ intake_tier: directed
 rationale: "can you please send me the full text of the metaDAO benevolent dictator proposal?"
 proposed_by: "@m3taversal"
 tags: [telegram, ownership-community]
+claims_extracted:
+- "permissioned-launch-curation-creates-implicit-endorsement-liability-for-futarchy-platforms"
 ---
 
 ## Conversation

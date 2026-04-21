@@ -10,6 +10,58 @@ depends_on:
 challenged_by:
   - "Shared liquidity between conditional token pairs could introduce cross-pool price manipulation vectors not present in isolated AMMs"
   - "Redemption mechanics may be incompatible with shared liquidity — winning conditional tokens must redeem 1:1 against underlying, which requires ring-fenced reserves"
+sourced_from:
+- inbox/archive/internet-finance/2025-02-10-futardio-proposal-should-metadao-hire-robin-hanson-as-an-advisor.md
+- inbox/archive/2026-01-12-futardio-proposal-rngr-2m-buyback.md
+- inbox/archive/internet-finance/2026-03-04-futardio-launch-proph3t.md
+- inbox/archive/internet-finance/2024-11-21-futardio-proposal-should-metadao-create-futardio.md
+- inbox/archive/2023-11-18-futardio-proposal-develop-a-lst-vote-market.md
+- inbox/archive/internet-finance/2026-03-05-futardio-launch-git3.md
+- inbox/archive/internet-finance/2025-02-10-futardio-proposal-addy-dao-proposal.md
+- inbox/archive/2024-10-10-futardio-proposal-treasury-proposal-deans-list-proposal.md
+- inbox/archive/2025-02-10-futardio-proposal-should-metadao-hire-robin-hanson-as-an-advisor.md
+- inbox/archive/2026-03-11-futardio-launch-git3.md
+- inbox/archive/2026-01-16-futardio-proposal-zkfg-200k-buyback.md
+- inbox/archive/2025-12-23-futardio-proposal-liquidity-adjustment-proposal.md
+- inbox/archive/2024-01-24-futardio-proposal-develop-amm-program-for-futarchy.md
+- inbox/archive/internet-finance/2023-11-18-futardio-proposal-develop-a-lst-vote-market.md
+- inbox/archive/internet-finance/2024-05-27-futardio-proposal-proposal-1.md
+- inbox/archive/2026-03-05-futardio-launch-git3.md
+- inbox/archive/2024-08-14-futardio-proposal-develop-memecoin-launchpad.md
+- inbox/archive/2024-03-03-futardio-proposal-burn-993-of-meta-in-treasury.md
+- inbox/archive/2026-03-04-futardio-launch-proph3t.md
+- inbox/archive/internet-finance/2026-03-11-futardio-launch-git3.md
+- inbox/archive/2024-05-27-futardio-proposal-proposal-1.md
+- inbox/archive/2024-02-20-futardio-proposal-develop-multi-option-proposals.md
+- inbox/archive/internet-finance/2024-02-20-futardio-proposal-develop-multi-option-proposals.md
+- inbox/archive/2024-06-26-futardio-proposal-approve-metadao-fundraise-2.md
+- inbox/archive/2025-10-15-futardio-proposal-lets-get-futarded.md
+- inbox/archive/internet-finance/2024-01-24-futardio-proposal-develop-amm-program-for-futarchy.md
+- inbox/archive/internet-finance/2024-08-14-futardio-proposal-develop-memecoin-launchpad.md
+- inbox/archive/2026-03-03-futardio-launch-futardio-cult.md
+- inbox/archive/internet-finance/2023-12-16-futardio-proposal-develop-a-saber-vote-market.md
+- inbox/archive/2024-11-13-futardio-proposal-cut-emissions-by-50.md
+- inbox/archive/internet-finance/2024-03-03-futardio-proposal-burn-993-of-meta-in-treasury.md
+- inbox/archive/2026-03-05-futardio-launch-seyf.md
+- inbox/archive/2024-10-30-futardio-proposal-swap-150000-into-isc.md
+- inbox/archive/internet-finance/2024-07-04-futardio-proposal-proposal-3.md
+- inbox/archive/internet-finance/2026-01-01-futardio-launch-git3.md
+- inbox/archive/2023-12-16-futardio-proposal-develop-a-saber-vote-market.md
+- inbox/archive/internet-finance/2024-06-26-futardio-proposal-approve-metadao-fundraise-2.md
+- inbox/archive/2024-03-13-futardio-proposal-develop-futarchy-as-a-service-faas.md
+- inbox/archive/2026-02-07-futardio-proposal-zkfg-restructuring-proposal.md
+- inbox/archive/internet-finance/2025-03-05-futardio-proposal-proposal-1.md
+- inbox/archive/internet-finance/2026-03-05-futardio-launch-seyf.md
+- inbox/archive/internet-finance/2025-10-15-futardio-proposal-lets-get-futarded.md
+- inbox/archive/2024-11-21-futardio-proposal-should-metadao-create-futardio.md
+- inbox/archive/internet-finance/2024-03-13-futardio-proposal-develop-futarchy-as-a-service-faas.md
+- inbox/archive/2026-03-03-futardio-launch-the-meme-is-real.md
+- inbox/archive/internet-finance/2024-10-30-futardio-proposal-swap-150000-into-isc.md
+- inbox/archive/internet-finance/2026-02-25-futardio-launch-rock-game.md
+- inbox/archive/2026-03-04-futardio-proposal-futardio-001-omnibus-proposal.md
+- inbox/archive/internet-finance/2024-10-10-futardio-proposal-treasury-proposal-deans-list-proposal.md
+- inbox/archive/internet-finance/2025-03-05-futardio-proposal-proposal-3.md
+- inbox/archive/internet-finance/2026-03-03-futardio-launch-the-meme-is-real.md
 ---
 
 # Shared-liquidity AMMs could solve futarchy capital inefficiency by routing base-pair deposits into all derived conditional token markets without requiring separate capital for each pass and fail pool

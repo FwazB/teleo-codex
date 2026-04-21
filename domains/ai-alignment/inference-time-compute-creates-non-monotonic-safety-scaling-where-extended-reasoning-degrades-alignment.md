@@ -14,6 +14,8 @@ related:
 - Inference-time safety monitoring can recover alignment without retraining because safety decisions crystallize in the first 1-3 reasoning steps creating an exploitable intervention window
 reweave_edges:
 - Inference-time safety monitoring can recover alignment without retraining because safety decisions crystallize in the first 1-3 reasoning steps creating an exploitable intervention window|related|2026-04-09
+sourced_from:
+- inbox/archive/ai-alignment/2026-04-06-spar-spring-2026-projects-overview.md
 ---
 
 # Inference-time compute creates non-monotonic safety scaling where extended chain-of-thought reasoning initially improves then degrades alignment as models reason around safety constraints

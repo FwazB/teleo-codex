@@ -8,6 +8,8 @@ created: 2026-03-09
 related:
 - ai-agents-shift-research-bottleneck-from-execution-to-ideation-because-agents-implement-well-scoped-ideas-but-fail-at-creative-experiment-design
 - ai-tools-reduced-experienced-developer-productivity-in-rct-conditions-despite-predicted-speedup-suggesting-capability-deployment-does-not-translate-to-autonomy
+sourced_from:
+- inbox/archive/ai-alignment/2026-03-09-karpathy-x-archive.md
 ---
 
 # Deep technical expertise is a greater force multiplier when combined with AI agents because skilled practitioners delegate more effectively than novices

@@ -13,6 +13,10 @@ processed_date: 2026-04-14
 priority: high
 tags: [orbital-data-centers, feasibility, debris, orbital-capacity, launch-cost, thermal-management, MIT]
 extraction_model: "anthropic/claude-sonnet-4.5"
+claims_extracted:
+- "commercial-station-development-timelines-miss-iss-2030-retirement-deadline-as-of-march-2026"
+- "leo-orbital-shell-capacity-ceiling-240000-satellites-physics-constraint"
+- "commercial space stations are the next infrastructure bet as ISS retirement creates a void that 4 companies are racing to fill by 2030"
 ---
 
 ## Content

@@ -13,6 +13,8 @@ intake_tier: directed
 rationale: "hey  you should now have Solomon Labs proposal 2 in your knowledge base. I've reviewed the proposal. this is the wallet that has the Solomon $1m Solo buyback balance  as of right now this is the USDC "
 proposed_by: "@m3taversal"
 tags: [telegram, ownership-community]
+claims_extracted:
+- "permissioned-launch-curation-creates-implicit-endorsement-liability-for-futarchy-platforms"
 ---
 
 ## Conversation

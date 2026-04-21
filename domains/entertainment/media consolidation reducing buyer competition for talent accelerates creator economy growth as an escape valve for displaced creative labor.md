@@ -16,6 +16,8 @@ supports:
 - studio-consolidation-shrinks-the-cultural-collective-brain-while-creator-economy-expansion-grows-it-predicting-accelerating-innovation-asymmetry
 reweave_edges:
 - studio-consolidation-shrinks-the-cultural-collective-brain-while-creator-economy-expansion-grows-it-predicting-accelerating-innovation-asymmetry|supports|2026-04-04
+sourced_from:
+- inbox/archive/2026-04-01-clay-paramount-skydance-wbd-merger-research.md
 ---
 
 # Media consolidation reducing buyer competition for talent accelerates creator economy growth as an escape valve for displaced creative labor

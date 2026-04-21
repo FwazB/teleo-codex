@@ -36,6 +36,8 @@ reweave_edges:
 - Orbital data centers and space-based solar power share identical infrastructure requirements in sun-synchronous orbit creating a dual-use architecture where near-term compute revenue cross-subsidizes long-term energy transmission development|supports|2026-04-11
 related:
 - Radiative cooling in space is a cost advantage over terrestrial data centers, not merely a constraint to overcome, with claimed cooling costs of $0.002-0.005/kWh versus terrestrial active cooling
+sourced_from:
+- inbox/archive/2026-02-17-astra-space-data-centers-research.md
 ---
 
 # Orbital data centers are the most speculative near-term space application but the convergence of AI compute demand and falling launch costs attracts serious players

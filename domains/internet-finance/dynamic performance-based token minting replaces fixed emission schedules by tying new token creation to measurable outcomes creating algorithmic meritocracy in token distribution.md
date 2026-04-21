@@ -8,6 +8,8 @@ created: 2026-03-05
 depends_on:
   - "[[token economics replacing management fees and carried interest creates natural meritocracy in investment governance]]"
   - "[[MetaDAOs Autocrat program implements futarchy through conditional token markets where proposals create parallel pass and fail universes settled by time-weighted average price over a three-day window]]"
+sourced_from:
+- inbox/archive/internet-finance/2026-02-17-metaproph3t-learning-fast.md
 ---
 
 # Dynamic performance-based token minting replaces fixed emission schedules by tying new token creation to measurable outcomes creating algorithmic meritocracy in token distribution

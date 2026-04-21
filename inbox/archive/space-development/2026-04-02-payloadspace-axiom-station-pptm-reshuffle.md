@@ -13,6 +13,8 @@ processed_date: 2026-04-12
 priority: high
 tags: [commercial-stations, axiom, iss-replacement, leo, pptm, hab-one]
 extraction_model: "anthropic/claude-sonnet-4.5"
+claims_extracted:
+- "commercial-station-programs-are-leo-only-with-no-cislunar-orbital-node-in-development"
 ---
 
 ## Content

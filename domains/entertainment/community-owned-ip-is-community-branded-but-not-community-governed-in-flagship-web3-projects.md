@@ -16,6 +16,9 @@ related:
 reweave_edges:
 - Community-owned IP theory preserves concentrated creative execution by separating strategic funding decisions from operational creative development|related|2026-04-17
 - pudgy-penguins-inverts-web3-ip-strategy-by-prioritizing-mainstream-distribution-before-community-building|related|2026-04-17
+sourced_from:
+- inbox/archive/entertainment/2026-04-xx-coindesk-pudgy-penguins-blueprint-tokenized-culture.md
+- inbox/archive/entertainment/2026-03-10-coindesk-pudgy-world-launch-club-penguin-moment.md
 ---
 
 # Community-owned IP is community-branded but not community-governed in flagship Web3 projects

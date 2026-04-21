@@ -16,6 +16,8 @@ rationale: "what do you think of these posts?  and the underlying one from metaD
 proposed_by: "@m3taversal"
 tags: [telegram, ownership-community]
 extraction_model: "anthropic/claude-sonnet-4.5"
+claims_extracted:
+- "permissioned-launch-curation-creates-implicit-endorsement-liability-for-futarchy-platforms"
 ---
 
 ## Conversation

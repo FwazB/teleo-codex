@@ -10,6 +10,9 @@ format: governance-outcome
 status: processed
 priority: high
 tags: [metadao, futarchy, liquidation, ranger-finance, trustless-joint-ownership, governance]
+claims_extracted:
+- "futarchy-governed liquidation is the enforcement mechanism that makes unruggable ICOs credible because investors can force full treasury return when teams materially misrepresent"
+- "formal-coordination-mechanisms-require-narrative-objective-function-specification"
 ---
 
 ## Content

@@ -5,6 +5,8 @@ description: "Chat interactions close the perception-action loop for knowledge a
 confidence: experimental
 source: "Cory Abdalla insight 2026-03-10; active inference perception-action loop (Friston 2010); musing by Theseus 2026-03-10"
 created: 2026-03-10
+sourced_from:
+- inbox/archive/ai-alignment/2026-03-10-cory-abdalla-chat-as-sensor-insight.md
 ---
 
 # user questions are an irreplaceable free energy signal for knowledge agents because they reveal functional uncertainty that model introspection cannot detect

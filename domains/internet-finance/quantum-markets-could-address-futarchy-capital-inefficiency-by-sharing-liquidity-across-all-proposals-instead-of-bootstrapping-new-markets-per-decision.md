@@ -18,6 +18,8 @@ supports:
 - umia-brings-futarchy-governance-to-ethereum-creating-the-first-direct-cross-chain-competitor-to-metadaos-solana-implementation
 reweave_edges:
 - umia-brings-futarchy-governance-to-ethereum-creating-the-first-direct-cross-chain-competitor-to-metadaos-solana-implementation|supports|2026-04-20
+sourced_from:
+- inbox/archive/internet-finance/2026-03-16-umia-finance-quantum-organisations.md
 ---
 
 # Quantum markets could address futarchy capital inefficiency by sharing liquidity across all proposals instead of bootstrapping new markets per decision

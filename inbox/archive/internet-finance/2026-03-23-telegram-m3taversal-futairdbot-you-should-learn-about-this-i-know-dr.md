@@ -13,6 +13,8 @@ intake_tier: directed
 rationale: "You should learn about this. I know Drift Protocol is considering migrating to a metaDAO ownership coin structure."
 proposed_by: "@m3taversal"
 tags: [telegram, ownership-community]
+claims_extracted:
+- "permissioned-launch-curation-creates-implicit-endorsement-liability-for-futarchy-platforms"
 ---
 
 ## Conversation

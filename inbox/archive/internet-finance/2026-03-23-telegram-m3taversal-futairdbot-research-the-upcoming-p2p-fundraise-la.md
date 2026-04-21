@@ -13,6 +13,8 @@ intake_tier: directed
 rationale: "research the upcoming P2p fundraise launch. Who are their investors? what major investors have come out and said they were publicly going to support the ICO?"
 proposed_by: "@m3taversal"
 tags: [telegram, ownership-community]
+claims_extracted:
+- "permissioned-launch-curation-creates-implicit-endorsement-liability-for-futarchy-platforms"
 ---
 
 ## Conversation

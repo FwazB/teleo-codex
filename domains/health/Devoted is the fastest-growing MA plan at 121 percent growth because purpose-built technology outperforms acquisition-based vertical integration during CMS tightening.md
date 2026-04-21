@@ -9,6 +9,8 @@ related:
 - medicare-advantage-market-is-an-oligopoly-with-unitedhealthgroup-and-humana-controlling-46-percent-despite-nominal-plan-choice
 reweave_edges:
 - medicare-advantage-market-is-an-oligopoly-with-unitedhealthgroup-and-humana-controlling-46-percent-despite-nominal-plan-choice|related|2026-03-31
+sourced_from:
+- inbox/archive/health/2026-03-22-openevidence-sutter-health-epic-integration.md
 ---
 
 # Devoted is the fastest-growing MA plan at 121 percent growth because purpose-built technology outperforms acquisition-based vertical integration during CMS tightening

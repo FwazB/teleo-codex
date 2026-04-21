@@ -9,6 +9,8 @@ related_claims:
   - orbital-servicing-crossed-gate-2b-with-government-anchor-contracts-converting-speculative-market-to-operational-industry
 depends_on:
   - "launch cost reduction is the keystone variable that unlocks every downstream space industry at specific price thresholds"
+sourced_from:
+- inbox/archive/2026-02-17-astra-space-launch-costs.md
 ---
 
 # Space tugs decouple the launch problem from the orbit problem turning orbital transfer into a service market projected at 1-8B by 2026

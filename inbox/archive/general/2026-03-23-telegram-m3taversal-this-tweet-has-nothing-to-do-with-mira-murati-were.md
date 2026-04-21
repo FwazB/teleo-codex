@@ -13,6 +13,8 @@ intake_tier: directed
 rationale: "this tweet has nothing to do with Mira Murati were you able to pull the X article?"
 proposed_by: "@m3taversal"
 tags: [telegram, ownership-community]
+claims_extracted:
+- "permissioned-launch-curation-creates-implicit-endorsement-liability-for-futarchy-platforms"
 ---
 
 ## Conversation

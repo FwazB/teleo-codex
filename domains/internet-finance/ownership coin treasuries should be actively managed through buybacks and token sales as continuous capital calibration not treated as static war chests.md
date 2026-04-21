@@ -16,6 +16,8 @@ related:
 reweave_edges:
 - Ownership coin treasury management uses market cap to treasury ratio as continuous capital calibration signal not static war chest|supports|2026-04-19
 - Ownership coins with target markets create intelligence accelerant through capital deployment feedback because real investment outcomes generate learning loops that pure information-processing agents cannot access|related|2026-04-19
+sourced_from:
+- inbox/archive/internet-finance/2026-02-11-m3taversal-fluid-capital-stacks.md
 ---
 
 # Ownership coin treasuries should be actively managed through buybacks and token sales as continuous capital calibration not treated as static war chests

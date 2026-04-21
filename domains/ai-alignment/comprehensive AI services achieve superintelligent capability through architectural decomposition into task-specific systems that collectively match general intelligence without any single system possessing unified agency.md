@@ -17,6 +17,8 @@ related:
   - "multipolar failure from competing aligned AI systems may pose greater existential risk than any single misaligned superintelligence"
 challenged_by:
   - "sufficiently complex orchestrations of task-specific AI services may exhibit emergent unified agency recreating the alignment problem at the system level"
+sourced_from:
+- inbox/archive/bostrom-russell-drexler-alignment-foundations.md
 ---
 
 # Comprehensive AI services achieve superintelligent capability through architectural decomposition into task-specific systems that collectively match general intelligence without any single system possessing unified agency

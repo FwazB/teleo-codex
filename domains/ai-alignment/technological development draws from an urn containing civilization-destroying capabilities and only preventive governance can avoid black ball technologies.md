@@ -11,6 +11,8 @@ related:
   - "voluntary safety pledges cannot survive competitive pressure because unilateral commitments are structurally punished when competitors advance without equivalent constraints"
   - "the first mover to superintelligence likely gains decisive strategic advantage because the gap between leader and followers accelerates during takeoff"
   - "multipolar failure from competing aligned AI systems may pose greater existential risk than any single misaligned superintelligence"
+sourced_from:
+- inbox/archive/bostrom-russell-drexler-alignment-foundations.md
 ---
 
 # Technological development draws from an urn containing civilization-destroying capabilities and only preventive governance can avoid black ball technologies

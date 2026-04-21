@@ -11,6 +11,8 @@ related:
 - Algorithmic discovery breakdown shifts creator leverage from scale to community trust because reach becomes unpredictable while direct relationships remain stable
 reweave_edges:
 - Algorithmic discovery breakdown shifts creator leverage from scale to community trust because reach becomes unpredictable while direct relationships remain stable|related|2026-04-17
+sourced_from:
+- inbox/archive/entertainment/2025-12-16-exchangewire-creator-economy-2026-culture-community.md
 ---
 
 # unnatural brand-creator narratives damage audience trust because they signal commercial capture rather than genuine creative collaboration

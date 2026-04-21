@@ -13,6 +13,8 @@ secondary_domains:
   - teleological-economics
 related_claims:
   - space-sector-commercialization-requires-independent-supply-and-demand-thresholds
+sourced_from:
+- inbox/archive/2026-02-17-astra-spacex-research.md
 ---
 
 # Starship achieving routine operations at sub-100 dollars per kg is the single largest enabling condition for the entire space industrial economy

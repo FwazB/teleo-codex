@@ -13,6 +13,8 @@ processed_date: 2026-04-13
 priority: high
 tags: [uspstf, glp1, policy, obesity, aca-coverage, pharmacotherapy, access-infrastructure]
 extraction_model: "anthropic/claude-sonnet-4.5"
+claims_extracted:
+- "uspstf-glp1-policy-gap-leaves-aca-mandatory-coverage-dormant"
 ---
 
 ## Content

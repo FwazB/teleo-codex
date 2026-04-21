@@ -13,6 +13,9 @@ processed_date: 2026-04-04
 priority: high
 tags: [obbba, medicaid-cuts, coverage-loss, vbc-infrastructure, work-requirements, provider-tax]
 extraction_model: "anthropic/claude-sonnet-4.5"
+claims_extracted:
+- "vbc-requires-enrollment-stability-as-structural-precondition-because-prevention-roi-depends-on-multi-year-attribution"
+- "provider-tax-freeze-blocks-state-chw-expansion-by-eliminating-the-funding-mechanism-not-the-program"
 ---
 
 ## Content

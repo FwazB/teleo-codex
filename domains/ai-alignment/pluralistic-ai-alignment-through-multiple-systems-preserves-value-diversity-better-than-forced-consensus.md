@@ -6,6 +6,8 @@ description: "Creating multiple AI systems reflecting genuinely incompatible val
 confidence: experimental
 source: "Conitzer et al. (2024), 'Social Choice Should Guide AI Alignment' (ICML 2024)"
 created: 2026-03-11
+sourced_from:
+- inbox/archive/ai-alignment/2024-04-00-conitzer-social-choice-guide-alignment.md
 ---
 
 # Pluralistic AI alignment through multiple systems preserves value diversity better than forced consensus

@@ -13,6 +13,8 @@ processed_by: rio
 processed_date: 2026-03-15
 enrichments_applied: ["memecoin-governance-is-ideal-futarchy-use-case-because-single-objective-function-eliminates-long-term-tradeoff-ambiguity.md"]
 extraction_model: "anthropic/claude-sonnet-4.5"
+claims_extracted:
+- "shared-liquidity-amms-could-solve-futarchy-capital-inefficiency-by-routing-base-pair-deposits-into-all-derived-conditional-token-markets"
 ---
 
 ## Proposal Details

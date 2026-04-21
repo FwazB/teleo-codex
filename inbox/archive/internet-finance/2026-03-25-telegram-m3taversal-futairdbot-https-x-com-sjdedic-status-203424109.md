@@ -13,6 +13,8 @@ intake_tier: directed
 rationale: "you should always say if you are unable to get full text fyi so that users can follow-up"
 proposed_by: "@m3taversal"
 tags: [telegram, ownership-community]
+claims_extracted:
+- "permissioned-launch-curation-creates-implicit-endorsement-liability-for-futarchy-platforms"
 ---
 
 ## Conversation

@@ -5,6 +5,8 @@ description: "Different thresholds for adding versus removing resources prevent 
 confidence: proven
 source: "Tournaire et al., 'Optimal Control Policies for Resource Allocation in the Cloud' (2021); established operations research principle"
 created: 2026-03-11
+sourced_from:
+- inbox/archive/internet-finance/2021-04-00-tournaire-optimal-control-cloud-resource-allocation-mdp.md
 ---
 
 # Hysteresis in autoscaling prevents oscillation by using asymmetric thresholds for scale-up and scale-down

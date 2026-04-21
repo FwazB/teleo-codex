@@ -10,6 +10,8 @@ related_claims:
   - lunar-isru-trl-gap-creates-decade-long-vulnerability-in-surface-first-architecture
   - nasa-project-ignition-south-pole-location-is-isru-first-architectural-commitment
 challenged_by: "The five-layer architecture assumes coordinated investment across layers that may not materialize -- chain-link failure risk means any single missing layer (especially power or propellant) can strand the others indefinitely. Also, Starship-era launch costs may undercut some ISRU economics (see [[falling launch costs paradoxically both enable and threaten in-space resource utilization by making infrastructure affordable while competing with the end product]])"
+sourced_from:
+- inbox/archive/2026-02-17-astra-space-economy-market.md
 ---
 
 # the 30-year space economy attractor state is a cislunar industrial system with propellant networks lunar ISRU orbital manufacturing and partial life support closure

@@ -11,6 +11,8 @@ related:
 reweave_edges:
 - China is the only credible peer competitor in space with comprehensive capabilities and state-directed acceleration closing the reusability gap in 5-8 years|related|2026-04-04
 - europe-space-launch-strategic-irrelevance-without-starship-class-capability|related|2026-04-04
+sourced_from:
+- inbox/archive/2026-02-17-astra-space-launch-costs.md
 ---
 
 # reusability without rapid turnaround and minimal refurbishment does not reduce launch costs as the Space Shuttle proved over 30 years

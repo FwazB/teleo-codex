@@ -16,6 +16,8 @@ rationale: "You should be able to access this X article. Let me know your thoguh
 proposed_by: "@m3taversal"
 tags: [telegram, ownership-community]
 extraction_model: "anthropic/claude-sonnet-4.5"
+claims_extracted:
+- "permissioned-launch-curation-creates-implicit-endorsement-liability-for-futarchy-platforms"
 ---
 
 ## Conversation

@@ -11,6 +11,9 @@ tags: [futardio, metadao, futarchy, solana]
 event_type: launch
 derived_items:
   - "decisions/internet-finance/tridash-futardio-fundraise.md"
+claims_extracted:
+- "house-mode-betting-against-protocol-enables-prediction-markets-to-function-with-uneven-liquidity-by-having-the-platform-take-counterparty-risk"
+- "tridash-implements-60-second-prediction-markets-as-multiplayer-game-mechanics-compressing-resolution-time-from-days-to-seconds"
 ---
 
 ## Launch Details

@@ -16,6 +16,9 @@ reweave_edges:
 related:
 - C2PA content credentials face an infrastructure-behavior gap where platform adoption grows but user engagement with provenance signals remains near zero
 - Three major platform institutions converged on human-creativity-as-quality-floor commitments within 60 days (Jan-Feb 2026), establishing institutional consensus that AI-only content is commercially unviable
+sourced_from:
+- inbox/archive/general/shapiro-ai-use-cases-hollywood.md
+- inbox/archive/general/shapiro-how-far-will-ai-video-go.md
 ---
 
 # GenAI adoption in entertainment will be gated by consumer acceptance not technology capability

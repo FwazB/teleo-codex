@@ -11,6 +11,8 @@ scope: structural
 sourcer: BettorsInsider
 supports: ["prediction-market-scotus-cert-likely-by-early-2027-because-three-circuit-litigation-pattern-creates-formal-split-by-summer-2026-and-34-state-amicus-participation-signals-federalism-stakes-justify-review"]
 related: ["cftc-licensed-dcm-preemption-protects-centralized-prediction-markets-but-not-decentralized-governance-markets", "futarchy-governance-markets-risk-regulatory-capture-by-anti-gambling-frameworks-because-the-event-betting-and-organizational-governance-use-cases-are-conflated-in-current-policy-discourse"]
+sourced_from:
+- inbox/archive/internet-finance/2026-04-17-bettorsinsider-cftc-selig-testimony.md
 ---
 
 # CFTC's refusal to address whether sports contracts qualify as gaming contracts under Rule 40.11 during congressional testimony signals the rule creates a structural contradiction in DCM authorization that cannot be resolved without ANPRM rulemaking

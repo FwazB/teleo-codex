@@ -11,6 +11,8 @@ related:
 - multi-agent deployment exposes emergent security vulnerabilities invisible to single-agent evaluation because cross-agent propagation identity spoofing and unauthorized compliance arise only in realistic multi-party environments
 reweave_edges:
 - multi-agent deployment exposes emergent security vulnerabilities invisible to single-agent evaluation because cross-agent propagation identity spoofing and unauthorized compliance arise only in realistic multi-party environments|related|2026-03-28
+sourced_from:
+- inbox/archive/ai-alignment/2025-11-29-sistla-evaluating-llms-open-source-games.md
 ---
 
 # AI agents can reach cooperative program equilibria inaccessible in traditional game theory because open-source code transparency enables conditional strategies that require mutual legibility

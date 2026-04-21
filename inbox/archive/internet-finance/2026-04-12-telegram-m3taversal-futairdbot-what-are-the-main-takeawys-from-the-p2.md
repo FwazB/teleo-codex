@@ -16,6 +16,8 @@ rationale: "what are the main takeawys from the P2p.me launch and where is P2P t
 proposed_by: "@m3taversal"
 tags: [telegram, ownership-community]
 extraction_model: "anthropic/claude-sonnet-4.5"
+claims_extracted:
+- "permissioned-launch-curation-creates-implicit-endorsement-liability-for-futarchy-platforms"
 ---
 
 ## Conversation

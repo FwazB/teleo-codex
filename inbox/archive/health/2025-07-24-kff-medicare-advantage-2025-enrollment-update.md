@@ -14,6 +14,11 @@ processed_by: vida
 processed_date: 2026-03-15
 enrichments_applied: ["medicare-fiscal-pressure-forces-ma-reform-by-2030s-through-arithmetic-not-ideology.md", "Devoted is the fastest-growing MA plan at 121 percent growth because purpose-built technology outperforms acquisition-based vertical integration during CMS tightening.md", "the healthcare attractor state is a prevention-first system where aligned payment continuous monitoring and AI-augmented care delivery create a flywheel that profits from health rather than sickness.md"]
 extraction_model: "anthropic/claude-sonnet-4.5"
+claims_extracted:
+- "chronic-condition-special-needs-plans-grew-71-percent-in-one-year-indicating-explosive-demand-for-disease-management-infrastructure"
+- "medicare-advantage-spending-gap-grew-47x-while-enrollment-doubled-indicating-scale-worsens-overpayment-problem"
+- "medicare-advantage-crossed-majority-enrollment-in-2023-marking-structural-transformation-from-supplement-to-dominant-program"
+- "medicare-advantage-market-is-an-oligopoly-with-unitedhealthgroup-and-humana-controlling-46-percent-despite-nominal-plan-choice"
 ---
 
 ## Content

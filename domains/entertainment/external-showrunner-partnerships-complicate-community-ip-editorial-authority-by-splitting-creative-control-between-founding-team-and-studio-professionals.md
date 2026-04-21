@@ -16,6 +16,9 @@ related:
 reweave_edges:
 - Community-owned IP theory preserves concentrated creative execution by separating strategic funding decisions from operational creative development|related|2026-04-17
 - nonlinear-narrative-structures-may-be-the-natural-form-for-community-governed-ip-because-distributed-authorship-favors-worldbuilding-over-linear-plot|related|2026-04-17
+sourced_from:
+- inbox/archive/general/claynosaurz-popkins-mint.md
+- inbox/archive/entertainment/2025-06-02-kidscreen-mediawan-claynosaurz-animated-series.md
 ---
 
 # External showrunner partnerships complicate community IP editorial authority by splitting creative control between founding team and studio professionals

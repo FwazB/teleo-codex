@@ -5,6 +5,8 @@ description: "Small state spaces enable exact value iteration while large spaces
 confidence: likely
 source: "Li et al., 'An Overview for Markov Decision Processes in Queues and Networks' (2019)"
 created: 2026-03-11
+sourced_from:
+- inbox/archive/internet-finance/2019-07-00-li-overview-mdp-queues-networks.md
 ---
 
 # Pipeline state space size determines whether exact MDP solution or threshold heuristics are optimal

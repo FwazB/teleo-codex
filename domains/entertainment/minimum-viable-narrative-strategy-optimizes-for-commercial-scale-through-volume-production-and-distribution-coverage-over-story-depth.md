@@ -19,6 +19,11 @@ reweave_edges:
 - Distributed narrative architecture enables IP to reach $80B+ scale without concentrated story by creating blank-canvas characters that allow fan projection|related|2026-04-17
 - microdramas-achieve-commercial-scale-through-conversion-funnel-architecture-not-narrative-quality|supports|2026-04-17
 - royalty-based-financial-alignment-may-be-sufficient-for-commercial-ip-success-without-narrative-depth|supports|2026-04-17
+sourced_from:
+- inbox/archive/entertainment/2025-02-01-animation-magazine-lil-pudgys-launch-thesoul.md
+- inbox/archive/entertainment/2026-04-xx-coindesk-pudgy-penguins-blueprint-tokenized-culture.md
+- inbox/archive/entertainment/2026-04-12-pudgy-penguins-lil-pudgys-animated-series.md
+- inbox/archive/entertainment/2026-03-10-coindesk-pudgy-world-launch-club-penguin-moment.md
 ---
 
 # Minimum viable narrative strategy optimizes for commercial scale through volume production and distribution coverage over story depth

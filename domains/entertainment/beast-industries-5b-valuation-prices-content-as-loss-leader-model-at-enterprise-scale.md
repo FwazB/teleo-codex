@@ -9,6 +9,8 @@ supports:
 - beast-industries
 reweave_edges:
 - beast-industries|supports|2026-04-04
+sourced_from:
+- inbox/archive/entertainment/2025-02-27-fortune-mrbeast-5b-valuation-beast-industries.md
 ---
 
 # Beast Industries $5B valuation validates content-as-loss-leader model at enterprise scale

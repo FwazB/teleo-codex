@@ -11,6 +11,8 @@ tags: [futardio, metadao, futarchy, solana, governance]
 event_type: proposal
 derived_items:
   - "decisions/internet-finance/metadao-develop-saber-vote-market.md"
+claims_extracted:
+- "shared-liquidity-amms-could-solve-futarchy-capital-inefficiency-by-routing-base-pair-deposits-into-all-derived-conditional-token-markets"
 ---
 
 ## Proposal Details

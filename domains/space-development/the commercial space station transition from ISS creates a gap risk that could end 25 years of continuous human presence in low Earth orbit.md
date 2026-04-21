@@ -22,6 +22,8 @@ supports:
 - Congressional ISS extension proposals reveal that the US government treats low-Earth orbit human presence as a strategic asset requiring government-subsidized continuity, not a pure commercial market
 - Commercial station programs are LEO-only with no cislunar orbital node in development creating a structural gap in the two-tier architecture
 - Haven-1 slip to Q1 2027 compresses the commercial station succession timeline against ISS deorbit around 2030
+sourced_from:
+- inbox/archive/2026-02-17-astra-axiom-space-research.md
 ---
 
 # The commercial space station transition from ISS creates a gap risk that could end 25 years of continuous human presence in low Earth orbit

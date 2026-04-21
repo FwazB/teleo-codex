@@ -15,6 +15,8 @@ reweave_edges:
 - Hollywood studios now negotiate deals on creator terms rather than studio terms because creators control distribution access and audience relationships that studios need|supports|2026-04-17
 supports:
 - Hollywood studios now negotiate deals on creator terms rather than studio terms because creators control distribution access and audience relationships that studios need
+sourced_from:
+- inbox/archive/entertainment/2025-12-16-exchangewire-creator-economy-2026-community-credibility.md
 ---
 
 # Creators became primary distribution layer for under-35 news consumption by 2025, surpassing traditional channels

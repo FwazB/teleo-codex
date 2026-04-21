@@ -20,6 +20,9 @@ reweave_edges:
 - "Solomon: Futardio ICO Launch|related|2026-04-19"
 - "Solomon: DP-00002 — SOLO Acquisition and Restricted Incentives Reserve|related|2026-04-19"
 - "Solomon: DP-00001 — Treasury Subcommittee and Legal Budget|supports|2026-04-19"
+sourced_from:
+- inbox/archive/internet-finance/2026-03-05-metadaoproject-treasury-subcommittee.md
+- inbox/archive/internet-finance/2026-03-05-solomon-dp-00001-treasury-subcommittee-full.md
 ---
 
 # Futarchy-governed DAOs converge on traditional corporate governance scaffolding for treasury operations because market mechanisms alone cannot provide operational security and legal compliance

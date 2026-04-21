@@ -13,6 +13,8 @@ intake_tier: directed
 rationale: "interesting, hadnt thought about it that way. Any idea how much that sanctum proposal did in volume or is it too old for that info?"
 proposed_by: "@m3taversal"
 tags: [telegram, ownership-community]
+claims_extracted:
+- "permissioned-launch-curation-creates-implicit-endorsement-liability-for-futarchy-platforms"
 ---
 
 ## Conversation

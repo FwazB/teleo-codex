@@ -17,6 +17,10 @@ reweave_edges:
 - Precautionary capability threshold activation without confirmed threshold crossing is the governance response to bio capability measurement uncertainty as demonstrated by Anthropic's ASL-3 activation for Claude 4 Opus|supports|2026-04-17
 supports:
 - Precautionary capability threshold activation without confirmed threshold crossing is the governance response to bio capability measurement uncertainty as demonstrated by Anthropic's ASL-3 activation for Claude 4 Opus
+sourced_from:
+- inbox/archive/general/2026-02-16-noahopinion-updated-thoughts-ai-risk.md
+- inbox/archive/general/2026-03-06-noahopinion-ai-weapon-regulation.md
+- inbox/archive/general/2026-03-27-dario-amodei-urgency-interpretability.md
 ---
 
 # AI lowers the expertise barrier for engineering biological weapons from PhD-level to amateur which makes bioterrorism the most proximate AI-enabled existential risk

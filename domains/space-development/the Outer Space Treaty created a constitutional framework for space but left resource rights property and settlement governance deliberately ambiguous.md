@@ -12,6 +12,8 @@ related:
 - the Artemis Accords create a de facto legal framework for space resource extraction signed by 61 countries but contested by China and Russia
 reweave_edges:
 - the Artemis Accords create a de facto legal framework for space resource extraction signed by 61 countries but contested by China and Russia|related|2026-04-04
+sourced_from:
+- inbox/archive/2026-02-17-astra-space-governance-regulation.md
 ---
 
 # the Outer Space Treaty created a constitutional framework for space but left resource rights property and settlement governance deliberately ambiguous

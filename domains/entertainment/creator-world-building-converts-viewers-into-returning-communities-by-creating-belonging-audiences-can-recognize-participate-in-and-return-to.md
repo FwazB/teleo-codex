@@ -11,6 +11,8 @@ related:
 - worldbuilding-as-narrative-infrastructure-creates-communal-meaning-through-transmedia-coordination-of-audience-experience
 reweave_edges:
 - worldbuilding-as-narrative-infrastructure-creates-communal-meaning-through-transmedia-coordination-of-audience-experience|related|2026-04-04
+sourced_from:
+- inbox/archive/entertainment/2025-12-16-exchangewire-creator-economy-2026-culture-community.md
 ---
 
 # creator world-building converts viewers into returning communities by creating belonging audiences can recognize, participate in, and return to

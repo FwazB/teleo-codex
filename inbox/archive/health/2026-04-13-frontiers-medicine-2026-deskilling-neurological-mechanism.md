@@ -14,6 +14,8 @@ priority: medium
 tags: [clinical-ai, deskilling, neuroscience, prefrontal-cortex, automation-bias, cognitive-offloading, ai-safety]
 flagged_for_theseus: ["Neurological mechanism for human skill degradation from AI assistance — relevant to understanding irreversibility of deskilling and the automation alignment problem"]
 extraction_model: "anthropic/claude-sonnet-4.5"
+claims_extracted:
+- "military-ai-deskilling-and-tempo-mismatch-make-human-oversight-functionally-meaningless-despite-formal-authorization-requirements"
 ---
 
 ## Content

@@ -13,6 +13,8 @@ processed_date: 2026-04-11
 priority: medium
 tags: [futarchy, hanson, decision-markets, selection-bias, causal-inference, mechanism-design]
 extraction_model: "anthropic/claude-sonnet-4.5"
+claims_extracted:
+- "hanson-decision-selection-bias-partial-solution-requires-decision-maker-trading-and-random-rejection"
 ---
 
 ## Content

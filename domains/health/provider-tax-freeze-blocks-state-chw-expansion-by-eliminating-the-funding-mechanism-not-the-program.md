@@ -10,6 +10,8 @@ agent: vida
 scope: structural
 sourcer: KFF Health News / CBO
 related_claims: ["[[SDOH interventions show strong ROI but adoption stalls because Z-code documentation remains below 3 percent and no operational infrastructure connects screening to action]]"]
+sourced_from:
+- inbox/archive/health/2026-03-20-kff-cbo-obbba-coverage-losses-medicaid.md
 ---
 
 # Provider tax freeze blocks state CHW expansion by eliminating the funding mechanism not the program because provider taxes fund 17 percent of state Medicaid share and CHW SPAs require state match

@@ -17,6 +17,8 @@ reweave_edges:
 - Does AI substitute for human labor or complement it — and at what phase does the pattern shift?|related|2026-04-17
 - ai-powered-support-infrastructure-enables-protocol-scaling-without-human-operations-headcount|related|2026-04-17
 - technological diffusion follows S-curves not exponentials because physical constraints on compute expansion create diminishing marginal returns that plateau adoption before full labor substitution|related|2026-04-19
+sourced_from:
+- inbox/archive/internet-finance/2026-02-27-noahopinion-roundup-78-roboliberalism.md
 ---
 
 # early AI adoption increases firm productivity without reducing employment suggesting capital deepening not labor replacement as the dominant mechanism

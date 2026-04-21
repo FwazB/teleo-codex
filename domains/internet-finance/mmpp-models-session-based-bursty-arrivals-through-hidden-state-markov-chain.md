@@ -5,6 +5,8 @@ description: "Hidden Markov chain governs rate switching between active and quie
 confidence: proven
 source: "Liu et al. (NC State), 'Modeling and Simulation of Nonstationary Non-Poisson Arrival Processes' (2019)"
 created: 2026-03-11
+sourced_from:
+- inbox/archive/internet-finance/2019-00-00-liu-modeling-nonstationary-non-poisson-arrival-processes.md
 ---
 
 # MMPP models session-based bursty arrivals through hidden state Markov chain

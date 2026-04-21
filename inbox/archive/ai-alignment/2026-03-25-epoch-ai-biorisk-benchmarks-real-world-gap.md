@@ -13,6 +13,8 @@ processed_date: 2026-04-04
 priority: high
 tags: [biorisk, benchmark-reality-gap, virology-capabilities-test, WMDP, physical-world-gap, bioweapons, uplift-assessment]
 extraction_model: "anthropic/claude-sonnet-4.5"
+claims_extracted:
+- "bio-capability-benchmarks-measure-text-accessible-knowledge-not-physical-synthesis-capability"
 ---
 
 ## Content

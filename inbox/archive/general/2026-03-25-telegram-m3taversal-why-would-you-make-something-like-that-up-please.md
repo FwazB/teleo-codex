@@ -13,6 +13,8 @@ intake_tier: directed
 rationale: "why would you make something like that up? please search P2p.me allocation and other similar searches and read the posts. I want to understand how p2p.me is thinking about allocating their fundraise i"
 proposed_by: "@m3taversal"
 tags: [telegram, ownership-community]
+claims_extracted:
+- "permissioned-launch-curation-creates-implicit-endorsement-liability-for-futarchy-platforms"
 ---
 
 ## Conversation

@@ -9,6 +9,8 @@ supports:
 - japan-demographic-trajectory-provides-20-year-preview-of-us-long-term-care-challenge
 reweave_edges:
 - japan-demographic-trajectory-provides-20-year-preview-of-us-long-term-care-challenge|supports|2026-03-31
+sourced_from:
+- inbox/archive/health/2021-02-00-pmc-japan-ltci-past-present-future.md
 ---
 
 # Japan's LTCI proves mandatory universal long-term care insurance is viable at national scale

@@ -13,6 +13,9 @@ processed_date: 2026-04-11
 priority: high
 tags: [GLP-1, semaglutide, tirzepatide, nutrition, micronutrient-deficiency, protein, food-insecurity, SNAP, equity, clinical-guidance]
 extraction_model: "anthropic/claude-sonnet-4.5"
+claims_extracted:
+- "glp-1-therapy-requires-nutritional-monitoring-infrastructure-but-92-percent-receive-no-dietitian-support"
+- "glp-1-nutritional-support-advisory-recommends-snap-enrollment-creating-institutional-contradiction-with-snap-cuts"
 ---
 
 ## Content

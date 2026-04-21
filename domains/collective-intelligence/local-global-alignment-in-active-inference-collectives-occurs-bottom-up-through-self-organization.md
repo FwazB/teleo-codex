@@ -6,6 +6,8 @@ confidence: experimental
 source: "Kaufmann, Gupta, Taylor (2021), 'An Active Inference Model of Collective Intelligence', Entropy 23(7):830"
 created: 2026-03-11
 secondary_domains: [mechanisms]
+sourced_from:
+- inbox/archive/foundations/2021-06-29-kaufmann-active-inference-collective-intelligence.md
 ---
 
 # Local-global alignment in active inference collectives occurs bottom-up through self-organization rather than top-down through imposed objectives

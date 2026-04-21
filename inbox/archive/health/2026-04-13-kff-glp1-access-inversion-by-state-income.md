@@ -13,6 +13,8 @@ processed_date: 2026-04-13
 priority: high
 tags: [glp1, access-equity, health-equity, medicaid, income-disparities, obesity-prevalence, structural-inversion]
 extraction_model: "anthropic/claude-sonnet-4.5"
+claims_extracted:
+- "glp1-access-follows-systematic-inversion-highest-burden-states-have-lowest-coverage-and-highest-income-relative-cost"
 ---
 
 ## Content

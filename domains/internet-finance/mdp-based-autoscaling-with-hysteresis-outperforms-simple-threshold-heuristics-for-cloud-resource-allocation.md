@@ -13,6 +13,8 @@ reweave_edges:
 - hysteresis-in-autoscaling-prevents-oscillation-by-using-asymmetric-thresholds-for-scale-up-and-scale-down|related|2026-04-18
 - optimal-queue-policies-have-threshold-structure-making-simple-rules-near-optimal|related|2026-04-19
 - pipeline-state-space-size-determines-whether-exact-mdp-solution-or-threshold-heuristics-are-optimal|related|2026-04-19
+sourced_from:
+- inbox/archive/internet-finance/2021-04-00-tournaire-optimal-control-cloud-resource-allocation-mdp.md
 ---
 
 # MDP-based autoscaling with hysteresis outperforms simple threshold heuristics for cloud resource allocation

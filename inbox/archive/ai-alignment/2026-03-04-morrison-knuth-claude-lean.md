@@ -11,6 +11,8 @@ processed_by: theseus
 processed_date: 2026-03-07
 enrichments:
   - "formal verification claim enriched with Comparator trust model (specification vs proof bottleneck, adversarial proof design)"
+claims_extracted:
+- "formal verification of AI-generated proofs provides scalable oversight that human review cannot match because machine-checked correctness scales with AI capability while human verification degrades"
 ---
 
 # KnuthClaudeLean

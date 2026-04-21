@@ -14,6 +14,8 @@ supports:
 - OBBBA Medicaid work requirements destroy the enrollment stability that value-based care requires for prevention ROI by forcing all 50 states to implement 80-hour monthly work thresholds by December 2026
 reweave_edges:
 - OBBBA Medicaid work requirements destroy the enrollment stability that value-based care requires for prevention ROI by forcing all 50 states to implement 80-hour monthly work thresholds by December 2026|supports|2026-04-09
+sourced_from:
+- inbox/archive/health/2026-03-20-kff-cbo-obbba-coverage-losses-medicaid.md
 ---
 
 # Value-based care requires enrollment stability as structural precondition because prevention ROI depends on multi-year attribution and semi-annual redeterminations break the investment timeline

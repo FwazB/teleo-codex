@@ -11,6 +11,8 @@ related:
 - rlchf-aggregated-rankings-variant-combines-evaluator-rankings-via-social-welfare-function-before-reward-model-training
 reweave_edges:
 - rlchf-aggregated-rankings-variant-combines-evaluator-rankings-via-social-welfare-function-before-reward-model-training|related|2026-03-28
+sourced_from:
+- inbox/archive/ai-alignment/2024-04-00-conitzer-social-choice-guide-alignment.md
 ---
 
 # RLCHF features-based variant models individual preferences with evaluator characteristics enabling aggregation across diverse groups

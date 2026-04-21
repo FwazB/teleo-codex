@@ -6,6 +6,8 @@ description: "Krier argues AI agents functioning as personal advocates can reduc
 confidence: experimental
 source: "Seb Krier (Google DeepMind, personal capacity), 'Coasean Bargaining at Scale' (blog.cosmos-institute.org, September 2025)"
 created: 2026-03-16
+sourced_from:
+- inbox/archive/ai-alignment/2025-09-26-krier-coasean-bargaining-at-scale.md
 ---
 
 # AI agents as personal advocates collapse Coasean transaction costs enabling bottom-up coordination at societal scale but catastrophic risks remain non-negotiable requiring state enforcement as outer boundary

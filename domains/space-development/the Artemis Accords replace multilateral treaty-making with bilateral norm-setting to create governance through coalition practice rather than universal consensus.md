@@ -14,6 +14,8 @@ supports:
 - lunar development is bifurcating into two competing governance blocs that mirror terrestrial geopolitical alignment
 reweave_edges:
 - lunar development is bifurcating into two competing governance blocs that mirror terrestrial geopolitical alignment|supports|2026-04-04
+sourced_from:
+- inbox/archive/2026-02-17-astra-space-governance-regulation.md
 ---
 
 # the Artemis Accords replace multilateral treaty-making with bilateral norm-setting to create governance through coalition practice rather than universal consensus

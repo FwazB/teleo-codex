@@ -11,6 +11,8 @@ depends_on:
   - "streaming churn may be permanently uneconomic because maintenance marketing consumes up to half of average revenue per user"
   - "entertainment IP should be treated as a multi-sided platform that enables fan creation rather than a unidirectional broadcast asset"
 challenged_by: []
+sourced_from:
+- inbox/archive/2026-04-01-clay-paramount-skydance-wbd-merger-research.md
 ---
 
 # Warner-Paramount combined debt exceeding annual revenue creates structural fragility against cash-rich tech competitors regardless of IP library scale

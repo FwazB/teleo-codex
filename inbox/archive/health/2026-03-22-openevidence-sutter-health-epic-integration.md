@@ -15,6 +15,15 @@ processed_by: vida
 processed_date: 2026-03-22
 enrichments_applied: ["OpenEvidence became the fastest-adopted clinical technology in history reaching 40 percent of US physicians daily within two years.md", "human-in-the-loop clinical AI degrades to worse-than-AI-alone because physicians both de-skill from reliance and introduce errors when overriding correct outputs.md"]
 extraction_model: "anthropic/claude-sonnet-4.5"
+claims_extracted:
+- "OpenEvidence became the fastest-adopted clinical technology in history reaching 40 percent of US physicians daily within two years"
+- "CMS 2027 chart review exclusion targets vertical integration profit arbitrage by removing upcoded diagnoses from MA risk scoring"
+- "anti-payvidor legislation targets all insurer-provider integration without distinguishing acquisition-based arbitrage from purpose-built care delivery"
+- "healthcare AI funding follows a winner-take-most pattern with category leaders absorbing capital at unprecedented velocity while 35 percent of deals are flat or down rounds"
+- "healthcares defensible layer is where atoms become bits because physical-to-digital conversion generates the data that powers AI care while building patient trust that software alone cannot create"
+- "four competing payer-provider models are converging toward value-based care with vertical integration dominant today but aligned partnership potentially more durable"
+- "medicare-trust-fund-insolvency-accelerated-12-years-by-tax-policy-demonstrating-fiscal-fragility"
+- "Devoted is the fastest-growing MA plan at 121 percent growth because purpose-built technology outperforms acquisition-based vertical integration during CMS tightening"
 ---
 
 ## Content

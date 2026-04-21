@@ -11,6 +11,10 @@ tags: [futardio, metadao, futarchy, solana]
 event_type: launch
 derived_items:
   - "entities/internet-finance/areal.md"
+claims_extracted:
+- "areal-demonstrates-rwa-tokenization-with-vehicle-pilot-achieving-26-percent-apy-through-carsharing-revenue"
+- "areal-targets-smb-rwa-tokenization-as-underserved-market-versus-equity-and-large-financial-instruments"
+- "areal-proposes-unified-rwa-liquidity-through-index-token-aggregating-yield-across-project-tokens"
 ---
 
 ## Launch Details

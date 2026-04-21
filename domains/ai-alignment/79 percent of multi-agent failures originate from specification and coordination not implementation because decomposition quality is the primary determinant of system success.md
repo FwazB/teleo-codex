@@ -15,6 +15,8 @@ supports:
 reweave_edges:
 - multi-agent coordination delivers value only when three conditions hold simultaneously natural parallelism context overflow and adversarial verification value|supports|2026-04-03
 - multi-agent git workflows have reached production maturity as systems deploying 400+ specialized agent instances outperform single agents by 30 percent on engineering benchmarks|supports|2026-04-19
+sourced_from:
+- inbox/archive/2026-03-14-cornelius-field-report-2-orchestrator.md
 ---
 
 # 79 percent of multi-agent failures originate from specification and coordination not implementation because decomposition quality is the primary determinant of system success

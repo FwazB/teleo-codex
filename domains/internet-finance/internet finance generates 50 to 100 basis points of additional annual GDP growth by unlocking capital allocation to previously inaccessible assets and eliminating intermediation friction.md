@@ -10,6 +10,9 @@ depends_on:
 challenged_by:
   - "GDP impact projections for financial innovation have historically been overstated"
   - "Regulatory friction may prevent the full intermediation cost reduction from materializing"
+sourced_from:
+- inbox/archive/internet-finance/2026-02-17-theiaresearch-investment-manager-of-the-future.md
+- inbox/archive/internet-finance/2025-01-07-theiaresearch-internet-finance-thesis.md
 ---
 
 # Internet finance generates 50 to 100 basis points of additional annual GDP growth by unlocking capital allocation to previously inaccessible assets and eliminating intermediation friction

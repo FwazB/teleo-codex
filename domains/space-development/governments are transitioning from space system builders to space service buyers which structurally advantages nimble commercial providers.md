@@ -23,6 +23,8 @@ reweave_edges:
 supports:
 - Government R&D funding creates a Gate 0 mechanism that validates technology and de-risks commercial investment without substituting for commercial demand
 - The NASA Authorization Act 2026 overlap mandate is the first policy-engineered mandatory Gate 2 mechanism for commercial space station formation
+sourced_from:
+- inbox/archive/2026-02-17-astra-rocket-lab-research.md
 ---
 
 # governments are transitioning from space system builders to space service buyers which structurally advantages nimble commercial providers

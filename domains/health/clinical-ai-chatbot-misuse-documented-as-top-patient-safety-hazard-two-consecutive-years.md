@@ -14,6 +14,8 @@ supports:
 - Clinical AI deregulation is occurring during active harm accumulation not after evidence of safety as demonstrated by simultaneous FDA enforcement discretion expansion and ECRI top hazard designation in January 2026
 reweave_edges:
 - Clinical AI deregulation is occurring during active harm accumulation not after evidence of safety as demonstrated by simultaneous FDA enforcement discretion expansion and ECRI top hazard designation in January 2026|supports|2026-04-04
+sourced_from:
+- inbox/archive/health/2026-01-xx-ecri-2026-health-tech-hazards-ai-chatbot-misuse-top-hazard.md
 ---
 
 # Clinical AI chatbot misuse is a documented ongoing harm source not a theoretical risk as evidenced by ECRI ranking it the number one health technology hazard for two consecutive years

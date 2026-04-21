@@ -7,6 +7,8 @@ source: "Kaufmann, Gupta, Taylor (2021), 'An Active Inference Model of Collectiv
 created: 2026-03-11
 secondary_domains: [ai-alignment, critical-systems]
 depends_on: ["shared-anticipatory-structures-enable-decentralized-coordination", "shared-generative-models-underwrite-collective-goal-directed-behavior"]
+sourced_from:
+- inbox/archive/foundations/2021-06-29-kaufmann-active-inference-collective-intelligence.md
 ---
 
 # Collective intelligence emerges endogenously from active inference agents with Theory of Mind and Goal Alignment capabilities without requiring external incentive design

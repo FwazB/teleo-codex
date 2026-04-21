@@ -10,6 +10,8 @@ depends_on:
   - "human civilization passes falsifiable superorganism criteria because individuals cannot survive apart from society and occupations function as role-specific cellular algorithms"
   - "emergence is the fundamental pattern of intelligence from ant colonies to brains to civilizations"
 challenged_by: []
+sourced_from:
+- inbox/archive/ai-alignment/2025-02-06-timventura-byron-reese-agora-superorganism.md
 ---
 
 # superorganism organization extends effective lifespan substantially at each organizational level which means civilizational intelligence operates on temporal horizons that individual-preference alignment cannot serve

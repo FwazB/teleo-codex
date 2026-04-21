@@ -11,6 +11,8 @@ related:
 reweave_edges:
 - multi-agent deployment exposes emergent security vulnerabilities invisible to single-agent evaluation because cross-agent propagation identity spoofing and unauthorized compliance arise only in realistic multi-party environments|related|2026-03-28
 - approval fatigue drives agent architecture toward structural safety because humans cannot meaningfully evaluate 100 permission requests per hour|related|2026-04-03
+sourced_from:
+- inbox/archive/ai-alignment/2026-03-09-simonw-x-archive.md
 ---
 
 # Coding agents cannot take accountability for mistakes which means humans must retain decision authority over security and critical systems regardless of agent capability

@@ -18,6 +18,8 @@ processed_by: rio
 processed_date: 2026-03-18
 enrichments_applied: ["liquidity-weighted-price-over-time-solves-futarchy-manipulation-through-capital-commitment-not-vote-counting.md", "play-money-futarchy-attracts-participation-but-produces-uncalibrated-predictions-because-absence-of-downside-risk-removes-selection-pressure.md"]
 extraction_model: "anthropic/claude-sonnet-4.5"
+claims_extracted:
+- "permissioned-launch-curation-creates-implicit-endorsement-liability-for-futarchy-platforms"
 ---
 
 ## Conversation

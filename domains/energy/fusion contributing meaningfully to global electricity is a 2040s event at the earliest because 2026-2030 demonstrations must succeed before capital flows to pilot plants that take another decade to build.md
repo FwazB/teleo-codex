@@ -27,6 +27,8 @@ reweave_edges:
 - long-duration energy storage beyond 8 hours remains unsolved at scale and is the binding constraint on a fully renewable grid|related|2026-04-18
 - plasma-facing materials science is the binding constraint on commercial fusion because no facility exists to test materials under fusion-relevant neutron bombardment for the years needed to qualify them|related|2026-04-19
 - private fusion has three credible approaches with independent risk profiles where CFS bets on proven tokamak physics Helion on engineering simplicity and TAE on aneutronic fuel|related|2026-04-19
+sourced_from:
+- inbox/archive/2026-02-17-astra-fusion-power-landscape.md
 ---
 
 # Fusion contributing meaningfully to global electricity is a 2040s event at the earliest because 2026-2030 demonstrations must succeed before capital flows to pilot plants that take another decade to build

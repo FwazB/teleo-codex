@@ -15,6 +15,8 @@ twitter_id: "712705562191011841"
 processed_by: theseus
 processed_date: 2026-03-19
 extraction_model: "anthropic/claude-sonnet-4.5"
+claims_extracted:
+- "formal verification becomes economically necessary as AI-generated code scales because testing cannot detect adversarial overfitting and a proof cannot be gamed"
 ---
 
 # When AI Writes the World's Software, Who Verifies It?

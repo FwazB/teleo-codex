@@ -15,6 +15,8 @@ reweave_edges:
 - in-game-creators-represent-alternative-distribution-ecosystems-outside-traditional-media-and-platform-creator-models|related|2026-04-04
 - studio-consolidation-shrinks-the-cultural-collective-brain-while-creator-economy-expansion-grows-it-predicting-accelerating-innovation-asymmetry|related|2026-04-04
 - unnatural-brand-creator-narratives-damage-audience-trust-by-signaling-commercial-capture-rather-than-genuine-creative-collaboration|related|2026-04-04
+sourced_from:
+- inbox/archive/general/shapiro-relentless-creator-economy.md
 ---
 
 # creator and corporate media economies are zero-sum because total media time is stagnant and every marginal hour shifts between them

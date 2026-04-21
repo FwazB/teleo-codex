@@ -14,6 +14,8 @@ related:
 reweave_edges:
 - progressive disclosure of procedural knowledge produces flat token scaling regardless of knowledge base size because tiered loading with relevance-gated expansion avoids the linear cost of full context loading|related|2026-04-06
 - reinforcement learning trained memory management outperforms hand-coded heuristics because the agent learns when compression is safe and the advantage widens with complexity|related|2026-04-17
+sourced_from:
+- inbox/archive/2026-03-16-cornelius-field-report-4-context-memory.md
 ---
 
 # Long context is not memory because memory requires incremental knowledge accumulation and stateful change not stateless input processing

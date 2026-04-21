@@ -11,6 +11,8 @@ depends_on:
   - "streaming churn may be permanently uneconomic because maintenance marketing consumes up to half of average revenue per user"
 challenged_by:
   - "challenge-three-body-oligopoly-understates-original-ip-viability-in-prestige-adaptation-category"
+sourced_from:
+- inbox/archive/2026-04-01-clay-paramount-skydance-wbd-merger-research.md
 ---
 
 # Legacy media is consolidating into three surviving entities because the Warner-Paramount merger eliminates the fourth independent major and forecloses alternative industry structures

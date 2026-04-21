@@ -5,6 +5,10 @@ description: "Netflix-pioneered cost-plus deal structures shifted financial risk
 confidence: likely
 source: "Clay, from Doug Shapiro's 'You Can't Just Make the Hits' (The Mediator, April 2023) and Claynosaurz entertainment industry analysis"
 created: 2026-03-06
+sourced_from:
+- inbox/archive/general/claynosaurz-new-entertainment-playbook.md
+- inbox/archive/general/shapiro-cant-just-make-hits.md
+- inbox/archive/general/creative-industries-technology-analysis.md
 ---
 
 # Cost-plus deals shifted economic risk from talent to streamers while misaligning creative incentives

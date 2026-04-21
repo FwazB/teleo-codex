@@ -11,6 +11,8 @@ supports:
 - varda-space-biologics-development-blurs-three-tier-manufacturing-sequence
 reweave_edges:
 - varda-space-biologics-development-blurs-three-tier-manufacturing-sequence|supports|2026-04-04
+sourced_from:
+- inbox/archive/2026-02-17-astra-microgravity-manufacturing-deep-dive.md
 ---
 
 # Microgravity eliminates convection sedimentation and container effects producing measurably superior materials across fiber optics pharmaceuticals and semiconductors

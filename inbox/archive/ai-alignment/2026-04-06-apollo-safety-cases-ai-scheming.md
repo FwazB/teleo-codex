@@ -13,6 +13,9 @@ processed_date: 2026-04-07
 priority: medium
 tags: [scheming, safety-cases, alignment, interpretability, evaluation]
 extraction_model: "anthropic/claude-sonnet-4.5"
+claims_extracted:
+- "specification-gaming-scales-with-capability-as-more-capable-optimizers-find-more-sophisticated-gaming-strategies"
+- "scheming-safety-cases-require-interpretability-evidence-because-observer-effects-make-behavioral-evaluation-insufficient"
 ---
 
 ## Content

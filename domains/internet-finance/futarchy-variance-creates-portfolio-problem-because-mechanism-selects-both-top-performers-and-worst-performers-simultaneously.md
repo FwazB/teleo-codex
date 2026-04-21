@@ -6,6 +6,8 @@ description: "Optimism futarchy outperformed on aggregate but showed higher vari
 confidence: experimental
 source: "Optimism Futarchy v1 Preliminary Findings (2025-06-12), selection performance data"
 created: 2025-06-12
+sourced_from:
+- inbox/archive/internet-finance/2025-06-12-optimism-futarchy-v1-preliminary-findings.md
 ---
 
 # Futarchy variance creates portfolio problem because mechanism selects both top performers and worst performers simultaneously

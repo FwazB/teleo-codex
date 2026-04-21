@@ -13,6 +13,8 @@ intake_tier: directed
 rationale: "weird saying how much META Theia Research has. This tweet would be a lot better if you just left it at worth checking what Theia research has said. But you should also be able to run this X query"
 proposed_by: "@m3taversal"
 tags: [telegram, ownership-community]
+claims_extracted:
+- "permissioned-launch-curation-creates-implicit-endorsement-liability-for-futarchy-platforms"
 ---
 
 ## Conversation

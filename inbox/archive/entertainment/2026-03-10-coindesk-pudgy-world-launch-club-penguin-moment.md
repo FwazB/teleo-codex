@@ -14,6 +14,10 @@ priority: high
 tags: [pudgy-penguins, community-IP, gaming, world-building, narrative-infrastructure, Web3, minimum-viable-narrative]
 flagged_for_rio: ["Community IP financial model — how Pudgy World monetizes holder alignment vs. non-holder players"]
 extraction_model: "anthropic/claude-sonnet-4.5"
+claims_extracted:
+- "minimum-viable-narrative-strategy-optimizes-for-commercial-scale-through-volume-production-and-distribution-coverage-over-story-depth"
+- "community-owned-ip-is-community-branded-but-not-community-governed-in-flagship-web3-projects"
+- "royalty-based-financial-alignment-may-be-sufficient-for-commercial-ip-success-without-narrative-depth"
 ---
 
 ## Content

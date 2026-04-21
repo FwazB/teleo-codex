@@ -5,6 +5,8 @@ description: "Modders and map-makers constitute a distinct creator category with
 confidence: speculative
 source: "ExchangeWire creator economy analysis, December 16, 2025"
 created: 2025-12-16
+sourced_from:
+- inbox/archive/entertainment/2025-12-16-exchangewire-creator-economy-2026-community-credibility.md
 ---
 
 # In-game creators represent alternative distribution ecosystems outside traditional media and platform creator models

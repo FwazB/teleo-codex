@@ -6,6 +6,8 @@ description: "Practitioner-documented prompt patterns for agent self-diagnosis (
 confidence: speculative
 source: "kloss (@kloss_xyz), '25 Prompts for Making AI Agents Self-Diagnose' (X thread, March 2026); connects to Reitbauer (2026) structured exploration evidence"
 created: 2026-03-16
+sourced_from:
+- inbox/archive/2026-03-09-kloss-25-prompts-agent-self-diagnosis.md
 ---
 
 # structured self-diagnosis prompts induce metacognitive monitoring in AI agents that default behavior does not produce because explicit uncertainty flagging and failure mode enumeration activate deliberate reasoning patterns

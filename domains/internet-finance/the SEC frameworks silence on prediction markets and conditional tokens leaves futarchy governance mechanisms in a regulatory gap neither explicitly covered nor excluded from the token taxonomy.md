@@ -15,6 +15,8 @@ reweave_edges:
 - SEC Token Taxonomy Framework (2026)|related|2026-04-19
 - the SEC-CFTC jurisdictional split assigns SEC primary market authority over fundraising and CFTC secondary market authority over spot trading creating a dual-registration boundary that token projects must navigate|related|2026-04-19
 - the SECs Transition Point mechanism creates a competitive incentive for token projects to decentralize because decentralization is now a formal pathway to reduced regulatory burden|related|2026-04-19
+sourced_from:
+- inbox/archive/internet-finance/2026-03-17-sec-cftc-token-taxonomy-interpretation.md
 ---
 
 # The SEC framework's silence on prediction markets and conditional tokens leaves futarchy governance mechanisms in a regulatory gap neither explicitly covered nor excluded from the token taxonomy

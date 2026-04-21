@@ -10,6 +10,9 @@ format: research-post
 status: processed
 priority: medium
 tags: [anthropic, interpretability, circuit-tracing, attribution-graphs, mechanistic-interpretability, open-source, neuronpedia]
+claims_extracted:
+- "mechanistic-interpretability-traces-reasoning-pathways-but-cannot-detect-deceptive-alignment"
+- "circuit-tracing-bottleneck-hours-per-prompt-limits-interpretability-scaling"
 ---
 
 ## Content

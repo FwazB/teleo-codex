@@ -11,6 +11,8 @@ supports:
 - Varda Space Industries validates commercial space manufacturing with four orbital missions 329M raised and monthly launch cadence by 2026
 reweave_edges:
 - Varda Space Industries validates commercial space manufacturing with four orbital missions 329M raised and monthly launch cadence by 2026|supports|2026-04-04
+sourced_from:
+- inbox/archive/space-development/2026-01-29-varda-w5-reentry-success.md
 ---
 
 # Varda's vertical integration of satellite bus and ablative heatshield enables cost reduction and accelerated iteration in reentry vehicle design

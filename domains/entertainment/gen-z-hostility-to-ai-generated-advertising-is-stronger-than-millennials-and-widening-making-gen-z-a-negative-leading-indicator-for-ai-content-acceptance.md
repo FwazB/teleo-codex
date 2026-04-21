@@ -8,6 +8,8 @@ source: "Clay, from IAB 'The AI Ad Gap Widens' report, 2026"
 created: 2026-03-12
 depends_on: ["GenAI adoption in entertainment will be gated by consumer acceptance not technology capability", "consumer-rejection-of-ai-generated-ads-intensifies-as-ai-quality-improves-disproving-the-exposure-leads-to-acceptance-hypothesis"]
 challenged_by: []
+sourced_from:
+- inbox/archive/entertainment/2026-03-10-iab-ai-ad-gap-widens.md
 ---
 
 # Gen Z hostility to AI-generated advertising is stronger than Millennials and widening, making Gen Z a negative leading indicator for AI content acceptance

@@ -13,6 +13,8 @@ processed_by: rio
 processed_date: 2026-03-11
 extraction_model: "anthropic/claude-sonnet-4.5"
 extraction_notes: "Proposal document with detailed vendor pitch and deliverables. Created entity for Artemis Labs (new company) and decision_market entity for the failed proposal. Updated Drift timeline. No extractable claims — this is purely factual governance data about a vendor proposal that failed. The proposal contains standard analytics deliverables without novel mechanism insights."
+claims_extracted:
+- "permissionless launch platforms generate high failure rates that function as market-based quality filters because only projects attracting genuine capital survive while failed attempts carry zero reputational cost to the platform"
 ---
 
 ## Proposal Details

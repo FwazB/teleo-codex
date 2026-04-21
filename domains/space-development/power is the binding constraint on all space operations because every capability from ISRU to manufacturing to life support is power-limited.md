@@ -6,6 +6,8 @@ confidence: likely
 source: "Astra synthesis from NASA Kilopower/KRUSTY fission demo, lunar surface power requirements analysis, ISS power system constraints, ISRU energy budgets"
 created: 2026-03-07
 challenged_by: "This claim may overweight power relative to other binding constraints. Closed-loop life support, radiation protection, and supply chain logistics are also binding — the system is chain-linked, and framing any single variable as 'the' constraint risks underweighting the others. Power may be first-among-equals rather than singular."
+sourced_from:
+- inbox/archive/2026-02-17-astra-space-manufacturing-power.md
 ---
 
 # power is the binding constraint on all space operations because every capability from ISRU to manufacturing to life support is power-limited

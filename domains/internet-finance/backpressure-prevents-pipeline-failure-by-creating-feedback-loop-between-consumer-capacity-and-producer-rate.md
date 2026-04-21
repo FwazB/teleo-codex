@@ -5,6 +5,8 @@ description: "Flow control mechanism that signals producers to slow down when co
 confidence: proven
 source: "Dagster, What Is Backpressure glossary entry, 2024"
 created: 2026-03-11
+sourced_from:
+- inbox/archive/internet-finance/2024-00-00-dagster-data-backpressure.md
 ---
 
 # Backpressure prevents pipeline failure by creating feedback loop between consumer capacity and producer rate

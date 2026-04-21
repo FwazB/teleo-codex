@@ -5,6 +5,8 @@ description: "When confronted with near-infinite content choices, consumers use 
 confidence: likely
 source: "Clay, from Doug Shapiro's 'Power Laws in Culture' (The Mediator, March 2023) drawing on Salganik et al. MusicLab experiments"
 created: 2026-03-06
+sourced_from:
+- inbox/archive/general/shapiro-power-laws-culture.md
 ---
 
 # Information cascades create power law distributions in culture because consumers use popularity as a quality signal when choice is overwhelming

@@ -11,6 +11,8 @@ tags: [futardio, metadao, futarchy, solana, governance]
 event_type: proposal
 derived_items:
   - "decisions/internet-finance/drift-fund-artemis-labs-dashboards.md"
+claims_extracted:
+- "permissionless launch platforms generate high failure rates that function as market-based quality filters because only projects attracting genuine capital survive while failed attempts carry zero reputational cost to the platform"
 ---
 
 ## Proposal Details

@@ -20,6 +20,16 @@ reweave_edges:
 related:
 - community-co-creation-in-animation-production-includes-storyboard-sharing-script-collaboration-and-collectible-integration-as-specific-mechanisms
 - external-showrunner-partnerships-complicate-community-ip-editorial-authority-by-splitting-creative-control-between-founding-team-and-studio-professionals
+sourced_from:
+- inbox/archive/general/claynosaurz-new-entertainment-playbook.md
+- inbox/archive/general/claynosaurz-mediawan-partnership-post.md
+- inbox/archive/general/claynosaurz-mediawan-animated-series.md
+- inbox/archive/entertainment/2025-06-02-variety-mediawan-claynosaurz-animated-series.md
+- inbox/archive/general/creative-industries-technology-analysis.md
+- inbox/archive/entertainment/2026-04-13-claynosaurz-taafi-mediawan-animated-series.md
+- inbox/archive/entertainment/2025-06-01-variety-mediawan-claynosaurz-animated-series.md
+- inbox/archive/entertainment/2025-06-02-kidscreen-mediawan-claynosaurz-animated-series.md
+- inbox/archive/entertainment/2025-06-02-variety-claynosaurz-mediawan-animated-series.md
 ---
 
 # Progressive validation through community building reduces development risk by proving audience demand before production investment

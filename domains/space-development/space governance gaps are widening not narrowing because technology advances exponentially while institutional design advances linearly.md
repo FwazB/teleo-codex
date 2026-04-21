@@ -17,6 +17,8 @@ related:
 - spacetech-series-a-funding-gap-is-the-structural-bottleneck-because-specialized-vcs-concentrate-at-seed-while-generalists-lack-domain-expertise-for-hardware-companies
 reweave_edges:
 - spacetech-series-a-funding-gap-is-the-structural-bottleneck-because-specialized-vcs-concentrate-at-seed-while-generalists-lack-domain-expertise-for-hardware-companies|related|2026-04-04
+sourced_from:
+- inbox/archive/2026-02-17-astra-space-governance-regulation.md
 ---
 
 # space governance gaps are widening not narrowing because technology advances exponentially while institutional design advances linearly

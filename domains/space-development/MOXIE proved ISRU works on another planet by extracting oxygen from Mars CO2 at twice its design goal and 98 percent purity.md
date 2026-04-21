@@ -7,6 +7,8 @@ source: "Astra, NASA MOXIE experiment results; web research compilation February
 created: 2026-02-17
 depends_on:
   - "the self-sustaining space operations threshold requires closing three interdependent loops simultaneously -- power water and manufacturing"
+sourced_from:
+- inbox/archive/2026-02-17-astra-space-manufacturing-power.md
 ---
 
 # MOXIE proved ISRU works on another planet by extracting oxygen from Mars CO2 at twice its design goal and 98 percent purity

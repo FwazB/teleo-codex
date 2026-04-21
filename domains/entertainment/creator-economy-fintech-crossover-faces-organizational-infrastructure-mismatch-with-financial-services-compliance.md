@@ -21,6 +21,10 @@ reweave_edges:
 - Creator economy players moving into financial services trigger immediate federal regulatory scrutiny when they combine large youth audiences with financial products, as evidenced by 6-week response time from acquisition to congressional inquiry|supports|2026-04-17
 - "{'Creator-economy brands expanding into regulated financial services face a novel regulatory surface': 'fiduciary standards applied where entertainment brands have built trust with minor audiences|supports|2026-04-18'}"
 - "Creator-economy brands expanding into regulated financial services face a novel regulatory surface: fiduciary standards applied where entertainment brands have built trust with minor audiences|supports|2026-04-19"
+sourced_from:
+- inbox/archive/entertainment/2026-04-13-beast-industries-warren-senate-crypto-teens.md
+- inbox/archive/entertainment/2026-04-11-warren-mrbeast-step-teen-fintech-regulatory-scrutiny.md
+- inbox/archive/entertainment/2026-03-25-senate-warren-beast-industries-step-crypto-letter.md
 ---
 
 # Creator economy organizational structures are structurally mismatched with regulated financial services compliance requirements because informal founder-driven governance lacks the institutional mechanisms regulators expect

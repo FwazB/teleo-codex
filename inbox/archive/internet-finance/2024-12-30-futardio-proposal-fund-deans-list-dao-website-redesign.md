@@ -13,6 +13,8 @@ processed_by: rio
 processed_date: 2026-03-11
 extraction_model: "anthropic/claude-sonnet-4.5"
 extraction_notes: "Governance proposal with detailed financial modeling. No novel claims about futarchy mechanisms - the valuation methodology and impact projections are standard proposal content. Created decision_market entity and updated parent entities with timeline entries. The proposal demonstrates futarchy pricing of operational/cultural spending but doesn't introduce new mechanism insights beyond existing claims about cultural proposal pricing."
+claims_extracted:
+- "treasury-buyback-model-creates-constant-buy-pressure-by-converting-revenue-to-governance-token-purchases"
 ---
 
 ## Proposal Details

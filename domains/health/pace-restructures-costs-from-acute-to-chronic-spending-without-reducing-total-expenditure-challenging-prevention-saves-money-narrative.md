@@ -13,6 +13,8 @@ challenges:
 - Does prevention-first care reduce total healthcare costs or just redistribute them from acute to chronic spending?
 reweave_edges:
 - Does prevention-first care reduce total healthcare costs or just redistribute them from acute to chronic spending?|challenges|2026-04-17
+sourced_from:
+- inbox/archive/health/2014-00-00-aspe-pace-effect-costs-nursing-home-mortality.md
 ---
 
 # PACE restructures costs from acute to chronic spending without reducing total expenditure, challenging the prevention-saves-money narrative

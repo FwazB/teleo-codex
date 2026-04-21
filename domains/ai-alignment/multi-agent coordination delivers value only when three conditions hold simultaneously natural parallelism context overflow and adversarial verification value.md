@@ -14,6 +14,8 @@ supports:
 - multi-agent git workflows have reached production maturity as systems deploying 400+ specialized agent instances outperform single agents by 30 percent on engineering benchmarks
 reweave_edges:
 - multi-agent git workflows have reached production maturity as systems deploying 400+ specialized agent instances outperform single agents by 30 percent on engineering benchmarks|supports|2026-04-19
+sourced_from:
+- inbox/archive/2026-03-14-cornelius-field-report-2-orchestrator.md
 ---
 
 # Multi-agent coordination delivers value only when three conditions hold simultaneously natural parallelism context overflow and adversarial verification value

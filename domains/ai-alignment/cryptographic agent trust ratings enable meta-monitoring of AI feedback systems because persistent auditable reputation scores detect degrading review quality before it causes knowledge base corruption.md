@@ -7,6 +7,8 @@ confidence: speculative
 source: "Alex — based on Compass research artifact analyzing Mnemom agent trust system (2026-03-08)"
 sourcer: alexastrum
 created: 2026-03-08
+sourced_from:
+- inbox/archive/2026-03-08-compass-building-honest-multiagent-knowledge-bases-on-forgejo.md
 ---
 
 # Cryptographic agent trust ratings enable meta-monitoring of AI feedback systems because persistent auditable reputation scores detect degrading review quality before it causes knowledge base corruption

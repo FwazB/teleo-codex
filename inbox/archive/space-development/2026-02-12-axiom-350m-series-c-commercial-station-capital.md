@@ -13,6 +13,10 @@ processed_date: 2026-04-04
 priority: high
 tags: [commercial-stations, capital-formation, axiom-space, ISS-replacement, anchor-customer]
 extraction_model: "anthropic/claude-sonnet-4.5"
+claims_extracted:
+- "commercial-station-capital-concentrates-in-strongest-contender-when-anchor-customer-role-uncertain"
+- "commercial space stations are the next infrastructure bet as ISS retirement creates a void that 4 companies are racing to fill by 2030"
+- "commercial-station-programs-are-leo-only-with-no-cislunar-orbital-node-in-development"
 ---
 
 ## Content

@@ -5,6 +5,8 @@ description: "Three independent follow-ups to Knuth's Claude's Cycles required m
 confidence: experimental
 source: "Knuth 2026, 'Claude's Cycles' (Stanford CS, Feb 28 2026 rev. Mar 6); Ho Boon Suan (GPT-5.3-codex/5.4 Pro, even case); Reitbauer (GPT 5.4 + Claude 4.6 Sonnet); Aquino-Michaels (joint GPT + Claude)"
 created: 2026-03-07
+sourced_from:
+- inbox/archive/ai-alignment/2026-02-28-knuth-claudes-cycles.md
 ---
 
 # multi-model collaboration solved problems that single models could not because different AI architectures contribute complementary capabilities as the even-case solution to Knuths Hamiltonian decomposition required GPT and Claude working together

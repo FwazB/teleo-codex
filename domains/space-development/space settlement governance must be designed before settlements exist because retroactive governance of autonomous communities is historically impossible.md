@@ -8,6 +8,8 @@ created: 2026-02-17
 depends_on:
   - "the Outer Space Treaty created a constitutional framework for space but left resource rights property and settlement governance deliberately ambiguous"
   - "space governance gaps are widening not narrowing because technology advances exponentially while institutional design advances linearly"
+sourced_from:
+- inbox/archive/2026-02-17-astra-space-habitation-settlements.md
 ---
 
 # Space settlement governance must be designed before settlements exist because retroactive governance of autonomous communities is historically impossible

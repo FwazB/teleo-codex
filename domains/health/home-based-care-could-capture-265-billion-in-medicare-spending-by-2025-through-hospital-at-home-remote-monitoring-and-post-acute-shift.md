@@ -9,6 +9,8 @@ supports:
 - rpm-technology-stack-enables-facility-to-home-care-migration-through-ai-middleware-that-converts-continuous-data-into-clinical-utility
 reweave_edges:
 - rpm-technology-stack-enables-facility-to-home-care-migration-through-ai-middleware-that-converts-continuous-data-into-clinical-utility|supports|2026-03-31
+sourced_from:
+- inbox/archive/health/2021-02-00-mckinsey-facility-to-home-265-billion-shift.md
 ---
 
 # Home-based care could capture $265 billion in Medicare spending by 2025 through hospital-at-home remote monitoring and post-acute shift

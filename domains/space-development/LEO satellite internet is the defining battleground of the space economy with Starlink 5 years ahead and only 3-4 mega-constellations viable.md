@@ -7,6 +7,8 @@ source: "Astra, web research compilation February 2026"
 created: 2026-02-17
 depends_on:
   - "SpaceX vertical integration across launch broadband and manufacturing creates compounding cost advantages that no competitor can replicate piecemeal"
+sourced_from:
+- inbox/archive/2026-02-17-astra-space-economy-market.md
 ---
 
 # LEO satellite internet is the defining battleground of the space economy with Starlink 5 years ahead and only 3-4 mega-constellations viable

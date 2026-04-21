@@ -18,6 +18,20 @@ processed_by: rio
 processed_date: 2026-03-16
 enrichments_applied: ["futarchy-excels-at-relative-selection-but-fails-at-absolute-prediction-because-ordinal-ranking-works-while-cardinal-estimation-requires-calibration.md", "futarchy-markets-can-price-cultural-spending-proposals-by-treating-community-cohesion-and-brand-equity-as-token-price-inputs.md"]
 extraction_model: "anthropic/claude-sonnet-4.5"
+claims_extracted:
+- "prosocial-fee-allocation-in-crypto-platforms-functions-as-a-retention-mechanism-by-attaching-charitable-identity-to-speculative-trading"
+- "myco-realms-demonstrates-futarchy-governed-physical-infrastructure-through-125k-mushroom-farm-raise-with-market-controlled-capex-deployment"
+- "protocol-specific-first-loss-staking-creates-stronger-defi-insurance-underwriting-incentives-than-socialized-coverage-pools-because-stakers-bear-concentrated-losses-on-protocols-they-select"
+- "futarchy-governed permissionless launches require brand separation to manage reputational liability because failed projects on a curated platform damage the platforms credibility"
+- "seyf-demonstrates-intent-based-wallet-architecture-where-natural-language-replaces-manual-defi-navigation"
+- "areal-demonstrates-rwa-tokenization-with-vehicle-pilot-achieving-26-percent-apy-through-carsharing-revenue"
+- "defi-insurance-hybrid-claims-assessment-routes-clear-exploits-to-automation-and-ambiguous-disputes-to-governance-resolving-the-speed-fairness-tradeoff"
+- "areal-targets-smb-rwa-tokenization-as-underserved-market-versus-equity-and-large-financial-instruments"
+- "algorithm-driven-social-feeds-create-attention-to-liquidity-conversion-in-meme-token-markets"
+- "tridash-implements-60-second-prediction-markets-as-multiplayer-game-mechanics-compressing-resolution-time-from-days-to-seconds"
+- "seyf-futardio-fundraise-raised-200-against-300000-target-signaling-near-zero-market-traction-for-ai-native-wallet-concept"
+- "areal-proposes-unified-rwa-liquidity-through-index-token-aggregating-yield-across-project-tokens"
+- "permissionless launch platforms generate high failure rates that function as market-based quality filters because only projects attracting genuine capital survive while failed attempts carry zero reputational cost to the platform"
 ---
 
 ## Proposal Details

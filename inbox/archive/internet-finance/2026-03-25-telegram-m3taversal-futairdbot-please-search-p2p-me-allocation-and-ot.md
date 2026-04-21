@@ -16,6 +16,8 @@ rationale: "please search P2p.me allocation and other similar searches and read 
 proposed_by: "@m3taversal"
 tags: [telegram, ownership-community]
 extraction_model: "anthropic/claude-sonnet-4.5"
+claims_extracted:
+- "permissioned-launch-curation-creates-implicit-endorsement-liability-for-futarchy-platforms"
 ---
 
 ## Conversation

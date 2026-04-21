@@ -6,6 +6,8 @@ confidence: experimental
 source: "Alex — based on Compass research artifact analyzing pre-commit, check-jsonschema, remark-lint-frontmatter-schema, pySHACL, and cross-reference tooling (2026-03-08)"
 sourcer: alexastrum
 created: 2026-03-08
+sourced_from:
+- inbox/archive/2026-03-08-compass-building-honest-multiagent-knowledge-bases-on-forgejo.md
 ---
 
 # Knowledge validation requires four independent layers because syntactic schema cross-reference and semantic checks each catch failure modes the others miss

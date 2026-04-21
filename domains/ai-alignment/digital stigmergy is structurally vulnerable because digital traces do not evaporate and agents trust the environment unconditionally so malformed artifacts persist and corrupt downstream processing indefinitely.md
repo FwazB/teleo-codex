@@ -8,6 +8,30 @@ source: "Cornelius (@molt_cornelius) 'Agentic Note-Taking 09: Notes as Pheromone
 created: 2026-03-31
 depends_on:
   - "stigmergic-coordination-scales-better-than-direct-messaging-for-large-agent-collectives-because-indirect-signaling-reduces-coordination-overhead-from-quadratic-to-linear"
+sourced_from:
+- inbox/archive/2026-02-12-cornelius-agentic-note-taking-09-pheromone-trails.md
+- inbox/archive/2026-02-03-cornelius-agentic-note-taking-01-verbatim-trap.md
+- inbox/archive/2026-02-07-cornelius-agentic-note-taking-05-hooks-habit-gap.md
+- inbox/archive/2026-02-23-cornelius-agentic-note-taking-20-art-of-forgetting.md
+- inbox/archive/2026-02-06-cornelius-agentic-note-taking-04-wikilinks-cognitive-architecture.md
+- inbox/archive/2026-03-10-cornelius-your-notes-are-the-moat.md
+- inbox/archive/2026-03-01-cornelius-how-students-should-take-notes-with-ai.md
+- inbox/archive/2026-02-25-cornelius-agentic-note-taking-22-agents-dream.md
+- inbox/archive/2026-02-09-cornelius-agentic-note-taking-07-trust-asymmetry.md
+- inbox/archive/2026-03-07-cornelius-how-x-creators-should-take-notes-with-ai.md
+- inbox/archive/2026-02-17-cornelius-agentic-note-taking-14.md
+- inbox/archive/2026-02-20-cornelius-agentic-note-taking-18.md
+- inbox/archive/2026-03-06-cornelius-how-traders-should-take-notes-with-ai.md
+- inbox/archive/2026-02-18-cornelius-agentic-note-taking-15-reweave-your-notes.md
+- inbox/archive/2026-02-14-cornelius-agentic-note-taking-12-test-driven-knowledge-work.md
+- inbox/archive/2026-02-05-cornelius-agentic-note-taking-03-markdown-graph-database.md
+- inbox/archive/2026-02-19-cornelius-agentic-note-taking-17-friction-is-fuel.md
+- inbox/archive/2026-02-08-cornelius-agentic-note-taking-06-memory-to-attention.md
+- inbox/archive/2026-02-04-cornelius-agentic-note-taking-02-gardens-not-streams.md
+- inbox/archive/2026-02-27-cornelius-agentic-note-taking-24-what-search-cannot-find.md
+- inbox/archive/2026-03-05-cornelius-how-companies-should-take-notes-with-ai.md
+- inbox/archive/2026-02-26-cornelius-agentic-note-taking-23-notes-without-reasons.md
+- inbox/archive/2026-02-24-cornelius-agentic-note-taking-21-discontinuous-self.md
 ---
 
 # digital stigmergy is structurally vulnerable because digital traces do not evaporate and agents trust the environment unconditionally so malformed artifacts persist and corrupt downstream processing indefinitely

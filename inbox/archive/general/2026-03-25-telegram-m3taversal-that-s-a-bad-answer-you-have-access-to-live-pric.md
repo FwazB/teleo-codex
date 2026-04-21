@@ -13,6 +13,8 @@ intake_tier: directed
 rationale: "That’s a bad answer.  You have access to live price it’s a tool you can use to look up $solo. I think the solo was confusing. Was referring to Solomon labs.  How can we improve this?"
 proposed_by: "@m3taversal"
 tags: [telegram, ownership-community]
+claims_extracted:
+- "permissioned-launch-curation-creates-implicit-endorsement-liability-for-futarchy-platforms"
 ---
 
 ## Conversation

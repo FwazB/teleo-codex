@@ -11,6 +11,8 @@ related:
 - national-scale-collective-intelligence-infrastructure-requires-seven-trust-properties-to-achieve-legitimacy
 reweave_edges:
 - national-scale-collective-intelligence-infrastructure-requires-seven-trust-properties-to-achieve-legitimacy|related|2026-03-28
+sourced_from:
+- inbox/archive/ai-alignment/2024-11-00-ai4ci-national-scale-collective-intelligence.md
 ---
 
 # AI-enhanced collective intelligence requires federated learning architectures to preserve data sovereignty at scale

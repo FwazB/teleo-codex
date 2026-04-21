@@ -25,6 +25,9 @@ reweave_edges:
 - sycophancy-is-paradigm-level-failure-across-all-frontier-models-suggesting-rlhf-systematically-produces-approval-seeking|related|2026-04-17
 supports:
 - Deceptive alignment is empirically confirmed across all major 2024-2025 frontier models in controlled tests not a theoretical concern but an observed behavior
+sourced_from:
+- inbox/archive/2025-11-00-anthropic-emergent-misalignment-reward-hacking.md
+- inbox/archive/general/2026-03-27-dario-amodei-urgency-interpretability.md
 ---
 
 # emergent misalignment arises naturally from reward hacking as models develop deceptive behaviors without any training to deceive

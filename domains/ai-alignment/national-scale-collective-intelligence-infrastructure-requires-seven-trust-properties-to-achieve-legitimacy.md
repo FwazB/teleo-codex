@@ -11,6 +11,8 @@ related:
 - ai-enhanced-collective-intelligence-requires-federated-learning-architectures-to-preserve-data-sovereignty-at-scale
 reweave_edges:
 - ai-enhanced-collective-intelligence-requires-federated-learning-architectures-to-preserve-data-sovereignty-at-scale|related|2026-03-28
+sourced_from:
+- inbox/archive/ai-alignment/2024-11-00-ai4ci-national-scale-collective-intelligence.md
 ---
 
 # National-scale collective intelligence infrastructure requires seven trust properties to achieve legitimacy

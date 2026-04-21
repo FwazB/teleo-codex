@@ -9,6 +9,8 @@ related:
 - cost-plus deals shifted economic risk from talent to streamers while misaligning creative incentives
 reweave_edges:
 - cost-plus deals shifted economic risk from talent to streamers while misaligning creative incentives|related|2026-04-04
+sourced_from:
+- inbox/archive/general/shapiro-churn-dynamics.md
 ---
 
 # streaming churn may be permanently uneconomic because maintenance marketing consumes up to half of average revenue per user

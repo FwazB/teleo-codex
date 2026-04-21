@@ -17,6 +17,9 @@ related:
 reweave_edges:
 - Regulatory rollback of clinical AI oversight in EU and US during 2025-2026 represents coordinated or parallel regulatory capture occurring simultaneously with accumulating research evidence of failure modes|related|2026-04-07
 - UK House of Lords Science and Technology Committee|supports|2026-04-07
+sourced_from:
+- inbox/archive/general/2026-03-10-uk-lords-inquiry-nhs-ai-personalised-medicine.md
+- inbox/archive/health/2026-03-10-lords-inquiry-nhs-ai-personalised-medicine-adoption.md
 ---
 
 # All three major clinical AI regulatory tracks converged on adoption acceleration rather than safety evaluation in Q1 2026

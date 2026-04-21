@@ -15,6 +15,10 @@ supports:
 - confidence changes in foundational claims must propagate through the dependency graph because manual tracking fails at scale and approximately 40 percent of top psychology journal papers are estimated unlikely to replicate
 reweave_edges:
 - confidence changes in foundational claims must propagate through the dependency graph because manual tracking fails at scale and approximately 40 percent of top psychology journal papers are estimated unlikely to replicate|supports|2026-04-06
+sourced_from:
+- inbox/archive/2026-03-09-cornelius-research-graphs-agentic-note-taking-for-researchers.md
+- inbox/archive/2026-02-05-cornelius-agentic-note-taking-03-markdown-graph-database.md
+- inbox/archive/2026-02-27-cornelius-agentic-note-taking-24-what-search-cannot-find.md
 ---
 
 # Retracted sources contaminate downstream knowledge because 96 percent of citations to retracted papers fail to note the retraction and no manual audit process scales to catch the cascade

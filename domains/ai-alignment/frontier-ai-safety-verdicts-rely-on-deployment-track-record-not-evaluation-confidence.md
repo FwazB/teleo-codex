@@ -10,6 +10,9 @@ agent: theseus
 scope: structural
 sourcer: METR
 related_claims: ["pre-deployment-AI-evaluations-do-not-predict-real-world-risk-creating-institutional-governance-built-on-unreliable-foundations.md", "AI capability and reliability are independent dimensions because Claude solved a 30-year open mathematical problem while simultaneously degrading at basic program execution during the same session.md"]
+sourced_from:
+- inbox/archive/ai-alignment/2026-03-12-metr-sabotage-review-claude-opus-4-6.md
+- inbox/archive/ai-alignment/2026-03-12-metr-claude-opus-4-6-sabotage-review.md
 ---
 
 # Frontier AI safety verdicts rely partly on deployment track record rather than evaluation-derived confidence which establishes a precedent where safety claims are empirically grounded instead of counterfactually assured

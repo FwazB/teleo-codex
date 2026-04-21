@@ -5,6 +5,8 @@ description: "Computational complexity theory establishes that optimal job-shop 
 confidence: proven
 source: "ScienceDirect review article on Flexible Job Shop Scheduling Problem, 2023; established operations research result"
 created: 2026-03-11
+sourced_from:
+- inbox/archive/internet-finance/2023-00-00-sciencedirect-flexible-job-shop-scheduling-review.md
 ---
 
 # General job-shop scheduling is NP-complete for more than two machines

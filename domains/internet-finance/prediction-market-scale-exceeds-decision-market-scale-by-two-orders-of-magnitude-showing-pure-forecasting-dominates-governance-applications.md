@@ -10,6 +10,8 @@ related:
 - solana-defi-will-overtake-hyperliquid-within-two-years-through-composability-advantage-compounding
 reweave_edges:
 - solana-defi-will-overtake-hyperliquid-within-two-years-through-composability-advantage-compounding|related|2026-04-19
+sourced_from:
+- inbox/archive/internet-finance/2026-01-20-polymarket-cftc-approval-qcx-acquisition.md
 ---
 
 # Prediction market scale exceeds decision market scale by two orders of magnitude showing pure forecasting dominates governance applications

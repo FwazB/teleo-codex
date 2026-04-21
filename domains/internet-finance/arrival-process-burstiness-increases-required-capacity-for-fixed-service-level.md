@@ -5,6 +5,8 @@ description: "Higher variance-to-mean ratio requires more capacity to maintain s
 confidence: proven
 source: "Liu et al. (NC State), 'Modeling and Simulation of Nonstationary Non-Poisson Arrival Processes' (2019)"
 created: 2026-03-11
+sourced_from:
+- inbox/archive/internet-finance/2019-00-00-liu-modeling-nonstationary-non-poisson-arrival-processes.md
 ---
 
 # Arrival process burstiness increases required capacity for fixed service level

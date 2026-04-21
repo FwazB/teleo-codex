@@ -18,6 +18,14 @@ reweave_edges:
 - Creator-led entertainment shifts power from studio IP libraries to creator-community relationships as the primary value source|supports|2026-04-17
 related:
 - community-co-creation-in-animation-production-includes-storyboard-sharing-script-collaboration-and-collectible-integration-as-specific-mechanisms
+sourced_from:
+- inbox/archive/general/claynosaurz-mediawan-partnership-post.md
+- inbox/archive/general/claynosaurz-mediawan-animated-series.md
+- inbox/archive/entertainment/2025-06-02-variety-mediawan-claynosaurz-animated-series.md
+- inbox/archive/entertainment/2026-04-13-claynosaurz-taafi-mediawan-animated-series.md
+- inbox/archive/entertainment/2025-06-01-variety-mediawan-claynosaurz-animated-series.md
+- inbox/archive/entertainment/2025-06-02-kidscreen-mediawan-claynosaurz-animated-series.md
+- inbox/archive/entertainment/2025-06-02-variety-claynosaurz-mediawan-animated-series.md
 ---
 
 # Traditional media buyers now seek content with pre-existing community engagement data as risk mitigation

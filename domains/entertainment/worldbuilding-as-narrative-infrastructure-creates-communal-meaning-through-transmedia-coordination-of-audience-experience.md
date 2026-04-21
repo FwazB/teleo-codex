@@ -14,6 +14,8 @@ related:
 reweave_edges:
 - Collaborative fiction exhibits a fundamental tradeoff between editorial distribution and narrative coherence where distributed authorship produces scalable worldbuilding while coherent linear narrative requires concentrated editorial authority|related|2026-04-17
 - Narrative protocols (standardized format plus community voting plus organizational center plus open licensing plus scalable contributions plus passive theme) can replace editorial authority for worldbuilding but not for linear narrative|related|2026-04-17
+sourced_from:
+- inbox/archive/entertainment/2024-10-01-jams-eras-tour-worldbuilding-prismatic-liveness.md
 ---
 
 # Worldbuilding as narrative infrastructure creates communal meaning through transmedia coordination of audience experience

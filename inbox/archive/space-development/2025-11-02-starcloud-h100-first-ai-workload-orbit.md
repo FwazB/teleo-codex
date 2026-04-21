@@ -15,6 +15,8 @@ tags: [orbital-data-center, ODC, AI-compute, H100, Starcloud, SpaceX, rideshare,
 flagged_for_theseus: ["First AI model trained in orbit: does orbital compute change AI scaling economics or constraints? Is this the start of a new infrastructure paradigm?"]
 flagged_for_rio: ["Starcloud $1.1B valuation (March 2026): new space economy asset class forming. What is the investment thesis for orbital AI compute companies at this stage?"]
 extraction_model: "anthropic/claude-sonnet-4.5"
+claims_extracted:
+- "SpaceX vertical integration across launch broadband and manufacturing creates compounding cost advantages that no competitor can replicate piecemeal"
 ---
 
 ## Content

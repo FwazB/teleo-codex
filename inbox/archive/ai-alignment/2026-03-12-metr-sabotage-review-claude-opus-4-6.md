@@ -13,6 +13,10 @@ processed_date: 2026-04-04
 priority: high
 tags: [metr, claude-opus-4-6, sabotage-risk, evaluation-awareness, alignment-evaluation, sandbagging, monitoring-evasion, anthropic]
 extraction_model: "anthropic/claude-sonnet-4.5"
+claims_extracted:
+- "only binding regulation with enforcement teeth changes frontier AI lab behavior because every voluntary commitment has been eroded abandoned or made conditional on competitor behavior when commercially inconvenient"
+- "frontier-ai-failures-shift-from-systematic-bias-to-incoherent-variance-as-task-complexity-and-reasoning-length-increase"
+- "frontier-ai-safety-verdicts-rely-on-deployment-track-record-not-evaluation-confidence"
 ---
 
 ## Content

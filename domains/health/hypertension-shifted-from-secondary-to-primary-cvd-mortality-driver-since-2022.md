@@ -16,6 +16,8 @@ supports:
 reweave_edges:
 - Hypertensive disease mortality doubled in the US from 1999 to 2023, becoming the leading contributing cause of cardiovascular death by 2022 because obesity and sedentary behavior create treatment-resistant metabolic burden|supports|2026-04-07
 - US heart failure mortality in 2023 exceeds its 1999 baseline after a 12-year reversal, demonstrating that improved acute ischemic care creates a larger pool of survivors with cardiometabolic disease burden|supports|2026-04-07
+sourced_from:
+- inbox/archive/health/2026-01-21-aha-2026-heart-disease-stroke-statistics-update.md
 ---
 
 # Hypertension became the primary contributing cardiovascular cause of death in the US since 2022 marking a shift from acute ischemia to chronic metabolic disease as the dominant CVD mortality driver

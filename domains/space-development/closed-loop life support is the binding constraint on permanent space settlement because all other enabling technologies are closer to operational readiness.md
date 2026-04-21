@@ -6,6 +6,8 @@ confidence: likely
 source: "Astra, web research compilation February 2026"
 created: 2026-03-20
 challenged_by: ["China's Lunar Palace 370-day sealed experiment and Vast's iterative ECLSS approach may close the gap faster than historical progress suggests"]
+sourced_from:
+- inbox/archive/2026-02-17-astra-space-habitation-settlements.md
 ---
 
 # Closed-loop life support is the binding constraint on permanent space settlement because all other enabling technologies are closer to operational readiness

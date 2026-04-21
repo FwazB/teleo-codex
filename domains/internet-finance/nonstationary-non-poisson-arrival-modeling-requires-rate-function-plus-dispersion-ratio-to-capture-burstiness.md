@@ -5,6 +5,8 @@ description: "CIATA method models time-varying bursty arrivals through combined 
 confidence: proven
 source: "Liu et al. (NC State), 'Modeling and Simulation of Nonstationary Non-Poisson Arrival Processes' (2019)"
 created: 2026-03-11
+sourced_from:
+- inbox/archive/internet-finance/2019-00-00-liu-modeling-nonstationary-non-poisson-arrival-processes.md
 ---
 
 # Nonstationary non-Poisson arrival modeling requires rate function plus dispersion ratio to capture burstiness

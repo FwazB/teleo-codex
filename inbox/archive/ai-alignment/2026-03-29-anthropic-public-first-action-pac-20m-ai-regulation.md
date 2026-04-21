@@ -10,6 +10,8 @@ format: article
 status: processed
 priority: high
 tags: [Anthropic, PAC, Public-First-Action, AI-regulation, 2026-midterms, electoral-strategy, voluntary-constraints, governance-gap, political-investment]
+claims_extracted:
+- "electoral-investment-becomes-residual-ai-governance-strategy-when-voluntary-and-litigation-routes-insufficient"
 ---
 
 ## Content

@@ -5,6 +5,8 @@ description: "Staking rewards are service payments for node operation, not profi
 confidence: proven
 source: "SEC Interpretive Release S7-2026-09 (March 17, 2026)"
 created: 2026-03-18
+sourced_from:
+- inbox/archive/internet-finance/2026-03-17-sec-cftc-token-taxonomy-interpretation.md
 ---
 
 # The SEC's treatment of staking rewards as service payments establishes that mechanical participation in network consensus is not an investment contract

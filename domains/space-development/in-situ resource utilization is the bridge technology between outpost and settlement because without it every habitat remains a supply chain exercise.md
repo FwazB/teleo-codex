@@ -15,6 +15,8 @@ supports:
 - ISRU-first base location reveals NASA commitment to resource utilization economics over operational convenience because the south pole site is chosen specifically for water ice access
 reweave_edges:
 - ISRU-first base location reveals NASA commitment to resource utilization economics over operational convenience because the south pole site is chosen specifically for water ice access|supports|2026-04-13
+sourced_from:
+- inbox/archive/2026-02-17-astra-space-manufacturing-power.md
 ---
 
 # In-situ resource utilization is the bridge technology between outpost and settlement because without it every habitat remains a supply chain exercise

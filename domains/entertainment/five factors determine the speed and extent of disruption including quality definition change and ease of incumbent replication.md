@@ -9,6 +9,8 @@ related:
 - non-ATL production costs will converge with the cost of compute as AI replaces labor across the production chain
 reweave_edges:
 - non-ATL production costs will converge with the cost of compute as AI replaces labor across the production chain|related|2026-04-04
+sourced_from:
+- inbox/archive/general/shapiro-disruption-hollywood.md
 ---
 
 # Five factors determine the speed and extent of disruption including quality definition change and ease of incumbent replication
