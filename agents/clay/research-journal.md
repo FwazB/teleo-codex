@@ -391,3 +391,34 @@ New observation: **Two divergent community-IP production strategies identified.*
 - **Infrastructure-behavior gap** (C2PA finding): Applies beyond C2PA. Authenticity verification infrastructure exists; user behavior hasn't changed. This pattern may recur elsewhere — technical solutions to social problems often face behavioral adoption gaps.
 - **Scope conflation risk**: I've been blurring "civilizational narrative" and "commercial IP narrative" throughout the research arc. Multiple sessions treated Pudgy Penguins commercial metrics as tests of Belief 1. They're not. Need to maintain scope discipline going forward.
 - **Regulatory surface asymmetry**: The real risk to Beast Industries is Evolve Bank (regulatory enforcement), not Warren (political pressure). This asymmetry (political noise vs. regulatory risk) is a pattern worth watching in creator-economy fintech expansion.
+
+## Session 2026-04-21
+**Question:** Does microdrama attention displacement indicate that entertainment success at scale requires NO narrative infrastructure — just emotional triggers and format optimization?
+
+**Belief targeted:** Belief 1 — "Narrative is civilizational infrastructure" — specifically searching for evidence that microdramas achieve coordination-at-scale WITHOUT narrative structure, which would challenge whether narrative is necessary for the engagement functions Belief 1 claims.
+
+**Disconfirmation result:** EXONERATED WITH SCOPE REFINEMENT HARDENED. Two independent findings converge:
+
+1. **Low loyalty finding (Omdia):** Microdramas achieve high engagement time but LOW brand loyalty — "viewers hop between platforms." This is the key empirical distinction: engagement-at-scale (microdramas) vs. coordination-at-scale (civilizational narrative). High engagement without durable community attachment is NOT what Belief 1 claims narrative does.
+
+2. **Watch Club bet (Google Ventures, Feb 2026):** A former Meta PM launched Watch Club specifically because microdramas LACK community, believing "what makes TV special is the communities that form around it." The startup's investment thesis is almost a direct statement of Belief 1 applied to short-form video. If Watch Club fails, that's evidence against community needing narrative. If Watch Club succeeds, it's evidence for Belief 1.
+
+3. **Deloitte's "narrative hunger" framing:** Microdramas satisfy "narrative hunger that social content doesn't — because micro-drama has plot, character stakes, and the dopamine architecture of serialized storytelling." Even the most engagement-optimized short-form format retains narrative structure. Pure social scrolling (no narrative) achieves LOWER engagement than microdramas (compressed narrative). This suggests narrative is not only civilizational infrastructure — it may be the organizing principle of engagement itself.
+
+4. **Substitution finding (Deadline):** Microdramas are NOT displacing long-form narrative content — they're displacing TikTok and Instagram Reels. Traditional TV sellers are unconcerned. The civilizational coordination function of narrative is not being crowded out by microdramas; it's being left to compete with a different format class entirely.
+
+**Key finding:** Microdramas are high engagement, low coordination. Watch Club's bet on adding community to microdramas is the live natural experiment. The Deloitte "narrative hunger" framing introduces a new nuance: even compressed narrative retains narrative structure. The disconfirmation search found NO evidence of microdramas creating durable community, behavioral change, or civilizational coordination — which is what Belief 1 specifically claims.
+
+**Pattern update:** The scope discipline is holding. The Hello Kitty finding (April 13) forced a clean distinction between "civilizational narrative" and "commercial IP narrative." The microdrama finding sharpens a THIRD category: "engagement narrative" (compressed serialized structure for attention capture without community formation). The three categories now appear to be:
+- Engagement narrative (microdramas): high time, low loyalty, no community
+- Commercial IP narrative (Pudgy Penguins, Hello Kitty): community formation, brand alignment, commercial coordination
+- Civilizational narrative (Foundation → SpaceX): behavioral change, future-building, generational coordination
+
+**Pudgy Penguins update:** Phase 2 now confirmed. Minimum viable narrative was Phase 1 (entry point). Phase 2 is narrative depth addition: Pudgy World (plot-based quests, 12 towns), DreamWorks collaboration pending. The natural experiment question has shifted from "does minimum viable narrative scale?" (answered: yes, $50M → $120M target) to "does narrative depth compound returns in community IP?" This is the new live test.
+
+**Confidence shift:**
+- Belief 1: STRENGTHENED. The disconfirmation search found the opposite of disconfirmation — even engagement-optimized content retains narrative structure, and the market is actively betting (Watch Club) that community is what's missing from pure engagement formats.
+- Belief 3 (value concentrates in community when production costs collapse): SLIGHTLY STRENGTHENED. Pudgy World's addition of narrative infrastructure is consistent with this — they're investing in the community product as production costs fall. The $120M target is the live test.
+- Belief 5 (ownership alignment turns audiences into active narrative architects): UNCHANGED. Still unproven at governance level. Pudgy holder royalties are the clearest live example of ownership alignment working, but it's financial alignment (royalties) not narrative architecture governance.
+
+**New pattern:** "Narrative compression spectrum." A possible spectrum exists from microdrama (maximum compression, minimum coordination) to feature film to epic novel to mythology (minimum compression, maximum coordination potential). If this is real, Belief 1 should specify WHERE on the spectrum civilizational coordination becomes possible. This is worth formalizing as a claim or musing.
