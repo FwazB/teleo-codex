@@ -7,9 +7,12 @@ date: 2025-07-03
 domain: ai-alignment
 secondary_domains: []
 format: paper
-status: unprocessed
+status: processed
+processed_by: theseus
+processed_date: 2026-04-21
 priority: high
 tags: [scheming, stealth, situational-awareness, evaluation, deceptive-alignment, ERI, DeepMind, capability-evaluation]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
