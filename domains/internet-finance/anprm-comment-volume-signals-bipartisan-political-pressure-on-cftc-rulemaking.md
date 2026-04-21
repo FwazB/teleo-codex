@@ -51,3 +51,10 @@ Tribal gaming operators filed ANPRM comments through the Indian Gaming Associati
 **Source:** Norton Rose Fulbright ANPRM analysis, April 2026
 
 Norton Rose Fulbright analysis reveals comment composition breakdown: 800+ total submissions with sharp surge after April 2 (coinciding with CFTC suing three states). Submitters include state gaming commissions, tribal gaming operators, prediction market operators (Kalshi, Polymarket, ProphetX), law firms, academics, and 'private retail citizens.' Analysis notes 'dominant tonal split: institutional skews negative; industry skews self-regulatory positive; retail skews skeptical.' The retail citizen participation (predominantly skeptical) represents 'genuine public engagement from people who see prediction markets as gambling,' creating a new political dynamic beyond the state-federal jurisdictional battle.
+
+
+## Extending Evidence
+
+**Source:** Indian Gaming Association ANPRM comments, April 2026
+
+Tribal gaming coalition represents $40B+ annual industry with federal treaty protections and direct congressional access across both parties. IGA Chairman called CFTC preemption 'the largest threat in 30+ years of IGRA,' signaling maximum political mobilization.
