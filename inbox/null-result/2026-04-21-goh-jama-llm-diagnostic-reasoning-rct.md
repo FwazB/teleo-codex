@@ -7,9 +7,10 @@ date: 2024-10-28
 domain: health
 secondary_domains: [ai-alignment]
 format: rct
-status: unprocessed
+status: null-result
 priority: high
 tags: [clinical-ai, LLM, diagnostic-reasoning, RCT, physician-performance, human-AI-team]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
