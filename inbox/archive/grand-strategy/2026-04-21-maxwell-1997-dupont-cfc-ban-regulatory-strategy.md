@@ -7,9 +7,12 @@ date: 1997-11-01
 domain: grand-strategy
 secondary_domains: []
 format: academic-paper
-status: unprocessed
+status: processed
+processed_by: leo
+processed_date: 2026-04-21
 priority: high
 tags: [montreal-protocol, DuPont, regulatory-strategy, industry-capture, governance-mechanisms, first-mover, prisoner-dilemma]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
