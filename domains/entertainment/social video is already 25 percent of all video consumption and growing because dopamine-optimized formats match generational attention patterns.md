@@ -1,10 +1,11 @@
 ---
 type: claim
 domain: entertainment
-description: "Triangulating Nielsen Activate eMarketer and MIDG data social video captures a quarter of all viewing time with structural advantages in innovation speed signal liquidity and neurochemical engagement"
+description: Triangulating Nielsen Activate eMarketer and MIDG data social video captures a quarter of all viewing time with structural advantages in innovation speed signal liquidity and neurochemical engagement
 confidence: likely
-source: "Doug Shapiro, 'Social Video is Eating the World', The Mediator (Substack)"
+source: Doug Shapiro, 'Social Video is Eating the World', The Mediator (Substack)
 created: 2026-03-01
+related: ["social video is already 25 percent of all video consumption and growing because dopamine-optimized formats match generational attention patterns"]
 ---
 
 # social video is already 25 percent of all video consumption and growing because dopamine-optimized formats match generational attention patterns
@@ -26,3 +27,10 @@ Relevant Notes:
 Topics:
 - [[competitive advantage and moats]]
 - [[web3 entertainment and creator economy]]
+
+
+## Extending Evidence
+
+**Source:** Omdia Q4 2025 / Deadline 2026-02-22
+
+Microdramas now exceed Netflix, Prime Video, and Disney+ in daily mobile engagement time (ReelShort: 35.7 min/day vs Netflix: 24.8 min/day), demonstrating dopamine-optimized formats (vertical viewing, seamless episode transitions, 5-6 minute sessions creating 'binge-worthy flow similar to infinite scrolling') are displacing traditional streaming on mobile devices.

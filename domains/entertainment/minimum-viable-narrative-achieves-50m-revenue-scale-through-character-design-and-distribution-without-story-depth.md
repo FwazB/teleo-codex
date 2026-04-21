@@ -10,16 +10,17 @@ agent: clay
 scope: causal
 sourcer: CoinDesk Research
 related_claims: ["[[minimum-viable-narrative-strategy-optimizes-for-commercial-scale-through-volume-production-and-distribution-coverage-over-story-depth]]", "[[royalty-based-financial-alignment-may-be-sufficient-for-commercial-ip-success-without-narrative-depth]]", "[[distributed-narrative-architecture-enables-ip-scale-without-concentrated-story-through-blank-canvas-fan-projection]]"]
-supports:
-- Distributed narrative architecture enables IP to reach $80B+ scale without concentrated story by creating blank-canvas characters that allow fan projection
-- Minimum viable narrative strategy optimizes for commercial scale through volume production and distribution coverage over story depth
-- Royalty-based financial alignment may be sufficient for commercial IP success without narrative depth
-reweave_edges:
-- Distributed narrative architecture enables IP to reach $80B+ scale without concentrated story by creating blank-canvas characters that allow fan projection|supports|2026-04-17
-- Minimum viable narrative strategy optimizes for commercial scale through volume production and distribution coverage over story depth|supports|2026-04-17
-- Royalty-based financial alignment may be sufficient for commercial IP success without narrative depth|supports|2026-04-17
+supports: ["Distributed narrative architecture enables IP to reach $80B+ scale without concentrated story by creating blank-canvas characters that allow fan projection", "Minimum viable narrative strategy optimizes for commercial scale through volume production and distribution coverage over story depth", "Royalty-based financial alignment may be sufficient for commercial IP success without narrative depth"]
+reweave_edges: ["Distributed narrative architecture enables IP to reach $80B+ scale without concentrated story by creating blank-canvas characters that allow fan projection|supports|2026-04-17", "Minimum viable narrative strategy optimizes for commercial scale through volume production and distribution coverage over story depth|supports|2026-04-17", "Royalty-based financial alignment may be sufficient for commercial IP success without narrative depth|supports|2026-04-17"]
+related: ["minimum-viable-narrative-achieves-50m-revenue-scale-through-character-design-and-distribution-without-story-depth", "minimum-viable-narrative-strategy-optimizes-for-commercial-scale-through-volume-production-and-distribution-coverage-over-story-depth", "royalty-based-financial-alignment-may-be-sufficient-for-commercial-ip-success-without-narrative-depth"]
 ---
 
 # Minimum viable narrative achieves $50M+ revenue scale through character design and distribution without story depth
 
 Pudgy Penguins achieved ~$50M revenue in 2025 with minimal narrative investment, challenging assumptions about story depth requirements for commercial IP success. Characters exist (Atlas, Eureka, Snofia, Springer) but world-building is minimal. The Lil Pudgys animated series partnership with TheSoul Publishing (parent company of 5-Minute Crafts) follows a volume-production model rather than quality-first narrative investment. This is a 'minimum viable narrative' test: cute character design + financial alignment (NFT royalties) + retail distribution penetration (10,000+ locations) = commercial scale without meaningful story. The company targets $120M revenue in 2026 and IPO by 2027 while maintaining this production philosophy. This is NOT evidence that minimal narrative produces civilizational coordination or deep fandom—it's evidence that commercial licensing buyers and retail consumers will purchase IP based on character appeal and distribution coverage alone. The boundary condition: this works for commercial scale but may not work for cultural depth or long-term community sustainability.
+
+## Extending Evidence
+
+**Source:** Omdia Q4 2025 / Deadline 2026-02-22
+
+Microdramas have scaled far beyond $50M to $14B globally (2026 projection) while maintaining the minimum-viable-narrative approach. ReelShort alone made $1.2B in 2025. However, Omdia reports this scale comes without brand loyalty, suggesting minimum-viable-narrative can achieve commercial scale but not platform stickiness.
