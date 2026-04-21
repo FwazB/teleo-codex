@@ -7,9 +7,10 @@ date: 2025-01-01
 domain: health
 secondary_domains: []
 format: journal-articles
-status: unprocessed
+status: null-result
 priority: medium
 tags: [mental-health, workforce-shortage, treatment-gap, psychiatric-nursing, access]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
