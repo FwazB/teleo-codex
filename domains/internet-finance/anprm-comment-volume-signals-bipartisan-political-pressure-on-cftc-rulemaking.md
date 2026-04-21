@@ -37,3 +37,10 @@ Comment composition breakdown: 800+ total submissions; before April 2, only 19 f
 **Source:** Norton Rose Fulbright ANPRM analysis, comment timeline April 2-19 2026
 
 Comment composition breakdown reveals sharp surge after April 2 (from only 19 filed before April 2 to 800+ by April 19). This surge coincides with CFTC suing three states, raising public visibility. Dominant tonal split: institutional skews negative, industry skews self-regulatory positive, retail skews skeptical. The retail citizen comment surge (predominantly skeptical) represents a new dynamic—genuine public engagement from people who see prediction markets as gambling, not just institutional/industry battle. This matters for broader political economy around regulation.
+
+
+## Extending Evidence
+
+**Source:** Yogonet International, April 20 2026
+
+Tribal gaming operators filed ANPRM comments through the Indian Gaming Association and California Nations Indian Gaming Association, representing a $40B+ annual industry with direct congressional access. IGA Chairman characterized CFTC preemption as 'the largest and fastest-moving threat our industry has ever seen in its 30 plus year existence.' This adds a politically powerful coalition with federal treaty protections to the state-level opposition.

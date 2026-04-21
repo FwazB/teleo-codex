@@ -52,3 +52,10 @@ The Curtis-Schiff Prediction Markets Are Gambling Act (March 2026) demonstrates 
 **Source:** MultiState coverage of Curtis-Schiff bill, March 23, 2026
 
 Curtis-Schiff Prediction Markets Are Gambling Act (March 2026) demonstrates the conflation risk materializing as bipartisan federal legislation. The bill makes no distinction between sports betting and governance markets, treating all prediction market contracts on CFTC-registered platforms as gambling products. The scope limitation (DCM platforms only, not on-chain markets) suggests the conflation may be containable through decentralized architecture.
+
+
+## Supporting Evidence
+
+**Source:** IGA and California Nations IGA ANPRM comments, April 2026
+
+Tribal gaming industry opposition to CFTC ANPRM treats all prediction markets as gambling threats to tribal exclusivity, with no distinction made between sports betting markets and governance markets. The conflation is complete—any 'event contract' classification threatens the compact framework regardless of use case.
