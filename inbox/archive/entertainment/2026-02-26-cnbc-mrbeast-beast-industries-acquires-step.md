@@ -7,10 +7,13 @@ date: 2026-02-10
 domain: entertainment
 secondary_domains: [internet-finance]
 format: article
-status: unprocessed
+status: processed
+processed_by: clay
+processed_date: 2026-04-21
 priority: medium
 tags: [MrBeast, Beast-Industries, creator-economy, acquisition, fintech, Step, M&A, institutional-capture]
 flagged_for_rio: ["Creator-owned fintech — community trust as distribution moat for financial products to young audiences"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
