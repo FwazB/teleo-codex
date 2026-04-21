@@ -24,3 +24,10 @@ The CFTC ANPRM published March 16, 2026 asks 40 questions covering DCM core prin
 **Source:** Prediction Markets Are Gambling Act, March 2026
 
 Curtis-Schiff bipartisan legislation demonstrates the regulatory capture risk is materializing through Congressional action. The bill's explicit scope limitation to CFTC-registered DCM platforms (not on-chain governance markets) suggests the conflation is specific to centralized prediction market infrastructure, potentially creating a regulatory wedge between centralized event betting and decentralized futarchy governance.
+
+
+## Extending Evidence
+
+**Source:** MultiState coverage of Prediction Markets Are Gambling Act (March 2026)
+
+Curtis-Schiff bipartisan bill demonstrates that the regulatory capture risk extends beyond administrative rulemaking to Congressional legislation. The bipartisan nature (Republican Curtis from non-gaming Utah + Democrat Schiff from California) suggests the anti-gambling coalition is broader and more durable than partisan regulatory battles. However, the bill's explicit scope limitation to CFTC-registered DCM platforms creates a structural protection for on-chain futarchy governance markets that operate outside the DCM framework.
