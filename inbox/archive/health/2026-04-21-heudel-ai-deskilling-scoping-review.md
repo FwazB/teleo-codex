@@ -7,10 +7,13 @@ date: 2026-03-19
 domain: health
 secondary_domains: [ai-alignment]
 format: journal-article
-status: unprocessed
+status: processed
+processed_by: vida
+processed_date: 2026-04-21
 priority: high
 tags: [clinical-ai, deskilling, never-skilling, physician-skills, automation-bias, scoping-review]
 flagged_for_theseus: ["Clinical deskilling is domain-specific instance of general AI alignment failure; the cytology consolidation finding (80-85% training volume reduction) is the never-skilling pathway via structural destruction of training pipelines"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
