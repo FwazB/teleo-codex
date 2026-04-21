@@ -37,3 +37,10 @@ Nevada's Gaming Control Board filed a civil enforcement action in Carson City Di
 **Source:** MultiState legislative tracking (March 2026)
 
 The Curtis-Schiff bill filed three weeks after Arizona criminal charges (March 17) suggests coordination between state enforcement actions and federal legislative efforts. The timing during peak state-federal jurisdictional conflict indicates a multi-front strategy: states pursue criminal charges while Congress pursues legislative redefinition of CFTC authority.
+
+
+## Extending Evidence
+
+**Source:** Yogonet International, 2026-04-20
+
+Tribal gaming stakeholders including the Indian Gaming Association, California Nations Indian Gaming Association, and Pueblo of Laguna filed ANPRM comments opposing CFTC preemption. This adds a federal law dimension (IGRA) to the multi-state litigation pattern, as tribal gaming operates under federal treaty protections rather than state law, creating a distinct legal attack surface with significant congressional lobbying power.

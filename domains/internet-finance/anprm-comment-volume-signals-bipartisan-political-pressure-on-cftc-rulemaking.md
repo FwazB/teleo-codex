@@ -23,3 +23,10 @@ The CFTC's ANPRM on event contracts has generated over 800 submissions from 'ind
 **Source:** Yogonet 2026-04-20
 
 Tribal gaming operators including Indian Gaming Association, California Nations Indian Gaming Association, and Pueblo of Laguna filed ANPRM comments. Tribal gaming is a $40B+ annual industry with strong bipartisan congressional support across states. IGA Chairman characterized CFTC push as 'largest threat in 30+ year existence' of tribal gaming under IGRA.
+
+
+## Extending Evidence
+
+**Source:** Yogonet International, 2026-04-20
+
+Tribal gaming operators filed ANPRM comments warning that CFTC preemption threatens $40B+ annual tribal gaming revenues. IGA Chairman David Bean stated the CFTC classification 'wipes out the foundation of tribal exclusivity' under IGRA. California Nations IGA Chairman James Siva called this 'the largest and fastest-moving threat our industry has ever seen in its 30 plus year existence.' Tribal gaming opposition creates congressional pressure independent of state AG opposition because IGRA is federal law with strong bipartisan support.
