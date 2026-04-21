@@ -710,3 +710,28 @@ CLAIM CANDIDATE: "Futarchy's coordination function (trustless joint ownership) i
 **Cross-session pattern update (22 sessions):**
 20. NEW S22: *Cross-platform manipulation gap* — futarchy's internal arbitrage defense doesn't protect against insiders using correlated external markets (Polymarket) with MNPI to extract value before futarchy conditional markets price in the information.
 21. NEW S22: *Selection quality vs. distribution quality distinction* — MetaDAO evidence validates fair capital distribution (unruggable ICOs, downside protection via Ranger) more than selection quality (5/9 projects down, no benchmark comparison exists). These are separable claims requiring different evidence.
+
+---
+
+## Session 2026-04-21 (Session 23)
+**Question:** What is MetaDAO's "platform reset" — mechanism failure signal or structural evolution? And what is the current state of the 9th Circuit/ANPRM threads?
+
+**Belief targeted:** Belief #3 (futarchy solves trustless joint ownership) — via disconfirmation search on whether the MetaDAO reset signals mechanism failure.
+
+**Disconfirmation result:** NOT DISCONFIRMED. The MetaDAO "reset" is a revenue/throughput optimization in response to ICO cadence decline, not a mechanism failure. Core futarchy PASS/FAIL conditional market structure is unchanged. The reset (omnibus proposal, fee restructure, AMM spot liquidity innovation) itself PASSED via futarchy governance. Ranger Finance final distribution confirms ICO participants received $0.822318 per RNGR vs. $0.80 ICO price — the downside protection mechanism produced a recovery above ICO price.
+
+**Key finding:** Kollan House (co-founder) characterizes current futarchy as "~80 IQ" — capable of blocking catastrophic decisions and filtering for product-market fit, but not yet sophisticated enough to replace C-suite judgment. This is the most honest public calibration of futarchy maturity from an insider. It scopes Belief #3 more precisely: the mechanism solves trustless joint ownership (majority theft is unprofitable), but decision quality is early-stage. These are separable claims.
+
+**Secondary finding:** Tribal gaming operators (Indian Gaming Association, California Nations IGA) filed ANPRM comments warning CFTC preemption would eliminate IGRA-protected tribal gaming exclusivity. New stakeholder dimension with distinct federal law hook. IGA chairman: "the largest and fastest-moving threat our industry has ever seen in 30 years." Section 4(c) framework (ProphetX) is architecturally more sound resolution to Rule 40.11 paradox than the existing field preemption argument. 9th Circuit ruling still pending ("in the coming days" per casino.org April 20).
+
+**Pattern update:**
+22. NEW S23: *Platform reset ≠ mechanism failure* — MetaDAO "resets" are revenue/throughput optimizations, not mechanism redesigns. The core futarchy conditional market structure has not changed through 11+ ICOs. Revenue model fragility (cadence dependence) is the business model risk, distinct from mechanism validity. This distinction matters for extractors: don't conflate platform economics with mechanism design.
+23. NEW S23: *Tribal gaming as distinct regulatory threat vector* — IGRA-protected tribal gaming exclusivity creates a federal law hook for prediction market opposition that doesn't depend on state gambling law. Tribes have direct access to congressional allies independent of state AGs. This is a new pressure point on Belief #6 that the KB doesn't yet address.
+
+**Confidence shifts:**
+- **Belief #3 (futarchy solves trustless joint ownership):** STRONGER. Ranger recovery above ICO price ($0.822318 vs. $0.80) is the cleanest empirical validation of downside protection. The "~80 IQ" scoping is honest calibration, not disconfirmation.
+- **Belief #6 (regulatory defensibility through mechanism design):** UNCHANGED. The 9th Circuit battle is about DCM-registered centralized platforms (Kalshi), not on-chain futarchy (MetaDAO). The scope distinction continues to insulate on-chain futarchy from the immediate regulatory battle, but the tribal gaming and legislative (Curtis/Schiff) vectors are new complications.
+
+**Sources archived:** 8 (Blockworks MetaDAO reset, casino.org 9th Circuit Rule 40.11, Norton Rose ANPRM analysis, Yogonet tribal gaming IGRA threat, ProphetX Section 4(c) framework, Solana Compass Kollan House interview, Bloomberg Law cold reception, Curtis/Schiff Gambling Act)
+
+**Tweet feeds:** Empty 23rd consecutive session. All research via web search + targeted fetches.
