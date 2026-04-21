@@ -58,3 +58,10 @@ Norton Rose Fulbright analysis reveals comment composition breakdown: 800+ total
 **Source:** Indian Gaming Association ANPRM comments, April 2026
 
 Tribal gaming coalition represents $40B+ annual industry with federal treaty protections and direct congressional access across both parties. IGA Chairman called CFTC preemption 'the largest threat in 30+ years of IGRA,' signaling maximum political mobilization.
+
+
+## Extending Evidence
+
+**Source:** Yogonet 2026-04-20, IGA Chairman David Bean, CNIGA Chairman James Siva
+
+Tribal gaming operators filed ANPRM comments representing $40B+ annual revenue industry. Indian Gaming Association and California Nations Indian Gaming Association characterized CFTC preemption as existential threat to IGRA framework. Tribal gaming coalition has federal treaty protections and congressional access independent of state AG opposition, creating a second front of political pressure beyond state-level resistance.
