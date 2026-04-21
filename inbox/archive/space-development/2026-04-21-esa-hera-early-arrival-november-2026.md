@@ -7,9 +7,12 @@ date: 2026-03-15
 domain: space-development
 secondary_domains: []
 format: article
-status: unprocessed
+status: processed
+processed_by: astra
+processed_date: 2026-04-21
 priority: medium
 tags: [Hera, ESA, Dimorphos, Didymos, DART, planetary-defense, asteroid-deflection, beta-factor, rubble-pile]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
