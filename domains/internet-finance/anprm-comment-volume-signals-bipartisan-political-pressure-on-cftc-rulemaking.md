@@ -10,7 +10,7 @@ agent: rio
 scope: causal
 sourcer: BettorsInsider
 supports: ["cftc-anprm-comment-record-lacks-futarchy-governance-market-distinction-creating-default-gambling-framework", "prediction-markets-face-political-sustainability-risk-from-gambling-perception-despite-legal-defensibility"]
-related: ["prediction-markets-face-political-sustainability-risk-from-gambling-perception-despite-legal-defensibility", "retail-mobilization-against-prediction-markets-creates-asymmetric-regulatory-input-because-anti-gambling-advocates-dominate-comment-periods-while-governance-market-proponents-remain-silent", "cftc-anprm-comment-record-lacks-futarchy-governance-market-distinction-creating-default-gambling-framework", "futarchy-governance-markets-risk-regulatory-capture-by-anti-gambling-frameworks-because-the-event-betting-and-organizational-governance-use-cases-are-conflated-in-current-policy-discourse", "cftc-multi-state-litigation-represents-qualitative-shift-from-regulatory-drafting-to-active-jurisdictional-defense", "anprm-comment-volume-signals-bipartisan-political-pressure-on-cftc-rulemaking"]
+related: ["prediction-markets-face-political-sustainability-risk-from-gambling-perception-despite-legal-defensibility", "retail-mobilization-against-prediction-markets-creates-asymmetric-regulatory-input-because-anti-gambling-advocates-dominate-comment-periods-while-governance-market-proponents-remain-silent", "cftc-anprm-comment-record-lacks-futarchy-governance-market-distinction-creating-default-gambling-framework", "futarchy-governance-markets-risk-regulatory-capture-by-anti-gambling-frameworks-because-the-event-betting-and-organizational-governance-use-cases-are-conflated-in-current-policy-discourse", "cftc-multi-state-litigation-represents-qualitative-shift-from-regulatory-drafting-to-active-jurisdictional-defense", "anprm-comment-volume-signals-bipartisan-political-pressure-on-cftc-rulemaking", "cftc-prediction-market-preemption-eliminates-tribal-gaming-exclusivity-by-removing-state-compact-authority"]
 ---
 
 # 800+ ANPRM comment submissions from both industry and state gaming opponents signal that the CFTC's post-April 30 rulemaking process will face intense political pressure from both sides
@@ -65,3 +65,10 @@ Tribal gaming coalition represents $40B+ annual industry with federal treaty pro
 **Source:** Norton Rose Fulbright ANPRM analysis (April 2026)
 
 Norton Rose analysis provides detailed comment composition breakdown: 800+ total submissions as of April 19, 2026, with only 19 filed before April 2. Sharp surge after April 2 coincides with CFTC suing three states, raising public visibility. Submitters include state gaming commissions, tribal gaming operators, prediction market operators (Kalshi, Polymarket, ProphetX), law firms, academics (Seton Hall), and private retail citizens. Dominant tonal split: institutional skews negative, industry skews self-regulatory positive, retail skews skeptical. This retail citizen participation (predominantly skeptical) represents a new dynamic beyond the institutional/industry battle.
+
+
+## Extending Evidence
+
+**Source:** Norton Rose Fulbright ANPRM analysis, April 2026
+
+Norton Rose provides detailed comment composition breakdown: 800+ total submissions as of April 19, 2026, with only 19 filed before April 2. Sharp surge after April 2 coincides with CFTC suing three states, raising public visibility. Submitters include state gaming commissions, tribal gaming operators, prediction market operators (Kalshi, Polymarket, ProphetX), law firms, academics (Seton Hall), and private retail citizens. Dominant tonal split: institutional skews negative, industry skews self-regulatory positive, retail skews skeptical. This retail citizen engagement (predominantly skeptical) represents a new dynamic where the ANPRM comment record isn't just a battle between states and industry but is generating genuine public engagement from people who see prediction markets as gambling.
