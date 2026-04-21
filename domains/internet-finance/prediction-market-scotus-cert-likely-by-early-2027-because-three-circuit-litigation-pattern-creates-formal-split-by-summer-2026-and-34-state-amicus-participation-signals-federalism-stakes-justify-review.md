@@ -38,3 +38,10 @@ Selig's testimony occurred the same day as 9th Circuit oral arguments (April 16,
 **Source:** The Nevada Independent, April 20, 2026
 
 The 9th Circuit's backing of Nevada creates the second circuit to rule on CFTC preemption of state gaming laws, with the 3rd Circuit ruling for Kalshi and the 9th Circuit backing Nevada. This explicit circuit split on the same legal question (whether CEA preempts state gaming enforcement against prediction market contracts) strengthens the case for SCOTUS review. Gaming regulators in more than 20 states have filed similar legal challenges, indicating the breadth of the jurisdictional conflict.
+
+
+## Supporting Evidence
+
+**Source:** Bloomberg Law, April 17, 2026
+
+Bloomberg Law reports April 16, 2026 Ninth Circuit oral arguments showed all three Trump-appointed judges (Nelson, Bade, Lee) displaying marked skepticism toward prediction markets and CFTC preemption arguments. Judge Nelson focused on Rule 40.11's prohibition of gaming contracts on DCMs unless CFTC grants exceptions. Legal observers at the argument consensus: panel appears likely to rule for Nevada. Combined with Third Circuit's April 6 ruling for Kalshi (2-1 for federal preemption), a Ninth Circuit ruling for Nevada creates confirmed circuit split. Fortune (April 20) describes case as 'hurtling toward the Supreme Court.' Total prediction market trading volume exceeded $6.5 billion in first two weeks of April 2026, with Masters golf market alone reaching $460M.

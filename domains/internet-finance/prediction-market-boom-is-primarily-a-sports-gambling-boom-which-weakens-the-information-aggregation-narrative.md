@@ -1,17 +1,13 @@
 ---
 type: claim
 domain: internet-finance
-secondary_domains: [mechanisms]
 description: "Sports betting dominates prediction market volume (37-78% depending on platform and period), meaning the 'prediction market boom' is largely sports gambling repackaged — this weakens the claim that growth validates information aggregation mechanisms"
 confidence: likely
 source: "Messari (@0xWeiler Polymarket valuation, Mar 2026), Kalshi March Madness data, CertiK 2025 report"
 created: 2026-03-26
-related:
-- prediction-market-regulatory-legitimacy-creates-both-opportunity-and-existential-risk-for-decision-markets
-- prediction-markets-are-spectator-sports-while-decision-markets-require-skin-in-the-game-creating-fundamentally-different-cold-start-dynamics
-reweave_edges:
-- prediction-market-regulatory-legitimacy-creates-both-opportunity-and-existential-risk-for-decision-markets|related|2026-04-19
-- prediction-markets-are-spectator-sports-while-decision-markets-require-skin-in-the-game-creating-fundamentally-different-cold-start-dynamics|related|2026-04-19
+secondary_domains: ["mechanisms"]
+related: ["prediction-market-regulatory-legitimacy-creates-both-opportunity-and-existential-risk-for-decision-markets", "prediction-markets-are-spectator-sports-while-decision-markets-require-skin-in-the-game-creating-fundamentally-different-cold-start-dynamics", "prediction-market-boom-is-primarily-a-sports-gambling-boom-which-weakens-the-information-aggregation-narrative", "polymarket-kalshi-duopoly-emerging-as-dominant-us-prediction-market-structure-with-complementary-regulatory-models", "prediction-market-growth-builds-infrastructure-for-decision-markets-but-conversion-is-not-happening", "kalshi", "prediction-market-scale-exceeds-decision-market-scale-by-two-orders-of-magnitude-showing-pure-forecasting-dominates-governance-applications"]
+reweave_edges: ["prediction-market-regulatory-legitimacy-creates-both-opportunity-and-existential-risk-for-decision-markets|related|2026-04-19", "prediction-markets-are-spectator-sports-while-decision-markets-require-skin-in-the-game-creating-fundamentally-different-cold-start-dynamics|related|2026-04-19"]
 ---
 
 # The prediction market boom is primarily a sports gambling boom which weakens the information aggregation narrative
@@ -57,3 +53,9 @@ Relevant Notes:
 Topics:
 - domains/internet-finance/_map
 - core/mechanisms/_map
+
+## Supporting Evidence
+
+**Source:** Bloomberg Law, April 17, 2026
+
+Nevada characterized sports event contracts as functionally identical to sportsbooks in Ninth Circuit arguments. The Masters golf market alone reached $460M in April 2026, demonstrating massive sports betting volume. This framing was persuasive to the panel—all three judges showed skepticism toward distinguishing prediction markets from gambling.
