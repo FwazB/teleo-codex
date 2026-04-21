@@ -64,3 +64,10 @@ Legislative pathway through Curtis-Schiff bill represents qualitatively differen
 **Source:** MultiState, Curtis-Schiff Prediction Markets Are Gambling Act, March 2026
 
 The Curtis-Schiff bill reveals a third pathway beyond court battles and CFTC rulemaking: Congressional legislation can directly override CFTC exclusive jurisdiction claims by redefining contract types. The bill's scope limitation to DCM platforms creates a potential safe harbor for on-chain governance markets operating outside CFTC registration, though this gap may be unintentional rather than protective.
+
+
+## Extending Evidence
+
+**Source:** Curtis-Schiff bill sponsorship and timing, March 2026
+
+The bipartisan nature of the Curtis-Schiff bill (Republican Utah senator + Democratic California senator) breaks the partisan framing identified in earlier analysis. This suggests the legislative threat is more durable than a partisan fight—it represents a coalition of gambling addiction concerns, state revenue protection, and gaming industry lobbying that spans ideological boundaries. The bill's timing (three weeks after Arizona criminal charges, during $600M state revenue loss publicity) shows coordinated pressure across state and federal levels.
