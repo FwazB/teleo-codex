@@ -66,3 +66,10 @@ Tribal gaming industry opposition to CFTC ANPRM treats all prediction markets as
 **Source:** Curtis-Schiff Prediction Markets Are Gambling Act, March 2026
 
 Curtis-Schiff bill explicitly targets CFTC-registered platforms for sports/casino contracts but does NOT address on-chain futarchy governance markets, confirming that the regulatory conflation exists at the centralized platform level but leaves decentralized governance in a regulatory gap
+
+
+## Supporting Evidence
+
+**Source:** MultiState legislative tracking, March 23, 2026
+
+Curtis-Schiff Prediction Markets Are Gambling Act (March 2026) explicitly defines sports event contracts as gambling products requiring state gaming licenses, with bipartisan Senate sponsorship from ideologically divergent states (R-Utah, D-California). Bill scope targets CFTC-registered DCM platforms but does NOT explicitly address on-chain prediction markets or futarchy governance, creating regulatory uncertainty about whether governance markets would be swept into gambling framework by analogy.

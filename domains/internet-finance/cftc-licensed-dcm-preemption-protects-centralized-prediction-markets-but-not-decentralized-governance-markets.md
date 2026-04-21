@@ -45,3 +45,10 @@ Curtis-Schiff Prediction Markets Are Gambling Act would eliminate DCM preemption
 **Source:** Curtis-Schiff bill, March 23, 2026
 
 Bipartisan Senate legislation to reclassify sports contracts as gambling demonstrates that DCM preemption is vulnerable to Congressional override through statutory redefinition, not just court interpretation—reducing the durability of CFTC protection even for centralized platforms
+
+
+## Challenging Evidence
+
+**Source:** MultiState, March 2026
+
+Curtis-Schiff bill would override CFTC DCM preemption through Congressional redefinition of sports contracts as gambling, demonstrating that DCM registration may not provide durable protection against legislative reclassification. Bipartisan sponsorship (Curtis R-Utah, Schiff D-California) suggests political durability beyond partisan gaming revenue disputes.

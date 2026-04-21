@@ -78,3 +78,10 @@ ProphetX's Section 4(c) proposal demonstrates that prediction market operators a
 **Source:** MultiState, Curtis-Schiff Prediction Markets Are Gambling Act, March 23, 2026
 
 The Curtis-Schiff bill represents the existential risk pathway: bipartisan Congressional action to redefine prediction market sports contracts as gambling rather than derivatives. Filed during peak state-federal conflict (three weeks after Arizona charges), the bill would codify state gaming commission position into federal law. The bipartisan sponsorship (Curtis R-Utah, Schiff D-California) breaks partisan framing and increases political durability risk.
+
+
+## Extending Evidence
+
+**Source:** MultiState, March 2026
+
+Legislative threat vector (Curtis-Schiff bill) operates independently of court outcomes and cannot be addressed through mechanism design. Bipartisan Senate support from ideologically divergent states (R-Utah, D-California) indicates opposition broader than state gaming revenue protection, with Utah sponsorship particularly notable given lack of major gaming industry.
