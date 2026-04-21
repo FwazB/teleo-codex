@@ -52,3 +52,10 @@ Bloomberg Law reports April 16, 2026 Ninth Circuit oral arguments showed all thr
 **Source:** ProphetX CFTC ANPRM comments, April 2026
 
 ProphetX's Section 4(c) proposal represents a regulatory hedge against adverse SCOTUS ruling. If the Court rejects field preemption, Section 4(c) provides an alternative authorization pathway that doesn't depend on the preemption doctrine. This suggests sophisticated operators are preparing for multiple legal outcomes.
+
+
+## Supporting Evidence
+
+**Source:** casino.org, April 20, 2026; Ninth Circuit oral arguments April 16, 2026
+
+Ninth Circuit oral arguments held April 16, 2026 with ruling expected 'in the coming days' per casino.org April 20 article. Judge Nelson's exact language on Rule 40.11: '40.11 says any regulated entity shall not list for trading gaming contracts. It prohibits it from going on. The only way to get around it is if you get permission first.' Panel composition (Nelson, Bade, Lee - all Trump first-term appointees) showed marked skepticism despite being 'friendly' circuit. Multiple states (e.g., Arizona) have filed to delay their own cases pending this ruling, confirming its dispositive significance. Timeline compressed from typical 60-120 day window to imminent ruling.
