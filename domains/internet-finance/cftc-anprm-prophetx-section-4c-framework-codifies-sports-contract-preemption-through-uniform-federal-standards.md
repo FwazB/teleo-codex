@@ -11,7 +11,7 @@ sourced_from: internet-finance/2026-04-21-norton-rose-cftc-anprm-comprehensive-a
 scope: structural
 sourcer: Norton Rose Fulbright
 supports: ["prophetx-section-4c-conditions-framework-codifies-sports-contract-preemption"]
-related: ["cftc-licensed-dcm-preemption-protects-centralized-prediction-markets-but-not-decentralized-governance-markets", "prophetx-section-4c-conditions-framework-codifies-sports-contract-preemption", "section-4c-authorization-is-more-legally-durable-than-field-preemption-for-prediction-market-sports-contracts", "dcm-field-preemption-protects-all-contracts-on-registered-platforms-regardless-of-type"]
+related: ["cftc-licensed-dcm-preemption-protects-centralized-prediction-markets-but-not-decentralized-governance-markets", "prophetx-section-4c-conditions-framework-codifies-sports-contract-preemption", "section-4c-authorization-is-more-legally-durable-than-field-preemption-for-prediction-market-sports-contracts", "dcm-field-preemption-protects-all-contracts-on-registered-platforms-regardless-of-type", "cftc-anprm-prophetx-section-4c-framework-codifies-sports-contract-preemption-through-uniform-federal-standards"]
 ---
 
 # ProphetX Section 4(c) conditions-based framework proposes codified sports contract preemption through uniform federal standards replacing ad-hoc no-action relief
@@ -24,3 +24,10 @@ ProphetX, the first purpose-built sports prediction DCM to file CFTC application
 **Source:** ProphetX CFTC ANPRM comments, April 2026
 
 ProphetX's Section 4(c) proposal is architecturally more durable than field preemption because it provides explicit CFTC permission that directly overrides Rule 40.11's 'shall not list' prohibition, rather than arguing around it through implicit preemption. If 9th Circuit rejects preemption, Section 4(c) provides fallback path.
+
+
+## Extending Evidence
+
+**Source:** ProphetX CFTC ANPRM comments, April 2026
+
+ProphetX's Section 4(c) proposal is architecturally more durable than field preemption because it provides explicit CFTC permission that directly overrides Rule 40.11's 'shall not list' prohibition, rather than arguing that sports contracts are authorized swaps despite Rule 40.11. This creates a fallback path if courts reject the preemption argument.
