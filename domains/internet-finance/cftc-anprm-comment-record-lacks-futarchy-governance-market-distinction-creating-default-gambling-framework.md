@@ -31,3 +31,10 @@ Selig's testimony focused on 'event contracts' broadly, with no mention of gover
 **Source:** Prediction Markets Are Gambling Act, March 2026
 
 Curtis-Schiff bill treats all prediction market contracts uniformly as gambling without distinguishing governance use cases, demonstrating that the lack of futarchy-specific commentary in CFTC proceedings has resulted in legislation that conflates event betting and organizational governance markets.
+
+
+## Supporting Evidence
+
+**Source:** ProphetX CFTC ANPRM comments, April 2026
+
+ProphetX's comments focus exclusively on sports event contracts and consumer protection standards for prediction markets. No mention of governance markets or futarchy, confirming the regulatory discourse remains focused on event betting rather than organizational decision-making applications.

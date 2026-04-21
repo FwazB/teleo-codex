@@ -45,3 +45,10 @@ The 9th Circuit's backing of Nevada creates the second circuit to rule on CFTC p
 **Source:** Bloomberg Law, April 17, 2026
 
 Bloomberg Law reports April 16, 2026 Ninth Circuit oral arguments showed all three Trump-appointed judges (Nelson, Bade, Lee) displaying marked skepticism toward prediction markets and CFTC preemption arguments. Judge Nelson focused on Rule 40.11's prohibition of gaming contracts on DCMs unless CFTC grants exceptions. Legal observers at the argument consensus: panel appears likely to rule for Nevada. Combined with Third Circuit's April 6 ruling for Kalshi (2-1 for federal preemption), a Ninth Circuit ruling for Nevada creates confirmed circuit split. Fortune (April 20) describes case as 'hurtling toward the Supreme Court.' Total prediction market trading volume exceeded $6.5 billion in first two weeks of April 2026, with Masters golf market alone reaching $460M.
+
+
+## Extending Evidence
+
+**Source:** ProphetX CFTC ANPRM comments, April 2026
+
+ProphetX's Section 4(c) proposal represents a regulatory hedge against adverse SCOTUS ruling. If the Court rejects field preemption, Section 4(c) provides an alternative authorization pathway that doesn't depend on the preemption doctrine. This suggests sophisticated operators are preparing for multiple legal outcomes.
