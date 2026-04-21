@@ -30,6 +30,11 @@ The shared mechanism: **autovitatic innovation** — the self-undermining of a f
 
 The investment implication: identifying which frameworks are in late-stage autovitatic decline is a source of structural alpha. The decline is not visible in the metrics the framework tracks (those look great until the break) but IS visible in the metrics the framework ignores (externalities, fragility, unpriced risks).
 
+### Additional Evidence (extend)
+*Source: Friston 2012 Active Inference; Friston et al. "A free energy principle for the brain" | Added: 2026-04-21*
+
+Karl Friston's active inference framework provides the formal generalization. Friston coined "autovitiation" to describe how adaptive, self-organizing systems must destroy their own fixed points as a necessary consequence of maintaining themselves. Living systems must explore their environment — what Friston calls "epistemic foraging" — to test and improve their model of the world. This exploration often requires abandoning stable states the organism previously depended on. The destruction is not a malfunction; it is the mechanism by which the system avoids surprise and maintains fitness in a changing environment. This establishes autovitatic innovation as a thermodynamic necessity for any self-organizing system, not merely an observed pattern in markets and products.
+
 ## Challenges
 
 - "Necessarily undermines" is a strong universal claim. Some optimization frameworks persist for very long periods without self-undermining (basic agriculture, wheel-based transportation). The claim may apply primarily to frameworks operating on exponential dynamics.

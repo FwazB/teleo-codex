@@ -31,6 +31,11 @@ Schmachtenberger's Development in Progress paper (2024) makes the same argument 
 
 This is autovitatic innovation at civilizational scale — the success of the clockwork worldview created conditions that invalidated it. The pattern recurs at multiple levels: Henderson & Clark's architectural innovation framework shows it in technology companies, Minsky's financial instability hypothesis shows it in markets, and the manuscript shows it in civilizational paradigms. The same structural dynamic operates across scales.
 
+### Additional Evidence (extend)
+*Source: Weaver 1948 "Science and Complexity", McKinsey Corporate Longevity Study | Added: 2026-04-21*
+
+Warren Weaver's 1948 taxonomy captures the structural nature of this shift. Pre-1900 science solved "problems of simplicity" (two variables, deterministic). Statistical mechanics solved "problems of disorganized complexity" (billions of interactions, predictable averages). But most natural and human phenomena are "problems of organized complexity" — a sizable number of factors interrelated into an organic whole, where neither simple formulas nor statistical averages work. Our institutions are built for the first two categories but confront the third. The empirical evidence is stark: in 1958, the average lifespan of an S&P 500 company was 61 years. By 2011, it was 18 years. McKinsey estimates three-quarters of current S&P 500 incumbents will be replaced by 2027. This is not because management is incompetent — it is because the optimization strategies that succeeded under stable conditions become liabilities under fluid ones.
+
 ## Challenges
 
 - "Worked for a century" may overstate the period of validity. Many critics (e.g., colonial subjects, industrial workers, environmental scientists) would argue the clockwork worldview was destructive from the start, not only after it "changed the environment."

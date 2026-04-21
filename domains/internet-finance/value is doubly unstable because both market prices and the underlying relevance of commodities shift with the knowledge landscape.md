@@ -31,6 +31,11 @@ Hidalgo's information theory of economic value provides the theoretical foundati
 
 The practical implication: during paradigm transitions (like the current AI transition), the investor who understands what the NEW knowledge landscape will value outperforms the investor who better analyzes the CURRENT landscape. This is the case for architectural investing over fundamental analysis during transitions.
 
+### Additional Evidence (extend)
+*Source: Diamond 1997 "Guns, Germs and Steel", Hidalgo 2015 "Why Information Grows" | Added: 2026-04-21*
+
+The Phaistos disk is the most striking historical case. Someone on Crete circa 1700 BC invented printing — pressing 45 distinct stamps into clay — 2,500 years before Gutenberg. The technology produced no revolution because the complement set did not exist: no paper (clay is bulky), no metallurgy for cast movable type, no screw presses, no oil-based inks, no alphabetic script (the Cretan syllabary required too many character forms), and no mass literacy to create demand. The SAME invention had negligible value in 1700 BC and civilization-transforming value in 1455 AD. Nothing changed about the invention. Everything changed about its context. This reframes Layer 2 instability more precisely: value depends on complements, and the complement set is always changing. The value of a technology is not a function of its intrinsic properties but of what other knowledge, products, and social structures exist alongside it.
+
 ## Challenges
 
 - "Paradigm transitions" are identifiable in retrospect but difficult to time prospectively. The claim is actionable only if you can identify when the knowledge landscape is shifting, which may not be possible in real time.

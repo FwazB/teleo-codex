@@ -59,7 +59,10 @@ PNAS 2026 cohort analysis shows the deaths-of-despair framing is incomplete: pos
 
 Food insecurity functions as a co-mechanism in the deaths of despair pathway. CARDIA study shows 41% elevated CVD risk from food insecurity in young adulthood, independent of income/education, suggesting nutritional pathways (not just economic deprivation) drive cardiovascular mortality in economically damaged populations.
 
+### Additional Evidence (extend)
+*Source: Wilkinson 1994 "The Epidemiological Transition", Woolf 2019 JAMA | Added: 2026-04-21*
 
+Three studies sharpen the psychosocial mechanism. An Australian study found that the subjective experience of financial strain had a greater effect on health than actual income — perception of relative position, not objective material conditions. A Bristol study found that people whose houses had been flooded had 50% higher mortality in the following year than unaffected neighbors — a psychosocial shock, not a material deprivation. A factory closure study found worker health deteriorated when layoffs were announced, before anyone actually lost their job — anticipation of status loss, not the loss itself. These three cases demonstrate the mechanism is psychosocial at every stage: it operates through perceived standing, not through material pathways. Between one-half and three-quarters of the difference in average life expectancy among OECD countries is explained by differences in income distribution, not absolute wealth (Wilkinson 1994).
 
 Relevant Notes:
 - [[the epidemiological transition marks the shift from material scarcity to social disadvantage as the primary driver of health outcomes in developed nations]] -- the US life expectancy reversal is the most dramatic empirical confirmation of this claim

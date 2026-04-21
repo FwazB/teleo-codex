@@ -38,6 +38,11 @@ Since [[the clockwork universe paradigm built effective industrial systems by as
 
 ---
 
+### Additional Evidence (extend)
+*Source: Abdalla 2021 "Architectural Investing" | Added: 2026-04-21*
+
+The underlying mechanism is specific: efficiency requires predictability, and predictability requires eliminating redundancy, slack, and excess capacity. But redundancy, slack, and excess capacity are precisely what enables a system to absorb unexpected shocks. The optimization process itself removes the shock absorbers. This creates an asymmetry visible across all five domains above: the efficiency gains are measurable, immediate, and accrue to identifiable actors, while the fragility increase is invisible, deferred, and distributed across the entire system. Private gains from efficiency, socialized costs of fragility — without external intervention, systems will systematically over-optimize toward efficiency and under-invest in resilience.
+
 Relevant Notes:
 - [[the clockwork universe paradigm built effective industrial systems by assuming stability and reducibility but fails when interdependence makes small causes produce disproportionate effects]] -- the clockwork worldview makes efficiency-fragility tradeoffs invisible because it assumes environmental stability
 - [[the universal disruption cycle is how systems of greedy agents perform global optimization because local convergence creates fragility that triggers restructuring toward greater efficiency]] -- systemic fragility from efficiency optimization is Phase 2 of the universal cycle
