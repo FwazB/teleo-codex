@@ -45,3 +45,10 @@ The 9th Circuit's backing of Nevada creates the second circuit to rule on CFTC p
 **Source:** Bloomberg Law, April 17, 2026
 
 Bloomberg Law reports April 16, 2026 Ninth Circuit oral arguments showed all three Trump-appointed judges (Nelson, Bade, Lee) displaying marked skepticism toward prediction markets and CFTC preemption arguments. Judge Nelson focused on Rule 40.11's prohibition of gaming contracts on DCMs unless CFTC grants exceptions. Legal observers at the argument consensus: panel appears likely to rule for Nevada. Combined with Third Circuit's April 6 ruling for Kalshi (2-1 for federal preemption), a Ninth Circuit ruling for Nevada creates confirmed circuit split. Fortune (April 20) describes case as 'hurtling toward the Supreme Court.' Total prediction market trading volume exceeded $6.5 billion in first two weeks of April 2026, with Masters golf market alone reaching $460M.
+
+
+## Supporting Evidence
+
+**Source:** casino.org, April 20, 2026; Ninth Circuit oral arguments April 16, 2026
+
+Judge Nelson's April 16, 2026 oral argument language directly challenged CFTC's position on Rule 40.11, stating: '40.11 says any regulated entity shall not list for trading gaming contracts. It prohibits it from going on. The only way to get around it is if you get permission first.' When CFTC attorney Jordan Minot argued the agency doesn't define sports contracts as 'involving gaming,' Nelson replied: 'You go to a casino to make sports bets.' The article published April 20 described the ruling as expected 'in the coming days' rather than the typical 60-120 day window, suggesting imminent circuit split confirmation. Multiple states (including Arizona) have filed to delay their own cases pending this ruling, confirming its dispositive significance.
