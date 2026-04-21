@@ -73,3 +73,10 @@ ProphetX's ANPRM comments focus exclusively on sports event contracts and consum
 **Source:** ProphetX CFTC ANPRM comments, April 2026
 
 ProphetX's Section 4(c) proposal recommends codifying best practices including consumer protection standards, anti-manipulation mechanisms, and league partnership requirements. This represents a constructive operator submission proposing specific regulatory mechanisms rather than just defending status quo, but still operates within the event-betting framework without addressing governance market distinctions.
+
+
+## Extending Evidence
+
+**Source:** ProphetX CFTC ANPRM comments, April 2026
+
+ProphetX's Section 4(c) proposal demonstrates sophisticated regulatory engagement from a new market entrant, but focuses exclusively on sports event contracts with no mention of governance markets or futarchy applications. This reinforces the KB's observation that the ANPRM comment record lacks futarchy-specific input—even operators proposing novel regulatory frameworks are not making the governance market distinction.
