@@ -7,10 +7,13 @@ date: 2025-10-01
 domain: grand-strategy
 secondary_domains: [health, ai-alignment]
 format: academic-article
-status: unprocessed
+status: processed
+processed_by: leo
+processed_date: 2026-04-21
 priority: medium
 tags: [biosecurity, DURC, PEPP, life-sciences-governance, gain-of-function, EO-14292, governance-vacuum, research-policy]
 flagged_for_vida: ["DURC/PEPP rescission and life sciences governance vacuum — health domain priority"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
