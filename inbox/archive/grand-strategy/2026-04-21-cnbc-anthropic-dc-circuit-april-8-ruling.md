@@ -7,9 +7,12 @@ date: 2026-04-08
 domain: grand-strategy
 secondary_domains: [ai-alignment]
 format: article
-status: unprocessed
+status: processed
+processed_by: leo
+processed_date: 2026-04-21
 priority: high
 tags: [anthropic, pentagon, DC-circuit, supply-chain-risk, voluntary-constraints, first-amendment, military-AI-governance, judicial-framing]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
