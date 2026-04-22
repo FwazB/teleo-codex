@@ -24,3 +24,10 @@ The Curtis-Schiff 'Prediction Markets Are Gambling Act' introduced March 23, 202
 **Source:** California Nations Indian Gaming Association ANPRM comments, April 2026
 
 Tribal gaming industry ($40B+ annual revenue) represents a new congressional pressure vector independent of state opposition. California Nations Indian Gaming Association Chairman James Siva called CFTC preemption 'the largest and fastest-moving threat our industry has ever seen in its 30 plus year existence,' signaling high-intensity lobbying likely.
+
+
+## Extending Evidence
+
+**Source:** Yogonet International, April 20 2026
+
+Tribal gaming coalition adds federal statutory dimension (IGRA) to congressional pressure beyond state-federal preemption fight. Tribes have treaty protections and bipartisan congressional allies, creating legislative fix pathway that state AGs alone cannot access.
