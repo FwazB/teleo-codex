@@ -90,3 +90,10 @@ Topics:
 **Source:** Return Offer review (dadshows.substack.com, Mar 2026)
 
 Watch Club explicitly differentiates through SAG actors and WGA writers — 'TV-quality' production values as a premium positioning strategy. Liam Mathews review highlights professional color correction as 'rare for small productions,' suggesting human-made quality is becoming a legible signal even at microdrama scale.
+
+
+## Supporting Evidence
+
+**Source:** Return Offer review (dadshows.substack.com, Mar 2026)
+
+Watch Club's explicit quality differentiation through SAG actors and WGA writers positions human-made as premium in the microdrama category, with Liam Mathews review noting 'TV-quality' production values rare for the format
