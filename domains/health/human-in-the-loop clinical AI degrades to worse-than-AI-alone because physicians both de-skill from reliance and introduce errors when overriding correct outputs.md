@@ -5,7 +5,7 @@ description: Stanford-Harvard study shows AI alone 90 percent vs doctors plus AI
 confidence: likely
 source: DJ Patil interviewing Bob Wachter, Commonwealth Club, February 9 2026; Stanford/Harvard diagnostic accuracy study; European colonoscopy AI de-skilling study
 created: 2026-02-18
-related: ["economic forces push humans out of every cognitive loop where output quality is independently verifiable because human-in-the-loop is a cost that competitive markets eliminate", "divergence-human-ai-clinical-collaboration-enhance-or-degrade", "ai-induced-deskilling-follows-consistent-cross-specialty-pattern-in-medicine", "medical LLM benchmark performance does not translate to clinical impact because physicians with and without AI access achieve similar diagnostic accuracy in randomized trials", "no-peer-reviewed-evidence-of-durable-physician-upskilling-from-ai-exposure-as-of-mid-2026", "clinical-ai-creates-three-distinct-skill-failure-modes-deskilling-misskilling-neverskilling"]
+related: ["economic forces push humans out of every cognitive loop where output quality is independently verifiable because human-in-the-loop is a cost that competitive markets eliminate", "divergence-human-ai-clinical-collaboration-enhance-or-degrade", "ai-induced-deskilling-follows-consistent-cross-specialty-pattern-in-medicine", "medical LLM benchmark performance does not translate to clinical impact because physicians with and without AI access achieve similar diagnostic accuracy in randomized trials", "no-peer-reviewed-evidence-of-durable-physician-upskilling-from-ai-exposure-as-of-mid-2026", "clinical-ai-creates-three-distinct-skill-failure-modes-deskilling-misskilling-neverskilling", "automation-bias-in-medicine-increases-false-positives-through-anchoring-on-ai-output"]
 related_claims: ["ai-induced-deskilling-follows-consistent-cross-specialty-pattern-in-medicine", "never-skilling-is-detection-resistant-and-unrecoverable-making-it-worse-than-deskilling", "ai-assistance-produces-neurologically-grounded-irreversible-deskilling-through-prefrontal-disengagement-hippocampal-reduction-and-dopaminergic-reinforcement", "llms-amplify-human-cognitive-biases-through-sequential-processing-and-lack-contextual-resistance"]
 reweave_edges: ["NCT07328815 - Mitigating Automation Bias in Physician-LLM Diagnostic Reasoning|supports|2026-04-07", "Does human oversight improve or degrade AI clinical decision-making?|supports|2026-04-17"]
 supports: ["NCT07328815 - Mitigating Automation Bias in Physician-LLM Diagnostic Reasoning", "Does human oversight improve or degrade AI clinical decision-making?"]
@@ -82,3 +82,10 @@ Topics:
 **Source:** Oettl et al. 2026
 
 Oettl et al. argue that human-AI teams 'outperform either humans or AI systems working independently' and that AI-assisted mammography 'reduces both false positives and missed diagnoses.' However, these are concurrent performance measures, not longitudinal skill retention studies. The divergence remains unresolved: does the review-override loop create learning or automation bias?
+
+
+## Challenging Evidence
+
+**Source:** Oettl et al., Journal of Experimental Orthopaedics 2026
+
+Oettl et al. argue that human-AI teams 'outperform either humans or AI systems working independently' and cite evidence that radiologists using AI achieved 'almost perfect accuracy' and 22% higher inter-rater agreement. However, all cited studies measure performance with AI present, not durable skill retention after AI training, leaving the deskilling mechanism unaddressed.

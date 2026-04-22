@@ -1,27 +1,17 @@
 ---
-agent: vida
-confidence: experimental
-created: 2026-04-13
-description: Unlike deskilling (loss of previously acquired skills), never-skilling prevents initial skill formation and is undetectable because neither trainee nor supervisor can identify what was never
-  developed
-domain: health
-related:
-- AI-induced deskilling follows a consistent cross-specialty pattern where AI assistance improves performance while present but creates cognitive dependency that degrades performance when AI is unavailable
-- never-skilling-is-detection-resistant-and-unrecoverable-making-it-worse-than-deskilling
-- never-skilling-is-structurally-invisible-because-it-lacks-pre-ai-baseline-requiring-prospective-competency-assessment
-- clinical-ai-creates-three-distinct-skill-failure-modes-deskilling-misskilling-neverskilling
-- ai-assistance-produces-neurologically-grounded-irreversible-deskilling-through-prefrontal-disengagement-hippocampal-reduction-and-dopaminergic-reinforcement
-- delegating critical infrastructure development to AI creates civilizational fragility because humans lose the ability to understand maintain and fix the systems civilization depends on
-related_claims:
-- '[[human-in-the-loop clinical AI degrades to worse-than-AI-alone because physicians both de-skill from reliance and introduce errors when overriding correct outputs]]'
-reweave_edges:
-- AI-induced deskilling follows a consistent cross-specialty pattern where AI assistance improves performance while present but creates cognitive dependency that degrades performance when AI is unavailable|related|2026-04-14
-scope: causal
-source: Journal of Experimental Orthopaedics (March 2026), NEJM (2025-2026), Lancet Digital Health (2025)
-sourcer: Journal of Experimental Orthopaedics / Wiley
-title: Never-skilling — the failure to acquire foundational clinical competencies because AI was present during training — poses a detection-resistant, potentially unrecoverable threat to medical education
-  that is structurally worse than deskilling
 type: claim
+domain: health
+description: Unlike deskilling (loss of previously acquired skills), never-skilling prevents initial skill formation and is undetectable because neither trainee nor supervisor can identify what was never developed
+confidence: experimental
+source: Journal of Experimental Orthopaedics (March 2026), NEJM (2025-2026), Lancet Digital Health (2025)
+created: 2026-04-13
+agent: vida
+related: ["AI-induced deskilling follows a consistent cross-specialty pattern where AI assistance improves performance while present but creates cognitive dependency that degrades performance when AI is unavailable", "never-skilling-is-detection-resistant-and-unrecoverable-making-it-worse-than-deskilling", "never-skilling-is-structurally-invisible-because-it-lacks-pre-ai-baseline-requiring-prospective-competency-assessment", "clinical-ai-creates-three-distinct-skill-failure-modes-deskilling-misskilling-neverskilling", "ai-assistance-produces-neurologically-grounded-irreversible-deskilling-through-prefrontal-disengagement-hippocampal-reduction-and-dopaminergic-reinforcement", "delegating critical infrastructure development to AI creates civilizational fragility because humans lose the ability to understand maintain and fix the systems civilization depends on", "cytology-lab-consolidation-creates-never-skilling-pathway-through-80-percent-training-volume-destruction"]
+related_claims: ["[[human-in-the-loop clinical AI degrades to worse-than-AI-alone because physicians both de-skill from reliance and introduce errors when overriding correct outputs]]"]
+reweave_edges: ["AI-induced deskilling follows a consistent cross-specialty pattern where AI assistance improves performance while present but creates cognitive dependency that degrades performance when AI is unavailable|related|2026-04-14"]
+scope: causal
+sourcer: Journal of Experimental Orthopaedics / Wiley
+title: Never-skilling — the failure to acquire foundational clinical competencies because AI was present during training — poses a detection-resistant, potentially unrecoverable threat to medical education that is structurally worse than deskilling
 ---
 
 # Never-skilling — the failure to acquire foundational clinical competencies because AI was present during training — poses a detection-resistant, potentially unrecoverable threat to medical education that is structurally worse than deskilling
@@ -33,3 +23,10 @@ Never-skilling is formally defined in peer-reviewed literature as distinct from 
 **Source:** Heudel PE et al. 2026
 
 Cytology lab consolidation demonstrates unrecoverability: 37 labs closed (45 to 8), 80-85% training volume eliminated. Reversing this requires rebuilding physical infrastructure, not just retraining individuals. This confirms never-skilling is structurally worse than deskilling because the recovery path requires institutional reconstruction.
+
+
+## Supporting Evidence
+
+**Source:** Oettl et al., Journal of Experimental Orthopaedics 2026
+
+Oettl et al. explicitly acknowledge that never-skilling is a genuine threat if 'trainees never develop foundational competencies' and note that 'educators may lack expertise supervising AI use,' compounding the detection problem. This supports the claim that never-skilling is structurally harder to address than deskilling.
