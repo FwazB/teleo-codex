@@ -59,3 +59,10 @@ NSA deployed Mythos while DOD maintained supply chain designation against Anthro
 **Source:** Axios Technology, April 21 2026
 
 The CISA exclusion from Mythos access while NSA received access demonstrates that the enforcement vacuum extends beyond safety constraints to capability distribution within government. Anthropic's unilateral access decisions created an offensive-defensive asymmetry where the civilian defense agency lacks access to the capability that threatens its mandate, while the offensive operator has it. No government process exists to ensure defensive agencies receive access commensurate with threats.
+
+
+## Extending Evidence
+
+**Source:** Axios, April 21 2026
+
+The CISA/NSA Mythos access asymmetry demonstrates that voluntary safety constraints create not just enforcement gaps but active capability imbalances within government. CISA—the agency specifically charged with defending civilian infrastructure against the exact threats Mythos creates—was excluded from access while NSA received it. This shows voluntary constraints can invert defensive priorities: the defensive operator lacks the capability while the offensive operator has it, with no accountability mechanism to correct the imbalance.
