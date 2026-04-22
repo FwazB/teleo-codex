@@ -61,3 +61,10 @@ Topics:
 **Source:** Bloomberg Law, April 17, 2026
 
 Total prediction market trading volume exceeded $6.5 billion in the first two weeks of April 2026. The Masters golf tournament market alone reached $460M. This represents massive acceleration in scale—$6.5B in two weeks extrapolates to ~$169B annualized run rate if sustained, though this likely reflects peak event-driven volume rather than steady state.
+
+
+## Extending Evidence
+
+**Source:** Bloomberg Law, April 17, 2026
+
+Total prediction market trading volume exceeded $6.5 billion in the first two weeks of April 2026 alone. The Masters golf market alone reached $460M. This represents massive acceleration in market scale — $6.5B in two weeks annualizes to ~$170B, far exceeding prior estimates and showing prediction markets are growing faster than the regulatory certainty timeline.
