@@ -51,3 +51,10 @@ Selig April 17 House Agriculture Committee testimony: 'CFTC will no longer sit i
 **Source:** Yogonet 2026-04-20, IGA and California Nations comments
 
 Tribal gaming opposition creates a federal law conflict (IGRA) that cannot be resolved through state-federal preemption litigation alone. Tribes have federal treaty protections and congressional allies across party lines, creating pressure for legislative fix that litigation cannot provide.
+
+
+## Supporting Evidence
+
+**Source:** Norton Rose Fulbright ANPRM analysis, April 2026
+
+Norton Rose analysis documents that the sharp surge in ANPRM comments after April 2, 2026 'coincides with CFTC suing three states, raising public visibility.' Selig's April 17 testimony stated 'CFTC will no longer sit idly by while overzealous state governments undermine the agency's exclusive jurisdiction.' This confirms the multi-state litigation is a deliberate offensive strategy to establish preemption through simultaneous enforcement actions.

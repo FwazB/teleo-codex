@@ -38,3 +38,10 @@ Norton Rose analysis documents tribal gaming operators submitting ANPRM comments
 **Source:** Norton Rose Fulbright ANPRM analysis (April 2026)
 
 Norton Rose analysis documents state gaming commissions' core arguments including tribal gaming compact threat: 'IGRA-protected exclusivity undermined' with Arizona filing 'first-ever criminal charges (March 17)' and 'eleven states with enforcement actions.' State gaming commissions cite '$600M+ in state tax revenue losses (American Gaming Association data)' and note that 'during NFL season, ~90% of Kalshi contracts involved sports—makes derivatives not gambling distinction hard to maintain.'
+
+
+## Supporting Evidence
+
+**Source:** Norton Rose Fulbright ANPRM analysis, April 2026
+
+Norton Rose analysis documents state gaming commissions' core arguments include 'Tribal gaming compact threat: IGRA-protected exclusivity undermined' and notes tribal gaming operators submitted ANPRM comments. This confirms tribal gaming exclusivity is a central issue in the preemption debate.
