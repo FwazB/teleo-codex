@@ -7,9 +7,12 @@ date: 2026-04-15
 domain: internet-finance
 secondary_domains: []
 format: article
-status: unprocessed
+status: processed
+processed_by: rio
+processed_date: 2026-04-22
 priority: high
 tags: [prediction-markets, regulation, ohio, kalshi, state-enforcement, preemption, gambling-classification]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
