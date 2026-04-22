@@ -38,3 +38,10 @@ Ninth Circuit panel composition (Nelson, Bade, Lee - all Trump first-term appoin
 **Source:** casino.org, April 20, 2026
 
 Ninth Circuit ruling (expected imminently as of April 20, 2026) will create formal circuit split with Third Circuit precedent. Nevada's position characterized sports event contracts as functionally identical to sports books, focusing on consumer protection and tax revenue arguments. Panel skepticism across all three judges suggests Ninth Circuit will rule for Nevada, directly contradicting Third Circuit's preemption holding and making SCOTUS cert petition nearly certain.
+
+
+## Extending Evidence
+
+**Source:** Bloomberg Law, April 17, 2026
+
+The Third Circuit's April 6 ruling for Kalshi (2-1, preliminary injunction for federal preemption) now stands in direct conflict with expected Ninth Circuit ruling for Nevada. This is the MERITS appeal in the Ninth Circuit, not the prior February 2026 administrative stay denial. Nevada characterized sports event contracts as functionally identical to sportsbooks, and the Trump-appointed panel appeared receptive to this framing.
