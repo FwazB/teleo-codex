@@ -32,3 +32,10 @@ First comprehensive scoping review (literature through August 2025) confirms con
 **Source:** Oettl et al., Journal of Experimental Orthopaedics 2026
 
 Oettl et al. present the strongest available counter-argument to medical AI deskilling, arguing that AI will 'necessitate an evolution of the physician's role' toward augmentation rather than replacement. They propose three upskilling mechanisms: micro-learning at point of care, liberation from administrative burden, and performance floor standardization. However, the paper is primarily theoretical—all empirical evidence cited measures concurrent AI-assisted performance rather than post-training skill retention.
+
+
+## Challenging Evidence
+
+**Source:** Oettl et al., Journal of Experimental Orthopaedics 2026
+
+Oettl et al. 2026 argues that the deskilling pattern is not inevitable, proposing that AI augmentation can create upskilling through micro-learning loops. Cites evidence of improved performance with AI: radiology residents with AI made 22% fewer scoring errors, radiologists achieved 'almost perfect accuracy' for COVID-19 detection, and human-AI teams outperform either alone. However, the paper acknowledges this evidence measures concurrent performance with AI, not durable skill retention after AI exposure. The calculator analogy is invoked: 'we didn't deskill after calculators.' This challenges the inevitability of the deskilling pattern but does not refute the RCT evidence showing deskilling occurs—it proposes conditions under which it might be avoided.

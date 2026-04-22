@@ -30,3 +30,10 @@ Savardi et al. pilot study (n=8, single session) showed performance improvement 
 **Source:** Oettl et al. 2026, Journal of Experimental Orthopaedics
 
 Oettl et al. 2026, the strongest available upskilling paper, cites only studies measuring 'performance with AI present' (Heudel et al., COVID-19 detection studies). The paper proposes theoretical mechanisms for durable upskilling (micro-learning loops, liberation from administrative burden) but provides no prospective studies with post-AI training, no-AI assessment arms. Authors explicitly state 'further studies needed on surgical AI's long-term patient outcomes,' confirming the evidentiary gap.
+
+
+## Supporting Evidence
+
+**Source:** Oettl et al., Journal of Experimental Orthopaedics 2026
+
+Oettl et al. 2026, despite being the strongest available upskilling argument, cites no prospective studies tracking skill retention after AI exposure. All evidence cited measures 'performance with AI present' rather than 'durable skill improvement after AI training.' The paper's upskilling mechanisms (micro-learning loop, liberation from administrative burden, standardization) are theoretical proposals, not empirically validated through longitudinal studies. The authors acknowledge 'further studies needed on surgical AI's long-term patient outcomes' and explicitly recognize the never-skilling threat, indicating awareness that the upskilling thesis lacks direct empirical support.
