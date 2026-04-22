@@ -32,3 +32,10 @@ As of January 2026, only 13 states (26% of state programs) cover GLP-1s for obes
 **Source:** KFF analysis of Medicare GLP-1 Bridge program (April 2026)
 
 The Medicare GLP-1 Bridge program demonstrates that access inversion operates at the federal program design level, not just state-level coverage decisions. The program's LIS exclusion means that even a federal coverage expansion structurally excludes the lowest-income Medicare beneficiaries, adding a new layer to the systematic inversion pattern: legal architecture can override equity intentions.
+
+
+## Supporting Evidence
+
+**Source:** KFF 2025 poll condition-specific usage
+
+Among patients with diagnosed conditions showing clear clinical benefit, uptake remains limited: 45% of diabetes patients and 29% of heart disease patients currently using GLP-1s. Even in populations with established medical indication and likely insurance coverage, majority non-uptake persists. The 56% affordability difficulty rate among current users demonstrates cost barriers operate even after initial access is achieved.

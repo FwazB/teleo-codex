@@ -39,3 +39,10 @@ The Medicaid population has the highest obesity burden (40% of adults, 25% of ch
 **Source:** KFF analysis of Medicare GLP-1 Bridge program (April 2026)
 
 The Medicare GLP-1 Bridge program provides concrete evidence that the access inversion operates through federal program architecture, not just market dynamics. The program's legal structure—required because Medicare is statutorily prohibited from covering weight-loss drugs—places the benefit outside Part D cost-sharing structures, making Low-Income Subsidy (LIS) protections inapplicable. This creates a $50 copay barrier for the lowest-income beneficiaries despite inclusive eligibility criteria. The mechanism is program design itself: coverage expansion and coverage restriction occurring simultaneously through different layers of administrative architecture.
+
+
+## Supporting Evidence
+
+**Source:** KFF 2025 national poll, N=1,309 adults
+
+KFF national poll finds only 23% of obese/overweight adults currently taking GLP-1s, meaning 77% of the eligible population is not accessing treatment despite drug availability. Among current users, 56% report difficulty affording medications, and 27% of insured users paid full cost out-of-pocket. Cost-driven discontinuation (14%) rivals side effect discontinuation (13%), demonstrating affordability as a primary access barrier.

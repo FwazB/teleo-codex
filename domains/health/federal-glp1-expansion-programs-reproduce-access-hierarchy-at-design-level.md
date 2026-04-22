@@ -16,3 +16,10 @@ related: ["generic-digital-health-deployment-reproduces-existing-disparities-by-
 # Federal GLP-1 expansion programs reproduce the access hierarchy at the program design level, not just through market dynamics
 
 The Medicare GLP-1 Bridge program demonstrates that the GLP-1 access inversion operates at the program design level, not just the market level. While the program was designed to 'expand access' to GLP-1 obesity medications, its legal architecture—required because Medicare is statutorily prohibited from covering weight-loss drugs—places it outside standard Part D benefit structures. This design choice has the consequence of making Low-Income Subsidy (LIS) protections inapplicable, creating a $50 copay barrier for the lowest-income beneficiaries. The mechanism is not market failure or insurance company gatekeeping, but federal program architecture itself. The program's eligibility criteria are inclusive (BMI ≥35 alone, or ≥27 with clinical criteria), but the cost-sharing structure excludes the most access-constrained population. This reveals that access inversions can be encoded into the legal and administrative structure of interventions designed to improve equity, suggesting that coverage expansion and coverage restriction can occur simultaneously through different layers of program design. The pattern indicates that addressing GLP-1 access disparities requires attention to program architecture, not just coverage mandates.
+
+
+## Supporting Evidence
+
+**Source:** KFF 2025 poll demographic breakdown
+
+Age 65+ adults show only 9% GLP-1 usage compared to 22% for ages 50-64, directly reflecting Medicare's statutory exclusion of weight-loss drugs. This creates a sharp discontinuity at the Medicare eligibility threshold despite this population having the highest obesity burden and worst health outcomes. The demographic pattern confirms that structural coverage exclusions, not clinical need, determine access.
