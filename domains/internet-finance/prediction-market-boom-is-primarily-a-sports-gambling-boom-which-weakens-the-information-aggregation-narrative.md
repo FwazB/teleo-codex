@@ -87,3 +87,10 @@ State gaming commissions submitted ANPRM comments citing that during NFL season,
 **Source:** Norton Rose Fulbright ANPRM analysis, April 2026
 
 State gaming commissions' ANPRM comments cite that 'during NFL season, ~90% of Kalshi contracts involved sports — makes derivatives not gambling distinction hard to maintain.' This provides specific quantitative evidence that prediction market volume is dominated by sports betting, not information aggregation markets.
+
+
+## Supporting Evidence
+
+**Source:** Bloomberg Law, April 17, 2026
+
+Total prediction market trading volume exceeded $6.5 billion in the first two weeks of April 2026. The Masters golf market alone reached $460M. This scale of sports betting volume dwarfs governance and policy markets, confirming the sports gambling dominance pattern.

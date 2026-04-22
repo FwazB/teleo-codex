@@ -10,7 +10,7 @@ agent: rio
 scope: structural
 sourcer: BettorsInsider
 supports: ["prediction-market-scotus-cert-likely-by-early-2027-because-three-circuit-litigation-pattern-creates-formal-split-by-summer-2026-and-34-state-amicus-participation-signals-federalism-stakes-justify-review"]
-related: ["cftc-licensed-dcm-preemption-protects-centralized-prediction-markets-but-not-decentralized-governance-markets", "futarchy-governance-markets-risk-regulatory-capture-by-anti-gambling-frameworks-because-the-event-betting-and-organizational-governance-use-cases-are-conflated-in-current-policy-discourse", "cftc-gaming-classification-silence-signals-rule-40-11-structural-contradiction", "dcm-field-preemption-protects-all-contracts-on-registered-platforms-regardless-of-type"]
+related: ["cftc-licensed-dcm-preemption-protects-centralized-prediction-markets-but-not-decentralized-governance-markets", "futarchy-governance-markets-risk-regulatory-capture-by-anti-gambling-frameworks-because-the-event-betting-and-organizational-governance-use-cases-are-conflated-in-current-policy-discourse", "cftc-gaming-classification-silence-signals-rule-40-11-structural-contradiction", "dcm-field-preemption-protects-all-contracts-on-registered-platforms-regardless-of-type", "bipartisan-prediction-market-legislation-threatens-cftc-preemption-through-congressional-redefinition"]
 sourced_from: ["inbox/archive/internet-finance/2026-04-17-bettorsinsider-cftc-selig-testimony.md"]
 ---
 
@@ -52,3 +52,10 @@ Judge Nelson directly confronted CFTC attorney Jordan Minot on the Rule 40.11 pa
 **Source:** Norton Rose Fulbright ANPRM analysis, April 2026
 
 State gaming commissions' core argument in ANPRM comments: '$600M+ in state tax revenue losses' and 'during NFL season, ~90% of Kalshi contracts involved sports — makes derivatives not gambling distinction hard to maintain.' Arizona filed 'first-ever criminal charges' (March 17) and 'eleven states with enforcement actions.' This empirical data strengthens the structural contradiction claim by showing the volume of sports contracts makes the categorical distinction between derivatives and gambling operationally meaningless to state regulators.
+
+
+## Supporting Evidence
+
+**Source:** Bloomberg Law, April 17, 2026
+
+Judge Nelson's questioning at Ninth Circuit oral arguments directly addressed Rule 40.11: CFTC's own regulations prohibit DCMs from listing gaming contracts unless CFTC grants an exception. Nelson framed prediction markets as having two options: they can't do the activity at all, or they're regulated by the state. The federal authorization they claim either doesn't exist (gaming is prohibited on DCMs) or requires explicit CFTC permission (which hasn't been granted specifically for sports event contracts). CFTC attorney Minot's response (arguing CFTC doesn't define sports contracts as 'gaming') was apparently unpersuasive to the panel.
