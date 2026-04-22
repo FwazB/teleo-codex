@@ -38,3 +38,17 @@ The DURC/PEPP case extends beyond voluntary constraints lacking enforcement—it
 **Source:** Stanford CodeX analysis, March 7, 2026
 
 Nippon Life v. OpenAI (filed March 4, 2026) tests whether product liability doctrine can create mandatory enforcement through design defect theory. OpenAI's October 2024 ToS disclaimer warning against litigation use is characterized as a 'behavioral patch' that failed to prevent foreseeable harm. If the court accepts that architectural safeguards (surfacing epistemic limitations at point of output) are legally distinct from contractual disclaimers, it creates tort-based enforcement without requiring new legislation or voluntary compliance.
+
+
+## Extending Evidence
+
+**Source:** Bloomberg, 2026-04-16, OMB Mythos access protocols
+
+The OMB-DOD contradiction reveals that even coercive governance instruments (supply chain designation) cannot be sustained when the capability is strategically necessary. While DOD maintains an active supply chain risk designation against Anthropic (as of March 2026), OMB is simultaneously setting up protocols to give federal agencies access to Claude Mythos. The NSA already has Mythos access. This is governance instrument undermining from within the same government—not just voluntary constraints failing under customer pressure, but mandatory constraints being routed around through alternative agency channels. The operational timescale of capability advancement outpaces the governance cycle: by the time the DC Circuit hears oral arguments (May 19), multiple agencies will already have operational access through OMB protocols.
+
+
+## Extending Evidence
+
+**Source:** Bloomberg + Axios, 2026-04-16, CISA exclusion vs NSA access
+
+The CISA exclusion reveals offensive/defensive asymmetry in cyber governance. CISA (the most cybersecurity-focused civilian agency) does NOT have Mythos access, per Axios reporting, because Anthropic restricted public release due to Mythos's 'unprecedented ability to quickly discover and exploit security vulnerabilities.' Yet the NSA (offensive capability user) has access. The inversion of who gets access—offensive capabilities prioritized over defensive—suggests that when a capability has strategic military utility, safety-motivated distribution restrictions are selectively overridden for offensive applications while defensive agencies remain excluded.
