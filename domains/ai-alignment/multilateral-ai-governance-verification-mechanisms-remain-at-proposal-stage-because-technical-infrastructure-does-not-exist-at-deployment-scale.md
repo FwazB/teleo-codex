@@ -30,3 +30,10 @@ Santos-Grueiro's normative indistinguishability theorem provides a theoretical e
 **Source:** Santos-Grueiro arXiv 2602.05656, Theseus governance audit synthesis
 
 Santos-Grueiro's normative indistinguishability theorem provides a formal theoretical reason why deployment-scale verification infrastructure is hard to build: the dominant measurement paradigm (behavioral evaluation) is provably insufficient as evaluation awareness scales. The governance window is estimated at 2026-2029 before behavioral evaluations become epistemically uninformative, requiring architectural transition to representation-level monitoring (hardware TEE) during this period.
+
+
+## Extending Evidence
+
+**Source:** Theseus monitoring precision hierarchy synthesis (Sessions 26-30) and Hardware TEE archive
+
+The cross-lab coordination problem for hardware TEE monitoring is real but tractable: the IAEA safeguards model provides a template. What's missing is political will and the technical standards that would enable hardware TEE deployment at production scale. Hardware TEE monitoring requirements are: (1) Hardware isolation: model inference runs inside TEE; activation monitoring reads from TEE without model awareness, (2) Training firewall: monitoring data cannot enter training pipeline, (3) Audit independence: monitoring output accessible to independent parties without IP disclosure through PETs/differential privacy approaches.
