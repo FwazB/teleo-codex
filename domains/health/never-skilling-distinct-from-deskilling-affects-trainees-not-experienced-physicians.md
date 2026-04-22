@@ -16,3 +16,10 @@ related: ["cytology-lab-consolidation-creates-never-skilling-pathway-through-80-
 # Never-skilling is mechanistically distinct from deskilling because it affects trainees who lack baseline competency rather than experienced physicians losing existing skills
 
 Oettl et al. explicitly distinguish 'never-skilling' from deskilling as separate mechanisms with different populations and dynamics. Deskilling affects experienced physicians who have baseline competency and lose it through AI reliance. Never-skilling affects trainees who never develop foundational competencies because AI is present from the start of their training. The paper states: 'Deskilling threat is real if trainees never develop foundational competencies' and notes that 'educators may lack expertise supervising AI use.' This distinction is critical because: (1) never-skilling is detection-resistant (no baseline to compare against), (2) it's unrecoverable (can't restore skills that were never built), and (3) it requires different interventions (curriculum redesign vs. retraining). The cytology lab consolidation example in the KB shows this pathway: 80% training volume destruction means residents never get enough cases to develop competency, regardless of whether AI helps or hurts on individual cases. This is a structural training pipeline problem, not an individual skill degradation problem.
+
+
+## Supporting Evidence
+
+**Source:** PMC11919318, Academic Pathology 2025
+
+Pathology training experts confirm the trainee-specific nature of never-skilling in cervical cytology: as AI handles routine screening cases, trainees see fewer cases across the full diagnostic spectrum, preventing baseline competency development. The concern is that skill deficits won't manifest until independent practice.
