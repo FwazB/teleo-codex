@@ -30,3 +30,10 @@ The AI Action Plan's authorship and enforcement architecture confirms the decoup
 **Source:** Council on Strategic Risks, AI Action Plan review, July 2025
 
 CSR documents that the AI Action Plan calls for mandatory nucleic acid synthesis screening for federally funded institutions while not replacing DURC/PEPP institutional review. This represents a category substitution: input screening (nucleic acid synthesis) replaces research decision oversight (institutional review), addressing a different layer of the biosecurity problem. The plan reinforces CAISI's role in evaluating frontier AI systems for bio risks, shifting governance authority from science agencies to national security apparatus.
+
+
+## Extending Evidence
+
+**Source:** RAND Corporation, August 2025
+
+RAND's framing of the AI Action Plan's biosecurity components as addressing 'AI-bio convergence risk' at the synthesis/screening layer confirms the structural decoupling: AI governance instruments (CAISI evaluation, synthesis screening) operate at different pipeline stages than traditional biosecurity institutional review (DURC/PEPP committees deciding whether research programs should exist). The governance gap exists because these are different stages of the research pipeline, not equivalent governance instruments.
