@@ -72,3 +72,10 @@ Curtis-Schiff bill filed three weeks after Arizona criminal charges represents c
 **Source:** Pueblo of Laguna ANPRM comments, Yogonet April 2026
 
 Tribal gaming opposition creates a second litigation front beyond state AGs. Tribes have standing to challenge CFTC preemption based on IGRA federal law, not just state gambling law. Pueblo of Laguna and other tribal nations cited revenue losses from unregulated prediction market activity in ANPRM comments.
+
+
+## Extending Evidence
+
+**Source:** CoinDesk, April 21, 2026
+
+New York AG filed lawsuits against Coinbase and Gemini on April 21, 2026, extending state enforcement beyond specialized prediction market platforms to institutional exchanges with federal licenses. This follows similar suits from Nevada, Washington, and other states, confirming the multi-state offensive is broadening rather than consolidating.

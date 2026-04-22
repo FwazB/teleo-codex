@@ -73,3 +73,10 @@ Curtis-Schiff bill would eliminate DCM preemption for sports contracts through C
 **Source:** MultiState, March 2026 Curtis-Schiff bill analysis
 
 Curtis-Schiff bill scope explicitly targets CFTC-registered DCM platforms but does NOT address on-chain prediction markets or futarchy governance markets on blockchain platforms. This creates a regulatory arbitrage opportunity where decentralized governance markets may avoid the legislative threat that centralized platforms face, even though both use similar prediction market mechanisms.
+
+
+## Challenging Evidence
+
+**Source:** CoinDesk, April 21, 2026
+
+New York's lawsuit against Coinbase and Gemini tests whether DCM-adjacent federal licensure protects operators from state gambling enforcement. Coinbase operates Coinbase Derivatives (DCM-adjacent) but is not operating prediction markets as a DCM, yet faces state enforcement. This suggests DCM licensure alone may not provide protection without additional defensive strategies like preemptive federal litigation.
