@@ -52,3 +52,10 @@ Bipartisan Senate legislation to reclassify sports contracts as gambling demonst
 **Source:** Judge Nelson, Ninth Circuit oral arguments, April 16, 2026
 
 Judge Nelson's Rule 40.11 argument creates a preemption paradox: CFR Rule 40.11 prohibits DCMs from listing gaming contracts unless CFTC grants an exception. Nelson stated: 'You go to a casino to make sports bets' when CFTC attorney argued sports contracts don't involve gaming. If sports event contracts are gaming contracts, then CFTC's own rules prohibit rather than authorize them on DCMs, eliminating the preemption shield. This challenges the claim that DCM registration provides preemption protection—it may instead create a regulatory trap where the authorization framework simultaneously forbids the product.
+
+
+## Challenging Evidence
+
+**Source:** MultiState, Prediction Markets Are Gambling Act (March 2026)
+
+Curtis-Schiff bill shows that even CFTC-licensed DCM preemption is vulnerable to Congressional override. Legislative redefinition of sports contracts as gambling rather than derivatives would eliminate DCM protection regardless of registration status. Filed during peak state-federal conflict with $600M state revenue loss data, suggesting strong political momentum.
