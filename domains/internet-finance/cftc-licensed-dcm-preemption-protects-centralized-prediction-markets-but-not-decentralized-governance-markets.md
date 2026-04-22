@@ -73,3 +73,10 @@ Curtis-Schiff bill would eliminate DCM preemption for sports contracts through C
 **Source:** MultiState, March 2026 Curtis-Schiff bill analysis
 
 Curtis-Schiff bill scope explicitly targets CFTC-registered DCM platforms but does NOT address on-chain prediction markets or futarchy governance markets on blockchain platforms. This creates a regulatory arbitrage opportunity where decentralized governance markets may avoid the legislative threat that centralized platforms face, even though both use similar prediction market mechanisms.
+
+
+## Challenging Evidence
+
+**Source:** Judge Nelson, Ninth Circuit oral arguments April 16, 2026
+
+Judge Nelson's Rule 40.11 paradox argument directly challenges the preemption shield: CFR Rule 40.11 states regulated entities 'shall not list for trading' gaming contracts unless CFTC grants exception. Nelson's exact quote: 'It prohibits it from going on. The only way to get around it is if you get permission first.' If sports event contracts are gaming contracts (which Nevada argues and Nelson appears to accept), then CFTC's own rules prohibit rather than authorize them on DCMs, eliminating the federal preemption basis. This creates a structural contradiction: the same CFTC framework that prediction markets cite for preemption also forbids their core product.
