@@ -87,3 +87,10 @@ State gaming commissions submitted ANPRM comments citing that during NFL season,
 **Source:** Norton Rose Fulbright ANPRM analysis, April 2026
 
 State gaming commissions' ANPRM comments cite that 'during NFL season, ~90% of Kalshi contracts involved sports — makes derivatives not gambling distinction hard to maintain.' This provides specific quantitative evidence that prediction market volume is dominated by sports betting, not information aggregation markets.
+
+
+## Supporting Evidence
+
+**Source:** Norton Rose Fulbright ANPRM analysis, state gaming commission comments
+
+State gaming commissions argue that during NFL season, approximately 90% of Kalshi contracts involved sports, making the 'derivatives not gambling' distinction hard to maintain. This data point from state gaming commission ANPRM comments directly supports the claim that prediction market growth is primarily sports gambling rather than information aggregation.

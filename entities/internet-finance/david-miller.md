@@ -1,14 +1,29 @@
+---
+title: David Miller
+type: entity
+entity_type: person
+domain: internet-finance
+tags: [CFTC, enforcement, prediction-markets]
+---
+
 # David Miller
 
-**Role:** CFTC Enforcement Director  
-**Background:** Former CIA/SDNY  
-**Appointed:** 2026 (specific date TBD)  
-**Focus:** Prediction market enforcement
-
-## Overview
-
-David Miller was hired by CFTC Chairman Michael Selig specifically to lead enforcement actions in prediction markets. His background in intelligence (CIA) and federal prosecution (Southern District of New York) signals aggressive enforcement posture.
+Former CIA and SDNY prosecutor hired by CFTC Chairman Michael Selig as Enforcement Director specifically for prediction markets.
 
 ## Timeline
 
-- **2026** — Appointed CFTC Enforcement Director with specific mandate for prediction market oversight
+- **2026** — Appointed CFTC Enforcement Director by Chairman Selig with mandate to enforce zero tolerance for fraud, manipulation, and insider trading in prediction markets
+
+## Background
+
+- Former CIA officer
+- Former Southern District of New York (SDNY) prosecutor
+- Hired specifically to build enforcement capacity for prediction market regulation
+
+## Significance
+
+Miller's appointment signals CFTC's shift from passive oversight to active enforcement in prediction markets. His CIA and SDNY background suggests focus on sophisticated fraud detection and prosecution capabilities.
+
+## Sources
+
+- Norton Rose Fulbright ANPRM analysis (2026-04-21)

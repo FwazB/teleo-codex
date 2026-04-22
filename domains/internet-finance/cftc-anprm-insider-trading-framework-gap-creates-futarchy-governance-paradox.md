@@ -31,3 +31,10 @@ ANPRM includes dedicated section on 'Inside information' asking 'whether asymmet
 **Source:** Norton Rose Fulbright ANPRM analysis, April 2026
 
 Norton Rose analysis indicates the ANPRM asks 'whether asymmetric information trading should be permitted across different event categories' and that the proposed rule will likely include 'Insider trading standards sharpened — explicit affirmative disclosure obligations closing Regulation 180.1 gap.' The ANPRM structure includes a dedicated section on 'Inside information' as one of six core topics with separately numbered questions. This confirms the regulatory gap exists and is being actively addressed, but the framework being developed applies to event contracts generally without distinguishing governance markets where insider knowledge is governance participation.
+
+
+## Supporting Evidence
+
+**Source:** Norton Rose Fulbright ANPRM analysis, CFTC ANPRM insider information questions
+
+ANPRM explicitly asks whether asymmetric information trading should be permitted across different event categories. Norton Rose analysis indicates insider trading standards will be sharpened with 'explicit affirmative disclosure obligations closing Regulation 180.1 gap.' This confirms the regulatory framework is moving toward stricter insider trading enforcement, which creates the futarchy governance paradox where informed governance participants are simultaneously the most valuable traders and the most restricted.
