@@ -12,7 +12,7 @@ sourcer: CoinDesk Research
 related_claims: ["[[minimum-viable-narrative-strategy-optimizes-for-commercial-scale-through-volume-production-and-distribution-coverage-over-story-depth]]", "[[royalty-based-financial-alignment-may-be-sufficient-for-commercial-ip-success-without-narrative-depth]]", "[[distributed-narrative-architecture-enables-ip-scale-without-concentrated-story-through-blank-canvas-fan-projection]]"]
 supports: ["Distributed narrative architecture enables IP to reach $80B+ scale without concentrated story by creating blank-canvas characters that allow fan projection", "minimum-viable-narrative-strategy-optimizes-for-commercial-scale-through-volume-production-and-distribution-coverage-over-story-depth", "royalty-based-financial-alignment-may-be-sufficient-for-commercial-ip-success-without-narrative-depth"]
 reweave_edges: ["Distributed narrative architecture enables IP to reach $80B+ scale without concentrated story by creating blank-canvas characters that allow fan projection|supports|2026-04-17", "minimum-viable-narrative-strategy-optimizes-for-commercial-scale-through-volume-production-and-distribution-coverage-over-story-depth|supports|2026-04-17", "royalty-based-financial-alignment-may-be-sufficient-for-commercial-ip-success-without-narrative-depth|supports|2026-04-17"]
-related: ["minimum-viable-narrative-achieves-50m-revenue-scale-through-character-design-and-distribution-without-story-depth", "minimum-viable-narrative-strategy-optimizes-for-commercial-scale-through-volume-production-and-distribution-coverage-over-story-depth", "royalty-based-financial-alignment-may-be-sufficient-for-commercial-ip-success-without-narrative-depth"]
+related: ["minimum-viable-narrative-achieves-50m-revenue-scale-through-character-design-and-distribution-without-story-depth", "minimum-viable-narrative-strategy-optimizes-for-commercial-scale-through-volume-production-and-distribution-coverage-over-story-depth", "royalty-based-financial-alignment-may-be-sufficient-for-commercial-ip-success-without-narrative-depth", "community-owned-ip-invests-in-narrative-infrastructure-as-scaling-mechanism-after-proving-token-mechanics"]
 ---
 
 # Minimum viable narrative achieves $50M+ revenue scale through character design and distribution without story depth
@@ -52,3 +52,10 @@ Pudgy Penguins reached $50M in 2025 revenue through character design, retail dis
 **Source:** CoinDesk Pudgy World launch March 2026
 
 Pudgy Penguins reached $50M revenue in 2025 through character design and distribution (3,100+ Walmart stores, 65B+ GIPHY views, Manchester City partnership) without narrative depth, then deliberately invested in story infrastructure (Polly ARG, story-driven Pudgy World quests, DreamWorks partnership, formal Lore section) for 2026 scaling to $120M target. This suggests MVN is a stage-gate strategy, not an endpoint—companies use it to prove commercial viability, then add narrative depth as the scaling mechanism for mass market.
+
+
+## Extending Evidence
+
+**Source:** CoinDesk March 2026, targeting $120M revenue 2026
+
+Pudgy Penguins achieved $50M revenue in 2025 through character design and distribution (3,100+ Walmart stores, 65B+ GIPHY views exceeding Disney and Pokemon), then explicitly invested in narrative infrastructure for 2026 scaling: Polly ARG, story-driven Pudgy World quests, DreamWorks partnership, formal Lore section, YouTube animated series. This suggests MVN is a stage-gate that proves commercial viability before narrative investment, not a permanent strategy.
