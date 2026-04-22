@@ -45,3 +45,10 @@ Norton Rose analysis documents state gaming commissions' core arguments includin
 **Source:** Norton Rose Fulbright ANPRM analysis, April 2026
 
 Norton Rose analysis documents state gaming commissions' core arguments include 'Tribal gaming compact threat: IGRA-protected exclusivity undermined' and notes tribal gaming operators submitted ANPRM comments. This confirms tribal gaming exclusivity is a central issue in the preemption debate.
+
+
+## Supporting Evidence
+
+**Source:** Norton Rose Fulbright ANPRM analysis, April 21 2026
+
+Norton Rose documents state gaming commissions' core arguments including 'Tribal gaming compact threat: IGRA-protected exclusivity undermined.' Analysis notes tribal gaming operators submitted comments to ANPRM. State gaming commissions cite '$600M+ in state tax revenue losses (American Gaming Association data)' and note 'During NFL season, ~90% of Kalshi contracts involved sports — makes derivatives not gambling distinction hard to maintain.' This confirms the tribal gaming exclusivity threat is a central argument in the ANPRM comment record.
