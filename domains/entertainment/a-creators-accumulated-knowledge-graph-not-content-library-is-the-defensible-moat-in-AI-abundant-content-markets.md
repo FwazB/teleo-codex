@@ -39,3 +39,10 @@ Topics:
 **Source:** NetInfluencer 92-expert consensus 2026
 
 The shift from content performance metrics to IP architecture ('What did this chapter add to the franchise?') parallels the knowledge graph thesis — both argue that accumulated structural assets (knowledge graph / IP franchise) are more defensible than individual content outputs.
+
+
+## Extending Evidence
+
+**Source:** NetInfluencer 92 experts 2026
+
+Expert consensus extends this from 'knowledge graph' to 'IP architecture' as the defensible asset. The shift from content performance metrics to 'What did this chapter add to the franchise we are building?' suggests the moat is not just accumulated knowledge but structured narrative infrastructure. The 'storyworld + recurring characters + products/experiences' framing describes a more complex asset than a knowledge graph — it's a generative system for ongoing content production.
