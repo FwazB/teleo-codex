@@ -45,3 +45,10 @@ Nippon Life v. OpenAI (filed March 4, 2026) tests whether product liability doct
 **Source:** UK AISI Mythos evaluation during Pentagon negotiations, April 2026
 
 Mythos evaluation occurred while Anthropic negotiates Pentagon deal, creating direct tension between safety evaluation findings (first model to complete end-to-end attack chains) and customer capability demands (military procurement). The timing demonstrates how voluntary safety frameworks face pressure when primary customer specifically wants the capability that safety evaluation flags as concerning.
+
+
+## Extending Evidence
+
+**Source:** CNBC April 21 2026, Trump statement on Anthropic-Pentagon deal possibility
+
+NSA deployed Mythos while DOD maintained supply chain designation against Anthropic, demonstrating that even within the government, operational capability demand can override formal governance instruments within weeks. Trump's April 21 statement suggests political settlement before May 19 DC Circuit arguments.
