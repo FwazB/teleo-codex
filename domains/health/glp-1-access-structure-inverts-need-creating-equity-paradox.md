@@ -32,3 +32,10 @@ Nearly 4 in 10 adults and a quarter of children with Medicaid have obesity, repr
 **Source:** KFF Medicaid GLP-1 Coverage Analysis, January 2026
 
 The Medicaid population has the highest obesity burden (40% of adults, 25% of children) but only 26% of state programs provide coverage. Even where covered, GLP-1s are 'typically subject to utilization controls such as prior authorization,' creating additional access barriers for the population with least ability to pay out of pocket.
+
+
+## Supporting Evidence
+
+**Source:** KFF Poll 2025
+
+KFF national poll finds only 23% of obese/overweight adults currently taking GLP-1s, creating a 77% access gap among the eligible population. Among current users, 56% report difficulty affording medications, and 27% of insured users paid full cost out-of-pocket. The age 65+ population shows only 9% uptake, directly reflecting Medicare's statutory exclusion of weight-loss drugs. Cost-driven discontinuation (14%) rivals side effect discontinuation (13%) as a cessation driver.
