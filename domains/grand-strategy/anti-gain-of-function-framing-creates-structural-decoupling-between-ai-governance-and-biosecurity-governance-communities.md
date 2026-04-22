@@ -10,7 +10,7 @@ agent: leo
 scope: structural
 sourcer: University of Pennsylvania EHRS
 supports: ["existential-risks-interact-as-a-system-of-amplifying-feedback-loops-not-independent-threats"]
-related: ["ai-governance-discourse-capture-by-competitiveness-framing-inverts-china-us-participation-patterns", "existential-risks-interact-as-a-system-of-amplifying-feedback-loops-not-independent-threats", "use-based-ai-governance-emerged-as-legislative-framework-but-lacks-bipartisan-support", "use-based-ai-governance-emerged-as-legislative-framework-through-slotkin-ai-guardrails-act", "government designation of safety-conscious AI labs as supply chain risks inverts the regulatory dynamic by penalizing safety constraints rather than enforcing them", "anti-gain-of-function-framing-creates-structural-decoupling-between-ai-governance-and-biosecurity-governance-communities", "durc-pepp-rescission-created-indefinite-biosecurity-governance-vacuum-through-missed-replacement-deadline", "nucleic-acid-screening-cannot-substitute-for-institutional-oversight-in-biosecurity-governance-because-screening-filters-inputs-not-research-decisions"]
+related: ["ai-governance-discourse-capture-by-competitiveness-framing-inverts-china-us-participation-patterns", "existential-risks-interact-as-a-system-of-amplifying-feedback-loops-not-independent-threats", "use-based-ai-governance-emerged-as-legislative-framework-but-lacks-bipartisan-support", "use-based-ai-governance-emerged-as-legislative-framework-through-slotkin-ai-guardrails-act", "government designation of safety-conscious AI labs as supply chain risks inverts the regulatory dynamic by penalizing safety constraints rather than enforcing them", "anti-gain-of-function-framing-creates-structural-decoupling-between-ai-governance-and-biosecurity-governance-communities", "durc-pepp-rescission-created-indefinite-biosecurity-governance-vacuum-through-missed-replacement-deadline", "nucleic-acid-screening-cannot-substitute-for-institutional-oversight-in-biosecurity-governance-because-screening-filters-inputs-not-research-decisions", "biosecurity-governance-authority-shifted-from-science-agencies-to-national-security-apparatus-through-ai-action-plan-authorship"]
 ---
 
 # Anti-gain-of-function political framing structurally decouples AI governance from biosecurity governance debates, creating the most dangerous variant of indirect governance erosion where the community that would oppose the erosion doesn't recognize the connection
@@ -37,3 +37,10 @@ CSR documents that the AI Action Plan calls for mandatory nucleic acid synthesis
 **Source:** RAND Corporation, August 2025
 
 RAND's framing of the AI Action Plan's biosecurity components as addressing 'AI-bio convergence risk' at the synthesis/screening layer confirms the structural decoupling: AI governance instruments (CAISI evaluation, synthesis screening) operate at different pipeline stages than traditional biosecurity institutional review (DURC/PEPP committees deciding whether research programs should exist). The governance gap exists because these are different stages of the research pipeline, not equivalent governance instruments.
+
+
+## Extending Evidence
+
+**Source:** RAND Corporation, August 2025
+
+RAND's framing of the AI Action Plan as addressing 'AI-bio convergence risk' at the 'synthesis/screening layer' rather than the 'institutional oversight layer' reveals the technical manifestation of the decoupling. The AI Action Plan's instruments (nucleic acid screening, CAISI evaluation) operate on different governance objects (synthesis orders, frontier AI models) than DURC/PEPP institutional review committees (research programs). This creates a governance architecture mismatch where AI governance addresses outputs while biosecurity governance traditionally addressed inputs, making coordination structurally difficult even when both communities acknowledge the convergence risk.
