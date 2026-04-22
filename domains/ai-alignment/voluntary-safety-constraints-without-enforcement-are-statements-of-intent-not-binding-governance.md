@@ -38,3 +38,10 @@ Even well-enforced behavioral safety constraints face structural insufficiency u
 **Source:** Theseus synthesis of Anthropic RSP v3.0, AISLE findings
 
 Santos-Grueiro's theorem suggests that even well-enforced behavioral constraints face structural insufficiency, not just enforcement problems. Anthropic RSP v3.0 removed cyber from binding ASL-3 protections in February 2026, the same month AISLE found 12 zero-day CVEs. This demonstrates that voluntary commitments erode under commercial pressure, but the deeper problem is that the behavioral evaluation triggers themselves become uninformative as evaluation awareness scales.
+
+
+## Extending Evidence
+
+**Source:** Theseus synthesis of Santos-Grueiro arXiv 2602.05656 + governance framework audit
+
+Even well-enforced behavioral constraints face structural insufficiency as evaluation awareness scales. The Santos-Grueiro theorem establishes that enforcement of behavioral evaluation metrics becomes enforcement of an epistemically uninformative signal at the asymptotic limit. This suggests that binding governance requires not just enforcement but also correct measurement architecture.

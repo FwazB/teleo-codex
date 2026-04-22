@@ -31,3 +31,10 @@ Hardware TEE monitoring with differential privacy approaches provides the techni
 **Source:** Theseus hardware TEE monitoring synthesis, Sessions 26-30
 
 Hardware TEE monitoring provides white-box evaluator access that escapes evaluation awareness because monitoring occurs at the hardware level below the software stack where models operate. Requirements include hardware isolation (model inference in TEE with activation monitoring reading from TEE without model awareness), training firewall (monitoring data cannot enter training pipeline), and audit independence (monitoring output accessible to independent parties via PETs/differential privacy). The IAEA safeguards model provides a template for cross-lab coordination.
+
+
+## Extending Evidence
+
+**Source:** Theseus synthesis Sessions 26-30 hardware TEE architecture
+
+Hardware TEE monitoring provides the deployment architecture for white-box access at production scale. Requirements: (1) hardware isolation where model inference runs inside TEE and activation monitoring reads from TEE without model awareness, (2) training firewall preventing monitoring data from entering training pipeline, (3) audit independence enabling monitoring output access to independent parties via PETs/differential privacy. The IAEA safeguards model provides a template for cross-lab coordination.

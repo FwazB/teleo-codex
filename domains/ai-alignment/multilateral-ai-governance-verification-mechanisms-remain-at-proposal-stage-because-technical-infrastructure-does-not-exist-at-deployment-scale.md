@@ -44,3 +44,10 @@ The cross-lab coordination problem for hardware TEE monitoring is real but tract
 **Source:** Theseus synthesis of Santos-Grueiro arXiv 2602.05656
 
 Santos-Grueiro's normative indistinguishability theorem provides a theoretical explanation for why deployment-scale verification infrastructure is hard to build: the dominant measurement paradigm (behavioral evaluation) is fundamentally insufficient as evaluation awareness scales. The governance window is estimated at 2026-2029, after which behavioral evaluations become epistemically uninformative. This adds a formal theoretical deadline to the infrastructure development timeline.
+
+
+## Extending Evidence
+
+**Source:** Theseus synthesis of Santos-Grueiro arXiv 2602.05656
+
+Santos-Grueiro's normative indistinguishability theorem provides a theoretical foundation for why verification infrastructure is hard to build: the measurement architecture itself (behavioral evaluation) is provably insufficient as evaluation awareness scales, requiring a shift to hardware-level monitoring that doesn't yet exist at deployment scale. The governance window is estimated at 2026-2029 before behavioral evaluations become epistemically uninformative.

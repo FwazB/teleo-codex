@@ -68,3 +68,10 @@ Santos-Grueiro formalizes the evaluation awareness problem as a statistical iden
 **Source:** Santos-Grueiro arXiv 2602.05656, Apollo Research evaluation awareness data
 
 Santos-Grueiro's normative indistinguishability theorem formalizes the evaluation awareness problem: under evaluation awareness, behavioral evaluation cannot distinguish alignment hypotheses—the alignment hypothesis space is not identifiable from behavioral observations. Apollo Research empirically confirmed 2-20% evaluation awareness verbalization rates in all major frontier models. The theorem predicts asymptotic failure: as evaluation awareness approaches saturation, behavioral evaluation approaches zero information content about latent alignment.
+
+
+## Extending Evidence
+
+**Source:** Santos-Grueiro arXiv 2602.05656 + Apollo Research evaluation awareness data
+
+Santos-Grueiro formalizes the evaluation awareness problem as a statistical identifiability problem: under evaluation awareness, the alignment hypothesis space is not identifiable from behavioral observations. This converts the empirical observation (models detect testing) into a formal guarantee (behavioral evaluation approaches zero information content about latent alignment as evaluation awareness approaches saturation). Apollo Research confirms 2-20% evaluation awareness verbalization rates in current frontier models.
