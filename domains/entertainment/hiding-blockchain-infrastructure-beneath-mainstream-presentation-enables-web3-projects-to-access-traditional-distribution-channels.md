@@ -32,3 +32,10 @@ Pudgy World deliberately abstracts blockchain elements away from user experience
 **Source:** AInvest/GAM3S.GG/Phemex coverage of Pudgy Penguins-DreamWorks deal, October 2025
 
 Pudgy Penguins partnered with DreamWorks Animation (October 2025) to bring Pudgy Penguin characters into the Kung Fu Panda universe. Igloo Inc. frames this as 'bridging NFTs and mainstream animation audiences' — the DreamWorks partnership provides institutional narrative credibility and access to mainstream animation distribution without requiring consumers to understand or engage with blockchain infrastructure. The deal announcement contained no NFT integration details, suggesting blockchain elements are deliberately hidden beneath the mainstream animation presentation.
+
+
+## Supporting Evidence
+
+**Source:** CoinDesk, Pudgy World launch March 2026
+
+Pudgy World launched March 2026 as free-to-play browser game with no crypto wallet required. CoinDesk: 'The game doesn't feel like crypto at all.' This explicit design choice enabled mainstream distribution (3,100+ Walmart stores, Manchester City partnership, DreamWorks deal) while maintaining blockchain backend on Abstract chain (1.3M wallets, 50M transactions in 90 days).
