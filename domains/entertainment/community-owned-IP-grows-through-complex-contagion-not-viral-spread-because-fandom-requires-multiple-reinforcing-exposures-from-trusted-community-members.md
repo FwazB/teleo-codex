@@ -58,3 +58,10 @@ Pudgy Penguins' expansion strategy demonstrates complex contagion through multip
 **Source:** Watch Club launch (Feb 2026)
 
 Watch Club's supplementary content strategy (in-character social media posts and text messages between episodes) creates multiple touchpoints for reinforcing exposure. Liam Mathews describes the poll-and-reaction-video format between episodes as 'very Gen Z' — suggesting the platform is architecting for complex contagion through peer-visible participation rather than passive viewing.
+
+
+## Extending Evidence
+
+**Source:** Watch Club launch (TechCrunch, Feb 2026)
+
+Watch Club's in-character social media posts and text messages between episodes create multiple touchpoints for audience engagement beyond the core episodes. The platform's integration of reaction videos and discussions inside the app (rather than relying on external social platforms) suggests they're architecting for complex contagion by creating multiple reinforcing exposures within a trusted community environment.

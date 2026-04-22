@@ -1,18 +1,14 @@
 ---
 type: claim
 domain: entertainment
-description: "Creator world-building in 2025 emerged as the dominant retention mechanism, producing audiences who return because they belong to something, not just because they consume content"
+description: Creator world-building in 2025 emerged as the dominant retention mechanism, producing audiences who return because they belong to something, not just because they consume content
 confidence: experimental
 source: "Clay, extracted from ExchangeWire, 'The Creator Economy in 2026: Tapping into Culture, Community, Credibility, and Craft', December 16, 2025"
 created: 2026-03-11
-secondary_domains:
-  - cultural-dynamics
-related:
-- worldbuilding-as-narrative-infrastructure-creates-communal-meaning-through-transmedia-coordination-of-audience-experience
-reweave_edges:
-- worldbuilding-as-narrative-infrastructure-creates-communal-meaning-through-transmedia-coordination-of-audience-experience|related|2026-04-04
-sourced_from:
-- inbox/archive/entertainment/2025-12-16-exchangewire-creator-economy-2026-culture-community.md
+secondary_domains: ["cultural-dynamics"]
+related: ["worldbuilding-as-narrative-infrastructure-creates-communal-meaning-through-transmedia-coordination-of-audience-experience", "creator-world-building-converts-viewers-into-returning-communities-by-creating-belonging-audiences-can-recognize-participate-in-and-return-to"]
+reweave_edges: ["worldbuilding-as-narrative-infrastructure-creates-communal-meaning-through-transmedia-coordination-of-audience-experience|related|2026-04-04"]
+sourced_from: ["inbox/archive/entertainment/2025-12-16-exchangewire-creator-economy-2026-culture-community.md"]
 ---
 
 # creator world-building converts viewers into returning communities by creating belonging audiences can recognize, participate in, and return to
@@ -60,3 +56,10 @@ Relevant Notes:
 
 Topics:
 - [[web3 entertainment and creator economy]]
+
+
+## Supporting Evidence
+
+**Source:** Dad Shows (Substack, Liam Mathews, Mar 2026)
+
+Return Offer's supplementary content (in-character social posts, text messages between episodes) and integrated community features (polls, reaction videos) create belonging infrastructure. Liam Mathews described the poll-and-reaction-video format as 'very Gen Z,' suggesting the community participation mechanisms are designed for recognition and return, not just passive viewing.
