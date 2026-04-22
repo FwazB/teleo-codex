@@ -30,3 +30,10 @@ Cytology lab consolidation demonstrates unrecoverability: 37 labs closed (45 to 
 **Source:** Oettl et al., Journal of Experimental Orthopaedics 2026
 
 Oettl et al. explicitly acknowledge that never-skilling is a genuine threat if 'trainees never develop foundational competencies' and note that 'educators may lack expertise supervising AI use,' compounding the detection problem. This supports the claim that never-skilling is structurally harder to address than deskilling.
+
+
+## Extending Evidence
+
+**Source:** PMC11919318, Academic Pathology 2025
+
+The threshold calibration skill deficit adds a detection-resistance mechanism: trainees may appear competent on the cases they see (AI-routed subset) but lack the judgment to determine which cases require attention in the first place. This meta-skill deficit only becomes visible when trainees must independently triage cases without AI routing.
