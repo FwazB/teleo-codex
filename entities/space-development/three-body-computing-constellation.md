@@ -1,51 +1,42 @@
 # Three-Body Computing Constellation
 
-**Type:** Military orbital computing program (alleged)
-**Country:** China
-**Status:** Unverified (referenced by US military sources, not confirmed by Chinese primary sources)
-**Domain:** Space-development, AI-alignment
+**Type:** Alleged Chinese military orbital computing program  
+**Status:** Unconfirmed (reported by US Space Force leadership, requires Chinese primary source verification)  
+**Domain:** Space Development (Military ODC)  
+**Operational Status:** Unknown  
 
 ## Overview
 
-The Three-Body Computing Constellation is a reported Chinese military program for in-orbit artificial intelligence processing, referenced by former US Space Force General Nina Armagno and Kim Crider in a March 2026 SpaceNews article. The program allegedly processes data directly in orbit using artificial intelligence rather than relying solely on ground infrastructure.
+The Three-Body Computing Constellation is a reported Chinese military program for processing data directly in orbit using artificial intelligence rather than relying solely on ground infrastructure. The program was named in a March 2026 SpaceNews opinion piece by former Space Force General Nina Armagno and Kim Crider, who described it as embedding computational intelligence at the source — in space itself.
 
 ## Program Details
 
-**Capabilities (as described by US sources):**
-- In-orbit data processing using artificial intelligence
-- Computational intelligence embedded at the source (in space itself)
-- Reduced dependence on ground infrastructure for data processing
+**Verification Status:** The program name and details come from US military sources (former Space Force leadership) writing in an opinion context, not from confirmed Chinese aerospace publications or official announcements. The name likely references Liu Cixin's science fiction novel *The Three-Body Problem*, suggesting either:
+- A real Chinese military program code name
+- A conceptual designation applied by US defense analysts to China's broader in-orbit computing strategy
+- A strategic framing by US military to characterize Chinese capabilities
 
-**Name origin:** Likely references Liu Cixin's science fiction novel *The Three-Body Problem*, though it's unclear whether this is an official Chinese program designation or a label applied by US military analysts.
+**Capabilities (as described):**
+- In-orbit data processing using AI
+- Reduced dependence on ground infrastructure
+- Computational intelligence embedded in space assets
 
-## Verification Status
+## Strategic Context
 
-**Source:** US Space Force leadership opinion piece, not confirmed intelligence documentation
-**Primary source gap:** No verification from Chinese aerospace publications or official Chinese government sources as of March 2026
-**Uncertainty:** May represent a strategic framing of China's broader in-orbit computing capabilities rather than a single named program with dedicated funding
-
-## Strategic Significance
-
-If confirmed, this would represent:
-- The first documented foreign military program for in-orbit AI processing
+If confirmed, Three-Body Computing would represent:
 - China's military orbital data center equivalent to US Golden Dome/PWSA programs
 - Gate 2B defense demand formation for orbital computing from the adversary side
-- Geopolitical pressure mechanism driving US investment in orbital compute infrastructure
+- Peer competitor pressure on US ODC investment
+- Parallel military ODC development creating geopolitical pressure for US capabilities
+
+## Verification Needed
+
+This entity requires primary source verification from Chinese aerospace publications, official Chinese military announcements, or independent technical intelligence before treating as a confirmed program. Current status is "reported by US military sources" rather than "confirmed Chinese program."
 
 ## Timeline
 
-- **2026-03-31** — First public reference by former Space Force General Nina Armagno in SpaceNews article on agentic AI and space warfare
-
-## Related Programs
-
-- US Golden Dome (missile defense orbital compute)
-- US Space Data Network / PWSA (military orbital battle management)
-- Commercial ODC programs (dual-use architecture compatible with military applications)
+- **2026-03-31** — First named reference in US defense policy discourse by former Space Force General Nina Armagno and Kim Crider in SpaceNews opinion piece
 
 ## Sources
 
 - Armagno, Nina and Kim Crider. "Agentic AI: the future of space warfare." SpaceNews, March 31, 2026.
-
----
-
-*Note: This entity requires verification from Chinese primary sources before treating as a confirmed program. Current status is "reported by US military sources" rather than "confirmed Chinese program."*
