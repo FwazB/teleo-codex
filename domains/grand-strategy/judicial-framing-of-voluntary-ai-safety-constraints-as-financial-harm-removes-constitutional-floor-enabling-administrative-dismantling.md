@@ -23,3 +23,10 @@ The DC Circuit's April 8, 2026 denial of Anthropic's emergency stay reveals a cr
 **Source:** InsideDefense, April 20, 2026; DC Circuit April 8, 2026 emergency stay order
 
 The DC Circuit's April 8 order in the Anthropic case explicitly characterized the company's interests as 'relatively contained risk of financial harm to a single private company' rather than as constitutional or First Amendment concerns. This framing was preserved in the panel assignment for the May 19 merits hearing, with the same three judges who denied emergency relief assigned to hear oral arguments. InsideDefense's court watchers note this panel continuity signals the court is maintaining its national security/procurement framing rather than treating the case as raising constitutional questions about voluntary safety policies.
+
+
+## Supporting Evidence
+
+**Source:** TechPolicy.Press amicus brief analysis, March 2026
+
+ACLU, CDT, FIRE, EFF, and Cato Institute filed briefs framing Pentagon designation as First Amendment retaliation for speech. FIRE/EFF/Cato brief argued it 'imposes a culture of coercion, complicity, and silence.' This confirms that civil liberties organizations are attempting to establish constitutional protection for voluntary safety constraints through free speech doctrine, but the split-jurisdiction pattern (California injunction granted, DC Circuit appeal pending) suggests this protection remains contested and geographically bounded.

@@ -66,3 +66,17 @@ The CISA exclusion from Mythos access while NSA received access demonstrates tha
 **Source:** UK AISI Mythos evaluation, April 2026
 
 The absence of public ASL-4 classification announcement for Claude Mythos Preview while Anthropic negotiates a Pentagon deal provides empirical evidence of the mechanism. AISI's evaluation demonstrates capability uplift sufficient to trigger ASL-4 under Anthropic's published RSP criteria (demonstrated uplift to sophisticated attacks, autonomous end-to-end intrusion capability), yet no ASL-4 announcement has been made during the commercial negotiation period. This suggests that voluntary safety level classifications are subject to strategic timing considerations when the primary customer (Pentagon) requires capability-maximizing alternatives.
+
+
+## Extending Evidence
+
+**Source:** TechPolicy.Press amicus brief analysis, March 2026
+
+Amicus coalition breadth reveals governance norm fragility: 24 retired generals/admirals, ~150 retired judges, Catholic moral theologians, and tech industry associations filed briefs supporting Anthropic's voluntary safety constraints. However, NO AI labs filed in corporate capacity—only ~50 individual employees from Google DeepMind and OpenAI filed personally. This absence demonstrates that even when a peer company faces administrative retaliation for voluntary safety commitments, other labs are unwilling to formally commit to defending those norms, revealing that voluntary constraints lack not just legal enforcement but also industry-wide normative support infrastructure.
+
+
+## Extending Evidence
+
+**Source:** ~150 retired federal and state judges amicus brief, March 2026
+
+Retired judges' brief calling the Pentagon designation a 'category error' provides legal architecture defense: the supply chain designation tool was designed for foreign adversaries with alleged government backdoors (Huawei, ZTE), not domestic companies in contractual disputes. This framing protects the legal instrument itself rather than Anthropic specifically, suggesting judicial concern about administrative tool misuse rather than constitutional protection for voluntary safety constraints.
