@@ -52,3 +52,10 @@ Multi-layer ensemble probes, despite 29-78% accuracy improvements over single-la
 **Source:** Theseus synthetic analysis of Nordby et al. + Xu et al. SCAV
 
 White-box multi-layer SCAV is structurally feasible by computing concept directions at each monitored layer and constructing a single perturbation that suppresses all simultaneously. This extends the dual-use finding to multi-layer ensembles in the white-box case, confirming that architectural complexity raises attack cost but does not provide structural escape.
+
+
+## Extending Evidence
+
+**Source:** Theseus synthetic analysis of Nordby et al. + SCAV literature
+
+Multi-layer ensemble probes, despite improving clean monitoring accuracy 29-78% over single-layer probes, remain structurally vulnerable to white-box SCAV attacks in open-weights models. The dual-use finding extends to all monitoring precision levels: each architectural improvement raises attack cost but does not escape the fundamental dual-use structure. Open-weights models face full white-box vulnerability regardless of ensemble complexity.

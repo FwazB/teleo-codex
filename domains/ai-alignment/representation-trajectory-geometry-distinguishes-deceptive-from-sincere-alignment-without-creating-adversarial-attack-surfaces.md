@@ -31,3 +31,10 @@ Trajectory geometry monitoring does create adversarial attack surfaces through m
 **Source:** Theseus synthetic analysis of SCAV generalization to multi-layer ensembles
 
 Multi-layer ensemble analysis shows trajectory geometry monitoring DOES create attack surfaces in white-box settings. While multi-layer ensembles are harder to exploit than single-layer probes, white-box multi-layer SCAV is structurally feasible through simultaneous suppression of concept directions at all monitored layers. The claim that trajectory geometry avoids attack surfaces may need qualification to 'reduces attack surface in black-box settings if rotation patterns are model-specific.'
+
+
+## Challenging Evidence
+
+**Source:** Theseus synthetic analysis of multi-layer SCAV generalization
+
+Multi-layer ensemble analysis shows trajectory geometry monitoring DOES create adversarial attack surfaces, just harder to exploit. White-box multi-layer SCAV is structurally feasible by computing concept directions at each monitored layer and constructing perturbations that suppress all simultaneously. The claim that trajectory geometry avoids attack surfaces needs qualification: it may avoid single-layer attack surfaces but not multi-layer ones.
