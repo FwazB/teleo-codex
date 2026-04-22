@@ -101,3 +101,10 @@ Bloomberg Law reports April 16, 2026 Ninth Circuit oral arguments showed all thr
 **Source:** casino.org, April 20, 2026; Ninth Circuit oral arguments April 16, 2026
 
 Ninth Circuit oral arguments on April 16, 2026 showed marked skepticism from all three Trump-appointed judges (Nelson, Bade, Lee) toward Kalshi's federal preemption argument. Judge Nelson's direct questioning of CFTC Rule 40.11 ('40.11 says any regulated entity shall not list for trading gaming contracts. It prohibits it from going on. The only way to get around it is if you get permission first.') signals likely ruling for Nevada. Article published April 20 stated ruling expected 'in the coming days' rather than typical 60-120 day window, suggesting imminent circuit split confirmation with Third Circuit. Multiple states (including Arizona) have already filed to delay their own cases pending this ruling, confirming its dispositive significance.
+
+
+## Extending Evidence
+
+**Source:** ProphetX CFTC ANPRM comments, April 2026
+
+ProphetX's Section 4(c) proposal represents a regulatory strategy that could survive a hostile SCOTUS ruling on preemption. If the Court rejects field preemption arguments, Section 4(c) provides an alternative path through explicit CFTC authorization rather than implied preemption.
