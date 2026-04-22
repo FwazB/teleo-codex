@@ -85,3 +85,10 @@ The Curtis-Schiff bill represents the existential risk pathway: bipartisan Congr
 **Source:** Curtis-Schiff sponsorship analysis, March 2026
 
 The bipartisan nature of Curtis-Schiff legislation (R-Utah, D-California) breaks the partisan framing and increases political durability of anti-prediction-market legislation. Curtis's sponsorship from Utah (not a major gaming state) suggests opposition is broader than state gaming revenue protection, potentially including gambling addiction concerns and constituent pressure from gaming-adjacent industries. This broadens the political coalition against prediction markets beyond the Democratic AG / state revenue protection narrative.
+
+
+## Extending Evidence
+
+**Source:** IGA Chairman David Bean statement, Yogonet 2026-04-20
+
+The tribal gaming opposition to CFTC preemption reveals that prediction market regulatory legitimacy creates collateral damage to adjacent industries with federal statutory protections. IGRA is federal law, not state law, which means tribal gaming has a distinct legal standing that could force congressional intervention even if state AGs lose their preemption challenges. This adds a federal legislative risk vector that is independent of the judicial preemption fight.
