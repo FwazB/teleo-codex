@@ -37,3 +37,10 @@ Nordby et al.'s clean-data accuracy improvements do not translate to adversarial
 **Source:** Theseus adversarial robustness analysis
 
 The 29-78% AUROC improvement is a clean-data accuracy result that does not translate to adversarial robustness. Nordby et al. contains no adversarial evaluation. White-box multi-layer SCAV is structurally feasible against these ensembles in open-weights models. The accuracy improvement is real but scoped to non-adversarial monitoring contexts.
+
+
+## Challenging Evidence
+
+**Source:** Theseus synthetic analysis (2026-04-22)
+
+While multi-layer ensembles improve clean-data accuracy substantially, this synthetic analysis shows they provide no structural protection against white-box adversarial attacks (open-weights models) and uncertain protection in black-box settings (depends on untested rotation pattern universality). The accuracy improvement does not translate to adversarial robustness.

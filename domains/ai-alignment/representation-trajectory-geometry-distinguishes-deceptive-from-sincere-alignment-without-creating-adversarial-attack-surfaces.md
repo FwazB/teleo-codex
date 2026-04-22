@@ -24,3 +24,10 @@ The method characterizes alignment-relevant properties as geometric patterns in 
 **Source:** Theseus synthetic analysis (2026-04-22)
 
 Trajectory geometry monitoring does create adversarial attack surfaces through multi-layer SCAV generalization. The claim that geometric approaches avoid attack surface creation is incorrect for white-box adversaries with access to model weights. May need qualification to 'black-box adversaries only, contingent on rotation pattern specificity.'
+
+
+## Challenging Evidence
+
+**Source:** Theseus synthetic analysis (2026-04-22)
+
+This claim may need revision: trajectory geometry monitoring DOES create attack surface in white-box settings (multi-layer SCAV is feasible), though it may be harder to exploit in black-box settings if rotation patterns are model-specific. The 'without creating adversarial attack surfaces' clause is too strong for open-weights deployment contexts.
