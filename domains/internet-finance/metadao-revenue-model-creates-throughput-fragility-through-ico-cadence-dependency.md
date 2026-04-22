@@ -11,7 +11,7 @@ sourced_from: internet-finance/2026-01-06-blockworks-metadao-strategic-reset.md
 scope: structural
 sourcer: Blockworks
 challenges: ["futarchy-protocols-capture-market-share-during-downturns-because-governance-aligned-capital-formation-attracts-serious-builders-while-speculative-platforms-lose-volume-proportionally-to-market-sentiment"]
-related: ["metadao-is-the-futarchy-launchpad-on-solana", "futarchy-adoption-faces-friction-from-token-price-psychology-proposal-complexity-and-liquidity-requirements", "MetaDAO is the futarchy launchpad on Solana where projects raise capital through unruggable ICOs governed by conditional markets creating the first platform for ownership coins at scale", "futarchy protocols capture market share during downturns because governance-aligned capital formation attracts serious builders while speculative platforms lose volume proportionally to market sentiment", "futarchy-governance-scaling-constraint-is-trader-sophistication-not-launch-volume"]
+related: ["metadao-is-the-futarchy-launchpad-on-solana", "futarchy-adoption-faces-friction-from-token-price-psychology-proposal-complexity-and-liquidity-requirements", "MetaDAO is the futarchy launchpad on Solana where projects raise capital through unruggable ICOs governed by conditional markets creating the first platform for ownership coins at scale", "futarchy protocols capture market share during downturns because governance-aligned capital formation attracts serious builders while speculative platforms lose volume proportionally to market sentiment", "futarchy-governance-scaling-constraint-is-trader-sophistication-not-launch-volume", "metadao-revenue-model-creates-throughput-fragility-through-ico-cadence-dependency"]
 ---
 
 # MetaDAO revenue model creates throughput fragility because fee income is directly proportional to ICO cadence making cadence maintenance the primary operational risk
@@ -24,3 +24,10 @@ MetaDAO's revenue model is structurally dependent on ICO launch volume rather th
 **Source:** Blockworks, January 6, 2026
 
 MetaDAO revenues 'declined sharply since mid-December [2025] as ICO activity slowed.' First failed ICO (Hurupay, February 3, 2026) added further pressure. The reset is explicitly a response to cadence decline, not mechanism failure. Revenue model depends entirely on 0.5% swap fees on Futarchy AMM volume, proportional to ICO cadence.
+
+
+## Supporting Evidence
+
+**Source:** Blockworks, January 6, 2026
+
+MetaDAO revenues 'declined sharply since mid-December [2025] as ICO activity slowed.' The first failed ICO (Hurupay, February 3, 2026) added further pressure. The reset is explicitly a response to cadence decline, not mechanism failure. Revenue model is entirely dependent on 0.5% swap fees proportional to ICO volume.

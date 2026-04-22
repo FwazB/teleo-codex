@@ -31,3 +31,10 @@ The new Futarchy AMM eliminated the prior ~$150,000 locked-capital requirement t
 **Source:** Blockworks, January 6, 2026
 
 The new Futarchy AMM eliminated the prior ~$150,000 locked-capital requirement to raise a governance proposal by borrowing spot liquidity from existing pools. Enables uncapped raises versus old capped model; excess funds above minimum go into automatic market support at ICO price. Configurable spending limits for founders, adjustable only through proposals.
+
+
+## Supporting Evidence
+
+**Source:** Blockworks, January 6, 2026
+
+The new Futarchy AMM eliminated the prior ~$150,000 locked-capital requirement to raise a governance proposal, instead borrowing spot liquidity from existing pools. Enables uncapped raises (vs. old capped model); excess funds above the minimum go into automatic market support at the ICO price. Configurable spending limits for founders, adjustable only through proposals.
