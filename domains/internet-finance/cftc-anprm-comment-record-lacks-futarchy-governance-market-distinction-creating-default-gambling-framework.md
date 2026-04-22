@@ -101,3 +101,10 @@ ProphetX's Section 4(c) proposal demonstrates that sophisticated operators are p
 **Source:** Norton Rose Fulbright ANPRM analysis, April 2026
 
 Norton Rose analysis of 800+ ANPRM comments identifies submitters as state gaming commissions, tribal gaming operators, prediction market operators, law firms, academics, and retail citizens. No mention of futarchy governance market submissions or distinction between event betting and organizational governance use cases. The ANPRM structure focuses on 'factors distinguishing gaming from legitimate derivatives' without acknowledging governance markets as a separate category. This confirms the governance market distinction is absent from the regulatory discourse.
+
+
+## Supporting Evidence
+
+**Source:** Norton Rose Fulbright ANPRM analysis April 21 2026
+
+Norton Rose analysis confirms no futarchy governance market submissions in the 800+ comment record. Submitters are state gaming commissions, tribal gaming operators, prediction market operators, law firms, academics, and retail citizens — all focused on event betting and sports contracts. ProphetX's Section 4(c) framework proposal is the most constructive operator submission but focuses on sports contracts, not governance markets.

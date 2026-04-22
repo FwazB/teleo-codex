@@ -52,3 +52,10 @@ Norton Rose analysis documents state gaming commissions' core arguments include 
 **Source:** Norton Rose Fulbright ANPRM analysis, April 21 2026
 
 Norton Rose documents that state gaming commissions' ANPRM comments explicitly raise 'Tribal gaming compact threat: IGRA-protected exclusivity undermined' as a core argument. This confirms the tribal gaming exclusivity issue is being raised in the formal rulemaking process, not just in litigation. The California Nations Indian Gaming Association is listed as a submitter, indicating direct tribal engagement in the ANPRM comment period.
+
+
+## Supporting Evidence
+
+**Source:** Norton Rose Fulbright ANPRM analysis April 21 2026
+
+State gaming commissions' ANPRM comments explicitly cite tribal gaming compact threat: IGRA-protected exclusivity undermined by federal preemption. Norton Rose analysis documents this as a core argument in the comment record, with tribal gaming operators submitting comments alongside state gaming commissions. This confirms the mechanism through which CFTC preemption threatens tribal gaming: by removing state compact authority over event contracts that tribes view as gambling.
