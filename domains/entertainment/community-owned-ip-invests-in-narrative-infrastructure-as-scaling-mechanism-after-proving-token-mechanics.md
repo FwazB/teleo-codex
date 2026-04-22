@@ -17,3 +17,10 @@ related: ["minimum-viable-narrative-achieves-50m-revenue-scale-through-character
 # Community-owned IP franchises invest in narrative infrastructure as a scaling mechanism after proving token mechanics at niche scale
 
 Pudgy Penguins explicitly designed Pudgy World with a 'narrative-first, token-second' philosophy, inverting the traditional crypto gaming model. The game launched March 2026 with story-driven quests, a pre-launch ARG (findpolly.pudgyworld.com) that primed narrative investment before gameplay opened, and 12 towns with central narrative arc. CoinDesk noted 'the game doesn't feel like crypto at all.' This design choice came AFTER Pudgy Penguins proved token/community mechanics at $50M revenue in 2025. The company is simultaneously investing in: formal Lore section at media.pudgypenguins.com, DreamWorks Animation partnership (Oct 2025) bringing characters into Kung Fu Panda universe, Random House Kids picture books, and 'Lil Pudgy Show' YouTube series. Igloo Inc. frames itself as building a global IP company analogous to Disney, targeting $120M revenue in 2026. The strategic sequence reveals a belief that community/token mechanics are sufficient for niche scale ($50M), but narrative infrastructure becomes necessary for mass market scale (Disney-level). The Polly ARG functioned as pre-production narrative validation, testing community engagement with story before full game launch. This contradicts the assumption that community-owned IP remains token-mechanics-focused at scale.
+
+
+## Extending Evidence
+
+**Source:** AInvest, Pudgy Penguins-DreamWorks Oct 2025
+
+Pudgy Penguins' DreamWorks deal represents narrative infrastructure investment through institutional borrowing rather than endogenous development. After proving community scale (3,100+ Walmart stores, $120M 2026 revenue target), they're acquiring narrative equity from an established franchise (Kung Fu Panda) rather than developing independent narrative depth. This suggests narrative infrastructure at franchise scale may require institutional partnerships, not just community investment.
