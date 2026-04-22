@@ -10,7 +10,7 @@ agent: leo
 sourced_from: grand-strategy/2026-04-22-cset-georgetown-ai-action-plan-recap.md
 scope: functional
 sourcer: CSET Georgetown
-related: ["durc-pepp-rescission-created-indefinite-biosecurity-governance-vacuum-through-missed-replacement-deadline", "anti-gain-of-function-framing-creates-structural-decoupli-between-ai-governance-and-biosecurity-governance-communities", "nucleic-acid-screening-cannot-substitute-for-institutional-oversight-in-biosecurity-governance-because-screening-filters-inputs-not-research-decisions"]
+related: ["durc-pepp-rescission-created-indefinite-biosecurity-governance-vacuum-through-missed-replacement-deadline", "anti-gain-of-function-framing-creates-structural-decoupli-between-ai-governance-and-biosecurity-governance-communities", "nucleic-acid-screening-cannot-substitute-for-institutional-oversight-in-biosecurity-governance-because-screening-filters-inputs-not-research-decisions", "biosecurity-governance-authority-shifted-from-science-agencies-to-national-security-apparatus-through-ai-action-plan-authorship", "anti-gain-of-function-framing-creates-structural-decoupling-between-ai-governance-and-biosecurity-governance-communities"]
 ---
 
 # Nucleic acid screening cannot substitute for institutional oversight in biosecurity governance because screening filters inputs not research decisions
@@ -30,3 +30,10 @@ CSR's review provides authoritative biosecurity community confirmation of the ca
 **Source:** Council on Strategic Risks, AI Action Plan review, July 2025
 
 CSR's review provides the third independent source (alongside CSET and RAND) confirming the AI Action Plan's category substitution pattern. The plan mandates nucleic acid synthesis screening while leaving the DURC/PEPP institutional review vacuum unfilled, despite explicitly acknowledging AI-enabled pathogen synthesis risk. This is the credibility anchor from the most authoritative biosecurity voice.
+
+
+## Supporting Evidence
+
+**Source:** RAND Corporation, August 2025
+
+RAND analysis confirms the AI Action Plan addresses AI-bio convergence risk through three instruments: (1) nucleic acid synthesis screening requirements, (2) OSTP-convened data sharing mechanism for synthesis screening, (3) CAISI evaluation of frontier AI for bio risks. Critically, RAND notes 'None of these instruments replace DURC/PEPP institutional review committee structure' and that 'institutions are left without clear direction on which experiments require oversight reviews.' This confirms the category substitution: the AI Action Plan addresses AI-bio risk at the output/screening layer (synthesis orders) but leaves the input/oversight layer (research program decisions) ungoverned.

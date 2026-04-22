@@ -44,3 +44,10 @@ Council on Strategic Risks review of the AI Action Plan (July 2025) confirms the
 **Source:** RAND Corporation, August 2025
 
 RAND analysis confirms the specific governance gap: AI Action Plan addresses AI-bio convergence risk at the synthesis/screening layer (nucleic acid synthesis screening requirements, OSTP data sharing mechanism, CAISI evaluation) but leaves the institutional oversight layer ungoverned. None of these instruments replace DURC/PEPP institutional review committee structure. RAND describes this as 'institutions left without clear direction on which experiments require oversight reviews,' confirming the category substitution between output screening and input oversight.
+
+
+## Supporting Evidence
+
+**Source:** RAND Corporation, August 2025
+
+RAND's August 2025 analysis (one month before the September 2025 missed deadline) describes the governance gap as 'institutions left without clear direction on which experiments require oversight reviews.' This contemporaneous assessment from a primary policy research organization confirms that the gap was visible to expert observers before the deadline was missed, strengthening the claim that the vacuum was created through policy failure rather than unforeseen circumstances.
