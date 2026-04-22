@@ -32,3 +32,10 @@ Nearly 4 in 10 adults and a quarter of children with Medicaid have obesity, repr
 **Source:** KFF Medicaid GLP-1 Coverage Analysis, January 2026
 
 The Medicaid population has the highest obesity burden (40% of adults, 25% of children) but only 26% of state programs provide coverage. Even where covered, GLP-1s are 'typically subject to utilization controls such as prior authorization,' creating additional access barriers for the population with least ability to pay out of pocket.
+
+
+## Supporting Evidence
+
+**Source:** KFF Health News, California 2026
+
+California Medi-Cal eliminated obesity GLP-1 coverage for 14 million enrollees (disproportionately low-income, high-burden population) while coverage remains for diabetes, CVD, and CKD—demonstrating access inversion where those with highest obesity burden lose coverage first due to budget constraints.
