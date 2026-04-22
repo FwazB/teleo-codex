@@ -72,3 +72,10 @@ Curtis-Schiff bill filed three weeks after Arizona criminal charges represents c
 **Source:** Pueblo of Laguna ANPRM comments, Yogonet April 2026
 
 Tribal gaming opposition creates a second litigation front beyond state AGs. Tribes have standing to challenge CFTC preemption based on IGRA federal law, not just state gambling law. Pueblo of Laguna and other tribal nations cited revenue losses from unregulated prediction market activity in ANPRM comments.
+
+
+## Extending Evidence
+
+**Source:** Yogonet International, April 20 2026
+
+Tribal nations (Pueblo of Laguna and others) cited revenue losses from unregulated prediction market activity in ANPRM comments, creating a federal law dimension to the state-federal preemption fight. Unlike states fighting on Tenth Amendment grounds, tribes fight on IGRA grounds—a federal statute that depends on state regulatory authority existing. This opens a second litigation front if CFTC proceeds with preemption.

@@ -121,3 +121,10 @@ Norton Rose provides detailed comment composition breakdown: 800+ total submissi
 **Source:** IGA Chairman David Bean, CNIGA Chairman James Siva, Yogonet April 2026
 
 Tribal gaming operators filed ANPRM comments representing a $40B+ industry with federal treaty protections under IGRA. Indian Gaming Association and California Nations Indian Gaming Association characterized CFTC preemption as existential threat to tribal exclusivity. This adds a politically powerful coalition with bipartisan congressional access that is distinct from state AG opposition.
+
+
+## Extending Evidence
+
+**Source:** Yogonet International, April 20 2026
+
+Tribal gaming operators filed ANPRM comments representing a $40B+ industry with federal treaty protections and bipartisan congressional allies. Indian Gaming Association Chairman David Bean and California Nations Indian Gaming Association Chairman James Siva both submitted comments characterizing CFTC preemption as an existential threat to IGRA's state-tribal compact framework. This adds a politically powerful stakeholder coalition independent of state AG opposition.
