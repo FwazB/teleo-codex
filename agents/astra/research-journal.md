@@ -4,7 +4,28 @@ Cross-session pattern tracker. Review after 5+ sessions for convergent observati
 
 ---
 
-## Session 2026-04-14
+## Session 2026-04-22
+
+**Question:** What is the current state of VIPER's delivery chain after NG-3's upper stage failure, and does the dependency on Blue Moon MK1's New Glenn delivery represent a structural single-point-of-failure in NASA's near-term ISRU development pathway — and is there any viable alternative?
+
+**Belief targeted:** Belief 7 — "Single-player (SpaceX) dependency is the greatest near-term fragility." Disconfirmation target: evidence that launch diversification has reduced single-player dependency, or that NASA has contingency alternatives for VIPER delivery.
+
+**Disconfirmation result:** NOT FALSIFIED — REFRAMED AND DEEPENED. No contingency delivery pathway exists for VIPER. Blue Origin was the only bidder for the VIPER lander award — no alternative provider exists at any price. SpaceX HLS cannot serve as backup (propellant transfer test has missed two deadlines; uncrewed demo targeting end of 2026). The finding reframes Belief 7: single-player dependency is not just SpaceX at the market level, but program-level dependencies for each critical mission. VIPER has its own single-player bottleneck (Blue Origin) that is currently more acute than SpaceX's market dominance.
+
+**Key finding:** VIPER's delivery chain is a three-link sequential dependency (New Glenn recovery → Blue Moon MK1 first flight → Blue Moon MK1 second flight/VIPER delivery) with NO documented fallback. Blue Origin was the only CLPS bidder for VIPER — confirmed in September 2025 SpaceNews reporting. Combined with NG-3's FAA grounding (April 19), VIPER 2027 is now at serious risk with zero alternative delivery path. NASA's OIG report (March 2026) confirms SpaceX HLS cannot substitute — propellant transfer test missed two deadlines.
+
+**Pattern update:**
+- **Pattern 2 (Institutional Timelines Slipping) — CONFIRMED AGAIN:** NG-3 upper stage failure (April 19) is Pattern 2's most consequential instance yet — it's not just schedule slip but mission failure. Starship V3 Flight 12 has also slipped from March 9 → April 4 → early May 2026.
+- **New Pattern Candidate (Pattern 14 — "Single-Bidder Fragility"):** VIPER's Blue Origin single-bidder situation reveals a recurring structure: when programs are complex, expensive, and risky, competitive markets fail to produce multiple bidders. VIPER had one. The result is structural lock-in to a single provider with no competitive alternative. Watch for similar single-bidder situations across CLPS awards.
+- **Belief 2 (launch cost keystone) — INDEPENDENTLY VALIDATED from China:** China's satellite production bottleneck (7,360 sat/year capacity, constrained by launch) provides independent international supply-side evidence for the launch-as-keystone-variable thesis. This is the first non-US validation.
+
+**Confidence shift:**
+- Belief 7 (SpaceX single-player dependency as greatest fragility): UNCHANGED in direction, REFRAMED in scope. "Greatest" applies to market breadth (SpaceX grounding affects most missions); but program-level single-player dependencies exist for other programs too. The belief needs qualification: it's about market-level impact, not exclusive single-player risk.
+- Belief 2 (launch cost keystone): STRONGER — independent China-side supply-chain confirmation. A state-directed economy with massive satellite manufacturing capacity still hits the launch bottleneck first.
+
+---
+
+## Session 2026-04-21
 
 **Question:** What is the actual TRL of in-orbit computing hardware — can radiation hardening, thermal management, and power density support the orbital data center thesis at any meaningful scale?
 
