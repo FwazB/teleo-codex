@@ -30,3 +30,10 @@ The AI Action Plan (July 23, 2025) postdates the September 2025 DURC/PEPP replac
 **Source:** Council on Strategic Risks, Review: Biosecurity Enforcement in the White House's AI Action Plan, July 28, 2025
 
 Council on Strategic Risks' July 2025 review of the AI Action Plan confirms the governance vacuum persists: the plan explicitly acknowledges AI can provide 'step-by-step guidance on designing lethal pathogens, sourcing materials, and optimizing methods of dispersal' but does not replace the DURC/PEPP institutional review framework. CSR documents that the plan instead calls for mandatory nucleic acid synthesis screening for federally funded institutions—a category substitution that addresses material procurement but not research decision oversight.
+
+
+## Extending Evidence
+
+**Source:** Council on Strategic Risks, AI Action Plan review, July 2025
+
+Council on Strategic Risks review of the AI Action Plan (July 2025) confirms the plan explicitly acknowledges AI can provide 'step-by-step guidance on designing lethal pathogens, sourcing materials, and optimizing methods of dispersal' but does not replace the DURC/PEPP institutional review framework. This is the authoritative biosecurity source documenting that the governance vacuum persists even after the AI Action Plan's release, and that the plan's authors made a deliberate choice to acknowledge the risk without restoring institutional oversight mechanisms.

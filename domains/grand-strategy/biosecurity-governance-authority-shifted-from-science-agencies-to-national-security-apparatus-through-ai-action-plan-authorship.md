@@ -16,3 +16,10 @@ related: ["strategic-interest-alignment-determines-whether-national-security-fra
 # Biosecurity governance authority shifted from science agencies to national security apparatus through AI Action Plan authorship
 
 The White House AI Action Plan (July 23, 2025) lists three co-authors: OSTP Director Michael Kratsios, AI/Crypto Advisor David Sacks, and NSA/Secretary of State Marco Rubio. CSET Georgetown's analysis notes that 'Rubio is listed as a co-author in his capacity as NSA/Secretary of State — not a science role. This signals the AI Action Plan is fundamentally a national security document that appropriates science policy, not a science policy document that addresses security.' This authorship structure reveals institutional authority for biosecurity governance has shifted from HHS/OSTP-as-science to NSA/State-as-security. The plan frames AI biosecurity through 'AI-for-national-security as the primary frame: winning the race against China' rather than through public health or research safety frameworks. This matters because the institutional home of governance determines which threat models are prioritized (adversarial actors vs. accidental release), which policy instruments are available (intelligence/defense vs. research oversight), and which stakeholders have standing (security agencies vs. scientific community). The shift from science to security framing enables the substitution of screening-based governance (appropriate for adversarial threats) for institutional oversight (appropriate for dual-use research risks).
+
+
+## Supporting Evidence
+
+**Source:** Council on Strategic Risks, AI Action Plan review, July 2025
+
+CSR notes the AI Action Plan reinforces CAISI's (Center for AI Security and Innovation) role in evaluating frontier AI systems for national security risks including bio risks. This confirms the authority shift pattern where AI-bio convergence governance moves from science agencies (which administered DURC/PEPP) to national security apparatus (CAISI).

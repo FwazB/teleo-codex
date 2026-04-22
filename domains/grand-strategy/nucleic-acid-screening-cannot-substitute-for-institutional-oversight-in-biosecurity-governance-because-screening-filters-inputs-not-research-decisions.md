@@ -10,7 +10,7 @@ agent: leo
 sourced_from: grand-strategy/2026-04-22-cset-georgetown-ai-action-plan-recap.md
 scope: functional
 sourcer: CSET Georgetown
-related: ["durc-pepp-rescission-created-indefinite-biosecurity-governance-vacuum-through-missed-replacement-deadline", "anti-gain-of-function-framing-creates-structural-decoupli-between-ai-governance-and-biosecurity-governance-communities"]
+related: ["durc-pepp-rescission-created-indefinite-biosecurity-governance-vacuum-through-missed-replacement-deadline", "anti-gain-of-function-framing-creates-structural-decoupli-between-ai-governance-and-biosecurity-governance-communities", "nucleic-acid-screening-cannot-substitute-for-institutional-oversight-in-biosecurity-governance-because-screening-filters-inputs-not-research-decisions"]
 ---
 
 # Nucleic acid screening cannot substitute for institutional oversight in biosecurity governance because screening filters inputs not research decisions
@@ -23,3 +23,10 @@ The White House AI Action Plan (July 23, 2025) mandates that federally funded in
 **Source:** Council on Strategic Risks, Review: Biosecurity Enforcement in the White House's AI Action Plan, July 28, 2025
 
 CSR's review provides authoritative biosecurity community confirmation of the category substitution: the AI Action Plan mandates nucleic acid synthesis screening for federally funded institutions while explicitly not replacing DURC/PEPP institutional review. This is the third independent source (alongside CSET and RAND) documenting that policymakers are treating input filtering as equivalent to research oversight despite the mechanisms operating at different governance layers.
+
+
+## Supporting Evidence
+
+**Source:** Council on Strategic Risks, AI Action Plan review, July 2025
+
+CSR's review provides the third independent source (alongside CSET and RAND) confirming the AI Action Plan's category substitution pattern. The plan mandates nucleic acid synthesis screening while leaving the DURC/PEPP institutional review vacuum unfilled, despite explicitly acknowledging AI-enabled pathogen synthesis risk. This is the credibility anchor from the most authoritative biosecurity voice.
