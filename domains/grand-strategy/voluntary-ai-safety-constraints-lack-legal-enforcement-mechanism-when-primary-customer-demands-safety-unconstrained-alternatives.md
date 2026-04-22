@@ -52,3 +52,10 @@ Mythos evaluation occurred while Anthropic negotiates Pentagon deal, creating di
 **Source:** CNBC April 21 2026, Trump statement on Anthropic-Pentagon deal possibility
 
 NSA deployed Mythos while DOD maintained supply chain designation against Anthropic, demonstrating that even within the government, operational capability demand can override formal governance instruments within weeks. Trump's April 21 statement suggests political settlement before May 19 DC Circuit arguments.
+
+
+## Extending Evidence
+
+**Source:** CNBC April 21, 2026 Trump statement on Anthropic-Pentagon deal
+
+The NSA using Mythos while DOD maintains supply chain designation demonstrates that when frontier AI capability becomes operationally critical to national security, even the government's own coercive governance instruments become unenforceable. The timeline compressed from March designation to April political resolution shows capability advancement outpacing governance at operational (weeks) rather than strategic (years) timescale.
