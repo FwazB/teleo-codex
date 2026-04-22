@@ -51,3 +51,10 @@ RAND analysis confirms the specific governance gap: AI Action Plan addresses AI-
 **Source:** RAND Corporation, August 2025
 
 RAND's August 2025 analysis (one month before the September 2025 missed deadline) describes the governance gap as 'institutions left without clear direction on which experiments require oversight reviews.' This contemporaneous assessment from a primary policy research organization confirms that the gap was visible to expert observers before the deadline was missed, strengthening the claim that the vacuum was created through policy failure rather than unforeseen circumstances.
+
+
+## Supporting Evidence
+
+**Source:** RAND Corporation, August 2025
+
+RAND's technical governance analysis confirms the specific instruments in the AI Action Plan (nucleic acid screening, OSTP data sharing, CAISI evaluation) operate at the synthesis/screening layer, not the institutional oversight layer. This provides the technical specification for what was substituted: output filtering mechanisms replaced input decision mechanisms, leaving the institutional review committee structure ungoverned.

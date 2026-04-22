@@ -44,3 +44,10 @@ RAND's framing of the AI Action Plan's biosecurity components as addressing 'AI-
 **Source:** RAND Corporation, August 2025
 
 RAND's framing of the AI Action Plan as addressing 'AI-bio convergence risk' at the 'synthesis/screening layer' rather than the 'institutional oversight layer' reveals the technical manifestation of the decoupling. The AI Action Plan's instruments (nucleic acid screening, CAISI evaluation) operate on different governance objects (synthesis orders, frontier AI models) than DURC/PEPP institutional review committees (research programs). This creates a governance architecture mismatch where AI governance addresses outputs while biosecurity governance traditionally addressed inputs, making coordination structurally difficult even when both communities acknowledge the convergence risk.
+
+
+## Extending Evidence
+
+**Source:** RAND Corporation, August 2025
+
+RAND's framing as 'institutions left without clear direction' rather than 'governance vacuum' demonstrates the measured tone characteristic of establishment policy research, contrasting with Council on Strategic Risks' more urgent framing. This tonal divergence within the biosecurity research community itself illustrates the structural decoupling—even sources analyzing the same governance gap use different urgency registers, suggesting fragmented epistemic communities.
