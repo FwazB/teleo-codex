@@ -46,3 +46,10 @@ Radiology residents using AI assistance showed resilience to large AI errors (>3
 **Source:** Heudel et al., Insights into Imaging, Jan 2025 (PMC11780016)
 
 The Heudel radiology study is frequently cited (including by Oettl 2026) as evidence for AI-induced upskilling, creating apparent contradiction with deskilling evidence. However, close reading reveals it only shows performance improvement with AI present, not durable skill acquisition. The study's own title poses 'Upskilling or Deskilling?' as an open question, and the data cannot answer it without a post-training, no-AI assessment arm. This represents the core methodological limitation in the upskilling literature: conflating AI-assistance effects with learning effects.
+
+
+## Challenging Evidence
+
+**Source:** Heudel et al., Insights into Imaging, Jan 2025 (PMC11780016)
+
+The Heudel radiology study is frequently cited as counter-evidence to the deskilling pattern, but close reading reveals it only shows performance improvement with AI present, not durable upskilling. The study's own title poses 'Upskilling or Deskilling?' as an open question, and the data cannot answer it without a post-training, no-AI assessment arm. This represents the strongest available evidence for the 'upskilling' position, yet it has a critical methodological limitation that prevents it from contradicting the deskilling RCT evidence (colonoscopy ADR 28.4%→22.4% post-removal; radiology false positives +12%).

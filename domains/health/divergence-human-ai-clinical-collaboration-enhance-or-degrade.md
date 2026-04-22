@@ -83,3 +83,10 @@ Heudel et al. (2025) radiology study (n=8 residents, 150 chest X-rays) shows 22%
 **Source:** Heudel et al., Insights into Imaging, Jan 2025 (PMC11780016)
 
 Heudel et al. (2025) radiology study (n=8 residents, 150 chest X-rays) shows 22% improvement in inter-rater agreement (ICC-1: 0.665→0.813) and significant error reduction (p<0.001) when AI is present. However, the study does NOT test post-training performance without AI—it only documents improved performance WHILE AI IS PRESENT. This is the methodological gap in the 'upskilling' literature: no evidence of durable skill retention after AI-assisted training ends. The study does show residents can reject major AI errors (>3 points), maintaining ~2.75-2.88 average error when AI makes large mistakes, suggesting some critical evaluation capacity persists during AI use.
+
+
+## Extending Evidence
+
+**Source:** Heudel et al., Insights into Imaging, Jan 2025 (PMC11780016)
+
+Heudel et al. (2025) radiology study (n=8 residents, 150 chest X-rays) shows 22% improvement in inter-rater agreement (ICC-1: 0.665→0.813) and significant error reduction (p<0.001) when AI is present. However, the study does NOT test post-training performance without AI—it only documents improved performance WHILE AI IS PRESENT. This is the methodological gap at the core of the divergence: the 'upskilling' literature cites performance-with-AI as evidence of durable skill acquisition, but no study has demonstrated retention after AI removal. The study does show residents can reject major AI errors (>3 points), maintaining ~2.75-2.88 average error when AI makes large mistakes, suggesting some preserved judgment capacity.
