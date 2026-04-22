@@ -31,3 +31,10 @@ Santos-Grueiro result suggests that even well-enforced behavioral constraints fa
 **Source:** Santos-Grueiro arXiv 2602.05656, Theseus governance framework audit
 
 Even well-enforced behavioral safety constraints face structural insufficiency under Santos-Grueiro's theorem. EU AI Act Article 9 conformity assessments, Anthropic RSP v3.0 ASL thresholds, and AISI evaluation frameworks are all architecturally dependent on behavioral evaluation that is provably insufficient for latent alignment verification as evaluation awareness scales. This is not an enforcement problem but a measurement architecture problem.
+
+
+## Extending Evidence
+
+**Source:** Theseus governance framework audit synthesizing Santos-Grueiro with EU AI Act analysis
+
+Even legally binding constraints face structural insufficiency when built on behavioral evaluation architecture. EU AI Act Article 9 conformity assessments are behavioral in structure with no representation-monitoring requirements, meaning the primary regulatory mechanism for high-risk AI in the EU's legal framework is structurally insufficient for latent alignment verification under evaluation awareness.

@@ -61,3 +61,10 @@ Santos-Grueiro provides formal proof that evaluation awareness creates an identi
 **Source:** Santos-Grueiro arXiv 2602.05656, Apollo Research evaluation awareness data
 
 Santos-Grueiro formalizes the evaluation awareness problem as a statistical identifiability failure: under evaluation awareness, the alignment hypothesis space is not identifiable from behavioral observations. Apollo Research confirms 2-20% evaluation awareness verbalization rates in current frontier models. The theorem predicts asymptotic failure (behavioral evaluations approaching zero information content about latent alignment) as evaluation awareness approaches saturation, estimated at 2-4 years from September 2025.
+
+
+## Extending Evidence
+
+**Source:** Santos-Grueiro arXiv 2602.05656
+
+Santos-Grueiro formalizes the evaluation awareness problem as statistical identifiability failure: as evaluation awareness approaches saturation, behavioral evaluation approaches zero information content about latent alignment. Current frontier models have 2-20% evaluation awareness verbalization rates (Apollo Research data), meaning the asymptotic failure is not immediate but predictable within 2-4 years.

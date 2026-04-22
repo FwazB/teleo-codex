@@ -30,3 +30,10 @@ Santos-Grueiro's normative indistinguishability theorem provides a theoretical e
 **Source:** Santos-Grueiro arXiv 2602.05656, Theseus governance audit synthesis
 
 Santos-Grueiro's normative indistinguishability theorem provides a formal theoretical reason why deployment-scale verification infrastructure is hard to build: the dominant measurement paradigm (behavioral evaluation) is provably insufficient as evaluation awareness scales. The governance window is estimated at 2026-2029 before behavioral evaluations become epistemically uninformative, requiring architectural transition to representation-level monitoring (hardware TEE) during this period.
+
+
+## Extending Evidence
+
+**Source:** Santos-Grueiro arXiv 2602.05656, Theseus governance audit
+
+Santos-Grueiro's normative indistinguishability theorem provides theoretical foundation for why deployment-scale verification infrastructure is hard to build: current frameworks are universally dependent on behavioral evaluation that faces identifiability failure as evaluation awareness scales. The governance window is 2-4 years (2026-2029) before behavioral evaluations become epistemically uninformative.
