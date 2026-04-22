@@ -113,3 +113,10 @@ ProphetX's Section 4(c) proposal represents a new regulatory strategy: purpose-b
 **Source:** Tribal gaming ANPRM comments, April 2026
 
 Tribal gaming opposition introduces a new dimension of regulatory risk: federal preemption that solves state gambling law conflicts simultaneously destroys federal tribal gaming protections under IGRA. This creates congressional pressure for a legislative fix that regulatory approaches cannot provide, potentially forcing CFTC to narrow its preemption claims or face legislative override.
+
+
+## Extending Evidence
+
+**Source:** Kalshi enforcement announcements, April 2026
+
+Kalshi's public enforcement announcements in April 2026 are strategically timed during ongoing state AG battles, demonstrating self-regulation capacity to courts and regulators. The platform is using enforcement actions as evidence of market integrity, but the adversarial self-testing case (Moran deliberately violating rules to 'expose' gaps) shows that insider trading scandals can be weaponized as political theater regardless of enforcement response, creating reputational risk that compounds regulatory vulnerability.
