@@ -73,3 +73,10 @@ Curtis-Schiff bill would eliminate DCM preemption for sports contracts through C
 **Source:** MultiState, March 2026 Curtis-Schiff bill analysis
 
 Curtis-Schiff bill scope explicitly targets CFTC-registered DCM platforms but does NOT address on-chain prediction markets or futarchy governance markets on blockchain platforms. This creates a regulatory arbitrage opportunity where decentralized governance markets may avoid the legislative threat that centralized platforms face, even though both use similar prediction market mechanisms.
+
+
+## Challenging Evidence
+
+**Source:** Ohio Casino Control Commission via casino.org, 2026-04-15
+
+Ohio Casino Control Commission imposed a $5M fine on Kalshi for operating as an unlicensed sportsbook, despite Kalshi's DCM registration. This is the largest state-imposed financial penalty on a prediction market operator documented. The enforcement action occurred after 'a federal court determination' (exact nature unverified), suggesting that DCM registration may not provide blanket preemption protection even for centralized platforms. The fine amount ($5M) is 10x larger than the largest politician-related prediction market fines tracked, indicating Ohio treats this as a serious commercial offense rather than a technical regulatory infraction.

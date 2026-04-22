@@ -72,3 +72,10 @@ Curtis-Schiff bill filed three weeks after Arizona criminal charges represents c
 **Source:** Pueblo of Laguna ANPRM comments, Yogonet April 2026
 
 Tribal gaming opposition creates a second litigation front beyond state AGs. Tribes have standing to challenge CFTC preemption based on IGRA federal law, not just state gambling law. Pueblo of Laguna and other tribal nations cited revenue losses from unregulated prediction market activity in ANPRM comments.
+
+
+## Extending Evidence
+
+**Source:** Ohio Casino Control Commission, April 2026
+
+Ohio's $5M enforcement action against Kalshi represents state-level enforcement escalation beyond litigation. While the Third Circuit ruled for CFTC preemption in New Jersey (April 7, 2026), Ohio (Sixth Circuit jurisdiction) proceeded with the largest financial penalty against a prediction market operator to date. If this reflects a Sixth Circuit vs. Third Circuit split on preemption, it would create the circuit split condition that makes Supreme Court cert nearly certain. The magnitude of the fine ($5M) demonstrates states are willing to impose material financial penalties while preemption questions remain unresolved.
