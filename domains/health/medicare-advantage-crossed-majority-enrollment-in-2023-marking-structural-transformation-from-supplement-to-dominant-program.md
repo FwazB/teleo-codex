@@ -1,17 +1,14 @@
 ---
-
 type: claim
 domain: health
 description: "MA enrollment reached 51% in 2023 and 54% by 2025, with CBO projecting 64% by 2034, making traditional Medicare the minority program"
 confidence: proven
 source: "Kaiser Family Foundation, Medicare Advantage in 2025: Enrollment Update and Key Trends (2025)"
 created: 2025-07-24
-supports:
-- chronic-condition-special-needs-plans-grew-71-percent-in-one-year-indicating-explosive-demand-for-disease-management-infrastructure
-reweave_edges:
-- chronic-condition-special-needs-plans-grew-71-percent-in-one-year-indicating-explosive-demand-for-disease-management-infrastructure|supports|2026-03-28
-sourced_from:
-- inbox/archive/health/2025-07-24-kff-medicare-advantage-2025-enrollment-update.md
+supports: ["chronic-condition-special-needs-plans-grew-71-percent-in-one-year-indicating-explosive-demand-for-disease-management-infrastructure"]
+reweave_edges: ["chronic-condition-special-needs-plans-grew-71-percent-in-one-year-indicating-explosive-demand-for-disease-management-infrastructure|supports|2026-03-28"]
+sourced_from: ["inbox/archive/health/2025-07-24-kff-medicare-advantage-2025-enrollment-update.md"]
+related: ["medicare-advantage-crossed-majority-enrollment-in-2023-marking-structural-transformation-from-supplement-to-dominant-program"]
 ---
 
 # Medicare Advantage crossed majority enrollment in 2023 marking structural transformation from supplement to dominant program
@@ -51,3 +48,10 @@ Relevant Notes:
 
 Topics:
 - domains/health/_map
+
+
+## Extending Evidence
+
+**Source:** KFF Poll, 2025
+
+Age 65+ population shows only 9% GLP-1 uptake compared to 22% for ages 50-64, directly demonstrating the Medicare exclusion effect. Medicare beneficiaries have the highest obesity burden but lowest GLP-1 access, creating a structural coverage gap at the population segment with greatest clinical need.
