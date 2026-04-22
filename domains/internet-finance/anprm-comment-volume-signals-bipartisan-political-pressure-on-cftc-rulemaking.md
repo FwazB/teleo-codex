@@ -114,3 +114,10 @@ Tribal gaming operators represent a politically powerful coalition with bipartis
 **Source:** Norton Rose Fulbright ANPRM analysis, April 21 2026
 
 Norton Rose provides detailed comment composition breakdown: 800+ total submissions as of April 19, with only 19 filed before April 2. Sharp surge after April 2 coincides with CFTC suing three states, raising public visibility. Submitters include state gaming commissions, tribal gaming operators, prediction market operators (Kalshi, Polymarket, ProphetX), law firms, academics (Seton Hall), and private retail citizens. Dominant tonal split: institutional skews negative, industry skews self-regulatory positive, retail skews skeptical. The retail citizen comment surge (predominantly skeptical) after April 2 is a new dynamic showing genuine public engagement from people who see prediction markets as gambling.
+
+
+## Extending Evidence
+
+**Source:** IGA Chairman David Bean, CNIGA Chairman James Siva, Yogonet April 2026
+
+Tribal gaming operators filed ANPRM comments representing a $40B+ industry with federal treaty protections under IGRA. Indian Gaming Association and California Nations Indian Gaming Association characterized CFTC preemption as existential threat to tribal exclusivity. This adds a politically powerful coalition with bipartisan congressional access that is distinct from state AG opposition.

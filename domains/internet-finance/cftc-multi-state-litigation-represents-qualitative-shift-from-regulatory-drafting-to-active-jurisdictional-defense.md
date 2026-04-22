@@ -65,3 +65,10 @@ Norton Rose analysis documents that the sharp surge in ANPRM comments after Apri
 **Source:** MultiState, March 2026
 
 Curtis-Schiff bill filed three weeks after Arizona criminal charges represents coordination between legislative and enforcement pathways. Bipartisan Senate sponsorship (Curtis R-Utah, Schiff D-California) breaks the partisan framing identified in Session 20, elevating legislative risk above court-based jurisdictional defense.
+
+
+## Extending Evidence
+
+**Source:** Pueblo of Laguna ANPRM comments, Yogonet April 2026
+
+Tribal gaming opposition creates a second litigation front beyond state AGs. Tribes have standing to challenge CFTC preemption based on IGRA federal law, not just state gambling law. Pueblo of Laguna and other tribal nations cited revenue losses from unregulated prediction market activity in ANPRM comments.
