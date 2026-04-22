@@ -44,3 +44,10 @@ Topics:
 **Source:** Xoople $225M total funding including $130M Series B
 
 Earth AI as a new market category (distinct from Earth observation and orbital computing) with $225M raised by a single startup suggests additional revenue streams in the space economy taxonomy beyond traditional manufacturing and observation categories.
+
+
+## Extending Evidence
+
+**Source:** Xoople funding and partnership announcement, April 2026
+
+Earth observation as AI training infrastructure represents a new revenue category within the space economy—Xoople's $225M funding and L3Harris partnership suggest Earth AI could become a significant sub-sector alongside traditional EO imagery sales

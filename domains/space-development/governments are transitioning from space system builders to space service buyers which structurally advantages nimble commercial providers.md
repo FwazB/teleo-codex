@@ -1,30 +1,16 @@
 ---
 type: claim
 domain: space-development
-description: "The shift from cost-plus proprietary programs to commercial-first procurement transforms government from monopsony customer to anchor buyer in a commercial market — Rocket Lab's $816M SDA contract and NASA's commercial station program demonstrate the new model where innovation on cost and speed replaces institutional relationships as the competitive advantage"
+description: The shift from cost-plus proprietary programs to commercial-first procurement transforms government from monopsony customer to anchor buyer in a commercial market — Rocket Lab's $816M SDA contract and NASA's commercial station program demonstrate the new model where innovation on cost and speed replaces institutional relationships as the competitive advantage
 confidence: likely
-source: "Astra synthesis from NASA COTS/CRS program history, Rocket Lab SDA contract, Space Force FY2026 budget, ISS commercial successor contracts"
+source: Astra synthesis from NASA COTS/CRS program history, Rocket Lab SDA contract, Space Force FY2026 budget, ISS commercial successor contracts
 created: 2026-03-08
-related_claims:
-  - demand-threshold-in-space-is-revenue-model-independence-not-magnitude
-  - space-sector-commercialization-requires-independent-supply-and-demand-thresholds
-challenged_by:
-- The transition is uneven — national security missions still require bespoke classified systems that commercial providers cannot serve off-the-shelf. Cost-plus contracting persists in programs where requirements are genuinely uncertain (e.g., SLS, deep-space habitats). The 'buyer not builder' framing may overstate how much has actually changed outside LEO launch services.
-related:
-- Congressional ISS extension proposals reveal that the US government treats low-Earth orbit human presence as a strategic asset requiring government-subsidized continuity, not a pure commercial market
-- Gateway's cancellation disrupts existing international commitments, setting a precedent that US unilateral program cancellation can void multilateral space agreements
-- Policy-driven funding freezes can be as damaging to commercial space program timelines as technical delays because they create capital formation uncertainty
-reweave_edges:
-- Congressional ISS extension proposals reveal that the US government treats low-Earth orbit human presence as a strategic asset requiring government-subsidized continuity, not a pure commercial market|related|2026-04-10
-- Gateway's cancellation disrupts existing international commitments, setting a precedent that US unilateral program cancellation can void multilateral space agreements|related|2026-04-17
-- Government R&D funding creates a Gate 0 mechanism that validates technology and de-risks commercial investment without substituting for commercial demand|supports|2026-04-17
-- Policy-driven funding freezes can be as damaging to commercial space program timelines as technical delays because they create capital formation uncertainty|related|2026-04-17
-- The NASA Authorization Act 2026 overlap mandate is the first policy-engineered mandatory Gate 2 mechanism for commercial space station formation|supports|2026-04-18
-supports:
-- Government R&D funding creates a Gate 0 mechanism that validates technology and de-risks commercial investment without substituting for commercial demand
-- The NASA Authorization Act 2026 overlap mandate is the first policy-engineered mandatory Gate 2 mechanism for commercial space station formation
-sourced_from:
-- inbox/archive/2026-02-17-astra-rocket-lab-research.md
+challenged_by: ["The transition is uneven \u2014 national security missions still require bespoke classified systems that commercial providers cannot serve off-the-shelf. Cost-plus contracting persists in programs where requirements are genuinely uncertain (e.g., SLS, deep-space habitats). The 'buyer not builder' framing may overstate how much has actually changed outside LEO launch services."]
+related_claims: ["demand-threshold-in-space-is-revenue-model-independence-not-magnitude", "space-sector-commercialization-requires-independent-supply-and-demand-thresholds"]
+related: ["Congressional ISS extension proposals reveal that the US government treats low-Earth orbit human presence as a strategic asset requiring government-subsidized continuity, not a pure commercial market", "Gateway's cancellation disrupts existing international commitments, setting a precedent that US unilateral program cancellation can void multilateral space agreements", "Policy-driven funding freezes can be as damaging to commercial space program timelines as technical delays because they create capital formation uncertainty", "governments are transitioning from space system builders to space service buyers which structurally advantages nimble commercial providers", "space-sector-commercialization-requires-independent-supply-and-demand-thresholds"]
+reweave_edges: ["Congressional ISS extension proposals reveal that the US government treats low-Earth orbit human presence as a strategic asset requiring government-subsidized continuity, not a pure commercial market|related|2026-04-10", "Gateway's cancellation disrupts existing international commitments, setting a precedent that US unilateral program cancellation can void multilateral space agreements|related|2026-04-17", "Government R&D funding creates a Gate 0 mechanism that validates technology and de-risks commercial investment without substituting for commercial demand|supports|2026-04-17", "Policy-driven funding freezes can be as damaging to commercial space program timelines as technical delays because they create capital formation uncertainty|related|2026-04-17", "The NASA Authorization Act 2026 overlap mandate is the first policy-engineered mandatory Gate 2 mechanism for commercial space station formation|supports|2026-04-18"]
+supports: ["Government R&D funding creates a Gate 0 mechanism that validates technology and de-risks commercial investment without substituting for commercial demand", "The NASA Authorization Act 2026 overlap mandate is the first policy-engineered mandatory Gate 2 mechanism for commercial space station formation"]
+sourced_from: ["inbox/archive/2026-02-17-astra-rocket-lab-research.md"]
 ---
 
 # governments are transitioning from space system builders to space service buyers which structurally advantages nimble commercial providers
@@ -96,3 +82,9 @@ Relevant Notes:
 
 Topics:
 - [[_map]]
+
+## Supporting Evidence
+
+**Source:** Xoople-L3Harris partnership, April 2026
+
+L3Harris (traditional defense prime) partnering with Madrid startup Xoople rather than building in-house demonstrates defense sector adopting commercial Earth AI services rather than developing proprietary systems
