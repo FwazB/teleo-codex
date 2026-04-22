@@ -57,3 +57,10 @@ Warren's letter reveals that Beast Industries' fintech expansion faces immediate
 **Source:** CNBC Step acquisition reporting, Senate Banking Committee Warren letter on trademark filing
 
 The Step acquisition (teen fintech app with 7M+ users) and 'MrBeast Financial' trademark filing (covering cryptocurrency trading, crypto payment processing, DEX trading, online banking, cash advances, investment advisory, credit/debit card issuance) demonstrate Beast Industries executing the loss-leader thesis through financial services expansion. Content (MrBeast YouTube channel, ~50% of revenue) builds audience trust that becomes distribution infrastructure for higher-margin financial products. The trademark scope suggests ambitions beyond teen banking toward comprehensive financial services platform, consistent with treating content as customer acquisition cost for fintech margin capture.
+
+
+## Extending Evidence
+
+**Source:** CNBC Step acquisition; Tubefilter DealBook coverage; Warren letter on MrBeast Financial trademark
+
+Step acquisition extends the loss-leader thesis into financial services distribution. CEO Jeffrey Housenbold stated at DealBook Summit (Dec 2025): 'At some point, we want to be able to give the 1.4 billion unique people around the world who has watched Jimmy's content the last 90 days a chance to be owners of the company.' The Step acquisition (7M+ teen users) combined with 'MrBeast Financial' trademark (covering crypto, banking, investment advisory, credit/debit cards) demonstrates Beast Industries treating content audience as distribution infrastructure for financial services. This extends the loss-leader model beyond consumer goods (Feastables) into fintech, where audience trust converts to financial product adoption.

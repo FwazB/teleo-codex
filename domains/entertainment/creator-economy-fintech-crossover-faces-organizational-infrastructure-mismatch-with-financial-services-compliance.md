@@ -39,3 +39,10 @@ Beast Industries' choice of Evolve Bank & Trust as banking partner reveals infra
 **Source:** Sen. Warren letter detailing Evolve Bank compliance history, March 2026
 
 Beast Industries' choice of Evolve Bank & Trust as banking partner for Step reveals infrastructure mismatch. Evolve had three documented compliance failures prior to the acquisition: (1) Federal Reserve enforcement action in 2024 for AML/compliance deficiencies, (2) central role in Synapse bankruptcy with up to $96M in unlocatable customer funds, (3) confirmed 2024 data breach. A fintech-native organization with deep compliance expertise would have identified Evolve's enforcement history as disqualifying for a teen-focused banking app. The partner selection suggests Beast Industries either lacked compliance due diligence infrastructure or prioritized other factors (speed, terms, existing relationships) over regulatory risk assessment.
+
+
+## Supporting Evidence
+
+**Source:** Banking Dive; Sen. Warren letter citing Evolve Bank compliance history
+
+Beast Industries' choice of Evolve Bank as banking partner reveals infrastructure mismatch. Evolve had three documented compliance failures: (1) Federal Reserve enforcement action for AML deficiencies (2024), (2) central role in Synapse bankruptcy with $96M unlocatable funds (2024), (3) data breach exposing customer data on dark web (2024). A fintech-native organization with deep compliance expertise would have avoided a banking partner with active Fed enforcement and recent bankruptcy involvement. The partner selection suggests Beast Industries lacked institutional knowledge to evaluate banking infrastructure risk, validating the organizational infrastructure mismatch claim.
