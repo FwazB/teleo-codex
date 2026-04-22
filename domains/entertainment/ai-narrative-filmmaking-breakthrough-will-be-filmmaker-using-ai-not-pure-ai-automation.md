@@ -30,3 +30,10 @@ Runway's Hundred Film Fund (up to $1M for AI-made films) is subsidizing filmmake
 **Source:** Runway Hundred Film Fund requirements, 2024-2026
 
 Runway Hundred Film Fund requires professional filmmakers (directors, producers, screenwriters) using Runway throughout production, explicitly excluding pure AI-only submissions. The fund structure enforces human creative direction as a requirement, not an option.
+
+
+## Supporting Evidence
+
+**Source:** Runway Hundred Film Fund requirements, Deadline 2026
+
+Runway Hundred Film Fund explicitly requires professional filmmakers (directors, producers, screenwriters) and mandates Runway usage throughout production, but does not accept AI-only submissions. The fund structure enforces the filmmaker-using-AI model rather than pure automation. However, after 18 months (Sep 2024 - April 2026), no publicly screened or listed films have emerged from the $5M fund, suggesting the model remains at thesis stage rather than demonstration stage.
