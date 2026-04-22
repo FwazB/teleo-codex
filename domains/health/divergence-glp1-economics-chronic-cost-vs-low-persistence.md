@@ -1,14 +1,13 @@
 ---
 type: divergence
-title: "Is the GLP-1 economic problem unsustainable chronic costs or wasted investment from low persistence?"
 domain: health
 description: "These are opposite cost problems from the same drug class — one assumes lifelong use drives inflation, the other shows 85% discontinuation undermines the chronic model. The answer determines payer strategy, formulary design, and the health domain's cost trajectory claims."
-status: open
-claims:
-  - "GLP-1 receptor agonists are the largest therapeutic category launch in pharmaceutical history but their chronic use model makes the net cost impact inflationary through 2035.md"
-  - "glp-1-persistence-drops-to-15-percent-at-two-years-for-non-diabetic-obesity-patients-undermining-chronic-use-economics.md"
-surfaced_by: leo
 created: 2026-03-19
+status: open
+title: Is the GLP-1 economic problem unsustainable chronic costs or wasted investment from low persistence?
+claims: ["GLP-1 receptor agonists are the largest therapeutic category launch in pharmaceutical history but their chronic use model makes the net cost impact inflationary through 2035.md", "glp-1-persistence-drops-to-15-percent-at-two-years-for-non-diabetic-obesity-patients-undermining-chronic-use-economics.md"]
+surfaced_by: leo
+related: ["divergence-glp1-economics-chronic-cost-vs-low-persistence", "GLP-1 receptor agonists are the largest therapeutic category launch in pharmaceutical history but their chronic use model makes the net cost impact inflationary through 2035", "glp-1-persistence-drops-to-15-percent-at-two-years-for-non-diabetic-obesity-patients-undermining-chronic-use-economics", "lower-income-patients-show-higher-glp-1-discontinuation-rates-suggesting-affordability-not-just-clinical-factors-drive-persistence", "the healthcare cost curve bends up through 2035 because new curative and screening capabilities create more treatable conditions faster than prices decline"]
 ---
 
 # Is the GLP-1 economic problem unsustainable chronic costs or wasted investment from low persistence?
@@ -53,3 +52,10 @@ Relevant Notes:
 
 Topics:
 - [[_map]]
+
+
+## Extending Evidence
+
+**Source:** KFF Medicaid GLP-1 Coverage Analysis, January 2026
+
+The coverage landscape is bifurcating: some states expanding GLP-1 access while others (California, New Hampshire, Pennsylvania, South Carolina) actively cut it. This creates a policy divergence where budget constraints override clinical benefit logic, with the BALANCE Model (CMS innovation model launching May 2026) attempting federal expansion concurrent with state-level contractions.

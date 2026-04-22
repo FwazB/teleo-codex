@@ -24,3 +24,10 @@ As of January 2026, only 13 states (26% of state programs) cover GLP-1s for obes
 **Source:** KFF Medicaid GLP-1 Coverage Analysis, January 2026
 
 Four states actively eliminated GLP-1 obesity coverage in 2025-2026: California, New Hampshire, Pennsylvania, and South Carolina. California's Medi-Cal projected costs rising from $85M in FY2025-26 to $680M by 2028-29, an 8x increase in three years. This represents active reversal of access gains, not just stagnation.
+
+
+## Supporting Evidence
+
+**Source:** KFF Medicaid GLP-1 Coverage Analysis, January 2026
+
+Four states eliminated GLP-1 obesity coverage in 2025-2026 due to budget pressure: California, New Hampshire, Pennsylvania, and South Carolina. California's Medi-Cal projected costs of $85M in FY2025-26 rising to $680M by 2028-29 drove the elimination decision. This represents active reversal of access gains, not just stagnation.
