@@ -7,9 +7,12 @@ date: 2026-04-13
 domain: space-development
 secondary_domains: []
 format: article
-status: unprocessed
+status: processed
+processed_by: astra
+processed_date: 2026-04-22
 priority: medium
 tags: [china, long-march-10b, reusable-rocket, crewed-lunar, wenchang, heavy-lift]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
