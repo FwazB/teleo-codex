@@ -30,3 +30,10 @@ Multi-layer ensemble probes do not escape the dual-use attack surface identified
 **Source:** Theseus synthetic analysis (2026-04-22)
 
 Multi-layer ensemble architectures do not eliminate the fundamental attack surface in white-box settings. White-box multi-layer SCAV generalizes the single-layer attack by computing concept directions at each monitored layer and constructing perturbations that suppress all simultaneously. The attack cost increases but the structural vulnerability remains.
+
+
+## Extending Evidence
+
+**Source:** Theseus synthetic analysis of Nordby et al. × SCAV
+
+Multi-layer ensemble monitoring does not eliminate the dual-use attack surface, only shifts it from single-layer to multi-layer SCAV. With white-box access, attackers can generalize SCAV to suppress concept directions at all monitored layers simultaneously through higher-dimensional optimization. Open-weights models remain fully vulnerable. Black-box robustness depends on untested rotation pattern universality question.

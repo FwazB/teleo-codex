@@ -31,3 +31,10 @@ The dual-use finding now extends to multi-layer ensemble monitoring with deploym
 **Source:** Theseus synthetic analysis (2026-04-22)
 
 The dual-use vulnerability extends to multi-layer ensemble monitoring, not just single-layer probes. However, the severity is deployment-context-dependent: open-weights models (white-box adversaries) remain fully vulnerable, while closed-source models (black-box adversaries) may gain protection if rotation patterns are model-specific (untested assumption).
+
+
+## Extending Evidence
+
+**Source:** Theseus synthetic analysis of Nordby et al. (arXiv 2604.13386, April 2026)
+
+Multi-layer ensemble probes (Nordby et al. 2026) improve clean monitoring accuracy 29-78% but provide no structural protection against white-box adversaries in open-weights models. White-box multi-layer SCAV can compute concept directions at each monitored layer and construct a single perturbation suppressing all simultaneously. The dual-use finding extends to all monitoring precision levels with scope qualification: open-weights models face structural vulnerability regardless of ensemble complexity; closed-source models may gain genuine black-box protection if rotation patterns are model-specific (untested).
