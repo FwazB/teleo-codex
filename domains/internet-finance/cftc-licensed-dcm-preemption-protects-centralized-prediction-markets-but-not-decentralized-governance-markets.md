@@ -73,3 +73,10 @@ Curtis-Schiff bill would eliminate DCM preemption for sports contracts through C
 **Source:** MultiState, March 2026 Curtis-Schiff bill analysis
 
 Curtis-Schiff bill scope explicitly targets CFTC-registered DCM platforms but does NOT address on-chain prediction markets or futarchy governance markets on blockchain platforms. This creates a regulatory arbitrage opportunity where decentralized governance markets may avoid the legislative threat that centralized platforms face, even though both use similar prediction market mechanisms.
+
+
+## Challenging Evidence
+
+**Source:** MultiState, March 2026
+
+Curtis-Schiff bill (March 2026) would eliminate DCM preemption for sports contracts through Congressional redefinition, making the protection temporary rather than structurally durable. Bipartisan sponsorship (Curtis R-Utah, Schiff D-California) suggests broader political coalition than partisan gaming revenue protection, increasing legislative viability.

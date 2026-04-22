@@ -101,3 +101,10 @@ Curtis-Schiff bill demonstrates concrete legislative pathway where sports predic
 **Source:** MultiState legislative tracking, March 2026
 
 Curtis-Schiff Prediction Markets Are Gambling Act (March 2026) demonstrates the conflation risk materializing as actual bipartisan federal legislation. The bill explicitly defines sports event contracts as gambling products requiring state gaming licenses rather than derivatives, without carving out governance or decision market use cases. The bipartisan sponsorship (Republican Curtis from Utah, Democrat Schiff from California) shows the anti-gambling framing has cross-partisan appeal, increasing political durability.
+
+
+## Supporting Evidence
+
+**Source:** MultiState legislative tracking, March 23, 2026
+
+Curtis-Schiff Prediction Markets Are Gambling Act (March 2026) demonstrates the conflation risk materializing: bipartisan Senate bill would legislatively define sports event contracts as gambling products requiring state licenses, targeting CFTC-registered DCM platforms. Notably, the bill does NOT explicitly address on-chain prediction markets or futarchy governance, suggesting the regulatory capture threat may be scoped to centralized platforms rather than decentralized governance applications.
