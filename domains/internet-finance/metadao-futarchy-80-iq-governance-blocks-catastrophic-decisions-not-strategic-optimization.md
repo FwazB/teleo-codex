@@ -38,3 +38,10 @@ Kollan House characterized current futarchy as '~80 IQ' — good enough to block
 **Source:** Blockworks, January 6, 2026
 
 Kollan House characterized current futarchy as '~80 IQ' — good enough to block catastrophic decisions, not yet sophisticated enough to replace C-suite judgment. The omnibus proposal itself PASSED through futarchy governance, meaning the mechanism is self-governing its own strategic decisions.
+
+
+## Supporting Evidence
+
+**Source:** Blockworks, January 6, 2026
+
+Kollan House characterized current futarchy as '~80 IQ' — good enough to block catastrophic decisions, not yet sophisticated enough to replace C-suite judgment. The reset is explicitly a revenue/throughput optimization in response to ICO cadence decline, not a mechanism failure. No evidence of core futarchy mechanism breakdown (manipulation, market design issues, governance attacks) driving the reset.
