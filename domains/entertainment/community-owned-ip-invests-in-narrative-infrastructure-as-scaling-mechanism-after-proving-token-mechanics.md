@@ -11,7 +11,7 @@ sourced_from: entertainment/2026-03-10-coindesk-pudgy-world-launch-narrative-fir
 scope: causal
 sourcer: CoinDesk
 supports: ["the-media-attractor-state-is-community-filtered-ip-with-ai-collapsed-production-costs", "progressive-validation-through-community-building-reduces-development-risk-by-proving-audience-demand-before-production-investment"]
-related: ["minimum-viable-narrative-achieves-50m-revenue-scale-through-character-design-and-distribution-without-story-depth", "the-media-attractor-state-is-community-filtered-ip-with-ai-collapsed-production-costs", "community-owned-IP-grows-through-complex-contagion-not-viral-spread-because-fandom-requires-multiple-reinforcing-exposures-from-trusted-community-members", "pudgy-world", "web3-ip-crossover-strategy-inverts-from-blockchain-as-product-to-blockchain-as-invisible-infrastructure", "minimum-viable-narrative-strategy-optimizes-for-commercial-scale-through-volume-production-and-distribution-coverage-over-story-depth", "hiding-blockchain-infrastructure-beneath-mainstream-presentation-enables-web3-projects-to-access-traditional-distribution-channels"]
+related: ["minimum-viable-narrative-achieves-50m-revenue-scale-through-character-design-and-distribution-without-story-depth", "the-media-attractor-state-is-community-filtered-ip-with-ai-collapsed-production-costs", "community-owned-IP-grows-through-complex-contagion-not-viral-spread-because-fandom-requires-multiple-reinforcing-exposures-from-trusted-community-members", "pudgy-world", "web3-ip-crossover-strategy-inverts-from-blockchain-as-product-to-blockchain-as-invisible-infrastructure", "minimum-viable-narrative-strategy-optimizes-for-commercial-scale-through-volume-production-and-distribution-coverage-over-story-depth", "hiding-blockchain-infrastructure-beneath-mainstream-presentation-enables-web3-projects-to-access-traditional-distribution-channels", "community-owned-ip-invests-in-narrative-infrastructure-as-scaling-mechanism-after-proving-token-mechanics"]
 ---
 
 # Community-owned IP franchises invest in narrative infrastructure as a scaling mechanism after proving token mechanics at niche scale
@@ -24,3 +24,10 @@ Pudgy Penguins explicitly designed Pudgy World with a 'narrative-first, token-se
 **Source:** NetInfluencer 92-expert roundup, NAB Show 2026, Insight Trends World 2026
 
 Creator economy expert consensus converges on 'ownable IP with storyworld' as the real asset, with explicit inclusion of 'recurring characters' as narrative infrastructure. However, the discourse gap remains: creator economy experts do not mention DAO governance or NFT ownership as scaling mechanisms — they focus exclusively on narrative architecture. The synthesis (community-owned IP + narrative depth) is happening at the product level but not yet in analytical literature. This suggests the narrative infrastructure investment is becoming visible to mainstream creator economy analysts even when they're not tracking web3 mechanics.
+
+
+## Extending Evidence
+
+**Source:** AInvest, October 2025
+
+Pudgy Penguins' DreamWorks partnership reveals a specific narrative infrastructure path: borrowing narrative equity from established franchises rather than developing independent narrative depth. After proving community at niche scale (3,100+ Walmart stores, $120M 2026 revenue target), they're seeking mass market validation through institutional franchise partnership. This suggests narrative infrastructure at franchise scale may require institutional partnerships, not just community investment.
