@@ -108,3 +108,10 @@ Norton Rose analysis of 800+ ANPRM comments identifies submitters as state gamin
 **Source:** IGA and CNIGA ANPRM comments, Yogonet 2026-04-20
 
 Tribal gaming operators filed ANPRM comments focused entirely on sports betting and event contracts, with no mention of governance markets or futarchy. The Indian Gaming Association and California Nations Indian Gaming Association comments treat prediction markets as a monolithic category threatening tribal gaming exclusivity, reinforcing the pattern that stakeholders default to gambling frameworks when governance use cases are absent from the discourse.
+
+
+## Extending Evidence
+
+**Source:** ProphetX CFTC ANPRM comments, April 2026
+
+ProphetX's Section 4(c) proposal demonstrates sophisticated regulatory engagement from a new market entrant, but focuses exclusively on sports event contracts with no mention of governance/decision markets. This reinforces the pattern that ANPRM comments treat prediction markets as a monolithic category dominated by event betting, with futarchy governance applications remaining invisible to regulators and industry participants alike.

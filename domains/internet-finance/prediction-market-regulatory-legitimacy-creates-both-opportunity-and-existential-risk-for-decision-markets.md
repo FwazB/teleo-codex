@@ -92,3 +92,10 @@ The bipartisan nature of Curtis-Schiff legislation (R-Utah, D-California) breaks
 **Source:** IGA Chairman David Bean statement, Yogonet 2026-04-20
 
 The tribal gaming opposition to CFTC preemption reveals that prediction market regulatory legitimacy creates collateral damage to adjacent industries with federal statutory protections. IGRA is federal law, not state law, which means tribal gaming has a distinct legal standing that could force congressional intervention even if state AGs lose their preemption challenges. This adds a federal legislative risk vector that is independent of the judicial preemption fight.
+
+
+## Extending Evidence
+
+**Source:** ProphetX CFTC ANPRM comments, April 2026
+
+ProphetX's compliance-first strategy (filing DCM/DCO applications before ANPRM publication) represents a third regulatory approach distinct from Kalshi's litigation strategy and Polymarket's settlement path. This suggests the prediction market regulatory landscape is fragmenting into multiple compliance models, each with different implications for how governance markets might eventually be regulated.
