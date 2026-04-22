@@ -80,3 +80,10 @@ Oettl et al. 2026 explicitly distinguishes never-skilling from deskilling, notin
 **Source:** Oettl et al. 2026
 
 Oettl et al. explicitly distinguish never-skilling (trainees never developing foundational competencies) from deskilling (experienced physicians losing existing skills), noting that 'educators may lack expertise supervising AI use' which compounds the never-skilling risk. This adds population-specific mechanism detail to the three-mode framework.
+
+
+## Extending Evidence
+
+**Source:** Academic Pathology Journal (PMC11919318)
+
+Pathology training commentary identifies cervical cytology screening as a concrete example where AI automation of routine cases creates never-skilling pathway by reducing trainee exposure to the full spectrum of findings required for pattern recognition competence. The paper emphasizes that routine cases are precisely where foundational diagnostic skills develop, creating a structural contradiction where AI targets the same cases trainees need for skill acquisition.
