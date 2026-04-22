@@ -23,3 +23,10 @@ Despite the near-doubling of year-one persistence rates, Prime Therapeutics data
 **Source:** KFF 2025 poll
 
 Cost is a major driver of discontinuation: 14% of former GLP-1 users stopped due to cost, matching the 13% who stopped due to side effects. Among current users, 56% report difficulty affording medications, suggesting cost pressure operates throughout the treatment duration, not just at initiation. The 27% of insured users paying full out-of-pocket cost indicates insurance coverage gaps contribute to persistence failures.
+
+
+## Extending Evidence
+
+**Source:** KFF Poll 2025
+
+Cost-driven discontinuation represents a distinct adherence failure mode: 14% of former GLP-1 users stopped due to affordability (vs. 13% due to side effects). This cost-driven discontinuation operates independently of the clinical side effect pathway and affects even insured populations (55% of insured users report affordability challenges).

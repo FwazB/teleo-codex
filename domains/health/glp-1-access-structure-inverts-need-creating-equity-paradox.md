@@ -46,3 +46,10 @@ The Medicare GLP-1 Bridge program provides concrete evidence that the access inv
 **Source:** KFF 2025 national poll, N=1,309 adults
 
 KFF national poll finds only 23% of obese/overweight adults currently taking GLP-1s, meaning 77% of the eligible population is not accessing treatment despite drug availability. Among current users, 56% report difficulty affording medications, and 27% of insured users paid full cost out-of-pocket. Cost-driven discontinuation (14%) rivals side effect discontinuation (13%), demonstrating affordability as a primary access barrier.
+
+
+## Supporting Evidence
+
+**Source:** KFF Poll 2025
+
+KFF national poll finds only 23% of obese/overweight adults currently taking GLP-1s, meaning 77% of the eligible population is not accessing treatment despite drug availability. Among current users, 56% report difficulty affording medications, and 27% of insured users paid full cost out-of-pocket. The age 65+ population shows only 9% usage rate, directly reflecting Medicare's statutory exclusion of weight-loss drugs. 14% of former users stopped due to cost (comparable to the 13% who stopped due to side effects).

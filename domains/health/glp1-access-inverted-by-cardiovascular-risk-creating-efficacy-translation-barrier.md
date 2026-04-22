@@ -25,3 +25,10 @@ The Lancet February 2026 editorial provides highest-prestige institutional frami
 # GLP-1 anti-obesity drug access is structurally inverted: populations with greatest cardiovascular mortality risk face the highest costs and lowest coverage rates, preventing clinical efficacy from reaching population-level impact
 
 ICER's 2025 access analysis reveals a structural inversion: the populations with greatest cardiovascular mortality risk (lower SES, Black Americans, Southern rural residents) face the highest out-of-pocket costs and lowest insurance coverage rates for GLP-1 anti-obesity medications. In Mississippi, continuous GLP-1 treatment costs approximately 12.5% of annual income for the typical individual. Only 19% of US employers with 200+ workers cover GLP-1s for weight loss (2025 data). Most critically, California Medi-Cal—the largest state Medicaid program—ended coverage of GLP-1 medications prescribed solely for weight loss effective January 1, 2026, exactly when clinical evidence for cardiovascular mortality benefit is strongest (SELECT trial FDA approval March 2024). This is not a temporary access gap but a structural misalignment: the regulatory/coverage system is moving opposite to the clinical evidence direction. The drugs have proven individual-level efficacy for cardiovascular mortality reduction, but access concentration in low-risk, higher-income populations means clinical efficacy cannot translate to population-level impact on the timeline suggested by individual trial results. This explains the RGA 2045 projection for population-level mortality impact despite 2024 clinical proof of individual benefit.
+
+
+## Supporting Evidence
+
+**Source:** KFF Poll 2025
+
+Among diagnosed populations with highest cardiovascular benefit potential, uptake remains limited: 45% of diabetes patients and 29% of heart disease patients currently using GLP-1s. The 77% non-uptake among eligible obese/overweight adults quantifies the population-level access gap that prevents efficacy translation from clinical trials to real-world mortality impact.
