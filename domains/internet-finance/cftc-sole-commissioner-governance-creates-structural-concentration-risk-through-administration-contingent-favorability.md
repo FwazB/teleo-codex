@@ -59,3 +59,10 @@ Norton Rose Fulbright analysis confirms Selig's April 17 House Agriculture Commi
 **Source:** Norton Rose Fulbright ANPRM analysis, April 2026
 
 Norton Rose analysis documents Selig's April 17, 2026 House Agriculture Committee testimony where he stated 'CFTC will no longer sit idly by while overzealous state governments undermine the agency's exclusive jurisdiction' and warned unregulated prediction markets could be 'the next FTX.' Analysis notes 'Sole commissioner creates structural concentration risk — all major prediction market regulatory decisions flow through one person with prior Kalshi board membership. Regulatory favorability is administration-contingent, not institutionally durable.' This confirms the concentration risk with specific testimony evidence.
+
+
+## Supporting Evidence
+
+**Source:** Norton Rose Fulbright ANPRM analysis, April 21 2026
+
+Norton Rose analysis documents Selig's April 17 House Agriculture Committee testimony where he stated 'CFTC will no longer sit idly by while overzealous state governments undermine the agency's exclusive jurisdiction' and warned unregulated prediction markets could be 'the next FTX.' Analysis notes Selig is 'sole sitting CFTC commissioner' and that 'all major prediction market regulatory decisions flow through one person with prior Kalshi board membership.' Timeline confirms no proposed rule before mid-2026, with NPRM likely late 2026 or early 2027, meaning Selig's sole authority extends through entire rulemaking process.

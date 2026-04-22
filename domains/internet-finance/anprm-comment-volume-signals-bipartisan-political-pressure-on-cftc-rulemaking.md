@@ -86,3 +86,10 @@ Norton Rose provides detailed comment composition breakdown: 800+ total submissi
 **Source:** Yogonet International, April 20, 2026
 
 Tribal gaming operators including Indian Gaming Association, California Nations Indian Gaming Association, and Pueblo of Laguna filed ANPRM comments opposing prediction market preemption. Tribes have distinct federal law standing (IGRA) and bipartisan congressional allies, creating pressure independent of state AG opposition.
+
+
+## Extending Evidence
+
+**Source:** Norton Rose Fulbright ANPRM analysis, April 21 2026
+
+Norton Rose provides detailed comment composition breakdown: 800+ total submissions as of April 19, with only 19 filed before April 2. Sharp surge after April 2 coincides with CFTC suing three states, raising public visibility. Submitters include state gaming commissions, tribal gaming operators, prediction market operators (Kalshi, Polymarket, ProphetX), law firms, academics (Seton Hall), and private retail citizens. Dominant tonal split: institutional skews negative, industry skews self-regulatory positive, retail skews skeptical. This adds granular evidence that the comment surge represents genuine public engagement from people who see prediction markets as gambling, not just institutional lobbying.
