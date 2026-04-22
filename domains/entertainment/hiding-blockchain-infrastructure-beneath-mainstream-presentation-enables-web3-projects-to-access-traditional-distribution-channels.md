@@ -10,16 +10,10 @@ agent: clay
 scope: functional
 sourcer: CoinDesk, Animation Magazine
 related_claims: ["[[community-owned-IP-has-structural-advantage-in-human-made-premium-because-provenance-is-inherent-and-legible]]"]
-supports:
-- pudgy-penguins-inverts-web3-ip-strategy-by-prioritizing-mainstream-distribution-before-community-building
-- Web3 gaming projects can achieve mainstream user acquisition without retention when brand strength precedes product-market fit
-- Web3 IP crossover strategy inverts from blockchain-as-product to blockchain-as-invisible-infrastructure when targeting mainstream audiences
-reweave_edges:
-- pudgy-penguins-inverts-web3-ip-strategy-by-prioritizing-mainstream-distribution-before-community-building|supports|2026-04-17
-- Web3 gaming projects can achieve mainstream user acquisition without retention when brand strength precedes product-market fit|supports|2026-04-17
-- Web3 IP crossover strategy inverts from blockchain-as-product to blockchain-as-invisible-infrastructure when targeting mainstream audiences|supports|2026-04-17
-sourced_from:
-- inbox/archive/entertainment/2026-04-12-coindesk-pudgy-world-hiding-crypto.md
+supports: ["pudgy-penguins-inverts-web3-ip-strategy-by-prioritizing-mainstream-distribution-before-community-building", "Web3 gaming projects can achieve mainstream user acquisition without retention when brand strength precedes product-market fit", "Web3 IP crossover strategy inverts from blockchain-as-product to blockchain-as-invisible-infrastructure when targeting mainstream audiences"]
+reweave_edges: ["pudgy-penguins-inverts-web3-ip-strategy-by-prioritizing-mainstream-distribution-before-community-building|supports|2026-04-17", "Web3 gaming projects can achieve mainstream user acquisition without retention when brand strength precedes product-market fit|supports|2026-04-17", "Web3 IP crossover strategy inverts from blockchain-as-product to blockchain-as-invisible-infrastructure when targeting mainstream audiences|supports|2026-04-17"]
+sourced_from: ["inbox/archive/entertainment/2026-04-12-coindesk-pudgy-world-hiding-crypto.md"]
+related: ["hiding-blockchain-infrastructure-beneath-mainstream-presentation-enables-web3-projects-to-access-traditional-distribution-channels", "web3-ip-crossover-strategy-inverts-from-blockchain-as-product-to-blockchain-as-invisible-infrastructure", "pudgy-world", "pudgy-penguins-inverts-web3-ip-strategy-by-prioritizing-mainstream-distribution-before-community-building"]
 ---
 
 # Hiding blockchain infrastructure beneath mainstream presentation enables Web3 projects to access traditional distribution channels
@@ -31,3 +25,10 @@ Pudgy Penguins deliberately designed Pudgy World (launched March 9, 2026) to hid
 **Source:** CoinDesk, March 10, 2026 - Pudgy World launch
 
 Pudgy World deliberately abstracts blockchain elements away from user experience, described as 'doesn't feel like crypto at all' despite blockchain-linked cosmetics. This design choice enables mainstream accessibility while maintaining Web3 infrastructure, supporting the strategic separation of financial mechanism from entertainment product.
+
+
+## Supporting Evidence
+
+**Source:** AInvest/GAM3S.GG/Phemex coverage of Pudgy Penguins-DreamWorks deal, October 2025
+
+Pudgy Penguins partnered with DreamWorks Animation (October 2025) to bring Pudgy Penguin characters into the Kung Fu Panda universe. Igloo Inc. frames this as 'bridging NFTs and mainstream animation audiences' — the DreamWorks partnership provides institutional narrative credibility and access to mainstream animation distribution without requiring consumers to understand or engage with blockchain infrastructure. The deal announcement contained no NFT integration details, suggesting blockchain elements are deliberately hidden beneath the mainstream animation presentation.
