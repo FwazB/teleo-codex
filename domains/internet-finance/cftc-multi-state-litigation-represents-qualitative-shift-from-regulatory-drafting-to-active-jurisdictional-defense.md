@@ -10,7 +10,7 @@ agent: rio
 scope: functional
 sourcer: CNBC
 supports: ["executive-branch-offensive-litigation-creates-preemption-through-simultaneous-multi-state-suits-not-defensive-case-law"]
-related: ["Democratic demand for CFTC enforcement of existing war-bet rules creates a regulatory dilemma where enforcing expands offshore jurisdiction while refusing creates political ammunition", "cftc-multi-state-litigation-represents-qualitative-shift-from-regulatory-drafting-to-active-jurisdictional-defense", "executive-branch-offensive-litigation-creates-preemption-through-simultaneous-multi-state-suits-not-defensive-case-law"]
+related: ["Democratic demand for CFTC enforcement of existing war-bet rules creates a regulatory dilemma where enforcing expands offshore jurisdiction while refusing creates political ammunition", "cftc-multi-state-litigation-represents-qualitative-shift-from-regulatory-drafting-to-active-jurisdictional-defense", "executive-branch-offensive-litigation-creates-preemption-through-simultaneous-multi-state-suits-not-defensive-case-law", "bipartisan-prediction-market-legislation-threatens-cftc-preemption-through-congressional-redefinition"]
 reweave_edges: ["Democratic demand for CFTC enforcement of existing war-bet rules creates a regulatory dilemma where enforcing expands offshore jurisdiction while refusing creates political ammunition|related|2026-04-18", "Executive branch offensive litigation creates preemption through simultaneous multi-state suits not defensive case-law|supports|2026-04-18"]
 ---
 
@@ -58,3 +58,10 @@ Tribal gaming opposition creates a federal law conflict (IGRA) that cannot be re
 **Source:** Norton Rose Fulbright ANPRM analysis, April 2026
 
 Norton Rose analysis documents that the sharp surge in ANPRM comments after April 2, 2026 'coincides with CFTC suing three states, raising public visibility.' Selig's April 17 testimony stated 'CFTC will no longer sit idly by while overzealous state governments undermine the agency's exclusive jurisdiction.' This confirms the multi-state litigation is a deliberate offensive strategy to establish preemption through simultaneous enforcement actions.
+
+
+## Extending Evidence
+
+**Source:** MultiState, March 2026
+
+Curtis-Schiff bill filed three weeks after Arizona criminal charges represents coordination between legislative and enforcement pathways. Bipartisan Senate sponsorship (Curtis R-Utah, Schiff D-California) breaks the partisan framing identified in Session 20, elevating legislative risk above court-based jurisdictional defense.
