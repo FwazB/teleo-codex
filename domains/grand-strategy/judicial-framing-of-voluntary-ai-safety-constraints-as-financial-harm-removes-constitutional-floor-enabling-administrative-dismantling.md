@@ -23,3 +23,10 @@ The DC Circuit's April 8, 2026 denial of Anthropic's emergency stay reveals a cr
 **Source:** InsideDefense, April 20, 2026; DC Circuit April 8, 2026 emergency stay order
 
 The DC Circuit's April 8 order in the Anthropic case explicitly characterized the company's interests as 'relatively contained risk of financial harm to a single private company' rather than as constitutional or First Amendment concerns. This framing was preserved in the panel assignment for the May 19 merits hearing, with the same three judges who denied emergency relief assigned to hear oral arguments. InsideDefense's court watchers note this panel continuity signals the court is maintaining its national security/procurement framing rather than treating the case as raising constitutional questions about voluntary safety policies.
+
+
+## Supporting Evidence
+
+**Source:** InsideDefense, DC Circuit April 8 emergency stay order
+
+DC Circuit's April 8 order characterized Anthropic's challenge as 'relatively contained risk of financial harm to a single private company' — explicitly categorizing voluntary safety constraints as commercial/contractual interests rather than constitutional rights. This framing was preserved through panel assignment for May 19 merits hearing, indicating the 'financial harm' characterization is the operative legal test the court is applying.
