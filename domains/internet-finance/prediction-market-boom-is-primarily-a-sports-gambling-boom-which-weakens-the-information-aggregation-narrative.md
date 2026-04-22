@@ -101,3 +101,10 @@ Total prediction market trading volume exceeded $6.5 billion in the first two we
 **Source:** Norton Rose Fulbright ANPRM analysis, April 21 2026
 
 State gaming commissions' core arguments in ANPRM comments cite '$600M+ in state tax revenue losses (American Gaming Association data)' and note that 'During NFL season, ~90% of Kalshi contracts involved sports — makes derivatives not gambling distinction hard to maintain.' This provides specific quantification of the sports dominance claim and shows state regulators are using this data to challenge the information aggregation narrative in formal regulatory proceedings.
+
+
+## Extending Evidence
+
+**Source:** Bloomberg Law, April 17, 2026
+
+Total prediction market trading volume exceeded $6.5 billion in first two weeks of April 2026. The Masters golf market alone reached $460M. Scale is growing faster than regulatory certainty timeline, creating mismatch between market size and regulatory durability. Stakes of negative ruling growing while legal outcome remains uncertain.

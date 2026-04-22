@@ -66,3 +66,10 @@ Norton Rose analysis documents Selig's April 17, 2026 House Agriculture Committe
 **Source:** Norton Rose Fulbright ANPRM analysis, April 21 2026
 
 Norton Rose analysis documents Selig's April 17 House Agriculture Committee testimony where he stated 'CFTC will no longer sit idly by while overzealous state governments undermine the agency's exclusive jurisdiction' and warned unregulated prediction markets could be 'the next FTX.' Analysis notes Selig is 'sole sitting CFTC commissioner' and that 'all major prediction market regulatory decisions flow through one person with prior Kalshi board membership.' Timeline confirms no proposed rule before mid-2026, with NPRM likely late 2026 or early 2027, meaning Selig's sole authority extends through entire rulemaking process.
+
+
+## Challenging Evidence
+
+**Source:** Bloomberg Law, April 17, 2026
+
+Trump-appointed judges (Nelson, Bade, Lee) in 9th Circuit showed marked skepticism toward prediction markets and CFTC position despite political alignment. Panel behavior indicates legal argument quality matters independent of political patronage. Judge Nelson's Rule 40.11 framing (gaming contracts prohibited on DCMs unless CFTC grants exception) was apparently unpersuasive to CFTC attorney Minot. Pattern update: political alignment does not override structural legal weaknesses.
