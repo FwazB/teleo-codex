@@ -30,3 +30,10 @@ Beast Industries' acquisition of Step (7M users, $491M lifetime funding) demonst
 **Source:** Watch Club seed round (GV-led, Feb 2026)
 
 Jack Conte (Patreon co-founder) investing in Watch Club extends the pattern of community-trust infrastructure being recognized as valuable by institutional capital. Conte's entire business model is monetizing fan-creator relationships — his bet on Watch Club signals he sees community infrastructure as the next phase of creator-fan economics in scripted entertainment.
+
+
+## Supporting Evidence
+
+**Source:** Watch Club investor composition (Deadline Feb 2026)
+
+Jack Conte (Patreon co-founder) investing in Watch Club extends his thesis from creator-fan monetization to scripted drama community infrastructure, treating community trust as the strategic asset even in non-creator-led content
