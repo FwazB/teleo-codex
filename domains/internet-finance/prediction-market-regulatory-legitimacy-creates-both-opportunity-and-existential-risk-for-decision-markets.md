@@ -99,3 +99,10 @@ The tribal gaming opposition to CFTC preemption reveals that prediction market r
 **Source:** ProphetX CFTC ANPRM comments, April 2026
 
 ProphetX's compliance-first strategy (filing DCM/DCO applications before ANPRM publication) represents a third regulatory approach distinct from Kalshi's litigation strategy and Polymarket's settlement path. This suggests the prediction market regulatory landscape is fragmenting into multiple compliance models, each with different implications for how governance markets might eventually be regulated.
+
+
+## Extending Evidence
+
+**Source:** Tribal gaming ANPRM comments, April 2026
+
+Tribal gaming opposition to CFTC preemption represents a new stakeholder dimension beyond state AGs and anti-gambling advocates. Tribes control $40B+ annual gaming revenue and have federal treaty protections under IGRA, creating a politically powerful coalition that could force congressional intervention to protect tribal gaming compacts even if CFTC wins on preemption.
