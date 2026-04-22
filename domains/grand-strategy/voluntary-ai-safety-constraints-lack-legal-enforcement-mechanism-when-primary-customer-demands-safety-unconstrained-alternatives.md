@@ -52,3 +52,10 @@ Mythos evaluation occurred while Anthropic negotiates Pentagon deal, creating di
 **Source:** CNBC April 21 2026, Trump statement on Anthropic-Pentagon deal possibility
 
 NSA deployed Mythos while DOD maintained supply chain designation against Anthropic, demonstrating that even within the government, operational capability demand can override formal governance instruments within weeks. Trump's April 21 statement suggests political settlement before May 19 DC Circuit arguments.
+
+
+## Extending Evidence
+
+**Source:** Bloomberg, 2026-04-16, OMB Mythos access protocols
+
+The OMB-DOD contradiction on Anthropic Mythos access reveals that even coercive governance instruments (supply chain designation) cannot be sustained when the capability is strategically necessary. While DOD maintains an active supply chain risk designation of Anthropic (as of March 2026), OMB is simultaneously setting up protocols to give major federal agencies access to Mythos. The NSA already has access. This is institutional incoherence at the intra-government coordination level — the same government that deployed the designation is routing access through a different agency channel. The pattern extends the voluntary constraints claim: not only do voluntary constraints fail when the primary customer demands alternatives, but even mandatory coercive instruments fail when capability advancement at operational timescale outpaces the governance cycle.
