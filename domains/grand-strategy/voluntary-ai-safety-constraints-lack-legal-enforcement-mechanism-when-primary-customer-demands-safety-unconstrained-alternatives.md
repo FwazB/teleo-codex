@@ -66,3 +66,10 @@ The CISA exclusion from Mythos access while NSA received access demonstrates tha
 **Source:** UK AISI Mythos evaluation, April 2026
 
 The absence of public ASL-4 classification announcement for Claude Mythos Preview while Anthropic negotiates a Pentagon deal provides empirical evidence of the mechanism. AISI's evaluation demonstrates capability uplift sufficient to trigger ASL-4 under Anthropic's published RSP criteria (demonstrated uplift to sophisticated attacks, autonomous end-to-end intrusion capability), yet no ASL-4 announcement has been made during the commercial negotiation period. This suggests that voluntary safety level classifications are subject to strategic timing considerations when the primary customer (Pentagon) requires capability-maximizing alternatives.
+
+
+## Supporting Evidence
+
+**Source:** UK AISI evaluation during Pentagon negotiations, April 2026
+
+AISI published evaluation showing Mythos crosses dangerous capability thresholds while Anthropic is simultaneously negotiating a Pentagon deal, and notably there is no public ASL-4 classification announcement despite the evaluation appearing to meet RSP trigger criteria. This demonstrates voluntary safety commitments under commercial pressure from government customers.
