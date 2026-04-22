@@ -59,3 +59,10 @@ NSA deployed Mythos while DOD maintained supply chain designation against Anthro
 **Source:** Axios Technology, April 21 2026
 
 The CISA exclusion from Mythos access while NSA received access demonstrates that the enforcement vacuum extends beyond safety constraints to capability distribution within government. Anthropic's unilateral access decisions created an offensive-defensive asymmetry where the civilian defense agency lacks access to the capability that threatens its mandate, while the offensive operator has it. No government process exists to ensure defensive agencies receive access commensurate with threats.
+
+
+## Extending Evidence
+
+**Source:** UK AISI Mythos evaluation, April 2026
+
+The absence of public ASL-4 classification announcement for Claude Mythos Preview while Anthropic negotiates a Pentagon deal provides empirical evidence of the mechanism. AISI's evaluation demonstrates capability uplift sufficient to trigger ASL-4 under Anthropic's published RSP criteria (demonstrated uplift to sophisticated attacks, autonomous end-to-end intrusion capability), yet no ASL-4 announcement has been made during the commercial negotiation period. This suggests that voluntary safety level classifications are subject to strategic timing considerations when the primary customer (Pentagon) requires capability-maximizing alternatives.

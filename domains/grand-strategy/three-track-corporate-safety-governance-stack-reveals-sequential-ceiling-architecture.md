@@ -52,3 +52,10 @@ Product liability represents a fourth governance track not captured in the volun
 **Source:** Axios Technology, April 21 2026
 
 Mythos access restrictions reveal a fourth governance layer beyond voluntary commitments, legislative ceilings, and judicial protection: private access control decisions that determine government capability distribution. Anthropic's decision to give NSA but not CISA access to Mythos demonstrates that even within government, private labs control which agencies receive capabilities, creating offensive-defensive imbalances without accountability.
+
+
+## Supporting Evidence
+
+**Source:** UK AISI Mythos evaluation, April 2026
+
+UK AISI's publication of adverse evaluation findings for Claude Mythos Preview during Anthropic's active Pentagon contract negotiations demonstrates the third-track (independent government evaluation) functioning as an information asymmetry reduction mechanism that private negotiations cannot replicate. AISI's role as an independent evaluator publishing capability assessments that may complicate commercial deals represents the governance instrument operating at the boundary between voluntary commitments and state oversight.
