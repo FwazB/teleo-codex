@@ -46,3 +46,10 @@ Pudgy World launched March 2026 as free-to-play browser game with no crypto wall
 **Source:** CoinDesk March 2026
 
 Pudgy World launched as free-to-play browser game with no crypto wallet required. CoinDesk noted 'The game doesn't feel like crypto at all.' This design enabled DreamWorks Animation partnership (Oct 2025) and mainstream gaming distribution. The Abstract chain processed 50M transactions and created 1.3M wallets within 90 days, but blockchain infrastructure remained invisible to end users.
+
+
+## Supporting Evidence
+
+**Source:** CoinDesk March 2026
+
+Pudgy World's 'doesn't feel like crypto at all' design (free-to-play browser game, no wallet required) enabled traditional distribution partnerships: DreamWorks Animation (Oct 2025), 3,100+ Walmart stores, Manchester City (Jan 2026), NHL Winter Classic, NASCAR. CoinDesk explicitly noted the game hides blockchain infrastructure while maintaining token economics (PENGU as in-game currency). This mainstream presentation strategy enabled Igloo Inc. to position as 'global IP company analogous to Netflix or Disney' rather than crypto project.
