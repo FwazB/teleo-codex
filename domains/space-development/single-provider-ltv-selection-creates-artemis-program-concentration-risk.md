@@ -25,3 +25,10 @@ NASA selected only the Lunar Dawn Team (Lunar Outpost prime, Lockheed Martin pri
 **Source:** SpaceNews, April 19, 2026 - NG-3 upper stage failure
 
 New Glenn's third flight suffered upper stage malfunction on April 19, 2026, grounding the vehicle pending FAA investigation. This directly threatens Blue Origin's 12-mission 2026 manifest and the Blue Moon MK1 timeline, which is the prerequisite for VIPER delivery in late 2027. The failure demonstrates how single-provider dependencies create cascading timeline risks across the lunar development pathway.
+
+
+## Supporting Evidence
+
+**Source:** SpaceNews, April 19, 2026 - NG-3 upper stage failure
+
+New Glenn's third flight suffered upper stage malfunction on April 19, 2026, grounding the vehicle pending FAA investigation. This directly threatens Blue Origin's 12-mission 2026 manifest and the Blue Moon MK1 timeline, which is the prerequisite for VIPER delivery in late 2027. The failure demonstrates the fragility of single-provider dependencies in critical mission chains.

@@ -24,3 +24,10 @@ VIPER is a science and prospecting rover, not an ISRU production demonstration. 
 **Source:** SpaceNews, April 19, 2026 - NG-3 failure impacts Blue Moon timeline
 
 New Glenn grounding after NG-3 upper stage failure creates new uncertainty in VIPER delivery timeline. Blue Moon MK1's first mission is prerequisite for VIPER delivery in late 2027, but no alternative delivery pathway documented. This extends the structural constraint on operational ISRU beyond 2029 if New Glenn investigation and return-to-flight extends into 2027.
+
+
+## Extending Evidence
+
+**Source:** SpaceNews, April 19, 2026 - NG-3 failure threatens Blue Moon MK1 schedule
+
+New Glenn grounding after NG-3 upper stage failure creates additional delay risk for VIPER delivery timeline. Blue Moon MK1's first mission is prerequisite for VIPER delivery in late 2027, but with New Glenn now grounded pending FAA investigation and no alternative delivery pathway documented, the VIPER timeline faces new uncertainty beyond the existing structural constraints.
