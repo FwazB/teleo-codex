@@ -94,3 +94,10 @@ Curtis-Schiff Prediction Markets Are Gambling Act (March 2026) demonstrates the 
 **Source:** MultiState, March 2026
 
 Curtis-Schiff bill demonstrates concrete legislative pathway where sports prediction markets are redefined as gambling despite CFTC registration, with bipartisan Senate support suggesting political durability beyond partisan opposition
+
+
+## Supporting Evidence
+
+**Source:** MultiState legislative tracking, Curtis-Schiff bill March 2026
+
+Curtis-Schiff bipartisan bill demonstrates that prediction market regulatory risk extends beyond partisan Democratic AG enforcement to include Republican legislative support (Curtis from Utah, a non-gaming state), suggesting moral/addiction concerns create broader political coalition than gaming revenue protection alone. The bill's explicit targeting of CFTC-registered platforms while remaining silent on on-chain governance markets confirms the conflation risk—legislators treat all prediction markets as gambling without distinguishing futarchy governance use cases.

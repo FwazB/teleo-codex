@@ -1,35 +1,41 @@
 # Curtis-Schiff Prediction Markets Are Gambling Act
 
+**Type:** Federal legislation  
+**Sponsors:** Sen. Curtis (R-Utah), Sen. Schiff (D-California)  
+**Status:** Introduced Senate, March 23, 2026  
+**Domain:** Prediction market regulation
+
 ## Overview
-Bipartisan federal legislation introduced March 23, 2026 by Senator Curtis (R-Utah) and Senator Schiff (D-California) to explicitly prohibit CFTC-registered platforms from listing sports and casino-style prediction market contracts.
+
+Bipartisan Senate bill to explicitly classify sports event contracts on CFTC-registered platforms as gambling products requiring state gaming licenses rather than derivatives subject to CFTC exclusive jurisdiction.
 
 ## Key Provisions
-- **Purpose:** Close regulatory gap prediction markets exploit by defining sports event contracts as gambling products, not derivatives/swaps
-- **Mechanism:** Codifies state gaming commissions' position into federal law, requiring state gaming licenses rather than CFTC registration for sports contracts
-- **Scope:** Applies to CFTC-registered DCM platforms; does NOT explicitly address on-chain prediction markets or futarchy governance markets
-- **Enforcement:** Would override CFTC exclusive jurisdiction through Congressional redefinition of regulatory category
+
+- **Definitional reclassification:** Sports event contracts defined as gambling products, not derivatives/swaps
+- **Licensing requirement:** CFTC-registered DCM platforms would need state gaming licenses for sports contracts
+- **Scope:** Applies to centralized CFTC-registered platforms; does NOT explicitly address on-chain prediction markets or futarchy governance markets
+- **Mechanism:** Codifies state gaming commission position into federal law, overriding CFTC preemption claims
 
 ## Political Context
-- **Bipartisan sponsorship:** Curtis (Republican, Utah) and Schiff (Democrat, California) represent ideologically divergent states
-- **Utah angle:** Curtis's sponsorship from non-gaming state suggests opposition broader than state revenue protection
+
+- **Bipartisan sponsorship:** Curtis (Republican, Utah—minimal gaming industry) and Schiff (Democrat, California) represent ideologically divergent constituencies
 - **Timing:** Filed three weeks after Arizona criminal charges (March 17, 2026), during peak state-federal jurisdictional conflict
-- **Industry pressure:** American Gaming Association had just released $600M state tax revenue loss data
+- **Revenue context:** American Gaming Association had just released $600M state tax revenue loss data
 
 ## Legislative Status
-- **Chamber:** Senate bill as of late March 2026
-- **House companion:** None identified as of March 2026
-- **Administration position:** Trump administration has been pro-prediction market; no veto threat statement identified
-- **Passage requirements:** Would need both chambers and overcome potential presidential opposition
+
+- Senate bill as of late March 2026
+- No House companion bill identified as of source date
+- Would require passage in both chambers and presidential signature
+- Trump administration has been pro-prediction market, creating potential veto risk
 
 ## Regulatory Implications
-- **Centralized platforms:** Would directly affect Kalshi, Polymarket (if operating as DCM)
-- **Decentralized markets:** Scope limitation leaves on-chain futarchy governance markets potentially outside framework
-- **Mechanism design:** Legislative threat vector that quality of mechanism design cannot address
+
+- Represents legislative pathway to override CFTC preemption (vs. court-based challenges)
+- If passed, would eliminate regulatory moat for centralized DCM platforms on sports contracts
+- Scope limitation (DCM platforms only) may preserve decentralized on-chain implementations
+- Does not address futarchy governance markets, creating potential carve-out for organizational decision markets
 
 ## Timeline
-- **2026-03-23** — Bill introduced by Curtis and Schiff
 
-## Sources
-- MultiState legislative tracking, March 2026
-- American Gaming Association revenue loss data
-- Arizona criminal charges context (March 17, 2026)
+- **2026-03-23** — Bill introduced in Senate by Curtis and Schiff

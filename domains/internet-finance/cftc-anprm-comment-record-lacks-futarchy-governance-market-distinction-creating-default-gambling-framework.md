@@ -115,3 +115,10 @@ Tribal gaming operators filed ANPRM comments focused entirely on sports betting 
 **Source:** ProphetX CFTC ANPRM comments, April 2026
 
 ProphetX's Section 4(c) proposal demonstrates sophisticated regulatory engagement from a new market entrant, but focuses exclusively on sports event contracts with no mention of governance/decision markets. This reinforces the pattern that ANPRM comments treat prediction markets as a monolithic category dominated by event betting, with futarchy governance applications remaining invisible to regulators and industry participants alike.
+
+
+## Supporting Evidence
+
+**Source:** MultiState, Curtis-Schiff bill scope analysis March 2026
+
+Curtis-Schiff bill's silence on futarchy governance markets while explicitly targeting sports contracts on DCM platforms confirms that the legislative record lacks the governance market distinction—Congress is legislating based on the sports betting use case without considering organizational governance applications.
