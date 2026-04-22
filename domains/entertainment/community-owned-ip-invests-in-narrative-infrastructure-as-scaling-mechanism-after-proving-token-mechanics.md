@@ -31,3 +31,10 @@ Creator economy expert consensus converges on 'ownable IP with storyworld' as th
 **Source:** AInvest, October 2025
 
 Pudgy Penguins' DreamWorks partnership reveals a specific narrative infrastructure path: borrowing narrative equity from established franchises rather than developing independent narrative depth. After proving community at niche scale (3,100+ Walmart stores, $120M 2026 revenue target), they're seeking mass market validation through institutional franchise partnership. This suggests narrative infrastructure at franchise scale may require institutional partnerships, not just community investment.
+
+
+## Extending Evidence
+
+**Source:** AInvest, October 2025
+
+Pudgy Penguins' DreamWorks partnership reveals a specific narrative infrastructure strategy: borrowing narrative equity from established franchises rather than developing independent narrative depth. After proving community at niche scale (3,100+ Walmart stores, $120M 2026 revenue target), Pudgy Penguins is seeking mass market validation through institutional narrative partnership. This extends the claim by showing narrative infrastructure can be acquired through franchise partnerships, not only built internally.

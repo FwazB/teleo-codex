@@ -60,3 +60,10 @@ Pudgy World launched as free-to-play browser game with no crypto wallet required
 **Source:** AInvest/GAM3S.GG/Phemex, October 2025
 
 Pudgy Penguins partnered with DreamWorks Animation (October 2025) to bring Pudgy Penguin characters into the Kung Fu Panda universe. This represents a web3 IP accessing mainstream animation distribution through an established franchise partner. The deal is framed as 'bridging NFTs and mainstream animation audiences' — using DreamWorks' institutional credibility to normalize Pudgy Penguins in mainstream context.
+
+
+## Supporting Evidence
+
+**Source:** AInvest/GAM3S.GG/Phemex, October 2025 announcement
+
+Pudgy Penguins partnered with DreamWorks Animation (October 2025) to bring Pudgy Penguin characters into the Kung Fu Panda universe. The deal is framed as 'bridging NFTs and mainstream animation audiences' — using established franchise credibility to normalize Pudgy Penguins in mainstream animation context. This confirms the mechanism: web3 IP accesses traditional distribution by partnering with established entertainment franchises rather than leading with blockchain technology.

@@ -23,3 +23,10 @@ Hello Kitty is the second-highest-grossing media franchise globally ($80B+ lifet
 **Source:** Pudgy Penguins-DreamWorks partnership announcement, October 2025
 
 Pudgy Penguins' DreamWorks deal creates tension with the blank canvas model: the partnership places Pudgy Penguin characters into an established narrative universe (Kung Fu Panda) with concentrated story and defined characters (Po, Master Shifu, Grand Master Oogway). This suggests that community-owned IPs pursuing mainstream animation scale may need to borrow concentrated narrative from established franchises rather than relying solely on blank canvas fan projection. The deal is evidence that narrative depth may not be endogenous to community ownership at franchise scale.
+
+
+## Challenging Evidence
+
+**Source:** AInvest/GAM3S.GG, October 2025
+
+Pudgy Penguins entering the Kung Fu Panda universe creates tension with the blank canvas model. If community-owned IP requires borrowing narrative credibility from DreamWorks' established franchise (with concentrated story: Po, Master Shifu, Grand Master Oogway), this challenges whether distributed narrative architecture is sufficient for mainstream scale. The partnership suggests narrative depth may NOT be endogenous to community ownership at franchise scale.
