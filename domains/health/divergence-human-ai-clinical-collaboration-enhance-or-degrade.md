@@ -1,15 +1,14 @@
 ---
 type: divergence
-title: "Does human oversight improve or degrade AI clinical decision-making?"
 domain: health
-secondary_domains: [ai-alignment, collective-intelligence]
-description: "One study shows physicians + AI perform 22 points worse than AI alone on diagnostics. Another shows AI middleware is essential for translating continuous data into clinical utility. The answer determines whether healthcare AI should replace or augment human judgment."
-status: open
-claims:
-  - "human-in-the-loop clinical AI degrades to worse-than-AI-alone because physicians both de-skill from reliance and introduce errors when overriding correct outputs.md"
-  - "AI middleware bridges consumer wearable data to clinical utility because continuous data is too voluminous for direct clinician review.md"
-surfaced_by: leo
+description: One study shows physicians + AI perform 22 points worse than AI alone on diagnostics. Another shows AI middleware is essential for translating continuous data into clinical utility. The answer determines whether healthcare AI should replace or augment human judgment.
 created: 2026-03-19
+status: open
+secondary_domains: ["ai-alignment", "collective-intelligence"]
+title: Does human oversight improve or degrade AI clinical decision-making?
+claims: ["human-in-the-loop clinical AI degrades to worse-than-AI-alone because physicians both de-skill from reliance and introduce errors when overriding correct outputs.md", "AI middleware bridges consumer wearable data to clinical utility because continuous data is too voluminous for direct clinician review.md"]
+surfaced_by: leo
+related: ["divergence-human-ai-clinical-collaboration-enhance-or-degrade", "the physician role shifts from information processor to relationship manager as AI automates documentation triage and evidence synthesis", "ai-induced-deskilling-follows-consistent-cross-specialty-pattern-in-medicine", "medical LLM benchmark performance does not translate to clinical impact because physicians with and without AI access achieve similar diagnostic accuracy in randomized trials", "clinical-ai-creates-three-distinct-skill-failure-modes-deskilling-misskilling-neverskilling"]
 ---
 
 # Does human oversight improve or degrade AI clinical decision-making?
@@ -56,3 +55,10 @@ Relevant Notes:
 
 Topics:
 - [[_map]]
+
+
+## Extending Evidence
+
+**Source:** Oettl et al. 2026, Journal of Experimental Orthopaedics PMC12955832
+
+Oettl et al. 2026 provides the strongest articulation of the upskilling thesis, arguing that AI creates 'micro-learning at point of care' through review-confirm-override loops. However, the paper's own evidence base consists entirely of 'performance with AI present' studies (Heudel et al. showing 22% higher inter-rater agreement, COVID-19 detection achieving near-perfect accuracy with AI). No cited studies measure durable skill retention after AI training in a no-AI follow-up arm. The paper explicitly acknowledges: 'deskilling threat is real if trainees never develop foundational competencies' and 'further studies needed on surgical AI's long-term patient outcomes.' This represents the upskilling hypothesis at its strongest—and reveals that even its strongest proponents lack prospective longitudinal evidence.
