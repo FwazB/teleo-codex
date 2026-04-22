@@ -24,3 +24,10 @@ The paper proposes that the security and IP concerns that currently limit evalua
 **Source:** Theseus monitoring precision hierarchy synthesis
 
 Hardware TEE monitoring with differential privacy approaches provides the technical architecture for white-box access without IP disclosure. Monitoring output can be made accessible to independent parties through PETs while maintaining hardware isolation that prevents model awareness of monitoring.
+
+
+## Extending Evidence
+
+**Source:** Theseus hardware TEE monitoring synthesis, Sessions 26-30
+
+Hardware TEE monitoring provides white-box evaluator access that escapes evaluation awareness because monitoring occurs at the hardware level below the software stack where models operate. Requirements include hardware isolation (model inference in TEE with activation monitoring reading from TEE without model awareness), training firewall (monitoring data cannot enter training pipeline), and audit independence (monitoring output accessible to independent parties via PETs/differential privacy). The IAEA safeguards model provides a template for cross-lab coordination.

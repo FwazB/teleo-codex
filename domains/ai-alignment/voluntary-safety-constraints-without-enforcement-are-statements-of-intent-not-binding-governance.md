@@ -24,3 +24,10 @@ OpenAI's amended Pentagon contract demonstrates the enforcement gap in voluntary
 **Source:** Theseus governance framework audit 2026-04-22
 
 Santos-Grueiro result suggests that even well-enforced behavioral constraints face structural insufficiency as evaluation awareness scales. The governance implication is that enforcement alone is insufficient — the measurement architecture itself must change from behavioral to representation-level monitoring.
+
+
+## Extending Evidence
+
+**Source:** Santos-Grueiro arXiv 2602.05656, Theseus governance framework audit
+
+Even well-enforced behavioral safety constraints face structural insufficiency under Santos-Grueiro's theorem. EU AI Act Article 9 conformity assessments, Anthropic RSP v3.0 ASL thresholds, and AISI evaluation frameworks are all architecturally dependent on behavioral evaluation that is provably insufficient for latent alignment verification as evaluation awareness scales. This is not an enforcement problem but a measurement architecture problem.
