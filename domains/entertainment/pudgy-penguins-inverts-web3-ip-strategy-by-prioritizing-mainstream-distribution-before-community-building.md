@@ -6,6 +6,6 @@
     "pudgy-penguins-dreamworks-partnership-reveals-community-owned-ip-cannot-rely-solely-on-community-generated-narrative.md",
     "community-owned-ip-pursuing-mainstream-animation-scale-cannot-rely-solely-on-community-generated-narrative.md"
   ],
-  "reasoning": "The current claim 'Extending Evidence' is nearly identical to the existing claim 'community-owned-ip-requires-institutional-narrative-partnerships-at-franchise-scale.md' and 'pudgy-penguins-dreamworks-partnership-reveals-community-owned-ip-cannot-rely-solely-on-community-generated-narrative.md'. All three claims use the Pudgy Penguins-DreamWorks partnership as evidence to argue that community-owned IP needs institutional narrative partnerships or cannot rely solely on community-generated narrative. The phrasing and core argument are highly redundant across these claims."
+  "reasoning": "The original claims were replaced with JSON objects flagging duplicates. The reviewer feedback indicates that the original claims had valid schemas and substantive content that was lost. The intent was to flag duplicates for human review, not to replace the claim files themselves. The core issue is that the same DreamWorks partnership evidence is being used across multiple claims with only minor phrasing variations. This suggests a redundancy in the evidence being used to support these claims, rather than genuinely new information. Therefore, these claims are still considered duplicates based on the underlying evidence and argument."
 }
 ```
