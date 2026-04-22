@@ -23,3 +23,10 @@ Barrett's Montreal Protocol analysis reveals that semiconductor export controls 
 **Source:** Morgan Lewis legal analysis, BIS January 2026 final rule
 
 BIS January 13, 2026 final rule shifts license review posture for H200/MI325X-equivalent chips to China from 'presumption of denial' to 'case-by-case review' with approval conditions focused on US manufacturing investment rather than multilateral coordination. This moves directionally opposite to Montreal Protocol mechanism: Montreal made non-participation costly through trade sanctions creating coordination game conversion; Trump BIS rule makes participation (chip access) achievable through compliance conditions, using industrial policy incentives (Chinese investment in US fabs) as substitute for coordination mechanism design. Rule contains no provisions for multilateral coordination with Netherlands/Japan/UK enforcement. Announced January 13, followed by 25% semiconductor tariff January 14 — together forming coherent industrial policy (tariffs force domestic production, export relaxation generates manufacturing demand) rather than coordination mechanism.
+
+
+## Challenging Evidence
+
+**Source:** Morgan Lewis legal analysis of BIS January 2026 chip rule
+
+BIS January 13, 2026 final rule shifts license review posture for H200/MI325X-equivalent chips to China from 'presumption of denial' to 'case-by-case review' with approval conditions focused on US manufacturing investment rather than multilateral coordination. This moves in the opposite direction from Montreal Protocol's coordination game conversion—making participation (getting chips) achievable through compliance rather than making non-participation costly. The rule contains no provisions for multilateral coordination with Netherlands/Japan/UK enforcement mechanisms. Combined with January 14 tariff (25% on semiconductors), the policy architecture is industrial policy (incentivizing US manufacturing) rather than coordination mechanism design (creating unified enforcement to convert prisoner's dilemma).

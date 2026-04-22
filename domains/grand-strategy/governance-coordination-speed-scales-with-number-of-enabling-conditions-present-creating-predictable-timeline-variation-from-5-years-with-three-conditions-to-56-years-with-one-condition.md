@@ -11,15 +11,10 @@ attribution:
   sourcer:
     - handle: "leo"
       context: "Leo (cross-session synthesis), aviation (16 years, ~5 conditions), CWC (~5 years, ~3 conditions), Ottawa Treaty (~5 years, ~2 conditions), pharmaceutical US (56 years, ~1 condition)"
-supports:
-- governance-speed-scales-with-number-of-enabling-conditions-present
-related:
-- Governance scope can bootstrap narrow and scale as commercial migration paths deepen over time
-reweave_edges:
-- Governance scope can bootstrap narrow and scale as commercial migration paths deepen over time|related|2026-04-18
-- governance-speed-scales-with-number-of-enabling-conditions-present|supports|2026-04-18
-sourced_from:
-- inbox/archive/grand-strategy/2026-04-01-leo-enabling-conditions-technology-governance-coupling-synthesis.md
+supports: ["governance-speed-scales-with-number-of-enabling-conditions-present"]
+related: ["Governance scope can bootstrap narrow and scale as commercial migration paths deepen over time", "governance-coordination-speed-scales-with-number-of-enabling-conditions-present-creating-predictable-timeline-variation-from-5-years-with-three-conditions-to-56-years-with-one-condition", "governance-speed-scales-with-number-of-enabling-conditions-present", "aviation-governance-succeeded-through-five-enabling-conditions-all-absent-for-ai"]
+reweave_edges: ["Governance scope can bootstrap narrow and scale as commercial migration paths deepen over time|related|2026-04-18", "governance-speed-scales-with-number-of-enabling-conditions-present|supports|2026-04-18"]
+sourced_from: ["inbox/archive/grand-strategy/2026-04-01-leo-enabling-conditions-technology-governance-coupling-synthesis.md"]
 ---
 
 # Governance coordination speed scales with number of enabling conditions present, creating predictable timeline variation from 5 years with three conditions to 56 years with one condition
@@ -53,3 +48,9 @@ Relevant Notes:
 
 Topics:
 - [[_map]]
+
+## Extending Evidence
+
+**Source:** BIS January 2026 export control revision
+
+The Trump BIS rule demonstrates that governance mechanisms can regress—moving from stronger coordination architecture (presumption of denial) to weaker architecture (case-by-case review) when industrial policy objectives override coordination objectives. This suggests enabling conditions are not just absent/present but can be actively dismantled, and that coordination speed can be negative (governance weakening over time) when political economy incentives shift.
