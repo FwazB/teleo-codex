@@ -31,3 +31,10 @@ Norton Rose Fulbright analysis documents that before April 2, only 19 comments w
 **Source:** Norton Rose Fulbright ANPRM analysis (April 2026)
 
 Norton Rose analysis documents that after April 2, 2026, there was a sharp surge in retail citizen comments (predominantly skeptical) following CFTC suing three states. The comment record shows 'institutional skews negative; industry skews self-regulatory positive; retail skews skeptical.' This confirms the asymmetric mobilization pattern where anti-gambling sentiment generates public engagement while governance market proponents remain absent from the comment record.
+
+
+## Supporting Evidence
+
+**Source:** Norton Rose Fulbright ANPRM analysis, April 21 2026
+
+Norton Rose documents that retail citizen comments (predominantly skeptical) surged after April 2, creating 'genuine public engagement from people who see prediction markets as gambling.' The comment record shows 800+ submissions with institutional submissions skewing negative, industry submissions skewing self-regulatory positive, and retail submissions skewing skeptical. This confirms the asymmetric input dynamic where anti-gambling sentiment dominates public comment while governance market use cases remain unrepresented.
