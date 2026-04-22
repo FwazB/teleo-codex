@@ -1,43 +1,35 @@
 # Curtis-Schiff Prediction Markets Are Gambling Act
 
-**Type:** Federal legislation  
-**Status:** Introduced (Senate), March 23, 2026  
-**Sponsors:** Sen. Curtis (R-Utah), Sen. Schiff (D-California)  
-**Domain:** Prediction market regulation
-
 ## Overview
-
-Bipartisan federal legislation introduced March 23, 2026 to explicitly classify sports and casino-style prediction market contracts as gambling products requiring state gaming licenses rather than derivatives requiring CFTC registration.
+Bipartisan federal legislation introduced March 23, 2026 by Senator Curtis (R-Utah) and Senator Schiff (D-California) to explicitly prohibit CFTC-registered platforms from listing sports and casino-style prediction market contracts.
 
 ## Key Provisions
-
-**Scope:** Applies to CFTC-registered Designated Contract Markets (DCMs). Does NOT explicitly address on-chain prediction markets or futarchy governance mechanisms.
-
-**Mechanism:** Would codify state gaming commissions' jurisdictional position into federal law by statutory definition of sports event contracts as gambling products.
-
-**Regulatory Effect:** Would override CFTC field preemption claims through Congressional action, requiring platforms like Kalshi and Polymarket to obtain state gaming licenses for sports contracts.
+- **Purpose:** Close regulatory gap prediction markets exploit by defining sports event contracts as gambling products, not derivatives/swaps
+- **Mechanism:** Codifies state gaming commissions' position into federal law, requiring state gaming licenses rather than CFTC registration for sports contracts
+- **Scope:** Applies to CFTC-registered DCM platforms; does NOT explicitly address on-chain prediction markets or futarchy governance markets
+- **Enforcement:** Would override CFTC exclusive jurisdiction through Congressional redefinition of regulatory category
 
 ## Political Context
+- **Bipartisan sponsorship:** Curtis (Republican, Utah) and Schiff (Democrat, California) represent ideologically divergent states
+- **Utah angle:** Curtis's sponsorship from non-gaming state suggests opposition broader than state revenue protection
+- **Timing:** Filed three weeks after Arizona criminal charges (March 17, 2026), during peak state-federal jurisdictional conflict
+- **Industry pressure:** American Gaming Association had just released $600M state tax revenue loss data
 
-**Bipartisan Coalition:** Curtis (Republican, Utah) and Schiff (Democrat, California) represent ideologically divergent states, suggesting opposition extends beyond partisan lines. Utah's lack of major gaming industry indicates concerns beyond state revenue protection.
-
-**Timing:** Filed three weeks after Arizona criminal charges (March 17, 2026), during peak state-federal jurisdictional conflict. American Gaming Association had just released $600M state tax revenue loss data.
-
-**Legislative Status:** Senate bill only as of late March 2026. No House companion bill identified. Would require passage in both chambers and presidential signature.
+## Legislative Status
+- **Chamber:** Senate bill as of late March 2026
+- **House companion:** None identified as of March 2026
+- **Administration position:** Trump administration has been pro-prediction market; no veto threat statement identified
+- **Passage requirements:** Would need both chambers and overcome potential presidential opposition
 
 ## Regulatory Implications
-
-**Centralized Platforms:** Direct threat to Kalshi/Polymarket DCM model by eliminating CFTC exclusive jurisdiction defense.
-
-**Decentralized Protocols:** Scope limitation to CFTC-registered platforms leaves on-chain futarchy governance markets in existing regulatory gap.
-
-**Trump Administration:** No public veto threat identified despite administration's pro-prediction market stance through CFTC.
+- **Centralized platforms:** Would directly affect Kalshi, Polymarket (if operating as DCM)
+- **Decentralized markets:** Scope limitation leaves on-chain futarchy governance markets potentially outside framework
+- **Mechanism design:** Legislative threat vector that quality of mechanism design cannot address
 
 ## Timeline
-
-- **2026-03-23** — Bill introduced in Senate by Curtis and Schiff
+- **2026-03-23** — Bill introduced by Curtis and Schiff
 
 ## Sources
-
 - MultiState legislative tracking, March 2026
-- American Gaming Association revenue impact data
+- American Gaming Association revenue loss data
+- Arizona criminal charges context (March 17, 2026)
