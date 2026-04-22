@@ -24,3 +24,10 @@ Runway Gen-4 introduced character and scene consistency across multiple shots in
 **Source:** Deadline/First Scattering, AIF 2026 announcement + Hundred Film Fund timeline
 
 Runway Gen-4 achieved character consistency in April 2026, but the Hundred Film Fund launched September 2024 and funded films throughout 2024-2025 — before this technical unlock existed. This creates an 18-month gap where funded films were produced under the old technical constraints (proportions drift, facial features inconsistently render, short clip lengths). The first cohort of AI-narrative-capable films using Gen-4 character consistency won't exist until mid-late 2026 at earliest, meaning the fund's initial portfolio was built on pre-unlock technology.
+
+
+## Extending Evidence
+
+**Source:** Deadline / First Scattering review of AIF 2025, Runway Hundred Film Fund status April 2026
+
+Runway Gen-4 launched April 2026 with character consistency, but the Hundred Film Fund (launched September 2024, $5M pool) has not produced publicly screened films as of April 2026. Films funded in 2024-2025 were made BEFORE the character consistency unlock. The timing gap reveals that the first cohort of AI-narrative-capable films using Gen-4 won't exist until mid-late 2026 at earliest. Prior AIF review shows films 'prioritized visual experience over narrative coherence' with 'proportions drift, facial features inconsistently render, short clip lengths create rough cross-shot aesthetics' — confirming character consistency was indeed the blocking technical barrier.
