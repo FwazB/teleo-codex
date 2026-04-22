@@ -66,3 +66,10 @@ UK cytology lab consolidation provides first structural never-skilling mechanism
 **Source:** PubMed systematic search, April 21, 2026
 
 The complete absence of peer-reviewed evidence for durable up-skilling after 5+ years of large-scale clinical AI deployment provides negative confirmation that skill effects flow in one direction. Despite extensive evidence on AI improving performance while present, zero published studies demonstrate improvement that persists when AI is removed. This asymmetry—growing deskilling literature (Heudel et al. 2026, Natali et al. 2025, colonoscopy ADR drop, radiology/pathology automation bias) versus empty up-skilling literature—confirms the three failure modes operate without a compensating improvement mechanism.
+
+
+## Supporting Evidence
+
+**Source:** Academic Pathology Journal (PMC11919318), 2025
+
+Academic Pathology Journal commentary provides pathology-specific confirmation of never-skilling mechanism through cervical cytology screening automation. Paper documents that AI automation of 'routine processes, such as initial screenings and pattern recognition in straightforward cases' reduces trainee exposure to the full spectrum of findings, and routine cases are precisely where foundational pattern recognition develops. Proposes 'graduated autonomy' model as mitigation but acknowledges difficulty of establishing baseline competence when AI is integrated from start of training.
