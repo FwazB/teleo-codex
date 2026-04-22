@@ -45,3 +45,10 @@ Nippon Life v. OpenAI (filed March 4, 2026) tests whether product liability doct
 **Source:** UK AISI Mythos evaluation during Pentagon negotiations, April 2026
 
 Mythos evaluation occurred while Anthropic negotiates Pentagon deal, creating direct tension between safety evaluation findings (first model to complete end-to-end attack chains) and customer capability demands (military procurement). The timing demonstrates how voluntary safety frameworks face pressure when primary customer specifically wants the capability that safety evaluation flags as concerning.
+
+
+## Extending Evidence
+
+**Source:** Axios Technology, April 21 2026
+
+The CISA/NSA Mythos access asymmetry reveals a third failure mode beyond customer override: private labs' access restriction decisions create strategic capability imbalances within government. NSA (offensive) received Mythos access while CISA (defensive) did not, despite CISA's mission being precisely the civilian infrastructure defense that Mythos threatens. This is governance through omission—no mechanism exists to ensure defensive operators get access commensurate with offensive threat.
