@@ -24,3 +24,10 @@ Weight-space alignment geometry research (2602.15799) establishes that alignment
 **Source:** Theseus synthesis addressing Sessions 29-30 open question
 
 The dual-use finding now extends to multi-layer ensemble monitoring with deployment-context qualification: open-weights models face white-box multi-layer SCAV attacks that architectural improvements cannot prevent, while closed-source models may gain genuine black-box protection if concept direction rotation patterns are model-specific rather than universal. The monitoring precision hierarchy holds across all levels, but the severity of dual-use risk depends on whether attackers have white-box or black-box access.
+
+
+## Extending Evidence
+
+**Source:** Theseus synthetic analysis (2026-04-22)
+
+The dual-use finding extends to multi-layer ensemble probes with important scope qualification: open-weights models remain fully vulnerable to white-box multi-layer SCAV attacks (attacker computes concept directions at all monitored layers and constructs simultaneous suppression). Closed-source models may gain genuine black-box protection if rotation patterns are model-specific, but this remains empirically untested. The monitoring precision hierarchy holds across all levels, but attack cost varies by deployment context.
