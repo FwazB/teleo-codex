@@ -1,14 +1,14 @@
 ---
 type: claim
 domain: entertainment
-secondary_domains: [cultural-dynamics]
-description: "As AI-generated content becomes abundant, 'human-made' is crystallizing as a premium market label requiring active proof—analogous to 'organic' in food—shifting the burden of proof from assuming humanness to demonstrating it"
+description: As AI-generated content becomes abundant, 'human-made' is crystallizing as a premium market label requiring active proof—analogous to 'organic' in food—shifting the burden of proof from assuming humanness to demonstrating it
 confidence: likely
 source: "Multi-source synthesis: WordStream, PrismHaus, Monigle, EY 2026 trend reports"
 created: 2026-01-01
+secondary_domains: ["cultural-dynamics"]
 depends_on: ["consumer definition of quality is fluid and revealed through preference not fixed by production value", "GenAI adoption in entertainment will be gated by consumer acceptance not technology capability"]
-sourced_from:
-- inbox/archive/entertainment/2026-01-01-multiple-human-made-premium-brand-positioning.md
+sourced_from: ["inbox/archive/entertainment/2026-01-01-multiple-human-made-premium-brand-positioning.md"]
+related: ["human-made-is-becoming-a-premium-label-analogous-to-organic-as-AI-generated-content-becomes-dominant", "community-owned-IP-has-structural-advantage-in-human-made-premium-because-provenance-is-inherent-and-legible", "consumer-rejection-of-ai-generated-ads-intensifies-as-ai-quality-improves-disproving-the-exposure-leads-to-acceptance-hypothesis", "GenAI adoption in entertainment will be gated by consumer acceptance not technology capability", "human-AI-content-pairs-succeed-through-structural-role-separation-where-the-AI-publishes-and-the-human-amplifies"]
 ---
 
 # Human-made is becoming a premium label analogous to organic as AI-generated content becomes dominant
@@ -84,3 +84,9 @@ Relevant Notes:
 Topics:
 - [[entertainment]]
 - cultural-dynamics
+
+## Supporting Evidence
+
+**Source:** Return Offer review (dadshows.substack.com, Mar 2026)
+
+Watch Club explicitly differentiates through SAG actors and WGA writers — 'TV-quality' production values as a premium positioning strategy. Liam Mathews review highlights professional color correction as 'rare for small productions,' suggesting human-made quality is becoming a legible signal even at microdrama scale.

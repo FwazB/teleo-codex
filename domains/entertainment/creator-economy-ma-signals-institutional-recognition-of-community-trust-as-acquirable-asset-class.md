@@ -23,3 +23,10 @@ The Publicis Groupe's $500M acquisition of Influential in 2025 represents a para
 **Source:** CNBC, Feb 2026 - Beast Industries/Step acquisition
 
 Beast Industries' acquisition of Step (7M users, $491M lifetime funding) demonstrates creator-brand M&A extending beyond content platforms into financial services infrastructure. The acquisition leverages MrBeast's predominantly Gen Z audience overlap with Step's user base, treating community trust as distribution moat for financial products.
+
+
+## Supporting Evidence
+
+**Source:** Watch Club seed round (GV-led, Feb 2026)
+
+Jack Conte (Patreon co-founder) investing in Watch Club extends the pattern of community-trust infrastructure being recognized as valuable by institutional capital. Conte's entire business model is monetizing fan-creator relationships — his bet on Watch Club signals he sees community infrastructure as the next phase of creator-fan economics in scripted entertainment.

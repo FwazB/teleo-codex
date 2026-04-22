@@ -51,3 +51,10 @@ Topics:
 **Source:** CoinDesk Research Q1 2026
 
 Pudgy Penguins' expansion strategy demonstrates complex contagion through multiple reinforcing touchpoints: physical toys in retail (2M+ sold), animated series on YouTube, mobile and browser games, children's books, and financial products. Each vector provides a different exposure mechanism that reinforces the others, rather than relying on single viral spread.
+
+
+## Extending Evidence
+
+**Source:** Watch Club launch (Feb 2026)
+
+Watch Club's supplementary content strategy (in-character social media posts and text messages between episodes) creates multiple touchpoints for reinforcing exposure. Liam Mathews describes the poll-and-reaction-video format between episodes as 'very Gen Z' — suggesting the platform is architecting for complex contagion through peer-visible participation rather than passive viewing.
