@@ -23,3 +23,10 @@ VIPER was originally contracted for 2023 delivery on Astrobotic's dedicated Grif
 **Source:** Multiple outlets, April 19, 2026
 
 NG-3 upper stage failure and subsequent FAA grounding creates timeline risk for VIPER late 2027 delivery. Blue Moon MK1 requires New Glenn reliability by mid-2027 to meet schedule, but no backup launch vehicle for VIPER appears documented in CLPS contract, revealing vehicle flexibility may not extend to launch vehicle substitution.
+
+
+## Challenging Evidence
+
+**Source:** SpaceNews, September 2025
+
+While CLPS provided the procurement mechanism for VIPER's revival, the single-bidder outcome (Blue Origin only) reveals that vehicle flexibility does not guarantee competitive depth. The phased contract structure (Phase 1 design, Phase 2 delivery contingent on first Blue Moon success) reduces NASA's cost risk but provides zero schedule resilience. With no alternative bidders and New Glenn grounded post-NG-3 failure, CLPS flexibility cannot compensate for market concentration.

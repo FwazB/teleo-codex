@@ -25,3 +25,10 @@ NASA selected only the Lunar Dawn Team (Lunar Outpost prime, Lockheed Martin pri
 **Source:** SpaceNews, April 19, 2026 - NG-3 upper stage failure
 
 New Glenn's third flight suffered upper stage malfunction on April 19, 2026, grounding the vehicle pending FAA investigation. This directly threatens Blue Origin's 12-mission 2026 manifest and the Blue Moon MK1 timeline, which is the prerequisite for VIPER delivery in late 2027. The failure demonstrates how single-provider dependencies create cascading timeline risks across the lunar development pathway.
+
+
+## Extending Evidence
+
+**Source:** SpaceNews, September 2025 (VIPER award and single-bidder confirmation)
+
+The single-bidder nature of the VIPER lander award ($190M to Blue Origin, September 2025) demonstrates that concentration risk extends beyond SpaceX's Starship HLS selection to other critical Artemis infrastructure. NASA had exactly one option when reviving VIPER — not a competitive selection with redundancy. This reveals a broader pattern: the commercial lunar delivery market lacks sufficient depth to provide fallback options for mission-critical payloads.
