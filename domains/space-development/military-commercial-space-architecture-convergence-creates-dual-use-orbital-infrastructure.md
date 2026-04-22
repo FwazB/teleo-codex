@@ -38,3 +38,10 @@ The article explicitly describes how autonomous satellite constellation manageme
 **Source:** Armagno & Crider, SpaceNews, March 2026
 
 The article's discussion of agentic AI capabilities (autonomous constellation management, self-healing networks, real-time threat response) describes requirements that are architecturally identical between military and commercial orbital computing applications. The same autonomous satellite management systems needed for military operations would serve commercial mega-constellations, reinforcing the dual-use convergence pattern.
+
+
+## Extending Evidence
+
+**Source:** Armagno & Crider, SpaceNews, March 2026
+
+The article describes China's Three-Body Computing Constellation and US military agentic AI requirements using the same architectural pattern: in-orbit processing, autonomous constellation management, and self-healing networks. This suggests that military orbital computing requirements from both US and Chinese perspectives are converging on similar technical architectures that would be compatible with commercial ODC infrastructure, strengthening the dual-use convergence thesis.

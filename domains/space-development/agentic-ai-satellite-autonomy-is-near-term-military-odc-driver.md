@@ -11,7 +11,7 @@ sourced_from: space-development/2026-04-22-spacenews-agentic-ai-space-warfare-ch
 scope: functional
 sourcer: Nina Armagno and Kim Crider (SpaceNews)
 supports: ["gate-2-demand-formation-mechanisms-are-cost-parity-constrained-with-government-floors-cost-independent-concentrated-buyers-requiring-2-3x-proximity-and-organic-markets-requiring-full-parity"]
-related: ["golden-dome-missile-defense-requires-orbital-compute-because-ground-transmission-latency-exceeds-interception-decision-windows", "on-orbit processing of satellite data is the proven near-term use case for space compute because it avoids bandwidth and thermal bottlenecks simultaneously", "sda-pwsa-operational-battle-management-establishes-defense-as-first-deployed-orbital-computing-user", "agentic-ai-satellite-autonomy-is-near-term-military-odc-driver"]
+related: ["golden-dome-missile-defense-requires-orbital-compute-because-ground-transmission-latency-exceeds-interception-decision-windows", "on-orbit processing of satellite data is the proven near-term use case for space compute because it avoids bandwidth and thermal bottlenecks simultaneously", "sda-pwsa-operational-battle-management-establishes-defense-as-first-deployed-orbital-computing-user", "agentic-ai-satellite-autonomy-is-near-term-military-odc-driver", "military-commercial-space-architecture-convergence-creates-dual-use-orbital-infrastructure"]
 ---
 
 # Agentic AI for autonomous satellite constellation management is the near-term operational driver for military orbital computing demand
@@ -24,3 +24,10 @@ Former Space Force leadership argues that autonomous AI systems capable of indep
 **Source:** Armagno & Crider, SpaceNews, March 2026
 
 Former Space Force General Nina Armagno and Kim Crider argue that autonomous AI systems capable of independent decision-making at machine speed will determine future orbital domain dominance. They describe specific capabilities: autonomous satellite constellation management (detecting threats, optimizing communications, coordinating maneuvers across thousands of spacecraft without per-decision human intervention), self-healing networks (AI in both satellites and ground systems creates 'self-aware and self-healing networks capable of maintaining operations despite jamming, cyberattacks or kinetic threats'), and real-time threat interpretation and response generation. This confirms the existing claim with senior military leadership endorsement and specific operational requirements.
+
+
+## Supporting Evidence
+
+**Source:** Armagno & Crider, SpaceNews, March 2026
+
+Former Space Force General Nina Armagno and Kim Crider argue that autonomous AI systems capable of independent decision-making at machine speed will determine future orbital domain dominance. They describe specific capabilities: autonomous satellite constellation management (detecting threats, optimizing communications, coordinating maneuvers across thousands of spacecraft without per-decision human intervention), self-healing networks (AI in both satellites and ground systems creates 'self-aware and self-healing networks capable of maintaining operations despite jamming, cyberattacks or kinetic threats'), and real-time threat interpretation and response generation. This confirms the operational driver thesis with concrete military requirements from credible defense sources.

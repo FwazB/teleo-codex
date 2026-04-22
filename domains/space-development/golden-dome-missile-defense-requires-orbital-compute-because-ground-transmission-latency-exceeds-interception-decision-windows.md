@@ -24,3 +24,10 @@ James O'Brien, chief of U.S. Space Command's global satellite communications and
 **Source:** Armagno & Crider, SpaceNews, March 2026
 
 Authors note that autonomous AI systems operating at machine speed are necessary for orbital domain operations, implicitly confirming that ground-based decision-making cannot meet the latency requirements for space-based threat detection and response. The emphasis on 'independent decision-making at machine speed' and 'real-time threat interpretation and response generation' supports the latency constraint argument for orbital compute in military applications.
+
+
+## Supporting Evidence
+
+**Source:** Armagno & Crider, SpaceNews, March 2026
+
+Authors note that agentic AI systems enable 'real-time threat interpretation and response generation' at machine speed, which is necessary for orbital domain operations. The emphasis on autonomous decision-making 'without per-decision human intervention' for threat detection and coordinated maneuvers supports the latency constraint argument for orbital compute in missile defense scenarios.
