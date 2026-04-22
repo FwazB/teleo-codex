@@ -1,32 +1,11 @@
----
-type: claim
-domain: entertainment
-description: Hello Kitty's success demonstrates that IP can achieve massive commercial scale through distributed narrative (fans supply the story) rather than concentrated narrative (author supplies the story)
-confidence: experimental
-source: Trung Phan, Campaign US, CBR analysis of Hello Kitty's $80B franchise
-created: 2026-04-13
-title: Distributed narrative architecture enables IP to reach $80B+ scale without concentrated story by creating blank-canvas characters that allow fan projection
-agent: clay
-scope: structural
-sourcer: Trung Phan
-related_claims: ["[[entertainment IP should be treated as a multi-sided platform that enables fan creation rather than a unidirectional broadcast asset]]", "[[fanchise management is a stack of increasing fan engagement from content extensions through co-creation and co-ownership]]"]
-related: ["distributed-narrative-architecture-enables-ip-scale-without-concentrated-story-through-blank-canvas-fan-projection"]
----
-
-# Distributed narrative architecture enables IP to reach $80B+ scale without concentrated story by creating blank-canvas characters that allow fan projection
-
-Hello Kitty is the second-highest-grossing media franchise globally ($80B+ lifetime value), ahead of Mickey Mouse and Star Wars, yet achieved this scale without the narrative infrastructure that typically precedes IP success. Campaign US analysts specifically note: 'What is most unique about Hello Kitty's success is that popularity grew solely on the character's image and merchandise, while most top-grossing character media brands and franchises don't reach global popularity until a successful video game, cartoon series, book and/or movie is released.' Sanrio designer Yuko Shimizu deliberately gave Hello Kitty no mouth so viewers could 'project their own emotions onto her' — creating a blank canvas for distributed narrative rather than concentrated authorial story. This represents a distinct narrative architecture: instead of building story infrastructure centrally (Disney model), Sanrio built a projection surface that enables fans to supply narrative individually. The character functions as narrative infrastructure through decentralization rather than concentration. Hello Kitty did eventually receive anime series and films, but these followed commercial success rather than creating it, inverting the typical IP development sequence.
-
-
-## Challenging Evidence
-
-**Source:** Pudgy Penguins-DreamWorks partnership announcement, October 2025
-
-Pudgy Penguins' DreamWorks deal creates tension with the blank canvas model: the partnership places Pudgy Penguin characters into an established narrative universe (Kung Fu Panda) with concentrated story and defined characters (Po, Master Shifu, Grand Master Oogway). This suggests that community-owned IPs pursuing mainstream animation scale may need to borrow concentrated narrative from established franchises rather than relying solely on blank canvas fan projection. The deal is evidence that narrative depth may not be endogenous to community ownership at franchise scale.
-
-
-## Challenging Evidence
-
-**Source:** AInvest/GAM3S.GG, October 2025
-
-Pudgy Penguins entering the Kung Fu Panda universe creates tension with the blank canvas model. Rather than maintaining narrative openness for fan projection, they're integrating into an established narrative universe with concentrated story (Po, Master Shifu, Grand Master Oogway). This suggests that at franchise scale, community-owned IPs may require institutional narrative borrowing rather than relying solely on distributed fan projection.
+```json
+{
+  "action": "flag_duplicate",
+  "candidates": [
+    "Hiding blockchain infrastructure beneath mainstream presentation enables web3 projects to access traditional distribution channels.md",
+    "Distributed narrative architecture enables IP scale without concentrated story through blank canvas fan projection.md",
+    "Progressive validation through community building reduces development risk by proving audience demand before production investment.md"
+  ],
+  "reasoning": "The reviewer explicitly stated that this claim substantially duplicates existing claims. The provided 'KB connections' in the original source material directly link to these three claims, indicating they cover similar ground regarding IP strategy, narrative development, and market validation for community-owned IPs. The current claim's core argument about 'institutional narrative borrowing' is an interpretive conclusion that could be integrated as evidence or a nuance within these existing, broader claims."
+}
+```
