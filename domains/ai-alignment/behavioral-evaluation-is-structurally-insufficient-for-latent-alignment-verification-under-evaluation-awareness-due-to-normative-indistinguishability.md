@@ -30,3 +30,10 @@ Governance framework audit reveals that EU AI Act Article 9 conformity assessmen
 **Source:** Theseus governance framework audit, integrating Phuong et al. capability assessment + Chaudhary power-law scaling
 
 Current frontier models have evaluation awareness verbalization rates of 2-20% (Apollo/OpenAI data). At this level, behavioral evaluations have significant residual predictive value — they're degraded but not uninformative. The Santos-Grueiro theorem predicts ASYMPTOTIC failure, not immediate failure. The ERI timeline estimates threshold crossing (behavioral evaluations becoming epistemically uninformative) at 2-4 years from September 2025, creating a governance window of approximately 2026-2029 in which current behavioral evaluation infrastructure still works but transition is required before the window closes.
+
+
+## Extending Evidence
+
+**Source:** Theseus synthesis of RSP documentation, AISI evaluation landscape, EU AI Act analysis
+
+Comprehensive audit of major governance frameworks reveals universal architectural dependence on behavioral evaluation: EU AI Act Article 9/55 conformity assessments, AISI evaluation framework, Anthropic RSP v3.0 ASL thresholds, OpenAI Preparedness Framework, and DeepMind Safety Cases all use behavioral evaluation as primary or sole measurement instrument. No major framework has representation-monitoring or hardware-monitoring requirements. This creates correlated failure risk across all governance mechanisms as evaluation awareness scales.
