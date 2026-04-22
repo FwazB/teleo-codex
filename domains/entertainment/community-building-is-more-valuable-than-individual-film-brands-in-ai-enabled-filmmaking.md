@@ -30,3 +30,10 @@ Watch Club founder (former Meta PM) explicitly stated 'What makes TV special is 
 **Source:** Return Offer production details (Deadline, Feb 2026)
 
 Watch Club's supplementary content strategy (in-character social media posts and text messages between episodes) extends narrative infrastructure beyond individual episodes, creating persistent character presence that enables ongoing community engagement. This validates that community infrastructure requires narrative scaffolding that persists between content releases.
+
+
+## Extending Evidence
+
+**Source:** Watch Club launch (TechCrunch/Deadline Feb 2026)
+
+Watch Club's 'Return Offer' includes supplementary in-character social media posts and text messages between episodes, creating persistent character presence beyond individual episodes. Platform integrates fan community features (polls, reaction videos, discussions) directly inside the app, treating community infrastructure as core product rather than auxiliary feature.

@@ -1,19 +1,14 @@
 ---
 type: claim
 domain: entertainment
-description: "Vimeo Streaming alone hosts 5,400+ creator apps generating $430M annual revenue across 13M subscribers as of April 2025, removing the 'how would creators distribute?' objection to the owned-platform attractor state"
+description: Vimeo Streaming alone hosts 5,400+ creator apps generating $430M annual revenue across 13M subscribers as of April 2025, removing the 'how would creators distribute?' objection to the owned-platform attractor state
 confidence: likely
-source: "Tubefilter, 'Creators are building their own streaming services via Vimeo Streaming', April 25, 2025; Vimeo aggregate platform metrics"
+source: Tubefilter, 'Creators are building their own streaming services via Vimeo Streaming', April 25, 2025; Vimeo aggregate platform metrics
 created: 2026-03-11
-depends_on:
-- the media attractor state is community-filtered IP with AI-collapsed production costs where content becomes a loss leader for the scarce complements of fandom community and ownership
-- media disruption follows two sequential phases as distribution moats fall first and creation moats fall second
-related:
-- Creator-owned subscription and product revenue will surpass ad-deal revenue by 2027 because direct audience relationships produce higher retention and stability than platform-mediated monetization
-reweave_edges:
-- Creator-owned subscription and product revenue will surpass ad-deal revenue by 2027 because direct audience relationships produce higher retention and stability than platform-mediated monetization|related|2026-04-17
-sourced_from:
-- inbox/archive/entertainment/2025-04-25-tubefilter-vimeo-creator-streaming-services.md
+depends_on: ["the media attractor state is community-filtered IP with AI-collapsed production costs where content becomes a loss leader for the scarce complements of fandom community and ownership", "media disruption follows two sequential phases as distribution moats fall first and creation moats fall second"]
+related: ["Creator-owned subscription and product revenue will surpass ad-deal revenue by 2027 because direct audience relationships produce higher retention and stability than platform-mediated monetization", "creator-owned-streaming-infrastructure-has-reached-commercial-scale-with-430M-annual-creator-revenue-across-13M-subscribers", "established-creators-generate-more-revenue-from-owned-streaming-subscriptions-than-from-equivalent-social-platform-ad-revenue"]
+reweave_edges: ["Creator-owned subscription and product revenue will surpass ad-deal revenue by 2027 because direct audience relationships produce higher retention and stability than platform-mediated monetization|related|2026-04-17"]
+sourced_from: ["inbox/archive/entertainment/2025-04-25-tubefilter-vimeo-creator-streaming-services.md"]
 ---
 
 # creator-owned streaming infrastructure has reached commercial scale with $430M annual creator revenue across 13M subscribers
@@ -95,3 +90,9 @@ Relevant Notes:
 
 Topics:
 - [[web3 entertainment and creator economy]]
+
+## Extending Evidence
+
+**Source:** Watch Club launch (TechCrunch Feb 2026)
+
+Watch Club represents creator-owned streaming expanding into scripted microdrama with community integration. Platform tracks completion rates, comment depth, social follows for cast/writers, and return rates — metrics measuring relationship depth rather than pure engagement. Funded by GV (Google Ventures) with investors including Patreon co-founder Jack Conte, suggesting institutional recognition of community-integrated streaming as viable category expansion.
