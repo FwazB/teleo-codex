@@ -38,3 +38,10 @@ The DURC/PEPP case extends beyond voluntary constraints lacking enforcement—it
 **Source:** Stanford CodeX analysis, March 7, 2026
 
 Nippon Life v. OpenAI (filed March 4, 2026) tests whether product liability doctrine can create mandatory enforcement through design defect theory. OpenAI's October 2024 ToS disclaimer warning against litigation use is characterized as a 'behavioral patch' that failed to prevent foreseeable harm. If the court accepts that architectural safeguards (surfacing epistemic limitations at point of output) are legally distinct from contractual disclaimers, it creates tort-based enforcement without requiring new legislation or voluntary compliance.
+
+
+## Extending Evidence
+
+**Source:** Axios Technology, April 21 2026
+
+The CISA/NSA Mythos access asymmetry demonstrates that the enforcement mechanism gap extends beyond constraint-breaking to capability distribution: Anthropic's private access decisions created offensive capability (NSA) without commensurate defensive capability (CISA), with no government process to ensure defensive access. This reveals that voluntary safety governance creates not just constraint failures but also strategic capability imbalances within government.
