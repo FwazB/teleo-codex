@@ -7,9 +7,12 @@ date: 2026-04-01
 domain: space-development
 secondary_domains: [robotics]
 format: article
-status: unprocessed
+status: processed
+processed_by: astra
+processed_date: 2026-04-22
 priority: medium
 tags: [china, orbital-servicing, robotics, sustain-space, xiyuan-0, kuaizhou-11, on-orbit-assembly]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content

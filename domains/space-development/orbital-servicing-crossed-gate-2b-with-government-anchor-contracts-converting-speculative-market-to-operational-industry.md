@@ -24,3 +24,10 @@ Starfish Space's April 2026 funding round reveals a critical market transition: 
 **Source:** SpaceNews, Sustain Space Xiyuan-0 mission, March 2026
 
 China's commercial orbital servicing sector has reached operational demonstration capability with Sustain Space successfully testing all four core robotic manipulation modes (autonomous refueling, teleoperation, vision-based servo, and force-controlled manipulation) in a single March 2026 mission via Xiyuan-0 satellite. Force-controlled manipulation is the most technically demanding mode requiring real-time tactile feedback from orbit, suggesting operational readiness beyond typical first demonstrations. This represents China developing a parallel commercial orbital servicing capability stack comparable to US players like Starfish Space and Northrop Grumman MEV.
+
+
+## Extending Evidence
+
+**Source:** SpaceNews, Sustain Space Xiyuan-0 mission, March 2026
+
+China's commercial orbital servicing sector demonstrated all four core robotic manipulation modes (autonomous refueling, teleoperation, vision-based servo, force-controlled manipulation) in a single mission via Sustain Space's Xiyuan-0 satellite (March 2026). Force-controlled manipulation is the most technically demanding mode requiring real-time tactile feedback from orbit, suggesting operational readiness beyond typical first demonstrations. This represents China developing a parallel commercial orbital servicing capability stack comparable to US players like Starfish Space and Northrop Grumman MEV.

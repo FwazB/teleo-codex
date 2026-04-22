@@ -1,7 +1,7 @@
 # Sustain Space
 
 **Type:** Company  
-**Domain:** space-development  
+**Domain:** Space Development  
 **Status:** Active  
 **Country:** China  
 **Focus:** Orbital servicing, robotic manipulation, on-orbit assembly
@@ -12,22 +12,28 @@ Chinese commercial startup developing orbital servicing capabilities including s
 
 ## Technology
 
-Demonstrated four operational modes for orbital robotic manipulation:
-1. Autonomous refueling simulation (pre-programmed operations)
-2. Human teleoperation (remote control)
-3. Vision-based servo operations (camera-guided precision)
-4. Force-controlled manipulation (tactile feedback control)
+**Robotic Manipulation Modes Demonstrated:**
+- Autonomous refueling simulation (pre-programmed operations)
+- Human teleoperation (remote control)
+- Vision-based servo operations (camera-guided precision)
+- Force-controlled manipulation (tactile feedback control)
 
-Force-controlled manipulation is considered the most technically demanding mode, requiring real-time tactile feedback from orbit.
+Force-controlled manipulation is the most technically demanding mode, requiring real-time tactile feedback from orbit.
 
 ## Timeline
 
-- **2026-03-16** — Launched Xiyuan-0 satellite (also designated Yuxing-3) on Kuaizhou-11 rocket
-- **2026-03-25** — Completed successful demonstration of flexible robotic arm with all four operational modes
+- **2026-03-16** — Launched Xiyuan-0 (Yuxing-3) satellite on Kuaizhou-11 rocket
+- **2026-03-25** — Completed orbital demonstration of flexible robotic arm with all four operational modes
 
 ## Significance
 
-Represents China's commercial entry into orbital servicing sector, demonstrating capability stack comparable to US competitors like Starfish Space and Northrop Grumman MEV. Success across all four manipulation modes in first mission suggests higher technical maturity than typical initial demonstrations.
+Represents China's commercial entry into orbital servicing sector, demonstrating full-capability stack comparable to US competitors like Starfish Space ($100M+ raised) and Northrop Grumman's MEV. Success across all four manipulation modes in first mission suggests higher maturity than typical debut demonstrations.
+
+## Applications
+
+- Satellite life extension
+- In-space assembly
+- Orbital debris mitigation
 
 ## Sources
 
