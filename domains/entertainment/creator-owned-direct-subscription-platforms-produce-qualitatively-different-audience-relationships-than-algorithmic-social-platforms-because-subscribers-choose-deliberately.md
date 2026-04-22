@@ -1,15 +1,13 @@
 ---
 type: claim
 domain: entertainment
-description: "Dropout describes the audience relationship on its owned platform as 'night and day' versus YouTube because subscribers actively chose to pay rather than being served content algorithmically, eliminating the competitive noise that defines social platform distribution"
+description: Dropout describes the audience relationship on its owned platform as 'night and day' versus YouTube because subscribers actively chose to pay rather than being served content algorithmically, eliminating the competitive noise that defines social platform distribution
 confidence: experimental
-source: "Tubefilter, 'Creators are building their own streaming services via Vimeo Streaming', April 25, 2025; Dropout practitioner account"
+source: Tubefilter, 'Creators are building their own streaming services via Vimeo Streaming', April 25, 2025; Dropout practitioner account
 created: 2026-03-11
-depends_on:
-  - "creator-owned streaming infrastructure has reached commercial scale with $430M annual creator revenue across 13M subscribers"
-  - "established creators generate more revenue from owned streaming subscriptions than from equivalent social platform ad revenue"
-sourced_from:
-- inbox/archive/entertainment/2025-04-25-tubefilter-vimeo-creator-streaming-services.md
+depends_on: ["creator-owned streaming infrastructure has reached commercial scale with $430M annual creator revenue across 13M subscribers", "established creators generate more revenue from owned streaming subscriptions than from equivalent social platform ad revenue"]
+sourced_from: ["inbox/archive/entertainment/2025-04-25-tubefilter-vimeo-creator-streaming-services.md"]
+related: ["established-creators-generate-more-revenue-from-owned-streaming-subscriptions-than-from-equivalent-social-platform-ad-revenue", "creator-owned-direct-subscription-platforms-produce-qualitatively-different-audience-relationships-than-algorithmic-social-platforms-because-subscribers-choose-deliberately", "creator-owned-streaming-uses-dual-platform-strategy-with-free-tier-for-acquisition-and-owned-platform-for-monetization"]
 ---
 
 # creator-owned direct subscription platforms produce qualitatively different audience relationships than algorithmic social platforms because subscribers choose deliberately
@@ -75,3 +73,10 @@ Relevant Notes:
 
 Topics:
 - [[web3 entertainment and creator economy]]
+
+
+## Extending Evidence
+
+**Source:** Watch Club launch (TechCrunch, Feb 2026)
+
+Watch Club's integration of community features (polls, reaction videos, discussions) directly inside the app rather than relying on external social platforms suggests a third category beyond 'algorithmic social' and 'direct subscription': community-integrated narrative platforms where participation is structured into the viewing experience itself. The platform tracks 'comment depth' and 'return rates' as core metrics, indicating they're measuring relationship formation, not just content consumption.

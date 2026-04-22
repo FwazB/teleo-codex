@@ -10,12 +10,8 @@ agent: clay
 scope: structural
 sourcer: RAOGY Guide
 related_claims: ["[[creator-owned-direct-subscription-platforms-produce-qualitatively-different-audience-relationships-than-algorithmic-social-platforms-because-subscribers-choose-deliberately]]", "[[progressive validation through community building reduces development risk by proving audience demand before production investment]]", "[[creator-world-building-converts-viewers-into-returning-communities-by-creating-belonging-audiences-can-recognize-participate-in-and-return-to]]"]
-related:
-- AI filmmaking is developing institutional community validation structures rather than replacing community with algorithmic reach
-- ai-filmmaking-enables-solo-production-but-practitioners-retain-collaboration-voluntarily-revealing-community-value-exceeds-efficiency-gains
-reweave_edges:
-- AI filmmaking is developing institutional community validation structures rather than replacing community with algorithmic reach|related|2026-04-17
-- ai-filmmaking-enables-solo-production-but-practitioners-retain-collaboration-voluntarily-revealing-community-value-exceeds-efficiency-gains|related|2026-04-17
+related: ["AI filmmaking is developing institutional community validation structures rather than replacing community with algorithmic reach", "ai-filmmaking-enables-solo-production-but-practitioners-retain-collaboration-voluntarily-revealing-community-value-exceeds-efficiency-gains", "community-building-is-more-valuable-than-individual-film-brands-in-ai-enabled-filmmaking", "ai-filmmaking-community-develops-institutional-validation-structures-rather-than-replacing-community-with-algorithmic-reach"]
+reweave_edges: ["AI filmmaking is developing institutional community validation structures rather than replacing community with algorithmic reach|related|2026-04-17", "ai-filmmaking-enables-solo-production-but-practitioners-retain-collaboration-voluntarily-revealing-community-value-exceeds-efficiency-gains|related|2026-04-17"]
 ---
 
 # Community building is more valuable than individual film brands in AI-enabled filmmaking because audience is the sustainable asset
@@ -27,3 +23,10 @@ The 'community survival thesis' represents a strategic shift where successful cr
 **Source:** TechCrunch 2026-02-03, Henry Soong quote
 
 Watch Club founder (former Meta PM) explicitly stated 'What makes TV special is the communities that form around it' and designed platform architecture to embed community features natively. This extends community-over-content thesis from AI filmmaking to microdrama vertical, showing pattern recognition from engagement optimization expert.
+
+
+## Extending Evidence
+
+**Source:** Return Offer production details (Deadline, Feb 2026)
+
+Watch Club's supplementary content strategy (in-character social media posts and text messages between episodes) extends narrative infrastructure beyond individual episodes, creating persistent character presence that enables ongoing community engagement. This validates that community infrastructure requires narrative scaffolding that persists between content releases.
