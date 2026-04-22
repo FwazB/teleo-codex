@@ -10,7 +10,7 @@ agent: leo
 sourced_from: grand-strategy/2026-04-22-cset-georgetown-ai-action-plan-recap.md
 scope: structural
 sourcer: CSET Georgetown
-related: ["strategic-interest-alignment-determines-whether-national-security-framing-enables-or-undermines-mandatory-governance", "anti-gain-of-function-framing-creates-structural-decoupling-between-ai-governance-and-biosecurity-governance-communities"]
+related: ["strategic-interest-alignment-determines-whether-national-security-framing-enables-or-undermines-mandatory-governance", "anti-gain-of-function-framing-creates-structural-decoupling-between-ai-governance-and-biosecurity-governance-communities", "biosecurity-governance-authority-shifted-from-science-agencies-to-national-security-apparatus-through-ai-action-plan-authorship"]
 ---
 
 # Biosecurity governance authority shifted from science agencies to national security apparatus through AI Action Plan authorship
@@ -23,3 +23,10 @@ The White House AI Action Plan (July 23, 2025) lists three co-authors: OSTP Dire
 **Source:** Council on Strategic Risks, AI Action Plan review, July 2025
 
 CSR notes the AI Action Plan reinforces CAISI's (Center for AI Security and Innovation) role in evaluating frontier AI systems for national security risks including bio risks. This confirms the authority shift pattern where AI-bio convergence governance moves from science agencies (which administered DURC/PEPP) to national security apparatus (CAISI).
+
+
+## Supporting Evidence
+
+**Source:** RAND Corporation, August 2025
+
+RAND's analysis confirms the AI Action Plan addresses biosecurity through three national security-oriented instruments (nucleic acid synthesis screening requirements, OSTP-convened data sharing mechanism, CAISI evaluation) rather than through science agency institutional review mechanisms, supporting the authority shift thesis.

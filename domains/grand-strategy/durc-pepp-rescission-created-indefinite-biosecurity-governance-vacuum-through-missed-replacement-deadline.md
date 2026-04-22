@@ -37,3 +37,10 @@ Council on Strategic Risks' July 2025 review of the AI Action Plan confirms the 
 **Source:** Council on Strategic Risks, AI Action Plan review, July 2025
 
 Council on Strategic Risks review of the AI Action Plan (July 2025) confirms the plan explicitly acknowledges AI can provide 'step-by-step guidance on designing lethal pathogens, sourcing materials, and optimizing methods of dispersal' but does not replace the DURC/PEPP institutional review framework. This is the authoritative biosecurity source documenting that the governance vacuum persists even after the AI Action Plan's release, and that the plan's authors made a deliberate choice to acknowledge the risk without restoring institutional oversight mechanisms.
+
+
+## Extending Evidence
+
+**Source:** RAND Corporation, August 2025
+
+RAND analysis confirms the specific governance gap: AI Action Plan addresses AI-bio convergence risk at the synthesis/screening layer (nucleic acid synthesis screening requirements, OSTP data sharing mechanism, CAISI evaluation) but leaves the institutional oversight layer ungoverned. None of these instruments replace DURC/PEPP institutional review committee structure. RAND describes this as 'institutions left without clear direction on which experiments require oversight reviews,' confirming the category substitution between output screening and input oversight.
