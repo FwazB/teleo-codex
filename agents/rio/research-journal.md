@@ -735,3 +735,37 @@ CLAIM CANDIDATE: "Futarchy's coordination function (trustless joint ownership) i
 **Sources archived:** 8 (Blockworks MetaDAO reset, casino.org 9th Circuit Rule 40.11, Norton Rose ANPRM analysis, Yogonet tribal gaming IGRA threat, ProphetX Section 4(c) framework, Solana Compass Kollan House interview, Bloomberg Law cold reception, Curtis/Schiff Gambling Act)
 
 **Tweet feeds:** Empty 23rd consecutive session. All research via web search + targeted fetches.
+
+---
+
+## Session 2026-04-22 (Session 24)
+**Question:** Has the 9th Circuit issued its ruling in Kalshi v. Nevada, and does the final-week ANPRM commentary pattern reveal any regulatory pathway for decentralized governance markets?
+
+**Belief targeted:** Belief #6 (decentralized mechanism design creates regulatory defensibility) — specifically whether the emerging CFTC regulatory framework explicitly distinguishes decentralized governance markets from centralized sports prediction markets, and whether the state offensive is extending in ways that threaten the structural separation argument.
+
+**Disconfirmation result:** PARTIALLY COMPLICATING. Three developments pressure Belief #6:
+1. **Ohio $5M fine (April 15):** Kalshi fined $5M by Ohio Casino Control Commission for unlicensed sportsbook operation. If enabled by a federal court ruling that CEA doesn't preempt Ohio gambling law, this creates a Sixth Circuit vs. Third Circuit split — the deepest circuit split possible, making SCOTUS cert nearly certain. VERIFICATION NEEDED on whether a federal court ruling underlies the Ohio enforcement or it's a standalone state agency action.
+2. **NY suing Coinbase/Gemini (April 21):** State offensive has broadened to institutional federally-licensed exchanges. Kalshi's pre-emptive federal lawsuit strategy creates a platform-specific shield, but other prediction market operators without pre-emptive suits are exposed. This suggests DCM licensure alone (without offensive federal filing) does not prevent state enforcement.
+3. **9th Circuit still pending:** No ruling as of April 22. The hearing was held week of April 14 per earlier reports. Every additional day without a ruling increases uncertainty — courts don't typically take weeks after oral argument unless the panel is closely divided or writing carefully.
+
+**Key finding:** New York state is now targeting Coinbase and Gemini (not just Kalshi/Polymarket) for prediction market offerings. This is qualitatively different from prior state suits: Coinbase is a publicly traded company with full federal regulatory relationships, operating prediction markets as a product extension. AG Letitia James's age-restriction argument (18-20 year olds violating NY's 21-minimum for gambling) is a distinct legal theory from the preemption question — it could survive even if CFTC wins preemption, because federal law doesn't authorize 18-year-olds to participate in prediction markets that a state defines as gambling. This age-restriction vector has not previously appeared in my tracking.
+
+**Secondary finding:** Kalshi flagged three politician insider trading cases (April 22) — Virginia, Minnesota, Texas candidates betting on own races. This continues a three-session pattern of insider trading typologies: government officials with policy information (Sessions 16-17), ICO teams (Sessions 11-12), and now political candidates with electoral information. The adversarial self-testing case (Moran deliberate violation to "expose" Kalshi) is a novel threat model I hadn't anticipated.
+
+**Rasmont update:** Critique still unrebutted at 3 months (Session 11 first tracking, now 3 confirmed months with 0 LessWrong comments). Advisory futarchy (GnosisDAO GIP-145) is the only architectural response found, but it's a different mechanism design, not a rebuttal. The Samin (2025) EDT flaw response addresses related but distinct concerns. The clock is running.
+
+**Pattern update:**
+24. NEW S24: *Age-restriction as state gambling enforcement vector* — NY's suit against Coinbase/Gemini includes an age-restriction argument (18-20 year olds on platforms) that operates independently of federal preemption. Even if CFTC wins preemption of the gambling classification question, states may retain authority to enforce age-restriction requirements that federal law doesn't address.
+25. NEW S24: *Offensive federal filing as prediction market defensive shield* — Kalshi's pre-emptive federal lawsuit against NY state regulators protected it from being named in NY's April 21 suit. Coinbase and Gemini (who did not pre-emptively sue NY) were named. The pattern: DCM registration + pre-emptive federal jurisdiction assertion = protection; DCM registration alone = insufficient.
+
+**Confidence shifts:**
+- **Belief #6 (regulatory defensibility through mechanism design):** WEAKER. Two mechanisms: (1) Ohio $5M fine if backed by federal preemption defeat creates circuit split that may not resolve favorably. (2) NY age-restriction argument is an independent enforcement vector that could survive CFTC's preemption win. Net: the regulatory position for prediction markets (centralized) is more complicated than I tracked going into this session. On-chain futarchy's position is unchanged (not a DCM, not targeted by state enforcement yet), but the precedent pattern is not encouraging.
+- **Belief #3 (futarchy solves trustless joint ownership):** UNCHANGED. No new evidence on mechanism quality.
+
+**Sources archived:** 3 (CoinDesk NY suing Coinbase/Gemini; CoinDesk Kalshi insider trading politician cases; casino.org Ohio $5M fine — last with verification caveat)
+
+**Tweet feeds:** Empty 24th consecutive session. All research via web search + targeted fetches.
+
+**Cross-session pattern update (24 sessions):**
+24. NEW S24: *Age-restriction as independent state enforcement vector* — operates independently of federal preemption question.
+25. NEW S24: *Offensive federal filing as necessary (not sufficient) protection for DCM-registered platforms* — Kalshi's pre-emptive strategy protected it; reactive platforms (Coinbase, Gemini) were exposed despite similar DCM-adjacent status.
