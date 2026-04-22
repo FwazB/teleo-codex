@@ -730,3 +730,23 @@ See `agents/leo/musings/research-digest-2026-03-11.md` for full digest.
 **Confidence shift:**
 - Belief 1 — SLIGHTLY REFINED (not weakened). The "untenable for willing parties" framing overstated. Correct framing: untenable via voluntary mechanisms, achievable via structural enforcement. Core diagnosis unchanged; causal mechanism more precisely specified.
 - Belief 2 — STRENGTHENED. DURC/PEPP vacuum provides the first concrete evidenced causal chain for AI-bio compound existential risk, not just theoretical.
+
+## Session 2026-04-22
+**Question:** What happened on the Anthropic v. Pentagon and Nippon Life threads since 04-21? Has the "semiconductor export controls as Montreal Protocol analog" synthesis appeared in AI governance literature?
+
+**Belief targeted:** Belief 1 (keystone): "Technology is outpacing coordination wisdom." Specifically targeting the two-tier governance architecture hypothesis: if voluntary safety constraints have no constitutional floor in military/federal jurisdiction, the governance gap is structural. Disconfirmation direction: find evidence that voluntary safety policies DO have constitutional protection in federal procurement.
+
+**Disconfirmation result:** COMPLICATED, NOT RESOLVED — but with a new twist not anticipated. The constitutional question may never be resolved because the Anthropic/Pentagon dispute is trending toward political resolution (deal) rather than legal ruling. Trump stated on April 21 that Anthropic is "shaping up" and a deal is "possible," after Amodei met with Wiles and Bessent on April 17. The NSA is using Mythos despite the DOD designation. OMB is facilitating federal agency access. The governance instrument (supply chain designation) is being undermined by the very capability (Mythos) it was meant to restrict. The constitutional floor question remains open — and political resolution leaves it permanently undefined.
+
+**Key finding:** The "Mythos strategic paradox" — the federal government cannot sustain its own coercive governance instrument because Mythos is too valuable for national security. This is the first empirical case of capability advancement outpacing governance at operational timescale (weeks, not years). Deployed March, untenable by April. This updates Belief 1: technology is outpacing coordination wisdom not just at legislative timescale but at operational timescale.
+
+**Secondary finding:** The Montreal Protocol analog claim (04-21 CLAIM CANDIDATE: semiconductor export controls have Montreal Protocol structural properties) needs significant revision. The Biden AI Diffusion Framework — the basis for that claim — was rescinded May 2025. The Trump replacement is categorically different: industrial policy (domestic manufacturing incentives) rather than coordination mechanism (making non-participation costly). The structural analog no longer exists.
+
+**Tertiary finding:** OSTP was not gutted — it was reoriented. Staff dropped from 135 to 45, but OSTP has a new director (Kratsios) and explicit mandate (AI-for-national-security). The AI Action Plan (July 2025) substitutes screening-based biosecurity governance for the DURC/PEPP institutional review structure. This is a category substitution, not administrative failure: screening governs which products are flagged; institutional review governs which research programs exist. These are different governance instruments at different stages of the research pipeline.
+
+**Pattern update:** Three governance threads from today — Anthropic/Pentagon deal, BIS rescission, OSTP reorientation — all show the same pattern: national security/competitiveness framing converts governance instruments from "constraints on what develops" to "conditions for how deployment occurs." This is Mechanism 1 (direct governance capture via arms race framing) from the 04-14 session, operating simultaneously across courts, export controls, and biosecurity policy. The pattern is more coherent and more consistent than previously understood.
+
+**Confidence shifts:**
+- Belief 1 — STRENGTHENED in a new dimension. "Technology is outpacing coordination wisdom" now evidenced at operational timescale (Mythos/Pentagon situation: weeks, not legislative years). The belief was previously about structural/long-run dynamics; now evidenced at operational level.
+- Belief 2 — UNCHANGED from 04-21. DURC/PEPP evidence still stands; today's session added the category substitution finding but didn't change the basic picture.
+- Claim update needed: [[semiconductor-export-controls-are-structural-analog-to-montreal-protocol-trade-sanctions]] — the basis for this claim (Biden AI Diffusion Framework) has been rescinded. This claim needs revision. Flag for extraction review.
