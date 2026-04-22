@@ -45,3 +45,10 @@ Pudgy Penguins achieved $50M revenue in 2025 with minimum viable narrative (char
 **Source:** CoinDesk March 2026, Pudgy World launch
 
 Pudgy Penguins reached $50M in 2025 revenue through character design, retail distribution (3,100+ Walmart stores), and community mechanics before investing in narrative infrastructure. The company is now targeting $120M in 2026 while simultaneously adding narrative depth through Pudgy World story-driven design, DreamWorks partnership, and formal Lore section. This suggests minimum viable narrative is a stage-gate that enables initial scale, but narrative depth becomes necessary for the next order of magnitude growth.
+
+
+## Extending Evidence
+
+**Source:** CoinDesk March 2026, revenue trajectory and narrative investments
+
+Pudgy Penguins reached $50M revenue in 2025 through character design and distribution (Walmart, GIPHY, toys), then explicitly invested in narrative depth (Polly ARG, Pudgy World story quests, DreamWorks deal, Lore section) while targeting $120M in 2026. This suggests minimum viable narrative is sufficient for initial scale but insufficient for Disney-scale ambitions — narrative depth becomes the next scaling mechanism.

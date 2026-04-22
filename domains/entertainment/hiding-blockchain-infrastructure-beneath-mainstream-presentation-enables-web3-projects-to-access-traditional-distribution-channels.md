@@ -46,3 +46,10 @@ Pudgy World launched March 2026 as free-to-play browser game with no crypto wall
 **Source:** CoinDesk March 2026
 
 Pudgy World launched as free-to-play browser game with no crypto wallet required. CoinDesk noted 'The game doesn't feel like crypto at all.' This design enabled DreamWorks Animation partnership (Oct 2025) and mainstream gaming distribution. The Abstract chain processed 50M transactions and created 1.3M wallets within 90 days, but blockchain infrastructure remained invisible to end users.
+
+
+## Supporting Evidence
+
+**Source:** CoinDesk March 2026, Pudgy World launch
+
+Pudgy World launched as free-to-play browser game with no crypto wallet required. CoinDesk: 'The game doesn't feel like crypto at all.' This explicit design choice enabled mainstream distribution while maintaining blockchain backend on Abstract chain (1.3M wallets, 50M transactions in 90 days). The 'doesn't feel like crypto' presentation was strategic, not accidental.
