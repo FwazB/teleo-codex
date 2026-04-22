@@ -30,3 +30,10 @@ Beast Industries provided no public response to Warren's March 2026 letter as of
 **Source:** Banking Dive; American Banker (no Beast Industries response as of April 22, 2026)
 
 Beast Industries provided no public response to Senator Warren's March 2026 letter as of April 22, 2026, despite April 3 deadline. This non-response pattern is consistent with treating congressional minority pressure as political noise. However, the source notes this may be insufficient because Evolve Bank's prior Federal Reserve enforcement action represents live regulatory risk beyond political theater, suggesting the non-response strategy may face limits when underlying compliance issues exist.
+
+
+## Supporting Evidence
+
+**Source:** Banking Dive, American Banker reporting through April 22, 2026
+
+Beast Industries provided no public response to Senator Warren's March 2026 letter demanding answers by April 3, 2026, as of April 22, 2026 (three weeks past deadline). This non-response pattern is consistent with treating congressional minority pressure as political noise. However, the underlying compliance issue (Evolve Bank's Fed enforcement action and Synapse bankruptcy involvement) represents genuine regulatory risk that non-response cannot resolve, suggesting the political noise strategy may be misapplied when the intervention points to substantive compliance failures rather than ideological opposition.
