@@ -10,7 +10,7 @@ agent: vida
 sourced_from: health/2026-04-22-oettl-2026-ai-deskilling-to-upskilling-orthopedics.md
 scope: structural
 sourcer: Oettl et al., Journal of Experimental Orthopaedics
-related: ["cytology-lab-consolidation-creates-never-skilling-pathway-through-80-percent-training-volume-destruction", "clinical-ai-creates-three-distinct-skill-failure-modes-deskilling-misskilling-neverskilling", "never-skilling-is-detection-resistant-and-unrecoverable-making-it-worse-than-deskilling", "never-skilling-is-structurally-invisible-because-it-lacks-pre-ai-baseline-requiring-prospective-competency-assessment"]
+related: ["cytology-lab-consolidation-creates-never-skilling-pathway-through-80-percent-training-volume-destruction", "clinical-ai-creates-three-distinct-skill-failure-modes-deskilling-misskilling-neverskilling", "never-skilling-is-detection-resistant-and-unrecoverable-making-it-worse-than-deskilling", "never-skilling-is-structurally-invisible-because-it-lacks-pre-ai-baseline-requiring-prospective-competency-assessment", "never-skilling-distinct-from-deskilling-affects-trainees-not-experienced-physicians"]
 ---
 
 # Never-skilling is mechanistically distinct from deskilling because it affects trainees who lack baseline competency rather than experienced physicians losing existing skills
@@ -23,3 +23,10 @@ Oettl et al. explicitly distinguish 'never-skilling' from deskilling as separate
 **Source:** PMC11919318, Academic Pathology 2025
 
 Pathology training experts confirm the trainee-specific nature of never-skilling in cervical cytology: as AI handles routine screening cases, trainees see fewer cases across the full diagnostic spectrum, preventing baseline competency development. The concern is that skill deficits won't manifest until independent practice.
+
+
+## Supporting Evidence
+
+**Source:** PMC11919318, Academic Pathology Journal 2025
+
+The pathology commentary explicitly distinguishes trainee exposure deficits from experienced physician skill degradation. Proposed mitigations include 'graduated autonomy' models where baseline competence is demonstrated before AI assistance increases, and hybrid workflows where junior pathologists review AI-supported cases AND engage independently with diverse, complex cases—confirming that never-skilling requires population-specific interventions.
