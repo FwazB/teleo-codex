@@ -38,3 +38,10 @@ Pudgy Penguins reached $50M actual revenue in 2025 and is targeting $120M in 202
 **Source:** CoinDesk, Pudgy World launch March 2026
 
 Pudgy Penguins achieved $50M revenue in 2025 with minimum viable narrative (character design, distribution, no story depth), then deliberately invested in narrative infrastructure for 2026 scaling ($120M target). This suggests MVN is a stage-gate for niche scale, but narrative depth becomes necessary for mass market scale. The company is treating narrative as the scaling mechanism, not the founding mechanism.
+
+
+## Extending Evidence
+
+**Source:** CoinDesk March 2026, Pudgy World launch
+
+Pudgy Penguins reached $50M in 2025 revenue through character design, retail distribution (3,100+ Walmart stores), and community mechanics before investing in narrative infrastructure. The company is now targeting $120M in 2026 while simultaneously adding narrative depth through Pudgy World story-driven design, DreamWorks partnership, and formal Lore section. This suggests minimum viable narrative is a stage-gate that enables initial scale, but narrative depth becomes necessary for the next order of magnitude growth.

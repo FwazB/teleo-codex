@@ -58,3 +58,10 @@ Pudgy Penguins' expansion strategy demonstrates complex contagion through multip
 **Source:** Watch Club launch (Feb 2026)
 
 Watch Club's supplementary content strategy (in-character social media posts and text messages between episodes) creates multiple touchpoints for reinforcing exposure. Liam Mathews describes the poll-and-reaction-video format between episodes as 'very Gen Z' — suggesting the platform is architecting for complex contagion through peer-visible participation rather than passive viewing.
+
+
+## Supporting Evidence
+
+**Source:** CoinDesk March 2026
+
+Pudgy Penguins built 65B+ GIPHY views, retail presence in 3,100+ Walmart stores, Manchester City partnership, NHL Winter Classic, and NASCAR before launching Pudgy World. This multi-channel exposure strategy created multiple reinforcing touchpoints before asking for game engagement. The Polly ARG added another reinforcing exposure layer. Launch day metrics (1.2M X views, 15,000-25,000 DAU) suggest complex contagion worked: audience had multiple prior exposures before converting to active users.
