@@ -1,17 +1,14 @@
 ---
 type: claim
 domain: space-development
-description: "MarketsandMarkets projects $62.8B for in-space manufacturing by 2040; Allied Market Research projects $135.3B including servicing; total space economy $1-2T by 2040"
+description: MarketsandMarkets projects $62.8B for in-space manufacturing by 2040; Allied Market Research projects $135.3B including servicing; total space economy $1-2T by 2040
 confidence: experimental
-source: "Astra, web research compilation February 2026"
+source: Astra, web research compilation February 2026
 created: 2026-02-17
-secondary_domains:
-  - manufacturing
-depends_on:
-  - "the space economy reached 613 billion in 2024 and is converging on 1 trillion by 2032 making it a major global industry not a speculative frontier"
-  - "Starship achieving routine operations at sub-100 dollars per kg is the single largest enabling condition for the entire space industrial economy"
-sourced_from:
-- inbox/archive/2026-02-17-astra-space-economy-market.md
+secondary_domains: ["manufacturing"]
+depends_on: ["the space economy reached 613 billion in 2024 and is converging on 1 trillion by 2032 making it a major global industry not a speculative frontier", "Starship achieving routine operations at sub-100 dollars per kg is the single largest enabling condition for the entire space industrial economy"]
+sourced_from: ["inbox/archive/2026-02-17-astra-space-economy-market.md"]
+related: ["in-space manufacturing market projected at 62 billion by 2040 with the overall space economy reaching 1-2 trillion", "the space economy reached 613 billion in 2024 and is converging on 1 trillion by 2032 making it a major global industry not a speculative frontier"]
 ---
 
 # In-space manufacturing market projected at 62 billion by 2040 with the overall space economy reaching 1-2 trillion
@@ -40,3 +37,10 @@ Relevant Notes:
 
 Topics:
 - [[space exploration and development]]
+
+
+## Extending Evidence
+
+**Source:** Xoople $225M total funding including $130M Series B
+
+Earth AI as a new market category (distinct from Earth observation and orbital computing) with $225M raised by a single startup suggests additional revenue streams in the space economy taxonomy beyond traditional manufacturing and observation categories.

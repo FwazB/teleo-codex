@@ -3,18 +3,12 @@ type: claim
 domain: space-development
 description: "Golden Dome missile defense and space domain awareness are driving an $11.3B YoY increase in Space Force budget to $39.9B for FY2026 — defense demand reshapes VC capital flows with space investment surging 158.6% in H1 2025, pulling late-stage deals to 41% of total as investors favor government revenue visibility"
 confidence: proven
-source: "US Space Force FY2026 budget request, Space Capital Q2 2025 report, True Anomaly Series C ($260M), K2 Space ($110M), Stoke Space Series D ($510M), Rocket Lab SDA contract ($816M)"
+source: US Space Force FY2026 budget request, Space Capital Q2 2025 report, True Anomaly Series C ($260M), K2 Space ($110M), Stoke Space Series D ($510M), Rocket Lab SDA contract ($816M)
 created: 2026-03-08
-related_claims:
-  - nearly-all-space-technology-is-dual-use-making-arms-control-in-orbit-impossible-without-banning-the-commercial-applications-themselves
-  - golden-dome-space-data-network-requires-orbital-compute-for-latency-constraints
-  - golden-dome-missile-defense-requires-orbital-compute-because-ground-transmission-latency-exceeds-interception-decision-windows
-  - sda-pwsa-operational-battle-management-establishes-defense-as-first-deployed-orbital-computing-user
-  - sda-interoperability-standards-create-dual-use-orbital-compute-architecture-from-inception
-supports:
-- self-funded-capability-demonstrations-before-published-requirements-signal-high-confidence-in-defense-demand-materialization
-reweave_edges:
-- self-funded-capability-demonstrations-before-published-requirements-signal-high-confidence-in-defense-demand-materialization|supports|2026-04-17
+related_claims: ["nearly-all-space-technology-is-dual-use-making-arms-control-in-orbit-impossible-without-banning-the-commercial-applications-themselves", "golden-dome-space-data-network-requires-orbital-compute-for-latency-constraints", "golden-dome-missile-defense-requires-orbital-compute-because-ground-transmission-latency-exceeds-interception-decision-windows", "sda-pwsa-operational-battle-management-establishes-defense-as-first-deployed-orbital-computing-user", "sda-interoperability-standards-create-dual-use-orbital-compute-architecture-from-inception"]
+supports: ["self-funded-capability-demonstrations-before-published-requirements-signal-high-confidence-in-defense-demand-materialization"]
+reweave_edges: ["self-funded-capability-demonstrations-before-published-requirements-signal-high-confidence-in-defense-demand-materialization|supports|2026-04-17"]
+related: ["defense spending is the new catalyst for space investment with US Space Force budget jumping 39 percent in one year to 40 billion"]
 ---
 
 # defense spending is the new catalyst for space investment with US Space Force budget jumping 39 percent in one year to 40 billion
@@ -37,3 +31,9 @@ Relevant Notes:
 
 Topics:
 - [[_map]]
+
+## Extending Evidence
+
+**Source:** Xoople-L3Harris partnership announcement, SpaceNews 2026-04-14
+
+L3Harris (primarily a defense contractor) partnering with Xoople on Earth AI constellation suggests defense/intelligence community interest in continuous multi-modal Earth monitoring for AI analysis extends beyond traditional Earth observation to AI training infrastructure. This represents dual-use positioning (commercial EO + intelligence community) in the Earth AI category.
