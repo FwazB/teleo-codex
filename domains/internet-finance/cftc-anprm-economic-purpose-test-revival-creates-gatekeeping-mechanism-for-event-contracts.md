@@ -31,3 +31,10 @@ Norton Rose analysis indicates the 'economic purpose' test will return 'in some 
 **Source:** Norton Rose Fulbright ANPRM analysis, April 2026
 
 Norton Rose Fulbright analysis indicates the economic purpose test will return in 'some form' but under Chairman Selig will use a 'permissive threshold' rather than 'restrictive' application. The ANPRM's public interest standards section explicitly asks about 'factors distinguishing gaming from legitimate derivatives' and discusses 'revival of the repealed economic purpose test.' The analysis predicts 'mention markets' (trivial, no economic purpose) will be prohibited while broader framework preserved, suggesting a middle-ground implementation that gates out frivolous contracts without blocking legitimate hedging instruments.
+
+
+## Extending Evidence
+
+**Source:** Tribal gaming ANPRM comments highlighting IGRA compact framework, April 2026
+
+Tribal gaming opposition reveals that the economic purpose test cannot resolve the IGRA conflict because tribal gaming compacts are themselves economic arrangements. The test would need to distinguish between tribal gaming economic purposes (protected under IGRA) and prediction market economic purposes (potentially preempting IGRA), creating an impossible line-drawing exercise.
