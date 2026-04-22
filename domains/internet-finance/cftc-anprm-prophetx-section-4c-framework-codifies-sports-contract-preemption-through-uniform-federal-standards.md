@@ -31,3 +31,10 @@ ProphetX's Section 4(c) proposal is architecturally more durable than field pree
 **Source:** Indian Gaming Association ANPRM comments, April 2026
 
 Tribal gaming operators filed ANPRM comments warning that Section 4(c) preemption would eliminate tribal gaming exclusivity under IGRA. IGA Chairman David Bean stated the CFTC classification 'wipes out the foundation of tribal exclusivity.' This adds a politically powerful stakeholder coalition (tribes have federal treaty protections and bipartisan congressional allies) to the preemption opposition beyond state AGs.
+
+
+## Extending Evidence
+
+**Source:** ProphetX CFTC ANPRM comments, April 2026
+
+ProphetX's Section 4(c) proposal specifically addresses the Rule 40.11 paradox by creating explicit CFTC permission that overrides the 'shall not list' prohibition, rather than arguing around it through field preemption. This is architecturally more durable because it doesn't depend on the 'swaps are preempted' theory that is currently being litigated in multiple circuits.

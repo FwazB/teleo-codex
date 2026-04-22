@@ -99,3 +99,10 @@ The tribal gaming opposition to CFTC preemption reveals that prediction market r
 **Source:** ProphetX CFTC ANPRM comments, April 2026
 
 ProphetX's compliance-first strategy (filing DCM/DCO applications before ANPRM publication) represents a third regulatory approach distinct from Kalshi's litigation strategy and Polymarket's settlement path. This suggests the prediction market regulatory landscape is fragmenting into multiple compliance models, each with different implications for how governance markets might eventually be regulated.
+
+
+## Extending Evidence
+
+**Source:** ProphetX CFTC ANPRM comments, April 2026
+
+ProphetX's Section 4(c) proposal represents a new regulatory strategy: purpose-built compliance rather than operate-and-litigate. This creates a third path beyond Kalshi's litigation strategy and Polymarket's offshore-then-acquire approach—building specifically for regulatory engagement from inception.
