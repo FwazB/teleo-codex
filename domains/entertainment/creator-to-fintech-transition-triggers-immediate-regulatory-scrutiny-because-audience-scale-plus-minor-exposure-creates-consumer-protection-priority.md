@@ -45,3 +45,10 @@ Beast Industries' Step acquisition (Feb 9, 2026) triggered Senate Banking Commit
 **Source:** Sen. Elizabeth Warren letter, March 2026; CNBC Step acquisition coverage
 
 Warren's intervention occurred within 6 weeks of Beast Industries' Step acquisition (Feb 9 to late March 2026), demonstrating 'immediate' regulatory response. The letter specifically cited Step's teen-focused user base and Beast Industries' 453M YouTube subscribers (1.4B unique viewers in 90 days) as scale factors. Warren's framing ('particularly one targeting children and teens') explicitly connected minor exposure to regulatory priority. The speed and seniority of response (Senate Banking Committee minority member) validates that audience scale + minor exposure creates consumer protection priority distinct from standard fintech oversight.
+
+
+## Supporting Evidence
+
+**Source:** Sen. Warren letter March 2026, Step acquisition Feb 9 2026
+
+Beast Industries' February 2026 acquisition of Step (teen-focused fintech with 7M+ users) triggered Senator Warren's regulatory letter within one month. The speed of response validates the claim's mechanism: the combination of MrBeast's 453M subscriber audience scale, Step's explicit minor-focused positioning ('teen-focused fintech app'), and Evolve Bank's documented compliance failures (Fed enforcement action for AML deficiencies, Synapse bankruptcy involvement) created immediate consumer protection priority. Warren's letter specifically cited 'concerns about its ability to manage a financial technology company, particularly one targeting children and teens,' making the minor exposure element explicit.
