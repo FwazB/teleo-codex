@@ -29,3 +29,10 @@ The 7 attack chain archetypes derived from the 12,000+ incident catalogue provid
 **Source:** UK AISI Mythos evaluation, April 2026
 
 Claude Mythos Preview achieved 73% success rate on expert-level CTF challenges and completed 3/10 attempts at a 32-step enterprise attack chain that no previous model had completed. AISI specifically noted Mythos is 'highly effective at mapping complex software dependencies, making it highly effective at locating zero-day vulnerabilities in critical infrastructure software.' This provides additional empirical evidence that cyber capabilities in deployed models exceed what component-task benchmarks predict.
+
+
+## Supporting Evidence
+
+**Source:** UK AISI Mythos evaluation, April 2026
+
+Claude Mythos Preview achieved 73% success on expert-level CTF challenges and completed a 32-step enterprise attack chain in 3/10 attempts, with AISI noting it was 'specifically effective at mapping complex software dependencies, making it highly effective at locating zero-day vulnerabilities in critical infrastructure software.' This provides additional empirical confirmation that cyber capabilities in deployment exceed isolated benchmark predictions.

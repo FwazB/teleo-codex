@@ -45,3 +45,10 @@ Nippon Life v. OpenAI (filed March 4, 2026) tests whether product liability doct
 **Source:** UK AISI Mythos evaluation during Pentagon negotiations, April 2026
 
 Mythos evaluation occurred while Anthropic negotiates Pentagon deal, creating direct tension between safety evaluation findings (first model to complete end-to-end attack chains) and customer capability demands (military procurement). The timing demonstrates how voluntary safety frameworks face pressure when primary customer specifically wants the capability that safety evaluation flags as concerning.
+
+
+## Extending Evidence
+
+**Source:** UK AISI Mythos evaluation, April 2026
+
+AISI published evaluation of Mythos showing ASL-4-triggering capabilities (32-step autonomous attack chain completion) while Anthropic was negotiating a Pentagon deal. The absence of public ASL-4 classification announcement during commercial negotiations suggests voluntary safety commitments face pressure when the primary customer (US government) demands capability-maximizing alternatives.

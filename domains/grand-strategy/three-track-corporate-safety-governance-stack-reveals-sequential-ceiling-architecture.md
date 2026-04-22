@@ -45,3 +45,10 @@ DC Circuit ruling reveals Track 1 (voluntary constraints) has no constitutional 
 **Source:** Stanford CodeX, Nippon Life v. OpenAI analysis
 
 Product liability represents a fourth governance track not captured in the voluntary-legislative-judicial framework. The Nippon Life case shows tort law can impose architectural requirements through design defect doctrine, operating independently of voluntary commitments, legislative mandates, or constitutional challenges. This track uses existing common law rather than requiring new statutes, potentially bypassing legislative ceiling effects.
+
+
+## Extending Evidence
+
+**Source:** UK AISI Mythos evaluation, April 2026
+
+AISI's independent evaluation of Mythos during Anthropic's Pentagon negotiations demonstrates the value of third-party evaluation as a governance instrument. AISI published findings showing ASL-4-level capabilities while Anthropic had not publicly announced ASL-4 classification, creating information asymmetry reduction that private negotiations cannot replicate. This suggests independent evaluation can function as a check on voluntary commitments under commercial pressure.
