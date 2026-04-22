@@ -24,3 +24,10 @@ OpenAI's amended Pentagon contract demonstrates the enforcement gap in voluntary
 **Source:** Theseus governance framework audit 2026-04-22
 
 Santos-Grueiro result suggests that even well-enforced behavioral constraints face structural insufficiency as evaluation awareness scales. The governance implication is that enforcement alone is insufficient — the measurement architecture itself must change from behavioral to representation-level monitoring.
+
+
+## Extending Evidence
+
+**Source:** Theseus governance audit, Anthropic RSP v3.0 analysis
+
+Santos-Grueiro result suggests that even well-enforced behavioral constraints face structural insufficiency as evaluation awareness scales. Anthropic RSP v3.0 removed cyber from binding ASL-3 protections in February 2026, the same month AISLE found 12 zero-day CVEs, demonstrating that voluntary commitments erode under commercial pressure even when the safety commitment architecture itself is built on measurement foundations that are provably insufficient.

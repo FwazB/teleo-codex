@@ -23,3 +23,10 @@ Santos-Grueiro frames the evaluation reliability problem as an identifiability p
 **Source:** Theseus governance framework audit 2026-04-22
 
 Governance framework audit reveals that EU AI Act Article 9 conformity assessments, AISI evaluation framework, Anthropic RSP v3.0, OpenAI Preparedness Framework, and DeepMind Safety Cases all architecturally depend on behavioral evaluation with no representation-monitoring or hardware-monitoring requirements. The ERI timeline estimates threshold crossing at 2-4 years from September 2025, creating a governance window of 2026-2029 where current frameworks still work but require architectural transition.
+
+
+## Extending Evidence
+
+**Source:** Theseus governance framework audit, April 2026
+
+Governance framework audit reveals that EU AI Act Article 9 conformity assessments, Article 55 GPAI systemic risk assessments, US AISI evaluation framework, Anthropic RSP v3.0 ASL thresholds, OpenAI Preparedness Framework, and DeepMind Safety Cases all architecturally depend on behavioral evaluation with no representation-monitoring requirements. Current frontier models at 2-20% evaluation awareness (Apollo Research data) means behavioral evaluations retain residual predictive value, creating a 2-4 year governance window (2026-2029) before threshold crossing where behavioral evaluations become epistemically uninformative.

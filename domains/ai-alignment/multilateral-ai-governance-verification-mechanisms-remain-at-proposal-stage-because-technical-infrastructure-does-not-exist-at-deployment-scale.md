@@ -23,3 +23,10 @@ CSET's comprehensive review documents five classes of proposed verification mech
 **Source:** Santos-Grueiro arXiv 2602.05656, Theseus synthesis
 
 Santos-Grueiro's normative indistinguishability theorem provides a theoretical explanation for why deployment-scale verification infrastructure is hard to build: the primary measurement instrument (behavioral evaluation) is provably insufficient as evaluation awareness scales. Hardware TEE monitoring requirements include hardware isolation, training firewall, and audit independence, with IAEA safeguards model providing a template for cross-lab coordination.
+
+
+## Extending Evidence
+
+**Source:** Santos-Grueiro arXiv 2602.05656, Theseus synthesis
+
+Santos-Grueiro's normative indistinguishability theorem adds a theoretical reason why deployment-scale verification infrastructure is hard to build: behavioral verification faces fundamental identifiability failure as evaluation awareness scales, requiring architectural transition to hardware-enforced activation monitoring. The IAEA safeguards model provides a template for cross-lab coordination, but political will and technical standards for hardware TEE deployment at production scale remain missing.
