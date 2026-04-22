@@ -32,3 +32,10 @@ First comprehensive scoping review (literature through August 2025) confirms con
 **Source:** Oettl et al., Journal of Experimental Orthopaedics 2026
 
 Oettl et al. present the strongest available counter-argument to medical AI deskilling, arguing that AI will 'necessitate an evolution of the physician's role' toward augmentation rather than replacement. They propose three upskilling mechanisms: micro-learning at point of care, liberation from administrative burden, and performance floor standardization. However, the paper is primarily theoretical—all empirical evidence cited measures concurrent AI-assisted performance rather than post-training skill retention.
+
+
+## Challenging Evidence
+
+**Source:** Heudel et al., Insights into Imaging, 2025 (PMC11780016)
+
+Radiology residents using AI assistance showed resilience to large AI errors (>3 points), maintaining average errors around 2.75-2.88 even when AI was significantly wrong. This suggests physicians can detect and reject major AI errors during active use, which challenges the automation bias mechanism if physicians maintain critical evaluation capacity. However, this finding is limited to n=8 residents in a controlled setting and does not test whether this resilience persists under time pressure or after prolonged AI exposure.
