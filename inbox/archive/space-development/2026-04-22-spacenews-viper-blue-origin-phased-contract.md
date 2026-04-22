@@ -7,9 +7,12 @@ date: 2025-09-20
 domain: space-development
 secondary_domains: []
 format: article
-status: unprocessed
+status: processed
+processed_by: astra
+processed_date: 2026-04-22
 priority: high
 tags: [viper, nasa, blue-origin, blue-moon-mk1, clps, lunar-isru, phased-contract]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
