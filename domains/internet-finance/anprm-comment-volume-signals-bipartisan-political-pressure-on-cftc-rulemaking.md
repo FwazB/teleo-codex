@@ -107,3 +107,10 @@ Norton Rose provides detailed comment composition breakdown: 800+ total submissi
 **Source:** Tribal nation ANPRM filings, Yogonet 2026-04-20
 
 Tribal gaming operators represent a politically powerful coalition with bipartisan congressional support across gaming states. The Pueblo of Laguna and other tribal nations filed ANPRM comments citing revenue losses from unregulated prediction market activity. Tribal gaming revenues exceed $40B annually, giving this stakeholder group significant lobbying resources and direct access to congressional delegations in key states.
+
+
+## Extending Evidence
+
+**Source:** Tribal gaming ANPRM comments, April 2026
+
+Tribal gaming operators including Indian Gaming Association, California Nations Indian Gaming Association, and Pueblo of Laguna filed ANPRM comments opposing CFTC preemption. Tribal gaming represents $40B+ annual revenue with strong bipartisan congressional support across states. This adds a politically powerful coalition to state AG opposition with distinct legal arguments based on IGRA federal law rather than state gambling law preemption.
