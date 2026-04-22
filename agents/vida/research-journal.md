@@ -1,5 +1,27 @@
 # Vida Research Journal
 
+## Session 2026-04-22 — GLP-1 Population Access + Clinical AI Deskilling Divergence
+
+**Question:** Is GLP-1 therapy achieving durable population-level healthspan impact sufficient to begin reversing Belief 1's "compounding failure" — or are structural barriers ensuring it remains a niche intervention?
+
+**Belief targeted:** Belief 1 (healthspan is civilization's binding constraint with compounding failure) — actively searched for evidence that GLP-1 + digital health convergence is achieving population scale and durable impact. Also revisited Belief 5 (clinical AI deskilling) to close the upskilling/deskilling divergence question.
+
+**Disconfirmation result:**
+- Belief 1: NOT DISCONFIRMED. The structural failure is actually intensifying in 2026. California eliminated Medi-Cal GLP-1 obesity coverage effective January 1, 2026 ($85M → $680M cost projection drove the decision). Three other states followed. Medicare GLP-1 Bridge launching July 2026 specifically excludes Low-Income Subsidy — the lowest-income Medicare beneficiaries cannot use existing subsidies to offset the $50 copay. Only 23% of eligible obese/overweight adults are taking GLP-1s. Three-year persistence remains at 14%.
+- Belief 5: NOT DISCONFIRMED. Intensive search for prospective studies showing durable upskilling (skill measured WITHOUT AI after AI-assisted training) found zero examples. The best available upskilling paper (Oettl et al. 2026) cites evidence that only shows improved performance WITH AI present, not durable skill retention.
+
+**Key finding:** The structural mechanism driving Belief 1 is now sharper: the more effective a pharmacological intervention, the more it compounds demand, which compounds cost, which triggers coverage elimination under current incentive structures. California's trajectory ($85M → $680M) is the concrete evidence of this attractor. Efficacy and access are on diverging curves, not converging ones.
+
+**Pattern update:** This session adds a fifth data point to a pattern running across sessions 17, 20, 22, 23, and now 25: "continuous treatment required, continuous support being removed." The pattern now has a specific mechanism: the fiscal sustainability ceiling is not static — it moves downward as drug effectiveness increases penetration. This is the "compounding failure" made concrete.
+
+The clinical AI divergence methodological asymmetry is now documented: deskilling has RCT evidence (post-AI removal); upskilling has "performance with AI" correlational evidence + theory. These are not equally evidenced competing claims — they're claims tested by different methodological standards. The divergence file should note this asymmetry explicitly.
+
+**Confidence shift:**
+- Belief 1 (healthspan binding constraint): STRENGTHENED further. The California coverage elimination introduces a specific feedback mechanism (efficacy → demand → fiscal unsustainability → elimination) that was previously only implied. The compounding failure now has a concrete causal loop.
+- Belief 5 (clinical AI deskilling): UNCHANGED — already highly confident (moved from "one study" to "systematic" in previous sessions). The never-skilling formalization adds nuance but doesn't change confidence in the core claim.
+
+---
+
 ## Session 2026-04-21 — Clinical AI Deskilling Divergence + Digital Mental Health Access: Both Null Disconfirmations
 
 **Question:** (1) Is there counter-evidence for AI-induced clinical deskilling — prospective studies showing AI calibrates or up-skills clinicians durably? (2) Is digital mental health technology actually expanding access to underserved populations?
