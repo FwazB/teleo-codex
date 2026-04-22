@@ -25,3 +25,10 @@ The Lancet frames the GLP-1 equity problem as structural policy failure, not mar
 **Source:** KFF Medicaid GLP-1 analysis, January 2026
 
 Nearly 4 in 10 adults and a quarter of children with Medicaid have obesity, representing tens of millions of potentially eligible beneficiaries. Yet only 13 states (26%) cover GLP-1s for obesity as of January 2026, and four states actively eliminated existing coverage in 2025-2026. The population with highest obesity burden and least ability to pay out-of-pocket faces the most restrictive access, with eligibility now depending primarily on state of residence rather than clinical need.
+
+
+## Supporting Evidence
+
+**Source:** KFF Medicaid GLP-1 Coverage Analysis, January 2026
+
+The Medicaid population has the highest obesity burden (40% of adults, 25% of children) but only 26% of state programs provide coverage. Even where covered, GLP-1s are 'typically subject to utilization controls such as prior authorization,' creating additional access barriers for the population with least ability to pay out of pocket.
