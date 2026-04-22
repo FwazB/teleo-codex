@@ -30,3 +30,10 @@ The 29-78% AUROC improvement occurs because deception-relevant concept direction
 **Source:** Theseus synthetic analysis (2026-04-22)
 
 Nordby et al.'s clean-data accuracy improvements do not translate to adversarial robustness. White-box multi-layer SCAV can suppress concept directions at all monitored layers simultaneously through higher-dimensional optimization. Open-weights models gain no structural protection from multi-layer ensembles against adversarially-sophisticated attackers with model access.
+
+
+## Extending Evidence
+
+**Source:** Theseus synthetic analysis
+
+The 29-78% AUROC improvement is a clean-data accuracy result. Nordby et al. did not test adversarial robustness. Under white-box adversarial conditions (open-weights models), multi-layer ensembles provide no structural protection against SCAV-generalization attacks. The improvement applies only to non-adversarial monitoring contexts.
