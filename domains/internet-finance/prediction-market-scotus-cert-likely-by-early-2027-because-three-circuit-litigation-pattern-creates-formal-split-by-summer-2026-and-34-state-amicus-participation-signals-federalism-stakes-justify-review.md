@@ -80,3 +80,10 @@ Ninth Circuit oral arguments held April 16, 2026 with ruling expected 'in the co
 **Source:** Bloomberg Law, April 17, 2026
 
 Bloomberg Law reports April 16, 2026 Ninth Circuit oral arguments showed all three Trump-appointed judges (Nelson, Bade, Lee) expressing marked skepticism toward prediction markets and CFTC preemption arguments. Judge Nelson focused on Rule 40.11's prohibition of gaming contracts on DCMs unless CFTC grants exceptions. Legal observers at the argument consensus: panel appears likely to rule for Nevada. Combined with 3rd Circuit's April 6 ruling for Kalshi (2-1, preliminary injunction for federal preemption), a 9th Circuit ruling for Nevada creates confirmed circuit split. Fortune (April 20) describes case as 'hurtling toward the Supreme Court.'
+
+
+## Supporting Evidence
+
+**Source:** casino.org, April 20, 2026; Ninth Circuit oral arguments April 16, 2026
+
+Ninth Circuit oral arguments held April 16, 2026 with ruling expected 'in the coming days' per casino.org April 20 article. Judge Nelson's Rule 40.11 questioning ('40.11 says any regulated entity shall not list for trading gaming contracts. It prohibits it from going on. The only way to get around it is if you get permission first.') signals likely Nevada victory. Panel composition (Nelson, Bade, Lee - all Trump first-term appointees) showed marked skepticism despite being 'friendly' circuit. Multiple states (e.g., Arizona) have filed to delay their own cases pending this ruling, confirming its dispositive significance. Circuit split with Third Circuit now imminent, strengthening SCOTUS cert likelihood.
