@@ -80,3 +80,10 @@ Amicus coalition breadth reveals governance norm fragility: 24 retired generals/
 **Source:** ~150 retired federal and state judges amicus brief, March 2026
 
 Retired judges' brief calling the Pentagon designation a 'category error' provides legal architecture defense: the supply chain designation tool was designed for foreign adversaries with alleged government backdoors (Huawei, ZTE), not domestic companies in contractual disputes. This framing protects the legal instrument itself rather than Anthropic specifically, suggesting judicial concern about administrative tool misuse rather than constitutional protection for voluntary safety constraints.
+
+
+## Extending Evidence
+
+**Source:** TechPolicy.Press amicus brief analysis, March 2026
+
+The amicus brief coalition reveals a governance norm fragility pattern: breadth of support (24 retired generals/admirals, ~150 retired judges, 50+ AI researchers in personal capacity, ACLU, EFF, Cato, Catholic theologians) coexists with complete absence of corporate-capacity commitments from other AI labs. OpenAI and Google sent individual employees but declined organizational positions. No AI labs with safety commitments (Cohere, Mistral, UK labs) filed in corporate capacity. This demonstrates that even when voluntary safety constraints face existential legal threat, peer firms will not accept corporate risk to defend the norm architecture.

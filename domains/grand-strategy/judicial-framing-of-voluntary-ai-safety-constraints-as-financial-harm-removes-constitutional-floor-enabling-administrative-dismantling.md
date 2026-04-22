@@ -30,3 +30,10 @@ The DC Circuit's April 8 order in the Anthropic case explicitly characterized th
 **Source:** TechPolicy.Press amicus brief analysis, March 2026
 
 ACLU, CDT, FIRE, EFF, and Cato Institute filed briefs framing Pentagon designation as First Amendment retaliation for speech. FIRE/EFF/Cato brief argued it 'imposes a culture of coercion, complicity, and silence.' This confirms that civil liberties organizations are attempting to establish constitutional protection for voluntary safety constraints through free speech doctrine, but the split-jurisdiction pattern (California injunction granted, DC Circuit appeal pending) suggests this protection remains contested and geographically bounded.
+
+
+## Extending Evidence
+
+**Source:** TechPolicy.Press amicus brief analysis, March 2026
+
+Retired judges brief (~150 federal and state judges) called the Pentagon designation a 'category error' — the supply chain tool was designed for foreign adversaries (Huawei, ZTE) with alleged government backdoors, not domestic companies in contractual disputes. This judicial framing protects legal architecture rather than Anthropic specifically, suggesting courts may recognize administrative overreach even while declining First Amendment protection for voluntary safety constraints.
