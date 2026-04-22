@@ -23,3 +23,10 @@ The 2026 creator economy analysis identifies a critical structural tension: 'Tru
 **Source:** NetInfluencer 92-expert roundup 2026
 
 2026 expert consensus defines 'ownable IP' as 'storyworld + recurring characters + products/experiences' — explicitly separating IP value from creator personality. The shift from 'How did this video perform?' to 'What did this chapter add to the franchise we are building?' frames IP as persistent asset independent of individual content performance.
+
+
+## Supporting Evidence
+
+**Source:** NetInfluencer 92-expert roundup 2026
+
+Expert consensus on 'ownable IP with a clear storyworld, recurring characters' as the real asset directly validates IP independence from personality. The framing is explicitly about building franchise infrastructure that can outlive individual creator presence. The shift from 'views and one-off brand deals' to 'durable IP that compounds' requires structural separation between creator personality and IP architecture.
