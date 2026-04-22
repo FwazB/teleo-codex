@@ -10,14 +10,16 @@ agent: vida
 scope: structural
 sourcer: BCBS Health Institute
 related_claims: ["[[GLP-1 receptor agonists are the largest therapeutic category launch in pharmaceutical history but their chronic use model makes the net cost impact inflationary through 2035]]", "[[AI middleware bridges consumer wearable data to clinical utility because continuous data is too voluminous for direct clinician review]]"]
-related:
-- glp-1-receptor-agonists-require-continuous-treatment-because-metabolic-benefits-reverse-within-28-52-weeks-of-discontinuation
-- GLP-1 year-one persistence for obesity nearly doubled from 2021 to 2024 driven by supply normalization and improved patient management
-reweave_edges:
-- glp-1-receptor-agonists-require-continuous-treatment-because-metabolic-benefits-reverse-within-28-52-weeks-of-discontinuation|related|2026-04-09
-- GLP-1 year-one persistence for obesity nearly doubled from 2021 to 2024 driven by supply normalization and improved patient management|related|2026-04-09
+related: ["glp-1-receptor-agonists-require-continuous-treatment-because-metabolic-benefits-reverse-within-28-52-weeks-of-discontinuation", "GLP-1 year-one persistence for obesity nearly doubled from 2021 to 2024 driven by supply normalization and improved patient management", "glp1-long-term-persistence-ceiling-14-percent-year-two", "glp1-year-one-persistence-doubled-2021-2024-supply-normalization", "glp-1-persistence-drops-to-15-percent-at-two-years-for-non-diabetic-obesity-patients-undermining-chronic-use-economics", "semaglutide-achieves-47-percent-one-year-persistence-versus-19-percent-for-liraglutide-showing-drug-specific-adherence-variation-of-2-5x", "divergence-glp1-economics-chronic-cost-vs-low-persistence"]
+reweave_edges: ["glp-1-receptor-agonists-require-continuous-treatment-because-metabolic-benefits-reverse-within-28-52-weeks-of-discontinuation|related|2026-04-09", "GLP-1 year-one persistence for obesity nearly doubled from 2021 to 2024 driven by supply normalization and improved patient management|related|2026-04-09"]
 ---
 
 # GLP-1 long-term persistence remains structurally limited at 14 percent by year two despite year-one improvements
 
 Despite the near-doubling of year-one persistence rates, Prime Therapeutics data shows only 14% of members newly initiating a GLP-1 for obesity without diabetes were persistent at two years (1 in 7). Three-year data from earlier cohorts shows further decline to approximately 8-10%. The striking divergence between year-one persistence (62.7% for semaglutide in 2024) and year-two persistence (14%) suggests that the drivers of short-term adherence improvement—supply access, initial motivation, dose titration support—are fundamentally different from the drivers of long-term dropout. This creates a structural ceiling on long-term adherence under current support infrastructure. The mechanisms that successfully doubled year-one persistence (supply normalization, improved patient management) do not translate to sustained behavior change, suggesting that continuous monitoring, behavioral support, or different care delivery models may be required to address the long-term adherence problem. This persistence ceiling is the specific mechanism by which the population-level mortality signal from GLP-1 therapy gets delayed despite widespread adoption.
+
+## Supporting Evidence
+
+**Source:** HealthVerity 2025 GLP-1 Trends analysis
+
+HealthVerity real-world pharmacy claims data confirms 14% three-year persistence among GLP-1 initiators, consistent with the established year-two ceiling. This represents cohort data from early 2024 initiators tracked through 2025.
