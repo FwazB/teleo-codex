@@ -66,3 +66,10 @@ Judge Nelson's Rule 40.11 paradox argument directly challenges the DCM preemptio
 **Source:** MultiState, March 2026
 
 Curtis-Schiff bill would eliminate DCM preemption for sports contracts through Congressional redefinition, showing that CFTC registration does not provide permanent regulatory protection against legislative action
+
+
+## Challenging Evidence
+
+**Source:** Prediction Markets Are Gambling Act, Curtis-Schiff, March 23, 2026
+
+Curtis-Schiff bill would eliminate DCM preemption protection by Congressional redefinition of sports contracts as gambling products requiring state gaming licenses. This represents a legislative override pathway that makes DCM registration insufficient protection—if the bill passes, CFTC-registered platforms would be prohibited from listing sports contracts regardless of preemption doctrine. The scope limitation (DCM platforms only, not on-chain markets) preserves the decentralized governance market distinction but eliminates the centralized platform protection mechanism.
