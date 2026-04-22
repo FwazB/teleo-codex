@@ -38,3 +38,10 @@ Tribal gaming operators filed ANPRM comments warning that Section 4(c) preemptio
 **Source:** ProphetX CFTC ANPRM comments, April 2026
 
 ProphetX's Section 4(c) proposal specifically addresses the Rule 40.11 paradox by creating explicit CFTC permission that overrides the 'shall not list' prohibition, rather than arguing around it through field preemption. This is architecturally more durable because it doesn't depend on the 'swaps are preempted' theory that is currently being litigated in multiple circuits.
+
+
+## Extending Evidence
+
+**Source:** ProphetX CFTC ANPRM comments, April 2026
+
+ProphetX's Section 4(c) proposal is architecturally more durable than field preemption because it creates explicit CFTC permission that directly overrides Rule 40.11's 'shall not list' prohibition, rather than arguing around it through preemption doctrine. This provides a fallback path if courts reject the preemption argument.
