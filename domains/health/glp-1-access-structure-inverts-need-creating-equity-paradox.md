@@ -25,3 +25,10 @@ The Lancet frames the GLP-1 equity problem as structural policy failure, not mar
 **Source:** KFF Medicaid GLP-1 analysis, January 2026
 
 Nearly 4 in 10 adults and a quarter of children with Medicaid have obesity, representing tens of millions of potentially eligible beneficiaries. Yet only 13 states (26%) cover GLP-1s for obesity as of January 2026, and four states actively eliminated existing coverage in 2025-2026. The population with highest obesity burden and least ability to pay out-of-pocket faces the most restrictive access, with eligibility now depending primarily on state of residence rather than clinical need.
+
+
+## Extending Evidence
+
+**Source:** KFF Health Policy analysis of Medicare GLP-1 Bridge (April 2026)
+
+Medicare GLP-1 Bridge program demonstrates access inversion operates at federal program design level, not just market level. The LIS exclusion means the program structurally denies coverage to the lowest-income Medicare beneficiaries despite nominal eligibility. The $50 copay falls outside Part D cost-sharing structures, making it invisible to LIS subsidies. This is architectural: the demonstration authority operates 'outside' Part D benefit design as an exception to statutory weight-loss drug prohibition.
