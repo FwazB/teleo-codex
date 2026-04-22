@@ -73,3 +73,10 @@ The complete absence of peer-reviewed evidence for durable up-skilling after 5+ 
 **Source:** Oettl et al. 2026
 
 Oettl et al. 2026 explicitly distinguishes never-skilling from deskilling, noting that 'deskilling threat is real if trainees never develop foundational competencies' and that 'educators may lack expertise supervising AI use.' This confirms that never-skilling is recognized as a distinct mechanism even by upskilling proponents, affecting trainees rather than experienced physicians.
+
+
+## Extending Evidence
+
+**Source:** Oettl et al. 2026
+
+Oettl et al. explicitly distinguish never-skilling (trainees never developing foundational competencies) from deskilling (experienced physicians losing existing skills), noting that 'educators may lack expertise supervising AI use' which compounds the never-skilling risk. This adds population-specific mechanism detail to the three-mode framework.
