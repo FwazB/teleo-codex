@@ -12,7 +12,7 @@ scope: structural
 sourcer: NetInfluencer / NAB Show / Insight Trends World
 supports: ["community-owned-ip-invests-in-narrative-infrastructure-as-scaling-mechanism-after-proving-token-mechanics"]
 challenges: ["minimum-viable-narrative-achieves-50m-revenue-scale-through-character-design-and-distribution-without-story-depth"]
-related: ["community-owned-ip-invests-in-narrative-infrastructure-as-scaling-mechanism-after-proving-token-mechanics", "minimum-viable-narrative-achieves-50m-revenue-scale-through-character-design-and-distribution-without-story-depth", "algorithmic-discovery-breakdown-shifts-creator-leverage-from-scale-to-community-trust"]
+related: ["community-owned-ip-invests-in-narrative-infrastructure-as-scaling-mechanism-after-proving-token-mechanics", "minimum-viable-narrative-achieves-50m-revenue-scale-through-character-design-and-distribution-without-story-depth", "algorithmic-discovery-breakdown-shifts-creator-leverage-from-scale-to-community-trust", "creator-economy-inflection-from-novelty-driven-growth-to-narrative-driven-retention-when-passive-exploration-exhausts-novelty"]
 ---
 
 # Creator economy inflection from novelty-driven growth to narrative-driven retention occurs when passive exploration exhausts novelty
@@ -25,3 +25,10 @@ The 2026 creator economy expert consensus identifies a structural inflection poi
 **Source:** NetInfluencer 92-expert roundup, NAB Show 2026, Insight Trends World 2026
 
 92-expert consensus from NetInfluencer, NAB Show, and Insight Trends World converges on 'ownable IP with a clear storyworld, recurring characters, and products or experiences' as the real creator asset. Direct quote: 'Too much of the creator economy is still optimized for views and one-off brand deals instead of durable IP that compounds.' Brands shifting from one-off creator posts toward 'episodic storytelling — richer narratives building sustained social proof through chapters rather than isolated moments.' The 2026 trend explicitly frames this as: 'legacy IP becomes the safest engine of scale' when 'passive exploration exhausts novelty' — narrative depth provides retention that novelty alone cannot.
+
+
+## Supporting Evidence
+
+**Source:** NetInfluencer 92-expert roundup, NAB Show 2026, Insight Trends World
+
+92-expert consensus from NetInfluencer, NAB Show, and Insight Trends World converges on 'ownable IP with a clear storyworld, recurring characters, and products or experiences' as the real creator asset in 2026. Direct quote: 'Too much of the creator economy is still optimized for views and one-off brand deals instead of durable IP that compounds.' Brands are moving from one-off creator posts toward 'episodic storytelling — richer narratives building sustained social proof through chapters rather than isolated moments.' The framing explicitly states 'legacy IP becomes the safest engine of scale when passive exploration exhausts novelty — narrative depth provides retention that novelty alone cannot.'
