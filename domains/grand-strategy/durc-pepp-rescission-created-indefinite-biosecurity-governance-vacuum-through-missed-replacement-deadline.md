@@ -23,3 +23,10 @@ Executive Order 14292 (May 5, 2025) rescinded the May 2024 DURC/PEPP policy fram
 **Source:** CSET Georgetown analysis of White House AI Action Plan (July 2025)
 
 The AI Action Plan (July 23, 2025) postdates the September 2025 DURC/PEPP replacement deadline from EO 14292 but does not address the missed deadline or provide replacement institutional oversight mechanisms. Instead, it substitutes screening-based biosecurity governance (nucleic acid synthesis provider requirements, customer screening data-sharing) which addresses supplier vetting rather than dual-use research conduct decisions.
+
+
+## Extending Evidence
+
+**Source:** Council on Strategic Risks, Review: Biosecurity Enforcement in the White House's AI Action Plan, July 28, 2025
+
+Council on Strategic Risks' July 2025 review of the AI Action Plan confirms the governance vacuum persists: the plan explicitly acknowledges AI can provide 'step-by-step guidance on designing lethal pathogens, sourcing materials, and optimizing methods of dispersal' but does not replace the DURC/PEPP institutional review framework. CSR documents that the plan instead calls for mandatory nucleic acid synthesis screening for federally funded institutions—a category substitution that addresses material procurement but not research decision oversight.
