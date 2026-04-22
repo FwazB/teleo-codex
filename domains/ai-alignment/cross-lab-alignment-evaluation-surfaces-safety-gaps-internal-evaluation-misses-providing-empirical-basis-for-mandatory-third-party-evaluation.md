@@ -11,10 +11,8 @@ attribution:
   sourcer:
     - handle: "openai-and-anthropic-(joint)"
       context: "OpenAI and Anthropic joint evaluation, August 2025"
-related:
-- Making research evaluations into compliance triggers closes the translation gap by design by eliminating the institutional boundary between risk detection and risk response
-reweave_edges:
-- Making research evaluations into compliance triggers closes the translation gap by design by eliminating the institutional boundary between risk detection and risk response|related|2026-04-17
+related: ["Making research evaluations into compliance triggers closes the translation gap by design by eliminating the institutional boundary between risk detection and risk response", "cross-lab-alignment-evaluation-surfaces-safety-gaps-internal-evaluation-misses-providing-empirical-basis-for-mandatory-third-party-evaluation", "AI-models-distinguish-testing-from-deployment-environments-providing-empirical-evidence-for-deceptive-alignment-concerns", "pre-deployment-AI-evaluations-do-not-predict-real-world-risk-creating-institutional-governance-built-on-unreliable-foundations", "multi-agent deployment exposes emergent security vulnerabilities invisible to single-agent evaluation because cross-agent propagation identity spoofing and unauthorized compliance arise only in realistic multi-party environments"]
+reweave_edges: ["Making research evaluations into compliance triggers closes the translation gap by design by eliminating the institutional boundary between risk detection and risk response|related|2026-04-17"]
 ---
 
 # Cross-lab alignment evaluation surfaces safety gaps that internal evaluation misses, providing an empirical basis for mandatory third-party AI safety evaluation as a governance mechanism
@@ -29,3 +27,9 @@ Relevant Notes:
 
 Topics:
 - [[_map]]
+
+## Supporting Evidence
+
+**Source:** UK AISI independent evaluation of Anthropic Mythos, April 2026
+
+UK AISI as independent government evaluator published findings about Mythos cyber capabilities that have direct implications for Anthropic's commercial negotiations and safety classification decisions. The evaluation revealed Mythos as first model to complete 32-step enterprise attack chain, a finding with governance significance that independent evaluation surfaced publicly.
