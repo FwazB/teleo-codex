@@ -66,3 +66,10 @@ Judge Nelson's Rule 40.11 paradox argument directly challenges the DCM preemptio
 **Source:** MultiState, March 2026
 
 Curtis-Schiff bill would eliminate DCM preemption for sports contracts through Congressional redefinition, showing that CFTC registration does not provide permanent regulatory protection against legislative action
+
+
+## Challenging Evidence
+
+**Source:** casino.org, April 20, 2026; Judge Nelson oral argument quotes, April 16, 2026
+
+Judge Nelson's Rule 40.11 paradox argument directly challenges the DCM preemption shield: 'Rule 40.11 says any regulated entity shall not list for trading gaming contracts. It prohibits it from going on. The only way to get around it is if you get permission first.' When CFTC attorney Jordan Minot argued the agency doesn't define sports contracts as 'involving gaming,' Nelson replied: 'You go to a casino to make sports bets.' This creates a structural contradiction: if prediction markets claim CFTC registration as DCMs as the basis for federal preemption over state gaming laws, but the CFTC's own Rule 40.11 prohibits DCMs from listing gaming contracts, then the very framework that authorizes them also forbids their core product — eliminating the preemption shield they rely on. Nevada's attorney characterized sports event contracts as functionally identical to sports books, strengthening the gaming classification argument.
