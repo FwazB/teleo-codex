@@ -10,7 +10,7 @@ agent: vida
 scope: causal
 sourcer: Natali et al.
 related_claims: ["[[human-in-the-loop clinical AI degrades to worse-than-AI-alone because physicians both de-skill from reliance and introduce errors when overriding correct outputs]]", "[[divergence-human-ai-clinical-collaboration-enhance-or-degrade]]"]
-related: ["automation-bias-in-medicine-increases-false-positives-through-anchoring-on-ai-output"]
+related: ["automation-bias-in-medicine-increases-false-positives-through-anchoring-on-ai-output", "optional-use-ai-deployment-preserves-independent-clinical-judgment-preventing-automation-bias-pathway"]
 ---
 
 # Automation bias in medical imaging causes clinicians to anchor on AI output rather than conducting independent reads, increasing false-positive rates by up to 12 percent even among experienced readers
@@ -23,3 +23,10 @@ A controlled study of 27 radiologists performing mammography reads found that er
 **Source:** Heudel PE et al. 2026
 
 Radiology evidence from Heudel review: erroneous AI prompts increased false-positive recalls by up to 12% even among experienced radiologists, demonstrating automation bias operates in expert practitioners, not just novices. This confirms the anchoring mechanism operates across experience levels.
+
+
+## Supporting Evidence
+
+**Source:** Heudel et al. 2026 scoping review
+
+Scoping review identifies automation bias as a key mechanism across multiple specialties, with practitioners accepting AI output without sufficient critical evaluation, leading to systematic error propagation when AI introduces biases.

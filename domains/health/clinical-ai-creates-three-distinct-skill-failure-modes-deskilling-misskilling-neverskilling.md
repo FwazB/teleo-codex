@@ -80,3 +80,10 @@ Oettl et al. 2026 explicitly distinguishes never-skilling from deskilling, notin
 **Source:** Oettl et al. 2026
 
 Oettl et al. explicitly distinguish never-skilling (trainees never developing foundational competencies) from deskilling (experienced physicians losing existing skills), noting that 'educators may lack expertise supervising AI use' which compounds the never-skilling risk. This adds population-specific mechanism detail to the three-mode framework.
+
+
+## Extending Evidence
+
+**Source:** Heudel et al. 2026 scoping review
+
+Provides systematic evidence base for the three-mode framework with 11+ specialties covered. Identifies four specific mechanisms: (1) automation bias, (2) reduced deliberate practice, (3) training environment structural changes, (4) confidence-competence decoupling. Documents that 81% of physicians now use some form of AI, with deskilling and automation bias emerging as top concerns.
