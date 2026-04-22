@@ -94,3 +94,10 @@ Norton Rose analysis of 800+ ANPRM comments (as of April 19, 2026) shows submitt
 **Source:** ProphetX CFTC ANPRM comments, April 2026
 
 ProphetX's Section 4(c) proposal demonstrates that sophisticated operators are proposing regulatory frameworks that could accommodate both prediction markets and governance markets, but the ANPRM comment record shows no futarchy advocates making this distinction. ProphetX recommends codifying best practices including consumer protection standards, anti-manipulation mechanisms, and league partnership requirements—infrastructure that could support governance markets but is being designed exclusively for event betting.
+
+
+## Extending Evidence
+
+**Source:** ProphetX CFTC ANPRM comments, April 2026
+
+ProphetX's Section 4(c) proposal demonstrates that sophisticated operators are proposing constructive regulatory frameworks (conditions-based standards, consumer protection requirements, anti-manipulation mechanisms, league partnership requirements) rather than just defending existing practices. This suggests the ANPRM comment record may contain more nuanced regulatory architecture proposals than pure gambling-vs-information-aggregation framing.
