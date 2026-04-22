@@ -107,3 +107,10 @@ Norton Rose provides detailed comment composition breakdown: 800+ total submissi
 **Source:** Tribal nation ANPRM filings, Yogonet 2026-04-20
 
 Tribal gaming operators represent a politically powerful coalition with bipartisan congressional support across gaming states. The Pueblo of Laguna and other tribal nations filed ANPRM comments citing revenue losses from unregulated prediction market activity. Tribal gaming revenues exceed $40B annually, giving this stakeholder group significant lobbying resources and direct access to congressional delegations in key states.
+
+
+## Extending Evidence
+
+**Source:** Norton Rose Fulbright ANPRM analysis, April 21 2026
+
+Norton Rose provides detailed comment composition breakdown: 800+ total submissions as of April 19, with only 19 filed before April 2. Sharp surge after April 2 coincides with CFTC suing three states, raising public visibility. Submitters include state gaming commissions, tribal gaming operators, prediction market operators (Kalshi, Polymarket, ProphetX), law firms, academics (Seton Hall), and private retail citizens. Dominant tonal split: institutional skews negative, industry skews self-regulatory positive, retail skews skeptical. The retail citizen comment surge (predominantly skeptical) after April 2 is a new dynamic showing genuine public engagement from people who see prediction markets as gambling.

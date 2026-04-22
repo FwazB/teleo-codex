@@ -23,3 +23,10 @@ The CFTC's ANPRM includes an explicit question about whether margin trading shou
 **Source:** Norton Rose Fulbright ANPRM analysis, April 21 2026
 
 Norton Rose analysis confirms 'Margin trading likely permitted (ANPRM directly asks)' and lists it as one of the five core topics under 'Application of DCM Core Principles to event contracts.' The ANPRM structure includes margin trading as a separately numbered question, indicating serious consideration rather than exploratory inquiry. If permitted, this would 'dramatically expand market size' according to agent notes.
+
+
+## Supporting Evidence
+
+**Source:** Norton Rose Fulbright ANPRM analysis, April 21 2026
+
+Norton Rose analysis confirms 'Margin trading likely permitted (ANPRM directly asks)' as one of the expected elements in the proposed rule. The ANPRM Topic 1 explicitly covers 'margin trading' as part of DCM Core Principles application to event contracts. If permitted, this would dramatically expand market size by allowing leveraged positions in prediction markets.
