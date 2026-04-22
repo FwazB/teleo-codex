@@ -1,30 +1,58 @@
+---
+type: entity
+entity_type: company
+name: Watch Club
+domain: entertainment
+status: active
+founded: 2025
+headquarters: San Francisco, CA
+founders:
+  - Henry Soong (ex-Meta product manager)
+funding:
+  - stage: seed
+    lead: GV (Google Ventures)
+    investors:
+      - Jack Conte (Patreon co-founder)
+      - Upside Ventures (The Sidemen)
+      - Media veterans from Hulu and HBO Max
+      - Former Meta executives
+    amount: undisclosed
+    date: 2025
+products:
+  - Watch Club microdrama platform (beta launch Feb 2026)
+key_people:
+  - Henry Soong (Founder, ex-Meta)
+website: https://watchclub.com
+tags: [microdrama, community, streaming, creator-economy]
+---
+
 # Watch Club
 
-**Type:** Microdrama production and social platform  
-**Founded:** 2026  
-**Founder:** Henry Soong (former Facebook/Meta product management executive)  
-**Backing:** Google Ventures  
-**Status:** Active (launched February 2026)
+Microdrama platform founded by Henry Soong (ex-Meta product manager) that integrates community features (polls, reaction videos, discussions) directly into the viewing experience. Positioning as the "Facebook moment" for microdramas — betting that community infrastructure, not just engagement optimization, is the next competitive phase.
 
-## Overview
+## Founding Thesis
 
-Watch Club produces original short-form dramas while embedding social network features directly within the viewing experience. The platform combines microdrama content with fan discussions, reaction videos, and creator Q&As in a single integrated experience.
+The microdrama market is in its "MySpace era" — dominated by engagement-optimized platforms like ReelShort but lacking persistent community infrastructure. Watch Club's bet is that quality differentiation (TV-grade production, SAG/WGA talent) combined with integrated community features creates defensible moat.
 
-## Key Differentiators
+## Investor Composition
 
-- Uses SAG and WGA union talent (unlike competitors ReelShort, DramaBox)
-- Native social features: fan discussions, reaction videos, creator Q&As
-- Community-first architecture designed to enable "fangirl behavior" and fan culture
-- Initial focus: young women, dramatic short-form series
+Jack Conte (Patreon co-founder) as investor signals this is the "creator economy fandom monetization" thesis applied to scripted drama. Patreon built on fan-creator relationship monetization; his bet suggests community ownership/participation is the next phase of creator-fan economics.
 
-## Products
+## First Original: Return Offer
 
-**Return Offer** (February 2026): First original series about tech interns in San Francisco competing for a job offer, released as daily episodes.
+Launched February 2026. Three interns at San Francisco AI startup compete for one full-time position. SAG actors, WGA writers, TV-quality production values. Created by Devon Albert-Stone (ex-development co-head, Michael Showalter's company); directed by Jackie Zhou (Chappell Roan's "Hot to Go" music video). Supplementary content includes in-character social media posts and text messages between episodes.
 
-## Strategic Thesis
+## Quality Review
 
-Founder Henry Soong: "What makes TV special is the communities that form around it." The platform explicitly bets that microdramas can outperform pure engagement-optimized competitors (like ReelShort's $1.2B revenue model) by adding community infrastructure layer.
+Liam Mathews (dadshows.substack.com) described Return Offer as "TV-quality" that would rank among Netflix's better young adult dramas. Specific strengths: professional color correction (rare for small productions), compelling cliffhangers, strong performances, thoughtful costume design, intimate shaky-cam cinematography.
+
+## Metrics
+
+No public user counts, viewer numbers, or engagement statistics disclosed as of March 2026. Company tracking completion rates, comment depth, social follows for cast/writers, return rates.
 
 ## Timeline
 
-- **2026-02-03** — Launched with Google Ventures backing, releasing first series "Return Offer"
+- **2025** — Founded by Henry Soong (ex-Meta)
+- **2025** — Seed round led by GV (Google Ventures), investors include Jack Conte (Patreon), Upside Ventures (The Sidemen), media veterans from Hulu/HBO Max
+- **Feb 2026** — Beta launch with first original show "Return Offer"
+- **Mar 2026** — Positive quality reviews from Asian Movie Pulse and Dad Shows (Substack)

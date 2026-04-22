@@ -1,14 +1,12 @@
 ---
 type: framework
 domain: entertainment
-description: "Derived using the 8-component template -- two keystone variables (content creation cost already crossing, fan ownership adoption pre-keystone), moderately strong attractor with the direction clear but the specific configuration contested between Web3 community-ownership and Web2 platform-mediated models"
+description: Derived using the 8-component template -- two keystone variables (content creation cost already crossing, fan ownership adoption pre-keystone), moderately strong attractor with the direction clear but the specific configuration contested between Web3 community-ownership and Web2 platform-mediated models
 confidence: likely
-source: "Media attractor state derivation using vault knowledge (16 Shapiro notes, community ownership notes, memetics notes) + 2026 industry research; Rumelt Good Strategy Bad Strategy; Shapiro The Mediator; Christensen disruption theory"
+source: Media attractor state derivation using vault knowledge (16 Shapiro notes, community ownership notes, memetics notes) + 2026 industry research; Rumelt Good Strategy Bad Strategy; Shapiro The Mediator; Christensen disruption theory
 created: 2026-03-01
-related:
-- cost-plus deals shifted economic risk from talent to streamers while misaligning creative incentives
-reweave_edges:
-- cost-plus deals shifted economic risk from talent to streamers while misaligning creative incentives|related|2026-04-04
+related: ["cost-plus deals shifted economic risk from talent to streamers while misaligning creative incentives", "the media attractor state is community-filtered IP with AI-collapsed production costs where content becomes a loss leader for the scarce complements of fandom community and ownership", "media disruption follows two sequential phases as distribution moats fall first and creation moats fall second", "creator and corporate media economies are zero-sum because total media time is stagnant and every marginal hour shifts between them", "creators-became-primary-distribution-layer-for-under-35-news-consumption-by-2025-surpassing-traditional-channels", "two-phase disruption where distribution moats fall first and creation moats fall second is a universal pattern across entertainment knowledge work and financial services"]
+reweave_edges: ["cost-plus deals shifted economic risk from talent to streamers while misaligning creative incentives|related|2026-04-04"]
 ---
 
 # the media attractor state is community-filtered IP with AI-collapsed production costs where content becomes a loss leader for the scarce complements of fandom community and ownership
@@ -339,3 +337,10 @@ Relevant Notes:
 Topics:
 - [[web3 entertainment and creator economy]]
 - [[maps/attractor dynamics]]
+
+
+## Supporting Evidence
+
+**Source:** Watch Club launch Feb 2026, Henry Soong founder thesis
+
+Watch Club's founding thesis explicitly frames community infrastructure as the competitive moat in microdrama markets where content production is already commoditized. Their 'Facebook moment' framing suggests they believe current platforms (ReelShort) are pre-social — optimized for engagement but lacking persistent community. The platform architecture integrates community features (polls, reactions, discussions) directly rather than treating them as external, making community the product rather than content alone.
