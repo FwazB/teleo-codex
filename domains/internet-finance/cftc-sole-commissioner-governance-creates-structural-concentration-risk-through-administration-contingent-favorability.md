@@ -52,3 +52,10 @@ Norton Rose analysis documents Chairman Selig's April 17, 2026 House Agriculture
 **Source:** Norton Rose Fulbright ANPRM analysis (April 2026)
 
 Norton Rose Fulbright analysis confirms Selig's April 17 House Agriculture Committee testimony where he stated 'CFTC will no longer sit idly by while overzealous state governments undermine the agency's exclusive jurisdiction' and warned unregulated prediction markets could be 'the next FTX.' Analysis notes Selig is 'sole sitting CFTC commissioner' with 'prior Kalshi board membership' and that 'regulatory favorability is administration-contingent, not institutionally durable.' Timeline confirms no proposed rule before mid-2026, with NPRM likely late 2026 or early 2027, and final rule 2027-2028—meaning all major regulatory decisions flow through one person for 1-2 years.
+
+
+## Supporting Evidence
+
+**Source:** Norton Rose Fulbright ANPRM analysis, April 2026
+
+Norton Rose analysis documents Selig's April 17, 2026 House Agriculture Committee testimony where he stated 'CFTC will no longer sit idly by while overzealous state governments undermine the agency's exclusive jurisdiction' and warned unregulated prediction markets could be 'the next FTX.' Analysis notes Selig is 'sole sitting CFTC commissioner' with 'prior Kalshi board membership' and that 'all major prediction market regulatory decisions flow through one person.' Timeline confirms no proposed rule before mid-2026, with final rule likely 2027-2028, making current regulatory favorability 'administration-contingent, not institutionally durable.'

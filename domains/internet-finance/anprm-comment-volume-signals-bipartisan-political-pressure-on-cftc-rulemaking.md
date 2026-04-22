@@ -72,3 +72,10 @@ Norton Rose analysis provides detailed comment composition breakdown: 800+ total
 **Source:** Yogonet 2026-04-20, tribal gaming ANPRM comments
 
 Tribal gaming operators filed ANPRM comments representing a $40B+ industry with distinct federal law protections under IGRA. IGA Chairman David Bean and California Nations Indian Gaming Association Chairman James Siva characterized CFTC preemption as an existential threat to tribal gaming exclusivity. This adds a politically powerful coalition with congressional access independent of state AG opposition.
+
+
+## Extending Evidence
+
+**Source:** Norton Rose Fulbright ANPRM analysis, April 2026
+
+Norton Rose provides detailed comment composition breakdown: 800+ total submissions as of April 19, 2026, with only 19 filed before April 2. Sharp surge after April 2 coincides with CFTC suing three states, raising public visibility. Submitters include state gaming commissions, tribal gaming operators, prediction market operators (Kalshi, Polymarket, ProphetX), law firms, academics (Seton Hall), and private retail citizens. 'Dominant tonal split: institutional skews negative; industry skews self-regulatory positive; retail skews skeptical.' This adds the critical finding that retail citizen comments (predominantly skeptical) represent a new dynamic beyond the state-industry battle.
