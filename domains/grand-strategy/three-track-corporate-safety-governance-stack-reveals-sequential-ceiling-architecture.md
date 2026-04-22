@@ -45,3 +45,10 @@ DC Circuit ruling reveals Track 1 (voluntary constraints) has no constitutional 
 **Source:** Stanford CodeX, Nippon Life v. OpenAI analysis
 
 Product liability represents a fourth governance track not captured in the voluntary-legislative-judicial framework. The Nippon Life case shows tort law can impose architectural requirements through design defect doctrine, operating independently of voluntary commitments, legislative mandates, or constitutional challenges. This track uses existing common law rather than requiring new statutes, potentially bypassing legislative ceiling effects.
+
+
+## Extending Evidence
+
+**Source:** Axios Technology, April 21 2026
+
+Mythos access restrictions reveal a fourth governance layer beyond voluntary commitments, legislative ceilings, and judicial protection: private access control decisions that determine government capability distribution. Anthropic's decision to give NSA but not CISA access to Mythos demonstrates that even within government, private labs control which agencies receive capabilities, creating offensive-defensive imbalances without accountability.
