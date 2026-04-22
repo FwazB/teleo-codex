@@ -59,3 +59,10 @@ Judge Nelson's Rule 40.11 argument creates a preemption paradox: CFR Rule 40.11 
 **Source:** casino.org, April 20, 2026; Judge Nelson oral argument quotes
 
 Judge Nelson's Rule 40.11 paradox argument directly challenges the DCM preemption shield: if sports event contracts are gaming contracts (which Nevada argues and Nelson appears to accept: 'You go to a casino to make sports bets'), then CFR Rule 40.11 prohibits DCMs from listing them unless CFTC grants an exception. This means the same CFTC framework that prediction markets cite for federal preemption also forbids their core product, potentially eliminating the preemption defense entirely. Nevada characterized sports event contracts as 'functionally identical to sports books,' focusing on consumer protection and tax revenue arguments.
+
+
+## Challenging Evidence
+
+**Source:** MultiState, March 2026
+
+Curtis-Schiff bill would eliminate DCM preemption for sports contracts through Congressional redefinition, showing that CFTC registration does not provide permanent regulatory protection against legislative action
