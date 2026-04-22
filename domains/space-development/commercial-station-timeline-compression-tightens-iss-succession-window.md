@@ -23,3 +23,10 @@ Haven-1 was originally targeted for May 2026 launch as the first commercial stan
 **Source:** NASASpaceFlight, April 2026
 
 Haven-1 launch delayed from May 2026 target to Q1 2027, further compressing the timeline for commercial stations to achieve operational status before ISS retirement in 2030. With the 1-year overlap mandate, Haven-1 must be operational by 2031 at the latest to fulfill the succession requirement.
+
+
+## Supporting Evidence
+
+**Source:** NASASpaceFlight, April 2026
+
+Haven-1 launch delayed from May 2026 target to Q1 2027, further compressing the timeline for commercial station readiness before ISS retirement in 2030 and the mandated 1-year overlap period.
