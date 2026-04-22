@@ -7,10 +7,13 @@ date: 2026-04-14
 domain: space-development
 secondary_domains: [ai-alignment]
 format: article
-status: unprocessed
+status: processed
+processed_by: astra
+processed_date: 2026-04-22
 priority: medium
 tags: [earth-observation, ai, xoople, l3harris, satellite-constellation, machine-learning, training-data]
 flagged_for_theseus: ["new satellite-as-AI-training-data market category that sits between Earth observation and orbital computing — relevant to AI infrastructure taxonomy"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
