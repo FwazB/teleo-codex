@@ -80,3 +80,10 @@ Legislative focus on sports contracts specifically (Curtis-Schiff bill targets '
 **Source:** Norton Rose Fulbright ANPRM analysis, April 2026
 
 State gaming commissions submitted ANPRM comments citing that during NFL season, approximately 90% of Kalshi contracts involved sports, making the 'derivatives not gambling' distinction hard to maintain. American Gaming Association data shows $600M+ in state tax revenue losses attributed to prediction market sports betting. Arizona filed first-ever criminal charges against prediction market operators on March 17, 2026. Eleven states have active enforcement actions. The ANPRM comment surge after April 2 (from 19 to 800+ submissions) coincided with CFTC suing three states, raising public visibility of sports betting controversy.
+
+
+## Supporting Evidence
+
+**Source:** Bloomberg Law, April 17, 2026
+
+Total prediction market trading volume exceeded $6.5 billion in first two weeks of April 2026. The Masters golf market alone reached $460M. Nevada characterized sports event contracts as functionally identical to sportsbooks in oral arguments, and this framing appeared to resonate with the panel.
