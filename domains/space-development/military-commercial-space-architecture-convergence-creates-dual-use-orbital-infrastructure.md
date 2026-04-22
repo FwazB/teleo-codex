@@ -24,3 +24,10 @@ The Space Data Network is explicitly framed as 'a space-based internet' comprisi
 **Source:** Armagno and Crider, SpaceNews 2026-03-31
 
 The Three-Body Computing Constellation (if confirmed) and US Golden Dome/PWSA programs demonstrate that both US and Chinese military are pursuing orbital AI infrastructure simultaneously, and commercial players are building ODC architectures that are technically compatible with both. This creates a dual-use dynamic where commercial orbital compute development serves both civilian and military applications across geopolitical boundaries.
+
+
+## Supporting Evidence
+
+**Source:** Armagno and Crider, SpaceNews 2026-03-31
+
+The article explicitly describes how autonomous satellite constellation management, self-healing networks, and real-time threat response systems are architecturally identical whether deployed for military or commercial purposes. The same AI-driven coordination capabilities that enable military space domain awareness can serve commercial mega-constellation management, creating dual-use infrastructure from inception.
