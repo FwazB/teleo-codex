@@ -1,18 +1,14 @@
 ---
 type: claim
 domain: space-development
-description: "The structural gap between US-China operational reusable heavy-lift programs and European concept studies suggests reusability creates a capability divide rather than diffusing globally"
+description: The structural gap between US-China operational reusable heavy-lift programs and European concept studies suggests reusability creates a capability divide rather than diffusing globally
 confidence: experimental
-source: "European reusable launch program status via Phys.org, March 2026"
+source: European reusable launch program status via Phys.org, March 2026
 created: 2026-03-11
-secondary_domains: [grand-strategy]
-related:
-- China is the only credible peer competitor in space with comprehensive capabilities and state-directed acceleration closing the reusability gap in 5-8 years
-reweave_edges:
-- China is the only credible peer competitor in space with comprehensive capabilities and state-directed acceleration closing the reusability gap in 5-8 years|related|2026-04-04
-- europe-space-launch-strategic-irrelevance-without-starship-class-capability|supports|2026-04-04
-supports:
-- europe-space-launch-strategic-irrelevance-without-starship-class-capability
+secondary_domains: ["grand-strategy"]
+related: ["China is the only credible peer competitor in space with comprehensive capabilities and state-directed acceleration closing the reusability gap in 5-8 years", "reusable-launch-convergence-creates-us-china-duopoly-in-heavy-lift", "europe-space-launch-strategic-irrelevance-without-starship-class-capability"]
+reweave_edges: ["China is the only credible peer competitor in space with comprehensive capabilities and state-directed acceleration closing the reusability gap in 5-8 years|related|2026-04-04", "europe-space-launch-strategic-irrelevance-without-starship-class-capability|supports|2026-04-04"]
+supports: ["europe-space-launch-strategic-irrelevance-without-starship-class-capability"]
 ---
 
 # Reusability in heavy-lift launch may create a capability divide between operational programs and concept-stage competitors rather than diffusing globally
@@ -44,12 +40,6 @@ China demonstrated controlled first-stage sea landing on February 11, 2026, with
 
 
 ### Additional Evidence (extend)
-*Source: [[2026-02-11-china-long-march-10-sea-landing]] | Added: 2026-03-16*
-
-China's recovery approach uses tethered wire/cable-net systems fundamentally different from SpaceX's tower catch or ship landing, demonstrating independent innovation trajectory rather than pure technology copying. The 25,000-ton 'Ling Hang Zhe' recovery ship with specialized cable gantry represents a distinct engineering solution optimized for sea-based operations.
-
-
-### Additional Evidence (extend)
 *Source: [[2026-03-18-starship-flight12-v3-status]] | Added: 2026-03-18*
 
 While competitors close the reusability gap (per 2026-03-11 findings), V3 widens the capability gap through 3x payload increase. This creates a two-dimensional competition space where reusability becomes table stakes but payload capacity determines strategic positioning. V3 at 100+ tonnes LEO moves Starship into a capability tier no competitor has announced plans to reach.
@@ -64,3 +54,9 @@ Relevant Notes:
 Topics:
 - domains/space-development/_map
 - core/grand-strategy/_map
+
+## Supporting Evidence
+
+**Source:** SpaceNews, April 2026 - Long March 10B wet dress rehearsal
+
+Long March 10B represents China's first independent heavy-lift reusable launch vehicle outside the US/SpaceX ecosystem, targeting debut in spring/summer 2026. While primarily serving China's national crewed lunar program rather than commercial markets, it demonstrates China's capability to develop reusable heavy-lift independently, reinforcing the emerging US-China duopoly structure.
