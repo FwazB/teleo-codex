@@ -80,3 +80,10 @@ Norton Rose analysis shows ANPRM comment record lacks futarchy governance market
 **Source:** MultiState legislative tracking, March 2026
 
 Curtis-Schiff bipartisan bill explicitly defines sports event contracts as gambling products requiring state licenses, demonstrating that legislative conflation can override CFTC's technical distinction between derivatives and gambling. The bill's scope limitation (targets DCM platforms, silent on on-chain markets) suggests decentralized futarchy governance may remain outside gambling frameworks even if centralized prediction markets are captured.
+
+
+## Extending Evidence
+
+**Source:** Curtis-Schiff Prediction Markets Are Gambling Act, March 2026
+
+Curtis-Schiff bill demonstrates the conflation risk has materialized into actual legislation, but with important scope limitation: targets CFTC-registered DCM platforms explicitly, does NOT address on-chain futarchy governance markets. This suggests the regulatory capture threat is real but architecturally bounded—decentralized governance markets may remain outside the gambling framework even if centralized prediction markets are reclassified.
