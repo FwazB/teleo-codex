@@ -30,3 +30,10 @@ ReelShort achieved $1.2B in in-app purchases in 2025 without any community featu
 **Source:** Watch Club launch Feb 2026, TechCrunch/Deadline
 
 Watch Club's explicit positioning against ReelShort's engagement-optimization model suggests the conversion funnel architecture may have a retention ceiling. Their bet on community infrastructure (polls, reaction videos, discussions) integrated directly in-app represents a hypothesis that the next phase of microdrama competition requires persistent community features beyond pure engagement optimization. Jack Conte (Patreon founder) as investor signals this is the 'creator economy fandom monetization' thesis applied to scripted drama.
+
+
+## Challenging Evidence
+
+**Source:** Watch Club launch thesis (TechCrunch, Feb 2026)
+
+Watch Club's founding thesis explicitly challenges the conversion-funnel model by betting on community infrastructure and quality differentiation. Founder Henry Soong positions ReelShort's engagement optimization as the 'MySpace era' and Watch Club's community features as the 'Facebook moment' — suggesting conversion funnels alone are insufficient for sustainable retention.
