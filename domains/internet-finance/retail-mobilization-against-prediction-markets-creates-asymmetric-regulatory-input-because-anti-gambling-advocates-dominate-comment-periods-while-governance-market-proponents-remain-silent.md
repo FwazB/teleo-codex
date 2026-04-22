@@ -38,3 +38,10 @@ Norton Rose analysis documents that after April 2, 2026, there was a sharp surge
 **Source:** Norton Rose Fulbright ANPRM analysis, April 21 2026
 
 Norton Rose documents that retail citizen comments (predominantly skeptical) surged after April 2, creating 'genuine public engagement from people who see prediction markets as gambling.' The comment record shows 800+ submissions with institutional submissions skewing negative, industry submissions skewing self-regulatory positive, and retail submissions skewing skeptical. This confirms the asymmetric input dynamic where anti-gambling sentiment dominates public comment while governance market use cases remain unrepresented.
+
+
+## Supporting Evidence
+
+**Source:** Norton Rose Fulbright ANPRM analysis, April 21 2026
+
+Norton Rose analysis documents surge in retail citizen comments (predominantly skeptical) after April 2, generating 'genuine public engagement from people who see prediction markets as gambling.' Before April 2, only 19 comments filed; after April 2, 780+ additional submissions. This represents a new dynamic where the ANPRM comment record 'isn't just a battle between states and industry — it's generating genuine public engagement.'

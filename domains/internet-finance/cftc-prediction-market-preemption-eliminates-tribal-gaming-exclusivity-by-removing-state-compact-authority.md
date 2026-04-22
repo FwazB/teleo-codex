@@ -52,3 +52,10 @@ Norton Rose analysis documents state gaming commissions' core arguments include 
 **Source:** Norton Rose Fulbright ANPRM analysis, April 21 2026
 
 Norton Rose documents that state gaming commissions' ANPRM comments explicitly raise 'Tribal gaming compact threat: IGRA-protected exclusivity undermined' as a core argument. This confirms the tribal gaming exclusivity issue is being raised in the formal rulemaking process, not just in litigation. The California Nations Indian Gaming Association is listed as a submitter, indicating direct tribal engagement in the ANPRM comment period.
+
+
+## Supporting Evidence
+
+**Source:** Norton Rose Fulbright ANPRM analysis, tribal gaming operator submissions
+
+Norton Rose analysis confirms tribal gaming operators submitted ANPRM comments arguing IGRA-protected exclusivity is undermined by CFTC preemption. Arizona filed first-ever criminal charges on March 17, 2026. Eleven states now have enforcement actions against prediction market operators.

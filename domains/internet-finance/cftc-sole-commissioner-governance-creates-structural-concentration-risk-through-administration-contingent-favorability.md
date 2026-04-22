@@ -66,3 +66,10 @@ Norton Rose analysis documents Selig's April 17, 2026 House Agriculture Committe
 **Source:** Norton Rose Fulbright ANPRM analysis, April 21 2026
 
 Norton Rose analysis documents Selig's April 17 House Agriculture Committee testimony where he stated 'CFTC will no longer sit idly by while overzealous state governments undermine the agency's exclusive jurisdiction' and warned unregulated prediction markets could be 'the next FTX.' Analysis notes Selig is 'sole sitting CFTC commissioner' and that 'all major prediction market regulatory decisions flow through one person with prior Kalshi board membership.' Timeline confirms no proposed rule before mid-2026, with NPRM likely late 2026 or early 2027, meaning Selig's sole authority extends through entire rulemaking process.
+
+
+## Supporting Evidence
+
+**Source:** Norton Rose Fulbright ANPRM analysis, April 21 2026
+
+Norton Rose analysis confirms Selig testified April 17 to House Agriculture Committee stating 'CFTC will no longer sit idly by while overzealous state governments undermine the agency's exclusive jurisdiction' and warned unregulated prediction markets could be 'the next FTX.' Selig hired David Miller (former CIA/SDNY) as Enforcement Director specifically for prediction markets. The ANPRM comment period closes April 30 with no proposed rule before mid-2026, meaning all major regulatory decisions flow through Selig as sole sitting commissioner through at least late 2026.
