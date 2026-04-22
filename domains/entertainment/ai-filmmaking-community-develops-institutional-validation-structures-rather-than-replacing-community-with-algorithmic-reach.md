@@ -23,3 +23,10 @@ The Runway AI Film Festival's evolution from 300 to 6,000 submissions in one yea
 **Source:** Runway AIF 2026 category expansion + Hundred Film Fund status April 2026
 
 AIF 2026 expanded from film-only categories to include New Media, Gaming, Design, Advertising, and Fashion — building institutional scaffolding across multiple creative verticals rather than deepening film-specific validation. This expansion occurred while the Hundred Film Fund still has no publicly disclosed funded or completed films after 18 months, suggesting institution-building is outpacing actual narrative film production.
+
+
+## Supporting Evidence
+
+**Source:** Runway AIF 2026 category expansion + Hundred Film Fund status
+
+Runway AI Film Festival 2026 expanded from film-only to include New Media, Gaming, Design, Advertising, and Fashion categories, with screenings at prestigious venues (Alice Tully Hall, The Broad Stage). This expansion represents building institutional scaffolding around AI creative tools before AI narrative filmmaking has produced publicly demonstrated results — the Hundred Film Fund has no public list of funded or completed films 18 months after launch.
