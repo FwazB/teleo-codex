@@ -45,3 +45,10 @@ Curtis-Schiff Prediction Markets Are Gambling Act would eliminate DCM preemption
 **Source:** Curtis-Schiff bill, March 23, 2026
 
 Bipartisan Senate legislation to reclassify sports contracts as gambling demonstrates that DCM preemption is vulnerable to Congressional override through statutory redefinition, not just court interpretation—reducing the durability of CFTC protection even for centralized platforms
+
+
+## Challenging Evidence
+
+**Source:** Judge Nelson, Ninth Circuit oral arguments April 16, 2026; casino.org analysis
+
+Judge Nelson's Rule 40.11 paradox argument: CFR Rule 40.11 prohibits DCMs from listing gaming contracts unless the CFTC grants an exception. If sports event contracts are gaming contracts (Nelson: 'You go to a casino to make sports bets'), then the CFTC framework that prediction markets claim as the basis for federal preemption simultaneously forbids their core product. This eliminates the preemption shield entirely. Nevada's attorney characterized sports event contracts as functionally identical to sports books, focusing on consumer protection and tax revenue arguments. The paradox: DCM registration cannot provide preemption if CFTC's own rules prohibit the contracts being preempted.
