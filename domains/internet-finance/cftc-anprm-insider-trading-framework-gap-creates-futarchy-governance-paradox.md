@@ -45,3 +45,10 @@ Norton Rose analysis confirms ANPRM includes explicit questions about 'whether a
 **Source:** Norton Rose Fulbright ANPRM analysis, April 21 2026
 
 Norton Rose analysis indicates the ANPRM will likely include 'insider trading standards sharpened — explicit affirmative disclosure obligations closing Regulation 180.1 gap.' This means the proposed rule will address the insider trading framework gap directly, but the direction is toward MORE restrictions (affirmative disclosure obligations) rather than carve-outs for governance participants. The ANPRM explicitly asks 'whether asymmetric information trading should be permitted across different event categories,' suggesting the CFTC is considering category-specific insider trading rules that could theoretically distinguish governance markets from pure prediction markets.
+
+
+## Supporting Evidence
+
+**Source:** Norton Rose Fulbright ANPRM analysis, April 2026
+
+Norton Rose analysis indicates the proposed rule will likely include 'insider trading standards sharpened — explicit affirmative disclosure obligations closing Regulation 180.1 gap.' This confirms the ANPRM is directly addressing the insider trading framework gap identified in prior sources (Hofstra JIBL academic analysis, Miller enforcement posture). The 'affirmative disclosure obligations' language suggests the CFTC will require explicit disclosure of material non-public information rather than relying on the current Regulation 180.1 framework that only prohibits fraud and manipulation.

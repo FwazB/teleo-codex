@@ -101,3 +101,10 @@ Total prediction market trading volume exceeded $6.5 billion in the first two we
 **Source:** Norton Rose Fulbright ANPRM analysis, April 21 2026
 
 State gaming commissions' core arguments in ANPRM comments cite '$600M+ in state tax revenue losses (American Gaming Association data)' and note that 'During NFL season, ~90% of Kalshi contracts involved sports — makes derivatives not gambling distinction hard to maintain.' This provides specific quantification of the sports dominance claim and shows state regulators are using this data to challenge the information aggregation narrative in formal regulatory proceedings.
+
+
+## Supporting Evidence
+
+**Source:** Norton Rose Fulbright ANPRM analysis, state gaming commission comments
+
+State gaming commissions' ANPRM comments cite American Gaming Association data showing $600M+ in state tax revenue losses. Arizona Gaming Commission noted that during NFL season, ~90% of Kalshi contracts involved sports, making the 'derivatives not gambling' distinction hard to maintain. This provides direct quantitative evidence from regulatory sources (not just market observers) that sports betting dominates prediction market volume.
