@@ -25,3 +25,10 @@ States with the highest obesity rates (Mississippi, West Virginia, Louisiana at 
 **Source:** KFF Medicaid GLP-1 Coverage Analysis, January 2026
 
 As of January 2026, only 13 states (26% of state programs) cover GLP-1s for obesity under fee-for-service Medicaid, despite nearly 40% of adults and 25% of children with Medicaid having obesity. This represents tens of millions of potentially eligible beneficiaries without coverage, creating a geographic lottery where eligibility depends on state of residence more than clinical need.
+
+
+## Extending Evidence
+
+**Source:** KFF analysis of Medicare GLP-1 Bridge program (April 2026)
+
+The Medicare GLP-1 Bridge program demonstrates that access inversion operates at the federal program design level, not just state-level coverage decisions. The program's LIS exclusion means that even a federal coverage expansion structurally excludes the lowest-income Medicare beneficiaries, adding a new layer to the systematic inversion pattern: legal architecture can override equity intentions.

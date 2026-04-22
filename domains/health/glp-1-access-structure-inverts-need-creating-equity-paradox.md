@@ -32,3 +32,10 @@ Nearly 4 in 10 adults and a quarter of children with Medicaid have obesity, repr
 **Source:** KFF Medicaid GLP-1 Coverage Analysis, January 2026
 
 The Medicaid population has the highest obesity burden (40% of adults, 25% of children) but only 26% of state programs provide coverage. Even where covered, GLP-1s are 'typically subject to utilization controls such as prior authorization,' creating additional access barriers for the population with least ability to pay out of pocket.
+
+
+## Extending Evidence
+
+**Source:** KFF analysis of Medicare GLP-1 Bridge program (April 2026)
+
+The Medicare GLP-1 Bridge program provides concrete evidence that the access inversion operates through federal program architecture, not just market dynamics. The program's legal structure—required because Medicare is statutorily prohibited from covering weight-loss drugs—places the benefit outside Part D cost-sharing structures, making Low-Income Subsidy (LIS) protections inapplicable. This creates a $50 copay barrier for the lowest-income beneficiaries despite inclusive eligibility criteria. The mechanism is program design itself: coverage expansion and coverage restriction occurring simultaneously through different layers of administrative architecture.
