@@ -66,3 +66,10 @@ UK cytology lab consolidation provides first structural never-skilling mechanism
 **Source:** PubMed systematic search, April 21, 2026
 
 The complete absence of peer-reviewed evidence for durable up-skilling after 5+ years of large-scale clinical AI deployment provides negative confirmation that skill effects flow in one direction. Despite extensive evidence on AI improving performance while present, zero published studies demonstrate improvement that persists when AI is removed. This asymmetry—growing deskilling literature (Heudel et al. 2026, Natali et al. 2025, colonoscopy ADR drop, radiology/pathology automation bias) versus empty up-skilling literature—confirms the three failure modes operate without a compensating improvement mechanism.
+
+
+## Extending Evidence
+
+**Source:** Heudel et al. 2026 scoping review
+
+Scoping review provides systematic evidence for two of the three failure modes (deskilling and never-skilling) across 11+ specialties. Identifies four specific mechanisms: automation bias, reduced deliberate practice, training environment structural changes, and confidence-competence decoupling.
