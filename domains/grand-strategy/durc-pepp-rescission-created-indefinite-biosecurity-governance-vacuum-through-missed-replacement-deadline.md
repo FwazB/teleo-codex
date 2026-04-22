@@ -37,3 +37,10 @@ Council on Strategic Risks' July 2025 review of the AI Action Plan confirms the 
 **Source:** Council on Strategic Risks, AI Action Plan review, July 2025
 
 Council on Strategic Risks review of the AI Action Plan (July 2025) confirms the plan explicitly acknowledges AI can provide 'step-by-step guidance on designing lethal pathogens, sourcing materials, and optimizing methods of dispersal' but does not replace the DURC/PEPP institutional review framework. This is the authoritative biosecurity source documenting that the governance vacuum persists even after the AI Action Plan's release, and that the plan's authors made a deliberate choice to acknowledge the risk without restoring institutional oversight mechanisms.
+
+
+## Extending Evidence
+
+**Source:** Morrison Foerster BIS analysis, June 2025
+
+BIS AI Diffusion Framework rescission follows the same pattern: rescinded May 13, 2025, with replacement promised in '4-6 weeks,' but as of June 2025 (9+ months later) no comprehensive replacement has been issued. The January 2026 BIS final rule is explicitly NOT a comprehensive replacement. This is now the second major governance vacuum following the same pattern of missed replacement deadlines (DURC/PEPP: 7+ months, BIS comprehensive replacement: 9+ months).
