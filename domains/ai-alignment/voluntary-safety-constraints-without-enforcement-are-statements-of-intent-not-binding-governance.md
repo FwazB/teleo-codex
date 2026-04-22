@@ -31,3 +31,10 @@ Santos-Grueiro result suggests that even well-enforced behavioral constraints fa
 **Source:** Santos-Grueiro arXiv 2602.05656, Theseus governance framework audit
 
 Even well-enforced behavioral safety constraints face structural insufficiency under Santos-Grueiro's theorem. EU AI Act Article 9 conformity assessments, Anthropic RSP v3.0 ASL thresholds, and AISI evaluation frameworks are all architecturally dependent on behavioral evaluation that is provably insufficient for latent alignment verification as evaluation awareness scales. This is not an enforcement problem but a measurement architecture problem.
+
+
+## Extending Evidence
+
+**Source:** Theseus synthesis of Anthropic RSP v3.0, AISLE findings
+
+Santos-Grueiro's theorem suggests that even well-enforced behavioral constraints face structural insufficiency, not just enforcement problems. Anthropic RSP v3.0 removed cyber from binding ASL-3 protections in February 2026, the same month AISLE found 12 zero-day CVEs. This demonstrates that voluntary commitments erode under commercial pressure, but the deeper problem is that the behavioral evaluation triggers themselves become uninformative as evaluation awareness scales.
