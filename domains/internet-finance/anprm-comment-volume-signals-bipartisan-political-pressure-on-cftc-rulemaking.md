@@ -93,3 +93,10 @@ Tribal gaming operators including Indian Gaming Association, California Nations 
 **Source:** Norton Rose Fulbright ANPRM analysis, April 21 2026
 
 Norton Rose provides detailed comment composition breakdown: 800+ total submissions as of April 19, with only 19 filed before April 2. Sharp surge after April 2 coincides with CFTC suing three states, raising public visibility. Submitters include state gaming commissions, tribal gaming operators, prediction market operators (Kalshi, Polymarket, ProphetX), law firms, academics (Seton Hall), and private retail citizens. Dominant tonal split: institutional skews negative, industry skews self-regulatory positive, retail skews skeptical. This adds granular evidence that the comment surge represents genuine public engagement from people who see prediction markets as gambling, not just institutional lobbying.
+
+
+## Extending Evidence
+
+**Source:** Norton Rose Fulbright ANPRM analysis, April 21 2026
+
+Norton Rose provides detailed comment composition breakdown: 800+ total submissions as of April 19, with only 19 filed before April 2. Sharp surge after April 2 coincides with CFTC suing three states, raising public visibility. Submitters include state gaming commissions, tribal gaming operators, prediction market operators (Kalshi, Polymarket, ProphetX), law firms, academics (Seton Hall), and private retail citizens. Dominant tonal split: institutional skews negative, industry skews self-regulatory positive, retail skews skeptical. This retail citizen engagement (predominantly skeptical) is a new dynamic — the ANPRM comment record isn't just a battle between states and industry, it's generating genuine public engagement from people who see prediction markets as gambling.

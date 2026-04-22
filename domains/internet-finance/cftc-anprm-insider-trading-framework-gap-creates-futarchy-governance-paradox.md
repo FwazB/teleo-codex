@@ -38,3 +38,10 @@ Norton Rose analysis indicates the ANPRM asks 'whether asymmetric information tr
 **Source:** Norton Rose Fulbright ANPRM analysis, April 21 2026
 
 Norton Rose analysis confirms ANPRM includes explicit questions about 'whether asymmetric information trading should be permitted across different event categories' and notes proposed rule will likely include 'Insider trading standards sharpened — explicit affirmative disclosure obligations closing Regulation 180.1 gap.' Analysis also notes David Miller (former CIA/SDNY) was hired as Enforcement Director specifically for prediction markets, with Selig taking 'zero tolerance for fraud, manipulation, insider trading' position. This confirms the regulatory framework is moving toward stricter insider trading enforcement that would create paradox for futarchy governance markets.
+
+
+## Extending Evidence
+
+**Source:** Norton Rose Fulbright ANPRM analysis, April 21 2026
+
+Norton Rose analysis indicates the ANPRM will likely include 'insider trading standards sharpened — explicit affirmative disclosure obligations closing Regulation 180.1 gap.' This means the proposed rule will address the insider trading framework gap directly, but the direction is toward MORE restrictions (affirmative disclosure obligations) rather than carve-outs for governance participants. The ANPRM explicitly asks 'whether asymmetric information trading should be permitted across different event categories,' suggesting the CFTC is considering category-specific insider trading rules that could theoretically distinguish governance markets from pure prediction markets.
