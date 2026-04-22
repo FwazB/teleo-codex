@@ -32,3 +32,10 @@ Pudgy World deliberately abstracts blockchain elements away from user experience
 **Source:** AInvest/GAM3S.GG/Phemex coverage of Pudgy Penguins-DreamWorks deal, October 2025
 
 Pudgy Penguins partnered with DreamWorks Animation (October 2025) to bring Pudgy Penguin characters into the Kung Fu Panda universe. Igloo Inc. frames this as 'bridging NFTs and mainstream animation audiences' — the DreamWorks partnership provides institutional narrative credibility and access to mainstream animation distribution without requiring consumers to understand or engage with blockchain infrastructure. The deal announcement contained no NFT integration details, suggesting blockchain elements are deliberately hidden beneath the mainstream animation presentation.
+
+
+## Supporting Evidence
+
+**Source:** AInvest/GAM3S.GG/Phemex, October 2025 announcement
+
+Pudgy Penguins partnered with DreamWorks Animation (October 2025) to integrate Pudgy Penguin characters into the Kung Fu Panda universe. This represents the first mainstream animation franchise crossover for a community-owned IP project. The deal is explicitly framed as 'bridging NFTs and mainstream animation audiences' by Igloo Inc., demonstrating the strategy of using established franchise partnerships to normalize web3 IP in traditional entertainment contexts. However, 6+ months after announcement, no production details, content format, or NFT integration specifics have been released, suggesting this may function more as a credibility signal than a production commitment.

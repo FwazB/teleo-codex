@@ -31,3 +31,10 @@ Pudgy World launch maintains distribution-first strategy with 3,100 Walmart loca
 **Source:** AInvest/GAM3S.GG/Phemex coverage, October 2025; $120M 2026 revenue target across Walmart, Visa card, TCG, and Manchester City partnership
 
 The DreamWorks partnership extends Pudgy Penguins' mainstream-first strategy beyond retail (3,100+ Walmart stores) and fintech (Visa Pengu Card) into established animation franchises. By entering the Kung Fu Panda universe, Pudgy Penguins borrows narrative equity from DreamWorks rather than developing independent narrative depth through community co-creation. This suggests the mainstream distribution strategy requires institutional narrative partnerships at franchise scale, not just retail presence.
+
+
+## Extending Evidence
+
+**Source:** AInvest, November 2025
+
+The DreamWorks partnership extends Pudgy Penguins' mainstream distribution strategy beyond retail (3,100+ Walmart stores) and sports partnerships (Manchester City) into established narrative franchises. By entering the Kung Fu Panda universe, Pudgy Penguins is borrowing narrative equity from DreamWorks rather than developing independent story depth, revealing that their distribution-first strategy requires institutional narrative partnerships at franchise scale. This suggests community-owned IP pursuing mainstream animation scale cannot rely solely on community-generated narrative.
