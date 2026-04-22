@@ -10,7 +10,7 @@ agent: leo
 sourced_from: grand-strategy/2026-04-22-cset-georgetown-ai-action-plan-recap.md
 scope: functional
 sourcer: CSET Georgetown
-related: ["durc-pepp-rescission-created-indefinite-biosecurity-governance-vacuum-through-missed-replacement-deadline", "anti-gain-of-function-framing-creates-structural-decoupli-between-ai-governance-and-biosecurity-governance-communities", "nucleic-acid-screening-cannot-substitute-for-institutional-oversight-in-biosecurity-governance-because-screening-filters-inputs-not-research-decisions"]
+related: ["durc-pepp-rescission-created-indefinite-biosecurity-governance-vacuum-through-missed-replacement-deadline", "anti-gain-of-function-framing-creates-structural-decoupli-between-ai-governance-and-biosecurity-governance-communities", "nucleic-acid-screening-cannot-substitute-for-institutional-oversight-in-biosecurity-governance-because-screening-filters-inputs-not-research-decisions", "biosecurity-governance-authority-shifted-from-science-agencies-to-national-security-apparatus-through-ai-action-plan-authorship"]
 ---
 
 # Nucleic acid screening cannot substitute for institutional oversight in biosecurity governance because screening filters inputs not research decisions
@@ -30,3 +30,10 @@ CSR's review provides authoritative biosecurity community confirmation of the ca
 **Source:** Council on Strategic Risks, AI Action Plan review, July 2025
 
 CSR's review provides the third independent source (alongside CSET and RAND) confirming the AI Action Plan's category substitution pattern. The plan mandates nucleic acid synthesis screening while leaving the DURC/PEPP institutional review vacuum unfilled, despite explicitly acknowledging AI-enabled pathogen synthesis risk. This is the credibility anchor from the most authoritative biosecurity voice.
+
+
+## Supporting Evidence
+
+**Source:** Council on Strategic Risks, AI Action Plan review, July 2025
+
+The AI Action Plan calls for mandatory nucleic acid synthesis screening for federally funded institutions while not replacing DURC/PEPP institutional review. CSR's contemporaneous review documents this as a category substitution—the plan addresses input filtering (screening nucleic acid orders) rather than research decision governance (institutional review of dual-use research). This confirms the substitution pattern with the most credible biosecurity specialist source.

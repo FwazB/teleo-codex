@@ -23,3 +23,10 @@ The White House AI Action Plan (July 23, 2025) lists three co-authors: OSTP Dire
 **Source:** Council on Strategic Risks, AI Action Plan review, July 2025
 
 CSR notes the AI Action Plan reinforces CAISI's (Center for AI Security and Innovation) role in evaluating frontier AI systems for national security risks including bio risks. This confirms the authority shift pattern where AI-bio convergence governance moves from science agencies (which administered DURC/PEPP) to national security apparatus (CAISI).
+
+
+## Supporting Evidence
+
+**Source:** Council on Strategic Risks, AI Action Plan review, July 2025
+
+CSR documents that the AI Action Plan assigns AI-bio risk evaluation to CAISI (national security apparatus) while leaving the DURC/PEPP institutional review vacuum unfilled. This confirms the authority shift is not just authorship but operational—biosecurity governance for AI-enabled threats is routed through national security evaluation rather than science agency institutional review.
