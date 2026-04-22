@@ -7,9 +7,12 @@ date: 2026-04-20
 domain: space-development
 secondary_domains: [manufacturing]
 format: article
-status: unprocessed
+status: processed
+processed_by: astra
+processed_date: 2026-04-22
 priority: high
 tags: [china, satellite-manufacturing, launch-bottleneck, megaconstellations, guowang, qianfan]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content

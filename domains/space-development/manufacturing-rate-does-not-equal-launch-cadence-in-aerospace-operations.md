@@ -23,3 +23,10 @@ Blue Origin announced in March 2026 that it is completing one full New Glenn veh
 **Source:** SpaceNews, April 2026 — China satellite production analysis
 
 China's experience provides a second independent validation of the manufacturing-launch decoupling. With 7,360 satellites/year manufacturing capacity built to support 28,000-satellite constellations (Guowang + Qianfan), China explicitly faces launch capacity as 'a significant constraint' per SpaceNews. This confirms the pattern holds across different economic systems—state-directed Chinese manufacturing faces the same launch bottleneck as commercial Western manufacturers.
+
+
+## Supporting Evidence
+
+**Source:** SpaceNews, April 2026 — China manufacturing vs. launch analysis
+
+China's operational satellite manufacturing capacity of 4,050 sats/year (expanding to 7,360/year) explicitly exceeds its launch throughput capacity, with SpaceNews noting 'launch capacity presents a significant constraint' alongside 'uncertain demand.' This is direct empirical confirmation that production capacity ≠ deployment capacity, even with state coordination and megaconstellation commitments totaling 28,000 satellites (Guowang + Qianfan).
