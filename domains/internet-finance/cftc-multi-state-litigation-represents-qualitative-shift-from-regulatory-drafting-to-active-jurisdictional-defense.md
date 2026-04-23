@@ -79,3 +79,10 @@ Tribal gaming opposition creates a second litigation front beyond state AGs. Tri
 **Source:** Ohio Casino Control Commission, April 2026
 
 Ohio's $5M enforcement action against Kalshi represents state-level enforcement escalation beyond litigation. While the Third Circuit ruled for CFTC preemption in New Jersey (April 7, 2026), Ohio (Sixth Circuit jurisdiction) proceeded with the largest financial penalty against a prediction market operator to date. If this reflects a Sixth Circuit vs. Third Circuit split on preemption, it would create the circuit split condition that makes Supreme Court cert nearly certain. The magnitude of the fine ($5M) demonstrates states are willing to impose material financial penalties while preemption questions remain unresolved.
+
+
+## Extending Evidence
+
+**Source:** Ohio Casino Control Commission, April 15, 2026
+
+Ohio's $5M fine against Kalshi represents state-level enforcement escalation beyond litigation. While CFTC pursues preemption through multi-state lawsuits, Ohio demonstrates states can impose substantial financial penalties during jurisdictional disputes. The enforcement action occurred after 'a federal court determination' (specifics unverified), suggesting coordination between federal judicial outcomes and state administrative enforcement.

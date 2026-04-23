@@ -80,3 +80,10 @@ Curtis-Schiff bill scope explicitly targets CFTC-registered DCM platforms but do
 **Source:** Ohio Casino Control Commission via casino.org, 2026-04-15
 
 Ohio Casino Control Commission imposed a $5M fine on Kalshi for operating as an unlicensed sportsbook, despite Kalshi's DCM registration. This is the largest state-imposed financial penalty on a prediction market operator documented. The enforcement action occurred after 'a federal court determination' (exact nature unverified), suggesting that DCM registration may not provide blanket preemption protection even for centralized platforms. The fine amount ($5M) is 10x larger than the largest politician-related prediction market fines tracked, indicating Ohio treats this as a serious commercial offense rather than a technical regulatory infraction.
+
+
+## Challenging Evidence
+
+**Source:** Ohio Casino Control Commission enforcement action, April 2026, reported by casino.org
+
+Ohio Casino Control Commission fined Kalshi $5M for operating as unlicensed sportsbook despite Kalshi's CFTC DCM registration. This is the largest state-imposed financial penalty on a prediction market operator documented. The fine suggests either (1) a federal court in Ohio's jurisdiction ruled CEA does not preempt state gambling law, creating potential Sixth Circuit vs Third Circuit split, or (2) Ohio is enforcing state law pending appeal. The $5M magnitude (10x larger than politician market fines) indicates Ohio treats this as serious commercial violation, not technical infraction.
