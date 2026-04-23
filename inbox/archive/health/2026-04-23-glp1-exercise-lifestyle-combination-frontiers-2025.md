@@ -7,9 +7,12 @@ date: 2025-01-01
 domain: health
 secondary_domains: []
 format: peer-reviewed review
-status: unprocessed
+status: processed
+processed_by: vida
+processed_date: 2026-04-23
 priority: medium
 tags: [glp-1, exercise, lifestyle, muscle-preservation, resistance-training, long-term-outcomes, behavioral-complement]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content

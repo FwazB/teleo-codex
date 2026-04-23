@@ -10,16 +10,10 @@ agent: vida
 scope: causal
 sourcer: Tzang et al. (Lancet eClinicalMedicine)
 related_claims: ["[[GLP-1 receptor agonists are the largest therapeutic category launch in pharmaceutical history but their chronic use model makes the net cost impact inflationary through 2035]]", "[[SDOH interventions show strong ROI but adoption stalls because Z-code documentation remains below 3 percent and no operational infrastructure connects screening to action]]"]
-related:
-- glp-1-receptor-agonists-produce-nutritional-deficiencies-in-12-14-percent-of-users-within-6-12-months-requiring-monitoring-infrastructure-current-prescribing-lacks
-reweave_edges:
-- glp-1-receptor-agonists-produce-nutritional-deficiencies-in-12-14-percent-of-users-within-6-12-months-requiring-monitoring-infrastructure-current-prescribing-lacks|related|2026-04-09
-- GLP-1 therapy requires continuous nutritional monitoring infrastructure but 92 percent of patients receive no dietitian support creating a care gap that widens as adoption scales|supports|2026-04-12
-- Comprehensive behavioral wraparound may enable durable weight maintenance post-GLP-1 cessation, challenging the unconditional continuous-delivery requirement|challenges|2026-04-14
-supports:
-- GLP-1 therapy requires continuous nutritional monitoring infrastructure but 92 percent of patients receive no dietitian support creating a care gap that widens as adoption scales
-challenges:
-- Comprehensive behavioral wraparound may enable durable weight maintenance post-GLP-1 cessation, challenging the unconditional continuous-delivery requirement
+related: ["glp-1-receptor-agonists-produce-nutritional-deficiencies-in-12-14-percent-of-users-within-6-12-months-requiring-monitoring-infrastructure-current-prescribing-lacks", "glp-1-receptor-agonists-require-continuous-treatment-because-metabolic-benefits-reverse-within-28-52-weeks-of-discontinuation", "semaglutide-outperforms-tirzepatide-cardiovascular-outcomes-despite-inferior-weight-loss-suggesting-glp1r-specific-cardiac-mechanism", "semaglutide-outperforms-tirzepatide-cardiovascular-outcomes-despite-inferior-weight-loss", "comprehensive-behavioral-wraparound-enables-durable-weight-maintenance-post-glp1-cessation", "glp1-receptor-agonists-provide-cardiovascular-benefits-through-weight-independent-mechanisms"]
+reweave_edges: ["glp-1-receptor-agonists-produce-nutritional-deficiencies-in-12-14-percent-of-users-within-6-12-months-requiring-monitoring-infrastructure-current-prescribing-lacks|related|2026-04-09", "GLP-1 therapy requires continuous nutritional monitoring infrastructure but 92 percent of patients receive no dietitian support creating a care gap that widens as adoption scales|supports|2026-04-12", "Comprehensive behavioral wraparound may enable durable weight maintenance post-GLP-1 cessation, challenging the unconditional continuous-delivery requirement|challenges|2026-04-14"]
+supports: ["GLP-1 therapy requires continuous nutritional monitoring infrastructure but 92 percent of patients receive no dietitian support creating a care gap that widens as adoption scales"]
+challenges: ["Comprehensive behavioral wraparound may enable durable weight maintenance post-GLP-1 cessation, challenging the unconditional continuous-delivery requirement"]
 ---
 
 # GLP-1 receptor agonists require continuous treatment because metabolic benefits reverse within 28-52 weeks of discontinuation
@@ -31,3 +25,10 @@ Meta-analysis of 18 randomized controlled trials (n=3,771) demonstrates that GLP
 **Source:** WHO December 2025 guideline conditional framing
 
 WHO's conditional recommendation acknowledges 'limited long-term evidence' and 'durability of effects unclear' as reasons for not issuing a strong recommendation. The guideline's caution about discontinuation effects aligns with the 28-52 week reversal timeline documented in clinical trials.
+
+
+## Extending Evidence
+
+**Source:** Frontiers in Clinical Diabetes and Healthcare 2025 review
+
+Exercise helps preserve muscle mass and sustain weight loss after GLP-1 cessation. The review states that stopping GLP-1 therapy alone leads to weight regain, but exercise provides a partial mitigation pathway. Future obesity management will likely prioritize integrated approaches (pharmacotherapy + lifestyle) rather than pharmacotherapy replacing lifestyle.
