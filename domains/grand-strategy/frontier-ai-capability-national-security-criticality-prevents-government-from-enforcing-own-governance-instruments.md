@@ -30,3 +30,10 @@ The Mythos case shows enforcement failure creates a strategic trap: the governme
 **Source:** TechCrunch/Bloomberg/Engadget April 21 2026
 
 Mythos deployment created ironic governance picture: simultaneously (1) too dangerous for public release per Anthropic's ASL framework, (2) accessible to NSA per April 19-21 reporting, (3) inaccessible to CISA per same reporting, and (4) breached by Discord group on day 1 via contractor. This demonstrates that national security criticality creates access asymmetries that undermine even voluntary safety architectures.
+
+
+## Supporting Evidence
+
+**Source:** TechPolicy.Press timeline, April 17-21 2026 agency access patterns
+
+NSA confirmed using Mythos during April 17-19, 2026 despite February 27 federal ban and March 5 supply chain risk designation. CISA confirmed without Mythos access on April 21. This demonstrates selective enforcement where offensive capabilities (NSA) bypass governance instruments that apply to defensive capabilities (CISA).

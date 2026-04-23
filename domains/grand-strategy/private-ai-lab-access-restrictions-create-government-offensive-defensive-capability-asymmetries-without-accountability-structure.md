@@ -24,3 +24,10 @@ Anthropic restricted Mythos access to approximately 40 organizations due to the 
 **Source:** Axios, April 14 2026
 
 Axios reports that the Pentagon's supply chain designation of Anthropic blocks CISA (defensive) access to Mythos while NSA (offensive) apparently retains access, creating precisely the offense-defense asymmetry predicted. The designation functions as an access restriction that affects agencies differently based on their legal authorities and procurement pathways.
+
+
+## Supporting Evidence
+
+**Source:** TechPolicy.Press timeline, April 17-21 2026 access asymmetry and breach
+
+Timeline documents NSA using Mythos April 17-19 while CISA lacks access (confirmed April 21), creating offensive/defensive asymmetry. Additionally, April 21 unauthorized breach via third-party vendor demonstrates accountability gap when access control mechanisms fail.
