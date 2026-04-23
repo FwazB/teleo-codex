@@ -32,3 +32,10 @@ WHO's conditional recommendation acknowledges 'limited long-term evidence' and '
 **Source:** Frontiers in Clinical Diabetes and Healthcare 2025 review
 
 Exercise helps preserve muscle mass and sustain weight loss after GLP-1 cessation. The review states that stopping GLP-1 therapy alone leads to weight regain, but exercise provides a partial mitigation pathway. Future obesity management will likely prioritize integrated approaches (pharmacotherapy + lifestyle) rather than pharmacotherapy replacing lifestyle.
+
+
+## Extending Evidence
+
+**Source:** PubMed 41696398 systematic review, 33 SUD trials
+
+The continuous treatment requirement extends beyond metabolic conditions to substance use disorders. The same mesolimbic dopamine circuits that mediate hedonic eating also underlie addiction, suggesting GLP-1s would require chronic administration for SUD just as they do for obesity. This creates a parallel chronic-use economic model for an entirely new therapeutic category.
