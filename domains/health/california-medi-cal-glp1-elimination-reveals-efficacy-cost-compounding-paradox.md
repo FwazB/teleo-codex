@@ -1,8 +1,9 @@
+```markdown
 ---
 type: claim
 domain: health
 description: The largest state Medicaid program discontinued obesity GLP-1 coverage as projected costs rose from $85M to $680M over three years, demonstrating that clinical benefit and structural access are on diverging trajectories
-confidence: experimental
+confidence: high
 source: KFF Health News, California DHCS budget projections
 created: 2026-04-22
 title: California Medi-Cal GLP-1 elimination reveals efficacy-cost compounding paradox where drug effectiveness creates demand trajectory that becomes fiscally unsustainable
@@ -23,3 +24,4 @@ The mechanism is precise: GLP-1s work well enough that demand compounds (as evid
 The timing is particularly revealing: California eliminated coverage in the same year (2026) that federal Medicare GLP-1 Bridge launches (July 2026) and the BALANCE Medicaid model begins (May 2026). We have simultaneous federal expansion and state contraction, suggesting that federal voluntary programs are insufficient to counteract state-level budget pressure.
 
 This is distinct from generic 'access is hard' claims—it's a specific mechanism where clinical evidence says 'yes' while budget attractor says 'no,' and the drug's own effectiveness accelerates the divergence.
+```
