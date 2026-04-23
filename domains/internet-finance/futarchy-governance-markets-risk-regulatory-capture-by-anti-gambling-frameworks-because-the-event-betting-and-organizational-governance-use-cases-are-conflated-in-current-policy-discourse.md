@@ -112,3 +112,10 @@ Curtis-Schiff bill demonstrates concrete legislative pathway where sports predic
 **Source:** MultiState legislative tracking, March 2026
 
 Curtis-Schiff Prediction Markets Are Gambling Act (March 2026) demonstrates the conflation risk materializing as actual bipartisan federal legislation. The bill explicitly defines sports event contracts as gambling products requiring state gaming licenses rather than derivatives, without carving out governance or decision market use cases. The bipartisan sponsorship (Republican Curtis from Utah, Democrat Schiff from California) shows the anti-gambling framing has cross-partisan appeal, increasing political durability.
+
+
+## Supporting Evidence
+
+**Source:** Fortune April 20, 2026
+
+Fortune explicitly frames the Kalshi SCOTUS case as analogous to post-Dobbs federalism fights, positioning prediction markets as a federalism battleground not just financial regulation. This framing conflates all prediction market use cases (sports betting, election forecasting, governance markets) under a single federal-vs-state jurisdiction question, making it impossible to separate futarchy governance from gambling perception in the legal discourse.

@@ -38,3 +38,10 @@ Ninth Circuit panel composition (Nelson, Bade, Lee - all Trump first-term appoin
 **Source:** casino.org, April 20, 2026
 
 Ninth Circuit ruling (expected imminently as of April 20, 2026) will create formal circuit split with Third Circuit precedent. Nevada's position characterized sports event contracts as functionally identical to sports books, focusing on consumer protection and tax revenue arguments. Panel skepticism across all three judges suggests Ninth Circuit will rule for Nevada, directly contradicting Third Circuit's preemption holding and making SCOTUS cert petition nearly certain.
+
+
+## Extending Evidence
+
+**Source:** Fortune April 20, 2026
+
+The 3rd Circuit precedent is now one side of an emerging circuit split with the 9th Circuit (Nevada case), which heard oral arguments April 16, 2026 with the panel appearing to lean Nevada's way. This transforms the 3rd Circuit ruling from standalone precedent into contested law requiring Supreme Court resolution, with industry expecting SCOTUS cert by early 2027.

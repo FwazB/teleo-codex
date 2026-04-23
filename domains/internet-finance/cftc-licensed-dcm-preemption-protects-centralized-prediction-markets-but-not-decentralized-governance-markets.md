@@ -328,3 +328,10 @@ Coinbase (which operates Coinbase Derivatives, a DCM-adjacent entity) was sued b
 **Source:** Nevada Independent, 9th Circuit preliminary ruling, Feb 17 2026
 
 The 9th Circuit's February 17, 2026 one-page decision upheld Nevada's preliminary injunction against Kalshi despite Kalshi's CFTC DCM registration. Nevada filed a civil enforcement action the same day seeking permanent block. The CFTC simultaneously filed amicus briefs supporting Kalshi, creating a federal agency conflict. This demonstrates that CFTC designation does not automatically preempt state civil enforcement during pending federal proceedings.
+
+
+## Challenging Evidence
+
+**Source:** Fortune April 20, 2026, quoting industry lawyers on 9th Circuit hearing
+
+Industry lawyers characterize the Kalshi SCOTUS path as 'a true jump ball' with genuine uncertainty at each stage, not a case where federal preemption has clear legal advantage. If SCOTUS reverses the 3rd Circuit pro-preemption precedent, this would retroactively harm Kalshi even in states where it currently operates under DCM protection, demonstrating that DCM preemption is not a settled legal shield but an active battleground through 2027.
