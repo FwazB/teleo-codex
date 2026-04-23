@@ -17,3 +17,10 @@ related: ["glp-1-receptor-agonists-require-continuous-treatment-because-metaboli
 # GLP-1 receptor agonists may address multiple substance use disorders through shared mesolimbic dopamine circuit modulation with 33 clinical trials underway across alcohol opioid nicotine and cocaine use
 
 A systematic review of ClinicalTrials.gov identified 33 registered trials examining GLP-1 receptor agonists for substance use disorders: 15 for alcohol use disorder, 9 for nicotine/tobacco, 4 for cocaine, 4 for opioid use disorder, and 1 for methamphetamine. The mechanistic basis is shared with obesity treatment: GLP-1 receptors are expressed in the mesolimbic dopamine system (VTA, nucleus accumbens, amygdala) that underlies both hedonic eating and substance addiction. Early clinical evidence supports this mechanism: an RCT showed low-dose semaglutide reduced laboratory alcohol self-administration, drinks per drinking day, and craving in people with AUD. Real-world analysis by Qeadan et al. found that among people with pre-existing SUD, GLP-1 users showed fewer ER visits, hospitalizations, and deaths related to substance use. Animal studies demonstrate GLP-1s lower self-administration of opioids (heroin, fentanyl, oxycodone) and reduce relapse-like behavior. The breadth of the trial pipeline—with semaglutide as the most studied agent (n=15 trials)—indicates this is being taken seriously as a paradigm shift for addiction medicine. However, most OUD data remains in animal models, and human trial results are not yet published. The field is 2-3 years from definitive clinical evidence, making this experimental rather than proven.
+
+
+## Extending Evidence
+
+**Source:** Zhu et al., Science 2025, Vol. 387, eadt0773
+
+The same VTA dopamine circuit identified for hedonic eating (periLC → VTA_DA → NAc) is the mesolimbic dopamine pathway implicated in addiction. The study shows GLP-1Rs suppress VTADA neuron responsiveness during consumption, providing the specific circuit mechanism for GLP-1's effects on substance use disorders. The tolerance finding (circuit adaptation during repeated treatment) may also explain variable efficacy in addiction trials.
