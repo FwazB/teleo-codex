@@ -7,9 +7,12 @@ date: 2025-04-09
 domain: health
 secondary_domains: []
 format: white paper
-status: unprocessed
+status: processed
+processed_by: vida
+processed_date: 2026-04-23
 priority: high
 tags: [glp-1, affordability, access, payer, employer, Medicaid, coverage, cost, ICER, blue-cross]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
