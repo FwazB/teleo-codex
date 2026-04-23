@@ -7,9 +7,12 @@ date: 2025-05-05
 domain: grand-strategy
 secondary_domains: [ai-alignment]
 format: article
-status: unprocessed
+status: processed
+processed_by: leo
+processed_date: 2026-04-23
 priority: high
 tags: [durc, pepp, biosecurity, ostp, nih, eo-14292, governance-vacuum, replacement-policy, deadline-miss]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
