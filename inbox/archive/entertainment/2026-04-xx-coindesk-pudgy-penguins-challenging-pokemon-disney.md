@@ -7,10 +7,13 @@ date: 2026-04-01
 domain: entertainment
 secondary_domains: [internet-finance]
 format: article
-status: unprocessed
+status: processed
+processed_by: clay
+processed_date: 2026-04-23
 priority: high
 tags: [pudgy-penguins, pokemon, disney, ip-franchise, giphy, merchandise, negative-cac, pengu]
 flagged_for_rio: ["PENGU token economics, Negative CAC model as web3 IP distribution mechanism"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
