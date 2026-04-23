@@ -1,16 +1,14 @@
 ---
 type: claim
 domain: health
-description: "Commonwealth Fund's 2024 international comparison shows US last overall among 10 peer nations despite ranking second in care process quality, proving structural failures override clinical excellence"
+description: Commonwealth Fund's 2024 international comparison shows US last overall among 10 peer nations despite ranking second in care process quality, proving structural failures override clinical excellence
 confidence: proven
-source: "Commonwealth Fund Mirror Mirror 2024 report (Blumenthal et al, 2024-09-19)"
+source: Commonwealth Fund Mirror Mirror 2024 report (Blumenthal et al, 2024-09-19)
 created: 2026-03-11
-supports:
-- The US has the world's largest healthspan-lifespan gap (12.4 years) despite highest per-capita healthcare spending, indicating structural system failure rather than resource scarcity
-reweave_edges:
-- The US has the world's largest healthspan-lifespan gap (12.4 years) despite highest per-capita healthcare spending, indicating structural system failure rather than resource scarcity|supports|2026-04-07
-sourced_from:
-- inbox/archive/health/2024-09-19-commonwealth-fund-mirror-mirror-2024.md
+supports: ["The US has the world's largest healthspan-lifespan gap (12.4 years) despite highest per-capita healthcare spending, indicating structural system failure rather than resource scarcity"]
+reweave_edges: ["The US has the world's largest healthspan-lifespan gap (12.4 years) despite highest per-capita healthcare spending, indicating structural system failure rather than resource scarcity|supports|2026-04-07"]
+sourced_from: ["inbox/archive/health/2024-09-19-commonwealth-fund-mirror-mirror-2024.md"]
+related: ["us-healthcare-ranks-last-among-peer-nations-despite-highest-spending-because-access-and-equity-failures-override-clinical-quality", "nhs-demonstrates-universal-coverage-without-adequate-funding-produces-excellent-primary-care-but-catastrophic-specialty-access", "us-healthspan-lifespan-gap-largest-globally-despite-highest-spending"]
 ---
 
 # US healthcare ranks last among peer nations despite highest spending because access and equity failures override clinical quality
@@ -57,3 +55,9 @@ Relevant Notes:
 
 Topics:
 - domains/health/_map
+
+## Extending Evidence
+
+**Source:** OECD Health at a Glance 2025, US country profile
+
+OECD 2025 shows US clinical quality is not just adequate but world-leading for acute care (30-day AMI mortality 5.2% vs. OECD 6.5%, stroke 4.5% vs. 7.7%). The ranking failure is driven by preventable mortality (50% worse than OECD) and treatable mortality (23% worse despite highest spending), indicating the problem is prevention infrastructure and access to existing excellent care, not clinical capability.
