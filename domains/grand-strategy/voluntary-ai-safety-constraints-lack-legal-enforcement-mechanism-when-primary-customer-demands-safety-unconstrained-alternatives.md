@@ -108,3 +108,10 @@ Mythos case demonstrates voluntary constraints fail at operational level, not ju
 **Source:** TechPolicy.Press timeline, February 2026 renegotiation breakdown
 
 The Anthropic-Pentagon timeline provides precise dating: July 2025 contract signed, February 2026 renegotiations break down over 'any lawful use' clause (Anthropic refuses over autonomous weapons + surveillance), February 27 Trump orders federal agencies to cease using Anthropic. The 7-month timeline from contract signing to federal ban demonstrates the enforcement mechanism gap when voluntary constraints conflict with customer demands.
+
+
+## Extending Evidence
+
+**Source:** Axios April 19, 2026
+
+The NSA/CISA access asymmetry reveals that even mandatory governance instruments (DOD supply chain designations) lack enforcement when the enforcing agency itself demands capability access. If coercive tools cannot be enforced within the deploying organization, voluntary constraints face even steeper enforcement barriers.

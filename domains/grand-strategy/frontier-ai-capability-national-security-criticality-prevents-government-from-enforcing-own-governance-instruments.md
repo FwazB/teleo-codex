@@ -37,3 +37,10 @@ Mythos deployment created ironic governance picture: simultaneously (1) too dang
 **Source:** TechPolicy.Press timeline, April 17-21 2026 agency access patterns
 
 NSA confirmed using Mythos during April 17-19, 2026 despite February 27 federal ban and March 5 supply chain risk designation. CISA confirmed without Mythos access on April 21. This demonstrates selective enforcement where offensive capabilities (NSA) bypass governance instruments that apply to defensive capabilities (CISA).
+
+
+## Supporting Evidence
+
+**Source:** Axios April 19, 2026; TechCrunch April 20, 2026
+
+The NSA is using Anthropic's Mythos despite the DOD supply chain blacklist against Anthropic. The NSA is a component of DOD, meaning the department that issued the designation cannot enforce it against its own intelligence apparatus. This confirms that perceived capability criticality overrides formal governance instruments even within the same organizational hierarchy.
