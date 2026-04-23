@@ -7,9 +7,12 @@ date: 2026-03-01
 domain: grand-strategy
 secondary_domains: [ai-alignment]
 format: article
-status: unprocessed
+status: processed
+processed_by: leo
+processed_date: 2026-04-23
 priority: medium
 tags: [openai, pentagon, surveillance, voluntary-constraints, governance-laundering, eff, legal-loopholes, military-ai]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
