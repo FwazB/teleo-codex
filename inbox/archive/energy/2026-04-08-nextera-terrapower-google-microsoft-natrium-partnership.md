@@ -7,9 +7,12 @@ date: 2026-04-08
 domain: energy
 secondary_domains: [space-development]
 format: article
-status: unprocessed
+status: processed
+processed_by: leo
+processed_date: 2026-04-23
 priority: high
 tags: [nuclear, TerraPower, Natrium, NextEra, Google, Microsoft, AI-demand, nuclear-renaissance, sodium-cooled]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
