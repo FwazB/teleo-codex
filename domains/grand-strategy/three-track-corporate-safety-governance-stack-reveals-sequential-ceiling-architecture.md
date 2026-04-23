@@ -59,3 +59,10 @@ Mythos access restrictions reveal a fourth governance layer beyond voluntary com
 **Source:** UK AISI Mythos evaluation, April 2026
 
 UK AISI's publication of adverse evaluation findings for Claude Mythos Preview during Anthropic's active Pentagon contract negotiations demonstrates the third-track (independent government evaluation) functioning as an information asymmetry reduction mechanism that private negotiations cannot replicate. AISI's role as an independent evaluator publishing capability assessments that may complicate commercial deals represents the governance instrument operating at the boundary between voluntary commitments and state oversight.
+
+
+## Supporting Evidence
+
+**Source:** The Intercept, March 8, 2026
+
+OpenAI's voluntary red lines (Track 1: corporate policy) were amended within 3 days under commercial pressure, with no judicial or legislative enforcement mechanism available. The Intercept characterized this as 'You're Going to Have to Trust Us' — confirming that Track 1 alone provides no structural constraint.

@@ -7,9 +7,12 @@ date: 2026-02-27
 domain: grand-strategy
 secondary_domains: [ai-alignment]
 format: article
-status: unprocessed
+status: processed
+processed_by: leo
+processed_date: 2026-04-23
 priority: high
 tags: [openai, pentagon, anthropic, autonomous-weapons, surveillance, voluntary-constraints, governance, military-ai]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
