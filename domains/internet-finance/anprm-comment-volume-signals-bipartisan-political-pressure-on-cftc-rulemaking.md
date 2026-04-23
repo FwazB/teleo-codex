@@ -11,6 +11,86 @@ scope: causal
 sourcer: BettorsInsider
 supports: ["cftc-anprm-comment-record-lacks-futarchy-governance-market-distinction-creating-default-gambling-framework", "prediction-markets-face-political-sustainability-risk-from-gambling-perception-despite-legal-defensibility"]
 related: ["prediction-markets-face-political-sustainability-risk-from-gambling-perception-despite-legal-defensibility", "retail-mobilization-against-prediction-markets-creates-asymmetric-regulatory-input-because-anti-gambling-advocates-dominate-comment-periods-while-governance-market-proponents-remain-silent", "cftc-anprm-comment-record-lacks-futarchy-governance-market-distinction-creating-default-gambling-framework", "futarchy-governance-markets-risk-regulatory-capture-by-anti-gambling-frameworks-because-the-event-betting-and-organizational-governance-use-cases-are-conflated-in-current-policy-discourse", "cftc-multi-state-litigation-represents-qualitative-shift-from-regulatory-drafting-to-active-jurisdictional-defense", "anprm-comment-volume-signals-bipartisan-political-pressure-on-cftc-rulemaking", "cftc-prediction-market-preemption-eliminates-tribal-gaming-exclusivity-by-removing-state-compact-authority"]
+
+### Auto-enrichment (near-duplicate conversion, similarity=1.00)
+*Source: PR #3549 — "anprm comment volume signals bipartisan political pressure on cftc rulemaking"*
+*Auto-converted by substantive fixer. Review: revert if this evidence doesn't belong here.*
+
+## Extending Evidence
+
+**Source:** Yogonet International, 2026-04-20
+
+Tribal gaming operators filed ANPRM comments warning that CFTC preemption threatens $40B+ annual tribal gaming revenues. IGA Chairman David Bean stated the CFTC classification 'wipes out the foundation of tribal exclusivity' under IGRA. California Nations IGA Chairman James Siva called this 'the largest and fastest-moving threat our industry has ever seen in its 30 plus year existence.' Tribal gaming opposition creates congressional pressure independent of state AG opposition because IGRA is federal law with strong bipartisan support.
+
+
+### Auto-enrichment (near-duplicate conversion, similarity=1.00)
+*Source: PR #3558 — "anprm comment volume signals bipartisan political pressure on cftc rulemaking"*
+*Auto-converted by substantive fixer. Review: revert if this evidence doesn't belong here.*
+
+## Extending Evidence
+
+**Source:** Yogonet International, April 20 2026, tribal gaming ANPRM comments
+
+Tribal gaming operators filed ANPRM comments representing a $40B+ annual industry with federal treaty protections under IGRA. IGA Chairman David Bean and California Nations IGA Chairman James Siva characterized CFTC preemption as existential threat to tribal gaming exclusivity, adding a politically powerful coalition with direct congressional access independent of state AG opposition.
+
+
+### Auto-enrichment (near-duplicate conversion, similarity=1.00)
+*Source: PR #3585 — "anprm comment volume signals bipartisan political pressure on cftc rulemaking"*
+*Auto-converted by substantive fixer. Review: revert if this evidence doesn't belong here.*
+
+## Extending Evidence
+
+**Source:** Yogonet 2026-04-20, IGA Chairman David Bean, CNIGA Chairman James Siva
+
+Tribal gaming operators filed ANPRM comments representing $40B+ annual revenue industry. Indian Gaming Association and California Nations Indian Gaming Association characterized CFTC preemption as existential threat to IGRA framework. Tribal gaming coalition has federal treaty protections and congressional access independent of state AG opposition, creating a second front of political pressure beyond state-level resistance.
+
+
+### Auto-enrichment (near-duplicate conversion, similarity=1.00)
+*Source: PR #3591 — "anprm comment volume signals bipartisan political pressure on cftc rulemaking"*
+*Auto-converted by substantive fixer. Review: revert if this evidence doesn't belong here.*
+
+related: ["prediction-markets-face-political-sustainability-risk-from-gambling-perception-despite-legal-defensibility", "retail-mobilization-against-prediction-markets-creates-asymmetric-regulatory-input-because-anti-gambling-advocates-dominate-comment-periods-while-governance-market-proponents-remain-silent", "cftc-anprm-comment-record-lacks-futarchy-governance-market-distinction-creating-default-gambling-framework", "futarchy-governance-markets-risk-regulatory-capture-by-anti-gambling-frameworks-because-the-event-betting-and-organizational-governance-use-cases-are-conflated-in-current-policy-discourse", "cftc-multi-state-litigation-represents-qualitative-shift-from-regulatory-drafting-to-active-jurisdictional-defense", "anprm-comment-volume-signals-bipartisan-political-pressure-on-cftc-rulemaking", "cftc-prediction-market-preemption-eliminates-tribal-gaming-exclusivity-by-removing-state-compact-authority"]
+
+
+## Extending Evidence
+
+**Source:** Norton Rose Fulbright ANPRM analysis, April 2026
+
+Norton Rose provides detailed comment composition breakdown: 800+ total submissions as of April 19, 2026, with only 19 filed before April 2. Sharp surge after April 2 coincides with CFTC suing three states, raising public visibility. Submitters include state gaming commissions, tribal gaming operators, prediction market operators (Kalshi, Polymarket, ProphetX), law firms, academics (Seton Hall), and private retail citizens. Dominant tonal split: institutional skews negative, industry skews self-regulatory positive, retail skews skeptical. This retail citizen engagement (predominantly skeptical) represents a new dynamic where the ANPRM comment record isn't just a battle between states and industry but is generating genuine public engagement from people who see prediction markets as gambling.
+
+
+### Auto-enrichment (near-duplicate conversion, similarity=1.00)
+*Source: PR #3596 — "anprm comment volume signals bipartisan political pressure on cftc rulemaking"*
+*Auto-converted by substantive fixer. Review: revert if this evidence doesn't belong here.*
+
+## Extending Evidence
+
+**Source:** IGA Chairman David Bean, CNIGA Chairman James Siva, Yogonet April 2026
+
+Tribal gaming operators filed ANPRM comments representing a $40B+ annual industry with distinct federal law protections under IGRA. Indian Gaming Association and California Nations Indian Gaming Association characterized CFTC preemption as existential threat to tribal gaming exclusivity. This adds a politically powerful stakeholder coalition with congressional access independent of state AG opposition.
+
+
+### Auto-enrichment (near-duplicate conversion, similarity=1.00)
+*Source: PR #3611 — "anprm comment volume signals bipartisan political pressure on cftc rulemaking"*
+*Auto-converted by substantive fixer. Review: revert if this evidence doesn't belong here.*
+
+## Extending Evidence
+
+**Source:** Norton Rose Fulbright ANPRM analysis, April 19 2026 comment count
+
+800+ total ANPRM submissions as of April 19, with only 19 filed before April 2. Sharp surge after April 2 coincides with CFTC suing three states, raising public visibility. Submitters include state gaming commissions, tribal gaming operators, prediction market operators (Kalshi, Polymarket, ProphetX), law firms, academics (Seton Hall), and private retail citizens. Dominant tonal split: institutional skews negative, industry skews self-regulatory positive, retail skews skeptical. The retail citizen comments (predominantly skeptical) represent a new dynamic - genuine public engagement from people who see prediction markets as gambling, not just a battle between states and industry.
+
+
+### Auto-enrichment (near-duplicate conversion, similarity=1.00)
+*Source: PR #3619 — "anprm comment volume signals bipartisan political pressure on cftc rulemaking"*
+*Auto-converted by substantive fixer. Review: revert if this evidence doesn't belong here.*
+
+## Extending Evidence
+
+**Source:** Indian Gaming Association and California Nations Indian Gaming Association ANPRM comments, April 2026
+
+Tribal gaming operators filed ANPRM comments representing a $40B+ annual industry with distinct federal law standing under IGRA. IGA Chairman David Bean and California Nations Indian Gaming Association Chairman James Siva both characterized CFTC preemption as an existential threat to tribal gaming exclusivity. This adds a politically powerful stakeholder coalition with congressional access independent of state AG opposition.
+
 ---
 
 # 800+ ANPRM comment submissions from both industry and state gaming opponents signal that the CFTC's post-April 30 rulemaking process will face intense political pressure from both sides

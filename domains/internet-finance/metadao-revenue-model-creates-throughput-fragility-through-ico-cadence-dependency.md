@@ -12,6 +12,20 @@ scope: structural
 sourcer: Blockworks
 challenges: ["futarchy-protocols-capture-market-share-during-downturns-because-governance-aligned-capital-formation-attracts-serious-builders-while-speculative-platforms-lose-volume-proportionally-to-market-sentiment"]
 related: ["metadao-is-the-futarchy-launchpad-on-solana", "futarchy-adoption-faces-friction-from-token-price-psychology-proposal-complexity-and-liquidity-requirements", "MetaDAO is the futarchy launchpad on Solana where projects raise capital through unruggable ICOs governed by conditional markets creating the first platform for ownership coins at scale", "futarchy protocols capture market share during downturns because governance-aligned capital formation attracts serious builders while speculative platforms lose volume proportionally to market sentiment", "futarchy-governance-scaling-constraint-is-trader-sophistication-not-launch-volume"]
+
+### Auto-enrichment (near-duplicate conversion, similarity=1.00)
+*Source: PR #3560 — "metadao revenue model creates throughput fragility through ico cadence dependency"*
+*Auto-converted by substantive fixer. Review: revert if this evidence doesn't belong here.*
+
+related: ["metadao-is-the-futarchy-launchpad-on-solana", "futarchy-adoption-faces-friction-from-token-price-psychology-proposal-complexity-and-liquidity-requirements", "MetaDAO is the futarchy launchpad on Solana where projects raise capital through unruggable ICOs governed by conditional markets creating the first platform for ownership coins at scale", "futarchy protocols capture market share during downturns because governance-aligned capital formation attracts serious builders while speculative platforms lose volume proportionally to market sentiment", "futarchy-governance-scaling-constraint-is-trader-sophistication-not-launch-volume", "metadao-revenue-model-creates-throughput-fragility-through-ico-cadence-dependency"]
+
+
+## Supporting Evidence
+
+**Source:** Blockworks, January 6, 2026
+
+Blockworks explicitly states revenues 'declined sharply since mid-December [2025] as ICO activity slowed,' triggering the strategic reset. The omnibus proposal (migrating 90% of META liquidity to Futarchy AMM, burning ~60,000 META tokens worth ~$550K) was a direct response to cadence decline, not mechanism failure.
+
 ---
 
 # MetaDAO revenue model creates throughput fragility because fee income is directly proportional to ICO cadence making cadence maintenance the primary operational risk

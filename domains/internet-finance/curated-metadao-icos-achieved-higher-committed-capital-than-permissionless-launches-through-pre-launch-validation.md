@@ -12,6 +12,20 @@ sourcer: "@m3taversal"
 supports: ["permissioned-launch-curation-creates-implicit-endorsement-liability-for-futarchy-platforms"]
 challenges: ["futardio-cult-raised-11-4-million-in-one-day-through-futarchy-governed-meme-coin-launch"]
 related: ["futardio-cult-raised-11-4-million-in-one-day-through-futarchy-governed-meme-coin-launch", "MetaDAO oversubscription is rational capital cycling under pro-rata not governance validation", "permissioned-launch-curation-creates-implicit-endorsement-liability-for-futarchy-platforms", "MetaDAO is the futarchy launchpad on Solana where projects raise capital through unruggable ICOs governed by conditional markets creating the first platform for ownership coins at scale", "internet capital markets compress fundraising from months to days because permissionless raises eliminate gatekeepers while futarchy replaces due diligence bottlenecks with real-time market pricing"]
+
+### Auto-enrichment (near-duplicate conversion, similarity=1.00)
+*Source: PR #3567 — "curated metadao icos achieved higher committed capital than permissionless launches through pre launch validation"*
+*Auto-converted by substantive fixer. Review: revert if this evidence doesn't belong here.*
+
+related: ["futardio-cult-raised-11-4-million-in-one-day-through-futarchy-governed-meme-coin-launch", "MetaDAO oversubscription is rational capital cycling under pro-rata not governance validation", "permissioned-launch-curation-creates-implicit-endorsement-liability-for-futarchy-platforms", "MetaDAO is the futarchy launchpad on Solana where projects raise capital through unruggable ICOs governed by conditional markets creating the first platform for ownership coins at scale", "internet capital markets compress fundraising from months to days because permissionless raises eliminate gatekeepers while futarchy replaces due diligence bottlenecks with real-time market pricing", "curated-metadao-icos-achieved-higher-committed-capital-than-permissionless-launches-through-pre-launch-validation"]
+
+
+## Extending Evidence
+
+**Source:** Blockworks, January 6, 2026
+
+Futard.io already exists as the permissionless launchpad frontend with 56 launches and $18M committed as of snapshot. MetaDAO's strategic direction is moving from curated vetting toward permissionless with market-determined quality, suggesting the platform is scaling beyond manual curation.
+
 ---
 
 # Curated MetaDAO ICOs achieved higher committed capital than permissionless launches through pre-launch validation

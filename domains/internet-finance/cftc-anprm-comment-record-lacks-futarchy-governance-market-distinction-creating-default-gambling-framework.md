@@ -13,6 +13,64 @@ related_claims: ["[[futarchy-governed entities are structurally not securities b
 supports: ["Futarchy governance markets risk regulatory capture by anti-gambling frameworks because event betting and organizational governance use cases are conflated in current policy discourse", "retail-mobilization-against-prediction-markets-creates-asymmetric-regulatory-input-because-anti-gambling-advocates-dominate-comment-periods-while-governance-market-proponents-remain-silent"]
 reweave_edges: ["Futarchy governance markets risk regulatory capture by anti-gambling frameworks because event betting and organizational governance use cases are conflated in current policy discourse|supports|2026-04-18", "Retail mobilization against prediction markets creates asymmetric regulatory input because anti-gambling advocates dominate comment periods while governance market proponents remain silent|supports|2026-04-19"]
 related: ["cftc-anprm-comment-record-lacks-futarchy-governance-market-distinction-creating-default-gambling-framework", "retail-mobilization-against-prediction-markets-creates-asymmetric-regulatory-input-because-anti-gambling-advocates-dominate-comment-periods-while-governance-market-proponents-remain-silent", "futarchy-governance-markets-risk-regulatory-capture-by-anti-gambling-frameworks-because-the-event-betting-and-organizational-governance-use-cases-are-conflated-in-current-policy-discourse", "anprm-comment-volume-signals-bipartisan-political-pressure-on-cftc-rulemaking", "cftc-gaming-classification-silence-signals-rule-40-11-structural-contradiction", "prediction-market-regulatory-legitimacy-creates-both-opportunity-and-existential-risk-for-decision-markets", "cftc-anprm-economic-purpose-test-revival-creates-gatekeeping-mechanism-for-event-contracts", "cftc-anprm-insider-trading-framework-gap-creates-futarchy-governance-paradox"]
+
+### Auto-enrichment (near-duplicate conversion, similarity=1.00)
+*Source: PR #3536 — "cftc anprm comment record lacks futarchy governance market distinction creating default gambling framework"*
+*Auto-converted by substantive fixer. Review: revert if this evidence doesn't belong here.*
+
+## Extending Evidence
+
+**Source:** Curtis-Schiff bill scope analysis, MultiState March 2026
+
+The legislative pathway through Curtis-Schiff demonstrates that the absence of governance market distinction in regulatory discourse has progressed from comment period silence to actual proposed legislation that would prohibit entire contract categories without mechanism differentiation.
+
+
+### Auto-enrichment (near-duplicate conversion, similarity=1.00)
+*Source: PR #3540 — "cftc anprm comment record lacks futarchy governance market distinction creating default gambling framework"*
+*Auto-converted by substantive fixer. Review: revert if this evidence doesn't belong here.*
+
+## Extending Evidence
+
+**Source:** ProphetX CFTC ANPRM comments, April 2026
+
+ProphetX's Section 4(c) proposal demonstrates that sophisticated operators are proposing sports-specific frameworks rather than governance market frameworks, further reinforcing the separation between event betting and organizational governance use cases in regulatory discourse
+
+
+### Auto-enrichment (near-duplicate conversion, similarity=1.00)
+*Source: PR #3548 — "cftc anprm comment record lacks futarchy governance market distinction creating default gambling framework"*
+*Auto-converted by substantive fixer. Review: revert if this evidence doesn't belong here.*
+
+## Supporting Evidence
+
+**Source:** ProphetX CFTC ANPRM comments, April 2026
+
+ProphetX's comments focus exclusively on sports event contracts and consumer protection standards, with no mention of governance markets or futarchy. This confirms the pattern that ANPRM comments treat prediction markets as a monolithic category dominated by event betting use cases.
+
+
+### Auto-enrichment (near-duplicate conversion, similarity=1.00)
+*Source: PR #3554 — "cftc anprm comment record lacks futarchy governance market distinction creating default gambling framework"*
+*Auto-converted by substantive fixer. Review: revert if this evidence doesn't belong here.*
+
+related: ["cftc-anprm-comment-record-lacks-futarchy-governance-market-distinction-creating-default-gambling-framework", "retail-mobilization-against-prediction-markets-creates-asymmetric-regulatory-input-because-anti-gambling-advocates-dominate-comment-periods-while-governance-market-proponents-remain-silent", "futarchy-governance-markets-risk-regulatory-capture-by-anti-gambling-frameworks-because-the-event-betting-and-organizational-governance-use-cases-are-conflated-in-current-policy-discourse", "anprm-comment-volume-signals-bipartisan-political-pressure-on-cftc-rulemaking", "cftc-gaming-classification-silence-signals-rule-40-11-structural-contradiction", "prediction-market-regulatory-legitimacy-creates-both-opportunity-and-existential-risk-for-decision-markets"]
+
+
+## Supporting Evidence
+
+**Source:** ProphetX CFTC ANPRM comments, April 2026
+
+ProphetX's comments focus exclusively on sports event contracts and consumer protection standards, with no mention of governance markets or futarchy. This confirms the pattern that ANPRM comments are dominated by prediction market/gambling discourse rather than decision market frameworks.
+
+
+### Auto-enrichment (near-duplicate conversion, similarity=1.00)
+*Source: PR #3578 — "cftc anprm comment record lacks futarchy governance market distinction creating default gambling framework"*
+*Auto-converted by substantive fixer. Review: revert if this evidence doesn't belong here.*
+
+## Extending Evidence
+
+**Source:** ProphetX CFTC ANPRM comments, April 2026
+
+ProphetX's Section 4(c) proposal demonstrates sophisticated regulatory engagement from a new market entrant, but focuses exclusively on sports event contracts with no mention of governance markets or futarchy applications. This reinforces the KB's observation that the ANPRM comment record lacks futarchy-specific input—even operators proposing novel regulatory frameworks are not making the governance market distinction.
+
 ---
 
 # The CFTC ANPRM comment record as of April 2026 contains zero filings distinguishing futarchy governance markets from event betting markets, creating a default regulatory framework that will apply gambling-use-case restrictions to governance-use-case mechanisms

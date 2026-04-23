@@ -12,6 +12,130 @@ sourcer: BettorsInsider
 supports: ["prediction-market-scotus-cert-likely-by-early-2027-because-three-circuit-litigation-pattern-creates-formal-split-by-summer-2026-and-34-state-amicus-participation-signals-federalism-stakes-justify-review"]
 related: ["cftc-licensed-dcm-preemption-protects-centralized-prediction-markets-but-not-decentralized-governance-markets", "futarchy-governance-markets-risk-regulatory-capture-by-anti-gambling-frameworks-because-the-event-betting-and-organizational-governance-use-cases-are-conflated-in-current-policy-discourse", "cftc-gaming-classification-silence-signals-rule-40-11-structural-contradiction", "dcm-field-preemption-protects-all-contracts-on-registered-platforms-regardless-of-type", "bipartisan-prediction-market-legislation-threatens-cftc-preemption-through-congressional-redefinition"]
 sourced_from: ["inbox/archive/internet-finance/2026-04-17-bettorsinsider-cftc-selig-testimony.md"]
+
+### Auto-enrichment (near-duplicate conversion, similarity=1.00)
+*Source: PR #3529 — "cftc gaming classification silence signals rule 40 11 structural contradiction"*
+*Auto-converted by substantive fixer. Review: revert if this evidence doesn't belong here.*
+
+## Supporting Evidence
+
+**Source:** Bloomberg Law, April 17, 2026
+
+Judge Nelson focused extensively on Rule 40.11 during oral arguments, noting that CFTC's own regulations prohibit DCMs from listing gaming contracts unless CFTC grants an exception. Nelson framed the issue as: prediction markets either can't do the activity at all (gaming is prohibited on DCMs), or they're regulated by the state. The federal authorization they claim either doesn't exist or requires explicit CFTC permission which hasn't been granted specifically for sports event contracts. CFTC attorney Minot's response (arguing the CFTC doesn't define sports contracts as 'gaming') was apparently unpersuasive to the panel.
+
+
+### Auto-enrichment (near-duplicate conversion, similarity=1.00)
+*Source: PR #3533 — "cftc gaming classification silence signals rule 40 11 structural contradiction"*
+*Auto-converted by substantive fixer. Review: revert if this evidence doesn't belong here.*
+
+## Supporting Evidence
+
+**Source:** casino.org, April 20, 2026; Judge Nelson oral argument transcript
+
+Judge Nelson's questioning at oral argument explicitly identified the Rule 40.11 paradox: DCMs claim CFTC registration as the basis for federal preemption over state gaming laws, but CFR Rule 40.11 prohibits DCMs from listing gaming contracts unless the CFTC grants an exception. Nelson's statement 'You go to a casino to make sports bets' directly challenged the CFTC's attempt to distinguish sports event contracts from gaming, suggesting the court views the preemption shield and the prohibition as mutually exclusive. Panel composition (Nelson, Bade, Lee - all Trump first-term appointees) showed marked skepticism despite being the 'friendly' circuit for prediction markets.
+
+
+### Auto-enrichment (near-duplicate conversion, similarity=1.00)
+*Source: PR #3537 — "cftc gaming classification silence signals rule 40 11 structural contradiction"*
+*Auto-converted by substantive fixer. Review: revert if this evidence doesn't belong here.*
+
+## Supporting Evidence
+
+**Source:** Bloomberg Law, April 17, 2026
+
+Judge Nelson's questioning at Ninth Circuit oral arguments directly addressed Rule 40.11 structural problem: CFTC regulations prohibit DCMs from listing gaming contracts unless CFTC grants exception. Nelson framed prediction markets as having two options: either they can't do the activity at all, or they're regulated by the state. The federal authorization they claim either doesn't exist (gaming is prohibited on DCMs) or requires explicit CFTC permission (which hasn't been granted specifically for sports event contracts). CFTC attorney Minot's response (arguing CFTC doesn't define sports contracts as 'gaming') was apparently unpersuasive to panel.
+
+
+### Auto-enrichment (near-duplicate conversion, similarity=1.00)
+*Source: PR #3546 — "cftc gaming classification silence signals rule 40 11 structural contradiction"*
+*Auto-converted by substantive fixer. Review: revert if this evidence doesn't belong here.*
+
+## Supporting Evidence
+
+**Source:** Bloomberg Law, April 17, 2026
+
+Judge Nelson's questioning at April 16 Ninth Circuit oral arguments directly addressed Rule 40.11: CFTC's own regulations prohibit DCMs from listing gaming contracts unless CFTC grants an exception. Nelson framed the contradiction: prediction markets either can't do the activity at all (gaming is prohibited on DCMs), or they're regulated by the state. The federal authorization they claim either doesn't exist or requires explicit CFTC permission not yet granted for sports event contracts. CFTC attorney Minot's response (arguing CFTC doesn't define sports contracts as 'gaming') was apparently unpersuasive to the panel.
+
+
+### Auto-enrichment (near-duplicate conversion, similarity=1.00)
+*Source: PR #3553 — "cftc gaming classification silence signals rule 40 11 structural contradiction"*
+*Auto-converted by substantive fixer. Review: revert if this evidence doesn't belong here.*
+
+## Supporting Evidence
+
+**Source:** Bloomberg Law, April 17, 2026
+
+At April 16, 2026 Ninth Circuit oral arguments, Judge Nelson directly challenged CFTC attorney Minot on Rule 40.11: CFTC's own regulations prohibit DCMs from listing gaming contracts unless CFTC grants an exception. Nelson's framing: prediction markets either can't do the activity at all (gaming is prohibited on DCMs), or they're regulated by the state. The federal authorization they claim either doesn't exist or requires explicit CFTC permission which hasn't been granted specifically for sports event contracts. Minot's response (arguing CFTC doesn't define sports contracts as 'gaming') was apparently unpersuasive to the panel.
+
+
+### Auto-enrichment (near-duplicate conversion, similarity=1.00)
+*Source: PR #3557 — "cftc gaming classification silence signals rule 40 11 structural contradiction"*
+*Auto-converted by substantive fixer. Review: revert if this evidence doesn't belong here.*
+
+## Supporting Evidence
+
+**Source:** casino.org, April 20, 2026; Judge Nelson oral argument transcript
+
+Judge Nelson directly confronted the Rule 40.11 paradox in oral arguments: '40.11 says any regulated entity shall not list for trading gaming contracts. It prohibits it from going on.' When CFTC attorney Jordan Minot argued the agency doesn't define sports contracts as 'involving gaming,' Nelson replied: 'You go to a casino to make sports bets.' This exchange confirms the structural contradiction: if prediction markets claim DCM registration as basis for federal preemption, but CFTC Rule 40.11 prohibits DCMs from listing gaming contracts, the authorization they rely on simultaneously forbids their core product.
+
+
+### Auto-enrichment (near-duplicate conversion, similarity=1.00)
+*Source: PR #3562 — "cftc gaming classification silence signals rule 40 11 structural contradiction"*
+*Auto-converted by substantive fixer. Review: revert if this evidence doesn't belong here.*
+
+## Extending Evidence
+
+**Source:** Bloomberg Law, April 17, 2026
+
+Judge Nelson's questioning at Ninth Circuit oral arguments explicitly framed Rule 40.11 as the core legal problem: CFTC regulations prohibit DCMs from listing gaming contracts unless CFTC grants exception. Nelson's framing: prediction markets either can't do the activity at all, or they're regulated by the state. The federal authorization they claim either doesn't exist (gaming is prohibited on DCMs) or requires explicit CFTC permission (which hasn't been granted specifically for sports event contracts). CFTC attorney Minot's response (arguing CFTC doesn't define sports contracts as 'gaming') was apparently unpersuasive to the panel.
+
+
+### Auto-enrichment (near-duplicate conversion, similarity=1.00)
+*Source: PR #3569 — "cftc gaming classification silence signals rule 40 11 structural contradiction"*
+*Auto-converted by substantive fixer. Review: revert if this evidence doesn't belong here.*
+
+## Supporting Evidence
+
+**Source:** Bloomberg Law, April 17, 2026
+
+Judge Nelson's questioning at Ninth Circuit oral arguments directly targeted Rule 40.11: CFTC's own regulations prohibit DCMs from listing gaming contracts unless CFTC grants an exception. Nelson framed the issue as binary: prediction markets either can't do the activity at all, or they're regulated by the state. The federal authorization they claim either doesn't exist (gaming is prohibited on DCMs) or requires explicit CFTC permission (which hasn't been granted specifically for sports event contracts). CFTC attorney Minot's response arguing the CFTC doesn't define sports contracts as 'gaming' was apparently unpersuasive to the panel.
+
+
+### Auto-enrichment (near-duplicate conversion, similarity=1.00)
+*Source: PR #3588 — "cftc gaming classification silence signals rule 40 11 structural contradiction"*
+*Auto-converted by substantive fixer. Review: revert if this evidence doesn't belong here.*
+
+## Supporting Evidence
+
+**Source:** Bloomberg Law, April 17, 2026
+
+Judge Nelson's questioning at April 16, 2026 Ninth Circuit oral arguments directly focused on Rule 40.11: CFTC's own regulations prohibit DCMs from listing gaming contracts unless CFTC grants an exception. Nelson framed the issue as prediction markets having two options — either they can't do the activity at all (gaming is prohibited on DCMs), or they're regulated by the state. The federal authorization they claim either doesn't exist or requires explicit CFTC permission which hasn't been granted specifically for sports event contracts. CFTC attorney Minot's response (arguing CFTC doesn't define sports contracts as 'gaming') was apparently unpersuasive to the panel.
+
+
+### Auto-enrichment (near-duplicate conversion, similarity=1.00)
+*Source: PR #3593 — "cftc gaming classification silence signals rule 40 11 structural contradiction"*
+*Auto-converted by substantive fixer. Review: revert if this evidence doesn't belong here.*
+
+## Supporting Evidence
+
+**Source:** Bloomberg Law, April 17, 2026
+
+Judge Nelson's questioning at Ninth Circuit oral arguments directly addressed Rule 40.11: CFTC's own regulations prohibit DCMs from listing gaming contracts unless CFTC grants an exception. Nelson framed prediction markets as having two options — they can't do the activity at all, or they're regulated by the state. The federal authorization they claim either doesn't exist (gaming is prohibited on DCMs) or requires explicit CFTC permission (which hasn't been granted specifically for sports event contracts). CFTC attorney Minot's response (arguing CFTC doesn't define sports contracts as 'gaming') was apparently unpersuasive to the panel.
+
+
+### Auto-enrichment (near-duplicate conversion, similarity=1.00)
+*Source: PR #3610 — "cftc gaming classification silence signals rule 40 11 structural contradiction"*
+*Auto-converted by substantive fixer. Review: revert if this evidence doesn't belong here.*
+
+related: ["cftc-licensed-dcm-preemption-protects-centralized-prediction-markets-but-not-decentralized-governance-markets", "futarchy-governance-markets-risk-regulatory-capture-by-anti-gambling-frameworks-because-the-event-betting-and-organizational-governance-use-cases-are-conflated-in-current-policy-discourse", "cftc-gaming-classification-silence-signals-rule-40-11-structural-contradiction", "dcm-field-preemption-protects-all-contracts-on-registered-platforms-regardless-of-type", "bipartisan-prediction-market-legislation-threatens-cftc-preemption-through-congressional-redefinition"]
+
+
+## Supporting Evidence
+
+**Source:** Bloomberg Law, April 17, 2026
+
+Judge Nelson's questioning at Ninth Circuit oral arguments directly addressed Rule 40.11: CFTC's own regulations prohibit DCMs from listing gaming contracts unless CFTC grants an exception. Nelson framed prediction markets as having two options — they can't do the activity at all, or they're regulated by the state. The federal authorization they claim either doesn't exist (gaming is prohibited on DCMs) or requires explicit CFTC permission (which hasn't been granted specifically for sports event contracts). CFTC attorney Minot's response (arguing CFTC doesn't define sports contracts as 'gaming') was apparently unpersuasive to the panel.
+
 ---
 
 # CFTC's refusal to address whether sports contracts qualify as gaming contracts under Rule 40.11 during congressional testimony signals the rule creates a structural contradiction in DCM authorization that cannot be resolved without ANPRM rulemaking

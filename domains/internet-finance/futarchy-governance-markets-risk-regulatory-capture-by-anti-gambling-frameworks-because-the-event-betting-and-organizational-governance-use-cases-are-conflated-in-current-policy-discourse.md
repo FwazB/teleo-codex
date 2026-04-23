@@ -13,6 +13,17 @@ related_claims: ["[[futarchy-based fundraising creates regulatory separation bec
 supports: ["The CFTC ANPRM comment record as of April 2026 contains zero filings distinguishing futarchy governance markets from event betting markets, creating a default regulatory framework that will apply gambling-use-case restrictions to governance-use-case mechanisms"]
 reweave_edges: ["The CFTC ANPRM comment record as of April 2026 contains zero filings distinguishing futarchy governance markets from event betting markets, creating a default regulatory framework that will apply gambling-use-case restrictions to governance-use-case mechanisms|supports|2026-04-17", "retail-mobilization-against-prediction-markets-creates-asymmetric-regulatory-input-because-anti-gambling-advocates-dominate-comment-periods-while-governance-market-proponents-remain-silent|related|2026-04-19"]
 related: ["retail-mobilization-against-prediction-markets-creates-asymmetric-regulatory-input-because-anti-gambling-advocates-dominate-comment-periods-while-governance-market-proponents-remain-silent", "futarchy-governance-markets-risk-regulatory-capture-by-anti-gambling-frameworks-because-the-event-betting-and-organizational-governance-use-cases-are-conflated-in-current-policy-discourse", "cftc-anprm-comment-record-lacks-futarchy-governance-market-distinction-creating-default-gambling-framework", "prediction-market-regulatory-legitimacy-creates-both-opportunity-and-existential-risk-for-decision-markets", "the SEC frameworks silence on prediction markets and conditional tokens leaves futarchy governance mechanisms in a regulatory gap neither explicitly covered nor excluded from the token taxonomy", "cftc-anprm-economic-purpose-test-revival-creates-gatekeeping-mechanism-for-event-contracts", "cftc-anprm-insider-trading-framework-gap-creates-futarchy-governance-paradox", "cftc-anprm-margin-trading-question-signals-leverage-expansion-for-prediction-markets"]
+
+### Auto-enrichment (near-duplicate conversion, similarity=1.00)
+*Source: PR #3556 — "futarchy governance markets risk regulatory capture by anti gambling frameworks because the event betting and organizational governance use cases are conflated in current policy discourse"*
+*Auto-converted by substantive fixer. Review: revert if this evidence doesn't belong here.*
+
+## Supporting Evidence
+
+**Source:** Curtis-Schiff bill, March 23, 2026
+
+The Curtis-Schiff Prediction Markets Are Gambling Act demonstrates the conflation risk materializing as bipartisan federal legislation. The bill makes no distinction between sports betting and governance markets, treating all prediction market contracts on CFTC-registered platforms as gambling products. The scope limitation—targeting DCM platforms but not explicitly addressing on-chain governance markets—suggests the legislative framework has not yet incorporated the futarchy governance distinction.
+
 ---
 
 # Futarchy governance markets risk regulatory capture by anti-gambling frameworks because event betting and organizational governance use cases are conflated in current policy discourse
