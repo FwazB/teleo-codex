@@ -17,3 +17,10 @@ related: ["the space launch cost trajectory is a phase transition not a gradual 
 # Orbital data center cost premium converged from 7-10x to 3x through Starship pricing alone
 
 IEEE Spectrum's formal technical assessment quantifies how Starship's anticipated pricing has already transformed orbital data center economics without any operational deployment. Initial estimates placed orbital data centers at 7-10x the cost of terrestrial equivalents. With 'solid but not heroic engineering' and Starship at commercial pricing, the ratio improves to ~3x for a 1 GW facility over 5 years ($50B orbital vs $17B terrestrial). This 4-7x improvement in relative economics occurred purely through launch cost projections, not through advances in thermal management, radiation hardening, or any other ODC-specific technology. The trajectory continues: at $500/kg launch costs (Starship's target), Starcloud CEO's analysis suggests reaching $0.05/kWh competitive parity with terrestrial power. This demonstrates that launch cost reduction acts as a multiplier on all downstream space economics, improving feasibility ratios before the dependent industry even exists. The mechanism is pure cost structure: launch represents such a dominant fraction of orbital infrastructure costs that reducing it by 10x improves total system economics by 4-7x even when all other costs remain constant.
+
+
+## Supporting Evidence
+
+**Source:** Basenor, April 2026 - IFT-12 timeline and cost projections
+
+At $78-94/kg (6 reuse cycles), Starship V3 continues the launch cost reduction trajectory that drives ODC cost premium convergence. The 2-month slip from March to May 2026 is minor compared to historical Pattern 2 delays.
