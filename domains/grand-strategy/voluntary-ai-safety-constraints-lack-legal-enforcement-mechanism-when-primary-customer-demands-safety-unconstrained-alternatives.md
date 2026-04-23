@@ -80,3 +80,10 @@ Amicus coalition breadth reveals governance norm fragility: 24 retired generals/
 **Source:** ~150 retired federal and state judges amicus brief, March 2026
 
 Retired judges' brief calling the Pentagon designation a 'category error' provides legal architecture defense: the supply chain designation tool was designed for foreign adversaries with alleged government backdoors (Huawei, ZTE), not domestic companies in contractual disputes. This framing protects the legal instrument itself rather than Anthropic specifically, suggesting judicial concern about administrative tool misuse rather than constitutional protection for voluntary safety constraints.
+
+
+## Supporting Evidence
+
+**Source:** CNBC/Axios/NBC News, March 3, 2026; EFF 'Weasel Words' analysis
+
+OpenAI amended Pentagon contract within 3 days under commercial pressure (1.5M user quits per Let's Data Science analysis), adding explicit surveillance prohibitions. However, EFF analysis confirms amendments are insufficient: 'any lawful use' structural loophole remains open for intelligence agencies operating under existing statutory authority. The contract specifically refers to 'commercially acquired or public information' — meaning non-public intelligence collection is not covered. This demonstrates that commercial pressure can force visible amendments (form) but cannot close structural loopholes (substance) when the primary customer (Pentagon/intelligence agencies) operates under different legal authorities.
