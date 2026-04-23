@@ -23,3 +23,10 @@ The Anthropic-Pentagon case reveals a novel governance failure mode: the Departm
 **Source:** Axios characterization of administration's inability to course-correct
 
 The Mythos case shows enforcement failure creates a strategic trap: the government cannot drop the coercive designation without losing leverage over Anthropic, but maintaining it indefinitely degrades defensive cybersecurity. The governance instrument becomes self-sustaining even when producing opposite of intended effect.
+
+
+## Extending Evidence
+
+**Source:** TechCrunch/Bloomberg/Engadget April 21 2026
+
+Mythos deployment created ironic governance picture: simultaneously (1) too dangerous for public release per Anthropic's ASL framework, (2) accessible to NSA per April 19-21 reporting, (3) inaccessible to CISA per same reporting, and (4) breached by Discord group on day 1 via contractor. This demonstrates that national security criticality creates access asymmetries that undermine even voluntary safety architectures.

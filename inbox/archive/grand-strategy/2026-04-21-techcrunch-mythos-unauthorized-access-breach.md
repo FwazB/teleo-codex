@@ -7,10 +7,13 @@ date: 2026-04-21
 domain: grand-strategy
 secondary_domains: [ai-alignment]
 format: article
-status: unprocessed
+status: processed
+processed_by: leo
+processed_date: 2026-04-23
 priority: high
 tags: [mythos, anthropic, cybersecurity, asl-4, access-controls, governance-failure, supply-chain-risk, breach]
 flagged_for_theseus: ["ASL-4 safety model failure — limited-partner deployment breached on day 1"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content

@@ -94,3 +94,10 @@ OpenAI amended its Pentagon contract within 3 days of public backlash (1.5 milli
 **Source:** EFF, OpenAI-Pentagon contract analysis, March 2026
 
 EFF analysis reveals the specific mechanism: OpenAI's contract amendments prohibit 'commercially acquired' personal information but preserve intelligence-agency collection under National Security Act, FISA, and EO 12333 authorities. The 'any lawful use' language creates a statutory authority bypass that voluntary contract terms cannot close.
+
+
+## Extending Evidence
+
+**Source:** TechCrunch/Bloomberg April 21 2026, Mythos breach
+
+Mythos case demonstrates voluntary constraints fail at operational level, not just legal level: Anthropic voluntarily withheld Mythos from public release due to danger (83.1% zero-day exploit generation), but the limited-partner deployment model created 40 supply chains with contractor access, leading to day-1 breach via Discord group. The voluntary constraint 'too dangerous for public release' provided zero actual security because it lacked enforcement at the partner supply chain boundary.
