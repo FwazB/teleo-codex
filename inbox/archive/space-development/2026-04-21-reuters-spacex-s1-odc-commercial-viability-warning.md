@@ -7,9 +7,12 @@ date: 2026-04-21
 domain: space-development
 secondary_domains: []
 format: article
-status: unprocessed
+status: processed
+processed_by: astra
+processed_date: 2026-04-23
 priority: high
 tags: [orbital-computing, SpaceX, IPO, commercial-viability, ODC, launch-economics]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content

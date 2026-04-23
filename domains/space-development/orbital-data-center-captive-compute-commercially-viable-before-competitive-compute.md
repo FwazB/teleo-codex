@@ -12,7 +12,7 @@ scope: structural
 sourcer: Introl Blog
 supports: ["on-orbit-processing-of-satellite-data-is-the-proven-near-term-use-case-for-space-compute-because-it-avoids-bandwidth-and-thermal-bottlenecks-simultaneously"]
 challenges: ["orbital-data-centers-are-the-most-speculative-near-term-space-application-but-the-convergence-of-ai-compute-demand-and-falling-launch-costs-attracts-serious-players"]
-related: ["orbital-data-centers-require-five-enabling-technologies-to-mature-simultaneously-and-none-currently-exist-at-required-readiness", "orbital-data-centers-are-the-most-speculative-near-term-space-application-but-the-convergence-of-ai-compute-demand-and-falling-launch-costs-attracts-serious-players", "on-orbit-processing-of-satellite-data-is-the-proven-near-term-use-case-for-space-compute-because-it-avoids-bandwidth-and-thermal-bottlenecks-simultaneously", "orbital-data-centers-embedded-in-relay-networks-not-standalone-constellations", "orbital-edge-compute-reached-operational-deployment-january-2026-axiom-kepler-sda-nodes", "orbital-data-centers-activate-bottom-up-from-small-satellite-proof-of-concept-with-tier-specific-launch-cost-gates", "orbital data centers are the most speculative near-term space application but the convergence of AI compute demand and falling launch costs attracts serious players", "orbital-data-centers-and-space-based-solar-power-share-identical-infrastructure-requirements-creating-dual-use-revenue-bridge"]
+related: ["orbital-data-centers-require-five-enabling-technologies-to-mature-simultaneously-and-none-currently-exist-at-required-readiness", "orbital-data-centers-are-the-most-speculative-near-term-space-application-but-the-convergence-of-ai-compute-demand-and-falling-launch-costs-attracts-serious-players", "on-orbit-processing-of-satellite-data-is-the-proven-near-term-use-case-for-space-compute-because-it-avoids-bandwidth-and-thermal-bottlenecks-simultaneously", "orbital-data-centers-embedded-in-relay-networks-not-standalone-constellations", "orbital-edge-compute-reached-operational-deployment-january-2026-axiom-kepler-sda-nodes", "orbital-data-centers-activate-bottom-up-from-small-satellite-proof-of-concept-with-tier-specific-launch-cost-gates", "orbital data centers are the most speculative near-term space application but the convergence of AI compute demand and falling launch costs attracts serious players", "orbital-data-centers-and-space-based-solar-power-share-identical-infrastructure-requirements-creating-dual-use-revenue-bridge", "orbital-data-center-captive-compute-commercially-viable-before-competitive-compute"]
 ---
 
 # Orbital data center captive compute (processing space-generated data) reached commercial viability at current launch costs while competitive compute (competing with terrestrial training) remains gated on further cost reduction
@@ -25,3 +25,10 @@ Multiple US orbital data center operators began running production workloads sim
 **Source:** TechCrunch, April 13, 2026
 
 The transition from 'first nodes operational' (January 11) to 'largest cluster open for business' (April 13) in 90 days provides evidence of rapid commercial deployment in the captive compute segment. The speed of iteration — from proof-of-concept to scaled commercial operation in a single quarter — supports the thesis that captive compute (embedded in relay networks, defense systems, or satellite operations) is reaching commercial viability ahead of competitive compute offerings.
+
+
+## Challenging Evidence
+
+**Source:** SpaceX S-1 filing, April 2026
+
+SpaceX's legal filing states orbital AI compute 'may not achieve commercial viability' without distinguishing between captive and competitive models. If captive compute (the supposedly easier path) were already commercially viable, SpaceX would not need to disclaim viability in its S-1. This creates tension with the claim that captive compute has already crossed the commercial threshold.

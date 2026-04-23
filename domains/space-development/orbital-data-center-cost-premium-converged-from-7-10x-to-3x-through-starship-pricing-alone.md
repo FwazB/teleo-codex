@@ -24,3 +24,10 @@ IEEE Spectrum's formal technical assessment quantifies how Starship's anticipate
 **Source:** Basenor, April 2026 - IFT-12 timeline and cost projections
 
 At $78-94/kg (6 reuse cycles), Starship V3 continues the launch cost reduction trajectory that drives ODC cost premium convergence. The 2-month slip from March to May 2026 is minor compared to historical Pattern 2 delays.
+
+
+## Challenging Evidence
+
+**Source:** SpaceX S-1 filing, April 2026
+
+SpaceX's S-1 filing warns that orbital AI data centers 'may not achieve commercial viability' despite Starship's launch cost reductions. This suggests that launch cost reduction alone may be insufficient to close the commercial viability gap, challenging the thesis that Starship pricing convergence automatically enables ODC economics.

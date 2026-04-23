@@ -24,3 +24,10 @@ The Two-Gate Model predicted orbital data centers would require Starship-class l
 **Source:** Xinhua/SpaceNews, February 2026
 
 China's Three-Body Constellation completed 9 months of operational testing (May 2025 - February 2026) across 12 satellites before announcing the full 2,800-satellite Star-Compute Program expansion. This validates the bottom-up activation pattern: small constellation proof-of-concept (12 satellites) → operational validation period → scale-up announcement. The program targets 1,000+ POPS at full constellation.
+
+
+## Challenging Evidence
+
+**Source:** SpaceX S-1 filing, Reuters exclusive, April 21, 2026
+
+SpaceX S-1 IPO filing (April 2026) explicitly states that 'Our initiatives to develop orbital AI compute and in-orbit, lunar, and interplanetary industrialization are in early stages, involve significant technical complexity and unproven technologies, and may not achieve commercial viability.' This is the strongest possible counter-signal from the company most positioned to benefit from ODC launch demand. The legal disclosure contradicts CEO Musk's public statements calling ODC a 'no brainer' and predicting orbit will be the cheapest place for AI in 2-3 years.
