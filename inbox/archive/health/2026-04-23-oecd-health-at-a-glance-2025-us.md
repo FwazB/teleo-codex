@@ -7,9 +7,12 @@ date: 2025-11-01
 domain: health
 secondary_domains: []
 format: statistical report
-status: unprocessed
+status: processed
+processed_by: vida
+processed_date: 2026-04-23
 priority: high
 tags: [OECD, international-comparison, health-spending, outcomes, life-expectancy, preventable-mortality, clinical-effectiveness, US-health-system]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
