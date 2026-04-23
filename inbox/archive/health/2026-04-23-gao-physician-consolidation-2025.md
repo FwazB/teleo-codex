@@ -7,9 +7,12 @@ date: 2025-09-22
 domain: health
 secondary_domains: []
 format: government report
-status: unprocessed
+status: processed
+processed_by: vida
+processed_date: 2026-04-23
 priority: high
 tags: [consolidation, physician-employment, hospital-systems, private-equity, price-increases, quality, value-based-care]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
