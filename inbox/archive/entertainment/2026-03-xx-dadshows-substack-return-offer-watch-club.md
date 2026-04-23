@@ -7,9 +7,12 @@ date: 2026-03-01
 domain: entertainment
 secondary_domains: []
 format: article
-status: unprocessed
+status: processed
+processed_by: clay
+processed_date: 2026-04-23
 priority: medium
 tags: [watch-club, return-offer, microdrama, community, quality, review]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
