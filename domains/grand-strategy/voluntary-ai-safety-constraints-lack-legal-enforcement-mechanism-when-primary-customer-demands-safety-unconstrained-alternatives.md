@@ -87,3 +87,10 @@ Retired judges' brief calling the Pentagon designation a 'category error' provid
 **Source:** NPR, OpenAI Pentagon contract March 2-3, 2026 amendments
 
 OpenAI amended its Pentagon contract within 3 days of public backlash (1.5 million user quits), demonstrating that voluntary constraints respond to market pressure rather than legal enforcement. The amendments added explicit language but preserved intelligence agency carve-outs, showing that even amended voluntary constraints maintain loopholes when the primary customer (Pentagon) requires them.
+
+
+## Extending Evidence
+
+**Source:** EFF, OpenAI-Pentagon contract analysis, March 2026
+
+EFF analysis reveals the specific mechanism: OpenAI's contract amendments prohibit 'commercially acquired' personal information but preserve intelligence-agency collection under National Security Act, FISA, and EO 12333 authorities. The 'any lawful use' language creates a statutory authority bypass that voluntary contract terms cannot close.
