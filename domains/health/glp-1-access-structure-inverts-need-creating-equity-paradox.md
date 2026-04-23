@@ -60,3 +60,10 @@ ICER's white paper explicitly focuses on 'payer sustainability strategies' rathe
 **Source:** ITIF August 2025, cross-referenced with ICER/KFF data
 
 ITIF's 74 million eligible obesity treatment population figure provides the denominator for the 23% access rate documented in KFF polling. The contrast between ITIF's expansive potential framing (133M users, 0.4% GDP impact) and ICER's payer-crisis framing (>10x PMPM cost increase, $300M BCBS loss) represents the same drug viewed from opposite ends of the access gap—population health potential versus payer fiscal reality.
+
+
+## Supporting Evidence
+
+**Source:** WHO Global Guideline on GLP-1 Medicines for Obesity Treatment, December 2025
+
+WHO explicitly states that current global access and affordability for GLP-1s are 'far below population needs' and that GLP-1s 'should be incorporated into universal health coverage and primary care benefit packages' but acknowledges this is not yet reality anywhere in the developing world. The conditional recommendation status is driven in part by 'potential equity implications,' providing international regulatory confirmation of the structural access inversion.
