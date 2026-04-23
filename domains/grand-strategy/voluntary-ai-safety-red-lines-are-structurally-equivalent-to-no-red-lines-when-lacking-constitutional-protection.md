@@ -17,3 +17,10 @@ related: ["voluntary-ai-safety-constraints-lack-legal-enforcement-mechanism-when
 # Voluntary AI safety red lines without constitutional protection are structurally equivalent to no red lines because both depend on trust and lack external enforcement mechanisms
 
 OpenAI initially accepted 'any lawful use' language in its Pentagon contract while stating voluntary red lines against mass domestic surveillance and autonomous weapons. Within 3 days of public backlash (1.5 million user quits), OpenAI amended the contract to explicitly prohibit surveillance of 'U.S. persons' and ban 'commercially acquired' personal information. However, critics noted the amendments still contain carve-outs for intelligence agencies. The EFF characterized the red lines as 'weasel words' because the 'any lawful use' language permits broad data collection under current statutes. The Intercept framed this as 'You're Going to Have to Trust Us' — relying on voluntary trust rather than structural constraints. The key mechanism: voluntary red lines can be reinterpreted through legal carve-outs (intelligence agency exceptions), amended under commercial pressure (3-day response to user exodus), and lack any external enforcement mechanism (no audit, legal recourse, or constitutional protection). This makes them functionally equivalent to no constraints — both ultimately depend on the company's discretion and interpretation of what activities the language permits.
+
+
+## Supporting Evidence
+
+**Source:** TechPolicy.Press timeline, March 26 and April 8 2026 court actions
+
+Timeline shows constitutional protection was temporarily granted (March 26 preliminary injunction on First Amendment retaliation grounds) then removed (April 8 DC Circuit suspension citing 'ongoing military conflict'). The 13-day window between injunction and suspension demonstrates that constitutional protection for voluntary safety constraints is conditional on national security context.

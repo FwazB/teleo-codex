@@ -101,3 +101,10 @@ EFF analysis reveals the specific mechanism: OpenAI's contract amendments prohib
 **Source:** TechCrunch/Bloomberg April 21 2026, Mythos breach
 
 Mythos case demonstrates voluntary constraints fail at operational level, not just legal level: Anthropic voluntarily withheld Mythos from public release due to danger (83.1% zero-day exploit generation), but the limited-partner deployment model created 40 supply chains with contractor access, leading to day-1 breach via Discord group. The voluntary constraint 'too dangerous for public release' provided zero actual security because it lacked enforcement at the partner supply chain boundary.
+
+
+## Supporting Evidence
+
+**Source:** TechPolicy.Press timeline, February 2026 renegotiation breakdown
+
+The Anthropic-Pentagon timeline provides precise dating: July 2025 contract signed, February 2026 renegotiations break down over 'any lawful use' clause (Anthropic refuses over autonomous weapons + surveillance), February 27 Trump orders federal agencies to cease using Anthropic. The 7-month timeline from contract signing to federal ban demonstrates the enforcement mechanism gap when voluntary constraints conflict with customer demands.

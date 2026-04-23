@@ -23,3 +23,10 @@ The Anthropic v. Pentagon case produced a split-injunction outcome that operatio
 **Source:** InsideDefense, April 20, 2026 court calendar update and April 8 emergency stay order
 
 DC Circuit assigned the same three-judge panel (Henderson, Katsas, Rao) that denied Anthropic's emergency stay on April 8 to hear the May 19 oral arguments on the merits. Court watchers interpret this as signaling an unfavorable outcome for the petitioner. The April 8 order explicitly framed the competing interests as 'relatively contained risk of financial harm to a single private company' versus 'judicial management of how, and through whom, the Department of War secures vital AI technology during an active military conflict.' This framing confirms the court is treating voluntary safety constraints as having only commercial/contractual remedies, not constitutional protection, in the military procurement context.
+
+
+## Supporting Evidence
+
+**Source:** TechPolicy.Press timeline, April 8 2026 DC Circuit action
+
+DC Circuit suspended preliminary injunction on April 8, 2026 citing 'ongoing military conflict' as grounds, while the underlying First Amendment retaliation claim remained viable in civil context. This confirms the military/civil split in judicial protection boundaries.
