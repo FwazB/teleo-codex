@@ -11,7 +11,7 @@ sourced_from: grand-strategy/2026-02-27-npr-openai-pentagon-deal-after-anthropic
 scope: structural
 sourcer: NPR/MIT Technology Review/The Intercept
 supports: ["three-track-corporate-safety-governance-stack-reveals-sequential-ceiling-architecture"]
-related: ["voluntary-ai-safety-constraints-lack-legal-enforcement-mechanism-when-primary-customer-demands-safety-unconstrained-alternatives", "judicial-framing-of-voluntary-ai-safety-constraints-as-financial-harm-removes-constitutional-floor-enabling-administrative-dismantling", "voluntary-safety-constraints-without-external-enforcement-are-statements-of-intent-not-binding-governance", "government-safety-penalties-invert-regulatory-incentives-by-blacklisting-cautious-actors"]
+related: ["voluntary-ai-safety-constraints-lack-legal-enforcement-mechanism-when-primary-customer-demands-safety-unconstrained-alternatives", "judicial-framing-of-voluntary-ai-safety-constraints-as-financial-harm-removes-constitutional-floor-enabling-administrative-dismantling", "voluntary-safety-constraints-without-external-enforcement-are-statements-of-intent-not-binding-governance", "government-safety-penalties-invert-regulatory-incentives-by-blacklisting-cautious-actors", "voluntary-ai-safety-red-lines-are-structurally-equivalent-to-no-red-lines-when-lacking-constitutional-protection"]
 ---
 
 # Voluntary AI safety red lines without constitutional protection are structurally equivalent to no red lines because both depend on trust and lack external enforcement mechanisms
@@ -24,3 +24,10 @@ OpenAI initially accepted 'any lawful use' language in its Pentagon contract whi
 **Source:** TechPolicy.Press timeline, March 26 and April 8 2026 court actions
 
 Timeline shows constitutional protection was temporarily granted (March 26 preliminary injunction on First Amendment retaliation grounds) then removed (April 8 DC Circuit suspension citing 'ongoing military conflict'). The 13-day window between injunction and suspension demonstrates that constitutional protection for voluntary safety constraints is conditional on national security context.
+
+
+## Supporting Evidence
+
+**Source:** CNBC, March 3, 2026; Altman employee/media statement
+
+OpenAI's contract amendment added explicit prohibition language but no enforcement mechanism. Altman publicly admitted the initial rollout appeared 'opportunistic and sloppy.' The amendment was rushed through within 3 days under commercial pressure rather than through legal process or constitutional challenge, demonstrating that voluntary red lines can be adjusted under commercial pressure but adjustments are insufficient to close structural loopholes.
