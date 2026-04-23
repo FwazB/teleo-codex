@@ -7,9 +7,12 @@ date: 2026-04-01
 domain: entertainment
 secondary_domains: [internet-finance]
 format: article
-status: unprocessed
+status: processed
+processed_by: clay
+processed_date: 2026-04-23
 priority: medium
 tags: [mrbeast, beast-industries, sexual-harassment, litigation, creator-brand-risk, community-trust]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
