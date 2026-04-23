@@ -769,3 +769,31 @@ CLAIM CANDIDATE: "Futarchy's coordination function (trustless joint ownership) i
 **Cross-session pattern update (24 sessions):**
 24. NEW S24: *Age-restriction as independent state enforcement vector* — operates independently of federal preemption question.
 25. NEW S24: *Offensive federal filing as necessary (not sufficient) protection for DCM-registered platforms* — Kalshi's pre-emptive strategy protected it; reactive platforms (Coinbase, Gemini) were exposed despite similar DCM-adjacent status.
+
+## Session 2026-04-23 (Session 25)
+**Question:** Has the 9th Circuit ruled on Kalshi v. Nevada, and what does the ANPRM comment period (closing April 30) reveal about whether governance markets will be regulated as a unified category with sports/political prediction markets or carved out?
+
+**Belief targeted:** Belief #3 (futarchy solves trustless joint ownership) via disconfirmation search: looked for evidence that decentralized capital allocation mechanisms systematically underperform centralized alternatives.
+
+**Disconfirmation result:** Found partial theoretical disconfirmation. No empirical comparative data (mechanisms too new). Rasmont's "decision selection bias" provides a rigorous mechanism by which futarchy governance allocation could be systematically worse than random allocation — rewarding fundamental correlation rather than causal quality. This weakens the theoretical foundation of Belief #3 without disproving the empirical claim. Absence of a rebuttal after 3+ months is itself significant. Belief #1 (civilizational infrastructure framing) remains unchallenged empirically.
+
+**Key finding:** Rasmont critique is 3+ months unrebutted with zero LessWrong comments and no practitioner rebuttal found. The mechanism failure (decision selection bias / conditional vs. causal welfare) is technically precise and persists under idealized conditions — this is not a practical objection that MetaDAO operational data can rebut, it's a payout structure argument. This is the most serious unaddressed challenge to the futarchy thesis in the KB.
+
+**Secondary finding:** CFTC ANPRM has no futarchy/governance market carve-out. Neither CFTC nor any commenter (including ProphetX's Section 4(c) submission) distinguished governance markets from sports prediction markets. Belief #6's structural separation regulatory defensibility argument may not be recognized by CFTC — treating all event contracts as one category. Combined with single-commissioner instability risk (Selig acting alone, reversible by future commissioners), the regulatory defensibility thesis needs a stability qualifier.
+
+**Third finding:** Tribal sovereignty creates a third-dimension legal challenge that federal preemption doctrine doesn't clearly resolve. 60+ tribes, California lawsuits, IGRA implied repeal argument. Not in the KB.
+
+**Pattern update:**
+26. NEW S25: *Rasmont's decision selection bias as unrebutted mechanism failure* — three months unrebutted, zero LessWrong comments, no practitioner engagement. Clock running.
+27. NEW S25: *CFTC single-commissioner stability risk* — all regulatory protection for prediction markets was built by one person without bipartisan vetting. Future commissioner composition could reverse framework. Not in KB.
+28. NEW S25: *Governance market non-distinction in ANPRM* — CFTC does not differentiate futarchy/governance markets from sports/political prediction markets. Structural separation regulatory defensibility argument loses its legal grounding if this persists into the final rule.
+29. NEW S25: *Tribal sovereignty as third preemption dimension* — distinct from state/federal preemption fight. Blue Lake Rancheria filed actual lawsuits (not just amicus briefs). Geofencing remedies would exclude prediction markets from tribal-compact state areas.
+
+**Confidence shifts:**
+- **Belief #3 (futarchy solves trustless joint ownership):** WEAKER. Rasmont's mechanism failure argument is the first technically precise, theoretically rigorous challenge I've tracked that persists under idealized conditions. MetaDAO operational data (pass rates, Ranger Finance liquidation) validates the mechanism's execution but doesn't rebut the selection bias problem in governance decisions. Net: confidence in execution HIGH, confidence in causal quality of governance decisions LOWER.
+- **Belief #6 (regulatory defensibility through mechanism design):** WEAKER AGAIN. Three new vectors: (1) ANPRM non-distinction eliminates structural separation legal grounding; (2) single-commissioner instability means current protection is reversible; (3) tribal sovereignty is a dimension federal preemption doesn't address. This is the fourth consecutive session Belief #6 weakened.
+- **Belief #1 (capital allocation as civilizational infrastructure):** UNCHANGED. No disconfirming evidence found. Absence of counter-evidence is informative — the mechanisms are new enough that comparative performance data doesn't exist.
+
+**Sources archived:** 5 (Rasmont LessWrong; 9th Circuit February preliminary ruling; Selig single-commissioner governance risk; Fortune SCOTUS path; tribal nations ANPRM IGRA)
+
+**Tweet feeds:** Empty 25th consecutive session. All research via web search + targeted fetches.
