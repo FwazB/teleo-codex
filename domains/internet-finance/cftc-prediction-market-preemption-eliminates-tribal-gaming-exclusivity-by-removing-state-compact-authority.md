@@ -59,3 +59,10 @@ Norton Rose documents that state gaming commissions' ANPRM comments explicitly r
 **Source:** Norton Rose Fulbright ANPRM analysis, state gaming commission comments
 
 Norton Rose analysis documents state gaming commissions' core arguments include 'Tribal gaming compact threat: IGRA-protected exclusivity undermined' as a major concern. This confirms the mechanism by which CFTC preemption threatens tribal gaming: by removing state authority to enforce compacts that grant tribes exclusive gaming rights.
+
+
+## Extending Evidence
+
+**Source:** BettorsInsider 2026-04-22, tribal CFTC ANPRM submissions
+
+60+ federally recognized tribes filed coordinated legal challenges including actual lawsuits (Blue Lake Rancheria v. Kalshi) seeking declaratory judgments, injunctions, and geofencing requirements. Remedies sought include geographic exclusion from states with tribal exclusivity agreements, which would affect California, Oklahoma, Arizona, and New Mexico. Congressional representatives Jim Costa and Gabe Vasquez framed this as tribal sovereignty issue, with Vasquez stating tribes 'went through decades of negotiations only to see a federal agency allow prediction markets to bypass those longstanding requirements.'

@@ -7,9 +7,12 @@ date: 2026-04-22
 domain: internet-finance
 secondary_domains: []
 format: article
-status: unprocessed
+status: processed
+processed_by: rio
+processed_date: 2026-04-23
 priority: medium
 tags: [tribal-gaming, igra, cftc, prediction-markets, anprm, indian-gaming-association, kalshi, regulatory]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
