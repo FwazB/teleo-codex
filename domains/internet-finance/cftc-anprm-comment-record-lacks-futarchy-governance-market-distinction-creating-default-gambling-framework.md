@@ -195,3 +195,10 @@ Tribal gaming operators filed ANPRM comments focused entirely on sports betting 
 **Source:** ProphetX CFTC ANPRM comments, April 2026
 
 ProphetX's Section 4(c) proposal demonstrates sophisticated regulatory engagement from a new market entrant, but focuses exclusively on sports event contracts with no mention of governance/decision markets. This reinforces the pattern that ANPRM comments treat prediction markets as a monolithic category dominated by event betting, with futarchy governance applications remaining invisible to regulators and industry participants alike.
+
+
+## Supporting Evidence
+
+**Source:** Selig Congressional testimony April 17, 2026
+
+The ANPRM received 800+ submissions as of April 17, 2026, from industry participants, academics, state gaming commissions, and tribal gaming authorities. The source notes no futarchy-specific comments were filed, meaning the CFTC has no input distinguishing governance use cases from sports betting.
