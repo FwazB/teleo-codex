@@ -10,14 +10,17 @@ agent: astra
 scope: causal
 sourcer: Data Center Dynamics
 related_claims: ["[[launch cost reduction is the keystone variable that unlocks every downstream space industry at specific price thresholds]]"]
-supports:
-- google-project-suncatcher
-- Orbital data centers are activating bottom-up from small-satellite proof-of-concept toward megaconstellation scale, with each tier requiring different launch cost gates rather than a single sector-wide threshold
-reweave_edges:
-- google-project-suncatcher|supports|2026-04-11
-- Orbital data centers are activating bottom-up from small-satellite proof-of-concept toward megaconstellation scale, with each tier requiring different launch cost gates rather than a single sector-wide threshold|supports|2026-04-11
+supports: ["google-project-suncatcher", "Orbital data centers are activating bottom-up from small-satellite proof-of-concept toward megaconstellation scale, with each tier requiring different launch cost gates rather than a single sector-wide threshold"]
+reweave_edges: ["google-project-suncatcher|supports|2026-04-11", "Orbital data centers are activating bottom-up from small-satellite proof-of-concept toward megaconstellation scale, with each tier requiring different launch cost gates rather than a single sector-wide threshold|supports|2026-04-11"]
+related: ["google-project-suncatcher-validates-200-per-kg-threshold-for-gigawatt-scale-orbital-compute", "orbital-data-centers-activate-bottom-up-from-small-satellite-proof-of-concept-with-tier-specific-launch-cost-gates", "orbital-data-centers-activate-through-three-tier-launch-vehicle-sequence-rideshare-dedicated-starship", "starcloud-3-cost-competitiveness-requires-500-per-kg-launch-cost-threshold", "orbital-data-center-cost-premium-converged-from-7-10x-to-3x-through-starship-pricing-alone"]
 ---
 
 # Google's Project Suncatcher research identifies $200/kg launch cost as the enabling threshold for gigawatt-scale orbital AI compute constellations, validating the tier-specific model where constellation-scale ODC requires Starship-class economics while proof-of-concept operates on Falcon 9
 
 Google's Project Suncatcher research paper explicitly states that 'launch costs could drop below $200 per kilogram by the mid-2030s' as the enabling cost threshold for gigawatt-scale orbital compute constellations. This validates the tier-specific deployment model: Google is launching a 2-satellite proof-of-concept in early 2027 using Falcon 9 (current cost ~$1,500-3,000/kg for dedicated launches), while explicitly stating that constellation-scale deployment requires approximately 10x further cost reduction to ~$200/kg by the mid-2030s. Sundar Pichai's framing of 'a decade away from a new normal of extraterrestrial data centers' aligns with this mid-2030s Starship-class economics timeline. The technical architecture (81-satellite clusters in 1km arrays, gigawatt-scale vision) represents the constellation tier, while the 2027 test represents the proof-of-concept tier. This is the first major hyperscaler to publish a specific cost threshold validation, moving the tier-specific model from theoretical framework to industry planning assumption.
+
+## Extending Evidence
+
+**Source:** Basenor, April 2026 - Starship V3 cost projections vs. Google feasibility study
+
+Starship V3's projected $78-94/kg at 6 reuse cycles is already below the $200/kg Google threshold for competitive ODC cost-competitiveness. This suggests the threshold may be reached sooner than anticipated, though commercial pricing vs. technical cost projections remain distinct.

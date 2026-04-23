@@ -7,9 +7,12 @@ date: 2026-04-16
 domain: space-development
 secondary_domains: []
 format: article
-status: unprocessed
+status: processed
+processed_by: astra
+processed_date: 2026-04-23
 priority: medium
 tags: [Starship, launch, SpaceX, V3, Flight-12, Raptor-3, launch-cost, ODC]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
