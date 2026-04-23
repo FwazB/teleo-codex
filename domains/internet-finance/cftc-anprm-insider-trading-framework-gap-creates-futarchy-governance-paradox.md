@@ -52,3 +52,10 @@ Norton Rose analysis indicates the ANPRM will likely include 'insider trading st
 **Source:** Kalshi public enforcement announcements, April 2026
 
 Kalshi's April 2026 enforcement actions provide concrete evidence of the three principal types with insider information: government officials (policy knowledge), ICO teams (operational knowledge), and now candidates (electoral knowledge). The fines imposed ($540-$6,229) are orders of magnitude smaller than the information advantage these principals possess, demonstrating the deterrent inadequacy problem. Kalshi distinguished between cooperative cases (lighter penalties) and adversarial violations (heavier penalties + disgorgement), showing platforms are developing enforcement gradations but still lack proportional deterrents.
+
+
+## Extending Evidence
+
+**Source:** CoinDesk, Kalshi enforcement April 2026
+
+Kalshi's April 2026 enforcement actions against three politicians (Mark Moran, Matt Klein, Ezekiel Enriquez) who bet on their own candidacies provide concrete empirical evidence for the insider trading framework gap. Penalties ranged from $540 to $6,229 plus 5-year suspensions. Kalshi distinguished between cooperative cases (lighter penalties) and deliberate defiance (heavier penalty plus disgorgement). The cases demonstrate that candidates possess binary insider information (whether they'll stay in or drop out) that creates exploitable market advantages, but the fine amounts are orders of magnitude below potential profits, suggesting deterrence adequacy remains unresolved.

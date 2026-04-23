@@ -25,3 +25,10 @@ The AIBM/Ipsos poll found 61% of Americans view prediction markets as gambling v
 **Source:** MultiState, Curtis-Schiff Prediction Markets Are Gambling Act
 
 Curtis-Schiff bill filed March 23, 2026 shows political sustainability risk materializing as legislative action. Bipartisan Senate sponsorship from ideologically divergent states (Utah Republican, California Democrat) demonstrates that gambling perception creates political coalition that transcends partisan lines. Utah sponsorship particularly significant as it's not a major gaming state, suggesting opposition extends beyond state revenue protection.
+
+
+## Supporting Evidence
+
+**Source:** CoinDesk, Mark Moran case April 2026
+
+Mark Moran, a Virginia Senate candidate, deliberately violated Kalshi's rules by betting on his own race with the stated intent to 'expose' the platform's enforcement gaps. He had publicly stated he would impose a '25% vice tax' on Kalshi if elected. This demonstrates that political actors will actively weaponize prediction market rule violations to create anti-gambling narratives, making political sustainability risk concrete rather than theoretical.

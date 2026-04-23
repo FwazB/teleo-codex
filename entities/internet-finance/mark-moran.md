@@ -1,23 +1,18 @@
 # Mark Moran
 
 **Type:** Person  
-**Role:** Virginia Senate candidate, former investment banker  
-**Domain:** Internet Finance (Prediction Markets)  
-**Status:** Active (political candidate)  
+**Domain:** internet-finance  
+**Status:** Active (Virginia Senate candidate)  
+**Role:** Political candidate, former investment banker
 
 ## Overview
 
-Mark Moran is a Virginia Senate candidate and former investment banker who appeared on HBO's "FBoy Island." In April 2026, he deliberately bet on his own Senate race on Kalshi with the stated intent to "expose" the platform's enforcement gaps, creating the first documented case of adversarial self-testing in prediction market insider trading.
+Virginia Senate candidate and former investment banker who appeared on HBO's "FBoy Island." Deliberately violated Kalshi's insider trading rules by betting on his own Senate race with stated intent to "expose" the platform's enforcement gaps.
 
 ## Timeline
 
-- **2026-04-22** — Kalshi publicly announced disciplinary action: 5-year suspension, $6,229 fine, and profit disgorgement for betting on own candidacy. Moran had stated he would impose a "25% vice tax" on Kalshi if elected, creating political incentive to undermine platform credibility.
+- **2026-04-22** — Received 5-year suspension from Kalshi plus $6,229 fine and profit disgorgement for betting on own candidacy. Had publicly stated he would impose a "25% vice tax" on Kalshi if elected. Kalshi distinguished his case from cooperative violators due to deliberate defiance.
 
 ## Significance
 
-Moran's case represents a novel threat model for prediction market platforms: adversarial actors who treat rule violations as political theater and PR opportunities rather than profit-seeking insider trading. His background as an investment banker suggests sophistication in understanding market mechanisms, while his FBoy Island appearance and political campaign indicate comfort with public controversy. The case demonstrates that prediction market platforms face not just opportunistic insider trading but deliberate adversarial testing designed to create scandals regardless of enforcement response.
-
-## Related
-
-- [[kalshi]]
-- [[prediction-market-insider-trading-concentrates-in-three-principal-types-requiring-different-enforcement-mechanisms]]
+Represents novel threat model for prediction market platforms: adversarial self-testing where political actors deliberately violate rules to create PR opportunities rather than profit from insider information. Former investment banker with media experience who understands both financial markets and attention economics.
