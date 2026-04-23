@@ -1,15 +1,14 @@
 ---
 type: claim
 domain: health
-secondary_domains: [internet-finance, grand-strategy]
-description: "CBO and ASPE diverge by $35.7B on GLP-1 Medicare coverage because budget scoring rules structurally discount prevention economics"
+description: CBO and ASPE diverge by $35.7B on GLP-1 Medicare coverage because budget scoring rules structurally discount prevention economics
 confidence: likely
-source: "ASPE Medicare Coverage of Anti-Obesity Medications analysis (2024-11-01), CBO scoring methodology"
+source: ASPE Medicare Coverage of Anti-Obesity Medications analysis (2024-11-01), CBO scoring methodology
 created: 2026-03-11
-related_claims:
-  - divergence-prevention-first-cost-reduction-vs-cost-redistribution
-sourced_from:
-- inbox/archive/health/2024-11-01-aspe-medicare-anti-obesity-medication-coverage.md
+secondary_domains: ["internet-finance", "grand-strategy"]
+related_claims: ["divergence-prevention-first-cost-reduction-vs-cost-redistribution"]
+sourced_from: ["inbox/archive/health/2024-11-01-aspe-medicare-anti-obesity-medication-coverage.md"]
+related: ["federal-budget-scoring-methodology-systematically-undervalues-preventive-interventions-because-10-year-window-excludes-long-term-savings", "GLP-1 receptor agonists are the largest therapeutic category launch in pharmaceutical history but their chronic use model makes the net cost impact inflationary through 2035", "medicaid-glp1-coverage-reversing-through-state-budget-pressure"]
 ---
 
 # Federal budget scoring methodology systematically undervalues preventive interventions because the 10-year scoring window and conservative uptake assumptions exclude long-term downstream savings
@@ -83,3 +82,9 @@ Topics:
 - domains/health/_map
 - core/mechanisms/_map
 - foundations/teleological-economics/_map
+
+## Extending Evidence
+
+**Source:** ITIF August 2025 policy recommendations
+
+ITIF explicitly advocates for 'dynamic scoring' in CBO modeling for GLP-1s, arguing that current static scoring underestimates economic benefits by not accounting for downstream cost reductions. They project 0.4% GDP increase (hundreds of billions in added output) if GLP-1 adoption expands at scale, including reduced healthcare spending, increased workforce productivity, and reduced disability—all benefits excluded from traditional 10-year budget windows.

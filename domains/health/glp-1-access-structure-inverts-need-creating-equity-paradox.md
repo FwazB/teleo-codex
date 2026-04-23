@@ -53,3 +53,10 @@ KFF national poll finds only 23% of obese/overweight adults currently taking GLP
 **Source:** ICER White Paper April 2025
 
 ICER's white paper explicitly focuses on 'payer sustainability strategies' rather than access expansion, and was criticized by the National Pharmaceutical Council for 'prioritizing payers over patients.' This institutional framing reveals that even rigorous health economics organizations are working on how to contain access, not expand it, because the cost trajectory threatens plan solvency.
+
+
+## Supporting Evidence
+
+**Source:** ITIF August 2025, cross-referenced with ICER/KFF data
+
+ITIF's 74 million eligible obesity treatment population figure provides the denominator for the 23% access rate documented in KFF polling. The contrast between ITIF's expansive potential framing (133M users, 0.4% GDP impact) and ICER's payer-crisis framing (>10x PMPM cost increase, $300M BCBS loss) represents the same drug viewed from opposite ends of the access gap—population health potential versus payer fiscal reality.
