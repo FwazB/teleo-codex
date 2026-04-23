@@ -23,3 +23,10 @@ Hello Kitty is the second-highest-grossing media franchise globally ($80B+ lifet
 **Source:** Pudgy Penguins-DreamWorks partnership announcement, October 2025
 
 Pudgy Penguins' DreamWorks deal creates tension with the blank canvas model: the partnership places Pudgy Penguin characters into an established narrative universe (Kung Fu Panda) with concentrated story and defined characters (Po, Master Shifu, Grand Master Oogway). This suggests that community-owned IPs pursuing mainstream animation scale may need to borrow concentrated narrative from established franchises rather than relying solely on blank canvas fan projection. The deal is evidence that narrative depth may not be endogenous to community ownership at franchise scale.
+
+
+## Supporting Evidence
+
+**Source:** Tofugu interview with Sanrio designer Yuko Yamaguchi, franchise revenue data
+
+Hello Kitty designer Yuko Yamaguchi explicitly confirms the mechanism: 'she doesn't have a mouth so that people who look at her can project their own feelings onto her face.' This is direct evidence that the blank canvas is intentional design strategy, not accident. The $80B revenue and #2 global franchise ranking provides commercial proof of scale.
