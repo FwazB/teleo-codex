@@ -13,7 +13,7 @@ related_claims: ["[[medical care explains only 10-20 percent of health outcomes 
 supports: ["GLP-1 access follows systematic inversion where states with highest obesity prevalence have both lowest Medicaid coverage rates and highest income-relative out-of-pocket costs", "Wealth stratification in GLP-1 access creates a disease progression disparity where lowest-income Black patients receive treatment at BMI 39.4 versus 35.0 for highest-income patients"]
 challenges: ["Medicaid coverage expansion for GLP-1s reduces racial prescribing disparities from 49 percent to near-parity because insurance policy is the primary structural driver not provider bias"]
 reweave_edges: ["GLP-1 access follows systematic inversion where states with highest obesity prevalence have both lowest Medicaid coverage rates and highest income-relative out-of-pocket costs|supports|2026-04-14", "Medicaid coverage expansion for GLP-1s reduces racial prescribing disparities from 49 percent to near-parity because insurance policy is the primary structural driver not provider bias|challenges|2026-04-14", "Wealth stratification in GLP-1 access creates a disease progression disparity where lowest-income Black patients receive treatment at BMI 39.4 versus 35.0 for highest-income patients|supports|2026-04-14"]
-related: ["glp-1-access-structure-inverts-need-creating-equity-paradox", "glp1-access-follows-systematic-inversion-highest-burden-states-have-lowest-coverage-and-highest-income-relative-cost", "wealth-stratified-glp1-access-creates-disease-progression-disparity-with-lowest-income-black-patients-treated-at-13-percent-higher-bmi", "lower-income-patients-show-higher-glp-1-discontinuation-rates-suggesting-affordability-not-just-clinical-factors-drive-persistence", "glp-1-population-mortality-impact-delayed-20-years-by-access-and-adherence-constraints"]
+related: ["glp-1-access-structure-inverts-need-creating-equity-paradox", "glp1-access-follows-systematic-inversion-highest-burden-states-have-lowest-coverage-and-highest-income-relative-cost", "wealth-stratified-glp1-access-creates-disease-progression-disparity-with-lowest-income-black-patients-treated-at-13-percent-higher-bmi", "lower-income-patients-show-higher-glp-1-discontinuation-rates-suggesting-affordability-not-just-clinical-factors-drive-persistence", "glp-1-population-mortality-impact-delayed-20-years-by-access-and-adherence-constraints", "federal-glp1-expansion-programs-reproduce-access-hierarchy-at-design-level", "medicare-glp1-bridge-lis-exclusion-structurally-denies-lowest-income-access"]
 ---
 
 # GLP-1 access structure is inverted relative to clinical need because populations with highest obesity prevalence and cardiometabolic risk face the highest barriers creating an equity paradox where the most effective cardiovascular intervention will disproportionately benefit already-advantaged populations
@@ -46,3 +46,10 @@ The Medicare GLP-1 Bridge program provides concrete evidence that the access inv
 **Source:** KFF 2025 national poll, N=1,309 adults
 
 KFF national poll finds only 23% of obese/overweight adults currently taking GLP-1s, meaning 77% of the eligible population is not accessing treatment despite drug availability. Among current users, 56% report difficulty affording medications, and 27% of insured users paid full cost out-of-pocket. Cost-driven discontinuation (14%) rivals side effect discontinuation (13%), demonstrating affordability as a primary access barrier.
+
+
+## Extending Evidence
+
+**Source:** ICER White Paper April 2025
+
+ICER's white paper explicitly focuses on 'payer sustainability strategies' rather than access expansion, and was criticized by the National Pharmaceutical Council for 'prioritizing payers over patients.' This institutional framing reveals that even rigorous health economics organizations are working on how to contain access, not expand it, because the cost trajectory threatens plan solvency.
