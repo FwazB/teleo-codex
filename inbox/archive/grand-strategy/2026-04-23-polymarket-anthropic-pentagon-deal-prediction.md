@@ -7,10 +7,13 @@ date: 2026-04-23
 domain: grand-strategy
 secondary_domains: [internet-finance]
 format: article
-status: unprocessed
+status: processed
+processed_by: leo
+processed_date: 2026-04-23
 priority: low
 tags: [polymarket, prediction-market, anthropic, pentagon, deal, probability]
 flagged_for_rio: ["Prediction market on a major AI governance event — market believes deal will happen?"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
