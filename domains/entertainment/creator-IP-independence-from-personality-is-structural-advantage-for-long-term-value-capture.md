@@ -11,6 +11,17 @@ scope: structural
 sourcer: The Reelstars, AInews International
 related_claims: ["[[community-owned-IP-has-structural-advantage-in-human-made-premium-because-provenance-is-inherent-and-legible]]", "[[creator-world-building-converts-viewers-into-returning-communities-by-creating-belonging-audiences-can-recognize-participate-in-and-return-to]]", "[[fanchise management is a stack of increasing fan engagement from content extensions through co-creation and co-ownership]]"]
 related: ["creator-IP-independence-from-personality-is-structural-advantage-for-long-term-value-capture", "creator-brand-partnerships-shifting-from-transactional-campaigns-to-long-term-joint-ventures-with-shared-formats-audiences-and-revenue"]
+
+### Auto-enrichment (near-duplicate conversion, similarity=1.00)
+*Source: PR #3686 — "creator ip independence from personality is structural advantage for long term value capture"*
+*Auto-converted by substantive fixer. Review: revert if this evidence doesn't belong here.*
+
+## Supporting Evidence
+
+**Source:** NetInfluencer 92-expert roundup 2026
+
+Expert consensus on 'ownable IP with a clear storyworld, recurring characters' as the real asset directly validates IP independence from personality. The framing is explicitly about building franchise infrastructure that can outlive individual creator presence. The shift from 'views and one-off brand deals' to 'durable IP that compounds' requires structural separation between creator personality and IP architecture.
+
 ---
 
 # Creator IP that persists independent of the creator's personal brand is the emerging structural advantage in the creator economy because it enables revenue streams that survive beyond individual creator burnout or platform shifts

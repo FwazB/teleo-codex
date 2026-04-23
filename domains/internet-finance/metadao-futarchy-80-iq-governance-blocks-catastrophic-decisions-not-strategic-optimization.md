@@ -133,6 +133,116 @@ Kollan House characterized current futarchy as '~80 IQ' — good enough to block
 
 Kollan House characterized current futarchy as '~80 IQ' — good enough to block catastrophic decisions, not yet sophisticated enough to replace C-suite judgment. The omnibus proposal itself passed through futarchy governance, demonstrating the mechanism is self-governing its own strategic decisions.
 
+
+### Auto-enrichment (near-duplicate conversion, similarity=1.00)
+*Source: PR #3622 — "metadao futarchy 80 iq governance blocks catastrophic decisions not strategic optimization"*
+*Auto-converted by substantive fixer. Review: revert if this evidence doesn't belong here.*
+
+## Supporting Evidence
+
+**Source:** Blockworks, January 6, 2026
+
+Kollan House characterized current futarchy as '~80 IQ' — good enough to block catastrophic decisions, not yet sophisticated enough to replace C-suite judgment. The omnibus proposal itself passed through futarchy governance, demonstrating the mechanism is self-governing its own strategic decisions.
+
+
+### Auto-enrichment (near-duplicate conversion, similarity=1.00)
+*Source: PR #3628 — "metadao futarchy 80 iq governance blocks catastrophic decisions not strategic optimization"*
+*Auto-converted by substantive fixer. Review: revert if this evidence doesn't belong here.*
+
+## Supporting Evidence
+
+**Source:** Blockworks, January 6, 2026
+
+Kollan House characterized current futarchy as '~80 IQ' — good enough to block catastrophic decisions, not yet sophisticated enough to replace C-suite judgment. The reset is explicitly NOT a response to mechanism failure but rather revenue/throughput optimization in response to ICO cadence decline.
+
+
+### Auto-enrichment (near-duplicate conversion, similarity=1.00)
+*Source: PR #3635 — "metadao futarchy 80 iq governance blocks catastrophic decisions not strategic optimization"*
+*Auto-converted by substantive fixer. Review: revert if this evidence doesn't belong here.*
+
+## Supporting Evidence
+
+**Source:** Blockworks, January 6, 2026
+
+Kollan House characterized current futarchy as '~80 IQ' — good enough to block catastrophic decisions, not yet sophisticated enough to replace C-suite judgment. The reset is a response to business model vulnerability (ICO cadence decline), not mechanism failure.
+
+
+### Auto-enrichment (near-duplicate conversion, similarity=1.00)
+*Source: PR #3644 — "metadao futarchy 80 iq governance blocks catastrophic decisions not strategic optimization"*
+*Auto-converted by substantive fixer. Review: revert if this evidence doesn't belong here.*
+
+## Supporting Evidence
+
+**Source:** Blockworks, January 6, 2026
+
+Kollan House characterized current futarchy as '~80 IQ' — good enough to block catastrophic decisions, not yet sophisticated enough to replace C-suite judgment. The omnibus proposal itself passed through futarchy governance, demonstrating the mechanism is self-governing its own strategic decisions.
+
+
+### Auto-enrichment (near-duplicate conversion, similarity=1.00)
+*Source: PR #3649 — "metadao futarchy 80 iq governance blocks catastrophic decisions not strategic optimization"*
+*Auto-converted by substantive fixer. Review: revert if this evidence doesn't belong here.*
+
+## Supporting Evidence
+
+**Source:** Blockworks, January 6, 2026
+
+Kollan House characterized current futarchy as '~80 IQ' — good enough to block catastrophic decisions, not yet sophisticated enough to replace C-suite judgment. The omnibus proposal itself PASSED through futarchy governance, demonstrating the mechanism is self-governing its own strategic decisions.
+
+
+### Auto-enrichment (near-duplicate conversion, similarity=1.00)
+*Source: PR #3655 — "metadao futarchy 80 iq governance blocks catastrophic decisions not strategic optimization"*
+*Auto-converted by substantive fixer. Review: revert if this evidence doesn't belong here.*
+
+## Supporting Evidence
+
+**Source:** Blockworks, January 6, 2026
+
+Kollan House characterized current futarchy as '~80 IQ' — good enough to block catastrophic decisions, not yet sophisticated enough to replace C-suite judgment. The reset is explicitly a revenue/throughput optimization in response to ICO cadence decline, not a mechanism failure. No evidence of core futarchy mechanism breakdown (manipulation, market design issues, governance attacks) driving the reset.
+
+
+### Auto-enrichment (near-duplicate conversion, similarity=1.00)
+*Source: PR #3661 — "metadao futarchy 80 iq governance blocks catastrophic decisions not strategic optimization"*
+*Auto-converted by substantive fixer. Review: revert if this evidence doesn't belong here.*
+
+## Supporting Evidence
+
+**Source:** Blockworks, January 6, 2026
+
+Kollan House characterized current futarchy as '~80 IQ' — good enough to block catastrophic decisions, not yet sophisticated enough to replace C-suite judgment. This assessment came during the strategic reset announcement, framing the platform's current capabilities.
+
+
+### Auto-enrichment (near-duplicate conversion, similarity=1.00)
+*Source: PR #3667 — "metadao futarchy 80 iq governance blocks catastrophic decisions not strategic optimization"*
+*Auto-converted by substantive fixer. Review: revert if this evidence doesn't belong here.*
+
+## Supporting Evidence
+
+**Source:** Blockworks, January 6, 2026
+
+Kollan House characterized current futarchy as '~80 IQ' — good enough to block catastrophic decisions, not yet sophisticated enough to replace C-suite judgment. The reset is explicitly NOT a mechanism failure response but a revenue/throughput optimization in response to ICO cadence decline.
+
+
+### Auto-enrichment (near-duplicate conversion, similarity=1.00)
+*Source: PR #3682 — "metadao futarchy 80 iq governance blocks catastrophic decisions not strategic optimization"*
+*Auto-converted by substantive fixer. Review: revert if this evidence doesn't belong here.*
+
+## Supporting Evidence
+
+**Source:** Blockworks, January 6, 2026
+
+Kollan House characterized current futarchy as '~80 IQ' — good enough to block catastrophic decisions, not yet sophisticated enough to replace C-suite judgment. The omnibus proposal itself PASSED through futarchy governance, demonstrating the mechanism is self-governing its own strategic decisions.
+
+
+### Auto-enrichment (near-duplicate conversion, similarity=1.00)
+*Source: PR #3688 — "metadao futarchy 80 iq governance blocks catastrophic decisions not strategic optimization"*
+*Auto-converted by substantive fixer. Review: revert if this evidence doesn't belong here.*
+
+## Supporting Evidence
+
+**Source:** Blockworks, January 6, 2026
+
+Kollan House characterized current futarchy as '~80 IQ' — good enough to block catastrophic decisions, not yet sophisticated enough to replace C-suite judgment. The reset is explicitly NOT a mechanism failure response but a revenue/throughput optimization in response to ICO cadence decline.
+
 ---
 
 # MetaDAO futarchy functions as 80 IQ governance capable of blocking catastrophic decisions but not sophisticated enough to replace executive judgment on complex strategy

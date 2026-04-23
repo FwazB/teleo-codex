@@ -34,6 +34,28 @@ Investors are explicitly pricing the integrated system (content → audience →
 
 2024 actual financials confirm the model: media lost $80M, Feastables generated $250M revenue with $20M+ profit. 2025-2029 projections show revenue growing from $899M to $4.78B, with media becoming only 1/5 of total sales by 2026. The $5B valuation is pricing a proven model, not a speculative one.
 
+
+### Auto-enrichment (near-duplicate conversion, similarity=1.00)
+*Source: PR #3683 — "beast industries 5b valuation prices content as loss leader model at enterprise scale"*
+*Auto-converted by substantive fixer. Review: revert if this evidence doesn't belong here.*
+
+## Extending Evidence
+
+**Source:** CNBC Step acquisition / Tubefilter DealBook / Warren letter trademark filing
+
+Step acquisition extends the loss-leader thesis into financial services distribution. CEO Housenbold's DealBook statement about giving '1.4 billion unique people' ownership opportunity reveals the strategy: use content audience trust as distribution infrastructure for higher-margin financial services. The 'MrBeast Financial' trademark filing covering cryptocurrency trading, banking, investment advisory, and credit/debit card issuance shows scope beyond teen banking into full financial services platform.
+
+
+### Auto-enrichment (near-duplicate conversion, similarity=1.00)
+*Source: PR #3693 — "beast industries 5b valuation prices content as loss leader model at enterprise scale"*
+*Auto-converted by substantive fixer. Review: revert if this evidence doesn't belong here.*
+
+## Extending Evidence
+
+**Source:** CNBC Step acquisition coverage, Feb 10, 2026; Tubefilter DealBook coverage, Dec 4, 2025
+
+The Step acquisition provides concrete evidence of the loss-leader strategy execution. Beast Industries acquired a fintech app with 7M+ users to convert audience trust (1.4B unique viewers in 90 days) into financial services distribution. CEO Jeffrey Housenbold's December 2025 statement at DealBook Summit explicitly frames this: 'At some point, we want to be able to give the 1.4 billion unique people around the world who has watched Jimmy's content the last 90 days a chance to be owners of the company.' The 'MrBeast Financial' trademark filing covering cryptocurrency trading, crypto payment processing, DEX trading, online banking, cash advances, investment advisory, and credit/debit card issuance reveals the scope of planned financial services expansion. Content (~50% of revenue from MrBeast YouTube channel) functions as audience acquisition for higher-margin fintech and consumer goods businesses.
+
 ---
 
 Relevant Notes:

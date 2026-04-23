@@ -33,6 +33,50 @@ The implication for IP strategy: marketing budgets that optimize for reach (simp
 ## Challenges
 This bridge claim is theoretical synthesis, not empirical measurement. No study has directly measured contagion dynamics within a community-owned IP project. The Claynosaurz case is consistent with complex contagion but doesn't prove it — alternative explanations (NFT financial incentive, quality of animation talent) could account for community growth without invoking contagion theory. The claim would strengthen substantially if community growth curves were analyzed against Centola's threshold models.
 
+
+### Auto-enrichment (near-duplicate conversion, similarity=1.00)
+*Source: PR #3656 — "community owned ip grows through complex contagion not viral spread because fandom requires multiple reinforcing exposures from trusted community members"*
+*Auto-converted by substantive fixer. Review: revert if this evidence doesn't belong here.*
+
+## Supporting Evidence
+
+**Source:** Watch Club metrics strategy (TechCrunch, Feb 2026)
+
+Watch Club's supplementary content strategy (in-character social media posts and text messages between episodes) creates multiple touchpoints for reinforcing exposure. The platform's tracking of 'social follows for cast/writers' as a key metric suggests they're measuring complex contagion through creator-fan relationship depth rather than viral reach.
+
+
+### Auto-enrichment (near-duplicate conversion, similarity=1.00)
+*Source: PR #3662 — "community owned ip grows through complex contagion not viral spread because fandom requires multiple reinforcing exposures from trusted community members"*
+*Auto-converted by substantive fixer. Review: revert if this evidence doesn't belong here.*
+
+## Extending Evidence
+
+**Source:** Watch Club launch (TechCrunch, Feb 2026)
+
+Watch Club's in-character social media posts and text messages between episodes create multiple touchpoints for audience engagement beyond the core episodes. The platform's integration of reaction videos and discussions inside the app (rather than relying on external social platforms) suggests they're architecting for complex contagion by creating multiple reinforcing exposures within a trusted community environment.
+
+
+### Auto-enrichment (near-duplicate conversion, similarity=1.00)
+*Source: PR #3681 — "community owned ip grows through complex contagion not viral spread because fandom requires multiple reinforcing exposures from trusted community members"*
+*Auto-converted by substantive fixer. Review: revert if this evidence doesn't belong here.*
+
+## Extending Evidence
+
+**Source:** Watch Club launch (TechCrunch Feb 2026)
+
+Watch Club's supplementary content strategy (in-character social media posts and text messages between episodes) creates multiple touchpoints for reinforcing exposure. The platform's integration of reaction videos and discussions between episodes structures the complex contagion mechanism by enabling community members to serve as trusted validators for new viewers.
+
+
+### Auto-enrichment (near-duplicate conversion, similarity=1.00)
+*Source: PR #3690 — "community owned ip grows through complex contagion not viral spread because fandom requires multiple reinforcing exposures from trusted community members"*
+*Auto-converted by substantive fixer. Review: revert if this evidence doesn't belong here.*
+
+## Extending Evidence
+
+**Source:** Watch Club launch (TechCrunch Feb 2026)
+
+Watch Club's supplementary content strategy (in-character social media posts and text messages between episodes) creates multiple touchpoints for reinforcing exposure. The platform's poll-and-reaction-video format between episodes described as 'very Gen Z' suggests they're building infrastructure for the complex contagion mechanism — multiple reinforcing exposures from community members rather than single viral spread.
+
 ---
 
 Relevant Notes:

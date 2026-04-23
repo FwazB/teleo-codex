@@ -13,6 +13,20 @@ related_claims: ["[[the media attractor state is community-filtered IP with AI-c
 supports: ["Community trust as financial distribution mechanism creates regulatory responsibility proportional to audience vulnerability"]
 reweave_edges: ["Community trust as financial distribution mechanism creates regulatory responsibility proportional to audience vulnerability|supports|2026-04-17"]
 related: ["community-trust-functions-as-general-purpose-commercial-collateral-enabling-6-to-1-commerce-to-content-revenue-ratios", "beast-industries", "beast-industries-5b-valuation-prices-content-as-loss-leader-model-at-enterprise-scale", "community-trust-as-financial-distribution-creates-regulatory-responsibility-proportional-to-audience-vulnerability"]
+
+### Auto-enrichment (near-duplicate conversion, similarity=1.00)
+*Source: PR #3659 — "community trust functions as general purpose commercial collateral enabling 6 to 1 commerce to content revenue ratios"*
+*Auto-converted by substantive fixer. Review: revert if this evidence doesn't belong here.*
+
+related: ["community-trust-functions-as-general-purpose-commercial-collateral-enabling-6-to-1-commerce-to-content-revenue-ratios", "beast-industries", "beast-industries-5b-valuation-prices-content-as-loss-leader-model-at-enterprise-scale", "community-trust-as-financial-distribution-creates-regulatory-responsibility-proportional-to-audience-vulnerability", "creator-economy-ma-signals-institutional-recognition-of-community-trust-as-acquirable-asset-class"]
+
+
+## Supporting Evidence
+
+**Source:** CoinDesk Pudgy World coverage March 2026
+
+Pudgy Penguins revenue stack demonstrates community trust converting to commerce: $50M in 2025 revenue from Visa Pengu Card, Vibes TCG (4M cards), 3,100+ Walmart retail stores, Manchester City partnership, targeting $120M in 2026. Revenue comes primarily from physical products and partnerships, not content or game monetization directly. The community (160K accounts, 15-25K DAU) functions as commercial collateral enabling diverse revenue streams.
+
 ---
 
 # Community trust functions as general-purpose commercial collateral enabling 6:1 commerce-to-content revenue ratios at top creator scale

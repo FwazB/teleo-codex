@@ -33,6 +33,17 @@ This does not mean decision markets are failing — MetaDAO's $57.3M AUF and gro
 - Both Polymarket and Kalshi targeting $20B valuations
 - The Block reports prediction market space "exploded in 2025"
 
+
+### Auto-enrichment (near-duplicate conversion, similarity=1.00)
+*Source: PR #3630 — "prediction market scale exceeds decision market scale by two orders of magnitude showing pure forecasting dominates governance applications"*
+*Auto-converted by substantive fixer. Review: revert if this evidence doesn't belong here.*
+
+## Extending Evidence
+
+**Source:** Bloomberg Law, April 17, 2026
+
+Total prediction market trading volume exceeded $6.5 billion in first two weeks of April 2026. The Masters golf market alone reached $460M. This represents massive acceleration in scale — markets growing faster than regulatory certainty timeline, creating mismatch between market size and regulatory durability.
+
 ---
 
 ### Additional Evidence (confirm)

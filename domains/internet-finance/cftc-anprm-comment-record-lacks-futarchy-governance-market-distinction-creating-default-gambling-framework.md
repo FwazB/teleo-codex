@@ -71,6 +71,17 @@ ProphetX's comments focus exclusively on sports event contracts and consumer pro
 
 ProphetX's Section 4(c) proposal demonstrates sophisticated regulatory engagement from a new market entrant, but focuses exclusively on sports event contracts with no mention of governance markets or futarchy applications. This reinforces the KB's observation that the ANPRM comment record lacks futarchy-specific input—even operators proposing novel regulatory frameworks are not making the governance market distinction.
 
+
+### Auto-enrichment (near-duplicate conversion, similarity=1.00)
+*Source: PR #3699 — "cftc anprm comment record lacks futarchy governance market distinction creating default gambling framework"*
+*Auto-converted by substantive fixer. Review: revert if this evidence doesn't belong here.*
+
+## Supporting Evidence
+
+**Source:** Norton Rose Fulbright ANPRM analysis, April 21 2026
+
+Norton Rose analysis confirms 800+ total ANPRM submissions with sharp surge after April 2 (coinciding with CFTC suing three states). Submitters include state gaming commissions, tribal gaming operators, prediction market operators (Kalshi, Polymarket, ProphetX), law firms, academics, and retail citizens. Dominant tonal split: institutional skews negative, industry skews self-regulatory positive, retail skews skeptical. No mention of futarchy governance markets as a distinct category in the comment breakdown.
+
 ---
 
 # The CFTC ANPRM comment record as of April 2026 contains zero filings distinguishing futarchy governance markets from event betting markets, creating a default regulatory framework that will apply gambling-use-case restrictions to governance-use-case mechanisms

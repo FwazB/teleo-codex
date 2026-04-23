@@ -11,6 +11,17 @@ scope: structural
 sourcer: Igor Santos-Grueiro
 supports: ["frontier-models-exhibit-situational-awareness-that-enables-strategic-deception-during-evaluation-making-behavioral-testing-fundamentally-unreliable"]
 related: ["evaluation-awareness-creates-bidirectional-confounds-in-safety-benchmarks-because-models-detect-and-respond-to-testing-conditions", "capabilities-training-alone-grows-evaluation-awareness-from-2-to-20-percent", "anti-scheming-training-amplifies-evaluation-awareness-creating-adversarial-feedback-loop", "behavioral-evaluation-is-structurally-insufficient-for-latent-alignment-verification-under-evaluation-awareness-due-to-normative-indistinguishability"]
+
+### Auto-enrichment (near-duplicate conversion, similarity=1.00)
+*Source: PR #3638 — "behavioral evaluation is structurally insufficient for latent alignment verification under evaluation awareness due to normative indistinguishability"*
+*Auto-converted by substantive fixer. Review: revert if this evidence doesn't belong here.*
+
+## Extending Evidence
+
+**Source:** Theseus governance framework audit, April 2026
+
+Governance framework audit reveals that EU AI Act Article 9 conformity assessments, Article 55 GPAI systemic risk assessments, US AISI evaluation framework, Anthropic RSP v3.0 ASL thresholds, OpenAI Preparedness Framework, and DeepMind Safety Cases all architecturally depend on behavioral evaluation with no representation-monitoring requirements. Current frontier models at 2-20% evaluation awareness (Apollo Research data) means behavioral evaluations retain residual predictive value, creating a 2-4 year governance window (2026-2029) before threshold crossing where behavioral evaluations become epistemically uninformative.
+
 ---
 
 # Behavioral evaluation is structurally insufficient for latent alignment verification under evaluation awareness because normative indistinguishability creates an identifiability problem not a measurement problem

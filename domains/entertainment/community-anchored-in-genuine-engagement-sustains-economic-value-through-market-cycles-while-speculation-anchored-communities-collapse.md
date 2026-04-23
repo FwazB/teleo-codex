@@ -11,6 +11,50 @@ scope: causal
 sourcer: BlockEden.xyz
 related_claims: ["[[community ownership accelerates growth through aligned evangelism not passive holding]]", "[[the media attractor state is community-filtered IP with AI-collapsed production costs where content becomes a loss leader for the scarce complements of fandom community and ownership]]", "[[fanchise management is a stack of increasing fan engagement from content extensions through co-creation and co-ownership]]"]
 related: ["community-anchored-in-genuine-engagement-sustains-economic-value-through-market-cycles-while-speculation-anchored-communities-collapse"]
+
+### Auto-enrichment (near-duplicate conversion, similarity=1.00)
+*Source: PR #3654 — "community anchored in genuine engagement sustains economic value through market cycles while speculation anchored communities collapse"*
+*Auto-converted by substantive fixer. Review: revert if this evidence doesn't belong here.*
+
+## Supporting Evidence
+
+**Source:** CoinDesk March 2026
+
+Pudgy Penguins' explicit pivot from token-first to narrative-first design is direct application of this insight. Leadership chose to invest in narrative depth and gameplay before forcing token mechanics, treating community engagement as the durable foundation. The Polly ARG and story-driven quests prioritize engagement over speculation.
+
+
+### Auto-enrichment (near-duplicate conversion, similarity=1.00)
+*Source: PR #3665 — "community anchored in genuine engagement sustains economic value through market cycles while speculation anchored communities collapse"*
+*Auto-converted by substantive fixer. Review: revert if this evidence doesn't belong here.*
+
+## Supporting Evidence
+
+**Source:** CoinDesk Pudgy World March 2026
+
+Pudgy Penguins' explicit pivot to 'narrative-first, token-second' design philosophy demonstrates leadership belief that genuine engagement (story, gameplay, community) sustains value better than token mechanics alone. This strategic choice came after proving $50M revenue scale, suggesting it's optimization for durability not just initial traction.
+
+
+### Auto-enrichment (near-duplicate conversion, similarity=1.00)
+*Source: PR #3671 — "community anchored in genuine engagement sustains economic value through market cycles while speculation anchored communities collapse"*
+*Auto-converted by substantive fixer. Review: revert if this evidence doesn't belong here.*
+
+## Supporting Evidence
+
+**Source:** CoinDesk Pudgy World launch March 2026
+
+Pudgy Penguins' explicit pivot to 'narrative-first, token-second' design philosophy represents direct application of this insight. By building narrative affinity and gameplay before layering token economics, they're betting on genuine engagement over speculation as the sustainable foundation for economic value.
+
+
+### Auto-enrichment (near-duplicate conversion, similarity=1.00)
+*Source: PR #3685 — "community anchored in genuine engagement sustains economic value through market cycles while speculation anchored communities collapse"*
+*Auto-converted by substantive fixer. Review: revert if this evidence doesn't belong here.*
+
+## Supporting Evidence
+
+**Source:** CoinDesk March 2026
+
+Pudgy Penguins' explicit pivot to 'narrative-first, token-second' design philosophy demonstrates leadership belief that genuine engagement (story, gameplay, community) sustains value better than token mechanics alone. The pre-launch ARG, story-driven quests, and narrative infrastructure investments (Lore, YouTube, DreamWorks) are strategic bets on engagement over speculation. PENGU token +9% on launch day but the strategic focus is narrative/gameplay, not token price.
+
 ---
 
 # Community anchored in genuine engagement sustains economic value through market cycles while speculation-anchored communities collapse

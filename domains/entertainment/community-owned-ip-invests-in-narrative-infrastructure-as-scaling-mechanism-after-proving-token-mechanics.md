@@ -12,6 +12,17 @@ scope: causal
 sourcer: CoinDesk
 supports: ["the-media-attractor-state-is-community-filtered-ip-with-ai-collapsed-production-costs", "progressive-validation-through-community-building-reduces-development-risk-by-proving-audience-demand-before-production-investment"]
 related: ["minimum-viable-narrative-achieves-50m-revenue-scale-through-character-design-and-distribution-without-story-depth", "the-media-attractor-state-is-community-filtered-ip-with-ai-collapsed-production-costs", "community-owned-IP-grows-through-complex-contagion-not-viral-spread-because-fandom-requires-multiple-reinforcing-exposures-from-trusted-community-members", "pudgy-world", "web3-ip-crossover-strategy-inverts-from-blockchain-as-product-to-blockchain-as-invisible-infrastructure", "minimum-viable-narrative-strategy-optimizes-for-commercial-scale-through-volume-production-and-distribution-coverage-over-story-depth", "hiding-blockchain-infrastructure-beneath-mainstream-presentation-enables-web3-projects-to-access-traditional-distribution-channels", "community-owned-ip-invests-in-narrative-infrastructure-as-scaling-mechanism-after-proving-token-mechanics", "pre-launch-args-function-as-narrative-validation-mechanism-for-community-owned-ip"]
+
+### Auto-enrichment (near-duplicate conversion, similarity=1.00)
+*Source: PR #3691 — "community owned ip invests in narrative infrastructure as scaling mechanism after proving token mechanics"*
+*Auto-converted by substantive fixer. Review: revert if this evidence doesn't belong here.*
+
+## Extending Evidence
+
+**Source:** AInvest, Pudgy Penguins-DreamWorks Oct 2025
+
+Pudgy Penguins' DreamWorks deal represents narrative infrastructure investment through institutional borrowing rather than endogenous development. After proving community scale (3,100+ Walmart stores, $120M 2026 revenue target), they're acquiring narrative equity from an established franchise (Kung Fu Panda) rather than developing independent narrative depth. This suggests narrative infrastructure at franchise scale may require institutional partnerships, not just community investment.
+
 ---
 
 # Community-owned IP franchises invest in narrative infrastructure as a scaling mechanism after proving token mechanics at niche scale
