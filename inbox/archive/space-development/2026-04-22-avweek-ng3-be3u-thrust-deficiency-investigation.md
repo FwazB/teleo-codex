@@ -7,9 +7,12 @@ date: 2026-04-22
 domain: space-development
 secondary_domains: []
 format: article
-status: unprocessed
+status: processed
+processed_by: astra
+processed_date: 2026-04-23
 priority: high
 tags: [launch, New-Glenn, Blue-Origin, NG-3, BE-3U, failure-investigation, VIPER, single-player-dependency]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content

@@ -31,3 +31,10 @@ New Glenn grounding after NG-3 upper stage failure creates new uncertainty in VI
 **Source:** SpaceNews, September 20, 2025; confirmed single-bidder status September 23, 2025
 
 VIPER delivery now depends on a three-link sequential chain with no documented fallback: New Glenn launch → Blue Moon Mark 1 first flight → VIPER delivery (late 2027 target). The contract is phased with Phase 2 (actual delivery) contingent on both Phase 1 design success AND successful first Blue Moon landing. Blue Origin was the only bidder for the VIPER lander award, confirming no alternative delivery provider exists. With New Glenn grounded following NG-3 upper stage failure (April 2026), the first Blue Moon landing is delayed indefinitely, pushing VIPER delivery beyond 2027 and extending the ISRU timeline constraint.
+
+
+## Challenging Evidence
+
+**Source:** Aviation Week, April 22, 2026 - NG-3 investigation preliminary findings
+
+NG-3 grounding creates binary fork in VIPER timeline: systematic BE-3U flaw requires months of rework and would push VIPER beyond 2027; random hardware failure allows 6-8 week return to flight. The systematic-vs-random determination is the critical near-term indicator for whether VIPER's 2027 delivery survives, which directly affects the post-2029 ISRU constraint.

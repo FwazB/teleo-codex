@@ -32,3 +32,10 @@ New Glenn's third flight suffered upper stage malfunction on April 19, 2026, gro
 **Source:** SpaceNews, September 2025 (VIPER award and single-bidder confirmation)
 
 The single-bidder nature of the VIPER lander award ($190M to Blue Origin, September 2025) demonstrates that concentration risk extends beyond SpaceX's Starship HLS selection to other critical Artemis infrastructure. NASA had exactly one option when reviving VIPER — not a competitive selection with redundancy. This reveals a broader pattern: the commercial lunar delivery market lacks sufficient depth to provide fallback options for mission-critical payloads.
+
+
+## Extending Evidence
+
+**Source:** Aviation Week, April 22, 2026 - NG-3 investigation
+
+NG-3 failure exposes VIPER delivery dependency chain: New Glenn must return to flight, Blue Moon MK1 must succeed on first mission, then Blue Moon MK1 second mission delivers VIPER. Each week of investigation narrows 2027 delivery window. The BE-3U thrust deficiency is a new failure mode appearing only on flight 3 (NG-1 and NG-2 both succeeded), demonstrating that even after initial success, single-provider dependencies remain vulnerable to emergent failure modes.
