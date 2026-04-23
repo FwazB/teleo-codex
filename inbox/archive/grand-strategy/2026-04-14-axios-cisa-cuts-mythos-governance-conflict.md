@@ -7,9 +7,12 @@ date: 2026-04-14
 domain: grand-strategy
 secondary_domains: [ai-alignment]
 format: article
-status: unprocessed
+status: processed
+processed_by: leo
+processed_date: 2026-04-23
 priority: high
 tags: [cisa, mythos, anthropic, doge, cybersecurity, governance-incoherence, budget-cuts, two-tier-governance]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
