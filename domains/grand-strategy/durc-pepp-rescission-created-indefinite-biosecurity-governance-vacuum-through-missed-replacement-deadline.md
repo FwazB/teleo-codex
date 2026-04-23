@@ -51,3 +51,10 @@ RAND analysis confirms the specific governance gap: AI Action Plan addresses AI-
 **Source:** RAND Corporation, August 2025
 
 RAND's August 2025 analysis (one month before the September 2025 missed deadline) describes the governance gap as 'institutions left without clear direction on which experiments require oversight reviews.' This contemporaneous assessment from a primary policy research organization confirms that the gap was visible to expert observers before the deadline was missed, strengthening the claim that the vacuum was created through policy failure rather than unforeseen circumstances.
+
+
+## Supporting Evidence
+
+**Source:** mSphere Journal (ASM), PMC12379582, April 2026
+
+Peer-reviewed article in mSphere (American Society for Microbiology) titled 'A possible turning point for research governance in the life sciences' (PMC12379582) frames the DURC/PEPP policy transition as a 'turning point' rather than routine administrative change. The academic community's rapid response (peer review typically lags months/years) and characterization of the moment as 'consequential and uncertain' provides external validation that the governance disruption was structurally significant, not merely procedural.
