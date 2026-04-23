@@ -23,6 +23,17 @@ The article identifies a three-layer infrastructure stack: storage (converged on
 
 This extends [[the media attractor state is community-filtered IP with AI-collapsed production costs where content becomes a loss leader for the scarce complements of fandom community and ownership]]: if content is the loss leader, the knowledge graph that produces the content is the scarce complement that retains value.
 
+
+### Auto-enrichment (near-duplicate conversion, similarity=1.00)
+*Source: PR #3694 — "a creators accumulated knowledge graph not content library is the defensible moat in ai abundant content markets"*
+*Auto-converted by substantive fixer. Review: revert if this evidence doesn't belong here.*
+
+## Extending Evidence
+
+**Source:** NetInfluencer 92 experts 2026
+
+Expert consensus extends this from 'knowledge graph' to 'IP architecture' as the defensible asset. The shift from content performance metrics to 'What did this chapter add to the franchise we are building?' suggests the moat is not just accumulated knowledge but structured narrative infrastructure. The 'storyworld + recurring characters + products/experiences' framing describes a more complex asset than a knowledge graph — it's a generative system for ongoing content production.
+
 ---
 
 Relevant Notes:

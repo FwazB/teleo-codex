@@ -225,6 +225,28 @@ Judge Nelson's Rule 40.11 paradox argument at Ninth Circuit oral arguments: CFTC
 
 Curtis-Schiff bill would eliminate DCM preemption protection by Congressional redefinition of sports contracts as gambling products requiring state gaming licenses. This represents a legislative override pathway that makes DCM registration insufficient protection—if the bill passes, CFTC-registered platforms would be prohibited from listing sports contracts regardless of preemption doctrine. The scope limitation (DCM platforms only, not on-chain markets) preserves the decentralized governance market distinction but eliminates the centralized platform protection mechanism.
 
+
+### Auto-enrichment (near-duplicate conversion, similarity=1.00)
+*Source: PR #3720 — "cftc licensed dcm preemption protects centralized prediction markets but not decentralized governance markets"*
+*Auto-converted by substantive fixer. Review: revert if this evidence doesn't belong here.*
+
+## Challenging Evidence
+
+**Source:** casino.org, April 20, 2026; Judge Nelson oral argument quotes, April 16, 2026
+
+Judge Nelson's Rule 40.11 paradox argument directly challenges the DCM preemption shield: 'Rule 40.11 says any regulated entity shall not list for trading gaming contracts. It prohibits it from going on. The only way to get around it is if you get permission first.' When CFTC attorney Jordan Minot argued the agency doesn't define sports contracts as 'involving gaming,' Nelson replied: 'You go to a casino to make sports bets.' This creates a structural contradiction: if prediction markets claim CFTC registration as DCMs as the basis for federal preemption over state gaming laws, but the CFTC's own Rule 40.11 prohibits DCMs from listing gaming contracts, then the very framework that authorizes them also forbids their core product — eliminating the preemption shield they rely on. Nevada's attorney characterized sports event contracts as functionally identical to sports books, strengthening the gaming classification argument.
+
+
+### Auto-enrichment (near-duplicate conversion, similarity=1.00)
+*Source: PR #3741 — "cftc licensed dcm preemption protects centralized prediction markets but not decentralized governance markets"*
+*Auto-converted by substantive fixer. Review: revert if this evidence doesn't belong here.*
+
+## Challenging Evidence
+
+**Source:** Judge Nelson, Ninth Circuit oral arguments April 16, 2026
+
+Judge Nelson's Rule 40.11 paradox argument directly challenges the preemption shield: CFR Rule 40.11 states regulated entities 'shall not list for trading' gaming contracts unless CFTC grants exception. Nelson's exact quote: 'It prohibits it from going on. The only way to get around it is if you get permission first.' This creates a structural contradiction: if sports event contracts are gaming contracts (which Nevada argues and Nelson appears to accept), then CFTC's own rules prohibit rather than authorize them on DCMs, eliminating the federal preemption shield that DCM registration supposedly provides. The paradox is that prediction markets claim DCM registration as basis for preemption, but that same CFTC framework forbids their core product category.
+
 ---
 
 # CFTC-licensed DCM preemption protects centralized prediction markets from state gambling law but leaves decentralized governance markets legally exposed because they cannot access the DCM licensing pathway

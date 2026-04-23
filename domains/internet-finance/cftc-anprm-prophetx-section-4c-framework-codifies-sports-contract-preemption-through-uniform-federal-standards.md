@@ -37,6 +37,28 @@ ProphetX's Section 4(c) proposal is architecturally more durable than field pree
 
 ProphetX's Section 4(c) proposal is architecturally more durable than field preemption because it creates explicit CFTC permission that directly overrides Rule 40.11's 'shall not list' prohibition, rather than arguing around it. If 9th Circuit rejects preemption, Section 4(c) provides a fallback path that doesn't depend on field preemption doctrine.
 
+
+### Auto-enrichment (near-duplicate conversion, similarity=1.00)
+*Source: PR #3707 — "cftc anprm prophetx section 4c framework codifies sports contract preemption through uniform federal standards"*
+*Auto-converted by substantive fixer. Review: revert if this evidence doesn't belong here.*
+
+## Extending Evidence
+
+**Source:** ProphetX CFTC ANPRM comments, April 2026
+
+ProphetX's Section 4(c) proposal is architecturally more durable than field preemption because it provides explicit CFTC permission that directly overrides Rule 40.11's 'shall not list' prohibition, rather than arguing sports contracts are authorized despite the prohibition. This creates a fallback path if courts reject the preemption argument.
+
+
+### Auto-enrichment (near-duplicate conversion, similarity=1.00)
+*Source: PR #3721 — "cftc anprm prophetx section 4c framework codifies sports contract preemption through uniform federal standards"*
+*Auto-converted by substantive fixer. Review: revert if this evidence doesn't belong here.*
+
+## Extending Evidence
+
+**Source:** ProphetX CFTC ANPRM comments, April 2026
+
+ProphetX's Section 4(c) proposal is architecturally more durable than field preemption because it creates express CFTC permission that directly overrides Rule 40.11's 'shall not list' prohibition, rather than arguing sports contracts are authorized despite the prohibition. This provides a fallback path if courts reject the preemption argument in ongoing 9th Circuit litigation.
+
 ---
 
 # ProphetX Section 4(c) conditions-based framework proposes codified sports contract preemption through uniform federal standards replacing ad-hoc no-action relief

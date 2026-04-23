@@ -11,6 +11,28 @@ scope: structural
 sourcer: New Economies / RockWater
 supports: ["giving away the commoditized layer to capture value on the scarce complement is the shared mechanism driving both entertainment and internet finance attractor states", "community-trust-functions-as-general-purpose-commercial-collateral-enabling-6-to-1-commerce-to-content-revenue-ratios"]
 related: ["giving away the commoditized layer to capture value on the scarce complement is the shared mechanism driving both entertainment and internet finance attractor states", "community-trust-functions-as-general-purpose-commercial-collateral-enabling-6-to-1-commerce-to-content-revenue-ratios", "algorithmic-distribution-decouples-follower-count-from-reach-making-community-trust-the-only-durable-creator-advantage", "creator-economy-ma-dual-track-structure-reveals-competing-theses-about-value-concentration", "creator-economy-ma-signals-institutional-recognition-of-community-trust-as-acquirable-asset-class"]
+
+### Auto-enrichment (near-duplicate conversion, similarity=1.00)
+*Source: PR #3704 — "creator economy ma signals institutional recognition of community trust as acquirable asset class"*
+*Auto-converted by substantive fixer. Review: revert if this evidence doesn't belong here.*
+
+## Supporting Evidence
+
+**Source:** Watch Club investor composition (GV-led seed, Feb 2026)
+
+Jack Conte (Patreon co-founder) leading Watch Club's seed round signals institutional capital recognizing community infrastructure as the valuable asset in creator-fan economics. Conte's Patreon is built on fan-creator relationship monetization; his bet on Watch Club suggests he sees community ownership as the next phase beyond individual creator relationships.
+
+
+### Auto-enrichment (near-duplicate conversion, similarity=1.00)
+*Source: PR #3716 — "creator economy ma signals institutional recognition of community trust as acquirable asset class"*
+*Auto-converted by substantive fixer. Review: revert if this evidence doesn't belong here.*
+
+## Supporting Evidence
+
+**Source:** Watch Club seed round (GV lead, Conte investor), Feb 2026
+
+Jack Conte (Patreon co-founder) as lead investor in Watch Club signals institutional capital recognizes community infrastructure as the next competitive moat in creator-driven entertainment. Conte's Patreon is built on fan-creator relationship monetization; his bet on Watch Club suggests he sees community ownership as the next phase of creator-fan economics applied to scripted drama.
+
 ---
 
 # Creator economy M&A signals institutional recognition of community trust as acquirable asset class

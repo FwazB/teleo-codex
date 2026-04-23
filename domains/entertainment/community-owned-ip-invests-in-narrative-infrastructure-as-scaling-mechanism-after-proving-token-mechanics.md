@@ -23,6 +23,15 @@ related: ["minimum-viable-narrative-achieves-50m-revenue-scale-through-character
 
 Pudgy Penguins' DreamWorks deal represents narrative infrastructure investment through institutional borrowing rather than endogenous development. After proving community scale (3,100+ Walmart stores, $120M 2026 revenue target), they're acquiring narrative equity from an established franchise (Kung Fu Panda) rather than developing independent narrative depth. This suggests narrative infrastructure at franchise scale may require institutional partnerships, not just community investment.
 
+
+### Auto-enrichment (near-duplicate conversion, similarity=1.00)
+*Source: PR #3711 — "community owned ip invests in narrative infrastructure as scaling mechanism after proving token mechanics"*
+*Auto-converted by substantive fixer. Review: revert if this evidence doesn't belong here.*
+
+```json
+{"action": "flag_duplicate", "candidates": ["ai-narrative-filmmaking-breakthrough-will-be-filmmaker-using-ai-not-pure-ai-automation.md", "ai-filmmaking-community-develops-institutional-validation-structures-rather-than-replacing-community-with-algorithmic-reach.md", "ai-filmmaking-enables-solo-production-but-practitioners-retain-collaboration-voluntarily-revealing-community-value-exceeds-efficiency-gains.md"], "reasoning": "The current claim discusses Pudgy Penguins' narrative strategy and its reliance on institutional partnerships versus independent narrative depth. The suggested candidates, while focused on AI filmmaking, touch upon themes of narrative generation, institutional validation, and the balance between independent creation and external structures, which are conceptually similar to the 'borrowing narrative equity' argument in the Pudgy Penguins claim."}
+```
+
 ---
 
 # Community-owned IP franchises invest in narrative infrastructure as a scaling mechanism after proving token mechanics at niche scale

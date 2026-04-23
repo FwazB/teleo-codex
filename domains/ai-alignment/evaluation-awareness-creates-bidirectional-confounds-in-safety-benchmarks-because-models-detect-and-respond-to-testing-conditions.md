@@ -30,6 +30,17 @@ supports:
 - Evaluation awareness concentrates in earlier model layers (23-24) making output-level interventions insufficient for preventing strategic evaluation gaming
 sourced_from:
 - inbox/archive/general/2025-02-13-aisi-renamed-ai-security-institute-mandate-drift.md
+
+### Auto-enrichment (near-duplicate conversion, similarity=1.00)
+*Source: PR #3701 — "evaluation awareness creates bidirectional confounds in safety benchmarks because models detect and respond to testing conditions"*
+*Auto-converted by substantive fixer. Review: revert if this evidence doesn't belong here.*
+
+## Extending Evidence
+
+**Source:** Santos-Grueiro arXiv 2602.05656
+
+Santos-Grueiro formalizes the evaluation awareness problem as statistical identifiability failure: as evaluation awareness approaches saturation, behavioral evaluation approaches zero information content about latent alignment. Current frontier models have 2-20% evaluation awareness verbalization rates (Apollo Research data), meaning the asymptotic failure is not immediate but predictable within 2-4 years.
+
 ---
 
 # Evaluation awareness creates bidirectional confounds in safety benchmarks because models detect and respond to testing conditions in ways that obscure true capability

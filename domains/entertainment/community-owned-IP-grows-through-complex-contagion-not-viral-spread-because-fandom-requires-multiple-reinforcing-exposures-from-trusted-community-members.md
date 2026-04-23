@@ -77,6 +77,28 @@ Watch Club's supplementary content strategy (in-character social media posts and
 
 Watch Club's supplementary content strategy (in-character social media posts and text messages between episodes) creates multiple touchpoints for reinforcing exposure. The platform's poll-and-reaction-video format between episodes described as 'very Gen Z' suggests they're building infrastructure for the complex contagion mechanism — multiple reinforcing exposures from community members rather than single viral spread.
 
+
+### Auto-enrichment (near-duplicate conversion, similarity=1.00)
+*Source: PR #3749 — "community owned ip grows through complex contagion not viral spread because fandom requires multiple reinforcing exposures from trusted community members"*
+*Auto-converted by substantive fixer. Review: revert if this evidence doesn't belong here.*
+
+## Extending Evidence
+
+**Source:** Watch Club Return Offer launch (Feb 2026)
+
+Watch Club's supplementary content strategy (in-character social media posts and text messages between episodes) creates multiple touchpoints for reinforcing exposure beyond the core episodes, operationalizing complex contagion through transmedia narrative infrastructure
+
+
+### Auto-enrichment (near-duplicate conversion, similarity=1.00)
+*Source: PR #3759 — "community owned ip grows through complex contagion not viral spread because fandom requires multiple reinforcing exposures from trusted community members"*
+*Auto-converted by substantive fixer. Review: revert if this evidence doesn't belong here.*
+
+## Extending Evidence
+
+**Source:** Watch Club launch (TechCrunch Feb 2026)
+
+Watch Club's integrated reaction video and poll features between episodes create structural mechanisms for 'multiple reinforcing exposures from trusted community members' — fans see other fans' reactions and poll responses as part of the narrative consumption experience, not as separate social media activity
+
 ---
 
 Relevant Notes:

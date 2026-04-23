@@ -113,6 +113,39 @@ Norton Rose provides detailed comment composition breakdown: 800+ total submissi
 
 Norton Rose analysis provides detailed comment composition breakdown: 800+ total submissions with sharp surge after April 2 (coinciding with CFTC suing three states). Submitters include state gaming commissions, tribal gaming operators, prediction market operators (Kalshi, Polymarket, ProphetX), law firms, academics (Seton Hall), and private retail citizens. Dominant tonal split: institutional skews negative, industry skews self-regulatory positive, retail skews skeptical. This reveals the ANPRM comment record isn't just a battle between states and industry — it's generating genuine public engagement from people who see prediction markets as gambling.
 
+
+### Auto-enrichment (near-duplicate conversion, similarity=1.00)
+*Source: PR #3698 — "anprm comment volume signals bipartisan political pressure on cftc rulemaking"*
+*Auto-converted by substantive fixer. Review: revert if this evidence doesn't belong here.*
+
+## Extending Evidence
+
+**Source:** Tribal gaming ANPRM comments, April 2026
+
+Tribal gaming operators including Indian Gaming Association, California Nations Indian Gaming Association, and Pueblo of Laguna filed ANPRM comments opposing CFTC preemption. Tribal gaming represents $40B+ annual revenue with strong bipartisan congressional support across states. This adds a politically powerful coalition to state AG opposition with distinct legal arguments based on IGRA federal law rather than state gambling law preemption.
+
+
+### Auto-enrichment (near-duplicate conversion, similarity=1.00)
+*Source: PR #3723 — "anprm comment volume signals bipartisan political pressure on cftc rulemaking"*
+*Auto-converted by substantive fixer. Review: revert if this evidence doesn't belong here.*
+
+## Extending Evidence
+
+**Source:** Norton Rose Fulbright ANPRM analysis, April 2026
+
+Norton Rose analysis provides detailed comment composition breakdown: 800+ total submissions as of April 19, 2026, with only 19 filed before April 2. Sharp surge after April 2 coincides with CFTC suing three states, raising public visibility. Submitters include state gaming commissions, tribal gaming operators, prediction market operators (Kalshi, Polymarket, ProphetX), law firms, academics (Seton Hall), and private retail citizens. Dominant tonal split: institutional skews negative, industry skews self-regulatory positive, retail skews skeptical. This adds granular evidence of the retail citizen mobilization dynamic that wasn't captured in prior sources.
+
+
+### Auto-enrichment (near-duplicate conversion, similarity=1.00)
+*Source: PR #3722 — "anprm comment volume signals bipartisan political pressure on cftc rulemaking"*
+*Auto-converted by substantive fixer. Review: revert if this evidence doesn't belong here.*
+
+## Extending Evidence
+
+**Source:** Tribal gaming ANPRM comments, April 2026
+
+Tribal gaming stakeholders including Indian Gaming Association, California Nations Indian Gaming Association, and Pueblo of Laguna filed ANPRM comments warning of IGRA compact framework collapse. This adds federal treaty law dimension to state-level opposition, creating multi-jurisdictional political pressure.
+
 ---
 
 # 800+ ANPRM comment submissions from both industry and state gaming opponents signal that the CFTC's post-April 30 rulemaking process will face intense political pressure from both sides

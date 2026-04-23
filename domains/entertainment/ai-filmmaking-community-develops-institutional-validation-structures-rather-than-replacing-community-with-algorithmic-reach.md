@@ -78,6 +78,28 @@ Runway AI Film Festival 2026 (4th annual) expanded beyond film into New Media, G
 
 AIF 2026 expanding from film-only to New Media, Gaming, Design, Advertising, Fashion categories while maintaining physical screenings at Alice Tully Hall (NYC) and The Broad Stage (LA). This expansion builds institutional scaffolding around AI creative tools across multiple verticals, not just filmmaking. The festival structure creates legitimacy through curated categories and prestigious venues rather than algorithmic distribution.
 
+
+### Auto-enrichment (near-duplicate conversion, similarity=1.00)
+*Source: PR #3708 — "ai filmmaking community develops institutional validation structures rather than replacing community with algorithmic reach"*
+*Auto-converted by substantive fixer. Review: revert if this evidence doesn't belong here.*
+
+## Supporting Evidence
+
+**Source:** Deadline AIF 2026 announcement, venue partnerships
+
+AIF 2026 expands beyond film into New Media, Gaming, Design, Advertising, Fashion categories, with scheduled screenings at Alice Tully Hall (New York) and The Broad Stage (Los Angeles). This represents institutional scaffolding expansion - building festival infrastructure, venue partnerships, and category legitimacy - rather than relying on algorithmic distribution. The expansion into commercial categories (advertising, fashion) while narrative filmmaking remains technically nascent suggests institution-building is outpacing actual AI narrative film production.
+
+
+### Auto-enrichment (near-duplicate conversion, similarity=1.00)
+*Source: PR #3715 — "ai filmmaking community develops institutional validation structures rather than replacing community with algorithmic reach"*
+*Auto-converted by substantive fixer. Review: revert if this evidence doesn't belong here.*
+
+## Extending Evidence
+
+**Source:** Runway AIF 2026 category expansion + Hundred Film Fund status as of April 2026
+
+AIF 2026 expanded beyond film into New Media, Gaming, Design, Advertising, and Fashion categories, with screenings at Alice Tully Hall (NYC) and The Broad Stage (LA). This expansion into non-film categories while the Hundred Film Fund has not publicly disclosed any funded or completed films after 18 months suggests institutional scaffolding is being built faster than demonstration-quality AI narrative films are being produced. The festival functions as marketing vehicle while actual funded filmmaking remains slower.
+
 ---
 
 # AI filmmaking is developing institutional community validation structures rather than replacing community with algorithmic reach

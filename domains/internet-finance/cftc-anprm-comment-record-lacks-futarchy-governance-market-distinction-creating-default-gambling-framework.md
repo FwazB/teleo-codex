@@ -82,6 +82,17 @@ ProphetX's Section 4(c) proposal demonstrates sophisticated regulatory engagemen
 
 Norton Rose analysis confirms 800+ total ANPRM submissions with sharp surge after April 2 (coinciding with CFTC suing three states). Submitters include state gaming commissions, tribal gaming operators, prediction market operators (Kalshi, Polymarket, ProphetX), law firms, academics, and retail citizens. Dominant tonal split: institutional skews negative, industry skews self-regulatory positive, retail skews skeptical. No mention of futarchy governance markets as a distinct category in the comment breakdown.
 
+
+### Auto-enrichment (near-duplicate conversion, similarity=1.00)
+*Source: PR #3712 — "cftc anprm comment record lacks futarchy governance market distinction creating default gambling framework"*
+*Auto-converted by substantive fixer. Review: revert if this evidence doesn't belong here.*
+
+## Supporting Evidence
+
+**Source:** MultiState, Curtis-Schiff bill scope analysis March 2026
+
+Curtis-Schiff bill's silence on futarchy governance markets while explicitly targeting sports contracts on DCM platforms confirms that the legislative record lacks the governance market distinction—Congress is legislating based on the sports betting use case without considering organizational governance applications.
+
 ---
 
 # The CFTC ANPRM comment record as of April 2026 contains zero filings distinguishing futarchy governance markets from event betting markets, creating a default regulatory framework that will apply gambling-use-case restrictions to governance-use-case mechanisms

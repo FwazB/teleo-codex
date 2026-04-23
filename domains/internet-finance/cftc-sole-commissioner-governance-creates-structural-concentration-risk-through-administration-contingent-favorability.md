@@ -23,6 +23,28 @@ related: ["cftc-licensed-dcm-preemption-protects-centralized-prediction-markets-
 
 Ninth Circuit panel of three Trump first-term appointees (Nelson, Bade, Lee) showed hostile reception to CFTC preemption arguments despite political alignment with Trump administration. Judge Nelson's Rule 40.11 framing was legally rigorous: prediction markets either can't do the activity at all (gaming prohibited on DCMs) or need explicit CFTC permission not yet granted for sports contracts. CFTC attorney Minot's arguments were reportedly unpersuasive to all panel members. This demonstrates political patronage pathway is weaker than previously assessed—legal argument quality matters even with friendly appointees.
 
+
+### Auto-enrichment (near-duplicate conversion, similarity=1.00)
+*Source: PR #3710 — "cftc sole commissioner governance creates structural concentration risk through administration contingent favorability"*
+*Auto-converted by substantive fixer. Review: revert if this evidence doesn't belong here.*
+
+## Challenging Evidence
+
+**Source:** Bloomberg Law, April 17, 2026
+
+Trump-appointed judges (Nelson, Bade, Lee) in 9th Circuit showed marked skepticism toward prediction markets and CFTC position despite political alignment. Panel behavior indicates legal argument quality matters independent of political patronage. Judge Nelson's Rule 40.11 framing (gaming contracts prohibited on DCMs unless CFTC grants exception) was apparently unpersuasive to CFTC attorney Minot. Pattern update: political alignment does not override structural legal weaknesses.
+
+
+### Auto-enrichment (near-duplicate conversion, similarity=1.00)
+*Source: PR #3740 — "cftc sole commissioner governance creates structural concentration risk through administration contingent favorability"*
+*Auto-converted by substantive fixer. Review: revert if this evidence doesn't belong here.*
+
+## Challenging Evidence
+
+**Source:** Bloomberg Law, April 17, 2026
+
+Ninth Circuit panel of three Trump first-term appointees (Nelson, Bade, Lee) showed hostile reception to CFTC preemption arguments despite political alignment. Judge Nelson's Rule 40.11 framing was legally rigorous: prediction markets either can't do the activity at all (gaming prohibited on DCMs) or require explicit CFTC permission not yet granted for sports contracts. CFTC attorney Minot's arguments were apparently unpersuasive to all three judges. This demonstrates political patronage pathway is weaker than previously assessed — legal argument quality matters even with friendly political appointees.
+
 ---
 
 # CFTC sole-commissioner governance during prediction market rulemaking creates structural concentration risk because all regulatory decisions affecting a projected trillion-dollar market flow through one person with prior Kalshi board membership making current regulatory favorability administration-contingent rather than institutionally durable
