@@ -7,9 +7,12 @@ date: 2026-02-16
 domain: space-development
 secondary_domains: [energy, manufacturing]
 format: article
-status: unprocessed
+status: processed
+processed_by: astra
+processed_date: 2026-04-23
 priority: high
 tags: [orbital-computing, china, AI, satellite-constellation, space-economy, three-body]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
