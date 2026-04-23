@@ -30,3 +30,10 @@ ReelShort achieved $1.2B in in-app purchases in 2025 without any community featu
 **Source:** Watch Club launch Feb 2026, TechCrunch/Deadline
 
 Watch Club's explicit positioning against ReelShort's engagement-optimization model suggests the conversion funnel architecture may have a retention ceiling. Their bet on community infrastructure (polls, reaction videos, discussions) integrated directly in-app represents a hypothesis that the next phase of microdrama competition requires persistent community features beyond pure engagement optimization. Jack Conte (Patreon founder) as investor signals this is the 'creator economy fandom monetization' thesis applied to scripted drama.
+
+
+## Supporting Evidence
+
+**Source:** Omdia Major Milestone report, Feb 2024
+
+ReelShort generated $1.2B in in-app purchases in the prior year while maintaining 35.7 min/day engagement, confirming that commercial scale is achieved through engagement optimization and monetization funnels rather than narrative depth. DramaBox's $276M revenue demonstrates the pattern holds across multiple platforms.
