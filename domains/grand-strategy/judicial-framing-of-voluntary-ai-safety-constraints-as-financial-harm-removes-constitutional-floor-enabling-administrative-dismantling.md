@@ -30,3 +30,10 @@ The DC Circuit's April 8 order in the Anthropic case explicitly characterized th
 **Source:** TechPolicy.Press amicus brief analysis, March 2026
 
 ACLU, CDT, FIRE, EFF, and Cato Institute filed briefs framing Pentagon designation as First Amendment retaliation for speech. FIRE/EFF/Cato brief argued it 'imposes a culture of coercion, complicity, and silence.' This confirms that civil liberties organizations are attempting to establish constitutional protection for voluntary safety constraints through free speech doctrine, but the split-jurisdiction pattern (California injunction granted, DC Circuit appeal pending) suggests this protection remains contested and geographically bounded.
+
+
+## Extending Evidence
+
+**Source:** NPR, February 27, 2026 — Trump Anthropic ban concurrent with OpenAI deal announcement
+
+The OpenAI Pentagon deal occurred the same day Trump designated Anthropic a 'supply chain risk' for refusing the same contract terms. This demonstrates that voluntary constraints can be punished through administrative action (supply chain designation) when they conflict with government procurement preferences, creating a mechanism for dismantling constraints beyond judicial framing.

@@ -80,3 +80,10 @@ Amicus coalition breadth reveals governance norm fragility: 24 retired generals/
 **Source:** ~150 retired federal and state judges amicus brief, March 2026
 
 Retired judges' brief calling the Pentagon designation a 'category error' provides legal architecture defense: the supply chain designation tool was designed for foreign adversaries with alleged government backdoors (Huawei, ZTE), not domestic companies in contractual disputes. This framing protects the legal instrument itself rather than Anthropic specifically, suggesting judicial concern about administrative tool misuse rather than constitutional protection for voluntary safety constraints.
+
+
+## Extending Evidence
+
+**Source:** NPR, OpenAI Pentagon contract March 2-3, 2026 amendments
+
+OpenAI amended its Pentagon contract within 3 days of public backlash (1.5 million user quits), demonstrating that voluntary constraints respond to market pressure rather than legal enforcement. The amendments added explicit language but preserved intelligence agency carve-outs, showing that even amended voluntary constraints maintain loopholes when the primary customer (Pentagon) requires them.
