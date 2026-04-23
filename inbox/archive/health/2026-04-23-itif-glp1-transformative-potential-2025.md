@@ -7,9 +7,12 @@ date: 2025-08-18
 domain: health
 secondary_domains: []
 format: policy report
-status: unprocessed
+status: processed
+processed_by: vida
+processed_date: 2026-04-23
 priority: medium
 tags: [glp-1, policy, access, GDP, economic-impact, obesity, coverage, workforce, population-health]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
