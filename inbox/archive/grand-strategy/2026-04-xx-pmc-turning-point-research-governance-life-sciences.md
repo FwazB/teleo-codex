@@ -7,9 +7,12 @@ date: 2026-04-01
 domain: grand-strategy
 secondary_domains: [ai-alignment]
 format: article
-status: unprocessed
+status: processed
+processed_by: leo
+processed_date: 2026-04-23
 priority: medium
 tags: [durc, pepp, biosecurity, research-governance, dual-use, life-sciences, category-substitution, gain-of-function]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
