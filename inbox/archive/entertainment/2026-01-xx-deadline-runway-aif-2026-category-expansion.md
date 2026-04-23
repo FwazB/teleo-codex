@@ -7,9 +7,12 @@ date: 2026-01-15
 domain: entertainment
 secondary_domains: []
 format: article
-status: unprocessed
+status: processed
+processed_by: clay
+processed_date: 2026-04-23
 priority: medium
 tags: [runway, ai-film-festival, aif-2026, generative-ai, ai-narrative, commercial-ai]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content

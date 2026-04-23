@@ -5,17 +5,10 @@ description: "The 80% of blockbuster film budgets spent on below-the-line crew, 
 confidence: experimental
 source: Clay, from Doug Shapiro's 'AI Use Cases in Hollywood' (The Mediator, September 2023)
 created: 2026-03-06
-supports:
-- AI production cost decline of 60% annually makes feature-film quality accessible at consumer price points by 2029
-- ip-rights-management-becomes-dominant-cost-in-content-production-as-technical-costs-approach-zero
-related:
-- AI narrative filmmaking breakthrough will be a filmmaker using AI tools not pure AI automation
-reweave_edges:
-- AI narrative filmmaking breakthrough will be a filmmaker using AI tools not pure AI automation|related|2026-04-17
-- AI production cost decline of 60% annually makes feature-film quality accessible at consumer price points by 2029|supports|2026-04-17
-- ip-rights-management-becomes-dominant-cost-in-content-production-as-technical-costs-approach-zero|supports|2026-04-17
-sourced_from:
-- inbox/archive/general/shapiro-ai-use-cases-hollywood.md
+supports: ["AI production cost decline of 60% annually makes feature-film quality accessible at consumer price points by 2029", "ip-rights-management-becomes-dominant-cost-in-content-production-as-technical-costs-approach-zero"]
+related: ["AI narrative filmmaking breakthrough will be a filmmaker using AI tools not pure AI automation", "non-ATL production costs will converge with the cost of compute as AI replaces labor across the production chain", "ip-rights-management-becomes-dominant-cost-in-content-production-as-technical-costs-approach-zero"]
+reweave_edges: ["AI narrative filmmaking breakthrough will be a filmmaker using AI tools not pure AI automation|related|2026-04-17", "AI production cost decline of 60% annually makes feature-film quality accessible at consumer price points by 2029|supports|2026-04-17", "ip-rights-management-becomes-dominant-cost-in-content-production-as-technical-costs-approach-zero|supports|2026-04-17"]
+sourced_from: ["inbox/archive/general/shapiro-ai-use-cases-hollywood.md"]
 ---
 
 # Non-ATL production costs will converge with the cost of compute as AI replaces labor across the production chain
@@ -62,3 +55,10 @@ Topics:
 **Source:** VentureBeat, Runway Gen-4 capabilities, January 2026
 
 Character consistency capability extends AI replacement from isolated visual effects to full narrative production workflows, expanding the scope of production costs that converge with compute costs to include multi-shot storytelling
+
+
+## Supporting Evidence
+
+**Source:** Runway AIF 2026 announcement, January 2026
+
+Runway's AIF 2026 expansion into advertising, gaming, design, and fashion categories demonstrates that AI creative tools have reached commercial production viability in these sectors. The festival expansion functions as a product showcase for enterprise customers, indicating that commercial creators are using AI tools at production cost levels that make commercial sense for paid work, not just experimental projects.
