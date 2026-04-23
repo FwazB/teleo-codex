@@ -7,9 +7,12 @@ date: 2026-01-26
 domain: internet-finance
 secondary_domains: [ai-alignment]
 format: essay
-status: unprocessed
+status: processed
+processed_by: rio
+processed_date: 2026-04-23
 priority: high
 tags: [futarchy, mechanism-design, conditional-markets, decision-theory, critique]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content

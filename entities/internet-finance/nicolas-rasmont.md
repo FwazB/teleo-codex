@@ -1,25 +1,31 @@
 ---
+title: Nicolas Rasmont
 type: entity
 entity_type: person
-name: Nicolas Rasmont
-status: active
-domains: [internet-finance, ai-alignment]
+domain: internet-finance
+tags: [futarchy, mechanism-design, rationalist, critique]
 ---
 
 # Nicolas Rasmont
 
-Author of the most formal structural critique of futarchy's causal-inference problem.
+Rationalist/EA community writer who published the most rigorous theoretical challenge to futarchy governance mechanisms as of early 2026.
 
 ## Timeline
 
-- **2026-01-24** — Created LessWrong account
-- **2026-01-26** — Published "Futarchy is Parasitic on What It Tries to Govern" on LessWrong, arguing that conditional decision markets structurally cannot distinguish causal policy effects from selection correlations
+- **2026-01-26** — Published "Futarchy is Parasitic on What It Tries to Govern" on LessWrong, arguing that conditional decision markets cannot estimate causal policy effects due to decision selection bias
 
-## Profile
+## Contributions
 
-- **Platform**: LessWrong (48 karma as of April 2026)
-- **Known work**: Single debut post presenting the Bronze Bull and Bailout Inversion examples of futarchy's evidential-vs-causal reasoning problem
+**Decision Selection Bias Critique:** Identified structural payout mechanism failure in futarchy where traders must price welfare conditional on approval (correlation with fundamentals) rather than welfare caused by approval (causal effect). Argued this bias persists even under idealized conditions (rational traders, causal decision theory, perfect information).
 
-## Significance
+**Bronze Bull Problem:** Concrete example showing how expensive wasteful projects can pass futarchy markets because approval signals economic confidence, making approve-contracts trade high despite negative causal impact.
 
-Rasmont's January 2026 post represents the most formally stated structural impossibility argument against futarchy in the research series, yet generated zero substantive responses in 2.5 months—a rebuttal vacuum that itself constitutes evidence about the state of futarchy theory.
+**Bailout Problem:** Showed how beneficial stimulus can fail futarchy markets because adoption signals crisis, making rejection appear wiser than causal analysis suggests.
+
+## Reception
+
+Zero public comments or rebuttals as of April 2026 (3 months post-publication). No documented engagement from MetaDAO ecosystem or futarchy practitioners. Unclear whether argument is being ignored or practitioners are unaware of the critique.
+
+## Affiliation
+
+LessWrong community member. No known direct involvement in crypto/futarchy implementation projects.
