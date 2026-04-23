@@ -57,3 +57,9 @@ Relevant Notes:
 Topics:
 - [[maps/competitive advantage and moats]]
 - [[web3 entertainment and creator economy]]
+
+## Supporting Evidence
+
+**Source:** CoinDesk Research, April 2026
+
+Pudgy Penguins operates three distinct engagement surfaces: GIPHY (65B views for fan emotional expression), physical merchandise (2M+ units as tangible participation), and Pudgy World (digital game environment). Each surface enables different forms of fan participation: GIFs for personal expression, toys for physical collection/play, game for digital interaction. The multi-sided platform structure is explicit in their strategy.

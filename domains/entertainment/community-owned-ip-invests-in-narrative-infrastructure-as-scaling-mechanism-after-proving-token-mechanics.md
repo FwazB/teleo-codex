@@ -11,7 +11,7 @@ sourced_from: entertainment/2026-03-10-coindesk-pudgy-world-launch-narrative-fir
 scope: causal
 sourcer: CoinDesk
 supports: ["the-media-attractor-state-is-community-filtered-ip-with-ai-collapsed-production-costs", "progressive-validation-through-community-building-reduces-development-risk-by-proving-audience-demand-before-production-investment"]
-related: ["minimum-viable-narrative-achieves-50m-revenue-scale-through-character-design-and-distribution-without-story-depth", "the-media-attractor-state-is-community-filtered-ip-with-ai-collapsed-production-costs", "community-owned-IP-grows-through-complex-contagion-not-viral-spread-because-fandom-requires-multiple-reinforcing-exposures-from-trusted-community-members", "pudgy-world", "web3-ip-crossover-strategy-inverts-from-blockchain-as-product-to-blockchain-as-invisible-infrastructure", "minimum-viable-narrative-strategy-optimizes-for-commercial-scale-through-volume-production-and-distribution-coverage-over-story-depth", "hiding-blockchain-infrastructure-beneath-mainstream-presentation-enables-web3-projects-to-access-traditional-distribution-channels", "community-owned-ip-invests-in-narrative-infrastructure-as-scaling-mechanism-after-proving-token-mechanics"]
+related: ["minimum-viable-narrative-achieves-50m-revenue-scale-through-character-design-and-distribution-without-story-depth", "the-media-attractor-state-is-community-filtered-ip-with-ai-collapsed-production-costs", "community-owned-IP-grows-through-complex-contagion-not-viral-spread-because-fandom-requires-multiple-reinforcing-exposures-from-trusted-community-members", "pudgy-world", "web3-ip-crossover-strategy-inverts-from-blockchain-as-product-to-blockchain-as-invisible-infrastructure", "minimum-viable-narrative-strategy-optimizes-for-commercial-scale-through-volume-production-and-distribution-coverage-over-story-depth", "hiding-blockchain-infrastructure-beneath-mainstream-presentation-enables-web3-projects-to-access-traditional-distribution-channels", "community-owned-ip-invests-in-narrative-infrastructure-as-scaling-mechanism-after-proving-token-mechanics", "pre-launch-args-function-as-narrative-validation-mechanism-for-community-owned-ip"]
 ---
 
 # Community-owned IP franchises invest in narrative infrastructure as a scaling mechanism after proving token mechanics at niche scale
@@ -31,3 +31,10 @@ Creator economy expert consensus converges on 'ownable IP with storyworld' as th
 **Source:** AInvest, October 2025
 
 Pudgy Penguins' DreamWorks partnership reveals a specific narrative infrastructure path: borrowing narrative equity from established franchises rather than developing independent narrative depth. After proving community at niche scale (3,100+ Walmart stores, $120M 2026 revenue target), they're seeking mass market validation through institutional franchise partnership. This suggests narrative infrastructure at franchise scale may require institutional partnerships, not just community investment.
+
+
+## Supporting Evidence
+
+**Source:** CoinDesk Research, April 2026
+
+Pudgy World launched March 9, 2026 as browser game (crypto-optional) after proving commercial scale through merchandise. Amazon marketplace integration March 24, 2026 selling digital traits $4.99-$7.99. DreamWorks Animation partnership announced October 2025 for Kung Fu Panda crossover. This sequence validates the pattern: prove commercial traction through merchandise/distribution → invest in narrative infrastructure (game, partnerships, TV/film development).

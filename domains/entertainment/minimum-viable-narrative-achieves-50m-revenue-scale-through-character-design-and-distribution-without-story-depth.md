@@ -59,3 +59,10 @@ Pudgy Penguins reached $50M revenue in 2025 through character design and distrib
 **Source:** Liam Mathews, Dad Shows Substack, March 2026
 
 Return Offer achieves 'TV-quality' production standards (proper color correction, SAG/WGA talent) with familiar intern competition narrative that reviewer describes as not breaking new ground. This extends the minimum viable narrative pattern to higher production budgets - quality execution can coexist with unremarkable storytelling when distribution and format are optimized.
+
+
+## Extending Evidence
+
+**Source:** CoinDesk Research, April 2026
+
+Pudgy Penguins targeting $120M revenue in 2026, more than double the 50M threshold, while still operating primarily on character design and distribution infrastructure rather than narrative depth. The scale extension suggests minimum viable narrative can reach 9-figure revenue before requiring significant story investment, higher than previously documented.
