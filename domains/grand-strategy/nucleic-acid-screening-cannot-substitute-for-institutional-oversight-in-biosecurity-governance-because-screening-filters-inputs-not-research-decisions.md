@@ -37,3 +37,10 @@ CSR's review provides the third independent source (alongside CSET and RAND) con
 **Source:** RAND Corporation, August 2025
 
 RAND analysis confirms the AI Action Plan addresses AI-bio convergence risk through three instruments: (1) nucleic acid synthesis screening requirements, (2) OSTP-convened data sharing mechanism for synthesis screening, (3) CAISI evaluation of frontier AI for bio risks. Critically, RAND notes 'None of these instruments replace DURC/PEPP institutional review committee structure' and that 'institutions are left without clear direction on which experiments require oversight reviews.' This confirms the category substitution: the AI Action Plan addresses AI-bio risk at the output/screening layer (synthesis orders) but leaves the input/oversight layer (research program decisions) ungoverned.
+
+
+## Supporting Evidence
+
+**Source:** NIH NOT-OD-25-112 (May 5, 2025)
+
+NIH NOT-OD-25-112 formally rescinded the institutional review committee structure (NOT-OD-25-061) that determined which dual-use research gets conducted. The EO mandates a pause on dangerous gain-of-function research but provides no enforcement mechanism without the institutional review structure. This confirms the category substitution is now operationalized: screening mechanisms (nucleic acid synthesis) remain while institutional oversight is formally absent.

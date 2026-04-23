@@ -30,3 +30,10 @@ CSR notes the AI Action Plan reinforces CAISI's (Center for AI Security and Inno
 **Source:** RAND Corporation, August 2025
 
 RAND's analysis confirms the AI Action Plan addresses biosecurity through three national security-oriented instruments (nucleic acid synthesis screening requirements, OSTP-convened data sharing mechanism, CAISI evaluation) rather than through science agency institutional review mechanisms, supporting the authority shift thesis.
+
+
+## Extending Evidence
+
+**Source:** NIH NOT-OD-25-112, Penn EHRS institutional update
+
+The 7.5-month deadline miss on DURC/PEPP replacement (September 2025 → April 2026) demonstrates that the authority shift resulted in governance vacuum, not just policy reorientation. OSTP was charged with issuing replacement policy but has produced no draft or interim guidance, indicating the absence is structural rather than transitional.
