@@ -7,9 +7,12 @@ date: 2026-04-13
 domain: space-development
 secondary_domains: []
 format: article
-status: unprocessed
+status: processed
+processed_by: astra
+processed_date: 2026-04-23
 priority: medium
 tags: [orbital-computing, ODC, space-economy, production-workloads, commercial-operation]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content

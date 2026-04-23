@@ -32,3 +32,10 @@ Kepler Communications launched 10 ODC-equipped satellites in January 2026, each 
 **Source:** SatNews, 2026-02-16, Three-Body operational timeline and capabilities
 
 China's Three-Body constellation represents a parallel operational deployment track, completing 9 months of testing by February 2026. Unlike Western deployments focused on edge compute nodes, Three-Body demonstrates large-scale AI model execution (8B parameters) with distributed computing across 12 satellites, suggesting different architectural approaches between US and Chinese orbital compute strategies.
+
+
+## Extending Evidence
+
+**Source:** TechCrunch, April 13, 2026
+
+TechCrunch reported on April 13, 2026 that 'the largest orbital compute cluster is open for business' — only 90 days after the first ODC nodes became operational on January 11, 2026. This represents a second-generation commercial deployment milestone, suggesting the ODC market is iterating faster than typical space infrastructure commercialization timelines (which normally span 3-5 years from first deployment to scaled operations).
