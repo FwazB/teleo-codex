@@ -202,3 +202,10 @@ ProphetX's Section 4(c) proposal demonstrates sophisticated regulatory engagemen
 **Source:** Selig Congressional testimony April 17, 2026
 
 The ANPRM received 800+ submissions as of April 17, 2026, from industry participants, academics, state gaming commissions, and tribal gaming authorities. The source notes no futarchy-specific comments were filed, meaning the CFTC has no input distinguishing governance use cases from sports betting.
+
+
+## Extending Evidence
+
+**Source:** BettorsInsider 2026-04-22, Indian Gaming Association submissions
+
+The CFTC ANPRM comment period (closing April 30) received 60+ tribal submissions arguing that prediction markets violate IGRA by operating sports wagering without state-tribal gaming compacts. The tribal coalition represents 184 tribes with $40B+ in annual gaming revenue, making this a significant stakeholder bloc in the comment record that frames prediction markets through a gambling lens rather than information aggregation or governance.
