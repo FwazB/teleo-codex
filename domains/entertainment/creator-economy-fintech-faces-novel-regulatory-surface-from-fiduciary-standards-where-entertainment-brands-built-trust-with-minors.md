@@ -27,3 +27,10 @@ Senator Warren's 12-page letter to Beast Industries identifies a specific regula
 **Source:** CNBC, Feb 2026 - Warren response to MrBeast Step acquisition
 
 Senator Warren's immediate scrutiny of Beast Industries' Step acquisition (youth-focused fintech with stock trading and loans) confirms regulatory attention materializes when creator brands transition from entertainment to financial products serving minor audiences. The $200M BitMine (Ethereum treasury firm) investment adds crypto integration concerns.
+
+
+## Supporting Evidence
+
+**Source:** Newsweek, April 2026 — Warren letter questions focused on teen user protections
+
+Warren's letter specifically targeted the intersection of Beast Industries' teen audience and Step's financial services capabilities, asking about cryptocurrency strategy for teen users and safeguards for users' funds. The regulatory focus on minors as a distinct vulnerability class confirms that creator-built trust with young audiences creates heightened fiduciary expectations when transitioning to financial services.
