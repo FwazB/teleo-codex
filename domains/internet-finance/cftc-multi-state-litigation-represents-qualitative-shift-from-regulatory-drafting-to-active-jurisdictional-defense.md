@@ -86,3 +86,10 @@ Ohio's $5M enforcement action against Kalshi represents state-level enforcement 
 **Source:** New York AG Letitia James lawsuit, April 21, 2026
 
 New York AG filed against Coinbase and Gemini on April 21, 2026, expanding state offensive beyond specialized prediction market platforms to institutional-grade exchanges with federal licenses. This confirms the multi-state campaign is broadening its target set to include any platform offering prediction markets, regardless of federal regulatory compliance.
+
+
+## Extending Evidence
+
+**Source:** Nevada Independent, Nevada Gaming Control Board civil action, Feb 17 2026
+
+Nevada's civil enforcement action filed February 17, 2026 in Carson City District Court represents active state-level litigation proceeding in parallel with federal proceedings. The preliminary injunction was upheld while the April 16 merits hearing remained pending, showing state enforcement can proceed independently of federal case resolution timelines.
