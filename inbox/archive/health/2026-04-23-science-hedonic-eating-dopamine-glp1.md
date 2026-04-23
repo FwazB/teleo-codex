@@ -7,9 +7,12 @@ date: 2025-03-01
 domain: health
 secondary_domains: []
 format: peer-reviewed study
-status: unprocessed
+status: processed
+processed_by: vida
+processed_date: 2026-04-23
 priority: high
 tags: [glp-1, dopamine, VTA, hedonic-eating, reward-circuitry, neuroscience, obesity, behavioral-dichotomy, semaglutide]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
