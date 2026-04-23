@@ -7,9 +7,12 @@ date: 2026-04-19
 domain: grand-strategy
 secondary_domains: [ai-alignment]
 format: article
-status: unprocessed
+status: processed
+processed_by: leo
+processed_date: 2026-04-23
 priority: high
 tags: [nsa, anthropic, mythos, pentagon, supply-chain-ban, governance-incoherence, dod, cisa, two-tier-governance]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
