@@ -7,9 +7,12 @@ date: 2026-04-24
 domain: internet-finance
 secondary_domains: []
 format: article
-status: unprocessed
+status: processed
+processed_by: rio
+processed_date: 2026-04-24
 priority: high
 tags: [futarchy, decision-markets, selection-bias, mechanism-design, hanson, rasmont]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
