@@ -46,3 +46,10 @@ Phase 2 RCT (n=48, 9 weeks) showed dose-dependent effects on alcohol use disorde
 **Source:** eClinicalMedicine (Lancet) 2025 systematic review and meta-analysis
 
 Meta-analysis of 14 studies (n=5,262,278) shows pooled AUDIT score reduction of −7.81 points (95% CI −9.02 to −6.60), which is clinically meaningful (moves patients from hazardous to non-hazardous drinking). Pooled observational studies show HR 0.64 (95% CI 0.59–0.69) for alcohol-related events — 36% lower rate. Individual RCTs with semaglutide show significant effects, though pooled RCT analysis is non-significant due to heterogeneity (I²=87.5%) and small-sample pooling. Semaglutide and liraglutide showed strongest and most consistent reductions across studies.
+
+
+## Extending Evidence
+
+**Source:** Qeadan F et al., Addiction 2025
+
+Qeadan et al. (2025) retrospective cohort study of 1.3M patients across 136 US health systems found GLP-1 RA prescriptions associated with 40% lower opioid overdose rates (IRR 0.60, 95% CI 0.43-0.83) in OUD cohort and 50% lower alcohol intoxication rates (IRR 0.50, 95% CI 0.40-0.63) in AUD cohort over 24-month follow-up. Effects consistent across T2DM, obesity, and combined subgroups. This is the largest-scale human data on GLP-1 for opioid outcomes, though observational design creates substantial healthy user bias concerns (patients receiving GLP-1 are more healthcare-engaged, financially able, and motivated). The consistency across subgroups (whether prescribed for diabetes or obesity) reduces some confounding concern. Published in Addiction (Wiley) with formal commentary noting need for prospective RCTs.

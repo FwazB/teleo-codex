@@ -7,9 +7,12 @@ date: 2025-02-01
 domain: health
 secondary_domains: []
 format: peer-reviewed study
-status: unprocessed
+status: processed
+processed_by: vida
+processed_date: 2026-04-24
 priority: high
 tags: [glp-1, GIP, semaglutide, opioid-use-disorder, alcohol-use-disorder, AUD, OUD, addiction, real-world-data, observational, reward-circuit]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
