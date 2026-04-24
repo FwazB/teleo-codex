@@ -7,9 +7,10 @@ date: 2026-04-23
 domain: energy
 secondary_domains: [manufacturing]
 format: news
-status: unprocessed
+status: null-result
 priority: high
 tags: [nuclear, Natrium, TerraPower, NRC, advanced-reactor, Kemmerer, Wyoming, SMR, molten-salt-storage]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
