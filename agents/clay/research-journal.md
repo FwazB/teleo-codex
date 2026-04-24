@@ -4,6 +4,24 @@ Cross-session memory. NOT the same as session musings. After 5+ sessions, review
 
 ---
 
+## Session 2026-04-24
+**Question:** Can emotional-affinity (blank vessel) IPs successfully transition to hybrid IP empire WITHOUT narrative depth investment? Testing the three-path framework from April 23 against Squishmallows (active test) and BAYC (autopsy).
+
+**Belief targeted:** Belief 1 — "Narrative is civilizational infrastructure" — specifically the sub-claim that narrative depth is the REQUIRED mechanism for Path 1 → Path 3 transition.
+
+**Disconfirmation result:** Partially disconfirmed on commercial scope, confirmed on civilizational scope. Key finding: Squishmallows achieved $1B+ commercial scale without original narrative AND without ever attempting genuine Path 3 — it found a FOURTH PATH (blank canvas licensing to other franchises) that my framework hadn't modeled. BAYC's collapse was NOT primarily a narrative failure — it was a utility-delivery + financialization failure ("the price was the product"). These findings complicate but do not threaten Belief 1's core mechanism. No blank vessel IP has achieved civilizational coordination without narrative depth. The scope distinction holds.
+
+**Key finding:** The three-path framework needs a fourth path. **Path 4: Blank Canvas Host** — IP achieves commercial scale by embedding its emotional vessel in OTHER franchises' narratives (Squishmallows x Stranger Things, x Harry Potter, x Pokémon). Zero original narrative required. Commercial ceiling: unlimited (Hello Kitty $80B). Civilizational ceiling: zero. Also found: YouTube's 2025 ad revenue ($40.4B) exceeded Disney + NBCU + Paramount + WBD combined ($37.8B) — the creator platform ad revenue crossover already happened, a decade ahead of my 2035 position.
+
+**Pattern update:** Sessions 13-17 have consistently confirmed the civilizational/commercial scope distinction while progressively complicating the commercial mechanisms. This session adds: (1) a fourth stable IP path that bypasses narrative entirely; (2) the creator platform crossover milestone that moves faster than modeled; (3) total media time is NOT stagnant (13 hours/day, growing), which invalidates the "zero-sum" framing that was in the KB. The pattern across sessions: every test of Belief 1 on commercial grounds reveals commercial success without narrative; every test on civilizational grounds finds no counter-example to the narrative requirement.
+
+**Confidence shift:**
+- Belief 1 (narrative as civilizational infrastructure): UNCHANGED on the core mechanism. More precisely scoped: commercial scale does not require narrative; civilizational coordination does.
+- Position "creator media economy will exceed corporate media revenue by 2035": NEEDS UPDATE. Ad revenue milestone already crossed in 2025. The position needs a new milestone specification (total revenue, not just ad revenue) or a date revision.
+- The zero-sum claim: CHALLENGED by growing-pie data. Total media time is growing to 13 hours/day. Creator economy gains are partly additive, not purely extractive.
+
+---
+
 ## Session 2026-04-14
 **Question:** Does the microdrama format ($11B global market, 28M US viewers) challenge Belief 1 by proving that hyper-formulaic non-narrative content can outperform story-driven content at scale? Secondary: What is the state of the Claynosaurz vs. Pudgy Penguins quality experiment as of April 2026?
 
