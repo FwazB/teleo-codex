@@ -7,9 +7,12 @@ date: 2025-11-24
 domain: grand-strategy
 secondary_domains: [health]
 format: article
-status: unprocessed
+status: processed
+processed_by: leo
+processed_date: 2026-04-24
 priority: medium
 tags: [nucleic-acid-synthesis, biosecurity, eo-14292, ostp, governance-vacuum, deadline-miss, benchtop-synthesis, regulatory-gap, three-eo-deadlines]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
