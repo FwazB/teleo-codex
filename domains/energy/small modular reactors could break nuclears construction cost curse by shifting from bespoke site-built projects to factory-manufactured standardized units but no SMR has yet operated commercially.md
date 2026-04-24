@@ -3,14 +3,12 @@ type: claim
 domain: energy
 description: "Large nuclear consistently overruns budgets (Vogtle 3&4: $35B vs $14B estimate). SMRs promise factory fabrication, modular deployment, and shorter timelines. NuScale, X-Energy, Kairos, and others target first commercial units late 2020s-early 2030s, but none have operated yet."
 confidence: experimental
-source: "Astra; NuScale FOAK cost data, Lazard LCOE v17, DOE Advanced Reactor Demonstration Program, Lovering et al. 2016 Energy Policy, EIA Vogtle cost reporting"
+source: Astra; NuScale FOAK cost data, Lazard LCOE v17, DOE Advanced Reactor Demonstration Program, Lovering et al. 2016 Energy Policy, EIA Vogtle cost reporting
 created: 2026-03-27
 secondary_domains: ["manufacturing", "ai-alignment"]
-depends_on:
-  - "AI datacenter power demand creates a 5-10 year infrastructure lag because grid construction and interconnection cannot match the pace of chip design cycles"
-challenged_by:
-  - "NuScale's cost estimates have already escalated significantly before first operation, suggesting SMRs may repeat large nuclear's cost disease"
-  - "Solar-plus-storage may reach firm power economics before SMRs achieve commercial deployment"
+challenged_by: ["NuScale's cost estimates have already escalated significantly before first operation, suggesting SMRs may repeat large nuclear's cost disease", "Solar-plus-storage may reach firm power economics before SMRs achieve commercial deployment"]
+depends_on: ["AI datacenter power demand creates a 5-10 year infrastructure lag because grid construction and interconnection cannot match the pace of chip design cycles"]
+related: ["small modular reactors could break nuclears construction cost curse by shifting from bespoke site-built projects to factory-manufactured standardized units but no SMR has yet operated commercially"]
 ---
 
 # Small modular reactors could break nuclear's construction cost curse by shifting from bespoke site-built projects to factory-manufactured standardized units but no SMR has yet operated commercially
@@ -40,3 +38,10 @@ Relevant Notes:
 
 Topics:
 - energy systems
+
+
+## Extending Evidence
+
+**Source:** NextEra-TerraPower announcement April 8, 2026, $15-20B for 2.5-3 GW
+
+The NextEra-TerraPower partnership targets $15-20B capex for 2.5-3 GW capacity, implying ~$6-7B/GW. This is significantly lower than Kemmerer's ~$11.6B/GW, suggesting that multi-unit deployments with a single utility partner may achieve learning curve benefits even before factory manufacturing is fully optimized. The cost reduction from first-of-a-kind (Kemmerer) to follow-on projects (NextEra) provides early evidence that advanced reactors can follow industrial learning curves.

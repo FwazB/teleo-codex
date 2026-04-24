@@ -1,20 +1,14 @@
 ---
-confidence: proven
-created: 2026-02-17
-description: US data center power draw is under 15 GW today but the construction pipeline adds 140 GW while PJM projects a 6 GW reliability shortfall by 2027 — the demand-side thesis for alternative compute
-  locations is real
-domain: energy
-related:
-- orbital data centers are the most speculative near-term space application but the convergence of AI compute demand and falling launch costs attracts serious players
-reweave_edges:
-- AI datacenter power demand creates a 5-10 year infrastructure lag because grid construction and interconnection cannot match the pace of chip design cycles|supports|2026-04-04
-secondary_domains:
-- space-development
-- critical-systems
-source: Astra, space data centers feasibility analysis February 2026; IEA energy and AI report; Deloitte 2025 TMT predictions
-supports:
-- AI datacenter power demand creates a 5-10 year infrastructure lag because grid construction and interconnection cannot match the pace of chip design cycles
 type: claim
+domain: energy
+description: US data center power draw is under 15 GW today but the construction pipeline adds 140 GW while PJM projects a 6 GW reliability shortfall by 2027 — the demand-side thesis for alternative compute locations is real
+confidence: proven
+source: Astra, space data centers feasibility analysis February 2026; IEA energy and AI report; Deloitte 2025 TMT predictions
+created: 2026-02-17
+secondary_domains: ["space-development", "critical-systems"]
+related: ["orbital data centers are the most speculative near-term space application but the convergence of AI compute demand and falling launch costs attracts serious players", "AI compute demand is creating a terrestrial power crisis with 140 GW of new data center load against grid infrastructure already projected to fall 6 GW short by 2027"]
+reweave_edges: ["AI datacenter power demand creates a 5-10 year infrastructure lag because grid construction and interconnection cannot match the pace of chip design cycles|supports|2026-04-04"]
+supports: ["AI datacenter power demand creates a 5-10 year infrastructure lag because grid construction and interconnection cannot match the pace of chip design cycles"]
 ---
 
 # AI compute demand is creating a terrestrial power crisis with 140 GW of new data center load against grid infrastructure already projected to fall 6 GW short by 2027
@@ -48,3 +42,10 @@ Relevant Notes:
 
 Topics:
 - [[space exploration and development]]
+
+
+## Supporting Evidence
+
+**Source:** NextEra-TerraPower announcement April 8, 2026
+
+The NextEra-TerraPower partnership (2.5-3 GW) combined with Meta's January 2026 commitment (6.6 GW) represents over 9 GW of advanced nuclear commitments in a single quarter (Q1 2026)—the largest single-quarter corporate nuclear commitment in history. This confirms that AI datacenter operators are treating power as a binding constraint and committing multi-billion dollar capital to secure generation capacity years before it comes online.
