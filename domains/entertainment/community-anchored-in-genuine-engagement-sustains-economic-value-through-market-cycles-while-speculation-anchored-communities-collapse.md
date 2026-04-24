@@ -107,3 +107,10 @@ Pudgy Penguins' explicit pivot to 'narrative-first, token-second' design philoso
 **Source:** CoinDesk Pudgy World launch March 2026
 
 Pudgy Penguins' explicit pivot to 'narrative-first, token-second' design philosophy after proving token mechanics demonstrates leadership belief that genuine engagement (story, gameplay, community narrative investment) sustains value better than token speculation. The Polly ARG and story-driven game design are investments in engagement infrastructure, not token mechanics.
+
+
+## Supporting Evidence
+
+**Source:** Protos BAYC analysis 2025
+
+BAYC floor price collapsed 90% to ~$40,000 with Discord server becoming 'surprisingly silent,' demonstrating that communities organized around price appreciation ('the price was the product') cannot sustain engagement when financial speculation subsides. Community members repeatedly fell for Ponzi schemes and malicious airdrops, showing engagement was financial not utility-driven.

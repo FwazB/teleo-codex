@@ -24,3 +24,10 @@ Despite $80B+ cumulative revenue and 50 years of cultural presence, Hello Kitty 
 **Source:** Variety/Jazwares, TIME 100 Most Influential Companies 2024, Harvard Business Review case study
 
 Squishmallows reached $1B franchise status and 485M units sold through merchandise and cross-franchise licensing without developing narrative infrastructure. Despite CAA deal in 2021 for film/TV development, no major narrative content emerged in 4+ years. The franchise achieved commercial scale but shows no evidence of civilizational coordination capability, confirming the separation between commercial affinity and coordination power.
+
+
+## Extending Evidence
+
+**Source:** Protos BAYC collapse analysis
+
+BAYC demonstrates that blank narrative vessels (Path 1 IP) attempting transition to hybrid empire (Path 3) through metaverse development can fail not from narrative absence but from utility delivery failure. The failure mode is distinct: BAYC had a clear narrative destination (Otherside) but couldn't execute the transition, revealing that Path 1→Path 3 transitions require delivered utility not just narrative promise.
