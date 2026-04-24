@@ -54,3 +54,10 @@ Abiri's MAD framework provides the theoretical mechanism for why voluntary red l
 **Source:** AP Wire via Axios, April 22 2026
 
 AP reporting on April 22 states that even if political relations improve, a formal deal is 'not imminent' and would require a 'technical evaluation period.' This confirms that voluntary safety constraints remain vulnerable to administrative pressure even after preliminary injunction, as the company must still negotiate compliance terms rather than enforce constitutional boundaries.
+
+
+## Supporting Evidence
+
+**Source:** Time Magazine, February 24, 2026
+
+RSP v3's conversion of binding pause commitments to non-binding 'Frontier Safety Roadmap' occurred on February 24, 2026—the same day as the Pentagon ultimatum to Anthropic. Whether causally linked or coincidental, the binding safety mechanism was converted to non-binding at the moment of maximum external coercive pressure, demonstrating that voluntary red lines collapse when tested.

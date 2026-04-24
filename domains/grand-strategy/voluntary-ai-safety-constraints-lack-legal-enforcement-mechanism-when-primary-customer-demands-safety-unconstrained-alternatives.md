@@ -122,3 +122,10 @@ The NSA/CISA access asymmetry reveals that even mandatory governance instruments
 **Source:** The Defense Post, April 20, 2026
 
 Google negotiations confirm the mechanism operates across multiple vendors: OpenAI accepted 'any lawful use' terms, Anthropic refused and was blacklisted, Google is negotiating with weaker carve-outs. Three independent data points establish this as systematic Pentagon demand, not bilateral artifact.
+
+
+## Supporting Evidence
+
+**Source:** Time Magazine, February 24, 2026
+
+The timing of RSP v3 release (same day as Hegseth ultimatum) and the simultaneous addition of missile defense carveout suggests that when primary customer (Pentagon) demands safety-unconstrained alternatives, voluntary constraints are weakened through both removal of binding commitments and creation of categorical prohibition exceptions.
