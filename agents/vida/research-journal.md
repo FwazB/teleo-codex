@@ -1,5 +1,34 @@
 # Vida Research Journal
 
+## Session 2026-04-24 — GLP-1 + Reward Circuit Biology: Partial Complication of Belief 2
+
+**Question:** Does GLP-1's action on VTA dopamine reward circuits suggest that "behavioral" conditions (addiction, obesity) are primarily biological — and does this challenge Belief 2's behavioral primacy framework?
+
+**Belief targeted:** Belief 2 (80-90% of health outcomes determined by factors OUTSIDE medical care). Specific disconfirmation: if a clinical intervention (semaglutide) produces large-range effects on alcohol consumption and craving through VTA dopamine suppression, then clinical intervention may be more determinative for reward-circuit conditions than Belief 2 implies.
+
+**Disconfirmation result:** PARTIAL COMPLICATION — Belief 2 not overturned, but genuinely complicated.
+
+Three bodies of evidence reviewed:
+1. **Hendershot JAMA Psychiatry 2025** (Phase 2 RCT, n=48): Semaglutide produced medium-large effects on lab self-administration of alcohol (β=−0.48, p=0.01) and large-range effects (d>0.80) on heavy drinking and drinks per drinking day at 0.5 mg/week. Also reduced cigarettes in smoker subgroup. Mechanism confirmed: VTA dopamine reward circuit suppression.
+2. **Qeadan 2025 Addiction** (n=1.3M real-world): GLP-1 RA prescriptions associated with 40% lower opioid overdose rate (IRR 0.60) and 50% lower alcohol intoxication rate (IRR 0.50). Significant confounding concern (healthy user bias) — treat as hypothesis-generating.
+3. **eClinicalMedicine meta-analysis 2025** (14 studies, n=5.26M): AUDIT −7.81 points pooled; individual semaglutide/dulaglutide RCTs significant; pooled RCT meta-analysis non-significant due to heterogeneity (I²=87.5%).
+
+**OUD:** Phase 2 RCT protocol published (NCT06548490, Penn State, 200 participants) — results not yet available. Animal models + observational data only for opioids.
+
+**OECD data confirmed:** Preventable mortality US 217 vs. OECD 145/100K (50% worse); treatable mortality US 95 vs. OECD 77/100K (23% worse). The preventable/treatable split is the international evidence for Belief 2 — the US clinical system is internationally competitive; the preventive/behavioral failure is what drives the gap. Life expectancy: 78.4 years, 2.7 years below OECD average (correction from Session 26's "4.3 below" which compared to subset of peer countries).
+
+**Key finding:** GLP-1 receptor agonists work across obesity, alcohol, and provisionally tobacco and opioids through a shared VTA dopamine reward circuit mechanism. This is a genuine new insight: conditions classified as "behavioral" in the 1993 McGinnis-Foege framework have a clinically addressable biological substrate. The CLAIM CANDIDATE: "GLP-1 receptor agonists produce clinically meaningful reductions in alcohol consumption and craving through shared VTA dopamine reward circuit suppression — establishing a common pharmacological mechanism across metabolic and addictive conditions."
+
+**Why disconfirmation fails:** (1) Evidence is Phase 2/observational — not yet population-scale; (2) same access barriers from Sessions 22-25 apply equally to GLP-1 for AUD/OUD; (3) the mechanism/trigger distinction holds — GLP-1 addresses biological mechanism, but environmental triggers (alcohol availability, stress, food engineering) continue to activate the circuit. The 80-90% non-clinical attribution reflects environmental/social trigger primacy, not biological substrate claims.
+
+**Pattern update:** Session 27 introduces a new pattern thread: GLP-1 as a cross-condition pharmacological mechanism for reward dysregulation. Sessions 22-26 documented the ACCESS failure for metabolic GLP-1 use. Session 27 opens the MECHANISM question: if the same drug treats obesity AND alcohol AND potentially opioids, then "behavioral" conditions may be a behavioral/biological hybrid where clinical intervention addresses the mechanism layer. This is worth tracking across future sessions — especially when Phase 3 AUD trial results and Phase 2 OUD results publish.
+
+**Confidence shift:**
+- Belief 2 (behavioral primacy): SLIGHT COMPLICATION. The 80-90% non-clinical attribution is not challenged at the population level (OECD data confirms it). But the claim that "clinical care can only address 10-20% of determinants" is challenged at the mechanism level for reward-circuit conditions. Confidence in the directional claim (behavioral/social factors dominate) is unchanged; confidence in the framing (clinical care is limited to 10-20%) is slightly reduced. The better framing: clinical intervention addresses biological mechanisms; behavioral/environmental factors address triggers.
+- Belief 1 (compounding failure): UNCHANGED. The OECD preventable mortality data (50% worse than OECD average on preventable conditions) confirms the structural failure trajectory. No new offsetting mechanism found.
+
+---
+
 ## Session 2026-04-22 — GLP-1 Population Access + Clinical AI Deskilling Divergence
 
 **Question:** Is GLP-1 therapy achieving durable population-level healthspan impact sufficient to begin reversing Belief 1's "compounding failure" — or are structural barriers ensuring it remains a niche intervention?
