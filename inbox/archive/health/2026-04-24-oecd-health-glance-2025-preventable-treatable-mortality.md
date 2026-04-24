@@ -7,9 +7,12 @@ date: 2025-11-01
 domain: health
 secondary_domains: []
 format: report
-status: unprocessed
+status: processed
+processed_by: vida
+processed_date: 2026-04-24
 priority: medium
 tags: [OECD, preventable-mortality, treatable-mortality, US-health-outcomes, international-comparison, social-determinants, Belief-2, epidemiology, population-health]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
