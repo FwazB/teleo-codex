@@ -11,7 +11,7 @@ scope: causal
 sourcer: VentureBeat
 supports: ["ai-production-cost-decline-60-percent-annually-makes-feature-film-quality-accessible-at-consumer-price-points-by-2029"]
 challenges: ["GenAI adoption in entertainment will be gated by consumer acceptance not technology capability"]
-related: ["ai-production-cost-decline-60-percent-annually-makes-feature-film-quality-accessible-at-consumer-price-points-by-2029", "non-ATL production costs will converge with the cost of compute as AI replaces labor across the production chain", "character-consistency-unlocks-ai-narrative-filmmaking-by-removing-technical-barrier-to-multi-shot-storytelling"]
+related: ["ai-production-cost-decline-60-percent-annually-makes-feature-film-quality-accessible-at-consumer-price-points-by-2029", "non-ATL production costs will converge with the cost of compute as AI replaces labor across the production chain", "character-consistency-unlocks-ai-narrative-filmmaking-by-removing-technical-barrier-to-multi-shot-storytelling", "ai-creative-tools-achieved-commercial-viability-in-advertising-before-narrative-film"]
 ---
 
 # Character consistency across shots unlocks AI video for narrative filmmaking by removing the technical barrier to multi-shot storytelling
@@ -38,3 +38,10 @@ Runway Gen-4 achieved character consistency in April 2026, but the Hundred Film 
 **Source:** Runway AIF 2026 announcement, Gen-4 April 2026 launch
 
 Gen-4's character consistency feature launched in April 2026, creating a 2-month window before AIF 2026 June screenings. This timing means the first technically narrative-capable AI films using character consistency will debut at AIF 2026, providing the first observable test of whether the technical unlock translates to audience-acceptable narrative filmmaking. The Hundred Film Fund projects (launched September 2024, 18 months prior) have not publicly delivered completed films, suggesting pre-Gen-4 narrative attempts faced insurmountable technical barriers.
+
+
+## Extending Evidence
+
+**Source:** Runway Gen-4 narrative film collection, AIF 2026
+
+Runway claims there is a collection of short films made entirely with Gen-4 to test the model's narrative capabilities. These will be visible from AIF 2026 winners announced April 30, 2026. This provides the first public evidence of whether character consistency claims translate to actual multi-shot narrative coherence in practice.
