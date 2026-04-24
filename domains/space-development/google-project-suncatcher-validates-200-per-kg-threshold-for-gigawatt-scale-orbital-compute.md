@@ -13,6 +13,17 @@ related_claims: ["[[launch cost reduction is the keystone variable that unlocks 
 supports: ["google-project-suncatcher", "Orbital data centers are activating bottom-up from small-satellite proof-of-concept toward megaconstellation scale, with each tier requiring different launch cost gates rather than a single sector-wide threshold"]
 reweave_edges: ["google-project-suncatcher|supports|2026-04-11", "Orbital data centers are activating bottom-up from small-satellite proof-of-concept toward megaconstellation scale, with each tier requiring different launch cost gates rather than a single sector-wide threshold|supports|2026-04-11"]
 related: ["google-project-suncatcher-validates-200-per-kg-threshold-for-gigawatt-scale-orbital-compute", "orbital-data-centers-activate-bottom-up-from-small-satellite-proof-of-concept-with-tier-specific-launch-cost-gates", "orbital-data-centers-activate-through-three-tier-launch-vehicle-sequence-rideshare-dedicated-starship", "starcloud-3-cost-competitiveness-requires-500-per-kg-launch-cost-threshold", "orbital-data-center-cost-premium-converged-from-7-10x-to-3x-through-starship-pricing-alone"]
+
+### Auto-enrichment (near-duplicate conversion, similarity=1.00)
+*Source: PR #3918 — "google project suncatcher validates 200 per kg threshold for gigawatt scale orbital compute"*
+*Auto-converted by substantive fixer. Review: revert if this evidence doesn't belong here.*
+
+## Supporting Evidence
+
+**Source:** Starship V3 cost projections and Suncatcher threshold analysis, April 2026
+
+Starship V3 with tripled payload capacity and Raptor 3 cost reduction makes the $200/kg threshold achievable within 2-3 years of routine operations according to analyst projections. V3 economics at projected high-cadence operations approach this threshold, validating that the Suncatcher threshold is not just theoretically sound but practically reachable within the current Starship development roadmap.
+
 ---
 
 # Google's Project Suncatcher research identifies $200/kg launch cost as the enabling threshold for gigawatt-scale orbital AI compute constellations, validating the tier-specific model where constellation-scale ODC requires Starship-class economics while proof-of-concept operates on Falcon 9
