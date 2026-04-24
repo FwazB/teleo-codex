@@ -17,3 +17,10 @@ related: ["blank-narrative-vessel-achieves-commercial-scale-through-fan-emotiona
 # Blank canvas IPs achieve billion-dollar scale through licensing to established franchises rather than building original narrative
 
 Squishmallows signed with CAA in 2021 explicitly for 'film, TV, gaming, publishing, live touring' to build narrative IP. Four years later, the franchise has achieved $1 billion lifestyle brand status and sold 485 million units through a strategy that inverts the expected narrative development path. Instead of building original stories, Squishmallows licenses its blank canvas aesthetic to established franchises: Stranger Things fans buy Stranger Things Squishmallows, Harry Potter fans buy HP Squishmallows, Pokémon fans buy Pokémon Squishmallows. The YouTube series Squishville launched in 2021 but shows no evidence of driving franchise growth. The growth curve (100M+ units in 2022, 485M cumulative by 2025) preceded and outpaced any narrative investment. This reveals a fourth path not captured in existing IP frameworks: 'narrative parasitism' or 'blank canvas hosting' where the IP embeds in other franchises' emotional ecosystems rather than building its own. The blank canvas enables frictionless embedding because it carries no narrative baggage that could conflict with the host franchise's story. This strategy achieves commercial scale without the civilizational coordination capability that narrative depth provides, suggesting commercial success and cultural influence are separable outcomes requiring different mechanisms.
+
+
+## Extending Evidence
+
+**Source:** Animation Magazine / DreamWorks announcement, 2025-2026
+
+Pudgy Penguins pursued dual narrative strategy: original content (Lil Pudgys series with TheSoul) AND licensing to established franchise (DreamWorks Kung Fu Panda collaboration, October 2025). This suggests blank canvas IP can simultaneously build original narrative while borrowing established narrative equity.

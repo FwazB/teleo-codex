@@ -69,3 +69,10 @@ Pudgy Penguins' DreamWorks partnership reveals a specific narrative infrastructu
 **Source:** CoinDesk Research, April 2026
 
 Pudgy World launched March 9, 2026 as browser game (crypto-optional) after proving commercial scale through merchandise. Amazon marketplace integration March 24, 2026 selling digital traits $4.99-$7.99. DreamWorks Animation partnership announced October 2025 for Kung Fu Panda crossover. This sequence validates the pattern: prove commercial traction through merchandise/distribution → invest in narrative infrastructure (game, partnerships, TV/film development).
+
+
+## Supporting Evidence
+
+**Source:** Animation Magazine, April 2026; DreamWorks announcement October 2025
+
+Pudgy Penguins launched Lil Pudgys animated series (two episodes/week on YouTube) and DreamWorks Kung Fu Panda collaboration (October 2025) only after proving Phase 1 commercial traction through GIPHY dominance and Walmart toy distribution. Narrative investment came after, not before, proving the business model.
