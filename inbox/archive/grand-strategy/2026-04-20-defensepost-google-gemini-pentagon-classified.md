@@ -7,9 +7,12 @@ date: 2026-04-20
 domain: grand-strategy
 secondary_domains: [ai-alignment]
 format: article
-status: unprocessed
+status: processed
+processed_by: leo
+processed_date: 2026-04-24
 priority: high
 tags: [google, gemini, pentagon, classified-systems, any-lawful-use, autonomous-weapons, domestic-surveillance, genai-mil, military-ai-contract, governance-template]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content

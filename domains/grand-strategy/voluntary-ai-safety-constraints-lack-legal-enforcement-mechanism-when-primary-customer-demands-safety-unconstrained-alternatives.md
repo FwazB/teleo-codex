@@ -115,3 +115,10 @@ The Anthropic-Pentagon timeline provides precise dating: July 2025 contract sign
 **Source:** Axios April 19, 2026
 
 The NSA/CISA access asymmetry reveals that even mandatory governance instruments (DOD supply chain designations) lack enforcement when the enforcing agency itself demands capability access. If coercive tools cannot be enforced within the deploying organization, voluntary constraints face even steeper enforcement barriers.
+
+
+## Supporting Evidence
+
+**Source:** The Defense Post, April 20, 2026
+
+Google negotiations confirm the mechanism operates across multiple vendors: OpenAI accepted 'any lawful use' terms, Anthropic refused and was blacklisted, Google is negotiating with weaker carve-outs. Three independent data points establish this as systematic Pentagon demand, not bilateral artifact.
