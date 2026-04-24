@@ -30,3 +30,10 @@ DC Circuit assigned the same three-judge panel (Henderson, Katsas, Rao) that den
 **Source:** TechPolicy.Press timeline, April 8 2026 DC Circuit action
 
 DC Circuit suspended preliminary injunction on April 8, 2026 citing 'ongoing military conflict' as grounds, while the underlying First Amendment retaliation claim remained viable in civil context. This confirms the military/civil split in judicial protection boundaries.
+
+
+## Extending Evidence
+
+**Source:** Anthropic DC Circuit Case 26-1049, April 22 2026
+
+DC Circuit briefing schedule shows Petitioner Brief filed 04/22/2026, Respondent Brief due 05/06/2026, oral arguments 05/19/2026. The 'no kill switch' technical argument provides a non-First Amendment basis for challenging the designation — factual impossibility of the security risk the instrument is designed to address. This creates a second legal pathway beyond retaliation claims.

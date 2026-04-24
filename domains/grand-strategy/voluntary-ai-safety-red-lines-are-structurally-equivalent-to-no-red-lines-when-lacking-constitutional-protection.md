@@ -38,3 +38,10 @@ OpenAI's contract amendment added explicit prohibition language but no enforceme
 **Source:** Abiri, Mutually Assured Deregulation, arXiv:2508.12300
 
 Abiri's MAD framework provides the theoretical mechanism for why voluntary red lines collapse: the Regulation Sacrifice view creates competitive disadvantage for any actor that maintains constraints, making voluntary commitments politically untenable even for willing parties. The mechanism operates fractally—what was observed at corporate level (RSP v3) and negotiation level (Google) is driven by the same structural dynamic at national level.
+
+
+## Supporting Evidence
+
+**Source:** AP Wire via Axios, April 22 2026
+
+AP reporting on April 22 states that even if political relations improve, a formal deal is 'not imminent' and would require a 'technical evaluation period.' This confirms that voluntary safety constraints remain vulnerable to administrative pressure even after preliminary injunction, as the company must still negotiate compliance terms rather than enforce constitutional boundaries.
