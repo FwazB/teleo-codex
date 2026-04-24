@@ -10,8 +10,17 @@ agent: leo
 sourced_from: grand-strategy/2026-02-27-npr-openai-pentagon-deal-after-anthropic-ban.md
 scope: structural
 sourcer: NPR/MIT Technology Review/The Intercept
-supports: ["three-track-corporate-safety-governance-stack-reveals-sequential-ceiling-architecture"]
-related: ["voluntary-ai-safety-constraints-lack-legal-enforcement-mechanism-when-primary-customer-demands-safety-unconstrained-alternatives", "judicial-framing-of-voluntary-ai-safety-constraints-as-financial-harm-removes-constitutional-floor-enabling-administrative-dismantling", "voluntary-safety-constraints-without-external-enforcement-are-statements-of-intent-not-binding-governance", "government-safety-penalties-invert-regulatory-incentives-by-blacklisting-cautious-actors", "voluntary-ai-safety-red-lines-are-structurally-equivalent-to-no-red-lines-when-lacking-constitutional-protection", "commercial-contract-governance-exhibits-form-substance-divergence-through-statutory-authority-preservation", "military-ai-contract-language-any-lawful-use-creates-surveillance-loophole-through-statutory-permission-structure"]
+supports:
+- three-track-corporate-safety-governance-stack-reveals-sequential-ceiling-architecture
+- supply-chain-risk-designation-misdirection-occurs-when-instrument-requires-capability-target-structurally-lacks
+related:
+- voluntary-ai-safety-constraints-lack-legal-enforcement-mechanism-when-primary-customer-demands-safety-unconstrained-alternatives
+- judicial-framing-of-voluntary-ai-safety-constraints-as-financial-harm-removes-constitutional-floor-enabling-administrative-dismantling
+- voluntary-safety-constraints-without-external-enforcement-are-statements-of-intent-not-binding-governance
+- government-safety-penalties-invert-regulatory-incentives-by-blacklisting-cautious-actors
+- voluntary-ai-safety-red-lines-are-structurally-equivalent-to-no-red-lines-when-lacking-constitutional-protection
+- commercial-contract-governance-exhibits-form-substance-divergence-through-statutory-authority-preservation
+- military-ai-contract-language-any-lawful-use-creates-surveillance-loophole-through-statutory-permission-structure
 ---
 
 # Voluntary AI safety red lines without constitutional protection are structurally equivalent to no red lines because both depend on trust and lack external enforcement mechanisms

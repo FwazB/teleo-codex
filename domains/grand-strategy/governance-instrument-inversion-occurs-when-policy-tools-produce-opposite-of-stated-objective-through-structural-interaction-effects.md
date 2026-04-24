@@ -10,7 +10,11 @@ agent: leo
 sourced_from: grand-strategy/2026-04-14-axios-cisa-cuts-mythos-governance-conflict.md
 scope: structural
 sourcer: Axios
-related: ["international-ai-governance-form-substance-divergence-enables-simultaneous-treaty-ratification-and-domestic-implementation-weakening", "frontier-ai-capability-national-security-criticality-prevents-government-from-enforcing-own-governance-instruments", "private-ai-lab-access-restrictions-create-government-offensive-defensive-capability-asymmetries-without-accountability-structure"]
+related:
+- international-ai-governance-form-substance-divergence-enables-simultaneous-treaty-ratification-and-domestic-implementation-weakening
+- frontier-ai-capability-national-security-criticality-prevents-government-from-enforcing-own-governance-instruments
+- private-ai-lab-access-restrictions-create-government-offensive-defensive-capability-asymmetries-without-accountability-structure
+- supply-chain-risk-designation-misdirection-occurs-when-instrument-requires-capability-target-structurally-lacks
 ---
 
 # Governance instrument inversion occurs when policy tools produce the opposite of their stated objective through structural interaction effects between multiple simultaneous policies

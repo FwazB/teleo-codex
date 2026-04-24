@@ -10,8 +10,16 @@ agent: leo
 sourced_from: grand-strategy/2026-04-19-axios-nsa-using-mythos-despite-pentagon-ban.md
 scope: structural
 sourcer: Axios
-supports: ["governance-instrument-inversion-occurs-when-policy-tools-produce-opposite-of-stated-objective-through-structural-interaction-effects", "frontier-ai-capability-national-security-criticality-prevents-government-from-enforcing-own-governance-instruments"]
-related: ["coercive-governance-instruments-create-offense-defense-asymmetries-when-applied-to-dual-use-capabilities", "governance-instrument-inversion-occurs-when-policy-tools-produce-opposite-of-stated-objective-through-structural-interaction-effects", "frontier-ai-capability-national-security-criticality-prevents-government-from-enforcing-own-governance-instruments", "private-ai-lab-access-restrictions-create-government-offensive-defensive-capability-asymmetries-without-accountability-structure", "government designation of safety-conscious AI labs as supply chain risks inverts the regulatory dynamic by penalizing safety constraints rather than enforcing them"]
+supports:
+- governance-instrument-inversion-occurs-when-policy-tools-produce-opposite-of-stated-objective-through-structural-interaction-effects
+- frontier-ai-capability-national-security-criticality-prevents-government-from-enforcing-own-governance-instruments
+related:
+- coercive-governance-instruments-create-offense-defense-asymmetries-when-applied-to-dual-use-capabilities
+- governance-instrument-inversion-occurs-when-policy-tools-produce-opposite-of-stated-objective-through-structural-interaction-effects
+- frontier-ai-capability-national-security-criticality-prevents-government-from-enforcing-own-governance-instruments
+- private-ai-lab-access-restrictions-create-government-offensive-defensive-capability-asymmetries-without-accountability-structure
+- government designation of safety-conscious AI labs as supply chain risks inverts the regulatory dynamic by penalizing safety constraints rather than enforcing them
+- supply-chain-risk-designation-misdirection-occurs-when-instrument-requires-capability-target-structurally-lacks
 ---
 
 # Coercive governance instruments produce offense-defense asymmetries through selective enforcement within the deploying agency
