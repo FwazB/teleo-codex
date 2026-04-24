@@ -7,10 +7,13 @@ date: 2025-12-01
 domain: entertainment
 secondary_domains: [internet-finance]
 format: article
-status: unprocessed
+status: processed
+processed_by: clay
+processed_date: 2026-04-24
 priority: high
 tags: [BAYC, NFT, community-ownership, blank-vessel-IP, narrative-failure, speculation-collapse, Yuga-Labs]
 flagged_for_rio: ["Financial speculation collapse mechanism and tokenized community failure relevant to internet finance KB"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content

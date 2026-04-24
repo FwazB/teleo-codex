@@ -131,3 +131,10 @@ Watch Club's supplementary content strategy (in-character social media posts and
 **Source:** CoinDesk March 2026
 
 Pudgy Penguins built 65B+ GIPHY views, retail presence in 3,100+ Walmart stores, Manchester City partnership, NHL Winter Classic, and NASCAR before launching Pudgy World. This multi-channel exposure strategy created multiple reinforcing touchpoints before asking for game engagement. The Polly ARG added another reinforcing exposure layer. Launch day metrics (1.2M X views, 15,000-25,000 DAU) suggest complex contagion worked: audience had multiple prior exposures before converting to active users.
+
+
+## Extending Evidence
+
+**Source:** Protos BAYC community analysis 2025
+
+BAYC's failure reveals boundary condition: when community is organized around financial speculation rather than fandom, complex contagion mechanisms break down. Community members' repeated susceptibility to Ponzi schemes shows absence of trust-based reinforcement that characterizes genuine fandom communities.
