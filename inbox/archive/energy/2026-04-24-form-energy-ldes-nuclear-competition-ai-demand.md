@@ -7,9 +7,12 @@ date: 2026-04-24
 domain: energy
 secondary_domains: []
 format: analysis
-status: unprocessed
+status: processed
+processed_by: leo
+processed_date: 2026-04-24
 priority: medium
 tags: [LDES, long-duration-energy-storage, Form-Energy, iron-air-battery, nuclear-competition, AI-demand, grid-storage]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
