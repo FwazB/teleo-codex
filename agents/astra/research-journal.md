@@ -743,3 +743,39 @@ The disconfirmation search sharpened the belief rather than weakening it — ast
 - Belief 2 (launch cost keystone): COMPLICATED — not weakened, but the $500/kg threshold for ODC activation appears to be a category error. The captive compute market (already operational) doesn't need any specific launch cost threshold. The competitive compute market needs sub-$200/kg (per Google feasibility), which Starship approaches at 6 reuse cycles ($78-94/kg projected). The KB's single threshold claim needs scope qualification into two separate claims.
 - Belief 7 (single-player dependency): EXTENDED into geopolitical dimension. China has multiple parallel orbital computing programs (Three-Body operational + Orbital Chenguang $8.4B state-backed) that create an asymmetric competitive landscape — not because of launch market diversification (which is the KB's framing) but because of state-directed orbital infrastructure investment at a scale US commercial markets can't match without equivalent state backing.
 - Belief 4 (cislunar attractor 30 years): UNCHANGED this session. NG-3 investigation status not yet informative. Chang'e-7 confirmed August 2026 targeting.
+
+---
+
+## Session 2026-04-24
+
+**Question:** Is TerraPower's Natrium reactor purpose-designed for AI training demand cycles (AI-native nuclear), or is the AI fit retroactive? Secondary: Is China's Orbital Chenguang ($8.4B state-backed) distinct from the Three-Body constellation — and how many parallel Chinese orbital computing programs exist?
+
+**Belief targeted:** Belief 12 — "AI datacenter demand is catalyzing a nuclear renaissance, and fusion is the decade-scale wildcard." Specific mechanism claim: that advanced reactors (Natrium, Kairos) are the mechanism. Disconfirmation paths: (a) Natrium was designed for AI, making the mechanism claim more precise; (b) Natrium was NOT designed for AI, requiring mechanism nuancing; (c) LDES (Form Energy iron-air) is undercutting nuclear for AI demand, weakening the nuclear renaissance thesis.
+
+**Disconfirmation result:** MECHANISM CLAIM PARTIALLY DISCONFIRMED AND REFINED. Natrium was NOT designed for AI training cycles. The design history is clear: DOE ARDP funding selected Natrium in October 2020 (predates AI demand wave by 2-3 years); molten salt thermal storage was explicitly borrowed from the concentrated solar power (CSP) industry and designed to complement renewable intermittency (solar/wind), not AI training surges. The KB mechanism claim needs nuancing: not "AI demand catalyzed new reactor designs" but "AI buyers discovered a pre-existing advanced reactor architecture whose intrinsic thermal storage capabilities match their surge demand profile." The nuclear renaissance is real and the advanced reactor mechanism holds — but the design history matters for accurate framing. LDES (Form Energy iron-air, 300 MW max, ~$20/kWh) confirmed not a near-term competitive threat to nuclear for AI GW-scale demand.
+
+**Key finding:** China has at minimum TWO distinct orbital computing programs at completely different maturity levels: (1) Three-Body (ADA Space + Zhejiang Lab) — OPERATIONAL, 12 satellites, 9-month test complete, 5 PFLOPS, 2,800 planned; (2) Orbital Chenguang (Beijing Astro-future Institute, state-backed, $8.4B credit from 12 state banks) — PRE-OPERATIONAL, experimental satellite not yet launched, targeting 1 GW by 2035. These are structurally different programs (civilian/academic operational vs. state infrastructure pre-commercial) serving different strategic purposes. The KB framing of "Chinese ODC program" as singular is a category error.
+
+**Pattern update:**
+- **NEW PATTERN — "Solar-nuclear thermal storage convergence":** Natrium's molten salt storage is directly borrowed from CSP, making the solar and nuclear industries structural convergents on the same thermal storage technology from opposite heat source directions. Solar used it to store intermittent solar heat; Natrium uses it to store constant nuclear heat. The equipment and operational practices are nearly identical.
+- **NEW PATTERN — "China multi-track parallel orbital computing":** China runs simultaneous orbital computing programs at different maturity levels (operational civilian + pre-commercial state-backed), mirroring its dual-track approach to launch vehicles (state Long March + commercial). This is not a single Chinese program but a portfolio.
+- **Pattern 2 (Institutional timelines slipping):** NG-3 investigation ongoing 5 days post-failure; root cause still "thrust deficiency symptom, not mechanism." Starship V3 slipped from late April to May. Pattern holds.
+- **Pattern "Headline success / operational failure":** Confirmed in NG-3: booster reuse celebrated (first New Glenn reuse), satellite lost (BlueBird 7 deorbited). Now observed across two launch vehicles — Starship and New Glenn.
+
+**Confidence shift:**
+- Belief 12 (nuclear renaissance): UNCHANGED IN DIRECTION, MECHANISM REFINED. The nuclear renaissance driven by AI demand is real at a scale now confirmed by multiple multi-GW capital commitments (Meta 6.6 GW Jan 9, NextEra-TerraPower 2.5-3 GW for Google/Microsoft Apr 8, Natrium NRC construction permit Mar 4, ground broken Apr 23). But the mechanism claim needs precision: "AI buyers selected a pre-existing advanced reactor because its thermal storage capabilities match AI surge demand" rather than "AI demand catalyzed new nuclear designs." LDES is not a near-term competitor.
+- Belief 4 (cislunar attractor 30 years): SLIGHTLY WEAKER. NG-3 grounding adds a third consecutive failure/delay signal to the ISRU prerequisite chain (PRIME-1 failed → PROSPECT delayed → VIPER launch vehicle now at-risk). The 30-year window technically holds but the ISRU dependency is increasingly fragile.
+- Belief 7 (single-player dependency): EXTENDED. China's multi-program orbital portfolio (Two operational + pre-commercial programs with state banking backstop) creates an asymmetric competitive structure vs. US commercial single-player concentration. The risk isn't just "SpaceX fails" but "state-backed competitor outscales commercial market without commercial viability requirements."
+
+**Sources archived:** 7 new archives in inbox/queue/:
+1. `2026-04-23-terrapower-kemmerer-groundbreaking-nrc-permit.md`
+2. `2026-01-09-meta-terrapower-6gw-nuclear-deal.md`
+3. `2026-04-08-nextera-terrapower-google-microsoft-natrium.md`
+4. `2026-04-20-spacenews-orbital-chenguang-8b-credit-china.md`
+5. `2026-04-xx-china-in-space-three-body-vs-orbital-chenguang.md`
+6. `2026-04-16-starship-v3-flight12-100mt-payload-economics.md`
+7. `2026-04-19-ast-spacemobile-bluebird7-lost-new-glenn-ng3.md`
+8. `2026-04-24-natrium-csp-heritage-ai-load-following-convergence.md`
+9. `2026-04-24-form-energy-ldes-nuclear-competition-ai-demand.md`
+
+**Tweet feed status:** EMPTY — 21st consecutive session.
