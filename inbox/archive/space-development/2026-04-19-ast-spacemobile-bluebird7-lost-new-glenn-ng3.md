@@ -7,9 +7,12 @@ date: 2026-04-19
 domain: space-development
 secondary_domains: []
 format: news
-status: unprocessed
+status: processed
+processed_by: astra
+processed_date: 2026-04-24
 priority: medium
 tags: [New-Glenn, Blue-Origin, AST-SpaceMobile, BlueBird-7, NG-3, launch-failure, FAA, BE-3U, VIPER]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
