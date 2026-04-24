@@ -13,6 +13,8 @@ processed_date: 2026-04-24
 priority: high
 tags: [anthropic, pentagon, dc-circuit, supply-chain-risk, kill-switch, static-model, classified-systems, governance-instrument-misdirection, first-amendment, brief]
 extraction_model: "anthropic/claude-sonnet-4.5"
+claims_extracted:
+- supply-chain-risk-designation-misdirection-occurs-when-instrument-requires-capability-target-structurally-lacks
 ---
 
 ## Content
