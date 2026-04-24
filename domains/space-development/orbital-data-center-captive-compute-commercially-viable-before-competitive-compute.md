@@ -32,3 +32,10 @@ The transition from 'first nodes operational' (January 11) to 'largest cluster o
 **Source:** SpaceX S-1 filing, April 2026
 
 SpaceX's legal filing states orbital AI compute 'may not achieve commercial viability' without distinguishing between captive and competitive models. If captive compute (the supposedly easier path) were already commercially viable, SpaceX would not need to disclaim viability in its S-1. This creates tension with the claim that captive compute has already crossed the commercial threshold.
+
+
+## Extending Evidence
+
+**Source:** china-in-space.com Three-Body operational capabilities
+
+China's Three-Body constellation processes its own remote sensing and astronomical data (captive compute) with 94% classification accuracy without ground intervention, while Orbital Chenguang targets general-purpose AI processing (competitive compute) at gigawatt scale — demonstrating the captive-first, competitive-later sequence in a non-US context
