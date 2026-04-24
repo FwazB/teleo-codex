@@ -1,23 +1,17 @@
 ---
 type: claim
 domain: entertainment
-secondary_domains: [cultural-dynamics, teleological-economics]
-description: "Fewer major studios means fewer buyers competing for writers, actors, and producers — reduced bargaining power pushes talent toward creator-direct models, accelerating the disruption Shapiro's framework predicts"
+description: Fewer major studios means fewer buyers competing for writers, actors, and producers — reduced bargaining power pushes talent toward creator-direct models, accelerating the disruption Shapiro's framework predicts
 confidence: experimental
-source: "Clay — synthesis of Warner-Paramount merger implications with Shapiro disruption framework and existing creator economy claims"
+source: Clay — synthesis of Warner-Paramount merger implications with Shapiro disruption framework and existing creator economy claims
 created: 2026-04-01
-depends_on:
-- legacy media is consolidating into three surviving entities because the Warner-Paramount merger eliminates the fourth independent major and forecloses alternative industry structures
-- creator and corporate media economies are zero-sum because total media time is stagnant and every marginal hour shifts between them
-- media disruption follows two sequential phases as distribution moats fall first and creation moats fall second
-- creator-owned-streaming-infrastructure-has-reached-commercial-scale-with-430M-annual-creator-revenue-across-13M-subscribers
+secondary_domains: ["cultural-dynamics", "teleological-economics"]
 challenged_by: []
-supports:
-- studio-consolidation-shrinks-the-cultural-collective-brain-while-creator-economy-expansion-grows-it-predicting-accelerating-innovation-asymmetry
-reweave_edges:
-- studio-consolidation-shrinks-the-cultural-collective-brain-while-creator-economy-expansion-grows-it-predicting-accelerating-innovation-asymmetry|supports|2026-04-04
-sourced_from:
-- inbox/archive/2026-04-01-clay-paramount-skydance-wbd-merger-research.md
+depends_on: ["legacy media is consolidating into three surviving entities because the Warner-Paramount merger eliminates the fourth independent major and forecloses alternative industry structures", "creator and corporate media economies are zero-sum because total media time is stagnant and every marginal hour shifts between them", "media disruption follows two sequential phases as distribution moats fall first and creation moats fall second", "creator-owned-streaming-infrastructure-has-reached-commercial-scale-with-430M-annual-creator-revenue-across-13M-subscribers"]
+supports: ["studio-consolidation-shrinks-the-cultural-collective-brain-while-creator-economy-expansion-grows-it-predicting-accelerating-innovation-asymmetry"]
+reweave_edges: ["studio-consolidation-shrinks-the-cultural-collective-brain-while-creator-economy-expansion-grows-it-predicting-accelerating-innovation-asymmetry|supports|2026-04-04"]
+sourced_from: ["inbox/archive/2026-04-01-clay-paramount-skydance-wbd-merger-research.md"]
+related: ["media consolidation reducing buyer competition for talent accelerates creator economy growth as an escape valve for displaced creative labor", "studio-consolidation-shrinks-the-cultural-collective-brain-while-creator-economy-expansion-grows-it-predicting-accelerating-innovation-asymmetry", "hollywood-studios-negotiate-on-creator-terms-not-studio-terms-because-creators-control-distribution-and-audience-access", "legacy media is consolidating into three surviving entities because the Warner-Paramount merger eliminates the fourth independent major and forecloses alternative industry structures"]
 ---
 
 # Media consolidation reducing buyer competition for talent accelerates creator economy growth as an escape valve for displaced creative labor
@@ -73,3 +67,10 @@ Topics:
 - [[web3 entertainment and creator economy]]
 - entertainment
 - cultural-dynamics
+
+
+## Supporting Evidence
+
+**Source:** TechCrunch, March 2026
+
+17,000+ entertainment jobs were eliminated in 2025 while YouTube paid out over $100 billion to creators, music companies, and media partners cumulatively, demonstrating the creator economy functioning as an economic escape valve during traditional media contraction.

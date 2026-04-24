@@ -1,12 +1,12 @@
 ---
 type: claim
 domain: entertainment
-description: "Triangulating Nielsen Activate eMarketer and MIDG data social video captures a quarter of all viewing time with structural advantages in innovation speed signal liquidity and neurochemical engagement"
+description: Triangulating Nielsen Activate eMarketer and MIDG data social video captures a quarter of all viewing time with structural advantages in innovation speed signal liquidity and neurochemical engagement
 confidence: likely
-source: "Doug Shapiro, 'Social Video is Eating the World', The Mediator (Substack)"
+source: Doug Shapiro, 'Social Video is Eating the World', The Mediator (Substack)
 created: 2026-03-01
-sourced_from:
-- inbox/archive/general/shapiro-social-video-eating-world.md
+sourced_from: ["inbox/archive/general/shapiro-social-video-eating-world.md"]
+related: ["social video is already 25 percent of all video consumption and growing because dopamine-optimized formats match generational attention patterns"]
 ---
 
 # social video is already 25 percent of all video consumption and growing because dopamine-optimized formats match generational attention patterns
@@ -28,3 +28,10 @@ Relevant Notes:
 Topics:
 - [[maps/competitive advantage and moats]]
 - [[web3 entertainment and creator economy]]
+
+
+## Extending Evidence
+
+**Source:** TechCrunch, March 2026
+
+YouTube's total revenue reached $60 billion in 2025, with $40.4B from ad revenue alone, demonstrating that social video has achieved not just consumption share but revenue dominance over traditional media. The platform has paid out over $100 billion to creators, music companies, and media partners, showing the economic scale of the creator video ecosystem.
