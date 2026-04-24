@@ -80,3 +80,10 @@ Pudgy Penguins' success suggests minimum viable narrative alone is insufficient 
 **Source:** Jazwares 2025, 485M units sold, $1B franchise status
 
 Squishmallows demonstrates minimum viable narrative scales beyond $50M to $1B+ through a specific mechanism: cross-franchise licensing strategy where the blank canvas aesthetic is licensed to established narrative franchises (Stranger Things, Harry Potter, Pokémon). This extends the minimum viable narrative model by showing it can reach billion-dollar scale through aesthetic adaptability and licensing-to-narratives rather than building original story depth.
+
+
+## Extending Evidence
+
+**Source:** Animation Magazine / TheSoul Publishing partnership announcement, 2025-2026
+
+Pudgy Penguins' choice of TheSoul Publishing (algorithmic, high-volume YouTube content factory) over prestige animation suggests 'YouTube-optimized minimum viable narrative' as a distinct production model. TheSoul specializes in algorithmically optimized kids/family content rather than deep lore building, indicating narrative investment can be pragmatic/volume-oriented rather than artisanal.
