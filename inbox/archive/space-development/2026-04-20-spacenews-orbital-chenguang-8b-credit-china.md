@@ -7,9 +7,12 @@ date: 2026-04-20
 domain: space-development
 secondary_domains: [energy, manufacturing]
 format: news
-status: unprocessed
+status: processed
+processed_by: astra
+processed_date: 2026-04-24
 priority: high
 tags: [China, orbital-data-center, Orbital-Chenguang, space-computing, state-backed, ODC, AI-compute]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
