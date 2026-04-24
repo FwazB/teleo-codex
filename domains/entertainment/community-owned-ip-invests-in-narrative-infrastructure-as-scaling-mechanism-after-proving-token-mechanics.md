@@ -32,6 +32,17 @@ Pudgy Penguins' DreamWorks deal represents narrative infrastructure investment t
 {"action": "flag_duplicate", "candidates": ["ai-narrative-filmmaking-breakthrough-will-be-filmmaker-using-ai-not-pure-ai-automation.md", "ai-filmmaking-community-develops-institutional-validation-structures-rather-than-replacing-community-with-algorithmic-reach.md", "ai-filmmaking-enables-solo-production-but-practitioners-retain-collaboration-voluntarily-revealing-community-value-exceeds-efficiency-gains.md"], "reasoning": "The current claim discusses Pudgy Penguins' narrative strategy and its reliance on institutional partnerships versus independent narrative depth. The suggested candidates, while focused on AI filmmaking, touch upon themes of narrative generation, institutional validation, and the balance between independent creation and external structures, which are conceptually similar to the 'borrowing narrative equity' argument in the Pudgy Penguins claim."}
 ```
 
+
+### Auto-enrichment (near-duplicate conversion, similarity=1.00)
+*Source: PR #3906 — "community owned ip invests in narrative infrastructure as scaling mechanism after proving token mechanics"*
+*Auto-converted by substantive fixer. Review: revert if this evidence doesn't belong here.*
+
+## Extending Evidence
+
+**Source:** Animation Magazine / TheSoul Publishing partnership announcement, 2025-2026
+
+Pudgy Penguins chose TheSoul Publishing (YouTube-optimized, high-volume content factory) over prestige animation studios for their Lil Pudgys series. This suggests 'narrative infrastructure' may mean algorithmically-optimized content distribution rather than deep lore building. The production model prioritizes volume and platform optimization over artisanal storytelling.
+
 ---
 
 # Community-owned IP franchises invest in narrative infrastructure as a scaling mechanism after proving token mechanics at niche scale
