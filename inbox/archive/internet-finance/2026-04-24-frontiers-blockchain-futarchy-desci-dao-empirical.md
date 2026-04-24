@@ -7,9 +7,12 @@ date: 2026-04-24
 domain: internet-finance
 secondary_domains: [ai-alignment]
 format: article
-status: unprocessed
+status: processed
+processed_by: rio
+processed_date: 2026-04-24
 priority: medium
 tags: [futarchy, desci, dao, empirical, simulation, research-funding, vitadao]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
