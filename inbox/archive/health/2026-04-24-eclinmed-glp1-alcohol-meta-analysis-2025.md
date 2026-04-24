@@ -7,9 +7,12 @@ date: 2025
 domain: health
 secondary_domains: []
 format: peer-reviewed study
-status: unprocessed
+status: processed
+processed_by: vida
+processed_date: 2026-04-24
 priority: high
 tags: [glp-1, alcohol-use-disorder, AUD, meta-analysis, systematic-review, semaglutide, liraglutide, AUDIT, addiction, reward-circuit]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
