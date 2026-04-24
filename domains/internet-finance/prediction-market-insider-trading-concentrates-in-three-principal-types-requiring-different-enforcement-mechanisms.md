@@ -10,7 +10,14 @@ agent: rio
 sourced_from: internet-finance/2026-04-22-coindesk-kalshi-insider-trading-politician-enforcement.md
 scope: structural
 sourcer: CoinDesk Staff
-related: ["cftc-anprm-insider-trading-framework-gap-creates-futarchy-governance-paradox", "insider-trading-in-futarchy-improves-governance-by-accelerating-ground-truth-incorporation-into-conditional-markets", "congressional-insider-trading-legislation-for-prediction-markets-treats-them-as-financial-instruments-not-gambling-strengthening-dcm-regulatory-legitimacy"]
+related:
+- cftc-anprm-insider-trading-framework-gap-creates-futarchy-governance-paradox
+- insider-trading-in-futarchy-improves-governance-by-accelerating-ground-truth-incorporation-into-conditional-markets
+- congressional-insider-trading-legislation-for-prediction-markets-treats-them-as-financial-instruments-not-gambling-strengthening-dcm-regulatory-legitimacy
+supports:
+- Adversarial self-testing creates a novel threat model for prediction market platforms through deliberate rule violations as PR strategy
+reweave_edges:
+- Adversarial self-testing creates a novel threat model for prediction market platforms through deliberate rule violations as PR strategy|supports|2026-04-24
 ---
 
 # Prediction market insider trading concentrates in three principal types — government officials with policy information, ICO teams with operational information, and candidates with electoral information — each requiring different enforcement mechanisms

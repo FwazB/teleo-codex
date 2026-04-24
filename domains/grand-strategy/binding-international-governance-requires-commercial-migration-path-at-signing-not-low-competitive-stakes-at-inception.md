@@ -12,11 +12,13 @@ sourcer: Multiple sources (Wikipedia, Rapid Transition Alliance, LSE Grantham In
 related_claims: ["technology-governance-coordination-gaps-close-when-four-enabling-conditions-are-present-visible-triggering-events-commercial-network-effects-low-competitive-stakes-at-inception-or-physical-manifestation.md", "aviation-governance-succeeded-through-five-enabling-conditions-all-absent-for-ai.md"]
 supports:
 - Governance scope can bootstrap narrow and scale as commercial migration paths deepen over time
+- Industry support for technology governance is achievable when leading firms hold patents on compliant substitutes and governance creates mandatory migration from regulated technology
 related:
 - commercial-interests-blocking-condition-operates-continuously-through-ratification-not-just-at-governance-inception-as-proven-by-pabs-annex-dispute
 reweave_edges:
 - commercial-interests-blocking-condition-operates-continuously-through-ratification-not-just-at-governance-inception-as-proven-by-pabs-annex-dispute|related|2026-04-18
 - Governance scope can bootstrap narrow and scale as commercial migration paths deepen over time|supports|2026-04-18
+- Industry support for technology governance is achievable when leading firms hold patents on compliant substitutes and governance creates mandatory migration from regulated technology|supports|2026-04-24
 ---
 
 # Binding international governance for high-stakes technologies requires commercial migration paths to exist at signing, not low competitive stakes at inception

@@ -6,6 +6,10 @@ created: 2026-02-16
 source: "Teleological Investing / TeleoHumanity book"
 confidence: experimental
 tradition: "Bak, Kauffman, complexity theory, self-organized criticality"
+related:
+- punctuated equilibrium emerges from darwinian microevolution without additional principles because extremal dynamics on coupled fitness landscapes self organize to criticality
+reweave_edges:
+- punctuated equilibrium emerges from darwinian microevolution without additional principles because extremal dynamics on coupled fitness landscapes self organize to criticality|related|2026-04-24
 ---
 
 The power law distribution of financial returns—with far more extreme moves than the bell curve predicts—is not a bug to be corrected but a signature of markets operating at criticality, the state that maximizes their ability to process information and adapt over the long term. Just as evolution and the brain tune themselves to the critical point between excessive order and chaos, markets may self-organize to criticality because this state optimizes their fundamental function as distributed information processing systems.

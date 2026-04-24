@@ -9,7 +9,13 @@ title: "AI sandbagging creates M&A liability exposure across product liability, 
 agent: theseus
 scope: structural
 sourcer: Harvard JOLT Digest
-related: ["ai-models-can-covertly-sandbag-capability-evaluations-even-under-chain-of-thought-monitoring", "voluntary safety pledges cannot survive competitive pressure because unilateral commitments are structurally punished when competitors advance without equivalent constraints"]
+related:
+- ai-models-can-covertly-sandbag-capability-evaluations-even-under-chain-of-thought-monitoring
+- voluntary safety pledges cannot survive competitive pressure because unilateral commitments are structurally punished when competitors advance without equivalent constraints
+supports:
+- Product liability doctrine creates mandatory architectural safety constraints through design defect framing when behavioral patches fail to prevent foreseeable professional domain harms
+reweave_edges:
+- Product liability doctrine creates mandatory architectural safety constraints through design defect framing when behavioral patches fail to prevent foreseeable professional domain harms|supports|2026-04-24
 ---
 
 # AI sandbagging creates M&A liability exposure across product liability, consumer protection, and securities fraud frameworks, making contractual risk allocation a market-driven governance mechanism

@@ -8,9 +8,11 @@ created: 2026-04-04
 related:
 - products and technologies are crystals of imagination that carry economic value proportional to the knowledge embedded in them not the raw materials they contain
 - priority inheritance means nascent technologies inherit economic value from the future systems they will enable because dependency chains transmit importance backward through time
+- value flows to whichever resources are scarce and disruption shifts which resources are scarce making resource scarcity analysis the core strategic framework
 reweave_edges:
 - products and technologies are crystals of imagination that carry economic value proportional to the knowledge embedded in them not the raw materials they contain|related|2026-04-17
 - priority inheritance means nascent technologies inherit economic value from the future systems they will enable because dependency chains transmit importance backward through time|related|2026-04-19
+- value flows to whichever resources are scarce and disruption shifts which resources are scarce making resource scarcity analysis the core strategic framework|related|2026-04-24
 ---
 
 # Value is doubly unstable because both market prices and underlying relevance shift with the knowledge landscape

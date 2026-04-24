@@ -13,9 +13,11 @@ related_claims: ["[[community-owned-IP-has-structural-advantage-in-human-made-pr
 related:
 - Community-owned IP theory preserves concentrated creative execution by separating strategic funding decisions from operational creative development
 - pudgy-penguins-inverts-web3-ip-strategy-by-prioritizing-mainstream-distribution-before-community-building
+- Negative CAC model inverts IP economics by treating merchandise as profitable user acquisition rather than monetization endpoint
 reweave_edges:
 - Community-owned IP theory preserves concentrated creative execution by separating strategic funding decisions from operational creative development|related|2026-04-17
 - pudgy-penguins-inverts-web3-ip-strategy-by-prioritizing-mainstream-distribution-before-community-building|related|2026-04-17
+- Negative CAC model inverts IP economics by treating merchandise as profitable user acquisition rather than monetization endpoint|related|2026-04-24
 sourced_from:
 - inbox/archive/entertainment/2026-04-xx-coindesk-pudgy-penguins-blueprint-tokenized-culture.md
 - inbox/archive/entertainment/2026-03-10-coindesk-pudgy-world-launch-club-penguin-moment.md

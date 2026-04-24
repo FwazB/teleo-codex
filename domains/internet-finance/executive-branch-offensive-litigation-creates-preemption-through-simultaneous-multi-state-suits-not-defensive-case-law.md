@@ -14,6 +14,9 @@ related:
 - The CFTC's multi-state litigation posture represents a qualitative shift from regulatory rule-drafting to active jurisdictional defense of prediction markets
 reweave_edges:
 - The CFTC's multi-state litigation posture represents a qualitative shift from regulatory rule-drafting to active jurisdictional defense of prediction markets|related|2026-04-17
+- Preemptive federal litigation creates jurisdictional shield against state prediction market enforcement|supports|2026-04-24
+supports:
+- Preemptive federal litigation creates jurisdictional shield against state prediction market enforcement
 ---
 
 # Executive branch offensive litigation creates preemption through simultaneous multi-state suits not defensive case-law

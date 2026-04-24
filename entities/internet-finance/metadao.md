@@ -44,6 +44,10 @@ chain:
       address: "CUPoiqkK4hxyCiJcLC4yE9AtJP1MoV1vFV2vx3jqwWeS"
   equity_value_usd: null
   data_updated: null
+supports:
+- MetaDAO curated launches achieved 100% above-ICO price versus Pump.fun <0.5% survival rate demonstrating ownership coin selection advantage
+reweave_edges:
+- MetaDAO curated launches achieved 100% above-ICO price versus Pump.fun <0.5% survival rate demonstrating ownership coin selection advantage|supports|2026-04-24
 ---
 
 # MetaDAO

@@ -10,8 +10,17 @@ agent: vida
 sourced_from: health/2026-04-23-glp1-substance-use-disorder-33-trials.md
 scope: causal
 sourcer: PubMed/ClinicalTrials.gov systematic review
-challenges: ["medical care explains only 10-20 percent of health outcomes because behavioral social and genetic factors dominate as four independent methodologies confirm"]
-related: ["glp-1-receptor-agonists-require-continuous-treatment-because-metabolic-benefits-reverse-within-28-52-weeks-of-discontinuation", "medical care explains only 10-20 percent of health outcomes because behavioral social and genetic factors dominate as four independent methodologies confirm"]
+challenges:
+- medical care explains only 10-20 percent of health outcomes because behavioral social and genetic factors dominate as four independent methodologies confirm
+related:
+- glp-1-receptor-agonists-require-continuous-treatment-because-metabolic-benefits-reverse-within-28-52-weeks-of-discontinuation
+- medical care explains only 10-20 percent of health outcomes because behavioral social and genetic factors dominate as four independent methodologies confirm
+supports:
+- The behavioral-biological health determinant dichotomy is false for obesity because what appears as behavioral overconsumption is dopamine reward dysregulation continuously activated by the food environment
+- Hedonic eating is mediated by dopamine reward circuits that adapt to GLP-1 suppression explaining both why GLP-1s work and why they require continuous delivery
+reweave_edges:
+- The behavioral-biological health determinant dichotomy is false for obesity because what appears as behavioral overconsumption is dopamine reward dysregulation continuously activated by the food environment|supports|2026-04-24
+- Hedonic eating is mediated by dopamine reward circuits that adapt to GLP-1 suppression explaining both why GLP-1s work and why they require continuous delivery|supports|2026-04-24
 ---
 
 # GLP-1 receptor agonists may address multiple substance use disorders through shared mesolimbic dopamine circuit modulation with 33 clinical trials underway across alcohol opioid nicotine and cocaine use

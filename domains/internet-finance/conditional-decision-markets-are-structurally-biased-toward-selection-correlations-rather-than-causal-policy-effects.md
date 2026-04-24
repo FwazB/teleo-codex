@@ -13,6 +13,7 @@ related_claims: ["[[coin price is the fairest objective function for asset futar
 supports:
 - Advisory futarchy avoids selection distortion by decoupling prediction from execution because non-binding markets cannot create the approval-signals-prosperity correlation that Rasmont identifies
 - nicolas-rasmont
+- Futarchy is parasitic on what it tries to govern because selection bias inefficiency costs are paid by the organization while gains accrue to market participants
 reweave_edges:
 - Advisory futarchy avoids selection distortion by decoupling prediction from execution because non-binding markets cannot create the approval-signals-prosperity correlation that Rasmont identifies|supports|2026-04-17
 - Conditional decision market selection bias is mitigatable through decision-maker market participation, timing transparency, and low-rate random rejection without requiring structural redesign|related|2026-04-18
@@ -20,6 +21,7 @@ reweave_edges:
 - mikhail-samin|related|2026-04-18
 - nicolas-rasmont|supports|2026-04-18
 - Post-hoc randomization requires implausibly high implementation rates (50%+) to overcome selection bias in futarchy|related|2026-04-19
+- Futarchy is parasitic on what it tries to govern because selection bias inefficiency costs are paid by the organization while gains accrue to market participants|supports|2026-04-24
 challenges:
 - Hanson's decision-selection-bias solution requires decision-makers to trade in markets to reveal private information and approximately 5 percent random rejection of otherwise-approved proposals
 related:

@@ -16,6 +16,9 @@ supports:
 reweave_edges:
 - access-friction-functions-as-a-natural-conviction-filter-in-token-launches-because-process-difficulty-selects-for-genuine-believers-while-price-friction-selects-for-wealthy-speculators|supports|2026-04-04
 - community-anchored-in-genuine-engagement-sustains-economic-value-through-market-cycles-while-speculation-anchored-communities-collapse|supports|2026-04-17
+- the vickrey auction makes honesty the dominant strategy by paying winners the second highest bid rather than their own|related|2026-04-24
+related:
+- the vickrey auction makes honesty the dominant strategy by paying winners the second highest bid rather than their own
 ---
 
 # early-conviction pricing is an unsolved mechanism design problem because systems that reward early believers attract extractive speculators while systems that prevent speculation penalize genuine supporters

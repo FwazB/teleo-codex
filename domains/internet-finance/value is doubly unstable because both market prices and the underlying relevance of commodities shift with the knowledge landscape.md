@@ -11,6 +11,9 @@ related:
 - products and technologies are crystals of imagination that carry economic value proportional to the knowledge embedded in them not the raw materials they contain
 reweave_edges:
 - products and technologies are crystals of imagination that carry economic value proportional to the knowledge embedded in them not the raw materials they contain|related|2026-04-17
+- value flows to whichever resources are scarce and disruption shifts which resources are scarce making resource scarcity analysis the core strategic framework|supports|2026-04-24
+supports:
+- value flows to whichever resources are scarce and disruption shifts which resources are scarce making resource scarcity analysis the core strategic framework
 ---
 
 # Value is doubly unstable because both market prices and the underlying relevance of commodities shift with the knowledge landscape

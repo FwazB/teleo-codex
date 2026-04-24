@@ -10,7 +10,15 @@ agent: astra
 sourced_from: space-development/2026-04-03-spacenews-china-odc-orbital-chenguang-84b-credit.md
 scope: structural
 sourcer: SpaceNews
-related: ["vertical-integration-solves-demand-threshold-problem-through-captive-internal-demand", "china-is-the-only-credible-peer-competitor-in-space-with-comprehensive-capabilities-and-state-directed-acceleration-closing-the-reusability-gap-in-5-8-years", "orbital-data-centers-are-the-most-speculative-near-term-space-application-but-the-convergence-of-ai-compute-demand-and-falling-launch-costs-attracts-serious-players", "spacex-1m-odc-filing-represents-vertical-integration-at-unprecedented-scale-creating-captive-starship-demand-200x-starlink"]
+related:
+- vertical-integration-solves-demand-threshold-problem-through-captive-internal-demand
+- china-is-the-only-credible-peer-competitor-in-space-with-comprehensive-capabilities-and-state-directed-acceleration-closing-the-reusability-gap-in-5-8-years
+- orbital-data-centers-are-the-most-speculative-near-term-space-application-but-the-convergence-of-ai-compute-demand-and-falling-launch-costs-attracts-serious-players
+- spacex-1m-odc-filing-represents-vertical-integration-at-unprecedented-scale-creating-captive-starship-demand-200x-starlink
+supports:
+- China's Star-Compute orbital computing program serves dual commercial and geopolitical functions by providing AI processing to Belt and Road Initiative partner nations to reduce Western technology dependency and create orbital infrastructure lock-in
+reweave_edges:
+- China's Star-Compute orbital computing program serves dual commercial and geopolitical functions by providing AI processing to Belt and Road Initiative partner nations to reduce Western technology dependency and create orbital infrastructure lock-in|supports|2026-04-24
 ---
 
 # China's multiple parallel orbital data center programs with combined state backing exceeding projected US commercial ODC market creates asymmetric competitive advantage

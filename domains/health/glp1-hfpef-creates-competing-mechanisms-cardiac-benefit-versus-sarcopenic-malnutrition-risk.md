@@ -16,6 +16,9 @@ related:
 reweave_edges:
 - acc-2025-distinguishes-glp1-symptom-improvement-from-mortality-reduction-in-hfpef|related|2026-04-12
 - GLP-1 receptor agonism provides weight-independent cardioprotective benefits in HFpEF through attenuated cardiac fibrosis and reverse lipid transport|related|2026-04-12
+- GLP-1 appetite suppression creates a protein deficiency pathway that causes muscle loss, making resistance training mechanistically necessary rather than complementary|supports|2026-04-24
+supports:
+- GLP-1 appetite suppression creates a protein deficiency pathway that causes muscle loss, making resistance training mechanistically necessary rather than complementary
 ---
 
 # GLP-1 therapy in obese HFpEF creates competing mechanisms where 40-plus percent cardiac benefit competes with worsening sarcopenic malnutrition that doubles adverse event risk

@@ -9,8 +9,11 @@ supports:
 - a-creators-accumulated-knowledge-graph-not-content-library-is-the-defensible-moat-in-AI-abundant-content-markets
 reweave_edges:
 - a-creators-accumulated-knowledge-graph-not-content-library-is-the-defensible-moat-in-AI-abundant-content-markets|supports|2026-04-04
+- Creator economy M&A dual-track structure reveals competing theses about value concentration|related|2026-04-24
 sourced_from:
 - inbox/archive/general/shapiro-infinite-tv.md
+related:
+- Creator economy M&A dual-track structure reveals competing theses about value concentration
 ---
 
 # media disruption follows two sequential phases as distribution moats fall first and creation moats fall second

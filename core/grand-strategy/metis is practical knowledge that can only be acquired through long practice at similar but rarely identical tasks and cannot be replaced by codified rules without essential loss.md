@@ -6,6 +6,10 @@ created: 2026-03-05
 confidence: proven
 source: "James C. Scott 'Seeing Like a State' 1998"
 tradition: "Grand strategy, political science, epistemology"
+related:
+- hayeks knowledge problem reveals that economic planning requires both local and global information which are never simultaneously available to decision makers
+reweave_edges:
+- hayeks knowledge problem reveals that economic planning requires both local and global information which are never simultaneously available to decision makers|related|2026-04-24
 ---
 
 # metis is practical knowledge that can only be acquired through long practice at similar but rarely identical tasks and cannot be replaced by codified rules without essential loss

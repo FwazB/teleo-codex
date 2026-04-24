@@ -14,9 +14,11 @@ related_claims:
   - us-hypertension-mortality-doubled-2000-2019-while-treatment-control-stagnated-structural-access-failure
 supports:
 - hypertension-related-cvd-mortality-doubled-2000-2023-despite-available-treatment-indicating-behavioral-sdoh-failure
+- The US healthcare spending/outcome paradox — world-class acute care outcomes with dramatically worse preventable mortality — is the strongest empirical confirmation that non-clinical factors dominate population health
 reweave_edges:
 - hypertension-related-cvd-mortality-doubled-2000-2023-despite-available-treatment-indicating-behavioral-sdoh-failure|supports|2026-03-31
 - us-healthcare-ranks-last-among-peer-nations-despite-highest-spending-because-access-and-equity-failures-override-clinical-quality|related|2026-04-04
+- The US healthcare spending/outcome paradox — world-class acute care outcomes with dramatically worse preventable mortality — is the strongest empirical confirmation that non-clinical factors dominate population health|supports|2026-04-24
 related:
 - us-healthcare-ranks-last-among-peer-nations-despite-highest-spending-because-access-and-equity-failures-override-clinical-quality
 ---

@@ -9,7 +9,14 @@ title: Planetary defense addresses asteroid/comet impacts but not GRBs, supervol
 agent: astra
 scope: functional
 sourcer: MIT Planetary Defense 2026
-related: ["asteroid-mining-and-orbital-habitats-should-be-prioritized-over-planetary-colonization-because-gravity-wells-are-the-binding-constraint-on-opening-the-solar-system-to-humanity"]
+related:
+- asteroid-mining-and-orbital-habitats-should-be-prioritized-over-planetary-colonization-because-gravity-wells-are-the-binding-constraint-on-opening-the-solar-system-to-humanity
+supports:
+- DART validated kinetic deflection at heliocentric scales with beta factor 3.61 proving ejecta momentum amplification dominates impact transfer on rubble-pile asteroids
+- Planetary defense significantly reduces asteroid-specific extinction risk but does not address gamma-ray bursts, supervolcanism, or anthropogenic catastrophe which remain primary rationale for multiplanetary expansion
+reweave_edges:
+- DART validated kinetic deflection at heliocentric scales with beta factor 3.61 proving ejecta momentum amplification dominates impact transfer on rubble-pile asteroids|supports|2026-04-24
+- Planetary defense significantly reduces asteroid-specific extinction risk but does not address gamma-ray bursts, supervolcanism, or anthropogenic catastrophe which remain primary rationale for multiplanetary expansion|supports|2026-04-24
 ---
 
 # Planetary defense addresses asteroid/comet impacts but not GRBs, supervolcanism, or anthropogenic catastrophe — the risks most clearly requiring multiplanetary distribution

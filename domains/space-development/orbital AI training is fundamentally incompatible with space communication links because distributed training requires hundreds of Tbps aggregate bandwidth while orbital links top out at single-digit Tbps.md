@@ -6,8 +6,12 @@ confidence: likely
 source: "Astra, space data centers feasibility analysis February 2026; Google Project Suncatcher analysis"
 created: 2026-02-17
 depends_on:
-  - "distributed LEO inference networks could serve global AI requests at 4-20ms latency competitive with centralized terrestrial data centers for latency-tolerant workloads"
-  - "space-based computing at datacenter scale is blocked by thermal physics because radiative cooling in vacuum requires surface areas that grow faster than compute density"
+- distributed LEO inference networks could serve global AI requests at 4-20ms latency competitive with centralized terrestrial data centers for latency-tolerant workloads
+- space-based computing at datacenter scale is blocked by thermal physics because radiative cooling in vacuum requires surface areas that grow faster than compute density
+challenges:
+- Satellite constellations optimized as AI training data sources represent a distinct third market category in the AI-space intersection that is viable at current launch costs
+reweave_edges:
+- Satellite constellations optimized as AI training data sources represent a distinct third market category in the AI-space intersection that is viable at current launch costs|challenges|2026-04-24
 ---
 
 # Orbital AI training is fundamentally incompatible with space communication links because distributed training requires hundreds of Tbps aggregate bandwidth while orbital links top out at single-digit Tbps

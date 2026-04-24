@@ -6,6 +6,10 @@ created: 2026-02-21
 source: "Doug Shapiro, 'What Clay Christensen Missed' and 'A False Sense of Stability', The Mediator (Substack)"
 confidence: likely
 tradition: "media disruption analysis, Christensen disruption theory"
+related:
+- three types of organizational inertia routine cultural and proxy each resist adaptation through different mechanisms and require different remedies
+reweave_edges:
+- three types of organizational inertia routine cultural and proxy each resist adaptation through different mechanisms and require different remedies|related|2026-04-24
 ---
 
 # incumbents fail to respond to visible disruption because external structures lag even when executives see the threat clearly

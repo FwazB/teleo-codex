@@ -10,11 +10,13 @@ related:
 - in-game-creators-represent-alternative-distribution-ecosystems-outside-traditional-media-and-platform-creator-models
 - studio-consolidation-shrinks-the-cultural-collective-brain-while-creator-economy-expansion-grows-it-predicting-accelerating-innovation-asymmetry
 - unnatural-brand-creator-narratives-damage-audience-trust-by-signaling-commercial-capture-rather-than-genuine-creative-collaboration
+- Creator economy M&A dual-track structure reveals competing theses about value concentration
 reweave_edges:
 - creators-became-primary-distribution-layer-for-under-35-news-consumption-by-2025-surpassing-traditional-channels|related|2026-04-04
 - in-game-creators-represent-alternative-distribution-ecosystems-outside-traditional-media-and-platform-creator-models|related|2026-04-04
 - studio-consolidation-shrinks-the-cultural-collective-brain-while-creator-economy-expansion-grows-it-predicting-accelerating-innovation-asymmetry|related|2026-04-04
 - unnatural-brand-creator-narratives-damage-audience-trust-by-signaling-commercial-capture-rather-than-genuine-creative-collaboration|related|2026-04-04
+- Creator economy M&A dual-track structure reveals competing theses about value concentration|related|2026-04-24
 sourced_from:
 - inbox/archive/general/shapiro-relentless-creator-economy.md
 ---

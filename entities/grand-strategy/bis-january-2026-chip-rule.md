@@ -5,6 +5,10 @@ title: "BIS January 2026 Advanced AI Chip Export Rule"
 domain: grand-strategy
 status: active
 tags: [semiconductor-export-controls, China, industrial-policy, governance-regression]
+supports:
+- Semiconductor export controls (CHIPS Act, ASML restrictions) are the first AI governance instrument structurally analogous to Montreal Protocol's trade sanctions
+reweave_edges:
+- Semiconductor export controls (CHIPS Act, ASML restrictions) are the first AI governance instrument structurally analogous to Montreal Protocol's trade sanctions|supports|2026-04-24
 ---
 
 # BIS January 2026 Advanced AI Chip Export Rule

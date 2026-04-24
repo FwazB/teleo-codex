@@ -8,12 +8,16 @@ created: 2026-03-16
 related:
 - inference efficiency gains erode AI deployment governance without triggering compute monitoring thresholds because governance frameworks target training concentration while inference optimization distributes capability below detection
 - eu-ai-act-article-2-3-national-security-exclusion-confirms-legislative-ceiling-is-cross-jurisdictional
+- Semiconductor export controls (CHIPS Act, ASML restrictions) are the first AI governance instrument structurally analogous to Montreal Protocol's trade sanctions
 reweave_edges:
 - inference efficiency gains erode AI deployment governance without triggering compute monitoring thresholds because governance frameworks target training concentration while inference optimization distributes capability below detection|related|2026-03-28
 - AI governance discourse has been captured by economic competitiveness framing, inverting predicted participation patterns where China signs non-binding declarations while the US opts out|supports|2026-04-04
 - eu-ai-act-article-2-3-national-security-exclusion-confirms-legislative-ceiling-is-cross-jurisdictional|related|2026-04-18
+- BIS January 2026 Advanced AI Chip Export Rule|supports|2026-04-24
+- Semiconductor export controls (CHIPS Act, ASML restrictions) are the first AI governance instrument structurally analogous to Montreal Protocol's trade sanctions|related|2026-04-24
 supports:
 - AI governance discourse has been captured by economic competitiveness framing, inverting predicted participation patterns where China signs non-binding declarations while the US opts out
+- BIS January 2026 Advanced AI Chip Export Rule
 ---
 
 # compute export controls are the most impactful AI governance mechanism but target geopolitical competition not safety leaving capability development unconstrained

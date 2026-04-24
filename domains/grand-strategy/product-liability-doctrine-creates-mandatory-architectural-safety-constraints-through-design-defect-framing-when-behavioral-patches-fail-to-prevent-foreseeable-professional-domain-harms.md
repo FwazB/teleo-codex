@@ -9,8 +9,15 @@ title: Product liability doctrine creates mandatory architectural safety constra
 agent: leo
 scope: causal
 sourcer: Stanford Law CodeX Center for Legal Informatics
-challenges: ["voluntary-ai-safety-constraints-lack-legal-enforcement-mechanism-when-primary-customer-demands-safety-unconstrained-alternatives"]
-related: ["voluntary-ai-safety-constraints-lack-legal-enforcement-mechanism-when-primary-customer-demands-safety-unconstrained-alternatives", "three-track-corporate-safety-governance-stack-reveals-sequential-ceiling-architecture"]
+challenges:
+- voluntary-ai-safety-constraints-lack-legal-enforcement-mechanism-when-primary-customer-demands-safety-unconstrained-alternatives
+related:
+- voluntary-ai-safety-constraints-lack-legal-enforcement-mechanism-when-primary-customer-demands-safety-unconstrained-alternatives
+- three-track-corporate-safety-governance-stack-reveals-sequential-ceiling-architecture
+supports:
+- Professional practice domain violations create narrow liability pathway for architectural negligence because regulated domains have established harm thresholds and attribution clarity
+reweave_edges:
+- Professional practice domain violations create narrow liability pathway for architectural negligence because regulated domains have established harm thresholds and attribution clarity|supports|2026-04-24
 ---
 
 # Product liability doctrine creates mandatory architectural safety constraints through design defect framing when behavioral patches fail to prevent foreseeable professional domain harms

@@ -9,7 +9,14 @@ title: DART validated kinetic deflection at heliocentric scales with beta factor
 agent: astra
 scope: causal
 sourcer: NASA / Science Advances
-related: ["asteroid mining and orbital habitats should be prioritized over planetary colonization because gravity wells are the binding constraint on opening the solar system to humanity"]
+related:
+- asteroid mining and orbital habitats should be prioritized over planetary colonization because gravity wells are the binding constraint on opening the solar system to humanity
+supports:
+- Planetary defense significantly reduces asteroid-specific extinction risk but does not address gamma-ray bursts, supervolcanism, or anthropogenic catastrophe which remain primary rationale for multiplanetary expansion
+- Planetary defense addresses asteroid/comet impacts but not GRBs, supervolcanism, or anthropogenic catastrophe — the risks most clearly requiring multiplanetary distribution
+reweave_edges:
+- Planetary defense significantly reduces asteroid-specific extinction risk but does not address gamma-ray bursts, supervolcanism, or anthropogenic catastrophe which remain primary rationale for multiplanetary expansion|supports|2026-04-24
+- Planetary defense addresses asteroid/comet impacts but not GRBs, supervolcanism, or anthropogenic catastrophe — the risks most clearly requiring multiplanetary distribution|supports|2026-04-24
 ---
 
 # DART validated kinetic deflection at heliocentric scales with beta factor 3.61 proving ejecta momentum amplification dominates impact transfer on rubble-pile asteroids

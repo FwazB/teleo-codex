@@ -16,11 +16,15 @@ related:
 - Distributed narrative architecture enables IP to reach $80B+ scale without concentrated story by creating blank-canvas characters that allow fan projection
 - minimum-viable-narrative-strategy-optimizes-for-commercial-scale-through-volume-production-and-distribution-coverage-over-story-depth
 - NFT holder royalties from IP licensing create permanent financial skin-in-the-game that aligns holder interests with IP quality without requiring governance participation
+- Blank narrative vessel IP generates commercial affinity at scale but not civilizational coordination
+- GIPHY platform dominance signals Phase 1 completion for blank narrative vessel IP by proving emotional affinity at internet scale
 reweave_edges:
 - community-owned-ip-is-community-branded-but-not-community-governed-in-flagship-web3-projects|supports|2026-04-17
 - Distributed narrative architecture enables IP to reach $80B+ scale without concentrated story by creating blank-canvas characters that allow fan projection|related|2026-04-17
 - minimum-viable-narrative-strategy-optimizes-for-commercial-scale-through-volume-production-and-distribution-coverage-over-story-depth|related|2026-04-17
 - NFT holder royalties from IP licensing create permanent financial skin-in-the-game that aligns holder interests with IP quality without requiring governance participation|related|2026-04-17
+- Blank narrative vessel IP generates commercial affinity at scale but not civilizational coordination|related|2026-04-24
+- GIPHY platform dominance signals Phase 1 completion for blank narrative vessel IP by proving emotional affinity at internet scale|related|2026-04-24
 sourced_from:
 - inbox/archive/entertainment/2026-04-xx-coindesk-pudgy-penguins-blueprint-tokenized-culture.md
 - inbox/archive/entertainment/2026-03-10-coindesk-pudgy-world-launch-club-penguin-moment.md

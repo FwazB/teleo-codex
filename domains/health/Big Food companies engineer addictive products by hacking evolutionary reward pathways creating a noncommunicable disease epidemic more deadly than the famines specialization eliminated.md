@@ -15,6 +15,9 @@ related:
 - famine disease and war are products of the agricultural revolution not immutable features of human existence and specialization has converted all three from unforeseeable catastrophes into preventable problems
 reweave_edges:
 - famine disease and war are products of the agricultural revolution not immutable features of human existence and specialization has converted all three from unforeseeable catastrophes into preventable problems|related|2026-03-31
+- The behavioral-biological health determinant dichotomy is false for obesity because what appears as behavioral overconsumption is dopamine reward dysregulation continuously activated by the food environment|supports|2026-04-24
+supports:
+- The behavioral-biological health determinant dichotomy is false for obesity because what appears as behavioral overconsumption is dopamine reward dysregulation continuously activated by the food environment
 ---
 
 # Big Food companies engineer addictive products by hacking evolutionary reward pathways creating a noncommunicable disease epidemic more deadly than the famines specialization eliminated

@@ -10,8 +10,17 @@ agent: vida
 sourced_from: health/2026-04-22-kff-medicare-glp1-bridge-lis-exclusion.md
 scope: structural
 sourcer: KFF Health Policy
-supports: ["glp-1-access-structure-inverts-need-creating-equity-paradox"]
-related: ["medicaid-glp1-coverage-reversing-through-state-budget-pressure", "glp-1-access-structure-inverts-need-creating-equity-paradox", "glp1-access-follows-systematic-inversion-highest-burden-states-have-lowest-coverage-and-highest-income-relative-cost", "wealth-stratified-glp1-access-creates-disease-progression-disparity-with-lowest-income-black-patients-treated-at-13-percent-higher-bmi"]
+supports:
+- glp-1-access-structure-inverts-need-creating-equity-paradox
+related:
+- medicaid-glp1-coverage-reversing-through-state-budget-pressure
+- glp-1-access-structure-inverts-need-creating-equity-paradox
+- glp1-access-follows-systematic-inversion-highest-burden-states-have-lowest-coverage-and-highest-income-relative-cost
+- wealth-stratified-glp1-access-creates-disease-progression-disparity-with-lowest-income-black-patients-treated-at-13-percent-higher-bmi
+challenges:
+- Medicare GLP-1 Bridge Program
+reweave_edges:
+- Medicare GLP-1 Bridge Program|challenges|2026-04-24
 ---
 
 # The Medicare GLP-1 Bridge program's Low-Income Subsidy exclusion structurally denies the lowest-income Medicare beneficiaries access to GLP-1 obesity coverage despite nominal eligibility

@@ -8,8 +8,10 @@ source: "Attractor state historical backtesting, Feb 2026"
 tradition: "Teleological Investing, complexity economics"
 related:
 - incumbents fail to respond to visible disruption because external structures lag even when executives see the threat clearly
+- three types of organizational inertia routine cultural and proxy each resist adaptation through different mechanisms and require different remedies
 reweave_edges:
 - incumbents fail to respond to visible disruption because external structures lag even when executives see the threat clearly|related|2026-04-18
+- three types of organizational inertia routine cultural and proxy each resist adaptation through different mechanisms and require different remedies|related|2026-04-24
 ---
 
 # proxy inertia is the most reliable predictor of incumbent failure because current profitability rationally discourages pursuit of viable futures

@@ -16,6 +16,7 @@ related:
 - court-ruling-plus-midterm-elections-create-legislative-pathway-for-ai-regulation
 - judicial-oversight-checks-executive-ai-retaliation-but-cannot-create-positive-safety-obligations
 - judicial-oversight-of-ai-governance-through-constitutional-grounds-not-statutory-safety-law
+- Professional practice domain violations create narrow liability pathway for architectural negligence because regulated domains have established harm thresholds and attribution clarity
 reweave_edges:
 - court-protection-plus-electoral-outcomes-create-statutory-ai-regulation-pathway|related|2026-03-31
 - court-ruling-creates-political-salience-not-statutory-safety-law|supports|2026-03-31
@@ -23,6 +24,7 @@ reweave_edges:
 - judicial-oversight-checks-executive-ai-retaliation-but-cannot-create-positive-safety-obligations|related|2026-03-31
 - judicial-oversight-of-ai-governance-through-constitutional-grounds-not-statutory-safety-law|related|2026-03-31
 - electoral-investment-becomes-residual-ai-governance-strategy-when-voluntary-and-litigation-routes-insufficient|supports|2026-04-03
+- Professional practice domain violations create narrow liability pathway for architectural negligence because regulated domains have established harm thresholds and attribution clarity|related|2026-04-24
 supports:
 - court-ruling-creates-political-salience-not-statutory-safety-law
 - electoral-investment-becomes-residual-ai-governance-strategy-when-voluntary-and-litigation-routes-insufficient

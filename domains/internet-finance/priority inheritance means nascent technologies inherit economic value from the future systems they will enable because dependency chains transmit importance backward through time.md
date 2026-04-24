@@ -5,6 +5,10 @@ description: "Borrowing from computer science priority inheritance, nascent tech
 confidence: experimental
 source: "m3ta, Architectural Investing manuscript; priority inheritance protocol in real-time operating systems (Sha, Rajkumar, Lehoczky 1990)"
 created: 2026-04-04
+supports:
+- Nascent technologies inherit strategic value from the future capabilities they are prerequisites for just as low-priority threads inherit priority from high-priority threads they block
+reweave_edges:
+- Nascent technologies inherit strategic value from the future capabilities they are prerequisites for just as low-priority threads inherit priority from high-priority threads they block|supports|2026-04-24
 ---
 
 # Priority inheritance means nascent technologies inherit economic value from the future systems they will enable because dependency chains transmit importance backward through time

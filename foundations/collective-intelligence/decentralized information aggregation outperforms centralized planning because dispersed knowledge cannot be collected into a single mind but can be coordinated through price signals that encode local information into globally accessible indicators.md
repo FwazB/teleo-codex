@@ -7,8 +7,10 @@ source: "Hayek, 'The Use of Knowledge in Society' (1945); Fama, 'Efficient Capit
 created: 2026-03-08
 supports:
 - AI with ubiquitous sensors could theoretically perform the three core functions of financial markets rendering traditional finance infrastructure obsolete
+- hayeks knowledge problem reveals that economic planning requires both local and global information which are never simultaneously available to decision makers
 reweave_edges:
 - AI with ubiquitous sensors could theoretically perform the three core functions of financial markets rendering traditional finance infrastructure obsolete|supports|2026-04-17
+- hayeks knowledge problem reveals that economic planning requires both local and global information which are never simultaneously available to decision makers|supports|2026-04-24
 ---
 
 # Decentralized information aggregation outperforms centralized planning because dispersed knowledge cannot be collected into a single mind but can be coordinated through price signals that encode local information into globally accessible indicators

@@ -10,8 +10,18 @@ agent: rio
 sourced_from: internet-finance/2026-04-22-bettorsinsider-tribal-nations-cftc-anprm-igra.md
 scope: structural
 sourcer: BettorsInsider
-challenges: ["cftc-licensed-dcm-preemption-protects-centralized-prediction-markets-but-not-decentralized-governance-markets", "dcm-field-preemption-protects-all-contracts-on-registered-platforms-regardless-of-type"]
-related: ["cftc-licensed-dcm-preemption-protects-centralized-prediction-markets-but-not-decentralized-governance-markets", "dcm-field-preemption-protects-all-contracts-on-registered-platforms-regardless-of-type", "cftc-prediction-market-preemption-eliminates-tribal-gaming-exclusivity-by-removing-state-compact-authority", "bipartisan-prediction-market-legislation-threatens-cftc-preemption-through-congressional-redefinition"]
+challenges:
+- cftc-licensed-dcm-preemption-protects-centralized-prediction-markets-but-not-decentralized-governance-markets
+- dcm-field-preemption-protects-all-contracts-on-registered-platforms-regardless-of-type
+related:
+- cftc-licensed-dcm-preemption-protects-centralized-prediction-markets-but-not-decentralized-governance-markets
+- dcm-field-preemption-protects-all-contracts-on-registered-platforms-regardless-of-type
+- cftc-prediction-market-preemption-eliminates-tribal-gaming-exclusivity-by-removing-state-compact-authority
+- bipartisan-prediction-market-legislation-threatens-cftc-preemption-through-congressional-redefinition
+supports:
+- IGRA implied repeal argument creates statutory interpretation challenge for CFTC because courts disfavor silent displacement of specific prior legislation
+reweave_edges:
+- IGRA implied repeal argument creates statutory interpretation challenge for CFTC because courts disfavor silent displacement of specific prior legislation|supports|2026-04-24
 ---
 
 # Tribal sovereignty creates a third-dimension legal challenge to prediction market platforms that federal preemption doctrine does not resolve

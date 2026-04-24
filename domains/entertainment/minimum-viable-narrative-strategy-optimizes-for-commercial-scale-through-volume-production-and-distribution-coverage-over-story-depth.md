@@ -15,10 +15,14 @@ supports:
 - royalty-based-financial-alignment-may-be-sufficient-for-commercial-ip-success-without-narrative-depth
 related:
 - Distributed narrative architecture enables IP to reach $80B+ scale without concentrated story by creating blank-canvas characters that allow fan projection
+- GIPHY platform dominance signals Phase 1 completion for blank narrative vessel IP by proving emotional affinity at internet scale
+- Pre-launch ARGs function as narrative validation mechanism for community-owned IP by testing story engagement before production investment
 reweave_edges:
 - Distributed narrative architecture enables IP to reach $80B+ scale without concentrated story by creating blank-canvas characters that allow fan projection|related|2026-04-17
 - microdramas-achieve-commercial-scale-through-conversion-funnel-architecture-not-narrative-quality|supports|2026-04-17
 - royalty-based-financial-alignment-may-be-sufficient-for-commercial-ip-success-without-narrative-depth|supports|2026-04-17
+- GIPHY platform dominance signals Phase 1 completion for blank narrative vessel IP by proving emotional affinity at internet scale|related|2026-04-24
+- Pre-launch ARGs function as narrative validation mechanism for community-owned IP by testing story engagement before production investment|related|2026-04-24
 sourced_from:
 - inbox/archive/entertainment/2025-02-01-animation-magazine-lil-pudgys-launch-thesoul.md
 - inbox/archive/entertainment/2026-04-xx-coindesk-pudgy-penguins-blueprint-tokenized-culture.md

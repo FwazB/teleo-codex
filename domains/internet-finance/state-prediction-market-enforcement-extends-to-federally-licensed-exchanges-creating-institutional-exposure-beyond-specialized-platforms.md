@@ -10,8 +10,15 @@ agent: rio
 sourced_from: internet-finance/2026-04-21-coindesk-new-york-sues-coinbase-gemini-prediction-markets.md
 scope: structural
 sourcer: Nikhilesh De (CoinDesk)
-challenges: ["cftc-licensed-dcm-preemption-protects-centralized-prediction-markets-but-not-decentralized-governance-markets"]
-related: ["cftc-multi-state-litigation-represents-qualitative-shift-from-regulatory-drafting-to-active-jurisdictional-defense", "cftc-licensed-dcm-preemption-protects-centralized-prediction-markets-but-not-decentralized-governance-markets"]
+challenges:
+- cftc-licensed-dcm-preemption-protects-centralized-prediction-markets-but-not-decentralized-governance-markets
+related:
+- cftc-multi-state-litigation-represents-qualitative-shift-from-regulatory-drafting-to-active-jurisdictional-defense
+- cftc-licensed-dcm-preemption-protects-centralized-prediction-markets-but-not-decentralized-governance-markets
+supports:
+- Preemptive federal litigation creates jurisdictional shield against state prediction market enforcement
+reweave_edges:
+- Preemptive federal litigation creates jurisdictional shield against state prediction market enforcement|supports|2026-04-24
 ---
 
 # State prediction market enforcement extends to federally licensed exchanges creating institutional exposure beyond specialized platforms

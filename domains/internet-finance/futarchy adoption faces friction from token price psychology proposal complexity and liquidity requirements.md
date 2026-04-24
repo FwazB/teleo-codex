@@ -12,12 +12,14 @@ related:
 - myco-realms-demonstrates-futarchy-governed-physical-infrastructure-through-125k-mushroom-farm-raise-with-market-controlled-capex-deployment
 - futarchy-governance-overhead-increases-decision-friction-because-every-significant-action-requires-conditional-market-consensus-preventing-fast-pivots
 - play-money-futarchy-attracts-participation-but-produces-uncalibrated-predictions-because-absence-of-downside-risk-removes-selection-pressure
+- MetaDAO Futarchy AMM eliminated locked-capital requirement for governance proposals through spot liquidity borrowing enabling uncapped raises
 reweave_edges:
 - Is futarchy's low participation in uncontested decisions efficient disuse or a sign of structural adoption barriers?|related|2026-04-18
 - Futarchy requires quantifiable exogenous KPIs as a deployment constraint because most DAO proposals lack measurable objectives|related|2026-04-18
 - myco-realms-demonstrates-futarchy-governed-physical-infrastructure-through-125k-mushroom-farm-raise-with-market-controlled-capex-deployment|related|2026-04-18
 - futarchy-governance-overhead-increases-decision-friction-because-every-significant-action-requires-conditional-market-consensus-preventing-fast-pivots|related|2026-04-19
 - play-money-futarchy-attracts-participation-but-produces-uncalibrated-predictions-because-absence-of-downside-risk-removes-selection-pressure|related|2026-04-19
+- MetaDAO Futarchy AMM eliminated locked-capital requirement for governance proposals through spot liquidity borrowing enabling uncapped raises|related|2026-04-24
 ---
 
 Futarchy faces three concrete adoption barriers that compound to limit participation: token price psychology, proposal creation difficulty, and liquidity requirements. These aren't theoretical concerns but observed friction in MetaDAO's implementation.

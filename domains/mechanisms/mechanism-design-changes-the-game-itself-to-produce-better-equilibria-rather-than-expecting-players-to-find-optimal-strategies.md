@@ -10,6 +10,10 @@ related_claims:
   - "the-vickrey-auction-makes-honesty-the-dominant-strategy-by-paying-winners-the-second-highest-bid-rather-than-their-own"
   - "hayeks-knowledge-problem-reveals-that-economic-planning-requires-both-local-and-global-information-which-are-never-simultaneously-available-to-decision-makers"
   - "advisory-futarchy-avoids-selection-distortion-by-decoupling-prediction-from-execution"
+related:
+- the vickrey auction makes honesty the dominant strategy by paying winners the second highest bid rather than their own
+reweave_edges:
+- the vickrey auction makes honesty the dominant strategy by paying winners the second highest bid rather than their own|related|2026-04-24
 ---
 
 # Mechanism design changes the game itself to produce better equilibria rather than expecting players to find optimal strategies

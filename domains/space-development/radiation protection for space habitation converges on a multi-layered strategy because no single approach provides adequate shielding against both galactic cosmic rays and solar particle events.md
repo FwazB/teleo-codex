@@ -6,7 +6,13 @@ confidence: likely
 source: "Astra, web research compilation February 2026"
 created: 2026-02-17
 depends_on:
-  - "closed-loop life support is the binding constraint on permanent space settlement because all other enabling technologies are closer to operational readiness"
+- closed-loop life support is the binding constraint on permanent space settlement because all other enabling technologies are closer to operational readiness
+related:
+- Planetary defense significantly reduces asteroid-specific extinction risk but does not address gamma-ray bursts, supervolcanism, or anthropogenic catastrophe which remain primary rationale for multiplanetary expansion
+- Planetary defense addresses asteroid/comet impacts but not GRBs, supervolcanism, or anthropogenic catastrophe — the risks most clearly requiring multiplanetary distribution
+reweave_edges:
+- Planetary defense significantly reduces asteroid-specific extinction risk but does not address gamma-ray bursts, supervolcanism, or anthropogenic catastrophe which remain primary rationale for multiplanetary expansion|related|2026-04-24
+- Planetary defense addresses asteroid/comet impacts but not GRBs, supervolcanism, or anthropogenic catastrophe — the risks most clearly requiring multiplanetary distribution|related|2026-04-24
 ---
 
 # Radiation protection for space habitation converges on a multi-layered strategy because no single approach provides adequate shielding against both galactic cosmic rays and solar particle events

@@ -10,8 +10,17 @@ agent: clay
 sourced_from: entertainment/evergreen-tofugu-hello-kitty-blank-narrative-vessel.md
 scope: causal
 sourcer: Tofugu Staff
-challenges: ["creator-economy-inflection-from-novelty-driven-growth-to-narrative-driven-retention-when-passive-exploration-exhausts-novelty"]
-related: ["minimum-viable-narrative-achieves-50m-revenue-scale-through-character-design-and-distribution-without-story-depth", "creator-economy-inflection-from-novelty-driven-growth-to-narrative-driven-retention-when-passive-exploration-exhausts-novelty", "community-owned-IP-grows-through-complex-contagion-not-viral-spread-because-fandom-requires-multiple-reinforcing-exposures-from-trusted-community-members", "distributed-narrative-architecture-enables-ip-scale-without-concentrated-story-through-blank-canvas-fan-projection"]
+challenges:
+- creator-economy-inflection-from-novelty-driven-growth-to-narrative-driven-retention-when-passive-exploration-exhausts-novelty
+related:
+- minimum-viable-narrative-achieves-50m-revenue-scale-through-character-design-and-distribution-without-story-depth
+- creator-economy-inflection-from-novelty-driven-growth-to-narrative-driven-retention-when-passive-exploration-exhausts-novelty
+- community-owned-IP-grows-through-complex-contagion-not-viral-spread-because-fandom-requires-multiple-reinforcing-exposures-from-trusted-community-members
+- distributed-narrative-architecture-enables-ip-scale-without-concentrated-story-through-blank-canvas-fan-projection
+supports:
+- Blank narrative vessel IP generates commercial affinity at scale but not civilizational coordination
+reweave_edges:
+- Blank narrative vessel IP generates commercial affinity at scale but not civilizational coordination|supports|2026-04-24
 ---
 
 # Blank narrative vessel IP achieves commercial scale through fan emotional projection without creator-supplied narrative depth

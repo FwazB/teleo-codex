@@ -10,10 +10,12 @@ domain: space-development
 related:
 - spacetech-series-a-funding-gap-is-the-structural-bottleneck-because-specialized-vcs-concentrate-at-seed-while-generalists-lack-domain-expertise-for-hardware-companies
 - attractor-molochian-exhaustion
+- Parallel governance deadline misses across independent domains indicate deliberate reorientation rather than administrative failure
 related_claims:
 - nearly-all-space-technology-is-dual-use-making-arms-control-in-orbit-impossible-without-banning-the-commercial-applications-themselves
 reweave_edges:
 - spacetech-series-a-funding-gap-is-the-structural-bottleneck-because-specialized-vcs-concentrate-at-seed-while-generalists-lack-domain-expertise-for-hardware-companies|related|2026-04-04
+- Parallel governance deadline misses across independent domains indicate deliberate reorientation rather than administrative failure|related|2026-04-24
 secondary_domains:
 - collective-intelligence
 - grand-strategy

@@ -20,11 +20,13 @@ reweave_edges:
 - GLP-1 year-one persistence for obesity nearly doubled from 2021 to 2024 driven by supply normalization and improved patient management|challenges|2026-04-09
 - Comprehensive behavioral wraparound may enable durable weight maintenance post-GLP-1 cessation, challenging the unconditional continuous-delivery requirement|related|2026-04-14
 - Is the GLP-1 economic problem unsustainable chronic costs or wasted investment from low persistence?|challenges|2026-04-17
+- GLP-1 receptor agonists may address multiple substance use disorders through shared mesolimbic dopamine circuit modulation with 33 clinical trials underway across alcohol opioid nicotine and cocaine use|related|2026-04-24
 supports:
 - GLP-1 long-term persistence remains structurally limited at 14 percent by year two despite year-one improvements
 related:
 - glp-1-receptor-agonists-require-continuous-treatment-because-metabolic-benefits-reverse-within-28-52-weeks-of-discontinuation
 - Comprehensive behavioral wraparound may enable durable weight maintenance post-GLP-1 cessation, challenging the unconditional continuous-delivery requirement
+- GLP-1 receptor agonists may address multiple substance use disorders through shared mesolimbic dopamine circuit modulation with 33 clinical trials underway across alcohol opioid nicotine and cocaine use
 sourced_from:
 - inbox/archive/health/2024-08-01-jmcp-glp1-persistence-adherence-commercial-populations.md
 ---

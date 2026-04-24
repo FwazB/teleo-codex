@@ -15,12 +15,14 @@ related:
 - Democratic demand for CFTC enforcement of existing war-bet rules creates a regulatory dilemma where enforcing expands offshore jurisdiction while refusing creates political ammunition
 - executive-branch-offensive-litigation-creates-preemption-through-simultaneous-multi-state-suits-not-defensive-case-law
 - truth-predict
+- Adversarial self-testing creates a novel threat model for prediction market platforms through deliberate rule violations as PR strategy
 reweave_edges:
 - The CFTC's multi-state litigation posture represents a qualitative shift from regulatory rule-drafting to active jurisdictional defense of prediction markets|related|2026-04-17
 - Democratic demand for CFTC enforcement of existing war-bet rules creates a regulatory dilemma where enforcing expands offshore jurisdiction while refusing creates political ammunition|related|2026-04-18
 - executive-branch-offensive-litigation-creates-preemption-through-simultaneous-multi-state-suits-not-defensive-case-law|related|2026-04-18
 - trump-jr-dual-investment-creates-political-legitimacy-risk-for-prediction-market-preemption-regardless-of-legal-merit|supports|2026-04-20
 - truth-predict|related|2026-04-20
+- Adversarial self-testing creates a novel threat model for prediction market platforms through deliberate rule violations as PR strategy|related|2026-04-24
 supports:
 - trump-jr-dual-investment-creates-political-legitimacy-risk-for-prediction-market-preemption-regardless-of-legal-merit
 ---

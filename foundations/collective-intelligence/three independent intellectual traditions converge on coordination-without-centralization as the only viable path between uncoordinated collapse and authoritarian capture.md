@@ -11,6 +11,9 @@ supports:
 reweave_edges:
 - the metacrisis is a single generator function where all civilizational-scale crises share the structural cause of rivalrous dynamics on exponential technology on finite substrate|supports|2026-04-17
 - three independent intellectual traditions converge on the same attractor analysis where coordination without centralization is the only viable path between collapse and authoritarian lock-in|supports|2026-04-17
+- conceptual architecture|related|2026-04-24
+related:
+- conceptual architecture
 ---
 
 # Three independent intellectual traditions converge on coordination-without-centralization as the only viable path between uncoordinated collapse and authoritarian capture

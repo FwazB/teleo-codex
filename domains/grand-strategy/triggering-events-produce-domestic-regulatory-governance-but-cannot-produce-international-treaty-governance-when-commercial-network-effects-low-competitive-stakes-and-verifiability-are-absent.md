@@ -13,9 +13,11 @@ related_claims: ["[[technology-governance-coordination-gaps-close-when-four-enab
 related:
 - commercial-interests-blocking-condition-operates-continuously-through-ratification-not-just-at-governance-inception-as-proven-by-pabs-annex-dispute
 - Maximum triggering events produce broad international adoption without powerful actor participation because strategic interests override catastrophic death toll
+- Parallel governance deadline misses across independent domains indicate deliberate reorientation rather than administrative failure
 reweave_edges:
 - commercial-interests-blocking-condition-operates-continuously-through-ratification-not-just-at-governance-inception-as-proven-by-pabs-annex-dispute|related|2026-04-18
 - Maximum triggering events produce broad international adoption without powerful actor participation because strategic interests override catastrophic death toll|related|2026-04-19
+- Parallel governance deadline misses across independent domains indicate deliberate reorientation rather than administrative failure|related|2026-04-24
 ---
 
 # Triggering events are sufficient to eventually produce domestic regulatory governance but cannot produce international treaty governance when Conditions 2, 3, and 4 are absent — demonstrated by COVID-19 producing domestic health governance reforms across major economies while failing to produce a binding international pandemic treaty 6 years after the largest triggering event in modern history

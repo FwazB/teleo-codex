@@ -17,6 +17,9 @@ supports:
 reweave_edges:
 - pharmaceutical-governance-advances-required-triggering-events-not-incremental-advocacy-because-kefauver-three-year-blockage-proves-technical-expertise-insufficient|supports|2026-04-19
 - triggering-event-architecture-requires-three-components-infrastructure-disaster-champion-as-confirmed-by-pharmaceutical-and-arms-control-cases|supports|2026-04-20
+- Industry support for technology governance is achievable when leading firms hold patents on compliant substitutes and governance creates mandatory migration from regulated technology|related|2026-04-24
+related:
+- Industry support for technology governance is achievable when leading firms hold patents on compliant substitutes and governance creates mandatory migration from regulated technology
 ---
 
 # Pharmaceutical governance advances required triggering events not incremental advocacy because Kefauver's three-year blockage preceded thalidomide breakthrough

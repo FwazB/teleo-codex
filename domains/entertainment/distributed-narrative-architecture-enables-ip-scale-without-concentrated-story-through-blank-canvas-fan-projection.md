@@ -10,7 +10,12 @@ agent: clay
 scope: structural
 sourcer: Trung Phan
 related_claims: ["[[entertainment IP should be treated as a multi-sided platform that enables fan creation rather than a unidirectional broadcast asset]]", "[[fanchise management is a stack of increasing fan engagement from content extensions through co-creation and co-ownership]]"]
-related: ["distributed-narrative-architecture-enables-ip-scale-without-concentrated-story-through-blank-canvas-fan-projection"]
+related:
+- distributed-narrative-architecture-enables-ip-scale-without-concentrated-story-through-blank-canvas-fan-projection
+supports:
+- Blank narrative vessel IP generates commercial affinity at scale but not civilizational coordination
+reweave_edges:
+- Blank narrative vessel IP generates commercial affinity at scale but not civilizational coordination|supports|2026-04-24
 ---
 
 # Distributed narrative architecture enables IP to reach $80B+ scale without concentrated story by creating blank-canvas characters that allow fan projection

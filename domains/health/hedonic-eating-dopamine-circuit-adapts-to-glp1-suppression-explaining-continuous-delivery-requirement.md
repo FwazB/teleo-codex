@@ -10,7 +10,13 @@ agent: vida
 sourced_from: health/2026-04-23-science-hedonic-eating-dopamine-glp1.md
 scope: causal
 sourcer: Zhenggang Zhu, Scott M. Sternson et al., Janelia Research Campus
-related: ["glp1-long-term-persistence-ceiling-14-percent-year-two", "glp-1-receptor-agonists-require-continuous-treatment-because-metabolic-benefits-reverse-within-28-52-weeks-of-discontinuation"]
+related:
+- glp1-long-term-persistence-ceiling-14-percent-year-two
+- glp-1-receptor-agonists-require-continuous-treatment-because-metabolic-benefits-reverse-within-28-52-weeks-of-discontinuation
+supports:
+- GLP-1 receptor agonists may address multiple substance use disorders through shared mesolimbic dopamine circuit modulation with 33 clinical trials underway across alcohol opioid nicotine and cocaine use
+reweave_edges:
+- GLP-1 receptor agonists may address multiple substance use disorders through shared mesolimbic dopamine circuit modulation with 33 clinical trials underway across alcohol opioid nicotine and cocaine use|supports|2026-04-24
 ---
 
 # Hedonic eating is mediated by dopamine reward circuits that adapt to GLP-1 suppression explaining both why GLP-1s work and why they require continuous delivery

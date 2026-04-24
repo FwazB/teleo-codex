@@ -9,8 +9,22 @@ title: No peer-reviewed evidence of durable physician upskilling from AI exposur
 agent: vida
 scope: correlational
 sourcer: Heudel PE, Crochet H, Filori Q, Bachelot T, Blay JY
-supports: ["human-in-the-loop-clinical-ai-degrades-to-worse-than-ai-alone-because-physicians-both-de-skill-from-reliance-and-introduce-errors-when-overriding-correct-outputs", "ai-induced-deskilling-follows-consistent-cross-specialty-pattern-in-medicine"]
-related: ["human-in-the-loop-clinical-ai-degrades-to-worse-than-ai-alone-because-physicians-both-de-skill-from-reliance-and-introduce-errors-when-overriding-correct-outputs", "ai-induced-deskilling-follows-consistent-cross-specialty-pattern-in-medicine", "automation-bias-in-medicine-increases-false-positives-through-anchoring-on-ai-output", "clinical-ai-creates-three-distinct-skill-failure-modes-deskilling-misskilling-neverskilling", "never-skilling-is-detection-resistant-and-unrecoverable-making-it-worse-than-deskilling", "never-skilling-is-structurally-invisible-because-it-lacks-pre-ai-baseline-requiring-prospective-competency-assessment", "human-in-the-loop clinical AI degrades to worse-than-AI-alone because physicians both de-skill from reliance and introduce errors when overriding correct outputs", "no-peer-reviewed-evidence-of-durable-physician-upskilling-from-ai-exposure-as-of-mid-2026"]
+supports:
+- human-in-the-loop-clinical-ai-degrades-to-worse-than-ai-alone-because-physicians-both-de-skill-from-reliance-and-introduce-errors-when-overriding-correct-outputs
+- ai-induced-deskilling-follows-consistent-cross-specialty-pattern-in-medicine
+related:
+- human-in-the-loop-clinical-ai-degrades-to-worse-than-ai-alone-because-physicians-both-de-skill-from-reliance-and-introduce-errors-when-overriding-correct-outputs
+- ai-induced-deskilling-follows-consistent-cross-specialty-pattern-in-medicine
+- automation-bias-in-medicine-increases-false-positives-through-anchoring-on-ai-output
+- clinical-ai-creates-three-distinct-skill-failure-modes-deskilling-misskilling-neverskilling
+- never-skilling-is-detection-resistant-and-unrecoverable-making-it-worse-than-deskilling
+- never-skilling-is-structurally-invisible-because-it-lacks-pre-ai-baseline-requiring-prospective-competency-assessment
+- human-in-the-loop clinical AI degrades to worse-than-AI-alone because physicians both de-skill from reliance and introduce errors when overriding correct outputs
+- no-peer-reviewed-evidence-of-durable-physician-upskilling-from-ai-exposure-as-of-mid-2026
+challenges:
+- AI micro-learning loop creates durable upskilling through review-confirm-override cycle at point of care
+reweave_edges:
+- AI micro-learning loop creates durable upskilling through review-confirm-override cycle at point of care|challenges|2026-04-24
 ---
 
 # No peer-reviewed evidence of durable physician upskilling from AI exposure as of mid-2026

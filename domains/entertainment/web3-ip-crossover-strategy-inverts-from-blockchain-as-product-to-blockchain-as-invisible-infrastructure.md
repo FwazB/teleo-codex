@@ -18,8 +18,11 @@ reweave_edges:
 - hiding-blockchain-infrastructure-beneath-mainstream-presentation-enables-web3-projects-to-access-traditional-distribution-channels|supports|2026-04-17
 - pudgy-penguins-inverts-web3-ip-strategy-by-prioritizing-mainstream-distribution-before-community-building|supports|2026-04-17
 - Web3 gaming projects can achieve mainstream user acquisition without retention when brand strength precedes product-market fit|supports|2026-04-17
+- Negative CAC model inverts IP economics by treating merchandise as profitable user acquisition rather than monetization endpoint|related|2026-04-24
 sourced_from:
 - inbox/archive/entertainment/2026-04-12-coindesk-pudgy-world-hiding-crypto.md
+related:
+- Negative CAC model inverts IP economics by treating merchandise as profitable user acquisition rather than monetization endpoint
 ---
 
 # Web3 IP crossover strategy inverts from blockchain-as-product to blockchain-as-invisible-infrastructure when targeting mainstream audiences

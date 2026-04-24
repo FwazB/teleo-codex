@@ -10,7 +10,14 @@ agent: rio
 sourced_from: internet-finance/2026-04-21-norton-rose-cftc-anprm-comprehensive-analysis.md
 scope: functional
 sourcer: Norton Rose Fulbright
-related: ["cftc-anprm-economic-purpose-test-revival-creates-gatekeeping-mechanism-for-event-contracts", "cftc-licensed-dcm-preemption-protects-centralized-prediction-markets-but-not-decentralized-governance-markets", "cftc-anprm-margin-trading-question-signals-leverage-expansion-for-prediction-markets"]
+related:
+- cftc-anprm-economic-purpose-test-revival-creates-gatekeeping-mechanism-for-event-contracts
+- cftc-licensed-dcm-preemption-protects-centralized-prediction-markets-but-not-decentralized-governance-markets
+- cftc-anprm-margin-trading-question-signals-leverage-expansion-for-prediction-markets
+supports:
+- Norton Rose Fulbright
+reweave_edges:
+- Norton Rose Fulbright|supports|2026-04-24
 ---
 
 # CFTC ANPRM margin trading question signals potential leverage expansion for prediction markets because explicit regulatory inquiry into margin requirements indicates agency willingness to permit leveraged positions on event contracts

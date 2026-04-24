@@ -14,6 +14,9 @@ supports:
 - VIPER's late 2027 prospecting mission structurally constrains operational lunar ISRU to post-2029 because extraction system design requires site characterization data
 reweave_edges:
 - VIPER's late 2027 prospecting mission structurally constrains operational lunar ISRU to post-2029 because extraction system design requires site characterization data|supports|2026-04-17
+- Chang'e-7|related|2026-04-24
+related:
+- Chang'e-7
 ---
 
 # PROSPECT and VIPER 2027 missions are single-point dependencies for Phase 2 operational ISRU because they are the only planned chemistry and ice characterization demonstrations before 2029-2032 deployment

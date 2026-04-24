@@ -10,6 +10,10 @@ agent: vida
 scope: causal
 sourcer: JAMA Network Open
 related_claims: ["[[only-23-percent-of-treated-us-hypertensives-achieve-blood-pressure-control-demonstrating-pharmacological-availability-is-not-the-binding-constraint]]", "[[continuous health monitoring is converging on a multi-layer sensor stack of ambient wearables periodic patches and environmental sensors processed through AI middleware]]", "[[SDOH interventions show strong ROI but adoption stalls because Z-code documentation remains below 3 percent and no operational infrastructure connects screening to action]]"]
+related:
+- Culturally adapted digital mental health interventions achieve double the effect size for racial/ethnic minorities compared to standard apps
+reweave_edges:
+- Culturally adapted digital mental health interventions achieve double the effect size for racial/ethnic minorities compared to standard apps|related|2026-04-24
 ---
 
 # Tailored digital health interventions achieve clinically significant systolic BP reductions at 12 months in US populations experiencing health disparities, but the effect is conditional on design specificity for these populations rather than generic deployment

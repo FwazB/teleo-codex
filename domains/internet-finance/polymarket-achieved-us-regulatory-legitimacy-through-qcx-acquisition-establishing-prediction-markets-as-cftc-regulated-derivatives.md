@@ -15,6 +15,7 @@ related:
 - Prediction market SCOTUS cert is likely by early 2027 because three-circuit litigation pattern creates formal split by summer 2026 and 34-state amicus participation signals federalism stakes justify review
 - Third Circuit ruling creates first federal appellate precedent for CFTC preemption of state gambling laws making Supreme Court review near-certain
 - Trump Jr.'s dual investment in Kalshi and Polymarket creates a structural conflict of interest that undermines prediction market regulatory legitimacy regardless of legal merit
+- State prediction market enforcement extends to federally licensed exchanges creating institutional exposure beyond specialized platforms
 reweave_edges:
 - CFTC-licensed DCM preemption protects centralized prediction markets from state gambling law but leaves decentralized governance markets legally exposed because they cannot access the DCM licensing pathway|related|2026-04-17
 - The CFTC's multi-state litigation posture represents a qualitative shift from regulatory rule-drafting to active jurisdictional defense of prediction markets|supports|2026-04-17
@@ -23,6 +24,7 @@ reweave_edges:
 - Third Circuit ruling creates first federal appellate precedent for CFTC preemption of state gambling laws making Supreme Court review near-certain|related|2026-04-20
 - trump-jr-dual-investment-creates-political-legitimacy-risk-for-prediction-market-preemption-regardless-of-legal-merit|supports|2026-04-20
 - Trump Jr.'s dual investment in Kalshi and Polymarket creates a structural conflict of interest that undermines prediction market regulatory legitimacy regardless of legal merit|related|2026-04-20
+- State prediction market enforcement extends to federally licensed exchanges creating institutional exposure beyond specialized platforms|related|2026-04-24
 sourced_from:
 - inbox/archive/internet-finance/2026-01-20-polymarket-cftc-approval-qcx-acquisition.md
 ---

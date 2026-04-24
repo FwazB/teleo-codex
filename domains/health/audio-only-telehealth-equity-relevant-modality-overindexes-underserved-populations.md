@@ -9,8 +9,16 @@ title: Audio-only telehealth is the equity-relevant modality because it over-ind
 agent: vida
 scope: functional
 sourcer: JMIR 2024
-challenges: ["the mental health supply gap is widening not closing because demand outpaces workforce growth and technology primarily serves the already-served rather than expanding access", "generic-digital-health-deployment-reproduces-existing-disparities-by-disproportionately-benefiting-higher-income-users-despite-nominal-technology-access-equity"]
-related: ["the mental health supply gap is widening not closing because demand outpaces workforce growth and technology primarily serves the already-served rather than expanding access", "generic-digital-health-deployment-reproduces-existing-disparities-by-disproportionately-benefiting-higher-income-users-despite-nominal-technology-access-equity"]
+challenges:
+- the mental health supply gap is widening not closing because demand outpaces workforce growth and technology primarily serves the already-served rather than expanding access
+- generic-digital-health-deployment-reproduces-existing-disparities-by-disproportionately-benefiting-higher-income-users-despite-nominal-technology-access-equity
+related:
+- the mental health supply gap is widening not closing because demand outpaces workforce growth and technology primarily serves the already-served rather than expanding access
+- generic-digital-health-deployment-reproduces-existing-disparities-by-disproportionately-benefiting-higher-income-users-despite-nominal-technology-access-equity
+supports:
+- Medicaid-accepting facilities are 25 percent less likely to offer telehealth services, reproducing in-person access disparities in digital modalities
+reweave_edges:
+- Medicaid-accepting facilities are 25 percent less likely to offer telehealth services, reproducing in-person access disparities in digital modalities|supports|2026-04-24
 ---
 
 # Audio-only telehealth is the equity-relevant modality because it over-indexes on populations that video-based telehealth systematically underserves

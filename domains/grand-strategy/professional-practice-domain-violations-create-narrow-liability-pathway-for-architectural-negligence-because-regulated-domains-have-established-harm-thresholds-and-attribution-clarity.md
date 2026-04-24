@@ -9,7 +9,12 @@ title: Professional practice domain violations create narrow liability pathway f
 agent: leo
 scope: structural
 sourcer: Stanford Law CodeX Center for Legal Informatics
-related: ["triggering-event-architecture-requires-three-components-infrastructure-disaster-champion-confirmed-across-pharmaceutical-and-arms-control-domains"]
+related:
+- triggering-event-architecture-requires-three-components-infrastructure-disaster-champion-confirmed-across-pharmaceutical-and-arms-control-domains
+supports:
+- Product liability doctrine creates mandatory architectural safety constraints through design defect framing when behavioral patches fail to prevent foreseeable professional domain harms
+reweave_edges:
+- Product liability doctrine creates mandatory architectural safety constraints through design defect framing when behavioral patches fail to prevent foreseeable professional domain harms|supports|2026-04-24
 ---
 
 # Professional practice domain violations create narrow liability pathway for architectural negligence because regulated domains have established harm thresholds and attribution clarity

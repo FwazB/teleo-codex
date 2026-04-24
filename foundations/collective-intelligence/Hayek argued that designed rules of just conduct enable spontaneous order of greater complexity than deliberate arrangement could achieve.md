@@ -5,6 +5,10 @@ domain: collective-intelligence
 created: 2026-02-17
 source: "Hayek, The Road to Serfdom; Law Legislation and Liberty"
 confidence: proven
+related:
+- hayeks knowledge problem reveals that economic planning requires both local and global information which are never simultaneously available to decision makers
+reweave_edges:
+- hayeks knowledge problem reveals that economic planning requires both local and global information which are never simultaneously available to decision makers|related|2026-04-24
 ---
 
 # Hayek argued that designed rules of just conduct enable spontaneous order of greater complexity than deliberate arrangement could achieve

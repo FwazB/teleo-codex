@@ -8,8 +8,10 @@ source: "Attractor state historical backtesting, Feb 2026"
 tradition: "Teleological Investing, complexity economics"
 related:
 - priority inheritance means nascent technologies inherit economic value from the future systems they will enable because dependency chains transmit importance backward through time
+- Nascent technologies inherit strategic value from the future capabilities they are prerequisites for just as low-priority threads inherit priority from high-priority threads they block
 reweave_edges:
 - priority inheritance means nascent technologies inherit economic value from the future systems they will enable because dependency chains transmit importance backward through time|related|2026-04-19
+- Nascent technologies inherit strategic value from the future capabilities they are prerequisites for just as low-priority threads inherit priority from high-priority threads they block|related|2026-04-24
 ---
 
 # pioneers prove concepts but fast followers with better capital allocation capture most long-term value in industry transitions

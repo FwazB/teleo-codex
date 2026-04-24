@@ -14,8 +14,11 @@ supports:
 - Orbital edge compute for space-to-space relay reached operational deployment (TRL 9) in January 2026 with SDA-compatible nodes, validating inference-class processing as the first commercially viable orbital compute use case
 reweave_edges:
 - Orbital edge compute for space-to-space relay reached operational deployment (TRL 9) in January 2026 with SDA-compatible nodes, validating inference-class processing as the first commercially viable orbital compute use case|supports|2026-04-17
+- Satellite constellations optimized as AI training data sources represent a distinct third market category in the AI-space intersection that is viable at current launch costs|related|2026-04-24
 sourced_from:
 - inbox/archive/2026-02-17-astra-space-data-centers-research.md
+related:
+- Satellite constellations optimized as AI training data sources represent a distinct third market category in the AI-space intersection that is viable at current launch costs
 ---
 
 # Distributed LEO inference networks could serve global AI requests at 4-20ms latency competitive with centralized terrestrial data centers for latency-tolerant workloads

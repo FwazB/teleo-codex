@@ -6,6 +6,10 @@ created: 2026-02-16
 source: "Bak, How Nature Works (1996)"
 confidence: proven
 tradition: "self-organized criticality, complexity science, statistical physics"
+related:
+- punctuated equilibrium emerges from darwinian microevolution without additional principles because extremal dynamics on coupled fitness landscapes self organize to criticality
+reweave_edges:
+- punctuated equilibrium emerges from darwinian microevolution without additional principles because extremal dynamics on coupled fitness landscapes self organize to criticality|related|2026-04-24
 ---
 
 # large catastrophic events in critical systems require no special cause because the same dynamics that produce small events occasionally produce enormous ones

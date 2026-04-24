@@ -18,8 +18,10 @@ related:
 - stock-markets-function-despite-20-40-percent-insider-trading-proving-information-asymmetry-does-not-break-price-discovery
 - congressional-insider-trading-legislation-for-prediction-markets-treats-them-as-financial-instruments-not-gambling-strengthening-dcm-regulatory-legitimacy
 - polymarket-insider-trading-rules-updated-in-response-to-p2p-me-case
+- Prediction market insider trading concentrates in three principal types — government officials with policy information, ICO teams with operational information, and candidates with electoral information — each requiring different enforcement mechanisms
 reweave_edges:
 - congressional-insider-trading-legislation-for-prediction-markets-treats-them-as-financial-instruments-not-gambling-strengthening-dcm-regulatory-legitimacy|related|2026-04-18
+- Prediction market insider trading concentrates in three principal types — government officials with policy information, ICO teams with operational information, and candidates with electoral information — each requiring different enforcement mechanisms|related|2026-04-24
 ---
 
 # Futarchy governance markets create insider trading paradox because informed governance participants are simultaneously the most valuable traders and the most restricted under insider trading frameworks

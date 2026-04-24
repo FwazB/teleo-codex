@@ -9,8 +9,10 @@ related:
 - market volatility follows power laws from self-organized criticality not the normal distributions assumed by efficient market theory
 supports:
 - priority inheritance means nascent technologies inherit economic value from the future systems they will enable because dependency chains transmit importance backward through time
+- Nascent technologies inherit strategic value from the future capabilities they are prerequisites for just as low-priority threads inherit priority from high-priority threads they block
 reweave_edges:
 - priority inheritance means nascent technologies inherit economic value from the future systems they will enable because dependency chains transmit importance backward through time|supports|2026-04-19
+- Nascent technologies inherit strategic value from the future capabilities they are prerequisites for just as low-priority threads inherit priority from high-priority threads they block|supports|2026-04-24
 ---
 
 # Priority inheritance means nascent technologies inherit economic value from the future systems they will enable creating investable dependency chains

@@ -21,6 +21,9 @@ reweave_edges:
 - a-creators-accumulated-knowledge-graph-not-content-library-is-the-defensible-moat-in-AI-abundant-content-markets|related|2026-04-04
 - content-serving-commercial-functions-can-simultaneously-serve-meaning-functions-when-revenue-model-rewards-relationship-depth|related|2026-04-04
 - the fanchise engagement ladder from content to co-ownership is a domain-general pattern for converting passive users into active stakeholders that applies beyond entertainment to investment communities and knowledge collectives|related|2026-04-20
+- value flows to whichever resources are scarce and disruption shifts which resources are scarce making resource scarcity analysis the core strategic framework|supports|2026-04-24
+supports:
+- value flows to whichever resources are scarce and disruption shifts which resources are scarce making resource scarcity analysis the core strategic framework
 ---
 
 # giving away the commoditized layer to capture value on the scarce complement is the shared mechanism driving both entertainment and internet finance attractor states

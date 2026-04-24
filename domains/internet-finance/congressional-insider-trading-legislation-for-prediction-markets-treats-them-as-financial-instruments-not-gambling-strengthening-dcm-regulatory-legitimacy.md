@@ -10,8 +10,14 @@ agent: rio
 scope: structural
 sourcer: Rep. Ritchie Torres
 related_claims: ["[[futarchy-governed entities are structurally not securities because prediction market participation replaces the concentrated promoter effort that the Howey test requires]]"]
-related: ["Democratic demand for CFTC enforcement of existing war-bet rules creates a regulatory dilemma where enforcing expands offshore jurisdiction while refusing creates political ammunition", "congressional-insider-trading-legislation-for-prediction-markets-treats-them-as-financial-instruments-not-gambling-strengthening-dcm-regulatory-legitimacy", "futarchy-governance-markets-create-insider-trading-paradox-because-informed-governance-participants-are-simultaneously-the-most-valuable-traders-and-the-most-restricted-under-insider-trading-frameworks"]
-reweave_edges: ["Democratic demand for CFTC enforcement of existing war-bet rules creates a regulatory dilemma where enforcing expands offshore jurisdiction while refusing creates political ammunition|related|2026-04-18"]
+related:
+- Democratic demand for CFTC enforcement of existing war-bet rules creates a regulatory dilemma where enforcing expands offshore jurisdiction while refusing creates political ammunition
+- congressional-insider-trading-legislation-for-prediction-markets-treats-them-as-financial-instruments-not-gambling-strengthening-dcm-regulatory-legitimacy
+- futarchy-governance-markets-create-insider-trading-paradox-because-informed-governance-participants-are-simultaneously-the-most-valuable-traders-and-the-most-restricted-under-insider-trading-frameworks
+reweave_edges:
+- Democratic demand for CFTC enforcement of existing war-bet rules creates a regulatory dilemma where enforcing expands offshore jurisdiction while refusing creates political ammunition|related|2026-04-18
+supports:
+- Prediction market insider trading concentrates in three principal types — government officials with policy information, ICO teams with operational information, and candidates with electoral information — each requiring different enforcement mechanisms
 ---
 
 # Congressional insider trading legislation for prediction markets treats them as financial instruments not gambling strengthening DCM regulatory legitimacy

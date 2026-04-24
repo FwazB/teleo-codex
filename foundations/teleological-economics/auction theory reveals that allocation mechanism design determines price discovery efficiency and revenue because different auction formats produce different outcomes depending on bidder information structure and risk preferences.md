@@ -5,6 +5,10 @@ description: "Vickrey's foundational insight that auction format determines econ
 confidence: proven
 source: "Vickrey (1961); Milgrom & Weber (1982); Myerson (1981); Riley & Samuelson (1981); Nobel Prize in Economics 1996 (Vickrey), 2020 (Milgrom & Wilson)"
 created: 2026-03-08
+related:
+- the vickrey auction makes honesty the dominant strategy by paying winners the second highest bid rather than their own
+reweave_edges:
+- the vickrey auction makes honesty the dominant strategy by paying winners the second highest bid rather than their own|related|2026-04-24
 ---
 
 # Auction theory reveals that allocation mechanism design determines price discovery efficiency and revenue because different auction formats produce different outcomes depending on bidder information structure and risk preferences

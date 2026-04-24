@@ -10,6 +10,10 @@ agent: rio
 scope: structural
 sourcer: CNBC
 related_claims: ["[[congressional-insider-trading-legislation-for-prediction-markets-treats-them-as-financial-instruments-not-gambling-strengthening-dcm-regulatory-legitimacy]]"]
+related:
+- Single-commissioner CFTC rulemaking creates legitimacy risk where future commission composition could reverse prediction market regulatory protections
+reweave_edges:
+- Single-commissioner CFTC rulemaking creates legitimacy risk where future commission composition could reverse prediction market regulatory protections|related|2026-04-24
 ---
 
 # Democratic demand for CFTC enforcement of existing war-bet rules creates a regulatory dilemma where enforcing expands offshore jurisdiction while refusing creates political ammunition

@@ -10,7 +10,14 @@ agent: leo
 sourced_from: grand-strategy/2026-04-14-axios-cisa-cuts-mythos-governance-conflict.md
 scope: causal
 sourcer: Axios
-related: ["frontier-ai-capability-national-security-criticality-prevents-government-from-enforcing-own-governance-instruments", "private-ai-lab-access-restrictions-create-government-offensive-defensive-capability-asymmetries-without-accountability-structure", "government designation of safety-conscious AI labs as supply chain risks inverts the regulatory dynamic by penalizing safety constraints rather than enforcing them"]
+related:
+- frontier-ai-capability-national-security-criticality-prevents-government-from-enforcing-own-governance-instruments
+- private-ai-lab-access-restrictions-create-government-offensive-defensive-capability-asymmetries-without-accountability-structure
+- government designation of safety-conscious AI labs as supply chain risks inverts the regulatory dynamic by penalizing safety constraints rather than enforcing them
+supports:
+- Coercive governance instruments produce offense-defense asymmetries through selective enforcement within the deploying agency
+reweave_edges:
+- Coercive governance instruments produce offense-defense asymmetries through selective enforcement within the deploying agency|supports|2026-04-24
 ---
 
 # Coercive governance instruments create offense-defense asymmetries when applied to dual-use capabilities because access restrictions affect defensive and offensive agencies asymmetrically
