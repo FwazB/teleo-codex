@@ -7,9 +7,12 @@ date: 2026-04-24
 domain: internet-finance
 secondary_domains: []
 format: article
-status: unprocessed
+status: processed
+processed_by: rio
+processed_date: 2026-04-24
 priority: low
 tags: [defi-security, exploits, bridge-hacks, statistics, 2026]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
