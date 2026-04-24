@@ -106,3 +106,10 @@ Norton Rose analysis documents Selig's April 17 House Agriculture Committee test
 **Source:** Norton Rose Fulbright ANPRM analysis, April 21 2026
 
 Norton Rose analysis documents Selig's April 17 House Agriculture Committee testimony where he stated 'CFTC will no longer sit idly by while overzealous state governments undermine the agency's exclusive jurisdiction' and warned unregulated prediction markets could be 'the next FTX.' Analysis notes 'Sole commissioner creates structural concentration risk — all major prediction market regulatory decisions flow through one person with prior Kalshi board membership. Regulatory favorability is administration-contingent, not institutionally durable.' The ANPRM itself (40 separately numbered questions across six core topics) flows entirely through Selig's authority as sole sitting commissioner.
+
+
+## Extending Evidence
+
+**Source:** Bettors Insider, April 17, 2026 — ANPRM process implications
+
+The 800-comment ANPRM record may actually help lock in Chairman Selig's prediction market framework despite single-commissioner governance risk. A substantial public comment process makes the resulting rule harder to reverse by future bipartisan commissioners, as the administrative record demonstrates extensive stakeholder engagement and deliberation.
