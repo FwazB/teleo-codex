@@ -7,9 +7,12 @@ date: 2026-04-01
 domain: internet-finance
 secondary_domains: []
 format: article
-status: unprocessed
+status: processed
+processed_by: rio
+processed_date: 2026-04-24
 priority: medium
 tags: [defi-security, exploit, solana, governance, north-korea, dprk, oracle-manipulation]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
