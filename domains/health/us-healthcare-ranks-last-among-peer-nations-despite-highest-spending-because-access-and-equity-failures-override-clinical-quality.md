@@ -8,7 +8,7 @@ created: 2026-03-11
 supports: ["The US has the world's largest healthspan-lifespan gap (12.4 years) despite highest per-capita healthcare spending, indicating structural system failure rather than resource scarcity"]
 reweave_edges: ["The US has the world's largest healthspan-lifespan gap (12.4 years) despite highest per-capita healthcare spending, indicating structural system failure rather than resource scarcity|supports|2026-04-07"]
 sourced_from: ["inbox/archive/health/2024-09-19-commonwealth-fund-mirror-mirror-2024.md"]
-related: ["us-healthcare-ranks-last-among-peer-nations-despite-highest-spending-because-access-and-equity-failures-override-clinical-quality", "nhs-demonstrates-universal-coverage-without-adequate-funding-produces-excellent-primary-care-but-catastrophic-specialty-access", "us-healthspan-lifespan-gap-largest-globally-despite-highest-spending"]
+related: ["us-healthcare-ranks-last-among-peer-nations-despite-highest-spending-because-access-and-equity-failures-override-clinical-quality", "nhs-demonstrates-universal-coverage-without-adequate-funding-produces-excellent-primary-care-but-catastrophic-specialty-access", "us-healthspan-lifespan-gap-largest-globally-despite-highest-spending", "us-healthcare-spending-outcome-paradox-confirms-non-clinical-factors-dominate-population-health"]
 ---
 
 # US healthcare ranks last among peer nations despite highest spending because access and equity failures override clinical quality
@@ -61,3 +61,10 @@ Topics:
 **Source:** OECD Health at a Glance 2025, US country profile
 
 OECD 2025 shows US clinical quality is not just adequate but world-leading for acute care (30-day AMI mortality 5.2% vs. OECD 6.5%, stroke 4.5% vs. 7.7%). The ranking failure is driven by preventable mortality (50% worse than OECD) and treatable mortality (23% worse despite highest spending), indicating the problem is prevention infrastructure and access to existing excellent care, not clinical capability.
+
+
+## Supporting Evidence
+
+**Source:** OECD Health at a Glance 2025
+
+OECD 2025 confirms US last-place ranking with granular mortality data: 217 per 100,000 preventable mortality (50% worse than OECD average) vs 95 per 100,000 treatable mortality (23% worse). The differential demonstrates that access and behavioral/environmental factors (preventable mortality) drive the gap more than clinical quality failures (treatable mortality). US acute clinical outcomes (AMI, stroke) are OECD-competitive, isolating the failure to non-clinical domains.
