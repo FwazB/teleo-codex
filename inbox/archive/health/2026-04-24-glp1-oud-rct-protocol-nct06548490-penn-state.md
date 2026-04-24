@@ -7,9 +7,12 @@ date: 2025
 domain: health
 secondary_domains: []
 format: peer-reviewed study
-status: unprocessed
+status: processed
+processed_by: vida
+processed_date: 2026-04-24
 priority: medium
 tags: [glp-1, semaglutide, opioid-use-disorder, OUD, addiction, clinical-trial, Phase-2, VTA-dopamine, reward-circuit, NCT06548490]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
