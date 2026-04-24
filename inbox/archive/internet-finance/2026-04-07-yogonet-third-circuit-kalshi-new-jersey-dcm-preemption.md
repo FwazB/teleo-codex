@@ -7,9 +7,12 @@ date: 2026-04-07
 domain: internet-finance
 secondary_domains: []
 format: article
-status: unprocessed
+status: processed
+processed_by: rio
+processed_date: 2026-04-24
 priority: high
 tags: [prediction-markets, regulatory, cftc, preemption, circuit-split, kalshi, new-jersey]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content

@@ -119,3 +119,10 @@ Curtis-Schiff Prediction Markets Are Gambling Act (March 2026) demonstrates the 
 **Source:** Fortune April 20, 2026
 
 Fortune explicitly frames the Kalshi SCOTUS case as analogous to post-Dobbs federalism fights, positioning prediction markets as a federalism battleground not just financial regulation. This framing conflates all prediction market use cases (sports betting, election forecasting, governance markets) under a single federal-vs-state jurisdiction question, making it impossible to separate futarchy governance from gambling perception in the legal discourse.
+
+
+## Extending Evidence
+
+**Source:** Third Circuit dissent, Kalshi v. New Jersey (2026-04-07)
+
+Third Circuit dissent (Judge Roth) argued Kalshi's offerings 'are virtually indistinguishable from the betting products available on online sportsbooks,' providing strongest judicial articulation of the substance-over-form argument that conflates prediction markets with gambling.

@@ -335,3 +335,10 @@ The 9th Circuit's February 17, 2026 one-page decision upheld Nevada's preliminar
 **Source:** Fortune April 20, 2026, quoting industry lawyers on 9th Circuit hearing
 
 Industry lawyers characterize the Kalshi SCOTUS path as 'a true jump ball' with genuine uncertainty at each stage, not a case where federal preemption has clear legal advantage. If SCOTUS reverses the 3rd Circuit pro-preemption precedent, this would retroactively harm Kalshi even in states where it currently operates under DCM protection, demonstrating that DCM preemption is not a settled legal shield but an active battleground through 2027.
+
+
+## Supporting Evidence
+
+**Source:** Third Circuit Court of Appeals, Kalshi v. New Jersey (2026-04-07)
+
+Third Circuit explicitly defined preempted field as 'trading on a designated contract market' not 'prediction markets broadly,' creating first appellate precedent for DCM-specific protection. Judge Porter: 'The relevant field is trading on a designated contract market (DCM), rather than gambling broadly.'
