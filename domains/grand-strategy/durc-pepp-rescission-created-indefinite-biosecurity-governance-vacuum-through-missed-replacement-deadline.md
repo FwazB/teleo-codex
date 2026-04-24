@@ -58,3 +58,10 @@ RAND's August 2025 analysis (one month before the September 2025 missed deadline
 **Source:** mSphere Journal (ASM), PMC12379582, April 2026
 
 Peer-reviewed article in mSphere (American Society for Microbiology) titled 'A possible turning point for research governance in the life sciences' (PMC12379582) frames the DURC/PEPP policy transition as a 'turning point' rather than routine administrative change. The academic community's rapid response (peer review typically lags months/years) and characterization of the moment as 'consequential and uncertain' provides external validation that the governance disruption was structurally significant, not merely procedural.
+
+
+## Extending Evidence
+
+**Source:** Arms Control Association, November 2025; Frontiers paper 'Why implementation gaps could undermine synthetic nucleic acid oversight'
+
+The nucleic acid synthesis screening vacuum exhibits the same structural pattern as DURC/PEPP: (1) rescind existing framework (EO 14292 rescinded September 2024 OSTP framework on May 5, 2025), (2) promise replacement within 90 days (Section 4b deadline August 3, 2025), (3) miss deadline with no interim mechanism (8.5+ months as of April 2026), (4) create compound vulnerability through benchtop synthesis gap. The 2024 framework covered only commercial gene synthesis providers (Twist, IDT); benchtop synthesis devices (~$100K desktop DNA synthesizers) were never covered. The governance vacuum now extends to both commercial channels (paused) and benchtop channels (never covered), creating compound biosecurity vulnerability where oversight instrument for commercial synthesis is paused AND the benchtop modality remains unregulated.
