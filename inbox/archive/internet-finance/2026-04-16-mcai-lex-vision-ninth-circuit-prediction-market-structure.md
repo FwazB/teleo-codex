@@ -7,9 +7,12 @@ date: 2026-04-16
 domain: internet-finance
 secondary_domains: []
 format: article
-status: unprocessed
+status: processed
+processed_by: rio
+processed_date: 2026-04-24
 priority: medium
 tags: [prediction-markets, 9th-circuit, kalshi, regulatory, structure, cftc, nevada]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
