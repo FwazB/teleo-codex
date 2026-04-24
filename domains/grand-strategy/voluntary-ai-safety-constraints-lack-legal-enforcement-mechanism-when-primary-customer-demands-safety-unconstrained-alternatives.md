@@ -115,3 +115,10 @@ The Anthropic-Pentagon timeline provides precise dating: July 2025 contract sign
 **Source:** Axios April 19, 2026
 
 The NSA/CISA access asymmetry reveals that even mandatory governance instruments (DOD supply chain designations) lack enforcement when the enforcing agency itself demands capability access. If coercive tools cannot be enforced within the deploying organization, voluntary constraints face even steeper enforcement barriers.
+
+
+## Supporting Evidence
+
+**Source:** Time Magazine, February 24, 2026
+
+RSP v3 release timing (same day as Hegseth 5pm ultimatum demanding unrestricted military Claude access) provides temporal evidence that voluntary safety constraints dissolve when primary customer demands safety-unconstrained alternatives. GovAI's shift from 'negative' to 'positive' assessment suggests safety community normalized the change within days.

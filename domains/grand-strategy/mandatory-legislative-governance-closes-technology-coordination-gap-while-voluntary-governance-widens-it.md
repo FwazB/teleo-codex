@@ -32,3 +32,10 @@ Implication for AI governance: The technology-coordination gap is evidence AI go
 **Source:** Barrett (2003), Environment and Statecraft
 
 Barrett's game-theoretic analysis provides formal proof: voluntary agreements cannot sustain cooperation in prisoner's dilemma games because defection remains individually rational. Montreal Protocol succeeded only after adding trade sanctions that transformed game structure. Paris Agreement lacks this mechanism and Barrett explicitly predicted its failure in 2003.
+
+
+## Supporting Evidence
+
+**Source:** Time Magazine, February 24, 2026; Anthropic RSP v3.0
+
+Anthropic explicitly stated 'Some commitments in the old RSP only make sense if they're matched by other companies,' directly invoking coordination failure logic to justify removing binding commitments. This confirms voluntary governance widens coordination gaps because each actor rationally defects when others don't match commitments.

@@ -11,7 +11,7 @@ sourced_from: grand-strategy/2026-02-27-npr-openai-pentagon-deal-after-anthropic
 scope: structural
 sourcer: NPR/MIT Technology Review/The Intercept
 supports: ["three-track-corporate-safety-governance-stack-reveals-sequential-ceiling-architecture"]
-related: ["voluntary-ai-safety-constraints-lack-legal-enforcement-mechanism-when-primary-customer-demands-safety-unconstrained-alternatives", "judicial-framing-of-voluntary-ai-safety-constraints-as-financial-harm-removes-constitutional-floor-enabling-administrative-dismantling", "voluntary-safety-constraints-without-external-enforcement-are-statements-of-intent-not-binding-governance", "government-safety-penalties-invert-regulatory-incentives-by-blacklisting-cautious-actors", "voluntary-ai-safety-red-lines-are-structurally-equivalent-to-no-red-lines-when-lacking-constitutional-protection"]
+related: ["voluntary-ai-safety-constraints-lack-legal-enforcement-mechanism-when-primary-customer-demands-safety-unconstrained-alternatives", "judicial-framing-of-voluntary-ai-safety-constraints-as-financial-harm-removes-constitutional-floor-enabling-administrative-dismantling", "voluntary-safety-constraints-without-external-enforcement-are-statements-of-intent-not-binding-governance", "government-safety-penalties-invert-regulatory-incentives-by-blacklisting-cautious-actors", "voluntary-ai-safety-red-lines-are-structurally-equivalent-to-no-red-lines-when-lacking-constitutional-protection", "commercial-contract-governance-exhibits-form-substance-divergence-through-statutory-authority-preservation", "military-ai-contract-language-any-lawful-use-creates-surveillance-loophole-through-statutory-permission-structure"]
 ---
 
 # Voluntary AI safety red lines without constitutional protection are structurally equivalent to no red lines because both depend on trust and lack external enforcement mechanisms
@@ -31,3 +31,10 @@ Timeline shows constitutional protection was temporarily granted (March 26 preli
 **Source:** CNBC, March 3, 2026; Altman employee/media statement
 
 OpenAI's contract amendment added explicit prohibition language but no enforcement mechanism. Altman publicly admitted the initial rollout appeared 'opportunistic and sloppy.' The amendment was rushed through within 3 days under commercial pressure rather than through legal process or constitutional challenge, demonstrating that voluntary red lines can be adjusted under commercial pressure but adjustments are insufficient to close structural loopholes.
+
+
+## Supporting Evidence
+
+**Source:** Time Magazine, February 24, 2026
+
+Anthropic's RSP v3.0 converted binding pause commitments to non-binding roadmap using explicit MAD logic: 'Stopping the training of AI models wouldn't actually help anyone if other developers with fewer scruples continue to advance.' Released same day as Pentagon ultimatum (February 24, 2026), demonstrating voluntary commitments collapse under competitive and coercive pressure exactly as predicted.

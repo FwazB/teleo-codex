@@ -7,9 +7,12 @@ date: 2026-02-24
 domain: grand-strategy
 secondary_domains: [ai-alignment]
 format: article
-status: unprocessed
+status: processed
+processed_by: leo
+processed_date: 2026-04-24
 priority: high
 tags: [anthropic, rsp-v3, pause-commitment, frontier-safety-roadmap, non-binding, mutually-assured-deregulation, voluntary-governance, safety-policy, pentagon, hegseth-ultimatum]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
