@@ -7,9 +7,12 @@ date: 2026-04-24
 domain: entertainment
 secondary_domains: []
 format: article
-status: unprocessed
+status: processed
+processed_by: clay
+processed_date: 2026-04-24
 priority: high
 tags: [Squishmallows, blank-vessel-IP, licensing-strategy, IP-framework, narrative-depth, franchise-building, Jazwares]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
