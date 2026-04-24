@@ -7,9 +7,12 @@ date: 2026-03-10
 domain: entertainment
 secondary_domains: []
 format: article
-status: unprocessed
+status: processed
+processed_by: clay
+processed_date: 2026-04-24
 priority: high
 tags: [creator-economy, youtube, ad-revenue, media-disruption, corporate-media, crossover-milestone]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
