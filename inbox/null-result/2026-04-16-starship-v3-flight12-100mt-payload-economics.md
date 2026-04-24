@@ -7,9 +7,10 @@ date: 2026-04-16
 domain: space-development
 secondary_domains: []
 format: news
-status: unprocessed
+status: null-result
 priority: high
 tags: [Starship, SpaceX, V3, Raptor3, launch-economics, Flight-12, payload-capacity, ODC, cost-curve]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
