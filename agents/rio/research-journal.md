@@ -797,3 +797,31 @@ CLAIM CANDIDATE: "Futarchy's coordination function (trustless joint ownership) i
 **Sources archived:** 5 (Rasmont LessWrong; 9th Circuit February preliminary ruling; Selig single-commissioner governance risk; Fortune SCOTUS path; tribal nations ANPRM IGRA)
 
 **Tweet feeds:** Empty 25th consecutive session. All research via web search + targeted fetches.
+
+---
+
+## Session 2026-04-24 (Session 26)
+**Question:** Has the Third Circuit vs. 9th Circuit split created a SCOTUS-certain pathway for prediction market preemption, and what does the split mean for decentralized futarchy markets outside the DCM registration framework?
+
+**Belief targeted:** Belief #1 (capital allocation as civilizational infrastructure) via disconfirmation search — does DeFi's $3.4B/year in hack losses undermine the claim that programmable coordination is superior infrastructure to TradFi's rent extraction?
+
+**Disconfirmation result:** NOT DISCONFIRMED. TradFi intermediation rents: $500-700B/year. DeFi hack losses: $3-4B/year. The comparison is 100-200x. The Drift Protocol hack ($285M, April 1) — largest DeFi hack of 2026 — was an admin centralization failure (Security Council social engineering), not a futarchy mechanism failure. The attack vector argues FOR distributed governance design, not against DeFi as a category. 2025 hack totals flat with 2024 despite TVL growth suggests security improving relative to scale.
+
+**Key finding:** Third Circuit ruled 2-1 FOR Kalshi in New Jersey (April 7) — the first federal appellate merits win for prediction markets on CFTC preemption. Critical detail: the 3rd Circuit defined the preempted "field" as "trading on a designated contract market (DCM)" — NOT "prediction markets broadly." This is a narrower field definition than CFTC itself argued, and consequential: on-chain futarchy (MetaDAO) is NOT a DCM and therefore receives NO preemption protection from this ruling. The DCM shield protects centralized CFTC-registered platforms only. If the 9th Circuit rules for Nevada (pending, April 16 oral argument, panel leaned Nevada), an explicit circuit split → near-certain SCOTUS review.
+
+**Secondary finding:** Robin Hanson partially engaged Rasmont's critique via "Decision Selection Bias" and "Futarchy's Minor Flaw" posts. Acknowledges the price→info→decision bias. Proposes four fixes: randomized acceptance (5% rejection of approved proposals), insider trading access, timing announcements, sequential per-timestep decisions. Assessment: Hanson addresses information-timing bias; Rasmont's structural payout-structure objection (conditional vs. causal welfare) partially survives. The Rasmont critique moves from "unrebutted" to "partially answered" — downgrade from full open problem to live intellectual dispute.
+
+**Pattern update:**
+30. NEW S26: *3rd Circuit "DCM trading" field preemption — narrow field, excludes on-chain protocols* — the first appellate win for prediction markets uses a field definition that explicitly covers only CFTC-registered DCM operators. Decentralized on-chain protocols (MetaDAO) get no protection from this ruling. This creates a regulatory gap: DCM operators protected federally; on-chain protocols potentially exposed to state gambling enforcement without the shield.
+31. NEW S26: *Hanson's decision selection bias partial rebuttal* — first substantive engagement after 3+ months. Fixes address information-timing; Rasmont's payout-structure objection partially survives. Status changes from "unrebutted" to "live intellectual dispute." The 5% randomization fix has governance legitimacy costs Hanson doesn't address.
+32. NEW S26: *DeFi hack total: $3.4B/year vs. TradFi $500-700B/year rents* — 100-200x comparison makes DeFi security losses insufficient to disconfirm Belief #1. The comparison holds even at 10x growth in DeFi hack rates.
+33. NEW S26: *Drift hack = admin centralization failure, not mechanism failure* — the largest DeFi hack of 2026 is an argument FOR futarchy-style distributed governance (no single admin control), not against DeFi. Security Council social engineering exploited centralized signing authority in a nominally decentralized protocol.
+
+**Confidence shifts:**
+- **Belief #1 (capital allocation as civilizational infrastructure):** UNCHANGED. Disconfirmation search failed. DeFi hack losses are 100-200x smaller than TradFi intermediation rents. The Drift hack is an admin centralization failure, not a mechanism failure.
+- **Belief #3 (futarchy solves trustless joint ownership):** SLIGHTLY STRONGER on the downside protection side (Ranger Finance above-ICO recovery still the best empirical evidence); PARTIALLY RECOVERED on the causal decision quality side — Rasmont's critique moves from "unrebutted" to "live dispute" with Hanson's partial engagement. Net: unchanged from S25 assessment.
+- **Belief #6 (regulatory defensibility through mechanism design):** COMPLICATED. The 3rd Circuit ruling is a win for DCM-registered platforms but reveals a gap for on-chain protocols: the "DCM trading" field that gets federal protection explicitly excludes non-DCM decentralized mechanisms. This is a fifth consecutive session with Belief #6 under pressure, but the nature of the pressure shifted — it's no longer just "CFTC might regulate futarchy" but "futarchy might not be protected by the preemption doctrine that protects its DCM-registered neighbors."
+
+**Sources archived:** 6 (Third Circuit Kalshi NJ ruling; Hanson decision selection bias + minor flaw posts; Drift Protocol $285M DPRK hack; DeFi 2026 YTD hack stats; ANPRM 800+ submissions status; MCAI 9th Circuit structural analysis)
+
+**Tweet feeds:** Empty 26th consecutive session. All research via web search + targeted fetches.
