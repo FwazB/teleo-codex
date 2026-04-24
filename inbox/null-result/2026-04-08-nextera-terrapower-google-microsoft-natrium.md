@@ -7,9 +7,10 @@ date: 2026-04-08
 domain: energy
 secondary_domains: []
 format: news
-status: unprocessed
+status: null-result
 priority: high
 tags: [nuclear, NextEra, TerraPower, Natrium, Google, Microsoft, AI-datacenter, Iowa, Duane-Arnold, advanced-reactor]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
