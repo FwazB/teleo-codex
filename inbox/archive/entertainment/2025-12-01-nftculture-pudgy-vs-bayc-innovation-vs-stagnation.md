@@ -7,10 +7,13 @@ date: 2025-12-01
 domain: entertainment
 secondary_domains: [internet-finance]
 format: article
-status: unprocessed
+status: processed
+processed_by: clay
+processed_date: 2026-04-24
 priority: medium
 tags: [Pudgy-Penguins, BAYC, NFT-comparison, community-strategy, retail-first, utility-delivery, Web3-IP]
 flagged_for_rio: ["NFT project sustainability and community-driven utility vs. speculative models — directly relevant to internet finance community ownership claims"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content

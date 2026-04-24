@@ -38,3 +38,10 @@ The DreamWorks partnership extends Pudgy Penguins' mainstream-first strategy bey
 **Source:** CoinDesk Research, April 2026
 
 Pudgy Penguins achieved 2M+ physical toy units sold across 10,000+ retail locations including 3,100 Walmart stores, plus partnerships with Schleich (legacy toy manufacturer), PEZ, and Amazon marketplace integration. DreamWorks Animation partnership (Kung Fu Panda crossover) and partnerships with Manchester City FC, NHL Winter Classic, NASCAR, and Lufthansa demonstrate mainstream brand positioning. Company targeting $120M revenue in 2026 and preparing 2027 IPO, explicitly stating goal of 'rivaling Netflix and Disney by diversifying into television, film, and gaming.'
+
+
+## Extending Evidence
+
+**Source:** NFT Culture comparative analysis
+
+The inversion succeeded because Pudgy built utility foundation (Walmart toys, negative CAC model) before narrative investment (Pudgy World, Lil Pudgys show). BAYC attempted the reverse sequence: built on exclusivity and speculation, then tried to convert to utility through Otherside metaverse ($500M+ spend, unfinished). By 2025, Pudgy floor price surpassed BAYC despite no token TGE. The sequence matters: utility-then-narrative, not narrative-then-utility.

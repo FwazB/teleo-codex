@@ -66,3 +66,10 @@ Return Offer achieves 'TV-quality' production standards (proper color correction
 **Source:** CoinDesk Research, April 2026
 
 Pudgy Penguins targeting $120M revenue in 2026, more than double the 50M threshold, while still operating primarily on character design and distribution infrastructure rather than narrative depth. The scale extension suggests minimum viable narrative can reach 9-figure revenue before requiring significant story investment, higher than previously documented.
+
+
+## Challenging Evidence
+
+**Source:** NFT Culture, Pudgy vs BAYC comparison
+
+Pudgy Penguins' success suggests minimum viable narrative alone is insufficient for sustained mass market success. Pudgy achieved commercial scale through character design and distribution, but sustained it by building utility foundation (toys, licensing) before narrative depth (Pudgy World, Lil Pudgys). BAYC had strong character design and celebrity distribution but collapsed when speculation subsided because no utility foundation existed. This suggests MVN requires utility delivery, not just character + distribution.
