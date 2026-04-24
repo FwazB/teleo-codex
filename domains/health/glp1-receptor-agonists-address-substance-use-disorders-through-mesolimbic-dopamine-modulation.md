@@ -39,3 +39,10 @@ Target trial emulation (real-world data) shows semaglutide associated with signi
 **Source:** Hendershot et al., JAMA Psychiatry 2025
 
 Phase 2 RCT (n=48, 9 weeks) showed dose-dependent effects on alcohol use disorder: small-to-medium effects at 0.25mg escalating to large effect sizes (Cohen d > 0.80) at 0.5mg for heavy drinking days and drinks per drinking day. Laboratory self-administration showed β=−0.48 for grams consumed (p=0.01) and β=−0.46 for peak BrAC (p=0.03). Alcohol craving reduced significantly (β=−0.39, p=0.01). Cigarette consumption in smokers (n=13) also reduced significantly (p=0.005), suggesting broad reward circuit effects.
+
+
+## Supporting Evidence
+
+**Source:** eClinicalMedicine (Lancet) 2025 systematic review and meta-analysis
+
+Meta-analysis of 14 studies (n=5,262,278) shows pooled AUDIT score reduction of −7.81 points (95% CI −9.02 to −6.60), which is clinically meaningful (moves patients from hazardous to non-hazardous drinking). Pooled observational studies show HR 0.64 (95% CI 0.59–0.69) for alcohol-related events — 36% lower rate. Individual RCTs with semaglutide show significant effects, though pooled RCT analysis is non-significant due to heterogeneity (I²=87.5%) and small-sample pooling. Semaglutide and liraglutide showed strongest and most consistent reductions across studies.
