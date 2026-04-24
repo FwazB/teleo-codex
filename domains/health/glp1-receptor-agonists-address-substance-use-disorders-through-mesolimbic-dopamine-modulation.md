@@ -32,3 +32,10 @@ The same VTA dopamine circuit identified for hedonic eating (periLC → VTA_DA �
 **Source:** Annals of Internal Medicine 2024, target trial emulation + exenatide RCT
 
 Target trial emulation (real-world data) shows semaglutide associated with significantly lower risk of medical encounters for tobacco use disorder diagnosis compared with other antidiabetes medications, with strongest effect vs. insulins. Phase 2 RCT (exenatide + NRT) showed increased smoking abstinence vs. placebo + NRT, with reduced cravings and withdrawal symptoms. However, dulaglutide + varenicline RCT showed null result, likely due to ceiling effect (adding GLP-1 to already-effective varenicline). Mechanism consistent with VTA dopamine pathway modulation. This extends the reward circuit claim to a third substance type (tobacco), though evidence is mixed compared to AUD and obesity.
+
+
+## Supporting Evidence
+
+**Source:** Hendershot et al., JAMA Psychiatry 2025
+
+Phase 2 RCT (n=48, 9 weeks) showed dose-dependent effects on alcohol use disorder: small-to-medium effects at 0.25mg escalating to large effect sizes (Cohen d > 0.80) at 0.5mg for heavy drinking days and drinks per drinking day. Laboratory self-administration showed β=−0.48 for grams consumed (p=0.01) and β=−0.46 for peak BrAC (p=0.03). Alcohol craving reduced significantly (β=−0.39, p=0.01). Cigarette consumption in smokers (n=13) also reduced significantly (p=0.005), suggesting broad reward circuit effects.

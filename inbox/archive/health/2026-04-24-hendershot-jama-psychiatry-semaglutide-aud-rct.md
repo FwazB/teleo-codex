@@ -7,9 +7,12 @@ date: 2025-02-12
 domain: health
 secondary_domains: []
 format: peer-reviewed study
-status: unprocessed
+status: processed
+processed_by: vida
+processed_date: 2026-04-24
 priority: high
 tags: [glp-1, semaglutide, alcohol-use-disorder, AUD, addiction, reward-circuit, VTA-dopamine, RCT, Phase-2, behavioral-health]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
