@@ -73,3 +73,10 @@ Pudgy Penguins targeting $120M revenue in 2026, more than double the 50M thresho
 **Source:** NFT Culture, Pudgy vs BAYC comparison
 
 Pudgy Penguins' success suggests minimum viable narrative alone is insufficient for sustained mass market success. Pudgy achieved commercial scale through character design and distribution, but sustained it by building utility foundation (toys, licensing) before narrative depth (Pudgy World, Lil Pudgys). BAYC had strong character design and celebrity distribution but collapsed when speculation subsided because no utility foundation existed. This suggests MVN requires utility delivery, not just character + distribution.
+
+
+## Extending Evidence
+
+**Source:** Jazwares 2025, 485M units sold, $1B franchise status
+
+Squishmallows demonstrates minimum viable narrative scales beyond $50M to $1B+ through a specific mechanism: cross-franchise licensing strategy where the blank canvas aesthetic is licensed to established narrative franchises (Stranger Things, Harry Potter, Pokémon). This extends the minimum viable narrative model by showing it can reach billion-dollar scale through aesthetic adaptability and licensing-to-narratives rather than building original story depth.
