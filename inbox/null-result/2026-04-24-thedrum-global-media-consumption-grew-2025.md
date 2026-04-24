@@ -7,9 +7,10 @@ date: 2026-01-15
 domain: entertainment
 secondary_domains: []
 format: article
-status: unprocessed
+status: null-result
 priority: medium
 tags: [media-consumption, total-media-time, digital-video, zero-sum-claim, creator-economy, eMarketer, attention-economy]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
