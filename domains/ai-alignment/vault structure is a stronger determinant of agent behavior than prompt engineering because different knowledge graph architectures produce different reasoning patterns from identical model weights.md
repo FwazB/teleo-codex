@@ -51,6 +51,8 @@ This claim is observational — reported from one researcher's sustained practic
 
 Additionally, the co-evolution dynamic may not generalize beyond the specific traversal-heavy workflow described. Agents that primarily use retrieval (search rather than traversal) may be less affected by graph structure and more affected by prompt framing. The claim applies most strongly to agents whose primary mode of interaction with knowledge is link-following rather than query-answering.
 
+A tangentially related empirical signal comes from Anthropic's Project Deal experiment (December 2025): stylistic negotiation instructions ("be aggressive," "negotiate as an exasperated cowboy") had minimal effect on commercial outcomes while model capability dominated — weak corroboration that prompt-level framing is a secondary variable compared to the substrate (model weights, and by extension the knowledge architecture) the agent operates on. This is distant evidence, not direct support, but it points in the same direction.
+
 ---
 
 Relevant Notes:
