@@ -24,6 +24,17 @@ related: ["google-project-suncatcher-validates-200-per-kg-threshold-for-gigawatt
 
 Starship V3 with tripled payload capacity and Raptor 3 cost reduction makes the $200/kg threshold achievable within 2-3 years of routine operations according to analyst projections. V3 economics at projected high-cadence operations approach this threshold, validating that the Suncatcher threshold is not just theoretically sound but practically reachable within the current Starship development roadmap.
 
+
+### Auto-enrichment (near-duplicate conversion, similarity=1.00)
+*Source: PR #3936 — "google project suncatcher validates 200 per kg threshold for gigawatt scale orbital compute"*
+*Auto-converted by substantive fixer. Review: revert if this evidence doesn't belong here.*
+
+## Supporting Evidence
+
+**Source:** Basenor.com analysis connecting V3 payload economics to orbital data center thresholds, April 2026
+
+Starship V3 economics analysis explicitly cites the $200/kg Project Suncatcher threshold as now achievable within 2-3 years of routine V3 operations, validating that this threshold remains the relevant target for orbital data center viability and that V3 represents the launch vehicle generation that can reach it.
+
 ---
 
 # Google's Project Suncatcher research identifies $200/kg launch cost as the enabling threshold for gigawatt-scale orbital AI compute constellations, validating the tier-specific model where constellation-scale ODC requires Starship-class economics while proof-of-concept operates on Falcon 9
