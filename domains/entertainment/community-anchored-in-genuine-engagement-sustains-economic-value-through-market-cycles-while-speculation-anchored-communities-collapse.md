@@ -77,6 +77,17 @@ Pudgy Penguins' explicit pivot from token-first to narrative-first design demons
 
 Pudgy Penguins' explicit pivot to 'narrative-first, token-second' design philosophy demonstrates leadership belief that genuine engagement (narrative, gameplay) sustains value better than token mechanics alone. The investment in ARG, story-driven quests, and DreamWorks partnership while already at $50M revenue shows they're building engagement infrastructure for sustainability, not speculation.
 
+
+### Auto-enrichment (near-duplicate conversion, similarity=1.00)
+*Source: PR #3903 — "community anchored in genuine engagement sustains economic value through market cycles while speculation anchored communities collapse"*
+*Auto-converted by substantive fixer. Review: revert if this evidence doesn't belong here.*
+
+## Supporting Evidence
+
+**Source:** Protos/Meme Insider BAYC analysis 2025
+
+BAYC floor price collapsed 90% to ~$40,000 after speculation subsided, with Discord server becoming 'surprisingly silent' and community unable to evolve. The core quote captures the mechanism: 'the price was the product, and when the price dropped, nothing was left.' Members repeatedly fell for Ponzi schemes and malicious airdrops, revealing speculation rather than genuine engagement as organizing principle.
+
 ---
 
 # Community anchored in genuine engagement sustains economic value through market cycles while speculation-anchored communities collapse
