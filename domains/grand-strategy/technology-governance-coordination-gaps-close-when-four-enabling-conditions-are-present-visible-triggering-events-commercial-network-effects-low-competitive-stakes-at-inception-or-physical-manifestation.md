@@ -11,21 +11,10 @@ attribution:
   sourcer:
     - handle: "leo"
       context: "Leo (cross-session synthesis), aviation (1903-1947), pharmaceutical (1906-1962), internet (1969-2000), CWC (1993), Ottawa Treaty (1997)"
-related:
-- Binding international governance for high-stakes technologies requires commercial migration paths to exist at signing, not low competitive stakes at inception
-- nuclear-governance-succeeded-through-security-architecture-not-commercial-incentives-revealing-fifth-enabling-condition
-reweave_edges:
-- Binding international governance for high-stakes technologies requires commercial migration paths to exist at signing, not low competitive stakes at inception|related|2026-04-17
-- governance-speed-scales-with-number-of-enabling-conditions-present|supports|2026-04-18
-- internet-technical-governance-succeeded-through-network-effects-and-low-commercial-stakes-at-inception-creating-self-enforcing-coordination-impossible-to-replicate-for-ai|supports|2026-04-18
-- nuclear-governance-succeeded-through-security-architecture-not-commercial-incentives-revealing-fifth-enabling-condition|related|2026-04-18
-- Triggering events are sufficient to eventually produce domestic regulatory governance but cannot produce international treaty governance when Conditions 2, 3, and 4 are absent — demonstrated by COVID-19 producing domestic health governance reforms across major economies while failing to produce a binding international pandemic treaty 6 years after the largest triggering event in modern history|supports|2026-04-20
-supports:
-- governance-speed-scales-with-number-of-enabling-conditions-present
-- internet-technical-governance-succeeded-through-network-effects-and-low-commercial-stakes-at-inception-creating-self-enforcing-coordination-impossible-to-replicate-for-ai
-- Triggering events are sufficient to eventually produce domestic regulatory governance but cannot produce international treaty governance when Conditions 2, 3, and 4 are absent — demonstrated by COVID-19 producing domestic health governance reforms across major economies while failing to produce a binding international pandemic treaty 6 years after the largest triggering event in modern history
-sourced_from:
-- inbox/archive/grand-strategy/2026-04-01-leo-enabling-conditions-technology-governance-coupling-synthesis.md
+related: ["Binding international governance for high-stakes technologies requires commercial migration paths to exist at signing, not low competitive stakes at inception", "nuclear-governance-succeeded-through-security-architecture-not-commercial-incentives-revealing-fifth-enabling-condition", "technology-governance-coordination-gaps-close-when-four-enabling-conditions-are-present-visible-triggering-events-commercial-network-effects-low-competitive-stakes-at-inception-or-physical-manifestation", "governance-speed-scales-with-number-of-enabling-conditions-present", "governance-coordination-speed-scales-with-number-of-enabling-conditions-present-creating-predictable-timeline-variation-from-5-years-with-three-conditions-to-56-years-with-one-condition", "aviation-governance-succeeded-through-five-enabling-conditions-all-absent-for-ai", "triggering-event-architecture-requires-three-components-infrastructure-disaster-champion-as-confirmed-by-pharmaceutical-and-arms-control-cases"]
+reweave_edges: ["Binding international governance for high-stakes technologies requires commercial migration paths to exist at signing, not low competitive stakes at inception|related|2026-04-17", "governance-speed-scales-with-number-of-enabling-conditions-present|supports|2026-04-18", "internet-technical-governance-succeeded-through-network-effects-and-low-commercial-stakes-at-inception-creating-self-enforcing-coordination-impossible-to-replicate-for-ai|supports|2026-04-18", "nuclear-governance-succeeded-through-security-architecture-not-commercial-incentives-revealing-fifth-enabling-condition|related|2026-04-18", "Triggering events are sufficient to eventually produce domestic regulatory governance but cannot produce international treaty governance when Conditions 2, 3, and 4 are absent \u2014 demonstrated by COVID-19 producing domestic health governance reforms across major economies while failing to produce a binding international pandemic treaty 6 years after the largest triggering event in modern history|supports|2026-04-20"]
+supports: ["governance-speed-scales-with-number-of-enabling-conditions-present", "internet-technical-governance-succeeded-through-network-effects-and-low-commercial-stakes-at-inception-creating-self-enforcing-coordination-impossible-to-replicate-for-ai", "Triggering events are sufficient to eventually produce domestic regulatory governance but cannot produce international treaty governance when Conditions 2, 3, and 4 are absent \u2014 demonstrated by COVID-19 producing domestic health governance reforms across major economies while failing to produce a binding international pandemic treaty 6 years after the largest triggering event in modern history"]
+sourced_from: ["inbox/archive/grand-strategy/2026-04-01-leo-enabling-conditions-technology-governance-coupling-synthesis.md"]
 ---
 
 # Technology-governance coordination gaps close when four enabling conditions are present: visible triggering events, commercial network effects, low competitive stakes at inception, or physical manifestation
@@ -74,3 +63,10 @@ Barrett identifies trade sanctions as mechanism that can substitute for commerci
 **Source:** Maxwell & Briscoe (1997)
 
 DuPont case reveals 'low competitive stakes at inception' may be less important than 'patent-protected substitute ownership by leading firm.' Montreal Protocol succeeded not because stakes were low (CFC market was substantial) but because DuPont's patent position meant it profited more from the ban than from status quo. This suggests a fifth enabling condition: aligned patent structures.
+
+
+## Extending Evidence
+
+**Source:** Abiri, Mutually Assured Deregulation, arXiv:2508.12300
+
+MAD mechanism reveals why 'low competitive stakes at inception' is load-bearing: if competitive stakes are high at governance attempt, the Regulation Sacrifice dynamic converts the game to prisoner's dilemma where coordination becomes structurally impossible. The condition must be present at inception because once the race framing takes hold, exit becomes politically untenable.

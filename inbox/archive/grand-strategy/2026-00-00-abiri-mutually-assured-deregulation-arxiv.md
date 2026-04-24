@@ -7,9 +7,12 @@ date: 2026-01-01
 domain: grand-strategy
 secondary_domains: [ai-alignment]
 format: article
-status: unprocessed
+status: processed
+processed_by: leo
+processed_date: 2026-04-24
 priority: medium
 tags: [mutually-assured-deregulation, regulation-sacrifice, prisoner-dilemma, ai-governance, competitive-deregulation, national-security, safety-governance, abiri]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
