@@ -7,9 +7,12 @@ date: 2026-01-09
 domain: energy
 secondary_domains: [space-development]
 format: news
-status: unprocessed
+status: processed
+processed_by: leo
+processed_date: 2026-04-24
 priority: high
 tags: [nuclear, Meta, TerraPower, Natrium, Oklo, Vistra, AI-datacenter, energy-demand, advanced-reactor]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
