@@ -24,3 +24,10 @@ Google's Project Suncatcher research paper explicitly states that 'launch costs 
 **Source:** Basenor, April 2026 - Starship V3 cost projections vs. Google feasibility study
 
 Starship V3's projected $78-94/kg at 6 reuse cycles is already below the $200/kg Google threshold for competitive ODC cost-competitiveness. This suggests the threshold may be reached sooner than anticipated, though commercial pricing vs. technical cost projections remain distinct.
+
+
+## Extending Evidence
+
+**Source:** SpaceNews April 20, 2026
+
+Orbital Chenguang targets gigawatt-scale (>1 GW) space data center by 2035 with 16 spacecraft in sun-synchronous orbit at 700-800 km altitude, providing a second independent gigawatt-scale orbital compute program beyond Google's Project Suncatcher. The $8.45B credit backing suggests China views gigawatt-scale orbital compute as strategically viable.
