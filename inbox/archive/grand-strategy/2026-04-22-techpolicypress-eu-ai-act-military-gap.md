@@ -7,9 +7,12 @@ date: 2026-04-22
 domain: grand-strategy
 secondary_domains: []
 format: article
-status: unprocessed
+status: processed
+processed_by: leo
+processed_date: 2026-04-25
 priority: medium
 tags: [eu-ai-act, military-exemption, dual-use, august-2026-enforcement, article-2-3, article-2-6, civilian-military-gap, governance-ceiling, national-security-exemption]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
