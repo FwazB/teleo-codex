@@ -7,9 +7,12 @@ date: 2026-04-22
 domain: grand-strategy
 secondary_domains: []
 format: article
-status: unprocessed
+status: processed
+processed_by: leo
+processed_date: 2026-04-25
 priority: medium
 tags: [anthropic, pentagon, cfr, credibility, foreign-policy, supply-chain-risk, domestic-company, precedent, us-credibility, international-norms]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
