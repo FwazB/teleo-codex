@@ -32,3 +32,10 @@ Implication for AI governance: The technology-coordination gap is evidence AI go
 **Source:** Barrett (2003), Environment and Statecraft
 
 Barrett's game-theoretic analysis provides formal proof: voluntary agreements cannot sustain cooperation in prisoner's dilemma games because defection remains individually rational. Montreal Protocol succeeded only after adding trade sanctions that transformed game structure. Paris Agreement lacks this mechanism and Barrett explicitly predicted its failure in 2003.
+
+
+## Extending Evidence
+
+**Source:** TechPolicy.Press EU AI Act military exemption analysis, April 2026
+
+The EU AI Act's August 2026 enforcement demonstrates that mandatory legislative governance can close coordination gaps for civilian AI applications while simultaneously widening gaps for military AI through explicit exemptions. The dual-use directional asymmetry (military-to-civilian migration triggers compliance; civilian-to-military may not) creates a regulatory arbitrage opportunity that incentivizes developing AI under military exemption first, then migrating to civilian markets. This reveals that mandatory governance can create perverse incentives when exemptions are asymmetric, potentially widening rather than closing coordination gaps in dual-use technology domains.

@@ -11,8 +11,8 @@ attribution:
   sourcer:
     - handle: "leo-(cross-domain-synthesis)"
       context: "EU AI Act (Regulation 2024/1689) Article 2.3, GDPR Article 2.2(a) precedent, France/Germany member state lobbying record"
-sourced_from:
-- inbox/archive/grand-strategy/2026-03-30-leo-eu-ai-act-article2-national-security-exclusion-legislative-ceiling.md
+sourced_from: ["inbox/archive/grand-strategy/2026-03-30-leo-eu-ai-act-article2-national-security-exclusion-legislative-ceiling.md"]
+related: ["eu-ai-act-article-2-3-national-security-exclusion-confirms-legislative-ceiling-is-cross-jurisdictional", "legislative-ceiling-replicates-strategic-interest-inversion-at-statutory-scope-definition-level"]
 ---
 
 # The EU AI Act's Article 2.3 blanket national security exclusion suggests the legislative ceiling is cross-jurisdictional — even the world's most ambitious binding AI safety regulation explicitly carves out military and national security AI regardless of the type of entity deploying it
@@ -43,3 +43,10 @@ Relevant Notes:
 
 Topics:
 - [[_map]]
+
+
+## Extending Evidence
+
+**Source:** TechPolicy.Press analysis of EU AI Act Articles 2.3 and 2.6, April 2026
+
+The EU AI Act's August 2, 2026 enforcement date codifies the military exemption at the moment of comprehensive civilian AI governance. Articles 2.3 and 2.6 create a dual-use directional asymmetry: AI systems developed for military purposes that migrate to civilian use trigger compliance requirements, but civilian AI deployed militarily may not trigger the exemption. This creates a perverse regulatory incentive to develop AI militarily first (preserving flexibility to avoid civilian oversight) then migrate to civilian applications. The enforcement milestone thus marks comprehensive regulation of civilian applications alongside structural absence of regulation for military applications, creating a bifurcated governance architecture where the highest-risk AI applications (autonomous weapons, national security surveillance) remain outside the enforcement perimeter. Multiple sources (EST Think Tank, CNAS, Statewatch, Verfassungsblog) confirm the exemption is intentional under EU constitutional structure where national security is member state competence, not EU competence.
