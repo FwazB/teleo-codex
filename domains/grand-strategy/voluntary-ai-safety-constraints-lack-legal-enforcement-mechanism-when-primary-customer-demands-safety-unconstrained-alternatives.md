@@ -122,3 +122,10 @@ The NSA/CISA access asymmetry reveals that even mandatory governance instruments
 **Source:** The Defense Post, April 20, 2026
 
 Google negotiations confirm the mechanism operates across multiple vendors: OpenAI accepted 'any lawful use' terms, Anthropic refused and was blacklisted, Google is negotiating with weaker carve-outs. Three independent data points establish this as systematic Pentagon demand, not bilateral artifact.
+
+
+## Supporting Evidence
+
+**Source:** Wikipedia Anthropic-DOD Dispute Timeline, April 2026
+
+Wikipedia timeline confirms September 2025 as the initial negotiations collapse date, establishing that pressure on Anthropic's safety governance began 5 months before the February 2026 RSP v3.0 release. This supports the cumulative pressure interpretation rather than single-event causation. The timeline also documents OpenAI's contract amendment within 3 days under public backlash after accepting 'any lawful use' terms, demonstrating the fragility of voluntary constraints under competitive pressure.

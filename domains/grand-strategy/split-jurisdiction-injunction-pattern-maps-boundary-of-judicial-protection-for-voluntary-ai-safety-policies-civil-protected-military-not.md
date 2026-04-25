@@ -37,3 +37,10 @@ DC Circuit suspended preliminary injunction on April 8, 2026 citing 'ongoing mil
 **Source:** Anthropic DC Circuit Case 26-1049, April 22 2026
 
 DC Circuit briefing schedule shows Petitioner Brief filed 04/22/2026, Respondent Brief due 05/06/2026, oral arguments 05/19/2026. The 'no kill switch' technical argument provides a non-First Amendment basis for challenging the designation — factual impossibility of the security risk the instrument is designed to address. This creates a second legal pathway beyond retaliation claims.
+
+
+## Supporting Evidence
+
+**Source:** Wikipedia Anthropic-DOD Dispute Timeline, April 2026
+
+Timeline documents March 26, 2026 California district court preliminary injunction in Anthropic's favor, followed by April 8, 2026 DC Circuit denial of emergency stay by panel Henderson, Katsas, Rao. May 19, 2026 oral arguments scheduled, confirming the split jurisdiction pattern with civil court protection and appellate uncertainty.
