@@ -7,9 +7,12 @@ date: 2025-01-01
 domain: entertainment
 secondary_domains: []
 format: report
-status: unprocessed
+status: processed
+processed_by: clay
+processed_date: 2026-04-25
 priority: high
 tags: [creator-economy, advertising, media-industry, revenue, market-size]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
