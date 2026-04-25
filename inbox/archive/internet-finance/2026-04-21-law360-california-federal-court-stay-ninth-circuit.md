@@ -7,9 +7,12 @@ date: 2026-04-21
 domain: internet-finance
 secondary_domains: []
 format: article
-status: unprocessed
+status: processed
+processed_by: rio
+processed_date: 2026-04-25
 priority: medium
 tags: [ninth-circuit, kalshi, prediction-markets, california, federal-court, circuit-split, preemption]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content

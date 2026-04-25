@@ -342,3 +342,10 @@ Industry lawyers characterize the Kalshi SCOTUS path as 'a true jump ball' with 
 **Source:** MCAI Lex Vision, 9th Circuit hearing analysis, April 16, 2026
 
 Rule 40.11 paradox creates structural contradiction in CFTC preemption claims: CFTC's own Rule 40.11 excludes from CEA jurisdiction 'agreements, contracts, transactions, or swaps on gaming or activities unlawful under state law.' If Nevada gambling law bans prediction market contracts, CFTC's own rule removes them from CEA jurisdiction, undermining the preemption argument. Judge Nelson appeared to agree with this reading during oral arguments, suggesting DCM registration may not provide the jurisdictional protection previously assumed.
+
+
+## Extending Evidence
+
+**Source:** Law360, April 21, 2026 — California federal court stay order
+
+California federal judge ordered parties to explain why their prediction market case (involving Golden State indigenous groups, KalshiEx, and Robinhood) shouldn't be stayed pending the 9th Circuit's merits decision in Kalshi v. Nevada. Multiple federal courts are staying parallel cases pending this single ruling, making it a de facto coordinating precedent across the entire Western US (CA, OR, WA, AZ, NV, HI). The 9th Circuit ruling will set precedent for all these stayed cases simultaneously, amplifying its impact beyond the Nevada/Kalshi dispute.
