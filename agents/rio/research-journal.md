@@ -825,3 +825,40 @@ CLAIM CANDIDATE: "Futarchy's coordination function (trustless joint ownership) i
 **Sources archived:** 6 (Third Circuit Kalshi NJ ruling; Hanson decision selection bias + minor flaw posts; Drift Protocol $285M DPRK hack; DeFi 2026 YTD hack stats; ANPRM 800+ submissions status; MCAI 9th Circuit structural analysis)
 
 **Tweet feeds:** Empty 26th consecutive session. All research via web search + targeted fetches.
+
+---
+
+## Session 2026-04-25 (Session 27)
+**Question:** Has the 9th Circuit issued its merits ruling in Kalshi v. Nevada since the April 16 oral arguments, and what does the CFTC's escalation to affirmative state lawsuits mean for the regulatory architecture of on-chain futarchy?
+
+**Belief targeted:** Belief #1 (capital allocation as civilizational infrastructure) — disconfirmation search: does the escalating regulatory conflict suggest programmable finance is too fragile to function as civilizational infrastructure?
+
+**Disconfirmation result:** NOT DISCONFIRMED. The opposite: CFTC filed suit against New York on April 24 (adding to AZ, CT, IL already sued) — the federal government is treating prediction market infrastructure as worth fighting for at the highest legal levels. This is weak CONFIRMATION of Belief #1's civilizational framing, but specifically for DCM-registered centralized platforms, not for on-chain futarchy.
+
+**Key finding:** CFTC filed suit against New York on April 24 to halt NY's prediction market enforcement actions. CFTC has now affirmatively sued four states: Arizona, Connecticut, Illinois, New York. This is a structural escalation from defensive (amicus briefs in others' cases) to offensive (CFTC itself suing states). Critical scope limitation: all CFTC lawsuits assert preemption specifically for "CFTC registrants" and "federally regulated exchanges" — zero indication CFTC is defending non-registered on-chain protocols. MetaDAO operates entirely outside this protective umbrella. A two-tier regulatory architecture is crystallizing: DCM-registered platforms have a federal patron; on-chain futarchy is on its own.
+
+**Secondary finding:** 9th Circuit merits ruling STILL PENDING as of April 25. Earlier headlines ("Nevada moves to block Kalshi after 9th Circuit ruling") were about the February 17 preliminary injunction ruling, not a new merits decision. The April 16 oral arguments panel leaned Nevada's way. Ruling expected mid-June to mid-August 2026 (60-120 days). Multiple federal courts (including California, April 21) are staying parallel cases pending the 9th Circuit ruling — amplifying its significance as a coordinating precedent across the Western US. Rule 40.11 paradox remains live: Judge Nelson appeared to accept that CFTC's own regulation (prohibiting listing of contracts unlawful under state law) defeats CFTC's preemption claim.
+
+**Third finding:** Hanson-Rasmont: No Rasmont response found to "Futarchy's Minor Flaw." Status unchanged — Rasmont's payout-structure critique (conditional vs. causal welfare) is partially rebutted on the timing/information version but the structural gap persists. Hanson's reframing from "parasitic" to "minor flaw" is worth tracking as a normalization strategy.
+
+**Fourth finding:** Solomon DP-00003 passed with $2.68M in governance volume. A governance housekeeping proposal (Marshall Islands DAO LLC formation, treasury subcommittee activation, 4.5M USDC transfer) drew more trading volume than I expected. The +1.55% PASS margin (vs. -3% threshold) was tighter than expected for procedural housekeeping — suggesting the 4.5M USDC transfer made this a genuinely contested governance decision. Potential challenge to "limited trading volume in uncontested decisions" claim.
+
+**Cascade processed:** PR #3959 modified the DAO Report claim to acknowledge SEC Token Taxonomy framework lowered the regulatory bar. My Howey position's "central legal hurdle" language overstates the obstacle. Position file update needed (follow-up task, not done this session).
+
+**Pattern update:**
+34. NEW S27: *CFTC two-tier architecture crystallized* — DCM-registered platforms have an active federal patron (CFTC suing four states). On-chain futarchy has no federal patron. This is a structural feature of the regulatory landscape, not just a gap in current law.
+35. NEW S27: *9th Circuit as coordinating precedent* — multiple courts staying their cases pending the ruling amplifies its significance beyond Nevada. The 9th Circuit will set prediction market regulation for CA, OR, WA, AZ, NV, HI simultaneously.
+36. NEW S27: *Rule 40.11 paradox as theory-level circuit split mechanism* — if 9th Circuit relies on Rule 40.11, the circuit split will be about legal theory (CFTC's regulation self-defeats its preemption claim), not just outcome. This would make SCOTUS resolution more urgent.
+37. NEW S27: *Futarchy governance volume persists even in procedural proposals with financial stakes* — Solomon DP-00003 ($2.68M, 4.5M USDC at stake) suggests the "uncontested decisions → low volume" pattern may be more precisely described as "low-financial-stakes decisions → low volume." The governance mechanism generates participation when capital is at risk.
+
+**Confidence shifts:**
+- **Belief #1 (capital allocation as civilizational infrastructure):** SLIGHTLY STRONGER. CFTC actively suing states to protect prediction market infrastructure is weak external validation that the federal government treats this as infrastructure worth defending. Not a reversal — the mechanism hasn't proven superior at scale — but the federal escalation pattern is itself evidence the stakes are recognized.
+- **Belief #6 (regulatory defensibility through mechanism design):** COMPLICATED (sixth consecutive session). The CFTC escalation is a strong positive for DCM-registered platforms. It simultaneously clarifies the gap for on-chain futarchy: there is no federal patron for MetaDAO. The two-tier architecture was implied before; it's now explicit. On-chain futarchy's regulatory defensibility argument (structural decentralization → no promoter → not a security) is unchanged, but the political economy around it changed: the regulatory battle is being fought FOR the centralized tier, not for the decentralized tier. This is informative but not a belief change — Belief #6 was never about CFTC protection, it was about SEC Howey analysis. Net: unchanged on the specific Howey argument, newly complicated on the broader regulatory environment.
+- **Belief #3 (futarchy solves trustless joint ownership):** UNCHANGED. Solomon DP-00003 governance volume is a minor positive data point. No new significant evidence.
+
+**Sources archived:** 5 (CFTC sues NY; California federal court stay; 9th Circuit status composite; Hanson "Futarchy's Minor Flaw"; Solomon DP-00003 governance volume observation)
+
+**Tweet feeds:** Empty 27th consecutive session. All research via web search + targeted fetches.
+
+**Cross-session pattern update (27 sessions):**
+The CFTC's aggressive posture (suing four states in rapid succession) is producing a crystallized two-tier regulatory architecture that was implicit in prior sessions but is now explicit. This is the most significant structural development in the regulatory landscape since the 3rd Circuit ruling. For Living Capital design: the protection pathway is clear for DCM-registered platforms; for on-chain futarchy, the structural separation argument remains the only defensibility claim, and it has not been challenged directly.
