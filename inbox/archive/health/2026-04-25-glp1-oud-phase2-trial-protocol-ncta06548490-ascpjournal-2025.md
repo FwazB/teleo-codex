@@ -7,9 +7,12 @@ date: 2025-05-01
 domain: health
 secondary_domains: []
 format: trial-protocol
-status: unprocessed
+status: processed
+processed_by: vida
+processed_date: 2026-04-25
 priority: low
 tags: [GLP-1, semaglutide, OUD, opioid-use-disorder, clinical-trial, addiction, reward-circuit, VTA-dopamine]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
