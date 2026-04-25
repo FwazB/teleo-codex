@@ -60,3 +60,10 @@ VIPER delivery now depends on a three-link sequential chain with no documented f
 **Source:** Aviation Week, April 22, 2026 - NG-3 investigation preliminary findings
 
 NG-3 grounding creates binary fork in VIPER timeline: systematic BE-3U flaw requires months of rework and would push VIPER beyond 2027; random hardware failure allows 6-8 week return to flight. The systematic-vs-random determination is the critical near-term indicator for whether VIPER's 2027 delivery survives, which directly affects the post-2029 ISRU constraint.
+
+
+## Challenging Evidence
+
+**Source:** Blue Origin/SpaceNews/Satellite Today, April 2026 - NG-3 grounding investigation
+
+New Glenn grounding (April 19, 2026) adds launch vehicle risk to VIPER timeline. VIPER is on the second Blue Moon MK1 mission (planned late 2027), and Blue Moon can ONLY fly on New Glenn with no backup launch vehicle. If the BE-3U investigation takes 2-3 months (June/July completion), Blue Moon MK1 launch slips to late 2026 or 2027, cascading to VIPER 2028+ and pushing ISRU site selection to 2028-2029. This is the fourth consecutive failure/delay signal in the ISRU prerequisite chain: PRIME-1 failure (March 2025), PROSPECT delay (2026→2027), VIPER on unproven Blue Moon, and now New Glenn grounding. The cumulative effect makes Phase 2 operational ISRU by 2032 increasingly fragile with near-zero slack remaining.

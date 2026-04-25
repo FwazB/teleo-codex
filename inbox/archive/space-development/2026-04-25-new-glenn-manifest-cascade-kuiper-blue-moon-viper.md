@@ -7,9 +7,12 @@ date: 2026-04-25
 domain: space-development
 secondary_domains: []
 format: synthesis
-status: unprocessed
+status: processed
+processed_by: astra
+processed_date: 2026-04-25
 priority: high
 tags: [new-glenn, blue-origin, Amazon-Kuiper, Amazon-Leo, Blue-Moon, VIPER, grounding, manifest, FAA, BE-3U, launch-vehicle]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
