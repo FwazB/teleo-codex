@@ -244,8 +244,8 @@ Schema per entry: `slug`, `path`, `title`, `domain`, `sourcer`, `api_fetchable`,
 ## Operational notes
 
 **Slug verification — done.** All 25 conceptual slugs were tested against `/api/claims/<slug>` on 2026-04-24. Results:
-- **10 of 25 resolve** via the current API (all `domains/` content)
-- **15 of 25 404** because the API doesn't expose `foundations/` or `core/` content (except `core/mechanisms/`)
+- **11 of 25 resolve** via the current API (all `domains/` content + `core/mechanisms/`)
+- **14 of 25 404** because the API doesn't expose `foundations/` or non-mechanisms `core/` content
 - **1 claim (#3 alignment tax) is not in the Qdrant search index** despite existing on disk — embedding pipeline gap
 
 **Argus tickets filed:**
