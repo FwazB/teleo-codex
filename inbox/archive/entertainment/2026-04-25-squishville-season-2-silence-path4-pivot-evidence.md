@@ -7,9 +7,12 @@ date: 2026-04-25
 domain: entertainment
 secondary_domains: []
 format: research-synthesis
-status: unprocessed
+status: processed
+processed_by: clay
+processed_date: 2026-04-25
 priority: medium
 tags: [squishmallows, squishville, jazwares, path-4, ip-strategy, narrative-content, blank-vessel]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content

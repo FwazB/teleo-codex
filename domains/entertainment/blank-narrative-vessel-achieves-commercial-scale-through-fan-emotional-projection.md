@@ -25,3 +25,10 @@ Hello Kitty's designer Yuko Yamaguchi explicitly states the character 'doesn't h
 **Source:** Variety 2021, Jazwares 2025 sales data, Licensing Global partnership coverage
 
 Squishmallows achieved 485 million units sold and $1 billion franchise status by 2025 through a specific mechanism: licensing its blank canvas to established franchises (Stranger Things, Harry Potter, Pokémon, Poppy Playtime) rather than building original narrative. This is 'narrative parasitism' where the blank vessel embeds in other franchises' emotional ecosystems. The strategy succeeded despite signing with CAA for narrative development in 2021 and producing Squishville (YouTube series), neither of which drove measurable franchise growth.
+
+
+## Extending Evidence
+
+**Source:** Squishmallows sales data (500M+ units), CAA deal (2021), absence of narrative content (2022-2026)
+
+Squishmallows' failure to produce narrative content despite CAA representation and initial Squishville series suggests blank narrative vessels face structural barriers to narrative expansion. The IP's commercial success (500M+ units sold, $1B+ brand) was built on fan projection, and attempts to add canonical narrative (film, TV, gaming) stalled completely over 5 years, suggesting the blank canvas property may be incompatible with narrative depth.

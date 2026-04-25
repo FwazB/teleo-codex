@@ -11,7 +11,7 @@ sourced_from: entertainment/2026-04-24-variety-squishmallows-blank-canvas-licens
 scope: causal
 sourcer: Variety/Jazwares
 challenges: ["community-owned-ip-invests-in-narrative-infrastructure-as-scaling-mechanism-after-proving-token-mechanics"]
-related: ["blank-narrative-vessel-achieves-commercial-scale-through-fan-emotional-projection", "minimum-viable-narrative-achieves-50m-revenue-scale-through-character-design-and-distribution-without-story-depth", "distributed-narrative-architecture-enables-ip-scale-without-concentrated-story-through-blank-canvas-fan-projection"]
+related: ["blank-narrative-vessel-achieves-commercial-scale-through-fan-emotional-projection", "minimum-viable-narrative-achieves-50m-revenue-scale-through-character-design-and-distribution-without-story-depth", "distributed-narrative-architecture-enables-ip-scale-without-concentrated-story-through-blank-canvas-fan-projection", "blank-canvas-ip-achieves-billion-dollar-scale-through-licensing-to-established-franchises-not-original-narrative", "narrative-development-attempts-fail-when-commercial-scale-precedes-narrative-investment-because-business-model-lock-in-removes-incentive"]
 ---
 
 # Blank canvas IPs achieve billion-dollar scale through licensing to established franchises rather than building original narrative
@@ -24,3 +24,10 @@ Squishmallows signed with CAA in 2021 explicitly for 'film, TV, gaming, publishi
 **Source:** Animation Magazine / DreamWorks announcement, 2025-2026
 
 Pudgy Penguins pursued dual narrative strategy: original content (Lil Pudgys series with TheSoul) AND licensing to established franchise (DreamWorks Kung Fu Panda collaboration, October 2025). This suggests blank canvas IP can simultaneously build original narrative while borrowing established narrative equity.
+
+
+## Extending Evidence
+
+**Source:** Squishmallows CAA deal (Dec 2021), Squishville production history (2021-2026), licensing crossovers (2025-2026)
+
+Squishmallows' 2025-2026 licensing strategy (Stranger Things, Harry Potter, Pokémon, Poppy Playtime, KPop Demon Hunters) came AFTER a failed attempt at original narrative content (CAA deal 2021, Squishville series abandoned after Season 1, no film/game/touring delivered in 5 years). This suggests licensing may be a fallback strategy rather than the primary path.
