@@ -122,3 +122,10 @@ The NSA/CISA access asymmetry reveals that even mandatory governance instruments
 **Source:** The Defense Post, April 20, 2026
 
 Google negotiations confirm the mechanism operates across multiple vendors: OpenAI accepted 'any lawful use' terms, Anthropic refused and was blacklisted, Google is negotiating with weaker carve-outs. Three independent data points establish this as systematic Pentagon demand, not bilateral artifact.
+
+
+## Supporting Evidence
+
+**Source:** CRS IN12669 (April 22, 2026)
+
+The Pentagon-Anthropic contract negotiations collapsed specifically when DOD demanded 'any lawful use' terms and Anthropic refused two use cases: mass domestic surveillance and fully autonomous weapon systems. CRS documents this as a formal dispute entering legislative attention, with some lawmakers calling for Congress to set rules for DOD use of AI and autonomous weapons.
