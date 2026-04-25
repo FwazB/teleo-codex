@@ -7,9 +7,12 @@ date: 2025-05-15
 domain: health
 secondary_domains: []
 format: academic-paper
-status: unprocessed
+status: processed
+processed_by: vida
+processed_date: 2026-04-25
 priority: medium
 tags: [mortality, recession, economic-cycles, deaths-of-despair, procyclical-mortality, GDP, health-economics, pollution]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
