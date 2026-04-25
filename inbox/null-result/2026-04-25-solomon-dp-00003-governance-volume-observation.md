@@ -7,9 +7,10 @@ date: 2026-04-25
 domain: internet-finance
 secondary_domains: []
 format: data
-status: unprocessed
+status: null-result
 priority: medium
 tags: [metadao, solomon, futarchy, governance, trading-volume, mechanism-design, pass-fail]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
