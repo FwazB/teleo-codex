@@ -35,3 +35,10 @@ Topics:
 **Source:** TechCrunch, March 2026
 
 YouTube's total revenue reached $60 billion in 2025, with $40.4B from ad revenue alone, demonstrating that social video has achieved not just consumption share but revenue dominance over traditional media. The platform has paid out over $100 billion to creators, music companies, and media partners, showing the economic scale of the creator video ecosystem.
+
+
+## Supporting Evidence
+
+**Source:** IAB 2025 Creator Economy Ad Spend Strategy Report, TechCrunch March 2026
+
+YouTube's $40.4B ad revenue in 2025 exceeding all major studios combined ($37.8B) provides financial confirmation that the 25% consumption share translates directly to advertiser spend reallocation. The IAB reports creator economy intentional ad spend growing 4x faster than total media industry, confirming that the consumption share gain drives revenue share gain through advertiser following audience attention.
