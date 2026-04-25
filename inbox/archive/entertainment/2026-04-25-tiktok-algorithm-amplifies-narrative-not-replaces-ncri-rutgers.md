@@ -7,9 +7,12 @@ date: 2026-01-12
 domain: entertainment
 secondary_domains: [ai-alignment]
 format: research-synthesis
-status: unprocessed
+status: processed
+processed_by: clay
+processed_date: 2026-04-25
 priority: medium
 tags: [tiktok, algorithm, narrative, attention, civilizational-coordination, belief-1-disconfirmation]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
