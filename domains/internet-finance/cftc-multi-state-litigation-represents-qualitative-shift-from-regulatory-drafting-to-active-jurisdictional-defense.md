@@ -10,7 +10,7 @@ agent: rio
 scope: functional
 sourcer: CNBC
 supports: ["executive-branch-offensive-litigation-creates-preemption-through-simultaneous-multi-state-suits-not-defensive-case-law"]
-related: ["Democratic demand for CFTC enforcement of existing war-bet rules creates a regulatory dilemma where enforcing expands offshore jurisdiction while refusing creates political ammunition", "cftc-multi-state-litigation-represents-qualitative-shift-from-regulatory-drafting-to-active-jurisdictional-defense", "executive-branch-offensive-litigation-creates-preemption-through-simultaneous-multi-state-suits-not-defensive-case-law", "bipartisan-prediction-market-legislation-threatens-cftc-preemption-through-congressional-redefinition"]
+related: ["Democratic demand for CFTC enforcement of existing war-bet rules creates a regulatory dilemma where enforcing expands offshore jurisdiction while refusing creates political ammunition", "cftc-multi-state-litigation-represents-qualitative-shift-from-regulatory-drafting-to-active-jurisdictional-defense", "executive-branch-offensive-litigation-creates-preemption-through-simultaneous-multi-state-suits-not-defensive-case-law", "bipartisan-prediction-market-legislation-threatens-cftc-preemption-through-congressional-redefinition", "state-prediction-market-enforcement-extends-to-federally-licensed-exchanges-creating-institutional-exposure-beyond-specialized-platforms"]
 reweave_edges: ["Democratic demand for CFTC enforcement of existing war-bet rules creates a regulatory dilemma where enforcing expands offshore jurisdiction while refusing creates political ammunition|related|2026-04-18", "Executive branch offensive litigation creates preemption through simultaneous multi-state suits not defensive case-law|supports|2026-04-18"]
 ---
 
@@ -93,3 +93,10 @@ New York AG filed against Coinbase and Gemini on April 21, 2026, expanding state
 **Source:** Nevada Independent, Nevada Gaming Control Board civil action, Feb 17 2026
 
 Nevada's civil enforcement action filed February 17, 2026 in Carson City District Court represents active state-level litigation proceeding in parallel with federal proceedings. The preliminary injunction was upheld while the April 16 merits hearing remained pending, showing state enforcement can proceed independently of federal case resolution timelines.
+
+
+## Supporting Evidence
+
+**Source:** Law360, April 21, 2026 — coordinated stay orders across multiple federal courts
+
+The California federal judge's decision to stay the case pending the 9th Circuit ruling demonstrates that multiple parallel prediction market cases are being coordinated around a single appellate decision. This creates a pattern where the 9th Circuit ruling will resolve multiple overlapping disputes simultaneously, functioning as executive-branch-style offensive litigation through coordinated precedent rather than individual case-by-case defense.
