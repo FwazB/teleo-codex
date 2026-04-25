@@ -30,3 +30,10 @@ Radiology evidence from Heudel review: erroneous AI prompts increased false-posi
 **Source:** Oettl et al., Journal of Experimental Orthopaedics 2026
 
 Oettl et al. acknowledge automation bias exists but argue that requiring clinicians to 'review, confirm or override' AI recommendations creates a learning loop that mitigates bias. However, they provide no evidence that the review process prevents deference—only that performance improves when AI is present.
+
+
+## Supporting Evidence
+
+**Source:** ARISE Network State of Clinical AI Report 2026
+
+ARISE 2026 synthesis documents 'risks of over-reliance, with clinicians following incorrect model recommendations even when errors were detectable' across multiple 2025 studies, confirming automation bias persists despite error visibility
