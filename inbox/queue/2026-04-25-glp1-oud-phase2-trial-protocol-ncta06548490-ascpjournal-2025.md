@@ -48,7 +48,7 @@ No completed Phase 2 RCT for GLP-1 + OUD as of April 2026. This is the definitiv
 
 **KB connections:**
 - Directly extends: Sessions 26-27 GLP-1 reward circuit thread
-- Connects to: [[GLP-1 receptor agonists are the largest therapeutic category launch...]] — OUD application would significantly extend the therapeutic scope
+- Connects to: GLP-1 receptor agonists are the largest therapeutic category launch... — OUD application would significantly extend the therapeutic scope
 - If results are positive, would extend the "shared VTA dopamine mechanism" claim from AUD to OUD
 - Potentially relevant to addiction epidemiology / deaths of despair claims
 

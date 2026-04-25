@@ -57,6 +57,6 @@ Two related regulatory developments that extend the KB's existing claim about FD
 - NOTE: The technology is not yet ready to fully replace; the policy is moving ahead of scientific readiness. This creates a potential confidence calibration issue.
 
 ## Curator Notes (structured handoff for extractor)
-PRIMARY CONNECTION: [[FDA is replacing animal testing with AI models and organ-on-chip as the default preclinical pathway...]] — enrichment, not new claim
+PRIMARY CONNECTION: FDA is replacing animal testing with AI models and organ-on-chip as the default preclinical pathway... — enrichment, not new claim
 WHY ARCHIVED: FDA Modernization Act 3.0 (December 2025, Senate unanimous consent) and December 2025 draft guidance are regulatory milestones that update the claim's evidence base and timeline precision.
 EXTRACTION HINT: Enrich the existing claim rather than create a new one. The key enrichment: (1) December 2025 draft guidance on nonhuman primates, (2) FDA Modernization Act 3.0 formal pathway, (3) "hybrid model" qualifier — alternatives complement rather than replace animal studies currently.

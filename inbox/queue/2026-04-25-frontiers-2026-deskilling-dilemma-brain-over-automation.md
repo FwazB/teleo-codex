@@ -63,7 +63,7 @@ AI should "augment clinical reasoning, improve diagnostic accuracy, support tria
 **Context:** Frontiers in Medicine is a legitimate peer-reviewed journal. The paper appears to be a perspective/review piece rather than a primary empirical study — important for evidence quality assessment.
 
 ## Curator Notes (structured handoff for extractor)
-PRIMARY CONNECTION: [[human-in-the-loop clinical AI degrades to worse-than-AI-alone...]] — adds moral deskilling as new mechanism
+PRIMARY CONNECTION: human-in-the-loop clinical AI degrades to worse-than-AI-alone... — adds moral deskilling as new mechanism
 WHY ARCHIVED: Introduces moral deskilling concept — ethical judgment erosion from AI reliance. New safety risk category not yet in KB.
 EXTRACTION HINT: Treat moral deskilling as experimental/speculative (no empirical studies yet — conceptual framing only). Don't conflate with the higher-confidence diagnostic deskilling evidence. But flag as a genuine new category worth a claim candidate at experimental confidence.
 flagged_for_theseus: ["Moral deskilling from AI habituation is an alignment failure mode: AI systematically shapes human ethical judgment through repeated exposure, potentially at scale across clinical systems"]

@@ -57,7 +57,7 @@ Behavioral health needs are increasing, and traditional individual-focused treat
 
 **KB connections:**
 - Connects to: [[the mental health supply gap is widening not closing because demand outpaces workforce growth and technology primarily serves the already-served rather than expanding access]] — consistent
-- Connects to: [[social isolation costs Medicare 7 billion annually...]] — population-level social connection interventions address this
+- Connects to: social isolation costs Medicare 7 billion annually... — population-level social connection interventions address this
 - Cross-domain (Clay): The volunteer ambassador + stigma-reduction approach is a narrative intervention, not a clinical one. Health outcomes at scale require cultural/narrative infrastructure change — this is evidence for the Clay-Vida connection
 - Connects to SDOH ROI claims and VBC transition
 
@@ -67,6 +67,6 @@ Behavioral health needs are increasing, and traditional individual-focused treat
 - The community ambassador model is a claim candidate at speculative/experimental confidence: "Community volunteer mental health ambassadors and narrative stigma-reduction campaigns represent a non-clinical delivery channel for population-level behavioral health intervention"
 
 ## Curator Notes (structured handoff for extractor)
-PRIMARY CONNECTION: [[the mental health supply gap is widening not closing...]] — enriches with population-level intervention framework
+PRIMARY CONNECTION: the mental health supply gap is widening not closing... — enriches with population-level intervention framework
 WHY ARCHIVED: AHA's 2026 population behavioral health strategy framework documents what's being attempted at scale. The technology-for-engagement (not access) finding is consistent with existing KB claims and worth reinforcing.
 EXTRACTION HINT: Don't extract the general framework. Focus on: (1) technology serves engagement not access expansion — explicit confirmation; (2) community ambassador model as non-clinical behavioral health delivery; (3) measurement-based care as the 2026 standard for behavioral health survival under payer scrutiny.
