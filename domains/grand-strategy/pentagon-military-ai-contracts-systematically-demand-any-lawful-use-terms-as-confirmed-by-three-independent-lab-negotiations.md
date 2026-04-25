@@ -24,3 +24,10 @@ Three independent AI lab negotiations with the Pentagon have now encountered ide
 **Source:** CRS IN12669 (April 22, 2026)
 
 CRS report confirms the Pentagon demanded 'any lawful use' terms from Anthropic, arguing necessity for operational flexibility in crises. This adds Anthropic as the third confirmed case (after Google and OpenAI) of the Pentagon's systematic contract language demands.
+
+
+## Supporting Evidence
+
+**Source:** Wikipedia Anthropic-DOD Dispute Timeline
+
+Timeline confirms July 2025 DOD contracts to Anthropic, Google, OpenAI, and xAI totaling $200M, with September 2025 Anthropic negotiations collapse over 'any lawful use' terms. OpenAI accepted identical terms but added voluntary red lines within 3 days under public backlash, demonstrating the systematic nature of Pentagon contract language.

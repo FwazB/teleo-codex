@@ -129,3 +129,10 @@ Google negotiations confirm the mechanism operates across multiple vendors: Open
 **Source:** CRS IN12669 (April 22, 2026)
 
 The Pentagon-Anthropic contract negotiations collapsed specifically when DOD demanded 'any lawful use' terms and Anthropic refused two use cases: mass domestic surveillance and fully autonomous weapon systems. CRS documents this as a formal dispute entering legislative attention, with some lawmakers calling for Congress to set rules for DOD use of AI and autonomous weapons.
+
+
+## Supporting Evidence
+
+**Source:** Wikipedia Anthropic-DOD Dispute Timeline
+
+Wikipedia timeline confirms September 2025 as the initial negotiations collapse date, establishing that pressure on Anthropic's voluntary safety governance began 5 months before the February 2026 RSP v3.0 release. This supports the cumulative pressure interpretation rather than single-event causation.

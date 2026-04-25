@@ -7,9 +7,12 @@ date: 2026-04-22
 domain: grand-strategy
 secondary_domains: [ai-alignment]
 format: article
-status: unprocessed
+status: processed
+processed_by: leo
+processed_date: 2026-04-25
 priority: low
 tags: [anthropic, pentagon, dod, dispute, timeline, supply-chain-risk, autonomous-weapons, surveillance, wikipedia, reference]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
