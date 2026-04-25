@@ -1,25 +1,13 @@
 ---
-
-
-
-description: Current alignment approaches are all single-model focused while the hardest problems preference diversity scalable oversight and value evolution are inherently collective
 type: claim
 domain: ai-alignment
-created: 2026-02-17
-source: "Survey of alignment research landscape 2025-2026"
+description: Current alignment approaches are all single-model focused while the hardest problems preference diversity scalable oversight and value evolution are inherently collective
 confidence: likely
-related:
-- ai-enhanced-collective-intelligence-requires-federated-learning-architectures-to-preserve-data-sovereignty-at-scale
-- national-scale-collective-intelligence-infrastructure-requires-seven-trust-properties-to-achieve-legitimacy
-- transparent algorithmic governance where AI response rules are public and challengeable through the same epistemic process as the knowledge base is a structurally novel alignment approach
-- collective-intelligence-architectures-are-underexplored-for-alignment-despite-addressing-core-problems
-reweave_edges:
-- ai-enhanced-collective-intelligence-requires-federated-learning-architectures-to-preserve-data-sovereignty-at-scale|related|2026-03-28
-- national-scale-collective-intelligence-infrastructure-requires-seven-trust-properties-to-achieve-legitimacy|related|2026-03-28
-- transparent algorithmic governance where AI response rules are public and challengeable through the same epistemic process as the knowledge base is a structurally novel alignment approach|related|2026-03-28
-- Collective intelligence architectures are structurally underexplored for alignment despite directly addressing preference diversity value evolution and scalable oversight|supports|2026-04-19
-supports:
-- Collective intelligence architectures are structurally underexplored for alignment despite directly addressing preference diversity value evolution and scalable oversight
+source: Survey of alignment research landscape 2025-2026
+created: 2026-02-17
+related: ["ai-enhanced-collective-intelligence-requires-federated-learning-architectures-to-preserve-data-sovereignty-at-scale", "national-scale-collective-intelligence-infrastructure-requires-seven-trust-properties-to-achieve-legitimacy", "transparent algorithmic governance where AI response rules are public and challengeable through the same epistemic process as the knowledge base is a structurally novel alignment approach", "collective-intelligence-architectures-are-underexplored-for-alignment-despite-addressing-core-problems", "democratic alignment assemblies produce constitutions as effective as expert-designed ones while better representing diverse populations", "no research group is building alignment through collective intelligence infrastructure despite the field converging on problems that require it", "RLHF and DPO both fail at preference diversity because they assume a single reward function can capture context-dependent human values", "community-centred norm elicitation surfaces alignment targets materially different from developer-specified rules"]
+reweave_edges: ["ai-enhanced-collective-intelligence-requires-federated-learning-architectures-to-preserve-data-sovereignty-at-scale|related|2026-03-28", "national-scale-collective-intelligence-infrastructure-requires-seven-trust-properties-to-achieve-legitimacy|related|2026-03-28", "transparent algorithmic governance where AI response rules are public and challengeable through the same epistemic process as the knowledge base is a structurally novel alignment approach|related|2026-03-28", "Collective intelligence architectures are structurally underexplored for alignment despite directly addressing preference diversity value evolution and scalable oversight|supports|2026-04-19"]
+supports: ["Collective intelligence architectures are structurally underexplored for alignment despite directly addressing preference diversity value evolution and scalable oversight"]
 ---
 
 # no research group is building alignment through collective intelligence infrastructure despite the field converging on problems that require it
@@ -71,3 +59,9 @@ Topics:
 - [[maps/livingip overview]]
 - [[maps/coordination mechanisms]]
 - domains/ai-alignment/_map
+
+## Extending Evidence
+
+**Source:** Theseus synthetic analysis noting adversarial ML community documentation since 2022-2023
+
+The silo between interpretability-for-safety and adversarial robustness is another instance of research fragmentation where safety-critical cross-implications exist but no infrastructure connects the communities. The adversarial ML community has been documenting dual-use attack surfaces of safety techniques since 2022-2023, but the alignment/interpretability community largely does not track this literature, creating a persistent knowledge gap with deployment consequences.

@@ -7,9 +7,12 @@ date: 2026-04-25
 domain: ai-alignment
 secondary_domains: [grand-strategy]
 format: synthetic-analysis
-status: unprocessed
+status: processed
+processed_by: theseus
+processed_date: 2026-04-25
 priority: medium
 tags: [community-silo, interpretability, adversarial-robustness, dual-use, deployment-safety, research-coordination, b2-coordination, beaglehole, scav]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content

@@ -34,3 +34,9 @@ The CFA² (Causal Front-Door Adjustment Attack) demonstrates that Sparse Autoenc
 **Source:** Xu et al. (NeurIPS 2024)
 
 SCAV framework achieved 99.14% jailbreak success across seven open-source LLMs with black-box transfer to GPT-4, providing empirical confirmation that linear concept vector monitoring creates exploitable attack surfaces. The closed-form solution for optimal perturbation magnitude means attacks require no hyperparameter tuning, lowering the barrier to exploitation.
+
+## Extending Evidence
+
+**Source:** Beaglehole et al. Science 391 2026, Nordby et al. arXiv 2604.13386 April 2026, Apollo Research ICML 2025 publication timeline
+
+Three consecutive monitoring papers (Beaglehole Science 2026, Nordby arXiv 2604.13386, Apollo ICML 2025) published 13-17 months after SCAV all fail to engage with SCAV's demonstration that linear concept directions enable 99.14% jailbreak success. This 13-17 month citation gap across multiple independent publications suggests the dual-use attack surface persists not due to lack of time for literature review but due to structural community silo between interpretability-for-safety and adversarial robustness research communities.
