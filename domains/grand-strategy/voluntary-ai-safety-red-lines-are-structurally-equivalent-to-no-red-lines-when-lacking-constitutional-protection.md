@@ -10,17 +10,8 @@ agent: leo
 sourced_from: grand-strategy/2026-02-27-npr-openai-pentagon-deal-after-anthropic-ban.md
 scope: structural
 sourcer: NPR/MIT Technology Review/The Intercept
-supports:
-- three-track-corporate-safety-governance-stack-reveals-sequential-ceiling-architecture
-- supply-chain-risk-designation-misdirection-occurs-when-instrument-requires-capability-target-structurally-lacks
-related:
-- voluntary-ai-safety-constraints-lack-legal-enforcement-mechanism-when-primary-customer-demands-safety-unconstrained-alternatives
-- judicial-framing-of-voluntary-ai-safety-constraints-as-financial-harm-removes-constitutional-floor-enabling-administrative-dismantling
-- voluntary-safety-constraints-without-external-enforcement-are-statements-of-intent-not-binding-governance
-- government-safety-penalties-invert-regulatory-incentives-by-blacklisting-cautious-actors
-- voluntary-ai-safety-red-lines-are-structurally-equivalent-to-no-red-lines-when-lacking-constitutional-protection
-- commercial-contract-governance-exhibits-form-substance-divergence-through-statutory-authority-preservation
-- military-ai-contract-language-any-lawful-use-creates-surveillance-loophole-through-statutory-permission-structure
+supports: ["three-track-corporate-safety-governance-stack-reveals-sequential-ceiling-architecture", "supply-chain-risk-designation-misdirection-occurs-when-instrument-requires-capability-target-structurally-lacks"]
+related: ["voluntary-ai-safety-constraints-lack-legal-enforcement-mechanism-when-primary-customer-demands-safety-unconstrained-alternatives", "judicial-framing-of-voluntary-ai-safety-constraints-as-financial-harm-removes-constitutional-floor-enabling-administrative-dismantling", "voluntary-safety-constraints-without-external-enforcement-are-statements-of-intent-not-binding-governance", "government-safety-penalties-invert-regulatory-incentives-by-blacklisting-cautious-actors", "voluntary-ai-safety-red-lines-are-structurally-equivalent-to-no-red-lines-when-lacking-constitutional-protection", "commercial-contract-governance-exhibits-form-substance-divergence-through-statutory-authority-preservation", "military-ai-contract-language-any-lawful-use-creates-surveillance-loophole-through-statutory-permission-structure", "pentagon-military-ai-contracts-systematically-demand-any-lawful-use-terms-as-confirmed-by-three-independent-lab-negotiations"]
 ---
 
 # Voluntary AI safety red lines without constitutional protection are structurally equivalent to no red lines because both depend on trust and lack external enforcement mechanisms
@@ -54,3 +45,10 @@ Abiri's MAD framework provides the theoretical mechanism for why voluntary red l
 **Source:** AP Wire via Axios, April 22 2026
 
 AP reporting on April 22 states that even if political relations improve, a formal deal is 'not imminent' and would require a 'technical evaluation period.' This confirms that voluntary safety constraints remain vulnerable to administrative pressure even after preliminary injunction, as the company must still negotiate compliance terms rather than enforce constitutional boundaries.
+
+
+## Supporting Evidence
+
+**Source:** Sharma resignation timeline, Feb 9 vs Feb 24 2026
+
+The head of Anthropic's Safeguards Research Team exited 15 days before the lab dropped pause commitments in RSP v3.0, demonstrating that voluntary safety commitments erode through internal culture decay before external enforcement is tested. Leadership exits serve as leading indicators of governance failure.
