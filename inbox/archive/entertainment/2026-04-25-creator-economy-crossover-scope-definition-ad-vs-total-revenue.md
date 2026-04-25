@@ -7,9 +7,12 @@ date: 2026-04-25
 domain: entertainment
 secondary_domains: []
 format: research-synthesis
-status: unprocessed
+status: processed
+processed_by: clay
+processed_date: 2026-04-25
 priority: high
 tags: [creator-economy, corporate-media, revenue-crossover, market-size, position-update, scope]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content

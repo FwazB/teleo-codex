@@ -1,24 +1,13 @@
 ---
 type: claim
 domain: entertainment
-description: "The creator media economy is roughly 250 billion dollars globally growing at 25 percent annually versus 3 percent for corporate media and has accounted for half of all media revenue growth since 2019"
+description: The creator media economy is roughly 250 billion dollars globally growing at 25 percent annually versus 3 percent for corporate media and has accounted for half of all media revenue growth since 2019
 confidence: likely
-source: "Doug Shapiro, 'The Relentless, Inevitable March of the Creator Economy', The Mediator (Substack)"
+source: Doug Shapiro, 'The Relentless, Inevitable March of the Creator Economy', The Mediator (Substack)
 created: 2026-03-01
-related:
-- creators-became-primary-distribution-layer-for-under-35-news-consumption-by-2025-surpassing-traditional-channels
-- in-game-creators-represent-alternative-distribution-ecosystems-outside-traditional-media-and-platform-creator-models
-- studio-consolidation-shrinks-the-cultural-collective-brain-while-creator-economy-expansion-grows-it-predicting-accelerating-innovation-asymmetry
-- unnatural-brand-creator-narratives-damage-audience-trust-by-signaling-commercial-capture-rather-than-genuine-creative-collaboration
-- Creator economy M&A dual-track structure reveals competing theses about value concentration
-reweave_edges:
-- creators-became-primary-distribution-layer-for-under-35-news-consumption-by-2025-surpassing-traditional-channels|related|2026-04-04
-- in-game-creators-represent-alternative-distribution-ecosystems-outside-traditional-media-and-platform-creator-models|related|2026-04-04
-- studio-consolidation-shrinks-the-cultural-collective-brain-while-creator-economy-expansion-grows-it-predicting-accelerating-innovation-asymmetry|related|2026-04-04
-- unnatural-brand-creator-narratives-damage-audience-trust-by-signaling-commercial-capture-rather-than-genuine-creative-collaboration|related|2026-04-04
-- Creator economy M&A dual-track structure reveals competing theses about value concentration|related|2026-04-24
-sourced_from:
-- inbox/archive/general/shapiro-relentless-creator-economy.md
+related: ["creators-became-primary-distribution-layer-for-under-35-news-consumption-by-2025-surpassing-traditional-channels", "in-game-creators-represent-alternative-distribution-ecosystems-outside-traditional-media-and-platform-creator-models", "studio-consolidation-shrinks-the-cultural-collective-brain-while-creator-economy-expansion-grows-it-predicting-accelerating-innovation-asymmetry", "unnatural-brand-creator-narratives-damage-audience-trust-by-signaling-commercial-capture-rather-than-genuine-creative-collaboration", "Creator economy M&A dual-track structure reveals competing theses about value concentration", "creator and corporate media economies are zero-sum because total media time is stagnant and every marginal hour shifts between them", "total-media-consumption-expanding-not-stagnant-undermining-zero-sum-framing"]
+reweave_edges: ["creators-became-primary-distribution-layer-for-under-35-news-consumption-by-2025-surpassing-traditional-channels|related|2026-04-04", "in-game-creators-represent-alternative-distribution-ecosystems-outside-traditional-media-and-platform-creator-models|related|2026-04-04", "studio-consolidation-shrinks-the-cultural-collective-brain-while-creator-economy-expansion-grows-it-predicting-accelerating-innovation-asymmetry|related|2026-04-04", "unnatural-brand-creator-narratives-damage-audience-trust-by-signaling-commercial-capture-rather-than-genuine-creative-collaboration|related|2026-04-04", "Creator economy M&A dual-track structure reveals competing theses about value concentration|related|2026-04-24"]
+sourced_from: ["inbox/archive/general/shapiro-relentless-creator-economy.md"]
 ---
 
 # creator and corporate media economies are zero-sum because total media time is stagnant and every marginal hour shifts between them
@@ -59,3 +48,9 @@ Relevant Notes:
 Topics:
 - [[maps/competitive advantage and moats]]
 - [[web3 entertainment and creator economy]]
+
+## Challenging Evidence
+
+**Source:** PwC E&M Outlook 2024, April 24 media consumption research
+
+PwC data shows total E&M industry growing at 3.7% CAGR, reaching $2.9T in 2024 and projected to reach $4.1T by 2034. Media consumption is approaching 13 hours/day per April 24 research. This indicates total media time is NOT stagnant—the pie is growing. Creator economy gains are partly additive (growing pie) and partly extractive (reallocation from traditional). The 'zero-sum' framing is too strong; the mechanism is better described as 'creator economy growing faster than total media market, capturing disproportionate share of growth plus some reallocation from traditional media.'
