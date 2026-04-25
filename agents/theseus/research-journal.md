@@ -1047,4 +1047,27 @@ For the dual-use question: linear concept vector monitoring (Beaglehole et al., 
 
 **Sources archived:** 0 new external sources. Tweet feed empty ninth consecutive session. Pipeline issue confirmed.
 
+## Session 2026-04-25 (Session 34)
+**Question:** Does empirical evidence from 2025-2026 peer-reviewed literature resolve the rotation pattern universality question at the heart of the Beaglehole × SCAV divergence?
+
+**Belief targeted:** B4 — "Verification degrades faster than capability grows." Disconfirmation target: if rotation patterns are model-family-specific and multi-layer probes provide genuine protection in closed-source deployments, B4 would need a deployment-model-scoped qualifier — not full disconfirmation, but a meaningful boundary condition.
+
+**Disconfirmation result:** Partial and indirect. Nordby et al.'s own Limitations section (fetched from arXiv HTML) explicitly states cross-family probe transfer was NOT tested, and reports strong indirect evidence of family-specificity: best layer positions vary dramatically across architectures, no universal two-layer ensemble improves across all tasks, task-optimal weighting differs substantially across deception types. Subliminal Learning (Cloud et al., Nature 2026) independently shows cross-model-family trait transmission FAILS for different base models. Both findings are consistent with model-specific rotation patterns — but neither is a direct test. No published paper tests cross-family multi-layer SCAV attack transfer. B4 is unchanged in direction; the prior on rotation specificity shifted from ~50/50 to ~60% favoring model-specific (Nordby wins for closed-source).
+
+**Key finding:** Nordby et al., the primary paper supporting multi-layer probe performance, did not test cross-family generalization AND observed family-specific patterns in its results. The paper that makes the strongest case for monitoring effectiveness also provides the strongest indirect evidence that the key open question (rotation universality) tilts toward model-specificity. This is the most precise update to the divergence prior since the divergence was formalized.
+
+**Secondary finding:** Three consecutive monitoring papers — Beaglehole (Science 2026), Nordby (arXiv 2604.13386), Apollo ICML 2025 — all fail to engage with SCAV. The community silo is not incidental but consistent across independent publications from different groups. This is now documented as a claim candidate in the community silo archive.
+
+**Santos-Grueiro status:** Still pre-print (arXiv 2602.05656). No venue acceptance found. Confidence on all dependent governance claims remains experimental.
+
+**Pattern update:**
+- Cross-session synthesis pattern (Sessions 29-34): The extended synthesis-only period (ten consecutive empty tweet feed sessions) has produced the most theoretically valuable KB work: governance ERI audit (Session 32), divergence formalization (Session 33), rotation pattern universality evidence (Session 34). Each session advanced a different facet of the same underlying question — what does verification failure look like at every layer of the stack?
+- The rotation pattern universality question is now the single most important empirical gap in the entire monitoring thread. The divergence resolution hangs on a test nobody has published.
+
+**Confidence shift:**
+- B4: UNCHANGED in net direction. Indirect evidence shifts the prior on whether B4 has a closed-source qualifier (from 50/50 to ~60% favoring qualifier), but no direct test has been published. The divergence remains open.
+- B2 (alignment is coordination problem): UNCHANGED. Community silo confirms coordination failure at research-community level, consistent with B2 but not a new type of evidence.
+
+**Sources archived:** 5 new external/synthesis sources: Nordby cross-model limitations (high), Apollo ICML 2025 deception probe (medium), Subliminal Learning Nature 2026 (medium), Phantom Transfer Draganov 2026 (low), Community Silo synthesis (medium). Tweet feed empty tenth consecutive session. Pipeline issue confirmed.
+
 **Action flags:** (1) Extract governance audit claims (Sessions 32-33): three ready-to-extract claims — all-behavioral governance frameworks, ERI-aware four-layer architecture, Apollo observer effect governance significance. (2) Santos-Grueiro venue check: arXiv 2602.05656 acceptance status. (3) B1 belief update PR after governance claims extracted. (4) Rotation universality search: any published results on cross-model-family multi-layer probe transfer — this is the divergence resolution target.
