@@ -26,3 +26,10 @@ The Paris AI Action Summit (February 10-11, 2025) produced a declaration signed 
 **Source:** Barrett (2003), Paris Agreement prediction
 
 Barrett's 2003 prediction that Paris Agreement would fail due to lack of enforcement mechanisms was prescient. His framework explains why: voluntary commitments in PD games allow strategic actors to free-ride, and stepping-stone theory assumes actors will voluntarily strengthen commitments when they have individual incentive to defect.
+
+
+## Supporting Evidence
+
+**Source:** International AI Safety Report 2026
+
+The 2026 International AI Safety Report achieved the largest international scientific collaboration on AI governance (100+ experts, 30+ countries) but explicitly chose NOT to make binding policy recommendations, instead functioning purely as evidence synthesis. The report documented that governance 'remains fragmented, largely voluntary' despite this unprecedented epistemic coordination, confirming that non-binding consensus does not transition to binding governance even when scientific agreement is achieved at scale.

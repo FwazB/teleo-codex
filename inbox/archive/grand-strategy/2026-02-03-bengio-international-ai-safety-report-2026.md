@@ -7,9 +7,12 @@ date: 2026-02-03
 domain: grand-strategy
 secondary_domains: [ai-alignment]
 format: article
-status: unprocessed
+status: processed
+processed_by: leo
+processed_date: 2026-04-25
 priority: high
 tags: [bengio, international-ai-safety-report, epistemic-coordination, operational-governance-gap, voluntary-fragmented, scientific-consensus, 30-countries, bletchley-park-mandate, belief-1-disconfirmation-attempt]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
