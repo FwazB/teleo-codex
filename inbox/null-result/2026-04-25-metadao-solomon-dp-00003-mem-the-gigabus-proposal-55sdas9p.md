@@ -6,7 +6,7 @@ url: "https://www.metadao.fi/projects/solomon/proposal/55Sdas9PeRW3tdLn885WWCgRK
 date: 2026-04-25
 domain: internet-finance
 format: data
-status: unprocessed
+status: null-result
 tags: [futardio, metadao, futarchy, solana, governance, solomon]
 event_type: proposal
 project_slug: "solomon"
@@ -14,6 +14,7 @@ proposal_address: "55Sdas9PeRW3tdLn885WWCgRKTsPiYMug1EbJNFSERTj"
 proposal_status: "Passed"
 squads_proposal: "FbP1CfPj8KLE7FN3gqx3z1GRsaGG3QmQbqzVJ7s6QXZh"
 squads_status: "Executed"
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 # DP-00003 (MEM): The Gigabus Proposal
