@@ -60,7 +60,7 @@ Published January 2026 by the ARISE network (Stanford-Harvard Clinical AI Resear
 **Context:** ARISE (AI Research in Systems Engineering) network spans Stanford and Harvard Medical School. Report covers 2025 clinical AI research — most recent comprehensive synthesis available as of April 2026.
 
 ## Curator Notes (structured handoff for extractor)
-PRIMARY CONNECTION: [[human-in-the-loop clinical AI degrades to worse-than-AI-alone...]] and Belief 5 (clinical AI novel safety risks)
+PRIMARY CONNECTION: human-in-the-loop clinical AI degrades to worse-than-AI-alone... and Belief 5 (clinical AI novel safety risks)
 WHY ARCHIVED: Most comprehensive 2026 state-of-the-field synthesis. The generational divergence finding (33% younger vs 11% older deskilling concern) is new quantitative evidence on temporal risk distribution.
 EXTRACTION HINT: Focus on the temporal qualification — current clinicians not experiencing deskilling now because pre-AI trained; future risk is for trainees. This nuance is missing from existing KB claims. Also extract: upskilling requires deliberate design, not passive AI exposure.
 flagged_for_theseus: ["Generational risk divergence in clinical AI deskilling mirrors general AI displacement pattern — older workers protected by pre-AI skills, younger workers face structural displacement risk"]

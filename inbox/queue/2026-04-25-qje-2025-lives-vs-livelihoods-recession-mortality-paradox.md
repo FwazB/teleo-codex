@@ -68,6 +68,6 @@ The paper's main finding (mortality declines during recession) is DISTINCT from 
 - Don't overstate implication for Belief 1 — this paper addresses a different mechanism than Belief 1's core compounding failure claim
 
 ## Curator Notes (structured handoff for extractor)
-PRIMARY CONNECTION: [[Americas declining life expectancy is driven by deaths of despair...]] and Belief 1 (healthspan as binding constraint)
+PRIMARY CONNECTION: Americas declining life expectancy is driven by deaths of despair... and Belief 1 (healthspan as binding constraint)
 WHY ARCHIVED: QJE-quality empirical paper documenting the recession-mortality paradox through pollution mechanism. Useful for nuancing the health/economy relationship claims.
 EXTRACTION HINT: If extracting a claim, focus narrowly on the mechanism: "Economic downturns reduce pollution-related mortality primarily in elderly populations through air quality improvement, while simultaneously increasing deaths of despair among working-age populations." Two opposite effects, one recession. The net welfare calculation is complex.
