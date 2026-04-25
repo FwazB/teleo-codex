@@ -7,9 +7,12 @@ date: 2025-06-01
 domain: entertainment
 secondary_domains: []
 format: report
-status: unprocessed
+status: processed
+processed_by: clay
+processed_date: 2026-04-25
 priority: high
 tags: [media-industry, total-revenue, streaming, theatrical, market-size, pwc]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content

@@ -1,16 +1,13 @@
 ---
 type: claim
 domain: entertainment
-description: "Pay-TV bundling cross-subsidized across networks and time hiding the true customer acquisition cost that unbundling now reveals as up to half of streaming ARPU goes to re-acquiring churned subscribers"
+description: Pay-TV bundling cross-subsidized across networks and time hiding the true customer acquisition cost that unbundling now reveals as up to half of streaming ARPU goes to re-acquiring churned subscribers
 confidence: likely
-source: "Doug Shapiro, 'To Everything, Churn, Churn, Churn', The Mediator (Substack)"
+source: Doug Shapiro, 'To Everything, Churn, Churn, Churn', The Mediator (Substack)
 created: 2026-03-01
-related:
-- cost-plus deals shifted economic risk from talent to streamers while misaligning creative incentives
-reweave_edges:
-- cost-plus deals shifted economic risk from talent to streamers while misaligning creative incentives|related|2026-04-04
-sourced_from:
-- inbox/archive/general/shapiro-churn-dynamics.md
+related: ["cost-plus deals shifted economic risk from talent to streamers while misaligning creative incentives", "streaming churn may be permanently uneconomic because maintenance marketing consumes up to half of average revenue per user"]
+reweave_edges: ["cost-plus deals shifted economic risk from talent to streamers while misaligning creative incentives|related|2026-04-04"]
+sourced_from: ["inbox/archive/general/shapiro-churn-dynamics.md"]
 ---
 
 # streaming churn may be permanently uneconomic because maintenance marketing consumes up to half of average revenue per user
@@ -35,3 +32,10 @@ Relevant Notes:
 Topics:
 - [[maps/competitive advantage and moats]]
 - [[web3 entertainment and creator economy]]
+
+
+## Supporting Evidence
+
+**Source:** PwC Global Entertainment & Media Outlook 2025-2029
+
+Combined major streaming services (Netflix, Disney+, Max, Paramount+, Peacock) generate ~$80B in revenue but most remain unprofitable or barely profitable, confirming the structural economics concern about maintenance marketing costs.
