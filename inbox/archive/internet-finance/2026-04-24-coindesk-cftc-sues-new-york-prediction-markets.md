@@ -7,9 +7,12 @@ date: 2026-04-24
 domain: internet-finance
 secondary_domains: []
 format: article
-status: unprocessed
+status: processed
+processed_by: rio
+processed_date: 2026-04-25
 priority: high
 tags: [cftc, prediction-markets, regulation, new-york, preemption, howey, living-capital, futarchy-regulatory]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content

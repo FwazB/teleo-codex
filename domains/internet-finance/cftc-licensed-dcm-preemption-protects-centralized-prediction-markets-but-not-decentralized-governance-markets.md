@@ -342,3 +342,10 @@ Industry lawyers characterize the Kalshi SCOTUS path as 'a true jump ball' with 
 **Source:** MCAI Lex Vision, 9th Circuit hearing analysis, April 16, 2026
 
 Rule 40.11 paradox creates structural contradiction in CFTC preemption claims: CFTC's own Rule 40.11 excludes from CEA jurisdiction 'agreements, contracts, transactions, or swaps on gaming or activities unlawful under state law.' If Nevada gambling law bans prediction market contracts, CFTC's own rule removes them from CEA jurisdiction, undermining the preemption argument. Judge Nelson appeared to agree with this reading during oral arguments, suggesting DCM registration may not provide the jurisdictional protection previously assumed.
+
+
+## Supporting Evidence
+
+**Source:** CoinDesk Policy, CFTC v. New York SDNY filing
+
+CFTC's April 24 2026 SDNY filing explicitly limits protection to 'federally regulated exchanges' and 'CFTC registrants' with zero mention of on-chain protocols, decentralized governance markets, or futarchy mechanisms
