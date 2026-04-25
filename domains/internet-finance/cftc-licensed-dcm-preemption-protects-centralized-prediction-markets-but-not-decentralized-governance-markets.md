@@ -349,3 +349,10 @@ Rule 40.11 paradox creates structural contradiction in CFTC preemption claims: C
 **Source:** Law360, April 21, 2026 — California federal court stay order
 
 California federal judge ordered parties to explain why their prediction market case (involving Golden State indigenous groups, KalshiEx, and Robinhood) shouldn't be stayed pending the 9th Circuit's merits decision in Kalshi v. Nevada. Multiple federal courts are staying parallel cases pending this single ruling, making it a de facto coordinating precedent across the entire Western US (CA, OR, WA, AZ, NV, HI). The 9th Circuit ruling will set precedent for all these stayed cases simultaneously, amplifying its impact beyond the Nevada/Kalshi dispute.
+
+
+## Challenging Evidence
+
+**Source:** Nevada Current (April 16, 2026 oral arguments)
+
+Rule 40.11 paradox suggests that even DCM-registered platforms may not receive preemption protection if CFTC's own regulation prohibits listing contracts that violate state law. Judge Nelson's textual interpretation ('The language says it can't go up on the platform. I don't know how you can read it differently') indicates that CFTC preemption may be self-defeating through its own implementing regulations.

@@ -45,3 +45,10 @@ Ninth Circuit ruling (expected imminently as of April 20, 2026) will create form
 **Source:** Fortune April 20, 2026
 
 The 3rd Circuit precedent is now one side of an emerging circuit split with the 9th Circuit (Nevada case), which heard oral arguments April 16, 2026 with the panel appearing to lean Nevada's way. This transforms the 3rd Circuit ruling from standalone precedent into contested law requiring Supreme Court resolution, with industry expecting SCOTUS cert by early 2027.
+
+
+## Challenging Evidence
+
+**Source:** Nevada Current (April 16, 2026 oral arguments)
+
+9th Circuit panel appeared to lean Nevada's way during April 16, 2026 oral arguments, with Judge Nelson specifically accepting Nevada's Rule 40.11 argument. This suggests the 3rd Circuit's field preemption theory may not survive scrutiny in other circuits, particularly when CFTC's own regulation (40.11) explicitly prohibits listing contracts unlawful under state law.
