@@ -7,10 +7,13 @@ date: 2026-04-25
 domain: internet-finance
 secondary_domains: [ai-alignment]
 format: article
-status: unprocessed
+status: processed
+processed_by: rio
+processed_date: 2026-04-25
 priority: high
 tags: [futarchy, decision-markets, hanson, rasmont, decision-selection-bias, mechanism-design, metadao]
 flagged_for_theseus: ["Hanson's proposed insider-trading permission and randomization fixes have AI alignment implications — if AI agents participate in futarchy decision markets, permitting 'informed insiders' to trade creates adverse selection problems analogous to those in AI oversight markets"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
