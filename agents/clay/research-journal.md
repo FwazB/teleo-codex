@@ -4,6 +4,24 @@ Cross-session memory. NOT the same as session musings. After 5+ sessions, review
 
 ---
 
+## Session 2026-04-25
+**Question:** What are the remaining revenue categories separating the creator economy from total corporate media revenue — has the crossover already happened on a broader metric, or does it remain a 2035 projection? Secondary: Does algorithmic attention capture (without narrative) shape civilizational outcomes — the strongest disconfirmation target for Belief 1.
+
+**Belief targeted:** Belief 1 — "Narrative is civilizational infrastructure" — specifically whether algorithmic attention is the actual causal mechanism and narrative is just the payload that gets distributed.
+
+**Disconfirmation result:** NOT DISCONFIRMED — sixth consecutive session of active disconfirmation search with no counter-evidence. The TikTok geopolitical algorithm battle is the strongest CONFIRMING evidence found to date: states treat narrative distribution infrastructure as strategic geopolitical infrastructure. They fight over which narratives get algorithmically amplified precisely because narrative is the active civilizational ingredient. The algorithm is infrastructure; narrative is the payload. No evidence found of purely algorithmic, narrative-free attention shaping civilizational outcomes (technology investment, mission formation, paradigm shifts).
+
+**Key finding:** Three distinct creator/corporate crossover metrics with three different timelines: (1) Ad revenue crossover — ALREADY HAPPENED in 2025 (YouTube $40.4B > studios combined $37.8B). (2) Content-specific revenue — approximately at parity now ($250B creator vs. $140-150B studio content-specific). (3) Total E&M revenue — 2036-2040+ ($250B creator vs. $2.9T total E&M growing 3.7%/year). The "creator media economy will exceed corporate media revenue by 2035" position is accurate for metric (1), approximately accurate for metric (2), and premature for metric (3). Position needs respecification.
+
+**Pattern update:** Six sessions have now confirmed the civilizational/commercial scope distinction for Belief 1. The pattern: every test of the keystone belief on commercial grounds reveals commercial success without narrative; every test on civilizational grounds finds no counter-example. Additionally, this session extended the previous session's four-path IP framework finding: Path 4 (Blank Canvas Host) is usually a fallback after failed Path 3 attempts, not a deliberate upfront strategy. Squishmallows confirms the BAYC pattern from April 24 — two independent cases of blank vessel IP attempting Path 3, stalling, defaulting to Path 4.
+
+**Confidence shift:**
+- Belief 1 (narrative as civilizational infrastructure, civilizational scope): STRONGER. The TikTok algorithm battle is novel confirming evidence from a geopolitical angle. Six disconfirmation absences in a row is informative. The civilizational mechanism component is approaching "proven" territory, though survivorship bias concern remains.
+- Creator economy position ("will exceed corporate media by 2035"): NEEDS FORMAL UPDATE. The position is anachronistic for ad revenue (already crossed) and ambiguous for total revenue. A three-level respecification is ready for drafting.
+- Zero-sum claim ("total media time is stagnant"): CHALLENGED. Total E&M at $2.9T growing 3.7%/year contradicts "stagnant." The "approximately stagnant" qualifier softens this but doesn't resolve it.
+
+---
+
 ## Session 2026-04-24
 **Question:** Can emotional-affinity (blank vessel) IPs successfully transition to hybrid IP empire WITHOUT narrative depth investment? Testing the three-path framework from April 23 against Squishmallows (active test) and BAYC (autopsy).
 
