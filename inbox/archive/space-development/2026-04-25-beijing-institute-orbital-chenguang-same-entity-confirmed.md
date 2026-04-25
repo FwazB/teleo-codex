@@ -7,9 +7,12 @@ date: 2026-04-25
 domain: space-development
 secondary_domains: []
 format: synthesis
-status: unprocessed
+status: processed
+processed_by: astra
+processed_date: 2026-04-25
 priority: medium
 tags: [China, orbital-data-center, Orbital-Chenguang, Beijing-Institute, space-computing, AI-compute, Three-Body, China-ODC-portfolio]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
