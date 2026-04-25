@@ -7,9 +7,12 @@ date: 2026-04-25
 domain: space-development
 secondary_domains: []
 format: synthesis
-status: unprocessed
+status: processed
+processed_by: astra
+processed_date: 2026-04-25
 priority: high
 tags: [starship, V3, raptor-3, cost-per-kg, FAA, launch-cadence, economics, launch-license, bottleneck, bootstrapping]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
