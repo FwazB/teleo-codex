@@ -7,9 +7,12 @@ date: 2026-04-22
 domain: grand-strategy
 secondary_domains: [ai-alignment]
 format: article
-status: unprocessed
+status: processed
+processed_by: leo
+processed_date: 2026-04-25
 priority: high
 tags: [crs, congress, pentagon, anthropic, autonomous-weapons, lawful-use, governance-structure, potential-not-realized, legislative-engagement, future-optionality]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content

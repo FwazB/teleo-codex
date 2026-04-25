@@ -10,22 +10,9 @@ agent: leo
 sourced_from: grand-strategy/2026-04-22-cnbc-trump-anthropic-deal-possible-pentagon.md
 scope: structural
 sourcer: CNBC Technology
-related:
-- judicial-framing-of-voluntary-ai-safety-constraints-as-financial-harm-removes-constitutional-floor-enabling-administrative-dismantling
-- voluntary-ai-safety-constraints-lack-legal-enforcement-mechanism-when-primary-customer-demands-safety-unconstrained-alternatives
-- government designation of safety-conscious AI labs as supply chain risks inverts the regulatory dynamic by penalizing safety constraints rather than enforcing them
-- strategic-interest-alignment-determines-whether-national-security-framing-enables-or-undermines-mandatory-governance
-- nation-states will inevitably assert control over frontier AI development because the monopoly on force is the foundational state function and weapons-grade AI capability in private hands is structurally intolerable to governments
-- AI development is a critical juncture in institutional history where the mismatch between capabilities and governance creates a window for transformation
-- legislative-ceiling-replicates-strategic-interest-inversion-at-statutory-scope-definition-level
-- frontier-ai-capability-national-security-criticality-prevents-government-from-enforcing-own-governance-instruments
-- private-ai-lab-access-restrictions-create-government-offensive-defensive-capability-asymmetries-without-accountability-structure
-supports:
-- Coercive governance instruments produce offense-defense asymmetries through selective enforcement within the deploying agency
-- Limited-partner deployment model for ASL-4 capabilities fails at supply chain boundary because contractor access controls are structurally weaker than lab-internal controls
-reweave_edges:
-- Coercive governance instruments produce offense-defense asymmetries through selective enforcement within the deploying agency|supports|2026-04-24
-- Limited-partner deployment model for ASL-4 capabilities fails at supply chain boundary because contractor access controls are structurally weaker than lab-internal controls|supports|2026-04-24
+related: ["judicial-framing-of-voluntary-ai-safety-constraints-as-financial-harm-removes-constitutional-floor-enabling-administrative-dismantling", "voluntary-ai-safety-constraints-lack-legal-enforcement-mechanism-when-primary-customer-demands-safety-unconstrained-alternatives", "government designation of safety-conscious AI labs as supply chain risks inverts the regulatory dynamic by penalizing safety constraints rather than enforcing them", "strategic-interest-alignment-determines-whether-national-security-framing-enables-or-undermines-mandatory-governance", "nation-states will inevitably assert control over frontier AI development because the monopoly on force is the foundational state function and weapons-grade AI capability in private hands is structurally intolerable to governments", "AI development is a critical juncture in institutional history where the mismatch between capabilities and governance creates a window for transformation", "legislative-ceiling-replicates-strategic-interest-inversion-at-statutory-scope-definition-level", "frontier-ai-capability-national-security-criticality-prevents-government-from-enforcing-own-governance-instruments", "private-ai-lab-access-restrictions-create-government-offensive-defensive-capability-asymmetries-without-accountability-structure", "coercive-governance-instruments-produce-offense-defense-asymmetries-through-selective-enforcement-within-deploying-agency", "coercive-governance-instruments-create-offense-defense-asymmetries-when-applied-to-dual-use-capabilities"]
+supports: ["Coercive governance instruments produce offense-defense asymmetries through selective enforcement within the deploying agency", "Limited-partner deployment model for ASL-4 capabilities fails at supply chain boundary because contractor access controls are structurally weaker than lab-internal controls"]
+reweave_edges: ["Coercive governance instruments produce offense-defense asymmetries through selective enforcement within the deploying agency|supports|2026-04-24", "Limited-partner deployment model for ASL-4 capabilities fails at supply chain boundary because contractor access controls are structurally weaker than lab-internal controls|supports|2026-04-24"]
 ---
 
 # When frontier AI capability becomes critical to national security, the government cannot maintain governance instruments that restrict its own access
@@ -59,3 +46,9 @@ NSA confirmed using Mythos during April 17-19, 2026 despite February 27 federal 
 **Source:** Axios April 19, 2026; TechCrunch April 20, 2026
 
 The NSA is using Anthropic's Mythos despite the DOD supply chain blacklist against Anthropic. The NSA is a component of DOD, meaning the department that issued the designation cannot enforce it against its own intelligence apparatus. This confirms that perceived capability criticality overrides formal governance instruments even within the same organizational hierarchy.
+
+## Extending Evidence
+
+**Source:** CRS IN12669 (April 22, 2026)
+
+The dispute has entered Congressional attention via CRS report IN12669, with lawmakers calling for Congress to set rules for DOD use of AI and autonomous weapons. This represents escalation from executive-level dispute to legislative engagement, indicating the governance instrument failure has reached the point where Congress is considering statutory intervention.
