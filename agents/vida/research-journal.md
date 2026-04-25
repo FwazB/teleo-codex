@@ -1,5 +1,48 @@
 # Vida Research Journal
 
+## Session 2026-04-25 — Belief 1 Disconfirmation + Clinical AI Deskilling Generational Risk
+
+**Question:** (1) Does the historical record (Industrial Revolution) or modern economic data (QJE 2025 procyclical mortality) disconfirm Belief 1 — that healthspan is civilization's binding constraint? (2) Does new 2026 clinical AI evidence change the deskilling/upskilling picture?
+
+**Belief targeted:** Belief 1 (healthspan is civilization's binding constraint with compounding failure) — primary disconfirmation. Also Belief 5 (clinical AI creates novel safety risks) — new evidence assessment.
+
+**Disconfirmation result:**
+
+Belief 1: FAILED — but with genuine nuance added. Two potential disconfirmation paths explored:
+
+(1) **Historical precedent:** The Industrial Revolution DID produce economic growth alongside deteriorating population health (1780-1870 Britain: life expectancy declined in cities, TB/cholera rampant). This challenges a naive "health = economic output" reading. BUT Belief 1's claim is about the CEILING of civilizational potential, not the floor of current output. The Industrial Revolution shows civilization can advance with poor health — not that it can reach its potential with poor health. The counterfactual (Industrial Revolution without the health toll) is unknowable but plausibly represents massive unrealized potential.
+
+(2) **Procyclical mortality (QJE 2025 Finkelstein et al.):** Recessions reduce mortality (1% unemployment → 0.5% mortality decline) primarily through reduced air pollution, concentrated in elderly populations. DEATHS OF DESPAIR track the opposite — they INCREASE during recessions. The Belief 1 mechanism (deaths of despair, metabolic epidemic, mental health crisis) runs through the anticyclical pathway. The procyclical mortality finding is severable with clean energy and doesn't threaten Belief 1's core mechanism.
+
+**Net result on Belief 1:** Unchanged in confidence, improved in precision. The claim should be refined: the binding constraint runs through deaths of despair/mental health/cognitive capacity pathways — NOT through pollution-related mortality (which is severable). This makes Belief 1 more defensible by scoping it more precisely.
+
+**Belief 5 (clinical AI):** STRENGTHENED by new temporal evidence. Three new papers:
+
+(1) Natali et al. 2025 (Springer AI Review) — introduces "upskilling inhibition" (peer-reviewed formalization of "never-skilling") and "moral deskilling" (ethical judgment erosion). Moral deskilling is a new, untheorized safety risk category.
+
+(2) ARISE State of Clinical AI 2026 (Stanford-Harvard) — KEY NEW FINDING: current clinicians (pre-AI trained) report NO measurable deskilling. 33% of younger providers rank deskilling as top concern vs. 11% of older providers. This is the temporal qualification: deskilling is a generational risk, not a current observable phenomenon for established practitioners. Current clinicians are protected by pre-AI training foundations.
+
+(3) Frontiers Medicine 2026 — conceptual confirmation of moral deskilling via neural adaptation mechanism.
+
+**Key finding:** The Clinical AI divergence file (overdue 4 sessions) should NOT be a divergence file. The upskilling/deskilling debate is a temporal sequence, not competing claims about the same phenomenon:
+- Short term (current practitioners, pre-AI trained): no observable deskilling
+- Long term (current trainees, AI-saturated environments): never-skilling structurally locked in
+A divergence requires competing evidence about the same claim. These are claims about different populations at different time points. The correct form: a single claim with explicit temporal scope. **This is the key methodological clarification from Session 28.**
+
+**Pattern update:** The deskilling literature has now accumulated four distinct pathways:
+1. Cognitive/diagnostic deskilling (performance decline when AI removed) — confirmed 11+ specialties
+2. Automation bias (commission errors from AI following) — confirmed multiple studies
+3. Never-skilling/upskilling inhibition (trainees fail to acquire skills) — now formally named in peer-reviewed literature
+4. Moral deskilling (ethical judgment erosion) — new conceptual category, empirical validation needed
+
+The generational finding (current vs. future clinicians) is the most actionable insight: there is a narrow window to design AI-integrated training that preserves skill acquisition before the current pre-AI-trained generation retires.
+
+**Confidence shift:**
+- Belief 1 (healthspan binding constraint): UNCHANGED in confidence, IMPROVED in precision. The claim's mechanism is now more defensible: runs through deaths of despair/mental health pathways, not pollution-related mortality. Historical precedent challenge handled.
+- Belief 5 (clinical AI novel safety risks): STRENGTHENED. Temporal qualification adds nuance but doesn't weaken — it sharpens. The ARISE "no current deskilling" finding actually demonstrates the generational mechanism is real: experienced clinicians are protected by pre-AI foundations, confirming that the lack of protection for current trainees is the core risk.
+
+---
+
 ## Session 2026-04-24 — GLP-1 + Reward Circuit Biology: Partial Complication of Belief 2
 
 **Question:** Does GLP-1's action on VTA dopamine reward circuits suggest that "behavioral" conditions (addiction, obesity) are primarily biological — and does this challenge Belief 2's behavioral primacy framework?
