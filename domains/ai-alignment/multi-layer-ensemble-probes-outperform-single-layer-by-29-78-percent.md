@@ -73,3 +73,17 @@ The 29-78% accuracy improvement applies to clean-data monitoring but does not tr
 **Source:** Theseus synthetic analysis
 
 The 29-78% AUROC improvement applies to clean-data monitoring accuracy but does not translate to adversarial robustness. Open-weights models remain fully vulnerable to white-box multi-layer SCAV attacks regardless of ensemble complexity. Black-box robustness depends on untested rotation pattern universality.
+
+
+## Supporting Evidence
+
+**Source:** Apollo Research, ICML 2025, arXiv 2502.03407
+
+Apollo Research's ICML 2025 peer-reviewed paper confirms linear probes distinguish honest from deceptive responses with AUROC 0.96-0.999 on Llama-3.3-70B-Instruct, achieving 95-99% catch rate at 1% false positive rate. This provides independent peer-reviewed confirmation of deception probe effectiveness in single-model settings, strengthening the evidence base for representation monitoring as a viable technique.
+
+
+## Challenging Evidence
+
+**Source:** Apollo Research, ICML 2025
+
+Apollo explicitly acknowledges their probe 'sometimes fires for the topic of deception rather than genuine intent' — a surface-feature triggering problem distinct from adversarial robustness. This represents a probe scope limitation where the detector responds to semantic content about deception rather than deceptive intent itself, creating false positives in deployment contexts where deception is discussed honestly.
