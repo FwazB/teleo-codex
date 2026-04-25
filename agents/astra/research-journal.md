@@ -779,3 +779,38 @@ The disconfirmation search sharpened the belief rather than weakening it — ast
 9. `2026-04-24-form-energy-ldes-nuclear-competition-ai-demand.md`
 
 **Tweet feed status:** EMPTY — 21st consecutive session.
+
+---
+
+## Session 2026-04-25
+
+**Question:** What does updated Starship V3 evidence imply for the $/kg cost trajectory timeline — and does Kairos Power's molten salt reactor follow the same CSP-borrowing heritage pattern as TerraPower's Natrium?
+
+**Belief targeted:** Belief 2 — launch cost is the keystone variable, Starship is bootstrapping toward megastructures. Disconfirmation path: structural factors (FAA investigation cycle, cadence constraints) may prevent V3's theoretical $/kg improvements from materializing on projected timelines, extending the $100/kg threshold crossing significantly.
+
+**Disconfirmation result:** PARTIALLY CONFIRMED — Belief 2 holds but gains an important constraint. V3's economics are theoretically transformative (3x payload + 4x cheaper engines ≈ sub-$100/kg achievable at only 2-3 reuse cycles vs V2's 6+). BUT: FAA approves 25 launches/year; actual cadence is structurally constrained by post-anomaly investigation cycles running 2-5 months each. Prediction markets show <5 Starship launches reaching space in 2026 as near-coin-flip. Timeline to sub-$100/kg extends 2-3 years beyond what vehicle economics alone suggest. Not falsification — direction unchanged, timeline weakened.
+
+Secondary confirmed: Kairos Power KP-FHR uses "solar salt" (same 60:40 sodium/potassium nitrate as CSP plants) in secondary heat transfer circuit. Two leading advanced reactor companies (Natrium + Kairos) independently adapted CSP nitrate salt. Pattern confirmed structural.
+
+**Key finding:** Solar-nuclear convergence at thermal engineering level now has two data points — Natrium (storage) and Kairos KP-FHR (intermediate heat transfer) both use CSP industry nitrate salt from the same suppliers. This is cross-industry technology transfer: CSP funded and industrialized the thermal salt technology that advanced nuclear is adopting. The claim is now extractable: solar and nuclear are structurally convergent at the thermal engineering level despite competing at the electricity market level.
+
+**Pattern update:**
+- **NEW PATTERN — "Solar-nuclear thermal convergence":** Two independent advanced reactor designs using CSP salt technology for thermal management. CSP did R&D and supply chain; nuclear is adopting. Now a two-data-point pattern.
+- **Pattern 2 (Institutional timelines slipping):** Blue Moon MK1 / VIPER cascade is the fourth consecutive ISRU chain failure signal. New Glenn grounding → Blue Moon MK1 risk → VIPER slip potential.
+- **Belief 2 constraint added:** FAA investigation cycles are the operational bottleneck, not regulatory approval (which stands at 25 launches/year approved). This is a different governance failure mode from "FAA blocks launches."
+- **Beijing Institute = Orbital Chenguang:** Confirmed same entity. China has exactly two orbital computing programs, not three. Open question from prior session closed.
+
+**Confidence shift:**
+- Belief 2 (launch cost keystone): TIMELINE EXTENDED, DIRECTION UNCHANGED. V3 economics are better than projected (sub-$100/kg at 2-3 reuse vs V2's 6+). But investigation-cycle bottleneck means reuse count accumulates slower. Net: threshold date slips 2-3 years from naive projection.
+- Belief 1 (multiplanetary imperative): STRENGTHENED — active disconfirmation search (single-planet resilience sufficient?) returned null. AI-bio convergence is accelerating extinction risk. No scholarly voice argues terrestrial resilience is sufficient.
+- Belief 4 (cislunar attractor 30 years): FURTHER WEAKENED — fourth consecutive ISRU chain signal. 30-year window technically holds; path increasingly brittle.
+- Belief 12 (nuclear renaissance): STRENGTHENED ON PATTERN — Kairos CSP confirmation makes the advanced reactor mechanism structural. Two companies = pattern, not design choice.
+
+**Sources archived this session:** 4 new archives:
+1. `2026-04-25-kairos-power-csp-solar-salt-heritage-google-deal.md`
+2. `2026-04-25-starship-v3-economics-faa-cadence-bottleneck.md`
+3. `2026-04-25-new-glenn-manifest-cascade-kuiper-blue-moon-viper.md`
+4. `2026-04-25-beijing-institute-orbital-chenguang-same-entity-confirmed.md`
+5. `2026-04-25-belief1-disconfirmation-null-anthropogenic-resilience.md`
+
+**Tweet feed status:** EMPTY — 22nd consecutive session.
