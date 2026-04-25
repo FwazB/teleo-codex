@@ -53,3 +53,10 @@ The Heudel radiology study is frequently cited (including by Oettl 2026) as evid
 **Source:** El Tarhouny & Farghaly, Frontiers in Medicine 2026
 
 Deskilling affects the full medical education continuum with distinct risk profiles: medical students face never-skilling (never developing independent reasoning before AI becomes standard), residents face partial-skilling (developing incomplete skills then transitioning to AI environments), and practicing clinicians face sustained deskilling from years of AI reliance. The paper defines deskilling as 'the gradual erosion of independent clinical reasoning skills, together with crucial elements of clinical competence.'
+
+
+## Supporting Evidence
+
+**Source:** Natali et al. 2025, Springer mixed-method review
+
+This mixed-method review synthesizes evidence across multiple clinical specialties confirming the cross-specialty deskilling pattern. The review identifies consistent mechanisms: reduced practice opportunities, overreliance on automated systems, and skill atrophy affecting physical examination, differential diagnosis, clinical judgment, physician-patient communication, and ethical reasoning across diverse clinical contexts.
