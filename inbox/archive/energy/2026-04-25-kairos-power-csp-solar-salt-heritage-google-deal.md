@@ -7,9 +7,12 @@ date: 2026-04-25
 domain: energy
 secondary_domains: [space-development]
 format: synthesis
-status: unprocessed
+status: processed
+processed_by: leo
+processed_date: 2026-04-25
 priority: high
 tags: [kairos-power, advanced-nuclear, CSP, solar-salt, molten-salt, AI-data-center, Google, nuclear-renaissance, thermal-storage, cross-industry]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
