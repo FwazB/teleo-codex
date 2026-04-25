@@ -29,3 +29,9 @@ The Paris Summit's official framing as the 'AI Action Summit' rather than contin
 **Source:** Abiri, Mutually Assured Deregulation, arXiv:2508.12300
 
 The MAD mechanism explains the discourse capture: the 'Regulation Sacrifice' framing since ~2022 converted AI governance from a cooperation problem to a prisoner's dilemma where restraint equals competitive disadvantage. This structural conversion makes the competitiveness framing self-reinforcing—any attempt to reframe as cooperation is countered by pointing to adversary non-participation.
+
+## Extending Evidence
+
+**Source:** CFR, 2026-04-22
+
+CFR analysis reveals that the domestic coercive instrument deployment has international governance externalities. The US's treatment of its own safety-committed labs sets norms for what governments globally can expect when negotiating with commercial AI providers. If the US designates domestic labs as supply chain risks for maintaining safety guardrails, this weakens US leadership on international AI governance by demonstrating that the US will not allow commercial actors to prioritize safety over operational military demands—contradicting the US's stated governance posture. International partners (EU, UK, Japan) observe this precedent and calibrate their expectations accordingly.
