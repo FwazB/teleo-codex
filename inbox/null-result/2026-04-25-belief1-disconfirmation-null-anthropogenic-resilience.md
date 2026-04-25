@@ -7,9 +7,10 @@ date: 2026-04-25
 domain: space-development
 secondary_domains: []
 format: synthesis
-status: unprocessed
+status: null-result
 priority: low
 tags: [Belief-1, multiplanetary, existential-risk, biosecurity, AI-bio, disconfirmation, resilience, single-planet]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
