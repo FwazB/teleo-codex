@@ -7,9 +7,12 @@ date: 2025-12-01
 domain: health
 secondary_domains: []
 format: regulatory
-status: unprocessed
+status: processed
+processed_by: vida
+processed_date: 2026-04-25
 priority: medium
 tags: [fda, animal-testing, drug-discovery, organ-on-chip, AI-preclinical, NAMs, regulatory, pharma]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
