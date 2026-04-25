@@ -25,3 +25,10 @@ Rasmont argues that futarchy contains a structural impossibility: conditional de
 **Source:** Robin Hanson, Overcoming Bias 2026-04-24
 
 Hanson proposes four fixes (randomized rejection, insider trading access, timing announcements, sequential markets) that he argues can address decision selection bias through information-timing corrections. This challenges Rasmont's claim that the bias is structurally intrinsic by proposing operational mechanisms that could mitigate it. However, Hanson does not directly engage the payout-structure critique—his fixes address information asymmetry, not the fundamental question of whether conditional payouts reward correlation vs causation.
+
+
+## Challenging Evidence
+
+**Source:** Hanson, Overcoming Bias 2026-04-25
+
+Hanson argues the bias is 'avoidable with proper mechanism design' and proposes four fixes (randomization, insider trading permission, timing announcements, sequential decisions) that he claims address the selection bias problem. However, his fixes target timing/information issues rather than the structural payout mechanism that Rasmont identifies.
