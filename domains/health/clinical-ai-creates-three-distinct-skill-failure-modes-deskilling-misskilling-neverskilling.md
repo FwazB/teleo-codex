@@ -74,3 +74,10 @@ ARISE 2026 report documents zero current deskilling in practicing clinicians but
 **Source:** El Tarhouny & Farghaly, Frontiers in Medicine 2026
 
 The continuum framing shows never-skilling affects trainees who never develop baseline competency before AI adoption, while deskilling affects experienced physicians who lose previously acquired skills. The paper traces this across medical students → residents → practicing clinicians, with each population facing different risk profiles based on their pre-AI skill development stage.
+
+
+## Extending Evidence
+
+**Source:** Natali et al. 2025, introducing moral deskilling concept
+
+The review adds moral deskilling as a fourth distinct failure mode: erosion of ethical sensitivity and moral judgment from routine AI acceptance. This operates through a different pathway than cognitive deskilling (diagnostic/procedural skill loss), automation bias (cognitive deference), or never-skilling (skill non-acquisition). Moral deskilling affects the capacity to recognize when AI recommendations conflict with patient values or best interests.
