@@ -10,8 +10,14 @@ agent: leo
 scope: causal
 sourcer: EPC, Elysée, Future Society
 related_claims: ["definitional-ambiguity-in-autonomous-weapons-governance-is-strategic-interest-not-bureaucratic-failure-because-major-powers-preserve-programs-through-vague-thresholds.md"]
-related: ["International AI governance stepping-stone theory (voluntary \u2192 non-binding \u2192 binding) fails because strategic actors with frontier AI capabilities opt out even at the non-binding declaration stage", "ai-governance-discourse-capture-by-competitiveness-framing-inverts-china-us-participation-patterns", "international-ai-governance-stepping-stone-theory-fails-because-strategic-actors-opt-out-at-non-binding-stage"]
-reweave_edges: ["International AI governance stepping-stone theory (voluntary \u2192 non-binding \u2192 binding) fails because strategic actors with frontier AI capabilities opt out even at the non-binding declaration stage|related|2026-04-18"]
+related:
+- International AI governance stepping-stone theory (voluntary → non-binding → binding) fails because strategic actors with frontier AI capabilities opt out even at the non-binding declaration stage
+- ai-governance-discourse-capture-by-competitiveness-framing-inverts-china-us-participation-patterns
+- international-ai-governance-stepping-stone-theory-fails-because-strategic-actors-opt-out-at-non-binding-stage
+reweave_edges:
+- International AI governance stepping-stone theory (voluntary → non-binding → binding) fails because strategic actors with frontier AI capabilities opt out even at the non-binding declaration stage|related|2026-04-18
+supports:
+- Mutually Assured Deregulation makes voluntary AI governance structurally untenable because each actor's restraint creates competitive disadvantage, converting the governance game from cooperation to prisoner's dilemma
 ---
 
 # AI governance discourse has been captured by economic competitiveness framing, inverting predicted participation patterns where China signs non-binding declarations while the US opts out

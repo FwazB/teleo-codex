@@ -11,10 +11,12 @@ related:
 - AI datacenter power demand creates a 5-10 year infrastructure lag because grid construction and interconnection cannot match the pace of chip design cycles
 - small modular reactors could break nuclears construction cost curse by shifting from bespoke site-built projects to factory-manufactured standardized units but no SMR has yet operated commercially
 - orbital data centers are the most speculative near-term space application but the convergence of AI compute demand and falling launch costs attracts serious players
+- Meta Nuclear Supercluster
 reweave_edges:
 - orbital compute hardware cannot be serviced making every component either radiation-hardened redundant or disposable with failed hardware becoming debris or requiring expensive deorbit|related|2026-04-04
 - AI datacenter power demand creates a 5-10 year infrastructure lag because grid construction and interconnection cannot match the pace of chip design cycles|related|2026-04-04
 - small modular reactors could break nuclears construction cost curse by shifting from bespoke site-built projects to factory-manufactured standardized units but no SMR has yet operated commercially|related|2026-04-19
+- Meta Nuclear Supercluster|related|2026-04-25
 secondary_domains:
 - space-development
 - critical-systems

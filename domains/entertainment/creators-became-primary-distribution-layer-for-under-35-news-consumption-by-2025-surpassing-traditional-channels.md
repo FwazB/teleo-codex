@@ -10,9 +10,11 @@ depends_on:
 - social video is already 25 percent of all video consumption and growing because dopamine-optimized formats match generational attention patterns
 related:
 - in-game-creators-represent-alternative-distribution-ecosystems-outside-traditional-media-and-platform-creator-models
+- Total media consumption is expanding not stagnant, with daily media time approaching 13 hours and digital video growing 15 minutes in 2026
 reweave_edges:
 - in-game-creators-represent-alternative-distribution-ecosystems-outside-traditional-media-and-platform-creator-models|related|2026-04-04
 - Hollywood studios now negotiate deals on creator terms rather than studio terms because creators control distribution access and audience relationships that studios need|supports|2026-04-17
+- Total media consumption is expanding not stagnant, with daily media time approaching 13 hours and digital video growing 15 minutes in 2026|related|2026-04-25
 supports:
 - Hollywood studios now negotiate deals on creator terms rather than studio terms because creators control distribution access and audience relationships that studios need
 sourced_from:

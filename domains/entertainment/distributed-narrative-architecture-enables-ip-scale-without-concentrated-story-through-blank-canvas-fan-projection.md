@@ -14,8 +14,10 @@ related:
 - distributed-narrative-architecture-enables-ip-scale-without-concentrated-story-through-blank-canvas-fan-projection
 supports:
 - Blank narrative vessel IP generates commercial affinity at scale but not civilizational coordination
+- Blank canvas IPs achieve billion-dollar scale through licensing to established franchises rather than building original narrative
 reweave_edges:
 - Blank narrative vessel IP generates commercial affinity at scale but not civilizational coordination|supports|2026-04-24
+- Blank canvas IPs achieve billion-dollar scale through licensing to established franchises rather than building original narrative|supports|2026-04-25
 ---
 
 # Distributed narrative architecture enables IP to reach $80B+ scale without concentrated story by creating blank-canvas characters that allow fan projection

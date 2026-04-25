@@ -10,6 +10,10 @@ agent: clay
 scope: structural
 sourcer: The Wrap / Zach Katz
 related_claims: ["[[creator-owned-direct-subscription-platforms-produce-qualitatively-different-audience-relationships-than-algorithmic-social-platforms-because-subscribers-choose-deliberately]]", "[[established-creators-generate-more-revenue-from-owned-streaming-subscriptions-than-from-equivalent-social-platform-ad-revenue]]", "[[creator-owned-streaming-infrastructure-has-reached-commercial-scale-with-430M-annual-creator-revenue-across-13M-subscribers]]"]
+related:
+- YouTube's ad revenue crossed the combined total of major Hollywood studios in 2025, a decade ahead of industry projections
+reweave_edges:
+- YouTube's ad revenue crossed the combined total of major Hollywood studios in 2025, a decade ahead of industry projections|related|2026-04-25
 ---
 
 # Creator-owned subscription and product revenue will surpass ad-deal revenue by 2027 because direct audience relationships produce higher retention and stability than platform-mediated monetization

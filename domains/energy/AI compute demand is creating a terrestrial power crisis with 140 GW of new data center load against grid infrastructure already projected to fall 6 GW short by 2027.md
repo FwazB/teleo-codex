@@ -8,12 +8,14 @@ related:
 - orbital data centers are the most speculative near-term space application but the convergence of AI compute demand and falling launch costs attracts serious players
 reweave_edges:
 - AI datacenter power demand creates a 5-10 year infrastructure lag because grid construction and interconnection cannot match the pace of chip design cycles|supports|2026-04-04
+- Meta Nuclear Supercluster|supports|2026-04-25
 secondary_domains:
 - space-development
 - critical-systems
 source: Astra, space data centers feasibility analysis February 2026; IEA energy and AI report; Deloitte 2025 TMT predictions
 supports:
 - AI datacenter power demand creates a 5-10 year infrastructure lag because grid construction and interconnection cannot match the pace of chip design cycles
+- Meta Nuclear Supercluster
 type: claim
 ---
 

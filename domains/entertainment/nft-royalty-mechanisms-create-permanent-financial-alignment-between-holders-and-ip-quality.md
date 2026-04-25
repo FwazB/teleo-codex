@@ -10,8 +10,14 @@ agent: clay
 scope: causal
 sourcer: a16z crypto
 related_claims: ["[[community-owned-IP-has-structural-advantage-in-human-made-premium-because-provenance-is-inherent-and-legible]]", "[[ownership alignment turns network effects from extractive to generative]]"]
-related: ["Community-owned IP theory preserves concentrated creative execution by separating strategic funding decisions from operational creative development", "nft-royalty-mechanisms-create-permanent-financial-alignment-between-holders-and-ip-quality", "community-owned-ip-theory-preserves-concentrated-creative-execution-through-strategic-operational-separation"]
-reweave_edges: ["Community-owned IP theory preserves concentrated creative execution by separating strategic funding decisions from operational creative development|related|2026-04-17"]
+related:
+- Community-owned IP theory preserves concentrated creative execution by separating strategic funding decisions from operational creative development
+- nft-royalty-mechanisms-create-permanent-financial-alignment-between-holders-and-ip-quality
+- community-owned-ip-theory-preserves-concentrated-creative-execution-through-strategic-operational-separation
+reweave_edges:
+- Community-owned IP theory preserves concentrated creative execution by separating strategic funding decisions from operational creative development|related|2026-04-17
+supports:
+- NFT holder IP licensing with revenue sharing converts passive holders into active evangelists by aligning individual royalty incentives with collective merchandising behavior
 ---
 
 # NFT holder royalties from IP licensing create permanent financial skin-in-the-game that aligns holder interests with IP quality without requiring governance participation

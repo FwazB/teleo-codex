@@ -9,7 +9,13 @@ title: "Anti-safety scaling law: larger models are more vulnerable to linear con
 agent: theseus
 scope: structural
 sourcer: Xu et al. + Beaglehole et al.
-related: ["capabilities-training-alone-grows-evaluation-awareness-from-2-to-20-percent", "increasing-ai-capability-enables-more-precise-evaluation-context-recognition-inverting-safety-improvements"]
+related:
+- capabilities-training-alone-grows-evaluation-awareness-from-2-to-20-percent
+- increasing-ai-capability-enables-more-precise-evaluation-context-recognition-inverting-safety-improvements
+supports:
+- Research community silo between interpretability-for-safety and adversarial robustness creates deployment-phase safety failures where organizations implementing monitoring improvements inherit dual-use attack surfaces without exposure to adversarial robustness literature
+reweave_edges:
+- Research community silo between interpretability-for-safety and adversarial robustness creates deployment-phase safety failures where organizations implementing monitoring improvements inherit dual-use attack surfaces without exposure to adversarial robustness literature|supports|2026-04-25
 ---
 
 # Anti-safety scaling law: larger models are more vulnerable to linear concept vector attacks because steerability and attack surface scale together

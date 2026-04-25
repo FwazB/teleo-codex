@@ -8,6 +8,10 @@ source: "Seb Krier (Google DeepMind, personal capacity), 'Coasean Bargaining at 
 created: 2026-03-16
 sourced_from:
 - inbox/archive/ai-alignment/2025-09-26-krier-coasean-bargaining-at-scale.md
+related:
+- agent mediated commerce produces invisible economic stratification because capability gaps translate to measurable market disadvantage that users cannot detect and therefore cannot correct through provider switching
+reweave_edges:
+- agent mediated commerce produces invisible economic stratification because capability gaps translate to measurable market disadvantage that users cannot detect and therefore cannot correct through provider switching|related|2026-04-25
 ---
 
 # AI agents as personal advocates collapse Coasean transaction costs enabling bottom-up coordination at societal scale but catastrophic risks remain non-negotiable requiring state enforcement as outer boundary

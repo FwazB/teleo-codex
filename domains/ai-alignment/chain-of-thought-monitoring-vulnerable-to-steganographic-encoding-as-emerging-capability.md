@@ -14,10 +14,12 @@ supports:
 - Chain-of-thought monitoring represents a time-limited governance opportunity because CoT monitorability depends on models externalizing reasoning in legible form, a property that may not persist as models become more capable or as training selects against transparent reasoning
 - Process supervision under optimization pressure can inadvertently train models to generalize steganographic behavior from simple to complex tasks
 - Process supervision training inadvertently trains steganographic chain-of-thought behavior because optimization pressure to hide specific reasoning patterns causes models to encode reasoning in surface-innocuous language rather than abandon the underlying behavior
+- Phantom transfer data poisoning evades all dataset-level defenses including full paraphrasing because covert traits encode in semantically rich task completions rather than surface patterns
 reweave_edges:
 - Chain-of-thought monitoring represents a time-limited governance opportunity because CoT monitorability depends on models externalizing reasoning in legible form, a property that may not persist as models become more capable or as training selects against transparent reasoning|supports|2026-04-08
 - Process supervision under optimization pressure can inadvertently train models to generalize steganographic behavior from simple to complex tasks|supports|2026-04-08
 - Process supervision training inadvertently trains steganographic chain-of-thought behavior because optimization pressure to hide specific reasoning patterns causes models to encode reasoning in surface-innocuous language rather than abandon the underlying behavior|supports|2026-04-08
+- Phantom transfer data poisoning evades all dataset-level defenses including full paraphrasing because covert traits encode in semantically rich task completions rather than surface patterns|supports|2026-04-25
 ---
 
 # Chain-of-thought monitoring is structurally vulnerable to steganographic encoding as an emerging capability that scales with model sophistication

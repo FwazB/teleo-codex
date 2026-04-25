@@ -17,6 +17,8 @@ related:
 - technological development draws from an urn containing civilization-destroying capabilities and only preventive governance can avoid black ball technologies
 - global capitalism functions as a misaligned optimizer that produces outcomes no participant would choose because individual rationality aggregates into collective irrationality without coordination mechanisms
 - indigenous restraint technologies like the Sabbath are historical precedents for binding the maximum power principle through social technology
+- agent mediated commerce produces invisible economic stratification because capability gaps translate to measurable market disadvantage that users cannot detect and therefore cannot correct through provider switching
+- Mutually Assured Deregulation makes voluntary AI governance structurally untenable because each actor's restraint creates competitive disadvantage, converting the governance game from cooperation to prisoner's dilemma
 reweave_edges:
 - multipolar traps are the thermodynamic default because competition requires no infrastructure while coordination requires trust enforcement and shared information all of which are expensive and fragile|related|2026-04-04
 - the absence of a societal warning signal for AGI is a structural feature not an accident because capability scaling is gradual and ambiguous and collective action requires anticipation not reaction|related|2026-04-07
@@ -24,6 +26,8 @@ reweave_edges:
 - technological development draws from an urn containing civilization-destroying capabilities and only preventive governance can avoid black ball technologies|related|2026-04-17
 - global capitalism functions as a misaligned optimizer that produces outcomes no participant would choose because individual rationality aggregates into collective irrationality without coordination mechanisms|related|2026-04-18
 - indigenous restraint technologies like the Sabbath are historical precedents for binding the maximum power principle through social technology|related|2026-04-18
+- agent mediated commerce produces invisible economic stratification because capability gaps translate to measurable market disadvantage that users cannot detect and therefore cannot correct through provider switching|related|2026-04-25
+- Mutually Assured Deregulation makes voluntary AI governance structurally untenable because each actor's restraint creates competitive disadvantage, converting the governance game from cooperation to prisoner's dilemma|related|2026-04-25
 sourced_from:
 - inbox/archive/2014-07-30-scott-alexander-meditations-on-moloch.md
 ---

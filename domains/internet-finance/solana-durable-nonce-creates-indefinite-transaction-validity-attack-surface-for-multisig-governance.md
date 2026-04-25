@@ -13,9 +13,11 @@ related_claims: ["[[futarchy solves trustless joint ownership not just better de
 supports:
 - DeFi protocols eliminate institutional trust requirements but shift attack surface to off-chain human coordination layer
 - Zero-timelock governance migrations create critical vulnerability windows by eliminating detection and response time for compromised multisig execution
+- DeFi protocols with nominally decentralized governance but centralized admin keys face state-sponsored social engineering attacks that exploit the gap between formal and effective decentralization
 reweave_edges:
 - DeFi protocols eliminate institutional trust requirements but shift attack surface to off-chain human coordination layer|supports|2026-04-18
 - Zero-timelock governance migrations create critical vulnerability windows by eliminating detection and response time for compromised multisig execution|supports|2026-04-20
+- DeFi protocols with nominally decentralized governance but centralized admin keys face state-sponsored social engineering attacks that exploit the gap between formal and effective decentralization|supports|2026-04-25
 ---
 
 # Solana durable nonce creates indefinite transaction validity attack surface for multisig governance because pre-signed approvals remain executable without expiration

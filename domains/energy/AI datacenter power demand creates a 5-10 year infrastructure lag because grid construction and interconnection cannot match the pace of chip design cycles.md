@@ -15,11 +15,14 @@ related:
 - the gap between theoretical AI capability and observed deployment is massive across all occupations because adoption lag not capability limits determines real-world impact
 reweave_edges:
 - small modular reactors could break nuclears construction cost curse by shifting from bespoke site-built projects to factory-manufactured standardized units but no SMR has yet operated commercially|related|2026-04-19
+- Meta Nuclear Supercluster|supports|2026-04-25
 secondary_domains:
 - ai-alignment
 - manufacturing
 source: Astra, Theseus compute infrastructure research 2026-03-24; IEA, Goldman Sachs April 2024, de Vries 2023 in Joule, grid interconnection queue data
 type: claim
+supports:
+- Meta Nuclear Supercluster
 ---
 
 # AI datacenter power demand creates a 5-10 year infrastructure lag because grid construction and interconnection cannot match the pace of chip design cycles

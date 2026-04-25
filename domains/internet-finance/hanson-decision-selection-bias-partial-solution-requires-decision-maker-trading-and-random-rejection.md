@@ -15,10 +15,14 @@ supports:
 related:
 - Conditional decision markets are structurally biased toward selection correlations rather than causal policy effects, making futarchy approval signals evidential rather than causal
 - Post-hoc randomization requires implausibly high implementation rates (50%+) to overcome selection bias in futarchy
+- Futarchy's 5% random rejection fix creates governance legitimacy costs that make it inapplicable to high-stakes single decisions
+- Hanson's decision selection bias fixes address information-timing problems but not the structural payout gap between conditional and causal welfare estimates
 reweave_edges:
 - Conditional decision market selection bias is mitigatable through decision-maker market participation, timing transparency, and low-rate random rejection without requiring structural redesign|supports|2026-04-18
 - Conditional decision markets are structurally biased toward selection correlations rather than causal policy effects, making futarchy approval signals evidential rather than causal|related|2026-04-18
 - Post-hoc randomization requires implausibly high implementation rates (50%+) to overcome selection bias in futarchy|related|2026-04-19
+- Futarchy's 5% random rejection fix creates governance legitimacy costs that make it inapplicable to high-stakes single decisions|related|2026-04-25
+- Hanson's decision selection bias fixes address information-timing problems but not the structural payout gap between conditional and causal welfare estimates|related|2026-04-25
 sourced_from:
 - inbox/archive/internet-finance/2026-04-11-hanson-decision-selection-bias-partial-rebuttal.md
 ---

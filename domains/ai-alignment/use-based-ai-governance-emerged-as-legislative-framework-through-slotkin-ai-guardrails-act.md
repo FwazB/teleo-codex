@@ -15,11 +15,13 @@ related:
 - house-senate-ai-defense-divergence-creates-structural-governance-chokepoint-at-conference
 - voluntary-ai-safety-commitments-to-statutory-law-pathway-requires-bipartisan-support-which-slotkin-bill-lacks
 - Military AI contract language using 'any lawful use' creates surveillance loopholes through existing statutory permissions that make explicit prohibitions ineffective
+- Process standard autonomous weapons governance creates middle ground between categorical prohibition and unrestricted deployment
 reweave_edges:
 - house-senate-ai-defense-divergence-creates-structural-governance-chokepoint-at-conference|related|2026-03-31
 - use-based-ai-governance-emerged-as-legislative-framework-but-lacks-bipartisan-support|supports|2026-03-31
 - voluntary-ai-safety-commitments-to-statutory-law-pathway-requires-bipartisan-support-which-slotkin-bill-lacks|related|2026-03-31
 - Military AI contract language using 'any lawful use' creates surveillance loopholes through existing statutory permissions that make explicit prohibitions ineffective|related|2026-04-24
+- Process standard autonomous weapons governance creates middle ground between categorical prohibition and unrestricted deployment|related|2026-04-25
 supports:
 - use-based-ai-governance-emerged-as-legislative-framework-but-lacks-bipartisan-support
 ---

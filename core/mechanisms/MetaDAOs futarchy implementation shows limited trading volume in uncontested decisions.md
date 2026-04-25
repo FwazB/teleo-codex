@@ -7,8 +7,10 @@ confidence: proven
 source: "Governance - Meritocratic Voting + Futarchy"
 related:
 - futarchy-governance-quality-degrades-on-low-salience-operational-decisions-because-thin-markets-lack-trader-participation
+- Futarchy simulation in DeSci DAOs shows directional alignment with existing governance while eliminating capital-weighted voting pathologies
 reweave_edges:
 - futarchy-governance-quality-degrades-on-low-salience-operational-decisions-because-thin-markets-lack-trader-participation|related|2026-04-19
+- Futarchy simulation in DeSci DAOs shows directional alignment with existing governance while eliminating capital-weighted voting pathologies|related|2026-04-25
 ---
 
 # MetaDAOs futarchy implementation shows limited trading volume in uncontested decisions

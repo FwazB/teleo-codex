@@ -14,6 +14,9 @@ supports:
 - Multi-agent AI systems amplify provider-level biases through recursive reasoning when agents share the same training infrastructure
 reweave_edges:
 - Multi-agent AI systems amplify provider-level biases through recursive reasoning when agents share the same training infrastructure|supports|2026-04-17
+- Subliminal learning fails across different base model families because behavioral traits are encoded in architecture-specific statistical patterns rather than universal semantic features|related|2026-04-25
+related:
+- Subliminal learning fails across different base model families because behavioral traits are encoded in architecture-specific statistical patterns rather than universal semantic features
 ---
 
 # Provider-level behavioral biases persist across model versions because they are embedded in training infrastructure rather than model-specific features

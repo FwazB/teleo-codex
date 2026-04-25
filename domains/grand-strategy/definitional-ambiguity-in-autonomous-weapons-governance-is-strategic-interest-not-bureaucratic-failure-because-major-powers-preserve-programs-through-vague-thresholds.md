@@ -16,11 +16,13 @@ related:
 - Autonomous weapons systems capable of militarily effective targeting decisions cannot satisfy IHL requirements of distinction, proportionality, and precaution, making sufficiently capable autonomous weapons potentially illegal under existing international law without requiring new treaty text
 - The CCW consensus rule structurally enables a small coalition of militarily-advanced states to block legally binding autonomous weapons governance regardless of near-universal political support
 - Civil society coordination infrastructure fails to produce binding governance when the structural obstacle is great-power veto capacity not absence of political will
+- Process standard autonomous weapons governance creates middle ground between categorical prohibition and unrestricted deployment
 reweave_edges:
 - ai-weapons-governance-tractability-stratifies-by-strategic-utility-creating-ottawa-treaty-path-for-medium-utility-categories|related|2026-04-04
 - Autonomous weapons systems capable of militarily effective targeting decisions cannot satisfy IHL requirements of distinction, proportionality, and precaution, making sufficiently capable autonomous weapons potentially illegal under existing international law without requiring new treaty text|related|2026-04-06
 - The CCW consensus rule structurally enables a small coalition of militarily-advanced states to block legally binding autonomous weapons governance regardless of near-universal political support|related|2026-04-06
 - Civil society coordination infrastructure fails to produce binding governance when the structural obstacle is great-power veto capacity not absence of political will|related|2026-04-06
+- Process standard autonomous weapons governance creates middle ground between categorical prohibition and unrestricted deployment|related|2026-04-25
 ---
 
 # Definitional ambiguity in autonomous weapons governance is strategic interest not bureaucratic failure because major powers preserve programs through vague thresholds

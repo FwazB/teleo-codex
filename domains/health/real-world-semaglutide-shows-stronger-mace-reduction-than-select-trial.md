@@ -14,9 +14,11 @@ supports:
 - Semaglutide achieves 29-43 percent lower major adverse cardiovascular event rates compared to tirzepatide despite tirzepatide's superior weight loss suggesting a GLP-1 receptor-specific cardioprotective mechanism independent of weight reduction
 related:
 - Semaglutide produces superior cardiovascular outcomes compared to tirzepatide despite achieving less weight loss because GLP-1 receptor-specific cardiac mechanisms operate independently of weight reduction
+- Semaglutide produces large-effect-size reductions in alcohol consumption and craving through VTA dopamine reward circuit suppression
 reweave_edges:
 - Semaglutide produces superior cardiovascular outcomes compared to tirzepatide despite achieving less weight loss because GLP-1 receptor-specific cardiac mechanisms operate independently of weight reduction|related|2026-04-10
 - Semaglutide achieves 29-43 percent lower major adverse cardiovascular event rates compared to tirzepatide despite tirzepatide's superior weight loss suggesting a GLP-1 receptor-specific cardioprotective mechanism independent of weight reduction|supports|2026-04-10
+- Semaglutide produces large-effect-size reductions in alcohol consumption and craving through VTA dopamine reward circuit suppression|related|2026-04-25
 ---
 
 # Real-world semaglutide use in ASCVD patients shows 43-57% MACE reduction compared to 20% in SELECT trial because treated populations have better adherence and access creating positive selection bias

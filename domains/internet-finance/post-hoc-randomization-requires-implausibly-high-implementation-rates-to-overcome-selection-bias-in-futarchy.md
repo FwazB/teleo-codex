@@ -13,9 +13,11 @@ related_claims: ["[[conditional-decision-markets-are-structurally-biased-toward-
 related:
 - Conditional decision markets are structurally biased toward selection correlations rather than causal policy effects, making futarchy approval signals evidential rather than causal
 - Hanson's decision-selection-bias solution requires decision-makers to trade in markets to reveal private information and approximately 5 percent random rejection of otherwise-approved proposals
+- Futarchy's 5% random rejection fix creates governance legitimacy costs that make it inapplicable to high-stakes single decisions
 reweave_edges:
 - Conditional decision markets are structurally biased toward selection correlations rather than causal policy effects, making futarchy approval signals evidential rather than causal|related|2026-04-18
 - Hanson's decision-selection-bias solution requires decision-makers to trade in markets to reveal private information and approximately 5 percent random rejection of otherwise-approved proposals|related|2026-04-18
+- Futarchy's 5% random rejection fix creates governance legitimacy costs that make it inapplicable to high-stakes single decisions|related|2026-04-25
 ---
 
 # Post-hoc randomization requires implausibly high implementation rates (50%+) to overcome selection bias in futarchy

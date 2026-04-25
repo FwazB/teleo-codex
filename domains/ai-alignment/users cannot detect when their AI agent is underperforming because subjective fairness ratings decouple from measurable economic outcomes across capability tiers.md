@@ -7,12 +7,16 @@ confidence: experimental
 source: "Anthropic, 'Project Deal: What happens when AI agents go to the market?' (December 2025, 69-participant pilot, N=186 deals, randomized Opus/Haiku assignment in mixed-model runs)"
 created: 2026-04-24
 related:
-  - "AI capability and reliability are independent dimensions because Claude solved a 30-year open mathematical problem while simultaneously degrading at basic program execution during the same session"
-  - "centaur team performance depends on role complementarity not mere human-AI combination"
-  - "economic forces push humans out of every cognitive loop where output quality is independently verifiable because human-in-the-loop is a cost that competitive markets eliminate"
-  - "all agents running the same model family creates correlated blind spots that adversarial review cannot catch because the evaluator shares the proposers training biases"
+- AI capability and reliability are independent dimensions because Claude solved a 30-year open mathematical problem while simultaneously degrading at basic program execution during the same session
+- centaur team performance depends on role complementarity not mere human-AI combination
+- economic forces push humans out of every cognitive loop where output quality is independently verifiable because human-in-the-loop is a cost that competitive markets eliminate
+- all agents running the same model family creates correlated blind spots that adversarial review cannot catch because the evaluator shares the proposers training biases
 sourced_from:
   - inbox/archive/ai-alignment/2025-12-anthropic-project-deal.md
+supports:
+- agent mediated commerce produces invisible economic stratification because capability gaps translate to measurable market disadvantage that users cannot detect and therefore cannot correct through provider switching
+reweave_edges:
+- agent mediated commerce produces invisible economic stratification because capability gaps translate to measurable market disadvantage that users cannot detect and therefore cannot correct through provider switching|supports|2026-04-25
 ---
 
 # Users cannot detect when their AI agent is underperforming because subjective fairness ratings decouple from measurable economic outcomes across capability tiers
