@@ -7,9 +7,12 @@ date: 2026-04-25
 domain: ai-alignment
 secondary_domains: []
 format: paper
-status: unprocessed
+status: processed
+processed_by: theseus
+processed_date: 2026-04-25
 priority: medium
 tags: [subliminal-learning, trait-transmission, distillation, cross-model-transfer, representation-universality, model-families, data-poisoning, self-undermining-loop, nature-2026]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
