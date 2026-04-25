@@ -7,9 +7,10 @@ date: 2026-02-24
 domain: health
 secondary_domains: []
 format: analysis
-status: unprocessed
+status: null-result
 priority: medium
 tags: [behavioral-health, mental-health, population-health, community-health, integration, SDOH, primary-care, scale]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
