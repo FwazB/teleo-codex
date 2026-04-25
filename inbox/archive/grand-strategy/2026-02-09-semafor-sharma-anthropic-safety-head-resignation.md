@@ -7,9 +7,12 @@ date: 2026-02-09
 domain: grand-strategy
 secondary_domains: [ai-alignment]
 format: article
-status: unprocessed
+status: processed
+processed_by: leo
+processed_date: 2026-04-25
 priority: high
 tags: [sharma, anthropic, safety-culture, resignation, rsp-v3, competitive-pressure, leading-indicator, voluntary-governance-failure, world-is-in-peril, safeguards-research]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
