@@ -1,19 +1,14 @@
 ---
 type: claim
 domain: entertainment
-description: "The internet collapsed medias distribution moat over the last decade -- GenAI is now collapsing the creation moat with production costs projected to fall from 1-2M per minute to 10-20 per minute"
+description: The internet collapsed medias distribution moat over the last decade -- GenAI is now collapsing the creation moat with production costs projected to fall from 1-2M per minute to 10-20 per minute
 confidence: likely
 source: "Doug Shapiro, 'Infinite Content: Introduction' and related chapters, The Mediator (Substack); forthcoming MIT Press book"
 created: 2026-03-01
-supports:
-- a-creators-accumulated-knowledge-graph-not-content-library-is-the-defensible-moat-in-AI-abundant-content-markets
-reweave_edges:
-- a-creators-accumulated-knowledge-graph-not-content-library-is-the-defensible-moat-in-AI-abundant-content-markets|supports|2026-04-04
-- Creator economy M&A dual-track structure reveals competing theses about value concentration|related|2026-04-24
-sourced_from:
-- inbox/archive/general/shapiro-infinite-tv.md
-related:
-- Creator economy M&A dual-track structure reveals competing theses about value concentration
+supports: ["a-creators-accumulated-knowledge-graph-not-content-library-is-the-defensible-moat-in-AI-abundant-content-markets"]
+reweave_edges: ["a-creators-accumulated-knowledge-graph-not-content-library-is-the-defensible-moat-in-AI-abundant-content-markets|supports|2026-04-04", "Creator economy M&A dual-track structure reveals competing theses about value concentration|related|2026-04-24"]
+sourced_from: ["inbox/archive/general/shapiro-infinite-tv.md"]
+related: ["Creator economy M&A dual-track structure reveals competing theses about value concentration", "media disruption follows two sequential phases as distribution moats fall first and creation moats fall second", "two-phase disruption where distribution moats fall first and creation moats fall second is a universal pattern across entertainment knowledge work and financial services"]
 ---
 
 # media disruption follows two sequential phases as distribution moats fall first and creation moats fall second
@@ -49,3 +44,9 @@ Relevant Notes:
 Topics:
 - [[maps/competitive advantage and moats]]
 - [[web3 entertainment and creator economy]]
+
+## Supporting Evidence
+
+**Source:** PwC Global Entertainment & Media Outlook 2025-2029
+
+Traditional TV revenue at $114.9B (2025), down from $155.9B (2019), represents the second-phase disruption target where distribution moats have fallen and creation moats are now under pressure from creator economy growth.

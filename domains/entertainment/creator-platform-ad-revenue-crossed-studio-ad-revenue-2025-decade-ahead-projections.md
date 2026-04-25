@@ -17,3 +17,10 @@ related: ["creator and corporate media economies are zero-sum because total medi
 # Creator platform ad revenue crossed studio ad revenue in 2025, a decade ahead of 2035 projections, because YouTube alone exceeded all major studios combined
 
 YouTube's 2025 ad revenue reached $40.4B, exceeding the combined ad revenue of Disney, NBCU, Paramount, and WBD ($37.8B). This represents a complete crossover in the advertising revenue category specifically, not total revenue. The IAB reported creator economy intentional ad spend at $37B in 2025, growing 4x faster than the total media industry. This crossover occurred approximately a decade earlier than the 2035 projection that existed in prior KB positions. The mechanism driving early crossover was the combination of: (1) YouTube's scale as a single platform concentrating creator ad revenue, (2) linear TV ad revenue decline accelerating faster than anticipated, and (3) creator content formats (short-form, dopamine-optimized) capturing disproportionate advertiser spend in the under-35 demographic. This is a scope-specific crossover—ad revenue only, not total revenue—but it represents a complete reversal in the advertising market specifically.
+
+
+## Supporting Evidence
+
+**Source:** PwC Global Entertainment & Media Outlook 2025-2029
+
+PwC data confirms YouTube ad revenue at $40.4B (2025) exceeded combined studio ad revenue at $37.8B, with traditional TV ad revenue declining from $155.9B (2019) to $114.9B (2025), validating the ad revenue crossover occurred in 2025 as projected.
