@@ -67,3 +67,10 @@ The Heudel study design inadvertently demonstrates why never-skilling is detecti
 **Source:** ARISE Network State of Clinical AI Report 2026
 
 ARISE 2026 report documents zero current deskilling in practicing clinicians but 33% of younger providers rank deskilling as top-2 concern versus 11% of older providers, providing quantitative evidence for the temporal distribution of skill failure modes across career stages
+
+
+## Extending Evidence
+
+**Source:** El Tarhouny & Farghaly, Frontiers in Medicine 2026
+
+The continuum framing shows never-skilling affects trainees who never develop baseline competency before AI adoption, while deskilling affects experienced physicians who lose previously acquired skills. The paper traces this across medical students → residents → practicing clinicians, with each population facing different risk profiles based on their pre-AI skill development stage.

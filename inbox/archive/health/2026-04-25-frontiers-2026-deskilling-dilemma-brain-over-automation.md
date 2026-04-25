@@ -7,9 +7,12 @@ date: 2026-01-01
 domain: health
 secondary_domains: [ai-alignment]
 format: review
-status: unprocessed
+status: processed
+processed_by: vida
+processed_date: 2026-04-25
 priority: medium
 tags: [clinical-ai, deskilling, moral-deskilling, diagnostic-deskilling, automation, medical-education, clinical-reasoning]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
