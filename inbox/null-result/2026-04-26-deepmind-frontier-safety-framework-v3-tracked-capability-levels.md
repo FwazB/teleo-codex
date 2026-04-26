@@ -7,9 +7,10 @@ date: 2026-04-17
 domain: ai-alignment
 secondary_domains: []
 format: blog-post
-status: unprocessed
+status: null-result
 priority: medium
 tags: [governance, frontier-safety-framework, google-deepmind, capability-levels, manipulation, tracked-capability-levels, safety-frameworks]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
