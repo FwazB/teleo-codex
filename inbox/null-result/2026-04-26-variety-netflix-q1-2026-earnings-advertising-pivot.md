@@ -7,9 +7,10 @@ date: 2026-04-16
 domain: entertainment
 secondary_domains: []
 format: news
-status: unprocessed
+status: null-result
 priority: high
 tags: [netflix, streaming, earnings, advertising, q1-2026, subscriber-economics, churn]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
