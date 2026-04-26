@@ -7,9 +7,12 @@ date: 2026-04-02
 domain: entertainment
 secondary_domains: []
 format: news
-status: unprocessed
+status: processed
+processed_by: clay
+processed_date: 2026-04-26
 priority: medium
 tags: [hollywood, employment, layoffs, structural-decline, content-spending, productions-California]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content

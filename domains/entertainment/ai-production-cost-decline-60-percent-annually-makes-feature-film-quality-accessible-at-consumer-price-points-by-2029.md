@@ -30,3 +30,10 @@ Sony Pictures achieved 25% post-production time reduction using Runway Gen-4, an
 **Source:** MindStudio 2026 AI filmmaking production cost breakdown; Seedance 2.0 technical specifications
 
 2026 production cost data shows 97-99% cost reduction for short-form narrative content ($75-175 for 3-minute AI short vs. $5,000-30,000 traditional). This calibrates the cost decline trajectory with specific 2026 data points. The 90-second clip limit means feature-length production still requires human direction and stitching, confirming that long-form remains the outstanding technical threshold.
+
+
+## Supporting Evidence
+
+**Source:** Washington Times / Fast Company / The Wrap, April 2026
+
+Hollywood employment down 30% while content spending increased demonstrates AI-driven production efficiency is eliminating jobs faster than spending increases can create them. Studios spend the same or more but need fewer people to produce content. Geographic production flight from California compounds this, but the core mechanism is automation replacing labor per dollar of content spend.
