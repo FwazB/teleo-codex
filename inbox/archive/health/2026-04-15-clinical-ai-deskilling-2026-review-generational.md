@@ -7,10 +7,13 @@ date: 2026-04-15
 domain: health
 secondary_domains: [ai-alignment]
 format: literature-review
-status: unprocessed
+status: processed
+processed_by: vida
+processed_date: 2026-04-26
 priority: high
 tags: [clinical-ai, deskilling, never-skilling, medical-training, residency, generational-risk, automation-bias, AI-safety]
 flagged_for_theseus: ["moral deskilling as alignment failure mode — AI shaping human ethical judgment through habituation at scale"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
