@@ -7,10 +7,14 @@ confidence: likely
 source: "Springer 'Dismantling AI Capitalism' (Dyer-Witheford et al.); Collective Intelligence Project 'Intelligence as Commons' framework; Tony Blair Institute AI governance reports; open-source adoption data (China 50-60% new open model deployments); historical Taylor parallel from Abdalla manuscript"
 created: 2026-04-04
 depends_on:
-  - "attractor-agentic-taylorism"
-  - "agent skill specifications have become an industrial standard for knowledge codification with major platform adoption creating the infrastructure layer for systematic conversion of human expertise into portable AI-consumable formats"
+- attractor-agentic-taylorism
+- agent skill specifications have become an industrial standard for knowledge codification with major platform adoption creating the infrastructure layer for systematic conversion of human expertise into portable AI-consumable formats
 challenged_by:
-  - "multipolar failure from competing aligned AI systems may pose greater existential risk than any single misaligned superintelligence"
+- multipolar failure from competing aligned AI systems may pose greater existential risk than any single misaligned superintelligence
+supports:
+- open source local first personal AI agents create a viable alternative to platform controlled AI but only if they solve user owned persistent memory infrastructure
+reweave_edges:
+- open source local first personal AI agents create a viable alternative to platform controlled AI but only if they solve user owned persistent memory infrastructure|supports|2026-04-26
 ---
 
 # Whether AI knowledge codification concentrates or distributes depends on infrastructure openness because the same extraction mechanism produces digital feudalism under proprietary control and collective intelligence under commons governance

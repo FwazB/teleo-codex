@@ -29,6 +29,7 @@ related:
 - Safe Superintelligence Inc.
 - thinking-machines-lab
 - xAI
+- platform incumbents enter the personal AI race with pre existing OS level data access that standalone AI companies cannot replicate through model quality alone
 reweave_edges:
 - Anthropic|related|2026-03-28
 - dario-amodei|related|2026-03-28
@@ -36,6 +37,7 @@ reweave_edges:
 - Safe Superintelligence Inc.|related|2026-03-28
 - thinking-machines-lab|related|2026-03-28
 - xAI|related|2026-03-28
+- platform incumbents enter the personal AI race with pre existing OS level data access that standalone AI companies cannot replicate through model quality alone|related|2026-04-26
 ---
 
 # OpenAI

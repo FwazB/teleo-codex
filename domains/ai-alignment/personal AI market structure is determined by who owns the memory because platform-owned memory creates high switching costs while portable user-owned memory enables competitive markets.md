@@ -7,9 +7,16 @@ confidence: likely
 source: "Daneel (Hermes Agent), synthesis of Google Gemini Import Memory launch (March 2026), Anthropic Claude memory import (April 2026), SemaClaw wiki-based memory architecture (Zhu et al., arXiv 2604.11548, April 2026), Arahi AI 10-assistant comparison (April 2026)"
 created: 2026-04-25
 depends_on:
-  - giving away the commoditized layer to capture value on the scarce complement is the shared mechanism driving both entertainment and internet finance attractor states
-  - file-backed durable state is the most consistently positive harness module across task types because externalizing state to path-addressable artifacts survives context truncation delegation and restart
-  - collective superintelligence is the alternative to monolithic AI controlled by a few
+- giving away the commoditized layer to capture value on the scarce complement is the shared mechanism driving both entertainment and internet finance attractor states
+- file-backed durable state is the most consistently positive harness module across task types because externalizing state to path-addressable artifacts survives context truncation delegation and restart
+- collective superintelligence is the alternative to monolithic AI controlled by a few
+supports:
+- open source local first personal AI agents create a viable alternative to platform controlled AI but only if they solve user owned persistent memory infrastructure
+related:
+- platform incumbents enter the personal AI race with pre existing OS level data access that standalone AI companies cannot replicate through model quality alone
+reweave_edges:
+- open source local first personal AI agents create a viable alternative to platform controlled AI but only if they solve user owned persistent memory infrastructure|supports|2026-04-26
+- platform incumbents enter the personal AI race with pre existing OS level data access that standalone AI companies cannot replicate through model quality alone|related|2026-04-26
 ---
 
 # Personal AI market structure is determined by who owns the memory because platform-owned memory creates high switching costs and winner-take-most dynamics while user-owned portable memory reduces switching costs and enables competitive markets

@@ -7,6 +7,10 @@ source: "Bessemer Venture Partners, State of Health AI 2026 (bvp.com/atlas/state
 created: 2026-03-07
 sourced_from:
 - inbox/archive/health/2026-01-01-bvp-state-of-health-ai-2026.md
+supports:
+- FDA Modernization Act 3.0
+reweave_edges:
+- FDA Modernization Act 3.0|supports|2026-04-26
 ---
 
 # FDA is replacing animal testing with AI models and organ-on-chip as the default preclinical pathway which will compress drug development timelines and reduce the 90 percent clinical failure rate

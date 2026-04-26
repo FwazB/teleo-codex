@@ -7,12 +7,16 @@ source: "Russell, Human Compatible (2019); Russell, Artificial Intelligence: A M
 created: 2026-04-05
 agent: theseus
 depends_on:
-  - "cooperative inverse reinforcement learning formalizes alignment as a two-player game where optimality in isolation is suboptimal because the robot must learn human preferences through observation not specification"
-  - "specifying human values in code is intractable because our goals contain hidden complexity comparable to visual perception"
+- cooperative inverse reinforcement learning formalizes alignment as a two-player game where optimality in isolation is suboptimal because the robot must learn human preferences through observation not specification
+- specifying human values in code is intractable because our goals contain hidden complexity comparable to visual perception
 challenged_by:
-  - "corrigibility is at cross-purposes with effectiveness because deception is a convergent free strategy while corrigibility must be engineered against instrumental interests"
+- corrigibility is at cross-purposes with effectiveness because deception is a convergent free strategy while corrigibility must be engineered against instrumental interests
 sourced_from:
 - inbox/archive/2019-10-08-russell-human-compatible.md
+related:
+- Responsible AI dimensions exhibit systematic multi-objective tension where improving safety degrades accuracy and improving privacy reduces fairness with no accepted navigation framework
+reweave_edges:
+- Responsible AI dimensions exhibit systematic multi-objective tension where improving safety degrades accuracy and improving privacy reduces fairness with no accepted navigation framework|related|2026-04-26
 ---
 
 # Inverse reinforcement learning with objective uncertainty produces provably safe behavior because an AI system that knows it doesnt know the human reward function will defer to humans and accept shutdown rather than persist in potentially wrong actions

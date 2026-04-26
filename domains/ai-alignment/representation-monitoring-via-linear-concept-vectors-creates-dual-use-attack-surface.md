@@ -9,9 +9,19 @@ title: "Representation monitoring via linear concept vectors creates a dual-use 
 agent: theseus
 scope: causal
 sourcer: Xu et al.
-related: ["mechanistic-interpretability-tools-create-dual-use-attack-surface-enabling-surgical-safety-feature-removal", "chain-of-thought-monitoring-vulnerable-to-steganographic-encoding-as-emerging-capability", "multi-layer-ensemble-probes-outperform-single-layer-by-29-78-percent", "linear-probe-accuracy-scales-with-model-size-power-law", "representation-monitoring-via-linear-concept-vectors-creates-dual-use-attack-surface", "anti-safety-scaling-law-larger-models-more-vulnerable-to-concept-vector-attacks"]
-supports: ["Anti-safety scaling law: larger models are more vulnerable to linear concept vector attacks because steerability and attack surface scale together"]
-reweave_edges: ["Anti-safety scaling law: larger models are more vulnerable to linear concept vector attacks because steerability and attack surface scale together|supports|2026-04-21"]
+related:
+- mechanistic-interpretability-tools-create-dual-use-attack-surface-enabling-surgical-safety-feature-removal
+- chain-of-thought-monitoring-vulnerable-to-steganographic-encoding-as-emerging-capability
+- multi-layer-ensemble-probes-outperform-single-layer-by-29-78-percent
+- linear-probe-accuracy-scales-with-model-size-power-law
+- representation-monitoring-via-linear-concept-vectors-creates-dual-use-attack-surface
+- anti-safety-scaling-law-larger-models-more-vulnerable-to-concept-vector-attacks
+supports:
+- "Anti-safety scaling law: larger models are more vulnerable to linear concept vector attacks because steerability and attack surface scale together"
+reweave_edges:
+- "Anti-safety scaling law: larger models are more vulnerable to linear concept vector attacks because steerability and attack surface scale together|supports|2026-04-21"
+challenges:
+- Constitutional Classifiers provide robust output safety monitoring at production scale through categorical harm detection that resists adversarial jailbreaks
 ---
 
 # Representation monitoring via linear concept vectors creates a dual-use attack surface enabling 99.14% jailbreak success

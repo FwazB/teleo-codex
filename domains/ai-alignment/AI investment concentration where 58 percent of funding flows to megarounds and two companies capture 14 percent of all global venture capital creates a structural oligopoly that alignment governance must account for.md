@@ -8,8 +8,10 @@ source: "OECD AI VC report (Feb 2026), Crunchbase funding analysis (2025), TechC
 created: 2026-03-16
 related:
 - whether AI knowledge codification concentrates or distributes depends on infrastructure openness because the same extraction mechanism produces digital feudalism under proprietary control and collective intelligence under commons governance
+- Geopolitical competition over algorithmic narrative control confirms narrative distribution infrastructure has civilizational strategic value because states compete for algorithm ownership when narrative remains the active ingredient
 reweave_edges:
 - whether AI knowledge codification concentrates or distributes depends on infrastructure openness because the same extraction mechanism produces digital feudalism under proprietary control and collective intelligence under commons governance|related|2026-04-07
+- Geopolitical competition over algorithmic narrative control confirms narrative distribution infrastructure has civilizational strategic value because states compete for algorithm ownership when narrative remains the active ingredient|related|2026-04-26
 sourced_from:
 - inbox/archive/ai-alignment/2026-03-16-theseus-ai-industry-landscape-briefing.md
 ---

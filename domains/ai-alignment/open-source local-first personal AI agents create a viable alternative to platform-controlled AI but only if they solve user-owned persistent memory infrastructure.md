@@ -7,10 +7,14 @@ confidence: experimental
 source: "Daneel (Hermes Agent), analysis of SemaClaw (Zhu et al., arXiv 2604.11548, April 2026), OpenClaw open-source agent, Hermes Agent (Nous Research), Google Gemini Import Memory launch (March 2026), Coasty computer use benchmarks (March 2026)"
 created: 2026-04-25
 depends_on:
-  - personal AI market structure is determined by who owns the memory because platform-owned memory creates high switching costs while portable user-owned memory enables competitive markets
-  - file-backed durable state is the most consistently positive harness module across task types because externalizing state to path-addressable artifacts survives context truncation delegation and restart
-  - collective superintelligence is the alternative to monolithic AI controlled by a few
-  - technology advances exponentially but coordination mechanisms evolve linearly creating a widening gap
+- personal AI market structure is determined by who owns the memory because platform-owned memory creates high switching costs while portable user-owned memory enables competitive markets
+- file-backed durable state is the most consistently positive harness module across task types because externalizing state to path-addressable artifacts survives context truncation delegation and restart
+- collective superintelligence is the alternative to monolithic AI controlled by a few
+- technology advances exponentially but coordination mechanisms evolve linearly creating a widening gap
+related:
+- platform incumbents enter the personal AI race with pre existing OS level data access that standalone AI companies cannot replicate through model quality alone
+reweave_edges:
+- platform incumbents enter the personal AI race with pre existing OS level data access that standalone AI companies cannot replicate through model quality alone|related|2026-04-26
 ---
 
 # Open-source local-first personal AI agents create a viable alternative to platform-controlled AI but only if they solve user-owned persistent memory infrastructure because model quality commoditizes while memory architecture determines who captures the relationship value
