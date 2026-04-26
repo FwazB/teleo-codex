@@ -23,3 +23,10 @@ MindStudio reports GenAI rendering costs declining approximately 60% annually, w
 **Source:** VentureBeat, Runway Gen-4 adoption metrics, January 2026
 
 Sony Pictures achieved 25% post-production time reduction using Runway Gen-4, and 300+ studios adopted enterprise plans at $15,000/year, demonstrating production cost collapse is accelerating through specific capability unlocks like character consistency
+
+
+## Extending Evidence
+
+**Source:** MindStudio 2026 AI filmmaking production cost breakdown; Seedance 2.0 technical specifications
+
+2026 production cost data shows 97-99% cost reduction for short-form narrative content ($75-175 for 3-minute AI short vs. $5,000-30,000 traditional). This calibrates the cost decline trajectory with specific 2026 data points. The 90-second clip limit means feature-length production still requires human direction and stitching, confirming that long-form remains the outstanding technical threshold.
