@@ -7,9 +7,12 @@ date: 2026-01-01
 domain: ai-alignment
 secondary_domains: []
 format: preprint
-status: unprocessed
+status: processed
+processed_by: theseus
+processed_date: 2026-04-26
 priority: high
 tags: [constitutional-classifiers, jailbreaks, adversarial-robustness, monitoring, b4-verification, scalable-oversight, output-classifiers]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
