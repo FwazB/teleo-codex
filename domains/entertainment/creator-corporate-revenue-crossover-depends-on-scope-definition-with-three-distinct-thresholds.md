@@ -11,6 +11,10 @@ sourced_from: entertainment/2026-04-25-creator-economy-crossover-scope-definitio
 scope: structural
 sourcer: "Multiple: IAB, PwC, Goldman Sachs, Grand View Research"
 related: ["creator and corporate media economies are zero-sum because total media time is stagnant and every marginal hour shifts between them", "youtube-ad-revenue-crossed-combined-major-studios-2025-decade-ahead-projections"]
+supports:
+- Creator platform ad revenue crossed studio ad revenue in 2025, a decade ahead of 2035 projections, because YouTube alone exceeded all major studios combined
+reweave_edges:
+- Creator platform ad revenue crossed studio ad revenue in 2025, a decade ahead of 2035 projections, because YouTube alone exceeded all major studios combined|supports|2026-04-26
 ---
 
 # Creator-corporate revenue crossover timing depends critically on scope definition: ad revenue crossed in 2025, content-specific revenue may have crossed, total E&M crossover is a 2030s+ phenomenon

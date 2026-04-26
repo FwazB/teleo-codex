@@ -9,12 +9,14 @@ related:
 - inference efficiency gains erode AI deployment governance without triggering compute monitoring thresholds because governance frameworks target training concentration while inference optimization distributes capability below detection
 - eu-ai-act-article-2-3-national-security-exclusion-confirms-legislative-ceiling-is-cross-jurisdictional
 - Semiconductor export controls (CHIPS Act, ASML restrictions) are the first AI governance instrument structurally analogous to Montreal Protocol's trade sanctions
+- Geopolitical competition over algorithmic narrative control confirms narrative distribution infrastructure has civilizational strategic value because states compete for algorithm ownership when narrative remains the active ingredient
 reweave_edges:
 - inference efficiency gains erode AI deployment governance without triggering compute monitoring thresholds because governance frameworks target training concentration while inference optimization distributes capability below detection|related|2026-03-28
 - AI governance discourse has been captured by economic competitiveness framing, inverting predicted participation patterns where China signs non-binding declarations while the US opts out|supports|2026-04-04
 - eu-ai-act-article-2-3-national-security-exclusion-confirms-legislative-ceiling-is-cross-jurisdictional|related|2026-04-18
 - BIS January 2026 Advanced AI Chip Export Rule|supports|2026-04-24
 - Semiconductor export controls (CHIPS Act, ASML restrictions) are the first AI governance instrument structurally analogous to Montreal Protocol's trade sanctions|related|2026-04-24
+- Geopolitical competition over algorithmic narrative control confirms narrative distribution infrastructure has civilizational strategic value because states compete for algorithm ownership when narrative remains the active ingredient|related|2026-04-26
 supports:
 - AI governance discourse has been captured by economic competitiveness framing, inverting predicted participation patterns where China signs non-binding declarations while the US opts out
 - BIS January 2026 Advanced AI Chip Export Rule

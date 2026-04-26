@@ -14,6 +14,7 @@ related:
 - domestic-political-change-can-rapidly-erode-decade-long-international-AI-safety-norms-as-US-reversed-from-supporter-to-opponent-in-one-year
 - anthropic-internal-resource-allocation-shows-6-8-percent-safety-only-headcount-when-dual-use-research-excluded-revealing-gap-between-public-positioning-and-commitment
 - supply-chain-risk-designation-misdirection-occurs-when-instrument-requires-capability-target-structurally-lacks
+- Coercive governance instruments can be deployed to preserve future capability optionality rather than prevent current harm, as demonstrated when the Pentagon designated Anthropic a supply chain risk for refusing to enable autonomous weapons capabilities not currently in use
 reweave_edges:
 - AI investment concentration where 58 percent of funding flows to megarounds and two companies capture 14 percent of all global venture capital creates a structural oligopoly that alignment governance must account for|related|2026-03-28
 - UK AI Safety Institute|related|2026-03-28
@@ -22,6 +23,7 @@ reweave_edges:
 - Strategic interest alignment determines whether national security framing enables or undermines mandatory governance — aligned interests enable mandatory mechanisms (space) while conflicting interests undermine voluntary constraints (AI military deployment)|related|2026-04-19
 - Corporate AI safety governance under government pressure operates as a three-track sequential stack where each track's structural ceiling necessitates the next track because voluntary ethics fails to competitive dynamics, litigation protects speech rights without compelling acceptance, and electoral investment faces the legislative ceiling|supports|2026-04-20
 - Pentagon military AI contracts systematically demand 'any lawful use' terms as confirmed by three independent lab negotiations|supports|2026-04-25
+- Coercive governance instruments can be deployed to preserve future capability optionality rather than prevent current harm, as demonstrated when the Pentagon designated Anthropic a supply chain risk for refusing to enable autonomous weapons capabilities not currently in use|related|2026-04-26
 supports:
 - government-safety-penalties-invert-regulatory-incentives-by-blacklisting-cautious-actors
 - Corporate AI safety governance under government pressure operates as a three-track sequential stack where each track's structural ceiling necessitates the next track because voluntary ethics fails to competitive dynamics, litigation protects speech rights without compelling acceptance, and electoral investment faces the legislative ceiling

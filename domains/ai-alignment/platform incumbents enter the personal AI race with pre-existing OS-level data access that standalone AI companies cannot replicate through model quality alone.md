@@ -10,6 +10,10 @@ depends_on:
   - AI alignment is a coordination problem not a technical problem
   - giving away the commoditized layer to capture value on the scarce complement is the shared mechanism driving both entertainment and internet finance attractor states
   - strategy is the art of creating power through narrative and coalition not just the application of existing power
+supports:
+- open source local first personal AI agents create a viable alternative to platform controlled AI but only if they solve user owned persistent memory infrastructure
+reweave_edges:
+- open source local first personal AI agents create a viable alternative to platform controlled AI but only if they solve user owned persistent memory infrastructure|supports|2026-04-26
 ---
 
 # Platform incumbents enter the personal AI race with pre-existing OS-level data access that standalone AI companies cannot replicate through model quality alone making this the first major tech transition where incumbents hold structural advantage rather than facing an innovator's dilemma

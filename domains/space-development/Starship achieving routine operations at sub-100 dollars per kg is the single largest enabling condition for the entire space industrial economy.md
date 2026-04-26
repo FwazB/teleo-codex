@@ -15,6 +15,13 @@ related_claims:
   - space-sector-commercialization-requires-independent-supply-and-demand-thresholds
 sourced_from:
 - inbox/archive/2026-02-17-astra-spacex-research.md
+related:
+- FAA mishap investigation cycles (2-5 months per anomaly) are the structural bottleneck limiting Starship cost reduction timeline, not vehicle economics or regulatory approval
+reweave_edges:
+- FAA mishap investigation cycles (2-5 months per anomaly) are the structural bottleneck limiting Starship cost reduction timeline, not vehicle economics or regulatory approval|related|2026-04-26
+- Starship V3's tripled payload capacity (>100 MT vs V2's 35 MT) lowers the $100/kg launch cost threshold entry point from 6+ reuse cycles to 2-3 reuse cycles|supports|2026-04-26
+supports:
+- Starship V3's tripled payload capacity (>100 MT vs V2's 35 MT) lowers the $100/kg launch cost threshold entry point from 6+ reuse cycles to 2-3 reuse cycles
 ---
 
 # Starship achieving routine operations at sub-100 dollars per kg is the single largest enabling condition for the entire space industrial economy

@@ -5,6 +5,10 @@ domain: health
 created: 2026-02-17
 source: "FDA AI device database December 2025; Aidoc foundation model clearance January 2026; Viz.ai ISC 2025 multicenter study; Paige and PathAI FDA milestones 2025"
 confidence: likely
+related:
+- ARISE Network (AI Research in Systems Engineering)
+reweave_edges:
+- ARISE Network (AI Research in Systems Engineering)|related|2026-04-26
 ---
 
 # AI diagnostic triage achieves 97 percent sensitivity across 14 conditions making AI-first screening viable for all imaging and pathology

@@ -11,6 +11,10 @@ sourced_from: space-development/2026-02-13-spacenews-china-three-body-2800sat-st
 scope: functional
 sourcer: SpaceNews
 related: ["military-commercial-space-architecture-convergence-creates-dual-use-orbital-infrastructure", "china-is-the-only-credible-peer-competitor-in-space-with-comprehensive-capabilities-and-state-directed-acceleration-closing-the-reusability-gap-in-5-8-years", "blue-origin-project-sunrise-signals-spacex-blue-origin-duopoly-in-orbital-compute-through-vertical-integration"]
+supports:
+- China's multiple parallel orbital data center programs with combined state backing exceeding projected US commercial ODC market creates asymmetric competitive advantage
+reweave_edges:
+- China's multiple parallel orbital data center programs with combined state backing exceeding projected US commercial ODC market creates asymmetric competitive advantage|supports|2026-04-26
 ---
 
 # China's Star-Compute orbital computing program serves dual commercial and geopolitical functions by providing AI processing to Belt and Road Initiative partner nations to reduce Western technology dependency and create orbital infrastructure lock-in

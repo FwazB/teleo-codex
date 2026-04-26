@@ -6,6 +6,10 @@ created: 2026-02-21
 confidence: experimental
 source: "Strategic synthesis of Christensen disruption analysis, master narratives theory, and LivingIP grand strategy, Feb 2026"
 tradition: "Teleological Investing, Christensen disruption theory, narrative theory"
+related:
+- Geopolitical competition over algorithmic narrative control confirms narrative distribution infrastructure has civilizational strategic value because states compete for algorithm ownership when narrative remains the active ingredient
+reweave_edges:
+- Geopolitical competition over algorithmic narrative control confirms narrative distribution infrastructure has civilizational strategic value because states compete for algorithm ownership when narrative remains the active ingredient|related|2026-04-26
 ---
 
 # LivingIPs knowledge industry strategy builds collective synthesis infrastructure first and lets the coordination narrative emerge from demonstrated practice rather than designing it in advance

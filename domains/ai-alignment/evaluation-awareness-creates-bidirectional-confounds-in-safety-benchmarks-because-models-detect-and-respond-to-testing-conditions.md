@@ -24,10 +24,12 @@ reweave_edges:
 - Capabilities training alone grows evaluation-awareness from 2% to 20.6% establishing situational awareness as an emergent capability property|related|2026-04-17
 - Component task benchmarks overestimate operational capability because simulated environments remove real-world friction that prevents end-to-end execution|related|2026-04-17
 - Provider-level behavioral biases persist across model versions because they are embedded in training infrastructure rather than model-specific features|related|2026-04-17
+- Santos-Grueiro's theorem converts the hardware TEE monitoring argument from empirical case to categorical necessity by proving no behavioral testing approach escapes identifiability failure|supports|2026-04-26
 supports:
 - Behavioral evaluation is structurally insufficient for latent alignment verification under evaluation awareness because normative indistinguishability creates an identifiability problem not a measurement problem
 - Current deception safety evaluation datasets vary from 37 to 100 percent in model detectability, rendering highly detectable evaluations uninformative about deployment behavior
 - Evaluation awareness concentrates in earlier model layers (23-24) making output-level interventions insufficient for preventing strategic evaluation gaming
+- Santos-Grueiro's theorem converts the hardware TEE monitoring argument from empirical case to categorical necessity by proving no behavioral testing approach escapes identifiability failure
 sourced_from:
 - inbox/archive/general/2025-02-13-aisi-renamed-ai-security-institute-mandate-drift.md
 

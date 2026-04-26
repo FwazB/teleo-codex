@@ -11,8 +11,10 @@ depends_on:
 - Futardio launch — further simplification for permissionless adoption
 related:
 - Futarchy product-market fit emerged through iterative market rejection not initial design because MetaDAO's successful launchpad model was the third attempt after two failed proposals
+- Hanson's 'minor flaw' reframing of the Rasmont critique constitutes a normalization strategy that may reduce practical impact independent of technical validity
 reweave_edges:
 - Futarchy product-market fit emerged through iterative market rejection not initial design because MetaDAO's successful launchpad model was the third attempt after two failed proposals|related|2026-04-19
+- Hanson's 'minor flaw' reframing of the Rasmont critique constitutes a normalization strategy that may reduce practical impact independent of technical validity|related|2026-04-26
 sourced_from:
 - inbox/archive/internet-finance/2026-03-09-metanallok-x-archive.md
 ---
