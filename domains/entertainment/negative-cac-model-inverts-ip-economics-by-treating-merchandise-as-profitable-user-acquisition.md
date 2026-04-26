@@ -24,3 +24,10 @@ Pudgy Penguins explicitly frames physical merchandise as 'Negative CAC' — cust
 **Source:** NFT Culture, Pudgy Penguins case study
 
 Pudgy Penguins achieved $10M+ toy revenue by 2025 through retail distribution in 10,000+ stores (Walmart, Target, Walgreens), with toys functioning as profitable user acquisition rather than cost centers. This enabled crypto-optional design where non-crypto consumers engage through toys first, validating the negative CAC model at scale.
+
+
+## Supporting Evidence
+
+**Source:** CoinDesk Pudgy Penguins research, April 2026
+
+Pudgy Penguins physical toys distributed through Walmart function as profitable customer acquisition for the PENGU token ecosystem and NFT community. The $120M revenue includes substantial physical product sales that simultaneously generate profit and onboard users to the ownership layer, inverting traditional IP economics where merchandise follows content.
