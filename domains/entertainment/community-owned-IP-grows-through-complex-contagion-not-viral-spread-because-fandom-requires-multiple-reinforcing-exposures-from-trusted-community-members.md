@@ -131,3 +131,10 @@ Watch Club's supplementary content strategy (in-character social media posts and
 **Source:** CoinDesk March 2026
 
 Pudgy Penguins built 65B+ GIPHY views, retail presence in 3,100+ Walmart stores, Manchester City partnership, NHL Winter Classic, and NASCAR before launching Pudgy World. This multi-channel exposure strategy created multiple reinforcing touchpoints before asking for game engagement. The Polly ARG added another reinforcing exposure layer. Launch day metrics (1.2M X views, 15,000-25,000 DAU) suggest complex contagion worked: audience had multiple prior exposures before converting to active users.
+
+
+## Supporting Evidence
+
+**Source:** CoinDesk Pudgy Penguins research, April 2026
+
+Pudgy Penguins reached $120M revenue target for 2026 (vs ~$30M in 2023, ~$75M in 2024), demonstrating community-owned IP achieving mainstream commercial scale through sustained growth rather than viral explosion. Revenue streams span physical toys (Walmart distribution), Vibes TCG (4M cards sold), Visa Pengu Card, and Lil Pudgys animated content, showing multi-touchpoint reinforcement across product categories.

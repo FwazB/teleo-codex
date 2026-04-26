@@ -7,10 +7,13 @@ date: 2026-04-26
 domain: entertainment
 secondary_domains: [internet-finance]
 format: research-synthesis
-status: unprocessed
+status: processed
+processed_by: clay
+processed_date: 2026-04-26
 priority: high
 tags: [pudgy-penguins, community-IP, NFT-royalties, IPO, PENGU-token, Lil-Pudgys, TheSoul-Publishing, community-ownership]
 flagged_for_rio: ["PENGU token dynamics, IPO trajectory, and tokenized royalty mechanics are Rio's territory — the financial infrastructure enabling community IP ownership"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
