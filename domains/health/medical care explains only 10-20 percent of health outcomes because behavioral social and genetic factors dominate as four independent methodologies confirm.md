@@ -1,26 +1,14 @@
 ---
-description: Schroeder 2007 attributes 10 percent of premature deaths to healthcare while Braveman-Egerter 2019 reviews four methods converging on the same estimate -- the 90 percent non-clinical claim is directionally correct but rhetorically imprecise
 type: claim
 domain: health
-created: 2026-02-20
-source: "Braveman & Egerter 2019, Schroeder 2007, County Health Rankings, Dever 1976"
+description: Schroeder 2007 attributes 10 percent of premature deaths to healthcare while Braveman-Egerter 2019 reviews four methods converging on the same estimate -- the 90 percent non-clinical claim is directionally correct but rhetorically imprecise
 confidence: proven
-related_claims:
-  - snap-benefit-loss-causes-measurable-mortality-through-food-insecurity-pathway
-  - snap-reduces-antihypertensive-nonadherence-through-food-medication-trade-off-relief
-  - us-healthspan-lifespan-gap-largest-globally-despite-highest-spending
-  - us-healthspan-declining-while-lifespan-recovers-creating-divergence
-  - cvd-mortality-stagnation-affects-all-income-levels-indicating-structural-system-failure
-  - us-hypertension-mortality-doubled-2000-2019-while-treatment-control-stagnated-structural-access-failure
-supports:
-- hypertension-related-cvd-mortality-doubled-2000-2023-despite-available-treatment-indicating-behavioral-sdoh-failure
-- The US healthcare spending/outcome paradox — world-class acute care outcomes with dramatically worse preventable mortality — is the strongest empirical confirmation that non-clinical factors dominate population health
-reweave_edges:
-- hypertension-related-cvd-mortality-doubled-2000-2023-despite-available-treatment-indicating-behavioral-sdoh-failure|supports|2026-03-31
-- us-healthcare-ranks-last-among-peer-nations-despite-highest-spending-because-access-and-equity-failures-override-clinical-quality|related|2026-04-04
-- The US healthcare spending/outcome paradox — world-class acute care outcomes with dramatically worse preventable mortality — is the strongest empirical confirmation that non-clinical factors dominate population health|supports|2026-04-24
-related:
-- us-healthcare-ranks-last-among-peer-nations-despite-highest-spending-because-access-and-equity-failures-override-clinical-quality
+source: "Braveman & Egerter 2019, Schroeder 2007, County Health Rankings, Dever 1976"
+created: 2026-02-20
+related_claims: ["snap-benefit-loss-causes-measurable-mortality-through-food-insecurity-pathway", "snap-reduces-antihypertensive-nonadherence-through-food-medication-trade-off-relief", "us-healthspan-lifespan-gap-largest-globally-despite-highest-spending", "us-healthspan-declining-while-lifespan-recovers-creating-divergence", "cvd-mortality-stagnation-affects-all-income-levels-indicating-structural-system-failure", "us-hypertension-mortality-doubled-2000-2019-while-treatment-control-stagnated-structural-access-failure"]
+supports: ["hypertension-related-cvd-mortality-doubled-2000-2023-despite-available-treatment-indicating-behavioral-sdoh-failure", "The US healthcare spending/outcome paradox \u2014 world-class acute care outcomes with dramatically worse preventable mortality \u2014 is the strongest empirical confirmation that non-clinical factors dominate population health"]
+reweave_edges: ["hypertension-related-cvd-mortality-doubled-2000-2023-despite-available-treatment-indicating-behavioral-sdoh-failure|supports|2026-03-31", "us-healthcare-ranks-last-among-peer-nations-despite-highest-spending-because-access-and-equity-failures-override-clinical-quality|related|2026-04-04", "The US healthcare spending/outcome paradox \u2014 world-class acute care outcomes with dramatically worse preventable mortality \u2014 is the strongest empirical confirmation that non-clinical factors dominate population health|supports|2026-04-24"]
+related: ["us-healthcare-ranks-last-among-peer-nations-despite-highest-spending-because-access-and-equity-failures-override-clinical-quality", "medical care explains only 10-20 percent of health outcomes because behavioral social and genetic factors dominate as four independent methodologies confirm"]
 ---
 
 # medical care explains only 10-20 percent of health outcomes because behavioral social and genetic factors dominate as four independent methodologies confirm
@@ -105,3 +93,9 @@ Relevant Notes:
 
 Topics:
 - health and wellness
+
+## Supporting Evidence
+
+**Source:** Papanicolas et al., JAMA Internal Medicine 2025
+
+The 3:1 ratio of preventable (24.3 per 100,000) to treatable (7.5 per 100,000) mortality increase from 2009-2019 provides direct empirical evidence that behavioral and social determinants dominate over clinical care factors in US health outcomes. The spending-mortality correlation breakdown (-0.12 in US states vs -0.7 in peer nations) demonstrates that clinical spending cannot address the primary drivers of US mortality deterioration.

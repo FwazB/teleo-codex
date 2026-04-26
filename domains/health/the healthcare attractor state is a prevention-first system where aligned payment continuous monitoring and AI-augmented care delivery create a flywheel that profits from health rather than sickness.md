@@ -1,13 +1,12 @@
 ---
-description: Derived using the 8-component template -- three core interrelated layers (VBC payment alignment, AI-enabled proactive care, continuous biometric monitoring) plus contested dimensions around social determinants and administrative simplification, classified as a weak attractor with multiple locally stable configurations
 type: claim
 domain: health
-created: 2026-03-01
-source: "Healthcare attractor state derivation using vault knowledge + 2026 industry research; Rumelt Good Strategy Bad Strategy; Devoted Health analysis; CMS data; OECD comparisons; Singapore model"
+description: Derived using the 8-component template -- three core interrelated layers (VBC payment alignment, AI-enabled proactive care, continuous biometric monitoring) plus contested dimensions around social determinants and administrative simplification, classified as a weak attractor with multiple locally stable configurations
 confidence: likely
-related_claims:
-  - divergence-prevention-first-cost-reduction-vs-cost-redistribution
-  - medicare-advantage-crossed-majority-enrollment-in-2023-marking-structural-transformation-from-supplement-to-dominant-program
+source: Healthcare attractor state derivation using vault knowledge + 2026 industry research; Rumelt Good Strategy Bad Strategy; Devoted Health analysis; CMS data; OECD comparisons; Singapore model
+created: 2026-03-01
+related_claims: ["divergence-prevention-first-cost-reduction-vs-cost-redistribution", "medicare-advantage-crossed-majority-enrollment-in-2023-marking-structural-transformation-from-supplement-to-dominant-program"]
+related: ["the healthcare attractor state is a prevention-first system where aligned payment continuous monitoring and AI-augmented care delivery create a flywheel that profits from health rather than sickness", "us-healthcare-spending-outcome-paradox-confirms-non-clinical-factors-dominate-population-health", "us-healthcare-ranks-last-among-peer-nations-despite-highest-spending-because-access-and-equity-failures-override-clinical-quality", "home-based-care-could-capture-265-billion-in-medicare-spending-by-2025-through-hospital-at-home-remote-monitoring-and-post-acute-shift", "medical care explains only 10-20 percent of health outcomes because behavioral social and genetic factors dominate as four independent methodologies confirm"]
 ---
 
 # the healthcare attractor state is a prevention-first system where aligned payment continuous monitoring and AI-augmented care delivery create a flywheel that profits from health rather than sickness
@@ -357,3 +356,10 @@ Topics:
 - health and wellness
 - attractor dynamics
 - livingip overview
+
+
+## Supporting Evidence
+
+**Source:** Papanicolas et al., JAMA Internal Medicine 2025, OECD Health at a Glance 2025
+
+Current US system shows treatable mortality gap of 95 vs OECD average 77 per 100,000 (confirming clinical system underperformance) and preventable mortality gap of 217 vs OECD average 145 (confirming the behavioral/social failure is larger). The spending-outcome decoupling within US states proves the current sick-care architecture cannot bend the curve even with higher spending, validating the need for structural transition to prevention-first systems.
