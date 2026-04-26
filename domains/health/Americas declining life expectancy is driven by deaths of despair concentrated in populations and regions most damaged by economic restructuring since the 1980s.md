@@ -1,23 +1,13 @@
 ---
-description: Drug overdoses alcohol abuse and suicide -- deaths of despair -- reversed US life expectancy after 2014 with geographic and demographic patterns matching deindustrialization and widening inequality not random distribution
 type: claim
 domain: health
-source: "Architectural Investing, Ch. Epidemiological Transition; JAMA 2019"
+description: Drug overdoses alcohol abuse and suicide -- deaths of despair -- reversed US life expectancy after 2014 with geographic and demographic patterns matching deindustrialization and widening inequality not random distribution
 confidence: proven
+source: Architectural Investing, Ch. Epidemiological Transition; JAMA 2019
 created: 2026-02-28
-related_claims:
-  - cvd-mortality-stagnation-affects-all-income-levels-indicating-structural-system-failure
-  - us-cardiovascular-mortality-gains-reversing-after-decades-of-improvement-across-major-conditions
-  - cvd-stagnation-drives-us-life-expectancy-plateau-3-11x-more-than-drug-deaths
-  - us-healthspan-declining-while-lifespan-recovers-creating-divergence
-  - us-healthspan-lifespan-gap-largest-globally-despite-highest-spending
-  - us-hypertension-mortality-doubled-2000-2019-while-treatment-control-stagnated-structural-access-failure
-related:
-- hypertension-related-cvd-mortality-doubled-2000-2023-despite-available-treatment-indicating-behavioral-sdoh-failure
-- after a threshold of material development relative deprivation replaces absolute deprivation as the primary driver of health outcomes
-reweave_edges:
-- hypertension-related-cvd-mortality-doubled-2000-2023-despite-available-treatment-indicating-behavioral-sdoh-failure|related|2026-03-31
-- after a threshold of material development relative deprivation replaces absolute deprivation as the primary driver of health outcomes|related|2026-04-17
+related_claims: ["cvd-mortality-stagnation-affects-all-income-levels-indicating-structural-system-failure", "us-cardiovascular-mortality-gains-reversing-after-decades-of-improvement-across-major-conditions", "cvd-stagnation-drives-us-life-expectancy-plateau-3-11x-more-than-drug-deaths", "us-healthspan-declining-while-lifespan-recovers-creating-divergence", "us-healthspan-lifespan-gap-largest-globally-despite-highest-spending", "us-hypertension-mortality-doubled-2000-2019-while-treatment-control-stagnated-structural-access-failure"]
+related: ["hypertension-related-cvd-mortality-doubled-2000-2023-despite-available-treatment-indicating-behavioral-sdoh-failure", "after a threshold of material development relative deprivation replaces absolute deprivation as the primary driver of health outcomes", "Americas declining life expectancy is driven by deaths of despair concentrated in populations and regions most damaged by economic restructuring since the 1980s"]
+reweave_edges: ["hypertension-related-cvd-mortality-doubled-2000-2023-despite-available-treatment-indicating-behavioral-sdoh-failure|related|2026-03-31", "after a threshold of material development relative deprivation replaces absolute deprivation as the primary driver of health outcomes|related|2026-04-17"]
 ---
 
 # Americas declining life expectancy is driven by deaths of despair concentrated in populations and regions most damaged by economic restructuring since the 1980s
@@ -70,3 +60,9 @@ Relevant Notes:
 Topics:
 - health and wellness
 - livingip overview
+
+## Supporting Evidence
+
+**Source:** Papanicolas et al., JAMA Internal Medicine 2025
+
+Drug-related deaths contributed 71.1% of the increase in preventable avoidable deaths from external causes during 2009-2019, providing precise quantification of the deaths-of-despair mechanism's contribution to US mortality divergence. The study shows this operated across all 50 states with West Virginia experiencing the worst increase (+99.6 per 100,000) while even the best-performing state (New York, -4.9) could not escape the broader deterioration pattern.
