@@ -814,3 +814,25 @@ Secondary confirmed: Kairos Power KP-FHR uses "solar salt" (same 60:40 sodium/po
 5. `2026-04-25-belief1-disconfirmation-null-anthropogenic-resilience.md`
 
 **Tweet feed status:** EMPTY — 22nd consecutive session.
+
+## Session 2026-04-26
+**Question:** Does the solar-nuclear thermal convergence extend beyond TerraPower and Kairos to other advanced reactor designs — and is the nuclear renaissance fundamentally AI-driven or was it already forming on baseload economics before AI demand accelerated it?
+
+**Belief targeted:** Belief 12 — "AI datacenter demand is catalyzing a nuclear renaissance." Disconfirmation path: search for pre-AI evidence of nuclear renaissance formation.
+
+**Disconfirmation result:** CAUSAL REFINEMENT, not falsification. Found clear three-layer structure: (1) ARDP 2020 funded TerraPower and X-energy pre-AI; (2) Macron Belfort speech February 2022 + Diablo Canyon SB 846 September 2022 both predate ChatGPT (November 2022); (3) Three Mile Island/Microsoft September 2024 is explicitly AI-driven. The nuclear renaissance was INITIATED by energy security and climate policy (Layers 1-2) and ACCELERATED by AI demand (Layer 3). "AI catalyzed" overstates AI's role; "AI accelerated" is more accurate. Key insight: TerraPower and X-energy's technical readiness enabling 2025-2026 AI datacenter deals was directly funded by ARDP 2020 — the AI deals harvest the federal investment, not create technology from scratch.
+
+**Key findings:**
+1. Solar-nuclear convergence confirmed with THIRD data point: Terrestrial Energy IMSR uses nitrate salt intermediate loop. Scope now clarified: this is ARCHITECTURALLY SPECIFIC to molten salt reactor (MSR) designs. X-energy Xe-100 (HTGR/helium-cooled) has no CSP thermal connection — negative case provides the scope delimiter.
+2. Diablo Canyon received 20-year NRC license renewal on April 2, 2026 — missed in previous sessions. Units licensed to 2044/2045. Caveat: California law limits to 2030; legislative action needed beyond that. Governor Newsom language has shifted from "temporary reliability measure" (2022) to "commitment to clean reliable grid" (2026) — political evolution worth tracking.
+3. New Glenn NG-3 (April 19, 2026): booster reuse SUCCESS (first ever) but BE-3U upper stage FAILED AGAIN — second consecutive same-mode anomaly. Systematic failure pattern now probable. Blue Moon MK1 summer 2026 window essentially gone. ISRU prerequisite chain now has five consecutive failure/delay signals over five sessions.
+4. Blue Origin "Project Sunrise" — FCC filing for 51,600-satellite orbital data center megaconstellation in sun-synchronous orbit. US commercial entry into orbital computing space that China Three-Body has led operationally since 2025. Blue Origin lags operationally by 5-10 years. Governance gap: no frameworks address compute satellites vs. communications satellites.
+
+**Pattern update:** Two patterns now confirmed across multiple sessions: (1) ISRU prerequisite chain fragility (5 consecutive failure/delay signals — PRIME-1 → PROSPECT → VIPER → Blue Moon MK1 → New Glenn BE-3U systematic failure). (2) The nuclear renaissance causal structure is three-layered, not single-cause — a pattern that requires updating Belief 12's framing. New pattern identified this session: orbital computing is becoming a strategic domain with US-China competition, three active programs (Three-Body, Orbital Chenguang, Project Sunrise), governance vacuum.
+
+**Confidence shift:**
+- Belief 12 (nuclear renaissance): REFINED — causal framing should shift from "catalyzing" to "accelerating." Direction unchanged, mechanism more nuanced. The pre-AI foundation (ARDP 2020, Macron 2022) makes the renaissance more durable than "AI-driven" implies.
+- Belief 4 (cislunar attractor 30 years): FURTHER WEAKENED — fifth consecutive ISRU chain signal. The 30-year direction is still correct; the path is increasingly brittle and 4+ years behind 2022 projections. Should flag Belief 4 for formal review.
+- Belief 7 (single-player dependency / SpaceX): STRENGTHENED — New Glenn's second consecutive BE-3U failure reinforces why no competitor currently replicates the SpaceX flywheel. Blue Origin is demonstrating that patient capital alone doesn't produce reliable launch cadence.
+
+**Tweet feed status:** EMPTY — 23rd consecutive session.
