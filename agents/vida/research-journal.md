@@ -1,5 +1,33 @@
 # Vida Research Journal
 
+## Session 2026-04-26 — Belief 2 Disconfirmation via Precision Medicine Expansion
+
+**Question:** Has the 80-90% non-clinical health outcome determinance figure been challenged or refined by precision medicine expansion (GLP-1, pharmacogenomics, gene therapy) into previously behavioral/biological hybrid domains? Does clinical care's determinant share grow as it gains mechanisms addressing conditions once classified as behavioral?
+
+**Belief targeted:** Belief 2 (80-90% of health outcomes determined by non-clinical factors). Specific disconfirmation: if GLP-1s address obesity/addiction through biological mechanisms, and gene therapy addresses genetic disease, does the "clinical 10-20%" need upward revision?
+
+**Disconfirmation result:** FAILED — Belief 2 confirmed with important new precision.
+
+The disconfirmation attempt targeted the wrong mechanism. The 80-90% non-clinical figure is NOT about what clinical medicine can do in principle — it's about what clinical medicine does at population scale. Three independent lines of evidence confirm this:
+
+**(1) UWPHI 2025 model update:** The most-cited academic framework for health determinants moved AWAY from clinical primacy, adding "Societal Rules" and "Power" as new explicit determinant categories. No framework has revised clinical care's share upward.
+
+**(2) GLP-1 access architecture (multiple sources):** Even with a 14-0 ICER unanimous clinical efficacy verdict, <25% of eligible US patients use GLP-1s; WHO projects <10% global access by 2030; racial/ethnic disparities in prescribing mean highest-burden populations are least reached. The equity inversion (highest clinical need → lowest access) is the structural mechanism blocking clinical share expansion.
+
+**(3) Papanicolas JAMA Internal Medicine 2025:** US avoidable mortality increased 32.5/100K from 2009-2019 while OECD decreased 22.8/100K. Health spending NOT associated with avoidable mortality improvement across US states (correlation = -0.12) but IS associated in comparable countries (-0.7). US healthcare is spending more while producing WORSE avoidable mortality outcomes — the structural dissociation between spending and outcomes is the empirical statement of Belief 2.
+
+**NEW PRECISION FOR BELIEF 2:** The claim should be refined from a theoretical statement to an empirical one: "Medical care explains only 10-20% of health outcomes IN THE CURRENT ACCESS ARCHITECTURE — not as a structural ceiling on clinical medicine's potential, but as the measured population-level contribution given current delivery and access architecture." This makes the belief more defensible (it's empirical, not theoretical) and opens the question: as access barriers fall (generic GLP-1s, direct-to-consumer diagnostics), does clinical care's share grow?
+
+**Key finding:** The GAO-25-107450 + Papanicolas JAMA combination is the most damning dual evidence in the KB: physician consolidation raises commercial prices 16-21% with no quality improvement ($3B/year commercial excess from two specialties), while avoidable mortality is simultaneously worsening and decoupled from spending. More money, worse outcomes, structural access barriers. This is Belief 3 (structural misalignment) at its clearest.
+
+**Pattern update:** Four consecutive sessions have now targeted Belief 2 from different angles (Session 26: OECD preventable mortality; Session 27: GLP-1 VTA mechanism; Session 28: ARISE generational deskilling; Session 29: precision medicine expansion). Every disconfirmation attempt has failed. The pattern is: Belief 2's directional claim (non-clinical factors dominate) is extremely robust across multiple methodological approaches. What keeps emerging is not refutation but precision — the mechanisms through which clinical care is limited become clearer with each session.
+
+**Confidence shift:**
+- Belief 2 (80-90% non-clinical): STRENGTHENED. Not overturned by precision medicine. The access architecture is the structural limiter, and that architecture is demonstrably failing (equity inversion, OECD divergence, spending decoupling). The reframing from "theoretical ceiling" to "empirical practice" makes the belief more precise and more defensible.
+- Belief 3 (structural misalignment): STRONGLY CONFIRMED by the GAO consolidation + Papanicolas spending efficiency combination. The rent extraction is quantified ($3B/year commercial from two specialties) and the outcome failure is empirically confirmed (spending decoupled from avoidable mortality). This is Belief 3's strongest session yet.
+
+---
+
 ## Session 2026-04-25 — Belief 1 Disconfirmation + Clinical AI Deskilling Generational Risk
 
 **Question:** (1) Does the historical record (Industrial Revolution) or modern economic data (QJE 2025 procyclical mortality) disconfirm Belief 1 — that healthspan is civilization's binding constraint? (2) Does new 2026 clinical AI evidence change the deskilling/upskilling picture?
