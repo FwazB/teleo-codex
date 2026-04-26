@@ -862,3 +862,32 @@ CLAIM CANDIDATE: "Futarchy's coordination function (trustless joint ownership) i
 
 **Cross-session pattern update (27 sessions):**
 The CFTC's aggressive posture (suing four states in rapid succession) is producing a crystallized two-tier regulatory architecture that was implicit in prior sessions but is now explicit. This is the most significant structural development in the regulatory landscape since the 3rd Circuit ruling. For Living Capital design: the protection pathway is clear for DCM-registered platforms; for on-chain futarchy, the structural separation argument remains the only defensibility claim, and it has not been challenged directly.
+
+---
+
+## Session 2026-04-26 (Session 28)
+**Question:** Has the 9th Circuit issued its merits ruling in Kalshi v. Nevada — and what does MetaDAO's non-registration as a DCM mean for its regulatory exposure under the two-tier architecture that CFTC's offensive state suits have created?
+
+**Belief targeted:** Belief #1 (capital allocation as civilizational infrastructure) — disconfirmation search: does the 38-AG bipartisan coalition signal that programmable finance lacks the political viability to function as civilizational infrastructure? Does the enforcement wave suggest the regulatory environment will suppress rather than govern programmable capital coordination?
+
+**Disconfirmation result:** PARTIALLY COMPLICATED. The 38-AG coalition is far larger and more bipartisan than I had modeled — this is genuine political risk to the DCM preemption argument. BUT: the state enforcement wave is EXCLUSIVELY targeting centralized sports event contract platforms. MetaDAO's mechanism (TWAP settlement, governance framing, non-US focus) places it outside the enforcement zone. The infrastructure claim for programmable coordination is under pressure at the political economy level but has a structural escape route via mechanism design.
+
+**Key finding:** Two linked discoveries: (1) 38 state AGs filed bipartisan amicus in Massachusetts SJC on April 24, opposing CFTC's preemption theory on Dodd-Frank grounds — the largest state coalition yet, including deep-red states, signaling that resistance to CFTC's preemption theory crosses partisan lines; (2) MetaDAO's TWAP settlement mechanism may structurally exclude it from the "event contract" definition that triggers state gambling enforcement — not because of non-registration, but because its markets settle against an endogenous token price signal, not an external real-world event. No published legal analysis addresses this distinction; it's a genuine gap in legal discourse.
+
+**Pattern update:**
+38. NEW S28: *38-AG bipartisan coalition fundamentally changes the political economy* — 38 of 51 AG offices, spanning deep-red and blue states, opposing CFTC preemption on federalism grounds. The prediction market state-federal battle is not a partisan issue — it's a states' rights issue with broad cross-partisan appeal. This makes SCOTUS review (if CFTC wins the circuit courts) politically complicated even for a conservative court that typically favors federal preemption.
+39. NEW S28: *MetaDAO DCM registration question was a red herring* — the correct frame is: "Does MetaDAO's mechanism place it in the enforcement zone at all?" Answer: no. State enforcement exclusively targets centralized platforms with sports event contracts. Non-registered on-chain governance markets are structurally outside the enforcement perimeter, not by regulatory arbitrage but by mechanism design.
+40. NEW S28: *TWAP settlement as regulatory moat candidate* — MetaDAO's markets settle against token TWAP, not external events. This structural difference potentially places MetaDAO outside the "event contract" definition entirely. No legal analysis exists on this point. It's a speculative but important claim that needs legal validation.
+41. NEW S28: *Multi-track legal war intensified* — 9th Circuit (federal appeals) + 3rd Circuit (confirmed Kalshi win) + Massachusetts SJC (state supreme court) + CFTC suing four states in federal district courts + 38-AG state court coalition. The prediction market regulatory war is now the most legally complex active issue in the crypto space, operating simultaneously across six+ judicial tracks.
+
+**Confidence shifts:**
+- **Belief #1 (capital allocation as civilizational infrastructure):** COMPLICATED. The 38-AG bipartisan resistance is stronger than modeled. BUT: state enforcement is exclusively targeting a specific mechanism (sports event contracts on centralized platforms), not programmable coordination broadly. MetaDAO's structural escape route (TWAP vs. external event) limits the disconfirmation. Net: Belief #1 survives but the political path to "accepted infrastructure" is harder than I had assumed.
+- **Belief #6 (regulatory defensibility through mechanism design):** SLIGHTLY STRENGTHENED (unexpectedly). The discovery that MetaDAO's TWAP settlement may exclude it from "event contract" definitions adds a NEW layer to the regulatory defensibility argument — mechanism design provides structural escape from the state enforcement wave, not just the Howey test. This is a different kind of defensibility than I had been tracking (was SEC-focused, now also CFTC/CEA-focused).
+- **Beliefs #2, #3, #4, #5:** UNCHANGED. No significant new evidence.
+
+**Sources archived:** 5 (38-AG Massachusetts SJC amicus; Wisconsin lawsuit; CFTC Massachusetts SJC amicus; CFTC NY lawsuit + Coinbase/Gemini targeting; MetaDAO TWAP settlement original analysis)
+
+**Tweet feeds:** Empty 28th consecutive session.
+
+**Cross-session pattern update (28 sessions):**
+The regulatory battle's political economy is more complex than the two-tier architecture alone suggested. The 38-AG coalition signals that SCOTUS is not a guaranteed win for CFTC — a conservative court favoring federal preemption will still face a federalism argument backed by 38 state AGs. If CFTC's preemption theory fails at SCOTUS, the fallback for DCM-registered platforms is... nothing. Meanwhile, MetaDAO's TWAP settlement mechanism may provide a more durable structural protection than any regulatory registration or preemption argument. The most important unresolved question in the KB is now: do MetaDAO's conditional governance markets qualify as "event contracts" under the CEA?
