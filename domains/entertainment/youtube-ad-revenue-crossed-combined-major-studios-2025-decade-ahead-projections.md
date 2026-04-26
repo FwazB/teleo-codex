@@ -12,7 +12,7 @@ scope: structural
 sourcer: TechCrunch / Dataconomy
 supports: ["creator-led-entertainment-shifts-power-from-studio-ip-libraries-to-creator-community-relationships"]
 challenges: ["creator and corporate media economies are zero-sum because total media time is stagnant and every marginal hour shifts between them"]
-related: ["creator and corporate media economies are zero-sum because total media time is stagnant and every marginal hour shifts between them", "creator-led-entertainment-shifts-power-from-studio-ip-libraries-to-creator-community-relationships", "social video is already 25 percent of all video consumption and growing because dopamine-optimized formats match generational attention patterns", "youtube-ad-revenue-crossed-combined-major-studios-2025-decade-ahead-projections"]
+related: ["creator and corporate media economies are zero-sum because total media time is stagnant and every marginal hour shifts between them", "creator-led-entertainment-shifts-power-from-studio-ip-libraries-to-creator-community-relationships", "social video is already 25 percent of all video consumption and growing because dopamine-optimized formats match generational attention patterns", "youtube-ad-revenue-crossed-combined-major-studios-2025-decade-ahead-projections", "creator-platform-ad-revenue-crossed-studio-ad-revenue-2025-decade-ahead-projections", "creator-corporate-revenue-crossover-depends-on-scope-definition-with-three-distinct-thresholds"]
 ---
 
 # YouTube's ad revenue crossed the combined total of major Hollywood studios in 2025, a decade ahead of industry projections
@@ -25,3 +25,10 @@ YouTube generated $40.4 billion in ad revenue in 2025, surpassing the combined a
 **Source:** IAB 2025 Creator Economy Ad Spend & Strategy Report
 
 IAB reports creator economy intentional ad spend at $37B in 2025, growing 26% YoY and 4x faster than total media industry growth of 5.7%. This confirms the advertising revenue crossover is structural reallocation, not temporary arbitrage. The 4x growth differential demonstrates sustained momentum in the shift from traditional to creator advertising allocation.
+
+
+## Supporting Evidence
+
+**Source:** Yahoo Finance 2026 compilation citing April 25 session research
+
+YouTube 2025 ad revenue confirmed at $40.4B vs. Disney + NBCU + Paramount + WBD combined ad revenue of ~$37.8B. The crossover is confirmed with specific dollar figures.

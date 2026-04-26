@@ -7,9 +7,12 @@ date: 2026-03-17
 domain: entertainment
 secondary_domains: []
 format: research-synthesis
-status: unprocessed
+status: processed
+processed_by: clay
+processed_date: 2026-04-26
 priority: medium
 tags: [creator-economy, YouTube, TikTok, revenue-comparison, traditional-media, market-size, methodology-caution]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
