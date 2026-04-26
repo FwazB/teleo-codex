@@ -7,9 +7,10 @@ date: 2025-11-15
 domain: health
 secondary_domains: []
 format: methodology-document
-status: unprocessed
+status: null-result
 priority: medium
 tags: [health-determinants, county-health-rankings, social-determinants, model-update, UWPHI, clinical-care-share, health-behaviors]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
