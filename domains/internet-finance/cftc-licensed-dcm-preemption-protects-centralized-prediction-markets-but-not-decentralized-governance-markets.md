@@ -356,3 +356,10 @@ California federal judge ordered parties to explain why their prediction market 
 **Source:** National Law Review analysis of 9th Circuit oral arguments, April 2026
 
 Rule 40.11 paradox suggests even CFTC-licensed DCM platforms may not receive preemption protection if CFTC's own regulations incorporate state law restrictions. Judge Nelson's interpretation ('The language says it can't go up') indicates CFTC regulation itself may prevent listing contracts unlawful under state law, undermining the field preemption argument even for centralized registered platforms.
+
+
+## Supporting Evidence
+
+**Source:** CoinDesk Policy, CFTC v. New York SDNY filing
+
+CFTC's April 24, 2026 SDNY lawsuit explicitly seeks to protect 'federally regulated exchanges' and 'CFTC registrants' with no mention of on-chain protocols, decentralized governance markets, or futarchy. The complaint's framing treats prediction markets as synonymous with DCM-registered platforms.

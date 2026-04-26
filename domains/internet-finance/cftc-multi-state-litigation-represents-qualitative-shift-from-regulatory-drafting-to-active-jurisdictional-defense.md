@@ -100,3 +100,10 @@ Nevada's civil enforcement action filed February 17, 2026 in Carson City Distric
 **Source:** Law360, April 21, 2026 — coordinated stay orders across multiple federal courts
 
 The California federal judge's decision to stay the case pending the 9th Circuit ruling demonstrates that multiple parallel prediction market cases are being coordinated around a single appellate decision. This creates a pattern where the 9th Circuit ruling will resolve multiple overlapping disputes simultaneously, functioning as executive-branch-style offensive litigation through coordinated precedent rather than individual case-by-case defense.
+
+
+## Extending Evidence
+
+**Source:** CoinDesk Policy, April 24 2026
+
+New York becomes the fourth state the CFTC has affirmatively sued (Arizona, Connecticut, Illinois, New York) under Chairman Selig, demonstrating systematic offensive litigation pattern across multiple jurisdictions within weeks.

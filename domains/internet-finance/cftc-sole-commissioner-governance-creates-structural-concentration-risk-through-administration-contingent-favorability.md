@@ -113,3 +113,10 @@ Norton Rose analysis documents Selig's April 17 House Agriculture Committee test
 **Source:** Bettors Insider, April 17, 2026 — ANPRM process implications
 
 The 800-comment ANPRM record may actually help lock in Chairman Selig's prediction market framework despite single-commissioner governance risk. A substantial public comment process makes the resulting rule harder to reverse by future bipartisan commissioners, as the administrative record demonstrates extensive stakeholder engagement and deliberation.
+
+
+## Supporting Evidence
+
+**Source:** CoinDesk Policy, CFTC litigation timeline April 2026
+
+The rapid escalation from amicus participation to four-state offensive litigation under single Commissioner Selig demonstrates how concentrated authority enables fast policy shifts that could reverse with administration changes.
