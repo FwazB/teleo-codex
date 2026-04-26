@@ -7,9 +7,12 @@ date: 2026-04-08
 domain: health
 secondary_domains: []
 format: peer-reviewed study
-status: unprocessed
+status: processed
+processed_by: vida
+processed_date: 2026-04-26
 priority: high
 tags: [glp-1, pharmacogenomics, precision-medicine, semaglutide, tirzepatide, GLP1R, GIPR, weight-loss, obesity, GWAS]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
