@@ -7,9 +7,12 @@ date: 2026-04-15
 domain: entertainment
 secondary_domains: []
 format: research-synthesis
-status: unprocessed
+status: processed
+processed_by: clay
+processed_date: 2026-04-26
 priority: high
 tags: [AI-production, seedance, genai, character-consistency, temporal-coherence, narrative-AI, production-costs, ByteDance]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content

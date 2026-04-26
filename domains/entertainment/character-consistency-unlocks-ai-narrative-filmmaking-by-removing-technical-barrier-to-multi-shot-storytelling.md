@@ -45,3 +45,10 @@ Gen-4's character consistency feature launched in April 2026, creating a 2-month
 **Source:** Runway Gen-4 narrative film collection, AIF 2026
 
 Runway claims there is a collection of short films made entirely with Gen-4 to test the model's narrative capabilities. These will be visible from AIF 2026 winners announced April 30, 2026. This provides the first public evidence of whether character consistency claims translate to actual multi-shot narrative coherence in practice.
+
+
+## Supporting Evidence
+
+**Source:** Seedance 2.0 (ByteDance) deployed on Mootion, April 15, 2026
+
+Seedance 2.0 demonstrates deployed character consistency across camera angles with no facial drift, maintaining exact physical traits across shots. This is a production-ready feature as of Q1 2026, not theoretical. The tool outperforms Sora specifically on character consistency as its clearest differentiator. Remaining limitations are micro-expressions/performance nuance and long-form coherence beyond 90-second clips.
