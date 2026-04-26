@@ -120,3 +120,10 @@ Tribal gaming opposition introduces a new dimension of regulatory risk: federal 
 **Source:** Kalshi enforcement announcements, April 2026
 
 Kalshi's public enforcement announcements in April 2026 are strategically timed during ongoing state AG battles, demonstrating self-regulation capacity to courts and regulators. The platform is using enforcement actions as evidence of market integrity, but the adversarial self-testing case (Moran deliberately violating rules to 'expose' gaps) shows that insider trading scandals can be weaponized as political theater regardless of enforcement response, creating reputational risk that compounds regulatory vulnerability.
+
+
+## Extending Evidence
+
+**Source:** CFTC Press Release 9219-26, April 24, 2026
+
+CFTC's state supreme court amicus filing reveals a new vulnerability: state courts can establish gambling-law precedents that restrict prediction markets under state law, creating a second front beyond federal preemption litigation. Massachusetts SJC ruling could influence other state courts regardless of federal circuit outcomes.
