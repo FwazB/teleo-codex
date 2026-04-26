@@ -25,3 +25,10 @@ New York Attorney General Letitia James filed lawsuits against Coinbase and Gemi
 **Source:** CFTC Press Release 9219-26, April 24, 2026
 
 CFTC's Massachusetts SJC amicus brief defends Kalshi (DCM-registered exchange) against state enforcement, confirming that even federally-licensed platforms face state-level legal challenges requiring active CFTC defense in state courts.
+
+
+## Supporting Evidence
+
+**Source:** Wisconsin AG lawsuit defendant list, April 25, 2026
+
+Wisconsin lawsuit targets Coinbase (previously sued by New York on April 21) and Robinhood, both major retail trading platforms with CFTC-registered derivatives exchanges. Enforcement pattern shows states are not limiting actions to specialized prediction market platforms but extending to mainstream financial institutions offering event contracts as one product line among many.

@@ -11,7 +11,7 @@ sourced_from: internet-finance/2026-04-20-yogonet-tribal-gaming-cftc-igra-threat
 scope: structural
 sourcer: Yogonet International
 supports: ["bipartisan-prediction-market-legislation-threatens-cftc-preemption-through-congressional-redefinition"]
-related: ["cftc-gaming-classification-silence-signals-rule-40-11-structural-contradiction", "dcm-field-preemption-protects-all-contracts-on-registered-platforms-regardless-of-type", "futarchy-governance-markets-risk-regulatory-capture-by-anti-gambling-frameworks-because-the-event-betting-and-organizational-governance-use-cases-are-conflated-in-current-policy-discourse", "cftc-prediction-market-preemption-eliminates-tribal-gaming-exclusivity-by-removing-state-compact-authority"]
+related: ["cftc-gaming-classification-silence-signals-rule-40-11-structural-contradiction", "dcm-field-preemption-protects-all-contracts-on-registered-platforms-regardless-of-type", "futarchy-governance-markets-risk-regulatory-capture-by-anti-gambling-frameworks-because-the-event-betting-and-organizational-governance-use-cases-are-conflated-in-current-policy-discourse", "cftc-prediction-market-preemption-eliminates-tribal-gaming-exclusivity-by-removing-state-compact-authority", "igra-implied-repeal-argument-creates-statutory-interpretation-challenge-for-cftc", "tribal-sovereignty-creates-third-dimension-legal-challenge-to-prediction-markets"]
 ---
 
 # CFTC prediction market preemption eliminates tribal gaming exclusivity under IGRA by removing state authority to enforce gaming compacts
@@ -66,3 +66,10 @@ Norton Rose analysis documents state gaming commissions' core arguments include 
 **Source:** BettorsInsider 2026-04-22, tribal CFTC ANPRM submissions
 
 60+ federally recognized tribes filed coordinated legal challenges including actual lawsuits (Blue Lake Rancheria v. Kalshi) seeking declaratory judgments, injunctions, and geofencing requirements. Remedies sought include geographic exclusion from states with tribal exclusivity agreements, which would affect California, Oklahoma, Arizona, and New Mexico. Congressional representatives Jim Costa and Gabe Vasquez framed this as tribal sovereignty issue, with Vasquez stating tribes 'went through decades of negotiations only to see a federal agency allow prediction markets to bypass those longstanding requirements.'
+
+
+## Supporting Evidence
+
+**Source:** Wisconsin tribal compact legislation and Oneida Nation enforcement participation
+
+Wisconsin case demonstrates tribal gaming exclusivity conflict materializing in real enforcement. Governor Tony Evers signed legislation legalizing online sports betting exclusively through tribal compacts, but prediction market platforms operating under claimed CFTC preemption would bypass this compact structure entirely. Tribal nations are now active participants in state enforcement actions to protect their compact-based exclusivity.
