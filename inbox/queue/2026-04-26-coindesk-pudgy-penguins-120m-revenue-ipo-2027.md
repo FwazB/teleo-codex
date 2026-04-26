@@ -60,7 +60,7 @@ Pudgy Penguins 2026 status (compiled from multiple April 2026 sources):
 - [[the media attractor state is community-filtered IP with AI-collapsed production costs where content becomes a loss leader for the scarce complements of fandom community and ownership]] — Pudgy Penguins is one of the clearest current instances of this attractor state in action.
 
 **Extraction hints:**
-1. Pudgy Penguins $120M revenue + IPO 2027 as updated evidence strengthening [[community ownership accelerates growth through aligned evangelism not passive holding]] and [[the media attractor state is community-filtered IP...]].
+1. Pudgy Penguins $120M revenue + IPO 2027 as updated evidence strengthening [[community ownership accelerates growth through aligned evangelism not passive holding]] and the media attractor state is community-filtered IP....
 2. The PENGU-vs-PSKY correlation (if it holds) could be a new claim: community IP tokens track inversely to corporate media consolidation news, suggesting markets are pricing in the bifurcation thesis.
 3. The $1M royalty payment mechanism is the first working retail-scale evidence for programmable attribution — should update the community ownership claims with this concrete proof-of-concept.
 4. Flag for Rio: PENGU token +45%, IPO 2027, ETF application — the financial mechanics of tokenized IP at scale are Rio's domain.
