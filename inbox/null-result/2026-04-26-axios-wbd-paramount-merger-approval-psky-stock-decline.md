@@ -7,9 +7,10 @@ date: 2026-04-23
 domain: entertainment
 secondary_domains: []
 format: news
-status: unprocessed
+status: null-result
 priority: high
 tags: [hollywood, merger, paramount-skydance, WBD, consolidation, streaming, structural-decline, earnings]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
