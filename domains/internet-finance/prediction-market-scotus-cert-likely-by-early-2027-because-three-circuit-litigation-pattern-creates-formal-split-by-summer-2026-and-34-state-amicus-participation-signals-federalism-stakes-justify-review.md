@@ -108,3 +108,10 @@ Ninth Circuit oral arguments on April 16, 2026 showed marked skepticism from all
 **Source:** National Law Review, April 21, 2026
 
 9th Circuit ruling expected mid-June to mid-August 2026 (60-120 days from April 16 oral arguments). Panel of all Trump-appointed judges appeared to lean Nevada's way during oral arguments. If 9th Circuit rules against Kalshi, creates explicit circuit split with 3rd Circuit's April 7 ruling, making SCOTUS cert 'near-certain' according to legal analysts. Timeline: 9th Circuit ruling summer 2026 → cert petition fall 2026 → SCOTUS arguments spring 2027 at earliest.
+
+
+## Supporting Evidence
+
+**Source:** Nevada Current, Bloomberg Law, Fortune, April 2026
+
+9th Circuit panel leaned against Kalshi at April 16, 2026 oral arguments, with ruling expected June-August 2026. If 9th Circuit rules against Kalshi, it creates explicit 3rd vs. 9th Circuit split. Polymarket assigns 64% probability SCOTUS accepts a sports event contract case by end of 2026. Industry lawyers describe SCOTUS outcome as 'true jump ball.'
