@@ -39,3 +39,10 @@ Exercise helps preserve muscle mass and sustain weight loss after GLP-1 cessatio
 **Source:** PubMed 41696398 systematic review, 33 SUD trials
 
 The continuous treatment requirement extends beyond metabolic conditions to substance use disorders. The same mesolimbic dopamine circuits that mediate hedonic eating also underlie addiction, suggesting GLP-1s would require chronic administration for SUD just as they do for obesity. This creates a parallel chronic-use economic model for an entirely new therapeutic category.
+
+
+## Supporting Evidence
+
+**Source:** WHO Global Guideline, December 2025
+
+WHO guideline specifies GLP-1 therapies for 'long-term obesity treatment (defined as ≥6 months continuous therapy)' and cites 'unclear maintenance and discontinuation protocols' as a reason for conditional rather than strong recommendation, confirming the chronic use requirement
