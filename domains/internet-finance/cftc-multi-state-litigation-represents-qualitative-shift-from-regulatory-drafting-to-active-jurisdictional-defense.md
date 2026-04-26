@@ -107,3 +107,10 @@ The California federal judge's decision to stay the case pending the 9th Circuit
 **Source:** CFTC Press Release 9219-26, April 24, 2026
 
 CFTC filed amicus brief in Massachusetts Supreme Judicial Court (state court, not federal) on April 24, 2026, same day as 38 state AGs filed opposing brief. This extends multi-state litigation from federal defensive posture to offensive state court intervention, creating parallel legal tracks where state-law precedents could restrict prediction markets independently of federal preemption victories.
+
+
+## Supporting Evidence
+
+**Source:** 38-state amicus brief, Massachusetts v. Kalshi, April 24 2026
+
+The April 24, 2026 filing shows 38 state AGs coordinating amicus briefs in Massachusetts SJC, demonstrating the multi-state litigation has evolved into organized state coalition resistance. The bipartisan composition (red and blue states) suggests this is not partisan opposition but structural federalism defense.

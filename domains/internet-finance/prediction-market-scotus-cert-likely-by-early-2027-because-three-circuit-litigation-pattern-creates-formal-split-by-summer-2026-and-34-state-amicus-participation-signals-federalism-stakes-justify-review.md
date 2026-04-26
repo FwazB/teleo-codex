@@ -115,3 +115,10 @@ Ninth Circuit oral arguments on April 16, 2026 showed marked skepticism from all
 **Source:** Nevada Current, Bloomberg Law, Fortune, April 2026
 
 9th Circuit panel leaned against Kalshi at April 16, 2026 oral arguments, with ruling expected June-August 2026. If 9th Circuit rules against Kalshi, it creates explicit 3rd vs. 9th Circuit split. Polymarket assigns 64% probability SCOTUS accepts a sports event contract case by end of 2026. Industry lawyers describe SCOTUS outcome as 'true jump ball.'
+
+
+## Extending Evidence
+
+**Source:** NY AG press release, April 24 2026
+
+The Massachusetts Supreme Judicial Court case now has 38 state AGs filing amicus (April 24, 2026), creating a state supreme court pathway to SCOTUS review that runs parallel to the circuit court split track. This means SCOTUS could grant cert through either (1) circuit split between 3rd and 9th Circuits on federal preemption, or (2) state supreme court ruling on federalism grounds with 38-state political backing. The dual-track structure increases cert likelihood and accelerates timeline.

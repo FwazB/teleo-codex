@@ -25,3 +25,10 @@ The AIBM/Ipsos poll found 61% of Americans view prediction markets as gambling v
 **Source:** MultiState, Curtis-Schiff Prediction Markets Are Gambling Act
 
 Curtis-Schiff bill filed March 23, 2026 shows political sustainability risk materializing as legislative action. Bipartisan Senate sponsorship from ideologically divergent states (Utah Republican, California Democrat) demonstrates that gambling perception creates political coalition that transcends partisan lines. Utah sponsorship particularly significant as it's not a major gaming state, suggesting opposition extends beyond state revenue protection.
+
+
+## Supporting Evidence
+
+**Source:** 38-state amicus brief arguments, April 24 2026
+
+The 38-AG coalition argues that Dodd-Frank targeted financial crisis instruments, not sports gambling legalization, and that CFTC cannot claim exclusive authority 'based on a provision of law that does not even mention gambling at all.' This demonstrates state governments explicitly frame prediction markets as gambling regulation, not financial market regulation, creating political sustainability risk even if CFTC wins legal preemption arguments.
