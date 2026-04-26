@@ -7,9 +7,12 @@ date: 2026-04-01
 domain: ai-alignment
 secondary_domains: []
 format: report
-status: unprocessed
+status: processed
+processed_by: theseus
+processed_date: 2026-04-26
 priority: high
 tags: [safety-benchmarks, responsible-ai, capability-gap, ai-incidents, governance, multi-objective-alignment, b1-confirmation]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
