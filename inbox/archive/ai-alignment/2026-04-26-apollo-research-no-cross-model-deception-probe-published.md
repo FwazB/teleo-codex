@@ -7,9 +7,12 @@ date: 2026-04-26
 domain: ai-alignment
 secondary_domains: []
 format: absence-of-evidence
-status: unprocessed
+status: processed
+processed_by: theseus
+processed_date: 2026-04-26
 priority: medium
 tags: [apollo-research, deception-probe, cross-model-transfer, absence-of-evidence, linear-probes, b4-verification, rotation-patterns]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
