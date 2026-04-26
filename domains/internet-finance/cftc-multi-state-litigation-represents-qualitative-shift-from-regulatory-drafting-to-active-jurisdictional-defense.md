@@ -100,3 +100,10 @@ Nevada's civil enforcement action filed February 17, 2026 in Carson City Distric
 **Source:** Law360, April 21, 2026 — coordinated stay orders across multiple federal courts
 
 The California federal judge's decision to stay the case pending the 9th Circuit ruling demonstrates that multiple parallel prediction market cases are being coordinated around a single appellate decision. This creates a pattern where the 9th Circuit ruling will resolve multiple overlapping disputes simultaneously, functioning as executive-branch-style offensive litigation through coordinated precedent rather than individual case-by-case defense.
+
+
+## Extending Evidence
+
+**Source:** CoinDesk, April 24, 2026
+
+CFTC filed suit in SDNY on April 24, 2026, seeking declaratory judgment and permanent injunction against New York gaming regulators. This is the fourth state targeted (after Arizona, Connecticut, Illinois on April 2). The pattern shows CFTC filing in its own name rather than as amicus, and filing AFTER state enforcement actions rather than preemptively. New York case was filed 3 days after NY AG sued Coinbase/Gemini, suggesting reactive rather than proactive strategy.
