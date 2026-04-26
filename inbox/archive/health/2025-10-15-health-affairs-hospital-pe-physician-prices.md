@@ -7,9 +7,12 @@ date: 2025-10-15
 domain: health
 secondary_domains: []
 format: peer-reviewed study
-status: unprocessed
+status: processed
+processed_by: vida
+processed_date: 2026-04-26
 priority: high
 tags: [physician-consolidation, private-equity, hospital-employment, commercial-insurance-prices, cardiology, gastroenterology, rent-extraction]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
