@@ -67,3 +67,10 @@ ITIF's 74 million eligible obesity treatment population figure provides the deno
 **Source:** WHO Global Guideline on GLP-1 Medicines for Obesity Treatment, December 2025
 
 WHO explicitly states that current global access and affordability for GLP-1s are 'far below population needs' and that GLP-1s 'should be incorporated into universal health coverage and primary care benefit packages' but acknowledges this is not yet reality anywhere in the developing world. The conditional recommendation status is driven in part by 'potential equity implications,' providing international regulatory confirmation of the structural access inversion.
+
+
+## Supporting Evidence
+
+**Source:** ICER Final Evidence Report, December 2025
+
+ICER report documents the access inversion at policy level: California Medi-Cal (serving lowest-income population) eliminated coverage January 2026 despite 14-0 clinical evidence. Medicare coverage restricted to cardiovascular risk indication, excluding pure obesity. National Pharmaceutical Council criticized ICER for 'prioritizing payers over patients,' highlighting the structural tension between budget sustainability and individual access. The 14-0 clinical verdict combined with simultaneous coverage elimination is the clearest expression of structural misalignment.

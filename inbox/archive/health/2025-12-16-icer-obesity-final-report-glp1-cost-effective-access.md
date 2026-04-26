@@ -7,9 +7,12 @@ date: 2025-12-16
 domain: health
 secondary_domains: []
 format: policy-report
-status: unprocessed
+status: processed
+processed_by: vida
+processed_date: 2026-04-26
 priority: high
 tags: [glp-1, ICER, cost-effectiveness, obesity, coverage, affordability, Medicaid, Medicare, semaglutide, tirzepatide, budget-impact]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
