@@ -356,3 +356,10 @@ California federal judge ordered parties to explain why their prediction market 
 **Source:** National Law Review analysis of 9th Circuit oral arguments, April 2026
 
 Rule 40.11 paradox suggests even CFTC-licensed DCM platforms may not receive preemption protection if CFTC's own regulations incorporate state law restrictions. Judge Nelson's interpretation ('The language says it can't go up') indicates CFTC regulation itself may prevent listing contracts unlawful under state law, undermining the field preemption argument even for centralized registered platforms.
+
+
+## Challenging Evidence
+
+**Source:** Nevada Current, April 16 2026 oral arguments
+
+Judge Nelson's apparent acceptance of Rule 40.11 argument ('The language says it can't go up on the platform. I don't know how you can read it differently') suggests even the DCM preemption shield may fail when CFTC's own regulation prohibits contracts unlawful under state law. This undermines the claim that DCM licensing provides reliable preemption protection.
