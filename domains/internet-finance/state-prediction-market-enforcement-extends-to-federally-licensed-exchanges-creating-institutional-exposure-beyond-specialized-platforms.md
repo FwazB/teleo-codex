@@ -25,3 +25,10 @@ New York Attorney General Letitia James filed lawsuits against Coinbase and Gemi
 **Source:** CFTC Press Release 9219-26, April 24, 2026
 
 CFTC's Massachusetts SJC amicus brief defends Kalshi (DCM-registered exchange) against state enforcement, confirming that even federally-licensed platforms face state-level legal challenges requiring active CFTC defense in state courts.
+
+
+## Extending Evidence
+
+**Source:** Rio research session 28, April 2026
+
+The systematic absence of MetaDAO or any on-chain governance mechanism in ALL legal analyses reviewed (Cleary Gottlieb, Norton Rose, Greenberg Traurig, WilmerHale, Sidley Austin) suggests a genuine gap in legal analysis. None address whether futarchy conditional token markets (TWAP-settled governance instruments) qualify as 'event contracts' under the CEA. This gap means the state enforcement framework may not have considered mechanism-design distinctions that could exclude certain on-chain governance systems from the enforcement target zone.
