@@ -13,6 +13,8 @@ processed_date: 2026-04-27
 priority: medium
 tags: [AISI, independent-evaluation, governance-mechanism, information-asymmetry, enforcement-gap, frontier-ai, cyber-capabilities, Mythos, evaluation-infrastructure]
 extraction_model: "anthropic/claude-sonnet-4.5"
+claims_extracted:
+- independent-ai-evaluation-infrastructure-faces-evaluation-enforcement-disconnect
 ---
 
 ## Content
