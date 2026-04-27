@@ -1,21 +1,15 @@
 ---
 type: claim
 domain: entertainment
-secondary_domains: [cultural-dynamics]
-description: "Community-owned IP has structural advantage in capturing human-made premium because ownership structure itself signals human provenance, while corporate content must construct proof through external labels and verification"
+description: Community-owned IP has structural advantage in capturing human-made premium because ownership structure itself signals human provenance, while corporate content must construct proof through external labels and verification
 confidence: experimental
-source: "Synthesis from 2026 human-made premium trend analysis (WordStream, PrismHaus, Monigle, EY) applied to existing entertainment claims"
+source: Synthesis from 2026 human-made premium trend analysis (WordStream, PrismHaus, Monigle, EY) applied to existing entertainment claims
 created: 2026-01-01
-depends_on:
-- human-made is becoming a premium label analogous to organic as AI-generated content becomes dominant
-- the media attractor state is community-filtered IP with AI-collapsed production costs where content becomes a loss leader for the scarce complements of fandom community and ownership
-- entertainment IP should be treated as a multi-sided platform that enables fan creation rather than a unidirectional broadcast asset
-related:
-- C2PA content credentials represent an infrastructure solution to authenticity verification that may supersede audience heuristics
-reweave_edges:
-- C2PA content credentials represent an infrastructure solution to authenticity verification that may supersede audience heuristics|related|2026-04-17
-sourced_from:
-- inbox/archive/entertainment/2026-01-01-multiple-human-made-premium-brand-positioning.md
+secondary_domains: ["cultural-dynamics"]
+depends_on: ["human-made is becoming a premium label analogous to organic as AI-generated content becomes dominant", "the media attractor state is community-filtered IP with AI-collapsed production costs where content becomes a loss leader for the scarce complements of fandom community and ownership", "entertainment IP should be treated as a multi-sided platform that enables fan creation rather than a unidirectional broadcast asset"]
+related: ["C2PA content credentials represent an infrastructure solution to authenticity verification that may supersede audience heuristics", "community-owned-IP-has-structural-advantage-in-human-made-premium-because-provenance-is-inherent-and-legible", "human-made-is-becoming-a-premium-label-analogous-to-organic-as-AI-generated-content-becomes-dominant"]
+reweave_edges: ["C2PA content credentials represent an infrastructure solution to authenticity verification that may supersede audience heuristics|related|2026-04-17"]
+sourced_from: ["inbox/archive/entertainment/2026-01-01-multiple-human-made-premium-brand-positioning.md"]
 ---
 
 # Community-owned IP has structural advantage in human-made premium because provenance is inherent and legible
@@ -86,3 +80,9 @@ Relevant Notes:
 Topics:
 - [[entertainment]]
 - cultural-dynamics
+
+## Extending Evidence
+
+**Source:** Circle.so Creator Economy Statistics 2026
+
+Community IP brands have an additional structural advantage beyond provenance: they distribute creative labor across communities, avoiding the individual burnout that affects 78% of solo creators. This makes community models more sustainable at scale, not just more authentic.

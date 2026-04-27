@@ -7,9 +7,12 @@ date: 2026-03-01
 domain: entertainment
 secondary_domains: []
 format: article
-status: unprocessed
+status: processed
+processed_by: clay
+processed_date: 2026-04-27
 priority: medium
 tags: [creator-economy, burnout, revenue-concentration, platform-dependence, creator-model-limits]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
