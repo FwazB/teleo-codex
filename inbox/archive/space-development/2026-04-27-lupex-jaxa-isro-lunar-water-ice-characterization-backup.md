@@ -7,9 +7,12 @@ date: 2026-04-27
 domain: space-development
 secondary_domains: []
 format: thread
-status: unprocessed
+status: processed
+processed_by: astra
+processed_date: 2026-04-27
 priority: high
 tags: [lunar-isru, water-ice, lupex, jaxa, isro, lunar-polar, cislunar-economics]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
