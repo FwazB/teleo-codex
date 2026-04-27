@@ -7,9 +7,12 @@ date: 2025-01-01
 domain: health
 secondary_domains: []
 format: conference-presentation
-status: unprocessed
+status: processed
+processed_by: vida
+processed_date: 2026-04-27
 priority: medium
 tags: [glp-1, discontinuation, real-world, ISPOR, drivers, adherence, income, comorbidities, side-effects]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content

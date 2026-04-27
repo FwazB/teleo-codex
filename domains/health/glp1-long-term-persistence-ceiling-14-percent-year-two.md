@@ -44,3 +44,10 @@ PHTI December 2025 report documents employer payer response to low GLP-1 persist
 **Source:** eClinicalMedicine/Lancet 2025 discontinuation meta-analysis
 
 The biological mechanism underlying low persistence creates a clinical revolving door: when patients discontinue (which 85% do by year two), they regain two-thirds of lost weight within 6 months. For semaglutide/tirzepatide users, mean regain is 9.69 kg. This means the 14% persistence ceiling isn't just an adherence problem—it's a structural barrier to population health impact, as discontinued patients return to near-baseline metabolic state within months.
+
+
+## Extending Evidence
+
+**Source:** Truveta Research ISPOR 2025
+
+Truveta data shows the first 4 weeks (titration phase) are the highest-risk period for dropout, with persistence improving after initial titration but remaining below 50% for non-T2D patients. This temporal pattern suggests that interventions targeting the titration phase could disproportionately improve long-term persistence.

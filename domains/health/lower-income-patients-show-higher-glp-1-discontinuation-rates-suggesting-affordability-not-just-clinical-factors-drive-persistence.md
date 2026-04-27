@@ -1,31 +1,15 @@
 ---
 type: claim
 domain: health
-description: "Income level correlates with GLP-1 discontinuation rates in commercially insured populations, indicating that cost-sharing and affordability barriers drive adherence as much as clinical factors like side effects or insufficient weight loss"
+description: Income level correlates with GLP-1 discontinuation rates in commercially insured populations, indicating that cost-sharing and affordability barriers drive adherence as much as clinical factors like side effects or insufficient weight loss
 confidence: experimental
 source: "Journal of Managed Care & Specialty Pharmacy, Real-world Persistence and Adherence to GLP-1 RAs Among Obese Commercially Insured Adults Without Diabetes, 2024-08-01"
 created: 2026-03-11
-related_claims:
-  - divergence-glp1-economics-chronic-cost-vs-low-persistence
-related:
-- federal-budget-scoring-methodology-systematically-undervalues-preventive-interventions-because-10-year-window-excludes-long-term-savings
-- glp-1-multi-organ-protection-creates-compounding-value-across-kidney-cardiovascular-and-metabolic-endpoints
-- pcsk9-inhibitors-achieved-only-1-to-2-5-percent-penetration-despite-proven-efficacy-demonstrating-access-mediated-pharmacological-ceiling
-- GLP-1 cost evidence accelerates value-based care adoption by proving that prevention-first interventions generate net savings under capitation within 24 months
-- Is the GLP-1 economic problem unsustainable chronic costs or wasted investment from low persistence?
-reweave_edges:
-- federal-budget-scoring-methodology-systematically-undervalues-preventive-interventions-because-10-year-window-excludes-long-term-savings|related|2026-03-31
-- glp-1-multi-organ-protection-creates-compounding-value-across-kidney-cardiovascular-and-metabolic-endpoints|related|2026-03-31
-- pcsk9-inhibitors-achieved-only-1-to-2-5-percent-penetration-despite-proven-efficacy-demonstrating-access-mediated-pharmacological-ceiling|related|2026-03-31
-- GLP-1 cost evidence accelerates value-based care adoption by proving that prevention-first interventions generate net savings under capitation within 24 months|related|2026-04-04
-- GLP-1 access structure is inverted relative to clinical need because populations with highest obesity prevalence and cardiometabolic risk face the highest barriers creating an equity paradox where the most effective cardiovascular intervention will disproportionately benefit already-advantaged populations|supports|2026-04-04
-- GLP-1 access follows systematic inversion where states with highest obesity prevalence have both lowest Medicaid coverage rates and highest income-relative out-of-pocket costs|supports|2026-04-14
-- Is the GLP-1 economic problem unsustainable chronic costs or wasted investment from low persistence?|related|2026-04-17
-supports:
-- GLP-1 access structure is inverted relative to clinical need because populations with highest obesity prevalence and cardiometabolic risk face the highest barriers creating an equity paradox where the most effective cardiovascular intervention will disproportionately benefit already-advantaged populations
-- GLP-1 access follows systematic inversion where states with highest obesity prevalence have both lowest Medicaid coverage rates and highest income-relative out-of-pocket costs
-sourced_from:
-- inbox/archive/health/2024-08-01-jmcp-glp1-persistence-adherence-commercial-populations.md
+related_claims: ["divergence-glp1-economics-chronic-cost-vs-low-persistence"]
+related: ["federal-budget-scoring-methodology-systematically-undervalues-preventive-interventions-because-10-year-window-excludes-long-term-savings", "glp-1-multi-organ-protection-creates-compounding-value-across-kidney-cardiovascular-and-metabolic-endpoints", "pcsk9-inhibitors-achieved-only-1-to-2-5-percent-penetration-despite-proven-efficacy-demonstrating-access-mediated-pharmacological-ceiling", "GLP-1 cost evidence accelerates value-based care adoption by proving that prevention-first interventions generate net savings under capitation within 24 months", "Is the GLP-1 economic problem unsustainable chronic costs or wasted investment from low persistence?", "lower-income-patients-show-higher-glp-1-discontinuation-rates-suggesting-affordability-not-just-clinical-factors-drive-persistence", "glp1-long-term-persistence-ceiling-14-percent-year-two", "glp-1-persistence-drops-to-15-percent-at-two-years-for-non-diabetic-obesity-patients-undermining-chronic-use-economics", "glp1-access-follows-systematic-inversion-highest-burden-states-have-lowest-coverage-and-highest-income-relative-cost", "wealth-stratified-glp1-access-creates-disease-progression-disparity-with-lowest-income-black-patients-treated-at-13-percent-higher-bmi"]
+reweave_edges: ["federal-budget-scoring-methodology-systematically-undervalues-preventive-interventions-because-10-year-window-excludes-long-term-savings|related|2026-03-31", "glp-1-multi-organ-protection-creates-compounding-value-across-kidney-cardiovascular-and-metabolic-endpoints|related|2026-03-31", "pcsk9-inhibitors-achieved-only-1-to-2-5-percent-penetration-despite-proven-efficacy-demonstrating-access-mediated-pharmacological-ceiling|related|2026-03-31", "GLP-1 cost evidence accelerates value-based care adoption by proving that prevention-first interventions generate net savings under capitation within 24 months|related|2026-04-04", "GLP-1 access structure is inverted relative to clinical need because populations with highest obesity prevalence and cardiometabolic risk face the highest barriers creating an equity paradox where the most effective cardiovascular intervention will disproportionately benefit already-advantaged populations|supports|2026-04-04", "GLP-1 access follows systematic inversion where states with highest obesity prevalence have both lowest Medicaid coverage rates and highest income-relative out-of-pocket costs|supports|2026-04-14", "Is the GLP-1 economic problem unsustainable chronic costs or wasted investment from low persistence?|related|2026-04-17"]
+supports: ["GLP-1 access structure is inverted relative to clinical need because populations with highest obesity prevalence and cardiometabolic risk face the highest barriers creating an equity paradox where the most effective cardiovascular intervention will disproportionately benefit already-advantaged populations", "GLP-1 access follows systematic inversion where states with highest obesity prevalence have both lowest Medicaid coverage rates and highest income-relative out-of-pocket costs"]
+sourced_from: ["inbox/archive/health/2024-08-01-jmcp-glp1-persistence-adherence-commercial-populations.md"]
 ---
 
 # Lower-income patients show higher GLP-1 discontinuation rates suggesting affordability not just clinical factors drive persistence
@@ -91,3 +75,9 @@ Relevant Notes:
 
 Topics:
 - domains/health/_map
+
+## Supporting Evidence
+
+**Source:** Truveta Research ISPOR 2025
+
+Truveta ISPOR 2025 data confirms income >$80,000 predicts lower discontinuation rates even among commercially insured patients, demonstrating that financial access affects adherence independent of insurance coverage status. The income effect persists after controlling for comorbidities, age, and provider type.

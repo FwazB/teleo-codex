@@ -140,3 +140,10 @@ Topics:
 **Source:** JMIR 2025 (e69466) + Omada Health real-world data
 
 Omada Health's Enhanced GLP-1 Care Track achieved 67% persistence at 12 months (vs. 47-49% baseline) through integrated digital behavioral support, suggesting low persistence rates may be addressable through intervention design rather than being an immutable patient characteristic. The 20 percentage point improvement demonstrates that the structural intervention opportunity is substantial.
+
+
+## Supporting Evidence
+
+**Source:** Truveta Research ISPOR 2025
+
+Truveta confirms indication-specific persistence gap: T2D indication shows 64.8% annual discontinuation versus 46.5% for obesity-only, reinforcing that diabetes patients maintain therapy at higher rates than obesity-only patients.
