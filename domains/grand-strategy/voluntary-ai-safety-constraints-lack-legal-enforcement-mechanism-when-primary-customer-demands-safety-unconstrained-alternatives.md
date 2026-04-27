@@ -153,3 +153,10 @@ Wikipedia timeline confirms September 2025 as the initial negotiations collapse 
 **Source:** AISI Mythos evaluation, April 14, 2026
 
 UK AISI evaluation of Mythos (April 2026) found capabilities apparently sufficient to trigger ASL-4 under Anthropic's RSP (32-step attack chain completion, 73% CTF success rate), yet no public ASL-4 announcement followed and Anthropic proceeded with Pentagon negotiations. The evaluation-enforcement disconnect operates even within voluntary frameworks: AISI findings should have triggered Anthropic's own classification system but no such connection is documented.
+
+
+## Extending Evidence
+
+**Source:** TechPolicyPress amicus breakdown (2026-03-24)
+
+TechPolicyPress amicus analysis (2026-03-24) found extraordinary breadth of support for Anthropic's position—24 retired generals, ~50 Google/DeepMind/OpenAI employees (personal capacity), ~150 retired judges, ACLU/CDT/FIRE/EFF, Catholic theologians, tech associations, Microsoft—but zero AI labs filed in corporate capacity. Labs with their own safety commitments declined to defend the norm even at low cost (amicus brief filing). This reveals that voluntary safety constraints lack not just enforcement mechanisms but even collective defense mechanisms—labs won't defend shared norms when doing so might create precedent constraining their own future flexibility.

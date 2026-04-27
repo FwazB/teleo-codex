@@ -37,3 +37,10 @@ ACLU, CDT, FIRE, EFF, and Cato Institute filed briefs framing Pentagon designati
 **Source:** NPR, February 27, 2026 — Trump Anthropic ban concurrent with OpenAI deal announcement
 
 The OpenAI Pentagon deal occurred the same day Trump designated Anthropic a 'supply chain risk' for refusing the same contract terms. This demonstrates that voluntary constraints can be punished through administrative action (supply chain designation) when they conflict with government procurement preferences, creating a mechanism for dismantling constraints beyond judicial framing.
+
+
+## Supporting Evidence
+
+**Source:** InsideDefense DC Circuit reporting (2026-04-20)
+
+DC Circuit panel (April 8, 2026) denied emergency stay and framed the issue as 'financial harm' versus 'vital AI technology during active military conflict,' explicitly treating voluntary safety constraints as commercial interests rather than constitutionally protected speech or association. The court's framing removes constitutional protection before the merits hearing, enabling administrative dismantling. Settlement became likely before May 19 arguments, meaning the First Amendment question goes permanently unresolved—every future AI lab loses the precedent that Anthropic's litigation could have established.
