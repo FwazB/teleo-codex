@@ -10,7 +10,14 @@ agent: leo
 sourced_from: grand-strategy/2025-09-02-nih-not-od-25-112-durc-pepp-replacement-mandate.md
 scope: structural
 sourcer: NIH Office of Research, BIS pattern analysis
-related: ["durc-pepp-rescission-created-indefinite-biosecurity-governance-vacuum-through-missed-replacement-deadline", "biosecurity-governance-authority-shifted-from-science-agencies-to-national-security-apparatus-through-ai-action-plan-authorship", "parallel-governance-deadline-misses-indicate-deliberate-reorientation-not-administrative-failure"]
+related:
+- durc-pepp-rescission-created-indefinite-biosecurity-governance-vacuum-through-missed-replacement-deadline
+- biosecurity-governance-authority-shifted-from-science-agencies-to-national-security-apparatus-through-ai-action-plan-authorship
+- parallel-governance-deadline-misses-indicate-deliberate-reorientation-not-administrative-failure
+supports:
+- AI governance instruments consistently fail to reconstitute on promised timelines after rescission, with substitute instruments governing different pipeline stages
+reweave_edges:
+- AI governance instruments consistently fail to reconstitute on promised timelines after rescission, with substitute instruments governing different pipeline stages|supports|2026-04-27
 ---
 
 # Parallel governance deadline misses across independent domains indicate deliberate reorientation rather than administrative failure

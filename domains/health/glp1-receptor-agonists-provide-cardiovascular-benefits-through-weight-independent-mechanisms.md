@@ -14,9 +14,11 @@ supports:
 - GLP-1 receptor agonism provides weight-independent cardioprotective benefits in HFpEF through attenuated cardiac fibrosis and reverse lipid transport
 related:
 - acc-2025-distinguishes-glp1-symptom-improvement-from-mortality-reduction-in-hfpef
+- GLP-1 receptor agonist weight loss and side effects are partially genetically determined with GLP1R and GIPR variants predicting 6-20% weight loss range and up to 14.8-fold variation in tirzepatide-specific vomiting risk
 reweave_edges:
 - acc-2025-distinguishes-glp1-symptom-improvement-from-mortality-reduction-in-hfpef|related|2026-04-12
 - GLP-1 receptor agonism provides weight-independent cardioprotective benefits in HFpEF through attenuated cardiac fibrosis and reverse lipid transport|supports|2026-04-12
+- GLP-1 receptor agonist weight loss and side effects are partially genetically determined with GLP1R and GIPR variants predicting 6-20% weight loss range and up to 14.8-fold variation in tirzepatide-specific vomiting risk|related|2026-04-27
 ---
 
 # GLP-1 receptor agonists provide cardiovascular benefits through weight-independent mechanisms including direct cardiac GLP-1R signaling which explains why semaglutide outperforms tirzepatide in MACE reduction despite inferior weight loss

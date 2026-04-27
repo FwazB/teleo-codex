@@ -19,8 +19,10 @@ reweave_edges:
 - Semaglutide produces superior cardiovascular outcomes compared to tirzepatide despite achieving less weight loss because GLP-1 receptor-specific cardiac mechanisms operate independently of weight reduction|supports|2026-04-10
 - GLP-1 receptor agonists provide cardiovascular benefits through weight-independent mechanisms including direct cardiac GLP-1R signaling which explains why semaglutide outperforms tirzepatide in MACE reduction despite inferior weight loss|supports|2026-04-12
 - Semaglutide produces large-effect-size reductions in alcohol consumption and craving through VTA dopamine reward circuit suppression|related|2026-04-25
+- GLP-1 receptor agonist weight loss and side effects are partially genetically determined with GLP1R and GIPR variants predicting 6-20% weight loss range and up to 14.8-fold variation in tirzepatide-specific vomiting risk|related|2026-04-27
 related:
 - Semaglutide produces large-effect-size reductions in alcohol consumption and craving through VTA dopamine reward circuit suppression
+- GLP-1 receptor agonist weight loss and side effects are partially genetically determined with GLP1R and GIPR variants predicting 6-20% weight loss range and up to 14.8-fold variation in tirzepatide-specific vomiting risk
 ---
 
 # Semaglutide achieves 29-43 percent lower major adverse cardiovascular event rates compared to tirzepatide despite tirzepatide's superior weight loss suggesting a GLP-1 receptor-specific cardioprotective mechanism independent of weight reduction

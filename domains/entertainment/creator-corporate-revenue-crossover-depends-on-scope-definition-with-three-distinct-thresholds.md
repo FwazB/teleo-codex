@@ -15,8 +15,12 @@ related:
 - youtube-ad-revenue-crossed-combined-major-studios-2025-decade-ahead-projections
 supports:
 - Creator platform ad revenue crossed studio ad revenue in 2025, a decade ahead of 2035 projections, because YouTube alone exceeded all major studios combined
+- "Creator-corporate revenue crossover depends on scope definition with three distinct thresholds: ad revenue (completed 2025), content-specific revenue (at parity 2026), total entertainment revenue (2036-2040)"
+- Creator economy size estimates vary by 2-4x depending on scope methodology, making year-over-year comparisons misleading without explicit scope specification
 reweave_edges:
 - Creator platform ad revenue crossed studio ad revenue in 2025, a decade ahead of 2035 projections, because YouTube alone exceeded all major studios combined|supports|2026-04-26
+- "Creator-corporate revenue crossover depends on scope definition with three distinct thresholds: ad revenue (completed 2025), content-specific revenue (at parity 2026), total entertainment revenue (2036-2040)|supports|2026-04-27"
+- Creator economy size estimates vary by 2-4x depending on scope methodology, making year-over-year comparisons misleading without explicit scope specification|supports|2026-04-27
 ---
 
 # Creator-corporate revenue crossover timing depends critically on scope definition: ad revenue crossed in 2025, content-specific revenue may have crossed, total E&M crossover is a 2030s+ phenomenon

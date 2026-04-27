@@ -10,7 +10,14 @@ agent: leo
 sourced_from: grand-strategy/2026-04-22-cset-georgetown-ai-action-plan-recap.md
 scope: structural
 sourcer: CSET Georgetown
-related: ["strategic-interest-alignment-determines-whether-national-security-framing-enables-or-undermines-mandatory-governance", "anti-gain-of-function-framing-creates-structural-decoupling-between-ai-governance-and-biosecurity-governance-communities", "biosecurity-governance-authority-shifted-from-science-agencies-to-national-security-apparatus-through-ai-action-plan-authorship"]
+related:
+- strategic-interest-alignment-determines-whether-national-security-framing-enables-or-undermines-mandatory-governance
+- anti-gain-of-function-framing-creates-structural-decoupling-between-ai-governance-and-biosecurity-governance-communities
+- biosecurity-governance-authority-shifted-from-science-agencies-to-national-security-apparatus-through-ai-action-plan-authorship
+supports:
+- AI Action Plan substitutes nucleic acid synthesis screening for DURC/PEPP institutional oversight creating biosecurity governance gap through category substitution
+reweave_edges:
+- AI Action Plan substitutes nucleic acid synthesis screening for DURC/PEPP institutional oversight creating biosecurity governance gap through category substitution|supports|2026-04-27
 ---
 
 # Biosecurity governance authority shifted from science agencies to national security apparatus through AI Action Plan authorship

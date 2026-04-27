@@ -10,8 +10,16 @@ agent: vida
 sourced_from: health/2026-04-25-arise-state-of-clinical-ai-2026-report.md
 scope: structural
 sourcer: ARISE Network (Stanford-Harvard)
-challenges: ["ai-micro-learning-loop-creates-durable-upskilling-through-review-confirm-override-cycle"]
-related: ["human-in-the-loop clinical AI degrades to worse-than-AI-alone because physicians both de-skill from reliance and introduce errors when overriding correct outputs", "ai-micro-learning-loop-creates-durable-upskilling-through-review-confirm-override-cycle", "optional-use-ai-deployment-preserves-independent-clinical-judgment-preventing-automation-bias-pathway"]
+challenges:
+- ai-micro-learning-loop-creates-durable-upskilling-through-review-confirm-override-cycle
+related:
+- human-in-the-loop clinical AI degrades to worse-than-AI-alone because physicians both de-skill from reliance and introduce errors when overriding correct outputs
+- ai-micro-learning-loop-creates-durable-upskilling-through-review-confirm-override-cycle
+- optional-use-ai-deployment-preserves-independent-clinical-judgment-preventing-automation-bias-pathway
+supports:
+- Clinical AI human-first reasoning prevents never-skilling through pedagogical sequencing where trainees generate differential diagnoses before AI consultation
+reweave_edges:
+- Clinical AI human-first reasoning prevents never-skilling through pedagogical sequencing where trainees generate differential diagnoses before AI consultation|supports|2026-04-27
 ---
 
 # Clinical AI upskilling requires deliberate educational mechanisms and workflow design rather than occurring automatically from AI exposure
