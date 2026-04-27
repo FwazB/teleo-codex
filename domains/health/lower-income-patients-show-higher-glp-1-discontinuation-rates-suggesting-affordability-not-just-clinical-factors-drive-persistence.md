@@ -81,3 +81,10 @@ Topics:
 **Source:** Truveta Research ISPOR 2025
 
 Truveta ISPOR 2025 data confirms income >$80,000 predicts lower discontinuation rates even among commercially insured patients, demonstrating that financial access affects adherence independent of insurance coverage status. The income effect persists after controlling for comorbidities, age, and provider type.
+
+
+## Supporting Evidence
+
+**Source:** JAMA Network Open 2025 (PMC11786232)
+
+Income >$80K predicts lower discontinuation rates in this JAMA study, providing direct evidence that financial access barriers affect not just initiation but persistence. The income gradient operates throughout the treatment lifecycle, not just at the prescription decision point.

@@ -147,3 +147,10 @@ Omada Health's Enhanced GLP-1 Care Track achieved 67% persistence at 12 months (
 **Source:** Truveta Research ISPOR 2025
 
 Truveta confirms indication-specific persistence gap: T2D indication shows 64.8% annual discontinuation versus 46.5% for obesity-only, reinforcing that diabetes patients maintain therapy at higher rates than obesity-only patients.
+
+
+## Supporting Evidence
+
+**Source:** JAMA Network Open 2025 (PMC11786232)
+
+JAMA Network Open 2025 study confirms the obesity vs. T2D adherence stratification with one-year data: 64.8% of obesity-only patients discontinued within one year vs. 46.5% of T2D patients. This provides peer-reviewed confirmation of the adherence differential at the one-year mark, supporting the two-year 15% persistence finding with earlier-stage data from a different population cohort.

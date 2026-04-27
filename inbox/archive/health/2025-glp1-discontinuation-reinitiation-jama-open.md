@@ -7,9 +7,12 @@ date: 2025-01-01
 domain: health
 secondary_domains: []
 format: peer-reviewed study
-status: unprocessed
+status: processed
+processed_by: vida
+processed_date: 2026-04-27
 priority: high
 tags: [glp-1, discontinuation, adherence, obesity, T2D, real-world, JAMA, persistence, weight-regain, reinitiation]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
