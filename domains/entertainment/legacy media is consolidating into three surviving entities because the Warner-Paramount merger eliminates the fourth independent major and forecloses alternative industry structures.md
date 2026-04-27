@@ -1,18 +1,15 @@
 ---
 type: claim
 domain: entertainment
-secondary_domains: [teleological-economics]
-description: "Post-merger, legacy media resolves into Disney, Netflix, and Warner-Paramount — everyone else is niche, acquired, or dead, creating a three-body oligopoly with distinct structural profiles"
+description: Post-merger, legacy media resolves into Disney, Netflix, and Warner-Paramount — everyone else is niche, acquired, or dead, creating a three-body oligopoly with distinct structural profiles
 confidence: likely
-source: "Clay — multi-source synthesis of Paramount/Skydance acquisition and WBD merger (2024-2026)"
+source: Clay — multi-source synthesis of Paramount/Skydance acquisition and WBD merger (2024-2026)
 created: 2026-04-01
-depends_on:
-  - "media disruption follows two sequential phases as distribution moats fall first and creation moats fall second"
-  - "streaming churn may be permanently uneconomic because maintenance marketing consumes up to half of average revenue per user"
-challenged_by:
-  - "challenge-three-body-oligopoly-understates-original-ip-viability-in-prestige-adaptation-category"
-sourced_from:
-- inbox/archive/2026-04-01-clay-paramount-skydance-wbd-merger-research.md
+secondary_domains: ["teleological-economics"]
+challenged_by: ["challenge-three-body-oligopoly-understates-original-ip-viability-in-prestige-adaptation-category"]
+depends_on: ["media disruption follows two sequential phases as distribution moats fall first and creation moats fall second", "streaming churn may be permanently uneconomic because maintenance marketing consumes up to half of average revenue per user"]
+sourced_from: ["inbox/archive/2026-04-01-clay-paramount-skydance-wbd-merger-research.md"]
+related: ["legacy media is consolidating into three surviving entities because the Warner-Paramount merger eliminates the fourth independent major and forecloses alternative industry structures", "Warner-Paramount combined debt exceeding annual revenue creates structural fragility against cash-rich tech competitors regardless of IP library scale"]
 ---
 
 # Legacy media is consolidating into three surviving entities because the Warner-Paramount merger eliminates the fourth independent major and forecloses alternative industry structures
@@ -66,3 +63,10 @@ Relevant Notes:
 Topics:
 - [[web3 entertainment and creator economy]]
 - entertainment
+
+
+## Extending Evidence
+
+**Source:** CNBC/Deadline April 2026, Netflix-WBD-PSKY bidding war
+
+Netflix was the third party in the WBD acquisition negotiation, bidding $72B before being outbid by Paramount Skydance at $110B. This reveals that the consolidation dynamic includes streaming platforms competing with legacy studios for the same IP assets, not just legacy-to-legacy mergers. The competitive dynamic involves at least three distinct player types (Netflix/streaming, PSKY/hybrid, WBD/legacy) all converging on IP library consolidation as the strategic priority.

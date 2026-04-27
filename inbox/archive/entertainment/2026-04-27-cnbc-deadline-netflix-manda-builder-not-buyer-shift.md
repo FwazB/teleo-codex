@@ -7,9 +7,12 @@ date: 2026-04-17
 domain: entertainment
 secondary_domains: [internet-finance]
 format: article
-status: unprocessed
+status: processed
+processed_by: clay
+processed_date: 2026-04-27
 priority: high
 tags: [netflix, manda, acquisition, strategy, wbd, sarandos, ip-scarcity]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content

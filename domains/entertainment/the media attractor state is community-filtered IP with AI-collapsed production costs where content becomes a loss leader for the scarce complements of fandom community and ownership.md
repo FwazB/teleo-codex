@@ -344,3 +344,10 @@ Topics:
 **Source:** Watch Club launch Feb 2026, Henry Soong founder thesis
 
 Watch Club's founding thesis explicitly frames community infrastructure as the competitive moat in microdrama markets where content production is already commoditized. Their 'Facebook moment' framing suggests they believe current platforms (ReelShort) are pre-social — optimized for engagement but lacking persistent community. The platform architecture integrates community features (polls, reactions, discussions) directly rather than treating them as external, making community the product rather than content alone.
+
+
+## Supporting Evidence
+
+**Source:** CNBC/Deadline April 2026, Netflix-WBD acquisition attempt
+
+Netflix's $72B attempted acquisition of WBD's IP assets represents the strongest possible market signal that owned narrative IP is the scarce complement in entertainment. The world's largest streaming platform, with 325M subscribers and two decades of content production experience, concluded it needed to acquire rather than build IP libraries. CEO Ted Sarandos explicitly framed the company's strategic shift from 'builders not buyers' to M&A-capable as a permanent capability expansion, not a one-time experiment.
