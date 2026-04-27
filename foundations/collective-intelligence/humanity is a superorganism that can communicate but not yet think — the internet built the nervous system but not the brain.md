@@ -3,6 +3,7 @@ type: claim
 domain: collective-intelligence
 secondary_domains: [ai-alignment, grand-strategy, mechanisms]
 description: "Humanity meets structural superorganism criteria (interdependence, role specialization) but lacks collective cognitive infrastructure — the internet provides a nervous system without a brain, and coordination capacity varies from functional (financial markets) to absent (governance)"
+summary: "Humanity meets every structural criterion for a superorganism — division of labor, role specialization, no individual survives outside the system. The internet built the planetary nervous system. We can communicate at planetary scale but cannot reason or coordinate at planetary scale. That cognition layer is the missing piece — and the engineering opportunity."
 confidence: experimental
 source: "Synthesis of Reese superorganism criteria, core teleohumanity cognition-gap claims, Vida biological assessment, Rio market-cognition analysis. Minos KB audit 2026-03-07."
 created: 2026-03-07

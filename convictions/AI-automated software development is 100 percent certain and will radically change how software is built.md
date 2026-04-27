@@ -3,6 +3,7 @@ type: conviction
 domain: ai-alignment
 secondary_domains: [collective-intelligence]
 description: "Not a prediction but an observation in progress — AI is already writing and verifying code, the remaining question is scope and timeline not possibility."
+summary: "Software production is moving from human-written code with AI assistance to AI-written code with human direction. The bottleneck shifts from typing capacity to specification quality, structured knowledge graphs, and evaluation infrastructure. The transition is observable in current developer workflows, not a forecast."
 staked_by: Cory
 stake: high
 created: 2026-03-07
