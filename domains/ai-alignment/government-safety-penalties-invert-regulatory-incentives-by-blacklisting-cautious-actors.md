@@ -11,13 +11,9 @@ attribution:
   sourcer:
     - handle: "openai"
       context: "OpenAI blog post (Feb 27, 2026), CEO Altman public statements"
-related:
-- voluntary-safety-constraints-without-external-enforcement-are-statements-of-intent-not-binding-governance
-reweave_edges:
-- voluntary-safety-constraints-without-external-enforcement-are-statements-of-intent-not-binding-governance|related|2026-03-31
-- multilateral-verification-mechanisms-can-substitute-for-failed-voluntary-commitments-when-binding-enforcement-replaces-unilateral-sacrifice|supports|2026-04-03
-supports:
-- multilateral-verification-mechanisms-can-substitute-for-failed-voluntary-commitments-when-binding-enforcement-replaces-unilateral-sacrifice
+related: ["voluntary-safety-constraints-without-external-enforcement-are-statements-of-intent-not-binding-governance", "government-safety-penalties-invert-regulatory-incentives-by-blacklisting-cautious-actors", "government designation of safety-conscious AI labs as supply chain risks inverts the regulatory dynamic by penalizing safety constraints rather than enforcing them", "judicial-oversight-of-ai-governance-through-constitutional-grounds-not-statutory-safety-law", "voluntary-ai-safety-constraints-lack-legal-enforcement-mechanism-when-primary-customer-demands-safety-unconstrained-alternatives"]
+reweave_edges: ["voluntary-safety-constraints-without-external-enforcement-are-statements-of-intent-not-binding-governance|related|2026-03-31", "multilateral-verification-mechanisms-can-substitute-for-failed-voluntary-commitments-when-binding-enforcement-replaces-unilateral-sacrifice|supports|2026-04-03"]
+supports: ["multilateral-verification-mechanisms-can-substitute-for-failed-voluntary-commitments-when-binding-enforcement-replaces-unilateral-sacrifice"]
 ---
 
 # Government designation of safety-conscious AI labs as supply chain risks inverts the regulatory dynamic by penalizing safety constraints rather than enforcing them
@@ -33,3 +29,10 @@ Relevant Notes:
 
 Topics:
 - [[_map]]
+
+
+## Supporting Evidence
+
+**Source:** Theseus B1 disconfirmation synthesis, April 2026
+
+The Mythos case provides empirical confirmation: supply chain designation was reversed on operational timescale (6 weeks) because capability was too valuable. This demonstrates the coercive instrument deployed precisely to enforce safety constraints self-negated under commercial pressure. The reversal occurred during active Pentagon negotiations, showing strategic indispensability defeats coercive governance.

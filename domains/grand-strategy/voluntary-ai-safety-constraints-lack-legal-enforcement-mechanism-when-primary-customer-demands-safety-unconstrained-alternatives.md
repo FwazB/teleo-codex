@@ -136,3 +136,10 @@ The Pentagon-Anthropic contract negotiations collapsed specifically when DOD dem
 **Source:** Wikipedia Anthropic-DOD Dispute Timeline
 
 Wikipedia timeline confirms September 2025 as the initial negotiations collapse date, establishing that pressure on Anthropic's voluntary safety governance began 5 months before the February 2026 RSP v3.0 release. This supports the cumulative pressure interpretation rather than single-event causation.
+
+
+## Supporting Evidence
+
+**Source:** Theseus B1 disconfirmation synthesis, April 2026
+
+The amicus coalition breadth (24 retired generals, ~150 retired judges, religious institutions, civil liberties organizations, tech industry associations) failed as governance mechanism because no AI lab filed in corporate capacity - labs with their own safety commitments declined to defend the norm even in low-cost amicus posture. Societal norm breadth without industry commitment is insufficient. Governance mechanisms depending on judicial protection of voluntary safety constraints now have signal that protection won't be granted.
