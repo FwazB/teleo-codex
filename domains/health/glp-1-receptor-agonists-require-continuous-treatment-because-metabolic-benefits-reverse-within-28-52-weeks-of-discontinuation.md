@@ -53,3 +53,10 @@ WHO guideline specifies GLP-1 therapies for 'long-term obesity treatment (define
 **Source:** eClinicalMedicine/Lancet 2025 systematic review and meta-analysis (PMC12535773)
 
 Meta-analysis of discontinuation studies shows weight regain is proportional to original weight loss: liraglutide patients regained 2.20 kg, while semaglutide/tirzepatide patients regained 9.69 kg. Most patients regain two-thirds of prior weight loss within 6 months of stopping. Cardiometabolic benefits (blood pressure, lipids, CVD risk) reverse along with weight regain, confirming that GLP-1 suppression of appetite is pharmacological rather than behavioral modification. When drug is withdrawn, underlying neurobiological hunger signals return to baseline.
+
+
+## Extending Evidence
+
+**Source:** Truveta Research ISPOR 2025
+
+Truveta's discontinuation predictor analysis reveals that patients with cardiovascular disease or other chronic conditions are 10% more likely to discontinue despite having the strongest clinical indication for continuous therapy, suggesting that comorbidity burden creates adherence barriers even when clinical benefit is highest.
