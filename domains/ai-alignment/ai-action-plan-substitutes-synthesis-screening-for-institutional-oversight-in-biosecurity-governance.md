@@ -11,6 +11,10 @@ sourced_from: ai-alignment/2026-04-27-theseus-ai-action-plan-biosecurity-synthes
 scope: structural
 sourcer: Theseus (synthesis across CSET, CSR, RAND)
 related: ["AI-lowers-the-expertise-barrier-for-engineering-biological-weapons-from-PhD-level-to-amateur", "nucleic-acid-screening-cannot-substitute-for-institutional-oversight-in-biosecurity-governance-because-screening-filters-inputs-not-research-decisions", "biosecurity-governance-authority-shifted-from-science-agencies-to-national-security-apparatus-through-ai-action-plan-authorship", "anti-gain-of-function-framing-creates-structural-decoupling-between-ai-governance-and-biosecurity-governance-communities", "durc-pepp-rescission-created-indefinite-biosecurity-governance-vacuum-through-missed-replacement-deadline"]
+supports:
+- Category substitution in governance replaces strong instruments with weak ones at different pipeline stages while framing them as addressing the same risk
+reweave_edges:
+- Category substitution in governance replaces strong instruments with weak ones at different pipeline stages while framing them as addressing the same risk|supports|2026-04-27
 ---
 
 # AI Action Plan substitutes nucleic acid synthesis screening for DURC/PEPP institutional oversight creating biosecurity governance gap through category substitution

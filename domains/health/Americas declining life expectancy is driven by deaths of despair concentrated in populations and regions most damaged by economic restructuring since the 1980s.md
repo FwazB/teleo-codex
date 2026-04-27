@@ -8,6 +8,9 @@ created: 2026-02-28
 related_claims: ["cvd-mortality-stagnation-affects-all-income-levels-indicating-structural-system-failure", "us-cardiovascular-mortality-gains-reversing-after-decades-of-improvement-across-major-conditions", "cvd-stagnation-drives-us-life-expectancy-plateau-3-11x-more-than-drug-deaths", "us-healthspan-declining-while-lifespan-recovers-creating-divergence", "us-healthspan-lifespan-gap-largest-globally-despite-highest-spending", "us-hypertension-mortality-doubled-2000-2019-while-treatment-control-stagnated-structural-access-failure"]
 related: ["hypertension-related-cvd-mortality-doubled-2000-2023-despite-available-treatment-indicating-behavioral-sdoh-failure", "after a threshold of material development relative deprivation replaces absolute deprivation as the primary driver of health outcomes", "Americas declining life expectancy is driven by deaths of despair concentrated in populations and regions most damaged by economic restructuring since the 1980s"]
 reweave_edges: ["hypertension-related-cvd-mortality-doubled-2000-2023-despite-available-treatment-indicating-behavioral-sdoh-failure|related|2026-03-31", "after a threshold of material development relative deprivation replaces absolute deprivation as the primary driver of health outcomes|related|2026-04-17"]
+supports:
+- Economic downturns reduce pollution-related mortality primarily in elderly populations through air quality improvement while simultaneously increasing deaths of despair among working-age populations
+- US avoidable mortality increased in all 50 states from 2009-2019 while declining in most high-income countries, with health spending structurally decoupled from outcomes within the US but not in peer nations
 ---
 
 # Americas declining life expectancy is driven by deaths of despair concentrated in populations and regions most damaged by economic restructuring since the 1980s

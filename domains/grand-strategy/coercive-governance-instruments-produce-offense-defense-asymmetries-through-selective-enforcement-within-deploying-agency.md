@@ -21,8 +21,10 @@ related:
 - government designation of safety-conscious AI labs as supply chain risks inverts the regulatory dynamic by penalizing safety constraints rather than enforcing them
 - supply-chain-risk-designation-misdirection-occurs-when-instrument-requires-capability-target-structurally-lacks
 - Coercive governance instruments can be deployed to preserve future capability optionality rather than prevent current harm, as demonstrated when the Pentagon designated Anthropic a supply chain risk for refusing to enable autonomous weapons capabilities not currently in use
+- Coercive AI governance instruments self-negate at operational timescale when governing strategically indispensable capabilities because intra-government coordination failure makes sustained restriction impossible
 reweave_edges:
 - Coercive governance instruments can be deployed to preserve future capability optionality rather than prevent current harm, as demonstrated when the Pentagon designated Anthropic a supply chain risk for refusing to enable autonomous weapons capabilities not currently in use|related|2026-04-26
+- Coercive AI governance instruments self-negate at operational timescale when governing strategically indispensable capabilities because intra-government coordination failure makes sustained restriction impossible|related|2026-04-27
 ---
 
 # Coercive governance instruments produce offense-defense asymmetries through selective enforcement within the deploying agency

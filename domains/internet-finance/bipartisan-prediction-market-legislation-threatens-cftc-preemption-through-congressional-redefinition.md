@@ -12,6 +12,10 @@ scope: structural
 sourcer: MultiState
 challenges: ["cftc-licensed-dcm-preemption-protects-centralized-prediction-markets-but-not-decentralized-governance-markets"]
 related: ["futarchy-governed entities are structurally not securities because prediction market participation replaces the concentrated promoter effort that the Howey test requires", "cftc-licensed-dcm-preemption-protects-centralized-prediction-markets-but-not-decentralized-governance-markets", "futarchy-governance-markets-risk-regulatory-capture-by-anti-gambling-frameworks-because-the-event-betting-and-organizational-governance-use-cases-are-conflated-in-current-policy-discourse", "congressional-insider-trading-legislation-for-prediction-markets-treats-them-as-financial-instruments-not-gambling-strengthening-dcm-regulatory-legitimacy", "prediction-markets-face-democratic-legitimacy-gap-despite-regulatory-approval", "prediction-markets-face-political-sustainability-risk-from-gambling-perception-despite-legal-defensibility", "bipartisan-prediction-market-legislation-threatens-cftc-preemption-through-congressional-redefinition", "dcm-field-preemption-protects-all-contracts-on-registered-platforms-regardless-of-type"]
+supports:
+- Bipartisan state AG coalition of 38 jurisdictions signals near-consensus government opposition to CFTC prediction market preemption through federalism arguments that transcend partisan alignment
+reweave_edges:
+- Bipartisan state AG coalition of 38 jurisdictions signals near-consensus government opposition to CFTC prediction market preemption through federalism arguments that transcend partisan alignment|supports|2026-04-27
 ---
 
 # Bipartisan Senate legislation to reclassify prediction market sports contracts as gambling threatens CFTC preemption through Congressional redefinition rather than judicial interpretation
