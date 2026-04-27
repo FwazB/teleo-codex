@@ -2,6 +2,7 @@
 type: claim
 domain: ai-alignment
 description: "Greater Taylorism extracted tacit knowledge from workers to managers — AI does the same from cognitive workers to models. Unlike Taylor, AI can distribute knowledge globally IF engineered and evaluated correctly. The 'if' is the entire thesis."
+summary: "Frontier Taylorism extracted tacit knowledge from frontline workers and concentrated it with management. AI does the same to cognitive workers at civilizational scale and at zero marginal cost — every prompt, every code completion is training data. Whether this concentrates value with the labs or distributes it back to contributors depends entirely on what engineering and evaluation infrastructure gets built."
 confidence: experimental
 source: "Cory Abdalla (2026-04-02 original insight), extending Abdalla manuscript 'Architectural Investing' Taylor sections, Kanigel 'The One Best Way'"
 created: 2026-04-03

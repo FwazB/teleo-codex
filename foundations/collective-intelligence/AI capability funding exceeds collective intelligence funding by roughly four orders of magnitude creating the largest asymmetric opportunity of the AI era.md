@@ -3,6 +3,7 @@ type: claim
 domain: collective-intelligence
 secondary_domains: [ai-alignment, internet-finance, grand-strategy]
 description: "Global venture funding for AI capability reached ~$270B in 2025 while pure-play collective intelligence companies have raised under $30M cumulatively across their entire histories — a ~10,000x asymmetry between the layer being built and the wisdom layer that should govern it"
+summary: "Global VC funding for AI capability hit ~$270B in 2025 while pure-play collective intelligence companies (Unanimous AI, Human Dx, Metaculus, Manifold) have raised under $30M combined across their entire histories. The wisdom layer that should govern AI has roughly 0.01 percent of the funding of the capability layer it's meant to govern."
 confidence: likely
 source: "OECD VC investments in AI through 2025 ($270.2B AI VC, 52.7% of global VC); Crunchbase / PitchBook funding data for Unanimous AI ($5.78M total), Human Diagnosis Project ($2.8M total), Metaculus (~$5.6M Open Philanthropy + ~$300K EA Funds, ~$6M total); Manifold ~$1.5M FTX Future Fund + $340K SFF; UK AISI Alignment Project £27M for AI alignment research (2025)"
 created: 2026-04-26

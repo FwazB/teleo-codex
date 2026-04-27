@@ -2,6 +2,7 @@
 
 
 description: Safety post-training reduces general utility through forgetting creating competitive pressures where organizations eschew safety to gain capability advantages
+summary: Safety training costs capability, and rational competitors skip it. Voluntary safety pledges erode under competitive pressure because each unilateral commitment is structurally punished when others advance without equivalent constraints. Anthropic's Responsible Scaling Policy eroded within two years — the pattern is observable industry behavior, not theoretical concern.
 type: claim
 domain: collective-intelligence
 created: 2026-02-17

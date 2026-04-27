@@ -1,5 +1,6 @@
 ---
 description: Woolley et al discovered a collective intelligence factor (c) that predicts group performance across diverse tasks and correlates with equal turn-taking and social sensitivity rather than average or maximum individual IQ -- Pentland confirmed that communication patterns predict performance independent of content
+summary: Anita Woolley et al. demonstrated a measurable c-factor that predicts group performance across diverse tasks. It correlates with equality of turn-taking and social sensitivity, NOT with the average or maximum IQ of individual members. Collective intelligence is engineerable by changing interaction structure — it is not a function of selecting smarter people.
 type: claim
 domain: collective-intelligence
 source: Woolley et al, Evidence for a Collective Intelligence Factor (Science, 2010); Pentland, Social Physics (2014)

@@ -6,6 +6,7 @@ depends_on:
 - technology advances exponentially but coordination mechanisms evolve linearly creating a widening gap
 - multipolar failure from competing aligned AI systems may pose greater existential risk than any single misaligned superintelligence
 description: Defines Authoritarian Lock-in as a civilizational attractor where one actor centralizes control — stable but stagnant, with AI dramatically lowering the cost of achieving it
+summary: AI-enabled centralized control creates a self-reinforcing equilibrium that resists exit because surveillance, coercion, and information control compound faster than democratic counterforces can mobilize. Historical precedents (Soviet, Ming, Rome) show centralization is stable for centuries; AI removes the historical escape mechanisms and may make this attractor a one-way door.
 domain: grand-strategy
 related:
 - attractor-civilizational-basins-are-real
