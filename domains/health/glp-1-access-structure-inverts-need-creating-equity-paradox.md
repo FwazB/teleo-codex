@@ -74,3 +74,10 @@ WHO explicitly states that current global access and affordability for GLP-1s ar
 **Source:** ICER Final Evidence Report, December 2025
 
 ICER report documents the access inversion at policy level: California Medi-Cal (serving lowest-income population) eliminated coverage January 2026 despite 14-0 clinical evidence. Medicare coverage restricted to cardiovascular risk indication, excluding pure obesity. National Pharmaceutical Council criticized ICER for 'prioritizing payers over patients,' highlighting the structural tension between budget sustainability and individual access. The 14-0 clinical verdict combined with simultaneous coverage elimination is the clearest expression of structural misalignment.
+
+
+## Extending Evidence
+
+**Source:** National Law Review, FDA April 1 2026 guidance
+
+FDA April 1, 2026 clarification establishes that 503A pharmacies retain a narrow safe harbor for compounded semaglutide (4 or fewer prescriptions per month with individualized clinical justification), while 503B outsourcing facilities are effectively prohibited. This creates a structural constraint where the $99/month compounding channel remains technically legal but architecturally prevented from scaling to population-level access. The 4-prescription/month limit is explicitly designed for rare clinical exceptions, not mass access, making 2031-2033 patent expiry the earliest realistic systemic access event for low-income populations.

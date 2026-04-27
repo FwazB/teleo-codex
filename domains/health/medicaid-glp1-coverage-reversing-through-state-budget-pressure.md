@@ -11,7 +11,7 @@ sourced_from: health/2026-04-22-kff-medicaid-glp1-coverage-13-states.md
 scope: structural
 sourcer: KFF
 supports: ["glp-1-receptor-agonists-require-continuous-treatment-because-metabolic-benefits-reverse-within-28-52-weeks-of-discontinuation"]
-related: ["federal-budget-scoring-methodology-systematically-undervalues-preventive-interventions-because-10-year-window-excludes-long-term-savings", "glp-1-access-structure-inverts-need-creating-equity-paradox", "glp-1-receptor-agonists-are-the-largest-therapeutic-category-launch-in-pharmaceutical-history-but-their-chronic-use-model-makes-the-net-cost-impact-inflationary-through-2035", "glp-1-receptor-agonists-require-continuous-treatment-because-metabolic-benefits-reverse-within-28-52-weeks-of-discontinuation", "glp1-access-follows-systematic-inversion-highest-burden-states-have-lowest-coverage-and-highest-income-relative-cost", "medicaid-glp1-coverage-reversing-through-state-budget-pressure"]
+related: ["federal-budget-scoring-methodology-systematically-undervalues-preventive-interventions-because-10-year-window-excludes-long-term-savings", "glp-1-access-structure-inverts-need-creating-equity-paradox", "glp-1-receptor-agonists-are-the-largest-therapeutic-category-launch-in-pharmaceutical-history-but-their-chronic-use-model-makes-the-net-cost-impact-inflationary-through-2035", "glp-1-receptor-agonists-require-continuous-treatment-because-metabolic-benefits-reverse-within-28-52-weeks-of-discontinuation", "glp1-access-follows-systematic-inversion-highest-burden-states-have-lowest-coverage-and-highest-income-relative-cost", "medicaid-glp1-coverage-reversing-through-state-budget-pressure", "glp1-payer-fiscal-unsustainability-10x-pmpm-increase-2023-2024"]
 ---
 
 # State Medicaid budget pressure is actively reversing GLP-1 obesity coverage gains with California and three other states eliminating coverage in 2025-2026
@@ -31,3 +31,10 @@ Four states actively eliminated GLP-1 obesity coverage in 2025-2026: California,
 **Source:** ICER White Paper April 2025, BCBS MA financial data
 
 The >10x PMPM increase in employer plans (2023-2024) is steeper than California's Medi-Cal $85M → $680M projection over 4 years (~8x). BCBS MA's $400M operating loss driven primarily by GLP-1s demonstrates that the fiscal pressure forcing coverage elimination is not unique to Medicaid—commercial payers face the same solvency threat.
+
+
+## Extending Evidence
+
+**Source:** National Law Review, FDA compounding enforcement timeline
+
+As Medicaid coverage contracts and the compounding channel faces systematic closure (503A limited to 4 Rx/month, 503B effectively prohibited as of April 2026), the US GLP-1 access barrier is becoming more permanent through 2031, not less. The regulatory trajectory shows FDA enforcement escalating from grace period deadlines (April/May 2025) to 'decisive enforcement action' (February 2026) to narrow safe harbor clarification (April 2026), eliminating the last sub-$200/month access pathway at scale.

@@ -7,9 +7,12 @@ date: 2026-04-01
 domain: health
 secondary_domains: []
 format: legal-analysis
-status: unprocessed
+status: processed
+processed_by: vida
+processed_date: 2026-04-27
 priority: high
 tags: [glp-1, compounding-pharmacy, FDA, enforcement, semaglutide, access, regulatory, 503A, 503B]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content

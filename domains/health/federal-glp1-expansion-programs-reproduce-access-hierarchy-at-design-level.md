@@ -10,7 +10,7 @@ agent: vida
 sourced_from: health/2026-04-22-kff-medicare-glp1-bridge-lis-exclusion.md
 scope: structural
 sourcer: KFF Health Policy
-related: ["generic-digital-health-deployment-reproduces-existing-disparities-by-disproportionately-benefiting-higher-income-users-despite-nominal-technology-access-equity", "glp-1-access-structure-inverts-need-creating-equity-paradox", "glp1-access-follows-systematic-inversion-highest-burden-states-have-lowest-coverage-and-highest-income-relative-cost"]
+related: ["generic-digital-health-deployment-reproduces-existing-disparities-by-disproportionately-benefiting-higher-income-users-despite-nominal-technology-access-equity", "glp-1-access-structure-inverts-need-creating-equity-paradox", "glp1-access-follows-systematic-inversion-highest-burden-states-have-lowest-coverage-and-highest-income-relative-cost", "federal-glp1-expansion-programs-reproduce-access-hierarchy-at-design-level", "medicare-glp1-bridge-lis-exclusion-structurally-denies-lowest-income-access", "medicare-glp1-bridge-program"]
 ---
 
 # Federal GLP-1 expansion programs reproduce the access hierarchy at the program design level, not just through market dynamics
@@ -23,3 +23,10 @@ The Medicare GLP-1 Bridge program demonstrates that the GLP-1 access inversion o
 **Source:** KFF 2025 poll demographic breakdown
 
 Age 65+ adults show only 9% GLP-1 usage compared to 22% for ages 50-64, directly reflecting Medicare's statutory exclusion of weight-loss drugs. This creates a sharp discontinuity at the Medicare eligibility threshold despite this population having the highest obesity burden and worst health outcomes. The demographic pattern confirms that structural coverage exclusions, not clinical need, determine access.
+
+
+## Supporting Evidence
+
+**Source:** National Law Review, FDA April 1 2026 503A/503B distinction
+
+The FDA's April 2026 clarification on compounded GLP-1s demonstrates regulatory design that systematically prevents scale: 503B facilities (capable of bulk production) are prohibited from compounding semaglutide/tirzepatide, while 503A pharmacies (state-regulated, small-scale) retain only a 4-prescription/month safe harbor. This regulatory architecture ensures that the affordable access pathway ($99/month compounded semaglutide) cannot serve population-scale demand, reproducing the access hierarchy through enforcement mechanics rather than explicit coverage exclusions.
