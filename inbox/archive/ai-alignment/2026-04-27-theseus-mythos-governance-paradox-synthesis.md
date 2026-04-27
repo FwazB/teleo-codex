@@ -7,10 +7,13 @@ date: 2026-04-27
 domain: ai-alignment
 secondary_domains: [grand-strategy]
 format: synthesis
-status: unprocessed
+status: processed
+processed_by: theseus
+processed_date: 2026-04-27
 priority: high
 tags: [mythos, anthropic, pentagon, supply-chain-risk, governance-failure, operational-timescale, voluntary-safety-constraints, coercive-instruments, AISI, CISA, OMB]
 flagged_for_leo: ["Cross-domain governance synthesis — extends institutional context claims in ai-alignment with new failure mechanism; impacts grand-strategy governance claims"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
