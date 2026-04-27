@@ -7,9 +7,12 @@ date: 2026-04-27
 domain: ai-alignment
 secondary_domains: [grand-strategy]
 format: analysis
-status: unprocessed
+status: processed
+processed_by: theseus
+processed_date: 2026-04-27
 priority: medium
 tags: [AISI, independent-evaluation, governance-mechanism, information-asymmetry, enforcement-gap, frontier-ai, cyber-capabilities, Mythos, evaluation-infrastructure]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
