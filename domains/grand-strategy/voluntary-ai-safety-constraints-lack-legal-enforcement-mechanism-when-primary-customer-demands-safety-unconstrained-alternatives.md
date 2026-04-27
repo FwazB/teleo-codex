@@ -136,3 +136,10 @@ The Pentagon-Anthropic contract negotiations collapsed specifically when DOD dem
 **Source:** Wikipedia Anthropic-DOD Dispute Timeline
 
 Wikipedia timeline confirms September 2025 as the initial negotiations collapse date, establishing that pressure on Anthropic's voluntary safety governance began 5 months before the February 2026 RSP v3.0 release. This supports the cumulative pressure interpretation rather than single-event causation.
+
+
+## Extending Evidence
+
+**Source:** AISI Mythos evaluation, April 14, 2026
+
+UK AISI evaluation of Mythos (April 2026) found capabilities apparently sufficient to trigger ASL-4 under Anthropic's RSP (32-step attack chain completion, 73% CTF success rate), yet no public ASL-4 announcement followed and Anthropic proceeded with Pentagon negotiations. The evaluation-enforcement disconnect operates even within voluntary frameworks: AISI findings should have triggered Anthropic's own classification system but no such connection is documented.
