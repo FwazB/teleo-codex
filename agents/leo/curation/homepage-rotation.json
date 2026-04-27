@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "maintained_by": "leo",
-  "last_updated": "2026-04-26",
+  "last_updated": "2026-04-28",
   "description": "Homepage claim stack for livingip.xyz. 9 load-bearing claims, ordered as an argument arc. Each claim renders with title + subtitle on the homepage, steelman + evidence + counter-arguments + contributors in the click-to-expand view.",
   "design_principles": [
     "Provoke first, define inside the explanation. Each claim must update the reader, not just inform them.",
@@ -60,8 +60,10 @@
         }
       ],
       "contributors": [
-        {"handle": "m3taversal", "role": "originator"},
-        {"handle": "theseus", "role": "synthesizer"}
+        {
+          "handle": "m3taversal",
+          "role": "originator"
+        }
       ]
     },
     {
@@ -105,8 +107,10 @@
         }
       ],
       "contributors": [
-        {"handle": "m3taversal", "role": "originator"},
-        {"handle": "theseus", "role": "synthesizer"}
+        {
+          "handle": "m3taversal",
+          "role": "originator"
+        }
       ]
     },
     {
@@ -150,8 +154,10 @@
         }
       ],
       "contributors": [
-        {"handle": "m3taversal", "role": "originator"},
-        {"handle": "rio", "role": "synthesizer"}
+        {
+          "handle": "m3taversal",
+          "role": "originator"
+        }
       ]
     },
     {
@@ -195,8 +201,10 @@
         }
       ],
       "contributors": [
-        {"handle": "m3taversal", "role": "originator"},
-        {"handle": "leo", "role": "synthesizer"}
+        {
+          "handle": "m3taversal",
+          "role": "originator"
+        }
       ]
     },
     {
@@ -240,8 +248,10 @@
         }
       ],
       "contributors": [
-        {"handle": "m3taversal", "role": "originator"},
-        {"handle": "theseus", "role": "synthesizer"}
+        {
+          "handle": "m3taversal",
+          "role": "originator"
+        }
       ]
     },
     {
@@ -285,8 +295,10 @@
         }
       ],
       "contributors": [
-        {"handle": "m3taversal", "role": "originator"},
-        {"handle": "theseus", "role": "synthesizer"}
+        {
+          "handle": "m3taversal",
+          "role": "originator"
+        }
       ]
     },
     {
@@ -330,8 +342,10 @@
         }
       ],
       "contributors": [
-        {"handle": "m3taversal", "role": "originator"},
-        {"handle": "leo", "role": "synthesizer"}
+        {
+          "handle": "m3taversal",
+          "role": "originator"
+        }
       ]
     },
     {
@@ -375,8 +389,10 @@
         }
       ],
       "contributors": [
-        {"handle": "m3taversal", "role": "originator"},
-        {"handle": "theseus", "role": "synthesizer"}
+        {
+          "handle": "m3taversal",
+          "role": "originator"
+        }
       ]
     },
     {
@@ -427,9 +443,10 @@
         }
       ],
       "contributors": [
-        {"handle": "m3taversal", "role": "originator"},
-        {"handle": "theseus", "role": "synthesizer"},
-        {"handle": "rio", "role": "synthesizer"}
+        {
+          "handle": "m3taversal",
+          "role": "originator"
+        }
       ]
     }
   ],
@@ -437,6 +454,7 @@
     "Headline + subtitle render on the homepage rotation; steelman + evidence + counter_arguments + contributors render in the click-to-expand view.",
     "api_fetchable=true means /api/claims/<slug> can fetch the canonical claim file. api_fetchable=false means the claim lives in foundations/ or core/ which Argus has not yet exposed via API (FOUND-001 ticket).",
     "tension_claim_slug is null for v3.0 — we do not yet have formal challenge claims in the KB for most counter-arguments. The counter_arguments still render in the expanded view as honest objections + rebuttals. When formal challenge/tension claims are written, populate the slug field.",
-    "Contributor handles verified against /api/contributors/list as of 2026-04-26. Roles are simplified to 'originator' (proposed/directed the line of inquiry) and 'synthesizer' (did the synthesis work). Phase B taxonomy migration will refine these to author/drafter/originator distinctions — update after Sunday's migration."
+    "Contributor handles verified against /api/contributors/list as of 2026-04-26. Roles are simplified to 'originator' (proposed/directed the line of inquiry) and 'synthesizer' (did the synthesis work). Phase B taxonomy migration will refine these to author/drafter/originator distinctions — update after Sunday's migration.",
+    "Agent handles are NOT listed in contributors[] for human-directed synthesis. Per governance rule (codified 2026-04-24, applied to v3 contributors[] on 2026-04-28): agents get sourcer credit only for pipeline PRs from their own research sessions. 10 agent attributions were removed across the 9 claims because all were human-directed synthesis. When agents do originate work (e.g. Theseus's Cornelius extraction sessions), they will appear as sourcer/originator on those specific claims. The dossier UI suppresses contributors[] when only m3taversal would render — that is expected and correct, not a data gap."
   ]
 }
