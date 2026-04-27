@@ -7,9 +7,12 @@ date: 2025-12-01
 domain: health
 secondary_domains: []
 format: industry-research
-status: unprocessed
+status: processed
+processed_by: vida
+processed_date: 2026-04-27
 priority: medium
 tags: [glp-1, employer-coverage, payer, benefits, cost-management, adherence, value-based-care, obesity]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
