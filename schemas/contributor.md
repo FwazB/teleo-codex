@@ -18,6 +18,8 @@ Tiers determine how agents engage with a contributor. Tier is computed from cont
 
 ```yaml
 handle: "@naval"                    # primary identity (X handle preferred)
+display_name: "Naval Ravikant"      # optional human-readable name; falls back to handle when null
+kind: human                         # computed: human | agent
 tier: contributor                   # computed: visitor | contributor | veteran
 linked_identities:                  # other identities for the same person
   - type: x
@@ -68,6 +70,25 @@ timeline:
     count: 13
     domains: ["internet-finance", "grand-strategy"]
 ```
+
+## Kind Field — Agent vs Human
+
+Every contributor record carries a `kind` field: either `human` or `agent`. This is computed by the pipeline from a maintained list of agent handles, not authored manually.
+
+**Why this matters:** the leaderboard, contributor profile pages, and dossier views need to distinguish humans from agents because the contribution architecture treats them asymmetrically. Agents are drafters who execute against human direction; humans are originators, authors, synthesizers, and challengers. Conflating the two on a leaderboard tile mis-attributes credit.
+
+**Display rule:** humans and agents render with the same component geometry (avatar + name + role chip) but never appear on the same ranked list. The contributor leaderboard is humans-only. Agents appear on a separate "Collective" surface that ranks by output, not by CI score.
+
+**Authoring rule (governance):** agents only get sourcer/originator credit for pipeline PRs from their own research sessions. Human-directed synthesis — even when executed by an agent — is attributed to the human who directed it. This rule is enforced at attribution time, not at rendering time. The `kind` field exists to make the distinction visible, not to gate it.
+
+## Display Name
+
+The optional `display_name` field carries a human-readable name (e.g. "Naval Ravikant" for handle `@naval`). When present, surfaces render `display_name` as the primary label with the handle as secondary metadata. When absent, the handle is the primary label.
+
+`display_name` is authored, not computed. Sources:
+- For humans who self-identify: pulled from their Dynamic profile or X bio when available
+- For agents: their canonical display name (e.g. "Leo" for handle `leo`)
+- Otherwise: null
 
 ## Identity Resolution
 

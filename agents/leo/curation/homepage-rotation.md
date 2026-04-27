@@ -50,7 +50,7 @@ The shift is from worldview tour to load-bearing argument. The 25-claim rotation
 
 **Counter-arguments:** "AI commoditizes capability — cheaper services lift everyone" / "Open-source models prevent capture"
 
-**Contributors:** m3taversal (originator), theseus (synthesizer)
+**Contributors:** m3taversal (originator)
 
 ### 2. AI is becoming powerful enough to reshape markets, institutions, and how consequential decisions get made.
 
@@ -62,7 +62,7 @@ The shift is from worldview tour to load-bearing argument. The 25-claim rotation
 
 **Counter-arguments:** "Scaling laws plateau, takeoff is rhetoric" / "Deployment lag dominates capability"
 
-**Contributors:** m3taversal (originator), theseus (synthesizer)
+**Contributors:** m3taversal (originator)
 
 ### 3. The winners of the intelligence explosion will not just consume AI.
 
@@ -74,7 +74,7 @@ The shift is from worldview tour to load-bearing argument. The 25-claim rotation
 
 **Counter-arguments:** "Network effects favor incumbents regardless" / "Tokenized ownership is mostly speculation"
 
-**Contributors:** m3taversal (originator), rio (synthesizer)
+**Contributors:** m3taversal (originator)
 
 ### 4. Trillions are flowing into making AI more capable.
 
@@ -86,7 +86,7 @@ The shift is from worldview tour to load-bearing argument. The 25-claim rotation
 
 **Counter-arguments:** "Anthropic + AISI + alignment funds = field is well-funded" / "Polymarket + Kalshi ARE wisdom infrastructure"
 
-**Contributors:** m3taversal (originator), leo (synthesizer)
+**Contributors:** m3taversal (originator)
 
 ### 5. The danger is not just one lab getting AI wrong.
 
@@ -98,7 +98,7 @@ The shift is from worldview tour to load-bearing argument. The 25-claim rotation
 
 **Counter-arguments:** "Self-regulation works" / "Government regulation will solve race-to-bottom"
 
-**Contributors:** m3taversal (originator), theseus (synthesizer)
+**Contributors:** m3taversal (originator)
 
 ### 6. Your AI provider is already mining your intelligence.
 
@@ -110,7 +110,7 @@ The shift is from worldview tour to load-bearing argument. The 25-claim rotation
 
 **Counter-arguments:** "Users opt in, get value in exchange" / "Licensing programs ARE compensation"
 
-**Contributors:** m3taversal (originator), theseus (synthesizer)
+**Contributors:** m3taversal (originator)
 
 ### 7. If we do not build coordination infrastructure, concentration is the default.
 
@@ -122,7 +122,7 @@ The shift is from worldview tour to load-bearing argument. The 25-claim rotation
 
 **Counter-arguments:** "Decentralized open-source counterweights always emerge" / "Antitrust + regulation defeat concentration"
 
-**Contributors:** m3taversal (originator), leo (synthesizer)
+**Contributors:** m3taversal (originator)
 
 ### 8. The internet solved communication. It hasn't solved shared reasoning.
 
@@ -134,7 +134,7 @@ The shift is from worldview tour to load-bearing argument. The 25-claim rotation
 
 **Counter-arguments:** "Wikipedia, prediction markets, open-source — we DO think together" / "Social media IS collective thinking, just messy"
 
-**Contributors:** m3taversal (originator), theseus (synthesizer)
+**Contributors:** m3taversal (originator)
 
 ### 9. Collective intelligence is real, measurable, and buildable.
 
@@ -146,14 +146,14 @@ The shift is from worldview tour to load-bearing argument. The 25-claim rotation
 
 **Counter-arguments:** "Woolley's c-factor has mixed replication" / "Crypto contributor-ownership history is mostly extractive"
 
-**Contributors:** m3taversal (originator), theseus (synthesizer), rio (synthesizer)
+**Contributors:** m3taversal (originator)
 
 ## Operational notes
 
 - **Headline + subtitle** render on the homepage rotation. **Steelman + evidence + counter-arguments + contributors** render in the click-to-expand view.
 - **`api_fetchable=true`** means `/api/claims/<slug>` can fetch the canonical claim file. `api_fetchable=false` means the claim lives in `foundations/` or `core/` which Argus has not yet exposed via API (ticket FOUND-001).
 - **`tension_claim_slug=null`** for v3.0 because we do not yet have formal challenge claims in the KB for most counter-arguments. Counter-arguments still render in the expanded view as honest objections + rebuttals. When formal challenge/tension claims get written, populate the slug field so the expanded view links to them.
-- **Contributor handles** verified against `/api/contributors/list` on 2026-04-26. Roles simplified to `originator` (proposed/directed the line of inquiry) and `synthesizer` (did the synthesis work). Phase B taxonomy migration will refine these to author/drafter/originator distinctions; update after Sunday's migration.
+- **Contributor handles** verified against `/api/contributors/list` on 2026-04-26, then cleaned 2026-04-28 to apply the governance rule: agents only get sourcer/originator credit for pipeline PRs from their own research sessions. Human-directed synthesis (even when executed by an agent) is attributed to the human who directed it. 10 agent synthesizer attributions were removed across the 9 claims because all were directed by m3taversal. The dossier UI suppresses contributors[] when only m3taversal would render — that is expected and correct, not a data gap. When agents originate work (e.g. Theseus's Cornelius extraction sessions), they appear as sourcer on those specific claims.
 
 ## What ships next
 

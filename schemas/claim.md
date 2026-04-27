@@ -36,9 +36,56 @@ challenged_by: []  # list of counter-evidence or counter-claims
 | last_evaluated | date | When this claim was last reviewed against new evidence |
 | depends_on | list | Evidence and claims this builds on (the reasoning chain) |
 | challenged_by | list | Filenames of challenge objects targeting this claim (see `schemas/challenge.md`). Legacy: may contain prose strings from pre-challenge-schema era |
+| cross_references | list | Structured cross-references with explicit relation types (see Cross-References below) |
+| summary | string | One-paragraph summary suitable for hover previews and link previews. Falls back to first paragraph of body when absent |
 | secondary_domains | list | Other domains this claim is relevant to |
 | attribution | object | Role-specific contributor tracking — see `schemas/attribution.md` |
 | importance | number | Structural importance score (0.0-1.0). Computed from: inbound references from other claims, active challenges, belief dependencies, position dependencies. Higher = more load-bearing in the KB. Computed by pipeline, not set manually |
+
+## Cross-References
+
+The legacy `depends_on` / `challenged_by` / `related` fields are flat lists where the relationship type is implicit in the field name. This loses information in rendered surfaces (KB reader, homepage dossier) — a reader can't see *why* one claim links to another without re-reading both.
+
+The new `cross_references` field surfaces relationship types explicitly:
+
+```yaml
+cross_references:
+  - slug: foundations/collective-intelligence/multipolar-traps-are-the-thermodynamic-default
+    relation: depends_on
+    title: "Multipolar traps are the thermodynamic default"
+    rationale: "the substrate phenomenon this claim diagnoses"
+  - slug: domains/ai-alignment/anthropic-rsp-v3-erosion-under-competitive-pressure
+    relation: supports
+    title: "Anthropic's RSP eroded under 2-year competitive pressure"
+    rationale: "concrete instance of the alignment-tax dynamic"
+  - slug: domains/ai-alignment/safety-as-competitive-moat-not-tax
+    relation: challenged_by
+    title: "Safety can be a moat rather than a tax"
+    rationale: "the strongest counter-argument we've engaged with"
+  - slug: foundations/collective-intelligence/the-metacrisis-is-a-single-generator-function
+    relation: related
+    title: "The metacrisis is a single generator function"
+    rationale: "shared diagnostic frame, different domain application"
+```
+
+### Relation types
+
+| Relation | Meaning | Renders as |
+|----------|---------|------------|
+| `depends_on` | This claim cannot be true unless the linked claim is true | ↑ BUILDS ON |
+| `supports` | The linked claim provides evidence for this one | ↑ EVIDENCE FOR |
+| `challenged_by` | The linked claim is a counter-argument or counter-evidence | ↺ CONTESTED BY |
+| `cited_by` | The linked claim references this one (computed, not authored) | ← CITED BY |
+| `related` | Topical connection without a specific evidential relationship | · RELATED |
+
+`depends_on` and `supports` collapse to ↑ BUILDS ON in the KB reader because they're directionally identical from the reader's perspective. The label distinguishes them.
+
+### Migration policy
+
+- New claims should use `cross_references` from authoring time onward
+- Legacy claims keep `depends_on` / `challenged_by` / `related` lists; backfill is opportunistic, not blocking
+- The pipeline computes `cited_by` from inbound references; no need to author this manually
+- A claim may have both legacy fields AND `cross_references` during the transition; the renderer prefers `cross_references` when present
 
 ## Governance
 
