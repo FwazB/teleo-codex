@@ -30,3 +30,10 @@ Cost is a major driver of discontinuation: 14% of former GLP-1 users stopped due
 **Source:** Cell/Med 2025, The Societal Implications of Using GLP-1 Receptor Agonists for the Treatment of Obesity
 
 Cell/Med 2025 connects low persistence rates to the sustainability concern: chronic use model + high prices + discontinuation effects = fiscal unsustainability at scale. The paper notes need to 'consider acceptability over long term and implications for weight stigma,' suggesting that persistence barriers are not just clinical or financial but also social. The equity inversion compounds this: those with highest need face both highest discontinuation rates (per existing KB claims on wealth-stratified access) and lowest initial access, creating a double barrier to population-level impact.
+
+
+## Supporting Evidence
+
+**Source:** JAMA Network Open 2025, PMC11786232
+
+46.5% of T2D patients and 64.8% of obesity-only patients discontinued within one year, with obesity indication showing 39% worse adherence than T2D. This stratification by indication confirms the persistence ceiling is worse for obesity patients, the primary target population for cost impact projections.
