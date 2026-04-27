@@ -7,9 +7,12 @@ date: 2026-04-27
 domain: space-development
 secondary_domains: []
 format: thread
-status: unprocessed
+status: processed
+processed_by: astra
+processed_date: 2026-04-27
 priority: medium
 tags: [blue-origin, new-glenn, be3u, ng3, investigation, blue-moon, viper, isru-chain]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
