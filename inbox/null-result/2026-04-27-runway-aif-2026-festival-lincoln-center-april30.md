@@ -7,9 +7,10 @@ date: 2026-04-27
 domain: entertainment
 secondary_domains: []
 format: article
-status: unprocessed
+status: null-result
 priority: high
 tags: [ai-filmmaking, runway, aif-2026, film-festival, character-consistency, production-capability]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
