@@ -7,9 +7,12 @@ date: 2026-04-27
 domain: energy
 secondary_domains: []
 format: thread
-status: unprocessed
+status: processed
+processed_by: leo
+processed_date: 2026-04-27
 priority: high
 tags: [nuclear-renaissance, advanced-reactors, solar-nuclear-convergence, imsr, xe-100, thermal-storage, csp]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
