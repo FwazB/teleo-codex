@@ -7,11 +7,14 @@ date: 2026-04-27
 domain: ai-alignment
 secondary_domains: [health, grand-strategy]
 format: synthesis
-status: unprocessed
+status: processed
+processed_by: theseus
+processed_date: 2026-04-27
 priority: high
 tags: [biosecurity, AI-Action-Plan, DURC-PEPP, nucleic-acid-screening, governance-gap, category-substitution, AI-bio-convergence, compound-risk]
 flagged_for_vida: ["Biosecurity governance gap — primary health domain implication; DURC/PEPP replacement failure"]
 flagged_for_leo: ["Governance instrument substitution pattern — connects to BIS AI diffusion rescission and supply chain designation reversal as a cross-domain governance regression pattern"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
