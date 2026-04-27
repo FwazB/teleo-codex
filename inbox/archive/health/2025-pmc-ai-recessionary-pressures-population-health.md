@@ -7,10 +7,13 @@ date: 2025-01-01
 domain: health
 secondary_domains: [ai-alignment]
 format: peer-reviewed study
-status: unprocessed
+status: processed
+processed_by: vida
+processed_date: 2026-04-27
 priority: medium
 tags: [AI, workforce, population-health, economic-displacement, deaths-of-despair, mental-health, inequality, Belief-1]
 flagged_for_theseus: ["AI-driven workforce displacement as population health mechanism — deaths of despair acceleration; connects to alignment failure modes at societal scale"]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
