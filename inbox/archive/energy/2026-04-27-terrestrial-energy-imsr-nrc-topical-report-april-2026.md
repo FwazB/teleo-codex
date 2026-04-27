@@ -7,9 +7,12 @@ date: 2026-04-23
 domain: energy
 secondary_domains: []
 format: thread
-status: unprocessed
+status: processed
+processed_by: leo
+processed_date: 2026-04-27
 priority: medium
 tags: [nuclear-renaissance, imsr, terrestrial-energy, nrc-licensing, advanced-reactors, molten-salt]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
