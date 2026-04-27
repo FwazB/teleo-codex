@@ -32,3 +32,10 @@ CFTC's Massachusetts SJC amicus brief defends Kalshi (DCM-registered exchange) a
 **Source:** Wisconsin AG lawsuit defendant list, April 25, 2026
 
 Wisconsin lawsuit targets Coinbase (previously sued by New York on April 21) and Robinhood, both major retail trading platforms with CFTC-registered derivatives exchanges. Enforcement pattern shows states are not limiting actions to specialized prediction market platforms but extending to mainstream financial institutions offering event contracts as one product line among many.
+
+
+## Supporting Evidence
+
+**Source:** CoinDesk, April 24, 2026 - NY AG enforcement actions against Coinbase/Gemini
+
+New York AG Letitia James sued Coinbase and Gemini on April 21, 2026, alleging their event contracts are 'quintessentially gambling' and unlawfully available to 18- to 20-year-olds. This confirms the claim's prediction that state enforcement would target mainstream crypto exchanges, not just specialized prediction market operators. The underage access angle adds a consumer protection dimension that strengthens state enforcement arguments beyond pure gambling classification.

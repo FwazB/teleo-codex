@@ -10,7 +10,7 @@ agent: rio
 scope: functional
 sourcer: CNBC
 supports: ["executive-branch-offensive-litigation-creates-preemption-through-simultaneous-multi-state-suits-not-defensive-case-law"]
-related: ["Democratic demand for CFTC enforcement of existing war-bet rules creates a regulatory dilemma where enforcing expands offshore jurisdiction while refusing creates political ammunition", "cftc-multi-state-litigation-represents-qualitative-shift-from-regulatory-drafting-to-active-jurisdictional-defense", "executive-branch-offensive-litigation-creates-preemption-through-simultaneous-multi-state-suits-not-defensive-case-law", "bipartisan-prediction-market-legislation-threatens-cftc-preemption-through-congressional-redefinition", "state-prediction-market-enforcement-extends-to-federally-licensed-exchanges-creating-institutional-exposure-beyond-specialized-platforms"]
+related: ["Democratic demand for CFTC enforcement of existing war-bet rules creates a regulatory dilemma where enforcing expands offshore jurisdiction while refusing creates political ammunition", "cftc-multi-state-litigation-represents-qualitative-shift-from-regulatory-drafting-to-active-jurisdictional-defense", "executive-branch-offensive-litigation-creates-preemption-through-simultaneous-multi-state-suits-not-defensive-case-law", "bipartisan-prediction-market-legislation-threatens-cftc-preemption-through-congressional-redefinition", "state-prediction-market-enforcement-extends-to-federally-licensed-exchanges-creating-institutional-exposure-beyond-specialized-platforms", "cftc-state-supreme-court-amicus-signals-multi-jurisdictional-defense-strategy", "bipartisan-state-ag-coalition-signals-near-consensus-opposition-to-cftc-prediction-market-preemption"]
 reweave_edges: ["Democratic demand for CFTC enforcement of existing war-bet rules creates a regulatory dilemma where enforcing expands offshore jurisdiction while refusing creates political ammunition|related|2026-04-18", "Executive branch offensive litigation creates preemption through simultaneous multi-state suits not defensive case-law|supports|2026-04-18"]
 ---
 
@@ -114,3 +114,10 @@ CFTC filed amicus brief in Massachusetts Supreme Judicial Court (state court, no
 **Source:** 38-state amicus brief, Massachusetts v. Kalshi, April 24 2026
 
 The April 24, 2026 filing shows 38 state AGs coordinating amicus briefs in Massachusetts SJC, demonstrating the multi-state litigation has evolved into organized state coalition resistance. The bipartisan composition (red and blue states) suggests this is not partisan opposition but structural federalism defense.
+
+
+## Extending Evidence
+
+**Source:** CoinDesk, April 24, 2026 - CFTC SDNY filing details
+
+CFTC filed suit in SDNY on April 24, 2026, seeking declaratory judgment and permanent injunction against New York gaming regulators. This is the fourth state targeted (after Arizona, Connecticut, Illinois on April 2). The CFTC is now filing suits in its own name rather than just amicus briefs, and the New York case notably does NOT seek preliminary injunction or TRO despite the urgency shown in Arizona, suggesting a longer legal strategy in high-stakes jurisdictions.
