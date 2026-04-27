@@ -814,3 +814,40 @@ Secondary confirmed: Kairos Power KP-FHR uses "solar salt" (same 60:40 sodium/po
 5. `2026-04-25-belief1-disconfirmation-null-anthropogenic-resilience.md`
 
 **Tweet feed status:** EMPTY — 22nd consecutive session.
+
+---
+
+## Session 2026-04-27
+
+**Question:** (A) Does the solar-nuclear thermal convergence pattern (CSP nitrate salt adoption) extend beyond Natrium and Kairos to Terrestrial Energy's IMSR or X-energy's Xe-100? (B) What does Blue Origin's simultaneous Cape Canaveral Pad 2 filing and Vandenberg SLC-14 lease reveal about their capacity trajectory — while the vehicle is grounded?
+
+**Belief targeted:** Belief 4 — "The cislunar attractor state is achievable within 30 years." Specific disconfirmation target: Are there independent backup paths for lunar water ice characterization that don't depend on New Glenn? If VIPER/Blue Moon MK1 represent the only near-term characterization path, the ISRU prerequisite chain has a single-point-of-failure.
+
+**Disconfirmation result:** BELIEF 4 PARTIALLY RESCUED AT CHARACTERIZATION STEP. Found LUPEX (JAXA/ISRO joint mission, H3 launch vehicle, 2027-2028 landing target) as an independent lunar water ice characterization backup. LUPEX is not dependent on US launch vehicles or Blue Origin — and its 1.5m drill is more capable than VIPER's surface approach. The characterization step is less single-threaded than appeared. However: the extraction demonstration step still has NO near-term funded mission from any space agency. The prerequisite chain's deeper fragility is at step 2 (extraction demo), not step 1 (characterization). Belief 4 is marginally strengthened vs. last session but the extraction gap remains.
+
+**Key finding:** Solar-nuclear convergence pattern is design-specific, not sector-wide. Xe-100 uses helium (no salt). IMSR uses fluoride salts (fuel/coolant) — not CSP nitrate salt. The two-data-point pattern (Natrium + Kairos) is real and extractable but must be scoped to "reactors requiring clean intermediate heat transfer circuits" — not "all advanced reactors." This scope qualification sharpens the claim rather than weakening it.
+
+Secondary: Blue Origin's simultaneous Vandenberg SLC-14 lease approval (April 14) and Cape Canaveral Pad 2 filing (April 9) — both while New Glenn is grounded — confirm the patient-capital thesis. Blue Origin is expanding strategic infrastructure during adversity. But near-term operational capacity is ONE pad, grounded. The strategic intent is clear; the near-term execution is constrained.
+
+**Pattern update:**
+- **Solar-nuclear convergence (NEW PATTERN, session 2026-04-24/25):** Confirmed as design-specific. Two data points (Natrium, Kairos). Not extended to IMSR or Xe-100. Pattern is real but scoped. Now ready for claim extraction.
+- **Pattern 2 (Institutional Timelines Slipping):** Flight 12 still not launched. NG-3 investigation ongoing, no root cause after 8 days. Both vehicles grounded simultaneously for the first time. 23rd consecutive session with evidence of this pattern.
+- **"Headline success / operational failure" pattern:** Confirmed for NG-3 (booster reuse celebrated; BE-3U thrust failure and lost satellite the actual news). Pattern now observed across two vehicles (Starship, New Glenn) and five+ flights.
+- **ISRU prerequisite chain:** Fifth consecutive session with evidence of fragility. Partial rescue via LUPEX discovery. Extraction demo gap identified as the new critical link.
+- **Blue Origin patient capital:** Multi-site expansion during grounding is the clearest single data point for this thesis.
+
+**Confidence shift:**
+- Belief 4 (cislunar attractor 30 years): SLIGHTLY STRENGTHENED vs. last session (LUPEX provides characterization backup). Still WEAKER than baseline (extraction demo gap, five failure signals). Net: marginally less fragile than the prior session's reading, but the 30-year timeline remains under pressure.
+- Belief 12 (nuclear renaissance): UNCHANGED. IMSR NRC milestone confirms regulatory progress on a third advanced reactor track. The pattern is real; the IMSR milestone adds depth without changing the direction.
+- Belief 2 (launch cost keystone): UNCHANGED. V3 economics still theoretically transformative; FAA investigation cycle still the structural timeline extender. No new data until Flight 12 occurs.
+- Belief 7 (single-player dependency): SLIGHT COMPLICATION. Blue Origin's multi-site expansion is encouraging for competitive landscape. But the grounding of New Glenn simultaneously with SpaceX's ongoing Flight 12 investigation means both non-SpaceX paths (Rocket Lab excluded, Blue Origin grounded, ULA's Vulcan behind) are constrained. SpaceX's effective monopoly is currently more pronounced than the KB claim suggests — the single-player risk is near its peak.
+
+**Sources archived:** 5 new archives:
+1. `2026-04-27-lupex-jaxa-isro-lunar-water-ice-characterization-backup.md`
+2. `2026-04-27-solar-nuclear-convergence-scope-qualification-imsr-xe100.md`
+3. `2026-04-27-blue-origin-vandenberg-slc14-cape-pad2-multisite-strategy.md`
+4. `2026-04-27-starship-flight12-v3-debut-faa-gate-may-2026.md`
+5. `2026-04-27-terrestrial-energy-imsr-nrc-topical-report-april-2026.md`
+6. `2026-04-27-new-glenn-be3u-root-cause-unknown-investigation-ongoing.md`
+
+**Tweet feed status:** EMPTY — 23rd consecutive session.
