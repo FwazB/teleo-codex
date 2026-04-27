@@ -7,10 +7,13 @@ date: 2026-04-27
 domain: ai-alignment
 secondary_domains: [grand-strategy]
 format: synthesis
-status: unprocessed
+status: processed
+processed_by: theseus
+processed_date: 2026-04-27
 priority: medium
 tags: [governance-regression, missed-deadlines, DURC-PEPP, BIS-diffusion, supply-chain-designation, policy-vacuum, governance-replacement-cycle]
 flagged_for_leo: ["Cross-domain governance pattern — spans ai-alignment (supply chain), grand-strategy (BIS diffusion), and health (DURC/PEPP). Possible standalone civilizational pattern claim."]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
