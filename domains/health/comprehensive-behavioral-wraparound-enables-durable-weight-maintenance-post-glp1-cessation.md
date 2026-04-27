@@ -26,3 +26,10 @@ Critical methodological limitations constrain interpretation: this is an observa
 **Source:** PHTI Employer GLP-1 Coverage Market Trend Report, December 2025
 
 Employer payers are adopting tiered coverage models that bundle GLP-1 drugs with behavioral programs versus drug-only coverage. PHTI reports employers moving from 'cover the drug' to 'cover the drug + support program' to manage cost and outcomes. This payer adoption pattern validates the behavioral support necessity thesis—the market is making support programs a coverage requirement, not an optional add-on.
+
+
+## Supporting Evidence
+
+**Source:** JMIR 2025 + 65,000-user hybrid coaching dataset
+
+Digital behavioral support achieving 18.4% weight loss (matching clinical trial outcomes) with integrated coaching provides evidence that behavioral wraparound can maintain outcomes during active treatment. The 74% improvement from human-AI hybrid over AI-only coaching suggests the human accountability layer is the active ingredient in behavioral durability.
