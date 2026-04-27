@@ -1,5 +1,29 @@
 # Vida Research Journal
 
+## Session 2026-04-27 — Belief 1 Disconfirmation + GLP-1 Compounding Channel + Adherence Architecture
+
+**Question:** Has the FDA's removal of semaglutide from the shortage list effectively closed the US compounding channel, and does this make the access barrier to clinical GLP-1 interventions structurally permanent through 2031-2033? Secondary: is there evidence that declining US population health is NOT a binding constraint on civilizational capacity (Belief 1 disconfirmation)?
+
+**Belief targeted:** Belief 1 (healthspan is civilization's binding constraint) — first direct disconfirmation attempt. Searched for AI substitution argument: if AI compensates for declining human cognitive capacity, the binding constraint thesis weakens.
+
+**Disconfirmation result:** FAILED — Belief 1 strengthened with two new mechanisms:
+1. IBI 2025: 78% of US workers have at least one chronic condition (up 7pp in 4 years), generating $575B/year in employer productivity losses. The constraint is accelerating, not stable.
+2. PMC 2025 (AI + recessionary pressures): AI displacement of cognitive workers is PREDICTED to create new deaths-of-despair waves, not compensate for health decline. The AI substitution counter-argument fails because AI-driven economic displacement accelerates the same failure modes Belief 1 describes.
+
+**Key finding:** Three converging pieces:
+1. US GLP-1 compounding channel is being systematically closed by FDA — 503B effectively prohibited; 503A limited to 4 Rx/month safe harbor. February 2026 "decisive enforcement action." The access barrier is becoming MORE permanent, not less. 2031-2033 patent expiry is the realistic mass-access event.
+2. GLP-1 real-world adherence is dramatically lower than clinical trials: 64.8% obesity-indication patients discontinue within 1 year (JAMA Open); 86% stop within 3 years (HealthVerity). Lancet meta-analysis: 2/3 of weight lost returns within 6 months. The "chronic use model inflationary through 2035" KB claim is correct on biological mechanism but the adherence reality makes the cost projection conditional.
+3. Digital behavioral support: +20 percentage points adherence improvement from integrated digital coaching (67% vs. 47% at 12 months, Omada). Payers are moving to bundled drug + support coverage (PHTI December 2025). This is Belief 4 (atoms-to-bits) playing out empirically — semaglutide commoditizes to $15-99/month, value concentrates in the behavioral software layer.
+
+**Pattern update:** Sessions 1-29 have consistently confirmed that the theory-practice gap is the meta-pattern in US healthcare. Sessions 20-29 have now confirmed a related pattern in GLP-1 specifically: the theory (chronic use, population-scale benefit, inflationary cost) consistently overstates the practice (access barriers, adherence failure, regulatory closure). The GLP-1 story is: extraordinary clinical efficacy + structural access failure + adherence collapse = disappointing population-level impact. This is the same pattern as VBC (theory: prevention saves money; practice: transition is slow/precarious) and clinical AI (theory: saves lives; practice: safety concerns unaddressed at scale).
+
+**Confidence shift:**
+- Belief 1 (healthspan as binding constraint): **STRENGTHENED** — 78% chronic condition prevalence at 7pp/4 years acceleration rate; AI displacement amplifying rather than compensating. Added new complication: "binding constraint" may overstate precision — the constraint operates on the upper bound of potential, not minimum function. Civilizations function with poor health but can't reach potential.
+- Belief 4 (atoms-to-bits): **STRENGTHENED IN GLPX-1 DOMAIN** — digital coaching layer empirically improves adherence 20pp and reduces drug dose requirements. Payers structurally incentivized to mandate behavioral support. Semaglutide commoditization is accelerating the shift toward bits-as-value exactly as predicted.
+- Existing GLP-1 KB claim ("chronic use model inflationary through 2035"): **NEEDS CHALLENGED_BY ANNOTATION** — the biological necessity of chronic use is confirmed (Lancet meta-analysis), but the population-level cost projection assumes adherence that real-world data contradicts. The claim should be challenged_by the adherence data.
+
+---
+
 ## Session 2026-04-26 — Belief 2 Disconfirmation via Precision Medicine Expansion
 
 **Question:** Has the 80-90% non-clinical health outcome determinance figure been challenged or refined by precision medicine expansion (GLP-1, pharmacogenomics, gene therapy) into previously behavioral/biological hybrid domains? Does clinical care's determinant share grow as it gains mechanisms addressing conditions once classified as behavioral?
