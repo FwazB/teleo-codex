@@ -160,3 +160,10 @@ UK AISI evaluation of Mythos (April 2026) found capabilities apparently sufficie
 **Source:** TechPolicyPress amicus breakdown (2026-03-24)
 
 TechPolicyPress amicus analysis (2026-03-24) found extraordinary breadth of support for Anthropic's position—24 retired generals, ~50 Google/DeepMind/OpenAI employees (personal capacity), ~150 retired judges, ACLU/CDT/FIRE/EFF, Catholic theologians, tech associations, Microsoft—but zero AI labs filed in corporate capacity. Labs with their own safety commitments declined to defend the norm even at low cost (amicus brief filing). This reveals that voluntary safety constraints lack not just enforcement mechanisms but even collective defense mechanisms—labs won't defend shared norms when doing so might create precedent constraining their own future flexibility.
+
+
+## Supporting Evidence
+
+**Source:** Theseus B1 Disconfirmation Search, April 2026
+
+The amicus coalition breadth (24 retired generals, ~150 retired judges, religious institutions, civil liberties organizations, tech industry associations) demonstrated societal norm formation, but no AI lab filed in corporate capacity. Labs with their own safety commitments declined to defend the norm even in low-cost amicus posture. This confirms that societal norm breadth without industry commitment is insufficient, and governance mechanisms depending on judicial protection of voluntary safety constraints now have signal that protection won't be granted.
