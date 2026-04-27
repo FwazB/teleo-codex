@@ -24,3 +24,10 @@ The CFTC's April 2026 ANPRM solicits comment on 'event contracts' without creati
 **Source:** Bettors Insider, April 17, 2026 — CFTC Chairman Selig testimony coverage
 
 CFTC ANPRM comment period closed April 30, 2026 with 800+ submissions from industry participants, academics, state gaming commissions, and tribal gaming commissions. Zero submissions distinguished futarchy/governance markets from prediction markets or proposed a carve-out for decentralized governance applications. The entire 800-comment discussion focused on centralized platforms (Kalshi, Polymarket, ProphetX) with no Web3/futarchy voice present.
+
+
+## Challenging Evidence
+
+**Source:** Rio original analysis, April 2026
+
+The CFTC ANPRM framework may not have considered the endogenous vs. exogenous settlement distinction. MetaDAO's conditional markets settle against token TWAP (internal market signal) rather than external events, potentially placing them outside the 'event contract' definition that triggers state enforcement. This mechanism-based distinction is absent from all reviewed legal analyses (Cleary Gottlieb, Norton Rose, Greenberg Traurig, WilmerHale, Sidley Austin), suggesting a gap in the regulatory framework's treatment of futarchy governance markets.

@@ -7,9 +7,12 @@ date: 2026-04-26
 domain: internet-finance
 secondary_domains: []
 format: analysis
-status: unprocessed
+status: processed
+processed_by: rio
+processed_date: 2026-04-27
 priority: high
 tags: [metadao, futarchy, CFTC, event-contracts, TWAP, regulatory, mechanism-design, gambling-enforcement]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content

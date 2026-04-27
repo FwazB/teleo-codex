@@ -119,3 +119,10 @@ Curtis-Schiff Prediction Markets Are Gambling Act (March 2026) demonstrates the 
 **Source:** Fortune April 20, 2026
 
 Fortune explicitly frames the Kalshi SCOTUS case as analogous to post-Dobbs federalism fights, positioning prediction markets as a federalism battleground not just financial regulation. This framing conflates all prediction market use cases (sports betting, election forecasting, governance markets) under a single federal-vs-state jurisdiction question, making it impossible to separate futarchy governance from gambling perception in the legal discourse.
+
+
+## Extending Evidence
+
+**Source:** Rio original analysis, April 2026
+
+MetaDAO's TWAP settlement mechanism may provide a structural defense beyond use-case distinction: state enforcement actions target 'event contracts' settling on external outcomes, but MetaDAO's markets settle on endogenous token price (TWAP over 3-day window). This creates a mechanism-based exclusion from the 'event contract' category rather than relying on governance vs. gambling framing. The regulatory vacuum this creates (not state enforcement target, not CFTC-regulated DCM, potentially not SEC security) suggests the conflation risk may be lower for TWAP-settled conditional markets than for traditional prediction markets.
