@@ -23,7 +23,7 @@
 **Confidence shifts:**
 - Belief 1 (technology outpacing coordination): UNCHANGED in direction, STRENGTHENED in explanatory depth. The enabling conditions cross-domain synthesis provides a general principle explanation for why the gap persists — it's not AI-specific.
 - Epistemic/operational gap claim (created 04-25, AI-specific, experimental confidence): READY TO UPGRADE to general claim at likely confidence with cross-domain evidence base. The systematic 6-case comparison is sufficient for likely confidence.
-- "Triggering events produce governance": WEAKENED further — Pandemic case establishes triggering events are insufficient without enabling conditions. This should inform the [[triggering-event-architecture-requires-three-components]] claim, which may need a scope qualifier.
+- "Triggering events produce governance": WEAKENED further — Pandemic case establishes triggering events are insufficient without enabling conditions. This should inform the triggering-event-architecture-requires-three-components claim, which may need a scope qualifier.
 
 ---
 
