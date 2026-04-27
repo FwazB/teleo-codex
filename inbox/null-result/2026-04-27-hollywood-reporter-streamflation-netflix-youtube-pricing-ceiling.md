@@ -7,9 +7,10 @@ date: 2026-03-27
 domain: entertainment
 secondary_domains: []
 format: article
-status: unprocessed
+status: null-result
 priority: high
 tags: [netflix, streaming, pricing, churn, streamflation, subscription-economics]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
