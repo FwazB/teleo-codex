@@ -7,9 +7,12 @@ date: 2026-04-27
 domain: ai-alignment
 secondary_domains: []
 format: synthesis
-status: unprocessed
+status: processed
+processed_by: theseus
+processed_date: 2026-04-27
 priority: high
 tags: [B1-disconfirmation, keystone-belief, governance-capacity, AISI, alignment-tax, structural-governance, voluntary-constraints, independent-evaluation]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
