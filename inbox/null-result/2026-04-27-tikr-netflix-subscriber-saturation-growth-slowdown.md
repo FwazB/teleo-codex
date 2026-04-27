@@ -7,9 +7,10 @@ date: 2026-04-17
 domain: entertainment
 secondary_domains: []
 format: article
-status: unprocessed
+status: null-result
 priority: medium
 tags: [netflix, subscriber-saturation, advertising-tier, growth-slowdown, streaming-economics]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
