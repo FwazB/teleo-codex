@@ -7,9 +7,10 @@ date: 2026-04-15
 domain: space-development
 secondary_domains: []
 format: thread
-status: unprocessed
+status: null-result
 priority: medium
 tags: [blue-origin, new-glenn, vandenberg, cape-canaveral, launch-infrastructure, nssl, geopolitics, patient-capital]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
