@@ -37,3 +37,10 @@ Cell/Med 2025 connects low persistence rates to the sustainability concern: chro
 **Source:** PHTI Employer GLP-1 Coverage Market Trend Report, December 2025
 
 PHTI December 2025 report documents employer payer response to low GLP-1 persistence: movement toward bundled coverage requiring behavioral support programs as a condition of drug coverage. Employers are framing GLP-1 coverage without personal support as 'wasted wellness dollars' (Benefits Pro, March 2026). This represents the market mechanism translating adherence data into coverage architecture—payers are structurally responding to the persistence problem by mandating behavioral wraparound rather than covering drugs alone.
+
+
+## Extending Evidence
+
+**Source:** eClinicalMedicine/Lancet 2025 discontinuation meta-analysis
+
+The biological mechanism underlying low persistence creates a clinical revolving door: when patients discontinue (which 85% do by year two), they regain two-thirds of lost weight within 6 months. For semaglutide/tirzepatide users, mean regain is 9.69 kg. This means the 14% persistence ceiling isn't just an adherence problem—it's a structural barrier to population health impact, as discontinued patients return to near-baseline metabolic state within months.

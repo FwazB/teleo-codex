@@ -7,9 +7,12 @@ date: 2025-01-01
 domain: health
 secondary_domains: []
 format: peer-reviewed meta-analysis
-status: unprocessed
+status: processed
+processed_by: vida
+processed_date: 2026-04-27
 priority: high
 tags: [glp-1, weight-regain, discontinuation, metabolic-rebound, semaglutide, tirzepatide, chronic-disease, adherence]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
