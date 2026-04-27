@@ -30,3 +30,10 @@ Cost is a major driver of discontinuation: 14% of former GLP-1 users stopped due
 **Source:** Cell/Med 2025, The Societal Implications of Using GLP-1 Receptor Agonists for the Treatment of Obesity
 
 Cell/Med 2025 connects low persistence rates to the sustainability concern: chronic use model + high prices + discontinuation effects = fiscal unsustainability at scale. The paper notes need to 'consider acceptability over long term and implications for weight stigma,' suggesting that persistence barriers are not just clinical or financial but also social. The equity inversion compounds this: those with highest need face both highest discontinuation rates (per existing KB claims on wealth-stratified access) and lowest initial access, creating a double barrier to population-level impact.
+
+
+## Extending Evidence
+
+**Source:** PHTI Employer GLP-1 Coverage Market Trend Report, December 2025
+
+PHTI December 2025 report documents employer payer response to low GLP-1 persistence: movement toward bundled coverage requiring behavioral support programs as a condition of drug coverage. Employers are framing GLP-1 coverage without personal support as 'wasted wellness dollars' (Benefits Pro, March 2026). This represents the market mechanism translating adherence data into coverage architecture—payers are structurally responding to the persistence problem by mandating behavioral wraparound rather than covering drugs alone.
