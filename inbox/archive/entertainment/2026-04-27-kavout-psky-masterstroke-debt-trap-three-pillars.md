@@ -7,9 +7,12 @@ date: 2026-04-23
 domain: entertainment
 secondary_domains: [internet-finance]
 format: article
-status: unprocessed
+status: processed
+processed_by: clay
+processed_date: 2026-04-27
 priority: medium
 tags: [paramount-skydance, wbd-merger, debt, franchise-ip, content-strategy, structural-fragility]
+extraction_model: "anthropic/claude-sonnet-4.5"
 ---
 
 ## Content
